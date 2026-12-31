@@ -1,0 +1,573 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { fetchBooks, fetchChapter, fetchInterlinear, fetchTtsConfig } from './lib/api';
+import { ScriptureAudioEngine, type AudioSegment, type PlayerStatus } from './lib/audioPlayer';
+import type {
+  AlignedVerse,
+  AudioMode,
+  BookListItem,
+  ChapterResponse,
+  InterlinearResponse,
+  LayoutMode,
+  TtsConfigResponse,
+  ZhScript,
+} from './lib/types';
+import { HeaderBar, type ColorSchemePref } from './components/HeaderBar';
+import { BookDrawer } from './components/BookDrawer';
+import { SearchModal } from './components/SearchModal';
+import { InsightPanel } from './components/InsightPanel';
+import { VerseRow } from './components/VerseRow';
+import { AudioStudioBar } from './components/AudioStudioBar';
+import { PronunciationModal } from './components/PronunciationModal';
+import { ShareCardModal } from './components/ShareCardModal';
+
+function readInitialRoute(): { bookId: string; chapter: number; verse: number | null } {
+  const params = new URLSearchParams(window.location.search);
+  const bookId = (params.get('book') || 'RUT').toUpperCase();
+  const chapter = Math.max(1, Number(params.get('ch') || 1));
+  const verse = params.get('v') ? Number(params.get('v')) : null;
+  return { bookId, chapter, verse };
+}
+
+function readStoredScheme(): ColorSchemePref {
+  try {
+    const val = localStorage.getItem('color-scheme');
+    if (val === 'light' || val === 'dark') return val;
+  } catch {
+    // ignore
+  }
+  return 'light dark';
+}
+
+export function App() {
+  const initial = useMemo(() => readInitialRoute(), []);
+  const [books, setBooks] = useState<BookListItem[]>([]);
+  const [bookId, setBookId] = useState(initial.bookId);
+  const [chapter, setChapter] = useState(initial.chapter);
+  const [highlightVerse, setHighlightVerse] = useState<number | null>(initial.verse);
+  const [chapterData, setChapterData] = useState<ChapterResponse | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  const [zhScript, setZhScript] = useState<ZhScript>('cmncbs');
+  const [layout, setLayout] = useState<LayoutMode>('parallel');
+  const [fontScale, setFontScale] = useState(1);
+  const [colorScheme, setColorScheme] = useState<ColorSchemePref>(readStoredScheme);
+
+  const [booksOpen, setBooksOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [lexiconOpen, setLexiconOpen] = useState(false);
+  const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
+
+  const [interlinear, setInterlinear] = useState<InterlinearResponse | null>(null);
+  const [interlinearLoading, setInterlinearLoading] = useState(false);
+
+  const [ttsConfig, setTtsConfig] = useState<TtsConfigResponse | null>(null);
+  const [audioMode, setAudioMode] = useState<AudioMode>('zh');
+  const [ttsModel, setTtsModel] = useState('gemini-3.8-flash-lite-tts');
+  const [voice, setVoice] = useState('Sulafat');
+  const [bsbNarrator, setBsbNarrator] = useState('souer');
+  const [playbackRate, setPlaybackRate] = useState(1.0);
+  const [playerStatus, setPlayerStatus] = useState<PlayerStatus>({
+    state: 'idle',
+    segmentIndex: 0,
+    totalSegments: 0,
+    activeSegment: null,
+    cacheState: '',
+    errorMessage: null,
+  });
+
+  const engineRef = useRef<ScriptureAudioEngine | null>(null);
+  if (!engineRef.current) {
+    engineRef.current = new ScriptureAudioEngine((st) => setPlayerStatus(st));
+  }
+
+  // Sync color-scheme meta & cross-tab storage per Modern Web Guidance
+  const applyColorScheme = useCallback((scheme: ColorSchemePref) => {
+    setColorScheme(scheme);
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    if (meta) meta.setAttribute('content', scheme);
+    try {
+      if (scheme === 'light dark') {
+        localStorage.removeItem('color-scheme');
+      } else {
+        localStorage.setItem('color-scheme', scheme);
+      }
+    } catch {
+      // ignore storage restrictions
+    }
+  }, []);
+
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === 'color-scheme') {
+        const next: ColorSchemePref = e.newValue === 'light' || e.newValue === 'dark' ? e.newValue : 'light dark';
+        setColorScheme(next);
+        const meta = document.querySelector('meta[name="color-scheme"]');
+        if (meta) meta.setAttribute('content', next);
+      }
+    };
+    window.addEventListener('storage', onStorage);
+    return () => window.removeEventListener('storage', onStorage);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.style.setProperty('--reader-scale', String(fontScale));
+  }, [fontScale]);
+
+  // Global Cmd/Ctrl+K shortcut for search
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen(true);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  // Load books & TTS config on mount
+  useEffect(() => {
+    fetchBooks().then(setBooks).catch(() => {});
+    fetchTtsConfig()
+      .then((cfg) => {
+        setTtsConfig(cfg);
+        if (cfg.voices.length > 0) setVoice(cfg.voices[0].id);
+      })
+      .catch(() => {});
+  }, []);
+
+  // Load chapter data on navigation
+  useEffect(() => {
+    let cancelled = false;
+    setLoading(true);
+    setError(null);
+    setInterlinear(null);
+    engineRef.current?.stop();
+
+    const url = new URL(window.location.href);
+    url.searchParams.set('book', bookId);
+    url.searchParams.set('ch', String(chapter));
+    if (highlightVerse) {
+      url.searchParams.set('v', String(highlightVerse));
+    } else {
+      url.searchParams.delete('v');
+    }
+    window.history.replaceState({}, '', url.toString());
+
+    fetchChapter(bookId, chapter)
+      .then((data) => {
+        if (cancelled) return;
+        setChapterData(data);
+        setLoading(false);
+        if (highlightVerse) {
+          setTimeout(() => {
+            document.getElementById(`v-${highlightVerse}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }, 80);
+        } else {
+          window.scrollTo({ top: 0 });
+        }
+      })
+      .catch((err) => {
+        if (cancelled) return;
+        setError(err instanceof Error ? err.message : 'Failed to load chapter');
+        setLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [bookId, chapter, highlightVerse]);
+
+  // Auto-scroll active audio verse smoothly into view
+  useEffect(() => {
+    const vStart = playerStatus.activeSegment?.verseStart;
+    if (playerStatus.state === 'playing' && vStart) {
+      document.getElementById(`v-${vStart}`)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }, [playerStatus.activeSegment, playerStatus.state]);
+
+  useEffect(() => {
+    engineRef.current?.setOptions({ model: ttsModel, voice, playbackRate });
+  }, [ttsModel, voice, playbackRate]);
+
+  useEffect(() => {
+    return () => engineRef.current?.stop();
+  }, []);
+
+  const navigate = (nextBookId: string, nextChapter: number, nextVerse?: number) => {
+    setBookId(nextBookId);
+    setChapter(nextChapter);
+    setHighlightVerse(nextVerse ?? null);
+  };
+
+  const handleRequestInterlinear = useCallback(() => {
+    if (interlinear || interlinearLoading) return;
+    setInterlinearLoading(true);
+    fetchInterlinear(bookId, chapter)
+      .then((res) => setInterlinear(res))
+      .catch(() => {})
+      .finally(() => setInterlinearLoading(false));
+  }, [bookId, chapter, interlinear, interlinearLoading]);
+
+  const buildAudioSegments = useCallback(
+    (mode: AudioMode, fromVerseIndex = 0): AudioSegment[] => {
+      if (!chapterData) return [];
+      const bookZh = zhScript === 'cmncbt' ? chapterData.book.name_zh_hant : chapterData.book.name_zh_hans;
+      const langZh = zhScript === 'cmncbt' ? 'zh-Hant' : 'zh';
+      const verses = chapterData.verses.slice(fromVerseIndex);
+
+      if (mode === 'bsb-human') {
+        const directUrl = chapterData.bsbAudioLinks?.[bsbNarrator] || Object.values(chapterData.bsbAudioLinks || {})[0];
+        if (!directUrl) return [];
+        return [
+          {
+            id: `bsb-human-${bookId}-${chapter}`,
+            label: `${chapterData.book.name_en} ${chapter} · BSB Human (${bsbNarrator})`,
+            verseStart: 1,
+            text: '',
+            lang: 'en',
+            directUrl,
+          },
+        ];
+      }
+
+      if (mode === 'bilingual') {
+        const segs: AudioSegment[] = [];
+        for (const v of verses) {
+          const zhText = zhScript === 'cmncbt' ? v.cmncbt : v.cmncbs;
+          if (zhText) {
+            segs.push({
+              id: `bi-zh-${v.verseStart}`,
+              label: `${bookZh} ${chapter}:${v.verseLabel} (中文)`,
+              verseStart: v.verseStart,
+              text: zhText,
+              lang: langZh,
+            });
+          }
+          if (v.bsb) {
+            segs.push({
+              id: `bi-en-${v.verseStart}`,
+              label: `${chapterData.book.name_en} ${chapter}:${v.verseLabel} (BSB)`,
+              verseStart: v.verseStart,
+              text: v.bsb,
+              lang: 'en',
+            });
+          }
+        }
+        return segs;
+      }
+
+      // Group continuous reading into crisp 2-verse paragraphs for smooth natural prosody & fast time-to-first-audio
+      const buildGroupedVerses = (lang: 'zh' | 'zh-Hant' | 'en') => {
+        const segs: AudioSegment[] = [];
+        const GROUP_SIZE = 2;
+        for (let i = 0; i < verses.length; i += GROUP_SIZE) {
+          const slice = verses.slice(i, i + GROUP_SIZE);
+          const first = slice[0];
+          const last = slice[slice.length - 1];
+          const text = slice
+            .map((v) => (lang === 'en' ? v.bsb : zhScript === 'cmncbt' ? v.cmncbt : v.cmncbs))
+            .filter(Boolean)
+            .join(lang === 'en' ? ' ' : '\n');
+          if (!text) continue;
+          const rangeLabel = first.verseStart === last.verseEnd ? first.verseLabel : `${first.verseStart}-${last.verseEnd}`;
+          segs.push({
+            id: `${lang}-${first.verseStart}-${last.verseEnd}`,
+            label: `${lang === 'en' ? chapterData.book.name_en : bookZh} ${chapter}:${rangeLabel}`,
+            verseStart: first.verseStart,
+            text,
+            lang,
+          });
+        }
+        return segs;
+      };
+
+      if (mode === 'briefing') {
+        const segs: AudioSegment[] = [];
+        const summary = chapterData.curatedSummary;
+        if (summary?.briefing_intro_zh) {
+          segs.push({
+            id: `brief-intro-${bookId}-${chapter}`,
+            label: `导读开场 · ${bookZh} 第${chapter}章`,
+            text: `${bookZh}第${chapter}章，${summary.title_zh}。${summary.briefing_intro_zh}`,
+            lang: langZh,
+            style: 'warm, inviting podcast host introducing a Bible chapter calmly and clearly',
+          });
+        }
+        segs.push(...buildGroupedVerses(langZh));
+        if (summary?.briefing_takeaway_zh) {
+          segs.push({
+            id: `brief-outro-${bookId}-${chapter}`,
+            label: `章末默想 · ${bookZh} 第${chapter}章`,
+            text: summary.briefing_takeaway_zh,
+            lang: langZh,
+            style: 'gentle, reflective pastoral closing with calm warmth',
+          });
+        }
+        return segs;
+      }
+
+      return buildGroupedVerses(mode === 'en' ? 'en' : langZh);
+    },
+    [bookId, bsbNarrator, chapter, chapterData, zhScript],
+  );
+
+  const playChapter = (overrideMode?: AudioMode, fromVerseIdx = 0) => {
+    const mode = overrideMode || audioMode;
+    if (overrideMode) setAudioMode(overrideMode);
+    engineRef.current?.setOptions({ model: ttsModel, voice, playbackRate });
+    const segs = buildAudioSegments(mode, fromVerseIdx);
+    engineRef.current?.playQueue(segs, 0);
+  };
+
+  const clarityByVerse = useMemo(() => {
+    const map = new Map<number, ChapterResponse['clarityNotes'][number]>();
+    for (const note of chapterData?.clarityNotes || []) {
+      map.set(note.verse_start, note);
+    }
+    return map;
+  }, [chapterData]);
+
+  const bookTitleZh = chapterData
+    ? zhScript === 'cmncbt'
+      ? chapterData.book.name_zh_hant
+      : chapterData.book.name_zh_hans
+    : '路得记';
+  const bookTitleEn = chapterData?.book.name_en || 'Ruth';
+  const availableBsbNarrators = Object.keys(chapterData?.bsbAudioLinks || {});
+
+  return (
+    <div id="top" className={zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'}>
+      <HeaderBar
+        bookTitleZh={bookTitleZh}
+        bookTitleEn={bookTitleEn}
+        chapter={chapter}
+        zhScript={zhScript}
+        layout={layout}
+        fontScale={fontScale}
+        colorScheme={colorScheme}
+        onOpenBooks={() => setBooksOpen(true)}
+        onOpenSearch={() => setSearchOpen(true)}
+        onChangeScript={setZhScript}
+        onChangeLayout={setLayout}
+        onChangeFontScale={setFontScale}
+        onChangeColorScheme={applyColorScheme}
+        onOpenLexicon={() => setLexiconOpen(true)}
+      />
+
+      <main className={`reader-stage layout-${layout}`}>
+        {loading && (
+          <div style={{ padding: '3rem 0', textAlign: 'center', color: 'var(--ink-muted)' }}>
+            正在加载双语经文与导读…
+          </div>
+        )}
+
+        {error && (
+          <div role="alert" style={{ padding: '1rem', borderRadius: '12px', background: '#fcebeb', color: '#8f261e' }}>
+            {error}
+          </div>
+        )}
+
+        {!loading && chapterData && (
+          <>
+            <header className="chapter-hero">
+              <div className="chapter-hero-top">
+                <div className="chapter-title-wrap">
+                  <h1 className="chapter-title-zh" data-testid="chapter-heading">
+                    {bookTitleZh} 第 {chapterData.chapter} 章
+                  </h1>
+                  <span className="chapter-title-en">
+                    {chapterData.book.name_en} {chapterData.chapter}
+                  </span>
+                  {chapterData.book.is_pilot && (
+                    <span className="pilot-badge" data-testid="pilot-badge">
+                      ✦ 精读试点 · 含导读与译文亮点
+                    </span>
+                  )}
+                </div>
+
+                <div className="chapter-quick-bar">
+                  {chapterData.navigation.prev && (
+                    <button
+                      type="button"
+                      className="nav-pill"
+                      onClick={() =>
+                        navigate(chapterData.navigation.prev!.bookId, chapterData.navigation.prev!.chapter)
+                      }
+                      data-testid="prev-chapter-btn"
+                    >
+                      ← 上一章
+                    </button>
+                  )}
+                  {chapterData.navigation.next && (
+                    <button
+                      type="button"
+                      className="nav-pill"
+                      onClick={() =>
+                        navigate(chapterData.navigation.next!.bookId, chapterData.navigation.next!.chapter)
+                      }
+                      data-testid="next-chapter-btn"
+                    >
+                      下一章 →
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              <p className="chapter-subtitle">
+                {chapterData.book.genre_zh} · {chapterData.book.genre_en} ·{' '}
+                {zhScript === 'cmncbt' ? '當代譯本 (cmncbt)' : '当代译本 (cmncbs)'} + Berean Standard Bible (BSB)
+                {chapterData.clarityNotes.length > 0 && ` · 本章收录 ${chapterData.clarityNotes.length} 处现代译文亮点`}
+              </p>
+            </header>
+
+            <InsightPanel
+              data={chapterData}
+              onJumpToVerse={(v) => {
+                setHighlightVerse(v);
+                document.getElementById(`v-${v}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              }}
+              onPlayBriefing={() => playChapter('briefing', 0)}
+            />
+
+            {(chapterData.superscriptions.cmncbs || chapterData.superscriptions.bsb) && (
+              <div className="superscription-banner">
+                {layout !== 'en-only' && (
+                  <div style={{ fontFamily: 'var(--font-serif-zh)' }}>
+                    {zhScript === 'cmncbt'
+                      ? chapterData.superscriptions.cmncbt
+                      : chapterData.superscriptions.cmncbs}
+                  </div>
+                )}
+                {layout !== 'zh-only' && chapterData.superscriptions.bsb && (
+                  <div style={{ fontFamily: 'var(--font-serif-en)', color: 'var(--ink-secondary)', marginTop: '0.2rem' }}>
+                    {chapterData.superscriptions.bsb}
+                  </div>
+                )}
+              </div>
+            )}
+
+            <div className={`columns-legend layout-${layout}`} aria-hidden="true">
+              <span>{zhScript === 'cmncbt' ? '當代譯本開放資源 · cmncbt (2023)' : '当代译本开放资源 · cmncbs (2022)'}</span>
+              <span>Berean Standard Bible · BSB (2023)</span>
+              {layout === 'three-col' && <span>新标点和合本 · CUV (1919 交叉参考)</span>}
+            </div>
+
+            <section className="verses-list" aria-label="Scripture text">
+              {chapterData.verses.map((v, idx) => (
+                <VerseRow
+                  key={`${chapterData.book.id}-${chapterData.chapter}-${v.verseStart}-${v.verseLabel}`}
+                  verse={v}
+                  zhScript={zhScript}
+                  layout={layout}
+                  isActiveAudio={playerStatus.activeSegment?.verseStart === v.verseStart && playerStatus.state !== 'idle'}
+                  isHighlighted={highlightVerse === v.verseStart}
+                  clarityNote={clarityByVerse.get(v.verseStart)}
+                  tyndaleNote={chapterData.studyNotes.tyndale[String(v.verseStart)]}
+                  tskNote={chapterData.studyNotes.tsk[String(v.verseStart)]}
+                  interlinearWords={interlinear?.verses[String(v.verseStart)]}
+                  interlinearLoading={interlinearLoading}
+                  onRequestInterlinear={handleRequestInterlinear}
+                  onPlayFromHere={() => playChapter(audioMode === 'bsb-human' ? 'zh' : audioMode, idx)}
+                  onShareVerse={setShareVerse}
+                />
+              ))}
+            </section>
+
+            <nav className="chapter-footer-nav" aria-label="Chapter navigation">
+              <div>
+                {chapterData.navigation.prev && (
+                  <button
+                    type="button"
+                    className="nav-pill"
+                    onClick={() =>
+                      navigate(chapterData.navigation.prev!.bookId, chapterData.navigation.prev!.chapter)
+                    }
+                  >
+                    ← 上一章
+                  </button>
+                )}
+              </div>
+              <button type="button" className="nav-pill" onClick={() => setBooksOpen(true)}>
+                经卷目录 ({books.length || 66} 卷)
+              </button>
+              <div>
+                {chapterData.navigation.next && (
+                  <button
+                    type="button"
+                    className="nav-pill primary-pill"
+                    onClick={() =>
+                      navigate(chapterData.navigation.next!.bookId, chapterData.navigation.next!.chapter)
+                    }
+                  >
+                    下一章 →
+                  </button>
+                )}
+              </div>
+            </nav>
+
+            <footer className="attribution-footer">
+              <strong>经文版权与开放授权声明 · Scripture Attributions:</strong>
+              <br />
+              • <strong>Biblica® 圣经当代译本™开放资源</strong>（简体 cmncbs © 1979–2022 / 繁體 cmncbt © 1979–2023 Biblica, Inc.）按{' '}
+              <strong>CC BY-SA 4.0</strong> 开放授权提供。“Biblica”为国际圣经协会注册商标，获授权使用。经文文字保持原貌，朗读正音仅于语音合成内部处理。
+              <br />
+              • <strong>Berean Standard Bible (BSB)</strong> &amp; Interlinear: Public Domain (CC0 2023, berean.bible) ·{' '}
+              <strong>新标点和合本 (CUV 1919)</strong>: Public Domain · <strong>Tyndale Open Study Notes</strong>: CC BY-SA 4.0.
+            </footer>
+          </>
+        )}
+      </main>
+
+      <AudioStudioBar
+        status={playerStatus}
+        audioMode={audioMode}
+        ttsModel={ttsModel}
+        voice={voice}
+        bsbNarrator={bsbNarrator}
+        playbackRate={playbackRate}
+        ttsConfig={ttsConfig}
+        availableBsbNarrators={availableBsbNarrators}
+        onChangeMode={setAudioMode}
+        onChangeModel={setTtsModel}
+        onChangeVoice={setVoice}
+        onChangeBsbNarrator={setBsbNarrator}
+        onChangeRate={setPlaybackRate}
+        onPlayChapter={() => playChapter()}
+        onTogglePause={() => engineRef.current?.togglePause()}
+        onStop={() => engineRef.current?.stop()}
+        onSkip={(d) => engineRef.current?.skip(d)}
+        onOpenLexicon={() => setLexiconOpen(true)}
+      />
+
+      <BookDrawer
+        open={booksOpen}
+        books={books}
+        currentBookId={bookId}
+        currentChapter={chapter}
+        zhScript={zhScript}
+        onSelect={(b, c) => navigate(b, c)}
+        onClose={() => setBooksOpen(false)}
+      />
+
+      <SearchModal
+        open={searchOpen}
+        zhScript={zhScript}
+        onJump={(b, c, v) => navigate(b, c, v)}
+        onClose={() => setSearchOpen(false)}
+      />
+
+      <PronunciationModal open={lexiconOpen} onClose={() => setLexiconOpen(false)} />
+
+      <ShareCardModal
+        verse={shareVerse}
+        bookNameZh={bookTitleZh}
+        bookNameEn={bookTitleEn}
+        chapter={chapter}
+        zhScript={zhScript}
+        onClose={() => setShareVerse(null)}
+      />
+    </div>
+  );
+}

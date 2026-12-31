@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+data/raw/
+data/bible.db
+data/bible.db-*
+data/audio_cache/
+data/interlinear_cache/
+*.log
+.DS_Store

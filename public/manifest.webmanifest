@@ -1,0 +1,16 @@
+{
+  "name": "Modern Bible Studio · 现代读经室",
+  "short_name": "现代读经室",
+  "description": "Modern bilingual Bible reading & audio study studio (cmncbs / cmncbt + BSB + CUV cross-reference).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F1",
+  "theme_color": "#9A5A2A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

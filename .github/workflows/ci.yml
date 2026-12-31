@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Cache raw open Bible archives
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: open-bible-raw-v1-${{ hashFiles('scripts/download-raw.mjs') }}
+
+      - name: Download open Bible archives & build SQLite corpus
+        run: |
+          npm run data:download
+          npm run db:build
+
+      - name: Ensure Playwright Chromium if system Chrome absent
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium >/dev/null 2>&1; then
+            npx playwright-core install chromium
+          fi
+
+      - name: Run full verification suite
+        run: bash tools/verify-all.sh

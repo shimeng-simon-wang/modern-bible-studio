@@ -1,0 +1,38 @@
+{
+  "name": "modern-bible-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Modern bilingual Bible reading & audio study studio featuring cmncbs, cmncbt, and BSB side-by-side with CUV cross-reference, curated book/chapter insights, and real-time Gemini 3.8 Flash TTS.",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node --no-warnings server/index.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --no-warnings server/index.mjs",
+    "data:download": "node scripts/download-raw.mjs",
+    "db:build": "node --no-warnings scripts/ingest.mjs",
+    "insights:pilot": "node --no-warnings scripts/generate-pilot-insights.mjs",
+    "embeddings:build": "node --no-warnings scripts/generate-embeddings.mjs",
+    "test:unit": "node --no-warnings --test tests/unit.test.mjs",
+    "test:smoke": "node --no-warnings --test tests/api.smoke.test.mjs",
+    "test:e2e": "node --no-warnings tests/e2e.browser.mjs",
+    "verify": "bash tools/verify-all.sh"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "adm-zip": "^0.5.16",
+    "express": "^5.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "playwright-core": "^1.52.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
