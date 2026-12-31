@@ -1,0 +1,1840 @@
+{
+  "version": 2,
+  "book_id": "EZK",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "即使在被掳与圣殿倾覆的最黑暗日子里，耶和华的荣耀仍与子民同在，他必洁净他们、更新他们的心，并永远住在他们中间。",
+    "big_idea_en": "Even in the darkest days of exile and the temple's fall, the glory of the LORD remains sovereign and present, promising to purify his people, renew their hearts, and dwell among them forever.",
+    "author_date_zh": "祭司兼先知以西结（约公元前593—571年于巴比伦）。公元前597年他随约雅斤王被掳，三十岁时（前593年）在异象中蒙召，预言横跨公元前586年耶路撒冷陷落前后。",
+    "author_date_en": "The priest and prophet Ezekiel, ministering in Babylon roughly 593–571 BC. Exiled with King Jehoiachin in 597 BC, he received his first visions at age thirty (593 BC), prophesying before and after Jerusalem's fall in 586 BC.",
+    "setting_zh": "巴比伦帝国于公元前605年在迦基米施战役彻底击败亚述残军并首次劫掠犹大，随后在公元前597年掳走约雅斤王、圣殿器皿及包括以西结在内的精英阶层。身处巴比伦的被掳群体中，以西结目睹留守耶路撒冷的西底家王背叛巴比伦，招致前588年至前586年惨烈的围城与圣殿毁灭。在失落与绝望笼罩流亡世代之际，神借先知宣告审判的缘由，并点亮复兴的盼望。",
+    "setting_en": "After securing dominance at the battle of Carchemish and raiding Judah in 605 BC, Babylon exiled King Jehoiachin, temple treasures, and prominent citizens—including Ezekiel—in 597 BC. Writing from among the exiles in Babylonia, Ezekiel prophesied through King Zedekiah's rebellion and the devastating siege and destruction of Jerusalem in 588–586 BC. As the temple lay in ruins and exiles wrestled with despair, God spoke through his prophet to explain the judgment and ignite lasting hope of restoration.",
+    "literary_guide_zh": "作为大先知书之一，以西结书融合了奇伟的异象、戏剧性的象征行动、严厉的审判控诉、哀歌与寓意诗。全书以公元前586年耶路撒冷陷落为转折，清晰分为三大板块：城陷前的审判（1—24章）、对列国的宣告（25—32章），以及城陷后的复兴与新圣殿异象（33—48章）。阅读时可留意频繁出现的日期标记与反复回响的结语“他们就知道我是耶和华”——前者将异象稳稳锚定在历史脉络中，后者揭示神一切作为的终极目的。面对活物、车轮、枯骨与圣殿量度等画面，宜先把握其整体神学意象，而非拘泥于细枝末节。",
+    "literary_guide_en": "A Major Prophet book, Ezekiel blends vivid visions, dramatic sign acts, courtroom indictments, laments, and extended allegories. The book pivots on Jerusalem's fall in 586 BC, moving cleanly from judgment before the fall (ch. 1–24), to oracles against foreign nations (ch. 25–32), to restoration and a new temple after the fall (ch. 33–48). Watch for the frequent date markers that anchor each vision in history and the recurring refrain \"they will know that I am the LORD,\" which unveils God's ultimate purpose in every act. Approach striking imagery—living creatures, spinning wheels, dry bones, and temple measurements—for its sweeping theological meaning rather than getting lost in minor details.",
+    "why_modern_helps_zh": "1919年《和合本》以庄重典雅的文风陪伴华语教会一个多世纪，塑造了无数信徒对“枯骨复苏”与“新心新灵”的珍贵记忆，值得我们长久敬重。不过，以西结书充满极为复杂的异象描写（如1章的荣耀宝座战车）、密集的象征行动，以及古老的希伯来建筑与祭祀术语（如40—48章的新圣殿）。将《当代译本》（cmncbs）与BSB对照阅读，能以自然流畅的现代语言厘清长句逻辑、空间方位与哀歌的修辞层次，让原本晦涩的异象更加立体清晰，帮助读者更顺畅地领会神在审判与复兴中的心意。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has served generations with dignified, memorable prose that rightly commands deep respect, especially in beloved passages like the valley of dry bones and the promise of a new heart. Yet Ezekiel also abounds in intricate visionary descriptions (such as the chariot-throne in ch. 1), dense symbolic actions, extended allegories, and specialized architectural and priestly terms (ch. 40–48). Pairing the Chinese Contemporary Bible (cmncbs) with the Berean Standard Bible (BSB) clarifies complex sentence logic, spatial details, and prophetic rhetoric in crisp contemporary phrasing—making Ezekiel's sweeping visions vivid and accessible while staying faithful to the text.",
+    "outline": [
+      {
+        "range": "1–3",
+        "title_zh": "先知蒙召：荣耀显现与守望者之责",
+        "title_en": "Ezekiel's Call: The Glory and the Watchman"
+      },
+      {
+        "range": "4–24",
+        "title_zh": "审判耶路撒冷：象征行动与荣耀离开",
+        "title_en": "Judgment on Jerusalem: Sign Acts and Departing Glory"
+      },
+      {
+        "range": "25–32",
+        "title_zh": "审判列国：神主权掌管万邦",
+        "title_en": "Oracles Against the Nations: Sovereign Over All"
+      },
+      {
+        "range": "33–39",
+        "title_zh": "应许复兴：善牧、新心与枯骨复苏",
+        "title_en": "Promise of Restoration: True Shepherd, New Heart, and Dry Bones"
+      },
+      {
+        "range": "40–48",
+        "title_zh": "新圣殿与荣耀归回：“耶和华的所在”",
+        "title_en": "The New Temple and Glory Returned: \"The LORD Is There\""
+      }
+    ],
+    "themes": [
+      {
+        "zh": "神的荣耀与圣洁：耶和华的荣耀虽因罪离开圣殿，却不受地域限制，终必归回并永远住在洁净的子民中间。",
+        "en": "God's Glory and Holiness: Though sin drives his glory from the temple, the LORD is bound to no geography and will return to dwell with his purified people forever."
+      },
+      {
+        "zh": "主权与“知道我是耶和华”：无论在审判还是拯救中，神都掌管以色列与列国的历史，让世人认识他独一的真实。",
+        "en": "Sovereignty and Knowing the LORD: Through both judgment and deliverance, God governs Israel and the nations so all will know who he truly is."
+      },
+      {
+        "zh": "守望者与个人责任：神差派先知忠心发出警讯，并强调人不能将罪咎推诿给先辈，每个人都须向神交账。",
+        "en": "The Watchman and Personal Responsibility: God appoints a faithful watchman to sound the alarm and insists no one can blame past generations; each person answers to him."
+      },
+      {
+        "zh": "内在更新与生命复兴：面对人的刚硬，神亲自应许赐下新心与新灵，使枯竭的骨骸重获气息，建立圣洁的群体。",
+        "en": "Inner Renewal and Restoration: Confronting human stubbornness, God promises a new heart and a new Spirit, breathing life into dry bones to form a holy community."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "河畔荣光与宝座异象",
+      "title_en": "Vision of God’s Glory by the River",
+      "summary_zh": "在被掳巴比伦迦巴鲁河畔的祭司以西结看见天开了，上帝的话临到他。他目睹一阵带着火光与光芒的狂风，其中有四张脸、四个翅膀的活物，以及随灵而动、满有眼睛的套轮。活物头顶铺展着水晶般的穹苍，穹苍之上有蓝宝石宝座，坐着一位如人形、被火光与虹光环绕的荣耀形象；以西结见状俯伏在地，听见说话的声音。",
+      "summary_en": "Among the exiles by the River Kebar in the land of the Chaldeans, Ezekiel the priest sees the heavens open and receives the word of the LORD. He beholds a storm cloud flashing with fire, four winged living creatures with four faces each, and eye-covered wheels within wheels moving wherever the spirit goes. Above them stretches a crystal-like expanse topped by a sapphire throne and a human-like figure encircled by fiery, rainbow-like brilliance, prompting Ezekiel to fall facedown as he hears a voice speak.",
+      "context_zh": "这是全书开篇的蒙召异象，发生于约雅斤王被掳第五年（以西结三十岁，本是祭司开始在圣殿服事的年纪）。章节以在迦巴鲁河畔被掳人群中的祭司以西结为视角，向读者揭示耶和华亲自向他显现。",
+      "context_en": "This opening chapter begins Ezekiel’s prophetic call narrative in the fifth year of King Jehoiachin’s exile, the prophet’s thirtieth year when a priest would ordinarily begin temple service. Set among the Judean exiles by the River Kebar, it is narrated by Ezekiel himself as the LORD breaks in with a vision of glory.",
+      "key_verse_ref": "28",
+      "key_verse_note_zh": "全章的视觉高潮在此收束：如同雨天云中彩虹般的耀眼光辉，显明这正是耶和华荣耀的形象，使以西结敬畏俯伏，预备领受神的说话。",
+      "key_verse_note_en": "This verse brings the entire vision to its climax, identifying the rainbow-like radiance as the appearance of the likeness of the glory of the LORD and leading Ezekiel into reverent surrender to hear God’s voice.",
+      "briefing_intro_zh": "欢迎来到以西结书第一章。祭司以西结正和被掳的百姓住在迦巴鲁河畔，远离圣殿。但就在这异乡之地，天开了。接下来，让我们一起聆听他亲眼所见的那场震撼人心的荣光异象。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter one. Far from the temple, Ezekiel the priest lives among the exiles beside the River Kebar. Yet even in Babylon, the heavens open. As you listen, picture the whirlwind, living creatures, and breathtaking vision of the Lord’s glory breaking into exile.",
+      "briefing_takeaway_zh": "这场令人敬畏的异象告诉被掳的百姓：神的荣耀并不受地理和圣殿的限制。即使在最偏远的异乡，祂依然在宝座上掌权，也没有忘记自己的子民。",
+      "briefing_takeaway_en": "This awe-inspiring vision assured the exiles that God’s glory is not confined to one land or temple. Even in Babylon, the Lord still reigns from his throne and has not forgotten his people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "耶和华的灵降在他身上",
+          "modern_phrase": "耶和华的手按在他身上",
+          "bsb_phrase": "the LORD’s hand was upon him",
+          "original_term": "יַד־יְהוָה (yad-YHWH) — the hand of the LORD",
+          "explanation_zh": "和合本意译为“灵降在他身上”，旨在帮助读者理解神的同在；而现代译本与BSB贴近希伯来原文的拟人比喻，直译为“手”，更鲜明地传达神亲自托住、催逼并差遣先知的力量。",
+          "explanation_en": "While the 1919 CUV interprets the idiom as God’s Spirit descending on Ezekiel, both the modern Chinese rendering and BSB preserve the literal Hebrew image of “the hand of the LORD,” vividly expressing God’s empowering presence and prophetic commission."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "轮辋，高而可畏",
+          "modern_phrase": "轮圈高而可畏",
+          "bsb_phrase": "Their rims were high and awesome",
+          "original_term": "וְגַבֵּיהֶן (vegabbeihen) — their rims/outer edges",
+          "explanation_zh": "和合本使用的“轮辋”是较为古奥的专业词汇，当代读者不易一眼理解；现代译本改用日常的“轮圈”，与BSB的“rims”一致，使轮子的外观画面一目了然。",
+          "explanation_en": "The 1919 CUV uses the archaic technical term “轮辋” for the outer edge of a wheel, which is unfamiliar to most modern readers. Replacing it with “轮圈” aligns naturally with BSB’s “rims,” making the visual detail immediately clear."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "呼召人子与领受书卷",
+      "title_en": "Call of the Son of Man",
+      "summary_zh": "耶和华的灵进入以西结里面使他站立起来，并差派他前往背叛神、心里刚硬的以色列人那里。无论百姓听或不听，神吩咐他不要害怕周围如荆棘和毒蝎般的敌意，只管忠心宣告神的话。最后，神要他不要像百姓那样叛逆，而是张口吃下一卷两面写满哀伤、叹息与悲痛之言的书卷。",
+      "summary_en": "The Spirit enters Ezekiel and sets him on his feet as God sends him to the rebellious, stubborn Israelites. Whether they listen or refuse, Ezekiel is told not to fear hostility likened to briers, thorns, and scorpions, but to speak God’s words faithfully. Finally, God commands him not to rebel like the people, holding out a scroll written on both front and back with lamentation, mourning, and woe for him to eat.",
+      "context_zh": "紧接着以西结书第一章的异象，神在这一章亲自向以西结说话，称他为“人子”。这里记载了先知正式受命、靠着神的灵站立起来向背叛的以色列民宣讲神言的呼召时刻。",
+      "context_en": "Following the opening vision of Ezekiel chapter 1, God speaks directly to Ezekiel, addressing him as “son of man.” This chapter records his prophetic commissioning, empowered by the Spirit to confront a rebellious Israel with God’s word.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "神提醒以西结，忠心的关键不在于百姓是否愿意听从，而是在荆棘和毒蝎般的敌意中，仍不畏惧地把神的话传讲出去。",
+      "key_verse_note_en": "God shows Ezekiel that faithfulness is measured not by whether people listen, but by courageously speaking His words without fearing opposition likened to thorns and scorpions.",
+      "briefing_intro_zh": "欢迎收听以西结书第二章。在这一章里，神的声音亲自呼召以西结站起来，称他为“人子”，并赐下灵来扶持他。请留意神如何差派他走进叛逆的百姓当中，鼓励他不要害怕，并递给他一卷两面写满话语的书卷。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter two. Here, God speaks directly to Ezekiel, addressing him as son of man and empowering him by the Spirit to stand up. Listen closely as God commissions him to speak faithfully to a rebellious people without fear, and holds out a scroll for him to eat.",
+      "briefing_takeaway_zh": "愿你记住这一章的鼓励：神呼召人时，先赐下自己的灵使人站立起来。愿我们都像先知受命那样，先听从神的话，不必惧怕别人的脸色，只管忠心传递。",
+      "briefing_takeaway_en": "Carry this encouragement with you today. Before God asks us to speak, His Spirit empowers us to stand. True faithfulness starts with listening first, leaving the results with Him, and not fearing people’s reactions.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "我差你往悖逆的国民以色列人那里去",
+          "modern_phrase": "我派你去那背叛我的国民以色列人那里",
+          "bsb_phrase": "I am sending you to the Israelites, to a rebellious nation",
+          "original_term": "מָרַד (marad) — to rebel or revolt against a rightful ruler",
+          "explanation_zh": "1919年和合本沿用较古雅的句式“差……往……那里去”和书面语“悖逆”。现代中文译本改为“派你去”和“背叛我的”，并呼应BSB的“rebellious nation”，让现代读者更直观地感受到以色列不只是听话不顺，而是蓄意背叛掌管他们的神。",
+          "explanation_en": "The 1919 CUV uses the formal classical structure “差……往……那里去” and the literary term “悖逆.” Modern Chinese (“派你去” and “背叛我的”) together with the BSB (“rebellious nation”) clarify the direct force of the Hebrew, highlighting deliberate revolt against God rather than mere stubbornness."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "内外都写着字，其上所写的有哀号、叹息、悲痛的话",
+          "modern_phrase": "书卷的两面都写满了哀伤、叹息和悲痛的话",
+          "bsb_phrase": "written on the front and back of it were words of lamentation, mourning, and woe",
+          "original_term": "פָּנִים וְאָחוֹר (panim ve'achor) — front and back (literally face and back)",
+          "explanation_zh": "和合本直译的“内外都写着字”和“哀号”，对不熟悉古代卷轴形制的读者可能稍显含糊。现代中文译本改译为“两面都写满了哀伤”，与BSB的“written on the front and back”呼应，清楚传达整卷书密密麻麻写满沉重哀痛信息的画面。",
+          "explanation_en": "The 1919 CUV wording “内外都写着字” (“written inside and out”) can feel unclear to readers unfamiliar with rolled ancient scrolls. Modern Chinese (“两面都写满了”) and the BSB (“front and back”) vividly show that both sides of the scroll were filled completely with grief-laden words, while “哀伤” expresses the archaic “哀号” in natural modern language."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "吃下书卷与守望者",
+      "title_en": "The Scroll and the Watchman",
+      "summary_zh": "上帝吩咐以西结吃下书卷，将祂的话铭记于心，并使他的额头如金刚石般坚硬，好勇敢面对顽固叛逆的以色列人。随后，神的灵将他带到迦巴鲁河边被掳的同胞中间；震惊静坐七天后，上帝立他为守望者，命他忠实告诫恶人与义人。最后，在平原上再次见到神的荣耀后，上帝告诉以西结他将被捆绑、限制行动并保持缄默，只在神开启他的口时宣告神的话。",
+      "summary_en": "God commands Ezekiel to eat the scroll and take His words to heart, making his forehead like a diamond, harder than flint, to face a stubborn, rebellious Israel. The Spirit then carries him to the exiles by the River Kebar, where, after seven overwhelmed days, God appoints him as a watchman responsible to warn both the wicked and the righteous. After seeing God's glory again on the plain, Ezekiel learns he will be bound, confined, and kept silent except when God opens his mouth to speak.",
+      "context_zh": "紧接前两章的荣耀异象与呼召，耶和华继续在迦巴鲁河边向被掳的祭司以西结说话，正式差遣他展开先知事工。本章由以西结以第一人称记录他领受使命的过程与最初的经历。",
+      "context_en": "Following the inaugural vision and call in chapters 1 and 2, the LORD finishes commissioning the exiled priest Ezekiel beside the River Kebar. Ezekiel narrates God's instructions and his first days among the exiles in the first person.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这节经文确立了以西结作为守望者的核心身份：先知不必强求听众顺从，却必须听从并忠实传达来自上帝的告诫。",
+      "key_verse_note_en": "This verse defines Ezekiel's core vocation as a watchman: the prophet is not responsible for forcing people to obey, but for hearing and faithfully delivering warnings from God.",
+      "briefing_intro_zh": "欢迎收听以西结书第三章。这一章里，上帝叫以西结吃下书卷，把神的话真正消化在心里，再带他回到被掳同胞中间。请留意，上帝为什么立他作守望者，又如何预备他面对拒绝与沉默。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter three. Here, God tells Ezekiel to eat the scroll and take His message to heart before sending him to the exiles. Listen for how God prepares him for rejection, appoints him as a watchman, and sets the rhythm for his ministry.",
+      "briefing_takeaway_zh": "听完这一章，也许最安慰人的是：上帝从不要求以西结左右别人的回应，只要求他听见并忠实说出祂的话。愿我们在自己的位置上，也能同样忠心。",
+      "briefing_takeaway_en": "What stays with us from this chapter is simple and freeing: God does not ask Ezekiel to control how people respond, only to listen closely and speak faithfully. That quiet calling still meets us today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "耶和华的灵在我身上大有能力",
+          "modern_phrase": "耶和华大能的手按在我身上",
+          "bsb_phrase": "the strong hand of the LORD upon me",
+          "original_term": "יַד־יְהוָה חָזָקָה (yad-YHWH chazaqah) — the strong hand of the LORD",
+          "explanation_zh": "和合本将此处意译为“灵”，弱化了原文“耶和华的手”这一先知书常见意象。现代译本和 BSB 保留了“手”，更清晰地传达神大能同在、有力引领并按压先知的真实感受。",
+          "explanation_en": "The 1919 CUV paraphrases this expression as God's 'Spirit,' obscuring the concrete Hebrew idiom of God's 'hand.' Modern renderings like cmncbs and BSB preserve the physical metaphor, conveying the forceful weight of the LORD's empowering presence on the prophet."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "忧忧闷闷地坐了七日",
+          "modern_phrase": "感到无比震惊，在他们中间坐了七天",
+          "bsb_phrase": "remained there among them, overwhelmed",
+          "original_term": "מַשְׁמִים (mashmim) — stunned, appalled, overwhelmed",
+          "explanation_zh": "和合本“忧忧闷闷”语气较为文雅轻缓，容易被读作一般的闷闷不乐。现代译本与 BSB 译出“无比震惊”和 overwhelmed，更贴近原文表达先知经历异象与重任后的极度震撼与沉默。",
+          "explanation_en": "The older CUV wording sounds mildly gloomy compared to the forceful Hebrew participle behind this verse. The modern Chinese and BSB renderings more accurately capture Ezekiel's profound shock and numbness as he sat silently among the exiles."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "预演耶路撒冷围城",
+      "title_en": "Acting Out the Siege of Jerusalem",
+      "summary_zh": "上帝命令以西结用一系列象征性行动预演耶路撒冷将要面临的围城审判。先知要在砖上画城并设下铁墙，又分别向左侧卧三百九十天和向右侧卧四十天，承担以色列与犹大的罪恶。此外，他还必须定量吃多种杂粮混合的饼并限量喝水，象征百姓在围城和流亡中将陷入缺粮少水、绝望受困的境地。",
+      "summary_en": "God commands Ezekiel to perform a series of symbolic sign acts depicting the coming siege of Jerusalem. The prophet must sketch the city on a brick behind an iron wall, then lie on his left side for 390 days and his right side for 40 days to bear the iniquity of Israel and Judah. He also rations a mixed-grain bread and scarce water baked over fuel, picturing the famine, despair, and defilement the people will face in siege and exile.",
+      "context_zh": "本章开启了以西结书关于耶路撒冷受审的系列预言（4至24章），其中4至7章聚焦于耶路撒冷与犹大面临的毁灭。全章主要是耶和华向先知以西结发出命令，指教他如何以行动传达信息，并在第14节记录了以西结的回应。",
+      "context_en": "This chapter opens a major section of Ezekiel (chapters 4 to 24) announcing impending judgment on Jerusalem, with chapters 4 to 7 focusing specifically on the city and surrounding land of Judah. Throughout the chapter, the LORD instructs Ezekiel in mimed sign acts, interrupted briefly by the prophet's protest in verse 14.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "这两节揭示了整章行动预言的最终含义：上帝将断绝耶路撒冷的粮源，百姓将在焦虑和恐惧中定量吃喝，因自身的罪恶走向灭亡。",
+      "key_verse_note_en": "These verses deliver the core meaning of the sign acts: God will cut off Jerusalem's food supply, leaving the people to eat and drink in fear and despair as they waste away in their iniquity.",
+      "briefing_intro_zh": "欢迎来到以西结书第四章。在这一章，上帝没有只让以西结开口宣讲，而是要他用身体演一出震撼的默剧。他将在砖块上画下耶路撒冷，侧卧担当百姓的罪恶，并限量吃饼喝水，预演即将到来的围城之苦。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter four. Here, God asks the prophet not just to speak, but to perform a striking visual drama. Ezekiel sketches Jerusalem under siege on a brick, lies on his side for Israel's sins, and rations scarce food and water to picture the coming exile.",
+      "briefing_takeaway_zh": "这一幕幕行动令人心痛，却也显明上帝绝不轻看罪恶。即便在审判的警告里，祂仍体恤先知的顾虑，允许以牛粪代人粪，显出祂始终是有怜悯的主。",
+      "briefing_takeaway_en": "These hard sign acts remind us that God takes sin seriously, yet He still listens with compassion. Even while announcing Jerusalem's coming siege, He hears Ezekiel's concern and adjusts the command, showing mercy amid judgment.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "铁鏊",
+          "modern_phrase": "铁盘",
+          "bsb_phrase": "iron plate",
+          "original_term": "מַחֲבַת בַּרְזֶל (machavat barzel) — iron griddle or flat plate",
+          "explanation_zh": "和合本忠实保留了古汉语器物词“铁鏊”，但当代读者往往不易辨认其读音与意思。现代译本译为“铁盘”，配合BSB的“iron plate”，立刻让人明白先知是要用一块厚实的铁板隔在自己与城之间，象征耶路撒冷与上帝隔绝。",
+          "explanation_en": "The 1919 CUV accurately uses an older classical term for a griddle, yet most modern Chinese readers rarely encounter it. Rendering it as “铁盘” alongside the BSB's “iron plate” immediately clarifies the flat iron barrier set between the prophet and the city, symbolizing Jerusalem's separation from God."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "按制子，每日喝一欣六分之一",
+          "modern_phrase": "按时按量喝六百毫升水",
+          "bsb_phrase": "measure out a sixth of a hin of water",
+          "original_term": "בִּמְשׂוּרָה ... שִׁשִּׁית הַהִין (bimsurah ... shishit hahin) — by measure, a sixth of a hin",
+          "explanation_zh": "和合本的“按制子”是较古旧的度量表达，“一欣六分之一”也未换算成现代单位。现代中文译本直接译出“按时按量喝六百毫升水”，让读者直观感受到围城饥荒时每天仅能喝约两小杯水的极度窘迫，也与BSB的定量表达相呼应。",
+          "explanation_en": "The 1919 CUV phrasing “按制子” sounds archaic today, and the ancient liquid measure “a sixth of a hin” leaves most readers unsure of the actual quantity. The modern Chinese rendering converts it directly to 600 milliliters, vividly conveying the harsh scarcity of the siege while remaining faithful to the measured rationing reflected in the BSB."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "剃发示警与圣约审判",
+      "title_en": "The Shaved Hair Sign and Coming Judgment",
+      "summary_zh": "神吩咐以西结用快刀剃掉头发和胡须，并用天平分成三份，分别焚烧、砍碎和吹散，只留几缕包在衣襟里，其中仍有几根被扔进火中。神随即阐明这个象征行动针对耶路撒冷：她虽被安置在万邦中央，却违背神的典章、玷污圣所，甚至比周围列国更败坏。因此她必面临瘟疫、饥荒、刀剑、猛兽与分散四方的空前审判，在列国眼前成为羞辱与警戒。",
+      "summary_en": "God commands Ezekiel to shave his head and beard with a sharp sword and weigh the hair into thirds to be burned, slashed, and scattered, tucking only a few strands in his garment—some of which are still thrown into the fire. The Lord then explains that this sign-act pictures Jerusalem, which was placed at the center of the nations yet rebelled against God's ordinances and defiled His sanctuary with detestable idols. As a result, her people face unprecedented judgment through famine, plague, the sword, wild beasts, and exile, becoming a disgrace and warning before the surrounding nations.",
+      "context_zh": "在以西结书开篇的系列象征行动中，紧接第四章的围城预演，神继续向先知以西结说话，藉着剃发分三份的行动揭示围城之后的惨烈结局。",
+      "context_en": "Continuing the series of sign-acts that follow the mock siege in chapter 4, the Lord speaks to the prophet Ezekiel to reveal the devastating outcome awaiting Jerusalem.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节揭示了整章严厉审判的核心原因：神曾将耶路撒冷安置在列邦中央以见证祂的律例，她却背弃圣约、作恶甚于周围列国。",
+      "key_verse_note_en": "These verses uncover the heart of the chapter's severe judgment: God placed Jerusalem at the center of the nations, yet she broke His covenant and rebelled more wickedly than the countries around her.",
+      "briefing_intro_zh": "欢迎来到以西结书第五章。前一章预演了耶路撒冷被围困，这一章神让以西结用快刀剃下须发，分成三份，亲身演出围城后的命运。听的时候请留意神为什么说她被安置在万邦中央，却依然要承受如此沉重的审判。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter five. Right after the siege enacted in chapter four, God tells Ezekiel to shave his head and beard with a sharp sword and divide the hair into thirds. As you listen, notice why God brings this severe judgment on the city He placed among the nations.",
+      "briefing_takeaway_zh": "本章让我们看见，被神特别安置在列国中的恩典，伴随着守约的责任。即使审判极其沉重，神仍让我们在经文中认识祂痛恨不贞、看重圣约的公义本性。",
+      "briefing_takeaway_en": "This chapter reminds us that privilege before God carries deep covenant responsibility. Even in severe judgment, the Lord reveals His passionate zeal for faithfulness—warning His people so they will truly know who He is.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "我与你反对",
+          "modern_phrase": "我要亲自对付你们",
+          "bsb_phrase": "I Myself am against you",
+          "original_term": "הִנְנִי עָלַיִךְ (hineni alayik) — divine declaration of opposition",
+          "explanation_zh": "1919年和合本直译的“我与你反对”在现代汉语中语序生硬，容易听起来像一般的意见不合；当代译本和BSB更清晰地传达出原文中神亲自出面、正式宣告对背约之城施行审判的庄严语气。",
+          "explanation_en": "The 1919 CUV's literal rendering 'I oppose with you' sounds stiff and almost like a mild disagreement in modern Chinese. Both cmncbs and BSB convey the solemn Hebrew courtroom formula in which God personally steps forward against a covenant-breaking city."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "出于热心",
+          "modern_phrase": "出于痛恨不贞",
+          "bsb_phrase": "in My zeal",
+          "original_term": "קִנְאָה (qin'ah) — covenant jealousy or zeal",
+          "explanation_zh": "现代汉语里的“热心”常指热情或乐于助人，容易淡化原文的重量；结合当代译本和BSB可以看出，这里指的是神因百姓背叛圣约而发出的强烈妒爱与痛恨不贞。同样，本节和合本的“自己就得着安慰”也并非神以受苦为慰藉，而是指祂的烈怒平息了（“我才会息怒” / “I will be appeased”）。",
+          "explanation_en": "In contemporary Chinese, '热心' normally means enthusiasm or friendliness, which softens the Hebrew term for covenant jealousy. Together, cmncbs and BSB clarify that God speaks out of passionate zeal against unfaithfulness—and similarly show that the earlier CUV phrase '自己就得着安慰' means God's wrath is appeased rather than emotionally consoled."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "审判众山与留存余民",
+      "title_en": "Judgment on the Mountains and a Remnant",
+      "summary_zh": "本章包含两段审判预言，视野从耶路撒冷扩大到以色列全地的山岭。耶和华宣告必毁灭各处拜偶像的丘坛、祭坛和香坛，使以色列人在刀剑、饥荒和瘟疫中承受违约的后果。然而神仍应许留下余民，让他们在被掳的列国中想起神为他们所受的忧伤，进而痛悔自省，认识唯独祂是耶和华。",
+      "summary_en": "This chapter presents two oracles of judgment, widening the focus from Jerusalem to the mountains of Israel. The LORD declares that he will destroy the pagan high places, altars, and incense altars, while sword, famine, and plague sweep the land. Yet God promises to spare a remnant who, scattered among the nations, will remember how their unfaithfulness grieved him, loathe their evil ways, and know that he is the LORD.",
+      "context_zh": "紧接先前针对耶路撒冷的审判宣告，耶和华再次向先知以西结说话，将审判范围扩展到以色列历来遍布偶像崇拜的山地心腹地带。全章由神亲自发声，吩咐以西结代表祂向山岭说预言。",
+      "context_en": "Widening the focus beyond Jerusalem, the LORD speaks again to the prophet Ezekiel, targeting the mountains of Israel that served as the nation's heartland and had become infected with pagan shrines. Throughout the chapter, God himself addresses the land and commands Ezekiel to deliver his message.",
+      "key_verse_ref": "8-9",
+      "key_verse_note_zh": "在严厉的审判宣告中，这两节展现了神立约信实的另一面：祂留下余民，让被掳者在异地回想起神为他们背叛而感到的忧伤，从而真正悔悟。",
+      "key_verse_note_en": "Amid severe judgment, these verses reveal God's persistent grief and covenant purpose: he preserves a remnant so captives will recall how deeply their unfaithfulness wounded him and turn in self-examining repentance.",
+      "briefing_intro_zh": "欢迎来到以西结书第六章。前面聚焦耶路撒冷的审判，现在视野扩展到以色列的众山岭。这些高岗本该归给神，却布满了拜偶像的丘坛。听的时候，请留意神在严厉的宣告中，是否也流露出被背叛的忧伤，以及祂为百姓保留的那一丝盼望。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter six. The focus now widens from Jerusalem to the mountains of Israel, the nation's heartland filled with pagan shrines. As you listen, notice not only the certainty of judgment, but also the surprising grief of God's heart and the remnant he promises to preserve.",
+      "briefing_takeaway_zh": "本章反复强调，这一切都要让人知道祂是耶和华。审判从来不是空话，而是源于神圣洁的爱与信实。愿我们远离心中的偶像，不让爱我们的神忧伤。",
+      "briefing_takeaway_en": "Again and again this chapter repeats that people will know he is the LORD. God's warnings are never empty words; they flow from holiness and wounded love. May we turn from every rival loyalty today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "你们的日像必被打碎",
+          "modern_phrase": "香坛破裂",
+          "bsb_phrase": "your incense altars will be smashed",
+          "original_term": "חַמָּנִים (chammanim) — incense altars",
+          "explanation_zh": "和合本早年按与“太阳”相关的词根译为“日像”，但现代圣经研究与译本（如现代中文译本与 BSB）确认该词指敬拜偶像所用的香坛，与前半句的祭坛正好构成对仗。",
+          "explanation_en": "Earlier translations including the 1919 CUV linked this Hebrew term to the root for sun and rendered it as sun-pillars. Modern scholarship and translations such as cmncbs and BSB clarify that it refers to incense altars, forming a natural parallel with the altars mentioned right before it."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "为他们心中何等伤破",
+          "modern_phrase": "我怎样为他们忧伤",
+          "bsb_phrase": "how I have been grieved",
+          "original_term": "נִשְׁבַּרְתִּי (nishbarti) — I have been broken/grieved",
+          "explanation_zh": "和合本的古旧句式容易让人一时分不清是谁伤心，而现代译本与 BSB 清楚显出这是神以第一人称发出的哀叹——是祂自己因百姓背约而被深深伤透了心。",
+          "explanation_en": "The 1919 CUV's older phrasing can leave readers briefly uncertain whose heart is broken. Both cmncbs and BSB make the first-person Hebrew verb crystal clear: it is God himself who has been deeply grieved by Israel's unfaithful heart."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "结局已到，审判来临",
+      "title_en": "The End Has Come: Judgment Arrives",
+      "summary_zh": "神向以西结宣告三段审判的信息，表明结局不再遥远，而是已经临到以色列全境。无论是买卖交易、出战备战，还是金银财宝与偶像，都无法在耶和华发烈怒的日子救人，连圣殿也会被外族人亵渎。最终，先知、祭司、长老、君王和首领都束手无策，众人必在应得的审判中认识耶和华。",
+      "summary_en": "God delivers three messages of doom through Ezekiel, declaring that the end has now arrived across the four corners of Israel. Commerce collapses, soldiers refuse to march, silver and gold cannot save or satisfy, and foreigners defile the treasured temple. With prophets, priests, elders, kings, and princes all helpless, the people face their deserved judgment so they will know that the Lord is God.",
+      "context_zh": "本章位于以西结书早期审判预言之中，耶和华继续称以西结为「人子」向他说话。与第六章针对以色列山冈的警告相比，本章将审判范围扩大至整个土地，并宣告它已经来临。",
+      "context_en": "Situated within Ezekiel's early oracles of judgment, the Lord again addresses the prophet as son of man to speak to the land of Israel. Widening the scope beyond chapter 6, this chapter announces that judgment is no longer merely coming—it has arrived across the entire land.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "本章多处揭露人所依靠的虚假保障，第19节最发人深省：在神发烈怒的日子，曾令人跌入罪恶的金银既不能救命，也不能填饱肚腹，只能被抛弃在街上。",
+      "key_verse_note_en": "While the chapter strips away every false refuge, verse 19 states it most starkly: on the day of the Lord's wrath, the very silver and gold that led the people into sin can neither save them nor satisfy their hunger.",
+      "briefing_intro_zh": "欢迎收听以西结书第七章。在前面的预言之后，神此刻宣告审判不再遥远，而是已经临到以色列全境。这章话语沉重，却提醒我们，金钱、权力和偶像都无法真正拯救人。让我们静下心来一同聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter seven. Here, the Lord delivers three urgent messages declaring that judgment is no longer distant, it has arrived across the whole land. Though sobering, this chapter invites us to examine where we place our security when wealth and human plans fall short. Let us listen together.",
+      "briefing_takeaway_zh": "这一章的话语虽然沉重，却是一声清醒的呼唤。当金银、地位和人的谋略都失效时，愿我们放下虚假的安全感，重新把盼望寄托在信实的耶和华身上。",
+      "briefing_takeaway_en": "As sobering as this chapter is, it offers a merciful wake-up call. When wealth, pride, and human counsel crumble, we are invited to release false security and anchor our hope in the faithful Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "有一灾，独有一灾",
+          "modern_phrase": "一场空前的灾祸",
+          "bsb_phrase": "An unprecedented disaster",
+          "original_term": "רָעָה אַחַת רָעָה (ra'ah achat ra'ah) — a single, unique disaster",
+          "explanation_zh": "和合本的直译「独有一灾」贴近希伯来语字面，但对现代读者而言稍显晦涩；新标点或现代中文译本译作「一场空前的灾祸」，与英文译本相呼应，更清晰地传达了这场灾难史无前例的严重性。",
+          "explanation_en": "The 1919 CUV closely mirrors the Hebrew literal phrasing, which sounds slightly cryptic to modern ears. Both the modern Chinese rendering and the BSB capture its idiomatic force: a singular, unprecedented calamity."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "也没有人在他的罪孽中坚立自己",
+          "modern_phrase": "无人能保存性命",
+          "bsb_phrase": "not one of them will preserve his life",
+          "original_term": "חַיָּתוֹ לֹא יִתְחַזָּקוּ (chayyato lo yithchazzaqu) — will not hold fast to / preserve his life",
+          "explanation_zh": "和合本将动词直译为「坚立自己」，略去了「生命」这一宾语，容易让人费解；现代中文译本与英文BSB译本则把原意清晰表达出来，即人因陷在罪恶中，无法保全自己的性命。",
+          "explanation_en": "The 1919 CUV translates the verb literally as establishing oneself, obscuring the Hebrew object meaning his life. The modern Chinese and BSB renderings faithfully clarify the warning that because of their iniquity, no one can keep hold of their life."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "异象中的圣殿亵渎",
+      "title_en": "Vision of Idolatry in the Temple",
+      "summary_zh": "在被掳第六年六月五日，神在异象中将正在家中接待犹大长老的以西结带到耶路撒冷圣殿。先知接连看见四幕越发可憎的偶像崇拜：惹神愤恨的神像、七十位长老暗中在画满兽像的密室烧香、妇女为搭模斯哭泣，以及约二十五人背向圣殿朝拜太阳。因着这些玷污与遍地的残暴，神宣告祂必以愤怒回应，不再顾惜怜悯，也不再垂听他们的呼求。",
+      "summary_en": "On the fifth day of the sixth month in the sixth year of exile, God transports Ezekiel in a vision from his house among Judah's elders to the Jerusalem temple. He witnesses four escalating scenes of idolatry: the idol that provokes jealousy, seventy elders secretly burning incense to engraved beasts and idols, women weeping for Tammuz, and about twenty-five men turning their backs on the temple to worship the sun. Because of these abominations and the violence filling the land, the Lord declares He will act in wrath, without pity, and refuse to listen to their cries.",
+      "context_zh": "本章开启了第八至十一章的圣殿异象，距以西结蒙召约十四个月，他以第一人称向坐在家中的犹大长老传达神的话。这段异象揭示了圣殿被玷污的真相，解释了为何耶和华的荣耀不得不离开祂的圣所。",
+      "context_en": "This chapter opens the temple vision section (chapters 8–11), about fourteen months after Ezekiel's call, with the prophet speaking in the first person while the elders of Judah sit before him. It exposes the temple's defilement and explains why the Lord's glory must leave His sanctuary.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "长老们在暗中焚香时自以为“耶和华看不见我们，祂已经抛弃了这片土地”，这句谎言揭露了所有公开与隐秘偶像崇拜的根源——不信神的全知与同在。",
+      "key_verse_note_en": "The elders' secret excuse—that the Lord does not see them and has forsaken the land—exposes the unbelief beneath every hidden and public act of idolatry in the chapter.",
+      "briefing_intro_zh": "欢迎来到以西结书第八章。当时犹大长老们正坐在先知家中，神却在异象中将他带回耶路撒冷的圣殿。请跟着经文的镜头，一步步看见隐秘与公开的拜偶像行为，体会为何圣洁的神不得不离开祂的居所。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter eight. As the elders of Judah sit in Ezekiel's house, God carries him in a vision straight back to the Jerusalem temple. Listen closely as four escalating scenes uncover hidden and public idolatry, revealing why the Lord's glory cannot stay in a defiled sanctuary.",
+      "briefing_takeaway_zh": "暗中的偶像或许能瞒过世人，却瞒不过鉴察一切的神。愿我们检视自己的内心，不在隐秘处妥协，单单以真诚敬畏祂。",
+      "briefing_takeaway_en": "Secret compromises may hide from other people, yet never from the God who sees all. Today, invite Him to search your heart and clear away anything that rivals His place.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "主耶和华的灵降在我身上",
+          "modern_phrase": "主耶和华的手按在我身上",
+          "bsb_phrase": "the hand of the Lord GOD fell upon me",
+          "original_term": "יַד אֲדֹנָי יְהוִה (yad Adonai YHWH) — hand of the Lord GOD",
+          "explanation_zh": "和合本依七十士译本译为“灵”，但希伯来文马所拉经文原文作“手”，象征神大能的临在抓住了先知。现代中文圣经与 BSB 都忠实还原了“手按在我身上”这一充满力量感的先知意象。",
+          "explanation_en": "While the 1919 CUV follows the Septuagint in rendering 'Spirit,' the Hebrew Masoretic Text literally reads 'hand,' a vivid idiom for God's compelling power resting on a prophet. Both cmncbs and BSB preserve that original force."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "有触动主怒偶像的坐位，就是惹动忌邪的",
+          "modern_phrase": "供奉着惹耶和华愤恨的神像",
+          "bsb_phrase": "where the idol that provokes jealousy was seated",
+          "original_term": "סֵמֶל הַקִּנְאָה (semel ha-qin'ah) — image/idol of jealousy",
+          "explanation_zh": "和合本的“忌邪”本指神在立约关系中的圣洁嫉妒，但现代读者容易误解为“避开邪恶”，且“坐位”句式略显生硬。现代中文圣经译作“供奉着惹耶和华愤恨的神像”，并结合 BSB 的表达，清晰传达了这尊偶像激怒神的心意。",
+          "explanation_en": "The 1919 CUV's archaic phrase '忌邪' preserves God's covenant jealousy, yet contemporary Chinese readers often misread it as 'avoiding evil,' and the phrasing 'seat of the idol' feels stiff. Together, cmncbs and BSB make immediately clear that this enthroned idol provokes God's righteous jealousy and anger."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "额上记号与圣殿审判",
+      "title_en": "The Mark and Judgment at the Temple",
+      "summary_zh": "上帝召来六位手拿兵器的执行者与一位身穿细麻衣、腰带墨盒的人，同时祂的荣耀从基路伯上移到殿门口。在审判从圣所开始之前，身穿细麻衣的人奉命走遍耶路撒冷，在所有因城中可憎之事而叹息哀伤的人额上画记号予以保护。面对惨烈的刑罚，独自留下的先知以西结俯伏呼求上帝怜悯以色列的余民，而上帝回应说他们罪大恶极、充满血腥与冤屈，必照他们所行的报应他们。",
+      "summary_en": "God summons six executioners with weapons and a seventh man dressed in linen with a writing kit, while His glory rises from above the cherubim to the threshold of the temple. Before slaughter begins at the sanctuary, the man in linen is ordered to go through Jerusalem and mark the foreheads of all who grieve over the city’s abominations so they will be spared. Left alone during the judgment, Ezekiel falls facedown and pleads for the remnant of Israel, and the Lord replies that their bloodshed, perversity, and false claim that God has abandoned the land demand full recompense.",
+      "context_zh": "本章延续了以西结在圣殿所见的异象，主要由先知以西结叙述，并记录了耶和华的审判命令、以西结的俯伏呼求，以及细麻衣使者的简短禀告。上帝的荣耀开始离开原本安歇的至圣所基路伯上方，退至殿门口，显示审判已经迫近。",
+      "context_en": "Continuing Ezekiel’s temple vision, this chapter is narrated by the prophet and records the Lord’s commands of judgment, Ezekiel’s desperate intercession, and the brief report of the man in linen. The glory of God rises from above the cherubim to the temple threshold, signaling that judgment on the defiled temple has begun.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "在全城施行审判之前，上帝先吩咐在那些为城中罪恶而叹息哀伤的人额上画记号，表明祂的公义审判中仍有精准的保守与怜悯。",
+      "key_verse_note_en": "Before judgment sweeps the city, God orders a protective mark placed on those who mourn over its abominations, showing His discernment and mercy even in the midst of wrath.",
+      "briefing_intro_zh": "在以西结书第九章中，上帝的荣耀移到殿门口，准备施行公义的审判。在刑罚开始前，祂差遣一位身穿细麻衣的人，在因城中可憎之事而叹息哀伤的人额上画记号。让我们带着敬畏之心，聆听这一章。",
+      "briefing_intro_en": "In Ezekiel chapter nine, God’s glory moves to the temple threshold as judgment arrives in Jerusalem. Yet before the executioners strike, a man in linen is sent to mark everyone grieving over the city’s abominations. Let us listen thoughtfully to this sobering vision of holiness and mercy.",
+      "briefing_takeaway_zh": "这章经文提醒我们，上帝看清一切，也绝不轻忽罪恶；但祂同样珍视每一颗为罪恶而哀伤的心。愿我们保持警醒，怀着敬畏与怜悯同行。",
+      "briefing_takeaway_en": "This chapter reminds us that God truly sees the corruption people try to hide, yet He notices and protects every heart that grieves over sin. May we walk humbly with reverence and mercy today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "监管这城的人",
+          "modern_phrase": "惩罚这城的人",
+          "bsb_phrase": "executioners of the city",
+          "original_term": "פְּקֻדּוֹת הָעִיר (pequddot ha'ir) — appointed executioners of the city",
+          "explanation_zh": "和合本忠实地按字面译为「监管这城的人」，但今天读来容易让人联想到行政管理者或守卫。现代中文译本译作「惩罚这城的人」，配合 BSB 的 executioners of the city，更清楚地展现出希伯来原文在这里指奉命执行审判的使者。",
+          "explanation_en": "The 1919 CUV faithfully reflects the root sense of oversight with 「监管这城的人」 (those in charge of the city), which today can sound like ordinary administrators or guards. The modern Chinese wording 「惩罚这城的人」 and the BSB’s “executioners of the city” clarify that the Hebrew term here denotes agents appointed to carry out divine judgment."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "我被留下",
+          "modern_phrase": "只留下我一个人",
+          "bsb_phrase": "I was left alone",
+          "original_term": "שָׁאַר (sha'ar) — to remain, be left alone",
+          "explanation_zh": "和合本的「我被留下」语气略显平淡，甚至容易让现代读者以为只是先知留在原地等候。现代中文译本「只留下我一个人」与 BSB 的 I was left alone 更贴近原文强调「我」的孤单处境，也让我们更能体会以西结随后俯伏呼求的惊惧。",
+          "explanation_en": "The 1919 CUV’s 「我被留下」 (I was left) sounds somewhat understated in modern Chinese and can read as simply staying behind in place. Both 「只留下我一个人」 and the BSB’s “I was left alone” convey the Hebrew emphasis on Ezekiel’s sudden solitude, helping readers feel the urgency behind his plea for the remnant."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "荣耀离开圣殿",
+      "title_en": "God's Glory Leaves the Temple",
+      "summary_zh": "以西结在异象中看到，那位穿细麻衣的人奉命从基路伯天使下面的旋转轮中取火炭，撒在耶路撒冷城上。同时，耶和华的荣耀缓缓离开圣殿，从基路伯上方升起，先停在殿门口，最后随基路伯和轮子来到殿的东门口。以西结也确认，这些浑身布满眼睛、各有四张脸的基路伯天使，正是他从前在迦巴鲁河边见过的活物。",
+      "summary_en": "In this vision, the man clothed in linen is commanded to take burning coals from the whirling wheels beneath the cherubim and scatter them over Jerusalem. At the same time, the glory of the LORD leaves the temple by stages, rising to the threshold before moving above the cherubim to the entrance of the east gate. Ezekiel also recognizes that these eye-covered, four-faced cherubim are the very same living creatures he saw earlier by the River Kebar.",
+      "context_zh": "本段由被掳的先知以西结以第一人称叙述，记录他在耶路撒冷圣殿中所见的异象。因百姓的玷污，上帝的荣耀即将离开圣殿，这一幕直接呼应了第一章迦巴鲁河边的异象。",
+      "context_en": "Ezekiel narrates this vision firsthand, witnessing the Jerusalem temple lose the dwelling presence of God because of the people's defilement. The scene directly recalls the living creatures and glorious throne he first saw by the River Kebar in chapter 1.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "这两节标志着沉痛的转折：耶和华的荣耀从殿门口移开，停在东门口，显明祂正一步步离开这座被玷污的圣殿。",
+      "key_verse_note_en": "These verses mark a solemn turning point as the LORD's glory leaves the temple threshold and pauses at the east gate, moving steadily away from the defiled sanctuary.",
+      "briefing_intro_zh": "欢迎来到以西结书第十章。这一章里，当年在迦巴鲁河边震撼以西结的荣耀异象，再次出现在耶路撒冷圣殿中。请留心看上帝的荣耀如何一步步停顿、移动，这背后既有公义的审判，也流露出祂不舍的沉痛。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter ten. Here, the awe-inspiring throne vision Ezekiel first saw by the River Kebar reappears inside the Jerusalem temple. As you listen, notice the deliberate pauses as God's glory begins to depart, holding together both solemn judgment and deep reluctance.",
+      "briefing_takeaway_zh": "上帝的荣耀从不仓促离去，却也绝不与罪恶长久妥协。浑身布满眼睛的基路伯提醒我们，祂无所不见；愿我们以敬畏和圣洁，珍惜并守护祂的同在。",
+      "briefing_takeaway_en": "God never departs lightly, yet his holiness cannot coexist with unrepented corruption. The eye-covered cherubim remind us that nothing escapes his sight—so let us cherish and guard his presence with humble reverence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "殿的右边",
+          "modern_phrase": "殿的南边",
+          "bsb_phrase": "south side of the temple",
+          "original_term": "יָמִין (yamin) — right side, meaning south when facing east",
+          "explanation_zh": "和合本直译希伯来文的“右边”，但在未说明朝向时容易让现代读者困惑。现代中文译本与 BSB 直接译出实际地理方位“南边”，因为古代以色列人以面向东方为基准，右边就是南边。",
+          "explanation_en": "The 1919 CUV translates the Hebrew word for 'right' literally, which can leave modern readers unsure which side is meant. Both cmncbs and BSB clarify the temple's actual geography as the 'south side,' since ancient Israelite orientation faced east."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "轮子的颜色仿佛水苍玉",
+          "modern_phrase": "闪耀如绿宝石的轮子",
+          "bsb_phrase": "the wheels gleamed like a beryl stone",
+          "original_term": "עַיִן תַּרְשִׁישׁ (ayin tarshish) — gleaming appearance of beryl",
+          "explanation_zh": "和合本的“水苍玉”属于较古雅的矿物名称，现代读者不易辨识，且“颜色”弱化了宝石的光泽感。现代中文译本与 BSB 用“闪耀如绿宝石”和“gleamed like a beryl stone”，更生动地传达出原文宝石般闪亮的视觉震撼。",
+          "explanation_en": "The 1919 CUV uses the archaic gemstone term 水苍玉 and the flat word 'color,' which feels unfamiliar and muted for contemporary readers. Both cmncbs and BSB capture the vivid sparkle of the Hebrew phrase—gleaming like a radiant jewel."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "审判傲慢与新心应许",
+      "title_en": "Judgment on Arrogance and a New Heart",
+      "summary_zh": "先知以西结在异象中被带到圣殿东门，看见城中首领自以为城池如铁锅般稳固，却在城内大肆行凶设下恶谋。上帝宣告必将他们拉出城外施行审判，并在毗拉提骤逝后，向为余民忧心的先知赐下安慰：祂要亲自暂作被掳者的圣所，将来招聚他们归回，除去石心、赐下专一的新心与肉心。异象尾声，耶和华的荣耀离开城中，停在城东的山上，以西结也被带回迦勒底向被掳群体转告这一切。",
+      "summary_en": "In a vision, Ezekiel is brought to the east gate of the temple, where Jerusalem’s leaders fill the city with violence while boasting they are safely protected like meat inside a cooking pot. God reverses their boast to announce coming judgment, and after Pelatiah dies suddenly, He reassures the anxious prophet with hope for the exiles: God Himself will be their sanctuary for a time, gather them back to the land, and replace their heart of stone with a new spirit and a heart of flesh. The vision ends as the glory of the LORD departs from the city to stand over the mountain to the east, and Ezekiel is returned to report everything to his fellow exiles.",
+      "context_zh": "本章记录了先知以西结在异象中被灵带到耶路撒冷圣殿东门的经历，上帝借他分别向城中恶谋的首领和远在迦勒底的被掳百姓说话。异象结束后，以西结回到被掳群体中传达所见的一切。",
+      "context_en": "This chapter recounts Ezekiel’s vision of being carried by the Spirit to the east gate of the LORD’s house in Jerusalem, where God speaks through him concerning both the city’s plotting leaders and the distant exiles in Chaldea. After the vision ends, Ezekiel reports everything to the exiles.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "尽管耶路撒冷的首领以为被掳的人已被抛弃，上帝却应许要主动更新他们的内心，赐下专一的心、新灵与柔顺的肉心，好让他们真实遵行祂的律例。",
+      "key_verse_note_en": "Even though Jerusalem’s leaders dismiss the exiles as cut off, God promises to renew them from the inside out—giving them singleness of heart, a new spirit, and a responsive heart of flesh so they can truly follow His statutes.",
+      "briefing_intro_zh": "欢迎来到以西结书第十一章。在圣殿东门，城里的首领以为自己像锅里的肉一样安全，却在城中设下恶谋。听下去，看看上帝如何回应这份傲慢，又为远方的被掳百姓留下怎样的温柔应许。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter eleven. At the east gate of the temple, Jerusalem’s leaders boast they are safely protected like meat in a cooking pot, even as they plot evil. Listen closely as God confronts their arrogance and speaks a surprising promise of comfort and inner renewal to the exiles.",
+      "briefing_takeaway_zh": "哪怕在看似失去家园的低谷里，上帝也没有离开祂的百姓。愿我们今天也敞开心门，祈求祂除去冷硬的石心，赐给我们一颗专一而柔软的新心。",
+      "briefing_takeaway_en": "Even when His people feel far from home, God Himself becomes their sanctuary. Today, let us ask Him to take away any hardness of heart and renew within us a single-hearted, responsive spirit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "这城是锅，我们是肉",
+          "modern_phrase": "我们的城像铁锅一样坚固，我们像在锅里的肉一样得到保护",
+          "bsb_phrase": "The city is the cooking pot, and we are the meat.",
+          "original_term": "סִיר (sir) / בָּשָׂר (basar) — cooking pot / meat",
+          "explanation_zh": "1919年和合本忠实直译了希伯来文比喻，但现代读者容易误以为首领在担忧自己将遭烹煮。现代中文译本将这一意象展开，结合英译本“cooking pot”的措辞，清楚显出他们其实是在傲慢地吹嘘：耶路撒冷像铁锅般坚固，能保护他们不受外界火攻。",
+          "explanation_en": "The 1919 CUV preserves the literal Hebrew metaphor, which can sound cryptic to modern readers—as if the leaders feared being cooked. The modern Chinese rendering unpacks the idiom alongside the BSB wording, showing that Jerusalem’s leaders are actually boasting of false security, trusting the city walls like an iron pot to shield them from the fire outside."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "你们远离耶和华吧！这地是赐给我们为业的。",
+          "modern_phrase": "他们远离了耶和华，这地方已经给了我们。",
+          "bsb_phrase": "They are far away from the LORD; this land has been given to us as a possession.",
+          "original_term": "רַחֲקוּ מֵעַל יְהוָה (rachaqu me'al YHWH) — far away from the LORD",
+          "explanation_zh": "希伯来文动词在此呈命令式，和合本遂直译为对被掳者说“你们远离耶和华吧”。现代中文译本与BSB皆结合语境，将其表达为耶路撒冷居民在背后贬低被掳者的论断——“他们远离了耶和华”，使下文第16节上帝亲自暂作被掳者圣所的回应更加自然清晰。",
+          "explanation_en": "Because the Hebrew verb appears in an imperative form, the 1919 CUV renders it literally as a direct command to go far away from the LORD. Both the modern Chinese version and the BSB capture the context clearly as a dismissive third-person remark by Jerusalem’s residents about the exiles, which sets up God’s reassuring reply in verse 16 that He Himself will be their sanctuary."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "流亡预兆与不再迟延",
+      "title_en": "Signs of Exile and No More Delay",
+      "summary_zh": "耶和华命令以西结收拾行装、挖墙蒙脸在天黑时出发，用流亡的行动剧预示耶路撒冷的首领和百姓必被掳往巴比伦，首领甚至看不见那地便死在那里，只有少数人存活以供述可憎的恶行。接着，先知又战战兢兢地吃饭喝水，象征居民因暴行招致土地荒凉时的惶恐焦虑。最后，神亲自反驳以色列人认为异象落空或关乎遥远未来的俗语与议论，宣告自己的话必在他们有生之年应验，不再迟延。",
+      "summary_en": "The Lord commands Ezekiel to pack his bags, dig through a wall, and leave at dusk with a covered face—acting out the coming exile of Jerusalem's prince and people, who will be captured and taken to Babylon while a few survive to recount their abominations. Ezekiel then eats and drinks in trembling to portray the terror of the people as violence leaves their land desolate. Finally, God confronts Israel's cynical proverb and skepticism about distant visions, declaring that his words will be fulfilled without delay and within their own lifetime.",
+      "context_zh": "本章开启以西结书中针对耶路撒冷及其首领的一系列审判预言与行动剧（12章至24章）。耶和华向先知以西结说话，让他在被掳的以色列人中间通过亲身示范，向这群有眼却视而不见、有耳却听而不闻的叛逆百姓传达警示。",
+      "context_en": "This chapter opens a major section of prophecies and sign-acts aimed at Jerusalem and its leaders (chapters 12 through 24). The Lord speaks to Ezekiel, instructing him to deliver his warning through visible enactments among the rebellious exiles who refuse to see or hear.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "本章两次驳斥百姓的拖延心态，第25节斩钉截铁地宣告耶和华的话绝不迟延，且要在听众有生之年应验，显明神的信实与审判的紧迫。",
+      "key_verse_note_en": "In directly answering Israel's skepticism, verse 25 stresses that the Lord's spoken word cannot be postponed and will come to pass within the listeners' own lifetime, underscoring both God's reliability and the urgency of the moment.",
+      "briefing_intro_zh": "欢迎收听以西结书第十二章。在这一章里，耶和华命令先知用两个震撼的行动剧，向叛逆的百姓预告即将来临的流亡与恐惧，同时亲自反驳他们对预言落空的冷嘲热讽。请带着敞开的心来聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twelve. Here, the Lord asks the prophet to act out exile and trembling dread to reach a rebellious people who think judgment is far away. Listen closely as God answers their skepticism and declares that his word will come to pass without delay.",
+      "briefing_takeaway_zh": "听完这一章，我们会明白，延迟的审判绝不是神的话语落空。面对神信实的提醒，与其拖延观望，不如今天就开始诚实省察并回转归向他。",
+      "briefing_takeaway_en": "What stands out here is that God's patience should never be mistaken for inaction. When his word seems slow to us, it is an invitation to wake up, turn back, and trust him today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "预备掳去使用的物件",
+          "modern_phrase": "准备流亡的行装",
+          "bsb_phrase": "pack your bags for exile",
+          "original_term": "כְּלֵי גוֹלָה (kelei golah) — gear or baggage for exile",
+          "explanation_zh": "1919年和合本直译为「预备掳去使用的物件」，忠实保留了字面结构，但在现代汉语里略显拗口，容易让人误解为掳掠他人所用的工具。现代中文圣经译作「准备流亡的行装」，对照BSB的表达，让先知像流亡者收拾随身行李的画面立刻清晰起来。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally, which respects the source wording yet sounds slightly stiff today and can leave modern readers wondering what those objects are for. Rendering it as packing bags for exile (as in cmncbs and BSB) immediately brings Ezekiel's vivid street-theater preparation into focus."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "日子迟延",
+          "modern_phrase": "光阴流逝",
+          "bsb_phrase": "The days go by",
+          "original_term": "יַאַרְכוּ הַיָּמִים (ya'arkhu hayamim) — the days grow long / stretch on",
+          "explanation_zh": "和合本这里的「日子迟延」表达了百姓抱怨时间拖得很久，但现代读者容易把它和第25、28节中神宣告「不再耽延」的另一希伯来词混淆。现代中文圣经的「光阴流逝」与BSB的译法，更准确地传达出这句俗语里认为岁月白白推移、预言终究落空的冷漠情绪。",
+          "explanation_en": "The 1919 CUV captures the sense of prolonged waiting with a phrase that means delayed days, though modern readers can easily confuse it with the distinct Hebrew term for postponement in verses 25 and 28. Both cmncbs and BSB clarify that the proverb depicts time simply passing by while prophets' visions seem to come to nothing."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "假先知与粉饰的薄墙",
+      "title_en": "False Prophets and the Whitewashed Wall",
+      "summary_zh": "在这一章里，耶和华命令以西结斥责那些凭自己想象说假预言的先知，他们用虚假的“平安”欺骗百姓，如同用白灰粉饰随时倒塌的薄墙。随后，神又严厉警告那些使用符咒和头巾行占卜欺骗的女子，指出她们使义人灰心、纵容恶人。神宣告他必摧毁虚假的依靠，拆穿一切谎言，并把自己的子民拯救出来。",
+      "summary_en": "The LORD commands Ezekiel to prophesy against Israel's false prophets, who invent visions of peace when there is no peace, like builders whitewashing a flimsy wall that will collapse under judgment. God also confronts the women among his people who practice divination with magic wrist charms and veils for meager gain, disheartening the righteous and encouraging the wicked. In the end, the LORD declares he will tear down every false refuge, stop all deceptive divination, and rescue his people.",
+      "context_zh": "这是耶和华向先知以西结发出的又一次审判宣告，直接针对以色列中误导百姓的假先知和耶路撒冷的虚假平安信息。全章前半段斥责私自说预言的男性先知，后半段斥责行占卜欺骗的女子。",
+      "context_en": "Continuing the LORD's messages to Ezekiel, this chapter delivers a direct oracle of judgment against deceptive prophets in Israel and those claiming peace for Jerusalem. Divided into two halves, God first addresses male prophets speaking from their own imagination and then confronts women among his people who practice false prophecy and divination.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这节经文用“用白灰粉饰薄墙”的鲜明比喻，一针见血地揭露了假先知的本质：他们只顾用廉价的“平安”安抚人心，却掩盖了真正致命的结构危机。",
+      "key_verse_note_en": "This verse captures the chapter's defining metaphor: false prophets offer comforting promises of peace that act like whitewash over a flimsy wall, hiding danger instead of repairing it.",
+      "briefing_intro_zh": "欢迎来到以西结书第十三章。今天神要直面一个危险的现象，当百姓最需要真相时，却有人编造虚假的平安。听的时候，请留意粉饰薄墙和捕鸟符咒这两个画面，看神如何揭穿谎言。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter thirteen. In this vivid message, God confronts a dangerous trend: leaders who invent comforting promises of peace when people desperately need the truth. As you listen, notice two sharp pictures, a whitewashed wall and magic hunting charms, showing why empty reassurance never saves.",
+      "briefing_takeaway_zh": "神拆毁虚假的墙，不是为了毁灭，而是为了把被谎言捆绑的人拯救出来。愿我们拒绝粉饰出来的平安，真心倾听神真实的话语，持守正道。",
+      "briefing_takeaway_en": "God tears down fragile walls of falsehood not to abandon his people, but to rescue them from empty promises. May we reject superficial reassurance and anchor our lives in God's honest, life-saving truth.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "立起墙壁，他们倒用未泡透的灰抹上",
+          "modern_phrase": "筑了一道薄墙，用白灰加以粉饰",
+          "bsb_phrase": "whitewashing any flimsy wall",
+          "original_term": "תָּפֵל (taphel) — whitewash or flimsy untempered coating",
+          "explanation_zh": "和合本的“未泡透的灰”沿用了早期建筑工艺表达，现代读者不容易立刻理解其用意。现代中文译本结合“薄墙”与“用白灰加以粉饰”，并呼应英文的“whitewashing any flimsy wall”，更清晰地传达出假先知用表面涂层掩盖结构危机、而非真正修复的比喻。",
+          "explanation_en": "The 1919 CUV phrase referring to untempered lime reflects older masonry terminology that can feel opaque today. Modern Chinese and BSB clarify the metaphor immediately: coating a flimsy wall with thin whitewash to hide structural weakness rather than doing the real work of repair."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "为众人的膀臂缝靠枕",
+          "modern_phrase": "给人缝制戴在手腕上的符咒",
+          "bsb_phrase": "sew magic charms on their wrists",
+          "original_term": "כְּסָתוֹת (kesatot) — magic wrist bands or charms",
+          "explanation_zh": "和合本译作“缝靠枕”，容易让现代读者误以为是家居抱枕，难以联想到巫术占卜。现代中文译本与BSB均点明这是绑在手腕上的“符咒”，直接还原了原文中借助法物操控、猎取人命的语境。",
+          "explanation_en": "The 1919 CUV rendering 'sew cushions' reflects older translation traditions and easily conjures up household pillows rather than occult practice. Modern Chinese and BSB make the meaning clear by translating the term as magic charms tied to the wrists, capturing the manipulative divination Ezekiel condemns."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "心灵偶像与公义审判",
+      "title_en": "Idols of the Heart and Righteous Judgment",
+      "summary_zh": "几位以色列长老前来求问以西结，耶和华却揭露他们心里暗藏偶像，表明祂必亲自回应假心求问的人，并呼召百姓悔改离弃一切可憎之事；假先知与求问者都将担当同样的罪过。随后神宣告普世公义的原则：一个国家若犯罪背叛，即使挪亚、但以理和约伯在其中，也只能救自己，无法救儿女。耶路撒冷将承受刀剑、饥荒、猛兽和瘟疫四大刑罚，但存留的幸免者会让被掳之人明白神的惩罚并非无缘无故。",
+      "summary_en": "When elders of Israel come to consult Ezekiel, the LORD exposes the idols hidden in their hearts, declares He will answer insincere inquirers directly, and calls the people to repent and turn from all abominations; both deceived prophets and inquirers will bear the same guilt. God then states a universal principle of judgment: if a land sins unfaithfully, even Noah, Daniel, and Job could deliver only themselves, not their own sons or daughters. Jerusalem will face sword, famine, wild beasts, and plague, yet survivors brought out to the exiles will show that God did not judge the city without cause.",
+      "context_zh": "以西结书此段记载被掳群体中的以色列长老再次来访先知，表面求问神，心里却仍沾染偶像崇拜。耶和华亲自对以西结说话，借此回应长老们并预告耶路撒冷即将面临的刑罚。",
+      "context_en": "At this point in Ezekiel, elders from the exiled community of Israel visit the prophet again, appearing to seek the LORD while harboring idolatry in their hearts. The LORD speaks directly through Ezekiel to confront their divided loyalty and announce the coming judgment on Jerusalem.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "神借三位公义典范挪亚、但以理和约伯说明，个人的义行只能救自己，无法替别人抵销罪责或逃避审判。",
+      "key_verse_note_en": "Citing Noah, Daniel, and Job—three renowned models of righteousness—the LORD underscores that individual faithfulness saves only oneself and cannot substitute for the unfaithfulness of others.",
+      "briefing_intro_zh": "欢迎来到以西结书第十四章。几位被掳的长老来拜访先知，表面上求问神，心里却藏着偶像。神借着他们发出严厉又充满盼望的呼召，也通过挪亚、但以理和约伯的例子，说明每个人最终都要为自己的生命负责。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter fourteen. When elders of Israel sit before the prophet hoping to inquire of God, the Lord exposes the idols hidden in their hearts. Listen for his urgent call to repent, and his sobering reminder through Noah, Daniel, and Job that righteousness cannot be borrowed.",
+      "briefing_takeaway_zh": "神拒绝敷衍的求问，却始终盼望夺回我们的心。今天不妨静下来省察内心，问问自己最深处真正信靠的是什么，愿不愿意转向这位信实的上帝。",
+      "briefing_takeaway_en": "God refuses hollow religion because he wants to reclaim our whole heart. Take a quiet moment today to notice what competes for your trust, and turn back to the Lord who longs to make us his people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "在以色列家的心事上捉住他们",
+          "modern_phrase": "夺回以色列人的心",
+          "bsb_phrase": "take hold of the hearts of the people of Israel",
+          "original_term": "תָּפַשׂ בְּלִבָּם (taphas belibbam) — to seize or take hold of their heart",
+          "explanation_zh": "1919年和合本译作「在以色列家的心事上捉住他们」，现代读者容易以为是指揭穿他们的秘密或心事。现代中文译本与BSB更贴近希伯来原文「夺住、抓住他们的心」的含义，表达神实施管教的深意是挽回百姓远离祂的心。",
+          "explanation_en": "The 1919 CUV phrasing literally sounds like catching Israel in their private thoughts or schemes, which can obscure the relational focus. Modern Chinese and the BSB better reflect the Hebrew verb for seizing or taking hold of the heart, showing that God's discipline aims to reclaim His estranged people."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "他们连儿带女都不能得救",
+          "modern_phrase": "他们也不能救自己的儿女",
+          "bsb_phrase": "they could not deliver their own sons or daughters",
+          "original_term": "נָצַל (natsal, Hiphil) — to rescue or deliver someone",
+          "explanation_zh": "1919年和合本在此节写作「他们连儿带女都不能得救」，与紧接着的「只能自己得救」在字面上显得矛盾。实际上希伯来原文是主动使役态「不能拯救（别人）」，现代中文译本和BSB都清楚译出三位义人无法替自己的儿女免去审判，含义一目了然。",
+          "explanation_en": "In verse 16, the 1919 CUV reads passively as if the three righteous men themselves could not be saved along with their children, creating tension with the very next clause saying they alone would be delivered. Because the Hebrew verb is active transitive, the modern Chinese and BSB clearly capture the intended meaning that even they could not rescue their own sons or daughters."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "无用葡萄木的审判",
+      "title_en": "The Parable of the Worthless Vine",
+      "summary_zh": "耶和华藉着葡萄木的比喻，指出它比起林中其他树木毫无优势，连做挂钩挂东西都不行，只能当柴烧，烧黑后更是毫无用处。神以此比喻宣告祂必丢弃耶路撒冷的居民，严惩他们并使土地荒凉。即便有人从火里逃生，仍要被火烧灭，因为他们对神不忠。",
+      "summary_en": "Through the metaphor of a grapevine's wood, the LORD points out that it has no advantage over forest trees, cannot even be made into a peg, and is fit only to be burned for fuel—becoming even less useful once charred. God applies this image directly to the people of Jerusalem, declaring that he will set his face against them and make the land desolate. Even those who escape one fire will be consumed by another because of their unfaithfulness.",
+      "context_zh": "本章开启了以西结书十五章至二十四章关于耶路撒冷审判的八个系列比喻。这是耶和华亲自对被称为“人子”的先知以西结所说的话。",
+      "context_en": "This chapter opens a series of eight metaphors in Ezekiel 15 through 24 underscoring the certainty of Jerusalem's coming judgment. The LORD speaks directly to the prophet Ezekiel, addressing him as son of man.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这一节揭开了比喻的含义：林中被扔进火中当柴烧的葡萄树，正是即将面临审判的耶路撒冷居民的写照。",
+      "key_verse_note_en": "This verse delivers the point of the parable: the vine wood tossed into the fire mirrors the judgment awaiting the people of Jerusalem.",
+      "briefing_intro_zh": "接下来我们读以西结书第十五章。这是一段简短却非常犀利的比喻。神问先知一个简单的问题：如果葡萄树的木头派不上用场，它还能用来做什么呢？请留意神如何借此宣告耶路撒冷的景况。",
+      "briefing_intro_en": "Next we hear Ezekiel chapter fifteen, a short but piercing parable. God asks the prophet a simple question about the wood of a grapevine: what is it actually good for? Listen closely for how this everyday image speaks to Jerusalem's coming judgment.",
+      "briefing_takeaway_zh": "读完这一章，也许语气显得沉重，但它提醒我们，在神面前保持忠心远比外在的虚名更重要，离开真神就会失去真正的价值与平安。",
+      "briefing_takeaway_en": "Though brief and sobering, this chapter carries a lasting reminder: genuine worth comes from faithful devotion to the true God, not from drifting away into unfaithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "我必向他们变脸",
+          "modern_phrase": "我必严惩他们",
+          "bsb_phrase": "And I will set My face against them",
+          "original_term": "וְנָתַתִּי אֶת־פָּנַי בָּהֶם (natatti et-panai bahem) — setting one's face against someone in active opposition and judgment",
+          "explanation_zh": "和合本直译了希伯来文成语，但「变脸」在现代汉语里常让人联想到一时动怒或态度冷淡。新译明晰版直接点出神严正审判的意思，而BSB则保留了神定意反对的庄重画面，两相对照更能看清原文的分量。",
+          "explanation_en": "While the 1919 CUV translates the Hebrew idiom literally, the phrase can sound in modern Chinese like simply losing one's temper. Modern Chinese clarifies that it signifies decisive divine punishment, while the BSB preserves the solemn Hebrew imagery of God turning deliberately against them."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "行事干犯我",
+          "modern_phrase": "对我不忠",
+          "bsb_phrase": "they have acted unfaithfully",
+          "original_term": "מָעֲלוּ מָעַל (ma'alu ma'al) — breaking faith or committing covenant treachery",
+          "explanation_zh": "和合本的「行事干犯我」语气偏书面，容易让人只想到一般的触犯规条。现代汉语和BSB准确传达出原文破坏圣约关系、背弃忠信的核心含义，呼应了耶路撒冷离弃真神去追随偶像的背景。",
+          "explanation_en": "The 1919 CUV wording reads like formal legal language for a general offense. Both the modern Chinese version and the BSB capture the relational force of the Hebrew term, showing a breach of covenant loyalty as Jerusalem turned away from the true God."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "不忠新妇与永约",
+      "title_en": "The Unfaithful Bride and Everlasting Covenant",
+      "summary_zh": "神借弃婴被收养并晋升为王后的震撼比喻，回顾自己如何出于恩典拯救并妆扮耶路撒冷。然而她竟仗着美貌背信弃义，用神所赐的一切去拜偶像并讨好列邦，恶行甚至超过了撒玛利亚和所多玛。在严厉的审判之后，神宣告他仍纪念起初的盟约，必要另立永约并赦免她一切的罪。",
+      "summary_en": "Through the startling parable of an abandoned newborn rescued, adorned, and crowned as queen, God recounts his sheer grace toward Jerusalem. Yet she trusted in her beauty and betrayed him, using his very gifts for idols, child sacrifice, and foreign alliances, surpassing even Samaria and Sodom. After pronouncing severe judgment, God astonishingly promises to remember his earlier covenant, establish an everlasting one, and forgive all she has done.",
+      "context_zh": "本章属于以西结对耶路撒冷发出的连串审判信息，耶和华亲自向先知说话，命令他当面揭露耶路撒冷可憎的罪行。全章以一段长达六十三节的尖锐寓言，剖析犹大即将遭难的深层原因。",
+      "context_en": "Part of Ezekiel's series of judgment messages against Jerusalem, this chapter records the LORD commanding the prophet to confront the city directly with her abominations. In a sweeping, unsparing allegory, God speaks in the first person to explain why Judah's coming fall is fully justified.",
+      "key_verse_ref": "60",
+      "key_verse_note_zh": "在长达数十节严厉指控与审判之后，第60节迎来惊人转折：尽管耶路撒冷背誓毁约，神仍主动顾念幼年所立的约，并应许立定永远的约，凸显恩典胜过人类的不忠。",
+      "key_verse_note_en": "After dozens of verses of searing indictment and judgment, verse 60 marks a breathtaking reversal: though Jerusalem shattered the covenant, God resolves to remember his earlier pledge and establish an everlasting covenant, showing grace triumphing over betrayal.",
+      "briefing_intro_zh": "欢迎收听以西结书第十六章。本章用辞直白而震撼，神以弃婴被救、成婚却背叛的比喻，揭露耶路撒冷的不忠。聆听时请留意，从起初的怜悯到结尾的永约，神的心意始终贯穿全章。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter sixteen. This is one of the Bible's most unflinching chapters, using the parable of a rescued orphan turned unfaithful bride to expose Jerusalem's betrayal. As you listen, notice both the stark honesty about sin and the astonishing grace bookending the story.",
+      "briefing_takeaway_zh": "神如此直白地揭露罪恶，正是因为他的爱极其真实。好消息是，就算人毁约，神仍纪念起初的应许，愿以赦免和永约使人羞愧回转、重获新生。",
+      "briefing_takeaway_en": "God speaks so bluntly about betrayal precisely because his love is deeply real. Even when people break their vows, he remembers his covenant and restores them through forgiveness that humbles the heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "你虽在血中，仍可存活",
+          "modern_phrase": "活下去！",
+          "bsb_phrase": "I said to you, ‘Live!’",
+          "original_term": "חֲיִי (chayi) — imperative verb, live!",
+          "explanation_zh": "和合本译作“仍可存活”，读起来像一句平淡的陈述；而现代中文译本与BSB忠实还原了希伯来文祈使句的力量，这是神对垂死弃婴发出的主权命令“活下去”，凸显拯救完全出于他的恩典。",
+          "explanation_en": "The 1919 CUV phrasing reads somewhat like a flat observation ('you can still survive'), whereas cmncbs and BSB preserve the power of the Hebrew imperative—God's sovereign, life-giving command to a dying infant, highlighting that rescue is pure grace."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "这样的事将来必没有，也必不再行了。",
+          "modern_phrase": "这样的事真是空前绝后！",
+          "bsb_phrase": "Such things should not have happened; never should they have occurred!",
+          "original_term": "לֹא בָאוֹת וְלֹא יִהְיֶה (lo ba'ot velo yihyeh) — idiomatic exclamation of outrage",
+          "explanation_zh": "和合本按字面直译，容易让现代读者误以为这是对未来的预言；现代中文译本与BSB则还原了希伯来语感叹的本意，表达这种背叛简直骇人听闻、绝不该发生。",
+          "explanation_en": "Because the 1919 CUV renders the phrase literally, modern readers can mistake it for a future prediction. Both cmncbs and BSB convey the Hebrew idiom as an exclamation of outrage—such brazen betrayal is unthinkable and should never have happened."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "双鹰寓言与嫩枝应许",
+      "title_en": "Two Eagles and the Tender Cedar Sprig",
+      "summary_zh": "耶和华命以西结向以色列人讲一则关于两只大鹰、香柏树梢与葡萄树的寓言谜语，随后亲自揭示其含义：巴比伦王掳走前王并立犹大宗室西底家为王，要求他起誓守约，但他却背约转向埃及求援，必招致审判定局。然而在审判之后，神亲自应许要从高耸的香柏树顶折下一根嫩枝，栽在以色列的高山上，使其长成遮荫万鸟的参天大树。",
+      "summary_en": "The LORD tells Ezekiel to share a riddle and parable about two great eagles, a cedar top, and a spreading vine, then explains its meaning. The king of Babylon carried off Judah's king and set up a royal relative under a sworn covenant, yet that ruler broke his oath and turned to Egypt for military help—an act of treason against God that brings inescapable judgment. Still, the chapter closes with hope as the LORD vows to plant a tender sprig from the top of the cedar on Israel's mountain heights, growing into a majestic tree welcoming birds of every kind.",
+      "context_zh": "在本书对耶路撒冷即将倾覆的系列宣告中，耶和华亲自对被掳中的先知以西结说话，借一则寓言回应犹大王西底家背叛巴比伦、向埃及求援的政治危机。",
+      "context_en": "During Ezekiel's ministry announcing Jerusalem's coming fall, the LORD speaks directly to the prophet in exile, using a fable to address King Zedekiah's rebellion against Babylon and appeal to Egypt.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "这一节收束了整章的寓意：政治强权与人的谋算都不能左右历史，唯有耶和华掌管高低的翻转与枯荣的更替，并且言出必行。",
+      "key_verse_note_en": "This closing verse gathers the entire chapter together: empires and human schemes do not decide history—the LORD alone raises and humbles, withers and restores, and faithfully carries out His word.",
+      "briefing_intro_zh": "欢迎来到以西结书第十七章。这一次，先知不再直接责备，而是讲了一个关于两只大鹰、香柏树和葡萄树的寓言谜语。听下去，你会看到这则政治比喻背后，竟藏着神对忠信的看重，以及一棵全新香柏树的盼望。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 17. Rather than starting with a direct rebuke, the prophet tells a vivid riddle about two great eagles, a cedar, and a vine. Listen closely as he unpacks what this fable meant for Judah's broken promises, and notice the surprising cedar sprig God promises to plant Himself.",
+      "briefing_takeaway_zh": "人的盟约与结盟或许会动摇，但神极其看重誓言与忠信。即使在枯干与衰败中，神仍然亲自栽种新生命，因为祂说的话，就必然成就。",
+      "briefing_takeaway_en": "Human alliances rise and fall, and God takes broken vows seriously. Yet even when everything seems withered, He promises to plant new life Himself. What the Lord speaks, He faithfully brings to pass.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "芟除它的果子",
+          "modern_phrase": "摘掉它的果子",
+          "bsb_phrase": "stripped of its fruit",
+          "original_term": "קָסַס (qasas) — to cut or strip off",
+          "explanation_zh": "1919年和合本所用的“芟除”是较为生僻的书面古词，现代读者不易辨认。当代译本译作“摘掉它的果子”，并与BSB的“stripped of its fruit”相呼应，直观传达了大鹰将葡萄树果实强行剥落的审判画面。",
+          "explanation_en": "The 1919 CUV uses the rare literary term 芟除 (shān chú, to mow or clear away), which many modern Chinese readers find unfamiliar. The modern Chinese rendering 摘掉它的果子, alongside BSB's 'stripped of its fruit,' vividly captures the Hebrew picture of the vine being stripped bare in judgment."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "干犯我的罪",
+          "modern_phrase": "对我不忠的罪",
+          "bsb_phrase": "the treason he committed against Me",
+          "original_term": "מַעַל (ma'al) — unfaithfulness, treachery, or covenant treason",
+          "explanation_zh": "和合本的“干犯”偏于文言且略显笼统，不容易看出违背誓约的性质。现代译本的“对我不忠的罪”和BSB的“the treason he committed against Me”更准确地还原了希伯来词的核心含义，点明背弃盟约在神眼中就是背信与叛逆。",
+          "explanation_en": "While the 1919 CUV's 干犯 (offend or violate) sounds somewhat formal and general, both the modern Chinese rendering 'unfaithfulness against Me' and BSB's 'treason he committed against Me' bring out the sharp force of Hebrew ma'al—showing that breaking a sworn covenant was an act of betrayal directly against God."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "各自负责，悔改存活",
+      "title_en": "Personal Responsibility and Repentance",
+      "summary_zh": "上帝驳斥以色列人流传的“父亲吃了酸葡萄，儿子的牙酸倒了”这句俗语，宣告所有生命都属于他，各人要为自己的行为负责。透过祖孙三代的例子，上帝说明义行与罪恶都不会自动遗传，恶人若肯悔改便能存活，义人若离义行恶必致死亡。最终，上帝呼召百姓离弃罪恶、洗心革面，因为他不喜悦任何人死亡，只愿人回转得生。",
+      "summary_en": "God rejects the Israelite proverb about fathers eating sour grapes and children's teeth being set on edge, declaring that every life belongs to Him and each person answers for their own conduct. Through a three-generation case study, He shows that neither righteousness nor guilt is automatically inherited: a wicked person who repents will live, while a righteous person who turns to evil will die. Ultimately, God urges the people to cast away their sins and repent, because He takes no pleasure in anyone's death.",
+      "context_zh": "在本章中，耶和华亲自向被掳的以色列百姓说话，回应他们把当下受苦归咎于祖先罪孽的抱怨。",
+      "context_en": "Here the LORD speaks directly to the exiled house of Israel, answering their complaint that they are suffering for the sins of their ancestors.",
+      "key_verse_ref": "32",
+      "key_verse_note_zh": "上帝在全章结尾揭示自己的心意：审判并非他的乐事，他不愿任何一人灭亡，只盼望人悔改归向他并得着存活。",
+      "key_verse_note_en": "God closes the chapter by revealing His true heart: judgment is not His delight, and He longs for every person to turn back and live.",
+      "briefing_intro_zh": "欢迎来到以西结书第十八章。被掳的百姓抱怨说，是祖先犯了罪，害自己受苦。在这一章里，上帝用三代人的故事给出清晰回应，让我们一起听听他如何看重每个人的选择，以及他那份盼人回转的心意。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter eighteen. The exiled Israelites had been complaining that they were suffering for their ancestors’ mistakes. In this chapter, God responds through the story of three generations. Let’s listen closely to what He says about personal responsibility and His desire to see people turn and live.",
+      "briefing_takeaway_zh": "过去不能决定你的结局，别人的过错也不能定义你。上帝不喜悦任何人灭亡，无论曾走得多远，只要今天愿意悔改回转，他依然赐下重新开始的生命。",
+      "briefing_takeaway_en": "Your family’s past does not seal your future. God takes no pleasure in anyone’s destruction. No matter how far you have wandered, turning back to Him today opens the door to life and a fresh start.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "将欠债之人的当头还给他",
+          "modern_phrase": "退还债户的抵押品",
+          "bsb_phrase": "restores the pledge to the debtor",
+          "original_term": "חֲבֹלָה (chabolah) — pledge, collateral",
+          "explanation_zh": "1919年和合本沿用旧词“当头”，现代读者容易感到陌生或费解；2022版改译为“抵押品”，与BSB的“pledge”互相印证，清楚点出义人按律法归还穷人借贷担保物的公义之举。",
+          "explanation_en": "The 1919 CUV uses the archaic word 当头 (pawned item), which is unfamiliar to many modern Chinese readers. Both cmncbs (“抵押品”) and BSB (“pledge”) make it clear that this refers to returning a debtor’s security deposit as required by the law."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "我不喜悦那死人之死",
+          "modern_phrase": "我断不喜欢任何人死亡",
+          "bsb_phrase": "I take no pleasure in anyone’s death",
+          "original_term": "בְּמוֹת הַמֵּת (bemoth hammeth) — the death of the one who dies",
+          "explanation_zh": "和合本直译希伯来文表达为“那死人之死”，语感略显拗口且不够直观；2022版译作“任何人死亡”，与BSB意思一致，更清晰地传达出上帝不愿任何生命走向毁灭的怜悯心意。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as “the death of the one who dies” (那死人之死), which reads awkwardly in contemporary Chinese. Both cmncbs and BSB express the sense cleanly, highlighting God’s compassion in taking no pleasure in anyone’s death."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "母狮与葡萄树的哀歌",
+      "title_en": "Lament of the Lioness and Vine",
+      "summary_zh": "神吩咐先知以西结为犹大衰落的王室唱起一首哀歌。他用两个生动的比喻描绘君王的覆灭：先是一头养育出两只猛狮的母狮，它们学会捕猎吃人，先后被列国捉住，分别拉往埃及和巴比伦；接着是一棵曾栽在水旁、枝干粗壮的葡萄树，却因忿怒被连根拔起，移栽到干旱的旷野，再也没有留下一根可作王杖的枝干。",
+      "summary_en": "God instructs Ezekiel to take up a lament for the princes of Israel, portraying the downfall of Judah's royal line through two vivid images. First, a lioness raises two fierce cubs that devour men and are eventually trapped and dragged away, one to Egypt and the other to Babylon. Next, a lush vine planted by abundant water is uprooted in fury, scorched by the east wind, and replanted in the wilderness, leaving no strong branch fit for a ruler's scepter.",
+      "context_zh": "本章中，神亲自吩咐先知以西结开口吟唱这首哀歌，对象是犹大末期被称为“以色列首领”的王室君王们。古代近东的哀歌通常用来悼念逝者、颂扬美德，但这里却是为尚在世却注定覆灭的君王预奏挽歌。",
+      "context_en": "In this chapter, the Lord directs the prophet Ezekiel to sing a funeral lament for Judah's ruling dynasty, called the princes of Israel. Unlike typical ancient Near Eastern dirges honoring the virtues of the dead, this song catalogues the faults of living rulers and announces the certainty of their downfall.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "整首哀歌在此戛然而止：火焰反而从葡萄树自身的枝干蔓延出来，烧毁果实，再也没有粗壮的枝干能作掌权者的杖，宣告犹大王室时代的终结。",
+      "key_verse_note_en": "The lament reaches its stark conclusion here: fire breaks out from the vine's own main branch and consumes its fruit, leaving no strong branch fit for a ruler's scepter.",
+      "briefing_intro_zh": "欢迎来到以西结书第十九章。在这一章里，神请先知为犹大的王室唱一首哀歌，哀悼的不是逝去的英雄，而是即将覆灭的君王。一起听听母狮与葡萄树这两个生动的画面，带来了怎样的历史叹息。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter nineteen. Today, God asks the prophet to sing a haunting funeral song, not to honor fallen heroes, but to lament rulers who are still alive yet rushing toward ruin. Listen closely as two vivid pictures, a lioness and a vine, trace Judah's tragic fall.",
+      "briefing_takeaway_zh": "无论是咆哮的猛狮，还是曾栽在水旁、高大茂密的葡萄树，骄傲与残暴最终都难逃折断与衰落。这首哀歌轻声提醒我们，唯有谦卑与公义才能长存。",
+      "briefing_takeaway_en": "Whether roaring lions or a soaring vine planted by abundant water, violent pride eventually collapses under judgment. This haunting lament quietly reminds us that lasting strength never grows from force, but from humble faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "它知道列国的宫殿",
+          "modern_phrase": "它夷平列国的堡垒",
+          "bsb_phrase": "He broke down their strongholds",
+          "original_term": "יָדַע / רָעַע (yada‘ / ra‘a‘) — knowing vs. breaking down; אַרְמְנוֹת (’armenot) — strongholds",
+          "explanation_zh": "和合本直译了传统抄本的字面意思“知道列国的宫殿”，容易让今天的读者疑惑猛狮为何“知道”宫殿。现代译本与 BSB 结合上下文及相近希伯来辅音的解读，译为“夷平列国的堡垒”，清晰呈现出这头猛狮凶残破坏的画面。",
+          "explanation_en": "The 1919 CUV literally follows the traditional wording 'knew their palaces,' which leaves readers wondering what a lion knowing a palace means. Clarifying the closely related Hebrew consonants in context, cmncbs and BSB render it as breaking down their strongholds, matching the fierce devastation described throughout the verse."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "将它放入坚固之所",
+          "modern_phrase": "囚禁起来",
+          "bsb_phrase": "brought him into captivity",
+          "original_term": "מְצֹדוֹת (metsodot) — strongholds, nets, or prison",
+          "explanation_zh": "和合本保留了“坚固之所”的字面译法，在现代中文里容易被误解为一个安全的堡垒。cmncbs 与 BSB 直接点出该词在此处指严密看守的囚禁之地，让猛狮被俘后彻底失去威势的结局一目了然。",
+          "explanation_en": "The 1919 CUV's literal rendering 'placed it in a stronghold' can sound to modern readers like a safe fortress rather than a prison. Both cmncbs and BSB bring out the word's contextual meaning of captivity and imprisonment, making clear that the fierce lion's power was permanently ended in Babylon."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "悖逆历史与复兴应许",
+      "title_en": "History of Rebellion and Future Restoration",
+      "summary_zh": "以色列的长老来向以西结求问上帝，上帝却拒绝回答，转而细数以色列人从埃及、旷野到应许之地的世代背叛。尽管他们屡次拜偶像并亵渎安息日，上帝仍为自己圣名的缘故多次收回怒气，没有彻底灭绝他们。上帝宣告将像出埃及那样再次聚集并审判洁净他们，最终领他们回到圣山；章末则以南方树林的大火预言即将临到的审判。",
+      "summary_en": "When elders of Israel come to inquire of the LORD through Ezekiel, God refuses their consultation and rehearses generations of rebellion from Egypt through the wilderness into the promised land. Although Israel repeatedly turned to idols and profaned his Sabbaths, God held back his wrath again and again for the sake of his name. He promises a new exodus to gather, judge, and purge his people before restoring them to his holy mountain, concluding with a fiery oracle against the forest of the South.",
+      "context_zh": "本卷书处于犹大被掳巴比伦期间，本章记录了第七年五月初十日（耶路撒冷被毁前五年），流亡中的以色列长老坐在先知以西结面前求问耶和华，上帝便借以西结向他们发出严厉的审判与未来的盼望。",
+      "context_en": "Set during the Babylonian exile on the tenth day of the fifth month of the seventh year (five years before Jerusalem's fall), elders of the exiled community sit before Ezekiel to seek a word from the LORD, prompting God to speak through the prophet.",
+      "key_verse_ref": "44",
+      "key_verse_note_zh": "全章反复呼应“为我名的缘故”和“你们就知道我是耶和华”，第44节将这一主线推向高潮：以色列未来的复兴并非源于自身功德，而是出于上帝信实守护他的圣名。",
+      "key_verse_note_en": "This verse brings together the chapter's defining refrains, showing that Israel's future restoration rests not on their own righteousness, but on God acting faithfully for the sake of his name.",
+      "briefing_intro_zh": "流亡第七年，以色列长老来求问上帝。上帝却拒绝回答，转而细数以色列几代人的背叛历史。请留意反复出现的转折：上帝一次次收回怒气，都是为了自己的名，并在洁净之后应许领他们回家。",
+      "briefing_intro_en": "In Ezekiel chapter twenty, the elders of Israel sit before the prophet hoping for a word from God. Instead, the Lord refuses their inquiry and walks them through generations of rebellion. Listen for the repeating grace note: God spares his people again and again for the sake of his name.",
+      "briefing_takeaway_zh": "这段沉重的历史让人看见人心的顽固，也照亮了上帝的信实。他管教并洁净自己的百姓，不是凭他们的好行为，而是出于他自己圣名的信实。",
+      "briefing_takeaway_en": "This sobering history exposes stubborn hearts, yet it also magnifies God's faithfulness. Even after judgment, his promise of restoration rests not on Israel's goodness, but on the honor of his own name.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "将一切头生的经火",
+          "modern_phrase": "把自己的长子烧作祭物献给偶像",
+          "bsb_phrase": "the sacrifice of every firstborn in the fire",
+          "original_term": "הַעֲבִיר / פֶּטֶר רֶחֶם (ha'avir / peter rechem) — offering the firstborn through the fire",
+          "explanation_zh": "和合本直译古希伯来成语“经火”，现代读者未必一眼看出其沉痛含义。新译文与BSB直接点明这正是把头生儿子当作火祭献给偶像的异教献祭行为，更清晰地揭示了以色列人背叛上帝的严重程度。",
+          "explanation_en": "The 1919 CUV preserves the literal idiom of passing through the fire, which can feel opaque to modern readers. Both the modern Chinese version and BSB clearly identify this as the pagan ritual of sacrificing firstborn sons in the fire, highlighting the gravity of Israel's idolatry."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "当面刑罚你们",
+          "modern_phrase": "面对面地审判你们",
+          "bsb_phrase": "enter into judgment with you face to face",
+          "original_term": "נִשְׁפַּט (nishpat) — to enter into judgment / plead a legal case",
+          "explanation_zh": "和合本将原词译为“刑罚”，容易让读者只想到惩罚。其实该希伯来词带有法庭对质与立约审查的含义，新译文与BSB译作“面对面地审判你们”，更准确地呈现出上帝亲自审理、并最终施行洁净与复兴的公义行动。",
+          "explanation_en": "While the 1919 CUV narrows the verb to punishment, the Hebrew term carries the courtroom sense of entering into a legal judgment or dispute. The modern Chinese and BSB renderings faithfully restore that covenantal confrontation, preparing the way for purification and renewal."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "出鞘的审判之刀",
+      "title_en": "The Sword of Judgment at the Crossroads",
+      "summary_zh": "上帝向以西结宣告，祂已拔出磨快擦亮的审判之刀，将无差别地临到耶路撒冷和以色列。这把刀具体化为巴比伦王的军队，他站在岔路口占卜，最终抽签决定先攻打耶路撒冷。本章不仅宣告以色列首领冠冕将被摘除、国度倾覆直至那应得之人来到，也同时向傲慢的亚扪人发出了即将受审与毁灭的预言。",
+      "summary_en": "God announces to Ezekiel that His sharpened, flashing sword is drawn against Jerusalem and the land of Israel, bringing an all-encompassing judgment. This sword takes concrete form as the king of Babylon, who stands at a fork in the road seeking an omen before advancing against Jerusalem. After declaring that Israel's royal crown will be removed and the kingdom ruined until its rightful owner arrives, the chapter closes with a prophecy of judgment and fiery destruction against the contemptuous Ammonites.",
+      "context_zh": "在以西结书本段中，耶和华继续向被称为“人子”的先知以西结说话，命他用哀叹、拍掌和画地图等戏剧性动作，宣告耶路撒冷的审判已从比喻成为迫在眉睫的现实。这里紧接前文烈火吞噬青树与枯树的异象，进一步阐明审判将由巴比伦王亲手执行。",
+      "context_en": "Speaking again to the prophet Ezekiel, whom He addresses as son of man, the Lord moves from parable to imminent reality, commanding Ezekiel to groan, clap his hands, and draw a map illustrating Babylon's invasion. Building on the earlier image of a fire consuming green and dry trees, this chapter uses the recurring motif of a sword to depict God's decisive judgment.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "虽然耶路撒冷即将彻底倾覆，王权也暂时终止，但这节经文留下了充满盼望的伏笔：一切混乱并非终局，直到“那应得的人”来到，上帝要亲自把这国交给他。",
+      "key_verse_note_en": "Even in the face of total ruin and the removal of Israel's current ruler, this verse points forward in hope: judgment is not the final word, for the kingdom waits until the arrival of Him to whom it rightly belongs.",
+      "briefing_intro_zh": "欢迎来到以西结书第二十一章。这一章以一把出鞘的刀为主线，宣告即将临到耶路撒冷、以色列首领与亚扪人的审判。请静心聆听，看看上帝如何在历史的转折中显明公义与主权。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twenty-one. Throughout this chapter, the Lord speaks through the image of a sharpened, flashing sword to announce judgment against Jerusalem, Israel's leaders, and Ammon. Listen closely as Ezekiel enacts this sobering message and reveals God's sovereign hand over history.",
+      "briefing_takeaway_zh": "这一章虽然沉重，却提醒我们：连巴比伦王岔路口的抉择都在上帝手中。哪怕眼前充满倾覆与毁灭，祂仍应许把王权交在真正配得的那位手里。",
+      "briefing_takeaway_en": "Even in this heavy chapter, nothing happens outside God's control, not even Babylon's king at the crossroads. Though crowns fall and cities face ruin, God keeps authority for the One to whom it rightly belongs.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "画出一只手来",
+          "modern_phrase": "设路标",
+          "bsb_phrase": "make a signpost",
+          "original_term": "יָד (yad) — hand; idiomatically a signpost or monument",
+          "explanation_zh": "希伯来语 yad 的字面意思是“手”，因此和合本忠实直译为“画出一只手来”。现代中文译本与 BSB 译出该词在此处指岔路口指示方向的“路标”，让读者立刻明白先知是在标记通往两座城的路线。",
+          "explanation_en": "The Hebrew word yad literally means hand, which the 1919 CUV faithfully translated word for word. Both the modern Chinese version and BSB clarify its idiomatic sense here as a directional signpost placed at the fork in the road."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "善于杀灭的畜类人",
+          "modern_phrase": "嗜杀成性的恶徒",
+          "bsb_phrase": "brutal men, skilled in destruction",
+          "original_term": "בֹּעֲרִים (bo'arim) — brutish, cruel, or savage people",
+          "explanation_zh": "和合本“畜类人”沿用了较古奥的字面译法，容易让现代读者产生歧义。现代中文译本与 BSB 将其清晰地表达为凶残、嗜杀成性且精于毁灭的恶徒，更准确地传达了亚扪人将面临的残酷审判。",
+          "explanation_en": "The 1919 CUV renders this phrase literally as beast-like men, an archaic expression that can sound puzzling today. The modern Chinese translation and BSB clearly capture the Hebrew sense of savage, brutal attackers skilled in destruction."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "控罪、熔炉与破口",
+      "title_en": "Indictment, the Furnace, and the Gap",
+      "summary_zh": "耶和华连续发出三则神谕，严厉控诉耶路撒冷从上到下充斥着流血暴力、拜偶像、欺压弱势与道德败坏，宣告将把城民分散到列国并如同在熔炉中熔化渣滓一般施行审判。随后，上帝逐一揭露首领、祭司、先知和百姓的全面腐败。然而在降下烈怒之前，上帝坦言自己一直在寻找一位能重修城墙、站在破口代求的人，却一个也找不到。",
+      "summary_en": "Across three oracles, the LORD indicts Jerusalem as a city of bloodshed, idolatry, oppression, and moral decay, announcing that He will scatter the people among the nations and melt them like dross in a blazing furnace. God exposes corruption across every layer of society, including the princes, priests, officials, prophets, and ordinary citizens. Before pouring out His fury, He laments searching for even one person to repair the wall and stand in the gap, yet finding no one.",
+      "context_zh": "在以西结书关于以色列与犹大审判神谕的后半段，耶和华亲自对被掳的先知以西结说话，命他以控诉者的身份向耶路撒冷宣读罪状并预告城陷前的审判。",
+      "context_en": "Within Ezekiel's section of judgment oracles against Israel and Judah, the LORD speaks directly to the exiled prophet, commissioning him to confront Jerusalem with its covenant violations and coming judgment.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "在详列全城各阶层的腐败之后，这节经文道出整章最令人心碎的转折：上帝并非急于毁灭，而是在寻找一位愿意在破口代求、维护公义的守望者。",
+      "key_verse_note_en": "After cataloging corruption at every level of society, this verse reveals the heartbreaking climax of the chapter: God was not eager to destroy the land, but looked for one faithful intercessor willing to stand in the breach.",
+      "briefing_intro_zh": "欢迎来到以西结书第二十二章。上帝在这里列出耶路撒冷的罪状，并用炼银的熔炉比喻即将来临的审判。聆听时，请留意一个令人动容的细节：在宣判前，上帝一直在寻找一位肯为这城堵住缺口的人。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twenty-two. Here, God delivers a sobering indictment against Jerusalem, listing corruption at every level and picturing judgment as a blazing furnace. As you listen, notice a poignant truth near the end: before pouring out wrath, God still looks for someone willing to intercede.",
+      "briefing_takeaway_zh": "这一章最触动人心的是上帝那句“我一个也找不到”。公义不容妥协，但上帝始终珍视在破口处祷告、持守良善的人。愿我们也成为这样的守望者。",
+      "briefing_takeaway_en": "What lingers from this chapter is God searching the city and finding no one to stand in the gap. Judgment is serious, yet God still longs for faithful people who pray, speak truth, and pursue justice.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "又遮眼不顾我的安息日；我也在他们中间被亵慢",
+          "modern_phrase": "他们藐视我的安息日，以致我在他们当中被亵渎",
+          "bsb_phrase": "They disregard My Sabbaths, so that I am profaned among them.",
+          "original_term": "הֶעְלִים עַיִן (he'elim ayin) — to hide one's eyes, willfully ignore; חָלַל (chalal) — to profane",
+          "explanation_zh": "1919年和合本直译希伯来语习语“遮眼不顾”，并使用较古旧的“亵慢”一词。现代译本与BSB直接点出其核心含义，即祭司刻意藐视、忽略安息日，导致上帝的圣名被亵渎，语气和语义更加清晰直白。",
+          "explanation_en": "The 1919 CUV preserves the literal Hebrew idiom 'hide their eyes' and uses the older literary term for 'profaned.' Both the modern Chinese and BSB clarify the plain sense: the priests deliberately disregarded God's Sabbaths, resulting in His name being profaned among them."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "为百姓用未泡透的灰抹墙",
+          "modern_phrase": "粉饰他们的罪恶",
+          "bsb_phrase": "whitewash these deeds",
+          "original_term": "טָח תָּפֵל (tach taphel) — to coat with whitewash or untempered plaster",
+          "explanation_zh": "和合本忠实保留了“未泡透的灰抹墙”这一古代建筑比喻（呼应以西结书第十三章），但现代读者可能不易立刻领会其引申义。现代译本与BSB用“粉饰他们的罪恶”和“whitewash these deeds”，一眼便能看出假先知是在用虚假异象掩盖恶行。",
+          "explanation_en": "While the 1919 CUV faithfully keeps the ancient masonry metaphor of plastering a wall with untempered mortar (echoing Ezekiel 13), modern readers may miss its figurative force. The modern Chinese and BSB renderings make the moral indictment immediately unmistakable: the prophets were covering over real wickedness with deceptive visions."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "两姊妹的背信与审判",
+      "title_en": "Parable of the Two Unfaithful Sisters",
+      "summary_zh": "神用阿荷拉和阿荷利巴两姊妹的比喻，分别代表撒玛利亚和耶路撒冷，追溯她们从年轻在埃及起就不断行淫背信的历史。尽管姐姐阿荷拉因倚赖亚述而被神交在亚述人手中遭毁灭，妹妹阿荷利巴仍变本加厉地追逐亚述、巴比伦和埃及的权势与偶像，甚至在杀子献祭后同日亵渎圣所。因此神宣告，耶路撒冷必喝下与撒玛利亚同样又大又深的审判之杯，借此清除淫乱，叫人认识祂是主耶和华。",
+      "summary_en": "Through an extended parable of two sisters—Oholah representing Samaria and Oholibah representing Jerusalem—God traces their long history of spiritual unfaithfulness going back to Egypt. Even after watching Oholah fall to the Assyrians she had chased, Oholibah grows worse, pursuing alliances and idols from Assyria, Babylon, and Egypt while even sacrificing children and entering God’s sanctuary on the same day. God therefore declares that Jerusalem will drain the same deep cup of devastation as Samaria, ending their idolatry so they will know that He is the Lord GOD.",
+      "context_zh": "本段延续了以西结书第十六章的圣约比喻，是耶和华向先知以西结发出的宣判。神直接向流亡中的先知剖析以色列北国（撒玛利亚）与南国（耶路撒冷）接连走向倾覆的属灵根源。",
+      "context_en": "Continuing the covenant-allegory style seen earlier in Ezekiel 16, the LORD speaks directly to the prophet Ezekiel. Here God uncovers the spiritual history behind the downfall of both the northern kingdom (Samaria) and the southern kingdom (Jerusalem).",
+      "key_verse_ref": "35",
+      "key_verse_note_zh": "这节经文一针见血地道出整章沉重比喻背后的核心症结：政治结盟与偶像崇拜的根源，在于以色列忘记了神，主动把祂抛在脑后。",
+      "key_verse_note_en": "This verse names the spiritual root beneath the chapter’s harsh imagery: all the foreign alliances and idolatry flowed from forgetting God and casting Him behind their back.",
+      "briefing_intro_zh": "欢迎来到以西结书第二十三章。神借着阿荷拉与阿荷利巴两姊妹的震撼比喻，回顾撒玛利亚与耶路撒冷长久以来的背信与结盟。聆听时，请留意严厉画面背后，神对忠心与敬拜的深切看重。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twenty-three. Here, God tells a stark, unforgettable parable about two sisters, Oholah and Oholibah, picturing Samaria and Jerusalem turning away from the Lord to seek foreign powers and idols. As you listen, notice what lies beneath the harsh imagery: God’s deep call to wholehearted faithfulness.",
+      "briefing_takeaway_zh": "这一章语气沉重，却点出一个核心提醒：真正的危险不是外在软弱，而是心里忘记了神、把他抛在脑后。愿我们常把眼目转向那位信实守约的主。",
+      "briefing_takeaway_en": "Though this chapter is sobering, verse thirty-five brings the heart of it home: the real tragedy was forgetting God and casting Him behind their back. Today, may we keep our trust anchored in Him alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "随后心里与他们生疏",
+          "modern_phrase": "之后，她便厌弃他们",
+          "bsb_phrase": "she turned away in disgust",
+          "original_term": "יָקַע / נָקַע (yaqa' / naqa') — to tear away or feel alienated in disgust",
+          "explanation_zh": "1919年和合本在本章第17、18、22、28节均将此词译作“生疏”，在现代汉语里容易显得只是关系变淡。现代中文译本译为“厌弃”，与BSB的“厌恶地转身离开”呼应，更准确地传达出希伯来文那种决裂与反感的情感强度。",
+          "explanation_en": "In verses 17, 18, 22, and 28, the 1919 CUV renders this Hebrew verb as “estranged” or “unfamiliar” (生疏), which sounds far too mild in contemporary Chinese. Both cmncbs (“厌弃”) and BSB (“turned away in disgust”) faithfully convey the sharp revulsion and alienation behind the original term."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "我必以忌恨攻击你",
+          "modern_phrase": "我要借着他们向你倾倒我的义愤",
+          "bsb_phrase": "I will set My jealous rage against you",
+          "original_term": "קִנְאָה (qin'ah) — covenant zeal or righteous jealous rage",
+          "explanation_zh": "和合本的“忌恨”在今天容易让人联想到狭隘的嫉妒或怀恨在心。现代中文译本以“义愤”表达，结合BSB的“jealous rage”，更贴切地呈现出神面对圣约被破坏时公义而炽热的痛心与震怒。",
+          "explanation_en": "The 1919 CUV term “忌恨” can sound like petty envy or personal spite to modern Chinese readers. Rendering it as “义愤” (righteous indignation) alongside BSB’s “jealous rage” helps clarify that the Hebrew word describes God’s passionate, righteous zeal over a broken covenant."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "锈锅与丧妻的预兆",
+      "title_en": "The Rusted Pot and Ezekiel's Sign",
+      "summary_zh": "巴比伦王开始围攻耶路撒冷的当天，耶和华借着一口生锈铜锅的比喻，宣告这充满血腥与污秽的城已无法洁净，必将面临彻底的审判。紧接着，神夺去以西结心爱的妻子，却吩咐他不可公开举哀，以此预表圣所被亵渎、百姓陷入无声震骇的哀痛。等到幸存者带来噩耗的那天，以西结将不再沉默，再次向他们开口说话。",
+      "summary_en": "On the very day Babylon begins its siege of Jerusalem, the LORD speaks a parable of a rusted cooking pot, declaring that the bloodstained city can no longer be cleansed and will face relentless judgment. God then takes Ezekiel's wife and forbids him from mourning publicly, turning his silent grief into a living sign of Israel's coming shock when the sanctuary is desecrated. When a fugitive finally brings news of the fall, Ezekiel's muteness will end and he will speak again.",
+      "context_zh": "本章位于《以西结书》对犹大和耶路撒冷审判预言的结尾部分，时间来到被掳第九年十月十日。耶和华亲自向身处被掳之地的先知以西结说话，标志着耶路撒冷围城战正式打响。",
+      "context_en": "This chapter closes Ezekiel's opening section of judgment messages against Judah and Jerusalem, dated to the tenth day of the tenth month of the ninth year of exile. Speaking to the prophet among the exiles, the LORD marks the exact day Babylon's siege begins.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "这一节将全章的个人悲剧与国破家亡紧紧相连：以西结在丧妻之痛中的沉默顺服，正是以色列面对圣所被亵渎时的写照，最终目的是叫人认出谁是掌管历史的主耶和华。",
+      "key_verse_note_en": "This verse bridges Ezekiel's personal heartbreak and Israel's national collapse. His quiet obedience after losing his wife mirrors the stunned grief coming upon the people when the sanctuary falls, so they will know that the LORD is God.",
+      "briefing_intro_zh": "今天我们读到以西结书第二十四章，这是一个沉重却关键的转折点。耶路撒冷就在这一天被围攻，先知先宣讲锈锅的比喻，随后更要在丧妻之痛中成为百姓的预兆。让我们安静心灵，一起聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twenty-four, a sobering turning point in the book. On the very day Babylon begins its siege of Jerusalem, the prophet shares the parable of a rusted pot and then becomes a living sign through deep personal loss. Take a quiet breath, and let us listen carefully.",
+      "briefing_takeaway_zh": "这一章显明审判的严肃，也让人看见先知在深痛中的顺服。当人所倚靠的一切倒塌时，神依然掌管历史，让人认识祂是主耶和华。",
+      "briefing_takeaway_en": "This chapter holds both the weight of God's judgment and the quiet courage of Ezekiel's obedience in grief. Even when every earthly stronghold falls, the LORD remains sovereign and speaks His truth.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "巴比伦王就近耶路撒冷的日子",
+          "modern_phrase": "巴比伦王围攻耶路撒冷的日子",
+          "bsb_phrase": "the king of Babylon has laid siege to Jerusalem",
+          "original_term": "סָמַךְ (samak) — to lean on, press against, or lay siege",
+          "explanation_zh": "1919年和合本译作“就近”，在现代汉语里听起来像是温和的走近或靠近。现代译本和BSB更清晰地传达出希伯来文动词在此处“压向、围攻”的军事含义，表明巴比伦军队已正式对耶路撒冷展开攻击。",
+          "explanation_en": "The 1919 CUV rendering '就近' (draw near) can sound mild or neutral to modern ears. Both the modern Chinese text and the BSB capture the forceful sense of the Hebrew verb here, making clear that Babylon has actively laid siege to Jerusalem."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "这锅劳碌疲乏，所长的大锈仍未除掉",
+          "modern_phrase": "却徒劳无功，因为锈垢太厚",
+          "bsb_phrase": "It has frustrated every effort; its thick rust has not been removed",
+          "original_term": "לָאָה (la'ah) — to weary, exhaust, or frustrate",
+          "explanation_zh": "1919年和合本直译为“这锅劳碌疲乏”，容易让现代读者误以为是锅自己感到疲倦。现代译本和BSB把这句的修辞意思明确呈现出来：无论怎样费尽心思去烧煮清除，这口锅厚重的锈垢依然无法除净。",
+          "explanation_en": "The 1919 CUV translates the idiom literally as 'this pot has labored and grown weary,' which can puzzle modern readers. The modern Chinese and BSB clarify the intended point: every effort to scrub and refine the pot has ended in frustration because its thick rust will not come off."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "审判四周邻国的神谕",
+      "title_en": "Oracles Against Four Neighboring Nations",
+      "summary_zh": "神借着先知以西结向犹大四周的四个邻国宣告审判。亚扪人因以色列荒凉、圣所被亵渎而幸灾乐祸，摩押和西珥嘲笑犹大与列国无异，以东和非利士则怀恨趁机报复犹大。神宣告这些国家都将承受审判与报应，借此显明唯有耶和华是主。",
+      "summary_en": "Through Ezekiel, God pronounces judgment against four of Judah's immediate neighbors. Ammon gloated over the profaned sanctuary and devastated land, Moab and Seir mocked Judah as no different from other nations, and Edom and the Philistines acted in vengeful hostility. God declares that each will face judgment and vengeance so that they will know he is the LORD.",
+      "context_zh": "以西结书二十五至三十二章开启了对犹大四周列国的审判神谕，以顺时针顺序先论述紧邻犹大的国家。本章由主耶和华直接借着先知以西结向亚扪、摩押、以东和非利士发言。",
+      "context_en": "Ezekiel 25 begins a major section of oracles against surrounding nations (chapters 25–32), moving clockwise around Judah's immediate neighbors before reaching Egypt. Here the Lord GOD speaks directly through Ezekiel to Ammon, Moab, Edom, and Philistia.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这节经文为全章四段邻国神谕作结，重复了第五、七、十一节的核心宣告：列国会在神公义的审判与报应中，认识唯有耶和华掌权。",
+      "key_verse_note_en": "This closing verse sums up all four oracles in the chapter, echoing the refrain of verses 5, 7, and 11 that through God's righteous judgment the nations will know that he is the LORD.",
+      "briefing_intro_zh": "欢迎收听以西结书第二十五章。这一章开启了对犹大四周列国的审判，神借着先知依次向亚扪、摩押、以东和非利士宣告话语。请留意他们如何对待遭难的犹大，以及神反复强调的那句宣告。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twenty-five. Here God begins a series of oracles against the nations surrounding Judah, speaking through Ezekiel to Ammon, Moab, Edom, and Philistia. As you listen, notice how each neighbor responded to Judah's downfall, and hear the steady promise that they will know who the Lord truly is.",
+      "briefing_takeaway_zh": "听完这一章，我们看见神不仅管教自己的子民，也察看列国。没有任何幸灾乐祸或怀恨报复能逃过祂的审判，因为唯有耶和华掌管万邦。",
+      "briefing_takeaway_en": "This chapter reminds us that God disciplines his own people, yet he also holds every nation accountable. No gloating or vengeful retaliation escapes his notice, and through justice the Lord reveals his sovereignty over all.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "拍手顿足，以满心的恨恶向以色列地欢喜",
+          "modern_phrase": "看到以色列的灾祸，便幸灾乐祸，手舞足蹈",
+          "bsb_phrase": "clapped your hands and stomped your feet and rejoiced over the land of Israel with a heart full of contempt",
+          "original_term": "שָׁאט (sha't) — scorn, contempt",
+          "explanation_zh": "1919年和合本直译拍手顿足与向以色列地欢喜，但现代汉语里顿足常让人联想到悲痛，整句读来略显拗口。现代中文圣经与BSB清楚地展现出亚扪人并非悲愤，而是怀着轻蔑与恶意，在以色列的灾祸面前幸灾乐祸、手舞足蹈。",
+          "explanation_en": "The 1919 CUV preserves a literal rendering, yet in modern Chinese stomping one's feet often suggests grief and the phrasing reads stiffly. Together, cmncbs and BSB clearly reveal Ammon's gleeful scorn and contempt over Israel's calamity."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "报仇雪恨，攻击犹大家，向他们报仇，大大有罪",
+          "modern_phrase": "报复犹大，犯了大罪",
+          "bsb_phrase": "acted vengefully against the house of Judah, and in so doing incurred grievous guilt",
+          "original_term": "נָקָם (naqam) — vengeance, retaliation",
+          "explanation_zh": "和合本忠实保留了原文关于报仇的重复强调，但报仇雪恨在现代汉语中常带有一丝替自己讨回公道的正面意味。现代中文圣经改译为报复并结合BSB的acted vengefully，更准确地传达了以东趁火打劫、怀恨报复而犯下大罪的原意。",
+          "explanation_en": "The 1919 CUV faithfully echoes the Hebrew repetition, but its idiom can sound like justified payback to modern Chinese readers. Rendering it simply as retaliation alongside BSB's acted vengefully clarifies that Edom's hostile revenge brought grievous guilt."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "泰尔倾覆的预言",
+      "title_en": "Oracle Against the Fall of Tyre",
+      "summary_zh": "因海港强城泰尔在耶路撒冷陷落后幸灾乐祸并企图从中获利，神宣告要激起列国如同海浪般攻击她。巴比伦王尼布甲尼撒将率大军围攻并洗劫泰尔，使她沦为光秃秃的晒网磐石，不再重建。她的倾覆将震动沿海诸国与众王，他们会离座哀悼，见证这座海上名城沉入荒凉与阴间。",
+      "summary_en": "Because the wealthy port city of Tyre gloats over Jerusalem's fall and hopes to profit from her ruin, the Lord declares that many nations will surge against her like waves of the sea. Nebuchadnezzar of Babylon will besiege and plunder Tyre, turning the proud city into a bare rock for spreading fishing nets, never to be rebuilt. Her downfall will terrify coastal rulers, who will leave their thrones to lament as the renowned sea power descends into desolation and the Pit.",
+      "context_zh": "本章开启了以西结书第26至28章针对以色列西北邻邦泰尔的长篇审判预言，是主耶和华在耶路撒冷陷落后对先知以西结说的话。",
+      "context_en": "This chapter opens an extended three-part oracle against Israel's northwestern neighbor Tyre (Ezekiel 26–28), spoken by the Lord to the prophet Ezekiel after the fall of Jerusalem.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这一节总结了泰尔审判的核心画面：昔日繁华的海上商贸中心将彻底沦为光秃秃的晒网磐石，且出于耶和华坚定不变的宣告。",
+      "key_verse_note_en": "This verse captures the central image of the oracle: a bustling maritime center reduced to a bare rock for fishermen's nets by the irrevocable word of the LORD.",
+      "briefing_intro_zh": "欢迎来到以西结书第二十六章。耶路撒冷陷落后，繁华的海港城市泰尔竟幸灾乐祸，盘算着趁机获利。在这一章，神透过先知宣告审判：曾经威震海上的强城将被巴比伦王攻打，沦为光秃秃的晒网磐石。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 26. After Jerusalem falls, the wealthy port city of Tyre gloats over her ruin, eager to profit from the loss. In this chapter, the Lord announces judgment: Nebuchadnezzar will strike down this mighty sea power, turning it into a bare rock for fishing nets.",
+      "briefing_takeaway_zh": "泰尔的故事提醒我们，再辉煌的财富与权势也经不起骄傲和幸灾乐祸。愿我们保持谦卑，不以他人的不幸为利，把安稳建立在永不动摇的主里。",
+      "briefing_takeaway_en": "Tyre's fall reminds us that no wealth or strength can shield us from pride or gloating over others' pain. May we walk humbly, showing compassion instead of seeking selfish gain, trusting the Lord whose word endures.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "那作众民之门的已经破坏",
+          "modern_phrase": "那通往列国的门户已遭破坏",
+          "bsb_phrase": "The gate to the nations is broken",
+          "original_term": "דַּלְתוֹת הָעַמִּים (daltot ha-ammim) — doors/gates of the peoples",
+          "explanation_zh": "和合本直译作“那作众民之门的”，对现代读者稍显隐晦。现代中文译本的“通往列国的门户”和BSB的表达更清晰地点出，这里比喻耶路撒冷位于列国商贸交通的枢纽位置，泰尔正盼望趁其毁灭夺取这些商路。",
+          "explanation_en": "The 1919 CUV phrasing literally says 'that which was the door of the peoples,' which feels slightly cryptic to modern readers. Both cmncbs and BSB clarify that this refers to Jerusalem's role as a commercial gateway among surrounding nations, whose trade Tyre hoped to seize."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "下位，除去朝服，脱下花衣",
+          "modern_phrase": "从宝座上下来，除去王袍，脱掉锦衣",
+          "bsb_phrase": "descend from their thrones, remove their robes, and strip off their embroidered garments",
+          "original_term": "רִקְמָה (riqmah) — richly embroidered garments",
+          "explanation_zh": "和合本中的“花衣”在当代汉语里容易显得日常普通，“朝服”也带有旧时宫廷色彩。现代中文译本与BSB将原文还原为“从宝座上下来，除去王袍，脱掉锦衣”，准确呈现出沿海诸王在极度惊恐中卸下华贵王服、举哀颤抖的震撼画面。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term '花衣' can sound like ordinary patterned clothing and '朝服' reflects older imperial-court usage. The modern Chinese and BSB renderings vividly restore the original picture of wealthy coastal rulers descending from their thrones and stripping off their royal robes and costly embroidered garments in terror and mourning."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "泰尔巨船倾覆的哀歌",
+      "title_en": "The Shipwreck Lament for Tyre",
+      "summary_zh": "神吩咐以西结为自夸完美无瑕的泰尔唱一首哀歌，将她描绘为一艘由列国顶级材料建造、由各地能手掌舵守卫的华丽巨船。经文详尽列举了泰尔与世界各地的庞大贸易网络及珍奇货物，凸显其昔日的荣华。然而满载财富的巨船终被东风击碎沉入深海，沿岸水手与君王惊骇哀哭，宣告这座贸易大城永远不复存在。",
+      "summary_en": "God commands Ezekiel to sing a funeral lament for Tyre, a proud port city that boasted of perfect beauty, portraying her as a magnificent ship built from the finest materials and manned by skilled crews and warriors from across the region. The chapter catalogs an extensive global network of trading partners and luxury cargo, highlighting Tyre's immense wealth and reach. Yet when the east wind strikes, the overloaded vessel shatters and sinks into the heart of the sea, leaving sailors weeping, kings shuddering, and merchants hissing over her permanent end.",
+      "context_zh": "这是以西结书针对泰尔审判神谕（26:1–28:19）中的第二部分，由耶和华亲自启示、借着先知以西结以哀歌的形式向沿海贸易中心泰尔宣读。",
+      "context_en": "This chapter forms the second panel of Ezekiel's prophecies against Tyre (26:1–28:19), delivered as a funeral lament spoken by Ezekiel with the words of the Lord GOD addressed directly to the maritime trading center.",
+      "key_verse_ref": "26-27",
+      "key_verse_note_zh": "这两节是整首哀歌的转折点：此前铺陈的所有豪华船材、精锐船员与列国财富，都在东风击打下瞬间沉入深海，直指自傲的荣华不堪一击。",
+      "key_verse_note_en": "These verses mark the dramatic turning point of the lament, where everything Tyre boasted in—her ship, crew, warriors, and wealth—is shattered by the east wind and sinks into the heart of the sea.",
+      "briefing_intro_zh": "接下来我们一起听以西结书第二十七章。神吩咐先知为泰尔唱一首哀歌，把这座港口大城比作一艘满载珍宝的华丽巨船。听听她如何因昔日的繁华自夸，又在转眼间沉入深海。",
+      "briefing_intro_en": "Now let us listen to Ezekiel chapter twenty-seven. God directs the prophet to sing a funeral lament for Tyre, picturing this proud port city as a magnificent ship built from the finest materials and loaded with global treasures. Notice the sharp contrast between her vast splendor and sudden shipwreck.",
+      "briefing_takeaway_zh": "泰尔汇聚了列国的财富与巧匠，却在东风中瞬间沉没。再耀眼的繁华与自夸都转瞬即逝，唯有倚靠掌管历史的主，生命才能真正稳固。",
+      "briefing_takeaway_en": "Tyre gathered the wealth, skill, and power of nations, yet sank in a single east wind. Her lament reminds us that worldly glory cannot shield pride, and lasting security belongs only in God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "用人口和铜器兑换你的货物",
+          "modern_phrase": "用奴隶和铜器来换取你的货物",
+          "bsb_phrase": "exchanged slaves and bronze utensils for your merchandise",
+          "original_term": "נֶפֶשׁ אָדָם (nephesh adam) — human lives or souls traded as slaves",
+          "explanation_zh": "和合本沿用古旧表达“人口”，在当代汉语里容易被理解为中性的人口数量。现代中文译本与 BSB 直接译为“奴隶”和“slaves”，更清晰地传达了原文中泰尔将活生生的人当作商品交易的沉重事实。",
+          "explanation_en": "The 1919 CUV uses the older term meaning literally \"persons/population,\" which can sound like a neutral census figure to modern Chinese readers. Both cmncbs and BSB translate the Hebrew clearly as \"slaves,\" faithfully bringing out the stark reality of human trafficking in Tyre's trade."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "在海中成为寂寞的",
+          "modern_phrase": "在深海中销声匿迹",
+          "bsb_phrase": "silenced in the middle of the sea",
+          "original_term": "דוּמָה (dumah) — stillness, silence, utter ruin",
+          "explanation_zh": "和合本的“寂寞”在现代语境中常指情感上的孤单冷清，容易弱化审判的画面感。现代中文译本译为“销声匿迹”，呼应 BSB 的“silenced”，准确呈现泰尔彻底毁灭、归于死寂的结局。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV word for \"寂寞\" usually suggests emotional loneliness, which can soften the force of judgment. Rendering the Hebrew as \"销声匿迹\" alongside BSB's \"silenced\" clearly captures the picture of a once-bustling city wiped out and hushed beneath the sea."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "泰尔受审与以色列复兴",
+      "title_en": "Fall of Tyre and Israel's Restoration",
+      "summary_zh": "耶和华斥责泰尔王因智慧、财富与贸易发达而心高气傲，甚至自比为神，宣告残暴的外族人必来杀戮他、毁坏他的荣美，证明他不过是凡人。随后神命以西结为泰尔王唱哀歌，用伊甸园和受膏基路伯的意象描绘他从完美到因不义与暴虐而坠落被焚的结局，并宣告对西顿的审判。全章最后以温暖的应许收尾：神必除掉四围藐视以色列的邻邦，把分散的以色列人招聚回雅各之地，使他们兴建房屋、栽种葡萄园，安然居住。",
+      "summary_en": "The LORD rebukes the ruler of Tyre for growing proud over his wisdom, trading skill, and wealth to the point of claiming divinity, declaring that ruthless foreigners will strike him down to prove he is only a man. Ezekiel then takes up a lament using imagery of Eden and an anointed guardian cherub to trace the king's fall from perfection into violence and ruin, followed by a prophecy of judgment against Sidon. The chapter concludes with a promise that God will judge the contemptuous neighboring nations, gather scattered Israel back to Jacob's land, and let them live securely.",
+      "context_zh": "本章是耶和华直接向先知以西结发出的话语，延续了针对泰尔的系列审判神谕。先知在斥责泰尔与西顿之后，将视线转向神对流亡以色列的复兴应许。",
+      "context_en": "In these direct messages from the LORD to the prophet Ezekiel, the oracle cycle against Tyre reaches its climax alongside a judgment against Sidon. The focus then shifts from condemned neighbors to God's promise to restore scattered Israel.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这一节直指泰尔王受审的核心罪因：人因权势与成就而自以为神，但造物主宣告他终究不过是受造的凡人。",
+      "key_verse_note_en": "This verse exposes the core pride behind Tyre's judgment: human achievement may tempt a ruler to claim divinity, yet the LORD reminds him that he remains merely mortal.",
+      "briefing_intro_zh": "欢迎来到以西结书第二十八章。在这一章里，先知转向骄傲自大的泰尔王和西顿，揭露人自以为神明的虚妄，随后又转向受苦的以色列，带来招聚与安居的温暖应许。请静心聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twenty-eight. In this chapter, the prophet confronts the pride of Tyre's ruler, who imagines himself to be a god, and announces judgment on Sidon. Yet the chapter closes with a gentle promise that God will gather Israel home to live securely. Listen closely.",
+      "briefing_takeaway_zh": "无论世上的智慧与财富多么耀眼，人都不是神。愿我们常怀谦卑，信靠那位公义审判、又信实守护子民的耶和华，在祂里面找到真正的安稳。",
+      "briefing_takeaway_en": "No matter how impressive human wisdom or wealth may seem, we are mortal, not God. May we walk humbly before the Lord, trusting the Holy One who judges pride and brings his people safely home.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "你无所不备",
+          "modern_phrase": "你曾经是完美的典范",
+          "bsb_phrase": "You were the seal of perfection",
+          "original_term": "חוֹתֵם תָּכְנִית (chothem tokhnit) — seal of perfection / standard of measure",
+          "explanation_zh": "和合本以“你无所不备”概括这句赞叹，虽稳妥易懂，但略去了希伯来文“印记/典范”的鲜明比喻和过去时态。现代译本与 BSB 译为“你曾经是完美的典范”和“seal of perfection”，更清楚地呈现泰尔王堕落前曾达到的极致标准，以及与后文毁灭的强烈反差。",
+          "explanation_en": "The 1919 CUV faithfully summarizes this line as lacking nothing, yet softens both the concrete Hebrew metaphor of a seal or standard of measure and the past tense. The modern Chinese and BSB renderings capture that the king was once the very model of perfection, sharpening the tragedy of his later fall."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "又有精美的鼓笛在你那里",
+          "modern_phrase": "底座镶嵌着精美的黄金",
+          "bsb_phrase": "Your mountings and settings were crafted in gold",
+          "original_term": "תֻּפִּים וּנְקָבִים (tuppeykha u-neqaveykha) — jewel settings and mountings (formerly read as tambourines and pipes)",
+          "explanation_zh": "这组希伯来词传统上常被理解为“鼓与笛”，和合本因此忠实沿用了这一古老译法。然而结合前文一连串宝石的语境，现代圣经学术界与译本（如现代中文与 BSB）指出它更贴切地指镶嵌宝石的黄金底座与槽口，使整节的意象连贯一致。",
+          "explanation_en": "Following an older interpretive tradition, the 1919 CUV rendered these Hebrew nouns as drums and flutes, which feels sudden after a list of gemstones. Drawing on modern lexicography and the immediate context, cmncbs and BSB clarify that the words describe the golden settings and mountings crafted to hold those precious stones."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "审判埃及与复兴盼望",
+      "title_en": "Judgment on Egypt and Hope for Israel",
+      "summary_zh": "本章开启对埃及的审判预言。神斥责骄傲的法老自以为造了尼罗河，并指出埃及对以色列来说只是一根会断裂伤人的芦苇杖，埃及将荒凉四十年，之后归回却成为最衰微的国家，不再是以色列错放的倚靠。十七个年头后的另一段神谕进一步宣告，神要把埃及赐给攻打泰尔徒劳无功的巴比伦王尼布甲尼撒作为酬劳，同时应许日后复兴以色列并使以西结在他们当中开口说话。",
+      "summary_en": "This chapter opens the oracle of judgment against Egypt. God rebukes Pharaoh for boasting that he made the Nile and exposes Egypt as a fragile reed staff that broke and injured Israel whenever they leaned on it, decreeing forty years of desolation followed by a lowly restoration so Israel will never trust Egypt again. A second message delivered more than sixteen years later announces that Egypt will be given to Nebuchadnezzar as wages for his strenuous, unrewarded siege of Tyre, ending with a promise to restore Israel and open Ezekiel's mouth among them.",
+      "context_zh": "本书第25至32章记载神对列国的审判预言，第29章开启针对埃及的第七个也是最长的一组神谕，由神亲自借先知以西结宣告。前半段（第1至16节）传于约雅斤被掳后第十年（耶路撒冷被围约一年后），后半段（第17至21节）则补录于第二十七年。",
+      "context_en": "Ezekiel chapters 25 through 32 record oracles against foreign nations, and chapter 29 opens the seventh and longest oracle—aimed at Egypt—spoken by God through Ezekiel. The first message (verses 1 to 16) is dated to the tenth year of Jehoiachin's exile, roughly a year after Jerusalem's siege began, while the closing oracle (verses 17 to 21) dates to the twenty-seventh year.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这一节揭示了审判埃及的核心属灵目的：不仅是要制服骄傲的强权，更是要叫以色列人彻底清醒，想起昔日背弃神、转而投靠埃及的罪，从此单单认识耶和华是主。",
+      "key_verse_note_en": "This verse reveals the spiritual purpose behind Egypt's humbling: beyond toppling a proud superpower, God intends for Israel to remember the sin of turning away from him to Egypt so that they will know him alone as the Lord.",
+      "briefing_intro_zh": "欢迎来到以西结书第二十九章。今天神借着先知宣告对埃及的审判，用跨越十六年多的两段信息，揭开法老的骄傲与以色列错放倚靠的教训，也在尾声留下复兴的盼望。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter twenty-nine. Today we turn to God's climactic oracle against Egypt. Across two messages delivered more than sixteen years apart, the Lord exposes Pharaoh's pride and Israel's misplaced trust, while closing with a quiet promise of restoration. Let's listen together.",
+      "briefing_takeaway_zh": "尼罗河不是法老造的，强权也终究会断折。愿我们不再倚靠脆弱的芦苇杖，而是单单信靠掌管历史的耶和华，等候祂亲手带来的复兴。",
+      "briefing_takeaway_en": "Pharaoh did not make the Nile, and every earthly superpower proves as fragile as a reed. May we stop leaning on broken staffs and rest in the Lord who governs history and restores his people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "大鱼",
+          "modern_phrase": "大怪物",
+          "bsb_phrase": "great monster",
+          "original_term": "תַּנִּים / תַּנִּין (tannim / tannin) — great sea monster or crocodile",
+          "explanation_zh": "和合本译作“大鱼”，容易让现代读者以为只是一条普通的大鱼。现代中文译本与 BSB 译为“大怪物”和“great monster”，更贴近希伯来文结合古代近东混沌海怪与尼罗河巨鳄的意象，凸显法老不可一世又即将被神擒获的威势。",
+          "explanation_en": "The 1919 CUV renders this as \"大鱼\" (big fish), which can sound far milder than the Hebrew image. The modern Chinese and BSB renderings (\"大怪物\" and \"great monster\") faithfully capture the ancient Near Eastern picture of a formidable chaos monster and Nile crocodile about to be hooked and dragged out by God."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "使以色列家的角发生",
+          "modern_phrase": "复兴以色列",
+          "bsb_phrase": "cause a horn to sprout for the house of Israel",
+          "original_term": "צָמַח קֶרֶן (tsamach qeren) — cause a horn to sprout, symbolizing renewed strength",
+          "explanation_zh": "和合本沿用早期书面语“发生”（意为生长、萌发），现代读者常误读为现代汉语“事情发生”的意思。BSB 保留了“角萌芽”的生动比喻，而现代中文译本则直接点明这一希伯来比喻的核心含义——神要再次“复兴以色列”。",
+          "explanation_en": "In 1919 Chinese, \"发生\" meant \"to sprout or grow forth,\" whereas today it means \"to happen,\" making the CUV line easy to misread. BSB preserves the vivid Hebrew metaphor of a horn sprouting as a sign of rising strength, while the modern Chinese rendering clarifies the plain promise that God will restore Israel."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "审判埃及与法老折臂",
+      "title_en": "Judgment on Egypt and Pharaoh's Broken Arms",
+      "summary_zh": "第三十章包含两则针对埃及的审判神谕。第一则（1-19节）以哀歌宣告“耶和华的日子”临近，神必借巴比伦王尼布甲尼撒打击埃及及其众盟友，使尼罗河干涸、偶像除灭，并审判境内各座重镇。第二则（20-26节）宣告神已打断法老的一只臂膀，还将打断双臂并驱散埃及人，同时加力给巴比伦王，显明耶和华的主权。",
+      "summary_en": "Chapter 30 contains two judgment oracles against Egypt. First (vv. 1–19), a lament announces the coming Day of the LORD, when God will use Nebuchadnezzar king of Babylon to strike Egypt and her allies, dry up her streams, destroy her idols, and judge her key cities. Second (vv. 20–26), God declares that He has broken Pharaoh's arm and will break both arms while strengthening Babylon's king and dispersing the Egyptians, so that they will know He is the LORD.",
+      "context_zh": "本章接续第29章，记录了以西结书第三则和第四则针对埃及的预言，皆由耶和华借先知以西结发出。其中20-26节标明在第十一年一月七日，当时耶路撒冷正被巴比伦围困，彻底断绝了百姓指望埃及救援的幻想。",
+      "context_en": "Continuing from chapter 29, this chapter records the third and fourth messages against Egypt, spoken by the LORD through the prophet Ezekiel. The second oracle (vv. 20–26), dated to the eleventh year, first month, and seventh day, arrived while Jerusalem was under Babylonian siege, ruling out any hope of Egyptian rescue.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "此节用“臂膀”与“刀”的鲜明对比，概括了整章的核心：埃及的势力必在神面前衰微，巴比伦不过是神手中的工具，而这一切的终极目的是让人认识耶和华。",
+      "key_verse_note_en": "Through the vivid contrast of arms and God's own sword, this verse captures the chapter's heart: Egypt's strength collapses, Babylon acts only as God's instrument, and the ultimate goal is that all will know He is the LORD.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十章。当时耶路撒冷正遭巴比伦围困，神却借先知发出两则针对埃及的预言，宣告埃及及其盟友即将沦亡。收听时请留意神如何借尼布甲尼撒执行审判，显明历史的主权究竟属于谁。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter thirty. While Jerusalem was under Babylonian siege, God delivered two sobering messages against Egypt and her allies. As you listen, notice how God uses Babylon to humble Egypt's pride and break Pharaoh's power, proving that He alone directs the rise and fall of nations.",
+      "briefing_takeaway_zh": "这一章提醒我们，倚靠人力与盟友终将落空，唯有耶和华掌管列国。愿我们放下对世俗势力的盼望，安然信靠那位从不失误的主。",
+      "briefing_takeaway_en": "This chapter reminds us that human strength and political alliances always fail in the end. Let it encourage you to release false securities today and rest in the steady sovereignty of the Lord, who never loses control.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "古巴人",
+          "modern_phrase": "利比亚",
+          "bsb_phrase": "Libya",
+          "original_term": "כּוּב (Kub) — ancient North African people, rendered Libya in the Septuagint",
+          "explanation_zh": "和合本按希伯来发音音译作“古巴人”，容易让现代中文读者误以为是指美洲的古巴。现代译文与BSB参考古希腊文七十士译本的地理理解，将其译为“利比亚”，准确指明埃及在北非地区的盟友。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew literally as 古巴人, which can easily confuse modern Chinese readers with Cuba. Following the Greek Septuagint's geographical identification, modern Chinese and BSB render it as Libya, clarifying this North African ally of Egypt."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "从色弗尼塔起",
+          "modern_phrase": "从密夺到色弗尼",
+          "bsb_phrase": "From Migdol to Syene",
+          "original_term": "מִמִּגְדֹּל סְוֵנֵה (mi-migdol sewenah) — from Migdol to Syene (north to south) ",
+          "explanation_zh": "希伯来词 migdol 既指“塔楼”，也是埃及北部边境城镇“密夺”的地名。1919年和合本将其直译为“色弗尼塔”，淡化了南北疆界的对举；现代译文与BSB还原“从密夺到色弗尼”两个地名，清楚表达埃及从北到南全境受审。",
+          "explanation_en": "The Hebrew word migdol means 'tower,' but here it functions as the proper name of Migdol, Egypt's northern border town. The 1919 CUV reads 'from the tower of Syene,' obscuring the geographical pairing; modern Chinese and BSB restore 'From Migdol to Syene,' clearly indicating all of Egypt from north to south."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "骄傲香柏树的陨落",
+      "title_en": "The Fall of the Proud Cedar",
+      "summary_zh": "耶和华在十一年三月初一日晓谕先知以西结，借着昔日亚述帝国的兴衰向埃及王法老发出警示。经文将亚述比作黎巴嫩一棵得水滋润、连伊甸园众树都无法媲美的参天香柏树，但它因高大而心生骄傲，最终被神交在外邦强暴者手中砍伐，坠入阴间。结语直指法老和他的百姓：无论曾经何等荣耀威武，也必与这棵大树一样下到阴间，躺卧在被杀的人当中。",
+      "summary_en": "On the first day of the third month in the eleventh year, the LORD tells Ezekiel to warn Pharaoh of Egypt by pointing to the rise and fall of Assyria. Assyria is pictured as a magnificent cedar of Lebanon, fed by abundant waters and unmatched even by the trees of Eden, yet its pride led God to deliver it to ruthless nations to be cut down and cast into Sheol. The closing verse applies the lesson directly to Pharaoh and his multitude: despite their glory and greatness, they too will be brought down to the depths among those slain by the sword.",
+      "context_zh": "本章位于以西结书针对埃及的神谕之中，耶和华在十一年三月初一日差遣先知以西结，直接向埃及王法老和他的百姓宣告警告。",
+      "context_en": "Set among Ezekiel's oracles against Egypt, this chapter records a message from the LORD on the first day of the third month of the eleventh year, spoken through Ezekiel directly to Pharaoh and his multitude.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "全章借亚述香柏树铺陈的比喻在此揭晓答案：埃及法老纵然拥有看似无可匹敌的荣耀与威势，仍无法逃脱与倒下帝国相同的结局。",
+      "key_verse_note_en": "The closing verse brings the entire parable of Assyria's towering cedar home to Egypt: no matter how impressive Pharaoh's glory appears, he will share the same downfall and descend to Sheol.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十一章。这一章，耶和华借着先知向埃及法老发出警示。神没有直接谈埃及，而是把曾经不可一世的亚述比作一棵高耸入云的香柏树。听听这棵参天大树如何兴盛，又为何骤然倒下。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 31. In this chapter, the Lord sends a sobering message through Ezekiel to Pharaoh of Egypt. Rather than speaking about Egypt right away, God pictures mighty Assyria as a towering cedar tree. Listen for how that great tree grew proud, and what happened next.",
+      "briefing_takeaway_zh": "再高大的帝国和势力，若忘记荣耀从神而来，终究都会归于尘土。愿我们在顺境和成就中，常存谦卑，记住真正稳固的根基在于神。",
+      "briefing_takeaway_en": "Even the greatest empires fall when they forget who made them flourish. In seasons of strength and success, may we stay humble and keep our roots deep in God alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "不能遮蔽它",
+          "modern_phrase": "不能与它相比",
+          "bsb_phrase": "could not rival it",
+          "original_term": "עָמַם (amam) — to darken, overshadow, or rival",
+          "explanation_zh": "和合本将希伯来文直译为遮蔽，在现代汉语里容易让人只想到树荫遮挡；现代中文译本与BSB译出其本意——即无法与它匹敌或相提并论，使整节的对比更加鲜明。",
+          "explanation_en": "The 1919 CUV renders the Hebrew verb literally as shade or cover, which can feel confusing here. Both cmncbs and BSB bring out the intended sense of being unable to overshadow or rival the cedar's stature, aligning smoothly with the rest of the verse."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "使江河凝结",
+          "modern_phrase": "江河止息",
+          "bsb_phrase": "I held back its rivers",
+          "original_term": "מָנַע (mana) — to hold back or restrain",
+          "explanation_zh": "和合本的凝结容易让人误以为江河结冰；原文强调的是神拦阻、止住水流，使大树断绝滋养。现代译本的江河止息与BSB的拦阻江河更准确地传达了神举哀与收回恩泽的画面。",
+          "explanation_en": "The CUV wording can sound as though the rivers froze solid. The underlying Hebrew verb refers to restraining or withholding water, so cmncbs and BSB give a clearer picture of God cutting off the streams in mourning over the fallen tree."
+        }
+      ]
+    },
+    "32": {
+      "title_zh": "埃及的哀歌与阴间列国",
+      "title_en": "Lament for Pharaoh and Fallen Nations",
+      "summary_zh": "在第十二年十二月，神先后两次向以西结降下关于埃及的哀歌。第一段（1–16节）将法老比作搅浑江河的海怪，宣告神必借巴比伦王的刀将他擒获毁灭，使埃及荒凉、诸天昏暗。第二段（17–32节）描绘埃及众民下到阴间，与亚述、以拦、米设、土巴、以东和西顿等曾令世人恐惧的强国一同躺卧在丧身刀下、未受割礼的人当中。",
+      "summary_en": "In the twelfth month of the twelfth year, God delivers two somber laments concerning Egypt through Ezekiel. The first (vv. 1–16) portrays Pharaoh as a thrashing sea monster whom God will capture and overthrow by the sword of Babylon, darkening the skies and leaving Egypt desolate. The second (vv. 17–32) pictures Egypt descending into Sheol to join Assyria, Elam, Meshech and Tubal, Edom, and the northern leaders and Sidonians among the uncircumcised slain by the sword.",
+      "context_zh": "本章记录在被掳第十二年十二月初一日与十五日，紧接在耶路撒冷沦陷消息传到巴比伦之后约两个月（参Tyndale注释32:1），是耶和华透过先知以西结对埃及发出审判神谕的高潮与收束。",
+      "context_en": "Set on the first and fifteenth days of the twelfth month in the twelfth year of exile—roughly two months after news of Jerusalem's fall reached Babylon (per Tyndale note on 32:1)—this chapter records Yahweh speaking through Ezekiel to conclude the oracles against Egypt.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "神宣告倾覆埃及的强权与繁华，最终目的在于让人认出惟有耶和华才是真正的主宰。",
+      "key_verse_note_en": "The devastation of Egypt's power and prosperity serves Ezekiel's overarching covenant purpose: that people will recognize the LORD alone as sovereign.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十二章。神先后两次向先知说话，为埃及唱起沉痛的哀歌。聆听时，请留意海怪的比喻与阴间列国的画面，感受一切地上强权的骄傲终将在神面前归于沉寂。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 32. Here, God gives the prophet two somber laments for Egypt. As you listen, notice the vivid imagery of the thrashing sea monster and the fallen empires gathered in Sheol, reminding us that even the fiercest earthly pride must bow before God.",
+      "briefing_takeaway_zh": "听完这一章，昔日令列国畏惧的强权最终都归于寂静。唯有耶和华掌管历史，愿我们放下地上的倚靠与骄傲，在祂里面找到真正的安稳。",
+      "briefing_takeaway_en": "After listening, notice how every empire that once spread terror ends in silence. Only the LORD stands above history. May we release our earthly pride and find lasting peace in Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "海中的大鱼",
+          "modern_phrase": "海怪",
+          "bsb_phrase": "a monster in the seas",
+          "original_term": "תַּנִּים / תַּנִּין (tannin) — sea monster or crocodile",
+          "explanation_zh": "和合本译作“海中的大鱼”，语气较为平淡；其实希伯来原词指象征混沌威胁的海怪或巨鳄，现代中文与BSB的译法更能传神地呈现法老自诩雄猛、搅动江河却终将被神擒获的张力。",
+          "explanation_en": "While the 1919 CUV respectfully softens this to 'big fish in the sea,' the Hebrew term denotes a formidable sea monster or crocodile. Modern renderings in cmncbs and BSB better capture the ominous royal imagery of Pharaoh thrashing through the rivers."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "骨头上有本身的罪孽",
+          "modern_phrase": "尸骨上盖着盾",
+          "bsb_phrase": "whose shields rested on their bones",
+          "original_term": "עֲוֹנֹתָם (avonotam, iniquities) vs. צִנּוֹתָם (tsinnotam, shields)",
+          "explanation_zh": "和合本忠实直译了传统希伯来马所拉文本的“罪孽”，但在“头枕刀剑”的陪葬语境中略显突兀。现代译本参照字形相近的词根读作“盾牌”，与前句兵器意象呼应，让古代勇士风光下葬的对比一目了然。",
+          "explanation_en": "The 1919 CUV faithfully follows the traditional Masoretic spelling meaning 'iniquities,' which feels abrupt beside 'swords under their heads.' Modern translations adopt a widely supported reading of a similar Hebrew word for 'shields,' vividly restoring the parallel image of warriors buried with full battle honors."
+        }
+      ]
+    },
+    "33": {
+      "title_zh": "守望者、悔改与城陷",
+      "title_en": "The Watchman, Repentance, and Jerusalem's Fall",
+      "summary_zh": "神再次向以西结重申他作为以色列守望者的职责，强调听者也必须为自己的回应负责；面对百姓的绝望，神起誓祂不喜悦恶人死亡，而是呼吁人人悔改存活。随后，耶路撒冷沦陷的消息终于传来，神开了以西结的口，让他不再沉默。他一面驳斥留守废墟之人的侥幸心理，一面指出被掳之民只爱听道却不遵行，把先知的信息当作娱乐。",
+      "summary_en": "God renews Ezekiel's role as Israel's watchman, stressing that both the messenger and the listeners bear responsibility for their response. Answering the people's despair, the Lord declares He takes no pleasure in the death of the wicked and urges everyone to repent and live. When a fugitive arrives with news that Jerusalem has fallen, God opens Ezekiel's mouth to end his silence, confronting both the false confidence of those still in the ruins and the exiles who eagerly hear His word without putting it into practice.",
+      "context_zh": "本章开启了以西结书的新篇章（第33至48章）：在宣告对犹大与列国的审判（第1至32章）之后，全书从耶路撒冷沦陷的转折点出发，转向未来的重建与更新。本章主要记述耶和华向先知以西结说话，并借着他公开警戒被掳的以色列民。",
+      "context_en": "Chapter 33 opens the final major section of Ezekiel (chapters 33–48), moving beyond the judgment oracles against Judah and the nations (chapters 1–32) toward renewal after Jerusalem's fall. The LORD speaks directly to Ezekiel, commissioning him to address the exiled community publicly.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "在百姓因罪恶深重而绝望之际，神亲自起誓祂不喜悦恶人死亡，只盼望人改邪归正得以存活，展现了审判背后深沉的怜悯。",
+      "key_verse_note_en": "Amid Israel's despair over their guilt, God swears an oath that He takes no pleasure in the death of the wicked but longs for them to turn and live, revealing the mercy beneath His warning.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十三章。这是全书的重大转折点：耶路撒冷沦陷的消息终于传来，先知不再沉默。神再次立以西结为守望者，也向绝望的百姓发出回转的呼唤。请敞开心，一同聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter thirty-three, a major turning point in the book. Word finally arrives that Jerusalem has fallen, and Ezekiel is no longer mute. As God renews his call as a watchman, we hear both urgent accountability and tender mercy inviting people to turn and live.",
+      "briefing_takeaway_zh": "神不喜悦恶人死亡，总盼望人回转存活。愿我们听见神的话，不只像欣赏一首好听的歌，而是怀着真诚的心去遵行，活出真实而更新的生命。",
+      "briefing_takeaway_en": "God takes no pleasure in anyone perishing, and He keeps inviting us to turn and live. May we never treat His word like a pleasant song for entertainment, but respond with genuine obedience and hope.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "还人的当头和所抢夺的",
+          "modern_phrase": "偿还抵押，归还赃物",
+          "bsb_phrase": "restores a pledge, makes restitution for what he has stolen",
+          "original_term": "חֲבֹל (chabol) — pledge or collateral given for a loan; גְּזֵלָה (gezelah) — stolen goods",
+          "explanation_zh": "1919年和合本沿用早期白话‘当头’指抵押物，现代读者容易感到陌生或误解。现代中文译本译为‘偿还抵押，归还赃物’，与BSB相互印证，清晰呈现出悔改者在经济公义上的具体行动。",
+          "explanation_en": "The 1919 CUV uses the archaic term ‘当头’ (collateral or pawn), which many modern Chinese readers find opaque. The modern rendering ‘偿还抵押，归还赃物’ aligns closely with the BSB to clarify the concrete acts of financial restitution required in genuine repentance."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "善于奏乐、声音幽雅之人所唱的雅歌",
+          "modern_phrase": "嗓音优美、善唱情歌、长于奏乐的人",
+          "bsb_phrase": "a singer of love songs with a beautiful voice, who skillfully plays an instrument",
+          "original_term": "שִׁיר עֲגָבִים (shir 'agabim) — love song or popular romantic ballad",
+          "explanation_zh": "和合本的‘雅歌’听起来端庄典雅，容易让人联想到圣经中的《雅歌》，且句式上把先知比喻成了歌曲本身。现代中文译本和BSB都还原了希伯来文的意思：百姓把先知当作唱情歌的表演者，只图一时悦耳而不去实行。",
+          "explanation_en": "The 1919 CUV phrasing ‘雅歌’ sounds elevated—reminiscent of the biblical Song of Songs—and grammatically compares Ezekiel to the song itself rather than the performer. Both cmncbs and BSB faithfully reflect the Hebrew sense: the exiles treat God's prophet like a charming singer of love songs, enjoying the sound without obeying the message."
+        }
+      ]
+    },
+    "34": {
+      "title_zh": "真牧人与平安之约",
+      "title_en": "False Shepherds and the True Shepherd",
+      "summary_zh": "耶和华斥责以色列失职的领袖——那些只顾喂养自己、残暴辖制百姓并任由羊群四散的牧人，也审判欺压弱小羊群的肥壮之羊。他随后宣告自己要亲自寻找、救回并秉公牧养子民，在以色列的山岭和肥美草场上使他们安歇。最后，上帝应许兴起仆人大卫作唯一的牧人，并与子民立下平安的约，使他们在丰饶的故土上安居乐业，不再受惊吓与羞辱。",
+      "summary_en": "The Lord condemns Israel's unfaithful leaders—shepherds who fed themselves, ruled with violence, and left the flock scattered—and declares judgment on the strong sheep who bullied the weak. He then promises to intervene as the true Shepherd himself, rescuing his scattered flock, bringing them home to rich pastures, and caring for them with justice. Finally, God pledges to appoint one shepherd, his servant David, and establish a covenant of peace so his people may dwell securely in a fruitful land without fear or scorn.",
+      "context_zh": "本章开启了以西结书第三十四至三十七章关于复兴与盼望的信息。耶和华亲自向先知以西结说话，宣告他对以色列失职领袖（古代近东常以牧人喻指君王）的审判，并应许亲自归来牧养子民。",
+      "context_en": "This chapter opens the restoration section of Ezekiel (chapters 34–37), highlighting the blessings of the Lord's return to his people. Speaking directly to the prophet Ezekiel, God judges Israel's former rulers—pictured in ancient Near Eastern fashion as shepherds—and promises to care for his flock himself.",
+      "key_verse_ref": "15-16",
+      "key_verse_note_zh": "这两节是全章的转折与核心：人类领袖的失职无法阻挡上帝的信实，他不仅温柔地寻找迷失、包扎受伤、医治患病，也以公义审判欺压者，完美展现真牧人的慈爱与威严。",
+      "key_verse_note_en": "These verses form the heart of the chapter: where human leaders fail, God steps in personally. Combining tenderness and justice, he seeks the lost, heals the injured, and destroys the oppressive sleek and strong.",
+      "briefing_intro_zh": "在以西结书第三十四章里，上帝严厉斥责只顾自己利益的以色列牧人，就是那些失职的领袖。同时，他也带来温暖的应许：他要亲自寻回失散的羊群，赐下安歇，并与他们立下平安之约。",
+      "briefing_intro_en": "In Ezekiel chapter thirty-four, God confronts Israel's leaders as self-serving shepherds who neglected and exploited their flock. Yet judgment gives way to remarkable comfort: the Lord promises to rescue and tend his scattered sheep himself, appoint his servant David over them, and establish a lasting covenant of peace.",
+      "briefing_takeaway_zh": "即使地上的领袖让人失望，真正的牧人从不放弃他的羊群。愿你今天安息在上帝的看顾里，记住你本是他草场上的羊，他与你同在。",
+      "briefing_takeaway_en": "Even when earthly leaders fail us, the true Shepherd never abandons his flock. Rest today in the promise that you belong to his pasture and that the Lord your God is with you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "在美好的草场吃草还以为小事吗？",
+          "modern_phrase": "在茂盛的草场上吃还不够吗？",
+          "bsb_phrase": "Is it not enough for you to feed on the good pasture?",
+          "original_term": "הַמְעַט מִכֶּם (ham'at mikem) — is it too little for you?",
+          "explanation_zh": "和合本直译古语“还以为小事吗”，现代读者容易误解为“把吃草不当回事”。现代译本的“还不够吗”与 BSB 的表述更准确地传达了希伯来文反问的责备语气：强壮的羊已享用丰美草场，却仍不知足、糟蹋其余羊群所需。",
+          "explanation_en": "The 1919 CUV faithfully preserves a literal wording ('consider it a small thing?'), which modern readers can misread as 'treat it as unimportant.' Both cmncbs ('not enough?') and BSB clarify the Hebrew rhetorical rebuke against greed: the strong sheep already enjoy abundant pasture yet still spoil what remains for the rest."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "有名的植物",
+          "modern_phrase": "沃土",
+          "bsb_phrase": "a garden of renown",
+          "original_term": "מַטָּע לְשֵׁם (matta' leshem) — a planting or garden of renown",
+          "explanation_zh": "和合本将希伯来词组直译为“有名的植物”，听起来仿佛是指某一种奇特的植物。BSB 译为“享负盛名的园子”，现代译本则意译为“沃土”，结合后文“不再被饥荒吞噬”，更贴切地说明这是神赐予的丰饶农产与应许之福。",
+          "explanation_en": "The 1919 CUV renders this phrase literally as 'famous plant,' which can sound like a single unusual species. BSB's 'a garden of renown' alongside cmncbs's 'fertile land' reflects the Hebrew sense of a flourishing, celebrated plantation—fitting the promise immediately after that famine will no longer destroy the people."
+        }
+      ]
+    },
+    "35": {
+      "title_zh": "向西珥山宣告审判",
+      "title_en": "Judgment Against Mount Seir",
+      "summary_zh": "神指示以西结面向代表以东的西珥山宣告审判，因为以东永怀仇恨，趁以色列遭遇危难时落井下石、图谋侵吞犹大和以色列的土地。神起誓必照他们所行的报应他们，使杀人流血之事临到他们，并让西珥山沦为永远荒凉的废墟。这一切表明神听见了他们妄自尊大的毁谤，也彰显唯有耶和华是全地的主宰。",
+      "summary_en": "God directs Ezekiel to prophesy against Mount Seir, representing Israel's neighbor Edom, because of its ancient hatred and exploitation of Israel's downfall. Declaring that He has heard Edom's boastful claims to seize Judah and Israel's lands despite His presence there, the Lord vows to repay them with bloodshed and perpetual desolation. Through this judgment, both Edom and Israel will know that the Lord alone is sovereign.",
+      "context_zh": "在这则神谕中，耶和华向先知以西结说话，面向以色列东南方的邻国以东（以其核心山脉西珥山为代表）宣告审判。以东曾趁以色列遭灾幸灾乐祸，而神借此重申他虽管教自己的子民，却并未废除与以色列的立约。",
+      "context_en": "In this oracle from the LORD to the prophet Ezekiel, God addresses Edom, Israel's southeastern neighbor, through its central range, Mount Seir. Spoken in response to Edom's rejoicing over Judah's downfall, it affirms that God's discipline of Israel never meant His covenant with them was revoked.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这节经文点明本章核心：以东以为以色列遭难便是吞并其土地的机会，却忽视了耶和华依然在那里、依然掌管主权。",
+      "key_verse_note_en": "This verse captures the heart of the chapter: Edom mistook Israel's defeat for an open door to claim their land, forgetting that the LORD was still there and remained sovereign.",
+      "briefing_intro_zh": "你好，欢迎来到以西结书第三十五章。在以色列遭遇危难时，邻国以东却幸灾乐祸、图谋吞并他们的土地。今天，我们一起来听神对西珥山的宣告。请留意神如何回应傲慢的毁谤，并提醒人他仍在那里掌权。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 35. When Israel fell into disaster, neighboring Edom rejoiced and tried to claim their land. Today we hear God's solemn word against Mount Seir. As you listen, notice how closely God hears arrogant boasts, and how He never forgets His own people.",
+      "briefing_takeaway_zh": "这一章提醒我们，神听见每一句傲慢的毁谤，也看顾处于困境中的子民。即使眼前看似荒凉，耶和华依然在那里。愿这份公义带给你安静的盼望。",
+      "briefing_takeaway_en": "This chapter reminds us that God hears every proud boast and sees those crushed in disaster. Even when everything looks desolate, the Lord is still there. Let His quiet, unwavering justice steady your heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "罪孽到了尽头的时候",
+          "modern_phrase": "因罪恶受尽刑罚的时候",
+          "bsb_phrase": "at the final stage of their punishment",
+          "original_term": "עֲוֹן קֵץ (avon qetz) — final stage of guilt/punishment",
+          "explanation_zh": "1919年和合本直译为“罪孽到了尽头”，容易让人误以为以色列人停止了犯罪；现代中文译本与BSB将希伯来文表达的审判抵达终点之意清晰译出，指的正是他们因罪恶受尽最终刑罚的时刻。",
+          "explanation_en": "While the 1919 CUV renders this literally as their iniquity reaching its end, which can sound ambiguous in modern Chinese, cmncbs and BSB clarify that the Hebrew idiom refers to the climax of judgment—the final stage of their punishment for sin."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "遭遇流血的报应，罪必追赶你",
+          "modern_phrase": "遭受杀人流血之事，杀人流血之事必临到你",
+          "bsb_phrase": "give you over to bloodshed and it will pursue you",
+          "original_term": "דָּם (dam) — blood / bloodshed",
+          "explanation_zh": "和合本为行文流畅，将原文后半句的“血”意译为“罪”，并补出“报应”；现代中文译本与BSB保留了希伯来文反复重现“流血”的强烈修辞效果，生动凸显神按其所行施予的公义审判。",
+          "explanation_en": "To smooth out repetition, the 1919 CUV translates the recurring Hebrew word dam as 'guilt/sin' and adds 'retribution.' Both cmncbs and BSB preserve the striking repetition of 'bloodshed,' highlighting the exact measure-for-measure justice of the oracle."
+        }
+      ]
+    },
+    "36": {
+      "title_zh": "新心新灵与故土复兴",
+      "title_en": "A New Heart and Restored Land",
+      "summary_zh": "上帝先借先知向以色列的山岭发出复兴的应许，斥责幸灾乐祸的以东和周围列国，宣告荒废的故土必重新耕种、城邑重建、人口兴旺。接着，祂回顾以色列过去因流人血和拜偶像玷污土地而被驱散，并郑重声明此次施恩并非出于人的功劳，而是为了维护祂在列国中受亵渎的圣名。上帝应许用清水洁净百姓，除掉石心、赐下肉心，并将自己的灵放在他们里面，使他们谨守律例、重返故土，荒地蜕变如伊甸园。",
+      "summary_en": "God first speaks through the prophet to the mountains of Israel, rebuking Edom and the surrounding nations for their gloating while promising that the devastated land will be cultivated, rebuilt, and repopulated. He then recalls how Israel defiled the land through bloodshed and idolatry and was scattered, clarifying that He acts not for Israel's merit but to vindicate His profaned holy name among the nations. God pledges to cleanse them with clean water, replace their heart of stone with a heart of flesh, and place His Spirit within them so they will walk in His statutes and thrive in a land restored like the garden of Eden.",
+      "context_zh": "本章紧接第三十五章对以东的审判，扭转了第六章宣告以色列山岭荒凉的判决。耶和华亲自借先知以西结向以色列的山岭与被掳的以色列民发言，预告归回与内心的彻底更新。",
+      "context_en": "Following the judgment against Edom in chapter 35, this chapter reverses the devastation threatened against Israel's mountains back in chapter 6. The LORD speaks through Ezekiel to both the land and the exiled people of Israel, announcing their return and inner transformation.",
+      "key_verse_ref": "26-27",
+      "key_verse_note_zh": "这两节是整章乃至旧约新约应许的核心：复兴不只是外在土地与城邑的重建，更是上帝亲自除掉人刚硬的石心、赐下顺服的肉心，并注入祂自己的灵，使百姓能够真正活在祂的律例与同在之中。",
+      "key_verse_note_en": "These verses form the heart of the chapter's promise: true restoration goes far beyond rebuilding land and cities. God Himself removes a hardened heart of stone, gives a responsive heart of flesh, and puts His own Spirit within His people so they can faithfully walk in His ways.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十六章。继审判以东之后，上帝转而向以色列的山岭发出复兴的应许。祂不仅要使荒凉的故土重新繁荣，更要为了自己的圣名，洗净百姓的罪，赐下新心与祂自己的灵。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 36. Right after pronouncing judgment on Edom, God turns to comfort the mountains of Israel with a promise of renewal. Beyond rebuilding a desolate land, God pledges for the sake of His holy name to cleanse His people, give them a new heart, and put His Spirit within them.",
+      "briefing_takeaway_zh": "真正的更新从来不是靠我们自己修补，而是上帝亲自洁净、除去石心、赐下肉心。今天，愿我们怀着谦卑的心，靠着祂内里的灵，回应祂信实的恩典。",
+      "briefing_takeaway_en": "True renewal never begins with our own record, but with God's faithful grace, cleansing our past, replacing a heart of stone, and empowering obedience through His Spirit within us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "是从耶和华的地出来的",
+          "modern_phrase": "却不得不离开耶和华的土地",
+          "bsb_phrase": "yet they had to leave His land",
+          "original_term": "וּמֵאַרְצוֹ יָצָאוּ (ume'artso yatsa'u) — yet they had to leave his land",
+          "explanation_zh": "1919年和合本直译作中性的陈述句，外族人的讥讽口气较难一眼看出。现代译本补出转折语气，清晰呈现列国如何借着以色列被掳来嘲笑耶和华似乎无力护卫祂的子民与土地。",
+          "explanation_en": "The 1919 CUV translates this clause in a neutral way that softens the nations' taunt. Modern renderings bring out the contrastive force, clearly showing how the nations mocked God as seemingly unable to keep His people in His own land."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "在你们身上显为圣",
+          "modern_phrase": "在你们身上彰显我的圣洁",
+          "bsb_phrase": "when I show My holiness in you",
+          "original_term": "קָדַשׁ (qadash, Niphal) — to display or vindicate holiness",
+          "explanation_zh": "和合本“显为圣”忠实庄重，但现代读者有时会误以为上帝是在“变成圣洁”。现代中英文译本直接点出希伯来文动词的含义：上帝要借着复兴以色列，在列国眼前公开彰显并维护祂本有的圣洁。",
+          "explanation_en": "CUV's classical phrasing is dignified and faithful, though modern readers can sometimes mishear it as God becoming holy. Modern renderings clarify the Hebrew verb's meaning: God is publicly revealing and vindicating the holiness He already possesses by restoring Israel."
+        }
+      ]
+    },
+    "37": {
+      "title_zh": "枯骨复生与两杖合一",
+      "title_en": "Dry Bones and Two Sticks Reunited",
+      "summary_zh": "耶和华借着灵带以西结来到遍地枯骨的山谷，吩咐他说预言，使气息进入枯骨并站立成一支大军，象征绝望的以色列人必蒙拯救、重返故土。随后上帝又命他把代表犹大和约瑟的两根杖连成一根，应许将分裂的王国重新合一，立大卫为牧人和王。上帝最终宣告必洗净他们的罪，与他们立永远的平安之约，让圣所永远设立在他们当中。",
+      "summary_en": "The LORD brings Ezekiel by his Spirit into a valley of very dry bones and commands him to prophesy until breath enters them and they stand as a vast army, promising to restore a hopeless Israel to its land. God then instructs the prophet to join two inscribed sticks representing Judah and Joseph into one, pledging to reunite the divided kingdoms under one king, his servant David. Finally, God promises to cleanse his people, establish an everlasting covenant of peace, and set his sanctuary among them forever.",
+      "context_zh": "承接前章对以色列复兴与圣灵更新的应许，耶和华在异象与象征行动中亲自向先知以西结说话，藉着他安慰那些觉得希望幻灭的同胞。",
+      "context_en": "Following the previous chapter's promise of renewal by the Spirit, the LORD speaks directly to Ezekiel through a vision and a symbolic act, addressing Israelites who feel cut off and without hope.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "上帝应许将自己的灵放在百姓里面，使他们复活并安居故土，彰显祂言出必行的信实。",
+      "key_verse_note_en": "God promises to put his Spirit within his people so that they live and settle in their own land, confirming that what the LORD speaks he fulfills.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十七章。面对满谷枯干的骸骨，上帝问先知一个看似不可能的问题：这些骸骨能复活吗？接下来，你将听到祂如何用气息唤醒绝望的生命，又借着两根木杖，应许破碎的百姓重新合一。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter thirty-seven. Standing in a valley full of very dry bones, Ezekiel hears a question that seems impossible: can these bones come to life? Listen as God breathes life into hopeless despair and joins two divided sticks into one lasting promise of peace.",
+      "briefing_takeaway_zh": "当我们觉得希望幻灭、彻底完了时，别忘了生命的主能叫枯骨复生。祂借着自己的灵带来真正的复兴，也亲自把分裂的重新连结为一。",
+      "briefing_takeaway_en": "When hope feels completely dried up and cut off, remember that the Lord can breathe life into dry bones. By his Spirit he restores what seems lost, uniting his people under an everlasting covenant of peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "有响声，有地震",
+          "modern_phrase": "有响声，是震动的声音",
+          "bsb_phrase": "a noise, a rattling",
+          "original_term": "רַעַשׁ (ra'ash) — rattling, shaking, or quaking",
+          "explanation_zh": "希伯来文 ra'ash 既可指地震，也可指震动或碰撞的声响。1919 年和合本译作「有地震」虽合字面，但容易让人误以为只是大地摇晃；现代中文与 BSB 译作「震动的声音」和「a rattling」，更清楚呈现枯骨重新拼合时的声响画面。",
+          "explanation_en": "The Hebrew word ra'ash can mean either an earthquake or a shaking, clattering sound. While the 1919 CUV faithfully reflects one possible sense with 'earthquake' (有地震), the modern Chinese and BSB renderings clarify the vivid rattling sound of dry bones knocking together as they reconnect."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "向风发预言",
+          "modern_phrase": "向气息说预言",
+          "bsb_phrase": "Prophesy to the breath",
+          "original_term": "רוּחַ (ruach) — breath, wind, or spirit",
+          "explanation_zh": "希伯来文 ruach 一词兼有「风」、「气息」与「灵」三重含义，贯穿整章异象。和合本先译为「风」、紧接着改译为「气息」，虽顾及中文自然，却略微弱化了原文的呼应；现代译本与 BSB 统一译作「气息」与「breath」，更突出上帝借气息与圣灵赐生命的双关。",
+          "explanation_en": "Hebrew ruach carries all three senses of wind, breath, and spirit in a deliberate wordplay that runs throughout the chapter. The 1919 CUV understandably shifts from 'wind' (风) to 'breath' (气息) within the verse, whereas modern Chinese and BSB keep the wording unified so readers clearly catch the link between the life-giving breath here and God's Spirit in verse 14."
+        }
+      ]
+    },
+    "38": {
+      "title_zh": "歌革入侵与神的审判",
+      "title_en": "Gog's Invasion and God's Judgment",
+      "summary_zh": "神指示以西结向玛各地区的歌革及其庞大联军说预言，宣告祂亲自掌控这支敌军的动向，如同用钩子钩住他们的腮。当歌革心怀恶谋、企图抢掠已恢复和平并安然居住的以色列时，神必大发烈怒，以大地震、瘟疫、刀剑自相残杀以及冰雹烈火硫磺施行审判。这一切的目的，是要在列国面前彰显神的伟大与圣洁，使万民认识祂就是耶和华。",
+      "summary_en": "God directs Ezekiel to prophesy against Gog of Magog and his vast coalition of nations, declaring that he himself draws them out like a captive led by hooks in its jaws. When Gog plots to plunder the restored people of Israel living securely without walls, God responds in fierce wrath with a great earthquake, infighting, plague, torrential rain, hailstones, fire, and sulfur. Through this defeat, God magnifies and sanctifies himself so that all nations will know that he is the LORD.",
+      "context_zh": "紧接第三十七章以色列重聚安居的异象，耶和华神再次直接向先知以西结说话。本章开启了第三十八至三十九章关于歌革来袭与覆灭的两幅预言画面，展现神对祂子民终极的护卫。",
+      "context_en": "Following chapter 37's peaceful scene of a reunited Israel dwelling in its land, the LORD speaks directly to the prophet Ezekiel. This chapter opens the two-panel oracle of chapters 38–39 concerning Gog's assault and defeat, highlighting God's ultimate protection of his people.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "全章的高潮与目的：审判歌革不仅是为了拯救以色列，更是为了在多国面前彰显耶和华的伟大与圣洁，使列国都认识祂。",
+      "key_verse_note_en": "The climax and purpose of the chapter: judging Gog is not only to protect Israel, but to magnify and sanctify God in the sight of many nations so they know he is the LORD.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十八章。上一章描绘了以色列重聚、安居的平安景象，而这一章的画面突然转向乌云密布。神命先知向歌革和他的庞大联军宣告审判。聆听时，请留意到底是谁在真正掌控全局。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 38. After the peaceful picture of a restored nation in chapter 37, storm clouds gather as God tells Ezekiel to prophesy against Gog and a vast coalition of nations. As you listen, notice who is truly in control of every move.",
+      "briefing_takeaway_zh": "即使面对来自四面八方、看似无法抵挡的威胁，神仍旧稳掌主权，亲自护卫祂的子民。祂的公义与圣洁终将在列国眼前完全彰显。",
+      "briefing_takeaway_en": "Even when threats gather from every direction and seem unstoppable, God remains completely sovereign and protects his restored people. His holiness and greatness will be made known before all the nations.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "罗施、米设、土巴的王",
+          "modern_phrase": "米设和土巴的首领",
+          "bsb_phrase": "the chief prince of Meshech and Tubal",
+          "original_term": "נְשִׂיא רֹאשׁ (nasi rosh) — chief prince / head leader",
+          "explanation_zh": "希伯来原文的 rosh 既可作专有名词，也可作“首领、最高”解。1919年和合本沿用传统将其音译为地名“罗施”，而现代中文译本与 BSB 则译为头衔“首领”/chief，更清晰地交代歌革是米设和土巴的最高统领。",
+          "explanation_en": "The Hebrew word rosh can be read either as a proper name or as a title meaning chief or head. While the 1919 CUV follows the older tradition of transliterating it as Rosh, both cmncbs and BSB translate it as a title modifying prince/leader, clarifying Gog's role over Meshech and Tubal."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "我的怒气要从鼻孔里发出",
+          "modern_phrase": "我必发烈怒",
+          "bsb_phrase": "My wrath will flare up",
+          "original_term": "בְּאַפִּי (be-appi) — in my nose/nostril, idiom for fierce anger",
+          "explanation_zh": "希伯来文常借用“鼻孔”来形象地表达怒气上涌。1919年和合本采取直译，虽然保留了画面感，但在现代汉语中略显生硬；现代中文译本与 BSB 直接传达原意，让读者一眼明白神在那一刻必大发烈怒。",
+          "explanation_en": "Hebrew vividly uses the word for nose or nostril as an idiom for rising anger. The 1919 CUV renders this literally, which preserves the imagery but can sound opaque to modern readers; cmncbs and BSB translate the idiom's meaning directly so the intensity of God's wrath is immediately clear."
+        }
+      ]
+    },
+    "39": {
+      "title_zh": "歌革覆灭与圣灵浇灌",
+      "title_en": "Gog's Defeat and God's Poured-Out Spirit",
+      "summary_zh": "主耶和华宣告歌革和他的联军必在以色列山上彻底覆灭，神要亲自打落他们的弓箭，将他们的尸体给飞鸟野兽作祭宴。以色列人要用七年烧尽兵器作柴，并用七个月埋葬尸骸以洁净全地。最终，神借着审判彰显荣耀，应许将全体被掳的以色列人召回故土，不再掩面，并将自己的灵浇灌在他们身上。",
+      "summary_en": "The Lord declares that Gog and his allied troops will fall completely on the mountains of Israel, their weapons struck from their hands and their bodies given as a feast for birds and wild beasts. Israel will burn the abandoned weapons as fuel for seven years and spend seven months burying the dead to cleanse the land. Ultimately, God displays his glory among the nations and promises to gather every exiled Israelite home, never again hide his face, and pour out his Spirit upon them.",
+      "context_zh": "本章延续上一章对歌革的预言，是主耶和华借着先知以西结宣告的审判与复兴信息。随着敌军彻底覆灭，神向以色列重申怜悯与全面归回的应许。",
+      "context_en": "Continuing the oracle against Gog from chapter 38, the Lord speaks through the prophet Ezekiel to announce both decisive judgment on Israel's enemies and the complete restoration of his people.",
+      "key_verse_ref": "29",
+      "key_verse_note_zh": "全章从激烈的审判走向温柔的终局：神不再掩面不顾，并以倾倒圣灵作为复兴的印记。",
+      "key_verse_note_en": "The chapter moves from fierce judgment to tender restoration: God will no longer hide his face and seals his people's return with the gift of his Spirit.",
+      "briefing_intro_zh": "欢迎来到以西结书第三十九章。紧接着上一章歌革大军压境的画面，这一章宣告了神亲自介入的彻底胜利。请留意经文怎样从七年的焚烧和七个月的洁净，一步步走向神不再掩面、倾倒圣灵的温柔应许。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter thirty-nine. Following the looming threat of Gog in the previous chapter, this passage declares the Lord's decisive victory and complete cleansing of the land. As you listen, notice how dramatic judgment gives way to a tender promise of restoration and God's poured-out Spirit.",
+      "briefing_takeaway_zh": "外敌终究倒塌，而神的心意不止于得胜，更是洁净并拥抱祂的百姓。愿你记得，在耶和华的怜悯中，祂不再掩面，而是把自己的灵浇灌下来。",
+      "briefing_takeaway_en": "Every threat eventually falls, yet God's final word is never destruction alone. He cleanses the land, restores his people completely, and promises never to hide his face again as he pours out his Spirit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "罗施、米设、土巴的王歌革啊",
+          "modern_phrase": "米设和土巴的首领歌革啊",
+          "bsb_phrase": "chief prince of Meshech and Tubal",
+          "original_term": "נְשִׂיא רֹאשׁ (nesi rosh) — chief prince",
+          "explanation_zh": "1919年和合本将希伯来词“罗施”音译为地名，但在原文语境中它也可解作“最高、首领”。现代译本与BSB将其译为“首领/chief prince”，更清晰地突出歌革统治米设和土巴的头衔。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew word rosh as a place name, whereas in context it naturally functions as an adjective meaning 'head' or 'chief.' Modern Chinese and BSB render it as 'chief prince,' clarifying Gog's title over Meshech and Tubal."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "海东人所经过的谷",
+          "modern_phrase": "通往盐海东边的旅客谷",
+          "bsb_phrase": "the Valley of the Travelers, east of the Sea",
+          "original_term": "גֵּי הָעֹבְרִים קִדְמַת הַיָּם (ge ha-oberim qidmat hayyam) — valley of those who pass through, east of the Sea",
+          "explanation_zh": "和合本“海东人所经过的谷”读起来容易让人误以为有一群名叫“海东人”的居民。现代译本与BSB明确译出地名“旅客谷”及方位“盐海东边”，让地理画面更加清楚直观。",
+          "explanation_en": "The older CUV phrasing can read confusingly as if referring to a group called 'people east of the sea.' Modern Chinese and BSB clarify that it is a proper location—the Valley of the Travelers—situated east of the Dead Sea."
+        }
+      ]
+    },
+    "40": {
+      "title_zh": "新圣殿的异象与量度",
+      "title_en": "Vision and Measurement of the New Temple",
+      "summary_zh": "在被掳第二十五年、耶路撒冷沦陷十四年后，上帝在异象中将先知以西结带到以色列的一座高山上，向他展示一座宏伟的新圣殿建筑群。一位面色如铜、手持麻绳和量竿的向导，叮嘱以西结留心观察并向以色列人转述所见的一切。随后，向导从外墙开始，依次精密量度外院和内院各座对称的城门、守卫室、铺石地、宰杀祭牲的器具与祭司厢房，最后来到殿前通往圣所的门廊。",
+      "summary_en": "In the twenty-fifth year of exile—fourteen years after Jerusalem fell—God brings Ezekiel in visions to a very high mountain in Israel to see a restored temple complex resembling a city. A bronze-like guide holding a linen cord and a measuring rod instructs the prophet to watch closely and report everything to Israel. Starting from the outer wall, the guide precisely measures the symmetrical gates, gate chambers, pavement, offering preparation areas, and chambers for the priests of Zadok before arriving at the portico of the temple itself.",
+      "context_zh": "本章开启了以西结书最后一部分（40—48章），主题从先前的审判与复兴应许转向新圣殿的异象与土地重分。全章由先知以西结以第一人称叙述，记录那位面色如铜的向导带领他由外向内巡视圣殿的经过。",
+      "context_en": "Chapter 40 opens the closing section of Ezekiel (chapters 40–48), shifting from earlier judgment and promises of restoration to the vision of a new temple and a restored land. Ezekiel narrates in the first person as a bronze-like angelic guide leads him from the outer courts inward toward the sanctuary.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这一节揭示了整个圣殿异象的目的：精细的尺寸不只是建筑记录，更是上帝委托先知带给被掳百姓的盼望信息，呼召他们用心领受神重新与他们同在的应许。",
+      "key_verse_note_en": "This verse frames the entire temple vision as a message of hope: the detailed measurements are not mere architectural data, but a revelation Ezekiel is commanded to watch closely and relay to exiled Israel.",
+      "briefing_intro_zh": "欢迎来到以西结书第四十章。耶路撒冷沦陷十四年后，上帝带先知登上高山，展露新圣殿的异象。手持量竿的向导邀他留心观察每一处细节。现在，让我们静心倾听这幅秩序井然的蓝图。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter forty. Fourteen years after Jerusalem fell, God brings the prophet to a high mountain to see a vision of a new temple. A bronze-like guide holding a measuring rod invites Ezekiel to watch carefully and report everything. Let us listen closely as this orderly blueprint unfolds.",
+      "briefing_takeaway_zh": "读完这些细致尺寸，你是否感受到上帝的信实？每一道门与台阶都在宣告：神并未放弃祂的子民，祂正亲自量度并预备复兴与同在的居所。",
+      "briefing_takeaway_en": "As we finish these careful measurements, remember what they proclaim: God has not abandoned his exiled people. Every symmetrical gate and step assures us that he is thoughtfully preparing a restored place of worship and presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "卫房前展出的境界",
+          "modern_phrase": "两边守卫室前面的矮墙",
+          "bsb_phrase": "In front of each gate chamber was a wall one cubit high",
+          "original_term": "גְּבוּל (gĕbûl) — border, boundary, low barrier wall",
+          "explanation_zh": "和合本将建筑术语忠实译作“展出的境界”，但在现代汉语中“境界”容易被误解为抽象的状态或辽阔的疆域。现代译本与BSB明确指出这是守卫室前方筑起的一道低矮栏墙或隔墙，同时将古代尺寸换算得更直观易懂。",
+          "explanation_en": "While the 1919 CUV faithfully captures the sense of a boundary marker, the word “境界” sounds abstract to modern Chinese readers, often evoking a spiritual state or territory. Both the modern Chinese translation and the BSB make it clear that this refers to a concrete low curb or barrier wall in front of the guard chambers."
+        },
+        {
+          "verse_ref": "39",
+          "verse_start": 39,
+          "cuv_phrase": "赎愆祭牲",
+          "modern_phrase": "赎过祭牲",
+          "bsb_phrase": "guilt offerings",
+          "original_term": "אָשָׁם (ʾāshām) — guilt or reparation offering",
+          "explanation_zh": "和合本保留了典雅的书面用字“愆”，但当代读者在日常生活中很少使用这个字。现代译本改译为“赎过祭牲”，与BSB的“guilt offerings”相呼应，让读者一眼就能明白这是用于弥补过犯与罪责的祭物。",
+          "explanation_en": "The 1919 CUV preserves the classical character “愆” (offense/fault), which is accurate yet unfamiliar in everyday contemporary Chinese. Rendering it as “赎过祭牲” aligns cleanly with the BSB’s “guilt offerings,” immediately clarifying the sacrifice’s purpose for today’s readers."
+        }
+      ]
+    },
+    "41": {
+      "title_zh": "圣殿内部与至圣所",
+      "title_en": "The Temple Sanctuary and Most Holy Place",
+      "summary_zh": "引导以西结的那人带他进入新圣殿的殿堂，仔细丈量圣所、正方形的至圣所、三层共九十间的厢房以及殿后西面的建筑物。殿内外墙壁与双扇折叠门都镶有木板，雕刻着彼此相间的棕树和双面基路伯，并设有格子窗与廊檐。圣所内唯一提及的器物是一座木头做的祭坛，被称为耶和华面前的桌子。",
+      "summary_en": "Ezekiel's guide leads him into the outer sanctuary of the new temple, carefully measuring the sanctuary, the square Most Holy Place, the three levels of ninety side rooms, and the large building at the rear. The interior walls, porticoes, and folding double doors are paneled in wood and carved with alternating palm trees and two-faced cherubim, alongside beveled windows and wooden canopies. The only furnishing mentioned inside is a wooden altar, identified as the table that is before the LORD.",
+      "context_zh": "本章属于以西结书后半部的新圣殿异象，由天使般的那人一边丈量一边向先知解说。随着空间从殿堂推进到至圣所，门洞越来越窄，以西结停留在外面，唯有那人独自进入至圣所丈量。",
+      "context_en": "This chapter continues Ezekiel's vision of the restored temple, narrated as his angelic guide measures the interior and speaks to him. As the sequence moves from the outer sanctuary to the Most Holy Place, the entrances progressively narrow, and Ezekiel remains outside while the guide enters the innermost room alone.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "至圣所是圣殿中唯一呈正方形的核心空间，也是逐渐收窄的三道入口最终通往的地方，凸显越靠近神的同在越显圣洁与受限。",
+      "key_verse_note_en": "The Most Holy Place is the only square chamber in the temple and the destination of three progressively narrower doorways, underscoring increasing holiness and restricted access as one approaches God.",
+      "briefing_intro_zh": "欢迎来到以西结书第四十一章。在这段圣殿异象里，天使带先知走进殿堂内部，仔细丈量圣所、至圣所和木雕装饰。请留意入口如何一步步收窄，显出神同在的威严与圣洁。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter forty-one. In this vision of the new temple, the angelic guide brings Ezekiel inside to measure the outer sanctuary, the Most Holy Place, and the carved woodwork. Notice how each doorway narrows as you draw closer to God's presence. Let's listen in.",
+      "briefing_takeaway_zh": "所有精确的尺寸与雕刻，都指向神圣洁的同在，以及那张被称为耶和华面前的桌子。愿你带着敬畏走进今天的每一刻，也记得神喜悦与我们同在。",
+      "briefing_takeaway_en": "Every careful measurement and carving leads toward God's holy presence and the simple wooden table before the LORD. Carry both reverence and wonder today as you remember the God who invites us to draw near.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "围着殿有高月台",
+          "modern_phrase": "殿的周围有突出的平台",
+          "bsb_phrase": "the temple had a raised base all around it",
+          "original_term": "גֹּבַהּ (gōvaḥ) — height or raised elevation",
+          "explanation_zh": "和合本的“高月台”是较古老的建筑用语，容易让现代读者误以为是供赏月休憩的露台。现代译本与英文BSB译作“突出的平台”和“raised base”，更清楚地表明它是环绕圣殿、支撑厢房的垫高根基。",
+          "explanation_en": "The 1919 CUV term '高月台' (high moon terrace) is an archaic architectural phrase that can sound like a decorative viewing patio to modern readers. Rendering it as '突出的平台' and 'raised base' clarifies that it is an elevated structural foundation supporting the side rooms around the temple."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "在外头廊前有木槛",
+          "modern_phrase": "门廊上有木造的廊檐",
+          "bsb_phrase": "a wooden canopy outside, on the front of the portico",
+          "original_term": "עָב עֵץ (ʿāv ʿēṣ) — thick beam, overhang, or wooden canopy",
+          "explanation_zh": "和合本用“木槛”一词，现代中文读者很容易把它理解成地上的门槛或护栏。现代译本改译为“木造的廊檐”，呼应BSB的“wooden canopy”，准确传达了门廊上方伸出的木质檐顶结构。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrase '木槛' easily reads like a low wooden threshold or railing. Both the modern Chinese translation ('木造的廊檐') and BSB ('wooden canopy') make clear that the original phrase describes an overhead wooden overhang or canopy on the portico."
+        }
+      ]
+    },
+    "42": {
+      "title_zh": "祭司厢房与圣俗界线",
+      "title_en": "Priests' Chambers and the Sanctuary Wall",
+      "summary_zh": "导览者继续带领以西结从圣殿中心向外走，先察看南北两侧供祭司使用的三层厢房。这些圣洁的厢房不仅用来吃和存放至圣的祭物，也是祭司脱下圣衣、换上普通衣服的地方，免得他们直接走到外面的百姓那里。最后，导览者量出圣殿外围四面各二百五十米（五百肘）的正方形围墙，宣告这一切设计都是为了把圣地和俗地隔开。",
+      "summary_en": "Continuing outward from the center of the temple complex, the guide shows Ezekiel the three-story chambers on the north and south sides. These holy rooms are where the priests eat and store the most holy offerings, and where they leave behind their ministering garments and change clothes before going out to the places for the people. Finally, the guide measures the outer perimeter wall—a square of five hundred cubits (250 meters) on every side—built to separate the holy from the common.",
+      "context_zh": "这是以西结圣殿异象中的一段导览记录：在到达圣殿中心并量完内部后，那位导览者带以西结重新向外走，察看祭司的厢房与外围的界墙。全章由以西结以第一人称记述，第13至14节记录了导览者对厢房神圣用途的说明。",
+      "context_en": "At this point in Ezekiel's temple vision, having reached the center of the sanctuary and finished measuring the interior, the guide leads the prophet back outward to survey the priests' chambers and outer wall. Ezekiel narrates in the first person, recording the guide's explanation of the holy chambers in verses 13–14.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "四面各二百五十米（五百肘）的正方形围墙，概括了整座圣殿的空间逻辑：划出清晰界线，将圣地与俗地分别开来。",
+      "key_verse_note_en": "The square perimeter wall—five hundred cubits on every side—sums up the temple's design: establishing a clear boundary to separate the holy from the common.",
+      "briefing_intro_zh": "欢迎来到以西结书第四十二章。量完圣殿中心后，导览者带先知向外走，参观祭司用餐、存祭物与更衣的厢房，再量出四周围墙。听的时候，留意这些建筑都在守护同一件事：将圣洁与寻常分开。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter forty-two. Having moved through the heart of the temple, the guide now leads Ezekiel back outward to inspect the priests' holy chambers and measure the massive outer wall. As you listen, notice how every room and boundary exists to protect the distinction between the holy and the common.",
+      "briefing_takeaway_zh": "这章以四面各二百五十米的正方形围墙收尾，提醒我们亲近圣洁的神需要敬畏与界线。愿我们今天也珍视生活中那些把心灵归给神的分别为圣的时刻。",
+      "briefing_takeaway_en": "That vast square wall reminds us that drawing near to a holy God calls for reverence and care. May we also honor the quiet boundaries that set apart time and space for what is sacred today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "赎愆祭",
+          "modern_phrase": "赎过祭",
+          "bsb_phrase": "guilt offerings",
+          "original_term": "אָשָׁם (asham) — guilt or reparation offering",
+          "explanation_zh": "和合本沿用较古雅的“愆”字来指过错或罪责，现代读者往往不易一眼读懂。现代译本改用“赎过祭”，并呼应英文“guilt offerings”，更直观地呈现该祭物针对过犯与补偿的原意。",
+          "explanation_en": "The 1919 CUV uses the literary character qian (愆) for fault or transgression, which is uncommon in modern everyday Chinese. Updating it to “赎过祭” alongside “guilt offerings” makes the offering's focus on addressing wrongdoing immediately clear."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "不可直到外院",
+          "modern_phrase": "不可直接到外院",
+          "bsb_phrase": "must not go out into the outer court",
+          "original_term": "לֹא יֵצְאוּ (lo yetse'u) — they shall not go out",
+          "explanation_zh": "在现代汉语里，“直到”常被误读为表示时间的“until”，但和合本这里指“径直前往”。现代译本改为“不可直接到外院”，清楚表明祭司必须先更换圣衣才能走向百姓，避免阅读上的误解。",
+          "explanation_en": "In contemporary Chinese, the CUV's “直到” is easily misread as the conjunction “until,” whereas in 1919 usage it meant “go straight to.” Rendering it as “不可直接到外院” aligns cleanly with the English text and clarifies that priests had to pause and change garments first."
+        }
+      ]
+    },
+    "43": {
+      "title_zh": "荣光归来与祭坛洁净",
+      "title_en": "Glory Returns and the Altar Consecrated",
+      "summary_zh": "上帝的荣光伴随洪涛般的声音从东方重返新圣殿，充满殿内。祂从殿中宣告这里是祂永远的宝座，呼召以色列人远离不忠贞与纪念先王的丘坛，因自己的罪恶感到羞愧并遵行圣殿法则。随后，上帝详细交代祭坛的尺寸，并制定撒督后裔的利未祭司连续七天洁净并奉献祭坛的条例，使百姓自第八天起能献祭蒙悦纳。",
+      "summary_en": "The glory of the God of Israel returns from the east with a roar like many waters and fills the new temple. Speaking from inside, God declares it his everlasting throne and calls Israel to abandon spiritual unfaithfulness and royal mortuary practices, feel ashamed of their sins, and obey the temple laws. He then gives the measurements of the altar and instructs the Levitical priests of Zadok's line to consecrate it for seven days so the people's offerings will be accepted from the eighth day onward.",
+      "context_zh": "本段位于以西结书末后的圣殿异象中，紧接前几章量度圣殿建筑结构之后；引领先知的那人将他带回东门，随后上帝亲自从殿内向以西结说话。这也是上帝的荣光在早先离开耶路撒冷圣殿（参10章）后，从同一方向东方荣耀归来。",
+      "context_en": "This chapter sits within Ezekiel's concluding vision of the restored temple, immediately following the measurements of its empty structures in previous chapters. The angelic guide brings Ezekiel back to the east gate, where God's glory returns from the same direction it departed in chapter 10 and the Lord himself speaks from inside the temple.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这一节揭示了圣殿建筑的核心意义：它不仅是空旷的宗教场所，更是上帝的宝座与脚踏之地，应许祂要永远住在分别归祂、不再玷污圣名的子民当中。",
+      "key_verse_note_en": "This verse captures the heart of the entire temple vision: the sanctuary is meant to be God's throne and dwelling place forever among a people who no longer defile his holy name.",
+      "briefing_intro_zh": "在前几章细细描绘了新圣殿的建筑之后，最激动人心的时刻终于到来。在以西结书四十三章里，上帝的荣光带着洪涛般的声势从东方重返圣殿。让我们一起聆听祂如何宣告永远住在百姓当中，并洁净祭坛。",
+      "briefing_intro_en": "After chapters of careful measurements, the empty temple finally receives its true King. In Ezekiel forty-three, the glory of the God of Israel returns from the east like rushing waters. Listen closely as God claims his throne and outlines how the altar is made holy.",
+      "briefing_takeaway_zh": "上帝的同在是圣殿的核心，而祂的圣洁也呼唤我们远离旧日的不忠。愿今天读到的应许提醒你，上帝渴望与悔改归回的百姓永远同住。",
+      "briefing_takeaway_en": "Architecture alone cannot make a place sacred; God's presence does. As you reflect on this chapter, remember that the Lord desires to dwell forever among a people turned away from past compromises.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "在锡安的高处葬埋他们君王的尸首",
+          "modern_phrase": "在丘坛为他们死去的君王立碑",
+          "bsb_phrase": "by the funeral offerings for their kings at their deaths",
+          "original_term": "פִּגְרֵי מַלְכֵיהֶם בָּמוֹתָם (pigrê malkêhem bāmôtām) — corpses/monuments of their kings in their high places",
+          "explanation_zh": "和合本译作「在锡安的高处葬埋他们君王的尸首」，其中「锡安」并非希伯来原文用词，且表述较偏字面。现代中文译本结合「丘坛」与「立碑」，而BSB译为葬礼祭物，都更清楚地呈现出以色列君王生前死后在圣殿旁设立带有异教意味的纪念仪式与崇拜设施，从而玷污了上帝圣名的历史背景。",
+          "explanation_en": "The 1919 CUV adds 'Zion' and renders this phrase literally as burying corpses, which can obscure the broader cultic problem. Modern translations like cmncbs (memorial stelae at high places) and BSB (funeral offerings for kings) more clearly convey the Hebrew sense of royal mortuary monuments and rituals intruding into sacred space and defiling God's name."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "底座高一肘，边宽一肘，四围起边高一掌",
+          "modern_phrase": "底槽深五十厘米，宽五十厘米，周围环绕着一条二十五厘米高的边框",
+          "bsb_phrase": "Its gutter shall be a cubit deep and a cubit wide, with a rim of one span around its edge",
+          "original_term": "חֵיק (cheq) — hollow, recessed groove, or gutter",
+          "explanation_zh": "和合本使用古制度量「肘」和「掌」，并将「חֵיק」译作「底座高一肘」，容易让人误以为是向上凸起的底座。现代中文译本改用公制单位「厘米」让人一目了然，并且与BSB一致将其准确译为凹下的「底槽」（gutter），测量的是深度而非高度，更利于读者在脑海中还原祭坛结构。",
+          "explanation_en": "The 1919 CUV relies on archaic units (cubit and handbreadth) and describes the base as 'one cubit high,' which sounds like a raised pedestal. Both cmncbs and BSB reflect the Hebrew noun cheq as a recessed gutter measured by its depth, and cmncbs converts the ancient measurements into centimeters so modern readers can immediately visualize the altar's scale."
+        }
+      ]
+    },
+    "44": {
+      "title_zh": "圣殿门规与祭司职分",
+      "title_en": "The Shut Gate and Faithful Priests",
+      "summary_zh": "耶和华的荣光充满圣殿后，外院的东门因祂曾从此进入而永久关闭，唯有君王可在门廊内面见耶和华并进食。上帝责备以色列人过去把身心未受割礼的外族人领进圣所，并宣判曾追随偶像的利未人只能办理殿中杂务，不可再供祭司职分。唯有始终忠心的撒督子孙可以亲近上帝、在圣所事奉，章节随后详列了他们在衣着、言行、教导、审判及产业上的圣洁准则。",
+      "summary_en": "Now that God’s glory fills the temple, the outer east gate is permanently shut because the LORD entered through it, and only the prince may eat in His presence inside its portico. The LORD rebukes Israel for bringing foreigners uncircumcised in heart and flesh into His sanctuary and restricts unfaithful Levites to general temple duties. Only the faithful descendants of Zadok may serve at His table, followed by detailed standards for their garments, conduct, teaching, judging, and reliance on God as their inheritance.",
+      "context_zh": "本书进入末后新圣殿的异象，紧接着上文耶和华荣光重返圣殿，那位引路人带以西结继续察看圣殿，并由耶和华亲自颁布关乎出入与事奉的规矩。",
+      "context_en": "In the closing temple vision of Ezekiel, right after the LORD’s glory fills the sanctuary, the guide leads Ezekiel from gate to gate while the LORD Himself delivers the rules for who may enter and serve.",
+      "key_verse_ref": "28",
+      "key_verse_note_zh": "在详列祭司的职责与界限后，上帝用这句应许点明他们事奉的核心：真正的保障与丰盛不是土地，而是上帝自己。",
+      "key_verse_note_en": "After outlining the priests’ demanding duties and boundaries, God reveals the true heart of their calling: their lasting security and reward is not land, but God Himself.",
+      "briefing_intro_zh": "你好，欢迎来到以西结书第四十四章。上帝的荣光充满圣殿之后，这一章回答了一个关键问题：谁可以靠近圣洁的上帝？请留意那扇关闭的东门，以及上帝对忠心事奉者的吩咐。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter forty-four. With God’s glory filling the temple, an urgent question follows: who may draw near to a holy God? As you listen, notice the shut east gate, the contrast between unfaithful and faithful ministers, and God’s promise to be His priests’ inheritance.",
+      "briefing_takeaway_zh": "圣殿的规矩看似严格，其实显明了上帝既看重圣洁，也珍视忠心。愿我们今天在日常的选择里，也以敬畏的心亲近祂，以祂自己为最宝贵的产业。",
+      "briefing_takeaway_en": "These temple rules are not meant to keep people away out of harshness; they remind us that God values both holiness and faithfulness. May we draw near with reverence and treasure Him as our true inheritance.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "在耶和华面前吃饼",
+          "modern_phrase": "在耶和华面前进食",
+          "bsb_phrase": "to eat in the presence of the LORD",
+          "original_term": "לֶאֱכָל־לֶחֶם (ekol-lechem) — idiom 'to eat bread,' meaning to share a meal",
+          "explanation_zh": "和合本忠实直译了希伯来文成语「吃饼」，现代读者有时会误以为只吃干粮；现代中文译本与BSB将它清晰地表达为进食或用餐，更能传达君王在上帝面前享用筵席的尊荣。",
+          "explanation_en": "The 1919 CUV literally renders the Hebrew idiom 'eat bread,' which modern readers can mistake for a plain snack; cmncbs and BSB clarify that it means taking a meal, capturing the honor of dining in the LORD’s presence."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "免得因圣衣使民成圣",
+          "modern_phrase": "免得通过圣衣把圣洁带到百姓身上",
+          "bsb_phrase": "so that they do not transmit holiness to the people with their garments",
+          "original_term": "קָדַשׁ (qadash, Piel) — to consecrate or transmit ritual holiness",
+          "explanation_zh": "「使民成圣」在今天的中文里常被理解为正面的灵性祝福，让人困惑祭司为何要避免如此；现代中文译本与BSB精准点出这是礼仪上「传递圣洁」，若百姓意外沾染圣衣的圣洁，便无法照常过日常俗世生活。",
+          "explanation_en": "In modern Chinese, 'make the people holy' sounds like a positive spiritual blessing, leaving readers wondering why priests should avoid it. Both cmncbs and BSB clarify the ritual sense of transmitting holiness, which would restrict ordinary laypeople from normal daily life."
+        }
+      ]
+    },
+    "45": {
+      "title_zh": "圣地分配与公正之治",
+      "title_en": "Holy Land, Justice, and Appointed Feasts",
+      "summary_zh": "本章描述了以色列复兴后在国土中心划分圣地的蓝图，包括归给圣所、祭司、利未人、全城百姓和君王的土地。神严厉警戒以色列的君王停止欺压和掠夺，推行公平正义并使用公道的度量衡，同时规定百姓要献上供物。最后，神指示君王在每年的洁净礼、逾越节和住棚节等节期预备祭物，为以色列家赎罪。",
+      "summary_en": "This chapter outlines the central holy portion of Israel's restored land, setting apart territory for the sanctuary, the priests, the Levites, the city, and the prince. God sharply warns Israel's princes to end violence and oppression, practice justice with honest weights and measures, and receive prescribed contributions from the people. Finally, the Lord establishes the prince's duty to supply sacrifices for the sanctuary's purification, Passover, and the seven-day feast in the seventh month.",
+      "context_zh": "本章位于《以西结书》末段的复兴异象中，把焦点从圣殿建筑扩展到周围的土地分配与社会秩序。全章记录主耶和华向以色列君王与百姓颁布的治理和节期条例。",
+      "context_en": "Set within Ezekiel's closing vision of restoration, this chapter moves outward from the temple to describe the sacred land surrounding it and the nation's renewed life. It records the Lord God's instructions concerning Israel's princes, fair governance, and worship.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "神对君王发出严厉警告，呼唤他们放弃暴行、秉行公义，表明圣洁的敬拜与公平的社会密不可分。",
+      "key_verse_note_en": "God's sharp rebuke to Israel's rulers insists that true restoration joins holy worship with justice and protection for the people.",
+      "briefing_intro_zh": "欢迎来到《以西结书》第四十五章。这一章把视线从圣殿扩展到周围的土地与社会秩序。聆听时，请留意神如何把圣洁的敬拜与公平的治理连在一起，并要求掌权者不再欺压百姓。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 45. Here, the vision widens from the temple itself to the sacred land and civic life around it. As you listen, notice how God pairs holy worship with honest scales and fair leadership, calling rulers to stop oppressing his people.",
+      "briefing_takeaway_zh": "这一章提醒我们，神关心的不只是圣殿里的敬拜，更是日常里的公义与诚实。愿我们在所处的每一份责任中，都远离私利，以公平和尊重待人。",
+      "briefing_takeaway_en": "This chapter reminds us that God cares as much about fairness in daily life as devotion in the temple. Wherever you hold responsibility, may your actions reflect his justice, honesty, and care for others.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "作为二十间房屋之业",
+          "modern_phrase": "建城居住，作他们的产业",
+          "bsb_phrase": "their possession for towns in which to live",
+          "original_term": "עָרִים לָשָׁבֶת (arim lashevet) — towns to live in (LXX; MT reads twenty chambers)",
+          "explanation_zh": "和合本按希伯来文传统抄本直译为「二十间房屋」，但如此辽阔的土地仅建二十间房颇令人费解。现代中文译本与 BSB 参照古希腊文七十士译本的读法，译作供利未人居住的城镇，语义更为连贯合理。",
+          "explanation_en": "The 1919 CUV follows the traditional Hebrew reading ('twenty chambers'), which feels surprisingly small for such a vast tract of land. Both cmncbs and BSB reflect the ancient Septuagint reading, clarifying that this territory was designated for towns where the Levites would live."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "以色列的王啊，你们应当知足",
+          "modern_phrase": "你们这些以色列的君王啊，够了！",
+          "bsb_phrase": "Enough, O princes of Israel!",
+          "original_term": "רַב־לָכֶם (rav-lakhem) — enough! / that is enough from you",
+          "explanation_zh": "和合本的「应当知足」在现代汉语里容易被听成温和的劝慰，减弱了原话的严厉语气。现代中文译本的「够了！」与 BSB 的「Enough」都准确传达了希伯来文短语中斥责滥权、命其立即收手的强烈分量。",
+          "explanation_en": "In modern Chinese, CUV's phrase sounds like mild advice to be content, softening the force of God's warning. Both cmncbs and BSB accurately convey the sharp Hebrew rebuke demanding that Israel's rulers immediately stop their abuses."
+        }
+      ]
+    },
+    "46": {
+      "title_zh": "敬拜条例与产业公义",
+      "title_en": "Ordered Worship and Just Inheritance",
+      "summary_zh": "本章规定了复兴圣殿内院东门的开启时间，以及君王和百姓在安息日、朔日、节期与每日早晨应献的祭物和出入秩序。接着，神严明君王产业的继承法则，禁止他强夺百姓的土地。最后，那人带以西结查看圣殿里的两处厨房，说明祭司与殿内仆役分开烹煮祭物的地方。",
+      "summary_en": "This chapter sets the schedule for opening the inner court's east gate along with the offerings and movement rules for the prince and the people on Sabbaths, New Moons, festivals, and every morning. God then establishes inheritance laws that forbid the prince from seizing the people's land. Finally, Ezekiel is shown the temple kitchens where priests and temple servants separately cook the sacrifices.",
+      "context_zh": "本段延续以西结书后半部关于复兴圣殿的异象。前十八节记录主耶和华直接颁布的敬拜与产业条例，第十九至二十四节则是那位带领以西结的使者带他巡察圣殿厨房并加以讲解。",
+      "context_en": "This passage continues Ezekiel's vision of the restored temple near the close of the book. In verses 1 to 18 the Lord GOD speaks directly about worship and land rights, and in verses 19 to 24 the man guiding Ezekiel shows him the temple kitchens and explains their purpose.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "神在规定圣殿礼仪的同时，明确限制君王的权力，保护普通百姓的产业不被强夺，显明真正的敬拜必须建立在社会公义之上。",
+      "key_verse_note_en": "Right alongside detailed worship regulations, God limits the prince's power to protect ordinary families from losing their land, showing that true worship rests on justice.",
+      "briefing_intro_zh": "欢迎来到以西结书第四十六章。神在这里规定了新圣殿的敬拜秩序。你会看到君王怎样与百姓一同敬拜，怎样公平对待土地产业，还会参观圣殿里的厨房。让我们一起安静聆听这一章。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter forty-six. Here God continues shaping worship in the restored temple. Listen for how the prince worships alongside the people, how God protects ordinary families from losing their land, and how dedicated kitchens preserve sacred order. Let us listen closely.",
+      "briefing_takeaway_zh": "真正的敬拜从来不止于仪式，它也关乎公义与谦卑。神要求掌权者与民同行、不夺民产，这提醒我们在日常岗位上，同样要以诚实和敬畏来待人。",
+      "briefing_takeaway_en": "True worship reaches far beyond temple rituals. By calling the prince to walk among the people and honor their property, God reminds us that genuine reverence always shows up in humility and fairness toward others.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "祭司要为他预备燔祭和平安祭",
+          "modern_phrase": "祭司要为他献燔祭和平安祭",
+          "bsb_phrase": "the priests sacrifice his burnt offerings and peace offerings",
+          "original_term": "עָשָׂה (asah) — to offer or perform a sacrifice (literally 'to do/make')",
+          "explanation_zh": "和合本照字面把希伯来动词译作「预备」，容易让人以为祭司只是在备料；新译本和BSB依据献祭语境准确译为「献」与「sacrifice」，清楚表达由祭司替君王实际献祭。",
+          "explanation_en": "The 1919 CUV translates the Hebrew verb mechanically as 'prepare', which can make it sound as though the priests are only arranging ingredients. Both cmncbs and BSB reflect its sacrificial sense, showing clearly that the priests actually offer the sacrifices on the prince's behalf."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "免得带到外院，使民成圣",
+          "modern_phrase": "免得把圣肉带到外院，以致把圣洁传到百姓身上",
+          "bsb_phrase": "do not bring them into the outer court and transmit holiness to the people",
+          "original_term": "קָדַשׁ (qadash, Piel: leqaddesh) — to consecrate or transmit ritual holiness",
+          "explanation_zh": "现代读者看到和合本「免得……使民成圣」，常会困惑为何要避免百姓变得圣洁。现代中文和BSB清楚点出这里指礼仪上的圣洁传递：至圣祭肉若带入外院，会使普通百姓在礼仪上沾染圣物而难以回归日常生活。",
+          "explanation_en": "Modern readers of the 1919 CUV are often puzzled by why priests would try to avoid 'making the people holy'. Both cmncbs and BSB clarify that this refers to transmitting ritual holiness: contact with the most holy offerings outside the inner area would place ordinary people in a sacred state unsuited for daily life."
+        }
+      ]
+    },
+    "47": {
+      "title_zh": "生命之河与应许之地",
+      "title_en": "The Life-Giving River and Restored Land",
+      "summary_zh": "使者领以西结看见水流从圣殿门槛下流出，越向东流越深广，最终汇成无法涉过的河流，流入盐海并使咸水变为淡水，两岸果树月月结果、叶子可作药用。随后，主耶和华划定复兴后的应许之地四界，吩咐十二支派均分产业，其中约瑟支派得两份。令人瞩目的是，神还命令将土地同样分给寄居在以色列人中间并生儿育女的外族人。",
+      "summary_en": "A heavenly guide leads Ezekiel to watch a trickle of water from the temple threshold deepen into an impassable river that turns the Dead Sea fresh, sustaining abundant fish and trees bearing monthly fruit and healing leaves. The Lord GOD then defines the boundaries of the restored land to be divided equally among the twelve tribes, with Joseph receiving two portions. Remarkably, God commands that resident foreigners living among Israel with their families also receive an inheritance alongside native-born Israelites.",
+      "context_zh": "本章属于以西结书结尾的圣殿复兴异象。手拿量绳的使者继续带领先知观察圣殿流出的河水，随后传达主耶和华关于重新划分应许之地的命令。",
+      "context_en": "This chapter stands near the climax of Ezekiel’s closing vision of the restored temple. The guide carrying a measuring line continues leading Ezekiel from the sanctuary before conveying the Lord GOD’s commands for dividing the land.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这节经文描绘了从圣所涌流之水的终极果效：它滋养出永不枯干、月月结新果的树林，既供应食物又带来医治，象征神同在所赐的丰盛生命。",
+      "key_verse_note_en": "This verse captures the ultimate effect of water flowing from God’s sanctuary: unwithering trees producing monthly fruit for food and leaves for healing, symbolizing abundant renewal from God’s presence.",
+      "briefing_intro_zh": "欢迎来到以西结书第四十七章。先知看见一股清泉从圣殿流出，越流越深，化作使盐海焕发生机的生命之河。随后，神划定应许之地的疆界，也把产业赐给寄居的外族人。请静心聆听。",
+      "briefing_intro_en": "Welcome to Ezekiel chapter 47. Here, the prophet watches a small trickle from the temple grow into a deep, life-giving river that turns the Dead Sea fresh and lines its banks with healing trees. Then God sets the borders of the restored land and includes resident foreigners in the inheritance. Listen closely.",
+      "briefing_takeaway_zh": "神的工作常从微小的开端开始，却能带来深广的医治与更新。愿从神同在涌流的活水，滋养你的生命，也让你心怀宽广地接纳身边的人。",
+      "briefing_takeaway_en": "God often begins with a small trickle, yet his presence grows into a river of healing and abundance. May that living water refresh barren places in your life and widen your heart to welcome others in.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "成为可洑的水，不可趟的河",
+          "modern_phrase": "足可游泳，无法再涉水穿过",
+          "bsb_phrase": "deep enough for swimming — a river that could not be crossed on foot",
+          "original_term": "מֵי שָׂחוּ (mei sachu) — waters for swimming",
+          "explanation_zh": "1919年和合本所用的洑字属于古雅词汇，现代读者容易感到陌生。现代译本用游泳和涉水穿过对应希伯来原文描绘的深水意象，让人清晰体会细流如何迅速暴涨成深不可测的大河。",
+          "explanation_en": "The 1919 CUV uses the archaic character 洑 for swimming, which can be unfamiliar to contemporary readers. The modern Chinese and BSB renderings convey the Hebrew sense plainly, highlighting how rapidly the trickle swells into a deep, impassable river."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "使水变甜",
+          "modern_phrase": "使那里的咸水变为淡水",
+          "bsb_phrase": "the water there becomes fresh",
+          "original_term": "וְנִרְפְּאוּ הַמָּיִם (ve-nirpe'u ha-mayim) — healed or made fresh",
+          "explanation_zh": "和合本译作变甜是沿用古代中文指代可饮用水的说法，容易被误解为真的带甜味。现代译本结合上下文把咸水变为淡水表达出来，更准确呈现原文中盐海被医治、得以滋养生命的含义。",
+          "explanation_en": "While CUV literally says turn sweet following older Chinese usage for drinkable water, modern readers might misunderstand that as sugary taste. The modern Chinese and BSB phrases clearly convey that the Hebrew verb for healing refers here to turning salty water fresh and life-supporting."
+        }
+      ]
+    },
+    "48": {
+      "title_zh": "分地与耶和华的所在",
+      "title_en": "Tribal Lands and the Lord Is There",
+      "summary_zh": "以西结书最后一章描绘了以色列各支派重新分地的蓝图：土地由东到西整齐排列，七个支派在北，五个支派在南，中央则是献给耶和华的圣地、祭司与利未人的产业、公共城区以及君王两侧的余地。城墙四面各设三道以支派命名的城门，象征神的子民完整团聚。全书最后停在最核心的应许上：从此以后，这座城必称为“耶和华的所在”。",
+      "summary_en": "The final chapter of Ezekiel maps out how the land is allotted anew in parallel east-to-west strips, with seven tribes to the north and five to the south. At the heart lies the dedicated square containing the Lord's sanctuary, lands for the Zadokite priests and Levites, the common city property, and adjacent land belonging to the prince. With twelve tribal gates framing the square city, the entire book culminates in a defining name for that city: 'THE LORD IS THERE.'",
+      "context_zh": "这是以西结书的最后一章，延续自第四十章开始的复兴异象。主耶和华亲自宣告各支派的土地划分，为全书画上充满盼望的句号。",
+      "context_en": "This is the closing chapter of Ezekiel, completing the grand vision of restoration that began in chapter 40. The Lord GOD speaks directly to establish the tribal inheritances and bring the prophetic book to its hopeful climax.",
+      "key_verse_ref": "35",
+      "key_verse_note_zh": "经过流亡、审判与重建异象后，全书以“耶和华的所在”为新圣城命名，宣告神的同在才是一切复兴的终极核心。",
+      "key_verse_note_en": "After exile, judgment, and detailed plans for renewal, Ezekiel closes by naming the city 'THE LORD IS THERE'—reminding readers that God's abiding presence is the true heart of restoration.",
+      "briefing_intro_zh": "欢迎来到以西结书最后一章。经历了漫长的流亡与重建异象后，今天我们将看到各支派如何重新分地，圣殿如何居于中央，而整卷书又将以怎样一个温暖的名字收尾。请静下心来，一起聆听。",
+      "briefing_intro_en": "Welcome to the final chapter of Ezekiel. After visions of exile and renewal, today we hear how the tribes are restored to the land around the Lord's sanctuary. Listen for the quiet symmetry of this closing map, and wait for the breathtaking name given to the city at the very end.",
+      "briefing_takeaway_zh": "整卷以西结书没有停在冰冷的地图尺寸上，而是落在“耶和华的所在”。无论生命经历怎样的破碎与重建，最珍贵的应许，始终是神亲自与我们同在。",
+      "briefing_takeaway_en": "Ezekiel does not end with mere measurements on a map. It ends with the words, 'The Lord is there.' Wherever God restores us, his presence remains our true home and greatest promise.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "初熟之物也不可归与别人",
+          "modern_phrase": "不可把这块最好的地转让给他人",
+          "bsb_phrase": "must not transfer this best part of the land",
+          "original_term": "רֵאשִׁית (reshit) — firstfruits / choicest part",
+          "explanation_zh": "希伯来文 reshit 原意是“起初、初熟之物”，也可引申为“最好、最上等的部分”。1919年和合本直译作“初熟之物”，容易让现代读者以为话题突然转到农作物；现代译本和 BSB 准确译为“这块最好的地”，清楚表明经文禁止转让的是这片最珍贵的圣地本身。",
+          "explanation_en": "The Hebrew term reshit literally means 'first' or 'firstfruits,' and by extension 'the choicest or best part.' The 1919 CUV renders it literally as 'firstfruits,' which can sound like a sudden shift to harvest produce, whereas cmncbs and BSB clearly show it refers to transferring the prime sacred land itself."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "要作俗用，作为造城盖房郊野之地",
+          "modern_phrase": "作公共用地，用来建城邑、房屋和草场",
+          "bsb_phrase": "for common use by the city, for houses, and for pastureland",
+          "original_term": "חֹל (chol) — common, ordinary (not consecrated)",
+          "explanation_zh": "希伯来文 chol 在祭司礼仪用语中是指与“圣”相对的“普通、日常”用途，并无贬义。和合本译作“俗用”在今天容易令人误解为“庸俗”；现代译本改译为“公共用地”，配合 BSB 的 common use，更准确地传达这片地是供百姓日常居住与放牧的城区空间。",
+          "explanation_en": "In priestly language, the Hebrew chol simply designates ordinary, non-consecrated space in contrast to what is set apart as holy, without any negative tone. In modern Chinese, the CUV's wording (俗用) can carry an awkward connotation, whereas cmncbs and BSB clearly convey civic, everyday land for homes and pasture."
+        }
+      ]
+    }
+  }
+}

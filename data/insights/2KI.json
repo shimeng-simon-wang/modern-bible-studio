@@ -1,0 +1,989 @@
+{
+  "version": 2,
+  "book_id": "2KI",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "在列王一再重蹈覆辙、最终亡国被掳的哀歌中，《列王纪下》显明耶和华的话语从不落空，而祂的恩典与盼望仍向全心信靠祂的人敞开。",
+    "big_idea_en": "Through a sobering chronicle of unlearned lessons and exile, 2 Kings shows that God’s word never fails, yet His mercy and hope endure for those who put Him first.",
+    "author_date_zh": "作者不详（传统上认为可能出自先知耶利米之手，或由被掳时期的敬虔编纂者完成）。全书原与《列王纪上》为一卷，约于公元前560至550年间——在约雅斤王获释（约前561年，见25:27-30）之后，依据早期的王室纪年与先知文献编纂而成。",
+    "author_date_en": "Anonymous (tradition often links Kings to the prophet Jeremiah, though many scholars envision a faithful compiler during the exile). Originally one scroll with 1 Kings, it was completed in Babylon around 560–550 BC, shortly after King Jehoiachin’s release in 561 BC (2 Kings 25:27–30), drawing on earlier royal annals and prophetic records.",
+    "setting_zh": "本书紧接《列王纪上》的分裂王国历史，从北国亚哈谢王与南国约沙法王在位时期展开，一直追溯到北国以色列于公元前722年被亚述所灭、南国犹大于公元前586年被巴比伦摧毁。在近三百年的动荡岁月里，强邻亚述与巴比伦相继崛起，两国在政治结盟与偶像崇拜的诱惑中屡屡摇摆。然而，尽管多数君王未能汲取历史教训，以利亚、以利沙等先知与少数敬虔的王仍在黑暗中为上帝的信实作了明亮的见证。",
+    "setting_en": "Picking up directly where 1 Kings leaves off, 2 Kings traces the divided monarchy from the reigns of Ahaziah in Israel and Jehoshaphat in Judah to the fall of the northern kingdom to Assyria in 722 BC and the destruction of the southern kingdom by Babylon in 586 BC. Across nearly three centuries of imperial upheaval, both nations wrestled with political alliances and widespread idolatry as Assyria and Babylon rose to power. Yet amid repeated spiritual failure, prophets like Elijah and Elisha and a handful of faithful kings shone as witnesses to the covenant faithfulness of the Lord.",
+    "literary_guide_zh": "《列王纪下》并非单纯的朝代流水账，而是一部神学历史书，以“是否专心遵行耶和华的圣约”作为衡量每位君王的准绳。全书先借以利沙的事工与耶户的变革推动北国历史，再于第17章以深沉的神学评语剖析北国倾覆的根源，随后聚焦南国犹大的命运，直至耶路撒冷沦陷与两则简短结语（25:22-30）。阅读时，不妨留意南北交错的继位公式、不断重现的先知预言应验，以及希西家和约西亚等敬虔典范的光辉与局限，从中体会持续顺服的可贵。",
+    "literary_guide_en": "Far from a neutral court chronicle, 2 Kings is theological history that evaluates every monarch of Israel and Judah by a single covenant standard: faithful devotion to the Lord and His word. Structurally, it moves from Elisha’s miracles and Jehu’s purge through the collapse of the northern kingdom—capped by a sweeping theological reflection in chapter 17—before narrowing to Judah’s final kings, Jerusalem’s fall, and two closing notes (25:22–30). As you read, watch the alternating regnal formulas, the recurring pattern of prophetic fulfillment, and the honest portraits of reformers like Hezekiah and Josiah, who shine brightly yet remain flawed.",
+    "why_modern_helps_zh": "1919年的和合本以典雅庄重著称，至今仍是深受华人教会敬重与喜爱的经典译本。不过，《列王纪下》包含密集的王位交替、交叉纪年、外交周旋与先知对话，偏古雅的措辞有时会让人在南北人物转换间感到吃力。将当代译本（cmncbs）与英文 Berean Standard Bible（BSB）对照阅读，能更清晰地呈现时间线、人物关系与希伯来叙事的因果脉络，让你在珍惜和合本韵味的同时，更顺畅地读懂全书的警示与盼望。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has shaped generations of believers with its dignified cadence and enduring spiritual warmth. Yet 2 Kings weaves together rapid royal successions, overlapping chronologies, diplomatic exchanges, and prophetic dialogues where older phrasing can obscure who is speaking, ruling, or rebelling. Reading the Chinese Contemporary Bible (cmncbs) alongside the clear, accurate Berean Standard Bible (BSB) brings those shifts in timeline, dialogue, and covenant evaluation into sharper focus—letting you follow the story effortlessly while continuing to honor the CUV as a treasured companion.",
+    "outline": [
+      {
+        "range": "1:1–9:37",
+        "title_zh": "以利沙的事工与北国第三王朝的终结（前853–841年）",
+        "title_en": "Elisha’s Ministry and the End of Israel’s Third Dynasty (853–841 BC)"
+      },
+      {
+        "range": "10:1–15:12",
+        "title_zh": "耶户王朝与南北两国的兴衰（前841–752年）",
+        "title_en": "Jehu’s Dynasty and the Fortunes of Both Kingdoms (841–752 BC)"
+      },
+      {
+        "range": "15:13–17:41",
+        "title_zh": "北国以色列的衰落与倾覆（前752–722年）",
+        "title_en": "The Decline and Fall of the Northern Kingdom (752–722 BC)"
+      },
+      {
+        "range": "18:1–23:30",
+        "title_zh": "希西家与约西亚的属灵复兴",
+        "title_en": "Faithful Reforms under Hezekiah and Josiah"
+      },
+      {
+        "range": "23:31–25:30",
+        "title_zh": "犹大灭亡、被掳巴比伦与结语",
+        "title_en": "The Fall of Judah, Exile, and Closing Notes"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "耶和华话语的必然应验",
+        "en": "The Certain Fulfillment of God’s Word"
+      },
+      {
+        "zh": "忽视历史教训与背约的代价",
+        "en": "The Cost of Failing to Learn from the Past"
+      },
+      {
+        "zh": "敬虔典范的光辉与人性的局限",
+        "en": "Faithful Leadership and Its Human Limits"
+      },
+      {
+        "zh": "审判中的怜悯与存留的微光",
+        "en": "Mercy in Judgment and a Flicker of Hope"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "以利亚宣告亚哈谢之死",
+      "title_en": "Elijah Pronounces Judgment on Ahaziah",
+      "summary_zh": "亚哈死后，摩押背叛以色列；以色列王亚哈谢从王宫楼台跌落受伤，却派使者去求问以革伦的神明巴力·西卜。耶和华的天使命以利亚截住使者，责备王仿佛以色列没有上帝，并宣告他必死在床上。亚哈谢接连派五十夫长带兵召见以利亚，前两位态度傲慢，被天火烧死；第三位双膝跪地哀求饶命，于是以利亚随他去见王并当面重申审判，亚哈谢随后果然去世，由兄弟约兰继位。",
+      "summary_en": "After Ahab's death and Moab's rebellion, King Ahaziah falls through an upper-room lattice and sends messengers to consult Baal-zebub, the god of Ekron, about his recovery. The angel of the LORD sends Elijah to intercept them with a rebuke and a sentence of death. Ahaziah sends three captains with fifty men each to summon Elijah; fire from heaven consumes the first two arrogant officers and their troops, while the third falls on his knees and begs for mercy. Elijah then delivers the decree in person, and Ahaziah dies without a son, succeeded by his brother Jehoram.",
+      "context_zh": "列王纪下紧接亚哈王去世、摩押背叛以色列之后展开。本章记录了耶和华的天使、先知以利亚、北国以色列王亚哈谢以及他派出的使者和三位五十夫长之间的对话与冲突。",
+      "context_en": "Second Kings opens right after King Ahab's death, as Moab rebels against Israel. The chapter centers on exchanges among the angel of the LORD, the prophet Elijah, King Ahaziah of Israel, his messengers, and three military captains.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文道出全章的核心质问：以利亚当面揭露亚哈谢的根本问题不只是受伤，而是他在以色列竟不求问真神，反而转向外邦神明巴力·西卜。",
+      "key_verse_note_en": "This verse delivers the chapter's central indictment face to face: Ahaziah's crisis is not merely his injury, but acting as though Israel has no God to consult by turning to Baal-zebub instead.",
+      "briefing_intro_zh": "欢迎来到列王纪下第一章。亚哈死后，新王亚哈谢受伤，却派人求问外邦神明。请听先知以利亚如何奉命发出警告，以及三位五十夫长在天火面前的不同态度。",
+      "briefing_intro_en": "Welcome to 2 Kings chapter 1. After Ahab dies, the new king Ahaziah is injured and turns to a foreign god instead of the LORD. As you listen, notice how Elijah confronts this betrayal and how humility saves the third captain where arrogance brings fire.",
+      "briefing_takeaway_zh": "遇到危机时，我们首先转向谁呢？傲慢强硬招致天火，谦卑求怜悯却保全了性命。愿我们常怀敬畏，在困境中专心求问以色列的上帝。",
+      "briefing_takeaway_en": "In a crisis, where do you turn first? Arrogance brought consuming fire on two captains, while humble dependence spared the third. May we seek the living God with reverent humility today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "就病了",
+          "modern_phrase": "受了伤",
+          "bsb_phrase": "injured himself",
+          "original_term": "חָלָה (chalah) — to grow weak, sick, or injured",
+          "explanation_zh": "希伯来语“חָלָה”既可指生病，也可指因跌落等外伤而虚弱受伤。1919年和合本译作“就病了”，容易让现代读者以为王只是突然患病；现代中文译本结合上下文译为“受了伤”，与BSB的英文表达一致，更清楚呈现摔伤的实情。",
+          "explanation_en": "The Hebrew verb chalah covers weakness caused by either illness or trauma. While the 1919 CUV wording sounds as if Ahaziah simply caught a sickness, both the modern Chinese rendering and the BSB clarify that he was injured from his fall."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "身穿毛衣",
+          "modern_phrase": "身穿毛皮衣服",
+          "bsb_phrase": "a hairy man",
+          "original_term": "בַּעַל שֵׂעָר (ba'al se'ar) — literally, \"owner of hair\"",
+          "explanation_zh": "在现代汉语中，“毛衣”通常指针织羊毛衫，容易造成误解。和合本沿用早期译法指粗糙的兽毛衣衫，现代中文译本改为“身穿毛皮衣服”更贴近原意；BSB则保留希伯来语字面“多毛之人”的描述，学界常认为这指以利亚标志性的粗毛外衣或毛皮衣着。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term sounds like a modern knitted sweater. Updating it to a garment of hair or fur preserves the intended meaning, while the BSB keeps the literal Hebrew idiom describing Elijah's distinctive rough appearance."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "以利亚升天与传承",
+      "title_en": "Elijah's Departure and Elisha's Calling",
+      "summary_zh": "以利亚在被旋风接升天之前，先后前往伯特利、耶利哥和约旦河，三次劝以利沙留下，但以利沙起誓决不离开。以利亚用外衣分开约旦河水后，问以利沙有何心愿，以利沙求将他的灵加倍赐下；随后火车火马出现，以利亚乘旋风升天，以利沙拾起师傅的外衣再次分开河水，赢得众先知的认可。此后，以利沙在耶利哥用盐洁净恶劣的水源，又在去往伯特利的路上奉耶和华的名咒诅讥笑他的少年，招致两只母熊出来咬死四十二人。",
+      "summary_en": "Before being taken up to heaven in a whirlwind, Elijah travels from Gilgal through Bethel and Jericho to the Jordan, urging Elisha three times to stay behind, yet Elisha vows never to leave him. After Elijah parts the Jordan with his cloak and Elisha asks to inherit a double portion of his spirit, a chariot and horses of fire separate them and Elijah ascends; Elisha picks up the fallen cloak, parts the river again, and is recognized by the sons of the prophets. Elisha then heals Jericho's bad water with salt in the LORD's name and, on the road to Bethel, curses a group of jeering boys, resulting in two female bears mauling forty-two of them.",
+      "context_zh": "列王纪下第二章处于全书开篇的先知事工转折处，记载了以利亚被接升天、以利沙接续职分的过程。经文中的主要对话发生在以利亚、以利沙与各地的先知群体之间，随后以利沙成为核心人物。",
+      "context_en": "Second Kings chapter two stands near the beginning of the book at a pivotal transition in prophetic leadership, recording Elijah's departure and Elisha's succession. The chapter moves through conversations among Elijah, Elisha, and the sons of the prophets, before turning to Elisha's own ministry in Jericho and Bethel.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "以利沙请求继承师傅加倍的灵，犹如长子领受双份产业，表达了他渴望忠实延续以利亚神所赐使命的心志。",
+      "key_verse_note_en": "Elisha asks to inherit a double portion of Elijah's spirit, echoing the firstborn's share of an estate and expressing his desire to carry forward Elijah's God-given calling.",
+      "briefing_intro_zh": "今天我们读列王纪下第二章。这是先知以利亚在地上的最后一程，而忠心追随他的以利沙，正准备接过先知的使命。请留意以利沙三次坚决的回应，以及神怎样借着奇迹印证他的接班。",
+      "briefing_intro_en": "Today we are reading Second Kings chapter two, marking the dramatic close of Elijah's earthly ministry and the start of Elisha's calling. As you listen, notice Elisha's three resolute vows to stay with his master, and watch how God confirms a faithful successor.",
+      "briefing_takeaway_zh": "读完这一章，你会看见真正的属灵传承，在于忠心陪伴与依靠神的大能。愿我们在自己的位置上，也持守同样的顺服与敬畏。",
+      "briefing_takeaway_en": "What lingers from this chapter is that true spiritual legacy flows from faithful loyalty and God's enduring power. Even when one leader departs, the LORD's work and presence continue.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "愿感动你的灵加倍地感动我",
+          "modern_phrase": "请将你的灵加倍给我",
+          "bsb_phrase": "Please, let me inherit a double portion of your spirit",
+          "original_term": "פִּי־שְׁנַיִם בְּרוּחֲךָ (pi-shnayim beruchacha) — a double portion of your spirit",
+          "explanation_zh": "和合本译作“感动你的灵加倍地感动我”，侧重感受层面，却容易让人忽略希伯来语原意中的长子继承概念。现代中文译本与BSB的译法更加贴切，展现出以利沙像长子领受双份产业一样，恳求承接师傅属灵职分的心意。",
+          "explanation_en": "The 1919 CUV phrasing emphasizes being moved by the spirit, which can obscure the underlying Hebrew legal idiom of inheritance. Both cmncbs and BSB reflect the original sense more clearly, showing Elisha asking for the firstborn's double share to continue his mentor's prophetic work."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "只是水恶劣，土产不熟而落",
+          "modern_phrase": "只是水不好，地里长不出庄稼",
+          "bsb_phrase": "But the water is bad and the land is unfruitful",
+          "original_term": "מְשַׁכָּלֶת (meshakalet) — causing barrenness or miscarriage",
+          "explanation_zh": "和合本“土产不熟而落”用词古雅精炼，但对今天的读者来说稍显晦涩。现代中文译本与BSB用平实直观的语言，清楚交代了水源受污染导致土地贫瘠、无法收成的困境。",
+          "explanation_en": "The 1919 CUV wording is classically concise yet somewhat opaque to contemporary readers. Both cmncbs and BSB convey the Hebrew term in clear, everyday language, highlighting how the bad water rendered the land barren and unproductive."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "旷野出水与摩押之战",
+      "title_en": "Water in the Desert Against Moab",
+      "summary_zh": "亚哈的儿子约兰作以色列王期间，摩押王米沙停止进贡并背叛以色列。约兰联合犹大王约沙法与以东王绕道以东旷野进攻，却在七天后陷入缺水绝境。经约沙法提议求问先知以利沙后，耶和华在不见风雨的山谷中赐下满地之水，使联军大败摩押人，直到摩押王在城墙上献长子为祭后，以色列联军才撤兵回国。",
+      "summary_en": "During the reign of Jehoram son of Ahab over Israel, King Mesha of Moab rebels and stops paying his annual tribute. Jehoram allies with Jehoshaphat of Judah and the king of Edom, marching through the Desert of Edom only to run out of water after seven days. When they inquire of the prophet Elisha, the LORD fills the valley with water without wind or rain and gives them victory over Moab, though the campaign ends abruptly when Mesha sacrifices his firstborn son on the city wall.",
+      "context_zh": "本章紧接以利沙接替以利亚展开神迹的事工，记载北国以色列王约兰联合南国犹大王约沙法与以东王出征摩押的战役。全章由史官叙述，并穿插三王的对话以及先知以利沙传达的耶和华谕言。",
+      "context_en": "Following Elisha’s succession of Elijah, this chapter recounts a joint military campaign led by Israel’s King Jehoram with Jehoshaphat of Judah and the king of Edom against rebellious Moab. The narrator frames the events through the dialogue of the kings and the prophetic oracle delivered by Elisha.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "在人看为绝境的干涸旷野里，神不需要风也不需要雨，就能让山谷满水；对全能的耶和华而言，供应生存之需只是微不足道的小事，祂更能成就远超人预期的拯救。",
+      "key_verse_note_en": "In a parched wilderness where human strategy has failed, God fills the valley without wind or rain. What feels impossible to three desperate kings is a simple matter in the sight of the LORD, who supplies both survival and deliverance.",
+      "briefing_intro_zh": "欢迎来到列王纪下第三章。三王联军贸然出征，在旷野困了七天，滴水全无，连国王都绝望呼喊。就在走投无路时，先知以利沙却吩咐他们先去挖沟。请听神如何在不见风雨的荒谷里，行出令人震撼的奇妙作为。",
+      "briefing_intro_en": "Welcome to 2 Kings chapter three. Three allied kings march out against Moab, only to end up stranded in the desert with no water. In their desperation, they turn to the prophet Elisha, who tells them to dig ditches. Listen as God brings deliverance in the most unexpected way.",
+      "briefing_takeaway_zh": "我们常常等到陷入绝境，才想起寻求神。愿这一章提醒我们，神不仅乐意在干涸中赐下供应，也邀请我们凭信心先行挖沟，预备迎接祂的作为。",
+      "briefing_takeaway_en": "We often wait until we run dry before we ask God for help. May this chapter remind us to seek Him first, and to dig our ditches in quiet faith before we ever see the rain.",
+      "clarity_notes": [
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "凡能顶盔贯甲的",
+          "modern_phrase": "凡能打仗的",
+          "bsb_phrase": "all who could bear arms",
+          "original_term": "חֹגֵר חֲגֹרָה (choger chagorah) — girding on a belt or gear, able to fight",
+          "explanation_zh": "和合本使用“顶盔贯甲”这一传统成语，在百年前形象生动，但今天听起来略显古奥。现代中文圣经与BSB直接译为“凡能打仗的”与“all who could bear arms”，准确还原了希伯来文“系上腰带准备作战”的本意，让读者一眼明白这是指所有具备作战能力的人。",
+          "explanation_en": "The 1919 CUV uses the classic literary idiom 顶盔贯甲 (wearing helmets and armor), which feels archaic to modern readers. Both cmncbs and BSB translate the Hebrew expression straightforwardly, clarifying that the Moabites mobilized every person old enough and able to carry a weapon into battle."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "以色列人遭遇耶和华的大怒",
+          "modern_phrase": "有怒火向以色列人发作",
+          "bsb_phrase": "there was great fury against the Israelites",
+          "original_term": "קֶצֶף־גָּדוֹל (qetsef gadol) — great fury or wrath",
+          "explanation_zh": "希伯来原文只写“有大怒临到以色列人”，并没有直接写明是耶和华的怒气；和合本为使文意连贯而补上了“耶和华的”，有时会让读者误以为神悦纳了献长子的残忍祭祀。现代中文圣经与BSB忠实保留了原文的留白，让经文更准确地呈现这一幕的张力与历史语境。",
+          "explanation_en": "The Hebrew text literally says only that great fury came upon Israel, without naming the LORD as its source. While the 1919 CUV supplies 'of the LORD' interpretively, cmncbs and BSB respectfully preserve the original Hebrew phrasing, avoiding the misleading impression that God honored a pagan child sacrifice."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "绝境中的丰盛供应",
+      "title_en": "Miracles of Provision and Restored Life",
+      "summary_zh": "本章记录了先知以利沙所行的四件怜悯神迹。耶和华藉着他使寡妇仅有的一瓶油装满借来的所有空器皿以偿还债务，又赐给接待他的书念妇人一个儿子，并在孩子突然去世后使他复生。随后在吉甲的饥荒中，以利沙以面粉化解了汤锅里的剧毒，并以二十个初熟大麦饼喂饱了一百人，且有剩余。",
+      "summary_en": "This chapter records four compassionate miracles performed through the prophet Elisha. God multiplies a widow's single jar of oil to fill every borrowed container and pay her debts, grants a son to a generous Shunammite woman, and raises that boy back to life after his sudden death. During a famine at Gilgal, Elisha then purifies a poisoned pot of stew with flour and feeds a hundred men with twenty loaves of barley bread, leaving food to spare.",
+      "context_zh": "本段位于列王纪下以利沙的事奉记录之中，由叙述者记载这位上帝仆人在以色列各地巡行时，如何向困境中的普通家庭和先知群体传递耶和华的怜悯与能力。",
+      "context_en": "Set within the narrative of Elisha's ministry in Second Kings, the narrator turns to how the man of God brings the LORD's mercy and power to struggling families and communities of prophets.",
+      "key_verse_ref": "43-44",
+      "key_verse_note_zh": "这两节经文不仅记载了以利沙用二十个大麦饼喂饱一百人的神迹，也收束了整章的主题：无论是还债的油、复生的孩子、解毒的汤，还是饥荒中的饼，耶和华的应许必然成就，且远远超过人的眼界与匮乏。",
+      "key_verse_note_en": "These verses conclude the feeding of a hundred men during famine and anchor the chapter's recurring message: whether providing oil, restoring life, purifying stew, or multiplying bread, the LORD fulfills his word with more than enough to spare.",
+      "briefing_intro_zh": "欢迎来到列王纪下第四章。这一章走进普通人的家庭与困境，展现以利沙所行的四件怜悯神迹。请留意油满器皿、孩子复生，以及饥荒中的毒汤与大麦饼，感受上帝细微又丰盛的供应。",
+      "briefing_intro_en": "Welcome to Second Kings chapter four. This chapter steps into ordinary homes and a community of prophets facing real desperation. As you listen, notice how God works through Elisha to pour out abundant oil, restore a grieving mother's son, heal a poisoned stew, and feed a hundred men with leftovers.",
+      "briefing_takeaway_zh": "无论是寡妇仅剩的一瓶油，还是不够分的二十个饼，上帝都能在匮乏中成就丰盛。今天，不妨把你手里看似微小的那一点，也安静地交托给他。",
+      "briefing_takeaway_en": "Whether it is a single jar of oil or twenty small loaves, God meets honest scarcity with overflowing grace. Today, bring whatever little you hold and trust him to provide more than enough.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "在墙上盖一间小楼",
+          "modern_phrase": "在房顶上给他盖一间小屋",
+          "bsb_phrase": "make a small room upstairs",
+          "original_term": "עֲלִיַּת־קִיר (aliyath-qir) — a walled upper chamber on the roof",
+          "explanation_zh": "1919年和合本直译希伯来词组“在墙上盖一间小楼”，现代读者容易误以为是建在城墙之上。新译文本与BSB明确表达为建在房屋平顶上的永久小屋，既忠实于当时迦南与以色列的建筑习俗，也更清楚展现书念妇人的用心接待。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as building a small room \"on the wall,\" which can sound confusing to modern readers. Both cmncbs and BSB clarify that it was a permanent, walled upper room built on the flat roof, vividly reflecting the Shunammite woman's thoughtful hospitality."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "平安无事",
+          "modern_phrase": "放心吧",
+          "bsb_phrase": "Everything is all right",
+          "original_term": "שָׁלוֹם (shalom) — peace, well-being, reassurance",
+          "explanation_zh": "孩子刚刚离世，若照和合本字面读作“平安无事”，读者可能会觉得母亲在刻意撒谎或语气矛盾。现代中文译本译作“放心吧”，与BSB的“Everything is all right”一致，更贴合希伯来语“沙龙”（shalom）在此处安抚丈夫、坚定信靠上帝的日常语感。",
+          "explanation_en": "Because the woman's son has just died, the 1919 CUV's literal rendering \"safe and sound / nothing happened\" can feel oddly contradictory. Rendering Hebrew shalom as \"rest assured\" (cmncbs) and \"Everything is all right\" (BSB) better captures her calm, reassuring response as she presses forward in faith to find Elisha."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "乃缦得洁净与基哈西",
+      "title_en": "Naaman Is Healed and Gehazi Punished",
+      "summary_zh": "亚兰王的元帅乃缦患了麻风病，听从以色列俘虏少女的建议，带着重礼前往以色列求医。以色列王惊慌失措，先知以利沙却叫乃缦到约旦河里洗七次；乃缦放下骄傲照做后便得洁净，并认信耶和华是独一的上帝。然而以利沙拒绝收礼，侍者基哈西却起贪心、撒谎向乃缦索要银子和衣服，最终沾染了乃缦的麻风病。",
+      "summary_en": "Naaman, the powerful Aramean army commander who suffers from leprosy, travels to Israel with lavish gifts on the advice of a young Israelite captive girl. Though the king of Israel panics, the prophet Elisha tells Naaman to wash seven times in the Jordan River; when Naaman humbles himself and obeys, he is healed and confesses the LORD as the only God. Elisha refuses any payment, but his greedy servant Gehazi lies to take silver and clothing from Naaman and is struck with Naaman's leprosy.",
+      "context_zh": "本章位于《列王纪下》以利沙先知行神迹的叙事中，记载了北国以色列与亚兰王国紧张对峙期间发生的一段跨国医治故事。叙事者在对话中依次呈现以色列少女、亚兰王、以色列王、以利沙、乃缦及其仆人，最后转向侍者基哈西。",
+      "context_en": "This chapter sits within the cycle of Elisha's miracles in 2 Kings, set during tense hostilities between northern Israel and Aram. The narrator moves through exchanges involving a captive Israelite girl, the kings of Aram and Israel, Elisha, Naaman and his servants, and finally Elisha's servant Gehazi.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "乃缦放下身份与成见，顺服以利沙简单的话语在约旦河里洗了七次，不仅身体得洁净，更宣告了除了以色列之外普天下再没有上帝。",
+      "key_verse_note_en": "Setting aside his pride and expectations, Naaman obeys Elisha's simple command to wash seven times in the Jordan, experiencing both physical healing and a bold confession that there is no God in all the earth except in Israel.",
+      "briefing_intro_zh": "接下来我们要听《列王纪下》第五章。这是一位权倾一时的外国元帅放下骄傲的故事，也是一个小小被掳少女带来转机的见证。听的时候，留意乃缦怎么从愤怒转向顺服，也留意最后基哈西的选择。",
+      "briefing_intro_en": "Let's listen to Second Kings chapter five. This is a remarkable story of a powerful foreign general humbled by a simple command, sparked by a captive girl's quiet faith. As you listen, notice how Naaman moves from anger to surrender, and watch the sharp contrast in Gehazi's heart at the end.",
+      "briefing_takeaway_zh": "上帝的恩典不能用金银收买，却愿意赐给谦卑顺服的人。愿我们在平凡的小事上信靠他，也守住一颗知足、诚实的心。",
+      "briefing_takeaway_en": "God's grace cannot be bought with silver or gold; it is freely given to the humble who simply trust and obey. May we walk in quiet faith and guard our hearts against greed and deceit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "银子十他连得，金子六千舍客勒",
+          "modern_phrase": "六千八百两银子、一千四百两金子",
+          "bsb_phrase": "ten talents of silver, six thousand shekels of gold",
+          "original_term": "כִּכַּר (kikkar) & שֶׁקֶל (sheqel) — talent and shekel weight units",
+          "explanation_zh": "和合本音译了古代希伯来重量单位“他连得”和“舍客勒”，现代读者不易直观感受这笔礼物的分量。现代译本将其换算为熟悉的“两”，清楚凸显了乃缦携重金求医的财力与急切。",
+          "explanation_en": "The 1919 CUV transliterates the ancient Hebrew weights 'talent' and 'shekel', leaving modern readers unsure of the gift's scale. Converting them into familiar weight units ('liang') vividly shows Naaman's wealth and desperation, alongside the BSB's accurate rendering of the original terms."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "何以寻隙攻击我呢？",
+          "modern_phrase": "他只是想找借口攻打我。",
+          "bsb_phrase": "seeking a quarrel with me",
+          "original_term": "מִתְאַנֶּה (mit'anneh) — seeking an occasion or pretext",
+          "explanation_zh": "和合本的“何以寻隙攻击我”属于文言化表达，现代读者容易在“寻隙”一词上停顿。现代中文译本译为“找借口攻打我”，配合BSB的“seeking a quarrel”，直接道出了以色列王怀疑对方刻意挑衅的恐惧。",
+          "explanation_en": "The 1919 CUV uses the literary phrase '何以寻隙攻击我', which feels archaic to contemporary readers. Both the modern Chinese wording ('just trying to find an excuse to attack me') and the BSB ('seeking a quarrel with me') clearly capture the king's fear of a deliberate provocation."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "火马护卫与围城饥荒",
+      "title_en": "Chariots of Fire and Besieged Samaria",
+      "summary_zh": "以利沙先是在约旦河边施展神迹，让借来的铁斧浮出水面；随后他屡次识破亚兰王的埋伏，并在多坍被围时求上帝打开侍者的眼睛，显明满山围绕保护的火车火马，又使亚兰军队瞎眼，把他们领进撒玛利亚后善待遣返。然而不久后，亚兰王便·哈达大军围困撒玛利亚，城内陷入惨绝人寰的饥荒，绝望的以色列王在悲痛中迁怒于以利沙，扬言要取他的性命。",
+      "summary_en": "Elisha miraculously recovers a borrowed iron axe head from the Jordan River, then repeatedly warns Israel's king of Aramean ambushes. When Aram surrounds Dothan to capture him, Elisha reveals unseen horses and chariots of fire protecting them, strikes the enemy with blindness, leads them into Samaria, and has them feasted and sent home. Later, however, King Ben-hadad besieges Samaria, triggering a horrific famine that drives the anguished king of Israel to threaten Elisha's life.",
+      "context_zh": "本章位于《列王纪下》记录以利沙先知事奉的核心段落，紧接在乃缦得医治之后。叙述者串联起以利沙与一群先知、侍者、以色列王、亚兰王以及城中长老之间的多场互动与冲突。",
+      "context_en": "This chapter sits in the heart of 2 Kings' account of Elisha's ministry, following the healing of Naaman. The narrator traces Elisha's interactions with a community of prophets, his servant, the kings of Israel and Aram, and the elders of Israel.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "面对看似绝望的包围，以利沙没有否认眼前的危险，而是祷告求耶和华打开侍者的眼睛，让他看见超越肉眼所见的属灵真实与神圣保护。",
+      "key_verse_note_en": "Facing an overwhelming siege, Elisha does not deny the physical danger; instead, he prays that the LORD would open his servant's eyes to perceive the greater unseen reality of God's protection.",
+      "briefing_intro_zh": "欢迎来到列王纪下第六章。这一章充满强烈反差：前半段是以利沙显明看不见的天军保护，甚至以宴席善待敌人；后半段却急转直下，描绘撒玛利亚被围困的惨烈饥荒。让我们安静下来，一同聆听这段经文。",
+      "briefing_intro_en": "Welcome to Second Kings chapter six. This chapter moves between striking contrasts: first, Elisha reveals unseen armies of fire protecting him and turns a siege into a feast for his enemies; then, a brutal famine pushes Samaria to the brink. Let's listen closely together.",
+      "briefing_takeaway_zh": "这一章提醒我们，眼前所见的危机从来不是全部的真相。即使现实像围城般沉重，愿我们也能像以利沙祷告的那样，求主开启心眼，看见祂仍与我们同在。",
+      "briefing_takeaway_en": "This chapter reminds us that what we see with our eyes is never the whole story. Even when life feels surrounded like Dothan or Samaria, may we ask God to open our eyes to His presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "一个驴头值银八十舍客勒，二升鸽子粪值银五舍客勒",
+          "modern_phrase": "一个驴头可卖二十两银子，二百克鸽子粪可卖一两银子",
+          "bsb_phrase": "a donkey’s head sold for eighty shekels of silver, and a quarter cab of dove’s dung sold for five shekels of silver",
+          "original_term": "שֶׁקֶל (sheqel) & רֹבַע הַקַּב (rova haqqav) — ancient weight and small dry measure",
+          "explanation_zh": "1919年和合本音译了古希伯来重量单位“舍客勒”，并将较小的容量“四分之一卡布”译作“二升”，当代读者难以直观体会物价荒诞到什么程度。现代中文译文将其换算为“二十两银子”“二百克”等直观分量，配合BSB保留的原单位对照，能让人立刻感受到围城饥荒的骇人烈度。",
+          "explanation_en": "The 1919 CUV transliterates the ancient Hebrew weight shekel and renders a quarter cab using an older measure (er sheng, roughly two liters in modern terms), obscuring the shocking price-to-portion ratio. Converting the amounts into familiar weights alongside the BSB's literal quarter cab helps modern readers immediately grasp how devastating the famine had become."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "这凶手之子，打发人来斩我的头；你们看着使者来到，就关上门，用门将他推出去",
+          "modern_phrase": "这凶手派人来斩我的头。使者到达时，你们要把他关在门外",
+          "bsb_phrase": "this murderer has sent someone to cut off my head? Look, when the messenger comes, shut the door to keep him out",
+          "original_term": "בֶּן־הַמְּרַצֵּחַ (ben-hamretseach) — Semitic idiom for 'murderer' (lit. son of a murderer), plus pressing him with the door",
+          "explanation_zh": "和合本忠实直译了希伯来文成语“凶手之子”，并照字面译出“用门将他推出去”，当代读者读起来容易感到生涩或困惑。现代中文译文与BSB都直接点出习惯用法的本意——指王本身就是“这凶手”，并将拦阻使者的动作清晰地表达为“把他关在门外”，使紧迫的场景更加自然明了。",
+          "explanation_en": "The 1919 CUV faithfully preserves the literal Hebrew idiom 'son of a murderer' and the awkward phrasing 'push him out with the door.' Both the modern Chinese rendering and the BSB clarify the intended meaning directly—that the king himself is 'this murderer' and that the elders are to shut the door to keep the messenger out—making the tense scene immediately clear."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "亚兰弃营与预言应验",
+      "title_en": "The Arameans Flee as Elisha Foretold",
+      "summary_zh": "在撒玛利亚遭遇严重饥荒时，先知以利沙宣告耶和华次日就会带来粮食丰足，并告诉怀疑此事的王室将领他必亲眼看见却吃不到。傍晚，城门口四个患有麻风病的人走投无路前往亚兰营地，却发现空无一人，原来主使亚兰军听见大队车马的声音而仓皇弃营逃窜。他们把这好消息报回城里，探子追至约旦河确认实情后，民众涌出抢掠营地，粮价照以利沙所言骤降，而奉命在城门口维持秩序的那位将领也被人群踩死，预言逐字应验。",
+      "summary_en": "During the severe famine in besieged Samaria, Elisha declares the word of the LORD that abundant food will be sold cheaply by the next day, while warning a skeptical royal officer that he will see it without eating any of it. At twilight, four desperate men with leprosy walk to the Aramean camp and find it deserted because the Lord caused the army to hear the sound of chariots, horses, and a great army, sending them fleeing for their lives. After the men report the good news and scouts confirm the trail of abandoned gear as far as the Jordan, the people plunder the camp, prices fall exactly as Elisha foretold, and the doubting officer is trampled to death in the gateway.",
+      "context_zh": "本段位于列王纪下关于先知以利沙的叙事中，紧接撒玛利亚城遭亚兰军围困、饥荒极度惨烈的危机（参6:25）。以色列王约兰面对绝境充满敌意与怀疑，先知以利沙向他与搀扶他的将领传达上帝的应许，随后镜头转向城门外的四个麻风病人。",
+      "context_en": "This chapter continues the Elisha narrative in 2 Kings immediately after the grim siege and famine in Samaria (see 6:25). Against King Joram’s pessimism and hostility, Elisha speaks the word of the LORD to the king and his attendant officer, before the scene shifts to four outcasts with leprosy outside the city gate.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "四个曾被排斥在城门外的麻风病人，在绝处逢生后良心觉醒，说出“今天是个报好消息的日子，我们却不作声”——这句朴素的话成为整章最动人的转折，提醒人领受恩典后应当立刻与他人分享。",
+      "key_verse_note_en": "After stumbling upon unimaginable abundance, the four outcasts outside the gate feel their conscience stir and declare, “Today is a day of good news.” This humble realization becomes the moral turning point of the chapter, reminding listeners that surprising grace is meant to be shared.",
+      "briefing_intro_zh": "欢迎收听列王纪下第七章。撒玛利亚正深陷围城饥荒，先知以利沙却宣告明天将迎来彻底翻转。听听这章里，四个走投无路的麻风病人怎样发现惊人的好消息，以及上帝的话如何一字不差地应验。",
+      "briefing_intro_en": "Welcome to 2 Kings chapter 7. Inside besieged Samaria, famine has driven the city to despair, yet Elisha boldly promises abundance by tomorrow. As you listen, watch how four desperate outcasts at the city gate discover God’s surprising deliverance, and notice how Elisha’s every word comes true.",
+      "briefing_takeaway_zh": "上帝的拯救常常出人意料，甚至借着被边缘化的人把希望带给全城。正如那四个病人所说，今天是报好消息的日子。领受了恩典，别忘了去分享。",
+      "briefing_takeaway_en": "God’s deliverance often arrives in unexpected ways, even through forgotten outcasts at the gate. As those four men realized, today is a day of good news. When grace surprises us, let’s be quick to share it.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "贿买赫人的诸王和埃及人的诸王",
+          "modern_phrase": "雇用了赫人的诸王和埃及人的诸王",
+          "bsb_phrase": "hired the kings of the Hittites and Egyptians",
+          "original_term": "שָׂכַר (sakar) — to hire, pay wages for service",
+          "explanation_zh": "和合本用“贿买”一词，在现代汉语中容易让人联想到暗中行贿或收买；新译和现代译文“雇用”与 BSB 的“hired”更准确地反映了希伯来文动词 שָׂכַר 的本义，即按约定花钱雇请外邦援军作战。",
+          "explanation_en": "The 1919 CUV wording “贿买” suggests secret bribery in modern Chinese, whereas cmncbs’s “雇用” and the BSB’s “hired” accurately reflect the Hebrew verb שָׂכַר (sakar), meaning to hire allied or mercenary forces for military service."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "在城门口弹压",
+          "modern_phrase": "守在城门口维持秩序",
+          "bsb_phrase": "to be in charge of the gate",
+          "original_term": "פָּקַד (paqad, Hiphil) — to appoint in charge, put over",
+          "explanation_zh": "和合本的“弹压”是带有旧时代官府色彩的词语，偏重强力镇压；现代译文“守在城门口维持秩序”结合 BSB 的“to be in charge of the gate”，清晰呈现了国王指派该将领掌管并维持城门秩序的原意。",
+          "explanation_en": "The archaic CUV term “弹压” carries a harsh connotation of forcible suppression from older imperial usage. Both cmncbs (“守在城门口维持秩序”) and the BSB (“to be in charge of the gate”) clarify the Hebrew intent: the king appointed the officer to oversee and keep order at the city gate."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "田产归还与列王更替",
+      "title_en": "Restored Land and Shifting Thrones",
+      "summary_zh": "七年饥荒过后，书念妇人返乡请求收回房屋田地，恰逢基哈西正向王讲述以利沙使死人复活的事，王遂将她全部田产连同七年出产一并归还。随后以利沙来到大马士革，预言亚兰王便·哈达必死、哈薛将篡位并加害以色列，次日哈薛便杀王自立。章节后半段转述犹大王约兰与亚哈谢的统治，两人虽因与亚哈家联姻而行耶和华视为恶的事，耶和华仍因对大卫的应许不愿毁灭犹大，而约兰晚年面对以东与立拿叛变，亚哈谢则在与约兰联合抗击哈薛后前往耶斯列探望受伤的约兰。",
+      "summary_en": "After a seven-year famine, the Shunammite woman returns from Philistia to appeal for her property at the exact moment Gehazi is telling the king how Elisha raised the dead, and the king restores her land along with all its proceeds. In Damascus, Elisha foresees that Ben-hadad will die and weeps over the cruelty Hazael will inflict on Israel before Hazael smothers the king and takes the throne. The chapter then turns to Judah's kings Jehoram and Ahaziah, who both follow the evil ways of Ahab's house; yet God refuses to destroy Judah because of His promise to David, even as Edom and Libnah rebel and Ahaziah goes to visit the wounded Joram of Israel in Jezreel.",
+      "context_zh": "本书作者在本章由以利沙在以色列与大马士革的事工，过渡到犹大王约兰与亚哈谢的执政记述，呈现南北两国王室因联姻而交织的政局。叙事者穿插书念妇人、以利沙、王与哈薛的对话，凸显耶和华在列国更替中的主权。",
+      "context_en": "The narrator transitions from Elisha's ministry concerning Israel and Damascus to the reigns of Judah's kings Jehoram and Ahaziah, highlighting how marriage alliances intertwined both royal houses. Through the exchanges involving the Shunammite woman, Elisha, the king, and Hazael, the chapter shows the LORD's sovereignty over shifting political events.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "尽管犹大王约兰步亚哈家的后尘行恶，耶和华仍守住向大卫所立的约，不毁灭犹大，凸显上帝的信实胜过君王的失败。",
+      "key_verse_note_en": "Even though King Jehoram of Judah follows the evil ways of Ahab's house, the LORD refuses to destroy Judah because of His covenant promise to David, showing that God's faithfulness outlasts royal failure.",
+      "briefing_intro_zh": "欢迎来到列王纪下第八章。这一章从书念妇人收回田产，转到大马士革的王位更替，再看到犹大两代君王的动荡。政局起伏不定，上帝的信实却依然稳固。请静下心来，我们一起聆听。",
+      "briefing_intro_en": "Welcome to Second Kings, chapter eight. This chapter moves from a quiet story of restored land, to a tense royal conspiracy in Damascus, to the troubled reigns of two kings in Judah. Even as thrones shift violently, God remains faithfully in control. Let us listen closely.",
+      "briefing_takeaway_zh": "无论是为一位妇人归还田产，还是在列王的背叛中持守对大卫的应许，上帝从未离席。愿你今天也安心信靠这位守约的主。",
+      "briefing_takeaway_en": "Whether restoring a single woman's land or preserving His promise to David amid royal failure, God never abandons His word. May you rest today in His quiet, unfailing faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "定睛看着哈薛，甚至他惭愧",
+          "modern_phrase": "目不转睛地盯着哈薛，盯得他很不安",
+          "bsb_phrase": "fixed his gaze steadily on him until Hazael became uncomfortable",
+          "original_term": "בּוֹשׁ (bosh) — to feel uneasy, disconcerted, or ashamed",
+          "explanation_zh": "和合本用古语“甚至”和偏道德色彩的“惭愧”，容易让人以为哈薛此刻已产生悔意；现代中文译本与BSB更清晰地传达了希伯来文动词在语境中的心理张力，即他在以利沙锐利的注视下感到局促不安。",
+          "explanation_en": "The 1919 CUV uses the archaic connective and a word suggesting moral shame, which can imply Hazael felt remorse. Both cmncbs and BSB better capture the tense psychological nuance of the Hebrew verb here: Hazael simply grew uneasy under Elisha's piercing stare."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "永远赐灯光与他的子孙",
+          "modern_phrase": "让大卫和他的子孙永远做王",
+          "bsb_phrase": "maintain a lamp for David and his descendants forever",
+          "original_term": "נִיר (nir) — lamp, a metaphor for an enduring dynasty",
+          "explanation_zh": "“赐灯光”是直译古希伯来语的王室比喻，现代读者未必一眼看出其含义；结合BSB保留的灯光意象与现代中文译本直接译出的“永远做王”，就能同时体会原文的生动画面与王朝延续的应许。",
+          "explanation_en": "The 1919 CUV translates the royal idiom literally as giving a lamp, which can feel obscure to modern readers. Reading BSB's preserved metaphor alongside cmncbs's plain wording about ruling forever illuminates both the vivid Hebrew imagery and its covenant meaning of an unbroken dynasty."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "耶户受膏讨伐亚哈家",
+      "title_en": "Jehu Anointed to Judge Ahab's House",
+      "summary_zh": "先知以利沙差派一名年轻先知前往基列的拉末，秘密膏立将军耶户为以色列王，并吩咐他铲除亚哈全家，为被耶洗别杀害的众先知伸冤。耶户的同僚闻讯后立即拥立他为王；耶户随后急驰耶斯列，在拿伯的田间射杀以色列王约兰，并追杀前来探望的犹大王亚哈谢。最后，耶户入城除掉耶洗别，应验了先知以利亚早已宣告的审判。",
+      "summary_en": "Elisha sends a young prophet to Ramoth-gilead to secretly anoint commander Jehu as king of Israel, charging him to strike down Ahab's house and avenge the prophets killed by Jezebel. Jehu's fellow officers promptly proclaim him king, and Jehu races to Jezreel, where he kills King Joram of Israel on Naboth's field and pursues King Ahaziah of Judah to his death. Entering Jezreel, Jehu has Jezebel thrown from a window, fulfilling Elijah's earlier prophecy down to the last detail.",
+      "context_zh": "本章属于列王纪下北国以色列历史的关键转折点，记述亚哈王朝的倾覆与耶户王朝的建立。叙述者通过年轻先知传达耶和华的谕令，并记载耶户如何迅速执行这场流血政变。",
+      "context_en": "This chapter marks a major turning point in 2 Kings, recording the swift overthrow of Ahab's dynasty and the rise of Jehu in the northern kingdom of Israel. The narrator relays the LORD's decree through a young prophet and tracks Jehu's rapid coup from the army camp at Ramoth-gilead to the royal city of Jezreel.",
+      "key_verse_ref": "25-26",
+      "key_verse_note_zh": "约兰倒在拿伯的田间，使这场政变显得不只是军事叛乱，而是耶和华对亚哈夺田害命之罪的精准回应。耶户特意提醒部将毕甲记住神早先的预言，凸显历史进程仍在神的话语之下。",
+      "key_verse_note_en": "Joram's body falling on Naboth's property frames the coup not as a mere power grab, but as the fulfillment of the LORD's sentence against Ahab for shedding innocent blood. Jehu's reminder to Bidkar underscores that God's spoken word governs what unfolds.",
+      "briefing_intro_zh": "欢迎收听列王纪下第九章。以利沙差派先知秘密膏立耶户，宣告对亚哈家的审判。这一章节奏紧凑，请留意反复出现的“平安吗”一问，以及耶和华早先的预言如何在拿伯的田间和耶斯列一一应验。",
+      "briefing_intro_en": "Welcome to Second Kings, chapter nine. This fast-moving chapter marks the dramatic fall of Ahab's dynasty as Elisha sends a prophet to secretly anoint Jehu as king. Listen closely for the repeated question about peace, and notice how the Lord's earlier promises unfold at Naboth's field and in Jezreel.",
+      "briefing_takeaway_zh": "虽然耶户的行动急骤而猛烈，但这一章让我们看到，历史并没有失控。无论掌权者如何背离正道，耶和华的话语从不落空，公义终将临到。",
+      "briefing_takeaway_en": "Though Jehu moves with fierce speed and judgment, this chapter reminds us that history is never out of God's hands. Every word the Lord spoke stands firm, and justice eventually comes.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "无论是困住的、自由的",
+          "modern_phrase": "不论奴隶还是自由人",
+          "bsb_phrase": "both slave and free",
+          "original_term": "עָצוּר וְעָזוּב (atzur ve-azuv) — bound and free",
+          "explanation_zh": "1919年和合本直译希伯来成语为“困住的、自由的”，现代读者容易误解为被囚禁的人或受限制的人。新译本和BSB将其意译为“不论奴隶还是自由人”（both slave and free），清晰传达出原文涵盖各种社会身份的男丁、无一幸免的含义。",
+          "explanation_en": "The 1919 CUV translates this Hebrew idiom literally as 'trapped/confined and free,' which can puzzle modern readers. Both cmncbs and BSB clarify its meaning as 'both slave and free,' accurately conveying a merism that includes every male regardless of status."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "淫行邪术",
+          "modern_phrase": "偶像和邪术",
+          "bsb_phrase": "idolatry and witchcraft",
+          "original_term": "זְנוּנִים (zenunim) — harlotries, spiritual unfaithfulness",
+          "explanation_zh": "和合本忠实直译了原文“淫行”的字面意象，但在中文语境里容易被狭隘理解为男女私德问题。现代中文和BSB将其阐明为“偶像”与“idolatry”，准确点出旧约先知以“淫行”比喻背弃耶和华、敬拜假神的属灵不忠。",
+          "explanation_en": "The 1919 CUV renders the Hebrew word literally as 'sexual immorality/harlotry,' which can lead modern readers to think mainly of personal sexual misconduct. By translating it as 'idolatry' (偶像), both cmncbs and BSB bring out the covenantal metaphor of spiritual unfaithfulness against the LORD."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "耶户肃清亚哈与巴力",
+      "title_en": "Jehu Purges Ahab's House and Baal",
+      "summary_zh": "耶户写信逼迫撒玛利亚的显贵处决亚哈的七十个子孙，又将亚哈家在耶斯列和撒玛利亚的余党以及犹大王亚哈谢的四十二名亲属悉数杀害，宣称这应验了以利亚的预言。接着他设下计谋召集全国拜巴力的人进入巴力庙，将他们屠尽并拆毁神柱与庙宇。虽然耶和华因他除掉亚哈家而应许他的子孙作王四代，但耶户仍未离开耶罗波安的金牛犊之罪，神便借哈薛开始削减以色列的领土。",
+      "summary_en": "Jehu pressures the leaders of Samaria into executing Ahab's seventy sons, then wipes out Ahab's remaining household in Jezreel and Samaria along with forty-two relatives of King Ahaziah of Judah, claiming this fulfills Elijah's prophecy. He next lures all worshippers of Baal into Baal's temple under the pretext of a great sacrifice, kills them, and destroys the sacred pillar and temple. Although the LORD praises Jehu for removing Ahab's house and promises his dynasty four generations, Jehu fails to abandon Jeroboam's golden calves, and the LORD begins reducing Israel's territory through Hazael.",
+      "context_zh": "本章承接耶户的政变叙事，记载他从耶斯列进军撒玛利亚、彻底掌控北国以色列政局的经过。叙事穿插耶户的书信与公开演说，最后以叙述者与耶和华对他二十八年统治的评价收尾。",
+      "context_en": "Continuing the account of Jehu's coup in 2 Kings, this chapter follows him from Jezreel to Samaria as he consolidates control over Israel. The narrative weaves together Jehu's letters, public speeches, and trap for Baal worshippers before closing with the LORD's verdict on his twenty-eight-year reign.",
+      "key_verse_ref": "30-31",
+      "key_verse_note_zh": "这两节揭示了耶户一生的核心张力：上帝肯定他按着神的心意除掉了亚哈家，赐下四代为王的应许；但同时也指出他没有全心遵守耶和华的律法，依然延续了耶罗波安拜金牛犊的罪。",
+      "key_verse_note_en": "These verses capture the central tension of Jehu's reign: God commends him for carrying out judgment against Ahab's house and promises four generations on the throne, yet notes that he did not follow the LORD's law wholeheartedly or turn away from Jeroboam's golden calves.",
+      "briefing_intro_zh": "接下来我们一起听列王纪下第十章。耶户展开了一场席卷北国的风暴，既彻底清算亚哈家，又用计铲除巴力崇拜。听的时候不妨留意，为什么他完成了神的心意，最后却仍带着深深的遗憾。",
+      "briefing_intro_en": "In Second Kings chapter ten, we follow Jehu as his sweep through Israel intensifies. He eliminates the house of Ahab and uses a bold deception to wipe out Baal worship. As you listen, notice the striking tension between his fierce zeal and what remains unchanged in his heart.",
+      "briefing_takeaway_zh": "耶户除掉了外在的巴力庙，却没能离开金牛犊的旧路。这提醒我们，真正的更新不只是除掉明显的错，更在于全心全意遵行上帝的律法。",
+      "briefing_takeaway_en": "Jehu tore down Baal's temple, yet held on to the golden calves of Jeroboam. His story invites us to reflect: real faithfulness goes beyond removing one obvious idol to following God wholeheartedly.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "你们都是公义的",
+          "modern_phrase": "你们都没有罪",
+          "bsb_phrase": "You are innocent.",
+          "original_term": "צַדִּיקִים (tsaddiqim) — innocent, free of guilt",
+          "explanation_zh": "和合本忠实直译了这个希伯来词常见的神学含义，但在古代法庭与政治语境里，它指的是对某件事没有罪责、清白无辜。现代译本译作没有罪，更清楚传达出耶户当时是在对民众撇清责任、借势稳固民心。",
+          "explanation_en": "While the 1919 CUV gives the word's common moral translation, in Hebrew legal and rhetorical settings it means innocent or blameless of a specific act. The modern renderings make clear that Jehu is declaring the crowd free of guilt for the princes' deaths rather than praising their moral righteousness."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "便到巴力庙的城去了",
+          "modern_phrase": "走入巴力庙的内殿",
+          "bsb_phrase": "went into the inner room of the temple of Baal",
+          "original_term": "עִיר בֵּית־הַבַּעַל (ir beit-haBa'al) — inner sanctuary of Baal's temple",
+          "explanation_zh": "和合本将希伯来词按最常见的意思直译为城，读起来容易让人误以为卫兵离开了庙宇。其实在这里它指巴力庙里安放神柱的围墙内室，现代中文译本与 BSB 都准确还原了这一画面。",
+          "explanation_en": "Because this Hebrew noun normally means city, the 1919 CUV renders it literally, which can make readers wonder why the guards left the temple. In this context it denotes the enclosed inner sanctum housing Baal's sacred pillar, which both cmncbs and BSB express clearly."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "幼王约阿施复辟立约",
+      "title_en": "Joash Restored and the Covenant Renewed",
+      "summary_zh": "亚哈谢死后，他的母亲亚她利雅杀害王室并掌权六年，但亚哈谢的妹妹约示巴悄悄藏起了年幼的王子约阿施。到了第七年，祭司耶何耶大联合迦利人和卫兵百夫长，在圣殿中保护并膏立七岁的约阿施为王，随后在殿外处死了亚她利雅。耶何耶大带领王和百姓重新与耶和华立约，拆毁了巴力庙并杀掉巴力祭司玛坦，约阿施顺利登基，全城恢复了喜乐与安定。",
+      "summary_en": "After King Ahaziah dies, his mother Athaliah kills the royal heirs and rules for six years, but Ahaziah's sister Jehosheba secretly hides young Prince Joash in the temple. In the seventh year, Jehoiada the priest rallies the commanders, Carites, and guards to crown and anoint seven-year-old Joash, then has Athaliah put to death outside the temple grounds. Jehoiada renews the covenant between the LORD, the king, and the people, who tear down the temple of Baal and restore peaceful rule in Jerusalem.",
+      "context_zh": "本章由列王纪作者记述，承接南国犹大王亚哈谢被杀后的动荡时期；他的母亲亚她利雅（亚哈与耶洗别之女）趁机夺权，主政六年（公元前841至835年），王室血脉危在旦夕。",
+      "context_en": "The narrator of 2 Kings shifts to the crisis in Judah following King Ahaziah's death, when his mother Athaliah—daughter of Ahab and Jezebel—seizes power and rules from 841 to 835 BC.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "复辟不仅是政权更迭，更是信仰的回归：王与百姓再次确认自己是属于耶和华的子民，并在神面前彼此立约。",
+      "key_verse_note_en": "The restoration is more than a political coup; it re-centers Judah on covenant faithfulness, binding both the king and the people back to the LORD and to one another.",
+      "briefing_intro_zh": "欢迎来到列王纪下第十一章。犹大王室几乎被亚她利雅毁灭，但约示巴冒死藏起了幼小的王子约阿施。请静心聆听，看祭司耶何耶大如何在第七年带领百姓迎接合法的新王，重新回到与神立约的道路上。",
+      "briefing_intro_en": "Welcome to Second Kings chapter eleven. When Athaliah attempts to wipe out Judah's royal family, Jehosheba risks her life to hide infant Prince Joash in the temple. As you listen, notice how God preserves the royal line and prepares a faithful restoration through Jehoiada the priest.",
+      "briefing_takeaway_zh": "读完这一章，我们看到再深沉的黑暗也无法掩盖神信实的看顾。愿我们像约示巴和耶何耶大一样，在艰难中持守正义，忠心守护与神所立的约。",
+      "briefing_takeaway_en": "Even in Judah's darkest years, God quietly preserved a seven-year-old heir and brought peace back to the city. May this chapter remind you that no threat can overturn God's covenant faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "将律法书交给他",
+          "modern_phrase": "把约书交给他",
+          "bsb_phrase": "presented him with the Testimony",
+          "original_term": "הָעֵדוּת (ha-'edut) — the Testimony / covenant decree",
+          "explanation_zh": "和合本译作律法书，有助于读者理解文献来源，属于意译；现代中文版译为约书、BSB 译为 the Testimony，更贴近希伯来原文强调的含义，即君王在神面前必须遵守的立约凭证。",
+          "explanation_en": "The 1919 CUV paraphrases this term as the book of the law to clarify its content, whereas modern translations like cmncbs and BSB stay closer to the Hebrew ha-'edut, highlighting its role as the royal covenant document placed before the new king."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "从马路上王宫去",
+          "modern_phrase": "把她带到马匹进出王宫的入口",
+          "bsb_phrase": "the horses’ entrance to the palace grounds",
+          "original_term": "מְבוֹא הַסּוּסִים (mevo ha-susim) — the horses' entrance",
+          "explanation_zh": "和合本按当时的语言习惯译为马路，但在现代汉语中容易让人联想到柏油街道；现代中文版与 BSB 清晰还原了原文中王宫专供马匹通行的入口这一历史建筑含义。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrasing evokes a modern paved street, whereas both cmncbs and BSB clearly preserve the Hebrew reference to the palace's dedicated gateway for horses."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "修缮圣殿与晚年危机",
+      "title_en": "Temple Repairs and Joash's Tragic End",
+      "summary_zh": "犹大王约阿施在祭司耶何耶大的教导下执政四十年，行耶和华视为正的事，却没有拆除丘坛。因祭司迟迟未修缮圣殿，他改设奉献箱，将银子直接交给忠诚可靠的督工，顺利修复圣殿。然而晚年亚兰王哈薛进犯时，约阿施献上圣物与金子换取退兵，最终遭臣仆谋反杀害。",
+      "summary_en": "King Joash of Judah reigns forty years, doing right under the instruction of Jehoiada the priest, though the high places remain. When the priests fail to repair the temple, Joash establishes a collection chest and entrusts the funds to honest supervisors who complete the work. Later, facing an Aramean threat from Hazael, Joash pays off the invader with temple treasures and is eventually assassinated by his own servants.",
+      "context_zh": "本章紧接上一章约阿施在耶路撒冷登基的记载，由《列王纪》作者叙述他四十年的统治，重点呈现他对耶和华殿的修缮与晚年的危机。",
+      "context_en": "Following Joash's accession in Jerusalem in the previous chapter, the narrator of Kings summarizes his forty-year reign, focusing on his repair of the temple and the crises near the end of his rule.",
+      "key_verse_ref": "2-3",
+      "key_verse_note_zh": "这两节概括了约阿施一生的张力：在耶何耶大的教导下他忠心行正事，但“没有拆除丘坛”这一妥协却让百姓持续在丘坛献祭烧香。",
+      "key_verse_note_en": "These verses frame the tension of Joash's reign: under Jehoiada's instruction he faithfully did what was right, yet leaving the high places intact allowed the people to continue sacrificing and burning incense there.",
+      "briefing_intro_zh": "欢迎聆听列王纪下第十二章。约阿施在祭司耶何耶大的教导下执政，推动修缮耶和华殿并建立可靠的奉献管理机制。然而，他也面临属灵妥协与外敌危机。让我们安静下来，一同听这一章。",
+      "briefing_intro_en": "Welcome to Second Kings, chapter twelve. Guided by Jehoiada the priest, King Joash launches a major temple repair project and introduces a trustworthy collection system. Yet this chapter also traces compromise, foreign threat, and a tragic end. Take a quiet breath, and let us listen together.",
+      "briefing_takeaway_zh": "约阿施修殿的诚实督工令人敬佩，但没有拆除丘坛却留下隐患。愿我们在受托之事上忠心可靠，也不在信仰底线上妥协。",
+      "briefing_takeaway_en": "The supervisors who rebuilt the temple remind us how deeply quiet integrity honors God. At the same time, the remaining high places challenge us not to leave old compromises untouched in our lives.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "所值通用的银子，或各人当纳的身价",
+          "modern_phrase": "人口普查时收取的银子、个人还愿的银子",
+          "bsb_phrase": "the census money, the money from vows",
+          "original_term": "כֶּסֶף עוֹבֵר (kesef over) & כֶּסֶף נַפְשׁוֹת עֶרְכּוֹ (kesef nafshot erko) — current/census silver and personal valuation silver",
+          "explanation_zh": "和合本贴近希伯来文字面译出“所值通用的银子”和“各人当纳的身价”，但现代读者容易误解为买身钱或难以分辨用途。新译文与BSB结合律法背景，清楚点明这是人口普查税与个人还愿估价的奉献。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the literal Hebrew idioms, yet the wording sounds opaque to modern Chinese readers and can obscure what these gifts actually were. Both cmncbs and BSB clarify that the verse refers to census tax money and personal vow assessments."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "赎愆祭",
+          "modern_phrase": "赎过祭",
+          "bsb_phrase": "guilt offerings",
+          "original_term": "אָשָׁם (asham) — guilt or reparation offering",
+          "explanation_zh": "和合本保留了古雅的“愆”字来表达过犯，现代读者在朗读或理解时常感生疏。现代中文译本改为“赎过祭”，与BSB的guilt offerings相呼应，让这项祭祀的意义一目了然。",
+          "explanation_en": "The classic 1919 CUV uses the literary character qian (愆) for transgression, which is uncommon in everyday Chinese today. Rendering it as guilt or trespass offering in cmncbs and BSB immediately clarifies the nature of the offering for contemporary readers."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "得胜之箭与盟约怜悯",
+      "title_en": "Arrows of Victory and Covenant Mercy",
+      "summary_zh": "本章记录北国以色列王约哈斯和约阿施父子的统治：尽管二人都延续耶罗波安的罪，以色列也屡遭亚兰王哈薛父子压迫，耶和华仍垂听约哈斯的祷告赐下拯救者，并因与亚伯拉罕、以撒、雅各所立的约而怜悯他们。先知以利沙临终前，让约阿施射出得胜之箭并用箭击地预言战胜亚兰；约阿施只击地三下，因此错失彻底消灭亚兰的机会。以利沙葬后遗骨使死人复活，此后约阿施果然三次击败便·哈达，收回父亲失去的城邑。",
+      "summary_en": "This chapter chronicles the reigns of Israel's kings Jehoahaz and Jehoash, who both persisted in the sins of Jeroboam even as Aram oppressed the nation. Yet the LORD answered Jehoahaz's plea by sending a deliverer, and preserved Israel out of compassion grounded in His covenant with Abraham, Isaac, and Jacob. Before dying, Elisha guided Jehoash through a prophetic sign with bow and arrows; because the king struck the ground only three times, he later defeated Ben-hadad three times and recovered lost cities, while Elisha's bones even revived a dead man after his burial.",
+      "context_zh": "在《列王纪下》的叙述中，焦点从犹大王约阿施修缮圣殿的时期转回北国以色列。叙述者概述了耶户王朝约哈斯与约阿施的统治，并记载先知以利沙临终的预言与遗迹神迹。",
+      "context_en": "Following the account of King Joash of Judah directing repairs on the temple, 2 Kings shifts back to the northern kingdom of Israel under the house of Jehu. The narrator summarizes the reigns of Jehoahaz and Jehoash while recounting the prophet Elisha's final words and miraculous legacy.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这节经文点明了本章的核心：以色列虽屡次犯罪、国力衰微，却没有被灭绝，根本原因在于耶和华信守与列祖所立的约，仍向他们施恩、怜悯和眷顾。",
+      "key_verse_note_en": "This verse anchors the chapter's theology: despite Israel's persistent sin and military collapse, the LORD refuses to destroy them because of His enduring grace, compassion, and faithfulness to the covenant made with Abraham, Isaac, and Jacob.",
+      "briefing_intro_zh": "欢迎聆听列王纪下第十三章。这一章带我们回到北国以色列，看约哈斯与约阿施在亚兰压迫下的故事，也见证先知以利沙临终的预言。请特别留意那支得胜之箭，以及上帝在人软弱时仍信守盟约的怜悯。",
+      "briefing_intro_en": "Welcome to Second Kings chapter thirteen. Today the story returns to the northern kingdom of Israel under Kings Jehoahaz and Jehoash during years of Aramean oppression. As we listen to the prophet Elisha's final moments, watch for the arrow of victory and God's quiet faithfulness to His covenant.",
+      "briefing_takeaway_zh": "以色列一再软弱，但上帝因着立约的恩典仍没有放弃他们。愿你今天也记住，我们的盼望不在自己的强盛，而在那位信实、怜悯并赐下拯救的主。",
+      "briefing_takeaway_en": "Even when Israel fell short, God's mercy never ran out because of His covenant promise. May that encourage you today: our hope rests not in our own strength, but in a faithful God who still rescues.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "灭绝约哈斯的民",
+          "modern_phrase": "摧毁了约哈斯的军队",
+          "bsb_phrase": "Jehoahaz had no army left",
+          "original_term": "עָם (am) — people, or specifically a nation's army/fighting force",
+          "explanation_zh": "希伯来词 עָם（am）既可指一般百姓，在军事语境中也常专指部队。和合本直译为“民”，容易让人误以为全国平民遭到屠杀；现代译本结合后文仅剩的骑兵、战车和步兵，将其清晰地表达为“军队”。",
+          "explanation_en": "The Hebrew noun am can mean people generally, yet in military contexts it specifically denotes a nation's fighting force. While the 1919 CUV translates it literally as people, both modern renderings clarify that the loss refers to Jehoahaz's army, matching the list of surviving horsemen, chariots, and foot soldiers."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "到了新年，有一群摩押人犯境",
+          "modern_phrase": "每年春天摩押人都来犯境",
+          "bsb_phrase": "the Moabite raiders used to come into the land every spring",
+          "original_term": "בָּא שָׁנָה (ba shanah) — the turning of the year (spring), with habitual verb",
+          "explanation_zh": "和合本译作“到了新年，有一群摩押人”，容易让人以为只是某一年元旦发生的偶发入侵。原文描绘的是古代春季出兵时节年复一年的侵扰；现代译本译为“每年春天”，更准确地传达了季节背景与反复发生的频率。",
+          "explanation_en": "The 1919 CUV renders this as a single invasion at the new year, which can sound like a one-time holiday event to modern readers. The Hebrew expression marks the turning of the year in spring—the ancient campaigning season—paired with a verb describing repeated raids, which both modern versions clearly render as occurring every spring."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "骄傲败落与意外怜悯",
+      "title_en": "Foolish Pride and Unexpected Mercy",
+      "summary_zh": "犹大王亚玛谢行耶和华视为正的事，却没有拆除丘坛；他按摩西律法处死弑父的臣仆而宽恕他们的孩子，又战胜了以东人。然而胜利使他趾高气扬，不听以色列王约阿施借蒺藜与香柏树寓言发出的劝告，执意开战而惨败被俘，耶路撒冷城墙被拆、圣殿财物被掠，后来死于叛变。本章后半段转向以色列王约阿施的儿子耶罗波安，他虽行恶，但耶和华看见以色列人极其痛苦，便借先知约拿所说的话使他收复边境，施行拯救。",
+      "summary_en": "King Amaziah of Judah does what is right in the LORD's eyes—though he leaves the high places standing—spares the sons of his father's assassins according to the Law of Moses, and defeats Edom. Inflated by success, he ignores Israelite King Jehoash's parable of the thistle and cedar, provokes a war, suffers a humiliating defeat with Jerusalem's wall breached and treasures plundered, and is later assassinated by conspirators. Meanwhile, Jeroboam son of Jehoash reigns wickedly in Israel, yet the LORD sees Israel's bitter affliction and rescues them by restoring their borders just as the prophet Jonah had foretold.",
+      "context_zh": "列王纪下的叙述者在南北两国之间交替记录诸王的兴衰。本章先后记述犹大王亚玛谢、以色列王约阿施、犹大王亚撒利雅以及以色列王耶罗波安（约阿施之子）的执政经历。",
+      "context_en": "The narrator of 2 Kings alternates between the southern kingdom of Judah and the northern kingdom of Israel. This chapter follows the reigns of Amaziah of Judah, Jehoash of Israel, Azariah of Judah, and Jeroboam son of Jehoash of Israel.",
+      "key_verse_ref": "26-27",
+      "key_verse_note_zh": "在充满骄傲与背逆的一章末尾，这两节揭示了上帝不愿抹去以色列之名的深沉怜悯：祂看见百姓极其痛苦，即便在邪恶君王执政期间，仍施行拯救。",
+      "key_verse_note_en": "Closing a chapter filled with pride and rebellion, these verses reveal God's steadfast mercy: seeing His people's bitter affliction, He refuses to blot out Israel's name and saves them even under an evil king.",
+      "briefing_intro_zh": "今天我们来到列王纪下第十四章。犹大王亚玛谢在战胜以东后变得骄傲，贸然向以色列王约阿施宣战。请留意约阿施的寓言劝告，以及本章末尾上帝在以色列痛苦时所显出的意外怜悯。",
+      "briefing_intro_en": "Welcome to Second Kings chapter fourteen. After a victory over Edom, King Amaziah of Judah grows proud and challenges Israel to war. Listen for Jehoash’s striking parable of the thistle and the cedar, and notice God’s unexpected mercy toward suffering Israel as the chapter closes.",
+      "briefing_takeaway_zh": "这一章提醒我们，胜利之后的骄傲最容易使人跌倒。但即便人一再远离上帝，祂依然看见百姓的痛苦，按着自己的信实和怜悯施行拯救。",
+      "briefing_takeaway_en": "This chapter reminds us how quickly pride after success can lead to a hard fall. Yet even amid persistent sin, God sees bitter human suffering and acts in quiet mercy to rescue his people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "不可因子杀父，也不可因父杀子",
+          "modern_phrase": "不可因孩子犯罪而处死父亲，也不可因父亲犯罪而处死孩子",
+          "bsb_phrase": "Fathers must not be put to death for their children, and children must not be put to death for their fathers",
+          "original_term": "לֹא יוּמְתוּ אָבוֹת עַל־בָּנִים (lo yumetu avot al-banim) — legal principle of individual responsibility (Deut 24:16, fathers not executed on account of children's crimes and vice versa).",
+          "explanation_zh": "和合本用高度凝练的文言句式译出这句律法，现代读者容易误解其中的因果关系。现代中文圣经与 BSB 清晰补出法律语境下的“犯罪/罪责”含义，忠实呈现了摩西律法中“罪责自负、不株连家人”的精神。",
+          "explanation_en": "The 1919 CUV compresses this legal command into terse classical phrasing that can sound ambiguous to modern Chinese readers. Both the modern Chinese version and the BSB make clear the context of capital punishment for another person's crime, accurately reflecting the Mosaic principle of individual responsibility in Deuteronomy 24:16."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "无论困住的、自由的都没有了",
+          "modern_phrase": "无论自由人还是奴隶都十分痛苦",
+          "bsb_phrase": "both slave and free, was very bitter",
+          "original_term": "עָצוּר וְעָזוּב (atsur ve-azuv) — restrained and free (a Hebrew merism encompassing all people, whether enslaved or free).",
+          "explanation_zh": "和合本直译希伯来成语“困住的、自由的都没有了”，字面意思颇为晦涩，容易让读者误以为人口全部消失。现代中文圣经和 BSB 都按成语本意将其阐明为整个民族无论奴隶还是自由人都陷在极度痛苦与无助之中，更准确地传达了上帝动怜悯之心的缘由。",
+          "explanation_en": "The 1919 CUV renders this Hebrew idiom very literally, leaving contemporary readers puzzled about who was supposedly gone. Together, the modern Chinese translation and the BSB unpack the merism to convey that the entire population—both slave and free—was enduring bitter affliction with no one to help, illuminating why God acted in mercy."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "王朝更迭与亚述逼近",
+      "title_en": "Coups, Kings, and Assyria’s Shadow",
+      "summary_zh": "这一章交替记录了南国犹大相对稳定的两位君王亚撒利雅（又称乌西雅）与约坦，以及北国以色列动荡衰落的政局。北国在短短数十年间发生四次政变，耶和华对耶户“四代坐王位”的应许随着撒迦利雅被杀而应验。与此同时，亚述帝国崛起并入侵，迫使米拿现纳贡，又在比加执政时掳走以色列北部居民，局势愈发危急。",
+      "summary_en": "This chapter alternates between relatively stable reigns in Judah under Azariah (also called Uzziah) and Jotham, and rapid political collapse in Israel. Four violent coups topple Israel’s rulers in quick succession, fulfilling the LORD’s promise to Jehu of a four-generation dynasty. Meanwhile, Assyria emerges as a dominant threat, exacting heavy tribute from Menahem and deporting Israel’s northern populations under Pekah.",
+      "context_zh": "《列王纪下》由史官叙述，此刻正值主前八世纪中期，南北两国从前章的繁荣急速转向动荡。本章将南国相对平稳的王权与北国走向亚述吞并前夕的危机交错呈现。",
+      "context_en": "Narrated by the historian of 2 Kings in the mid-eighth century BC, the story shifts from the relative prosperity of chapter 14 to mounting instability. The author weaves together Judah’s steadier rule with Israel’s unraveling on the eve of Assyrian expansion.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "在政变接连不断、看似失控的北国政局中，这一节提醒读者：耶和华昔日对耶户的应许依然按时应验，历史的主权仍在神手中。",
+      "key_verse_note_en": "Amid a whirlwind of assassinations and political chaos, this verse anchors the narrative by showing that the LORD keeps His word to Jehu right on schedule—God still rules history.",
+      "briefing_intro_zh": "欢迎来到《列王纪下》第十五章。这一章对比了犹大相对安稳的两代君王，与以色列接连发生的四次政变。当强敌亚述悄然逼近、局势动荡不安时，请留意神如何依然信守祂的应许。",
+      "briefing_intro_en": "Welcome to 2 Kings chapter 15. This chapter moves rapidly between two steadier reigns in Judah and a turbulent stretch of four coups in Israel. As the rising empire of Assyria begins to press in, listen for how God still faithfully keeps His word.",
+      "briefing_takeaway_zh": "世局可以瞬间翻覆，人算的稳固也常脆弱不堪，但神说过的话从不落空。愿我们在变动之中，依然把信心安放在祂信实的应许上。",
+      "briefing_takeaway_en": "Human power can shift overnight, and political security fades fast, yet God’s promises never fail. Even in uncertain times, we can rest our trust in the One who holds history firmly in His hands.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "管理家事",
+          "modern_phrase": "管理王室",
+          "bsb_phrase": "had charge of the palace",
+          "original_term": "עַל־הַבַּיִת (al-habbayit) — literally 'over the house,' the royal palace steward",
+          "explanation_zh": "和合本直译“管理家事”，容易让现代读者误以为约坦只是照料普通家庭琐务。结合现代中文译本的“管理王室”和BSB的“had charge of the palace”，就能清楚看到这是摄政王总管宫廷与政务的显赫职分。",
+          "explanation_en": "While the 1919 CUV translates the idiom literally as managing 'family affairs,' modern readers can mistake that for ordinary household chores. Both the cmncbs ('in charge of the royal house') and BSB ('had charge of the palace') faithfully convey Jotham’s high office as palace steward and co-regent."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "一千他连得银子",
+          "modern_phrase": "六十八万两银子",
+          "bsb_phrase": "a thousand talents of silver",
+          "original_term": "כִּכַּר (kikkār) — talent, a heavy weight unit of roughly 34 kg (75 lbs)",
+          "explanation_zh": "和合本音译古希伯来重量单位“他连得”，现代读者很难直观感受到数额有多庞大。现代中文译本换算为“六十八万两银子”，约合三十四公吨，配合BSB保留的传统译名，让人立刻明白米拿现付出的代价多么沉重。",
+          "explanation_en": "The 1919 CUV transliterates the ancient weight unit 'talent' without indicating its scale, leaving many readers unsure how steep the tribute was. While the BSB keeps the familiar English term 'talents,' the cmncbs converts it into modern Chinese weight units—roughly 34 metric tons—making the staggering economic burden immediately vivid."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "亚哈斯的妥协与新坛",
+      "title_en": "Ahaz’s Compromise and the New Altar",
+      "summary_zh": "犹大王亚哈斯没有效法祖先大卫，反而效法以色列诸王与外族的可憎习俗，甚至将儿子焚烧献祭，并在丘坛烧香。当亚兰与以色列联军围攻耶路撒冷时，亚哈斯挪用圣殿和王宫的金银向亚述王求援；亚述攻陷大马士革后，亚哈斯却把当地看到的祭坛样式带回耶路撒冷，让祭司乌利亚仿造，并将耶和华的铜坛移到一旁。他随后又拆改圣殿内的铜器、封闭王室入口，晚年安葬于大卫城，由儿子希西迦继位。",
+      "summary_en": "King Ahaz of Judah breaks with David’s example, following the kings of Israel and the abominations of the nations by sacrificing his son in the fire and burning incense on the high places. When Aram and Israel besiege Jerusalem, Ahaz strips the temple and palace treasuries to buy rescue from Tiglath-pileser of Assyria, who captures Damascus and kills Rezin. After seeing an altar in Damascus, Ahaz has Uriah the priest build a replica in Jerusalem, sidelines the LORD’s bronze altar, alters the temple furnishings on account of Assyria, and is eventually succeeded by his son Hezekiah.",
+      "context_zh": "本章从北国以色列王室的动荡转向南国犹大王亚哈斯的统治，由《列王纪》作者叙述。当时亚兰王利汛和以色列王比加结盟反抗亚述，挥军围攻耶路撒冷，亚哈斯因此面临严峻的政治与信仰抉择。",
+      "context_en": "This chapter shifts from the turmoil of Israel’s northern throne to King Ahaz of Judah, narrated by the author of Kings. As Tiglath-pileser’s Assyrian Empire expands, Aram and Israel ally against Assyria and march on Jerusalem, placing Ahaz at a political and spiritual crossroads.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "亚哈斯在危机中称亚述王为“你的仆人、你的儿子”，这原本属于立约关系的语言却被他献给了外邦君王，揭示他宁可依赖强权也不信靠耶和华。",
+      "key_verse_note_en": "In crisis, Ahaz calls himself “servant and son” to the king of Assyria—covenant-like language misplaced on a foreign empire rather than on the LORD—revealing the spiritual turning point of his reign.",
+      "briefing_intro_zh": "欢迎收听列王纪下第十六章。面对外敌压境，犹大王亚哈斯没有仰望神，而是向亚述求救，甚至仿造外邦祭坛，改变了圣殿的敬拜。让我们静下心来听，看看人在危机中如何面对信仰的考验。",
+      "briefing_intro_en": "Welcome to Second Kings chapter sixteen. Facing threats from Aram and Israel, King Ahaz of Judah turns to Assyria instead of God, empties the temple treasury, and reshapes temple worship around a foreign altar. As you listen, notice what fear and compromise can cost.",
+      "briefing_takeaway_zh": "亚哈斯用政治算计换来一时的安稳，却让圣殿的敬拜偏离了神。愿我们在压力之下，不急着妥协，而是先回到神面前，专心依靠祂。",
+      "briefing_takeaway_en": "Ahaz traded faithful worship for temporary political security, placing a foreign altar where God’s altar belonged. When pressure rises, pause before compromising and bring your fears back to the Lord first.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "使他的儿子经火",
+          "modern_phrase": "把自己的儿子焚烧献作祭物",
+          "bsb_phrase": "sacrificed his son in the fire",
+          "original_term": "הֶעֱבִיר בָּאֵשׁ (he'evir ba'esh) — to pass through the fire (child sacrifice)",
+          "explanation_zh": "和合本直译希伯来语习语“使他的儿子经火”，忠实保留了原文表达，但现代读者有时可能误以为这只是某种过火仪式。现代中文译本与BSB直接点明其实际含义是将儿子焚烧献祭，帮助我们看清亚哈斯行径的严重性。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the Hebrew idiom “pass his son through the fire,” which modern readers might misread as a symbolic ritual rather than human sacrifice. Modern Chinese and the BSB make clear that Ahaz literally burned his son as an offering, highlighting the gravity of his apostasy."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "打掉盆座四面镶着的心子",
+          "modern_phrase": "拆掉盆座的镶板",
+          "bsb_phrase": "cut off the frames of the movable stands",
+          "original_term": "הַמִּסְגְּרוֹת (hammisgerot) — enclosing side panels or frames",
+          "explanation_zh": "和合本使用“心子”一词指代盆座四周镶嵌的饰板，这在当时尚可理解，对今天读者却十分生僻。现代中文译本译作“镶板”，配合BSB的“frames”，一眼就能明白亚哈斯拆解的是圣殿铜质盆座的装饰结构。",
+          "explanation_en": "The 1919 CUV uses the archaic term “心子” (inlaid panels), which was natural in its era but unfamiliar to contemporary Chinese readers. Rendering it as “镶板” alongside the BSB’s “frames” makes it immediately clear that Ahaz dismantled the ornamental panels of the temple’s bronze stands."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "撒玛利亚沦陷与反思",
+      "title_en": "The Fall of Samaria and Exile",
+      "summary_zh": "本章记载北国以色列在末代君王何细亚统治下彻底亡国：何细亚背叛亚述向埃及求援，导致撒玛利亚被围三年后沦陷，百姓被掳至亚述。作者随后总结以色列灭亡的根本原因，指出他们长期拒绝众先知的警告，效法外族拜偶像、行邪术，最终失去神的保护。章节末尾讲述亚述迁入外族人填补撒玛利亚，这些人虽尝试敬畏耶和华，却仍混杂供奉各自的神明，违背了专一敬拜的盟约。",
+      "summary_en": "This chapter records the final collapse of the northern kingdom of Israel under King Hoshea, whose rebellion against Assyria led to a three-year siege, the fall of Samaria, and mass exile. The narrator pauses to explain the theological reason behind the disaster: Israel persistently rejected prophetic warnings and imitated the idolatrous practices of surrounding nations. Finally, the chapter describes how Assyria resettled Samaria with foreign peoples who mixed superficial worship of the LORD with continued devotion to their own gods.",
+      "context_zh": "这是《列王纪下》北国以色列历史的终结篇章，由圣经历史作者以叙述兼神学评注的口吻写成，交代从犹大王亚哈斯第十二年至撒玛利亚沦陷及随后移民混居的经过。",
+      "context_en": "This chapter brings the history of the northern kingdom of Israel to its tragic close in 2 Kings. The biblical narrator shifts from reporting political events under Hoshea to delivering a sober theological commentary on exile and the resettlement of Samaria.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "这节经文一针见血地揭示了拜偶像的本质代价：人效法并委身于什么，生命就会变得像什么。以色列人拒绝与神立的约，追随虚无的偶像，最终自己也陷入空洞与失落之中。",
+      "key_verse_note_en": "This verse captures the tragic irony of idolatry: we come to resemble what we worship. By abandoning God's covenant to chase empty idols, Israel became spiritually hollow as well.",
+      "briefing_intro_zh": "欢迎来到《列王纪下》第十七章。这是北国以色列历史上最沉重的一页，撒玛利亚即将沦陷，百姓被掳往亚述。听这一章时，不妨留意作者如何剖析这场悲剧背后的信仰根源，让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to 2 Kings chapter 17, one of the most sobering turning points in the Old Testament. As Samaria falls and Israel goes into exile, notice how the narrator pauses to ask why this happened. Listen closely to the call to wholehearted faithfulness.",
+      "briefing_takeaway_zh": "这一章提醒我们，神从来没有在沉默中放弃百姓，祂反复借先知发出呼唤。愿我们在喧嚣的世界里，不随波逐流，把心专一地归向真正拯救我们的主。",
+      "briefing_takeaway_en": "Before judgment ever fell, God patiently called His people back through prophets again and again. As we finish today, remember that wholehearted devotion brings freedom, while mixed loyalties leave us empty.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "立柱像和木偶",
+          "modern_phrase": "立神柱和亚舍拉神像",
+          "bsb_phrase": "set up for themselves sacred pillars and Asherah poles",
+          "original_term": "מַצֵּבוֹת וַאֲשֵׁרִים (matsevot va'asherim) — sacred standing stones and Asherah poles",
+          "explanation_zh": "1919年和合本译作“木偶”，在现代汉语中容易让人误解为演戏用的木偶人。现代中文译本与BSB明确指出这是迦南宗教中敬拜女神亚舍拉所立的木制神像，同时把“柱像”译作“神柱”，清晰还原了当时以色列人混杂异教崇拜的历史画面。",
+          "explanation_en": "The 1919 CUV term '木偶' sounds like theatrical puppets to contemporary Chinese readers, obscuring its cultic meaning. Both cmncbs and BSB clarify that these were sacred standing pillars and wooden symbols dedicated to the Canaanite goddess Asherah, revealing the specific idolatry Israel practiced."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "使他们的儿女经火",
+          "modern_phrase": "把自己的儿女烧死献作祭物",
+          "bsb_phrase": "sacrificed their sons and daughters in the fire",
+          "original_term": "לְהַעֲבִיר אֶת־בְּנֵיהֶם בָּאֵשׁ (ha'avir ba'esh) — causing children to pass through the fire",
+          "explanation_zh": "和合本忠实保留了希伯来文直译“经火”，但今天的读者往往难以直接明白这一古老表达的真实含义。现代中文译本与BSB直接译出“烧死献作祭物”和“sacrificed... in the fire”，让人一眼看懂以色列人效法外族残忍献祭儿女的严重罪行。",
+          "explanation_en": "While the 1919 CUV faithfully preserves the literal Hebrew idiom 'pass through the fire,' modern readers can easily miss how horrific this practice was. Both cmncbs and BSB translate the meaning plainly as child sacrifice by fire, making clear the gravity of the sin that provoked God's judgment."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "希西迦改革与亚述压境",
+      "title_en": "Hezekiah's Reforms and Assyria's Threat",
+      "summary_zh": "希西迦登基作犹大王后推行彻底的宗教改革，清除偶像与甚至被百姓焚香敬拜的铜蛇，他信靠耶和华在犹大诸王中无可比拟。本章同时回顾了北国以色列因违背圣约而被亚述灭亡、人民被掳的历史。十四年后，亚述王西拿基立攻取犹大坚城，希西迦虽倾尽圣殿和王宫的银子并刮下殿门金子求和，亚述仍派大军兵临耶路撒冷，由将军当众用犹大话羞辱并动摇百姓对耶和华的信心。",
+      "summary_en": "Hezekiah becomes king of Judah and carries out sweeping reforms, removing idols and even destroying the bronze snake that Israel had begun to worship; his trust in the LORD is unmatched among Judah's kings. The chapter also recounts the fall and exile of the northern kingdom of Israel to Assyria for breaking God's covenant. In Hezekiah's fourteenth year, Sennacherib captures Judah's fortified cities, and despite Hezekiah stripping temple silver and gold to pay tribute, Assyria sends a great army to Jerusalem where the Rabshakeh loudly mocks reliance on Egypt and the LORD before the silent crowd.",
+      "context_zh": "在列王纪下的叙事中，北国以色列刚因违约覆灭（本章第9至12节回顾此事），目光自此转向南国犹大的希西迦王。本章先由叙述者评价希西迦的忠心与政局，随后记录亚述将军在耶路撒冷城下对犹大官员与百姓发表的挑衅演说。",
+      "context_en": "In 2 Kings, as the northern kingdom of Israel falls to Assyria (recalled in vv. 9-12), the narrative narrows to the southern kingdom of Judah under King Hezekiah. The narrator introduces Hezekiah's unmatched faithfulness before recording the Assyrian Rabshakeh's defiant speech to Jerusalem's officials and citizens.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节是希西迦一生的核心评语，既与北国以色列违背圣约的下场（第12节）形成鲜明对比，也为下文亚述将军嘲笑百姓信靠上帝（第22、30、35节）铺设了强烈的张力。",
+      "key_verse_note_en": "These verses anchor Hezekiah's legacy, standing in stark contrast to northern Israel's covenant failure (v. 12) and framing the tension when the Rabshakeh mocks Judah for trusting the LORD (vv. 22, 30, 35).",
+      "briefing_intro_zh": "欢迎收听列王纪下第十八章。在这一章里，犹大迎来了忠心信靠上帝的希西迦王，而北国以色列却因违背圣约被亚述灭亡。很快，亚述大军也逼近耶路撒冷，当众动摇百姓对上帝的信心。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Second Kings, chapter eighteen. Here we meet Hezekiah, a king of Judah whose trust in the Lord stands unmatched, even as northern Israel falls into exile. Soon, Assyria's vast army arrives outside Jerusalem, openly challenging the people's faith. Let's listen closely to this tense chapter.",
+      "briefing_takeaway_zh": "面对强敌的恐吓，城上的百姓照王的吩咐默不作声。有时最坚定的信心，就是在喧嚣压力中不陷入争辩，安静把重担带到上帝面前。",
+      "briefing_takeaway_en": "When mocked and pressured to surrender, the people obeyed their king and answered nothing. Sometimes deep faith means refusing to argue with loud threats and bringing our fear straight to God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "砍下木偶",
+          "modern_phrase": "砍倒亚舍拉神像",
+          "bsb_phrase": "cut down the Asherah poles",
+          "original_term": "הָאֲשֵׁרָה (ha-Asherah) — sacred wooden pole or image associated with the Canaanite goddess Asherah",
+          "explanation_zh": "和合本1919年译作“木偶”，容易让现代读者误以为是普通的木制玩偶；现代中文译本与BSB明确译出迦南女神“亚舍拉”的敬拜对象，忠实再现了当时宗教改革所要清除的异教偶像背景。",
+          "explanation_en": "The 1919 CUV's literal rendering 'wooden puppets/idols' (木偶) can sound generic or misleading to modern Chinese readers, whereas both cmncbs and BSB clearly identify the cultic Asherah poles/images that Hezekiah purged."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "把当头给我主亚述王",
+          "modern_phrase": "跟我主人亚述王打个赌",
+          "bsb_phrase": "make a bargain with my master, the king of Assyria",
+          "original_term": "הִתְעָרֶב (hit'arev, from עָרַב) — to exchange pledges, make a wager, or strike a bargain",
+          "explanation_zh": "和合本中的“把当头给”是较古旧的中文表达，意指交付抵押品或赌注，现代读者常感到费解；现代中文译本译为“打个赌”，结合BSB的“make a bargain”，生动传达了亚述将军轻蔑挑衅的语气。",
+          "explanation_en": "The 1919 CUV phrase '把当头给' (give a pledge/collateral) uses archaic phrasing unfamiliar to contemporary readers; cmncbs's '打个赌' (make a bet) alongside BSB's 'make a bargain' crisply captures the Rabshakeh's taunting challenge."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "希西家祷告蒙拯救",
+      "title_en": "Hezekiah's Prayer and Jerusalem's Deliverance",
+      "summary_zh": "面对亚述王西拿基立一再发出的狂傲威吓，希西家王先进入圣殿求助于先知以赛亚，随后又将敌人的恐吓信摊开在耶和华面前真诚祷告，祈求神为自己的荣耀拯救犹大。耶和华借以赛亚宣告判语，指斥亚述王的傲慢只是神手中所用的工具，并应许敌人必不得攻入耶路撒冷，且赐下三年恢复的兆头。当晚，耶和华的天使击杀了亚述营中十八万五千人，西拿基立被迫撤军返回尼尼微，后来死在自己两个儿子的刀下。",
+      "summary_en": "Confronted by repeated threats from Assyria's king Sennacherib, Hezekiah mourns in the temple, seeks the prophet Isaiah, and spreads the enemy's defiant letter before the LORD in prayer so all kingdoms will know God alone is real. Through Isaiah, the LORD rebukes Sennacherib's arrogance, gives a three-year sign of recovery, and promises Assyria will not enter Jerusalem or shoot an arrow inside. That very night the angel of the LORD strikes down 185,000 Assyrian soldiers, forcing Sennacherib back to Nineveh where two of his sons later assassinate him.",
+      "context_zh": "本章紧接第十八章亚述将军兵临耶路撒冷发出辱骂之后，记述希西家王在危机中的回应、以赛亚传达的耶和华神谕，以及亚述大军撤退的结局。",
+      "context_en": "Directly following the Assyrian commander's threatening speech at Jerusalem's walls in chapter 18, this chapter narrates King Hezekiah's crisis response, the LORD's oracle delivered through Isaiah, and Assyria's sudden retreat.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "希西家祈求拯救的最高目的，不仅是摆脱眼前的亡国危机，更是为了让天下万国认识唯有耶和华是真神。",
+      "key_verse_note_en": "Hezekiah anchors his plea for rescue not merely in Judah's survival, but in God's glory so every kingdom on earth will recognize the LORD alone is God.",
+      "briefing_intro_zh": "面对亚述大军的狂傲威吓，希西家王撕裂衣服进入圣殿，寻求先知以赛亚，随后又把敌王的信摊开在上帝面前祷告。这一章让人看见，绝境中的信靠如何迎来上帝的拯救。请听列王纪下第十九章。",
+      "briefing_intro_en": "Facing Assyria's overwhelming threats, King Hezekiah goes to the temple, seeks the prophet Isaiah, and later lays the enemy king's letter right before God in prayer. As you listen to Second Kings nineteen, watch how humble trust answers prideful power with God's decisive rescue.",
+      "briefing_takeaway_zh": "希西家把重担交给上帝，结果耶路撒冷一箭未受就蒙拯救。愿你在无力应对的压力中，也敢把难处摊开在神面前，深信唯有祂掌管万国。",
+      "briefing_takeaway_en": "Hezekiah laid his crisis before the Lord, and Jerusalem was spared without a single arrow fired inside. Whenever you feel outmatched, bring the whole threat honestly to God, who alone reigns over all kingdoms.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "家宰以利亚敬",
+          "modern_phrase": "宫廷总管以利亚敬",
+          "bsb_phrase": "Eliakim the palace administrator",
+          "original_term": "אֲשֶׁר עַל־הַבַּיִת (asher al-habayit) — the one over the house",
+          "explanation_zh": "和合本的“家宰”是古旧的官职称谓，现代读者容易误以为是普通私人管家。现代译本译为“宫廷总管”，配合英文“palace administrator”，更清楚地反映出希伯来原文“掌管王家事务者”的意思，表明以利亚敬是朝中位高权重的大臣。",
+          "explanation_en": "The 1919 CUV term '家宰' is an archaic title that can sound like a private household servant today. Both the modern Chinese '宫廷总管' and BSB's 'palace administrator' more clearly convey the Hebrew phrase for the senior official overseeing the royal palace."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "坐在二基路伯上",
+          "modern_phrase": "坐在基路伯天使之上",
+          "bsb_phrase": "enthroned between the cherubim",
+          "original_term": "יֹשֵׁב הַכְּרֻבִים (yoshev hakkeruvim) — enthroned above the cherubim",
+          "explanation_zh": "和合本直译“二基路伯”，既保留了容易令人费解的音译，也加上了原文没有的“二”字。现代译本补明“基路伯天使”，配合英文“enthroned between the cherubim”，更准确地呈现出希西家在圣殿祷告时所呼求的至高宝座景象。",
+          "explanation_en": "The 1919 CUV leaves '基路伯' unexplained and adds '二' (two), reflecting the pair of figures on the Ark. Modern Chinese clarifies that these are cherubim angels, while BSB's 'enthroned between the cherubim' captures the royal majesty of the Hebrew expression."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "祷告延寿与巴比伦使者",
+      "title_en": "Hezekiah's Healing and the Babylonian Envoys",
+      "summary_zh": "希西迦王病危时向耶和华流泪祷告，上帝随即借先知以赛亚应许医治他、增加他十五年寿命并保护耶路撒冷，还用日影后退十度的神迹作为兆头。康复前后，巴比伦王派使者前来慰问，希西迦把宫中和国库里的一切都展示给他们看，以赛亚遂宣告这些财宝及他部分子孙日后将被掳到巴比伦。本章最后记载了希西迦引水入城的功业，以及他去世后由儿子玛拿西继位。",
+      "summary_en": "When King Hezekiah falls mortally ill, he weeps and prays to the LORD, who promptly promises through Isaiah to heal him, add fifteen years to his life, and defend Jerusalem—confirming the pledge by turning a shadow back ten steps. After envoys from Babylon arrive with letters and a gift, Hezekiah shows them everything in his palace and treasuries, prompting Isaiah to foretell that all these riches and some of his descendants will be carried off to Babylon. The chapter concludes by noting Hezekiah's pool and water tunnel and the succession of his son Manasseh.",
+      "context_zh": "本章位于《列王纪下》后半部关于犹大王希西迦的叙事中，采用专题而非严格时间顺序，主要记录希西迦与先知以赛亚及巴比伦使者之间的对话与事迹。",
+      "context_en": "Set within the concluding section on King Hezekiah in 2 Kings, this chapter arranges events thematically rather than strictly chronologically, centering on exchanges between Hezekiah, the prophet Isaiah, and envoys from Babylon.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节揭示了本章的核心：上帝不仅垂听希西迦个人的眼泪并应许延寿十五年，更为了自己的名和仆人大卫的缘故，重申必保护耶路撒冷的信实应许。",
+      "key_verse_note_en": "These verses anchor the chapter by uniting God's personal compassion for Hezekiah's tears with His steadfast promise to defend Jerusalem for His own sake and the sake of David.",
+      "briefing_intro_zh": "欢迎来到列王纪下第二十章。希西迦王在这里展现了生命的两面：病危时他向神流泪祈求，立刻蒙垂听并获赐兆头；康复后他向巴比伦使者展示一切财宝，却引来先知警醒的预言。一起聆听吧。",
+      "briefing_intro_en": "Welcome to Second Kings chapter twenty. Here we see two contrasting moments in King Hezekiah's life: first, his tearful prayer in mortal illness answered with healing and a remarkable sign, and then his display of every royal treasure to Babylonian envoys, prompting a sobering prophecy. Let's listen in.",
+      "briefing_takeaway_zh": "上帝听见了希西迦绝望中的眼泪，甚至让日影后退来坚固他的信心。愿我们在蒙福与安逸时依然清醒，不止顾念眼前平安，也为后代守住敬畏。",
+      "briefing_takeaway_en": "God heard Hezekiah's desperate tears and even turned back a shadow to strengthen his faith. May prosperity never dull our vigilance, so we care for the generations who follow, not only our own comfort.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "你当留遗命与你的家",
+          "modern_phrase": "你要交待后事",
+          "bsb_phrase": "Put your house in order",
+          "original_term": "צַו לְבֵיתֶךָ (tsav le-veitekha) — give charge to your household",
+          "explanation_zh": "和合本直译古语“留遗命与你的家”，准确却偏书面化；现代中文“交待后事”与BSB的“Put your house in order”更贴近日常语境，立即传达出交代家务、准备离世的紧迫感。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the older phrasing 'leave a dying command to your house,' which now sounds formal and dated. The modern renderings capture the urgent, everyday sense of the Hebrew idiom: settle your affairs because death is near."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "若在我的年日中有太平和稳固的景况，岂不是好吗？",
+          "modern_phrase": "因为他想：“至少我有生之年将平安稳妥。”",
+          "bsb_phrase": "For he thought, “Will there not at least be peace and security in my lifetime?”",
+          "original_term": "וַיֹּאמֶר (vayomer) — he said to himself / thought; שָׁלוֹם וֶאֱמֶת (shalom ve-emet) — peace and stability",
+          "explanation_zh": "和合本将此句连在希西迦对以赛亚的回话里，且“太平和稳固的景况”略显文言；现代译本标明希伯来文动词在此转入他的内心独白，并用“我有生之年将平安稳妥”更清晰地呈现他只顾眼前安稳的心态。",
+          "explanation_en": "The 1919 CUV runs this line directly into Hezekiah's spoken reply in somewhat archaic diction. Both cmncbs and BSB clarify that the Hebrew narrative shifts here to his inner thought, sharply exposing his relief that trouble will wait beyond his own lifetime."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "玛拿西与亚们的悖逆",
+      "title_en": "Manasseh and Amon Lead Judah Astray",
+      "summary_zh": "希西迦去世后，他的儿子玛拿西在位五十五年，却完全推翻了父亲的改革，重建丘坛、在耶和华殿内设坛立像、烧死亲儿献祭，并滥杀无辜。耶和华借众先知严厉宣告，因着这些比先前外族更严重的罪行，祂必将毁灭性的灾难降临在耶路撒冷和犹大，如同当初审判撒玛利亚和亚哈家一样。玛拿西死后，继位的儿子亚们仅执政两年便效法父亲作恶，最终被臣仆谋杀，民众随后处决叛党并拥立约西亚为王。",
+      "summary_en": "Manasseh reigns fifty-five years in Judah and completely reverses his father Hezekiah's reforms, rebuilding pagan high places, installing idols inside the temple, sacrificing his own son, and shedding innocent blood. Through his prophets, the LORD pronounces devastating judgment against Jerusalem and Judah, declaring that he will wipe the city clean like a bowl just as he judged Samaria and Ahab's house. After Manasseh's death, his son Amon continues in the same idolatry for two years before his servants assassinate him in his palace, leading the people of the land to execute the conspirators and install Josiah as king.",
+      "context_zh": "本章接续《列王纪下》中希西迦蒙神拯救与延寿的事迹，转而记述南国犹大最黑暗的时期，由全书作者叙述并穿插耶和华借众先知发出的审判宣告。北国以色列此时早已覆亡，而南国也在玛拿西长达五十五年的统治下走向背道深渊。",
+      "context_en": "Following the accounts of Hezekiah's faithfulness and deliverance in the previous chapters, 2 Kings turns to the darkest period of the southern kingdom of Judah. The narrator summarizes the reigns of Manasseh and Amon while recording a solemn oracle of judgment delivered by the LORD through his prophets.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这是犹大历史上的重大转折点：神明确宣告将用审判北国撒玛利亚和亚哈家的标准来审判耶路撒冷，如同擦净盘子后倒扣过来，表明圣城与余民的被掳已成定局。",
+      "key_verse_note_en": "These verses mark a decisive turning point in Judah's history, as God declares that Jerusalem will be measured by the same standard of judgment that fell on Samaria and Ahab's house, wiped clean like an overturned bowl.",
+      "briefing_intro_zh": "欢迎来到《列王纪下》第二十一章。刚送别忠心的希西迦，本章却带我们进入犹大最黑暗的时期。玛拿西在位五十五年，推翻了父亲的改革。聆听时，请留意耶和华借先知发出的沉重审判。",
+      "briefing_intro_en": "Welcome to Second Kings chapter twenty-one. After saying goodbye to faithful Hezekiah, we step into one of Judah's darkest periods. Manasseh reigns fifty-five years and undoes his father's reforms. As you listen, pay attention to the solemn warning the Lord speaks through his prophets, and notice the stark closing transition.",
+      "briefing_takeaway_zh": "这一章提醒我们，上一代的忠心无法自动传给下一代。即使君王接连背道，神仍坚守圣洁与公义。而亚们死后，约西亚继位，延续了大卫的王脉。",
+      "briefing_takeaway_en": "This chapter reminds us that faithfulness is never automatically passed from parent to child. Even when leaders break trust, God remains holy and just, answering persistent rebellion while carefully preserving David's line through young Josiah.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "使他的儿子经火",
+          "modern_phrase": "他烧死自己的儿子，献作祭物",
+          "bsb_phrase": "He sacrificed his own son in the fire",
+          "original_term": "הֶעֱבִיר אֶת־בְּנוֹ בָּאֵשׁ (he'evir et-beno ba'esh) — causing one's son to pass through the fire",
+          "explanation_zh": "和合本直译希伯来语委婉表达“经火”，现代读者容易误以为只是某种象征性的洁净仪式。现代中文圣经与BSB直接点明这正是焚烧亲生儿子献祭的残忍恶行，更准确传达了经文的沉重原意。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as making a son 'pass through the fire,' which can sound like a symbolic ritual to modern readers. Both cmncbs and BSB make the grim reality unmistakable by clarifying that Manasseh actually sacrificed his own son in the fire."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "我必用量撒马利亚的准绳和亚哈家的线铊拉在耶路撒冷上",
+          "modern_phrase": "我要像惩罚撒玛利亚和亚哈家一样惩罚耶路撒冷。",
+          "bsb_phrase": "I will stretch out over Jerusalem the measuring line used against Samaria and the plumb line used against the house of Ahab",
+          "original_term": "קָו (qav) and מִשְׁקֶלֶת (mishqelet) — measuring line and plumb line",
+          "explanation_zh": "和合本使用的“准绳”与“线铊”是古旧的建筑量具术语，当代读者难以立刻体会其中的审判含义。BSB完整保留并清晰表达了这个意象，而现代中文圣经则直接译出“像惩罚……一样惩罚”的核心意思，两者互补，让人一目了然。",
+          "explanation_en": "The 1919 CUV uses archaic construction terms for 'measuring line' and 'plumb line' (especially '线铊'), which can obscure the prophetic warning for modern readers. BSB keeps the vivid builder's metaphor clear in English, while cmncbs directly translates the underlying meaning of divine judgment, making the verse immediately understandable."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "约西亚寻获律法书",
+      "title_en": "Josiah Finds the Book of the Law",
+      "summary_zh": "约西亚八岁登基治理犹大，效法祖先大卫行耶和华眼中看为正的事。在他执政第十八年修缮圣殿期间，大祭司希勒迦在殿里发现了律法书，书记沙番就在王面前诵读。约西亚听见后悲痛撕裂衣服，差人去向女先知户勒妲求问；户勒妲宣告灾难因百姓背弃上帝而必将临到，但也传达了耶和华因王谦卑悔改而应许让他平安离世的怜悯。",
+      "summary_en": "Josiah becomes king of Judah at age eight and follows the faithful ways of his ancestor David. In his eighteenth year, while funding repairs to the temple, high priest Hilkiah discovers the Book of the Law, and the scribe Shaphan reads it to the king. Torn with grief over Judah's disobedience, Josiah sends officials to the prophetess Huldah, who confirms coming judgment for idolatry yet promises Josiah peace in his lifetime because of his humble repentance.",
+      "context_zh": "本章进入《列王纪下》后期关于犹大王约西亚统治的记载，以历史叙述者的视角展开。文中包含约西亚与大祭司希勒迦、书记沙番的往来对话，以及女先知户勒妲所传达的耶和华神谕。",
+      "context_en": "This chapter opens the narrative account of King Josiah's reign in the latter part of 2 Kings, told from the perspective of the book's narrator. It weaves together royal directives and temple reports with a direct oracle from the LORD delivered through the prophetess Huldah.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "这一节道出耶和华垂听约西亚的核心原因：不只是外在举动，而是他听见警告后内心柔软悔改、在神面前谦卑。",
+      "key_verse_note_en": "This verse reveals why the LORD listens to Josiah: not because of outward ritual alone, but because he responds to the warning with a tender, humbled heart before God.",
+      "briefing_intro_zh": "欢迎来到列王纪下第二十二章。年轻的约西亚王正着手修缮圣殿，谁也没想到，大祭司竟在殿中发现了一卷律法书。请留意当王听见神的话语时，他的心是如何被深深触动的。",
+      "briefing_intro_en": "Welcome to Second Kings, chapter twenty-two. Young King Josiah sets out to repair the temple, and the high priest discovers the Book of the Law right inside it. As you listen, notice how deeply God's word moves the king's heart.",
+      "briefing_takeaway_zh": "哪怕管教已成定局，上帝依然看见一颗真正谦卑悔改的心。愿我们今天也像约西亚一样，听见圣言时愿意柔软回应，带着敬畏转向祂。",
+      "briefing_takeaway_en": "Even when judgment is certain, God still notices a genuinely humble and repentant heart. May we respond to Scripture like Josiah did, letting its truth soften us and draw us back to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "不与他们算帐，因为他们办事诚实",
+          "modern_phrase": "不用查核他们的账目，因为他们都是忠诚可靠的人",
+          "bsb_phrase": "they need not account for the money put into their hands, since they work with integrity",
+          "original_term": "לֹא יְחָשֵׁב (lo yechashev) & בֶּאֱמוּנָה (be'emunah) — no auditing/reckoning; acting in faithfulness and integrity",
+          "explanation_zh": "在1919年和合本中，「算帐」原指核查财务账目，但现代读者很容易误解为「追究过错、报复计较」。新译本「不用查核他们的账目……忠诚可靠」配合 BSB 的译法，准确清晰地还原了希伯来文对工人信誉与财务诚实的肯定。",
+          "explanation_en": "In 1919, the CUV phrase suan zhang meant checking financial accounts, but modern Chinese readers often hear it as settling a score or holding a grudge. The modern Chinese rendering alongside the BSB clearly recovers the Hebrew sense of exempting trusted workers from an audit because of their proven integrity."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "你便心里敬服，在我面前自卑",
+          "modern_phrase": "便悔改，在我面前谦卑",
+          "bsb_phrase": "because your heart was tender and you humbled yourself before the LORD",
+          "original_term": "רַךְ לְבָבְךָ וַתִּכָּנַע (rakh levavekha wattikkana) — a softened, tender heart and humbling oneself",
+          "explanation_zh": "和合本使用的「自卑」在百年前意为「放低自己、谦卑」，但在当代中文里几乎专指心理上的自卑感；「心里敬服」也偏书面且不易直接感受到内心的触动。现代译本「便悔改，在我面前谦卑」结合 BSB 的「your heart was tender」，更贴切地表达了约西亚柔软悔改、谦卑顺服上帝的态度。",
+          "explanation_en": "In 1919 CUV, zi bei faithfully meant humbling oneself, whereas in modern Chinese it almost exclusively denotes an inferiority complex; xin li jing fu also feels archaic. Pairing the modern Chinese 'repented and humbled yourself' with the BSB's 'your heart was tender' vividly restores the Hebrew portrait of sincere, softened humility before God."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "约西亚改革与陨落",
+      "title_en": "Josiah's Reforms and Final Days",
+      "summary_zh": "约西亚王召集犹大和耶路撒冷全体民众宣读约书并重新立约，随后展开彻底的宗教改革，清除圣殿、犹大各城及伯特利等地的偶像崇拜、丘坛和邪术，并依照约书举行了自士师时代以来最隆重的逾越节。尽管约西亚全心全意归向耶和华，但因玛拿西过去所犯的罪，耶和华对犹大的怒气仍未止息，审判的宣告依然存留。章末记载约西亚在米吉多迎战埃及王尼哥时阵亡，继位的儿子约哈斯和约雅敬都行耶和华视为恶的事，犹大国逐渐沦为埃及的附庸。",
+      "summary_en": "King Josiah gathers all the people of Judah and Jerusalem to hear the Book of the Covenant and renew their pledge to follow the LORD, then launches a sweeping purge of idols, high places, pagan priests, and shrines from Jerusalem all the way to Bethel and Samaria. He restores a historic Passover unlike any observed since the days of the judges, turning to the LORD with all his heart, soul, and strength. Yet the LORD's anger ignited by Manasseh remains unresolved; Josiah dies confronting Pharaoh Neco at Megiddo, and his successors Jehoahaz and Jehoiakim revert to evil as Judah falls under Egyptian control.",
+      "context_zh": "本章紧接列王纪下二十二章圣殿发现约书的事件，是南国犹大亡国前最后也是最彻底的一次属灵复兴记录。叙述者通过约西亚的改革、耶和华的审判宣告，以及随后几位王的迅速堕落，交代了犹大走向被掳前的关键转折。",
+      "context_en": "Following the rediscovery of the Book of the Covenant in 2 Kings 22, this chapter records the final and most thorough reform movement in Judah's history. Through the narrator's account of Josiah's actions, the LORD's enduring decree of judgment, and the rapid decline of the next two kings, it sets the stage for Judah's approaching exile.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "经文称赞约西亚在犹大列王中空前绝后，因为他全心、全意、全力归向耶和华并遵行摩西的律法，却又紧接在二十六节指出审判仍未撤回，凸显了个人忠心与历史累积后果之间的张力。",
+      "key_verse_note_en": "Verse 25 honors Josiah as unmatched among the kings of Judah for turning to the LORD with all his heart, soul, and strength in obedience to Moses' Law, standing in poignant contrast with verse 26 where judgment remains fixed.",
+      "briefing_intro_zh": "欢迎收听列王纪下第二十三章。在圣殿重新发现约书后，约西亚王召集全国民众立约归向神。这一章记录了他雷厉风行的宗教改革与盛大的逾越节，也带我们看见这位好王令人唏嘘的结局。",
+      "briefing_intro_en": "Welcome to 2 Kings chapter twenty-three. After discovering the Book of the Covenant in the temple, King Josiah gathers the entire nation to renew their commitment to the Lord. Listen as we follow his sweeping reforms, a historic Passover, and the sobering turn that closes his reign.",
+      "briefing_takeaway_zh": "约西亚全心全意归向神，却未能逆转历史积攒的审判。这提醒我们，真正的复兴始于顺服神的话语，而我们对神的忠心本身就是最宝贵的见证。",
+      "briefing_takeaway_en": "Josiah gave his whole heart to the Lord, even when long-standing judgment could not be reversed. His story reminds us that faithful obedience matters deeply, regardless of the outcome we see.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "娈童的屋子",
+          "modern_phrase": "男庙妓的房屋",
+          "bsb_phrase": "quarters of the male shrine prostitutes",
+          "original_term": "קָדֵשׁ (qadesh) — male cult prostitute",
+          "explanation_zh": "1919年和合本沿用古汉语“娈童”一词，容易让现代读者误解其宗教背景或感到含糊。现代译本“男庙妓”和 BSB 的表述更清楚地还原了希伯来文所指的迦南庙宇祭祀卖淫制度，说明这些行为竟渗透到了耶和华的圣殿之内。",
+          "explanation_en": "The 1919 CUV uses the archaic literary term '娈童', which can obscure the cultic setting for modern readers. The modern Chinese rendering and BSB clarify that the Hebrew term refers specifically to male shrine prostitutes operating within a pagan fertility ritual inside the LORD's temple."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "使儿女经火献给摩洛",
+          "modern_phrase": "焚烧自己的儿女献给摩洛",
+          "bsb_phrase": "sacrifice his son or daughter in the fire to Molech",
+          "original_term": "הַעֲבִיר בָּאֵשׁ (ha'avir ba'esh) — pass through the fire",
+          "explanation_zh": "和合本直译希伯来语委婉说法为“使儿女经火”，现代读者初看时可能误以为只是一种象征性的洁净仪式。现代译本“焚烧自己的儿女”和 BSB 直接点明了这其实是指向摩洛献上活人儿女的残忍祭礼。",
+          "explanation_en": "The 1919 CUV renders the Hebrew euphemism literally as 'pass children through the fire', which can sound like a symbolic rite rather than lethal worship. Both the modern Chinese text and BSB make the harrowing meaning unmistakably clear: literal child sacrifice to Molech."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "巴比伦围城与被掳",
+      "title_en": "Babylon Besieges Jerusalem and Exiles Jehoiachin",
+      "summary_zh": "约雅敬向巴比伦臣服三年后背叛，耶和华差遣周边敌军侵扰犹大，显明这灾祸源自玛拿西流无辜人血等罪行所引发的审判。约雅敬去世后，儿子约雅斤继位仅三个月，就在尼布甲尼撒围攻耶路撒冷时出城投降，王室、勇士和工匠被掳往巴比伦，圣殿与王宫的宝物也被劫掠。最后，巴比伦王立约雅斤的叔叔玛探雅为王并改名西底迦，但他仍行恶事，将犹大推向被神赶走的结局。",
+      "summary_en": "After three years as a vassal to Babylon, King Jehoiakim rebels, and the LORD sends regional raiders against Judah in judgment for Manasseh's sins and the shedding of innocent blood. When Jehoiakim dies, his son Jehoiachin reigns only three months before surrendering during Nebuchadnezzar's siege of Jerusalem, leading to the plunder of the temple and the exile of the royal court, warriors, and artisans. Babylon then installs Jehoiachin's uncle Mattaniah as king under the name Zedekiah, yet he too does evil, bringing Judah closer to being banished from the LORD's presence.",
+      "context_zh": "本章由《列王纪》的史官叙述，紧接约西亚改革失败后的犹大末期历史，聚焦约雅敬、约雅斤与西底迦三位末代君王的统治。此时巴比伦已取代埃及成为地区霸主，犹大夹在大国之间却仍未悔改归向耶和华。",
+      "context_en": "Narrated by the historian of 2 Kings, this chapter covers the closing decades of Judah after Josiah's reforms, tracking the reigns of Jehoiakim, Jehoiachin, and Zedekiah. With Babylon having eclipsed Egypt as the dominant regional power, Judah's kings remain unrepentant and face the consequences foretold by the prophets.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节揭示了本章的神学核心：犹大的倾覆并非单纯是巴比伦的军事胜利，而是耶和华对长期积攒之罪行——尤其是玛拿西滥杀无辜——所施行的公义审判。",
+      "key_verse_note_en": "These verses unveil the theological heart of the chapter: Judah's downfall is not merely a Babylonian military victory, but the LORD's righteous judgment for accumulated sins, especially Manasseh's shedding of innocent blood.",
+      "briefing_intro_zh": "欢迎来到列王纪下第二十四章。前几代人积攒的罪恶，终于在这一章迎来剧烈的震荡。随着巴比伦大军压境，耶路撒冷被迫开城，我们一起来听，史官如何从神的视角解读这场看似只是政治失败的危机。",
+      "briefing_intro_en": "Welcome to Second Kings, chapter twenty-four. Generations of unrepented sin finally catch up with Judah as Babylon closes in on Jerusalem. As you listen, notice how the historian looks beneath the political collapse to show the hand of a righteous God fulfilling his word.",
+      "briefing_takeaway_zh": "当历史显得动荡失控时，这一章提醒我们，神依然信实地照着祂所说的话行事。今天的平安，不在于倚靠地上的强权，而在于诚心归向祂。",
+      "briefing_takeaway_en": "When history feels chaotic and out of control, this chapter reminds us that God remains faithful to his word. Lasting security is never found in earthly superpowers, but in turning sincerely back to him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "服事他",
+          "modern_phrase": "臣服于他",
+          "bsb_phrase": "became his vassal",
+          "original_term": "עֶבֶד (ebed) — political vassal, subject",
+          "explanation_zh": "1919年和合本按字面译作“服事他”，现代读者容易误解为日常侍奉或宗教意义上的事奉。现代译本“臣服于他”与BSB的“became his vassal”准确还原了希伯来文在国际条约语境中的含义，指附庸国向宗主国纳贡效忠的政治关系。",
+          "explanation_en": "While the 1919 CUV literally says 'served him,' which modern readers can mistake for personal or religious service, the modern Chinese rendering 'submitted as a vassal' and the BSB's 'became his vassal' accurately capture the Hebrew treaty term for a subordinate nation paying tribute to an overlord."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "首领、太监",
+          "modern_phrase": "文官武将",
+          "bsb_phrase": "his commanders, and his officials",
+          "original_term": "שָׂרִים וְסָרִיסִים (sarim ve-sarisim) — commanders and royal officials",
+          "explanation_zh": "和合本将希伯来文宫廷职务词直译为“太监”，容易让现代中文读者直接联想到阉割的宦官。现代译本改译为“文官武将”，配合BSB的“his commanders, and his officials”，更清晰地传达出当时随约雅斤一同投降的军事统帅与王室高官群体。",
+          "explanation_en": "The 1919 CUV renders the second Hebrew court title as 'eunuch,' which today evokes a strictly physical sense. By translating the pair as 'civil and military officials' alongside the BSB's 'his commanders, and his officials,' the modern versions more clearly reflect the senior leaders and palace officers who surrendered with Jehoiachin."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "耶路撒冷陷落与一线微光",
+      "title_en": "Jerusalem Falls, A Glimmer of Hope",
+      "summary_zh": "巴比伦王尼布甲尼撒围困耶路撒冷，城中饥荒严重，最终城破被毁，西底迦王双目被剜后被押往巴比伦，圣殿与城墙化为废墟，大批犹大人被掳，仅留最贫穷者耕作。巴比伦所立的省长基大利不久遭暗杀，惊恐的余民随之逃往埃及。全书结尾却意外转暖：约雅斤被掳三十七年后，巴比伦新王以未·米罗达施恩释放了他，让他终身与王同席。",
+      "summary_en": "Nebuchadnezzar besieges Jerusalem until severe famine leads to the city's fall; King Zedekiah is blinded and exiled, the temple and walls are destroyed, and most of Judah is carried away while only the poorest remain to work the land. After the Babylonian-appointed governor Gedaliah is assassinated, the terrified survivors flee to Egypt. Yet the book closes with an unexpected note of mercy: in the thirty-seventh year of Jehoiachin's exile, Babylon's new king Evil-merodach releases him from prison and grants him a lifelong place at the royal table.",
+      "context_zh": "这是《列王纪下》的最后一章，由全书叙述者以纪年笔法记录南国犹大的覆亡与被掳。",
+      "context_en": "This final chapter of 2 Kings is told by the biblical narrator, chronicling the tragic end of the southern kingdom of Judah and the beginning of the Babylonian exile.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "在全书最沉重的亡国结尾处，巴比伦新王施恩释放约雅斤的举动，为大卫王室与被掳百姓保留了一线未曾熄灭的盼望。",
+      "key_verse_note_en": "At the close of a devastating national collapse, Evil-merodach's gracious release of Jehoiachin preserves a quiet spark of hope for David's royal line and the exiled people.",
+      "briefing_intro_zh": "欢迎来到《列王纪下》的最后一章。耶路撒冷在围困和饥荒中迎来沉重时刻，圣殿被毁，百姓被掳。不过，请留意经文最后的转折——在最深的低谷里，依然留下一线出人意料的怜悯。我们一起来聆听。",
+      "briefing_intro_en": "Welcome to the final chapter of Second Kings. After a long siege and famine, Jerusalem falls, the temple is burned, and Judah goes into exile. Yet listen closely to the very end, where an unexpected act of kindness leaves a quiet spark of hope. Let's read together.",
+      "briefing_takeaway_zh": "这一章固然沉重，但约雅斤在三十七年后获释、与王同席的结尾提醒我们：历史看似落幕，恩典与盼望却没有彻底终结。",
+      "briefing_takeaway_en": "Though this chapter records heartbreaking loss, Jehoiachin's release after thirty-seven years reminds us that the story is not completely over. Even in exile, a quiet measure of grace and hope remains.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "常见王面的五个人",
+          "modern_phrase": "王的五个亲信",
+          "bsb_phrase": "five royal advisors",
+          "original_term": "רֹאֵי פְנֵי־הַמֶּלֶךְ (ro'ei penei-hamelekh) — those who see the king's face",
+          "explanation_zh": "和合本按希伯来原文直译为「常见王面的五个人」，虽然忠实，但现代读者容易觉得生硬。当代译本译为「王的五个亲信」，搭配BSB的「five royal advisors」，更清楚地传达出这是能自由面见君王、参与核心决策的贴身顾问。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as 'five men who often see the king's face,' which can sound stiff to modern ears. Both the modern Chinese ('five close confidants of the king') and BSB ('five royal advisors') clearly convey their actual role as inner-circle counselors with direct access to the monarch."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "使犹大王约雅斤抬头，提他出监",
+          "modern_phrase": "施恩释放了约雅斤",
+          "bsb_phrase": "he released King Jehoiachin of Judah from prison",
+          "original_term": "נָשָׂא אֶת־רֹאשׁ (nasa' et-rosh) — to lift up the head (show favor, pardon, restore)",
+          "explanation_zh": "和合本保留了希伯来文成语「使……抬头」以及较古旧的「提他出监」。当代译本意译为「施恩释放了约雅斤」，与BSB的清晰表述相呼应，让读者一眼明白这是巴比伦新王对约雅斤正式的赦免与抬举，而不只是字面上的动作。",
+          "explanation_en": "The 1919 CUV preserves the literal Hebrew idiom 'lift up [Jehoiachin's] head' alongside archaic wording for freeing him from jail. The modern Chinese ('graciously released Jehoiachin') and BSB ('released King Jehoiachin of Judah from prison') make the meaning unmistakable: the new Babylonian king granted him formal pardon and restored dignity."
+        }
+      ]
+    }
+  }
+}

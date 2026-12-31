@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "book_id": "NAM",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝依然掌管人类历史：那鸿书宣告骄傲残暴的尼尼微必将倾覆，既是给欺压者的严厉警告，也是给投靠祂之受苦百姓的深切安慰。",
+    "big_idea_en": "God still reigns over human history: Nahum announces the sure fall of proud, violent Nineveh as a sober warning to oppressors and a deep comfort to the oppressed who take refuge in him.",
+    "author_date_zh": "伊勒歌斯人那鸿。成书于主前663年（底比斯／挪亚们陷落）至主前612年（尼尼微覆灭）之间，多认为在亚述王亚述巴尼拔统治后期或之后不久。",
+    "author_date_en": "The prophet Nahum of Elkosh. Written between the fall of Thebes (663 BC) and the fall of Nineveh (612 BC), most likely during or shortly after the later years of the Assyrian king Ashurbanipal.",
+    "setting_zh": "那鸿的时代，犹大国正笼罩在超级强权亚述帝国的阴影之下。亚述王亚述巴尼拔（主前668–626年）将帝国武力推向巅峰，不仅早已灭亡北国以色列（主前722年），连古老的埃及都城底比斯（挪亚们）也遭其践踏，犹大王玛拿西更曾被掳往巴比伦。尽管玛拿西悔改后竭力拨乱反正，罪恶的阴影仍笼罩全地，而那鸿却在帝国看似不可一世时预言：亚述衰亡的种子已经埋下，尼尼微必在主前612年彻底倾覆。",
+    "setting_en": "In Nahum's day, Judah lived under the looming threat of the Assyrian Empire, the ancient Near East's supreme military power. Under King Ashurbanipal (668–626 BC), Assyria had already crushed the northern kingdom of Israel (722 BC), humbled Egypt's ancient capital of Thebes (No-Amon), and briefly carried Judah's King Manasseh off to Babylon. Though Manasseh later repented and pursued reform, a cloud of dread lingered over Judah—making Nahum's promise of Nineveh's fall (fulfilled in 612 BC) a remarkably timely word of hope.",
+    "literary_guide_zh": "本书属于小先知书中的诗歌体预言。开篇以雄浑的诗篇描绘上帝的威严审判与恩慈护卫（1:2–11），其中隐含希伯来文首字母诗的结构痕迹；继而转向对犹大的和平应许，并穿插多段画面感极强的攻城描写与辛辣的讽刺哀歌（第2–3章）。阅读时不妨留意说话对象的快速切换（上帝、先知、犹大与尼尼微），体会战车疾驰的紧凑节奏与嘲讽比喻——例如称骄傲的尼尼微为被掏空的狮子洞，并将其命运与昔日陷落的底比斯相提并论。也可以将本书与约拿书对照阅读：一百多年前曾悔改的尼尼微如今重回暴虐，终于迎来公义的清算。",
+    "literary_guide_en": "Nahum is tightly crafted prophetic poetry within the Minor Prophets. It opens with a majestic poem—bearing traces of a Hebrew acrostic—portraying God's sovereign judgment and protective goodness (1:2–11), turns to promise peace for Judah (1:12–15), and then unleashes rapid-fire siege scenes interwoven with biting satirical taunts (chapters 2–3). Read it attentively to catch sudden shifts in speaker between God, the prophet, Judah, and doomed Nineveh, as well as vivid metaphors comparing Assyria to a plundered lion's den and fallen Thebes. Reading Nahum alongside Jonah adds rich depth: more than a century after Nineveh repented, it returned to brutality and met God's final reckoning.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅、历久弥新，是华人教会极其珍爱的经典译本。然而，那鸿书充满紧凑的希伯来诗歌、古老的军事意象、突然切换的对话主体以及辛辣的反讽语气，初读者有时不易分辨是谁在说话，或容易忽略讽刺背后的力度。将当代译本（cmncbs）与 Berean Standard Bible（BSB）对照和合本阅读，能更清晰地呈现诗歌段落与修辞层次，让战火画面、公义宣告与对受苦者的温柔安慰显得格外鲜明易懂。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds an enduring, honored place in Chinese Christian life for its dignified cadence. Because Nahum compresses vivid military imagery, abrupt shifts of speaker, and sharp sarcasm into dense Hebrew poetry, reading the Contemporary Chinese Bible (cmncbs) alongside the Berean Standard Bible (BSB) adds welcome clarity—highlighting poetic structure, untangling who is addressing whom, and letting the book's biting irony and tender comfort come through with fresh immediacy.",
+    "outline": [
+      {
+        "range": "1:1–11",
+        "title_zh": "威严公义的上帝显现",
+        "title_en": "The Majestic Justice and Goodness of God"
+      },
+      {
+        "range": "1:12–15",
+        "title_zh": "犹大得安慰，亚述受审判",
+        "title_en": "Comfort for Judah and Judgment on Assyria"
+      },
+      {
+        "range": "2:1–13",
+        "title_zh": "尼尼微被围攻与嘲讽之歌",
+        "title_en": "The Siege of Nineveh and the Lion's Den Taunt"
+      },
+      {
+        "range": "3:1–13",
+        "title_zh": "流血之城的倾覆与底比斯之鉴",
+        "title_en": "The Fall of the Bloody City and Thebes' Warning"
+      },
+      {
+        "range": "3:14–19",
+        "title_zh": "无可挽回的结局与讽刺哀歌",
+        "title_en": "A Satirical Lament Over Nineveh's Final Ruin"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "上帝主权掌管列国历史",
+        "en": "God's Sovereign Rule Over Human History"
+      },
+      {
+        "zh": "公义的审判与投靠者的避难所",
+        "en": "Righteous Judgment and Refuge for the Faithful"
+      },
+      {
+        "zh": "骄傲帝国的虚幻与崩塌",
+        "en": "The Illusion and Collapse of Proud Empires"
+      },
+      {
+        "zh": "给欺压者的警告与受苦者的安慰",
+        "en": "Warning to Oppressors, Comfort to the Oppressed"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "公义审判与避难所",
+      "title_en": "Righteous Judgment and a Stronghold",
+      "summary_zh": "本章先以庄严的赞美诗宣告耶和华的威严与主权：祂不轻易发怒，却断不放过有罪之人，连大海、群山和磐石都在祂面前震动。在凛冽的审判中，经文转而显明上帝的良善——祂是患难中的避难所，却要用洪水彻底摧毁尼尼微。结尾宣告上帝必打碎套在犹大颈上的轭，传平安与喜讯的人必踏山而来，百姓得以欢庆节期、重获自由。",
+      "summary_en": "This chapter opens with a majestic hymn declaring the LORD's sovereignty: he is slow to anger yet never leaves the guilty unpunished, and seas, mountains, and rocks tremble before him. Amid this solemn judgment, God reveals his goodness as a refuge for those who trust him, while promising to sweep Nineveh away like an overwhelming flood. The chapter closes with good news of peace on the mountains as God breaks Nineveh's yoke from Judah's neck, freeing his people to celebrate their feasts.",
+      "context_zh": "这是那鸿书的开篇，记载了伊勒歌斯人那鸿关于亚述帝国首都尼尼微的异象（尼尼微在主前705年后不久成为亚述首都，并于主前612年倾覆）。先知的名字意为「安慰」；本章前半由先知以诗歌宣告上帝的公义，第12至14节则转为耶和华亲自向尼尼微与犹大发话。",
+      "context_en": "This opens the book of Nahum, recording the vision of Nahum the Elkoshite concerning Nineveh, capital of the Assyrian Empire from shortly after 705 BC until its fall in 612 BC. Nahum's name means comfort; the prophet sings of God's sovereign justice in verses 2 to 11, before the LORD speaks directly to Nineveh and Judah in verses 12 to 14.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "在全章翻涌的烈怒与风暴意象中央，第七节如同宁静的港湾，点明上帝的公义从不伤害信靠祂的人，反倒成为患难时稳妥的避难所。",
+      "key_verse_note_en": "Right in the middle of the chapter's storm and wrath imagery, verse 7 shines as a quiet harbor, showing that God's justice protects those who trust him as a secure stronghold in distress.",
+      "briefing_intro_zh": "欢迎来到那鸿书第一章。那鸿的名字意思是安慰。面对亚述首都尼尼微，他宣告上帝满有威严与公义，必审判一切作恶者。聆听时请留意第七节，在震动山海的审判中，上帝仍是信靠之人的避难所。",
+      "briefing_intro_en": "Welcome to Nahum chapter one. The name Nahum means comfort, and this prophet brings a sobering message against Nineveh, capital of the powerful Assyrian Empire. As you listen to this dramatic poem of storm and justice, watch for verse seven, where God shines as a gentle stronghold for those who trust him.",
+      "briefing_takeaway_zh": "上帝从不纵容邪恶，祂的公义必然实现。但同样真实的是，在人生的风暴与患难里，祂亲自看顾每一个信靠祂的人，赐下平安与释放。",
+      "briefing_takeaway_en": "God never overlooks injustice, and no empire can stand against his righteous rule. Yet in the very same breath, he promises lasting peace and personal care to everyone who takes refuge in him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "忌邪施报的神",
+          "modern_phrase": "痛恨不贞、施行报应的上帝",
+          "bsb_phrase": "a jealous and avenging God",
+          "original_term": "אֵל קַנּוֹא וְנֹקֵם (El qanno venaqem) — covenantally zealous and avenging God",
+          "explanation_zh": "1919年和合本译作「忌邪」，在现代读来容易只停留在泛指憎恶邪恶。现代中文译本的「痛恨不贞」配合英文的 jealous，更准确地显出希伯来文关于立约关系的强烈热诚：上帝专一守护子民并渴望他们忠信，祂的报应出于圣洁与公义，绝非人的私愤。",
+          "explanation_en": "The 1919 CUV phrase suggests a general hatred of evil, which can hide the covenant depth of the Hebrew term qanno. Pairing the modern Chinese rendering with BSB's jealous captures God's fierce, faithful devotion to his people and shows that his vengeance flows from holiness and justice rather than petty retaliation."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "并且认得那些投靠他的人",
+          "modern_phrase": "祂看顾那些信靠祂的人",
+          "bsb_phrase": "He cares for those who trust in Him",
+          "original_term": "יָדַע (yada) — to know intimately, care for, and watch over",
+          "explanation_zh": "和合本忠实于字面译作「认得」，但现代读者容易把它理解成单纯辨认出某人的面孔。现代中文译本的「看顾」与英文的 cares for 相呼应，更清晰地传达出希伯来文 yada 在圣约语境中深切的关系关怀与贴身保护。",
+          "explanation_en": "While the 1919 CUV renders the Hebrew verb literally as recognizing or knowing, modern readers can mistake that for mere acquaintance. Translating it as caring and watching over brings out the rich relational sense of yada—God's attentive, protective faithfulness toward all who take refuge in him."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "尼尼微的陷落",
+      "title_en": "The Fall of Nineveh",
+      "summary_zh": "先知以极具画面感的笔触描绘尼尼微城遭围攻陷落的场景：红色盾牌的勇士、疾如闪电的战车、跌跌撞撞的将领、被冲开的河闸，以及像决堤池水般四散逃亡的居民。在预告亚述毁灭的同时，神也应许必恢复雅各与以色列的荣耀。最后，先知以狮子洞穴的讽喻宣告这个掠夺列国的帝国彻底终结，万军之耶和华亲自与它为敌。",
+      "summary_en": "Nahum paints a vivid battle scene of Nineveh's siege and collapse: crimson-clad warriors, flashing chariots tearing through the streets, stumbling nobles, breached river gates, and panicked inhabitants fleeing like water draining from a pool. Amid the coming judgment, God promises to restore the splendor of Jacob and Israel. The chapter closes with a taunt comparing Assyria to a vanished lions' den, crowned by the LORD of Hosts declaring himself directly against the empire.",
+      "context_zh": "《那鸿书》紧接第一章对尼尼微覆灭的宣告，在这里先知那鸿继续传达神的信息，直面这座亚述帝国的首都。第2章从宏观的神谕转入紧迫的攻城现场，并在结尾由万军之耶和华亲自发言作结。",
+      "context_en": "Following Chapter 1's announcement of Assyria's doom, the prophet Nahum zooms directly into the siege of Nineveh, the empire's capital. The chapter alternates between rapid-fire battle reporting, a promise to Jacob and Israel, and a closing declaration spoken by the LORD of Hosts himself.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "全章震撼人心的转折点与核心宣告：使尼尼微倾覆的真正力量不只是攻城的军兵，而是亲自站出来与它为敌的万军之耶和华，他要永远止息这个帝国的暴力与掠夺。",
+      "key_verse_note_en": "This climactic verse reveals the ultimate force behind Nineveh's collapse: not merely invading armies, but the LORD of Hosts himself standing against the empire to end its violence and silence its threats forever.",
+      "briefing_intro_zh": "欢迎收听那鸿书第二章。在这一章里，先知像战地记者一样，把我们带到尼尼微城陷落的现场。你会听到战车狂奔、河闸被冲开，也能看到神在动荡中恢复他子民荣耀的应许。让我们静下心来，一起聆听。",
+      "briefing_intro_en": "Welcome to Nahum chapter two. Here, the prophet sweeps us straight into the chaos of Nineveh's final siege, with flashing chariots, breached river gates, and fleeing crowds. Yet right beside the collapse stands God's promise to restore his people. Listen closely as the scene unfolds.",
+      "briefing_takeaway_zh": "曾经无人敢惊扰的猛狮，如今再也听不到使者的声音。没有任何强权能永远凌驾于公义之上，神终必止息暴力，守护他的子民。",
+      "briefing_takeaway_en": "The lion's lair that once terrorized nations is now empty, and its messengers are silent. No empire stands beyond God's reach; the LORD himself will end oppression and restore what violence sought to destroy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "使腰强壮，大大勉力",
+          "modern_phrase": "集中全力，准备上阵",
+          "bsb_phrase": "Brace yourselves! Summon all your strength!",
+          "original_term": "חַזֵּק מָתְנַיִם אַמֵּץ כֹּחַ מְאֹד (chazzeq motnayim, ammets koach me'od) — strengthen the loins, summon great strength",
+          "explanation_zh": "1919年和合本直译古希伯来语中束紧腰间以备战斗的习语为「使腰强壮，大大勉力」，对现代读者而言略显生硬。现代译本与BSB将其转化为清晰的军事动员令，更贴切地传达了全城紧绷备战的讽刺氛围。",
+          "explanation_en": "The 1919 CUV rendered this Hebrew battle idiom literally as 'strengthen the waist and greatly exert,' which sounds stiff and opaque to modern readers. Both the modern Chinese version and the BSB capture the crisp military command behind the idiom, sharpening the irony of Nineveh's frantic, doomed defense."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "空虚荒凉",
+          "modern_phrase": "被洗劫一空！沦为废墟！一片荒凉！",
+          "bsb_phrase": "She is emptied! Yes, she is desolate and laid waste!",
+          "original_term": "בּוּקָה וּמְבוּקָה וּמְבֻלָּקָה (buqah umbuqah umbullaqah) — emptiness, devastation, and total ruin",
+          "explanation_zh": "原文连用三个押韵词形成排比，如鼓点般层层递进，描绘帝国被彻底洗劫与毁灭的惨状。和合本将其简译为「空虚荒凉」，虽凝练却弱化了三重节奏与掠夺感；现代译本与BSB完整重现了这股震撼人心的荒凉力量。",
+          "explanation_en": "The Hebrew uses a striking three-word rhyming triplet to hammer home Nineveh's total plunder and ruin. While the 1919 CUV compressed this into a quiet four-character phrase ('empty and desolate'), the modern Chinese and BSB restore all three escalating beats of devastation."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "血腥之城的倾覆",
+      "title_en": "The Certain Fall of Nineveh",
+      "summary_zh": "先知那鸿宣告充满血腥、诡诈与掠夺的尼尼微有祸了，并用急促的画面描绘战车奔腾与尸骨遍地的毁灭景象。耶和华再次宣布与尼尼微为敌，并以曾经稳固无比却沦为俘虏的底比斯为鉴，指出她的堡垒必像初熟的无花果一摇即落，将领与商贾则如日出飞散的蝗虫。全书在亚述王无人挽救的创伤与列国欢呼中收尾，因为所有民族都曾饱受她无休止的暴虐。",
+      "summary_en": "Nahum pronounces woe on Nineveh as a city of bloodshed, deceit, and relentless plunder, painting a rapid picture of rushing chariots and fallen soldiers. The LORD again declares Himself against the city and points to the fall of mighty Thebes as proof that no defense can hold: Nineveh's fortresses will drop like ripe figs and her leaders will scatter like locusts at sunrise. The book closes with Assyria's incurable wound as the nations applaud the end of her constant cruelty.",
+      "context_zh": "这是那鸿书的最后一章。继上一章（2:13）宣告“我与你为敌”之后，先知那鸿再次传达万军之耶和华对亚述首都尼尼微及其君王的终极判决。",
+      "context_en": "This is the final chapter of the book of Nahum. Following the earlier declaration 'I am against you' (2:13), the prophet Nahum delivers the concluding oracle of the LORD of Hosts against Nineveh and the king of Assyria.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "全书以此节收尾，指出尼尼微的毁灭无法挽回，而列国的拍掌欢呼正是对她长期暴虐的公义回应。",
+      "key_verse_note_en": "Closing the entire prophecy, this verse marks Nineveh's ruin as irreversible and frames the nations' applause as fitting relief from her relentless cruelty.",
+      "briefing_intro_zh": "欢迎来到那鸿书第三章，也是全书的终章。先知那鸿直面尼尼微的暴虐，用急促的战鼓声与底比斯的前车之鉴，宣告这不可一世的帝国必然倾覆。让我们安静下来，一同聆听。",
+      "briefing_intro_en": "Welcome to Nahum chapter three, the final chapter of this prophecy. Nahum confronts Nineveh's cruelty head on, painting a rapid picture of battle and recalling the fallen fortress of Thebes. Listen closely for how God holds even the mightiest empires accountable to justice.",
+      "briefing_takeaway_zh": "那鸿书停在一个发人深省的反问上：谁没受过它无休止的暴虐呢？倚靠强权与诡诈的城终将瓦解。愿我们今天信靠这位行公义的上帝。",
+      "briefing_takeaway_en": "Nahum ends with a haunting question about Nineveh's constant cruelty. Empires built on deceit and violence cannot stand forever. May we take heart in the Lord, whose justice reaches every proud nation and never fails.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "挪亚们坐落在众河之间",
+          "modern_phrase": "底比斯位于尼罗河上",
+          "bsb_phrase": "Thebes, stationed by the Nile",
+          "original_term": "נֹא אָמוֹן (No-Amon) — Thebes, city of Amon, on the יְאֹרִים (ye'orim, Nile channels/waters) ",
+          "explanation_zh": "和合本忠实音译了希伯来城名“挪亚们”，但当代读者往往不易辨认其地理背景；现代译本直接译作历史名城“底比斯”并点明“尼罗河”，清晰揭示先知是在举埃及名城于公元前663年被亚述攻陷的往事作鉴戒。",
+          "explanation_en": "While the 1919 CUV faithfully transliterates the Hebrew name No-Amon and renders the plural rivers literally, modern readers rarely recognize this location. Rendering it as Thebes on the Nile immediately illuminates Nahum's warning about Egypt's renowned metropolis, which Assyria itself had conquered in 663 BC."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "人为她的尊贵人拈阄；她所有的大人都被链子锁着",
+          "modern_phrase": "她的官长被抽签瓜分，她所有的首领都被锁链锁着",
+          "bsb_phrase": "They cast lots for her dignitaries, and all her nobles were bound in chains.",
+          "original_term": "גּוֹרָל (goral) — lot; גְּדוֹלֶיהָ (gedoleha) — her great ones/nobles",
+          "explanation_zh": "和合本的“拈阄”属于较早期的书面语，而“大人”在现代汉语中容易被误解为“成年人”。现代译本改为“抽签瓜分”与“首领”，更准确地传达了战败后城中权贵沦为战利品被分配与囚禁的惨状。",
+          "explanation_en": "The 1919 CUV uses archaic phrasing for drawing lots, and its word for nobles reads like 'adults' in contemporary Chinese. The modern Chinese and BSB renderings clarify that the city's leaders and dignitaries were divided up as plunder by lot and led away in chains."
+        }
+      ]
+    }
+  }
+}

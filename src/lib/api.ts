@@ -1,10 +1,12 @@
 import type {
   BookListItem,
   ChapterResponse,
+  DramaticScriptResponse,
   InterlinearResponse,
   LexiconEntry,
   SearchResponse,
   TtsConfigResponse,
+  ZhScript,
 } from './types';
 
 async function getJson<T>(url: string, init?: RequestInit): Promise<T> {
@@ -25,6 +27,18 @@ export async function fetchChapter(bookId: string, chapter: number): Promise<Cha
   return getJson<ChapterResponse>(`/api/chapters/${encodeURIComponent(bookId)}/${chapter}`);
 }
 
+export async function fetchDramaticScript(
+  bookId: string,
+  chapter: number,
+  lang: 'zh' | 'zh-Hant' | 'en' = 'zh',
+  script: ZhScript = 'cmncbs',
+): Promise<DramaticScriptResponse> {
+  const params = new URLSearchParams({ lang, script });
+  return getJson<DramaticScriptResponse>(
+    `/api/chapters/${encodeURIComponent(bookId)}/${chapter}/dramatic-script?${params.toString()}`,
+  );
+}
+
 export async function searchBible(
   q: string,
   mode: 'fts' | 'hybrid' | 'semantic' = 'fts',
@@ -37,8 +51,8 @@ export async function fetchInterlinear(bookId: string, chapter: number): Promise
   return getJson<InterlinearResponse>(`/api/interlinear/${encodeURIComponent(bookId)}/${chapter}`);
 }
 
-export async function fetchTtsConfig(): Promise<TtsConfigResponse> {
-  return getJson<TtsConfigResponse>('/api/tts/config');
+export async function fetchTtsConfig(refresh = false): Promise<TtsConfigResponse> {
+  return getJson<TtsConfigResponse>(refresh ? '/api/tts/config?refresh=1' : '/api/tts/config');
 }
 
 export async function fetchLexicon(): Promise<{ version: number; description: string; entries: LexiconEntry[] }> {

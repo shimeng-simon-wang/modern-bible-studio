@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "book_id": "PHM",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "在基督的爱里，昔日主仆成为亲爱弟兄；福音悄然瓦解了旧世界的阶层高墙，重塑了彼此接纳、饶恕与和好的关系。",
+    "big_idea_en": "In Christ, a former master and runaway slave become beloved brothers, showing how the gospel quietly dismantles social barriers and transforms human relationships through reconciliation and love.",
+    "author_date_zh": "使徒保罗（与提摩太联名问安）；约公元60至62年，通常认为写于保罗首次被囚罗马期间（亦与歌罗西书同期送出）。",
+    "author_date_en": "The Apostle Paul (with Timothy in the greeting); written around AD 60–62, traditionally dated to Paul's first imprisonment in Rome and likely delivered alongside Colossians.",
+    "setting_zh": "腓利门是小亚细亚歌罗西城一位受人尊敬的基督徒领袖，家中设有聚会。他的奴隶阿尼西母逃亡在外（或许还带走了主人的财物），途中接触到被囚的保罗并信主悔改。按照罗马法律，逃奴被抓获后往往面临鞭打、烙印甚至处死的严刑；保罗因此亲笔写下这封推荐信，护送阿尼西母回去，求腓利门以基督徒弟兄之情接纳他。",
+    "setting_en": "Philemon was a respected Christian leader in Colossae, in the Roman province of Asia, who hosted a church in his home. His slave Onesimus had run away—possibly taking some of his master's property—and somehow encountered the imprisoned Paul, coming to faith in Christ through his ministry. Under Roman law, captured runaways faced severe punishments such as whipping, branding, or execution, so Paul sent this deeply personal letter with Onesimus to secure a gracious, brotherly welcome.",
+    "literary_guide_zh": "这是保罗书信中最短、也最具私人色彩的一封，兼具希腊罗马书信体裁与精妙的劝勉修辞。阅读时可留意几个细节：保罗刻意放弃使徒命令的口气，转而以爱恳求；他巧用“阿尼西母”（意为“有益处的”）的双关语（11节），并融入商业担保的措辞（“算在我的账上”，18–19节）；此外，书信虽主要对单数的腓利门说话，却在开头与结尾将家中教会一并纳入（1–3、22、25节），营造出既私密又具群体的见证张力。建议一口气通读全篇，体会保罗字里行间的分寸、幽默与属灵力量。",
+    "literary_guide_en": "As the shortest and most personal of Paul's letters, Philemon blends Greco-Roman epistolary form with masterful rhetoric of appeal. Watch for Paul's tactful restraint in choosing loving persuasion over apostolic command, his clever play on the name Onesimus (meaning \"useful,\" v. 11), and his financial metaphors of sponsorship (\"charge it to my account,\" vv. 18–19). Notice too how the greeting and closing include the whole house church (vv. 1–3, 22, 25), gently setting a private appeal within communal accountability. Read it in one sitting to catch its warmth, nuance, and quiet moral force.",
+    "why_modern_helps_zh": "1919年和合本译文庄重典雅，陪伴了无数华人信徒的灵修与牧养，至今仍极富分量。不过，这封短简充满了细腻的日常人情与委婉的修辞暗示；对照现代中文译本（cmncbs）与清晰忠实的英文圣经（BSB）阅读，能更敏锐地捕捉保罗温柔恳切的语气、“阿尼西母”的名字双关（从前无益、如今有益），以及“记在我的账上”“用自己的亲笔担保”等生活化表达，也更容易看出“你”与“你们”之间的转换，让这封信的生动张力跃然纸上。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) offers dignified, enduring prose that has deeply shaped Chinese Christian devotion and remains a valued reference. Yet Philemon hinges on subtle courtesy, wordplay, and conversational diplomacy. Reading it in the contemporary Chinese Bible (cmncbs) alongside the Berean Standard Bible (BSB) brings into sharper focus Paul's gentle tone of appeal, the pun on Onesimus's name (formerly useless, now useful), the vivid commercial guarantee language (\"charge it to my account\"), and the deliberate shifts between singular and plural \"you\"—letting the letter's living warmth and rhetorical craft shine through.",
+    "outline": [
+      {
+        "range": "1:1–3",
+        "title_zh": "开篇问安与祝福",
+        "title_en": "Opening Greeting and Blessing"
+      },
+      {
+        "range": "1:4–7",
+        "title_zh": "为腓利门的信心与爱心感恩",
+        "title_en": "Thanksgiving for Philemon's Faith and Love"
+      },
+      {
+        "range": "1:8–22",
+        "title_zh": "以爱心为阿尼西母代求",
+        "title_en": "Paul's Appeal on Behalf of Onesimus"
+      },
+      {
+        "range": "1:23–25",
+        "title_zh": "末后问安与祝祷",
+        "title_en": "Final Greetings and Benediction"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "基督里的和好与饶恕",
+        "en": "Reconciliation and Forgiveness in Christ"
+      },
+      {
+        "zh": "超越社会阶层的新弟兄关系",
+        "en": "Transformed Relationships Beyond Social Status"
+      },
+      {
+        "zh": "以爱心劝勉取代权柄强求",
+        "en": "Loving Appeal Over Apostolic Demand"
+      },
+      {
+        "zh": "福音带出的主动担当与接纳",
+        "en": "Costly Generosity and Gospel Hospitality"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "在爱中接纳阿尼西谋",
+      "title_en": "Welcome Onesimus as a Brother",
+      "summary_zh": "保罗在狱中写信给腓利门，先为他对主耶稣的信心和对众圣徒的爱心感谢上帝，随后凭着爱心为阿尼西谋代求。阿尼西谋在保罗坐牢期间归主，如今保罗送他回到腓利门身边，请求腓利门不再视他为奴隶，而是像接纳保罗一样接纳这位亲爱的弟兄。保罗甚至愿意替他偿还一切亏欠，表达对腓利门乐意行善的深信，并在结尾盼望借着众人的祷告前去探访。",
+      "summary_en": "Writing from prison, Paul first thanks God for Philemon's faith in Jesus and love for all the saints before making an appeal grounded in love. He sends back Onesimus, who came to faith while Paul was in chains, urging Philemon to welcome him no longer as a slave but as a beloved brother, just as he would welcome Paul himself. Paul even offers to repay anything Onesimus owes, expresses confidence that Philemon will do more than asked, and closes with hopes to visit and greetings from his companions.",
+      "context_zh": "这是《腓利门书》唯一的一章，由被囚禁的保罗与提摩太共同署名，写给同工腓利门、亚腓亚、亚基布以及在腓利门家中聚会的教会。这封简短的书信既是保罗为阿尼西谋所作的私人代求，也是面向整个家庭教会的见证。",
+      "context_en": "This is the single chapter of Philemon, written by the imprisoned Paul with Timothy to his co-worker Philemon, Apphia, Archippus, and the church meeting in Philemon's home. Though brief, it serves both as a personal appeal for Onesimus and as a testimony shared with the whole household church.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文道出了整封书信的核心：在基督里，阿尼西谋不再只是奴隶，而是无论从人的角度还是在主内关系里，都远超奴隶的亲爱弟兄。",
+      "key_verse_note_en": "This verse captures the heart of the letter: in Christ, Onesimus is no longer merely a slave, but a beloved brother both in person and in the Lord.",
+      "briefing_intro_zh": "今天我们来听《腓利门书》全书唯一的一章。保罗在狱中写了一封真挚的短笺，请求朋友腓利门重新接纳离开他的阿尼西谋。听的时候，请留意保罗怎样不靠命令，而是用爱和福音里的弟兄关系来打动人心。",
+      "briefing_intro_en": "Welcome to the single chapter of Philemon. Writing from prison, Paul sends a deeply personal letter asking his friend Philemon to welcome back Onesimus. As you listen, notice how Paul chooses love over authority and invites Philemon to see a new family bond in Christ.",
+      "briefing_takeaway_zh": "保罗没有强迫腓利门，而是把一切亏欠记在自己账上，邀请他甘心接纳弟兄。愿这份在基督里的接纳与爱，也柔化我们今天面对的紧张关系。",
+      "briefing_takeaway_en": "Rather than forcing obedience, Paul puts Onesimus's debts on his own account and appeals for willing grace. May that same Christlike love guide how we restore strained relationships today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "使人知道你们各样善事都是为基督做的",
+          "modern_phrase": "明白我们在基督里所拥有的一切福分",
+          "bsb_phrase": "fully acknowledge every good thing that is ours in Christ",
+          "original_term": "ἐπίγνωσις (epignōsis) — full knowledge, deep acknowledgment",
+          "explanation_zh": "1919年和合本读起来像是借着行善让外界看见信仰；现代译本与BSB更清晰地传达了原文中深入领悟的意思，说明保罗是祷告让腓利门深刻体会我们在基督里拥有的一切福分。",
+          "explanation_en": "The 1919 CUV can sound as though good deeds are meant primarily to display faith to others. Both cmncbs and BSB illuminate the Greek focus on deep personal recognition, praying that Philemon fully grasps every blessing we share in Christ."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "他是我心上的人",
+          "modern_phrase": "我深爱的阿尼西谋",
+          "bsb_phrase": "him who is my very heart",
+          "original_term": "σπλάγχνα (splanchna) — innermost affections, very heart",
+          "explanation_zh": "和合本写于1919年，当时的「心上的人」用来表达深挚的关爱，但在今天很容易被误读成恋爱对象。现代译本改作「我深爱的阿尼西谋」，配合BSB保留的原文意象，更准确地传达保罗像父亲一样的真挚情谊。",
+          "explanation_en": "In 1919 Chinese, the CUV idiom conveyed deep devotion, yet to modern ears it easily sounds romantic. cmncbs removes that ambiguity while BSB preserves the vivid Greek image of Paul's very heart, highlighting his profound pastoral bond with Onesimus."
+        }
+      ]
+    }
+  }
+}

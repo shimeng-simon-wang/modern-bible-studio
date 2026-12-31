@@ -1,0 +1,253 @@
+{
+  "version": 2,
+  "book_id": "1PE",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "彼得前书劝勉在寄居与患难中的信徒，以基督里的永活盼望为根基，效法受苦的救主，在充满敌意的世界里活出圣洁而满有恩典的见证。",
+    "big_idea_en": "First Peter encourages believers facing exile and suffering to stand firm in the living hope of Christ, following the suffering Savior’s example with holy, grace-filled witness in a hostile world.",
+    "author_date_zh": "使徒彼得（借西拉代笔，5:12）；传统认为写于罗马（以“巴比伦”暗指，5:13），约公元62至64年尼禄迫害前夕或初期。",
+    "author_date_en": "The apostle Peter (assisted by Silvanus, 5:12); traditionally written from Rome (referred to as “Babylon,” 5:13), around AD 62–64 near the onset of Nero’s persecution.",
+    "setting_zh": "这封信写给分散在罗马帝国小亚细亚北部多地的信徒，他们在当地文化中被视为格格不入的“寄居者”。因拒绝融入异教习俗与向凯撒宣誓绝对效忠，基督徒常遭受误解、诽谤与社会排挤，甚至面临不公的控告。在这样的压力下，他们既容易产生以恶报恶的冲动，也面临为减轻痛苦而妥协信仰的试探。",
+    "setting_en": "Addressed to scattered believers across several provinces of northern Asia Minor, this letter speaks to Christians regarded as strange outsiders in Roman society. Because they rejected pagan idolatry and refused to swear ultimate allegiance to the emperor, they faced slander, misunderstanding, social exclusion, and even trumped-up legal charges. Under such pressure, they were tempted either to retaliate in kind or to compromise their godly lifestyle to escape grief.",
+    "literary_guide_zh": "作为一封面向多间教会的普通书信，彼得前书将丰富的旧约典故、身份提醒与伦理劝勉巧妙交织。全书脉络分明：先以宏大的救恩颂歌和新约子民的身份奠定根基（1–2章），再展开在社会、家庭和逼迫中的见证（2–4章），最后以牧养劝勉与坚固应许收束（4–5章）。阅读时不妨留意“盼望”“圣洁”“顺服”与“受苦”的反复呼应，并观察彼得如何不断将读者的目光引向基督先受苦、后得荣耀的道路。",
+    "literary_guide_en": "Written as a circular general epistle to multiple churches, 1 Peter weaves together rich Old Testament imagery, identity-shaping theology, and practical civic and household ethics. Its structure moves naturally from the believer’s new birth and covenant identity (chs. 1–2) to honorable witness in society, home, and suffering (chs. 2–4), closing with pastoral counsel and enduring hope (chs. 4–5). As you read, notice how Peter repeatedly anchors present endurance in Christ’s pattern of suffering leading to glory, framing even unjust treatment as an opportunity for true witness.",
+    "why_modern_helps_zh": "1919年和合本文字庄重典雅，百年来滋养了无数华人信徒的灵命，尤其在苦难中带给人深沉的安慰。不过，彼得前书的希腊原文修辞精炼、长句绵延，且富含旧约意象与呼应结构；将中文当代译本（cmncbs）与清晰忠实的英文标准译本（BSB）并读，并与和合本相互参照，能帮助我们更直观地看清句法因果、分词脉络，以及“寄居者”“顺服”“温柔敬畏”等词在原境中的细腻分寸，使这封充满牧者温情的书信读来更加亲切明朗。",
+    "why_modern_helps_en": "The classic 1919 CUV has sustained Chinese-speaking believers for over a century with its dignified, unforgettable prose, especially in seasons of trial. Yet 1 Peter is written in remarkably polished Greek marked by sweeping sentences, subtle participles, and layered Old Testament echoes. Reading the modern Chinese Contemporary Bible (cmncbs) alongside the lucid, faithful Berean Standard Bible (BSB)—while honoring the CUV as a trusted cross-reference—clarifies those logical connections and rhetorical nuances, helping Peter’s warm pastoral voice speak freshly today.",
+    "outline": [
+      {
+        "range": "1:1–2",
+        "title_zh": "问候与选民的身份",
+        "title_en": "Greeting to God’s Chosen Exiles"
+      },
+      {
+        "range": "1:3–2:12",
+        "title_zh": "永活的盼望与新约子民的圣洁",
+        "title_en": "Living Hope and the Holiness of God’s New People"
+      },
+      {
+        "range": "2:13–3:12",
+        "title_zh": "在社会与家庭中的见证与顺服",
+        "title_en": "Witness and Submission in Society and Home"
+      },
+      {
+        "range": "3:13–4:11",
+        "title_zh": "效法基督：在逼迫中以善行荣耀上帝",
+        "title_en": "Following Christ: Doing Good Amid Suffering"
+      },
+      {
+        "range": "4:12–5:14",
+        "title_zh": "在火炼中站稳、彼此牧养与问安",
+        "title_en": "Standing Firm in Fiery Trials, Shepherding, and Closing"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "在基督里的永活盼望与永不衰残的基业",
+        "en": "Living hope and an imperishable inheritance in Christ"
+      },
+      {
+        "zh": "作为寄居者与新约子民的圣洁见证",
+        "en": "Holy witness as God’s chosen exiles and new covenant people"
+      },
+      {
+        "zh": "效法基督受苦而后得荣耀的道路",
+        "en": "Following Christ’s pattern of suffering leading to glory"
+      },
+      {
+        "zh": "以谦卑顺服和美好品行回应敌意",
+        "en": "Responding to hostility with humble submission and good conduct"
+      },
+      {
+        "zh": "上帝托住群体的恩典与忠心的牧养",
+        "en": "God’s sustaining grace and faithful shepherding of the flock"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "重生的盼望与圣洁呼召",
+      "title_en": "Living Hope and the Call to Holiness",
+      "summary_zh": "使徒彼得写信给分散在小亚细亚各地寄居的信徒，颂赞上帝借着耶稣基督的复活赐下重生与活泼的盼望。尽管他们暂时要在百般试炼中承受痛苦，但经过考验的信心比金子更宝贵，而这救恩正是众先知早已预言并渴望查考的。因此彼得勉励他们预备心思、存敬畏过圣洁的生活，牢记自己是由基督的宝血救赎、借着上帝永存的道获得重生，并彼此切实相爱。",
+      "summary_en": "The apostle Peter writes to scattered believers living as exiles across Asia Minor, praising God for giving them new birth into a living hope through the resurrection of Jesus Christ. Although they face temporary grief in various trials, their proven faith is more precious than gold and fulfills the salvation that ancient prophets carefully investigated. Therefore, Peter urges them to prepare their minds, live holy and reverent lives redeemed by Christ's precious blood, and love one another deeply as people born again through God's enduring word.",
+      "context_zh": "这是彼得前书的开篇问候与颂赞，使徒彼得写信给分散在罗马帝国本都、加拉太、加帕多迦、亚细亚、庇推尼五个行省（今土耳其一带）的信徒。面对周围与信仰相悖的环境与压力，他首先借着重申上帝的拣选与救恩来坚固他们。",
+      "context_en": "This opens Peter's first letter, written from the apostle Peter to Christians living as spiritual exiles across five Roman provinces in what is now Turkey: Pontus, Galatia, Cappadocia, Asia, and Bithynia. Addressing believers facing pressure and suffering, he begins by anchoring their identity in God's mercy and promised inheritance.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "这节经文奠定了全章的根基：上帝丰盛的怜悯借着耶稣基督的复活使信徒获得重生，并带来超越眼前苦难、充满生命力的盼望。",
+      "key_verse_note_en": "This verse anchors the entire chapter: through Christ's resurrection, God's great mercy brings believers new birth and a vibrant hope that outlasts present trials.",
+      "briefing_intro_zh": "欢迎来到彼得前书第一章。在这封写给异乡信徒的信一开头，彼得没有急着讲规矩，而是先带着大家抬头赞美上帝。听听他如何描绘一份不会衰残的活泼盼望，以及这份恩典怎样托起受苦中的信心。",
+      "briefing_intro_en": "Welcome to First Peter chapter one. Opening a letter to believers scattered far from home, Peter begins not with rules, but with praise. As you listen, notice how Christ's resurrection anchors a living hope that carries us through present trials and calls us into a life of holiness and love.",
+      "briefing_takeaway_zh": "你不是靠会朽坏的金银买来的，而是由上帝活泼永存的道所重生。今天在面对压力与试炼时，愿这份不会衰残的盼望，让你依然能以清洁的心去切实相爱。",
+      "briefing_takeaway_en": "You were not redeemed with perishable things, but born again through God's living and enduring word. As you face today's pressures, let that unfading hope steady your heart and free you to love others deeply.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "约束你们的心",
+          "modern_phrase": "预备好你们的心",
+          "bsb_phrase": "prepare your minds for action",
+          "original_term": "ἀναζωσάμενοι τὰς ὀσφύας τῆς διανοίας ὑμῶν (anazōsamenoi tas osphuas tēs dianoias hymōn) — girding up the loins of your mind",
+          "explanation_zh": "原文直译是束起心思的腰带，比喻古人把长袍塞进腰带以便随时奔跑或行动。和合本译作“约束你们的心”容易让人误以为只是消极克制情绪，现代中文和 BSB 则准确传达了主动预备、随时警醒行道的画面。",
+          "explanation_en": "The Greek idiom literally pictures tucking up a long robe around the waist so one is ready to run or work. While the 1919 CUV phrasing sounds like passive restraint, both the modern Chinese version and BSB clearly capture Peter's call to active mental readiness."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "祖宗所传流虚妄的行为",
+          "modern_phrase": "传统的、没有意义的生活",
+          "bsb_phrase": "the empty way of life you inherited from your forefathers",
+          "original_term": "ματαίας ἀναστροφῆς πατροπαραδότου (mataias anastrophēs patroparadotou) — futile, inherited way of life",
+          "explanation_zh": "原文强调的是由前人世代相传、缺乏终极意义的整套生活方式，而不仅是零星的过错。和合本的“传流虚妄的行为”用词较旧且偏重单个行为，现代译本与 BSB 让读者更直接地明白救赎所带来的是整个生命方向的更新。",
+          "explanation_en": "The Greek refers not merely to isolated misdeeds, but to an entire inherited pattern of living devoid of ultimate purpose. Updating the archaic CUV wording, the modern Chinese rendering and BSB clearly show that Christ redeems believers from a whole empty way of life."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "活石祭司与受苦榜样",
+      "title_en": "Living Stones and Christ's Example in Suffering",
+      "summary_zh": "彼得劝勉信徒除去恶行，像初生婴儿渴慕灵奶般在真道中成长，并宣告他们是与基督一同被建造为属灵宫殿的活石，是蒙拣选、宣扬上帝美德的君尊祭司。随后，他提醒这些世上的客旅要在异教徒中品行端正、尊重地上权柄。最后，彼得激励受苦的奴仆与信徒效法基督的榜样——祂无罪却忍受冤屈，亲自担当我们的罪，使我们归向灵魂的牧人与监护者。",
+      "summary_en": "Peter urges believers to put away malice and crave pure spiritual milk as living stones built into a spiritual house and a royal priesthood chosen to proclaim God's virtues. Addressing them as foreigners and exiles, he calls them to live honorably among outsiders and respect human authorities. Finally, he points suffering servants and believers to Christ, who endured unjust suffering without sin, bore our sins on the tree, and brought us back to the Shepherd and Overseer of our souls.",
+      "context_zh": "这是使徒彼得写给分散各地、正面临误解与逼迫的信徒的书信。继第一章阐明重生与盼望后，彼得在本章进一步揭示信徒在基督里的新身份，并指导他们在逆境中活出信仰。",
+      "context_en": "The apostle Peter is writing to scattered believers facing social misunderstanding and suffering. Following chapter 1's reminder of their new birth and living hope, he now defines their new identity in Christ and shows how to live faithfully in a hostile world.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "此节集结旧约应许，确立教会作为新约子民与君尊祭司的荣耀身份，并揭示这一身份的使命是宣扬召人出黑暗入光明之上帝的美德。",
+      "key_verse_note_en": "Gathering Old Testament covenant titles, this verse defines the church's exalted identity as God's chosen people and royal priesthood, called to proclaim the virtues of the One who brought them into His marvelous light.",
+      "briefing_intro_zh": "欢迎来到彼得前书第二章。面对误解和压力时，人容易忘记自己是谁。彼得在此提醒我们，在基督里我们是上帝宝贵的活石与祭司。让我们安静心，听他如何激励我们在世上行善，并追随受苦基督的脚步。",
+      "briefing_intro_en": "Welcome to First Peter, chapter two. When life feels hostile or misunderstood, it is easy to lose sight of who we are. Here, Peter reminds believers that in Christ we are chosen, precious, and built together as living stones. Listen for how our true identity shapes the way we endure hardship.",
+      "briefing_takeaway_zh": "从前的我们像迷路的羊，如今却归向了灵魂的牧人。愿你在今天的日常里，带着蒙怜悯的身份去行善，把每一次委屈与挑战，都交托给公义的主。",
+      "briefing_takeaway_en": "You are not forgotten or merely drifting through this world. You have received mercy and returned to the Shepherd of your soul. Carry that steady peace today, entrusting yourself to the God who judges justly.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "就是那乖僻的也要顺服",
+          "modern_phrase": "也要顺服那凶暴的",
+          "bsb_phrase": "even to those who are unreasonable",
+          "original_term": "σκολιός (skolios) — crooked, harsh, or unreasonable",
+          "explanation_zh": "1919年和合本使用的“乖僻”在现代汉语中常被误解为仅仅“性格古怪”，弱化了原文的分量。现代译本改作“凶暴的”，对应BSB的“unreasonable”，更准确地传达出主人的蛮横、刻薄与不讲理。",
+          "explanation_en": "The 1919 CUV term '乖僻' now often sounds merely 'eccentric,' softening the harsh reality of the Greek word skolios. Modern Chinese '凶暴的' and BSB 'unreasonable' more faithfully capture masters who are crooked, harsh, and unjust."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "这是可喜爱的",
+          "modern_phrase": "必蒙上帝悦纳",
+          "bsb_phrase": "this is to be commended",
+          "original_term": "χάρις (charis) — grace, favor, or what is commendable",
+          "explanation_zh": "和合本译作“可喜爱的”，在今日语境中容易让人以为是“讨人喜欢、可爱”之意。现代中文译为“必蒙上帝悦纳”，与BSB的“to be commended”相呼应，清晰表达出这种因敬畏上帝而忍耐的顺服在上帝眼中极为宝贵、蒙祂赞许。",
+          "explanation_en": "The older CUV phrase '可喜爱的' can sound like 'cute' or 'lovable' to modern readers. Modern Chinese '必蒙上帝悦纳' and BSB 'to be commended' clarify that charis here denotes finding genuine favor and commendation before God."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "温柔见证与为义受苦",
+      "title_en": "Household Witness and Suffering for Good",
+      "summary_zh": "彼得劝勉妻子以温柔娴静和贞洁敬虔的品行感化不信的丈夫，也劝勉丈夫按情理敬重妻子，同承生命之恩。接着他呼召所有信徒同心合意，不以恶报恶，反要追求和睦并祝福对方，因为主看顾义人。面对逼迫与诬蔑，信徒要尊基督为主、以温和恭敬随时答复心中的盼望，并效法那位为罪一次受苦、借着圣灵复活、如今在天上掌权的基督。",
+      "summary_en": "Peter urges wives to win over unbelieving husbands through reverent conduct and inner beauty, and instructs husbands to treat their wives with consideration and honor as fellow heirs of life. He then calls all believers to unity, humility, and blessing rather than retaliation, grounded in God's watchful care for the righteous. Finally, he encourages Christians to honor Christ as Lord and answer gently when questioned about their hope, drawing strength from Christ's once-for-all suffering, resurrection by the Spirit, and triumph at God's right hand.",
+      "context_zh": "使徒彼得继续写信给面临社会压力的基督徒。继前文教导如何顺服掌权者与主人后，本章将焦点转向婚姻家庭、群体彼此相待，以及在受苦中坚守善行。",
+      "context_en": "The apostle Peter continues his letter to Christians facing social pressure. Concluding his exhortations on responding to authority from chapter 2, he now addresses wives and husbands, mutual care in the community, and remaining faithful when suffering for doing good.",
+      "key_verse_ref": "15-16",
+      "key_verse_note_zh": "在压力与诬蔑中，这节经文道出了信徒见证的核心：心里尊基督为主，随时准备为心中的盼望作出答复，同时保持温和恭敬与无愧的良心。",
+      "key_verse_note_en": "Amid hostility and slander, these verses capture the heart of Christian witness: honoring Christ as Lord internally, being ready to explain one's hope, and speaking with gentleness, respect, and a clear conscience.",
+      "briefing_intro_zh": "欢迎收听彼得前书第三章。彼得从夫妻间的尊重与内在美谈起，接着教导信徒不要以恶报恶，而要追求和睦、祝福他人。读到面对受苦和质疑时，请留意这份从心里尊基督为主的温柔盼望。",
+      "briefing_intro_en": "Welcome to First Peter chapter three. Peter begins with everyday life at home, encouraging wives and husbands to honor God through quiet strength and mutual respect. He then invites every believer to answer hostility with blessing. As you listen, notice where a gentle, unshakable hope comes from.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的力量不是靠反击或外表赢得的。当你心里尊基督为主，即使身处压力之中，依然能以温柔、敬重和无愧的良心活出盼望。",
+      "briefing_takeaway_en": "This chapter reminds us that lasting strength does not come from retaliation or outward show. Because Christ suffered once and now reigns in heaven, we can meet pressure with gentleness, respect, and a clear conscience.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "按着灵性说，他复活了",
+          "modern_phrase": "但祂借着圣灵复活了",
+          "bsb_phrase": "made alive in the Spirit",
+          "original_term": "πνεύματι (pneumati) — in or by the Spirit",
+          "explanation_zh": "和合本“按着灵性说”容易让现代读者误解为基督内在精神层面的复苏。现代中文译本与BSB都将原文的πνεύματι指向圣灵，更清楚地表达基督虽然在肉身上受死，却是借着圣灵的大能从死里复活。",
+          "explanation_en": "The 1919 CUV wording (literally 'according to spirituality/spirit-nature') can sound like a vague revival of Christ's own spirit. Both cmncbs and BSB reflect the prominent reading of Greek pneumati as referring to the Holy Spirit, emphasizing that though put to death physically, Christ was raised to life by the Spirit."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "本不在乎除掉肉体的污秽",
+          "modern_phrase": "不是要除掉肉体的污秽",
+          "bsb_phrase": "not the removal of dirt from the body",
+          "original_term": "οὐ σαρκὸς ἀπόθεσις ῥύπου — not the removal of bodily filth",
+          "explanation_zh": "在1919年的汉语语境中，“不在乎”意为“不在于、不取决于”，但现代读者很容易误读为“不在意”。现代中文译本改为“不是要”，与BSB一致，准确传达洗礼的重点并非外在身体的洁净，而是求在上帝面前有无愧的良心。",
+          "explanation_en": "In 1919 Mandarin, '不在乎' meant 'does not consist in,' yet modern readers almost always hear it as 'does not care about.' Modern Chinese and BSB clarify that baptism is not about physically washing away dirt, but about appealing to God with a clear conscience."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "在试炼中相爱行善",
+      "title_en": "Living for God Through Fiery Trials",
+      "summary_zh": "彼得勉励信徒效法基督受苦的心志，彻底告别从前放纵的私欲，专心顺服上帝的旨意，并指出毁谤他们的人将来要向审判活人和死人的主交账。随后他劝勉大家在万物结局临近之际谨慎警醒、真诚相爱、互相接待，并善用所得的恩赐彼此服侍。最后，彼得安慰正在经历火一般试炼的信徒，提醒他们为基督受苦是有福的，当专心行善，把灵魂交托给信实的造物主。",
+      "summary_en": "Peter urges believers to arm themselves with Christ’s resolve in suffering, turning away from former sinful desires to live for God’s will, knowing that those who slander them must answer to the Judge of the living and the dead. Because the end of all things is near, he exhorts the church to stay clear-minded in prayer, love one another deeply, offer hospitality without complaining, and serve through God’s gifts and strength. Finally, he comforts those enduring fiery trials, reminding them to rejoice in sharing Christ’s sufferings, refuse to suffer for wrongdoing, and entrust their souls to their faithful Creator while continuing to do good.",
+      "context_zh": "使徒彼得继续写信给分散在小亚细亚、面对社会误解与敌意的教会。本章承接上一章关于基督受苦与得胜的教导，进一步指导信徒在现实苦难与日常群体生活中活出盼望。",
+      "context_en": "The apostle Peter continues writing to believers facing social hostility and misunderstanding. Building on chapter 3’s focus on Christ’s suffering, he applies that resolve directly to everyday church life and enduring trials.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "这节经文总结了全章关于受苦的教导：顺服上帝旨意而受苦的人，不必停留在恐惧或怨恨中，而是在持续行善的同时，安心把自己的生命交托给信实可靠的造物主。",
+      "key_verse_note_en": "This verse crowns the chapter’s teaching on suffering: those who suffer according to God’s will are called neither to despair nor to retaliate, but to keep doing good while trusting their lives completely to a faithful Creator.",
+      "briefing_intro_zh": "欢迎收听彼得前书第四章。面对误解与敌意，彼得提醒信徒要怀着基督受苦的心志，告别从前放纵的生活。在这一章里，他劝勉我们在试炼中警醒祷告、彼此相爱，并用恩赐彼此服侍。请安心聆听。",
+      "briefing_intro_en": "Welcome to First Peter chapter four. As believers face misunderstanding and hostility, Peter calls them to arm themselves with Christ’s resolve and leave their former ways behind. Listen for how love, faithful service, and joy carry them through fiery trials into God’s glory.",
+      "briefing_takeaway_zh": "愿彼得的话在今天给你力量。即使面对误解或试炼，你并不孤单；上帝荣耀的灵常住在你身上。让我们继续专心行善，把灵魂交托给信实的造物主。",
+      "briefing_takeaway_en": "May Peter’s words steady your heart today. When hardship comes, you are not alone, for the Spirit of glory and of God rests on you. Keep doing good, trusting your soul to your faithful Creator.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "就是死人也曾有福音传给他们",
+          "modern_phrase": "福音也曾传给已死的人",
+          "bsb_phrase": "the gospel was preached even to those who are now dead",
+          "original_term": "νεκροῖς (nekrois) — to the dead (believers now deceased who heard the gospel while alive).",
+          "explanation_zh": "1919年和合本直译“死人”，容易让现代读者误以为人死后还有听福音悔改的机会。新译本加上“已死的人”，与BSB的“those who are now dead”一致，清楚表明这些人是在世时曾听过福音、如今已经离世的信徒。",
+          "explanation_en": "The 1919 CUV wording can sound as though the gospel were preached to people after death. Both cmncbs and BSB clarify that this refers to people who are now dead—believers who heard and responded to the gospel while they were alive."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "作神百般恩赐的好管家",
+          "modern_phrase": "做上帝各样恩典的好管家",
+          "bsb_phrase": "good stewards of the manifold grace of God",
+          "original_term": "χάρις (charis) — grace; distinct from χάρισμα (charisma) — spiritual gift.",
+          "explanation_zh": "希腊原文前半句用“χάρισμα”指个人领受的具体恩赐，后半句换用“χάρις”指上帝丰盛的恩典。1919年和合本把两处都译作“恩赐”，淡化了这种区分；新译本与BSB将后半句译为“恩典/grace”，更忠实呈现恩赐源于上帝多样的恩典。",
+          "explanation_en": "In Greek, the first half of the verse uses charisma (gift) while the second shifts to charis (grace). Whereas the 1919 CUV uses the same word for both, cmncbs and BSB faithfully preserve the distinction, showing that individual gifts flow from God’s manifold grace."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "谦卑牧养与坚定警醒",
+      "title_en": "Humble Shepherding and Steadfast Vigilance",
+      "summary_zh": "彼得首先以同作长老的身份，劝勉教会领袖甘心、热诚地牧养上帝的羊群，不贪利也不辖制，反而成为群羊的榜样。随后他呼吁年轻人顺服年长的，并勉励全体信徒存谦卑的心彼此服侍，把一切忧虑卸给眷顾他们的上帝，以坚定信心警醒抵挡魔鬼。最后彼得保证短暂的苦难之后，赐诸般恩典的上帝必亲自复兴并坚立他们，并在西拉、马可与巴比伦教会的问候中结束全书。",
+      "summary_en": "Speaking as a fellow elder, Peter urges church leaders to shepherd God’s flock willingly and eagerly, serving as examples rather than lording it over them or seeking personal gain. He then instructs younger believers to submit to their elders and calls the whole church to humility, casting every anxiety on God, and resisting the devil with firm faith amid shared suffering. After promising that the God of all grace will restore and establish them beyond brief trials, Peter closes with final encouragement and greetings through Silvanus, Mark, and the church in Babylon.",
+      "context_zh": "本章是彼得前书的最后一章。使徒彼得在忠心弟兄西拉的协助下结束这封写给教会的劝勉书信，提醒读者在面对逼迫与苦难时，要持守群体内的谦卑牧养与彼此服侍，并在上帝真实的恩典中站稳。",
+      "context_en": "This chapter closes the letter of 1 Peter, written by the apostle Peter with the help of the faithful brother Silvanus (Silas). Addressing churches facing persecution inside and beyond Asia Minor, Peter wraps up his message with final pastoral exhortations and greetings rooted in God’s true grace.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "第10节将全书关于苦难、恩典与荣耀的主题推向高潮：信徒所忍受的苦难只是短暂的，广施恩典的上帝必亲自复兴他们，使他们刚强、笃定、坚立，并享受在基督里永远的荣耀。",
+      "key_verse_note_en": "Verse 10 gathers the letter’s core promise together: compared with eternal glory in Christ, present suffering lasts only a little while, and the God of all grace will personally restore, secure, strengthen, and establish His people.",
+      "briefing_intro_zh": "欢迎来到彼得前书第五章。在信件的尾声，彼得劝勉长老甘心牧养群羊，提醒全教会谦卑服侍、把忧虑交给上帝，并在警醒中站稳信心。让我们带着敞开的心，一起聆听这封满有恩典的叮嘱。",
+      "briefing_intro_en": "Welcome to 1 Peter, chapter five. As Peter closes his letter, he speaks as a fellow elder, urging church leaders to shepherd God’s flock willingly and calling everyone to humble service, prayerful trust, and steady vigilance. Let’s listen for the enduring grace he promises in Christ.",
+      "briefing_takeaway_zh": "今天或许你正背负重担或面对熬炼，但彼得提醒我们：苦难只是暂时的。愿你安心把一切忧虑卸给眷顾你的上帝，在祂真实而长久的恩典中刚强站立。",
+      "briefing_takeaway_en": "Whatever weight you carry today, remember that present suffering is only for a little while. Cast your anxiety on the God who cares for you, and stand firm in His true grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "你们要自卑",
+          "modern_phrase": "要在上帝大能的手下谦卑",
+          "bsb_phrase": "Humble yourselves, therefore, under God’s mighty hand",
+          "original_term": "ταπεινόω (tapeinoō) — to humble oneself, take a lowly posture",
+          "explanation_zh": "1919年和合本沿用早期书面语的“自卑”，在当代中文里容易被误解为心理上的自轻或缺乏自信。现代中文译本译作“谦卑”，并结合 BSB 的 “Humble yourselves”，更准确地传达了在上帝大能手下甘心降卑顺服的属灵态度。",
+          "explanation_en": "In 1919 Chinese, 自卑 meant humbling oneself, but in modern Mandarin it strongly conveys an inferiority complex or self-deprecation. Modern Chinese’s 谦卑, aligned with BSB’s “Humble yourselves,” restores the intended posture of willing humility under God’s mighty hand."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "托我所看为忠心的兄弟西拉转交你们",
+          "modern_phrase": "在忠心的弟兄西拉的帮助下",
+          "bsb_phrase": "Through Silvanus, whom I regard as a faithful brother",
+          "original_term": "διὰ Σιλουανοῦ (dia Silouanou) — through/by means of Silvanus (Silas)",
+          "explanation_zh": "和合本将此处译为“转交你们”，容易让现代读者以为西拉仅仅负责送信。现代中文译本译作“在忠心的弟兄西拉的帮助下”，对应 BSB 的 “Through Silvanus”，更清楚地反映希腊文介词短语的涵义，即西拉可能担任笔录协助彼得完成书信。",
+          "explanation_en": "The 1919 CUV wording 托……转交你们 narrows Silas’s role to that of a mere courier. Modern Chinese’s 在……帮助下 and BSB’s “Through Silvanus” more clearly reflect the Greek phrase indicating that Silas assisted Peter as scribe or amanuensis in writing the letter."
+        }
+      ]
+    }
+  }
+}

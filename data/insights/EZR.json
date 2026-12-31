@@ -1,0 +1,434 @@
+{
+  "version": 2,
+  "book_id": "EZR",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "神信实地成就祂的应许，带领被掳的百姓归回重建圣殿，并借着以斯拉的教导与认罪祷告，更新一个圣洁、忠于律法的信仰群体。",
+    "big_idea_en": "God faithfully keeps his promises by bringing his exiled people home to rebuild the Temple and renewing them as a holy community devoted to his law under Ezra’s leadership.",
+    "author_date_zh": "书卷并未明示作者，但传统上归于祭司兼文士以斯拉（书中部分段落以第一人称记述，并引用官方档案与名录）。全书涵盖公元前538年至约450年的历史，一般认为编纂于公元前5世纪中叶（约前440至430年），最初可能与尼希米记连为一卷。",
+    "author_date_en": "The book is anonymous, though Jewish and Christian tradition credits Ezra the priest and scribe, who drew on royal archives, census lists, and his own first-person memoirs. Covering events from 538 to about 450 BC, it was likely compiled in the mid-fifth century BC (ca. 440–430 BC) and was originally paired with Nehemiah.",
+    "setting_zh": "公元前586年，巴比伦摧毁耶路撒冷和圣殿，将犹大人掳往巴比伦；约七十年后，波斯王古列（当代译本作居鲁士）于公元前539年灭巴比伦，次年颁旨准许犹太人归回重建圣殿，应验了先知的预言。归回的百姓发现当地已被异族迁入居住，对方提倡一种将异教与犹太信仰掺杂的宗教并要求一同敬拜，犹太人拒绝妥协，结果遭遇长达数年的阻挠，直至在先知哈该和撒迦利亚的鼓励下才于公元前515年建成圣殿。数十年后，以斯拉于公元前458年抵达耶路撒冷，面对部分百姓因与异族通婚而危及信仰纯洁的困境，带领群体认罪悔改，重申与神所立的圣约。",
+    "setting_en": "Decades before Ezra arrived, Babylon destroyed Jerusalem and its Temple and deported thousands of Judeans into exile, where God nevertheless promised to restore them after seventy years. After Persia defeated Babylon in 539 BC, King Cyrus issued a decree in 538 BC permitting Jewish exiles to return and rebuild, yet neighboring peoples advocating a blended, syncretistic religion opposed them for years until the prophets Haggai and Zechariah stirred the people to finish the Temple in 515 BC. Several decades later, Ezra arrived in Jerusalem in 458 BC to find that intermarriage with foreign peoples threatened the purity of the community’s faith, prompting him to lead a solemn renewal of their covenant with God.",
+    "literary_guide_zh": "以斯拉记属于归回时期的历史叙事书，巧妙融合了王室诏书、官方通信、回归名录、祭司回忆录与悔改祷告等多种文献体裁。全书清晰分为两波归回：第1至6章记述重建圣殿的经过（其中4:8–6:18以当时的帝国官方通用语言亚兰文写成）；第7至10章跨越近六十年，聚焦以斯拉带领的灵性复兴（7:12–26同样为亚兰文）。阅读时可留意作者按主题编排的手法——例如第4章特意将后来波斯时期的多封控告信集中在一起，以凸显重建之路面临的长期阻挠，而非严格按时间顺序铺陈；同时可细察全书反复强调神如何“激动”君王与百姓的心，以及第9章那篇恳切沉痛的认罪祷告。",
+    "literary_guide_en": "Ezra is post-exilic historical narrative woven from diverse primary sources—royal decrees, imperial letters, census lists, first-person memoirs, and liturgical prayer. It unfolds in two major waves of return: chapters 1–6 trace the rebuilding of the Temple (with 4:8–6:18 preserved in imperial Aramaic), while chapters 7–10 jump nearly sixty years later to Ezra’s mission of spiritual renewal (with 7:12–26 also in Aramaic). Read with an eye for thematic arrangement: chapter 4 groups later Persian-era letters of opposition together to highlight persistent resistance rather than strict chronology, while repeated notes of God stirring hearts and extending his gracious hand frame the account alongside Ezra’s moving confession in chapter 9.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅，百余年来深切滋养了华人教会的信仰生命，至今仍是令人敬重的经典译本。由于以斯拉记穿插了大量波斯公文诏书、书信往来、繁复的归回名录以及古代官职与度量衡，搭配阅读当代译本（cmncbs）与英文BSB，能让文体切换、时间线索、人名地名以及叙事结构显得更为明朗通畅。尤其是在第9章以斯拉深沉痛切的认罪祷告中，现代语言的清晰表达能帮助读者更直接地体会其中的修辞张力与情感重量，与和合本的庄重互相映照、相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version remains a beloved, dignified classic that has faithfully nourished Chinese-speaking churches for over a century. Because Ezra weaves together Persian royal decrees, diplomatic correspondence, long lists of returnees, and shifting administrative titles, reading modern translations like the Biblica Open Chinese Contemporary Bible (cmncbs) alongside the Berean Standard Bible (BSB) clarifies document boundaries, chronological transitions, names, and measurements. Together with the CUV as a trusted reference, they also allow the urgency and rhetorical cadence of Ezra’s confession in chapter 9 to speak with fresh clarity.",
+    "outline": [
+      {
+        "range": "1:1–2:70",
+        "title_zh": "古列诏书与首批百姓归回",
+        "title_en": "Cyrus’s Decree and the First Return"
+      },
+      {
+        "range": "3:1–4:24",
+        "title_zh": "恢复敬拜与面对阻挠",
+        "title_en": "Restored Worship and Rising Opposition"
+      },
+      {
+        "range": "5:1–6:22",
+        "title_zh": "圣殿完工与重守逾越节",
+        "title_en": "The Temple Completed and Passover Celebrated"
+      },
+      {
+        "range": "7:1–8:36",
+        "title_zh": "以斯拉率领第二批百姓归回",
+        "title_en": "Ezra’s Arrival and the Second Return"
+      },
+      {
+        "range": "9:1–10:44",
+        "title_zh": "认罪祷告与群体更新",
+        "title_en": "Confession, Repentance, and Covenant Renewal"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "神信实守约与掌管历史主权",
+        "en": "God’s Covenant Faithfulness and Sovereignty"
+      },
+      {
+        "zh": "圣殿重建与恢复纯正敬拜",
+        "en": "Rebuilding the Temple and Pure Worship"
+      },
+      {
+        "zh": "圣洁分别与抵挡信仰妥协",
+        "en": "Spiritual Purity Over Compromise"
+      },
+      {
+        "zh": "借着悔改与律法更新群体",
+        "en": "Repentance and Renewal Through God’s Word"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "塞鲁士下诏返乡建殿",
+      "title_en": "Cyrus's Decree and the Return",
+      "summary_zh": "波斯王塞鲁士在位元年，耶和华为应验借耶利米所说的话，感动他下诏准许以色列人返回耶路撒冷重建圣殿，并吩咐当地居民提供财物支持。随后，犹大和便雅悯的族长、祭司与利未人响应号召准备启程，周围的人也献上金银牲畜等礼物相助。塞鲁士还将尼布甲尼撒当年掠走的五千四百件圣殿金银器皿取出，交由犹大首领设巴萨一并带回耶路撒冷。",
+      "summary_en": "In the first year of King Cyrus of Persia, the LORD fulfills his word through Jeremiah by stirring Cyrus to issue a decree allowing God's people to return to Jerusalem and rebuild the temple, supported by gifts from their neighbors. The family heads of Judah and Benjamin, along with priests and Levites whose spirits God stirred, prepare to depart as those around them supply valuables and freewill offerings. Cyrus also retrieves the gold and silver temple articles taken by Nebuchadnezzar and has his treasurer hand over 5,400 items to Sheshbazzar, the prince of Judah, to carry back to Jerusalem.",
+      "context_zh": "本章是《以斯拉记》的开篇，紧接《历代志下》结尾，记载波斯帝国取代巴比伦后被掳之民首次回归的历史起点。叙事者以第三人称记录了波斯王塞鲁士的诏书，以及犹大群体响应归回的筹备过程。",
+      "context_en": "Opening the book of Ezra and echoing the close of 2 Chronicles, this chapter marks the beginning of the Jewish return from Babylonian exile after Persia's rise to power. The narrator records King Cyrus's official decree alongside the community's response as they prepare to rebuild the temple.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "这一节确立了全书的神学基调：尽管以色列民身处外邦强权之下，历史的主导权仍在耶和华手中，祂信守承诺，能感动波斯王塞鲁士来成就祂的旨意。",
+      "key_verse_note_en": "This opening verse sets the theological tone for the entire book: even under foreign empire, the LORD remains sovereign over history, keeping his promise through Jeremiah by moving a Persian king to accomplish his purpose.",
+      "briefing_intro_zh": "欢迎来到《以斯拉记》第一章。经过漫长的被掳岁月，故事在波斯王塞鲁士元年迎来转折。今天，请留意上帝如何感动外邦君王下诏，带领百姓重新踏上返乡建殿的旅程。",
+      "briefing_intro_en": "Welcome to Ezra chapter one. After decades of exile, history turns sharply in the first year of King Cyrus of Persia. As you listen today, notice how God quietly moves behind the scenes, stirring a foreign ruler and ordinary families alike to begin rebuilding his house in Jerusalem.",
+      "briefing_takeaway_zh": "无论是强大的君王还是被掳的百姓，都在上帝信实的掌控中。愿这份确据带给你平安：即使在看似停滞的日子里，祂依然在预备新的开始。",
+      "briefing_takeaway_en": "From imperial decrees down to every returned silver bowl, nothing escapes God's faithful care. Carry that quiet assurance with you today: even after long seasons of waiting, he is still able to open the way home.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "（只有他是神）",
+          "modern_phrase": "住在耶路撒冷的以色列的上帝耶和华",
+          "bsb_phrase": "He is the God who is in Jerusalem.",
+          "original_term": "הוּא הָאֱלֹהִים אֲשֶׁר בִּירוּשָׁלַיִם (hu ha'elohim asher birushalayim) — he is the God who is in Jerusalem",
+          "explanation_zh": "1919年和合本以括号加上“只有他是神”，旨在强调耶和华的独一性，但容易让人误以为波斯王塞鲁士宣告了严格的一神信仰。现代中文译本与BSB更贴近希伯来原文的句式，清楚表明这里是在指认耶和华就是住在耶路撒冷的以色列上帝，更符合塞鲁士当时的官方诏书语境。",
+          "explanation_en": "The 1919 CUV adds 'he alone is God' in parentheses to highlight Israel's devotion, though it can make a Persian ruler sound like a strict monotheist. Modern Chinese (cmncbs) and the BSB follow the Hebrew clause more closely, clarifying that Cyrus is identifying the LORD as the God located in Jerusalem, fitting the historical tone of his imperial decree."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "银碗之次的四百一十个",
+          "modern_phrase": "四百一十个次等银碗",
+          "bsb_phrase": "410 matching silver bowls",
+          "original_term": "מִשְׁנִים (mishnim) — second-grade or matching/duplicate",
+          "explanation_zh": "和合本的“银碗之次的”带有较重的文言倒装色彩，现代读者初次阅读容易感到费解。现代中文译本调整为自然的“次等银碗”，清晰表达了原文中第二类或次级器皿的意思；BSB译作“matching silver bowls”则呈现了学者对此词的另一种常见理解，即成对或配套的银碗。",
+          "explanation_en": "The 1919 CUV phrase '银碗之次的' uses stiff, inverted classical phrasing that feels opaque to contemporary readers. Modern Chinese smoothly clarifies it as secondary-grade silver bowls, while the BSB highlights another well-known scholarly sense of the Hebrew term mishnim: matching or duplicate bowls."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "首批归回者的名册",
+      "title_en": "Census of the Returning Exiles",
+      "summary_zh": "本章详尽列出了在所罗巴伯、耶书亚等人带领下，从巴比伦返回耶路撒冷和犹大的百姓名册，涵盖各家族、城镇、祭司、利未人、歌乐手、殿门守卫、殿役及所罗门仆人的后裔。名单也诚实记录了无法查明以色列谱系的平民与祭司，并记载全体会众达四万二千三百六十人及随行仆役与牲畜。抵达耶路撒冷后，有些族长甘心献上金银与祭司礼服，用于在旧址重建圣殿，众人随后各回本城居住。",
+      "summary_en": "This chapter presents a detailed roster of the exiles who returned from Babylon to Jerusalem and Judah under leaders including Zerubbabel and Jeshua, organized by clans, towns, priests, Levites, singers, gatekeepers, temple servants, and descendants of Solomon's servants. It also records families and priests who could not verify their ancestral records, tallying 42,360 in the whole assembly alongside servants, singers, and animals. Upon reaching the house of the LORD in Jerusalem, family heads gave freewill offerings to rebuild the temple on its original site, and everyone settled in their own towns.",
+      "context_zh": "这是以斯拉记开篇的第一个大型插叙，由叙事者整理记录。为了让从巴比伦归回的社群确认以色列人的身份并维护圣殿事奉的纯洁，本名单汇总了已各回本城的百姓、祭司与殿内事奉人员。",
+      "context_en": "This chapter is the first major digression from Ezra's main storyline, compiled by the narrator to document the community returning from Babylonian exile. It serves as a slightly later list of those who settled in their towns, safeguarding community identity and eligibility for temple service.",
+      "key_verse_ref": "68",
+      "key_verse_note_zh": "在长达数十节的人名与数字之后，第68节揭示了整份名册背后的核心心意：族长们回到耶路撒冷后，不是先顾念自己的居所，而是自愿献上礼物，盼望在旧址上重新建造上帝的殿。",
+      "key_verse_note_en": "After dozens of verses of names and numbers, verse 68 reveals the spiritual heart of the chapter: upon reaching Jerusalem, heads of families immediately gave freewill offerings to rebuild God's house on its original site.",
+      "briefing_intro_zh": "欢迎来到以斯拉记第二章。这一章列出了从巴比伦返回耶路撒冷和犹大的名册。虽然充满人名和数字，但每一笔都见证着重返家园的真实故事。请特别留意他们如何确认身份，以及抵达圣殿后的第一份奉献。",
+      "briefing_intro_en": "Welcome to Ezra chapter two. This chapter records the families, towns, priests, and temple servants who returned from exile in Babylon to Jerusalem and Judah. Though it reads like a census, every name marks a real homecoming. As you listen, notice how carefully they verified their heritage and what they offered upon arrival.",
+      "briefing_takeaway_zh": "四万两千多人带着盼望回到各自的城市，并在圣殿旧址甘心奉献重建。上帝没有忘记任何一个家庭，他珍视并纪念每一个归回的人。",
+      "briefing_takeaway_en": "More than forty-two thousand people returned to their own towns, and leaders gave generously to rebuild the temple on its original site. Every name mattered, reminding us that God faithfully remembers and restores his people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "43",
+          "verse_start": 43,
+          "cuv_phrase": "尼提宁",
+          "modern_phrase": "殿役",
+          "bsb_phrase": "The temple servants",
+          "original_term": "נְתִינִים (nethinim) — given ones appointed to temple service",
+          "explanation_zh": "1919年和合本忠实保留了希伯来词的音译，但现代读者若不查注释很难明白「尼提宁」是什么身份。现代中文译本译为「殿役」，与BSB的 temple servants 一致，直接点出他们是在圣殿中协助事奉的人员。",
+          "explanation_en": "While the 1919 CUV faithfully transliterated the Hebrew term as 尼提宁 (Nethinim), modern readers rarely recognize its meaning without a footnote. Both cmncbs and BSB translate its functional sense—temple servants—making their role in worship immediately clear."
+        },
+        {
+          "verse_ref": "59",
+          "verse_start": 59,
+          "cuv_phrase": "不能指明他们的宗族谱系是以色列人不是",
+          "modern_phrase": "但不能证明自己的家族是以色列人的后代",
+          "bsb_phrase": "but they could not prove that their families were descended from Israel",
+          "original_term": "בֵּית־אֲבוֹתָם וְזַרְעָם (beit-avotam vezaram) — their ancestral household and offspring",
+          "explanation_zh": "和合本句末的「是以色列人不是」是百年前的文言式疑问句型，如今读来略显生硬。现代中文译本与BSB用流畅自然的当代语序表达，让读者一眼就能明白问题在于他们无法证实家族的以色列血统。",
+          "explanation_en": "The 1919 CUV reflects older phrasing with the sentence-final clause 是以色列人不是, which feels stiff to contemporary readers. Both cmncbs and BSB render the line in clear, natural syntax so the challenge of verifying Israelite descent is immediately transparent."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "重建祭坛与立殿根基",
+      "title_en": "Rebuilding the Altar and Temple Foundation",
+      "summary_zh": "回归的以色列人首先齐心在耶路撒冷重建祭坛，即使惧怕当地居民，仍恢复早晚燔祭并守住棚节。随后，他们筹集香柏木并雇用工匠，在回归第二年二月开始重建圣殿并立定根基。庆典中，众人高声赞美，而见过旧殿的长者放声大哭，欢呼声与痛哭声交织传向远处。",
+      "summary_en": "The returned Israelites first unite in Jerusalem to rebuild the altar, restoring daily burnt offerings and celebrating the Feast of Tabernacles even though they fear the local residents. After hiring craftsmen and arranging for cedar logs, they begin rebuilding the temple in the second month of their second year back and lay its foundation. At the ceremony, shouts of praise mingle with the loud weeping of older leaders who had seen the first temple, carrying a blended sound far into the distance.",
+      "context_zh": "继第二章记述归回犹大的名册后，以斯拉记第三章由叙述者记录百姓在耶路撒冷恢复敬拜的第一步。由约萨达的儿子耶书亚和撒拉铁的儿子所罗巴伯带领，故事从他们在各城安居后的七月展开。",
+      "context_en": "Following the record of returning exiles in chapter 2, the narrator of Ezra now describes the community's first steps to restore worship in Jerusalem. Led by Jeshua son of Jozadak and Zerubbabel son of Shealtiel, the chapter opens in the seventh month after the people have settled in their towns.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "在圣殿根基刚立好、整座殿宇尚未完工之时，祭司与利未人彼此唱和，宣告耶和华本为美善、向以色列人永施慈爱。这表明重建的核心不只是恢复建筑，更是重新以赞美回应上帝不变的信实。",
+      "key_verse_note_en": "As soon as the temple foundation is laid—long before the structure itself is finished—the priests and Levites sing responsively that the Lord is good and His loving devotion endures forever. This shows that restoration is rooted not only in construction, but in grateful trust in God's enduring faithfulness.",
+      "briefing_intro_zh": "欢迎收听以斯拉记第三章。归回的百姓刚在各城安顿下来，就齐心聚集到耶路撒冷重建祭坛。请听他们如何在惧怕中恢复敬拜，又在圣殿立基那天，交织出喜悦的欢呼与泪水。",
+      "briefing_intro_en": "Welcome to Ezra chapter three. Having settled in their towns, the returning community puts worship first, gathering in Jerusalem to rebuild the altar before the temple foundation is even laid. Listen for their courage amid fear, and the striking mix of joyful shouts and weeping when the foundation rises.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的重新开始往往始于敬拜。即使新根基在眼中夹杂着泪水与怀旧，上帝的良善与慈爱依然稳固，值得我们先献上赞美。",
+      "briefing_takeaway_en": "This chapter reminds us that faithful renewal begins with worship. Even when new beginnings carry real grief and memories of what was lost, God's goodness and steadfast love remain worthy of our praise.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "因惧怕邻国的民",
+          "modern_phrase": "虽然惧怕当地的居民",
+          "bsb_phrase": "even though they feared the people of the land",
+          "original_term": "בְּאֵימָה ... עַמֵּי הָאֲרָצוֹת (be'emah ... 'ammei ha'aratsot) — in fear of the peoples of the lands",
+          "explanation_zh": "1919年和合本的“因惧怕邻国的民”语序较文言，容易让人误读为是因为害怕才献祭，也把就近居住的群体说成了“邻国”。现代译本和BSB清楚点出“虽然惧怕”的让步语气与“当地居民”的处境，显明归回者是克服恐惧来恢复敬拜。",
+          "explanation_en": "The 1919 CUV phrasing can sound as if fear motivated the sacrifices and speaks of neighboring nations rather than nearby inhabitants. The modern Chinese and BSB renderings clarify the concessive force (\"even though\") and local setting (\"people of the land\"), highlighting the community's determination to restore worship despite fear."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "从二十岁以外的",
+          "modern_phrase": "二十岁以上的",
+          "bsb_phrase": "twenty years of age or older",
+          "original_term": "מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה (miben 'esrim shanah wama'lah) — from twenty years old and upward",
+          "explanation_zh": "在早年汉语中，“以外”常表示“以上、超过”，但现代读者很容易将其误读为“不含二十岁”。现代译本与BSB译作“二十岁以上”，准确传达了希伯来文“从二十岁往上”的资格标准。",
+          "explanation_en": "In early twentieth-century Chinese, the CUV phrase meant \"and upward,\" yet modern readers easily misread it as excluding twenty-year-olds. Both cmncbs and BSB accurately capture the Hebrew expression (\"from twenty years old and upward\"), making the age qualification unmistakably clear."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "建殿受阻与政敌控告",
+      "title_en": "Opposition Halts the Temple Rebuilding",
+      "summary_zh": "犹大和便雅悯的敌人假意要求协助建殿，遭到所罗巴伯、耶书亚和族长们坚决拒绝，随后便长期阻挠并收买谋士破坏工程。本章第6至23节按主题穿插记录了后来亚哈随鲁和亚达薛西年间的控告信与停工谕旨，最后回到叙述主线，说明耶路撒冷圣殿工程一直停工到波斯王大流士第二年。",
+      "summary_en": "When the enemies of Judah and Benjamin offer to join in building the temple, Zerubbabel, Jeshua, and the family heads refuse, triggering sustained intimidation and hired opposition to frustrate their plans. Verses 6 to 23 include a thematic preview of later accusations under Xerxes and Artaxerxes that halted work on Jerusalem's walls, before verse 24 returns to explain that temple construction stopped until the second year of Darius.",
+      "context_zh": "本章紧接归回的以色列民重建圣殿根基的喜悦之后，由叙述者记录围绕重建工程的早期与后期反对。第1至5节和第24节发生在塞鲁士至大流士统治期间，而第6至23节则是按主题插入的后世亚达薛西与亚哈随鲁年间的文献记录。",
+      "context_en": "This chapter follows the joyful rebuilding of the temple foundation, as the narrator introduces the opposition faced by the returned exiles. Verses 1 to 5 and 24 take place between the reigns of Cyrus and Darius, while verses 6 to 23 group later opposition under Xerxes and Artaxerxes by theme.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "所罗巴伯、耶书亚和族长们坚定拒绝掺杂的敬拜，表明归回的百姓甘愿承受阻力，也要单单为以色列的上帝耶和华建殿。",
+      "key_verse_note_en": "Zerubbabel, Jeshua, and the family heads firmly refuse a mixed alliance, showing their resolve to guard pure worship for the LORD alone even at great cost.",
+      "briefing_intro_zh": "欢迎来到以斯拉记第四章。刚回到耶路撒冷的百姓满怀热忱重建圣殿，却立刻遇到意想不到的阻挠。接下来你会听到一段跨越数位波斯君王的反对记录。请留意领袖们如何坚守信仰，又在压力下经历停工。",
+      "briefing_intro_en": "Welcome to Ezra chapter four. Just as the returned exiles begin rebuilding the temple, they face unexpected opposition. As you listen, notice a preview of letters written under later Persian kings. Pay attention to how the leaders guard pure worship and what happens when pressure mounts.",
+      "briefing_takeaway_zh": "本章提醒我们，回应神呼召的路途未必平坦。即使工程被迫暂时停摆，神的子民仍持守纯正信仰，静候祂的时间再次开启。",
+      "briefing_takeaway_en": "This chapter reminds us that answering God's call is rarely free of resistance. Even when the work is temporarily halted, God's people hold firm to pure worship and wait for His appointed time to resume.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "使他们的手发软，扰乱他们",
+          "modern_phrase": "阻挠犹大人，使他们不敢建殿",
+          "bsb_phrase": "discourage the people of Judah and make them afraid to build",
+          "original_term": "מְרַפִּים יְדֵי (merappim yedei) — Hebrew idiom meaning literally \"weakening the hands,\" i.e., demoralizing or discouraging; and מְבַהֲלִים (mevahalim) — frightening or hindering",
+          "explanation_zh": "1919年和合本直译了希伯来文成语“使手发软”，现代读者容易误解为单纯的体力疲惫。2022年现代中文译本结合BSB英文译本，直接点明这是敌人蓄意制造恐慌、阻挠建殿的心理战。",
+          "explanation_en": "The 1919 CUV literally renders the Hebrew idiom as making their hands limp, which can sound like mere physical fatigue to modern readers. The modern Chinese and BSB renderings clarify the intended sense of deliberate intimidation and discouragement aimed at stopping construction."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "我们既食御盐，不忍见王吃亏",
+          "modern_phrase": "我们既食王禄，就不能坐视王遭受损失",
+          "bsb_phrase": "we are in the service of the palace and it is not fitting for us to allow the king to be dishonored",
+          "original_term": "מְלַח הֵיכְלָא מְלַחְנָא (melach heychla melachna) — Aramaic idiom meaning \"we have eaten the salt of the palace,\" signifying receiving royal pay and owing loyalty",
+          "explanation_zh": "和合本保留了亚兰文宫廷成语的直译“食御盐”，今天读者未必理解“吃盐”代表领受王室薪俸并效忠朝廷。现代中文译本译作“食王禄”，与BSB的“在宫廷供职”相呼应，准确传达了官员向君王表忠的语气。",
+          "explanation_en": "The 1919 CUV preserves the literal Aramaic court idiom \"eating royal salt,\" which is obscure without knowing that sharing palace salt signified receiving royal pay and owing loyalty. The modern Chinese rendering and BSB express this clearly as serving the palace and refusing to watch the king suffer loss or dishonor."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "重建复工与总督上奏",
+      "title_en": "Rebuilding Resumes Under Persian Inquiry",
+      "summary_zh": "在先知哈该和撒迦利亚的宣讲与帮助下，所罗巴伯和耶书亚带领百姓在耶路撒冷重启圣殿的重建。河西总督达乃、示他·波斯乃及其同僚前来询问谁批准了工程，并上奏大流士王，如实转述犹大长老关于先祖受罚、塞鲁士王降旨重建和设巴萨奠基的回答。因着上帝看顾犹大长老，工程没有被迫停工，直到奏章呈报并等来大流士王查核王室记录后的决断。",
+      "summary_en": "Supported by the preaching and help of the prophets Haggai and Zechariah, Zerubbabel and Jeshua begin rebuilding the temple in Jerusalem. Tattenai the governor, Shethar-bozenai, and their associates question who authorized the work and send a formal report to King Darius relaying the elders' account of Israel's exile, King Cyrus's decree, and Sheshbazzar's laying of the foundation. Because God watches over the Jewish elders, the project is not halted while the officials request a search of the royal archives in Babylon and await the king's decision.",
+      "context_zh": "本章紧接耶路撒冷圣殿重建重启之时，并以亚兰文抄录了河西总督达乃一行上奏波斯王大流士的公函，其中引述了犹大长老面对质询时的答复。",
+      "context_en": "This chapter opens as temple reconstruction resumes in Jerusalem under prophetic encouragement. It preserves in Aramaic the official inquiry sent by Governor Tattenai and his colleagues to King Darius, along with the Jewish elders' straightforward reply.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "工程得以不被叫停，并非靠人的手段或先知的名望，而是因为上帝亲自看顾犹大的长老。",
+      "key_verse_note_en": "The rebuilding is not halted because God Himself sovereignly watches over the Jewish elders while the official inquiry unfolds.",
+      "briefing_intro_zh": "欢迎来到以斯拉记第五章。上帝借着先知哈该和撒迦利亚发声，激励所罗巴伯和耶书亚重启圣殿工程。面对波斯官员的盘问和上奏，听听长老们如何坦然作答，也留意上帝怎样暗中看顾。",
+      "briefing_intro_en": "Welcome to Ezra chapter five. With the prophets Haggai and Zechariah speaking alongside them, Zerubbabel and Jeshua rise up and begin rebuilding the temple in Jerusalem. As Persian officials step in to verify their authorization and write to King Darius, listen for the elders' calm honesty and God's quiet watchfulness.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝的看顾未必立刻免去盘问。只要我们忠心前行、诚实作答，就能在等待裁决时依然心怀平安。",
+      "briefing_takeaway_en": "This chapter reminds us that God's care does not always remove scrutiny or paperwork. When His people obey faithfully and speak truthfully, He keeps His work moving forward while the final verdict awaits His timing.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "就是住河西的亚法萨迦人",
+          "modern_phrase": "河西的官员",
+          "bsb_phrase": "the officials in the region",
+          "original_term": "Aramaic: אֲפַרְסְכָיֵא (apharsekhaye) — Persian officials or inspectors",
+          "explanation_zh": "和合本将这个波斯语官职音译为「亚法萨迦人」，现代读者很容易误以为是一个陌生的部族名称。新译本与英文标准译本将其意译为「官员」，更清楚地反映出达乃身旁随行的正是负责核查的波斯行政人员。",
+          "explanation_en": "The 1919 CUV transliterates this Persian-derived title as Apharsachites, which can sound to modern readers like an obscure ethnic group. Rendering it as officials clarifies that Tattenai was accompanied by Persian administrative inspectors conducting a routine inquiry."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "请察巴比伦王的府库",
+          "modern_phrase": "请查阅巴比伦的王室记录",
+          "bsb_phrase": "let a search be made of the royal archives in Babylon",
+          "original_term": "Aramaic: בֵּית גִּנְזַיָּא (bet ginzayya) — royal treasury / archives",
+          "explanation_zh": "在现代汉语中，「府库」通常让人联想到存放金银财物的国库，容易忽略这里要查的是书面诏书。现代中文译本与英文译本直指「王室记录／royal archives」，让读者一眼看懂总督是请求调阅塞鲁士王当年颁布的档案。",
+          "explanation_en": "In modern Chinese, the CUV term for royal treasury tends to evoke a storehouse of gold and valuables rather than a place holding written decrees. Translating it as royal records or royal archives makes clear that the governor was asking Darius to verify Cyrus's written decree in the state files."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "圣殿竣工与欢喜守节",
+      "title_en": "The Temple Completed and Celebrated",
+      "summary_zh": "大流士王下令查阅巴比伦库房的典籍，在玛代省亚马他城宫内找到了塞鲁士王当年准许重建圣殿的谕旨。于是大流士降旨严令河西官员不得干涉，还要从王室税收中拨款并每日供给祭物，使圣殿在他作王第六年顺利竣工。归回的百姓欢喜地举行奉献礼，按班次设立祭司和利未人，并守逾越节与七天除酵节。",
+      "summary_en": "King Darius orders a search of the royal archives and uncovers Cyrus's original decree in the fortress of Ecbatana authorizing the rebuilding of the temple in Jerusalem. Darius commands the regional officials not only to stand back, but to fund the construction and supply daily sacrifices from royal taxes, enabling the work to finish in the sixth year of his reign. The returned exiles joyfully dedicate the temple, organize the priests and Levites, and celebrate both Passover and the seven-day Feast of Unleavened Bread.",
+      "context_zh": "本章紧接上一章河西总督达乃上书大流士王核查建殿许可之后，记录了波斯王室档案的查证结果与大流士的正式谕旨。随后叙述者从引述官方谕旨转回叙事，记载圣殿完工与百姓恢复敬拜的喜乐。",
+      "context_en": "Following the regional governor Tattenai's appeal to King Darius in the previous chapter, this chapter presents the outcome of the royal archive search and Darius's official decree. The narrator then moves from quoting Persian edicts to describing the temple's completion and the exiles' restored worship.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "这节经文点明圣殿得以完工、百姓得以欢喜守节的真正源头：不是波斯王室的恩惠本身，而是耶和华亲自使君王心存善意，并赐给祂子民喜乐。",
+      "key_verse_note_en": "This verse names the true source behind the completed temple and the exiles' joy: the LORD himself turned the royal heart toward them and strengthened their hands for the work.",
+      "briefing_intro_zh": "欢迎来到以斯拉记第六章。大流士王下令查阅典籍，核实先王塞鲁士是否曾准许重建圣殿。让我们一起听听，王室的谕旨如何推动工程顺利完成，归回的百姓又怎样欢喜地献殿并守逾越节。",
+      "briefing_intro_en": "Welcome to Ezra chapter six. King Darius orders a search of the royal archives to verify whether Cyrus truly authorized the rebuilding of the temple in Jerusalem. Listen for how that forgotten scroll turns opposition into full royal support, leading at last to completion, dedication, and joyful celebration.",
+      "briefing_takeaway_zh": "尘封的谕旨被重新找到，阻拦化为资助，荒废的圣殿终于落成。愿你也记得，上帝能扭转人意、成就祂的应许，并在合适的时候把喜乐赐给你。",
+      "briefing_takeaway_en": "A forgotten decree came to light, resistance gave way to provision, and the finished temple became a place of joy. May that remind you that God can turn hearts and fulfill his promises in his time.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "你们的同党，就是住河西的亚法萨迦人",
+          "modern_phrase": "你们的同僚河西的官员",
+          "bsb_phrase": "your associates and officials in the region",
+          "original_term": "אֲפַרְסְכָיֵא (apharsekhaye) — Aramaic title for Persian officials",
+          "explanation_zh": "和合本沿用传统音译“亚法萨迦人”，容易让人误以为是某个民族，且“同党”在现代汉语中带有贬义。现代中文译文与BSB依据亚兰文原意译为“同僚”和“官员”，清楚表明大流士是在向河西的波斯行政官僚发令。",
+          "explanation_en": "The 1919 CUV transliterates the Aramaic term as an ethnic-sounding name (Apharsachites) and uses a word for 'associates' that now sounds derogatory in modern Chinese. Both cmncbs and BSB translate the underlying Aramaic title as 'officials' and 'colleagues,' clarifying that Darius is addressing Persian administrative staff across the region."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "坚固他们的手，作以色列神殿的工程",
+          "modern_phrase": "帮助他们重建以色列上帝的殿",
+          "bsb_phrase": "to strengthen their hands in the work on the house of the God of Israel",
+          "original_term": "לְחַזֵּק יְדֵיהֶם (le-chazzeq yedeyhem) — to strengthen their hands (Hebrew idiom)",
+          "explanation_zh": "和合本直译希伯来文惯用语“坚固他们的手”，忠实保留了原文意象，但在现代汉语中略显生硬。BSB保留了这一生动表达，而现代中文译文直接译出其实际含义“帮助他们”，让读者一眼明白耶和华透过君王的实际扶持推进了建殿工程。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'strengthen their hands,' faithfully echoing the wording while sounding somewhat stiff in contemporary Chinese. While BSB preserves that vivid metaphor, cmncbs translates its intended meaning directly as 'help them,' making clear how God supported the rebuilding through the king."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "律法教师以斯拉回归",
+      "title_en": "Ezra Returns Under Royal Decree",
+      "summary_zh": "本章介绍祭司兼律法教师以斯拉的家谱，上溯至大祭司亚伦，并记述他在波斯王亚达薛西第七年历时四个月从巴比伦来到耶路撒冷。亚达薛西王颁布诏书，准许以色列人自愿同行，提供丰厚金银与物资支持圣殿敬拜，免除圣殿人员的赋税，并授权以斯拉按上帝律法设立审判官与教导百姓。章末以斯拉亲自向耶和华献上赞美，将王的恩待与归乡的勇气都归功于上帝施恩的手。",
+      "summary_en": "This chapter introduces Ezra, tracing his priestly lineage back to Aaron, and records his four-month journey from Babylon to Jerusalem in the seventh year of King Artaxerxes. The king issues a generous decree allowing volunteers to return, supplying silver, gold, and provisions for temple worship, exempting temple workers from taxes, and authorizing Ezra to appoint judges and teach God's Law. The chapter closes with Ezra's personal song of praise, crediting the king's favor and his own courage entirely to the gracious hand of the LORD.",
+      "context_zh": "在第二圣殿献殿约五十七年后（主前458年），以斯拉记从叙述前代历史转向以斯拉亲历的时代。前段以第三人称叙述并收录亚达薛西王的官方诏书，最后两节转为以斯拉第一人称的感恩赞美。",
+      "context_en": "Set roughly fifty-seven years after the dedication of the second Temple (458 BC), Ezra shifts from earlier history to Ezra's own era. The chapter moves from third-person narration and King Artaxerxes' official decree to Ezra's first-person voice of thanksgiving at the close.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "以斯拉的事奉遵循三个清晰的次序：先专心研读，再身体力行遵行，最后才向以色列人教导。这揭示了他后来能够赢得君王信赖与属灵影响力的内在根基。",
+      "key_verse_note_en": "Ezra's ministry follows a clear threefold order: first studying, then practicing, and finally teaching God's Law. This reveals the quiet spiritual foundation behind his later influence and public favor.",
+      "briefing_intro_zh": "圣殿重建五十多年后，主角以斯拉终于登场。他精通摩西律法，带着波斯王亚达薛西的诏书与资助启程回到耶路撒冷。聆听时，不妨留意他如何反复把一切顺利都归功于上帝施恩的手。",
+      "briefing_intro_en": "More than fifty years after the temple was rebuilt, Ezra himself finally steps onto the page. Carrying a generous decree from Persia's King Artaxerxes, this skilled teacher of the Law journeys to Jerusalem. As you listen, notice how Ezra credits every open door to the gracious hand of his God.",
+      "briefing_takeaway_zh": "以斯拉能赢得君王信任、平安抵达，源于他先专心研读并遵行上帝的话。愿我们也把生命扎根在真道里，活出稳妥又温柔的影响力。",
+      "briefing_takeaway_en": "Ezra's public favor grew out of private devotion: he studied, practiced, and then taught God's Law. May we also root our lives deeply in God's Word, trusting his gracious hand to guide every step.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "敏捷的文士，通达耶和华—以色列神所赐摩西的律法书",
+          "modern_phrase": "律法教师，精通以色列的上帝耶和华赐下的摩西律法",
+          "bsb_phrase": "a scribe skilled in the Law of Moses",
+          "original_term": "סֹפֵר מָהִיר (sopher mahir) — skilled or expert scribe",
+          "explanation_zh": "1919年和合本直译为“敏捷的文士”，在现代汉语里容易让人误以为只是抄写动作很快；现代译本和BSB清楚地表达出原文强调的是学识娴熟、精通并能教导摩西律法的专家。",
+          "explanation_en": "The 1919 CUV's literal rendering, meaning a quick or nimble scribe, can sound like fast handwriting in modern Chinese. Both cmncbs and BSB clarify that the Hebrew describes a deeply skilled, authoritative expert and teacher of the Law of Moses."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "通达天上神律法大德的文士，云云。",
+          "modern_phrase": "精通天上上帝律法的教师以斯拉祭司，愿你平安！",
+          "bsb_phrase": "the scribe of the Law of the God of heaven: Greetings.",
+          "original_term": "גְּמִיר וּכְעֶנֶת (gemir uk'enet, Aramaic) — complete peace and formal letter opening",
+          "explanation_zh": "1919年和合本沿用古汉语书信格式译作“大德的文士，云云”，现代读者容易把“云云”误解为有所省略。现代译本与BSB将这段亚兰文公文起首语还原为庄重的问安语，意思更加明朗亲切。",
+          "explanation_en": "The 1919 CUV uses archaic classical Chinese phrasing that ends with an expression resembling etc., which can confuse modern readers into thinking text was omitted. Modern translations and the BSB accurately convey the Aramaic as a formal, courteous royal greeting."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "禁食祈祷启程归回",
+      "title_en": "Fasting, Trust, and the Journey Home",
+      "summary_zh": "以斯拉记下亚达薛西王年间与他一同从巴比伦上耶路撒冷的各族名单，并在亚哈瓦河边发现同行者中没有利未人，便派首领招来三十八位利未人与二百二十位殿役。因曾向王见证上帝必施恩帮助寻求祂的人，以斯拉羞于求兵护送，遂宣告禁食祷告求一路平安，并将王和众人所献的金银器皿仔细过秤，交给专责的祭司长与利未人看管护送。最终众人蒙上帝保佑平安抵达耶路撒冷，如数交接财物、献上祭物，并将王的谕旨转交给当地官员。",
+      "summary_en": "Ezra records the family heads and men returning with him from Babylon to Jerusalem during Artaxerxes' reign; noticing no Levites among them at the Ahava Canal, he sends leaders who recruit thirty-eight Levites and 220 temple servants. Ashamed to ask the king for an armed escort after declaring that God protects all who seek Him, Ezra proclaims a fast to pray for safety and weighs out the generous offerings of silver, gold, and sacred articles to selected priests and Levites. Protected by God along the way, they arrive safely in Jerusalem, deliver the treasure by weight, offer sacrifices, and present the king’s edicts to the regional officials.",
+      "context_zh": "本章承接第七章亚达薛西王的谕旨，以斯拉继续以第一人称（至34节）记录随他从巴比伦返回耶路撒冷之人的筹备与行程，并在最后两节转为第三人称交代抵京献祭与呈交谕旨的经过。",
+      "context_en": "Continuing from chapter 7 under the reign of King Artaxerxes, Ezra narrates in the first person (vv. 1–34) the preparations and journey of those returning with him from Babylon to Jerusalem, before closing in the third person (vv. 35–36) with their sacrifices and delivery of the king’s edicts.",
+      "key_verse_ref": "21-23",
+      "key_verse_note_zh": "在漫长而充满危险的归途前，以斯拉以禁食与谦卑祷告践行自己先前对王的信心宣告，见证上帝应允寻求祂的人。",
+      "key_verse_note_en": "Facing a dangerous journey after testifying to the king about God’s gracious hand, Ezra leads the people in fasting and humble prayer, experiencing God’s answer.",
+      "briefing_intro_zh": "欢迎来到以斯拉记第八章。这一章里，以斯拉准备带领大批归回的百姓从巴比伦出发，踏上漫长而充满未知的归途。在启程之前，请留意他如何补齐圣殿的服事人手，又如何带领众人禁食祷告，全然倚靠上帝的看顾。",
+      "briefing_intro_en": "Welcome to Ezra chapter eight. As Ezra prepares to lead a new group of exiles from Babylon back to Jerusalem, the road ahead is long and uncertain. Listen closely to how he gathers workers for the temple, turns to fasting and prayer, and carefully guards every gift for God.",
+      "briefing_takeaway_zh": "真正的信心从不轻率。以斯拉一边谦卑禁食、全心倚靠上帝的保守，一边仔细过秤记录每一份财物。愿我们在前行的路上，也能兼顾祷告的信靠与忠心的管理。",
+      "briefing_takeaway_en": "Genuine faith is never careless. Ezra prayed and fasted for protection, yet also weighed and recorded every gift with integrity. May our journey combine humble dependence on God with faithful stewardship.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "弟兄尼提宁",
+          "modern_phrase": "做殿役的亲族",
+          "bsb_phrase": "kinsmen, the temple servants",
+          "original_term": "נְתִינִים (nethinim) — the given ones / appointed temple servants",
+          "explanation_zh": "1919年和合本按音译写作「尼提宁」，忠实保留了希伯来专称，但现代读者难以一眼看出其职责。现代中文圣经与BSB分别意译为「做殿役的亲族」和「kinsmen, the temple servants」，清晰说明他们是受指派在圣殿服侍利未人的助手。",
+          "explanation_en": "The 1919 CUV faithfully transliterates the Hebrew term as 尼提宁 (nethinim), leaving its role opaque to today’s readers without a footnote. Both cmncbs and BSB clearly translate the sense, identifying them as appointed assistants serving the Levites in God’s house."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "克苦己心",
+          "modern_phrase": "谦卑下来",
+          "bsb_phrase": "humble ourselves",
+          "original_term": "לְהִתְעַנּוֹת (lehith'annoth) — to humble oneself before God",
+          "explanation_zh": "和合本以古雅的「克苦己心」描绘禁食时的心境，但当代读者容易将其误解为单纯的苦行或自我折磨。现代中文圣经的「谦卑下来」与BSB的「humble ourselves」更贴切地传达出在神面前放下自恃、专心仰望倚靠的原意。",
+          "explanation_en": "The stately 1919 CUV phrase 克苦己心 can be misread by contemporary readers as harsh asceticism. Rendering it as 谦卑下来 in cmncbs and humble ourselves in BSB clarifies the original intent of laying aside self-reliance in dependence on God."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "以斯拉的认罪代祷",
+      "title_en": "Ezra's Prayer of Confession",
+      "summary_zh": "众首领向以斯拉报告，许多以色列人甚至连祭司、利未人和官员都与当地各族通婚，随从他们的可憎习俗。以斯拉听后极度震惊悲痛，撕裂衣袍、拔发扯须，直到献晚祭时才双膝跪下祈祷。他把自己纳入百姓之中，坦承民族的深重罪恶，铭记上帝存留余民的恩典，并在公义的上帝面前谦卑认罪。",
+      "summary_en": "The leaders report to Ezra that many Israelites—including priests, Levites, and officials—have intermarried with the surrounding peoples and adopted their detestable practices. Devastated, Ezra tears his clothes, pulls hair from his head and beard, and sits in horror until the evening offering. Kneeling in prayer, he identifies with the people, confesses their deep guilt, remembers God's mercy in preserving a remnant, and stands humbled before a righteous God.",
+      "context_zh": "在《以斯拉记》后半部分，以斯拉用第一人称叙述他完成前一项事务后的遭遇。本章前半段记录众首领的汇报和他的哀痛，随后是他向耶和华献上的长篇代祷。",
+      "context_en": "In this part of Ezra, the scribe narrates in the first person what happens after he finishes the tasks recorded in the previous chapter. Following a troubling report from the leaders, Ezra responds with deep grief and leads into a solemn prayer of confession to the LORD.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "这节经文是以斯拉祷告的总结：他在认清百姓无处站立的罪责同时，依然宣告耶和华的公义与存留余民的怜悯。",
+      "key_verse_note_en": "This closing verse sums up Ezra's prayer: even while acknowledging that no one can stand before God in guilt, he clings to the LORD's righteousness and mercy in preserving a remnant.",
+      "briefing_intro_zh": "欢迎来到以斯拉记第九章。事情刚办完，以斯拉就听到一个令人心碎的消息：许多百姓和首领与当地各族通婚，重走过去的错路。聆听时，请留意他如何怀着谦卑，把自己放进群体里向上帝认罪代祷。",
+      "briefing_intro_en": "Welcome to Ezra chapter nine. Just as his tasks are completed, Ezra receives heartbreaking news: many Israelites, led by their officials, have intermarried with neighboring peoples and adopted their practices. As you listen, notice how humbly Ezra steps inside the community's failure and prays to God.",
+      "briefing_takeaway_zh": "以斯拉面对百姓的过失，没有站在高处指责，而是把自己算在其中，谦卑跪下认罪。真正的代祷，正是铭记上帝的公义，也相信祂始终留存恩典。",
+      "briefing_takeaway_en": "What stands out most is Ezra's posture. Instead of pointing fingers from a distance, he includes himself and kneels in honest confession. True intercession remembers both the seriousness of sin and the mercy of a righteous God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "圣洁的种类",
+          "modern_phrase": "圣洁的民族",
+          "bsb_phrase": "the holy seed",
+          "original_term": "זֶרַע הַקֹּדֶשׁ (zera ha-qodesh) — holy seed / set-apart people",
+          "explanation_zh": "1919年和合本沿用旧时表达译作「圣洁的种类」，在现代中文里容易被误读为分类概念。现代中文译作「圣洁的民族」，BSB则保留直译「holy seed」，合起来更准确地传达出上帝分别为圣、延续圣约的选民群体的含义。",
+          "explanation_en": "The 1919 CUV rendering 圣洁的种类 ('holy kind/category') feels archaic today and can sound like a taxonomic grouping. Pairing modern Chinese 圣洁的民族 ('holy nation/people') with BSB's literal 'the holy seed' respectfully clarifies that the Hebrew refers to Israel as God's set-apart covenant lineage and people."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "使我们在受辖制之中稍微复兴",
+          "modern_phrase": "在我们受奴役时赐给我们一点生机",
+          "bsb_phrase": "Even in our bondage, our God has given us new life",
+          "original_term": "מִחְיָה מְעַט (michyah me'at) — a little reviving / spark of life; עַבְדֻת (avdut) — bondage",
+          "explanation_zh": "和合本里的「稍微复兴」在当代语境下略显别扭，因为「复兴」常带有轰轰烈烈的意味，而「受辖制」也不及原文奴役处境那样沉重。现代中文「受奴役时赐给我们一点生机」与BSB的表达，更贴切地传达了余民在艰难中蒙受上帝怜悯、重获微光与新生的感动。",
+          "explanation_en": "In modern Chinese, CUV's 稍微复兴 sounds slightly awkward because 复兴 usually evokes a sweeping revival, and 受辖制 softens the weight of servitude. Both modern Chinese ('given us a spark of life while enslaved') and BSB ('Even in our bondage, our God has given us new life') bring out the tender grace of God sustaining a humbled remnant."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "痛悔立约与整顿会众",
+      "title_en": "Public Repentance and Renewing the Covenant",
+      "summary_zh": "当以斯拉俯伏在圣殿前哭泣认罪时，大批以色列人聚集起来与他一同痛哭。示迦尼率先承认百姓娶外族女子是对上帝不忠，却指出以色列仍有盼望，提议与上帝立约休掉这些妻子并送走儿女。随后，全体流亡归来者冒着大雨在耶路撒冷集会，并由各族长历时三个月逐一查办此事，最后记录了祭司、利未人及众民中涉及此事者的名单。",
+      "summary_en": "As Ezra weeps and confesses before the house of God, a large assembly of Israelites gathers to mourn with him. Shecaniah acknowledges their unfaithfulness in marrying foreign women yet declares there is still hope for Israel, proposing a covenant to send away those wives and their children. After a nationwide assembly in the heavy rain, family heads spend three months investigating each case, concluding with a list of the priests, Levites, and Israelites involved.",
+      "context_zh": "本章是以斯拉记的最后一章，紧接第九章以斯拉为百姓通婚问题所作的认罪祷告；叙事中穿插了示迦尼、以斯拉以及会众之间的对话。",
+      "context_en": "This is the closing chapter of Ezra, following directly after Ezra's prayer of confession in chapter 9 over intermarriage, featuring speeches by Shecaniah, Ezra, and the gathered assembly.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "示迦尼勇敢地公开承认百姓对上帝不忠，却在深深的愧疚中宣告以色列仍有希望，指明诚实认罪是走向更新的起点。",
+      "key_verse_note_en": "Shecaniah courageously admits the community's unfaithfulness to God, yet proclaims that hope remains for Israel, showing that honest confession is the starting point of renewal.",
+      "briefing_intro_zh": "欢迎来到以斯拉记最后一章。当以斯拉俯伏在圣殿前痛哭认罪时，众人也一同落泪。今天，我们将看到这个群体如何面对自身的不忠，在悔改中重拾盼望。请安静心来聆听这一章。",
+      "briefing_intro_en": "Welcome to the final chapter of Ezra. As Ezra lies weeping before the house of God, his sorrow moves the entire community to join him. Listen for how honest confession opens a door to hope, and how the returned exiles respond to this difficult moment.",
+      "briefing_takeaway_zh": "这一章让我们看到，真正的复兴始于诚实地面对自身的亏欠。纵然有痛彻心扉的纠偏与艰难的决定，只要肯回转，在上帝面前仍然满有盼望。",
+      "briefing_takeaway_en": "This chapter reminds us that genuine renewal begins with honest admission of failure. Even when correction is sobering and painful, turning back to God in humility always brings real hope.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "就必抄他的家",
+          "modern_phrase": "其财产会被没收",
+          "bsb_phrase": "would forfeit all his property",
+          "original_term": "חָרַם (charam) — devote under ban / confiscate",
+          "explanation_zh": "和合本用传统的「抄他的家」传达严厉的刑罚意味，虽生动却带有古代官府色彩；现代译本「其财产会被没收」与英文译本更直接、准确地还原了希伯来文没收充公的法律本意。",
+          "explanation_en": "While the 1919 CUV uses a vivid imperial-era idiom for seizing a household's estate, the modern Chinese rendering and BSB express the Hebrew legal term more plainly and accurately as forfeiting one's property."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "你们有罪了",
+          "modern_phrase": "你们对上帝不忠",
+          "bsb_phrase": "You have been unfaithful",
+          "original_term": "מָעַל (ma'al) — covenant unfaithfulness / treachery",
+          "explanation_zh": "和合本译作「你们有罪了」虽无大碍，却弱化了原文「背弃盟约」的具体色彩；现代译本「你们对上帝不忠」与英文译本准确凸显了希伯来文贯穿本章的「不忠」主题，与第2节和第6节前后呼应。",
+          "explanation_en": "The 1919 CUV renders this broadly as being guilty, whereas both cmncbs and BSB preserve the specific nuance of the Hebrew verb for covenant unfaithfulness, linking verse 10 cleanly with the same theme in verses 2 and 6."
+        }
+      ]
+    }
+  }
+}

@@ -16,14 +16,19 @@ node --check \
   server/index.mjs \
   server/db.mjs \
   server/tts.mjs \
+  server/dramatic.mjs \
+  server/gcs-cache.mjs \
   server/pronunciation.mjs \
   server/ref-parser.mjs \
   scripts/download-raw.mjs \
   scripts/usfm-parser.mjs \
   scripts/cjk-tokenizer.mjs \
+  scripts/insights-loader.mjs \
   scripts/ingest.mjs \
+  scripts/generate-insights.mjs \
   scripts/generate-pilot-insights.mjs \
-  scripts/generate-embeddings.mjs
+  scripts/generate-embeddings.mjs \
+  scripts/prewarm-audio.mjs
 
 echo "=== [3/6] Type-checking & building frontend (Vite) ==="
 npm run build

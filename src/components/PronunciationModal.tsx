@@ -112,6 +112,7 @@ export function PronunciationModal({ open, onClose }: PronunciationModalProps) {
           <input
             type="text"
             className="search-input"
+            aria-label="Original Scripture term"
             placeholder="经文原词（如：拿俄米）"
             value={source}
             onChange={(e) => setSource(e.target.value)}
@@ -121,6 +122,7 @@ export function PronunciationModal({ open, onClose }: PronunciationModalProps) {
           <input
             type="text"
             className="search-input"
+            aria-label="Spoken TTS homophone override"
             placeholder="朗读替音（如：拿鹅米）"
             value={spoken}
             onChange={(e) => setSpoken(e.target.value)}
@@ -140,6 +142,7 @@ export function PronunciationModal({ open, onClose }: PronunciationModalProps) {
           <input
             type="text"
             className="search-input"
+            aria-label="Optional pronunciation note"
             placeholder="备注（可选，如多音字说明）"
             value={notes}
             onChange={(e) => setNotes(e.target.value)}

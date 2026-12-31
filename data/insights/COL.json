@@ -1,0 +1,212 @@
+{
+  "version": 2,
+  "book_id": "COL",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "基督在万有与救赎中居首位，凡在祂里面的人都已经丰丰富富地拥有了一切，因此应当扎根于祂，在日常生活的每一处活出祂的新生命。",
+    "big_idea_en": "Because Christ is supreme over all creation and redemption, believers already have full life in Him and are called to stay rooted in Him, living out that new life in every relationship and daily task.",
+    "author_date_zh": "使徒保罗（与提摩太联名致意，见1:1），写于他为福音被囚期间（4:18），与以弗所书、腓利门书及腓立比书同属“监狱书信”。多数传统观点认为写于主后60至62年左右的罗马，也有学者倾向于更早的以弗所囚禁时期。",
+    "author_date_en": "Written by the Apostle Paul (joined by Timothy in the greeting, 1:1) during his imprisonment for preaching Christ (4:18), making it one of the Prison Letters alongside Ephesians, Philemon, and Philippians. Most scholars date it to Paul's Roman imprisonment around AD 60–62, though some suggest an earlier imprisonment in Ephesus.",
+    "setting_zh": "歌罗西位于罗马亚细亚行省（今土耳其境内），在以弗所以东约193公里。这间教会并非由保罗亲手建立，而是由保罗在以弗所三年事奉期间归主的同工以巴弗带回福音而建立的（1:7；徒19:10）。保罗虽然未曾亲访歌罗西（2:1），却怀着属灵长辈的深情与使徒的权柄写信；当时以巴弗前来探望被囚的保罗（4:12），汇报了当地教会的困境——一些错谬的教导过分强调属灵掌权者和世俗的规条（2:8, 15, 20），无形中削弱了基督至高无上的地位。",
+    "setting_en": "Located about 120 miles (193 km) east of Ephesus in the Roman province of Asia (modern-day Turkey), Colosse was not planted by Paul himself but by Epaphras, who likely heard the gospel during Paul's three-year ministry in Ephesus (1:7; Acts 19:10). Although Paul had not visited the church in person (2:1), he wrote with both apostolic authority and personal affection after Epaphras visited him in prison (4:12) with troubling news. False teachers in Colosse were elevating spiritual rulers and strict human rules (2:8, 15, 20), subtly pulling believers away from the supremacy and sufficiency of Christ.",
+    "literary_guide_zh": "歌罗西书是一封结构严整的保罗书信，自然分为前后两大部：第1至2章专注神学根基，阐明基督是谁、祂成就了什么；第3至4章转向生活实践，指出在基督里的身份如何重塑品格、敬拜、家庭与见证。阅读时不妨留意1:15至20节那首壮丽的基督颂歌，它很可能是保罗引用并改写的早期教会诗歌，是整封书信的神学高峰。另一个实用技巧是抓住书中反复出现的对比——“丰盛”与“虚空”、“实体”与“影儿”、“在基督里”与“世上的规条”——这样就能清楚看见保罗如何既温和又坚定地拆解错谬、高举基督。",
+    "literary_guide_en": "Colossians is a tightly structured Pauline letter that divides cleanly into two halves: chapters 1–2 lay the theological foundation by unfolding who Christ is and what He has accomplished, while chapters 3–4 turn to practical life, showing how union with Christ reshapes character, worship, family, and witness. As you read, pause over the soaring Christ-hymn in 1:15–20—likely an early Christian poem quoted and adapted by Paul—which serves as the theological crest of the letter. It also helps to trace Paul's recurring contrasts, such as fullness versus emptiness, reality versus shadow, and Christ versus earthly rules, to follow how patiently yet firmly he answers the Colossian crisis.",
+    "why_modern_helps_zh": "一百多年来，1919年和合本以典雅凝练的文字深植华语信徒心中，例如“爱子是那不能看见之神的像”（1:15）以及“神本性一切的丰盛，都有形有体地居住在基督里面”（2:9）等经典表达，依然值得珍视与对照。不过，保罗在歌罗西书中的希腊文句式非常紧凑，常有层层递进的长句（如1:9至14节的祷告）和微妙的哲学辩证词汇（如第2章提及的“理学”和“世上的小学”）。将当代译本（cmncbs）与清晰忠实的英文标准译本（BSB）并排阅读，能更直观地呈现1:15至20节诗歌的对称排版、长句之间的逻辑脉络，以及“在基督里”所蕴含的丰富层次，帮助我们在敬畏经典的同时，更透彻地读懂保罗的劝勉。",
+    "why_modern_helps_en": "For over a century, the 1919 Chinese Union Version (CUV) has shaped Chinese devotion with dignified, memorable phrasing that remains a treasured cross-reference. Yet Paul's Greek in Colossians is remarkably dense, packed with sweeping, multi-clause sentences (such as his prayer in 1:9–14) and nuanced philosophical terms in chapter 2 around human traditions, spiritual powers, and ascetic rules. Reading cmncbs alongside the clear, accurate Berean Standard Bible (BSB) clarifies those logical links, brings out the poetic symmetry of the Christ-hymn in 1:15–20, and renders Paul's sharp contrasts in fresh, everyday language—deepening comprehension without losing reverence for the classic text.",
+    "outline": [
+      {
+        "range": "1:1–14",
+        "title_zh": "问安、感恩与为信徒的代祷",
+        "title_en": "Greeting, Thanksgiving, and Prayer"
+      },
+      {
+        "range": "1:15–2:5",
+        "title_zh": "至高的基督与保罗的福音事奉",
+        "title_en": "The Supremacy of Christ and Paul's Ministry"
+      },
+      {
+        "range": "2:6–23",
+        "title_zh": "在基督里丰盛完全，警惕虚空规条",
+        "title_en": "Fullness in Christ and Warnings Against False Rules"
+      },
+      {
+        "range": "3:1–4:1",
+        "title_zh": "脱去旧人穿上新人：教会与家庭生活",
+        "title_en": "Putting On the New Self in Community and Home"
+      },
+      {
+        "range": "4:2–18",
+        "title_zh": "警醒祷告、智慧见证与同工问安",
+        "title_en": "Prayer, Wise Witness, and Final Greetings"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "基督在创造与救赎中居首位（1:15–20）",
+        "en": "The Supremacy of Christ Over Creation and Redemption (1:15–20)"
+      },
+      {
+        "zh": "在基督里的完全与丰盛（2:6–15）",
+        "en": "Completeness and Fullness in Christ Alone (2:6–15)"
+      },
+      {
+        "zh": "超越属灵权势与人为规条的真自由（2:16–23）",
+        "en": "True Freedom from Spiritual Powers and Empty Rules (2:16–23)"
+      },
+      {
+        "zh": "新生命在教会、家庭与见证中的体现（3:1–4:6）",
+        "en": "The New Life Lived Out in Church, Home, and Witness (3:1–4:6)"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "基督居首位与福音奥秘",
+      "title_en": "The Supremacy of Christ and the Gospel",
+      "summary_zh": "保罗与提摩太问候歌罗西信徒，为他们在福音里生发的信心、爱心与天上盼望感恩，并祷告求上帝使他们在属灵智慧上认识祂的旨意。随后保罗高举基督的荣耀，宣告爱子超越并维系一切受造之物，又借着十字架使万物与上帝和好。章末保罗解释自己为教会受苦的职分，要完整传扬基督住在外族信徒里面这个荣耀的奥秘。",
+      "summary_en": "Paul and Timothy greet the believers at Colossae, thanking God for their faith, love, and heavenly hope in the gospel while praying for their spiritual wisdom and endurance. Paul then lifts up the Son as the image of the invisible God who created and holds all things together, reconciling all things through the blood of His cross. He concludes by describing his joyful suffering and calling as a servant of the church to proclaim the mystery of Christ dwelling among the Gentiles.",
+      "context_zh": "这是《歌罗西书》的开篇第一章，由使徒保罗与同工提摩太联名写给小亚细亚歌罗西的圣徒。信徒最初从保罗的同工以巴弗那里听闻福音，保罗在感恩与祷告中奠定了全书以基督为中心的基调。",
+      "context_en": "This opening chapter begins Paul’s letter, co-signed by Timothy, to the faithful believers in Colossae, who had first learned the gospel from his co-worker Epaphras. Following the typical opening thanksgiving of a New Testament letter, Paul prays for deeper spiritual understanding to anchor their faith.",
+      "key_verse_ref": "15-17",
+      "key_verse_note_zh": "这三节经文集中宣告了基督的神性与至高主权：祂是不能看见之上帝的真像，超越受造之物，也是创造并维系万有的主。",
+      "key_verse_note_en": "These verses form the soaring heart of the chapter, declaring Christ to be the image of the invisible God who surpasses, creates, and sustains all of creation.",
+      "briefing_intro_zh": "欢迎来到歌罗西书第一章。保罗和提摩太写信给歌罗西的信徒，先为他们的信心与爱心感恩，接着阐明基督超越万有的荣耀，并分享他传讲福音奥秘的使命。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Colossians chapter one. Paul and Timothy write to believers in Colossae, thanking God for their faith, love, and hope in the gospel. In a soaring portrait, Paul shows Christ’s supremacy over all creation and explains his calling to proclaim God’s mystery. Let’s listen closely together.",
+      "briefing_takeaway_zh": "听完这一章，请记住这个核心盼望：基督超越万有，也借着十字架使我们与上帝和好。祂住在信徒里面，成为我们荣耀的盼望。",
+      "briefing_takeaway_en": "As you finish this chapter, hold onto this central truth: the Christ who created and holds all things together has reconciled us to God through the cross, and He dwells in us as our hope of glory.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "是首生的，在一切被造的以先",
+          "modern_phrase": "超越一切受造之物",
+          "bsb_phrase": "the firstborn over all creation",
+          "original_term": "πρωτότοκος πάσης κτίσεως (prōtotokos pasēs ktiseōs) — firstborn over all creation, denoting supremacy and rank",
+          "explanation_zh": "1919年和合本直译为「首生的，在一切被造的以先」，容易让现代读者误以为基督是第一个被创造出来的受造物。新译文「超越一切受造之物」配合BSB的「over all creation」，更准确地传达了希腊文强调的至高地位与主权，而非被造的先后顺序。",
+          "explanation_en": "The 1919 CUV literal wording can easily sound to modern readers as if Christ were merely the first created being in a timeline. The modern Chinese rendering alongside BSB’s 'over all creation' faithfully captures the Greek sense of supreme rank, authority, and preeminence over all creation."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "作了教会的执事",
+          "modern_phrase": "成为教会的仆人",
+          "bsb_phrase": "became its servant",
+          "original_term": "διάκονος (diakonos) — servant or minister, rather than strictly the later church office of deacon",
+          "explanation_zh": "在现代汉语教会语境中，和合本的「执事」常被理解为堂会里特定的职分。现代译本改用「仆人」并与BSB的「servant」一致，清楚恢复了希腊文原意，指保罗谦卑受托、全心服事教会并宣讲上帝之道。",
+          "explanation_en": "In contemporary Chinese church usage, the 1919 CUV term for 'deacon' suggests a specific administrative office. The modern Chinese 'servant' and BSB’s 'became its servant' restore the broader Greek meaning of humble, commissioned ministry to the church."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "在基督里丰盛扎根",
+      "title_en": "Fullness and Freedom in Christ",
+      "summary_zh": "保罗向尚未谋面的歌罗西和老底嘉信徒表达他恳切的关切，勉励他们在基督这位上帝的奥秘里深深扎根、满怀感恩。因为上帝全部的丰盛都住在基督里，祂已在十字架上撤销我们的罪状并胜过一切灵界权势，信徒毋须再受空洞哲学、宗教节期规条、敬拜天使或苦待己身等虚假教导所束缚。",
+      "summary_en": "Paul shares his deep concern for the believers in Colossae and Laodicea whom he has never met, urging them to stay rooted in Christ, the mystery of God in whom all wisdom and knowledge dwell. Because all the fullness of God lives bodily in Christ—who canceled our debt at the cross and disarmed every spiritual power—believers are complete in him and need not submit to empty philosophy, ritual judgment, angel worship, or harsh human rules.",
+      "context_zh": "本章延续第一章对基督至高地位的颂赞，由保罗在写给歌罗西教会的书信中发出教导。面对威胁教会的异端思潮，他具体反驳了当时流传的哲学思辨、礼仪要求与禁欲规条。",
+      "context_en": "Continuing his vision of Christ's supremacy from chapter 1, Paul writes directly to the church in Colossae to guard them from false teachings. Here he addresses the specific philosophies, ritual demands, and ascetic rules threatening their community.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "这两节是全章的核心根基：上帝全部的本质有形有体地住在基督里，使信徒在祂里面已经得着丰盛与完全，无需再借由其他规条或权势寻找补充。",
+      "key_verse_note_en": "These two verses anchor the entire chapter: because the fullness of Deity dwells bodily in Christ, believers are already complete in him and need nothing added by lesser rules or powers.",
+      "briefing_intro_zh": "欢迎来到歌罗西书第二章。保罗虽未见过当地信徒，却十分挂念他们，因为有人正用空洞的理论和规条动摇他们的信心。这一章他提醒我们，上帝全部的丰盛都在基督里，只要扎根于祂，我们就一无所缺。",
+      "briefing_intro_en": "Welcome to Colossians chapter two. Though Paul has never met these believers in person, he cares deeply about guarding them from empty philosophies and strict human rules. Listen as he points them back to the heart of the gospel: in Christ dwells all of God's fullness, and in him they are already complete.",
+      "briefing_takeaway_zh": "今天或许可以想想，我们是否背负着额外的人为规条？请记得，罪债已在十字架上消除，在基督里你已得着丰盛生命，可以满怀感恩前行。",
+      "briefing_takeaway_en": "As you finish this chapter, notice whether any extra rules weigh down your faith. Remember that the debt against us has been nailed to the cross, so you can walk forward in Christ with gratitude and freedom.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "世上的小学",
+          "modern_phrase": "世界的基本规条",
+          "bsb_phrase": "the spiritual forces of the world",
+          "original_term": "στοιχεῖα τοῦ κόσμου (stoicheia tou kosmou) — elemental principles or spiritual forces of the world",
+          "explanation_zh": "1919年和合本沿用早期汉语“小学”来指基础性的教导或原则，但现代读者容易误解为今天的学校教育。现代中文译本译为“世界的基本规条”，BSB则呈现出另一层学者关注的含义，即被认为影响世事的灵界力量，帮助读者更准确地理解保罗所警惕的束缚。",
+          "explanation_en": "In 1919 Chinese, 小学 referred to elementary instruction or rudiments, but today it almost exclusively means elementary school. The modern Chinese rendering clarifies the idea of basic worldly rules, while the BSB highlights the related nuance of spiritual forces thought to govern the world, accurately reflecting the range of the Greek phrase."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "攻击我们、有碍于我们的字据",
+          "modern_phrase": "指控我们违背律法的罪状",
+          "bsb_phrase": "the debt ascribed to us in the decrees that stood against us",
+          "original_term": "χειρόγραφον (cheirographon) — handwritten certificate of debt",
+          "explanation_zh": "和合本的“字据”带有较强的文言与旧式契约色彩，长定语读来也稍显拗口。现代中文译本直接点出这是“指控我们违背律法的罪状”，BSB也清楚说明这是一份对我们不利的欠债记录，让人立刻明白十字架彻底撤销了我们的罪债。",
+          "explanation_en": "The 1919 CUV phrasing is somewhat dense and uses an older legal term for a written note or bond. Both the modern Chinese version and the BSB make the courtroom and financial imagery immediately vivid, showing that Christ canceled the legal record of debt standing against us."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "脱去旧人，穿上新人",
+      "title_en": "Put On the New Self in Christ",
+      "summary_zh": "保罗呼召已经与基督一同复活的信徒，把心思转向天上的事，而不是沉迷于地上的罪恶。他劝勉大家脱去怒气、恶毒、说谎和贪心等旧人行为，穿上充满怜悯、饶恕、爱、平安与感恩的新人，让基督的话丰丰富富地住在心里。这份更新也延伸到夫妻、亲子与主仆的日常关系中，使信徒无论做什么都像是为主而做。",
+      "summary_en": "Paul urges believers who have been raised with Christ to set their minds on things above rather than on earthly sins. He calls them to take off the old self with its anger, malice, lying, and greed, and to put on the new self marked by compassion, forgiveness, love, peace, and gratitude, letting the word of Christ dwell richly within them. This renewal then reshapes family and workplace relationships, calling believers to do everything wholeheartedly as for the Lord.",
+      "context_zh": "在歌罗西书从教义转向日常实践的部分，使徒保罗针对错误教导所强调的属世规条，引导信徒活出真正的转变。他以基督徒已与基督同死同复活的身份为基础，展开具体的生活劝勉。",
+      "context_en": "Turning from the earthly rules promoted by false teachers, the apostle Paul addresses the Colossian church with practical instructions for Christian living. Grounding every command in their shared death and resurrection with Christ, he shows what their new identity looks like in daily life.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这节经文凝聚了全章的精神，把敬拜从聚会延伸到日常的每一句话与每一件事，提醒信徒时刻奉主耶稣的名生活并向父上帝感恩。",
+      "key_verse_note_en": "This verse captures the heart of the entire chapter, extending worship from gathered singing to every ordinary word and deed done in Jesus' name with gratitude to the Father.",
+      "briefing_intro_zh": "欢迎收听歌罗西书第三章。保罗从信念走向日常，提醒已经与基督一同复活的信徒，把目光转向天上。听听他如何教导我们脱去旧习，穿上满有爱与和平的新人，把平凡的生活过成对主的敬拜。",
+      "briefing_intro_en": "Welcome to Colossians chapter three. Moving from belief to everyday living, Paul reminds believers who have been raised with Christ to set their minds on things above. Listen as he calls us to shed old habits, put on a new life shaped by love, and honor Jesus in every relationship.",
+      "briefing_takeaway_zh": "这一章提醒我们，信仰不只是头脑里的道理，而是每天穿在身上的品格。今天无论说话还是做事，都试着怀着感恩的心，像是为主而做吧。",
+      "briefing_takeaway_en": "This chapter reminds us that faith is not just something we know, but the character we wear every day. Whatever you say or do today, try doing it with gratitude as though serving the Lord directly.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "治死你们在地上的肢体",
+          "modern_phrase": "治死身上属世的罪恶",
+          "bsb_phrase": "the components of your earthly nature",
+          "original_term": "τὰ μέλη τὰ ἐπὶ τῆς γῆς (ta melē ta epi tēs gēs) — literally \"the members on the earth,\" meaning sinful impulses of the earthly nature",
+          "explanation_zh": "和合本按字面译作“在地上的肢体”，忠实于原文隐喻，但现代读者容易误解为身体器官。现代译本与BSB将其意涵阐明为属世的罪恶或旧本性的冲动，让保罗要信徒对付内在私欲的本意更加清晰。",
+          "explanation_en": "The 1919 CUV translates the metaphor literally as earthly limbs, which modern readers can misread as physical body parts. Both cmncbs and BSB clarify that Paul is speaking figuratively of sinful impulses belonging to our earthly nature."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "爱心就是联络全德的",
+          "modern_phrase": "爱能把一切完美地联合在一起",
+          "bsb_phrase": "love, which is the bond of perfect unity",
+          "original_term": "σύνδεσμος τῆς τελειότητος (syndesmos tēs teleiotētos) — the binding tie of perfection and unity",
+          "explanation_zh": "和合本“联络全德的”是典雅的旧式书面语，表达凝练却不易一眼读懂。现代译本与BSB将原文“连结与完全”的比喻直白地展开，清楚指出爱是把各项美德完美凝聚在一起的纽带。",
+          "explanation_en": "The 1919 CUV uses a condensed literary phrase meaning uniting all virtues, which can sound archaic today. Modern Chinese and BSB unpack the Greek image plainly, showing love as the binding tie that brings every virtue into complete unity."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "恒切祷告与最后问候",
+      "title_en": "Steadfast Prayer and Final Greetings",
+      "summary_zh": "保罗提醒做主人的要公平合理地对待奴仆，并劝勉教会以感恩和警醒的心恒切祷告，也为他在狱中能清楚传讲基督的奥秘代求。接着，他教导信徒把握时机，以智慧和温和有趣的谈吐与非信徒交往。最后，保罗差派推基古和阿尼西谋报信，传达多位同工的问候、与老底嘉教会互换宣读书信的安排以及对亚基布的嘱咐，并以亲笔问候和祝愿恩典作结。",
+      "summary_en": "Paul urges masters to treat their slaves fairly, calls the church to devoted, watchful, and thankful prayer, and asks them to pray that God will open a door for him to declare the mystery of Christ clearly. He then instructs believers to act wisely toward outsiders with gracious, engaging speech, redeeming the time. Finally, he sends Tychicus and Onesimus with updates, relays greetings from several coworkers, arranges for the letter to be read in Laodicea, charges Archippus to complete his ministry, and closes with a handwritten blessing.",
+      "context_zh": "这是歌罗西书的最后一章，身在狱中的保罗正结束他的劝勉，转向祷告、见证以及具体的同工安排与问候。",
+      "context_en": "This is the closing chapter of Colossians, written by Paul from prison as he concludes his teaching with calls to prayer, wise witness, coworker updates, and warm greetings.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "温和又有分寸的谈吐，是信徒在日常交往中展现智慧、回应各人问题的关键。",
+      "key_verse_note_en": "Gracious, well-chosen speech reflects wisdom and prepares believers to know how to answer everyone they meet.",
+      "briefing_intro_zh": "欢迎来到歌罗西书第四章。身在狱中的保罗先嘱咐教会恒切祷告，并带着智慧与温和的谈吐面对世界。信的末尾，他一一问候并肩同行的伙伴，让我们看见初代教会温暖的连结。",
+      "briefing_intro_en": "Welcome to the final chapter of Colossians. Writing from prison, Paul encourages the church to stay devoted in prayer and to speak with grace and wisdom to those outside the faith. As he closes, his greetings reveal a vibrant, supportive community serving together.",
+      "briefing_takeaway_zh": "读完这一章，或许可以想一想：今天有没有哪一位还没信主的朋友，需要你以温和的话语和诚恳的祷告去陪伴？愿主赐你智慧与恩典。",
+      "briefing_takeaway_en": "As you reflect on this chapter, consider who in your life could use your prayers and a gracious, thoughtful word today. God works through ordinary faithfulness and loving community to share his good news.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "将这奥秘发明出来",
+          "modern_phrase": "把这奥秘讲清楚",
+          "bsb_phrase": "declare it clearly",
+          "original_term": "φανερόω (phaneroō) — to make manifest or plain",
+          "explanation_zh": "1919年和合本沿用早期书面语「发明」，原意是阐明、显明，而非今天「创造新事物」的意思。现代译本译为「讲清楚」，BSB译为「declare it clearly」，更准确地传达保罗求上帝助他把福音讲明白的心愿。",
+          "explanation_en": "The 1919 CUV uses the older literary meaning of 「发明」 (to elucidate or make plain), which modern readers can easily mistake for 'invent.' Both the modern Chinese rendering and the BSB capture the Greek verb’s clear sense of making the mystery plain."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "爱惜光阴，用智慧与外人交往",
+          "modern_phrase": "把握时机，运用智慧和非信徒交往",
+          "bsb_phrase": "Act wisely toward outsiders, redeeming the time",
+          "original_term": "ἐξαγοράζομαι τὸν καιρόν (exagorazomai ton kairon) — to buy up the opportunity",
+          "explanation_zh": "和合本的「爱惜光阴」读来偏重珍惜时间，「外人」在今天语境中也略显生硬。现代译本改为「把握时机」与「非信徒」，对照BSB的「redeeming the time」，更鲜活地呈现出希腊文「买下机会」、积极善用时机与未信者交往的画面。",
+          "explanation_en": "The 1919 CUV phrasing sounds slightly nostalgic about time and distant in calling unbelievers 「外人」. The modern Chinese rendering clarifies this as actively seizing opportunities with non-believers, echoing the Greek metaphor of 'buying up' the right moment reflected in the BSB."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "book_id": "3JN",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "真正的信仰会在谦卑的款待与忠心的见证中显明：约翰借着该犹、丢特腓和低米丢三个鲜明的人物画像，呼召信徒效法行善，持守使徒的真理与团契。",
+    "big_idea_en": "True devotion to Christ shows up in humble hospitality and loyalty to the truth: through vivid portraits of Gaius, Diotrephes, and Demetrius, John calls believers to imitate what is good and stand with the apostolic fellowship.",
+    "author_date_zh": "作者自称“长老”（1:1），既表明自己年事已高，也传达他在众教会中备受敬重的属灵权柄。教会传统一致认定他就是使徒约翰，晚年在小亚细亚牧养众教会。本书与约翰一、二书同属一个时期，约写于公元85至90年间。",
+    "author_date_en": "The author introduces himself simply as “the elder” (v. 1), reflecting both his advanced age and his respected spiritual authority. Church tradition identifies him as the apostle John, ministering among the churches of Asia Minor late in the first century. Like 1 and 2 John, this letter was likely written around AD 85–90.",
+    "setting_zh": "一世纪末，小亚细亚的家庭教会正面临内部教义与权柄的冲突：一些自称属灵的教师和领袖偏离了使徒关于基督的教导，也拒绝承认约翰的权柄。当地教会领袖丢特腓便专权揽权，拒不接待约翰派来的巡回传道人，甚至把接待他们的信徒赶出教会。约翰得知实情后，写信给该教会中忠心的成员该犹，鼓励他继续以爱心款待主内的同工，坚守使徒的教导与团契。",
+    "setting_en": "Late in the first century, house churches in Asia Minor faced internal tensions over doctrine and leadership as self-proclaimed teachers departed from apostolic teaching and rejected John’s authority. A local leader named Diotrephes refused to welcome John’s traveling emissaries and even expelled church members who showed them hospitality. Knowing the situation, John wrote personally to Gaius, a faithful member of that congregation, urging him to keep hosting gospel workers and remaining loyal to the apostolic fellowship.",
+    "literary_guide_zh": "约翰三书是新约中体裁最接近希腊罗马时期私人书信的一卷：开头交代寄信人与收信人并献上祝安（1–4节），正文围绕实际处境展开劝勉（5–12节），结尾预告面谈计划并互致问候（13–15节）。全书虽短小，却巧妙地勾勒出三幅鲜明的人物画像——款待弟兄的该犹、好为首的丢特腓，以及众人赞许的低米丢。阅读时不妨留意三者之间的对比，并把它当成一封贴近教会日常生活的牧者家书来细读。",
+    "literary_guide_en": "Of all the New Testament epistles, 3 John most closely mirrors an everyday Greco-Roman personal letter: sender, recipient, and health wish (vv. 1–4), a concise pastoral body (vv. 5–12), and closing travel plans and greetings (vv. 13–15). In just a few sentences, John sketches three sharply contrasted character portraits—hospitable Gaius, status-seeking Diotrephes, and well-attested Demetrius. Read it in one sitting as a candid snapshot of early church life, noticing how character, hospitality, and authority intersect.",
+    "why_modern_helps_zh": "1919年《和合本》译文典雅庄重，许多经文如“亲爱的兄弟啊，愿你凡事兴盛，身体健壮，正如你的灵魂兴盛一样”早已深入人心。将《当代译本》（cmncbs）与《庇哩亚标准译本》（BSB）并读，则能更自然地还原这封私人书信亲切真挚的口吻，帮助读者看清“以配得上上帝的方式为同工送行”“好为首”“用恶言妄论”等表达在当时语境中的实际分量，也更容易捕捉全书围绕“真理”与“同工”展开的修辞呼应。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) preserves a cherished, dignified cadence that generations of readers love. Reading Biblica’s Chinese Contemporary Bible (cmncbs) alongside the Berean Standard Bible (BSB) brings out the warm, direct voice of an authentic personal letter. Together, they clarify everyday first-century idioms—such as sending traveling workers on their way in a manner worthy of God, Diotrephes’ ambition to be first, and his malicious talk—while highlighting John’s recurring verbal threads of truth, joy, and partnership.",
+    "outline": [
+      {
+        "range": "1:1–4",
+        "title_zh": "问候、祝安与为真理欢喜",
+        "title_en": "Greeting, Prayer, and Joy in the Truth"
+      },
+      {
+        "range": "1:5–8",
+        "title_zh": "称赞该犹并鼓励款待同工",
+        "title_en": "Commending Gaius for Faithful Hospitality"
+      },
+      {
+        "range": "1:9–10",
+        "title_zh": "责备丢特腓的专权与排斥",
+        "title_en": "Rebuking Diotrephes’ Controlling Leadership"
+      },
+      {
+        "range": "1:11–12",
+        "title_zh": "劝勉效法行善并举荐低米丢",
+        "title_en": "Imitating Good and Commending Demetrius"
+      },
+      {
+        "range": "1:13–15",
+        "title_zh": "盼望面谈与最后问候",
+        "title_en": "Plans for a Visit and Final Greetings"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "在真理与爱中同行",
+        "en": "Walking in Truth and Love"
+      },
+      {
+        "zh": "以款待参与福音同工",
+        "en": "Hospitality as Gospel Partnership"
+      },
+      {
+        "zh": "谦卑服侍与警惕专权揽权",
+        "en": "Humble Service vs. Controlling Leadership"
+      },
+      {
+        "zh": "持守使徒团契与美好见证",
+        "en": "Apostolic Fellowship and Faithful Witness"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "接待同工与效法美善",
+      "title_en": "Welcoming Workers and Imitating Good",
+      "summary_zh": "长老致信亲爱的该犹，称赞他忠心按真理而行，并慷慨接待素不相识的巡回传道弟兄，鼓励他继续成为真理的同工。信中也严厉点名爱当头领、恶言中伤且拒不接待弟兄的丢特腓，同时为获得众人好评的低米丢作见证。最后长老劝勉该犹不要效法罪恶而要效法美善，并盼望尽快亲自到访当面畅谈。",
+      "summary_en": "The elder writes to his beloved friend Gaius, praising him for faithfully walking in the truth and warmly welcoming traveling brothers who are strangers, urging him to continue as a fellow worker for the truth. He also confronts Diotrephes, who loves to be first, spreads malicious slander, and excludes those who offer hospitality, while commending Demetrius as a man of proven good testimony. Closing with a call to imitate good rather than evil, the elder expresses his hope to visit soon and speak face to face.",
+      "context_zh": "《约翰三书》仅此一章，是由“长老”写给教会中忠心信徒该犹的私人书信。当时巡回传道人往返各教会教导福音，这封信直接回应了地方教会里接待与拒斥同工的冲突。",
+      "context_en": "Third John is a single-chapter personal letter written by the elder to Gaius, a faithful believer in a local church. It addresses real tensions surrounding hospitality toward traveling teachers sent out to share the gospel from church to church.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "在丢特腓的傲慢排斥与该犹、低米丢的忠心善行之间，这节经文点明整封信的核心抉择：人效法善或恶，显明他是否真正属于上帝。",
+      "key_verse_note_en": "Positioned between Diotrephes's hostility and Demetrius's good testimony, this verse captures the letter's moral turning point: whom we choose to imitate reveals whether we truly belong to God.",
+      "briefing_intro_zh": "欢迎来到《约翰三书》。这封一章的书信是长老写给朋友该犹的。听读时，请留意信里的三个人：忠心接待同工的该犹、专横排斥弟兄的丢特腓，以及口碑极好的低米丢。",
+      "briefing_intro_en": "Welcome to Third John, a brief one-chapter letter written by the elder to his dear friend Gaius. As you listen, notice the three figures he holds up side by side: hospitable Gaius, controlling Diotrephes, and trustworthy Demetrius, showing what walking in the truth looks like in everyday life.",
+      "briefing_takeaway_zh": "真理不只是头脑里的观念，更体现在我们怎样对待身边的弟兄姊妹。愿我们远离骄傲与排斥，效法美善，用真诚的接待成为真理的同工。",
+      "briefing_takeaway_en": "Truth is never just an idea; it shows up in how we treat one another. May we turn away from pride and exclusion, imitate what is good, and become fellow workers for the truth through genuine hospitality.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "你若配得过神，帮助他们往前行",
+          "modern_phrase": "照着上帝喜悦的方式继续帮助他们出行",
+          "bsb_phrase": "send them on their way in a manner worthy of God",
+          "original_term": "ἀξίως τοῦ θεοῦ (axiōs tou theou) — in a manner worthy of God",
+          "explanation_zh": "希腊文副词 ἀξίως 修饰的是“帮助他们出行”的方式，而不是判断该犹个人是否够格。和合本的“你若配得过神”在现代汉语中容易被误解为条件句，现代译本与 BSB 更清楚地表达出“按着上帝喜悦、与神相称的方式资助差遣他们”。",
+          "explanation_en": "The Greek adverb axiōs modifies the act of sending the travelers on their way, not Gaius's personal worthiness. While the 1919 CUV phrasing sounds conditional ('if you are worthy of God'), both cmncbs and BSB clearly convey that the hospitality itself should be carried out in a manner worthy of God."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "必要提说他所行的事，就是他用恶言妄论我们",
+          "modern_phrase": "必揭露他的所作所为，他怎样恶言中伤我们",
+          "bsb_phrase": "I will call attention to his malicious slander against us",
+          "original_term": "ὑπομνήσω ... φλυαρῶν (hypomnēsō ... phlyarōn) — publicly expose / maliciously slandering",
+          "explanation_zh": "和合本用“提说”和较古雅的“恶言妄论”，语气显得偏轻；现代译本用“揭露”和“恶言中伤”，呼应了 BSB 的表达，更准确地传递出长老将在众人面前公开对质、指出丢特腓恶意中伤的行为。",
+          "explanation_en": "The 1919 CUV uses 'mention' (提说) and an archaic expression for 'wildly speak evil' (恶言妄论), which softens the seriousness of the original Greek. Both cmncbs and BSB clearly reflect the public exposure (hypomnēsō) and the harmful, baseless slander (phlyarōn) involved."
+        }
+      ]
+    }
+  }
+}

@@ -140,6 +140,8 @@ export class BibleStore {
     this.dbPath = dbPath;
     this.db = new DatabaseSync(dbPath);
     this._embeddingCache = null;
+    const bookCols = this.db.prepare('PRAGMA table_info(books)').all();
+    this._hasFeaturedCol = bookCols.some((c) => c.name === 'is_featured');
   }
 
   close() {
@@ -149,6 +151,12 @@ export class BibleStore {
   getStats() {
     const books = this.db.prepare('SELECT count(*) c FROM books').get().c;
     const pilotBooks = this.db.prepare('SELECT count(*) c FROM books WHERE is_pilot = 1').get().c;
+    const curatedBooks = this.db
+      .prepare('SELECT count(*) c FROM books WHERE curated_intro_json IS NOT NULL')
+      .get().c;
+    const featuredBooks = this._hasFeaturedCol
+      ? this.db.prepare('SELECT count(*) c FROM books WHERE is_featured = 1').get().c
+      : 8;
     const chapters = this.db.prepare('SELECT count(*) c FROM chapters').get().c;
     const curatedChapters = this.db
       .prepare('SELECT count(*) c FROM chapters WHERE curated_summary_json IS NOT NULL')
@@ -156,15 +164,26 @@ export class BibleStore {
     const clarityNotes = this.db.prepare('SELECT count(*) c FROM clarity_notes').get().c;
     const verses = this.db.prepare('SELECT count(*) c FROM verses').get().c;
     const embeddings = this.db.prepare('SELECT count(*) c FROM chapter_embeddings').get().c;
-    return { books, pilotBooks, chapters, curatedChapters, clarityNotes, verses, embeddings };
+    return {
+      books,
+      pilotBooks,
+      curatedBooks,
+      featuredBooks,
+      chapters,
+      curatedChapters,
+      clarityNotes,
+      verses,
+      embeddings,
+    };
   }
 
   listBooks() {
+    const featuredExpr = this._hasFeaturedCol ? 'is_featured' : '0 AS is_featured';
     return this.db
       .prepare(`
         SELECT id, book_order, testament, genre_en, genre_zh,
                name_en, name_zh_hans, name_zh_hant, short_zh_hans, short_zh_hant,
-               chapter_count, is_pilot,
+               chapter_count, is_pilot, ${featuredExpr},
                (curated_intro_json IS NOT NULL) AS has_curated_intro
         FROM books
         ORDER BY book_order
@@ -173,6 +192,7 @@ export class BibleStore {
       .map((b) => ({
         ...b,
         is_pilot: Boolean(b.is_pilot),
+        is_featured: Boolean(b.is_featured),
         has_curated_intro: Boolean(b.has_curated_intro),
       }));
   }
@@ -183,6 +203,8 @@ export class BibleStore {
     return {
       ...row,
       is_pilot: Boolean(row.is_pilot),
+      is_featured: Boolean(row.is_featured),
+      has_curated_intro: Boolean(row.curated_intro_json),
       curated_intro: parseJsonSafe(row.curated_intro_json, null),
     };
   }
@@ -241,6 +263,8 @@ export class BibleStore {
         name_zh_hant: book.name_zh_hant,
         chapter_count: book.chapter_count,
         is_pilot: book.is_pilot,
+        is_featured: book.is_featured,
+        has_curated_intro: book.has_curated_intro,
         tyndale_intro: book.tyndale_intro,
         tyndale_summary: book.tyndale_summary,
         curated_intro: book.curated_intro,

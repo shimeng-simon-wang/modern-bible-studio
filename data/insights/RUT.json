@@ -1,0 +1,207 @@
+{
+  "version": 2,
+  "book_id": "RUT",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "在士师时代的荒年与丧亲之痛中，上帝借着普通人彼此相待的忠诚与慈爱，化空虚为丰盛，悄然预备了大卫王室的谱系。",
+    "big_idea_en": "Amid the famine and grief of the judges era, God works through the quiet loyalty and kindness of ordinary people to turn emptiness into fullness and prepare the royal line of David.",
+    "author_date_zh": "《路得记》的作者不详。书中事件发生于主前约1100年的士师时代，而卷末记述至大卫王的家谱，显示全书成书于大卫作王时期或之后。虽然学者未必能找到路得、波阿斯和拿俄米的直接考古遗迹，也曾有人质疑其历史性，但随着人们对古代近东生活、写作传统与乡土习俗的深入了解，全书对时代背景的细腻描绘正有力地证明这段记载深深扎根于真实历史。",
+    "author_date_en": "The author of Ruth is unknown. Its events took place around 1100 BC during the period of the judges, while the closing genealogy leading to David indicates it was written during or after David’s reign. Although archaeologists may never uncover direct physical evidence of Ruth, Boaz, and Naomi—and some scholars have questioned its historicity—growing knowledge of ancient Near Eastern life, writing conventions, and everyday customs confirms that this account is firmly grounded in its real historical time and place.",
+    "setting_zh": "主前约1100年的以色列正处士师时代，当时缺乏稳固的中央政权，百姓主要仰赖宗族与部落纽带维持生活。与《士师记》充满战乱与动荡的记载不同，《路得记》呈现了同一时期和平而寻常的乡村日常。以色列山地虽然肥沃，却依赖多变的雨水耕作，连续几年的干旱便足以引发饥荒，这也促使以利米勒一家迁居摩押，并在饥荒结束后引出拿俄米与路得的归乡之旅。",
+    "setting_en": "Around 1100 BC, during the era of the judges, Israel had few political structures, and most people relied on tribal and clan ties rather than national identity. Whereas Judges records violent, momentous events, Ruth reveals a peaceful, ordinary side of life in the same period. Israel’s hill country was fertile yet depended on variable rainfall, so a couple of dry years could cause famine—setting in motion Elimelech’s move to Moab and Naomi’s eventual return to Bethlehem.",
+    "literary_guide_zh": "《路得记》是一部结构精巧、以对话推动情节的短篇历史叙事，四章宛如四幕戏剧，从“空虚离乡”一路推进至“丰盛得赎”。阅读时可留意三个线索：第一，留意“空虚”与“丰盛”（1:21、3:17）、在“翅膀”下得庇护（2:12、3:9）等前后呼应的意象，以及“忠诚的爱”与“近亲救赎者”等关键主题；第二，关注人物之间屡次的祝福语（如1:8、2:12、3:10、4:14），并观察波阿斯和拿俄米如何亲自成为上帝成就这些祝福的管道；第三，切勿跳过卷末从法勒斯到大卫的十代家谱，它把一个乡村家庭的故事接续进了大卫王朝与救赎历史的大叙事之中。",
+    "literary_guide_en": "Read Ruth as a tightly crafted, four-act historical narrative driven largely by dialogue, moving from loss and emptiness to redemption and fullness. Watch for recurring verbal echoes—emptiness versus abundance (1:21; 3:17), taking refuge under wings (2:12; 3:9), and key themes like loyal love and family redemption. Pay close attention to the spoken blessings throughout the story (1:8; 2:12; 3:10; 4:14), noting how Boaz and Naomi often help fulfill the very blessings they pray over Ruth. Finally, read the closing ten-generation genealogy from Perez to David not as an afterthought, but as the culmination tying one ordinary household to Israel’s greatest king.",
+    "why_modern_helps_zh": "一九一九年《和合本》以典雅凝练的文字滋养了几代华人信徒，路得表白忠心的名句至今仍深入人心。然而，本书记述了古代以色列特有的拾穗、脱鞋立约与近亲代赎等习俗，人物对话中也蕴含丰富的情感转折与修辞呼应。将《当代译本》（cmncbs）与《庇哩亚标准版》（BSB）并读，能够以自然流畅的现代中文与准确清晰的英文，帮我们更直观地理解禾场夜谈的合宜与庄重、城门议事的律法程序，并准确把握“近亲救赎者”等词汇的深意，与备受信赖的《和合本》相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has shaped generations of believers with dignified, memorable prose—nowhere more so than in Ruth’s iconic pledge of loyalty. Because the narrative turns on ancient Israelite customs such as gleaning, family redemption, and formal property transfer at the town gate, reading Biblica’s Chinese Contemporary Bible (cmncbs) alongside the Berean Standard Bible (BSB) adds welcome clarity. Together, they illuminate the dialogue’s warmth and emotional shifts, clarify the propriety of the threshing-floor meeting and the logic of the gate negotiation, and sharpen terms like family redeemer—complementing the honored CUV without replacing it.",
+    "outline": [
+      {
+        "range": "1:1-22",
+        "title_zh": "丧亲、忠诚与归乡",
+        "title_en": "Loss, Loyalty, and Return"
+      },
+      {
+        "range": "2:1-23",
+        "title_zh": "大麦田里的慷慨相遇",
+        "title_en": "Kindness in the Barley Field"
+      },
+      {
+        "range": "3:1-18",
+        "title_zh": "禾场夜谈与救赎之请",
+        "title_en": "The Midnight Appeal at the Threshing Floor"
+      },
+      {
+        "range": "4:1-22",
+        "title_zh": "城门买赎与大卫家谱",
+        "title_en": "Redemption at the Gate and the Line of David"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "日常中的上帝眷顾：上帝固然行神迹，但更常在寻常琐事与平凡人的忠心中默默推进祂的旨意。",
+        "en": "God’s Providence in Ordinary Life: Miracles happen, yet God regularly accomplishes his purposes through routine events and everyday faithfulness."
+      },
+      {
+        "zh": "忠诚的爱与守望：路得对婆婆的委身与波阿斯对弱者的慷慨，映照出上帝坚定不移的慈爱。",
+        "en": "Loyal Love and Kindness: Ruth’s devotion to Naomi and Boaz’s generosity toward a vulnerable widow mirror God’s steadfast love."
+      },
+      {
+        "zh": "救赎与彻底恢复：拿俄米曾以为自己被上帝遗弃，但上帝借着近亲救赎者与孙儿俄备得，赐回远超她所想的丰盛与晚年保障。",
+        "en": "Redemption and Restoration: Though Naomi felt abandoned, God worked through a family redeemer and a grandson to restore more than she thought possible."
+      },
+      {
+        "zh": "彼此祝祷与成就祝福：上帝的子民拥有奉祂之名彼此祝福的特权，也常在行动中成为这些祝福得以实现的器皿。",
+        "en": "Spoken Blessings Fulfilled: God’s people have the privilege of blessing one another in his name and often help fulfill the blessings they speak."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "归乡之路与路得誓言",
+      "title_en": "Return to Bethlehem and Ruth's Vow",
+      "summary_zh": "在士师执政时代的饥荒中，伯利恒人以利米勒带着妻子拿俄米和两个儿子迁居摩押，但父子三人先后离世。听说耶和华眷顾犹大赐下五谷后，拿俄米决定回乡并劝两个儿媳各回娘家；俄珥巴道别离去，路得却誓死追随拿俄米及其上帝。两人最终在开始收割大麦的时节回到伯利恒，拿俄米因饱受苦难而自称玛拉。",
+      "summary_en": "During a famine in the days of the judges, Elimelech takes his wife Naomi and two sons from Bethlehem to Moab, where all three men eventually die. Hearing that the LORD has provided food for His people, Naomi sets out for Judah and urges her daughters-in-law to return home; Orpah says goodbye, but Ruth vows lifelong devotion to Naomi and her God. They arrive in Bethlehem as the barley harvest begins, where a grieving Naomi asks to be called Mara.",
+      "context_zh": "这是《路得记》的开篇第一章，背景设定在士师执政的时代，叙述者介绍了拿俄米一家的遭遇，并记录了拿俄米、路得与伯利恒妇女之间的对话。",
+      "context_en": "This opening chapter of Ruth takes place during the rule of the judges, introducing Naomi's family tragedy and recording conversations between Naomi, Ruth, and the women of Bethlehem.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "路得在重重苦难中立下至死不渝的誓言，不仅誓言陪伴婆婆拿俄米，更选择归入她的同胞并敬拜她的上帝耶和华。",
+      "key_verse_note_en": "Amid deep loss, Ruth makes a lifelong vow of loyalty, pledging to stay with Naomi, join her people, and worship Naomi's God, the LORD.",
+      "briefing_intro_zh": "欢迎来到路得记第一章。在士师时代的饥荒中，拿俄米一家迁居摩押，却接连失去丈夫与两个儿子。当她准备返回故乡伯利恒时，请留意路得在离别路口所说的话。",
+      "briefing_intro_en": "Welcome to Ruth chapter one. During the days of the judges, famine drives Naomi and her family from Bethlehem to Moab, where she loses her husband and both sons. As she prepares to return home to Bethlehem, listen closely to the remarkable promise her daughter-in-law Ruth speaks at the crossroads.",
+      "briefing_takeaway_zh": "拿俄米自称空空地回来，觉得一切指望已断。然而路得忠贞不渝的相随，加上伯利恒正开始收割大麦，已经在静默中为这个破碎的家埋下了新的盼望。",
+      "briefing_takeaway_en": "Naomi calls herself Mara, convinced she has returned empty. Yet Ruth's steadfast loyalty, arriving just as the barley harvest begins, brings a quiet glimmer of hope to her grief.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "只是路得舍不得拿俄米",
+          "modern_phrase": "但路得却依依不舍，不肯离去",
+          "bsb_phrase": "but Ruth clung to her",
+          "original_term": "דָּבַק (dabaq) — to cling tightly, hold fast, be joined to",
+          "explanation_zh": "和合本“舍不得”表达了情感上的不舍，但希伯来原文动词本身带有“紧紧依附、牢牢联合”的强烈承诺意味。现代译本补充了“不肯离去”，与英文 BSB 的“clung to her”相呼应，更清晰地呈现了路得坚定追随的决心。",
+          "explanation_en": "The 1919 CUV phrasing emphasizes emotional reluctance to part, whereas the underlying Hebrew verb conveys a strong, steadfast attachment. Modern Chinese adds that Ruth refused to leave, and the BSB renders it literally as clinging to her, capturing her resolute loyalty."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "你的国就是我的国",
+          "modern_phrase": "你的同胞就是我的同胞",
+          "bsb_phrase": "your people will be my people",
+          "original_term": "עַם (am) — people, kindred, covenant community",
+          "explanation_zh": "在旧约士师时代，以色列尚未建立王国，希伯来原文此处指的不是政治意义上的“国家”，而是血缘与立约的“族群、百姓”。现代译本的“你的同胞”和英文 BSB 的“your people”比1919和合本的“你的国”更贴近原意。",
+          "explanation_en": "During the era of the judges, Israel was not yet a centralized kingdom, and the Hebrew term refers to kinship and covenant community rather than a political nation-state. Both the modern Chinese rendering and the BSB clarify that Ruth is joining Naomi's people."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "路得拾穗遇见波阿斯",
+      "title_en": "Ruth Meets Boaz in the Field",
+      "summary_zh": "路得到田间拾取麦穗养活婆婆拿俄米，恰巧来到以利米勒亲戚波阿斯的田里。波阿斯早已听闻路得对婆婆的忠心善待，便格外恩待保护她，不仅邀请她一同用餐，还吩咐工人刻意多留麦穗给她。当晚路得带着约十公斤大麦和剩下的食物回家，拿俄米这才欣喜地认出波阿斯是她们有赎业责任的近亲。",
+      "summary_en": "Ruth goes out to glean leftover grain to provide for Naomi and happens to enter the field of Boaz, a noble relative of Elimelech. Having heard of Ruth’s devotion to her mother-in-law, Boaz protects her, shares his meal with her, and instructs his workers to leave extra grain behind. When Ruth returns home with about an ephah of barley and leftover food, Naomi joyfully realizes that Boaz is one of their kinsman-redeemers.",
+      "context_zh": "拿俄米和摩押儿媳路得刚回到伯利恒，生活穷困无依。本章正值大麦收割季，叙述者围绕田间拾穗的场景，展开路得、波阿斯与拿俄米之间的对话。",
+      "context_en": "After returning empty-handed from Moab to Bethlehem in the previous chapter, Naomi and her Moabite daughter-in-law Ruth need food. Set during the barley harvest, the narrator follows Ruth into the fields, highlighting conversations among Ruth, Boaz, and Naomi.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "波阿斯向路得祝福的话点出全书的核心意象：这位外邦女子不仅善待婆婆，更是投靠在以色列上帝耶和华的翅膀下寻求庇护。",
+      "key_verse_note_en": "Boaz’s blessing captures the theological heart of the book: Ruth has not merely cared for Naomi, she has taken refuge under the wings of the LORD, the God of Israel.",
+      "briefing_intro_zh": "刚回到伯利恒的路得和拿俄米一贫如洗，生活无依。这一章里，路得主动下田捡拾麦穗，看似偶然走进了一块麦田。听下去，看看这份不起眼的顺服，如何带她遇见一位满有恩慈的保护者。",
+      "briefing_intro_en": "Back in Bethlehem with almost nothing, Ruth and Naomi face an uncertain future. In this chapter, Ruth steps out to gather leftover grain and seemingly stumbles into the right field. As you listen, notice how quiet faithfulness meets unexpected kindness and protection.",
+      "briefing_takeaway_zh": "路得以为自己只是恰巧走进了波阿斯的田里，却不知道上帝正温柔地引路。愿你今天也相信，在平凡的日常选择里，祂的看顾从未离开。",
+      "briefing_takeaway_en": "What looked like a lucky coincidence in the barley field was actually quiet providence at work. Today, trust that God is gently guiding you, even through the most ordinary steps you take.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "是个大财主",
+          "modern_phrase": "是个有名望的财主",
+          "bsb_phrase": "a prominent man of noble character",
+          "original_term": "גִּבּוֹר חַיִל (gibbor chayil) — man of standing, wealth, and noble character",
+          "explanation_zh": "和合本译作“大财主”，在现代中文里容易只让人联想到富有；现代中文译本与 BSB 更好地呈现出希伯来原词既包含财力与社会声望，也指品格高尚、值得信赖。",
+          "explanation_en": "While the 1919 CUV translates this simply as a wealthy man, modern Chinese readers can easily hear it as merely rich. Both cmncbs and BSB recover the fuller sense of the Hebrew term: a person of social standing, capability, and honorable character."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "是一个至近的亲属",
+          "modern_phrase": "有为我们赎业的责任",
+          "bsb_phrase": "one of our kinsman-redeemers",
+          "original_term": "גֹּאֵל (go’el) — kinsman-redeemer with legal duty to protect family and land",
+          "explanation_zh": "和合本的“至近的亲属”只点出了血缘关系，却省略了以色列律法中代为赎回产业与照顾遗孀的职责。现代译本与 BSB 明确译出“赎业的责任”与救赎者身份，为后文的转折埋下关键伏笔。",
+          "explanation_en": "The 1919 CUV rendering mentions only close kinship, leaving out the vital legal and covenantal duty attached to the role. Both cmncbs and BSB bring out the redeemer responsibility, setting up the turning point for the rest of the book."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "麦场上的请求与应许",
+      "title_en": "A Midnight Request and Promise",
+      "summary_zh": "拿俄米为路得筹划未来的归宿，指示她夜里前往波阿斯簸大麦的麦场，躺卧在他脚旁。路得勇敢遵行，并在半夜向波阿斯请求用衣襟遮盖她、尽近亲的责任。波阿斯赞赏路得的贤德与情义，承诺会妥善处理此事；只是还有一个比他更近的亲属，若那人不愿尽责，波阿斯起誓必亲自赎回她，并送给她六簸箕大麦带回给婆婆。",
+      "summary_en": "Naomi seeks a secure home for Ruth by sending her at night to the threshing floor where Boaz is winnowing barley, instructing her to uncover his feet and lie down. Ruth obeys faithfully and, when Boaz awakens at midnight, asks him to spread the corner of his garment over her as a kinsman-redeemer. Boaz praises her loyalty and noble character, vows to settle the matter, notes there is one nearer redeemer, and sends her back with six measures of barley for Naomi.",
+      "context_zh": "继第二章路得在波阿斯田间拾穗、双方建立善意之后，故事来到深夜的麦场，在拿俄米、路得与波阿斯的对话中推进。本章是全书的关键转折，拿俄米细心筹谋，路得勇敢行动，波阿斯则以正直和承诺回应。",
+      "context_en": "Following Chapter 2, where Ruth gleaned in Boaz's fields and gained his favor, the story shifts to the barley threshing floor at night through the voices of Naomi, Ruth, and Boaz. This pivotal scene brings Naomi's plan, Ruth's bold faithfulness, and Boaz's integrity together at a turning point for the family's future.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "路得自称婢女，并请求波阿斯用衣襟遮盖她，在当时的文化中是庄重而含蓄的求婚表达，呼应波阿斯作为近亲（希伯来文 go'el，即赎业至亲）的责任，为全家带来遮蔽与延续。",
+      "key_verse_note_en": "Identifying herself as a servant, Ruth asks Boaz to spread the corner of his garment over her, a respectful plea for marriage and protection grounded in his role as a kinsman-redeemer (Hebrew go'el) who could secure the family's future.",
+      "briefing_intro_zh": "欢迎来到路得记第三章。这一章，拿俄米为路得筹划长久的归宿。故事从白天的麦田来到深夜的麦场，路得即将发出一个充满勇气的请求。请放慢节奏，一起聆听这段关于忠诚与承诺的经文。",
+      "briefing_intro_en": "Welcome to Ruth chapter three. After long days of gleaning in the fields, Naomi hatches a bold plan to seek a permanent home for Ruth. Tonight, the scene shifts to the quiet threshing floor, where a courageous request sets redemption in motion. Listen closely to this tender chapter.",
+      "briefing_takeaway_zh": "这一章让我们看见，忠诚既需要勇气，也带着分寸。波阿斯正直而有担当的承诺，加上那六簸箕大麦，给了路得和拿俄米最踏实的盼望。",
+      "briefing_takeaway_en": "This chapter shows us faith moving with both courage and integrity. Boaz's honorable promise, sealed with six measures of barley, reassures Ruth and Naomi that they can wait in peace, trusting the matter is in faithful hands.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "我不当为你找个安身之处，使你享福吗？",
+          "modern_phrase": "我实在应该为你找个好归宿，使你生活幸福。",
+          "bsb_phrase": "should I not seek a resting place for you, that it may be well with you?",
+          "original_term": "מָנוֹחַ (manoach) — resting place, secure home",
+          "explanation_zh": "和合本保留了希伯来文反问句式以及较文言的“安身之处”与“享福”，现代读者初读容易以为拿俄米只是在说找个住处。当代译本转化为直白的陈述句“我实在应该为你找个好归宿”，而BSB的resting place也准确呼应了拿俄米先前在第一章第九节为媳妇祈求稳定婚姻归宿的心意。",
+          "explanation_en": "The 1919 CUV preserves the literal rhetorical question and older phrasing for a secure home and well-being, which can sound stiff or ambiguous today. Modern Chinese turns the question into a warm, direct statement about finding a good marriage home, while the BSB retains the poetic imagery of a 'resting place' linked to Naomi's earlier prayer in 1:9."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "你末后的恩比先前更大",
+          "modern_phrase": "你一直对婆家情深义重，现在更是如此",
+          "bsb_phrase": "You have shown more kindness now than before",
+          "original_term": "חֶסֶד (chesed) — steadfast covenant loyalty and kindness",
+          "explanation_zh": "和合本“你末后的恩比先前更大”非常精炼，但现代读者容易把“恩”误解为路得领受的恩典，或把“末后”联想到终局时刻。当代译本与BSB清楚地还原了希伯来词 chesed 的原意，指出这是路得主动向婆家显出的忠诚与情义，她先前随拿俄米回乡，如今又为家族着想而没有只顾自己去追随年轻男子。",
+          "explanation_en": "The compact 1919 CUV phrasing can easily sound as though Ruth is receiving grace or allude to the end times. Both cmncbs and BSB clearly bring out the Hebrew word chesed as active loyalty and kindness that Ruth chose to show toward Naomi's family rather than merely pursuing a younger husband."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "赎地娶妻与大卫家谱",
+      "title_en": "Redemption at the Gate and David's Line",
+      "summary_zh": "波阿斯在伯利恒城门口召集十位长老，向另一位更有优先权的至亲说明拿俄米卖地及须迎娶路得的事宜。那位至亲担心损害自己的产业而脱鞋让出赎权，波阿斯便当众作证买下产业并迎娶路得为妻。耶和华赐他们生下儿子俄备得，抚慰了拿俄米的晚年，本章最后以法勒斯至大卫的家谱收尾。",
+      "summary_en": "Boaz gathers ten elders at Bethlehem's gate and presents Naomi's land sale to the nearer kinsman-redeemer, noting that redeeming the land requires marrying Ruth to preserve the deceased's name. When the man declines to protect his own inheritance and removes his sandal to confirm the transfer, Boaz formally buys the property and marries Ruth before the witnesses. The LORD grants them a son named Obed, restoring Naomi's joy, and the book closes with the genealogy from Perez to King David.",
+      "context_zh": "本章是路得记的最后一章，场景从前一晚的禾场转至白天伯利恒的城门口。叙述者记录了波阿斯与至亲、长老、众民的公开对话，以及城中妇女对拿俄米的祝贺。",
+      "context_en": "This final chapter moves from the threshing floor at night to the town gate of Bethlehem in daylight. The narrator follows Boaz's public dialogue with the nearer kinsman-redeemer, the ten elders, and the townspeople, before closing with the women of Bethlehem speaking to Naomi.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "妇女们称颂耶和华没有让拿俄米缺少至亲，并称赞爱拿俄米的儿媳妇路得比七个儿子还要好，凸显了神借着忠贞之爱带来生命更新。",
+      "key_verse_note_en": "The women bless the LORD for providing a kinsman-redeemer and praise Ruth's devoted love as better than seven sons, highlighting how God restores Naomi's life through faithful family love.",
+      "briefing_intro_zh": "欢迎来到路得记最后一章。在伯利恒的城门口，波阿斯当着十位长老和众民的面，依法办理赎回产业与迎娶路得的大事。让我们一起聆听，看神如何将拿俄米昔日的苦楚，化为充满希望与祝福的新开始。",
+      "briefing_intro_en": "Welcome to the final chapter of Ruth. At the town gate of Bethlehem, Boaz meets the nearer kinsman-redeemer before ten elders to settle Elimelech's land and marry Ruth. Listen as God turns Naomi's emptiness into renewed life, welcoming Ruth into the family line of King David.",
+      "briefing_takeaway_zh": "这段故事以俄备得的诞生和大卫的家谱圆满落幕。拿俄米重新拥抱盼望，外邦女子路得也因忠贞的爱，成为以色列伟大君王的先祖。",
+      "briefing_takeaway_en": "Ruth's story closes with the birth of Obed and a genealogy pointing to King David. Through faithful love and quiet integrity, God restores Naomi's hope and weaves a Moabite widow into Israel's future.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "这人就脱鞋给那人。以色列人都以此为证据。",
+          "modern_phrase": "一旦成交，一方要把鞋脱下来交给另一方，以色列人以此为成交的凭据。",
+          "bsb_phrase": "to make any matter legally binding a man would remove his sandal and give it to the other party",
+          "original_term": "לְקַיֵּם / תְּעוּדָה (qiyyem / te'udah) — legal confirmation or attestation",
+          "explanation_zh": "1919年和合本译为「以此为证据」，略显笼统，前文「定夺什么事」也偏向书面旧语。现代中文译本译为「成交的凭据」，结合BSB的「使事务具有法律效力」，更清楚地传达出脱鞋之举在当时具有正式契约与法律确认的作用。",
+          "explanation_en": "The 1919 CUV uses somewhat archaic phrasing for confirming a transaction and renders the sandal custom generally as 'evidence.' Both cmncbs ('proof of a completed deal') and BSB ('to make any matter legally binding') clarify that removing a sandal served as an official legal attestation finalizing the transfer."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "提起你的精神，奉养你的老",
+          "modern_phrase": "让你的生命重新得力，奉养你，使你安度晚年",
+          "bsb_phrase": "renew your life and sustain you in your old age",
+          "original_term": "מֵשִׁיב נֶפֶשׁ (meshiv nephesh) — restorer of life and vitality",
+          "explanation_zh": "和合本「提起你的精神」在现代汉语中容易被听成简单的打气鼓劲，「奉养你的老」也略显生硬。现代译本的「让你的生命重新得力，奉养你，使你安度晚年」与BSB译文更贴近希伯来原文的深意，表达这孩子将成为拿俄米整个生命的更新与晚年依靠。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase 'lift up your spirits' can sound like mere emotional encouragement, followed by a terse classical phrase for elder care. Both cmncbs and BSB ('renew your life and sustain you in your old age') capture the fuller Hebrew idiom of restoring whole-person vitality and long-term security."
+        }
+      ]
+    }
+  }
+}

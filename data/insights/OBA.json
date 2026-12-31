@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "book_id": "OBA",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "耶和华必追究那些在兄弟受难时幸灾乐祸、落井下石的骄傲强权，并在祂的日子为受欺压的百姓伸冤，建立属乎祂的普世国度。",
+    "big_idea_en": "The Lord holds accountable those who gloat over and exploit a suffering brother, assuring his afflicted people that on his coming day he will vindicate them and reign as King over all.",
+    "author_date_zh": "先知俄巴底亚（意为“耶和华的仆人”）的生平仅见于本书；虽然旧约中另有数人同名，但本书作者与他们并非同一人。学界多认为本书写于公元前586年耶路撒冷被巴比伦摧毁后不久，当时以东人不仅旁观窃喜，还趁火打劫、帮助敌军，引发了这篇严厉的审判宣告。",
+    "author_date_en": "Known only from this brief prophecy, Obadiah (meaning “servant of the Lord”) is distinct from other Old Testament figures bearing the same name. Most scholars date the book shortly after Babylon destroyed Jerusalem in 586 BC, a crisis in which Edom gloated over Judah’s fall and actively aided the invaders.",
+    "setting_zh": "以东人是以扫的后裔，世代居住在死海以南、亚拉巴以东的险峻高地，与雅各的后裔以色列本是兄弟之邦。历史上两族长期对立，从出埃及时以东拒绝以色列过境，到君主时代双方屡次争战，恩怨延绵数百年。当公元前586年巴比伦大军攻陷犹大并掳走百姓时，以东背弃手足情谊，不仅袖手旁观，更趁机劫掠并截杀逃难的犹大人，这正是俄巴底亚发声的背景。",
+    "setting_en": "The Edomites were descendants of Esau who inhabited the rugged highlands east of the Arabah and south of the Dead Sea, making them both neighbors and kin to Israel, the descendants of Jacob. Their long rivalry stretched from Edom’s refusal to let Israel pass during the exodus through centuries of intermittent conflict during the monarchy. When Babylon sacked Jerusalem and exiled Judah in 586 BC, Edom betrayed its brotherly bond by gloating, plundering the fallen city, and cutting off fleeing survivors.",
+    "literary_guide_zh": "《俄巴底亚书》虽只有一章二十一节，却是旧约中最短也最紧凑的先知书，属于针对外邦的审判神谕。全书结构清晰、层次分明：先以宣告以东因骄傲而覆灭开篇（1-9节），再以连串凌厉的“不可”揭露其背弃弟兄的罪状（10-14节），最后将视野拉宽至普世性的“耶和华的日子”，宣告公义的报应与锡安的复兴（15-21节）。阅读时可留意作者鲜明的讽刺与对称手法——以东自诩筑巢高处、智慧过人，却瞬间倾覆；他们“怎样行，也必怎样报应”（15节）。",
+    "literary_guide_en": "At only twenty-one verses, Obadiah is the shortest book in the Old Testament, crafted as a tightly wound prophetic oracle against a foreign nation. Its structure moves smoothly from the announcement of proud Edom’s sudden downfall (vv. 1–9), to a piercing catalog of eight “do not” rebukes detailing its betrayal of Judah (vv. 10–14), and finally to a cosmic vision of the Day of the Lord bringing just retribution and Zion’s restoration (vv. 15–21). Watch for the vivid irony and poetic reversal throughout: high-nesting Edom is brought low, its famed wise men are stunned, and what it did to others is done right back to it (v. 15).",
+    "why_modern_helps_zh": "1919年《和合本》文字庄重凝练，至今仍是华语教会极为珍贵的经典译本。不过在阅读《俄巴底亚书》这样高度浓缩的希伯来诗歌与先知讽刺时，古雅的措辞和紧凑的节奏有时会让人不易看清句与句之间的语气转折与排比层次。搭配《当代译本修订版》（cmncbs）与英文《庇哩亚标准译本》（BSB）一同阅读，能更直观地体会神谕中的反诘、嘲讽语气以及第12至14节连续八次“不可”所积蓄的情感张力，同时更清晰地把握“耶和华的日子”由局部审判转向普世国度的宏大收束。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has rightly earned deep affection for its dignified, enduring prose across generations of Chinese-speaking Christians. Yet in a book as compressed and rhetorically sharp as Obadiah, its classical phrasing can occasionally obscure the rapid shifts in speaker, biting irony, and rhythmic urgency of the Hebrew oracle. Reading alongside the Chinese Contemporary Bible (cmncbs) and the Berean Standard Bible (BSB) clarifies those poetic lines, sharpens the rapid-fire sting of the eight prohibitions in verses 12–14, and helps you feel the sweeping turn from Edom’s downfall to the universal reign of the Lord.",
+    "outline": [
+      {
+        "range": "1:1-9",
+        "title_zh": "傲慢以东的覆灭宣告",
+        "title_en": "Judgment Announced on Proud Edom"
+      },
+      {
+        "range": "1:10-14",
+        "title_zh": "背弃弟兄的罪状控诉",
+        "title_en": "Edom’s Betrayal of Brother Judah"
+      },
+      {
+        "range": "1:15-16",
+        "title_zh": "耶和华的日子与公义报应",
+        "title_en": "The Day of the Lord and Just Retribution"
+      },
+      {
+        "range": "1:17-21",
+        "title_zh": "锡安复兴与耶和华作王",
+        "title_en": "Zion’s Restoration and the Lord’s Kingdom"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "骄傲必致败亡",
+        "en": "Pride Leads to Downfall"
+      },
+      {
+        "zh": "弟兄之责与冷漠之罪",
+        "en": "Brotherly Responsibility and the Sin of Indifference"
+      },
+      {
+        "zh": "公义报应与耶和华的日子",
+        "en": "Just Retribution on the Day of the Lord"
+      },
+      {
+        "zh": "忠信余民的复兴与神的主权",
+        "en": "Restoration of the Faithful and God’s Universal Reign"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "以东倾覆与锡安复兴",
+      "title_en": "Judgment on Edom, Restoration of Zion",
+      "summary_zh": "先知俄巴底亚宣告耶和华对以东的审判：尽管以东倚仗险峻山穴与盟友自以为牢不可破，却因狂傲以及在耶路撒冷遭难时幸灾乐祸、趁火打劫并截杀逃亡者，必遭彻底倾覆与报应。随后视野扩展至耶和华惩罚万国的日子，宣告按各人所行施行公义报应。最终锡安山必成为圣洁的避难所，流散的以色列人得以回归并重获产业，国度永归耶和华。",
+      "summary_en": "The prophet Obadiah announces the Lord's judgment against Edom. Though Edom trusts in lofty rocky strongholds and alliances, its pride and betrayal—gloating, looting, and cutting off fugitives when Jerusalem fell into disaster—will bring complete ruin and betrayal by its own allies. The vision then widens to the Day of the Lord against all nations, culminating in Zion becoming a holy refuge where restored exiles reclaim their inheritance and the kingdom belongs to the Lord.",
+      "context_zh": "《俄巴底亚书》是旧约最短的一卷书，全书仅此一章，由先知俄巴底亚传讲耶和华论及以东（以扫后裔）的异象。信息聚焦于以东在兄弟雅各（耶路撒冷与犹大）遭外族攻破掠夺之日的冷漠与残暴，并借此宣告神对列国的最终主权。",
+      "context_en": "Obadiah is the shortest book in the Old Testament, consisting of this single chapter in which the prophet delivers a vision from the Lord concerning Edom, the descendants of Esau. It addresses Edom's arrogance and cruel conduct during the day foreigners plundered Jerusalem, pointing beyond Edom to God's sovereign rule over all nations.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "全书的转折核心：审判从以东一国延伸至万国，确立了“照所作所为报应”的公义原则。",
+      "key_verse_note_en": "The theological pivot of the book: judgment widens from Edom alone to all nations, establishing God's principle of just recompense.",
+      "briefing_intro_zh": "欢迎来到俄巴底亚书，这是旧约最短的一卷书，只有短短一章，却充满分量。耶路撒冷遭难时，以东人却袖手旁观、趁火打劫。接下来听听先知如何宣告耶和华的公义审判，以及最终的盼望。",
+      "briefing_intro_en": "Welcome to Obadiah, the shortest book in the Old Testament, packing a powerful message into a single chapter. When Jerusalem fell into disaster, neighboring Edom stood aloof and joined the looting. Listen closely as the prophet declares God's just reckoning, and the enduring hope that belongs to his kingdom.",
+      "briefing_takeaway_zh": "高傲的堡垒终究会倒塌，冷漠的旁观也逃不过公义的衡量。但全书最后留给我们的不是绝望，而是那句笃定的应许：耶和华必做王掌权。",
+      "briefing_takeaway_en": "Lofty fortresses fall, and standing aloof from a neighbor's suffering never escapes God's notice. Yet Obadiah closes not with despair, but with steady hope: in the end, the kingdom belongs to the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "都送你上路，直到交界",
+          "modern_phrase": "将你逐出家园",
+          "bsb_phrase": "will drive you to the border",
+          "original_term": "שָׁלַח עַד־הַגְּבוּל (shalach ad-hagevul) — to send away / expel to the border",
+          "explanation_zh": "和合本直译的“送你上路”在现代汉语中容易被误听为礼貌送行，新译本与BSB更准确地传达出希伯来文动词在此处讽刺的含义：昔日结盟的伙伴竟将你强行驱逐出境。",
+          "explanation_en": "The 1919 CUV wording literally reads like politely seeing someone off on a journey, which obscures the biting irony of the Hebrew verb here. Both cmncbs and BSB make clear that Edom's own treaty allies forcibly expel it to the border."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "你不当瞪眼看着",
+          "modern_phrase": "你不该幸灾乐祸",
+          "bsb_phrase": "you should not gloat",
+          "original_term": "אַל־תֵּרֶא (al-tere) — do not look on (with gloating)",
+          "explanation_zh": "和合本的“瞪眼看着”直译了希伯来文“看”字，但读起来容易误解为愤怒或惊讶地盯着；新译本译为“幸灾乐祸”，与BSB的 gloat 一致，鲜明地揭示了该成语责备以东在兄弟受苦时暗自得意的冷酷心态。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as staring wide-eyed, which can sound like mere shock or anger to modern readers. The modern Chinese and BSB renderings accurately capture the idiom's meaning: looking on with malicious satisfaction as a brother suffers."
+        }
+      ]
+    }
+  }
+}

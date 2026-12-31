@@ -1,0 +1,216 @@
+{
+  "version": 2,
+  "book_id": "PHP",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "即使身处囚禁与逼迫，基督徒依然能在基督里以谦卑合一彼此相爱，活出超越环境、忠心奔跑的喜乐人生。",
+    "big_idea_en": "Even amid imprisonment and persecution, believers can find unshakeable joy, humble unity, and contentment by fixing their lives wholly on Christ.",
+    "author_date_zh": "使徒保罗（与提摩太联名）写于囚禁之中；传统认为约主后60至62年写于罗马（亦有学者考虑以弗所或该撒利亚）。",
+    "author_date_en": "The Apostle Paul (with Timothy), written from prison; traditionally dated to AD 60–62 from Rome, though some scholars also propose Ephesus or Caesarea.",
+    "setting_zh": "腓立比是希腊东北部马其顿省的一座罗马殖民地，坐落在连接东西的埃格纳提亚大道上，距爱琴海约十英里。保罗在约主后50年第二次宣教旅程中在此建立了教会（徒16:11-40），自始便伴随反对与患难，却也与信徒结下了深厚的福音情谊。后来保罗为福音入狱，腓立比教会差遣以巴弗提送来馈赠；保罗便借他回程之际写下这封充满温情的信，既表达感谢，也坚固正在遭受逼迫的教会。",
+    "setting_en": "Philippi was a small but strategic Roman colony in Macedonia, located about ten miles inland from the Aegean Sea along the Via Egnatia. Paul planted the church there around AD 50 during his second missionary journey amid fierce opposition and imprisonment (Acts 16:11–40), forging an unusually warm partnership in the gospel. Years later, while Paul was again imprisoned for his faith, the church sent Epaphroditus with a financial gift; Paul sent this affectionate letter back with him to give thanks and strengthen believers facing hostility and persecution.",
+    "literary_guide_zh": "这是一封极具亲和力的保罗书信，兼具古代“友谊信”与感恩劝勉信的特色。阅读时可留意全书反复出现的“喜乐”、“心意”与“福音”等关键词，看保罗如何将深邃的神学自然织入贴心的牧养之中。第二章的基督颂（2:6-11）是全书的文学与属灵核心，值得放慢脚步细读；随后留意第三章转折处的警醒，体会保罗如何借自己的生命见证，引导信徒单单以认识基督为至宝，并在患难中保持合一与知足。",
+    "literary_guide_en": "Philippians is a warmly personal Pauline epistle blending the tone of an ancient friendship letter with thanksgiving and pastoral encouragement. As you read, trace recurring words like \"joy,\" \"mind,\" and \"gospel\" to see how Paul weaves rich theology straight into affectionate care. Slow down over the poetic Christ hymn (2:6–11) as the literary and spiritual heart of the letter, then notice the pivot into a firm warning in chapter 3 before the closing call to unity, peace, and Christ-centered contentment.",
+    "why_modern_helps_zh": "1919年和合本以典雅凝练的文字，塑造了一代代华人信徒对“靠主常常喜乐”、“虚己”以及“忘记背后，努力面前”的深厚记忆，至今仍值得敬重与对照研读。将当代译本（cmncbs）与现代英文标准译本（BSB）并排阅读时，保罗紧凑而富有感染力的希腊文修辞会显得格外清晰：例如2:6-11基督颂的诗行层次与神学对比更加分明，第三章里源自账目核算与赛场竞跑的比喻更贴近现代语感，而“福音的伙伴”（1:5）与“学会了知足”（4:11-13）所传达的温情与力量也更易直抵人心。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has gifted generations of believers with dignified, memorable phrasing for passages like the Christ hymn and Paul's call to rejoice in the Lord, and it remains a treasured cross-reference. Pairing cmncbs with the Berean Standard Bible (BSB) brings fresh clarity to Paul's tight Greek rhetoric and warm, conversational rhythm: the poetic structure and theological contrasts of 2:6–11 stand out cleanly, the accounting and athletic metaphors of chapter 3 land with modern precision, and relational phrases like \"partnership in the gospel\" (1:5) and \"learned to be content\" (4:11–13) speak with immediate warmth.",
+    "outline": [
+      {
+        "range": "1:1-11",
+        "title_zh": "问安、感恩与祷告",
+        "title_en": "Greeting, Thanksgiving, and Prayer"
+      },
+      {
+        "range": "1:12-30",
+        "title_zh": "在囚禁与患难中为福音站稳",
+        "title_en": "Standing Firm for the Gospel in Suffering"
+      },
+      {
+        "range": "2:1-30",
+        "title_zh": "效法基督的谦卑与忠心榜样",
+        "title_en": "The Humble Example of Christ and His Servants"
+      },
+      {
+        "range": "3:1-4:1",
+        "title_zh": "以认识基督为至宝，专心奔跑",
+        "title_en": "Knowing Christ Above All and Pressing On"
+      },
+      {
+        "range": "4:2-23",
+        "title_zh": "合一、喜乐、知足与致谢结语",
+        "title_en": "Unity, Joy, Contentment, and Closing Thanks"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "基督里的喜乐超越环境",
+        "en": "Joy in Christ Beyond Circumstances"
+      },
+      {
+        "zh": "效法基督的谦卑与合一",
+        "en": "Humble Unity Modeled on Christ"
+      },
+      {
+        "zh": "福音里的伙伴情谊与患难中的见证",
+        "en": "Gospel Partnership and Witness in Suffering"
+      },
+      {
+        "zh": "以认识基督为至宝并专心追随",
+        "en": "Knowing Christ as Supreme Treasure"
+      },
+      {
+        "zh": "依靠基督在万事中学会知足",
+        "en": "Contentment in Every Situation Through Christ"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "在捆锁中活出基督",
+      "title_en": "Joy and Gospel Progress in Chains",
+      "summary_zh": "保罗与提摩太问候腓立比教会，为他们从起初就同心合意传扬福音而充满喜乐地感恩祷告，并深信上帝必完成在他们心里的美好工作。保罗随即讲述自己被囚反而使福音传得更广，无论别人在动机上真心还是假意，只要基督被传开他就欢喜。面对生死两难，他宣告活着是为了基督，死了也有益处，并劝勉信徒行事为人与福音相称，坚定不移地同心奋斗。",
+      "summary_en": "Paul and Timothy greet the church in Philippi with deep gratitude for their faithful partnership in the gospel, trusting that God will bring his good work in them to completion. Paul explains that his imprisonment has actually spread the gospel further, and he rejoices whenever Christ is proclaimed regardless of others' motives. Torn between departing to be with Christ and remaining for the believers' sake, he calls the Philippians to live worthy of the gospel and stand firm together without fear.",
+      "context_zh": "这是新约书信《腓立比书》的开篇，由身处囚禁中的保罗与同工提摩太共同署名，写给希腊地区第一个基督徒群体腓立比教会的圣徒、监督与执事。",
+      "context_en": "This is the opening chapter of Paul's New Testament letter to the Philippians, co-sent with Timothy while Paul is in chains. It is addressed to the believers, overseers, and deacons of the church in Philippi, the first Christian community in Greece.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "保罗在囚禁与生死考验中道出全章的核心信念：活着是为基督而活，死亡也意味着与基督同在，因此没有任何处境能夺走他的盼望。",
+      "key_verse_note_en": "Facing imprisonment and uncertain outcomes, Paul sums up his whole perspective in one sentence: living belongs to Christ, and dying brings deeper closeness with him, leaving him unshaken by either result.",
+      "briefing_intro_zh": "欢迎来到腓立比书第一章。身在狱中的保罗与提摩太一同致信腓立比教会，字里行间却满是感恩与喜乐。请听保罗如何看待自己的囚禁，又如何在生死之间坚定地以基督为生命的核心。",
+      "briefing_intro_en": "Welcome to Philippians chapter one. Joined by Timothy, the imprisoned apostle Paul writes to the church in Philippi with remarkable gratitude and joy. As you listen, notice how he sees his chains as fuel for the gospel, and how Christ anchors his heart between life and death.",
+      "briefing_takeaway_zh": "保罗提醒我们，受限的环境挡不住福音的脚步。愿我们今天无论面对怎样的处境，都活出与福音相称的人生，在信心和喜乐中站立得稳。",
+      "briefing_takeaway_en": "Paul reminds us that even confinement cannot stop the gospel. Wherever today finds you, may you live in a way worthy of Christ, standing firm with steady faith and quiet joy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "分别是非",
+          "modern_phrase": "择善而从",
+          "bsb_phrase": "test and prove what is best",
+          "original_term": "δοκιμάζειν τὰ διαφέροντα (dokimazein ta diapheronta) — test and discern what is truly best",
+          "explanation_zh": "和合本译作“分别是非”，读者容易以为只是分辨对错。现代中文译本与 BSB 更贴近希腊文原意，指在爱与属灵辨别力中考验并选择那真正上好、最要紧的事。",
+          "explanation_en": "While the 1919 CUV wording focuses on telling right from wrong, the modern Chinese rendering and BSB capture the fuller Greek sense of testing, approving, and choosing what is truly excellent and most vital."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "御营全军",
+          "modern_phrase": "所有的皇家卫兵",
+          "bsb_phrase": "the whole palace guard",
+          "original_term": "πραιτώριον (praitōrion) — Praetorian Guard / imperial guard",
+          "explanation_zh": "“御营全军”是 1919 年和合本带有古典宫廷色彩的译法，当代读者未必熟悉。现代中文译本的“所有的皇家卫兵”与 BSB 的“the whole palace guard”直白地说明了罗马皇室禁卫军都知道保罗是为基督被囚。",
+          "explanation_en": "The 1919 CUV uses an archaic imperial military term that can feel distant to modern Chinese readers. The updated phrasing and BSB clearly identify the Roman imperial guard who learned why Paul was in chains."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "效法基督谦卑顺服",
+      "title_en": "Imitating Christ's Humility and Unity",
+      "summary_zh": "保罗劝勉腓立比信徒放下自私与虚荣，在基督里彼此同心合意，并用一段早期基督徒赞美诗描绘耶稣如何甘愿卑微、顺服至死，最终被上帝升为至尊。接着，他鼓励信徒不抱怨、不争论，在扭曲的时代中如同明光照耀、坚守生命之道。本章最后，保罗分享了他计划差派忠心可靠的提摩太和刚刚病愈的以巴弗提前去探望教会的安排。",
+      "summary_en": "Paul urges the Philippian believers to set aside selfish ambition and embrace unity in Christ, pointing to an early Christian hymn that traces Jesus' voluntary humility, death on a cross, and exaltation as Lord. He then calls them to live out their salvation without complaining or arguing so they shine as lights while holding forth the word of life. The chapter closes with Paul's plans to send two faithful companions—Timothy and the recovering Epaphroditus—to care for the church.",
+      "context_zh": "这是保罗在等待自己案子结果期间写给腓立比教会的信。在面对外在挑战之际，保罗在本章直接向全体弟兄姊妹发声，呼吁他们以基督的心意彼此相待。",
+      "context_en": "Paul is speaking directly to the believers in Philippi while awaiting the outcome of his case. In the midst of their challenges, he urges the community to embody the humility and unity of Christ.",
+      "key_verse_ref": "5-8",
+      "key_verse_note_zh": "这几节是全章的核心，保罗以基督耶稣甘愿放下尊位、取了奴仆的形象并顺服死在十字架上为例，定义了真正的谦卑与顺服。",
+      "key_verse_note_en": "These verses form the heart of the chapter, defining true humility through Christ Jesus voluntarily laying aside His privileges, taking the form of a servant, and obeying even to death on a cross.",
+      "briefing_intro_zh": "欢迎收听腓立比书第二章。保罗劝勉教会同心合意，不要自私，并借着基督甘愿卑微、最终被高举的诗篇，阐明什么是真正的谦卑。接着他也称赞提摩太和以巴弗提。让我们安静下来，一同聆听。",
+      "briefing_intro_en": "Welcome to Philippians chapter two. Paul urges the church to trade selfishness for unity and humility, pointing to a moving hymn about Jesus stepping down to serve and being exalted by God. He then highlights faithful friends Timothy and Epaphroditus. Let us listen closely.",
+      "briefing_takeaway_zh": "真正的荣耀不来自争竞，而来自像基督那样谦卑顾念他人。今天你也可以在日常小事上，靠着上帝在你心中的工作，活出喜乐与关怀。",
+      "briefing_takeaway_en": "True greatness never comes from selfish pride, but from humble care for others after Christ's own heart. Today, trust God at work inside you to live out your faith with joy and without complaining.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "不以自己与神同等为强夺的",
+          "modern_phrase": "不紧抓与上帝同等之位",
+          "bsb_phrase": "something to be grasped",
+          "original_term": "ἁρπαγμόν (harpagmon) — something to be grasped or clung to",
+          "explanation_zh": "1919年和合本“为强夺的”沿用较早的语法表达，现代读者容易困惑，不知是指“不算抢夺”还是“不强行抓住”。现代中文圣经与BSB将其清晰译为“不紧抓”与 'something to be grasped'，准确传达出基督没有紧握与上帝同等的地位不放，反而甘愿舍己的原意。",
+          "explanation_en": "The 1919 CUV wording can sound ambiguous to modern readers, leaving unclear whether Christ refused to steal equality or refused to cling to it. Both cmncbs and BSB illuminate the Greek concept by clarifying that Christ did not tightly grasp His equal status with God for His own advantage."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "做成你们得救的工夫",
+          "modern_phrase": "活出你们的救恩",
+          "bsb_phrase": "work out your salvation",
+          "original_term": "κατεργάζεσθε (katergazesthe) — carry out, bring to completion",
+          "explanation_zh": "和合本旧译“做成你们得救的工夫”有时容易让人误以为救恩要靠自己努力赚取。现代中文圣经“活出你们的救恩”配合BSB及紧接的第13节，清楚说明保罗指的是将上帝已在信徒心中开始的救恩真实地实践出来。",
+          "explanation_en": "The 1919 CUV phrasing can sound to modern ears as though believers must earn salvation through their own labor. Paired with verse 13, cmncbs and BSB clearly show Paul means faithfully putting into practice the salvation God is already working within them."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "认识基督并直奔目标",
+      "title_en": "Knowing Christ and Pressing On",
+      "summary_zh": "保罗提醒腓立比信徒要靠主喜乐，提防那些主张必须受割礼才能得救的人。他以自己显赫的宗教履历为例，表明为了认识基督并得着因信而来的义，他把过去的优势都视为粪土。随后他劝勉信徒忘记背后、直奔属天奖赏，谨记自己是天上的国民，热切等候主耶稣降临改变我们的身体。",
+      "summary_en": "Paul urges the Philippians to rejoice in the Lord and watch out for those who insist on circumcision for salvation. Pointing to his own impressive religious credentials, he declares them worthless compared to knowing Christ and receiving righteousness through faith. He then encourages believers to forget what is behind and press on toward God's heavenly prize, living as citizens of heaven who eagerly await Christ's return.",
+      "context_zh": "保罗在写给腓立比信徒的这封信中，承接前面关于靠主喜乐和效法基督的劝勉，转而警告他们提防强加割礼要求的教导。在这一章里，他以第一人称坦诚分享自己从依赖宗教资格转向信靠基督的经历。",
+      "context_en": "In this letter to the believers in Philippi, Paul continues his call to rejoice in the Lord and warns them against Jewish Christian teachers who insist circumcision is required for salvation. Speaking candidly in the first person, he shares his own turn from religious credentials to knowing Christ.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这一节浓缩了整章的价值观反转：保罗把一切引以为傲的条件都算作毫无价值，因为认识基督耶稣、与祂联合才是最宝贵的。",
+      "key_verse_note_en": "This verse captures the chapter's radical shift in values: Paul counts every former advantage as worthless beside the surpassing excellence of knowing Christ Jesus his Lord.",
+      "briefing_intro_zh": "欢迎来到腓立比书第三章。保罗在这里提醒我们靠主喜乐，不要倚靠外在的宗教资格或自身条件。听听他为什么愿意放下一切骄傲，以认识基督为最宝贵，并忘记背后、努力向前，直奔属天的奖赏。",
+      "briefing_intro_en": "Welcome to Philippians chapter three. Here Paul urges us to rejoice in the Lord and warns against trusting in religious credentials or human effort. Listen as he shares why he counts everything else as rubbish compared to knowing Christ, and invites us to press forward toward God's heavenly prize.",
+      "briefing_takeaway_zh": "真正的义不是靠自身条件赚来的，而是信靠基督的礼物。今天，让我们放下过去，谨记自己是天上的国民，坚定地朝基督呼召的目标前进。",
+      "briefing_takeaway_en": "True righteousness is not earned by our own credentials; it comes as a gift through faith in Christ. Today, let us leave the past behind and walk steadily forward as citizens of heaven, waiting eagerly for our Savior.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "不靠着肉体的",
+          "modern_phrase": "不倚靠自身条件的人",
+          "bsb_phrase": "put no confidence in the flesh",
+          "original_term": "σάρξ (sarx) — flesh; human credentials and self-reliance",
+          "explanation_zh": "和合本直译“肉体”，容易让现代读者误以为仅指身体或情欲。现代中文译本译为“自身条件”，准确传达了保罗在这里谈的是人的宗教履历、血统和自我倚靠；配合BSB的“put no confidence in the flesh”，更凸显信徒是凭圣灵而非外在资格敬拜上帝。",
+          "explanation_en": "The 1919 CUV translates sarx literally as flesh (肉体), which modern Chinese readers often take to mean physical desires. By rendering it as one's own credentials (自身条件), the modern translation clarifies that Paul means human effort and religious status, working alongside BSB's literal wording."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "或者可以得着基督耶稣所以得着我的",
+          "modern_phrase": "或许可以达到基督耶稣要我达到的目标",
+          "bsb_phrase": "to take hold of that for which Christ Jesus took hold of me",
+          "original_term": "καταλαμβάνω (katalambanō) — to grasp, lay hold of, or attain",
+          "explanation_zh": "和合本中“所以”取的是古汉语“所为了的、借以”之意，现代读者常误读成因果连词“因此”，使整句难以理解。现代中文译本点明“基督耶稣要我达到的目标”，与BSB相互印证，清晰呈现出保罗竭力追寻主呼召的画面。",
+          "explanation_en": "In the 1919 CUV, 所以 carries the older sense of 'the purpose for which' rather than the modern 'therefore,' making the clause dense and easily misread today. Reading the modern Chinese alongside BSB clearly highlights the mutual grasp: Paul presses on to achieve the very purpose for which Christ first laid hold of him."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "喜乐、平安与知足",
+      "title_en": "Joy, Peace, and Contentment in Christ",
+      "summary_zh": "保罗在结语中先劝勉友阿蝶和循都姬在主里同心，并呼吁信徒常常喜乐、谦和宽容、借着感恩祷告卸下挂虑，思念并实践一切美善之事。随后，他感谢腓立比教会借以巴弗提送来的馈赠，见证自己靠着赐力量的主已学会在任何处境中知足。最后，保罗满怀盼望地宣告上帝必供应他们一切所需，并转达众圣徒与凯撒宫里之人的问候。",
+      "summary_en": "In his closing chapter, Paul urges Euodia and Syntyche to agree in the Lord and calls the church to rejoice always, practice gentleness, replace anxiety with thankful prayer, and live out everything true and honorable. He thanks the Philippians for the gifts delivered by Epaphroditus and testifies that through Christ's strength he has learned contentment in every circumstance. Paul concludes by assuring them that God will meet all their needs and sending greetings from all the saints, including those in Caesar's household.",
+      "context_zh": "这是腓立比书的最后一章，保罗正在向他所亲爱的腓立比教会作最后的劝勉、致谢与问安。信末提到他身边的弟兄姊妹以及凯撒宫里的人也一同问候他们。",
+      "context_en": "This is the final chapter of Philippians, where Paul brings his letter to a warm close with exhortations, thanks for the church's generosity, and farewells. He sends greetings on behalf of the brothers with him and the saints from Caesar's household.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "这两节是本章的心灵核心：当我们不再独自焦虑，而是怀着感恩借祷告把需要告诉上帝，祂那超越人所能理解的平安便会在基督里保守我们的心思意念。",
+      "key_verse_note_en": "These verses anchor the chapter's spiritual invitation: turning away from anxiety to bring every need to God in thankful prayer opens the door for His incomprehensible peace to guard our hearts and minds in Christ.",
+      "briefing_intro_zh": "这是腓立比书的最后一章。保罗先劝勉两位同工在主里同心，接着邀请大家卸下挂虑、靠主喜乐，领受超越理解的平安。最后，他感谢教会的馈赠，并分享了无论何种处境都能知足的秘诀。",
+      "briefing_intro_en": "As Philippians draws to a close, Paul gently calls two faithful coworkers to harmony, then invites the church to trade anxiety for prayer, joy, and God's peace. He ends by thanking them for their generous gift and sharing the secret of true contentment in every circumstance.",
+      "briefing_takeaway_zh": "平安与知足并非来自一帆风顺，而是源于把挂虑交托给上帝。今天，不妨试着用感恩的祷告回应一件让你担心的事，倚靠那位赐力量的主。",
+      "briefing_takeaway_en": "Peace and contentment do not depend on easy circumstances, but on trusting God with everything. Today, bring one worry to Him in thankful prayer and lean on the One who gives you strength.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "出人意外的平安",
+          "modern_phrase": "超越人所能理解的平安",
+          "bsb_phrase": "the peace of God, which surpasses all understanding",
+          "original_term": "ὑπερέχουσα πάντα νοῦν (hyperechousa panta noun) — surpassing all understanding",
+          "explanation_zh": "和合本保留了古典表达“出人意外”，但在现代汉语里这常让人误以为是“令人惊讶、意想不到”。现代译本和 BSB 忠实传达了希腊原文的意思：上帝的平安不是突如其来的惊喜，而是超越人类理性所能测度的深沉安宁。",
+          "explanation_en": "The 1919 CUV's classical idiom “出人意外” (unexpected) can sound like a sudden surprise to modern Chinese readers. The modern rendering and BSB clearly reflect the Greek idea of peace that transcends human comprehension."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "思念我的心如今又发生",
+          "modern_phrase": "现在又一次关心我",
+          "bsb_phrase": "at last you have revived your concern for me",
+          "original_term": "ἀνεθάλετε τὸ ὑπὲρ ἐμοῦ φρονεῖν (anethalete to hyper emou phronein) — revived/bloomed again in concern for me",
+          "explanation_zh": "和合本的“思念”与“发生”放在今天容易被读作单纯的想念或某件事偶然出现。现代译本与 BSB 借用原文“重新萌芽”的意象，清楚地表达出腓立比教会对保罗切实的关爱再次活跃并付诸行动。",
+          "explanation_en": "In modern Chinese, CUV's “思念” (missing someone) and “发生” (occurring) can obscure Paul's meaning. Both cmncbs and BSB illuminate the Greek image of active concern blooming again after a season without opportunity to give."
+        }
+      ]
+    }
+  }
+}

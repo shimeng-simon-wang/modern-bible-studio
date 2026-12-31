@@ -1,0 +1,365 @@
+{
+  "version": 2,
+  "book_id": "SNG",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "雅歌是一部至美的爱情诗集，热情礼赞男女之间身心合一的彼此渴慕，见证人类亲密之爱与性本是造物主赐下的美善礼物。",
+    "big_idea_en": "The Song of Songs is exquisite love poetry celebrating passionate, mutual intimacy between a woman and a man, bearing witness to human love and sexuality as good gifts from the Creator.",
+    "author_date_zh": "卷首题记将本书归于以色列第三任君王所罗门名下（约公元前十世纪）。然而，由于书中出现了部分疑似来自亚兰语和波斯语的外来词，且对所罗门的描绘既有赞叹也有含蓄批评，学界除了支持所罗门独自成书或借自嘲笔法写作的观点外，也有学者认为它是一部包含所罗门作品、并在后期汇集编订的诗集。",
+    "author_date_en": "The superscription attributes the work to King Solomon of Israel (tenth century BC). Yet because the Hebrew includes possible Aramaic and Persian loanwords and portrays Solomon both favorably and critically, scholars debate whether Solomon authored the entire book—perhaps using foreign terms common to his cosmopolitan court and even self-deprecating humor—or whether it is a poetic anthology incorporating Solomonic material and compiled at a later date.",
+    "setting_zh": "与圣经其他书卷不同，雅歌全篇没有旁白，几乎完全由一对未具名的年轻恋人的深情对白与合唱穿插而成。全书虽未直接提及上帝的名，却与古近东（尤其是埃及）的爱情赞美诗遥相呼应，在旧约中以独特而坦荡的视角专注歌颂纯洁热烈的两性之爱。诗歌浸润在葡萄园、花园与宫廷的感官意象之中，构建出一个鲜活、真实而又超越特定年代的爱之世界。",
+    "setting_en": "Unique in the Bible, the Song of Songs has no narrator and unfolds entirely through the speeches of its characters, primarily an unnamed young woman and an unnamed young man. Though it never explicitly mentions God, its intense celebration of physical admiration and desire parallels other ancient Near Eastern love poetry, especially from Egypt. Set amid vineyards, gardens, and royal imagery, the poems evoke a vivid, realistic, and timeless world of human intimacy.",
+    "literary_guide_zh": "雅歌历史上常被单纯解读为上帝与教会之间的寓言，但如今学界普遍认同它首先是歌颂男女情爱的抒情诗集，并非冰冷的婚姻操作手册。全书没有一条清晰连贯的戏剧故事线，说话者的身份与转换也时常模糊，因此阅读时宜保持谦卑开放的心态，不必强求牵强的情节串联或过度灵意化，而应专心沉浸在诗歌丰富的感官意象、情感张力与重复副歌之中。在领受造物主赋予人间情爱的甘美之时，读者也可以自然联想到圣经宏大叙事里那份忠贞的立约之爱。",
+    "literary_guide_en": "Though historically read exclusively as an allegory of God and the church, the Song is best appreciated first as vibrant lyric poetry celebrating wholesome human love and sexuality rather than as a mechanical how-to manual. Because it lacks a straightforward storyline and features fluid, often unmarked shifts between speakers, read it with a humble, open spirit—savoring its vivid imagery, emotional rhythms, and recurring refrains instead of forcing a rigid plot. As you honor its plain celebration of a woman and a man in love, you can also let its devotion echo the faithful covenant love woven throughout Scripture.",
+    "why_modern_helps_zh": "1919年和合本译文典雅凝练，长期滋养着华语信徒对雅歌的敬虔默想，但古文语感与传统排版有时会让现代读者难以分辨对话转换，也容易对隐喻密集的希伯来感官意象产生距离感。搭配当代译本（cmncbs）与BSB研读，清晰的段落与诗行编排能帮助读者更顺畅地辨识说话者与情感起伏；同时，BSB紧贴原文的精准诗句也能清晰呈现希伯来修辞中的双关、比兴与对称结构，让这首古老的情诗在今日焕发温暖而鲜活的感染力。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) offers dignified, cherished phrasing that has shaped generations of devotional reading. Yet because its classical idiom and compact layout can blur speaker transitions and distance modern readers from lush Hebrew metaphors, pairing it with the contemporary clarity of cmncbs and the crisp, transparent verse of the Berean Standard Bible (BSB) brings fresh lucidity. Together, they illuminate poetic structure, dialogue shifts, sensory imagery, and rhetorical nuance so this ancient love poetry speaks vividly today.",
+    "outline": [
+      {
+        "range": "1:1-2:7",
+        "title_zh": "序曲与初恋的渴慕",
+        "title_en": "Superscription and Songs of Longing"
+      },
+      {
+        "range": "2:8-3:5",
+        "title_zh": "春日呼唤与夜间寻觅",
+        "title_en": "Springtime Invitation and Nighttime Search"
+      },
+      {
+        "range": "3:6-5:1",
+        "title_zh": "婚礼盛典与园中欢愉",
+        "title_en": "Wedding Procession and Delight in the Garden"
+      },
+      {
+        "range": "5:2-6:3",
+        "title_zh": "错失、寻找与彼此归属",
+        "title_en": "Separation, Searching, and Mutual Belonging"
+      },
+      {
+        "range": "6:4-8:4",
+        "title_zh": "颂赞之美与渴望相守",
+        "title_en": "Praising Beauty and Longing to Stay Together"
+      },
+      {
+        "range": "8:5-8:14",
+        "title_zh": "爱情坚如死亡与尾声",
+        "title_en": "Love as Strong as Death and Epilogue"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "男女情爱与亲密关系是造物主赐下的美善礼物",
+        "en": "Human love and physical intimacy as good gifts from the Creator"
+      },
+      {
+        "zh": "彼此渴慕、平等尊重与坦荡欣赏的伴侣之爱",
+        "en": "Mutual desire, equality, and wholehearted admiration between lovers"
+      },
+      {
+        "zh": "坚如死亡、不可买通且忠贞不渝的爱情力量",
+        "en": "The faithful, unyielding, and priceless strength of love"
+      },
+      {
+        "zh": "节制、等候时机与对圣洁亲密关系的珍视",
+        "en": "Patience, right timing, and protecting the integrity of love"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "爱慕之歌的序曲",
+      "title_en": "Opening Song of Mutual Desire",
+      "summary_zh": "全书以所罗门最美妙的歌开篇，女子在诗中坦率表达对良人亲吻与同在的渴望，并向耶路撒冷的少女倾诉自己因替兄弟看守葡萄园而被太阳晒黑的处境。她追问爱人在何处牧羊，随后两人以香膏、没药、凤仙花、骏马与鸽子等生动意象彼此赞美，最后在青草床榻与香柏木屋梁的画面中共享亲密安息。",
+      "summary_en": "Introduced as Solomon's supreme Song of Songs, the opening chapter begins with a young woman longing openly for her beloved's kisses, fragrance, and companionship, while explaining to the daughters of Jerusalem that tending her brothers' vineyards darkened her skin in the sun. After asking where he pastures his flock, the couple trades vivid praise using imagery of spices, jewelry, a mare among Pharaoh's chariots, henna blossoms, and doves, resting together beneath soft grass, cedars, and firs.",
+      "context_zh": "这是雅歌的开篇第一章，第一节为全书标题，点明其为诗歌体裁并与所罗门相关。诗中展开了一场深情对话，主要围绕新娘、她的良人以及耶路撒冷的女子们展开。",
+      "context_en": "This is the opening chapter of the Song of Solomon, beginning with a title superscription in verse 1 that links the collection to Solomon. The chapter introduces a poetic dialogue primarily between the bride, her beloved, and the daughters of Jerusalem.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这节诗定下了整卷雅歌的基调：女子主动倾诉对亲密联结的向往，将爱人的情意比作比美酒更令人陶醉的甘甜。",
+      "key_verse_note_en": "This verse sets the tone for the entire book as the woman initiates longing for intimacy, praising her beloved's love as richer and more delightful than wine.",
+      "briefing_intro_zh": "欢迎来到雅歌第一章，这是整卷书最动人的序曲。今天我们会听到一位女子真诚倾诉对爱人的向往，而两人也在芬芳与自然意象中彼此赞美。聆听时，请体会这份坦荡、热烈又充满敬重的爱。",
+      "briefing_intro_en": "Welcome to Song of Solomon chapter one, the luminous opening of the book. Today we hear a young woman boldly express her longing for her beloved, followed by tender, poetic praise exchanged between them. As you listen, notice the warmth, mutual respect, and vivid imagery celebrating faithful love.",
+      "briefing_takeaway_zh": "这章诗歌提醒我们，真爱既真诚热烈，又充满彼此的欣赏与肯定。无论在忙碌还是被误解的日子里，愿我们在被爱与去爱中重新找到安息。",
+      "briefing_takeaway_en": "This opening chapter reminds us that true love delights openly and speaks words of steady affirmation. Even amid labor or misunderstanding, love offers a welcoming shelter where two hearts truly rest.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "法老车上套的骏马",
+          "modern_phrase": "法老战车上套的牝马",
+          "bsb_phrase": "a mare among Pharaoh’s chariots",
+          "original_term": "סוּסָה (susah) — female horse, mare",
+          "explanation_zh": "和合本以“骏马”泛指良马，虽传达了高贵之感，却略过了原文的性别细节；新译本译作“牝马”并与BSB一致，精准呈现了母马置身战车群中令人惊艳、极具吸引力的生动比喻。",
+          "explanation_en": "The 1919 CUV uses the general term for a fine steed, softly smoothing over the Hebrew word's specific gender. Both cmncbs and BSB accurately specify a mare, capturing the playful, striking image of a single female horse drawing attention among Pharaoh's chariots."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "你的两腮因发辫而秀美",
+          "modern_phrase": "耳环辉映你妩媚的脸颊",
+          "bsb_phrase": "Your cheeks are beautiful with ornaments",
+          "original_term": "תּוֹרִים (torim) — ornaments, circlets, or earrings",
+          "explanation_zh": "和合本将原文理解为“发辫”，容易让人误以为只是在夸赞发型；新译本译作“耳环”，呼应BSB的“饰物”，并与下文“珠链”和金银首饰的语境更加连贯自然。",
+          "explanation_en": "The 1919 CUV renders this Hebrew term as hair braids, which can obscure the poetic focus on jewelry. Rendering it as earrings in cmncbs and ornaments in BSB harmonizes more clearly with the strings of jewels in the same line and the gold and silver jewelry promised in verse 11."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "园中爱恋与春日邀约",
+      "title_en": "Springtime Invitation and Declarations of Love",
+      "summary_zh": "本章以男女主人公的深情对话展开，两人用玫瑰、百合花和苹果树彼此赞美，表达在宴席与拥抱中的安全感与深深眷恋，并嘱咐耶路撒冷的女子等待爱情自然成熟。随后，女主人公听见良人如羚羊般翻山越岭而来，隔着窗棂呼唤她迎着冬去春来、百花盛开的美景一同出门。章节最后提醒要抓住破坏葡萄园的小狐狸，并以彼此专属的爱情告白和盼望良人快快归来的呼声收尾。",
+      "summary_en": "The chapter opens with the woman and man praising each other through imagery of roses, lilies, and an apple tree, moving into an intimate scene of banquet, embrace, and a charge to the daughters of Jerusalem to let love awaken in its proper time. Next, the woman hears her beloved leaping over the mountains and peering through the lattice to invite her outdoors, celebrating the end of winter with blossoms, birdsong, and fragrant vines. The poem closes with a call to catch the little foxes ruining the blossoming vineyards, a tender declaration of mutual belonging, and a longing for the beloved to return swiftly.",
+      "context_zh": "《雅歌》以抒情诗歌的形式描绘一对恋人的爱慕与结合，本章延续前文的相互赞美。诗中主要在女主人公、男主人公的深情呼应与对耶路撒冷众女子的叮嘱之间切换。",
+      "context_en": "Set within the lyrical poetry of the Song of Solomon celebrating romantic love, this chapter continues the couple's exchange of praise. The voices alternate between the woman and her beloved, alongside an earnest charge addressed to the daughters of Jerusalem.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这句简短而坚定的宣告道出了爱情最核心的本质——彼此完全的接纳、忠贞与归属，也在百合花的意象中呼应了本章开头两人的相互赞美。",
+      "key_verse_note_en": "This simple, resolute declaration captures the heart of committed love—mutual belonging and faithfulness—while echoing the lily imagery that opened the chapter.",
+      "briefing_intro_zh": "欢迎来到雅歌第二章。这首诗用鲜花、果树与跳跃的羚羊，描绘了一对恋人彼此欣赏的甜蜜互动。听的时候，留意良人如何在春天来临之际呼唤佳偶出门，也感受那句等待爱情自然成熟的温柔嘱咐。",
+      "briefing_intro_en": "Welcome to Song of Solomon chapter two. This poetic chapter unfolds with vivid images of flowers, apple trees, and leaping gazelles as two lovers praise and long for one another. As you listen, notice the joyful invitation to step into spring and the gentle warning to let love awaken naturally.",
+      "briefing_takeaway_zh": "真正的爱既有彼此专属的归属感，也需要懂得珍惜与保护，就像细心照看正在开花的葡萄园一样。愿你在关系中既有勇敢奔赴的热情，也有耐心等待的智慧。",
+      "briefing_takeaway_en": "True love celebrates both deep belonging and careful protection, like guarding a blossoming vineyard from little foxes. Carry that balance with you today: eager to cherish those you love, yet patient to let love grow in its proper time.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "以爱为旗在我以上",
+          "modern_phrase": "众人都看见他对我充满柔情爱意",
+          "bsb_phrase": "his banner over me is love",
+          "original_term": "דֶּגֶל (degel) — banner or public standard",
+          "explanation_zh": "1919年和合本忠实保留了希伯来文“旗帜”的直译，但现代读者未必立刻联想到其公开宣告的含义。当代译本用“众人都看见他对我充满柔情爱意”直接点明，他在众人面前毫不掩饰自己的深情与保护，与BSB的意象相呼应，意思一目了然。",
+          "explanation_en": "The 1919 CUV faithfully keeps the literal metaphor of a raised banner, though modern readers may miss its social meaning. The modern Chinese rendering clarifies that he openly displays his tender affection before everyone, unlocking the vivid sense behind BSB's literal wording."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "不要惊动、不要叫醒我所亲爱的，等他自己情愿",
+          "modern_phrase": "不要叫醒或惊动爱情，等它自发吧",
+          "bsb_phrase": "Do not arouse or awaken love until the time is right",
+          "original_term": "הָאַהֲבָה (ha'ahavah) — love itself (feminine noun) and תֶּחְפָּץ (techpats) — it pleases/desires",
+          "explanation_zh": "和合本把希伯来文抽象名词“爱情”拟人化译作“我所亲爱的”，并加上“他自己情愿”，容易让读者误以为是不要吵醒熟睡的恋人。当代中文译本与BSB更贴合原文阴性名词与动词的语法，清楚传达出不要急躁催促、要耐心等待爱情在合适时机自然成熟的智慧。",
+          "explanation_en": "The 1919 CUV translates the Hebrew noun as a person ('my beloved') and adds 'he wishes,' which can sound like letting a sleeping lover rest. Both the modern Chinese version and BSB reflect the Hebrew grammar more clearly, conveying a wise plea not to rush or force love before its proper time."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "夜寻心爱与皇家婚轿",
+      "title_en": "Night Search and Royal Wedding Procession",
+      "summary_zh": "女子在夜晚躺在床上思念并寻找心爱的人，她起身寻遍城里的街巷和广场，向巡逻的守卫打听，刚离开他们便找到了他，将他拉住带回娘家；随后她指着羚羊和田野的母鹿叮嘱耶路撒冷的少女，不要叫醒或惊动爱情，等它自发。接着视角转向旷野，一阵散发着没药、乳香等香料芬芳、形状如烟柱的队伍缓缓而来，原来是所罗门王以黎巴嫩木、银柱、金靠背与紫锦坐垫打造的轿子，由六十名持剑防备夜间偷袭的以色列精兵护卫。最后，诗歌呼唤锡安的少女出来观看所罗门王头戴母亲在他成婚喜乐之日为他戴上的王冠。",
+      "summary_en": "Lying on her bed at night, the woman longs for and searches for the one she loves, rising to go through the city streets and squares and asking the watchmen before finding him just past them, holding him fast, and bringing him to her mother’s house; she then adjures the daughters of Jerusalem not to arouse or awaken love until the time is right. The scene shifts to the wilderness, where a procession scented with myrrh, frankincense, and merchant spices approaches like a column of smoke—revealing King Solomon’s ornate carriage made of Lebanon timber, silver posts, a gold base, and a purple seat, escorted by sixty mighty warriors armed against the terror of the night. Finally, the daughters of Zion are called out to gaze at King Solomon wearing the crown his mother gave him on his wedding day, the day of his heart’s rejoicing.",
+      "context_zh": "雅歌是一部歌颂男女挚爱与婚姻的抒情诗集。本章前半段（1-5节）由女子以第一人称诉说她深夜寻爱的经历，并再次向耶路撒冷的少女发出嘱咐；后半段（6-11节）转由旁观者或诗班的视角，描绘所罗门王盛大华丽的婚轿行列。",
+      "context_en": "Song of Solomon is a poetic celebration of love and marriage. The first half of chapter 3 (verses 1–5) is spoken in the first person by the woman recounting her nighttime search and repeating her charge to the daughters of Jerusalem, while the second half (verses 6–11) shifts to an observing chorus describing King Solomon’s grand wedding procession.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这句在雅歌中反复出现的嘱咐提醒读者：真爱虽令人渴望，却需要耐心尊重其自然的时机，不可仓促强求。",
+      "key_verse_note_en": "This recurring refrain reminds readers that genuine love, though deeply longed for, deserves patience and should unfold naturally when the time is right rather than being forced.",
+      "briefing_intro_zh": "雅歌第三章由两幅动人的画面组成：前半段是女子深夜走遍街巷寻找心爱之人的深情独白；后半段画风一转，所罗门王华美的婚轿在六十名勇士护卫下伴着芬芳驶来。一起静心聆听吧。",
+      "briefing_intro_en": "Welcome to Song of Solomon chapter three. This chapter pairs two vivid scenes: a woman’s anxious nighttime search through the city streets for the one she loves, followed by a fragrant, royal wedding procession escorting King Solomon’s ornate carriage. Let’s listen closely to this celebration of devoted love.",
+      "briefing_takeaway_zh": "这份爱情既热烈勇敢，又懂得在恰当时机自然绽放。愿你珍视生命中真诚而专一的情感，在耐心等候与全心投入中体会爱之美好。",
+      "briefing_takeaway_en": "Love in this song is both courageous in its longing and patient in its timing. May we honor true devotion—seeking wholeheartedly while letting love awaken when the time is right.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "游行城中，在街市上，在宽阔处",
+          "modern_phrase": "寻遍城里的街巷和广场",
+          "bsb_phrase": "go about the city, through the streets and squares.",
+          "original_term": "סָבַב (savav) — to go around; רְחֹבוֹת (rechovot) — open squares/plazas",
+          "explanation_zh": "1919年和合本中的「游行」在当代中文里容易被误解为示威游行，「宽阔处」也比较笼统。现代中文译本的「寻遍城里的街巷和广场」配合BSB的英文表达，准确还原了女子夜晚穿行城市大小街道与广场、急切寻人的画面。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term 「游行」 can easily sound like a public march or demonstration, and 「宽阔处」 is overly vague. The contemporary Chinese rendering together with the BSB clearly conveys the original sense of roaming urgently through the city’s streets and open plazas."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "不要惊动、不要叫醒我所亲爱的，等他自己情愿。",
+          "modern_phrase": "不要叫醒或惊动爱情，等它自发吧。",
+          "bsb_phrase": "Do not arouse or awaken love until the time is right.",
+          "original_term": "הָאַהֲבָה (ha'ahavah) — love (feminine noun)",
+          "explanation_zh": "和合本将此处译为「我所亲爱的，等他自己情愿」，容易让读者以为是在劝人别吵醒正在睡觉的爱人。事实上希伯来原文用的是阴性名词「爱情」，现代译本与BSB忠实呈现出诗人对「爱情本身」的嘱咐——让它在合适的时机自然萌发，不要强求催促。",
+          "explanation_en": "While the 1919 CUV renders this as a request not to wake a sleeping lover, the underlying Hebrew uses the feminine noun for love itself. Both the modern Chinese translation and the BSB capture this poetic warning accurately, urging listeners not to stir up or force love before its proper time."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "全然美丽与紧锁之园",
+      "title_en": "Altogether Beautiful and the Locked Garden",
+      "summary_zh": "新郎用充满画面感的诗句，从头到脚赞美新娘的容貌与优雅，并宣告她全然美丽、毫无瑕疵。随后他呼唤新娘离开北方的群山，倾诉她的爱情比美酒更香甜，称她是紧锁的园子和流自黎巴嫩的活水泉源。最后新娘在结尾回应，祈求北风与南风吹送香气，热情邀请良人走进自己的园中享用珍果。",
+      "summary_en": "The groom sings a vivid love poem praising his bride from head to toe, declaring her altogether beautiful and without flaw. He calls her down from the northern mountain peaks, delights in her love more than wine or spices, and describes her as a locked garden rich with fragrant plants and fresh springs. In the final verse, the bride responds by calling on the north and south winds to spread the scent and welcoming her beloved into his garden to enjoy its choicest fruits.",
+      "context_zh": "本章位于雅歌中段，呈现婚姻结合时刻的深情赞歌，属于从头到脚描绘恋人之美的诗歌体裁。第1至15节由新郎倾吐爱慕，第16节由新娘亲自回应并发出邀请。",
+      "context_en": "Positioned in the center of Song of Solomon, this chapter opens a descriptive love poem celebrating the consummation of marriage from the head downward. The groom speaks with tender admiration through verses 1 to 15, and the bride answers with her own invitation in verse 16.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这节经文是整首赞美诗的高潮与核心，凝练出新郎对新娘毫无保留、满心喜悦的接纳与赞美。",
+      "key_verse_note_en": "This verse sits at the emotional peak of the descriptive poem, capturing the groom's wholehearted delight and unblemished view of his beloved.",
+      "briefing_intro_zh": "欢迎来到雅歌第四章。新郎用充满画面感的诗句，从头到脚细腻地赞美新娘，称她是紧锁的园子与活水泉源。请放慢脚步，一起聆听这份专一而炽热的爱恋，以及最后新娘敞开心扉的回应。",
+      "briefing_intro_en": "Welcome to Song of Solomon chapter four. Here the groom sings a vivid love poem, praising his bride from head to toe and calling her a locked garden filled with springs. Listen closely to his wholehearted delight, and notice the bride's tender invitation at the very end.",
+      "briefing_takeaway_zh": "这一章提醒我们，真挚的爱乐于用言语赞美、用界限守护。正如新娘成为紧锁却又为你敞开的园子，愿我们在信任与专一中，学会全心珍爱并回应彼此。",
+      "briefing_takeaway_en": "This chapter reminds us that faithful love delights to speak praise and protect intimacy. When affection is steady and exclusive, it creates a safe garden where mutual trust and joy can blossom freely.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "没有一只丧掉子的",
+          "modern_phrase": "一颗也没有脱落",
+          "bsb_phrase": "not one of them is lost",
+          "original_term": "שַׁכֻּלָה (shakkulah) — bereaved / missing its pair",
+          "explanation_zh": "和合本忠实保留了母羊失去幼崽的直译意象，但现代读者容易误解为与羊羔有关的悲伤画面。新译文与BSB直接点明其比喻本意，即牙齿排列整齐成对、一颗也没有缺失。",
+          "explanation_en": "The 1919 CUV keeps the literal sheep metaphor of being bereaved of young, which can puzzle modern readers. Both cmncbs and BSB clarify the intended compliment: every tooth is intact and evenly matched, with none missing."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "你的两太阳在帕子内",
+          "modern_phrase": "你面纱后面的双颊",
+          "bsb_phrase": "Your brow behind your veil",
+          "original_term": "רַקָּה (raqqah) — temple / upper cheek",
+          "explanation_zh": "和合本中的两太阳是旧时称呼太阳穴的词汇，现代读者容易误读成两个太阳。现代中文译为双颊、BSB译为brow，都更清楚地呈现出面纱后若隐若现、如石榴般红润的面庞。",
+          "explanation_en": "The 1919 CUV uses an older term for the temples that literally reads like two suns to contemporary Chinese readers. Modern renderings—cheeks in cmncbs and brow in BSB—clearly convey the rosy side of the face glimpsed behind the bride's veil."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "梦中寻觅与良人赞歌",
+      "title_en": "Searching by Night and Praising the Beloved",
+      "summary_zh": "本章从新郎进入园中、欢喜享受爱情的甜蜜开篇，随即转入新娘一段似梦似醒的经历：她听见良人叩门，稍作迟疑后起身开门，他却已经离开。她在城中焦急寻觅，遭到巡逻卫兵打伤并被夺去披肩，于是恳求耶路撒冷的少女代为转告自己的思念。面对少女们的询问，她以热烈的诗句逐一赞美良人的俊美与卓尔不凡，宣告他既是自己的良人，也是自己的朋友。",
+      "summary_en": "This chapter opens with the groom joyfully entering his garden to delight in his bride, then shifts into the woman's dreamlike account of hearing him knock, hesitating briefly, and opening the door to find him gone. As she searches the city, watchmen beat her and take away her cloak, and she urges the daughters of Jerusalem to tell him she is sick with love. When they ask what makes him stand out above others, she replies with a vivid poem praising him from head to foot, calling him both her beloved and her friend.",
+      "context_zh": "这是雅歌第五章，承接第四章结尾的亲密喜悦，先由新郎倾吐爱意（第1节，在和合本与现代中文译本以外的希伯来原文及BSB中也包含友人的祝福），随后由新娘叙述她在梦中的焦虑与失落（第2至8节）。第9节插入耶路撒冷少女的提问，引出新娘在第10至16节充满诗意的赞美。",
+      "context_en": "Chapter 5 of Song of Solomon moves immediately from the joy of union voiced by the groom (verse 1, echoed by the friends' encouragement in BSB) into a dreamlike scene spoken by the woman as she faces longing and separation (verses 2–8). A brief question from the daughters of Jerusalem (verse 9) then prompts her sweeping poetic praise of him (verses 10–16).",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "在经历错过与寻觅的焦灼后，她以双重称呼收束这首赞歌：他不仅是令她倾心的良人，也是与她相伴的朋友，显出深厚的爱情兼具热情与友情。",
+      "key_verse_note_en": "After the ache of missed timing and searching, she crowns her praise with two enduring titles: he is not only her beloved, but also her friend, showing love rooted in both passion and companionship.",
+      "briefing_intro_zh": "欢迎来到雅歌第五章。这一章从甜蜜的相聚开始，紧接着转入一段似梦似醒的夜半寻觅。让我们放慢脚步，去听那份错过后的焦虑，也去听她在思念中，如何用最美的诗句描绘自己的良人。",
+      "briefing_intro_en": "Welcome to Song of Solomon chapter five. The chapter opens in joyful union, then quickly shifts into a dreamlike night of longing, missed timing, and frantic searching. Listen closely to the tenderness beneath the ache, and to the vivid portrait of love that answers every doubt.",
+      "briefing_takeaway_zh": "真正的亲密并非时时顺遂，有时也有错失与思念的痛。但愿我们记起这位女子最终的告白：所爱的人，不仅是心动的对象，更是同行的朋友。",
+      "briefing_takeaway_en": "Even deep love knows moments of delay, ache, and searching. Yet the chapter ends with steady affection: the one she loves is not only altogether lovely, he is truly her friend.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "白而且红",
+          "modern_phrase": "红光满面",
+          "bsb_phrase": "dazzling and ruddy",
+          "original_term": "צַח וְאָדוֹם (tsach ve-adom) — radiant/dazzling and ruddy",
+          "explanation_zh": "1919年和合本按字面译作「白而且红」，容易让现代读者误以为只是在描述肤色。其实希伯来词 tsach 强调明亮耀眼的光彩，与 adom 并列描绘的是健康、活力与神采奕奕；现代译本「红光满面」与 BSB 的 dazzling and ruddy 更贴近原诗赞美生命力的意境。",
+          "explanation_en": "The 1919 CUV translates the phrase quite literally as white and red, which can sound like a plain note on skin tone to modern ears. In Hebrew, tsach conveys brightness or radiance, pairing with adom to picture glowing health and vigor, which cmncbs and BSB bring out clearly."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "安得合式",
+          "modern_phrase": "如同镶嵌合适的宝石",
+          "bsb_phrase": "mounted like jewels",
+          "original_term": "מִלֵּאת (mille't) — fullness / jewel setting",
+          "explanation_zh": "和合本「安得合式」语意较为隐晦，现代读者单看字面很难明白为什么鸽子般的眼睛要说「安放妥当」。希伯来词 mille't 常指珠宝的镶座，现代中文译本与 BSB 明确补出宝石镶嵌的意象，让这句赞美双眼清澈明亮的比喻豁然开朗。",
+          "explanation_en": "The CUV wording 'placed fittingly' is opaque today and leaves readers wondering what image connects doves and proper placement. Because the Hebrew noun mille't evokes a bezel or jewel setting, both cmncbs and BSB make the poetic metaphor of eyes set like gems immediately vivid."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "园中重逢与独一赞歌",
+      "title_en": "Reunited in the Garden, Praised as Unique",
+      "summary_zh": "面对众女子的询问，女子坦言良人已回到园中与她重逢，彼此深深相属。随后良人再次倾吐赞美，用城市、自然与光辉意象描绘她的美丽与威严，称她在无数王后与妃嫔中独一无二、无可替代。章末以漫步核桃园与深情呼唤书拉密少女归来收束，延续两人热烈而坚定的爱意。",
+      "summary_en": "When the young women ask where the beloved has gone, the woman replies that he has returned to his garden, reaffirming their mutual belonging. The man then renews his praise of her beauty and majesty—echoing earlier imagery of cities, nature, and shining skies—and declares her completely unique above queens and concubines. The chapter closes with a walk to the walnut grove and earnest calls for the Shulammite to return.",
+      "context_zh": "本章承接上一章女子寻找良人的焦急情景，由众女子、女子与良人交替发言。进入全书后半段，这段对话重新确认了彼此专一的归属与深厚的赞赏。",
+      "context_en": "Following the anxious search of chapter 5, this chapter alternates between the young women, the woman, and her beloved. Moving into the second half of the Song, it restores reassurance through mutual belonging and renewed admiration.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "在众多王后、妃嫔与宫女的衬托下，良人宣告她在他心中独一无二、无可替代，凸显出真爱专一而坚定的珍视。",
+      "key_verse_note_en": "Set against countless queens, concubines, and maidens, the beloved declares her utterly unique and irreplaceable, highlighting the undivided devotion of true love.",
+      "briefing_intro_zh": "欢迎来到雅歌第六章。刚经历上一章寻找良人的焦急，这一章的节奏变得温柔明亮。请静心倾听他们重新确认彼此的归属，也听良人如何赞美他心中独一无二的那一位。",
+      "briefing_intro_en": "Welcome to Song of Solomon chapter six. After the anxious search of chapter five, the tone turns warm and reassuring. Listen as the lovers reaffirm that they belong to each other, and hear the beloved celebrate her beauty as completely unique and irreplaceable.",
+      "briefing_takeaway_zh": "读完这一章，最动人的是那份笃定：纵然世间繁华，真正的爱仍在千万人中珍视唯一的她。愿你今天也被这份专一的爱温柔托住。",
+      "briefing_takeaway_en": "What lingers from this chapter is its quiet certainty. Amid a crowded world of dazzling options, faithful love sets its eyes on one beloved and treasures her above all. May you rest in steady, devoted love today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "你的两太阳在帕子内",
+          "modern_phrase": "你面纱后面的双颊",
+          "bsb_phrase": "Your brow behind your veil",
+          "original_term": "רַקָּתֵךְ (raqqāṯēḵ) — temple / cheek",
+          "explanation_zh": "1919年和合本沿用旧式称谓将希伯来词译作“两太阳”（即太阳穴），现代读者容易误解为天上的太阳。cmncbs改译为“面纱后面的双颊”，BSB译作“brow behind your veil”，更贴近诗中描绘面容如石榴般红润的本意。",
+          "explanation_en": "The 1919 CUV uses the archaic anatomical term 两太阳 (literally 'two suns,' meaning the temples), which easily confuses modern readers. Rendering it as 'cheeks behind your veil' (cmncbs) and 'brow behind your veil' (BSB) preserves the natural poetic image of a face glowing like pomegranate."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "如晨光发现",
+          "modern_phrase": "灿烂似晨光",
+          "bsb_phrase": "shines like the dawn",
+          "original_term": "נִשְׁקָפָה כְּמוֹ־שָׁחַר (nishqāfāh kemō-šāḥar) — appearing / shining forth like the dawn",
+          "explanation_zh": "和合本中的“发现”在当时是指“显现、出现”，而非今日常用的“发觉、找到”。cmncbs的“灿烂似晨光”与BSB的“shines like the dawn”直接传达出女子如黎明破晓般耀眼现身的画面。",
+          "explanation_en": "In 1919 Chinese, 发现 meant 'to appear or break forth,' whereas modern readers understand it as 'to discover.' Both cmncbs ('radiant like morning light') and BSB ('shines like the dawn') clarify the vivid image of her emerging like daybreak."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "佳偶赞歌与田野邀约",
+      "title_en": "A Song of Praise and Invitation",
+      "summary_zh": "良人将爱人比作巧匠的杰作与尊贵的公主，以水池、山峦和紫锦等意象盛赞她的优雅美丽，并将她的亲吻比作上好的美酒。新娘随即宣告自己属于良人且为他所恋慕，热情邀请他一同前往田间和清晨的葡萄园，在风茄飘香处献上早已存留的爱情。",
+      "summary_en": "The man celebrates his bride as a royal masterpiece, comparing her beauty to ivory towers, Heshbon pools, Mount Carmel, and a fruit-bearing palm tree, and her kisses to the finest wine. The bride joyfully answers that she belongs to him and is desired by him, inviting him out to the countryside and early vineyards to share the love and delicacies she has treasured up for him.",
+      "context_zh": "紧接前文对爱情的吟咏，本章先由良人开口，从双脚一路向上赞美新娘的容貌与身姿（1–9节），随后由新娘接过话语（10–13节），抒发归属之情并向良人发出田园邀约。",
+      "context_en": "Continuing the book's celebration of love, the man first speaks in verses 1 through 9, praising his bride from her sandaled feet upward. The bride then responds in verses 10 through 13, expressing joyful belonging and inviting him to the countryside.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这一节浓缩了整章的情感核心：新娘不仅确认自己属于良人，更深信自己是良人所恋慕的对象，这份双向的委身与珍视，促使她坦然邀请对方共享亲密的爱。",
+      "key_verse_note_en": "This verse captures the emotional heart of the chapter, expressing mutual belonging and joyful desire that naturally leads her to invite her beloved into deeper intimacy.",
+      "briefing_intro_zh": "欢迎来到雅歌第七章。这一章充满热烈而深情的赞美，良人从头到脚歌颂爱人的美丽与高贵，随后新娘满怀喜悦地回应，邀请他一同走入清晨的葡萄园。请放慢脚步，静静聆听这份彼此珍视、毫无保留的爱意。",
+      "briefing_intro_en": "Welcome to Song of Solomon chapter seven. In this joyful chapter, the beloved praises his bride from head to toe with vivid, royal imagery, and she responds by inviting him out to the morning vineyards. Pause, settle in, and listen to their tender devotion.",
+      "briefing_takeaway_zh": "愿第七章提醒你，真正的爱是彼此欣赏、真诚渴望，并在日常相伴中甘心献上自己。就像她所说的，我属于我的良人，是他所恋慕的。",
+      "briefing_takeaway_en": "Let chapter seven remind you that lasting love delights in the other, speaks tenderness aloud, and gives itself freely, echoing her joyful confidence: I belong to my beloved, and his desire is for me.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "你头上的发是紫黑色",
+          "modern_phrase": "你的秀发好像紫锦",
+          "bsb_phrase": "the hair of your head like purple threads",
+          "original_term": "אַרְגָּמָן (argaman) — royal purple, dyed wool or thread",
+          "explanation_zh": "和合本忠实传达了乌发泛着深紫光泽的印象，但译作“紫黑色”容易让人忽略原文的尊贵色彩。现代译本与BSB将原文保留为“紫锦”与“purple threads”，更清楚地凸显紫色在古代属于王室专属的奢华色泽，呼应下文“君王的心”被系住的意象。",
+          "explanation_en": "While the 1919 CUV accurately reflects the dark sheen of hair, calling it 'purplish-black' can obscure the royal symbolism in the Hebrew. Modern translations preserve 'purple brocade' and 'purple threads,' making clear why this costly royal dye naturally connects to the following line about capturing the king."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "你鼻子的气味香如苹果",
+          "modern_phrase": "你的气息如苹果般清香",
+          "bsb_phrase": "the fragrance of your breath like apples",
+          "original_term": "אַף (aph) — nose, nostrils, or breath",
+          "explanation_zh": "和合本按字面直译为“鼻子的气味”，忠实于希伯来词根，但以现代汉语读来略显生硬。现代译本与BSB依上下文将其意译为“气息”与“breath”，让这句赞美亲密呼息清香的诗意更加自然传神。",
+          "explanation_en": "The 1919 CUV renders the Hebrew word literally as 'the scent of your nose,' which is faithful to the root word yet sounds awkward to modern ears. Both the modern Chinese version and BSB naturally convey the idiom as 'breath,' bringing out the tender poetic sense of the lover's praise."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "坚如死亡的爱情",
+      "title_en": "Love as Strong as Death",
+      "summary_zh": "作为雅歌的终章，本章将全书的爱恋推向最深刻的高潮。女子先是表达渴望坦然相亲的心愿，并第三次嘱咐少女们不要催促爱情；接着以印记与烈火为喻，宣告真正的爱如死亡般坚固，连大水与万贯家财也无法扑灭或收买。随后众人谈论守护待嫁的小妹，女子自信宣告自己如同坚固的城墙与属于自己的葡萄园，并在彼此聆听与期盼快快相聚的呼唤中收束全书。",
+      "summary_en": "The final chapter of Song of Solomon brings the book to its soaring climax. The woman begins by longing to show affection openly and charges the daughters of Jerusalem a third time not to rush love, before declaring in unforgettable imagery that true love is a seal as strong as death that neither floods nor wealth can defeat. After a brief exchange about guarding a younger sister and contrasting Solomon's leased vineyard with her own freely given love, the poem ends with a longing call to hear her beloved's voice and welcome him swiftly back.",
+      "context_zh": "这是雅歌的最后一章，全书的爱情诗在此收尾。主要说话者仍是那位女子，其中穿插了旁人对她从旷野归来的发问、兄长们对小妹婚事的关切，以及对园中伴侣的呼唤。",
+      "context_en": "This is the closing chapter of Song of Solomon, bringing its cycle of love poetry to resolution. The woman remains the primary voice, interwoven with brief lines from onlookers asking about her return from the wilderness, her brothers speaking of a younger sister, and a final summons in the gardens.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "这是全书最核心的宣告：将爱人如印记刻在心上与手臂上，道出爱情既有内在的专一，也有外在的归属；其力量如死亡般坚定，绝非金钱可以交易。",
+      "key_verse_note_en": "These verses form the thematic centerpiece of the whole book, portraying love as a permanent seal on both heart and arm—unshakably committed, fierce as flame, and utterly beyond the reach of wealth.",
+      "briefing_intro_zh": "欢迎来到雅歌最后一章。这一章把全卷书的爱意推向最高潮：从渴望在人群中坦然相拥，到宣告爱情如死亡般坚固、连大水与财富都无法摇动。静下心来，一起聆听这段关于忠诚与归属的动人终章。",
+      "briefing_intro_en": "Welcome to the final chapter of Song of Solomon. Here, the poem reaches its soaring climax, moving from quiet longing to a bold declaration that true love is as strong as death and cannot be bought. Take a breath, and listen to this closing song of devotion.",
+      "briefing_takeaway_zh": "这首长诗停在满怀盼望的呼唤里：爱情不是可以买卖的商品，而是印在心上的忠诚，值得我们耐心等候、真心守护，直到长久的相聚。",
+      "briefing_takeaway_en": "The book closes on a note of eager longing. Love is never a commodity to buy, but a faithful seal upon the heart, worth waiting for patiently and guarding with wholehearted devotion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "不要惊动、不要叫醒我所亲爱的",
+          "modern_phrase": "不要叫醒或惊动爱情",
+          "bsb_phrase": "Do not arouse or awaken love",
+          "original_term": "הָאַהֲבָה (ha-ahavah) — love itself (feminine noun)",
+          "explanation_zh": "和合本译作“我所亲爱的”，并紧接“等他自己情愿”，容易让现代读者以为是在提醒人不要吵醒熟睡的恋人。现代中文与BSB都更清晰地还原了希伯来原文名词“爱情”的本意，说明此处劝诫人耐心等候、不要强行催促的是爱本身。",
+          "explanation_en": "The 1919 CUV renders this as not waking 'the one I love,' which can sound like letting a sleeping partner rest. Both cmncbs and BSB more clearly reflect the Hebrew noun for 'love' itself, preserving the plea not to rush romance before its proper time."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "是耶和华的烈焰",
+          "modern_phrase": "烧灭一切的烈火",
+          "bsb_phrase": "the fiercest blaze of all",
+          "original_term": "שַׁלְהֶבֶתְיָה (shalhevet-Yah) — flame of the LORD / superlative blaze",
+          "explanation_zh": "和合本忠实直译了希伯来词组“耶和华的烈焰”，保留了古诗字面风貌，但现代读者未必了解神名后缀在此常表达“极致”的程度。现代中文与BSB把这层修辞意象直接呈现出来，让人更能体会爱情如烈火般不可阻挡的力量。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as 'the flame of Yahweh,' faithfully preserving the poetic form. Modern renderings like cmncbs and BSB convey the idiomatic force of the divine suffix as a superlative, helping readers immediately grasp love's all-consuming intensity."
+        }
+      ]
+    }
+  }
+}

@@ -1,9 +1,10 @@
 /**
  * Gemini 3.8 Flash / Flash-Lite TTS engine with:
  *  - Real-time low-latency PCM streaming (`stream: true`, 24 kHz audio/l16 mono)
- *  - Automatic write-through disk cache (MP3 via ffmpeg if available, else WAV)
+ *  - Single-speaker AND structured Multi-Speaker Dramatic Narration (`speech_config.speakers` + `speech_metadata.speaker`)
+ *  - Curated Voice Design personas (`voice_lce9ffuevaxv`, etc.) + live `/v1beta/voices` discovery + prebuilt voices
+ *  - 3-tier cache: Local disk (64 kbps MP3 via ffmpeg / WAV fallback) -> Optional GCS bucket (`AUDIO_CACHE_GCS_BUCKET`) -> Live TTS stream
  *  - Transparent TTS-only Mandarin Biblical pronunciation pre-processor
- *  - Curated warm devotional voice presets + custom Voice Design ID support
  */
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -13,11 +14,12 @@ import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { GoogleGenAI } from '@google/genai';
 import { applyPronunciationLexicon } from './pronunciation.mjs';
+import { fetchFromGcsCache, getGcsCacheConfig, uploadToGcsCache } from './gcs-cache.mjs';
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const CACHE_DIR = process.env.AUDIO_CACHE_DIR || path.join(ROOT, 'data', 'audio_cache');
+export const CACHE_DIR = process.env.AUDIO_CACHE_DIR || path.join(ROOT, 'data', 'audio_cache');
 
 export const TTS_MODELS = [
   {
@@ -28,25 +30,143 @@ export const TTS_MODELS = [
   {
     id: 'gemini-3.8-flash-tts',
     label: 'Gemini 3.8 Flash TTS (Studio Expressive)',
-    description: 'Highest acoustic fidelity and nuanced long-form narration.',
+    description: 'Highest acoustic fidelity, multi-voice dramatic acting, and nuanced long-form narration.',
   },
 ];
 
+/**
+ * Curated Voice Design personas (stored in project via Gemini Voice Design) + Prebuilt voices.
+ * voice_lce9ffuevaxv is the flagship Mandarin Cinematic Epic Narrator from Ruth Series.
+ */
 export const VOICE_PRESETS = [
-  { id: 'Sulafat', label: 'Sulafat · Warm Devotional', langHint: 'bilingual', defaultStyle: 'warm, calm, reverent devotional narration at a gentle, unhurried pace' },
-  { id: 'Vindemiatrix', label: 'Vindemiatrix · Gentle & Reflective', langHint: 'bilingual', defaultStyle: 'soft, peaceful, meditative Scripture reading with clear articulation' },
-  { id: 'Charon', label: 'Charon · Grounded Storyteller', langHint: 'bilingual', defaultStyle: 'steady, clear, warm male narration with natural pauses between sentences' },
-  { id: 'Gacrux', label: 'Gacrux · Mature Narrator', langHint: 'bilingual', defaultStyle: 'rich, mature, dignified literary narration suitable for Gospels and Epistles' },
-  { id: 'Achernar', label: 'Achernar · Soft & Clear', langHint: 'bilingual', defaultStyle: 'gentle, clear, expressive reading suitable for Psalms and Ruth' },
-  { id: 'Kore', label: 'Kore · Crisp Study Reader', langHint: 'bilingual', defaultStyle: 'clear, articulate, balanced narration ideal for bilingual study' },
+  {
+    id: 'voice_lce9ffuevaxv',
+    label: '✦ 诗意叙事女声 · Voice Design (Mandarin Epic Narrator)',
+    langHint: 'zh',
+    source: 'voice-design',
+    gender: 'female',
+    defaultStyle: 'warm, reverent, unhurried Mandarin Scripture narration with literary clarity',
+    previewText: '耶和华是我的牧者，我一无所缺。祂让我躺卧在青草地上，领我到宁静的水边。',
+  },
+  {
+    id: 'voice_nhak3au5oc3r',
+    label: '✦ 沉静男中音 · Voice Design (Mandarin Psalms Baritone)',
+    langHint: 'zh',
+    source: 'voice-design',
+    gender: 'male',
+    defaultStyle: 'warm, deep, serene evening Scripture meditation with crisp unhurried Mandarin diction',
+    previewText: '耶和华是我的牧者，我一无所缺。祂使我重新得力，为自己的名引导我走正义之路。',
+  },
+  {
+    id: 'voice_ec7iun0e8cyo',
+    label: '✦ 温润沉稳男声 · Voice Design (Noble Boaz Mandarin)',
+    langHint: 'zh',
+    source: 'voice-design',
+    gender: 'male',
+    defaultStyle: 'noble, protective, warm resonant baritone narration with gentle dignity',
+    previewText: '愿耶和华报答你的善行，愿你从以色列的上帝耶和华那里得到丰厚的赏赐，因为你来投靠在祂的翅膀下。',
+  },
+  {
+    id: 'voice_y6j9265km5m3',
+    label: '✦ 温情对话男声 · Voice Design (Warm Everyday Male ZH)',
+    langHint: 'zh',
+    source: 'voice-design',
+    gender: 'male',
+    defaultStyle: 'compassionate, intimate, natural conversational Mandarin speaking gently and sincerely',
+    previewText: '上帝爱世人，甚至把祂的独生子赐给他们，使一切信祂的人不致灭亡，反得永生。',
+  },
+  {
+    id: 'voice_c3xnhygcxzz1',
+    label: '✦ 慈祥长辈女声 · Voice Design (Aged Naomi Mandarin)',
+    langHint: 'zh',
+    source: 'voice-design',
+    gender: 'female',
+    defaultStyle: 'tender, weathered, deeply loving older mother speaking with quiet warmth',
+    previewText: '女儿啊，愿耶和华恩待你们，就像你们恩待我一样。',
+  },
+  {
+    id: 'voice_gmh79klmgxws',
+    label: '✦ Cinematic Narrator EN · Voice Design (English)',
+    langHint: 'en',
+    source: 'voice-design',
+    gender: 'female',
+    defaultStyle: 'warm, evocative, dignified English Scripture narration with luminous clarity',
+    previewText: 'The LORD is my shepherd; I shall not want. He makes me lie down in green pastures.',
+  },
+  {
+    id: 'voice_2t9rpu90g1v9',
+    label: '✦ Contemplative Baritone EN · Voice Design (BSB Psalms)',
+    langHint: 'en',
+    source: 'voice-design',
+    gender: 'male',
+    defaultStyle: 'warm, deep, calm American English baritone reading with serene spiritual reverence',
+    previewText: 'Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me.',
+  },
+  {
+    id: 'Sulafat',
+    label: 'Sulafat · Warm Devotional (Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'female',
+    defaultStyle: 'warm, calm, reverent devotional narration at a gentle, unhurried pace',
+    previewText: '耶和华是我的牧者，我一无所缺。The LORD is my shepherd; I shall not want.',
+  },
+  {
+    id: 'Vindemiatrix',
+    label: 'Vindemiatrix · Gentle & Reflective (Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'female',
+    defaultStyle: 'soft, peaceful, meditative Scripture reading with clear articulation',
+    previewText: '你去哪里，我就去哪里；你住在哪里，我就住在哪里。',
+  },
+  {
+    id: 'Charon',
+    label: 'Charon · Grounded Storyteller (Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'male',
+    defaultStyle: 'steady, clear, warm male narration with natural pauses between sentences',
+    previewText: '太初有道，道与上帝同在，道就是上帝。',
+  },
+  {
+    id: 'Gacrux',
+    label: 'Gacrux · Mature Narrator (Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'female',
+    defaultStyle: 'rich, mature, dignified literary narration suitable for Gospels and Epistles',
+    previewText: '我们知道，上帝使万事互相效力，叫爱祂的人，就是按祂旨意蒙召的人得益处。',
+  },
+  {
+    id: 'Achernar',
+    label: 'Achernar · Soft & Clear (Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'female',
+    defaultStyle: 'gentle, clear, expressive reading suitable for Psalms and Ruth',
+    previewText: '不要逼我撇你而去，你去哪里，我就去哪里。',
+  },
+  {
+    id: 'Kore',
+    label: 'Kore · Crisp Study Reader (Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'female',
+    defaultStyle: 'clear, articulate, balanced narration ideal for bilingual study',
+    previewText: 'In the beginning was the Word, and the Word was with God, and the Word was God.',
+  },
 ];
 
-if (process.env.GEMINI_ZH_VOICE_ID) {
+if (process.env.GEMINI_ZH_VOICE_ID && !VOICE_PRESETS.some((v) => v.id === process.env.GEMINI_ZH_VOICE_ID)) {
   VOICE_PRESETS.unshift({
     id: process.env.GEMINI_ZH_VOICE_ID,
-    label: 'Custom Voice Design Persona',
+    label: `✦ Custom Voice (${process.env.GEMINI_ZH_VOICE_ID})`,
     langHint: 'zh',
+    source: 'voice-design',
+    gender: 'unknown',
     defaultStyle: 'warm, reverent, unhurried Mandarin Scripture narration',
+    previewText: '耶和华是我的牧者，我一无所缺。',
   });
 }
 
@@ -59,6 +179,85 @@ function getClient() {
     cachedClient = new GoogleGenAI({ httpOptions: { apiVersion: 'v1beta' } });
   }
   return cachedClient;
+}
+
+let discoveredVoicesCache = null;
+let discoveredVoicesAt = 0;
+const DISCOVER_TTL_MS = 10 * 60 * 1000;
+
+/**
+ * Discovers any additional stored Voice Design personas from GET /v1beta/voices
+ * and merges them cleanly with VOICE_PRESETS (cached for 10 minutes).
+ */
+export async function getAvailableVoices({ forceRefresh = false, fetchImpl = fetch } = {}) {
+  const base = [...VOICE_PRESETS];
+  if (!process.env.GEMINI_API_KEY) {
+    return base;
+  }
+
+  const now = Date.now();
+  if (!forceRefresh && discoveredVoicesCache && now - discoveredVoicesAt < DISCOVER_TTL_MS) {
+    return mergeVoiceLists(base, discoveredVoicesCache);
+  }
+
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 3500);
+    try {
+      const res = await fetchImpl(
+        'https://generativelanguage.googleapis.com/v1beta/voices?type=prompted&pageSize=100',
+        {
+          headers: { 'x-goog-api-key': process.env.GEMINI_API_KEY },
+          signal: controller.signal,
+        },
+      );
+      if (res.ok) {
+        const data = await res.json();
+        const customList = (data.voices || [])
+          .filter((v) => v?.id && String(v.id).startsWith('voice_'))
+          .map((v) => {
+            const lc = String(v.language_code || '').toLowerCase();
+            const langHint = lc.startsWith('en') ? 'en' : lc.startsWith('zh') || lc.startsWith('cmn') ? 'zh' : 'bilingual';
+            return {
+              id: v.id,
+              label: `✦ ${v.display_name || v.id} (Voice Design)`,
+              langHint,
+              source: 'voice-design',
+              gender: v.gender || 'unknown',
+              languageCode: v.language_code || null,
+              defaultStyle:
+                langHint === 'en'
+                  ? 'warm, clear, expressive English Scripture narration'
+                  : 'warm, clear, unhurried Mandarin Scripture narration',
+              previewText:
+                langHint === 'en'
+                  ? 'The LORD is my shepherd; I shall not want.'
+                  : '耶和华是我的牧者，我一无所缺。',
+            };
+          });
+        discoveredVoicesCache = customList;
+        discoveredVoicesAt = now;
+      }
+    } finally {
+      clearTimeout(timer);
+    }
+  } catch {
+    // Non-fatal: fall back cleanly to curated VOICE_PRESETS
+  }
+
+  return mergeVoiceLists(base, discoveredVoicesCache || []);
+}
+
+export function mergeVoiceLists(primary, discovered) {
+  const seen = new Set(primary.map((v) => v.id));
+  const merged = [...primary];
+  for (const v of discovered) {
+    if (!seen.has(v.id)) {
+      seen.add(v.id);
+      merged.push(v);
+    }
+  }
+  return merged;
 }
 
 export function buildWavHeader(pcmByteLength, sampleRate = 24000, channels = 1, bitsPerSample = 16) {
@@ -81,7 +280,14 @@ export function buildWavHeader(pcmByteLength, sampleRate = 24000, channels = 1, 
   return header;
 }
 
-export function computeAudioCacheKey({ model, voice, style, spokenText }) {
+export function computeAudioCacheKey({ model, voice, style, spokenText, turns, speakers }) {
+  if (Array.isArray(turns) && turns.length > 0 && Array.isArray(speakers) && speakers.length > 0) {
+    return crypto
+      .createHash('sha256')
+      .update(JSON.stringify({ v: 2, mode: 'multi-speaker', model, speakers, turns }))
+      .digest('hex')
+      .slice(0, 32);
+  }
   return crypto
     .createHash('sha256')
     .update(JSON.stringify({ v: 1, model, voice, style, spokenText }))
@@ -89,28 +295,108 @@ export function computeAudioCacheKey({ model, voice, style, spokenText }) {
     .slice(0, 32);
 }
 
-export function findCachedAudio(cacheKey) {
-  const mp3Path = path.join(CACHE_DIR, `${cacheKey}.mp3`);
+/**
+ * Pure request builder for Gemini 3.8 TTS Interactions API supporting both:
+ *  - Single-speaker: `speech_config: [{ voice }]`
+ *  - Multi-speaker dramatic cast: `speech_config: { speakers: [{ speaker, voice }, ...] }`
+ *    with per-turn `speech_metadata: { speaker, style }`.
+ */
+export function buildTtsInteractionRequest({
+  model = 'gemini-3.8-flash-lite-tts',
+  voice = VOICE_PRESETS[0].id,
+  style = 'warm, calm, clear Scripture narration',
+  spokenText = '',
+  turns = null,
+  speakers = null,
+  stream = true,
+  mimeType = null,
+  serviceTier = null,
+} = {}) {
+  const isMulti = Array.isArray(turns) && turns.length > 0 && Array.isArray(speakers) && speakers.length >= 2;
+  const resolvedMime = mimeType || (stream ? 'audio/l16' : 'audio/wav');
+
+  const req = {
+    model,
+    store: false,
+    input: [
+      {
+        type: 'user_input',
+        content: isMulti
+          ? turns.map((t) => ({
+              type: 'text',
+              text: t.text,
+              annotations: [
+                {
+                  type: 'speech_metadata',
+                  speaker: t.speaker,
+                  ...(t.style ? { style: t.style } : {}),
+                },
+              ],
+            }))
+          : [
+              {
+                type: 'text',
+                text: spokenText,
+                annotations: [
+                  {
+                    type: 'speech_metadata',
+                    style,
+                  },
+                ],
+              },
+            ],
+      },
+    ],
+    response_format: { type: 'audio', mime_type: resolvedMime },
+    generation_config: {
+      speech_config: isMulti
+        ? {
+            speakers: speakers.map((s) => ({ speaker: s.speaker, voice: s.voice })),
+          }
+        : [{ voice }],
+    },
+    ...(stream ? { stream: true } : {}),
+    ...(serviceTier && serviceTier !== 'standard' ? { service_tier: serviceTier } : {}),
+  };
+
+  return req;
+}
+
+export function findCachedAudio(cacheKey, cacheDir = CACHE_DIR) {
+  const mp3Path = path.join(cacheDir, `${cacheKey}.mp3`);
   if (fs.existsSync(mp3Path) && fs.statSync(mp3Path).size > 200) {
     return { filePath: mp3Path, mimeType: 'audio/mpeg' };
   }
-  const wavPath = path.join(CACHE_DIR, `${cacheKey}.wav`);
+  const wavPath = path.join(cacheDir, `${cacheKey}.wav`);
   if (fs.existsSync(wavPath) && fs.statSync(wavPath).size > 200) {
     return { filePath: wavPath, mimeType: 'audio/wav' };
   }
   return null;
 }
 
-async function savePcmToCache(cacheKey, pcmBuffer) {
-  if (!pcmBuffer || pcmBuffer.length < 400) return;
-  fs.mkdirSync(CACHE_DIR, { recursive: true });
-  const wavTmp = path.join(CACHE_DIR, `${cacheKey}.tmp.wav`);
-  const mp3Tmp = path.join(CACHE_DIR, `${cacheKey}.tmp.mp3`);
-  const mp3Final = path.join(CACHE_DIR, `${cacheKey}.mp3`);
-  const wavFinal = path.join(CACHE_DIR, `${cacheKey}.wav`);
+/**
+ * Saves WAV or raw 24 kHz 16-bit LE PCM bytes to local 64 kbps MP3 cache (with WAV fallback)
+ * and optionally mirrors to GCS if AUDIO_CACHE_GCS_BUCKET is set.
+ */
+export async function saveAudioToCache(
+  cacheKey,
+  audioBuffer,
+  { isWav = false, cacheDir = CACHE_DIR, syncGcs = true } = {},
+) {
+  if (!audioBuffer || audioBuffer.length < 400) return null;
+  fs.mkdirSync(cacheDir, { recursive: true });
+  const wavTmp = path.join(cacheDir, `${cacheKey}.tmp.${process.pid}.${Date.now()}.wav`);
+  const mp3Tmp = path.join(cacheDir, `${cacheKey}.tmp.${process.pid}.${Date.now()}.mp3`);
+  const mp3Final = path.join(cacheDir, `${cacheKey}.mp3`);
+  const wavFinal = path.join(cacheDir, `${cacheKey}.wav`);
 
-  const wavBuf = Buffer.concat([buildWavHeader(pcmBuffer.length, 24000, 1, 16), pcmBuffer]);
+  const wavBuf = isWav
+    ? audioBuffer
+    : Buffer.concat([buildWavHeader(audioBuffer.length, 24000, 1, 16), audioBuffer]);
   fs.writeFileSync(wavTmp, wavBuf);
+
+  let savedPath = wavFinal;
+  let savedMime = 'audio/wav';
 
   try {
     await execFileAsync('ffmpeg', [
@@ -124,31 +410,47 @@ async function savePcmToCache(cacheKey, pcmBuffer) {
     ]);
     fs.renameSync(mp3Tmp, mp3Final);
     fs.unlinkSync(wavTmp);
+    savedPath = mp3Final;
+    savedMime = 'audio/mpeg';
   } catch {
-    // Fallback cleanly to WAV if ffmpeg isn't installed
     if (fs.existsSync(mp3Tmp)) fs.unlinkSync(mp3Tmp);
     fs.renameSync(wavTmp, wavFinal);
   }
+
+  if (syncGcs && getGcsCacheConfig().enabled) {
+    uploadToGcsCache(cacheKey, savedPath, savedMime).catch((err) => {
+      console.warn('[tts gcs cache upload warning]', err.message);
+    });
+  }
+
+  return { filePath: savedPath, mimeType: savedMime };
 }
 
-export function getCacheStats() {
-  if (!fs.existsSync(CACHE_DIR)) {
-    return { files: 0, totalMb: 0 };
+export function getCacheStats(cacheDir = CACHE_DIR) {
+  const gcs = getGcsCacheConfig();
+  if (!fs.existsSync(cacheDir)) {
+    return { files: 0, totalMb: 0, gcsEnabled: gcs.enabled, gcsBucket: gcs.bucket || null };
   }
   let files = 0;
   let bytes = 0;
-  for (const name of fs.readdirSync(CACHE_DIR)) {
+  for (const name of fs.readdirSync(cacheDir)) {
     if (name.endsWith('.mp3') || name.endsWith('.wav')) {
       files++;
-      bytes += fs.statSync(path.join(CACHE_DIR, name)).size;
+      bytes += fs.statSync(path.join(cacheDir, name)).size;
     }
   }
-  return { files, totalMb: Math.round((bytes / 1024 / 1024) * 100) / 100 };
+  return {
+    files,
+    totalMb: Math.round((bytes / 1024 / 1024) * 100) / 100,
+    gcsEnabled: gcs.enabled,
+    gcsBucket: gcs.bucket || null,
+  };
 }
 
 /**
- * Streams Gemini 3.8 TTS audio directly to an Express response while writing through
- * to disk cache on completion, or serves immediately from cache on hit.
+ * Streams Gemini 3.8 TTS audio (single-speaker or multi-speaker dramatic cast) directly
+ * to an Express response while writing through to local MP3 + optional GCS cache,
+ * or serves immediately from local/GCS cache on hit.
  */
 export async function handleTtsStreamRequest(req, res) {
   const {
@@ -157,45 +459,138 @@ export async function handleTtsStreamRequest(req, res) {
     model = 'gemini-3.8-flash-lite-tts',
     voice = VOICE_PRESETS[0].id,
     style,
+    turns = null,
+    speakers = null,
     bypassCache = false,
   } = req.body || {};
-
-  const rawText = String(text || '').trim();
-  if (!rawText) {
-    return res.status(400).json({ error: 'text is required' });
-  }
-  if (rawText.length > 4000) {
-    return res.status(400).json({ error: 'text chunk exceeds 4000 characters' });
-  }
 
   const allowedModel = TTS_MODELS.some((m) => m.id === model)
     ? model
     : 'gemini-3.8-flash-lite-tts';
-  const preset = VOICE_PRESETS.find((v) => v.id === voice);
-  const resolvedStyle =
-    typeof style === 'string' && style.trim()
-      ? style.trim()
-      : preset?.defaultStyle || 'warm, calm, clear Scripture narration';
 
-  const { spokenText, appliedRules } = applyPronunciationLexicon(rawText, lang);
-  const cacheKey = computeAudioCacheKey({
-    model: allowedModel,
-    voice,
-    style: resolvedStyle,
-    spokenText,
-  });
+  const hasMultiTurns = Array.isArray(turns) && turns.length > 0 && Array.isArray(speakers) && speakers.length > 0;
+
+  let totalAppliedRules = 0;
+  let cacheKey;
+  let interactionReq;
+
+  if (hasMultiTurns) {
+    const cleanTurns = [];
+    let totalChars = 0;
+    for (const t of turns) {
+      const tText = String(t?.text || '').trim();
+      const tSpeaker = String(t?.speaker || '').trim();
+      if (!tText || !tSpeaker) continue;
+      totalChars += tText.length;
+      const { spokenText, appliedRules } = applyPronunciationLexicon(tText, lang);
+      totalAppliedRules += appliedRules.length;
+      cleanTurns.push({
+        speaker: tSpeaker,
+        text: spokenText,
+        style: typeof t.style === 'string' && t.style.trim() ? t.style.trim() : undefined,
+      });
+    }
+    if (cleanTurns.length === 0) {
+      return res.status(400).json({ error: 'turns must contain non-empty speaker text' });
+    }
+    if (totalChars > 5000) {
+      return res.status(400).json({ error: 'dramatic turns chunk exceeds 5000 characters' });
+    }
+
+    const activeSpeakerNames = new Set(cleanTurns.map((t) => t.speaker));
+    const cleanSpeakers = speakers
+      .filter((s) => s?.speaker && s?.voice && activeSpeakerNames.has(s.speaker))
+      .map((s) => ({ speaker: String(s.speaker), voice: String(s.voice) }));
+
+    if (cleanSpeakers.length === 0) {
+      return res.status(400).json({ error: 'speakers must match active turns' });
+    }
+
+    if (cleanSpeakers.length === 1) {
+      // Degenerate single-speaker dramatic chunk -> use single-speaker schema cleanly
+      const singleVoice = cleanSpeakers[0].voice;
+      const singleStyle = cleanTurns[0].style || 'warm, calm, clear Scripture narration';
+      const joinedText = cleanTurns.map((t) => t.text).join(lang === 'en' ? ' ' : '\n');
+      cacheKey = computeAudioCacheKey({
+        model: allowedModel,
+        voice: singleVoice,
+        style: singleStyle,
+        spokenText: joinedText,
+      });
+      interactionReq = buildTtsInteractionRequest({
+        model: allowedModel,
+        voice: singleVoice,
+        style: singleStyle,
+        spokenText: joinedText,
+        stream: true,
+      });
+    } else {
+      cacheKey = computeAudioCacheKey({
+        model: allowedModel,
+        speakers: cleanSpeakers,
+        turns: cleanTurns,
+      });
+      interactionReq = buildTtsInteractionRequest({
+        model: allowedModel,
+        speakers: cleanSpeakers,
+        turns: cleanTurns,
+        stream: true,
+      });
+    }
+  } else {
+    const rawText = String(text || '').trim();
+    if (!rawText) {
+      return res.status(400).json({ error: 'text is required' });
+    }
+    if (rawText.length > 4000) {
+      return res.status(400).json({ error: 'text chunk exceeds 4000 characters' });
+    }
+
+    const preset = VOICE_PRESETS.find((v) => v.id === voice);
+    const resolvedStyle =
+      typeof style === 'string' && style.trim()
+        ? style.trim()
+        : preset?.defaultStyle || 'warm, calm, clear Scripture narration';
+
+    const { spokenText, appliedRules } = applyPronunciationLexicon(rawText, lang);
+    totalAppliedRules = appliedRules.length;
+    cacheKey = computeAudioCacheKey({
+      model: allowedModel,
+      voice,
+      style: resolvedStyle,
+      spokenText,
+    });
+    interactionReq = buildTtsInteractionRequest({
+      model: allowedModel,
+      voice,
+      style: resolvedStyle,
+      spokenText,
+      stream: true,
+    });
+  }
 
   res.setHeader('X-Cache-Key', cacheKey);
-  res.setHeader('X-Applied-Lexicon-Count', String(appliedRules.length));
+  res.setHeader('X-Applied-Lexicon-Count', String(totalAppliedRules));
 
   if (!bypassCache) {
-    const cached = findCachedAudio(cacheKey);
-    if (cached) {
-      res.setHeader('Content-Type', cached.mimeType);
+    const localHit = findCachedAudio(cacheKey);
+    if (localHit) {
+      res.setHeader('Content-Type', localHit.mimeType);
       res.setHeader('X-Audio-Cache', 'HIT');
       res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
-      fs.createReadStream(cached.filePath).pipe(res);
+      fs.createReadStream(localHit.filePath).pipe(res);
       return;
+    }
+
+    if (getGcsCacheConfig().enabled) {
+      const gcsHit = await fetchFromGcsCache(cacheKey, CACHE_DIR);
+      if (gcsHit) {
+        res.setHeader('Content-Type', gcsHit.mimeType);
+        res.setHeader('X-Audio-Cache', 'HIT-GCS');
+        res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+        fs.createReadStream(gcsHit.filePath).pipe(res);
+        return;
+      }
     }
   }
 
@@ -207,32 +602,7 @@ export async function handleTtsStreamRequest(req, res) {
 
   try {
     const ai = getClient();
-    const stream = await ai.interactions.create({
-      model: allowedModel,
-      store: false,
-      input: [
-        {
-          type: 'user_input',
-          content: [
-            {
-              type: 'text',
-              text: spokenText,
-              annotations: [
-                {
-                  type: 'speech_metadata',
-                  style: resolvedStyle,
-                },
-              ],
-            },
-          ],
-        },
-      ],
-      response_format: { type: 'audio', mime_type: 'audio/l16' },
-      generation_config: {
-        speech_config: [{ voice }],
-      },
-      stream: true,
-    });
+    const stream = await ai.interactions.create(interactionReq);
 
     res.setHeader('Content-Type', 'audio/l16; rate=24000; channels=1');
     res.setHeader('X-Audio-Cache', 'MISS-STREAM');
@@ -260,10 +630,9 @@ export async function handleTtsStreamRequest(req, res) {
       res.end();
     }
 
-    // Write through to disk cache asynchronously if the full stream completed
     if (!clientDisconnected && pcmChunks.length > 0) {
       const fullPcm = Buffer.concat(pcmChunks);
-      savePcmToCache(cacheKey, fullPcm).catch((err) => {
+      saveAudioToCache(cacheKey, fullPcm, { isWav: false }).catch((err) => {
         console.warn('[tts cache save warning]', err.message);
       });
     }
@@ -275,4 +644,29 @@ export async function handleTtsStreamRequest(req, res) {
       res.end();
     }
   }
+}
+
+/**
+ * 1-click Voice Audition endpoint: synthesizes & caches a short Psalm 23 / Ruth sample
+ * using the requested voice and model.
+ */
+export async function handleTtsPreviewRequest(req, res) {
+  const { voice = VOICE_PRESETS[0].id, model = 'gemini-3.8-flash-lite-tts', lang } = req.body || {};
+  const voices = await getAvailableVoices();
+  const matched = voices.find((v) => v.id === voice);
+  const resolvedLang = lang || (matched?.langHint === 'en' ? 'en' : 'zh');
+  const previewText =
+    matched?.previewText ||
+    (resolvedLang === 'en'
+      ? 'The LORD is my shepherd; I shall not want.'
+      : '耶和华是我的牧者，我一无所缺。');
+
+  req.body = {
+    text: previewText,
+    lang: resolvedLang,
+    model,
+    voice,
+    style: matched?.defaultStyle,
+  };
+  return handleTtsStreamRequest(req, res);
 }

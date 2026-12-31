@@ -1,0 +1,216 @@
+{
+  "version": 2,
+  "book_id": "2TI",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "身陷罗马狱中、自知人生将尽的使徒保罗，写下这封饱含深情的临终嘱托，勉励属灵儿子提摩太不以受苦为耻、扎根圣经真道，接过接力棒，将福音使命持续传扬下去。",
+    "big_idea_en": "Facing execution in a Roman prison, Paul writes a deeply personal farewell letter commissioning Timothy to embrace suffering, stay anchored in Scripture, and carry the baton of the Gospel across the finish line.",
+    "author_date_zh": "使徒保罗；最有力的证据显示此书写于保罗第二次在罗马被囚期间（约公元64至67年），即他离世前的最后时光，也有少数观点主张写于他第一次罗马被囚时期。",
+    "author_date_en": "The Apostle Paul; the strongest evidence places it during Paul’s second imprisonment in Rome shortly before his death (c. AD 64–67), though some scholars have proposed his first Roman imprisonment.",
+    "setting_zh": "经历过第一次获释与继续宣教后，保罗再次被捕，被关押在罗马的监牢中，深知自己离世的时刻近了。他致信正在亚细亚省（很可能是以弗所）牧养教会的忠心同工提摩太，催促他在冬天封海前尽快赶往罗马相见。当时的教会不仅面临外部愈演愈烈的逼迫，也饱受内部假教师的搅扰，提摩太若前往罗马，同样可能面对患难与危险。",
+    "setting_en": "After an earlier release and further missionary work, Paul was arrested again and imprisoned in Rome, aware that his death was drawing near. He writes to Timothy, his faithful coworker serving in the province of Asia (likely Ephesus), urging him to come to Rome before winter. Amid rising external persecution and internal false teaching, responding to Paul’s summons meant Timothy himself would likely face hardship and danger.",
+    "literary_guide_zh": "提摩太后书既是一封私人的书信，也是一份饱含情感的“属灵遗嘱”或墓志铭（参4:6–8）。全书围绕一连串由浅入深的嘱托展开：保罗不断以自己的榜样、福音的大能，以及忠心与背弃者的鲜明对比，呼召提摩太刚强忍耐、正确处理争辩；随后将视野拉远至“末世”与圣经的完备，最后以温暖而急切的个人请求与问候作结。阅读时建议一口气读完全书四章，细细体会这位年迈导师紧迫而温柔的语气，留意“不要惧怕”、“同受苦难”、“务要传道”等反复出现的呼召，以及精兵、运动员、农夫等生动比喻。",
+    "literary_guide_en": "Second Timothy reads as both an intimate letter and a moving spiritual testament—effectively Paul’s epitaph (see 4:6–8). It unfolds through a series of escalating charges: Paul urges Timothy to endure hardship and handle false teaching wisely by pointing to the Gospel, his own example, and vivid contrasts between faithful and unfaithful coworkers, before widening the lens to the last days and the sufficiency of Scripture and closing with tender personal requests. Read all four chapters in a single sitting to feel the aging mentor’s blend of urgency and affection, watching for repeated calls to endure and share in suffering alongside memorable metaphors like the soldier, athlete, and farmer.",
+    "why_modern_helps_zh": "1919年《和合本》文字庄重凝练，许多经文如“刚强、仁爱、谨守的心”和“那美好的仗我已经打过了”早已深入人心。在此基础上，《当代译本》（cmncbs）与《Berean Standard Bible》（BSB）以自然流畅的现代语言，清晰呈现保罗原本书信中长句的逻辑衔接、亲切紧迫的口吻，以及面对假教师和末世混乱时的修辞层次。例如，现代译本能更直观地展现第二章关于“无益争辩”与“温顺教导”的用词分寸，也让3:16–17关于圣经功用的排比与第四章告别独白的情感张力跃然纸上，与《和合本》对照阅读，更能听见保罗临终叮嘱的温度与力量。",
+    "why_modern_helps_en": "The beloved 1919 Chinese Union Version (CUV) preserves classic, memorable phrasing for cherished lines such as 1:7 and 4:7–8. Reading the Chinese Contemporary Bible (cmncbs) alongside the Berean Standard Bible (BSB) honors that heritage while unpacking Paul’s complex Greek sentence flow, warm urgency, and subtle shifts in tone into clear, natural modern language. This pairing brings sharper clarity to the nuanced language surrounding false teachers and quarrels in chapter 2, the crisp cadence of Scripture’s purpose in 3:16–17, and the poignant intimacy of Paul’s farewell plea—helping the aging apostle’s voice feel remarkably close and alive.",
+    "outline": [
+      {
+        "range": "1:1–18",
+        "title_zh": "问候、感恩与不以福音为耻的嘱托",
+        "title_en": "Greeting, Thanksgiving & Call to Unashamed Faithfulness"
+      },
+      {
+        "range": "2:1–26",
+        "title_zh": "刚强忍耐受苦与善处假教师的争辩",
+        "title_en": "Enduring Hardship & Addressing False Teaching"
+      },
+      {
+        "range": "3:1–17",
+        "title_zh": "末世的艰难与扎根完备的圣经",
+        "title_en": "Difficult Last Days & Staying Rooted in Scripture"
+      },
+      {
+        "range": "4:1–8",
+        "title_zh": "最后的庄严叮嘱与保罗的告别感言",
+        "title_en": "Final Urgent Charge & Paul’s Epitaph"
+      },
+      {
+        "range": "4:9–22",
+        "title_zh": "催促速来相见、个人问候与祝福",
+        "title_en": "Urgent Summons to Rome, Greetings & Blessing"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "福音使命的忠心传承",
+        "en": "Faithful Succession of the Gospel"
+      },
+      {
+        "zh": "不以受苦为耻的勇气",
+        "en": "Courageous Suffering for Christ"
+      },
+      {
+        "zh": "持守真道并远离无益争辩",
+        "en": "Guarding Truth & Rejecting Empty Disputes"
+      },
+      {
+        "zh": "圣经的默示与完备功用",
+        "en": "The Inspiration & Sufficiency of Scripture"
+      },
+      {
+        "zh": "坚守盼望、跑完当跑的路",
+        "en": "Finishing the Race with Hope"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "刚强仁爱、坚守善道",
+      "title_en": "Power, Love, and Guarding the Gospel",
+      "summary_zh": "保罗向提摩太表达深切的思念与感恩，回顾他承自外祖母罗以和母亲友妮基的真诚信心，并提醒他充分发挥借按手所得的恩赐。保罗劝勉提摩太不要以主和自己的被囚为耻，要纪念基督耶稣借福音彰显的不朽生命，靠着圣灵牢牢守住纯正的教导。章末，保罗提到亚细亚众人的离弃，并以阿尼色弗在罗马和以弗所的忠心服侍作为美好对比。",
+      "summary_en": "Paul expresses deep longing and thanksgiving for Timothy, recalling the sincere faith he shares with his grandmother Lois and mother Eunice, and urges him to stir up the gift he received. He calls Timothy not to be ashamed of testifying about the Lord or of Paul's imprisonment, pointing to the grace and immortal life revealed through Christ Jesus' gospel and urging him to guard sound teaching by the Holy Spirit. Paul closes by contrasting those in Asia who deserted him with Onesiphorus, who searched diligently to encourage him in Rome and served him faithfully in Ephesus.",
+      "context_zh": "这是保罗在罗马被囚时写给亲爱同工提摩太的信件开篇（第1章），全文由保罗第一人称向提摩太发出深情问候与劝勉。在面临苦难与众人离弃的处境下，保罗首先稳固提摩太的信心与忠心。",
+      "context_en": "This is the opening chapter of Paul's letter written while imprisoned in Rome to his beloved companion Timothy. Speaking directly to Timothy amid suffering and desertion, Paul begins with warm thanksgiving before strengthening his resolve to remain faithful to the gospel.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这一节是保罗劝勉提摩太发挥恩赐的核心根基，指出上帝所赐的是胜过怯懦的刚强、仁爱与自律，使他能勇敢面对为福音受苦的挑战。",
+      "key_verse_note_en": "This verse anchors Paul's appeal for Timothy to fan into flame his God-given gift, grounding bold endurance in the power, love, and self-control God provides rather than fear.",
+      "briefing_intro_zh": "欢迎收听提摩太后书第一章。这是保罗在罗马被囚时，写给亲爱儿子提摩太的信。面对苦难与众人的离弃，保罗满怀思念地提醒提摩太，要靠着刚强、仁爱和自律的心，牢牢守住福音。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to Second Timothy, chapter one. Writing from imprisonment in Rome, Paul opens his letter to Timothy with deep affection and urgent encouragement. Amid suffering and abandonment, he reminds Timothy that God has not given a spirit of fear, and urges him to guard the gospel. Let's listen.",
+      "briefing_takeaway_zh": "愿这一章的话语坚固你：当你面对惧怕或孤单时，请记得上帝赐给你的不是怯懦，而是刚强、仁爱与自律。愿你靠着圣灵，牢牢守住这份美好的福音。",
+      "briefing_takeaway_en": "As we finish this chapter, hold onto Paul's assurance: God does not give us a spirit of fear, but of power, love, and self-control. May the Holy Spirit strengthen you to guard the gospel faithfully today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "谨守的心",
+          "modern_phrase": "自律的心",
+          "bsb_phrase": "self-control",
+          "original_term": "σωφρονισμός (sōphronismos) — self-control, discipline, sound judgment",
+          "explanation_zh": "和合本的“谨守”在现代汉语里容易被理解为单纯的小心谨慎，甚至带有些许拘束感；希腊原文强调的是清醒的判断力与自我约束。现代译本的“自律的心”与BSB的“self-control”更贴合上下文鼓励提摩太刚强勇敢的语气。",
+          "explanation_en": "While the 1919 CUV term '谨守' literally suggests careful keeping, in modern Chinese it can sound overly cautious alongside a call against fear. The underlying Greek refers to sound judgment and disciplined restraint, which both cmncbs ('自律的心') and BSB ('self-control') express with greater clarity."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "纯正话语的规模",
+          "modern_phrase": "纯正教导当作典范",
+          "bsb_phrase": "the pattern of sound teaching",
+          "original_term": "ὑποτύπωσις (hypotypōsis) — pattern, model, standard",
+          "explanation_zh": "和合本的“规模”在1919年的语境中指“规范、榜样”，但现代读者很容易误解为“数量或范围的大小”。现代译本改为“纯正教导当作典范”，与BSB的“the pattern of sound teaching”一致，清楚还原了保罗要提摩太以纯正教导为标准的原意。",
+          "explanation_en": "In 1919 Chinese, '规模' meant a standard or model, whereas today readers commonly understand it as physical size or scope. Both cmncbs ('纯正教导当作典范') and BSB ('the pattern of sound teaching') accurately recover the Greek sense of an authoritative example or blueprint to follow."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "基督精兵与忠心工人",
+      "title_en": "Good Soldiers and Faithful Workers",
+      "summary_zh": "保罗勉励提摩太在基督耶稣的恩典中刚强起来，把听过的教导传给忠信可靠的人，并用精兵、选手和农夫的比喻说明忠心与忍耐。他以复活的基督、自己虽被囚却捆不住的上帝之道，以及一段关于与主同死同活的可信之话来坚固提摩太。随后，保罗警戒世俗空谈和像许米乃、腓理徒那样的错误教导，呼吁提摩太远离私欲与争辩，做正确讲解真理、温和待人的忠心工人。",
+      "summary_en": "Paul urges Timothy to be strong in the grace of Christ Jesus and to entrust the gospel message to faithful people, illustrating devotion and endurance through a soldier, an athlete, and a farmer. He anchors this call in the risen Christ, God's unchained word amid his own imprisonment, and a trustworthy saying about dying, living, and enduring with Him. Paul then warns against empty chatter and the errors of Hymenaeus and Philetus, calling Timothy to pursue godliness, avoid quarrels, accurately handle the word of truth, and gently instruct opponents.",
+      "context_zh": "本章紧接第一章对忠心与背弃者的对比，身陷牢狱的保罗继续写信勉励他的属灵儿子提摩太，呼吁他在受苦中刚强起来，坚守并传承福音。",
+      "context_en": "Following the contrasts at the end of chapter 1, the imprisoned apostle Paul speaks directly to his spiritual child Timothy, calling him to stay strong in suffering and pass on the gospel faithfully.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "保罗虽因传扬复活的基督像犯人一样被囚禁，却满怀信心地宣告上帝的道无法被囚禁，成为整章面对苦难与逼迫的核心安慰。",
+      "key_verse_note_en": "Even while chained like a criminal for preaching the risen Christ, Paul boldly declares that God's word cannot be chained, anchoring the chapter's encouragement amid suffering.",
+      "briefing_intro_zh": "欢迎收听提摩太后书第二章。身处牢狱的保罗勉励提摩太在基督恩典中刚强起来。他借着精兵、选手和农夫的比喻，劝导我们忠心传承福音，正确讲解真理，并用温柔忍耐面对反对与纷争。",
+      "briefing_intro_en": "Welcome to Second Timothy, chapter two. Writing while chained like a criminal, Paul urges his spiritual child Timothy to stay strong in the grace of Christ. Using vivid pictures of soldiers, athletes, and farmers, he shows us how to pass on the gospel faithfully and handle God's truth with gentle endurance.",
+      "briefing_takeaway_zh": "听完这一章，请记住：即使人受苦被囚，上帝的道永远囚禁不住。愿我们远离无益争辩，成为问心无愧、温和待人的忠心工人。",
+      "briefing_takeaway_en": "As you leave this chapter, remember Paul's bold promise: people may suffer in chains, but God's word cannot be chained. May we avoid empty quarrels and serve the Lord with gentle, unashamed faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "凡事主必给你聪明",
+          "modern_phrase": "主必使你领悟这一切",
+          "bsb_phrase": "the Lord will give you insight into all things",
+          "original_term": "σύνεσις (synesis) — insight, understanding",
+          "explanation_zh": "和合本的「聪明」在当时可指悟性，但现代读者容易误以为是天生的机灵；新译文用「领悟」对应英文 insight，更清楚表达主会赐下属灵的理解力，让人明白刚才所说的比喻。",
+          "explanation_en": "While the 1919 CUV term once included discernment, modern Chinese readers hear it as cleverness; the contemporary phrasing aligns with insight to clearly express the spiritual understanding the Lord grants regarding Paul's metaphors."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "按着正意分解真理的道",
+          "modern_phrase": "正确讲解真理之道",
+          "bsb_phrase": "accurately handles the word of truth",
+          "original_term": "ὀρθοτομέω (orthotomeō) — cutting straight, accurately handling",
+          "explanation_zh": "希腊文原意是「切得笔直」，和合本「分解」在现代汉语里容易让人联想到把真理拆解分割。现代译本译作「正确讲解」，与 BSB 的准确运用相呼应，忠实传达了端正阐明圣道的要求。",
+          "explanation_en": "The Greek verb literally pictures cutting a straight line. The 1919 CUV word for breaking down or dividing can sound like dissecting scripture, whereas the modern rendering and BSB clearly capture the call to handle and teach God's truth accurately."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "末世险阻与圣经装备",
+      "title_en": "Hard Times and God-Breathed Scripture",
+      "summary_zh": "保罗提醒提摩太，末世必有艰难的日子，那时人心自私败坏，有人徒有敬虔的外表却无实质，他必须避开这样的人。面对敌对真理的假教师和必然来临的迫害，保罗以自己经历的患难与主的拯救为见证，鼓励提摩太坚守所学所信的真道。最后，保罗强调全部圣经都是上帝启示的，能使人借着信基督耶稣有得救的智慧，并充分装备属上帝的人去行各种善事。",
+      "summary_en": "Paul warns Timothy that the last days will bring terrible times marked by selfishness, deceit, and people who maintain a form of godliness while denying its power. Against the backdrop of opposition and the certainty of persecution for godly living, Paul points to his own endurance and the Lord's rescue through suffering. He concludes by urging Timothy to hold fast to the Scriptures he has known from infancy, affirming that all Scripture is God-breathed and equips God's people for every good work.",
+      "context_zh": "在本章中，保罗继续劝勉提摩太，指导他如何在艰难与敌意中持守正道。保罗先揭示末世的败坏与渗入家庭的欺骗，随后转向自己的受苦经历，并将提摩太锚定在从小熟悉的圣经之中。",
+      "context_en": "In this chapter of 2 Timothy, Paul continues urging Timothy to stand firm through difficult days ahead. Moving from a stark portrait of moral decline and deceptive teachers to his own endured persecutions, Paul anchors Timothy in the reliability of Scripture.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "这两节阐明了圣经的源头与功用：它出自上帝的启示，有益于教导、督责、使人归正、培养人行义，使属上帝的人得到充分装备去行各种善事。",
+      "key_verse_note_en": "These verses summarize both the source and purpose of Scripture: inspired by God, it instructs, convicts, corrects, and trains believers so they are fully equipped for every good work.",
+      "briefing_intro_zh": "欢迎来到提摩太后书第三章。保罗提醒我们，末世会有艰难的日子，有些人徒有敬虔外表却背离真理。但在这一章的后半段，他给出了充满盼望的答案。请留心听，圣经如何装备我们面对挑战。",
+      "briefing_intro_en": "Welcome to 2 Timothy chapter three. Here Paul speaks honestly about hard times ahead, warning about people who look godly on the outside while rejecting true transformation. Yet the chapter ends with deep hope. As you listen, notice where Paul tells Timothy to find lasting strength and wisdom.",
+      "briefing_takeaway_zh": "愿这一章带给你踏实的安慰。外面的环境或许越来越复杂，但主曾经拯救保罗，也必托住我们。今天不妨打开圣经，让上帝的话语继续教导、归正并装备你的生命。",
+      "briefing_takeaway_en": "May this chapter give you steady peace today. Even when the world feels uncertain, the Lord who rescued Paul remains faithful. Stay rooted in God-breathed Scripture, letting it teach, correct, and equip you for every good work.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "神所默示的",
+          "modern_phrase": "上帝启示的",
+          "bsb_phrase": "God-breathed",
+          "original_term": "θεόπνευστος (theopneustos) — God-breathed",
+          "explanation_zh": "和合本传统的“默示”在现代汉语里容易被误解为“默默暗示”或单向听写。新译文“上帝启示的”配合BSB直译的“God-breathed”，更准确地传达了希腊原文里上帝亲自呼出、赋予生命与权威的启示之意。",
+          "explanation_en": "While respected historically, the 1919 CUV term '默示' (silent/implicit dictation) can sound passive to modern Chinese ears. Reading cmncbs's '上帝启示的' alongside BSB's literal 'God-breathed' restores the active, life-giving sense of the Greek compound theopneustos."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "牢笼无知妇女",
+          "modern_phrase": "哄骗那些意志薄弱的妇女",
+          "bsb_phrase": "captivate vulnerable women",
+          "original_term": "αἰχμαλωτίζω (aichmalōtizō) / γυναικάριον (gynaikarion) — take captive / vulnerable, easily swayed women",
+          "explanation_zh": "和合本的“牢笼”如今已较少使用，而“无知妇女”在现代语境中容易显得带有贬义。现代译本“哄骗那些意志薄弱的妇女”与BSB的“captivate vulnerable women”更贴合上下文，说明这些人是因被罪恶和私欲缠累而容易受操纵、被俘虏的人。",
+          "explanation_en": "The archaic CUV verb '牢笼' (to snare/cage) is unfamiliar today, and '无知' (ignorant) can sound dismissive in contemporary Chinese. Both cmncbs and BSB clarify that the text describes spiritually vulnerable, easily swayed women weighed down by sin and targeted by deceitful teachers."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "最后的嘱咐与告别",
+      "title_en": "Final Charge and Paul's Farewell",
+      "summary_zh": "保罗在上帝和基督耶稣面前郑重嘱咐提摩太，无论时机好坏都要忠心传道，警惕迎合私欲的虚假教导，并忍受苦难尽忠职守。他感叹自己离世的日子将近，却宣告已经打完美好的仗、跑完当跑的路、守住所信的道，满怀盼望等候公义的冠冕。最后，保罗述说自己孤单的处境与主的扶持，嘱咐提摩太冬天前带上马可、外衣和书卷赶来，并向众同工问安告别。",
+      "summary_en": "Before God and Christ Jesus, Paul solemnly charges Timothy to preach the word faithfully in every season, endure hardship, and guard against people who reject sound teaching for myths that suit their desires. Recognizing that his departure is near, Paul declares that he has fought the good fight, finished the race, and kept the faith, eagerly awaiting the crown of righteousness. He closes by sharing his loneliness alongside the Lord's faithful strength, urging Timothy to bring Mark, his cloak, and his scrolls before winter, and offering final greetings.",
+      "context_zh": "这是《提摩太后书》的最后一章，也是保罗在面临法庭审讯与离世之际，写给年轻同工提摩太的临别嘱咐。他在此将牧养与传道的重任郑重交托给下一代。",
+      "context_en": "This is the final chapter of 2 Timothy, written by Paul to his younger coworker Timothy as he faces trial and impending death. Here Paul formally passes the mantle of faithful ministry to the next generation.",
+      "key_verse_ref": "7-8",
+      "key_verse_note_zh": "保罗以打仗、赛跑和守信的生动比喻总结一生事奉，展现面对离世时的坦然与盼望；这份公义的冠冕不仅属于使徒，也赐给所有爱慕基督显现的人。",
+      "key_verse_note_en": "Paul summarizes his life of service with vivid images of combat, a completed race, and steadfast faith, pointing ahead to the crown of righteousness promised to all who long for Christ's appearing.",
+      "briefing_intro_zh": "欢迎来到提摩太后书第四章，这是保罗临终前的最后嘱咐。读这一章时，试着感受他在生命尽头的清醒、坚毅与温暖：他交托传道重任，也坦诚分享孤单与盼望。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Second Timothy chapter four, Paul's final recorded words of counsel and farewell. As you listen, picture an aging apostle passing the torch to a trusted friend, urging faithfulness in hard times while speaking honestly about loneliness, hope, and the Lord who never abandons him.",
+      "briefing_takeaway_zh": "纵然身边有人离去、处境艰难，主依然站在我们身旁加添力量。愿我们像保罗一样，在自己的季节里忠心守住信仰，坦然奔跑到底。",
+      "briefing_takeaway_en": "Even when friends walk away and seasons turn difficult, the Lord stands beside His people and strengthens them. May we keep the faith steadily today, confident that our faithful Judge is already preparing the crown ahead.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "我现在被浇奠",
+          "modern_phrase": "我的生命如同奉献在祭坛上的酒正倾倒出来",
+          "bsb_phrase": "already being poured out like a drink offering",
+          "original_term": "σπένδομαι (spendomai) — to be poured out as a drink offering",
+          "explanation_zh": "1919年和合本“被浇奠”保留了古典祭祀用语，现代读者不容易立刻联想其画面；新译本与BSB把“酒浇在祭坛上”的比喻清晰呈现出来，让人看出保罗把自己的牺牲视为献给上帝的最后敬拜。",
+          "explanation_en": "The 1919 CUV's concise sacrificial wording (“被浇奠”) can feel opaque to modern readers unfamiliar with ancient libations. Both cmncbs and BSB unpack the vivid altar metaphor, showing that Paul views his impending death as a final offering of worship to God."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "我初次申诉",
+          "modern_phrase": "我第一次在法庭申辩的时候",
+          "bsb_phrase": "At my first defense",
+          "original_term": "ἀπολογία (apologia) — formal legal defense in court",
+          "explanation_zh": "在现代汉语里，“申诉”常让人误以为是向上级投诉或上诉；新译本结合BSB准确点出“法庭申辩”的语境，更贴切地传达了原文中保罗在法庭上进行正式辩护的场景。",
+          "explanation_en": "In contemporary Mandarin, the CUV term “申诉” often sounds like filing a complaint or an appeal. Rendering it as a first courtroom defense, matching BSB's phrasing, clearly reflects Paul's formal legal proceeding."
+        }
+      ]
+    }
+  }
+}

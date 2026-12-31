@@ -1,6 +1,7 @@
 export type ZhScript = 'cmncbs' | 'cmncbt';
 export type LayoutMode = 'parallel' | 'three-col' | 'zh-only' | 'en-only';
-export type AudioMode = 'zh' | 'en' | 'bilingual' | 'briefing' | 'bsb-human';
+export type AudioMode = 'zh' | 'en' | 'bilingual' | 'briefing' | 'dramatic' | 'bsb-human';
+export type SleepTimerMode = 'off' | '15m' | '30m' | 'chapter';
 
 export interface BookListItem {
   id: string;
@@ -15,6 +16,7 @@ export interface BookListItem {
   short_zh_hant: string;
   chapter_count: number;
   is_pilot: boolean;
+  is_featured: boolean;
   has_curated_intro: boolean;
 }
 
@@ -98,6 +100,8 @@ export interface ChapterResponse {
     name_zh_hant: string;
     chapter_count: number;
     is_pilot: boolean;
+    is_featured?: boolean;
+    has_curated_intro?: boolean;
     tyndale_intro: string | null;
     tyndale_summary: string | null;
     curated_intro: BookCuratedIntro | null;
@@ -121,6 +125,42 @@ export interface ChapterResponse {
     prev: { bookId: string; chapter: number } | null;
     next: { bookId: string; chapter: number } | null;
   };
+}
+
+export interface DramaticTurn {
+  speaker: string;
+  text: string;
+  style?: string;
+}
+
+export interface DramaticSpeaker {
+  speaker: string;
+  voice: string;
+}
+
+export interface DramaticCastMember extends DramaticSpeaker {
+  labelZh: string;
+  labelEn: string;
+}
+
+export interface DramaticChunk {
+  id: string;
+  verseStart: number;
+  verseEnd: number;
+  verseRange: string;
+  speakers: DramaticSpeaker[];
+  turns: DramaticTurn[];
+  verbatimText: string;
+}
+
+export interface DramaticScriptResponse {
+  bookId: string;
+  chapter: number;
+  lang: string;
+  hasDialogue: boolean;
+  quotedSpanCount: number;
+  cast: DramaticCastMember[];
+  chunks: DramaticChunk[];
 }
 
 export interface SearchHit {
@@ -195,9 +235,25 @@ export interface LexiconEntry {
   notes: string;
 }
 
+export interface TtsVoiceOption {
+  id: string;
+  label: string;
+  langHint: string;
+  source?: 'voice-design' | 'prebuilt';
+  gender?: string;
+  languageCode?: string | null;
+  defaultStyle: string;
+  previewText?: string;
+}
+
 export interface TtsConfigResponse {
   configured: boolean;
   models: Array<{ id: string; label: string; description: string }>;
-  voices: Array<{ id: string; label: string; langHint: string; defaultStyle: string }>;
-  cache: { files: number; totalMb: number };
+  voices: TtsVoiceOption[];
+  cache: {
+    files: number;
+    totalMb: number;
+    gcsEnabled?: boolean;
+    gcsBucket?: string | null;
+  };
 }

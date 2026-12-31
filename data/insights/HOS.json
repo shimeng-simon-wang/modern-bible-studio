@@ -1,0 +1,582 @@
+{
+  "version": 2,
+  "book_id": "HOS",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "何西阿书借着先知迎娶不忠之妻的心碎经历，向我们敞开了一扇窥见上帝内心深处的窗——他虽因百姓背约而伤痛并施行审判，却以永不放弃的慈爱呼唤他们归回、应许救赎。",
+    "big_idea_en": "Through the heartbreak of a prophet's marriage to an unfaithful wife, Hosea opens a window into God's wounded yet relentlessly redeeming love for his wayward covenant people.",
+    "author_date_zh": "本书信息出自备利的儿子先知何西阿（1:1），除书中所载他与歌蔑的婚姻及儿女之外，我们对他的生平所知甚少。他约于公元前760年开始向北国以色列传道，直到公元前722年以色列亡国前夕；他口传的预言很可能由他本人或其门徒在北国倾覆后不久，于南国犹大整理汇编成书。",
+    "author_date_en": "These prophecies come from Hosea son of Beeri (1:1), about whom we know nothing outside this book beyond his marriage to Gomer and their children. He ministered to the northern kingdom of Israel from roughly 760 BC until just before its fall in 722 BC; his memorized oral prophecies were likely written down and gathered into a single anthology by him or his followers in Judah sometime after 722 BC.",
+    "setting_zh": "何西阿开始侍奉时，北国以色列正值耶罗波安二世（公元前793–753年）漫长却邪恶的统治末期，疆域扩张带来的繁荣富足掩盖了贫富悬殊与偶像崇拜的危机。耶罗波安死后，北国陷入约三十年的动荡——先后换了六位君王，其中四人遇刺身亡，绝望的民众不愿归向耶和华，反而拼命依附外邦强权与迦南假神。面对亚述帝国逼近并于公元前722年毁灭北国的阴影，何西阿在审判的警钟中发出了恳切呼唤百姓归回的盼望之声。",
+    "setting_en": "Hosea began prophesying near the end of Jeroboam II’s long yet evil reign (793–753 BC), when expanded borders brought great wealth to some while leaving many others poor and destitute. After Jeroboam’s death, the northern kingdom spiraled through three decades of chaos—cycling through six kings, four of them assassinated—as desperate Israelites turned ever more fiercely to pagan gods and foreign powers instead of the Lord. With the relentless Assyrian empire looming to destroy Israel in 722 BC, Hosea proclaimed coming judgment while imploring the nation to return to the only God who could restore them.",
+    "literary_guide_zh": "作为小先知书之一，何西阿书在结构上分为两大部分：第1–3章以先知痛苦的婚姻作为象征性序曲，第4–14章则是大致按时间顺序汇编的诗体预言集。何西阿熟稔以色列的历史与信仰传统，善用鲜活的隐喻（不忠的妻子、慈爱的父母、清晨的雾露、烧热的烤炉）、箴言与民间俗语，让上帝的信息极具画面感与冲击力。阅读时不妨把第1–3章视为理解全书情感基调的钥匙，并留意第4–14章中“严厉审判”与“深情怜悯”之间的骤然转换——这正是上帝痛惜百姓、不愿放手的真实写照。",
+    "literary_guide_en": "As one of the Minor Prophets, Hosea pairs a symbolic account of the prophet’s painful marriage in chapters 1–3 with a roughly chronological anthology of poetic prophecies in chapters 4–14. Deeply educated in Israel’s literature, history, and faith, Hosea weaves vivid figurative language, proverbs, and folk sayings to make God’s covenant case compelling and unforgettable. Read chapters 1–3 not merely as biography but as the emotional lens for the entire book, and pay close attention to the sudden shifts between courtroom indictment and tender mercy—those abrupt turns mirror the aching heart of God.",
+    "why_modern_helps_zh": "1919年和合本以其典雅庄重的语韵滋养了数代华人信徒，至今仍是我们深为珍爱的经典译本。不过，何西阿书保留了旧约中颇为浓缩、跳跃且情感激荡的希伯来诗歌，里面充满骤然转换的诉说对象、密集的农耕与生活比喻以及古奥的习语。将自然流畅的《当代译本》（cmncbs）与清晰呈现诗歌排版的《庇哩亚标准版》（BSB）并读，有助于厘清每段预言的语境、疏通难解的修辞与隐喻，让你在与和合本互参之际，更真切地领会先知笔下那份撕心裂肺却又温柔坚定的呼唤。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has shaped generations with its dignified cadence and remains a deeply respected companion. Yet Hosea preserves some of the most terse, rapid-fire, and emotionally charged Hebrew poetry in the Old Testament, filled with abrupt shifts in speaker, folk sayings, and dense imagery. Pairing the natural, idiomatic Chinese Contemporary Bible (cmncbs) with the crisp poetic lineation of the Berean Standard Bible (BSB) clarifies rhetorical structure, unpacks challenging Hebrew metaphors, and brings out both the sting of God’s indictments and the tenderness of his longing alongside the beloved CUV.",
+    "outline": [
+      {
+        "range": "1–3",
+        "title_zh": "先知破碎的婚姻：上帝痛苦而信实的爱",
+        "title_en": "Hosea’s Broken Marriage: A Picture of God’s Faithful Love"
+      },
+      {
+        "range": "4–7",
+        "title_zh": "违背圣约的控诉：领袖失职与虚伪崇拜",
+        "title_en": "Covenant Indictment: Corrupt Leaders and Hollow Worship"
+      },
+      {
+        "range": "8–10",
+        "title_zh": "虚假倚靠的破灭：种风收暴的审判",
+        "title_en": "False Alliances Exposed: Reaping the Whirlwind"
+      },
+      {
+        "range": "11",
+        "title_zh": "慈父痛惜的心声：审判中的怜悯与不舍",
+        "title_en": "A Father’s Torn Heart: Mercy Within Judgment"
+      },
+      {
+        "range": "12–14",
+        "title_zh": "最后的警诫与终极应许：回转者必蒙医治",
+        "title_en": "Final Warnings and the Promise of Healing and Restoration"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "圣约中的不忠与上帝忠贞不渝的爱",
+        "en": "Covenant Unfaithfulness and God’s Steadfast Love"
+      },
+      {
+        "zh": "上帝的公义要求审判，他的怜悯却成就救赎",
+        "en": "Justice Requires Judgment, Yet Love Promises Redemption"
+      },
+      {
+        "zh": "真实认识上帝胜过空洞的宗教仪式",
+        "en": "Genuine Knowledge of God Over Empty Ritual"
+      },
+      {
+        "zh": "真诚的悔改带来医治与未来的复兴",
+        "en": "Sincere Repentance, Healing, and Future Restoration"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "审判之名与复兴应许",
+      "title_en": "A Marriage of Judgment and Hope",
+      "summary_zh": "上帝向先知何西阿发出首个命令，要他娶一位妓女为妻，借着这桩婚姻反映以色列背弃上帝的属灵淫乱。随后，何西阿与歌蜜所生的三个孩子分别被取名为耶斯列、罗·路哈玛和罗·阿米，依次宣告上帝对以色列家的审判与关系破裂；但在章末，上帝却突然发出宏大应许，宣告将来以色列人数必如海沙，犹大与以色列将重新联合，并再度被称为永活上帝的儿女。",
+      "summary_en": "God gives Hosea his first assignment: marry a prostitute to embody Israel's flagrant unfaithfulness in turning away from the Lord. Hosea and Gomer's three children—Jezreel, Lo-ruhamah, and Lo-ammi—serve as living signs of coming judgment, withdrawn compassion, and broken covenant ties, though Judah will still be saved by God rather than military might. Yet the chapter abruptly pivots to hope, promising countless Israelites, reunion with Judah under one leader, and the day when they will again be called children of the living God.",
+      "context_zh": "本章为何西阿书开篇，由旁白交代先知备利的儿子何西阿领受上帝话语的历史背景，涵盖犹大四位君王与以色列王耶阿施之子耶罗波安在位时期。",
+      "context_en": "This opening chapter introduces the book of Hosea during the reigns of four kings of Judah and Jeroboam son of Jehoash in Israel, narrating the Lord's first words to Hosea son of Beeri.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "前文刚刚宣告以色列不再是上帝的子民，本节却以强烈的转折应许：在同样被定罪的地方，他们将来要被称为永活上帝的儿女，凸显审判背后不变的复兴盼望。",
+      "key_verse_note_en": "Immediately after declaring Israel no longer God's people, this verse delivers a stunning reversal: in the very place of rejection, they will be called children of the living God.",
+      "briefing_intro_zh": "欢迎收听何西阿书第一章。先知在列王时期领受上帝的命令，去娶一位妓女为妻，并用三个孩子的名字宣告背弃上帝的以色列即将受审。请留意听，这沉重的开篇会在结尾迎来怎样的转折。",
+      "briefing_intro_en": "Welcome to Hosea chapter one. Speaking during the reigns of kings in Judah and Israel, God gives Hosea a startling first assignment: marry a prostitute and name three children as signs of coming judgment on an unfaithful nation. Listen for the sudden turn of hope at the very end.",
+      "briefing_takeaway_zh": "即使以色列被宣告不再是上帝的子民，上帝仍应许将来要重新接纳他们，称他们为永活上帝的儿女。审判从来不是上帝最后的话语。",
+      "briefing_takeaway_en": "Even after declaring that Israel is no longer his people, God promises to restore them as children of the living God. In Hosea, judgment is serious, yet it is never the final word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "也收那从淫乱所生的儿女",
+          "modern_phrase": "和她生养儿女",
+          "bsb_phrase": "and have children of adultery",
+          "original_term": "יַלְדֵי זְנוּנִים (yaldei zenunim) — children of prostitution or unfaithfulness",
+          "explanation_zh": "和合本“也收那”按字面译出希伯来文共用的动词“取”，现代读者容易误以为是领养她已有的孩子。当代译本和BSB更清晰地传达了上下文的原意：这项命令指向随后第3、6、8节中何西阿与歌蜜所生的儿女。",
+          "explanation_en": "The 1919 CUV translates the shared Hebrew verb 'take' separately as 'also take in,' which can sound like adopting preexisting children. Both cmncbs and BSB make the context clear by showing the command anticipates the children Hosea will have with Gomer in verses 3, 6, and 8."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "再过片时，我必讨耶户家在耶斯列杀人流血的罪",
+          "modern_phrase": "再过不久，我就要因耶户家在耶斯列的屠杀而惩罚他们",
+          "bsb_phrase": "soon I will bring the bloodshed of Jezreel upon the house of Jehu",
+          "original_term": "וּפָקַדְתִּי אֶת־דְּמֵי יִזְרְעֶאל (u-faqadti et-demei Yizre'el) — to call to account for the bloodshed of Jezreel",
+          "explanation_zh": "和合本的“再过片时”与“讨……罪”属于典雅的文言表达，虽然准确却略显古奥。现代中文译本用“再过不久”与“因……屠杀而惩罚他们”，配合BSB的“bring the bloodshed… upon”，让审判的紧迫感与因果关系一目了然。",
+          "explanation_en": "The 1919 CUV phrasing 'after a brief moment' and 'exact the guilt of bloodshed' carries older literary style that feels formal today. Both cmncbs and BSB render the Hebrew verb for calling to account more directly, making the urgency and justice of God's judgment immediately clear."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "从管教到重新立约",
+      "title_en": "From Discipline to a Renewed Covenant",
+      "summary_zh": "本章前半段，耶和华严厉责备以色列如同不忠的妻子，把原本是他所赐的五谷、新酒、油、羊毛、麻布和金银误以为是巴力与情人的赏赐，因此他用荆棘筑墙阻断她的去路，收回恩赐并止息节期。然而从第14节起语气骤然转折，耶和华应许领她到旷野柔声安慰，把灾祸之谷变为希望之门，并在地上止息战事，与万物立约。最终，他以仁义、正直、慈爱、怜悯与信实重新聘她为永远的妻，使从前不蒙怜悯、不是他子民的人再次归回他。",
+      "summary_en": "In the first half of the chapter, the LORD confronts Israel as an unfaithful wife who credits her lovers and the Baals for the grain, wine, oil, wool, linen, silver, and gold that God himself provided; in response, he hedges her path with thorns, withdraws his gifts, and ends her feasts. Beginning in verse 14, the tone turns dramatically toward restoration as God promises to lead her tenderly to the wilderness, transform the Valley of Achor into a gateway of hope, abolish war, and make a covenant with creation. He pledges to betroth her forever in righteousness, justice, loving devotion, compassion, and faithfulness, reversing the painful names of chapter 1 so his people know him and claim him as their God.",
+      "context_zh": "本章紧接何西阿书第一章以先知儿女命名的象征预言，转为耶和华亲自开口发出的控诉与挽留。上帝以丈夫的身份向背离盟约的以色列说话，并在后半段呼应“阿米”“路哈玛”和“耶斯列”的名字，宣告审判之后的和好。",
+      "context_en": "Following the symbolic naming of Hosea's children in chapter 1, this chapter shifts into the LORD's direct speech as an aggrieved yet devoted husband addressing unfaithful Israel. The closing promises directly reverse the names from chapter 1—compassion, 'My people,' and Jezreel—showing that judgment aims at reconciliation.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "在经历严厉管教之后，耶和华宣告要永远聘以色列为妻，并连续五次列出这份新婚约的根基：仁义、正直、慈爱、怜悯与信实。这段应许表明，人和神之间真正的认识并非建立在表面宗教活动上，而是源自神主动且信实的爱。",
+      "key_verse_note_en": "After sharp warnings and discipline, the LORD pledges an everlasting betrothal anchored in five covenant gifts: righteousness, justice, loving devotion, compassion, and faithfulness. Knowing God deeply flows from his steadfast, initiating commitment rather than hollow ritual.",
+      "briefing_intro_zh": "在何西阿书第二章，上帝用夫妻关系的比喻向以色列发出严厉提醒，也倾诉深沉的挽留。他先拦住她追逐假神的脚步，接着却出人意料地领她进入旷野，柔声安慰。请留意经文如何从管教转向重新立约的盼望。",
+      "briefing_intro_en": "In Hosea chapter two, God speaks as a faithful husband confronting a wandering spouse. First come sharp warnings and barriers meant to stop her from chasing false gods. Yet the chapter turns toward unexpected tenderness in the wilderness. Listen for how discipline gives way to renewal and restored love.",
+      "briefing_takeaway_zh": "上帝的管教从来不是为了彻底抛弃，而是要唤醒我们归回真正赐福的源头。愿我们记住他以仁义、慈爱、怜悯与信实重申的应许。",
+      "briefing_takeaway_en": "God's discipline here is never aimed at destruction, but at winning back a wandering heart. Even after deep unfaithfulness, he promises to turn valleys of trouble into gateways of hope and betroth his people in lasting faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "那日你必称呼我伊施，不再称呼我巴力",
+          "modern_phrase": "那时，你要称我为丈夫，不再称我为主人。",
+          "bsb_phrase": "you will call Me ‘my Husband,’ and no longer call Me ‘my Master.’",
+          "original_term": "אִישִׁי (ishi) — my husband; בַּעְלִי (ba'ali) — my master",
+          "explanation_zh": "1919年和合本保留了希伯来文音译“伊施”和“巴力”，对不熟悉原文的读者容易显得晦涩，甚至让人误以为这里只是在谈假神的名字。现代译本与BSB直接译出“丈夫”与“主人”的含义，既保留了避免与迦南神祇“巴力”混淆的背景，也更清晰地呈现神渴望亲密伴侣关系的本意。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew titles as ‘Ishi’ and ‘Baali,’ which can obscure the relational contrast for modern readers unfamiliar with Hebrew. Rendering them directly as ‘my Husband’ and ‘my Master’ preserves the wordplay against the Canaanite deity Baal while immediately illuminating God's desire for intimate covenant love rather than mere ownership."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "又赐她亚割谷作为指望的门",
+          "modern_phrase": "使灾祸之谷成为希望之门",
+          "bsb_phrase": "make the Valley of Achor into a gateway of hope.",
+          "original_term": "עֵמֶק עָכוֹר (emeq akor) — Valley of Trouble",
+          "explanation_zh": "1919年和合本与BSB都采用音译地名“亚割谷”（Valley of Achor），若不查注释，读者较难一眼体会这句话里的强烈反差。现代中文译本将其意译为“灾祸之谷”，使它与“希望之门”形成鲜明对比，准确传达出神扭转困境的心意。",
+          "explanation_en": "Both the 1919 CUV and BSB retain the transliterated place name ‘Valley of Achor,’ whose literal meaning can be missed without a footnote. The modern Chinese rendering translates its meaning directly as ‘Valley of Trouble’ (灾祸之谷), making the vivid reversal into a ‘gateway of hope’ immediately clear."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "赎回之爱与回转",
+      "title_en": "Redeeming Love and Israel's Return",
+      "summary_zh": "耶和华吩咐何西阿再次去爱那个另有新欢、背叛婚姻的女人，以亲身行动见证上帝对屡次转向偶像的以色列依然怀有不离不弃的爱。先知付上赎价将她买回，要求她与自己同住多日并守住忠贞，以此象征以色列将经历一段失去君王、祭祀与神像的管教时期。最终，上帝的目的并非废弃他们，而是引导以色列在末后的日子回心转意，怀着敬畏之心归向耶和华与他们的王大卫，领受祂的恩惠。",
+      "summary_en": "The LORD commands Hosea to love and buy back an unfaithful wife loved by another, embodying God's persistent love for Israel even while the people turn to idols and offer raisin cakes. Hosea tells her to live with him for many days without being promiscuous, mirroring a coming season when Israel will live without kings, princes, sacrifices, sacred pillars, ephods, or household idols. The purpose of this deprivation is restoration: in the last days, Israel will return in awe to seek the LORD their God and David their king, receiving His goodness.",
+      "context_zh": "本章由先知何西阿以第一人称亲口叙述，记载了耶和华再次向他发出的命令。这短短五节的叙事，将何西阿挽回破碎婚姻的行动，直接对应到上帝对以色列长久的爱与未来的复兴应许。",
+      "context_en": "Spoken in the first person by the prophet Hosea, this brief five-verse chapter recounts the LORD's command to restore his broken marriage. The scene serves as a living sign of God's enduring love for wayward Israel and His promise of future renewal.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "尽管以色列人不断转向别神、喜爱葡萄饼，上帝依然吩咐何西阿以行动效法祂不放弃的爱，显明恩典先于管教与复兴。",
+      "key_verse_note_en": "Even as Israel turns to other gods and loves offering raisin cakes to idols, the LORD commands Hosea to mirror His persistent love, showing that grace anchors both discipline and restoration.",
+      "briefing_intro_zh": "欢迎来到何西阿书第三章。这一章很短，却格外触动人心。上帝再次要求何西阿去爱那个背叛他的女人，并付上代价将她赎回。听的时候，请留意这份执着的爱，如何照出上帝对以色列永不放弃的心意。",
+      "briefing_intro_en": "Welcome to Hosea chapter three. In just five striking verses, God commands Hosea to love and buy back an unfaithful wife. As you listen, notice how this costly act of devotion becomes a living picture of God's persistent love for a wandering people, leading toward a promise of renewal.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝暂时的管教与挪去依靠，并不是为了抛弃，而是盼望我们放下偶像，怀着敬畏回心转意，重新领受祂真正的恩惠。",
+      "briefing_takeaway_en": "This chapter reminds us that when God strips away the things we rely on, His purpose is never abandonment. He longs for us to return in reverential awe and find all true goodness in Him alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "银子十五舍客勒，大麦一贺梅珥半，买她归我",
+          "modern_phrase": "三两银子和二百公斤大麦赎回她",
+          "bsb_phrase": "bought her for fifteen shekels of silver and a homer and a lethech of barley",
+          "original_term": "כָּרָה (karah) — to buy/acquire; לֶתֶךְ (lethech) — half-homer measure",
+          "explanation_zh": "1919年和合本忠实音译了古希伯来度量衡，但现代读者较难直观理解“舍客勒”和“一贺梅珥半”的分量。当代译本将其换算为熟悉的重量单位，并译出“赎回她”，配合BSB对希伯来单位的精确呈现，让人更能感受到先知付上微薄却真实代价来挽回她的深意。",
+          "explanation_en": "While the 1919 CUV faithfully transliterates the ancient Hebrew weights and measures, terms like shekel and homer are opaque to most modern Chinese readers. Converting them to familiar equivalents and rendering the verb as redeeming her—alongside BSB's precise preservation of homer and lethech—helps readers grasp the tangible, modest price Hosea paid to bring his wife back."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "你当多日为我独居",
+          "modern_phrase": "你要和我住许多日子",
+          "bsb_phrase": "You must live with me for many days",
+          "original_term": "יָשַׁב (yashav) — to dwell, stay, or wait",
+          "explanation_zh": "和合本用“独居”意在表达她须守住贞洁、远离别的男人，但在现代汉语中容易被误解为被隔离开来独自生活。新译表达与BSB都更清楚地呈现出原意：她是要留在何西阿身边共同生活许多日子，在一同守节制与等候中恢复关系。",
+          "explanation_en": "The 1919 CUV's phrase for living alone respectfully emphasizes remaining faithful and set apart from other men, yet in modern Chinese it can sound like solitary confinement. Both the modern Chinese version and the BSB make the Hebrew verb clearer: she is to remain with Hosea himself for many days in a quiet season of restraint and waiting."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "耶和华控告以色列",
+      "title_en": "The LORD Brings Charges Against Israel",
+      "summary_zh": "耶和华像在法庭上一样控告以色列人缺乏诚实、良善与对上帝的认识，连带使全地和万物哀鸣。祂严厉追究祭司和先知的失职，责备他们忘记律法、纵容犯罪，又斥责百姓迷信木偶、在山冈上行淫献祭。最后，上帝警告犹大不要效法以色列的罪行，宣告桀骜不驯、与偶像为伍的以法莲必因自己的祭物而蒙羞。",
+      "summary_en": "The LORD brings formal charges against Israel for lacking truth, loving devotion, and knowledge of God, causing the entire land and its creatures to suffer. He holds the priests and prophets especially accountable for rejecting knowledge, forgetting his law, and feeding on the sins of the people, while condemning widespread idolatry and immorality on the hills. Finally, God warns Judah not to follow Israel into guilt and declares that stubborn Ephraim, joined to idols, will be swept away in shame.",
+      "context_zh": "从何西阿书第四章开始，进入先知何西阿一系列预言信息的主体部分（4:1–14:9），跨越耶罗波安二世时期直到公元前722年北国以色列亡国前夕。这一章由何西阿传达耶和华的圣约指控，说话对象主要是北国以色列的居民与祭司。",
+      "context_en": "Hosea 4 opens the main collection of Hosea's prophecies (4:1–14:9), spanning from the reign of Jeroboam II until just before Israel's fall in 722 BC. Here, Hosea delivers the LORD's covenant indictment directly to the people and religious leaders of northern Israel.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这一节道出了整章的核心悲剧：百姓并非仅仅犯错，而是因为祭司拒绝认识上帝、遗忘律法，导致全民因无知而走向灭亡。",
+      "key_verse_note_en": "This verse captures the heart of the chapter's tragedy: God's people collapse not merely from scattered mistakes, but because the priests rejected the knowledge of God and forgot his law.",
+      "briefing_intro_zh": "今天我们要听的是何西阿书第四章。先知仿佛站上法庭，宣读耶和华对以色列发出的指控。请特别留意祭司和百姓为何一同远离了神，也听听神在这段严厉警告背后，所渴望的究竟是什么。",
+      "briefing_intro_en": "Welcome to Hosea chapter four. Here, the prophet steps forward like a prosecutor, reading God's formal case against Israel. As you listen, notice why the priests and the people fall together, and hear what God truly longs to restore beneath these sobering warnings.",
+      "briefing_takeaway_zh": "这章提醒我们，社会失序的根源往往在于不再真正认识神。愿我们今天不随波逐流，而是回到神的话语里，带着忠信与良善回应祂的爱。",
+      "briefing_takeaway_en": "This chapter reminds us that when we neglect knowing God, every part of life suffers. May we return to his word today, answering his faithful love with truth, devotion, and humility.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4:1",
+          "verse_start": 1,
+          "cuv_phrase": "争辩",
+          "modern_phrase": "指控",
+          "bsb_phrase": "has a case",
+          "original_term": "רִיב (riv) — covenant lawsuit or legal indictment",
+          "explanation_zh": "和合本译作“争辩”，容易让人误以为只是普通的口头辩论；现代中文译本译为“指控”，配合BSB的法律用语，更精准地还原了希伯来文宣读圣约起诉书的庄重语气。",
+          "explanation_en": "While the 1919 CUV uses “争辩” (dispute or argue), the modern Chinese “指控” (bring charges) and BSB's “has a case” faithfully convey the solemn courtroom tone of a Hebrew covenant lawsuit."
+        },
+        {
+          "verse_ref": "4:16",
+          "verse_start": 16,
+          "cuv_phrase": "现在耶和华要放他们",
+          "modern_phrase": "耶和华怎能牧养他们",
+          "bsb_phrase": "Can the LORD now shepherd them",
+          "original_term": "רָעָה (ra'ah) — to shepherd or pasture, framed as a rhetorical question",
+          "explanation_zh": "和合本把这句译成陈述句“要放他们”，初读容易以为上帝要自由牧放以色列；现代中文译本和BSB还原为反问句，点明百姓像桀骜的母牛，使上帝根本无法像在草场上牧养温顺羊羔那样看顾他们。",
+          "explanation_en": "The 1919 CUV renders this line as a statement (“now the LORD will let them go”), which can sound like a promise of freedom. Both cmncbs and BSB rightly read it as a stinging rhetorical question: how could the LORD pasture a stubborn heifer like a gentle lamb in an open meadow?"
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "审判领袖，盼望回转",
+      "title_en": "Judgment on Leaders, Hope of Return",
+      "summary_zh": "上帝严厉审判以色列和犹大的祭司、首领与王室，指出他们如网罗般领百姓陷入拜偶像的罪中，虚伪的献祭无法换回祂的同在。当两国因罪衰败、转而向亚述王求救时，上帝宣告外邦强权无法医治他们。祂最终暂且退回居所，如同撕裂而去的狮子，直到百姓在苦难中知罪悔改、恳切寻求祂的面。",
+      "summary_en": "God pronounces judgment on the priests, leaders, and royal houses of Israel and Judah for trapping the people in idolatry, warning that hollow sacrifices cannot restore His presence. As both kingdoms weaken and Ephraim turns to Assyria for rescue, God declares that foreign power cannot heal their wounds. Finally, He withdraws like a lion that tears and departs, waiting until their affliction drives them to admit their guilt and earnestly seek His face.",
+      "context_zh": "本章延续先知何西阿对以色列（又称以法莲）与犹大的责备，说话者是耶和华上帝，直接向两国的宗教与政治领袖宣告审判。",
+      "context_en": "Continuing Hosea's prophetic indictment against Israel (also called Ephraim) and Judah, the LORD speaks directly to their religious and political leaders to announce coming judgment.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "严厉审判的最终目的并非毁灭，而是管教；上帝暂且退回居所，等待百姓在苦难中知罪、真心回转寻求祂。",
+      "key_verse_note_en": "God's severe judgment aims at restoration rather than destruction; He withdraws to wait until affliction leads His people to admit their guilt and earnestly seek Him.",
+      "briefing_intro_zh": "欢迎收听何西阿书第五章。上帝直接点名祭司、王室和首领，责备他们像网罗一样把百姓带入偶像崇拜。聆听时，请留意虚伪献祭为何无用，以及审判背后那份等待回转的心意。",
+      "briefing_intro_en": "Welcome to Hosea chapter five. Here, God turns directly to the priests, royal house, and leaders, accusing them of trapping the nation in idolatry like a hunter's snare. As you listen, notice why empty sacrifices fail, and glimpse God's hope for repentance beneath the judgment.",
+      "briefing_takeaway_zh": "外在的献祭和外邦的靠山，都无法医治内心的背离。上帝管教我们，不是为了放弃，而是等我们在低谷中真正认罪，再次回到祂面前。",
+      "briefing_takeaway_en": "Neither outward sacrifices nor powerful allies can heal a straying heart. God disciplines not to abandon His people, but to wait until hardship awakens genuine repentance and draws them back to His face.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "乐从人的命令",
+          "modern_phrase": "甘愿追随偶像",
+          "bsb_phrase": "determined to follow worthless idols",
+          "original_term": "צָו (tsav) — traditionally read as 'command,' understood in context as 'worthless idols/filth'",
+          "explanation_zh": "和合本依早期传统将这个希伯来难字译为“人的命令”，容易让人误以为只是盲从政令；现代中文译本与 BSB 参照古希腊文译本与上下文，显明这里指以法莲甘心追随虚无的偶像，与全章谴责属灵淫乱的主题紧密呼应。",
+          "explanation_en": "Following an older textual tradition, the 1919 CUV renders this difficult Hebrew term as 'human commands,' which can sound like mere political compliance. Both cmncbs and BSB reflect the ancient Greek reading and context, clarifying that Ephraim willfully pursued worthless idols—matching the chapter's indictment of spiritual unfaithfulness."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "耶雷布王",
+          "modern_phrase": "强大的亚述王",
+          "bsb_phrase": "the great king",
+          "original_term": "מֶלֶךְ יָרֵב (melek yareb) — royal epithet often understood as 'the great king' or 'contending king'",
+          "explanation_zh": "和合本将希伯来词组“耶雷布王”直接音译，现代读者常以为是一位不知名的亚述君王；现代中文译本与 BSB 译出其称号含义，准确呈现亚述帝国的霸主地位，也让“他却不能医治你们”的讽刺更为鲜明。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew title as 'King Jareb,' which reads like an obscure personal name today. Rendering it as 'powerful king of Assyria' (cmncbs) or 'the great king' (BSB) captures its likely force as an imperial epithet, sharpening the irony that even the mightiest ruler cannot heal their wounds."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "神要怜悯不要祭物",
+      "title_en": "I Desire Mercy, Not Sacrifice",
+      "summary_zh": "以色列人呼召彼此归向耶和华，盼望祂像曙光和春雨一样医治并复兴他们。然而神叹息他们对自己的爱像晨雾和朝露一样转瞬即逝，重申祂真正看重的是怜悯和认识神，而非空洞的祭物。随后神揭露以色列如亚当背约、基列血迹斑斑、祭司在通往示剑的路上结伙行凶、以法莲不忠不贞，并宣告在使被掳子民返乡时，犹大也必承受命定的结局。",
+      "summary_en": "The people call one another to return to the LORD, confident He will heal them, raise them up, and appear like dawn and spring rain. Yet God laments that their loyalty vanishes like morning mist and early dew, declaring that He desires mercy and the knowledge of God rather than empty sacrifices. He then exposes covenant betrayal like Adam's, bloodshed in Gilead, priests murdering like raiders on the way to Shechem, and Ephraim's unfaithfulness, warning Judah of an appointed harvest when He restores His people from captivity.",
+      "context_zh": "本章紧接神对以色列实施审判的作为，第1至3节是宗教领袖呼召百姓悔改归向神的话语。从第4节起，耶和华亲自透过先知何西阿回应，叹息他们的顺服转瞬即逝，并揭露北国以色列与南国犹大的罪恶。",
+      "context_en": "Following God's acts of judgment on Israel, verses 1 to 3 record the religious leaders calling the people to return to the LORD in repentance and seek Him. From verse 4 onward, the LORD Himself answers through Hosea, lamenting their fleeting devotion and indicting both Israel and Judah.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "全书最核心的经文之一：神看重立约关系中真实的怜悯、忠诚与亲密认识祂，远胜过缺乏内心的外在祭礼。",
+      "key_verse_note_en": "One of Hosea's central verses: God values faithful covenant love and a genuine personal relationship with Him far above outward rituals offered without the heart.",
+      "briefing_intro_zh": "欢迎来到何西阿书第六章。你听过那句著名的“我要的是怜悯，而非祭物”吗？它就出自这一章。开头，百姓唱着一首听起来充满盼望的悔改之歌；可接下来神的回应却令人心碎。请仔细听，神真正渴望我们献给祂的是什么。",
+      "briefing_intro_en": "Welcome to Hosea chapter six. It opens with a hopeful call to return to the Lord, sounding like a model prayer of repentance. Yet listen closely to how God answers. Behind Israel's quick promises, He looks for something far deeper than ritual. Here is Hosea six.",
+      "briefing_takeaway_zh": "神不要晨雾般短暂的热情，也不满足于表面的仪式。今天不妨想想，在日常待人处事中，我们怎样活出真正的怜悯，并且更深地认识神。",
+      "briefing_takeaway_en": "God is not moved by morning-mist devotion or empty routine. Today, ask yourself where you can move beyond outward habits to show real mercy and truly pursue knowing Him personally.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "你们的良善如同早晨的云雾",
+          "modern_phrase": "你们对我的爱像晨雾",
+          "bsb_phrase": "For your loyalty is like a morning mist",
+          "original_term": "חֶסֶד (chesed) — covenant loyalty and steadfast love",
+          "explanation_zh": "1919年和合本将希伯来词 chesed 译为“良善”，在现代汉语中容易被理解为泛指为人善良。现代中文译本译作“对我的爱”，BSB译作“loyalty”（忠诚），更清晰地传达出这是立约关系中向神持守的爱与信实。",
+          "explanation_en": "The 1919 CUV renders the Hebrew word chesed as 良善 (goodness), which can sound like generic niceness to modern readers. Modern Chinese (对我的爱, love for me) and BSB (loyalty) clarify that God is grieving the loss of faithful covenant devotion directed toward Him."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "我喜爱良善，不喜爱祭祀",
+          "modern_phrase": "我要的是怜悯，而非祭物",
+          "bsb_phrase": "For I desire mercy, not sacrifice",
+          "original_term": "חֶסֶד (chesed) — merciful, faithful covenant love in a comparative idiom",
+          "explanation_zh": "和合本“不喜爱祭祀”在现代语感下容易被误读为神排斥献祭，且“良善”也弱化了这一节的核心张力。现代中文译本与BSB用“怜悯，而非祭物”与“mercy, not sacrifice”，忠实呈现出希伯来语强调优先次序的修辞：神要的不是空洞的仪式，而是发自内心的怜悯与信实。",
+          "explanation_en": "In 1919 CUV, 不喜爱祭祀 can sound like an outright rejection of worship, and 良善 softens the emotional weight of chesed. Both modern translations clarify the Hebrew comparative emphasis: God prioritizes compassionate covenant love far above ritual offerings performed without a faithful heart."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "炙热火炉与愚蠢鸽子",
+      "title_en": "A Blazing Oven and a Senseless Dove",
+      "summary_zh": "上帝渴望医治以色列，但北国上下却充斥着欺诈与暴力。国内政局如烧热的火炉般动荡，阴谋与弑君接连发生，却无一人向神求救；对外则像没有翻过的饼和愚蠢无知的鸽子，在埃及与亚述之间盲目摇摆。即使上帝管教并渴望救赎，以色列仍因傲慢和虚伪拒绝真正归向至高者。",
+      "summary_en": "Though God longs to heal Israel, the nation's deceit and violence are laid bare. At home, political intrigue burns like an overheated oven as rulers fall and no one calls on the Lord; abroad, Ephraim acts like an unturned cake and a senseless dove darting between Egypt and Assyria. Despite God's strengthening hand and desire to redeem them, Israel responds with pride, hollow wailing, and a refusal to turn to the Most High.",
+      "context_zh": "本章是先知何西阿传达的上帝对北国以色列（又称以法莲、撒玛利亚）的指控。背景正值北国灭亡前夕的动荡时期，国内阴谋弑君频发，对外又急于寻求列强结盟。",
+      "context_en": "In this chapter, the Lord speaks through the prophet Hosea to indict the northern kingdom of Israel, also called Ephraim and Samaria. The message reflects the kingdom's turbulent final years, marked by deadly political plots at home and desperate attempts to ally with foreign powers.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这节经文道出了整章的核心悲剧：内忧外患已经显明以色列的傲慢与无力，他们却依然拒绝归向并寻求上帝。",
+      "key_verse_note_en": "This verse captures the heart of the chapter's tragedy: even as Israel's own arrogance exposes their plight, they still refuse to return to or seek the Lord.",
+      "briefing_intro_zh": "欢迎来到何西阿书第七章。上帝渴望医治以色列，却显露出北国深陷的罪恶与动荡。听这一章时，请留意火炉、未翻的饼和愚蠢的鸽子这些比喻，它们生动地描绘出一个拒绝寻求上帝的民族如何迷失方向。",
+      "briefing_intro_en": "Welcome to Hosea chapter seven. Here, God longs to heal Israel, yet the nation's deceit and unrest come into full view. As you listen, notice the vivid images of a blazing oven, an unturned cake, and a senseless dove. Each reveals how lost a people become when they refuse to seek God.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以停下来问问自己：在压力和焦虑中，我们是像惊慌的鸽子四处抓救命稻草，还是愿意真诚地转向那位渴望医治我们的上帝？",
+      "briefing_takeaway_en": "As this chapter closes, consider a gentle question: when pressure mounts, do you scramble between quick fixes like a panicked dove, or will you sincerely turn back to the God who longs to heal you?",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "聚集",
+          "modern_phrase": "割伤自己",
+          "bsb_phrase": "slash themselves",
+          "original_term": "יִתְגּוֹדָדוּ (yitgodadu) — gash or cut oneself; cf. MT יִתְגּוֹרָרוּ (yitgoraru) — gather together",
+          "explanation_zh": "和合本依马所拉文本译作「聚集」，而现代译本采纳了七十士译本与部分古抄本中形近的希伯来动词，译为「割伤自己」。这更清晰地揭示出以色列人为了求取五谷丰收，竟效仿异教自残祈雨的仪式，却不愿真心向耶和华呼求。",
+          "explanation_en": "The 1919 CUV follows the Masoretic reading 'gather together,' while modern translations follow the closely spelled Hebrew variant reflected in the Septuagint and some manuscripts, 'slash themselves.' This illuminates the depth of Israel's compromise, showing them resorting to pagan self-harm rituals for harvest blessings rather than crying out sincerely to God."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "如同翻背的弓",
+          "modern_phrase": "就像无用的弓",
+          "bsb_phrase": "like a faulty bow",
+          "original_term": "קֶשֶׁת רְמִיָּה (qeshet remiyyah) — a deceitful, slack, or unreliable bow",
+          "explanation_zh": "和合本的「翻背的弓」措辞较为古奥，现代读者往往难以立刻明白它的比喻含义。现代译本译为「无用的弓」并与英文 'faulty bow' 呼应，直白地传达了希伯来原意中弓身失准、靠不住的意象。",
+          "explanation_en": "The 1919 CUV phrasing '翻背的弓' (a bow that flips backward) uses older idiom that can puzzle contemporary readers. Rendering it as '无用的弓' alongside 'like a faulty bow' clearly expresses the Hebrew image of a deceptive, unreliable bow that fails when drawn."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "种风收暴风的审判",
+      "title_en": "Sowing the Wind, Reaping the Whirlwind",
+      "summary_zh": "上帝吩咐先知吹响警角，宣告敌人将如鹰扑向背约违法的以色列。百姓虽然口头呼求认识上帝，却擅自立王、制造并敬拜撒玛利亚的牛犊，甚至向亚述等列国贿买结盟，仿佛孤独漂泊的野驴。他们增建祭坛、献祭自以为义，却轻视上帝的律法、忘记造他们的主，最终必像种风收暴风般面对审判与毁灭。",
+      "summary_en": "God commands the prophet to sound the ram's horn because an enemy will swoop down like an eagle on covenant-breaking Israel. Though the people claim to know God, they appoint leaders without him, worship the golden calf of Samaria, and hire foreign allies like a wild donkey pursuing lovers. Their multiplied altars and empty sacrifices fail to please the Lord because they treat his law as strange and forget their Maker, reaping the whirlwind of judgment.",
+      "context_zh": "本书记录北国以色列亡国前夕的先知信息。在这一章中，耶和华亲自发声，借着何西阿的警角向背约拜偶的以色列人，并兼及多造坚城的犹大，宣告即将临到的审判。",
+      "context_en": "Set in the declining days of the northern kingdom, Hosea delivers God's covenant indictment against Israel. In this chapter, the Lord himself speaks, calling for the battle alarm to sound over Israel's idolatry and political intrigue, with a closing warning aimed at Judah's fortified cities as well.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这句广为传诵的警语点出整章的核心：背约、拜偶像与投机结盟并不会带来安全，反而像播撒虚无的风，最终招致毁灭性的暴风。",
+      "key_verse_note_en": "This memorable proverb captures the chapter's heart: idolatry, broken covenants, and political scheming bring no real security, only a harvest of destruction far worse than what was sown.",
+      "briefing_intro_zh": "欢迎来到何西阿书第八章。以色列曾违背上帝的约、随己意立王拜偶像，却在危难中仍呼求认识他。今天让我们一起倾听先知吹响的警角，思想什么是真正的敬拜与倚靠。",
+      "briefing_intro_en": "Welcome to Hosea chapter eight. Israel has broken God's covenant, chosen leaders without consulting him, and trusted in idols and foreign alliances, yet still claims to know him. As you listen to this urgent warning, notice how the prophet reveals the gap between outward religion and true faithfulness.",
+      "briefing_takeaway_zh": "听完这一章，也许最令人警醒的是那句种的是风、收的是暴风。愿我们不只是口头说认识上帝，而是真心遵行他的教导，单单倚靠创造我们的主。",
+      "briefing_takeaway_en": "The sobering image of sowing the wind and reaping the whirlwind lingers after this chapter. May we do more than claim to know God with our lips, and instead truly trust and follow our Maker.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "以法莲贿买朋党",
+          "modern_phrase": "以法莲收买情人",
+          "bsb_phrase": "has hired lovers",
+          "original_term": "אֲהָבִים (ahavim) — lovers, illicit love affairs",
+          "explanation_zh": "和合本以“朋党”意译政治结盟，表达尚算端庄却弱化了何西阿书贯串全书的属灵婚约隐喻。现代中文译本译作“情人”，与BSB的“lovers”一致，更能忠实传达以色列背弃上帝、向列国寻求依附如同不忠之举的强烈语气。",
+          "explanation_en": "The 1919 CUV modestly rendered this as 'bribing political cliques' (朋党), which accurately reflects Israel's alliances but softens Hosea's central metaphor of spiritual adultery. Both cmncbs and BSB restore the vivid Hebrew meaning of hiring 'lovers,' underscoring the painful breach of covenant faithfulness."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "他却以为与他毫无关涉",
+          "modern_phrase": "他却视若无睹",
+          "bsb_phrase": "they regarded them as something strange",
+          "original_term": "זָר (zar) — strange, foreign, alien",
+          "explanation_zh": "“毫无关涉”是较文言的旧式表达，现代读者容易感到生硬。原文意为把上帝赐下的律法当成陌生或毫不相干的外来之物；现代译本以“视若无睹”呈现这种冷漠轻视的态度，结合BSB的“something strange”更让原意鲜明。",
+          "explanation_en": "The CUV wording 'regarded it as wholly unrelated' (毫无关涉) sounds somewhat literary and distant to contemporary readers. The Hebrew describes treating God's law as an alien or foreign thing; cmncbs captures the dismissive apathy smoothly while BSB preserves the literal image of viewing God's instruction as something strange."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "虚幻欢庆与流离列国",
+      "title_en": "Exile Replaces Israel's False Joy",
+      "summary_zh": "先知警告以色列不要像外邦那样在麦场上欢庆，因为他们的不忠将带来歉收、被掳亚述、逃往埃及与献祭断绝。虽然先知像守望者一样发出提醒，百姓却嘲弄并陷害他们。上帝痛心地回顾自己昔日如荒野葡萄般珍爱以色列，但他们竟在巴力·毗珥和吉甲行恶悖逆，最终必失去荣耀与后代，在列国中流离飘泊。",
+      "summary_en": "Hosea warns Israel not to rejoice like the nations on their threshing floors, because their unfaithfulness will bring failed harvests, exile to Assyria and Egypt, and an end to acceptable sacrifices. Though prophets serve as watchmen, the people mock them as fools and lay traps in God's own house. Recalling how He once treasured Israel like grapes in the wilderness, the Lord mourns their turn to Baal-peor and Gilgal, declaring that their fruitfulness will wither and they will wander among the nations.",
+      "context_zh": "本段位于何西阿书后半部的审判信息中，北国以色列（以法莲）正走向公元前722年被亚述掳掠的危机。全章在先知何西阿的警诫、哀祷与耶和华亲自宣告的控诉之间交替展开。",
+      "context_en": "Set within the judgment oracles of Hosea, this chapter addresses the northern kingdom of Israel (Ephraim) as Assyrian exile draws near. The voice alternates between Hosea's warnings and anguished prayer and the Lord's own direct declarations of indictment.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "上帝用荒野里的葡萄与无花果初熟果子形容昔日以色列的珍贵，却紧接着痛陈他们献身给可耻的偶像，揭示了审判背后深沉的失落与背叛。",
+      "key_verse_note_en": "Comparing early Israel to grapes in the wilderness and firstfruits of a fig tree reveals God's original delight, making their self-dedication to Shame at Baal-peor heartbreakingly tragic.",
+      "briefing_intro_zh": "欢迎听何西阿书第九章。在原本欢庆丰收的时刻，先知却发出沉重的警告。当百姓厌弃上帝的话，连守望者也遭人憎恨。请留意上帝如何回忆起初遇见以色列时的珍爱，读懂这严厉审判背后的心痛。",
+      "briefing_intro_en": "Welcome to Hosea chapter nine. What should be a joyful harvest festival turns into a sober warning of coming exile. Even the prophet, sent as a watchman, meets mockery and traps. As you listen, notice how tenderly God remembers finding Israel, making this judgment deeply heartbreaking.",
+      "briefing_takeaway_zh": "最深的悲剧不是收成减少，而是把真神推开、向虚假的偶像献身。愿我们不再排斥诚实的提醒，而是重新听从那位曾如荒野葡萄般珍惜我们的上帝。",
+      "briefing_takeaway_en": "The deepest tragedy here is not lost harvests, but pushing away the God who once cherished Israel like grapes in the wilderness. May we welcome honest correction and choose faithful obedience today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "以法莲曾作我神守望的；至于先知，在他一切的道上作为捕鸟人的网罗",
+          "modern_phrase": "先知为了上帝做以法莲的守望者，可是他走的路上布满网罗",
+          "bsb_phrase": "The prophet is Ephraim’s watchman, along with my God, yet the snare of the fowler lies on all his paths.",
+          "original_term": "צֹפֶה (tsopheh) — watchman, sentinel; מַשְׂטֵמָה (mastemah) — hostility",
+          "explanation_zh": "和合本1919年的句读与语序容易让人误以为以法莲是守望者，而先知反倒像网罗一样害人。现代译本与BSB理清了原意：先知是上帝派来警醒以法莲的守望者，却在自己走的路上遭到网罗与敌意。",
+          "explanation_en": "The 1919 CUV phrasing can make it sound as though Ephraim was God's watchman and the prophet himself acted as a snare. Both cmncbs and BSB clarify the difficult Hebrew syntax, showing that the prophet serves alongside God as Ephraim's watchman, yet faces traps and hostility wherever he goes."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "专拜那可羞耻的",
+          "modern_phrase": "把自己献给可耻的偶像",
+          "bsb_phrase": "and consecrated themselves to Shame",
+          "original_term": "נָזַר (nazar) — to consecrate/dedicate oneself; בֹּשֶׁת (bosheth) — shame (mock name for Baal-peor worship).",
+          "explanation_zh": "和合本简洁地译作“专拜那可羞耻的”，略显隐晦。现代译本明说“可耻的偶像”，BSB则保留“献身”（consecrated themselves）的宗教含义，凸显以色列本该分别归给上帝，却反倒委身给巴力这个令人蒙羞的假神。",
+          "explanation_en": "The 1919 CUV condenses this into a brief, somewhat opaque phrase. By saying 'to Shame' and 'consecrated themselves' (echoed in cmncbs as dedicating themselves to shameful idols), BSB and cmncbs bring out the irony of Israel setting itself apart in sacred devotion to a disgraceful idol instead of the Lord."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "虚假繁荣与公义之雨",
+      "title_en": "Broken Altars and Unplowed Ground",
+      "summary_zh": "以色列本是茂盛的葡萄树，却将土地出产越多地用来建造祭坛、装饰神柱，并起假誓、倚靠自己的力量。耶和华宣告撒玛利亚的牛犊偶像将被作为贡物掳往亚述，祭坛必长满荆棘，以色列的君王也将被彻底消灭。然而在严厉的审判宣告之中，先知仍发出呼召，劝百姓趁现在犁开刚硬的心田，种植公义，寻求耶和华，等候祂使公义如雨浇灌。",
+      "summary_en": "Although Israel flourished like a luxuriant vine, the people poured their increasing wealth into altars and sacred pillars while relying on deceitful oaths and military might. The LORD declares that Samaria's calf idol will be carried off to Assyria as tribute, its altars will be overgrown with thorns, and Israel's king will be utterly cut off. Yet even amid warnings of devastating judgment, Hosea calls the people to break up their unplowed ground, sow righteousness, and seek the LORD until He sends righteousness like rain.",
+      "context_zh": "本章位于何西阿书后半段的审判信息中，延续上一章对以色列历代罪恶的控诉，再次提到基比亚的败坏与伯特利的罪孽。全章由先知何西阿传达耶和华的话语，向撒玛利亚及北国以色列发言。",
+      "context_en": "Positioned within the judgment speeches of Hosea, this chapter continues the indictment of Israel's long history of sin, echoing the corruption of Gibeah and Bethel from the previous chapter. Hosea delivers the word of the LORD to Samaria and the northern kingdom of Israel.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "在满篇审判与警告之中，第12节用农耕的比喻发出悔改的邀请：犁开刚硬的心田、种植公义、寻求耶和华，就能收获慈爱，等候祂使公义如雨浇灌。",
+      "key_verse_note_en": "Amid stern warnings of defeat and ruin, verse 12 offers an agricultural invitation to repent: break up unplowed ground, sow righteousness, and seek the LORD to reap His loving devotion and rain of righteousness.",
+      "briefing_intro_zh": "欢迎来到何西阿书第十章。这一章像一面诚实的镜子，照出以色列越富足越远离神的矛盾。听的时候，请留意神如何一面宣告拆毁虚伪的偶像，一面依然深情地呼唤百姓犁开心田，重新寻求祂。",
+      "briefing_intro_en": "Welcome to Hosea chapter ten. This chapter holds up an honest mirror, showing how Israel poured its growing prosperity into empty idols instead of God. As you listen, notice how the LORD announces the downfall of false altars while still inviting His people to break up unplowed hearts and seek Him.",
+      "briefing_takeaway_zh": "真正的保障不在财富、偶像或自身力量里。愿我们今天都愿意犁开刚硬的心田，种植公义，收获慈爱，等候耶和华使公义如雨浇灌。",
+      "briefing_takeaway_en": "True security never rests in wealth, idols, or our own strength. Today is the right time to break up hardened ground in our hearts, sow righteousness, and wait for the LORD to send His righteousness like rain.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "如苦菜滋生在田间的犁沟中",
+          "modern_phrase": "犹如田间犁沟中蔓延的毒草",
+          "bsb_phrase": "like poisonous weeds in the furrows of a field",
+          "original_term": "רֹאשׁ (rosh) — poisonous weed or bitter toxin",
+          "explanation_zh": "1919年和合本沿用“苦菜”一词，现代中文读者容易误以为是可食用的野菜。现代中文圣经与BSB译为“毒草”与“poisonous weeds”，更贴合希伯来语指有毒野草的意象，凸显违约与不公所造成的破坏。",
+          "explanation_en": "The 1919 CUV uses the dated phrase 'bitter herb' (苦菜), which modern Chinese readers can mistake for an edible wild green. Both cmncbs and BSB clarify that the Hebrew image refers to noxious, poisonous weeds spreading destructively through plowed furrows."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "当作礼物，献给耶雷布王",
+          "modern_phrase": "作为贡物献给强大的亚述王",
+          "bsb_phrase": "as tribute to the great king",
+          "original_term": "מֶלֶךְ יָרֵב (melek yareb) — royal title meaning the great or contending king",
+          "explanation_zh": "和合本将希伯来语称号直音译为“耶雷布王”，并将献上的偶像泛译为“礼物”，容易让人误以为是一位陌生的君王和普通赠礼。现代中文圣经与BSB译为“贡物”以及“强大的亚述王”或“the great king”，清晰呈现了向亚述纳贡的屈辱处境。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew title as a personal name ('King Jareb') and softens the confiscated idol to a 'gift.' Rendering it as 'tribute to the great king'—explicitly identifying Assyria in cmncbs—makes the humiliating political reality immediately clear."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "不舍弃的慈父之爱",
+      "title_en": "God's Heart of Compassion for Israel",
+      "summary_zh": "上帝如慈父般回顾自己从埃及召出以色列、教他学步并用慈绳爱索牵引他，但子民却执意离弃上帝去拜偶像。虽然审判与被掳亚述的灾祸势必临到，但耶和华在深切的哀痛中宣告祂满怀怜爱，必不彻底毁灭以法莲，因为祂是圣洁的上帝而非世人。末了祂应许要如狮子吼叫，把战战兢兢的子民从埃及和亚述招聚回家，最后再次指出以色列家依然充满谎言与诡诈，并提及犹大的景况。",
+      "summary_en": "God looks back like a tender parent who called Israel out of Egypt, taught him to walk, and led him with cords of kindness, yet his people only drifted farther into idolatry. Though their refusal to repent brings the sword and exile under Assyria, the Lord cries out in deep anguish that he cannot give Ephraim up and will not destroy him in wrath, because he is the Holy One and not a mortal. He promises to roar like a lion and call his trembling children back home from Egypt and Assyria, before closing with a sharp rebuke of Ephraim's lies and Israel's deceit, alongside a brief word concerning Judah.",
+      "context_zh": "在《何西阿书》第十一章中，耶和华亲自以慈父的口吻，向屡次背逆的北国以色列（又称以法莲）倾诉心声。整章从回顾出埃及的救恩与养育之恩出发，直面百姓面临的亚述管教，并揭示上帝内心的哀痛与怜爱。",
+      "context_en": "In Hosea 11, the LORD speaks directly in the first person as a loving father addressing rebellious northern Israel, also called Ephraim. Moving from memories of Egypt to the threat of Assyrian exile, the chapter reveals God's deep anguish and redeeming compassion.",
+      "key_verse_ref": "8-9",
+      "key_verse_note_zh": "这是全章乃至整卷书的情感高峰：公义本该带来毁灭，但上帝宣告自己并非出于报复行事的世人，而是住在百姓中间的圣者，祂炽热的怜爱使祂定意不彻底放弃以法莲。",
+      "key_verse_note_en": "This is the emotional climax of the chapter: although rebellion deserved total destruction like Admah and Zeboiim, God declares that he is the Holy One rather than a vengeful mortal, letting compassion triumph over wrath.",
+      "briefing_intro_zh": "欢迎聆听何西阿书第十一章。在这一章里，上帝像一位伤心的父亲，细数祂如何抱以色列学步，却换来百姓一次次远离。请特别留意第八和第九节，听听祂在严厉管教背后，那份不肯放手的怜爱。",
+      "briefing_intro_en": "Welcome to Hosea chapter eleven. In these verses, God speaks like a heartbroken parent remembering how he taught young Israel to walk, only to watch them pull away. Listen closely for verses eight and nine, where divine justice meets a breathtaking cry of unfailing compassion.",
+      "briefing_takeaway_zh": "我们有时也会忘记是谁一直牵引着自己。但请记住，上帝并非像世人一样易怒，祂的爱更深沉长久，依然温柔地呼唤我们归回。",
+      "briefing_takeaway_en": "Like Israel, we sometimes forget who has been guiding our steps. Yet this chapter reminds us that God does not love with human impatience. His fierce compassion still calls wandering children gently back home.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "如人放松牛的两腮夹板",
+          "modern_phrase": "解开他们所负的重轭",
+          "bsb_phrase": "I lifted the yoke from their necks",
+          "original_term": "עֹל (ol) — yoke; לֶחִי (lechi) — jaw",
+          "explanation_zh": "和合本直译希伯来原文关于牛腮边夹板的意象，现代读者不易理解；现代中文译本与 BSB 将其意译为“解开重轭”，直接传达出上帝为劳苦百姓卸下重担的体恤。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as loosening the cheek-boards on an ox, which sounds opaque today. Modern translations like cmncbs and BSB express the sense directly as lifting a heavy yoke, highlighting God's tender relief of his people's burden."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "我回心转意",
+          "modern_phrase": "我的心意改变",
+          "bsb_phrase": "My heart is turned within Me",
+          "original_term": "נֶהְפַּךְ לִבִּי (nehpakh libbi) — my heart is turned/overwhelmed within me",
+          "explanation_zh": "当代汉语中的“回心转意”常带有“改过自新”的意味，用在圣洁的上帝身上容易引起误解；现代中文译本与 BSB 更准确地呈现了希伯来原文中上帝内心翻腾、转而涌出深切怜爱的剧烈情感。",
+          "explanation_en": "In contemporary Chinese, the idiom rendered in the 1919 CUV can imply repenting from wrongdoing, which may confuse readers when applied to God. Both cmncbs and BSB stay closer to the Hebrew image of a heart overwhelmed within, capturing God's surging anguish and mercy."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "回顾雅各，归向上帝",
+      "title_en": "Jacob's Legacy and Returning to God",
+      "summary_zh": "耶和华指责以法莲如同追逐东风，充满虚谎与强暴，倚靠亚述和埃及，又在经商时使用骗人的秤却自诩清白无罪。神回顾先祖雅各曾抓住哥哥脚跟、与神角力并哭求福分，也在伯特利遇见祂，借此劝勉百姓持守仁爱和公义、常常归向上帝。最后，神警告将使他们再次住在帐篷里，并指出他们既忘记祂借先知领以色列离开埃及的恩典，又在基列和吉甲拜偶像献祭，必为自己的罪恶与羞辱承担报应。",
+      "summary_en": "The LORD confronts Ephraim for chasing empty wind through lies, violence, foreign alliances with Assyria and Egypt, and dishonest commerce that falsely claims innocence. Recalling how Jacob struggled from the womb, wrestled with God, wept for favor, and met Him at Bethel, God urges the people to return, uphold love and justice, and wait on Him. Yet because they continue sacrificing in Gilead and Gilgal while ignoring the LORD who rescued them through a prophet from Egypt, God warns He will make them dwell in tents again and repay their bloodguilt and contempt.",
+      "context_zh": "本章处于何西阿书对以色列（又称以法莲）和犹大的审判与劝诫之中，主要记录耶和华借先知之口直接发出的指控与呼召。神将眼前背约行骗的百姓，与先祖雅各及出埃及的历史放在一起对照。",
+      "context_en": "In this section of Hosea, the LORD speaks directly through the prophet to indict both northern Israel (called Ephraim) and Judah. God places the nation's present dishonesty and foreign alliances side by side with Jacob's story and the exodus from Egypt.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "在揭露以法莲的虚谎欺诈、并回顾雅各的挣扎之后，第6节给出了全章的核心呼召：不再倚靠自己的聪明或虚幻的盟约，而是归向上帝，在生活中活出仁爱与公义，始终等候祂。",
+      "key_verse_note_en": "At the heart of God's case against Ephraim and His reminder of Jacob's story, verse 6 sounds the clear call of the chapter: turn back to God, practice covenant love and justice, and keep waiting on Him.",
+      "briefing_intro_zh": "欢迎来听何西阿书第十二章。这一章里，上帝把以法莲比作追逐东风的商人，揭露他们的欺骗和虚谎，又借先祖雅各的故事，提醒他们真正该倚靠谁。请放慢节奏，留意第六节里那句充满盼望的呼召。",
+      "briefing_intro_en": "Welcome to Hosea chapter twelve. Here, God confronts Ephraim for chasing empty wind and relying on dishonest wealth and foreign alliances. Yet He also reaches back to Jacob's story to show what true faith looks like. Listen closely for the turning point in verse six.",
+      "briefing_takeaway_zh": "外在的富足和精明算计，终究不能代替与神的关系。这一章提醒我们放下追风的焦虑，归向上帝，持守仁爱与公义，常常等候祂。",
+      "briefing_takeaway_en": "Wealth and clever deals can never replace a right relationship with God. This chapter invites us to stop chasing empty wind, return to Him, and walk steadily in love, justice, and patient trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "耶和华与犹大争辩",
+          "modern_phrase": "耶和华指控犹大",
+          "bsb_phrase": "The LORD has a charge to bring against Judah.",
+          "original_term": "רִיב (riv) — legal dispute or formal indictment",
+          "explanation_zh": "1919年和合本译作“争辩”，在现代汉语里容易被理解为一般性的口角或辩论。现代译本和BSB将这个希伯来文法庭用语精准译为“指控”，更能凸显耶和华如同公义法官般提出正式诉讼的严肃意味。",
+          "explanation_en": "In modern Chinese, the 1919 CUV wording suggests an ordinary argument or debate. Both the modern Chinese rendering and BSB capture the Hebrew courtroom sense of a formal legal indictment brought by God."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "再住帐棚，如在大会的日子一样",
+          "modern_phrase": "再次住在帐篷里，就像从前守节期时一样",
+          "bsb_phrase": "again make you dwell in tents, as in the days of the appointed feast",
+          "original_term": "מוֹעֵד (mo‘ed) — appointed time or sacred festival",
+          "explanation_zh": "和合本的“大会的日子”在今天听起来像普通的集会，容易模糊经文背景。现代译本译为“守节期时”，与BSB的指定节期呼应，让读者清楚明白这里指向以色列人住在帐棚里的宗教节期。",
+          "explanation_en": "The older CUV phrase literally sounds like 'the day of a great assembly,' which can sound vague to contemporary readers. Both the modern Chinese and BSB clearly convey the Hebrew sense of a sacred, appointed festival when Israel lived in tents."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "背离救主的最终审判",
+      "title_en": "Judgment for Forgetting Their Only Savior",
+      "summary_zh": "以色列（以法莲）曾地位崇高，却沉溺于巴力和牛犊偶像崇拜，如同晨雾和轻烟般转瞬即逝。耶和华提醒百姓，唯有他曾带领他们出埃及并在旷野照顾他们，但他们饱足后心高气傲、忘记了神，如今王权与首领也无力拯救。因此，神宣告严厉的审判将如猛兽、东风与刀剑临到，撒玛利亚必担当背叛之罪。",
+      "summary_en": "Once exalted in Israel, Ephraim turned to Baal and silver calf idols, leaving the nation as fleeting as morning mist and smoke. The LORD reminds them that he alone brought them out of Egypt and cared for them in the wilderness, yet once satisfied they grew proud and forgot him, placing false trust in kings who cannot save. Because Ephraim's sin is stored up and Samaria has rebelled, fierce judgment is coming like wild beasts, a scorching east wind, and the sword.",
+      "context_zh": "本章位于何西阿书临近尾声处，继续宣告耶和华对北国以色列（常称为以法莲或撒玛利亚）的最后审判。全章主要由耶和华亲自发声，回顾以色列从出埃及到饱足背叛的历史，并宣告即将临到的灭亡。",
+      "context_en": "Near the close of the book of Hosea, this chapter continues the LORD's final pronouncements against the northern kingdom of Israel, often called Ephraim or Samaria. Speaking directly to his people, the LORD recalls their history from Egypt through their prideful rebellion and announces their impending downfall.",
+      "key_verse_ref": "4-6",
+      "key_verse_note_zh": "耶和华在审判之中重新声明他唯一的救主身份：他曾在埃及与旷野照顾以色列，而以色列的问题正是得着饱足后心高气傲、忘记了赐福之源。",
+      "key_verse_note_en": "In the middle of a fierce judgment oracle, the LORD reaffirms that he alone is Israel's God and Savior. The heart of their tragedy is not ignorance, but pride after receiving his provision—forgetting the very One who cared for them in the wilderness.",
+      "briefing_intro_zh": "你好，欢迎来到何西阿书第十三章。这一章既沉重又深情。以色列曾经地位显赫，却在饱足之后骄傲地忘记了神。聆听时，请留意神如何既像愤怒的猛兽宣告审判，又一再呼唤他们想起那位唯一救主。",
+      "briefing_intro_en": "Welcome to Hosea chapter thirteen. This is a sobering yet deeply personal passage. Once powerful, Israel grew proud in its prosperity and forgot God. As you listen, notice how the LORD announces fierce judgment while reminding his people that he alone is their Savior.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以安静自问：在日子安稳、衣食饱足的时候，我的心是更加感恩，还是不知不觉骄傲地忘记了那位始终照顾我的主？",
+      "briefing_takeaway_en": "As you finish this chapter, take a quiet moment to ask yourself: when life feels comfortable and full, does your heart grow more grateful, or do you quietly drift from the God who sustained you?",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "到了产期不当迟延",
+          "modern_phrase": "分娩之时却不离开母腹",
+          "bsb_phrase": "he fails to present himself at the opening of the womb",
+          "original_term": "לֹא־יַעֲמֹד בְּמִשְׁבַּר (lo-ya'amod bemishbar) — failing to take position at the birth opening",
+          "explanation_zh": "和合本译作“不当迟延”，在现代汉语里容易被读成一句道德劝勉；实际上，希伯来原文是在陈述一个令人痛心的比喻。现代译本与BSB更清晰地传达出以色列的愚昧：危机如同临产阵痛已经到来，他却拒不顺势走出母腹、回转求生。",
+          "explanation_en": "The 1919 CUV wording sounds like an instruction not to delay, whereas the Hebrew describes a tragic failure rather than a command. Both cmncbs and BSB clarify the vivid childbirth metaphor: when the crisis arrives, Ephraim foolishly refuses to emerge into new life."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "在我眼前绝无后悔之事",
+          "modern_phrase": "我必不施怜悯",
+          "bsb_phrase": "Compassion is hidden from My eyes",
+          "original_term": "נֹחַם (noham) — compassion, pity, or relenting",
+          "explanation_zh": "希伯来词 noham 既可指“后悔、回心转意”，也可指“怜悯、同情”。和合本保留了偏向“后悔”的直译，放在整节上下文里较难把握其准确所指；现代译本和BSB则清楚点明，在以色列执意背叛之际，神宣告此时要收回怜悯、施行审判。",
+          "explanation_en": "The Hebrew noun noham carries overlapping senses of relenting and compassion. While the 1919 CUV renders it literally toward having no regret—which can obscure what God means in context—cmncbs and BSB help readers see clearly that, amid persistent rebellion, compassion is now withheld in judgment."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "归回与医治的应许",
+      "title_en": "Return and Promise of Healing",
+      "summary_zh": "何西阿书最后一章向以色列发出归回的呼召，并为百姓预备了真诚忏悔的祷词：承认自己的罪，不再依靠亚述、战马或亲手所造的偶像，单单投靠怜悯孤儿的上帝。上帝应许医治他们的叛道，心甘情愿地爱他们，像甘露般滋润以色列，使他们如百合花绽放、如黎巴嫩香柏树般扎根，在祂的荫下茂盛结果。全章最后以智慧的劝勉收尾：耶和华的道是正道，义人必在其上行走，悖逆的罪人却会在其中跌倒。",
+      "summary_en": "In the closing chapter of Hosea, Israel is urged to return to the LORD with a prayer of sincere confession—seeking forgiveness and renouncing trust in Assyria, horses, and handmade idols in favor of the God who shows compassion to the fatherless. The LORD responds by promising to heal their apostasy, love them freely, and refresh them like dew so they blossom like lilies, take deep root like Lebanon's cedars, and flourish under His care. The book ends with a wisdom appeal: the ways of the LORD are right, and while the righteous walk in them, the rebellious stumble.",
+      "context_zh": "本章是何西阿书的结语，在先知宣告审判之后，毁灭并不是上帝最后的话语。先知先劝勉以色列归回并献上认罪的祷词，随后由上帝亲自发出医治与复兴的应许，最后以智慧训言作结。",
+      "context_en": "This final chapter closes the book of Hosea, showing that judgment is not God's last word to His covenant people. The prophet calls Israel to return with a model prayer of confession, the LORD responds with promises of healing and restoration, and a closing wisdom exhortation seals the book.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这是整章乃至全书的转折核心：面对人无法自救的叛道，上帝宣告祂要亲自医治，并心甘情愿地去爱他们，因为祂的怒气已经转离。",
+      "key_verse_note_en": "This verse captures the turning point of the entire book: God Himself heals His people's apostasy and chooses to love them freely as His anger turns away.",
+      "briefing_intro_zh": "欢迎来到何西阿书最后一章。经过一路的责备与管教，你会发现毁灭并不是上帝最后的结局。这一章从一句温柔的呼召开始，先知教导百姓如何真诚认罪归回，上帝随后以医治和爱来回应。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to the final chapter of Hosea. After chapters of warning and sorrow, we discover that destruction is never God's last word. Here the prophet gives Israel words for a sincere return, and the LORD answers with healing, renewal like dew, and freely given love. Let's listen together.",
+      "briefing_takeaway_zh": "读完这一章，请记住：真正的归回是放下虚假的依靠，投向上帝的怜悯。祂心甘情愿地爱我们，像甘露般滋润生命，使我们重新结果。",
+      "briefing_takeaway_en": "As you reflect on Hosea's closing words, remember that true repentance means letting go of false security and resting in God's mercy. He loves us freely, refreshes us like dew, and makes our lives fruitful.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "悦纳善行",
+          "modern_phrase": "施恩悦纳我们",
+          "bsb_phrase": "receive us graciously",
+          "original_term": "וְקַח־טוֹב (weqach tov) — receive what is good / show grace",
+          "explanation_zh": "1919年和合本按字面译作“悦纳善行”，容易让现代读者误以为以色列要靠好行为换取赦免。现代中文译本译为“施恩悦纳我们”，BSB译作“receive us graciously”，更贴切地传达了这里恳求上帝白白施恩接纳的祷告心意。",
+          "explanation_en": "The 1919 CUV renders this Hebrew idiom literally as 'accept good deeds,' which can sound as though Israel is offering righteous works to earn forgiveness. Both cmncbs ('receive us with grace') and BSB ('receive us graciously') more clearly capture the prayer's plea for God's unmerited favor."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "甘心爱他们",
+          "modern_phrase": "心甘情愿地爱他们",
+          "bsb_phrase": "I will freely love them",
+          "original_term": "נְדָבָה (nedavah) — freely, like a freewill offering",
+          "explanation_zh": "希伯来文此处用的词原指“甘心祭”，形容毫无强迫、完全出于慷慨的爱。1919年和合本译作“甘心爱他们”虽属准确，但现代中文译本的“心甘情愿地爱他们”与BSB的“I will freely love them”更鲜明地呈现出上帝主动、白白施爱的丰盛心意。",
+          "explanation_en": "The Hebrew term is used elsewhere for a freewill offering, describing love given spontaneously and without compulsion. While the 1919 CUV is faithful with 'willingly love them,' cmncbs and BSB ('I will freely love them') bring out the unforced generosity of God's restoring love much more vividly for modern readers."
+        }
+      ]
+    }
+  }
+}

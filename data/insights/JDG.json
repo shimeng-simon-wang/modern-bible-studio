@@ -1,0 +1,841 @@
+{
+  "version": 2,
+  "book_id": "JDG",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "当以色列人屡次背离神的圣约、各人任意而行时，信实的神仍不断兴起软弱却被圣灵充满的士师施行拯救，既显明祂不离不弃的怜悯，也凸显出人心败坏、迫切需要一位公义的君王。",
+    "big_idea_en": "Even as Israel repeatedly abandons God's covenant and does what seems right in its own eyes, a faithful God keeps raising up flawed, Spirit-empowered deliverers—revealing both His relentless mercy and humanity's desperate need for a righteous King.",
+    "author_date_zh": "作者不详；犹太传统认为由先知撒母耳所写。全书显然取材于更早的口传历史与古老诗歌（如第5章《底波拉之歌》），并在以色列君主制确立初期编纂成书——文中反复感叹“那时以色列中没有王”（17:6；18:1；19:1；21:25），且记载耶布斯人仍住在耶路撒冷（1:21），可见成书背景可能接近扫罗或大卫王初期。",
+    "author_date_en": "Anonymous; Jewish tradition attributes the book to the prophet Samuel. Drawing on earlier oral traditions and ancient poetry such as the Song of Deborah (ch. 5), Judges was compiled early in Israel's monarchy—likely during the reign of Saul or David, given its repeated refrain 'In those days Israel had no king' (17:6; 18:1; 19:1; 21:25) and its note that Jebusites still lived in Jerusalem (1:21).",
+    "setting_zh": "本书记录约书亚去世后至君主制兴起前那段动荡的“英雄时代”，历时数百年。以色列人虽已在迦南地按支派分得产业，并拥有示罗、吉甲等敬拜中心以及长老和祭司制度，却缺乏统一的政治凝聚力。在周遭迦南列邦的压迫与偶像文化的吸引下，这些分散的支派既面对外部威胁，更在信仰与伦理上面临严峻考验。",
+    "setting_en": "Judges spans the turbulent centuries between the death of Joshua and the rise of Israel's monarchy, often compared to a civilization's 'heroic age.' Although Israel possessed allotted tribal lands, elders, priests, and shrines such as Gilgal and Shiloh, it lacked unified governance. Pressured by local powers and drawn toward Canaanite religious norms, these loosely aligned tribes struggled to live faithfully under God's covenant.",
+    "literary_guide_zh": "《士师记》是一部叙事张力极强的历史书，巧妙融合了讽刺手法、寓言与古老希伯来诗歌（如第5章的凯歌与第9章约坦的寓言）。全书呈现清晰的“序言—核心—尾声”（A-B-A）结构：开篇以双重序言（1:1–3:6）交代以色列未竟全功、向迦南妥协；中间（3:7–16:31）按“背约—受压—呼求—拯救—再背约”的循环讲述各位士师，但整体却呈螺旋式下滑，从俄陀聂的稳重一步步走到参孙的失控；结尾的双重尾声（17:1–21:25）则揭露信仰混杂与社会失序。阅读时请留意：经文如实记载这些粗粝甚至骇人的事件，并不等于认同他们的行为；作者意在引导读者看见，真正的症结并非神所兴起的拯救者不够强大，而是以色列人内心的败坏。",
+    "literary_guide_en": "Judges is a gripping work of theological history that weaves vivid storytelling and sharp irony together with ancient poetry, including the Song of Deborah (ch. 5) and Jotham's fable (ch. 9). It follows a crisp A–B–A design: a double prologue (1:1–3:6) tracing covenant compromise; a central collection of deliverer stories (3:7–16:31) turning in a repeating cycle—rebellion, oppression, crying out, deliverance, and relapse—that steadily spirals downward from noble Othniel to self-willed Samson; and a sobering double epilogue (17:1–21:25) exposing religious and moral collapse. As you read, remember that biblical narrative often describes actions without endorsing them; the point is not that God's judges were insufficient, but that Israel's own heart desperately needed renewal and godly leadership.",
+    "why_modern_helps_zh": "1919年《和合本》文字典雅庄重，陪伴了几代华人信徒读经，是值得珍视的属灵遗产。同时，将《当代译本》（cmncbs）与《庇哩亚标准译本》（BSB）对照阅读，能为《士师记》带来格外鲜明的清晰度：本书充满紧张的暗杀、辛辣的讽刺和草根式的幽默（如以笏、雅亿与参孙的故事），现代汉语与流畅英文能立刻还原其中的戏剧张力与人物性格；对于《底波拉之歌》（第5章）和约坦的寓言（第9章），清晰的诗歌排版和生动用词也让意象更加跃然纸上；此外，“又行耶和华眼中看为恶的事”和“各人任意而行”等关键主题句在双语对照中格外醒目，帮助读者牢牢把握全书螺旋式下滑的叙事脉络。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds a deeply respected place in Chinese Christian heritage, offering enduring dignity and familiar cadence. Reading cmncbs alongside the Berean Standard Bible (BSB) adds welcome clarity to Judges without replacing that legacy: modern phrasing immediately brings out the book's raw drama, dry irony, and sharp character contrasts in stories like Ehud, Jael, and Samson; clean poetic formatting lets the imagery of Deborah's victory song (ch. 5) and Jotham's fable (ch. 9) shine; and key structural refrains—such as Israel doing evil in the LORD's sight and everyone doing what was right in their own eyes—stand out unmistakably across both languages, illuminating the book's downward spiral.",
+    "outline": [
+      {
+        "range": "1:1–3:6",
+        "title_zh": "双重序言：未竟的产业与背约之始",
+        "title_en": "Double Prologue: Unfinished Conquest and Covenant Failure"
+      },
+      {
+        "range": "3:7–5:31",
+        "title_zh": "早期士师：俄陀聂、以笏、珊迦与底波拉",
+        "title_en": "Early Judges: Othniel, Ehud, Shamgar, and Deborah"
+      },
+      {
+        "range": "6:1–10:5",
+        "title_zh": "危机加深：基甸、亚比米勒与次要士师",
+        "title_en": "Deepening Crisis: Gideon, Abimelech, and Minor Judges"
+      },
+      {
+        "range": "10:6–16:31",
+        "title_zh": "败落加速：耶弗他与参孙",
+        "title_en": "Accelerating Decline: Jephthah and Samson"
+      },
+      {
+        "range": "17:1–21:25",
+        "title_zh": "双重尾声：信仰混杂与社会失序",
+        "title_en": "Double Epilogue: Worship and Society Unraveled"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "背叛与恩典的循环：人的反复失败，更衬托出神不离不弃的怜悯。",
+        "en": "The Cycle of Rebellion and Grace: Human unfaithfulness repeatedly highlights God's persistent mercy."
+      },
+      {
+        "zh": "藉着软弱器皿施拯救：神主动兴起并不完美的士师，显明救恩始终出于祂自己。",
+        "en": "Mercy Through Flawed Deliverers: God initiates rescue through deeply imperfect leaders, proving salvation belongs to Him alone."
+      },
+      {
+        "zh": "向文化妥协的代价：忽略圣约并效法周遭偶像风俗，最终导致信仰混杂与自我迷失。",
+        "en": "The Danger of Cultural Compromise: Adopting Canaanite norms erodes covenant loyalty and hollows out the community from within."
+      },
+      {
+        "zh": "对公义君王的深切渴盼：“各人任意而行”的混乱，将读者引向一位真正能凝聚并更新神子民的王。",
+        "en": "The Longing for a Righteous King: The chaos of everyone doing what seems right in their own eyes points forward to a faithful King who rules rightly."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "胜利开端与未竟之业",
+      "title_en": "Promising Victories and Incomplete Conquest",
+      "summary_zh": "约书亚去世后，以色列人求问耶和华，由犹大支派打头阵并与西缅支派联合攻打迦南人，接连拿下比色、耶路撒冷、希伯仑与底璧等地；经文也记载迦勒将女儿押撒嫁给俄陀聂并赐下上下水泉，以及约瑟家族在耶和华同在下攻取伯特利。然而从第19节起基调急转直下，犹大未能赶走拥有铁战车的平原居民，便雅悯、玛拿西、以法莲、西布伦、亚设和拿弗他利等支派也纷纷留下迦南人共居或服劳役。最后亚摩利人更强迫但人退居山区，全章以未竟的征服收尾，为后续历史埋下伏笔。",
+      "summary_en": "After Joshua’s death, Israel seeks the LORD’s guidance and sends Judah first into battle alongside Simeon, capturing Bezek, Jerusalem, Hebron, and Debir; the narrative also highlights Caleb giving his daughter Acsah to Othniel with springs of water, and the house of Joseph taking Bethel with the LORD’s help. Yet the chapter’s tone shifts sharply as Judah fails to drive out the chariot-equipped plains dwellers, and Benjamin, Manasseh, Ephraim, Zebulun, Asher, and Naphtali leave Canaanites living among them or pressed into forced labor. Finally, the Amorites force Dan back into the hill country, closing the chapter with an unfinished conquest that foreshadows later troubles.",
+      "context_zh": "本章是《士师记》的开篇序言，紧接约书亚去世之后。叙述者回顾以色列各支派在没有单一领袖带领下如何继续夺取应许之地，以及初期的顺服如何逐渐滑向妥协。",
+      "context_en": "This chapter opens Judges immediately after the death of Joshua, forming the start of the book’s prologue. An anonymous narrator surveys how the tribes pressed on with taking the promised land—and where their early faithfulness began to falter.",
+      "key_verse_ref": "28",
+      "key_verse_note_zh": "这一节道出了各支派失败的核心：问题不只是力量不足，更是得势后的妥协。以色列人强盛以后，宁可让迦南人服劳役，也没有把他们全部赶走，为全书后续的困境埋下伏笔。",
+      "key_verse_note_en": "This verse captures the central failure of the chapter: the issue was not merely weakness, but compromise. Even when Israel grew strong enough to act, they settled for forced labor instead of driving the Canaanites out completely, setting up the troubles to come.",
+      "briefing_intro_zh": "欢迎来到士师记第一章。约书亚去世后，以色列人迎来了没有统一领袖的新阶段。这一章前半段充满得胜与信心，后半段却渐渐出现妥协与退让。听的时候，可以留意那个反复出现的短语：“没有赶走”。",
+      "briefing_intro_en": "Welcome to Judges chapter one. With Joshua gone, Israel faces a new season without a single central leader. The chapter opens with courage and victory, yet its mood gradually shifts toward compromise. As you listen, notice the quiet phrase that keeps echoing: they failed to drive them out.",
+      "briefing_takeaway_zh": "士师记第一章提醒我们，半途而废的顺服往往会变成日后的软肋。上帝早已应许把土地交在他们手中，但真正的平安，需要持续到底的信心与依靠。",
+      "briefing_takeaway_en": "Judges chapter one gently reminds us how partial obedience can quietly turn into lasting vulnerability. God faithfully opened the way forward, yet lasting peace calls for staying faithful all the way through.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "山地、南地，和高原",
+          "modern_phrase": "山区、南地和丘陵",
+          "bsb_phrase": "the hill country, in the Negev, and in the foothills",
+          "original_term": "שְׁפֵלָה (shephelah) — lowlands or foothills",
+          "explanation_zh": "1919年和合本将希伯来文 shephelah 译为“高原”，容易让现代读者误以为是地势高耸的台地。现代译本改译为“丘陵”，对应英文的“foothills”，更准确地呈现出中央山地与沿海平原之间起伏的低丘地带。",
+          "explanation_en": "The 1919 CUV rendered Hebrew shephelah as “高原” (high plateau), which can give modern readers the opposite mental picture of the terrain. Modern translations like cmncbs (“丘陵”) and BSB (“foothills”) accurately reflect the rolling lowlands between the central hills and the coastal plain."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "摩西的内兄是基尼人，他的子孙",
+          "modern_phrase": "摩西岳父的后代基尼人",
+          "bsb_phrase": "the descendants of Moses’ father-in-law, the Kenite",
+          "original_term": "חֹתֵן (choten) — father-in-law (relative by marriage)",
+          "explanation_zh": "希伯来文 choten 最常见的意思是“岳父”，也可泛指姻亲；1919年和合本出于与其他经文协调的考量译为“内兄”。当代译本按字面直接译为“岳父”，与英文 BSB 的“father-in-law”一致，让读者更清楚人物的亲属关系。",
+          "explanation_en": "Hebrew choten normally means “father-in-law” (or broadly a relative by marriage), though the 1919 CUV used “内兄” (brother-in-law) as an interpretive harmonization with other passages. Modern translations like cmncbs (“岳父”) and BSB (“father-in-law”) translate the term directly, keeping the kinship clear for readers."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "波金哭泣与士师循环",
+      "title_en": "Tears at Bochim and the Judges Cycle",
+      "summary_zh": "耶和华的天使在波金责备以色列人违背盟约、没有拆毁迦南祭坛，百姓因此放声大哭并献祭。接着经文回顾约书亚去世后，新一代不认识耶和华，转去祭拜巴力和亚斯她录，陷入“离弃神、遭压迫、呼求怜悯、蒙拯救、再堕落”的恶性循环。为此，耶和华留下未赶走的外族人，借以试验以色列人是否谨遵祂的道。",
+      "summary_en": "The angel of the LORD rebukes Israel at Bochim for failing to tear down Canaanite altars, causing the people to weep and offer sacrifices. Looking back to Joshua’s death, the chapter describes a new generation that does not know the LORD and falls into a repeating cycle of idolatry, oppression, groaning, deliverance through judges, and renewed rebellion. Consequently, God leaves the remaining nations in the land to test whether Israel will keep His way.",
+      "context_zh": "本章是《士师记》的第二段引言，承接第1章以色列人未能彻底赶出迦南居民的局面，由耶和华的天使和叙述者共同交代全书的历史神学框架。",
+      "context_en": "This chapter forms the second prologue to Judges, building on the incomplete conquests of chapter 1 as the angel of the LORD and the narrator lay out the cycle that shapes the rest of the book.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "这一节揭示了士师时期循环背后的核心张力：尽管以色列人屡次背弃盟约，耶和华听见他们在压迫下的哀号，依然出于怜悯兴起士师拯救他们。",
+      "key_verse_note_en": "This verse reveals the compassionate heart beneath the Judges cycle: despite Israel's repeated unfaithfulness, the LORD is moved to pity by their groaning and raises up judges to rescue them.",
+      "briefing_intro_zh": "欢迎收听士师记第二章。这一章带我们来到波金，听见天使的责备与众人的哭声，也看到约书亚去世后的时代转折。请留意以色列人如何陷入反复背离的循环，而上帝又怎样在管教中回应他们的哀号。",
+      "briefing_intro_en": "Welcome to Judges chapter 2. We begin at Bochim with a sobering rebuke from the angel of the LORD, then look back to the turning point after Joshua’s death. As you listen, notice both how quickly Israel forgets God’s works and how deeply God still responds to their groaning.",
+      "briefing_takeaway_zh": "听完这一章，最让人触动的是：人的记忆如此短暂，软弱如此反复，但上帝始终没有废弃祂的约，仍以怜悯倾听在苦难中呼求的人。",
+      "briefing_takeaway_en": "As we finish this chapter, remember how easily one generation can forget God’s faithfulness. Yet even in discipline, the LORD never forgets His covenant, and His pity still meets those who cry out.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "他们无论往何处去",
+          "modern_phrase": "他们每次出战",
+          "bsb_phrase": "Wherever Israel marched out",
+          "original_term": "יָצָא (yatsa) — to go out, march out to battle",
+          "explanation_zh": "和合本按字面译作「他们无论往何处去」，在现代汉语中容易被理解成日常出行。新译文与 BSB 分别译作「他们每次出战」和「marched out」，点明了原词在军事语境下指以色列人出兵打仗。",
+          "explanation_en": "The 1919 CUV translates literally as 'wherever they went,' which can sound like everyday travel. Both cmncbs ('each time they went out to battle') and BSB ('marched out') capture the military nuance of the Hebrew verb in this context."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "所以耶和华后悔了",
+          "modern_phrase": "就怜悯他们",
+          "bsb_phrase": "the LORD was moved to pity",
+          "original_term": "נָחַם (nacham) — to be moved to pity, have compassion, relent",
+          "explanation_zh": "和合本忠实于早期用词译作「所以耶和华后悔了」，但现代读者常把「后悔」误解为承认做错了事。现代译本与 BSB 分别译为「就怜悯他们」和「was moved to pity」，更准确地传达了神因百姓受苦而动了恻隐之心、施以拯救的原意。",
+          "explanation_en": "The 1919 CUV renders the verb as 'regretted,' which in modern Chinese can wrongly imply God admitted a mistake. Both cmncbs ('had compassion on them') and BSB ('was moved to pity') faithfully convey the Hebrew verb's sense of deep pity and relenting in response to Israel's suffering."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "俄陀聂、以笏与珊迦",
+      "title_en": "Othniel, Ehud, and Shamgar Deliver Israel",
+      "summary_zh": "耶和华留下迦南等外族来考验以色列人是否愿意遵从祂借摩西颁布的诫命，并让他们学习作战，但以色列人却与外族通婚、转拜巴力和亚舍拉。此后，叛逆、压迫、呼求与拯救的循环正式展开：上帝先后兴起俄陀聂和善用左手的以笏击败外敌，为国家带来长久的太平。章末也简短记载了珊迦用赶牛棍击杀六百名非利士人、拯救以色列人的事迹。",
+      "summary_en": "The LORD leaves several foreign nations in the land to test whether Israel will keep the commandments given through Moses and to teach new generations warfare, yet the Israelites intermarry and serve the Baals and Asherahs. This sets the repeating cycle of sin, oppression, crying out, and deliverance in motion as God raises up Othniel and the left-handed Ehud to defeat foreign rulers and restore long periods of rest. The chapter closes with a brief note on Shamgar, who saves Israel by striking down six hundred Philistines with an oxgoad.",
+      "context_zh": "紧接着士师记前两章对约书亚死后属灵困境的总述，第三章由叙述者展开具体历史，正式记载以色列最早的三位拯救者。",
+      "context_en": "Following the book's opening overview of Israel's decline after Joshua's death, the narrator shifts in chapter 3 to the first concrete accounts of Israel's deliverers.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这节经文浓缩了士师记的核心模式：以色列人即使因忘记上帝而陷入压迫，只要向耶和华呼求，上帝就兴起拯救者带领他们脱离困境。",
+      "key_verse_note_en": "This verse captures the heart of Judges' cycle: even when Israel suffers oppression after forgetting God, their cry to the LORD moves Him to raise up a deliverer to save them.",
+      "briefing_intro_zh": "欢迎来到士师记第三章。从这里开始，故事正式进入以色列最早几位士师的年代。你会看见百姓偏离上帝、陷入压迫，又在呼求中迎来拯救。请留意上帝如何兴起意想不到的人，带领他们重获太平。",
+      "briefing_intro_en": "Welcome to Judges chapter three. Here, the story moves from overview into the first accounts of Israel's deliverers. You will hear a familiar pattern take shape: disobedience leads to oppression, a cry for help meets God's mercy, and unexpected leaders step forward. Listen closely as the land finds peace again.",
+      "briefing_takeaway_zh": "无论俄陀聂、善用左手的以笏，还是手握赶牛棍的珊迦，真正翻转战局的始终是耶和华。即使在软弱与失败中，向祂呼求依然有出路。",
+      "briefing_takeaway_en": "Whether through Othniel, left-handed Ehud, or Shamgar with an oxgoad, it is always the LORD who turns the tide. Even after failure and hard years, crying out to God still opens the way to rescue.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "送礼物",
+          "modern_phrase": "进贡",
+          "bsb_phrase": "with tribute",
+          "original_term": "מִנְחָה (minchah) — offering or vassal tribute",
+          "explanation_zh": "1919年和合本按字面直译为“送礼物”，容易让人误以为是自愿的友好馈赠。现代译本与BSB明确译作“进贡”和“with tribute”，更能准确传达以色列在受摩押统治十八年期间被迫缴纳贡赋的屈辱处境。",
+          "explanation_en": "The 1919 CUV renders this term literally as \"sending a gift,\" which can sound voluntary or friendly. Modern Chinese \"paying tribute\" and the BSB's \"with tribute\" clarify that Israel was forced into humiliating vassal payments during eighteen years of Moabite rule."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "凿石之地",
+          "modern_phrase": "石雕神像处",
+          "bsb_phrase": "the idols near Gilgal",
+          "original_term": "פְּסִילִים (pesilim) — carved images or stone idols",
+          "explanation_zh": "和合本的“凿石之地”听起来像普通的采石场或岩石地带，遮蔽了原文的宗教含义。现代译本与BSB将其显明为“石雕神像处”，直接呼应了本章所揭露的偶像崇拜背景。",
+          "explanation_en": "The 1919 CUV phrase literally sounds like a place of quarried stones, obscuring the religious meaning of the Hebrew. Modern Chinese and the BSB make clear that it refers to carved stone idols, highlighting the idolatry woven into the chapter's backdrop."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "底波拉、巴拉与雅亿破敌",
+      "title_en": "Deborah, Barak, and Jael Defeat Sisera",
+      "summary_zh": "以笏死后，以色列人再度行恶，受迦南王耶宾和拥有九百辆铁战车的将军西西拉残暴压迫二十年。女先知兼士师底波拉奉耶和华之命召来巴拉出兵他泊山，并预言得胜西西拉的荣耀将归于一名妇人。耶和华在基顺河使西西拉全军溃乱，逃跑的西西拉最终死在基尼人希百的妻子雅亿帐篷中，以色列人从此战胜并消灭了耶宾。",
+      "summary_en": "After Ehud dies, Israel again does evil and endures twenty years of harsh oppression under Jabin king of Canaan and his commander Sisera, who commands nine hundred iron chariots. Deborah, a prophetess and judge, summons Barak with the LORD's command to march to Mount Tabor, foretelling that the honor of capturing Sisera will go to a woman. The LORD routs Sisera's army at the River Kishon, and when Sisera flees to the tent of Jael, the wife of Heber the Kenite, she kills him with a tent peg as God subdues Jabin before Israel.",
+      "context_zh": "本章紧接以笏去世后的时期，开启了士师记中又一轮“行恶、受压、呼求、蒙拯救”的循环，并以散文记录这场与迦南大军的大型战役（第5章为对应的凯歌）。全文由叙述者主导，重点呈现女先知兼士师底波拉对巴拉的呼召与指挥。",
+      "context_en": "Coming chronologically after Ehud's death, this chapter continues the recurring cycle of Judges and gives the prose account of the only large-scale battle against a major Canaanite foe after the initial conquest (paired with poetry in chapter 5). A narrator frames the story, highlighting the prophetess and judge Deborah speaking to and directing Barak.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "面对九百辆铁战车的强敌，底波拉以坚定的信心宣告“耶和华已经率先出战了”。这一节揭示了本章胜利的真正源头——不是兵力或武器，而是上帝亲自走在祂子民前头。",
+      "key_verse_note_en": "Facing nine hundred iron chariots, Deborah declares that the LORD has already gone before Barak into battle. This verse reveals the true source of the victory: not military might, but God Himself leading His people.",
+      "briefing_intro_zh": "欢迎收听士师记第四章。以笏去世后，以色列人再次陷入压迫，面对九百辆铁战车整整二十年。这一章里，女先知底波拉呼召巴拉出战，但上帝却借着两位女性成就了意想不到的胜利。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Judges chapter four. After Ehud died, Israel fell back into evil and faced twenty harsh years under nine hundred iron chariots. Yet in this chapter, the prophetess Deborah calls Barak to battle, and God brings an unexpected victory through two courageous women. Let's listen together.",
+      "briefing_takeaway_zh": "铁战车虽可怕，但得胜在于上帝率先出战。今天无论面对怎样的困境，愿你记得，真正的力量不在外表，而在信靠那位走在你前头的主。",
+      "briefing_takeaway_en": "Iron chariots may look unbeatable, yet victory belongs to the Lord who goes before his people. Whatever feels overwhelming today, take heart: true strength lies not in appearances, but in trusting God's lead.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "给他奶子喝",
+          "modern_phrase": "给他奶喝",
+          "bsb_phrase": "a container of milk, gave him a drink",
+          "original_term": "חָלָב (chalav) — milk",
+          "explanation_zh": "和合本忠实于1919年的用词习惯，当时的“奶子”就是指奶；但在当代中文里，该词已演变出完全不同的口语含义，容易令现代读者分心。现代译本译为“给他奶喝”，配合BSB的明确表述，既自然又准确地还原了希伯来文原意。",
+          "explanation_en": "While the 1919 CUV faithfully used standard phrasing of its era for milk, the term 奶子 has shifted in contemporary Mandarin into awkward or vulgar slang. The modern Chinese wording 给他奶喝, alongside the BSB's clear phrasing, restores the straightforward meaning of the Hebrew without distraction."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "将橛子从他鬓边钉进去",
+          "modern_phrase": "把橛子钉进他的太阳穴",
+          "bsb_phrase": "She drove the peg through his temple",
+          "original_term": "רַקָּה (raqqah) — temple (side of the head/forehead area near the brow/cheekbone-to-ear region used in Judges 4:21-22 and 5:26).",
+          "explanation_zh": "和合本用“鬓边”表示脸侧接近发际的位置，属于较书面化的传统表达，现代读者未必立刻明白其确切解剖部位。现代译本译作“太阳穴”，与BSB的 temple 相呼应，更清晰地传达了这一决定性动作的准确性与冲击力。",
+          "explanation_en": "The 1919 CUV uses the older literary term 鬓边 (side of the face by the hairline), which can feel slightly vague to modern readers. Rendering it as 太阳穴, matching the BSB's temple, precisely clarifies the anatomical location behind the Hebrew term and preserves the vividness of the scene."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "底波拉与巴拉的凯歌",
+      "title_en": "The Victory Song of Deborah and Barak",
+      "summary_zh": "这首古老的希伯来诗歌以诗意的方式重述了以色列人击败迦南统帅西西拉的战役，赞美耶和华如风雨雷电般降临拯救祂的子民。诗歌既表彰了甘心响应号召的支派和击杀敌将的雅亿，也严厉批评了吕便、基列、但、亚设和米罗斯在危难中犹豫观望。结尾在对比西西拉母亲徒劳盼望的同时，发出愿爱主之人如日头闪耀的祷告，全地随之安享太平四十年。",
+      "summary_en": "This ancient Hebrew poem retells Israel’s victory over the Canaanite commander Sisera, praising the Lord who marched forth in storm and earthquake to rescue His people. It honors the tribes that volunteered bravely alongside Jael, who struck down Sisera, while rebuking Reuben, Gilead, Dan, Asher, and Meroz for lingering and refusing to help. Contrasting the hollow hopes of Sisera’s mother with God’s justice, the song closes with a prayer that those who love the Lord would shine like the rising sun, followed by forty years of rest.",
+      "context_zh": "本章紧接第四章的散文战记，在巴拉与雅亿击败西西拉军队之后，由先知底波拉与亚比挪庵的儿子巴拉共同高唱凯歌。整首歌既是献给以色列上帝耶和华的赞美诗，也带有警戒与训诲君王和首领的智慧诗歌色彩。",
+      "context_en": "Coming immediately after the prose account of the battle in chapter 4, this victory hymn is sung by the prophetess Deborah and Barak son of Abinoam. It functions both as a hymn of praise to the Lord, the God of Israel, and as a wisdom song instructing kings and leaders.",
+      "key_verse_ref": "31",
+      "key_verse_note_zh": "全诗以鲜明对比收尾：抵挡上帝的仇敌终将如西西拉般败亡，而爱上帝的人则如初升的太阳光辉耀眼，为“太平四十年”定下盼望的基调。",
+      "key_verse_note_en": "The song climaxes in a sharp contrast: God’s enemies will perish like Sisera, whereas those who love Him shine like the rising sun, framing the forty years of peace that follow.",
+      "briefing_intro_zh": "刚打完一场惊心动魄的仗，现在我们来到士师记第五章。底波拉和巴拉唱起一首古老的凯歌，回顾上帝如何拯救以色列。一起来听听，哪些支派勇敢迎战，哪些人选择观望，以及这场胜利带来了什么。",
+      "briefing_intro_en": "After the dramatic battle in chapter four, Judges chapter five pauses to sing. Deborah and Barak lift up one of the oldest victory songs in the Bible, celebrating how God rescued Israel. Listen for who stepped forward courageously, who held back, and how the Lord turned the tide.",
+      "briefing_takeaway_zh": "真正的胜利从来不是靠战车或武器，而是出于上帝的同在。愿我们也像那些挺身而出的百姓一样，在关键时刻选择信靠与回应。",
+      "briefing_takeaway_en": "Lasting victory never rests on chariots or weapons, but on the presence of the Lord. Like the volunteers who stepped forward, may we choose courage and faithful love that shines like the rising sun.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "以色列中的官长停职",
+          "modern_phrase": "以色列的乡村杳无人烟",
+          "bsb_phrase": "Life in the villages ceased",
+          "original_term": "פְּרָזוֹן (perazon) — villagers / rural life",
+          "explanation_zh": "1919年和合本按早期古译理解，将“perazon”译作“官长”。现代译本结合第6节“大路行人绝迹”的语境，将其准确译为乡村与平民生活的停摆，更贴切地描绘了迦南人压迫下乡野荒凉的惨状。",
+          "explanation_en": "The 1919 CUV followed an older lexical view in translating perazon as officials stepping down. Modern translations follow the broader consensus supported by verse 6’s deserted roads, showing that everyday village life had collapsed under oppression."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "心中定大志的",
+          "modern_phrase": "吕便人却犹豫不决",
+          "bsb_phrase": "there was great indecision",
+          "original_term": "חִקְקֵי־לֵב (chiqeqei-lev) — great deliberations or searchings of heart",
+          "explanation_zh": "和合本直译作“心中定大志的”，容易让现代读者误以为吕便人立志坚定、英勇参战。实际上结合下一节“为什么坐在羊圈中”的诘问，这里带有反讽意味，现代译本译作“犹豫不决”，清晰传达了吕便人光顾商议却迟迟不肯出兵的态度。",
+          "explanation_en": "The literal CUV rendering sounds like resolute determination, which can mislead readers into thinking Reuben acted bravely. Reading alongside the taunt in verse 16, modern versions capture the ironic sense of endless deliberation that led to inaction."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "基甸蒙召与羊毛凭据",
+      "title_en": "The Call of Gideon and the Fleece",
+      "summary_zh": "经过四十年的太平后，以色列人再度行恶并遭米甸人及其盟友长达七年的掠夺，只能躲进山洞并向耶和华呼求。耶和华先差遣先知责备他们的背叛，随后亲自通过天使呼召躲在榨酒池里打麦子的基甸去拯救以色列。基甸克服了自我怀疑与惧怕，在夜间拆毁父亲的巴力祭坛和亚舍拉神像，被上帝的灵充满后号召各支派集结，并两次通过羊毛上的露水获得了上帝确凿的印证。",
+      "summary_en": "After forty years of peace, Israel again does evil and suffers seven years of devastating raids from Midian and its allies, forcing them into caves before they cry out to the LORD. God first sends a prophet to rebuke their disobedience, then sends the angel of the LORD to call Gideon while he is secretly threshing wheat in a winepress. Despite his fear and hesitation, Gideon tears down his father’s altar to Baal and the Asherah pole by night, rallies the tribes when the Spirit comes upon him, and receives two reassuring signs with a fleece of wool.",
+      "context_zh": "本章位于《士师记》以色列人循环背道与受欺压的叙事中，发生在四十年的太平之后。叙述者串联起一位无名先知、耶和华的天使（即耶和华自己）、怯懦的基甸以及他父亲约阿施之间的对话。",
+      "context_en": "Set after forty years of peace in the Book of Judges, this chapter opens another cycle of Israel’s apostasy, oppression, and deliverance. The narrative weaves together speeches from an unnamed prophet, the angel of the LORD (speaking as the LORD Himself), reluctant Gideon, and his father Joash.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "面对基甸对自己出身贫弱、微不足道的担忧，耶和华没有夸赞他的能力，而是以“我必与你同在”作为回应，奠定了整章拯救与信心的根基。",
+      "key_verse_note_en": "When Gideon objects that his clan is weakest and he is the youngest, the LORD does not flatter Gideon’s abilities but answers with His presence, establishing the promise that carries the entire chapter.",
+      "briefing_intro_zh": "欢迎来到士师记第六章。以色列人再度陷入困顿，米甸人如蝗虫般掠夺土地。上帝却在此时呼召躲在榨酒池里打麦子的基甸。听这一章时，不妨留意软弱的人如何一步步确认上帝的同在。",
+      "briefing_intro_en": "Welcome to Judges chapter six. Israel is hiding in caves as Midianite raiders devour their harvests. Yet God steps into that despair to call Gideon, a reluctant man threshing wheat in secret. As you listen, notice how patiently God reassures him through every hesitation.",
+      "briefing_takeaway_zh": "基甸感到自己微不足道，甚至一再求证，但上帝没有责备他，反而应许亲自与他同在。真正的勇气并不来自我们有多强大，而在于谁与我们同行。",
+      "briefing_takeaway_en": "Gideon felt too small and asked repeatedly for reassurance, yet God met his fear with patient promises and peace. Courage in this chapter does not begin with Gideon's strength, but with God's presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "我觌面看见耶和华的使者",
+          "modern_phrase": "我面对面见了你的天使",
+          "bsb_phrase": "I have seen the angel of the LORD face to face",
+          "original_term": "פָּנִים אֶל־פָּנִים (panim el-panim) — face to face",
+          "explanation_zh": "1919年和合本使用的“觌面”是较生僻的文言词汇，现代读者往往需要查字典才能理解。现代译本直白地译作“面对面”，与英文“face to face”呼应，准确传达出基甸直接与神圣使者相遇时的敬畏与惊恐。",
+          "explanation_en": "The 1919 CUV uses the archaic literary term “觌面” (dímiàn), which many contemporary Chinese readers rarely encounter. Rendering it directly as “面对面” (“face to face”) faithfully preserves the Hebrew idiom and immediately conveys Gideon’s awe and terror at seeing a divine messenger."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "砍下坛旁的木偶",
+          "modern_phrase": "砍倒坛旁的亚舍拉神像",
+          "bsb_phrase": "cut down the Asherah pole beside it",
+          "original_term": "אֲשֵׁרָה (asherah) — Asherah pole, a Canaanite cult object",
+          "explanation_zh": "1919年和合本将此处译为泛称的“木偶”，容易让现代读者误以为是普通玩偶或一般雕像。现代中文译本与英文BSB明确指出这是“亚舍拉神像”（Asherah pole），清晰揭示了当地人将巴力崇拜与耶和华信仰混杂的历史背景。",
+          "explanation_en": "The 1919 CUV translates this term generically as “木偶” (“wooden figure/puppet”), which can sound vague or misleading to modern readers. Modern Chinese and the BSB specify the “Asherah pole” (亚舍拉神像), clarifying that this was a distinct Canaanite cult symbol standing beside Baal’s altar."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "三百人击溃米甸大军",
+      "title_en": "Victory with Three Hundred Men",
+      "summary_zh": "耶和华将基甸的军队先筛去两万两千名胆怯的人，又在泉水边按喝水方式只留下三百人，使以色列不能自夸胜利出自己力。当夜上帝让基甸潜到敌营旁听见一个大麦饼撞翻帐篷的梦与解释，坚定他的信心。随后三百人分成三队吹角、打破藏有火把的瓦瓶并发出呐喊，上帝使米甸全军自相残杀并四散奔逃，以色列各支派接着追击并生擒杀死了米甸首领俄立和西伊伯。",
+      "summary_en": "To keep Israel from boasting in its own strength, the LORD reduces Gideon's army first by letting twenty-two thousand fearful men go home and then by selecting just three hundred who lap water from their hands. That night God strengthens Gideon's courage when he overhears a Midianite dream of a barley loaf overturning a tent, interpreted as God handing Midian to Gideon. Dividing the three hundred into three companies with horns, jars, and torches, they spark panic at the changing of the guard as the LORD turns the enemy against one another, and Israelite tribes pursue the fleeing army and kill the Midianite princes Oreb and Zeeb.",
+      "context_zh": "士师记第七章属于基甸担任士师的记载，这一时期结束了第一位阶段士师的历史。本段紧接耶和华此前赐予基甸记号之后，记录耶和华直接指挥基甸如何筛选军兵并击败米甸人。",
+      "context_en": "Judges 7 stands within the account of Gideon's judgeship, which closes the first period of the judges. Following earlier reassuring signs from God, the narrative follows the LORD's direct instructions to Gideon as he trims his army and confronts the Midianite encampment.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这一节揭示了全章的核心目的：上帝主动削减兵力并非出于军事策略，而是为了保守以色列人的谦卑，让所有人清楚拯救完全出自耶和华。",
+      "key_verse_note_en": "This verse states the theological heart of the chapter: God reduces the army not as a military tactic, but to safeguard Israel's humility and ensure all glory for deliverance goes to the LORD alone.",
+      "briefing_intro_zh": "欢迎来到士师记第七章。面对如蝗虫般的米甸大军，上帝却让基甸把队伍一减再减，最后只剩下三百人。这究竟是为什么呢？今天，让我们一起听上帝如何温柔坚固基甸，并亲自为以色列赢得胜利。",
+      "briefing_intro_en": "Welcome to Judges chapter 7. Facing a Midianite army as thick as locusts, God tells Gideon to shrink his force down to just three hundred men. Why would God make the odds feel impossible? Listen for how He gently reassures a fearful leader and wins the battle Himself.",
+      "briefing_takeaway_zh": "也许你正觉得自己力量不足。但基甸的故事提醒我们，上帝不靠庞大的势力；他乐意在人的软弱中出手，把荣耀归给自己。",
+      "briefing_takeaway_en": "When you feel outnumbered or under-equipped, remember Gideon's three hundred. God does not need overwhelming strength to rescue His people; He works through weakness so that the victory and the glory clearly belong to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "向我夸大，说：『是我们自己的手救了我们。』",
+          "modern_phrase": "以为是靠自己的力量救了自己",
+          "bsb_phrase": "glorify themselves over Me, saying, ‘My own hand has saved me.’",
+          "original_term": "פָּאַר (pa'ar) — to boast or glorify oneself",
+          "explanation_zh": "和合本的「夸大」在古白话中指自高夸口，但现代读者容易误解为「夸大其词」；现代中文译本与BSB更清晰地传达出以色列人若自恃己力就会夺取上帝荣耀的意思。",
+          "explanation_en": "While 1919 CUV faithfully rendered the idea using an older sense of boasting, modern readers often mistake 夸大 for merely exaggerating; cmncbs and BSB clearly convey the Hebrew sense of self-glorification and taking credit from God."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "在三更之初才换更的时候",
+          "modern_phrase": "午夜初，守卫刚换班",
+          "bsb_phrase": "at the beginning of the middle watch, just after the changing of the guard",
+          "original_term": "אַשְׁמֹרֶת הַתִּיכוֹנָה (ashmoret hatikhonah) — the middle watch",
+          "explanation_zh": "和合本采用古代更次表达「三更之初才换更」，对现代读者略显生疏；现代中文译本与BSB则自然地说明了当时正是午夜时分、敌营守卫刚刚交接之际，凸显突袭的巧妙时机。",
+          "explanation_en": "The 1919 CUV uses traditional night-watch terminology that feels archaic today; cmncbs and BSB smoothly clarify the timing as around midnight right as the sentries changed shift, making the surprise element immediately vivid."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "追击米甸与金以弗得",
+      "title_en": "Gideon's Pursuit, Victory, and Golden Ephod",
+      "summary_zh": "基甸先以谦和的言语平息了以法莲人的怒气，随后率领三百名疲惫的勇士渡过约旦河追击米甸二王西巴和撒慕拿。他在疏割和毗努伊勒遭拒后，突袭并击溃敌军残部、亲手处决二王，又回头严厉惩罚了这两座城。胜利后，他虽拒绝世袭统治权并宣称唯有耶和华统治以色列，却用战利品金子造了一件以弗得，后来使全家和以色列人陷入网罗；基甸去世后，以色列人很快又忘记耶和华，转去跪拜巴力·比利土。",
+      "summary_en": "Gideon defuses the anger of the Ephraimites with a humble reply, then leads his three hundred exhausted men across the Jordan to pursue the fleeing Midianite kings Zebah and Zalmunna. After Succoth and Penuel refuse to feed his troops, he surprises and routes the remaining fifteen thousand Midianites, executes the two kings for killing his brothers at Tabor, and retaliates harshly against both towns. Though Gideon refuses to establish a dynasty and declares that the LORD will rule, he collects plundered gold to make an ephod that becomes an idolatrous snare; after forty years of peace and Gideon's death, Israel forgets the LORD and turns back to Baal-berith.",
+      "context_zh": "本章记述士师基甸在米甸主力战败后的追击行动及其晚年结局。叙述者交替呈现基甸与以法莲人、疏割和毗努伊勒首领、被俘的米甸二王、长子益帖以及以色列民众的对话。",
+      "context_en": "This chapter follows the aftermath of Gideon's battle against Midian, tracing both his final campaign and the close of his life as judge. The narrator moves through Gideon's exchanges with the Ephraimites, the leaders of Succoth and Penuel, the captured kings Zebah and Zalmunna, his son Jether, and the Israelites.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这节经文道出了士师时代的核心信念：以色列真正的君王不是任何拯救他们的英雄，而是耶和华自己。基甸的口头宣告十分正确，却与他随后制造以弗得的举动形成发人深省的反差。",
+      "key_verse_note_en": "This verse captures the central conviction of the period of the judges: Israel's true ruler is not any human deliverer, but the LORD himself. Gideon's faithful words stand in sobering tension with his later decision to craft the ephod in Ophrah.",
+      "briefing_intro_zh": "在士师记第八章里，基甸刚打完胜仗，却立刻面对同胞的埋怨、疏割和毗努伊勒的冷漠，以及追击米甸二王的硬仗。让我们留意他言语间的谦和，也看看胜利之后，人心如何在荣耀与试探间悄然转变。",
+      "briefing_intro_en": "In Judges chapter eight, Gideon's victory quickly turns into a test of leadership. First he faces angry allies from Ephraim, then refuses to stop pursuing Midian's two kings despite exhaustion and rejection. Listen closely to how his words and choices shift as triumph begins to test his heart.",
+      "briefing_takeaway_zh": "基甸说统治我们的是耶和华，却造出成为网罗的以弗得。胜仗后的试探往往更隐蔽，提醒我们在太平顺境里，也要守住敬拜上帝的单纯。",
+      "briefing_takeaway_en": "Gideon declares that the LORD alone should rule Israel, yet his golden ephod quickly becomes a snare. Victory brings its own subtle temptations, inviting us to keep our worship pure long after the battle ends.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "西巴和撒慕拿已经在你手里，你使我们将饼给你的军兵吗？",
+          "modern_phrase": "你还没有抓到西巴和撒慕拿，我们凭什么给你的军队饼吃？",
+          "bsb_phrase": "Are the hands of Zebah and Zalmunna already in your possession, that we should give bread to your army?",
+          "original_term": "הֲכַף ... בְּיָדֶךָ (hakhaf ... beyadekha) — rhetorical question: is their hand already in yours?",
+          "explanation_zh": "1919年和合本直译前半句为陈述语气，缺少反问词，现代读者容易误以为疏割首领在肯定二王已被俘。新译本清晰还原了对方嘲讽的反问语气，BSB也准确保留了疑问句结构，让人一眼看懂疏割人是因为害怕米甸二王尚未落网才拒绝援助。",
+          "explanation_en": "The 1919 CUV renders the first clause like a plain statement, which can make it sound as though Succoth's leaders agreed the kings were already captured. Both the modern Chinese translation and the BSB make the sarcastic rhetorical question unmistakable, clarifying why the town refused to help."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "因为他们坦然无惧",
+          "modern_phrase": "出其不意地突袭米甸人",
+          "bsb_phrase": "taking them by surprise",
+          "original_term": "בֶּטַח (betach) — feeling secure, off guard, unsuspecting",
+          "explanation_zh": "「坦然无惧」在现代汉语里多带有勇敢镇定的褒义，容易让人误解米甸军队英勇迎战。实际上希伯来文指的是敌军以为安全了、毫无防备，因此现代中文译本与BSB用「出其不意地突袭」和「taking them by surprise」更准确地传达了基甸突袭得手的原意。",
+          "explanation_en": "In modern Chinese, the CUV phrase sounds like noble courage and calmness, which can obscure the sense of the verse. The underlying Hebrew describes an army feeling falsely secure and off its guard, which the modern Chinese and BSB capture clearly as a surprise attack."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "亚比米勒篡位与覆灭",
+      "title_en": "Abimelech's Usurpation and Downfall",
+      "summary_zh": "耶路·巴力的儿子亚比米勒拉拢示剑的母族，用巴力·比利土庙里的银子雇凶杀害七十位兄弟，并被示剑人和米罗人立为王。唯一幸存的小弟约坦登上基利心山，讲述树木选王的寓言发出警告与咒诅。三年后上帝使亚比米勒与示剑人反目成仇，彼此残杀；亚比米勒毁灭示剑后又攻打提备斯，被城楼上妇人抛下的磨石砸碎头颅并求随从刺死，约坦的咒诅完全应验。",
+      "summary_en": "Abimelech, son of Jerubbaal, wins over his mother's clan in Shechem, uses silver from the temple of Baal-berith to hire ruthless men, murders his seventy brothers, and is crowned king by Shechem and Beth-millo. Only Jotham survives, warning the city from Mount Gerizim with a fable about trees crowning a thornbush and pronouncing a curse. Three years later, God turns Abimelech and the Shechemites against one another in bloody betrayal; after destroying Shechem, Abimelech besieges Thebez, where a woman drops a millstone on his head and his armor-bearer kills him, fulfilling Jotham's curse.",
+      "context_zh": "本章标志着《士师记》由早期相对太平的时期转向日渐衰败的混乱年代。全章围绕亚比米勒篡位展开，前半段重点记录约坦向示剑人发出的公开控诉与寓言，后半段则叙述叙述者视角下上帝如何借着内乱施行报应。",
+      "context_en": "This chapter marks the turning point in Judges from the comparative rest of the early judges to the deepening decline that follows. The narrative centers on Abimelech's bid for kingship, featuring Jotham's public fable and curse directed at Shechem before unfolding God's judgment through civil strife.",
+      "key_verse_ref": "56-57",
+      "key_verse_note_zh": "这两节揭示了全章的神学主线：无论是亚比米勒屠杀手足，还是示剑人助纣为虐，都没有逃过上帝公义的审判，约坦所宣告的咒诅彻底应验。",
+      "key_verse_note_en": "These closing verses state the theological meaning of the entire chapter: neither Abimelech's murder of his brothers nor Shechem's complicity escapes God's justice, and Jotham's curse is fully carried out.",
+      "briefing_intro_zh": "欢迎收听士师记第九章。亚比米勒拉拢示剑亲族篡位作王，残杀七十位兄弟，小弟约坦用树木选王的寓言发出警告。让我们一起听，靠暴力建立的统治如何走向覆灭。",
+      "briefing_intro_en": "Welcome to Judges chapter nine. Abimelech conspires with his mother's clan in Shechem to murder his seventy brothers and become king. Only young Jotham escapes, delivering a sharp fable about trees choosing a thornbush to rule. As you listen, notice how violence and betrayal turn allies against each other.",
+      "briefing_takeaway_zh": "这一章提醒我们，靠诡诈与暴力夺来的权柄绝不会长久。约坦的警告最终应验，上帝没有忘记无辜受害的人，他必按各人的恶行施行报应。",
+      "briefing_takeaway_en": "This chapter reminds us that power built on violence and treachery cannot last. In the end, Jotham's curse came true, and God brought justice for the seventy brothers against both Abimelech and Shechem.",
+      "clarity_notes": [
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "神使恶魔降在亚比米勒和示剑人中间",
+          "modern_phrase": "上帝派遣一个邪灵挑起亚比米勒和示剑人之间的争端",
+          "bsb_phrase": "God sent a spirit of animosity between Abimelech and the leaders of Shechem",
+          "original_term": "רוּחַ רָעָה (ruach ra'ah) — a harmful spirit or spirit of discord/animosity",
+          "explanation_zh": "和合本将希伯来语“有害的灵”译为“恶魔”，现代读者容易联想到具有人格的鬼魔；2022年现代中文译本结合BSB的“敌意之灵”，更清晰地传达出上帝任凭猜忌与争端在双方之间蔓延的审判含义。",
+          "explanation_en": "While the 1919 CUV translates the Hebrew phrase as 'evil demon,' which can suggest a personal demonic figure to modern readers, the modern Chinese rendering together with the BSB's 'spirit of animosity' clarifies that God sent discord and hostility between these treacherous allies."
+        },
+        {
+          "verse_ref": "37",
+          "verse_start": 37,
+          "cuv_phrase": "米恶尼尼橡树",
+          "modern_phrase": "占卜橡树",
+          "bsb_phrase": "Diviners’ Oak",
+          "original_term": "אֵלוֹן מְעוֹנְנִים (elon me'onenim) — oak of the diviners/soothsayers",
+          "explanation_zh": "和合本直接音译希伯来语地名为“米恶尼尼”，现代读者很难理解其含义；现代中文译本与BSB一样将其意译为“占卜橡树”，准确点出这棵树在当地曾与占卜活动有关的文化背景。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew place name directly as 'Mi-e-ni-ni,' leaving modern Chinese readers without its meaning; both the 2022 Chinese translation and the BSB render its sense as 'Diviners’ Oak,' illuminating the tree's association with local soothsaying."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "背弃后的回转与怜悯",
+      "title_en": "Minor Judges, Rebellion, and True Repentance",
+      "summary_zh": "亚比米勒死后，陀拉和雅珥先后担任以色列士师共四十五年，但基甸以后那种“国中太平”的记载不再出现。随后以色列人全面背弃耶和华，祭拜周边列国的多位神明，遭到非利士人和亚扪人长达十八年的压迫。当百姓不只口头认罪，而是真正除掉外邦神像、回转事奉耶和华时，上帝不忍再看他们受苦，在基列与亚扪人对峙的局势下为新的拯救铺平道路。",
+      "summary_en": "After Abimelech's death, two minor judges, Tola and Jair, lead Israel for forty-five years, though the earlier refrain that the land had peace no longer appears. Israel then plunges into widespread idolatry, worshipping the gods of surrounding nations, and suffers eighteen years of oppression from the Philistines and Ammonites. Although God initially refuses their crisis-driven plea, He cannot bear their misery once they put away their foreign gods and serve Him, setting the stage in Gilead for renewed deliverance.",
+      "context_zh": "本章处于士师记中段、亚比米勒的混乱统治之后，记录了以色列属灵景况持续下滑的转折点。叙述者概述了陀拉和雅珥的时期，并记载了以色列人与耶和华之间一次直白而沉重的对话，为第十一章耶弗他出面迎战亚扪人作好铺垫。",
+      "context_en": "This chapter follows the turbulent reign of Abimelech in the middle section of Judges and marks a sharp turning point in Israel's downward cycle. The narrator briefly covers Tola and Jair before recounting a direct, sobering exchange between Israel and the LORD that sets up the coming conflict with Ammon in chapter 11.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "唯有以色列人以行动除掉外邦神像、转回专一侍奉耶和华，上帝的怜悯才再次显明。这节经文揭示上帝对百姓的爱既圣洁认真，又满怀深情。",
+      "key_verse_note_en": "Only when Israel backs its confession with action—putting away foreign gods to serve the LORD—does the story turn, revealing a God whose love is both holy and deeply tender.",
+      "briefing_intro_zh": "欢迎来到士师记第十章。亚比米勒之后，经文记述了陀拉和雅珥两位士师，随后以色列人再度陷入全面的偶像崇拜。这一次上帝没有立刻回应，而是呼唤他们真心悔改。一起来听这段关于管教与怜悯的故事。",
+      "briefing_intro_en": "Welcome to Judges chapter ten. After the turmoil of Abimelech, we briefly meet two judges, Tola and Jair, before Israel plunges into widespread idolatry. This time, God does not immediately rescue them. Listen closely for what finally moves the Lord to act with compassion.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝渴望的不是危机中的口头求救，而是彻底放下心中的偶像。只要我们真心回转，祂依然不忍看我们受苦，愿意再次拯救。",
+      "briefing_takeaway_en": "Judges ten shows that God desires more than desperate prayers in a crisis; He longs for undivided devotion. When His people genuinely turn away from idols, His heart still moves with deep compassion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "以色列人就甚觉窘迫",
+          "modern_phrase": "使以色列人苦不堪言",
+          "bsb_phrase": "Israel was in deep distress",
+          "original_term": "וַתֵּצֶר (vattetser) — to be pressed tight, in deep distress",
+          "explanation_zh": "1919年和合本的“甚觉窘迫”带着早期文言色彩，现代读者容易误以为只是“有点尴尬或为难”。新译词“苦不堪言”与BSB的“in deep distress”更准确地传出希伯来词根“被逼到绝境、极度困苦”的沉重处境。",
+          "explanation_en": "The 1919 CUV's archaic phrase sounds somewhat mild today, as if Israel merely felt awkward or pinched. Both the modern Chinese phrasing and the BSB better convey the Hebrew verb's vivid sense of being tightly hemmed in and deeply distressed."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "就心中担忧",
+          "modern_phrase": "不忍再看以色列人受苦",
+          "bsb_phrase": "He could no longer bear the misery of Israel",
+          "original_term": "וַתִּקְצַר נַפְשׁוֹ (vattiqtsar nafsho) — His soul grew short / could no longer endure",
+          "explanation_zh": "和合本译作“心中担忧”，语气较为平淡，容易让人以为上帝只是焦急忧虑。希伯来原文直译是“祂的心缩短了”，表达无法再忍受百姓受苦的强烈不舍；新译本与BSB更清晰地传达了这种深沉的怜悯。",
+          "explanation_en": "While the 1919 CUV renders this simply as being worried at heart, the Hebrew idiom literally says the LORD's soul grew short at Israel's misery. The modern Chinese and BSB translations capture far more clearly that God could no longer bear to watch His people suffer."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "耶弗他的凯旋与悲愿",
+      "title_en": "Jephthah's Victory and Tragic Vow",
+      "summary_zh": "基列长老在亚扪人来犯时，请回曾被赶出家门的勇士耶弗他做首领和统帅。耶弗他先派使者与亚扪王讲明历史、诉诸公正，谈判破裂后，他在耶和华的灵降临下率军出战，却在战前许下轻率之愿，要将战后第一个出家门迎接自己的人献作燔祭。尽管以色列人大败亚扪人，凯旋归来时最先迎上来的竟是他的独生女儿，胜利瞬间化为无法挽回的哀恸，也留下了每年哀哭四天的习俗。",
+      "summary_en": "When Ammon attacks Israel, the elders of Gilead turn to Jephthah, a warrior they had once driven out, and make him both leader and commander. Jephthah first tries diplomacy, arguing Israel's historical right to the disputed land and appealing to the LORD as Judge; when the Ammonite king ignores him, the Spirit of the LORD comes upon Jephthah, yet he makes a rash vow to offer as a burnt offering whoever comes out of his house first to greet him. Though Jephthah wins a decisive victory, his only daughter dances out to welcome him home, turning triumph into lasting grief commemorated by an annual four-day lament.",
+      "context_zh": "本章处于士师时期日益动荡的阶段，记述基列人耶弗他如何从被家族排斥的流亡者成为以色列对抗亚扪人的士师。全章以叙述者视角展开，穿插耶弗他与基列长老、亚扪王以及独生女儿之间的关键对话。",
+      "context_en": "Set during the deepening decline of the period of the judges, this chapter introduces Jephthah, an outcast from Gilead who rises to deliver Israel from the Ammonites. The narrator frames the story around Jephthah's pivotal dialogues with the elders of Gilead, the king of Ammon, and his own daughter.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "耶弗他向亚扪王表明，真正的裁决者不是刀剑而是耶和华；然而他在战前仍以沉重的许愿去换取胜利，凸显出人对上帝公义的认识与实际信靠之间的巨大落差。",
+      "key_verse_note_en": "Jephthah rightly appeals to the LORD as the Judge who decides between nations, yet moments later he tries to secure victory through a rash vow, exposing the painful tension between knowing God's justice and truly trusting it.",
+      "briefing_intro_zh": "欢迎来到士师记第十一章。被赶出家门的勇士耶弗他，在亚扪人进犯时被请回来担任统帅。他既能据理力争，也英勇善战，却因战前一个轻率的誓言走向悲剧。请带着安静的心，一起来听这段胜利与哀伤交织的经文。",
+      "briefing_intro_en": "Welcome to Judges chapter eleven. Rejected by his own family, the warrior Jephthah is called back to defend Israel against the Ammonites. You will hear his sharp diplomacy and Spirit-led courage, followed by a rash vow that turns victory into heartbreak. Listen closely to this sobering, human story.",
+      "briefing_takeaway_zh": "耶和华早已将应许与胜利赐予祂的百姓，不需要人用残酷的交易去换取。愿我们在压力之下，依然选择单纯信靠，而不因急躁开口，伤及最亲爱的人。",
+      "briefing_takeaway_en": "God's deliverance is a gift of grace, never something to be purchased by a desperate bargain. As you step into today, remember that quiet trust always honors Him far more than hurried promises.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "不信服以色列人",
+          "modern_phrase": "不信任以色列人",
+          "bsb_phrase": "would not trust Israel",
+          "original_term": "הֶאֱמִין (he'emin) — to trust or regard as reliable",
+          "explanation_zh": "和合本的“不信服”在现代汉语中容易被误解为西宏不肯臣服于以色列人，但希伯来文动词表达的是“不信任、不放心”。现代译本与BSB的译法准确还原了西宏出于猜忌而拒绝借道的动机。",
+          "explanation_en": "In modern Chinese, the 1919 CUV's '不信服' sounds as though Sihon refused to submit to Israel, whereas the Hebrew verb means to trust or regard as reliable. Both cmncbs and BSB clarify that Sihon simply distrusted Israel's peaceful request to pass through."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "你使我甚是愁苦，叫我作难了",
+          "modern_phrase": "你真让我伤心欲绝，祸患临头",
+          "bsb_phrase": "You have brought me to my knees! You have brought great misery upon me",
+          "original_term": "כָּרַע (kara') & עָכַר ('akar) — brought low / brought ruin",
+          "explanation_zh": "和合本的“叫我作难了”在当代语境下显得过于轻描淡写，似乎只是让父亲为难或尴尬。现代译本的“祸患临头”与BSB的表达更忠实地传达了希伯来文两个动词所蕴含的击垮与灾祸之重。",
+          "explanation_en": "The 1919 CUV's '叫我作难了' sounds far too mild to contemporary ears, as though Jephthah were merely put in an awkward spot. Together, cmncbs and BSB faithfully restore the crushing weight of the two Hebrew verbs describing collapse and catastrophe."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "渡口试音与三位士师",
+      "title_en": "Conflict with Ephraim and Three Judges",
+      "summary_zh": "以法莲人因未获召一同攻打亚扪人而渡河来到撒分，威胁要烧毁耶弗他和他的房屋。耶弗他指责他们当初不肯援救，随后率领基列人与以法莲人爆发内战，并在约旦河渡口用“示播列”一词的发音辨认敌我，杀死了四万二千名以法莲人。耶弗他做士师六年去世后，伯利恒人以比赞、西布伦人以伦和比拉顿人押顿依次治理以色列。",
+      "summary_en": "The men of Ephraim cross the Jordan to Zaphon, furious that Jephthah did not call them to fight the Ammonites, and threaten to burn his house down. Jephthah blames them for refusing to help earlier, leading Gilead in a devastating civil war where the Gileadites guard the Jordan fords and identify fleeing Ephraimites by their inability to pronounce 'Shibboleth,' killing 42,000. After Jephthah dies following six years of leadership, three minor judges—Ibzan, Elon, and Abdon—succeed him.",
+      "context_zh": "本章紧接耶弗他击退亚扪人之后，叙述视角从抵御外敌转向以色列部族之间的内部冲突。前半段记载以法莲人与基列人耶弗他的正面交锋，后半段则由叙述者简要交代耶弗他的逝世及随后三位士师的治理。",
+      "context_en": "Following Jephthah's victory over the Ammonites, the narrative shifts from foreign battle to bitter internal conflict between Ephraim and Gilead. After recording the confrontation and Jephthah's death, the narrator briefly summarizes the rule of three subsequent minor judges.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "“示播列”与“西播列”的一音之差，成了约旦河渡口的生死界线，揭示出弟兄部族之间因冲突与分裂酿成的惨痛代价。",
+      "key_verse_note_en": "A single difference in pronunciation between 'Shibboleth' and 'Sibboleth' became a test of life and death at the Jordan fords, capturing the tragic toll of civil war among fellow tribes.",
+      "briefing_intro_zh": "欢迎来到士师记第十二章。外敌亚扪人刚退，以色列内部却爆发冲突。以法莲人渡河兴师问罪，耶弗他与基列人激烈回应，甚至在约旦河渡口用口音分辨敌我。本章后半段也简短记录了三位后续士师。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Judges chapter 12. With the Ammonite threat just behind them, Israel faces a tragic crisis from within. The men of Ephraim confront Jephthah, sparking a bitter civil war settled at the Jordan River fords. Afterward, the chapter closes with brief records of three more judges. Let us listen closely.",
+      "briefing_takeaway_zh": "听完这一章，最触动人心的是：弟兄间的争竞与冷嘲，竟比外敌带来更深的撕裂。愿我们在言语与冲突面前保持谦卑，不让一时的愤恨拆毁彼此的关系。",
+      "briefing_takeaway_en": "As we finish this chapter, we see how quickly pride and harsh words can turn brothers into enemies. May we seek humility in moments of conflict, protecting unity rather than letting resentment divide us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "到了北方",
+          "modern_phrase": "来到撒分",
+          "bsb_phrase": "to Zaphon",
+          "original_term": "צָפוֹנָה (tsaphonah) — to Zaphon (from a root meaning north)",
+          "explanation_zh": "1919年和合本按词根译作方向“到了北方”，但此处希伯来文实指约旦河东岸的城邑“撒分”。新译文与BSB明确译出地名并交代渡过约旦河，让读者更清楚这场冲突发生的地理背景。",
+          "explanation_en": "The 1919 CUV rendered the Hebrew word as a compass direction ('went north'), whereas here it names the town of Zaphon just east of the Jordan River. Modern translations clarify the place name so readers can accurately picture where the confrontation took place."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "女儿都嫁出去了",
+          "modern_phrase": "又把女儿都嫁到别的宗族",
+          "bsb_phrase": "gave in marriage to men outside his clan",
+          "original_term": "הַחוּצָה (hachutzah) — outside [his clan]",
+          "explanation_zh": "和合本“女儿都嫁出去了”在现代语境中听起来只是普通出嫁，弱化了希伯来原文“向外”（即本宗族以外）的含义。新译文与BSB明确点出嫁到“别的宗族”，与儿子们迎娶外乡媳妇形成对称，凸显以比赞借跨宗族联姻维系影响力的背景。",
+          "explanation_en": "The CUV wording sounds simply like the daughters were 'married off,' softening the Hebrew phrase pointing 'outside' his own family circle. Both cmncbs and BSB make clear that these marriages were arranged outside his clan, paralleling his sons' wives and highlighting the breadth of Ibzan's family alliances."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "参孙诞生的应许",
+      "title_en": "The Promised Birth of Samson",
+      "summary_zh": "以色列人再度行恶，被交在非利士人手中四十年。耶和华的天使两次向但支派玛挪亚那不能生育的妻子显现，预告她将生下一个归神作拿细耳人的儿子，并叮嘱她恪守禁酒与洁净的吩咐。当玛挪亚夫妇献祭时，天使在火焰中升天，显明神圣的同在；不久参孙出生，耶和华赐福给他，神的灵开始感动他。",
+      "summary_en": "After Israel again does evil, God hands them over to Philistine dominance for forty years. The angel of the LORD appears twice to the barren wife of Manoah from the tribe of Dan, announcing a son set apart as a Nazirite from the womb and giving strict instructions for his mother. When Manoah offers a sacrifice, the angel ascends in the flame; soon Samson is born, blessed by the LORD, and stirred by His Spirit.",
+      "context_zh": "本章开启了《士师记》中参孙的故事，以色列正处于非利士人长达四十年的压制之下。故事以耶和华的天使与玛挪亚夫妇的对话为主线，为这位即将登场的士师铺垫出生背景。",
+      "context_en": "This chapter opens the story of Samson in the book of Judges during forty years of Philistine rule over Israel. Told largely through the angel of the LORD’s conversations with Manoah and his wife, it sets the stage for Samson’s calling.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "此节宣告了参孙一生的双重核心：他从母腹便归神作拿细耳人，且被兴起从非利士人手中拯救以色列人。",
+      "key_verse_note_en": "This verse defines both Samson’s lifelong devotion as a Nazirite from the womb and his mission to begin delivering Israel from the Philistines.",
+      "briefing_intro_zh": "欢迎来到士师记第十三章。在非利士人压制四十年的低谷中，神的使者造访了一对无子的夫妇，预告参孙的诞生。聆听时，请留意使者神秘的回应，以及这位母亲沉着而真实的信心。",
+      "briefing_intro_en": "Welcome to Judges chapter thirteen. During forty years of Philistine rule, a quiet turning point arrives as an angel visits a childless couple to announce the birth of Samson. As you listen, notice both the angel’s mysterious reply and the wife’s steady, grounded faith.",
+      "briefing_takeaway_zh": "听完这一章，玛挪亚妻子的提醒格外温暖人心。神若定意降下盼望，就会亲自悦纳我们的回应。在看似漫长的等待里，祂仍默默预备新的开始。",
+      "briefing_takeaway_en": "What lingers from this chapter is the quiet assurance of Manoah’s wife. When God chooses to receive our offering and speak His promise, His purpose is grace. Even in long seasons of waiting, He is preparing new beginnings.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "我名是奇妙的",
+          "modern_phrase": "我的名字奇妙难测",
+          "bsb_phrase": "since it is beyond comprehension",
+          "original_term": "פֶּלִאי (peli) — wondrous, beyond human comprehension",
+          "explanation_zh": "1919年和合本的“我名是奇妙的”保留了敬畏感，但对现代读者而言稍显笼统。现代中文译本译作“奇妙难测”，与BSB的“beyond comprehension”相呼应，更准确地传达出希伯来原文超越人所能理解的含义，也呼应了接下来天使在火焰中升天的神迹。",
+          "explanation_en": "While the 1919 CUV phrasing captures reverence, it can sound somewhat vague to modern readers. Both cmncbs (“wondrous and beyond understanding”) and BSB (“beyond comprehension”) reflect the Hebrew term’s deeper sense of transcendent mystery, foreshadowing the angel’s ascent in the flame."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "耶和华的灵才感动他",
+          "modern_phrase": "耶和华的灵开始感动他",
+          "bsb_phrase": "the Spirit of the LORD began to stir him",
+          "original_term": "וַתָּחֶל לְפַעֲמוֹ (wattachel lepa'amo) — began to stir or impel him",
+          "explanation_zh": "1919年和合本里的“才”带有古白话中“方才、开始”的意思，但现代读者容易误解为“直到这时才”。现代中文译本改译为“开始感动他”，与BSB的“began to stir him”一致，清晰标示出参孙蒙圣灵催促、踏上使命的起点。",
+          "explanation_en": "In the 1919 CUV, the older usage of “才” can easily sound to contemporary readers like “only then” or “finally.” Rendering it “开始感动他” alongside BSB’s “began to stir him” clarifies the Hebrew verb indicating the opening moment of the Spirit’s prompting in Samson’s calling."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "亭拿婚宴与狮子谜语",
+      "title_en": "Samson’s Marriage and Wedding Riddle",
+      "summary_zh": "参孙坚持要娶亭拿的一位非利士女子，他的父母虽反对，却不知道耶和华正借此事寻找机会对付统治以色列的非利士人。在往返亭拿的途中，耶和华的灵突然降在参孙身上，使他徒手撕裂猛狮，后来他又从狮尸中取出蜂蜜，并在七天婚宴上以此向三十位非利士伴郎出谜打赌。最终妻子因受族人威胁而逼出谜底，参孙在耶和华的灵再次降临后下到亚实基伦击杀三十人取衣偿赌，愤然返回父家，妻子也归了伴郎。",
+      "summary_en": "Samson insists on marrying a Philistine woman from Timnah, and although his parents object, they do not realize the LORD is using this to seek an occasion against Israel’s Philistine rulers. On his journeys, the Spirit of the LORD empowers him to tear apart a roaring lion barehanded, and later he takes honey from its carcass and turns the secret into a high-stakes wedding riddle for thirty Philistine companions. When his wife pressures him into revealing the answer under threat from her people, the Spirit comes mightily upon Samson again; he kills thirty men in Ashkelon to pay the wager and leaves in anger, while his wife is given to one of his companions.",
+      "context_zh": "本章位于士师记参孙叙事（13–16章）的开端，紧接第13章参孙神奇诞生并受分别为圣的使命之后，由叙事者讲述他成年后首次与非利士人正面冲突的起因。",
+      "context_en": "This chapter opens the adult narrative of Samson (Judges 13–16), immediately following the miraculous announcement of his birth and calling in chapter 13, as the narrator traces how his conflict with the Philistines begins.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这节经文揭示了全章隐藏的神学主线：尽管参孙出于个人的喜好与冲动执意与非利士人通婚，耶和华仍在背后掌管局势，借此开始履行祂打破非利士人统治的计划。",
+      "key_verse_note_en": "This verse supplies the theological key to the entire chapter: although Samson acts on his own eye-pleasing desires in pursuing intermarriage, the LORD remains sovereign behind the scenes, turning human flaws into the opening move against Philistine oppression.",
+      "briefing_intro_zh": "欢迎来到士师记第十四章。参孙执意要娶非利士女子为妻，让父母十分困惑。但在这个看似冲动的决定背后，上帝却正借着参孙，展开祂对付非利士人的计划。让我们来听这场充满狮子和谜语的婚宴。",
+      "briefing_intro_en": "Welcome to Judges chapter fourteen. Samson insists on marrying a Philistine woman, leaving his parents deeply puzzled. Yet behind this impulsive choice, the Lord is quietly setting the stage to confront Israel’s oppressors. Listen closely as a lion encounter, a wedding riddle, and sudden conflict unfold.",
+      "briefing_takeaway_zh": "参孙并非完美的英雄，他有自己的冲动与软弱。但这一章提醒我们，即使在人凌乱的选择与冲突中，耶和华仍然掌权，并按着祂的旨意推动历史向前。",
+      "briefing_takeaway_en": "Samson is far from a flawless hero, acting on desire and anger. Yet this chapter reminds us that even through messy human choices and bitter conflicts, God remains sovereignly at work fulfilling his purposes.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "耶和华的灵大大感动参孙",
+          "modern_phrase": "耶和华的灵突然降在参孙身上",
+          "bsb_phrase": "the Spirit of the LORD came powerfully upon him",
+          "original_term": "צָלַח (tsalach) — to rush upon, come powerfully upon",
+          "explanation_zh": "1919年和合本译作“大大感动”，在现代汉语中容易被误解为情感上的触动。实际上，希伯来文动词 tsalach 表达的是如洪流般猛然降临、赐予超自然力量的动作，新译本与BSB的表达更准确地还原了参孙徒手撕裂猛狮时的震撼力量。",
+          "explanation_en": "While the 1919 CUV wording “大大感动” (deeply moved) was respectable in its era, today it sounds primarily emotional. The Hebrew verb tsalach describes rushing upon someone with overwhelming force, so both the modern Chinese rendering and the BSB capture the sudden physical empowerment behind Samson tearing the lion apart."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "三十件里衣，三十套衣裳",
+          "modern_phrase": "三十件细麻衣和三十件外袍",
+          "bsb_phrase": "thirty linen garments and thirty sets of clothes",
+          "original_term": "סְדִינִים (sedinim) — fine linen garments; חֲלִפוֹת בְּגָדִים (chalifot begadim) — changes of festive clothing",
+          "explanation_zh": "和合本的“里衣”在今日语境中容易令人联想到贴身内衣，但原文 sedinim 指的是贵重的细麻外衣或长袍，与节庆外袍并列，代表极高昂的赌注。新译本与BSB清楚地呈现出这场谜语赌约的巨大代价，也更能解释非利士人为何会威胁烧死新娘一家来逼问谜底。",
+          "explanation_en": "In contemporary Chinese, the CUV phrase “里衣” can sound like simple undergarments, whereas sedinim referred to costly fine linen tunics or wraps worn by the wealthy. By specifying linen garments and outer robes, the modern Chinese version and BSB clarify why the riddle’s stakes were high enough to provoke deadly threats against the bride’s household."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "复仇旋涡与利希之战",
+      "title_en": "Vengeance, a Jawbone, and a Spring",
+      "summary_zh": "参孙发现岳父已将妻子改嫁给伴郎，便放出三百只绑着火把的狐狸烧毁非利士人的庄稼、葡萄园和橄榄园；非利士人随即烧死他的妻子和岳父，引发了一场不断升级的复仇冲突。非利士人进犯犹大时，三千名犹大人竟宁愿捆绑参孙交敌，也不愿反抗统治者。然而在利希，耶和华的灵突然降在参孙身上，他挣断新绳，用一块驴腮骨击杀一千人，又在极度口渴时向神呼求，得享神所赐的涌泉。",
+      "summary_en": "When Samson discovers his father-in-law has given his wife to his companion, he releases three hundred foxes with torches to burn the Philistines' grain, vineyards, and olive groves, sparking an escalating cycle of retaliation that claims his wife and father-in-law. Three thousand men of Judah, resigned to Philistine rule, bind Samson to hand him over at Lehi. There, the Spirit of the LORD rushes upon him; he snaps the new ropes, strikes down a thousand men with a donkey's jawbone, and cries out to God in thirst to receive a miraculous spring.",
+      "context_zh": "士师记第十五章紧接上一章的婚宴谜语冲突，继续由叙述者记录参孙与非利士人之间的对抗。此时非利士人统治着以色列，连犹大支派也甘于顺从外来政权。",
+      "context_en": "Following the wedding riddle fallout of chapter 14, the narrator traces how Samson's personal grievances escalate into open conflict with the Philistines. At this point in Judges, Israel—including the tribe of Judah—has largely resigned itself to foreign domination.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "在亲自击杀千人、高声自夸之后，极度口渴的参孙终于向耶和华呼求，承认这场胜利其实是神借着他施行的拯救；神立刻使洼地裂开涌出泉水，显明力量与生命的源头在于神自己。",
+      "key_verse_note_en": "After slaying a thousand men and boasting in his own feat, a parched Samson finally cries out to the LORD and acknowledges God as the true source of deliverance. God answers by splitting open a spring, reminding readers that Samson's strength and survival depend entirely on Him.",
+      "briefing_intro_zh": "欢迎来到士师记第十五章。上一章的婚宴刚闹僵，这一章的报复就像滚雪球一样越滚越大。听听看，当同胞因为害怕而选择捆绑参孙时，耶和华的灵如何亲自介入，也在参孙最软弱口渴的时刻赐下水源。",
+      "briefing_intro_en": "Welcome to Judges chapter fifteen. What began as a ruined wedding quickly spirals into a fierce cycle of retaliation. As you listen, notice how Judah chooses safety over freedom by binding Samson—and how the Spirit of the LORD steps in anyway, even answering Samson's desperate cry for water.",
+      "briefing_takeaway_zh": "参孙满身棱角，甚至在胜利后仍有些自夸，但他一呼求，神就赐下活水。神往往不是等我们完美了才动工，而是在我们承认需要祂的时候亲自托住。",
+      "briefing_takeaway_en": "Samson is deeply flawed, yet the moment he cries out in thirst, God opens a spring. God does not wait for us to be flawless before stepping in—He meets us when we admit our need for Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "连腿带腰都砍断了",
+          "modern_phrase": "大肆击杀他们，杀死了很多人",
+          "bsb_phrase": "struck them ruthlessly with a great slaughter",
+          "original_term": "שׁוֹק עַל־יָרֵךְ (shoq al-yarekh) — lit. leg upon thigh, idiom for a ruthless defeat",
+          "explanation_zh": "1919年和合本按字面译作“连腿带腰都砍断了”，现代读者容易误以为是某种具体的砍杀手法；实际上这是一个希伯来古成语，意思是“彻底而猛烈地击溃对方”。现代译本和BSB直接译出成语原意，使经文更清晰易懂。",
+          "explanation_en": "The 1919 CUV translates this ancient Hebrew idiom literally as cutting off legs and waist, which can sound bizarrely anatomical to modern ears. In Hebrew, \"leg upon thigh\" simply describes a sweeping, ruthless defeat—a meaning made immediately clear by both cmncbs and BSB."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "耶和华的灵大大感动参孙",
+          "modern_phrase": "耶和华的灵突然降在参孙身上",
+          "bsb_phrase": "the Spirit of the LORD came mightily upon him",
+          "original_term": "צָלַח (tsalach) — to rush upon, break through powerfully",
+          "explanation_zh": "在现代汉语里，“大大感动”容易让人联想到温柔的内心触动，但希伯来原文动词指的是一种突然临到、充满力量的冲击。现代译本的“突然降在……身上”与BSB的“大有能力地临到”，更准确地传达了神的大能瞬间爆发的场景。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase suggests a gentle emotional stirring, whereas the Hebrew verb portrays a sudden, overpowering surge. Both cmncbs and BSB capture that forceful, abrupt arrival of God's power far more clearly."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "参孙的堕落与终局",
+      "title_en": "Samson's Fall and Final Sacrifice",
+      "summary_zh": "参孙在迦萨轻易拆下城门，却在梭烈谷陷入大利拉的诱惑，经不住反复逼问而泄露出拿细耳人誓约的秘密。头发被剃后，耶和华离开了他，他被非利士人剜去双眼、锁在迦萨监牢里推磨。在大衮庙的祭典上，参孙再次呼求耶和华赐予力量，推倒柱子与敌人同归于尽，结束了二十年的士师生涯。",
+      "summary_en": "After carrying off the gates of Gaza, Samson falls for Delilah in the Valley of Sorek and finally surrenders the secret of his Nazirite vow under relentless pressure. With his hair shaved and the LORD gone from him, the Philistines blind him and force him to grind grain in prison. During a festival for Dagon, Samson prays to the LORD one last time, pulls down the temple pillars, and dies defeating more Philistines than in his entire life, closing his twenty-year judgeship.",
+      "context_zh": "这是《士师记》中参孙生平的最后一章，也是他担任以色列士师二十年故事的结局。叙述者在此聚焦参孙如何一步步失守誓约，最终在屈辱与祷告中迎来终章。",
+      "context_en": "This is the final chapter of Samson's story in the Book of Judges, concluding his twenty years judging Israel. The narrator traces how Samson progressively compromises his calling, leading to his downfall and final prayer before the LORD.",
+      "key_verse_ref": "28",
+      "key_verse_note_zh": "在盲眼受辱、失去一切倚靠的绝境中，参孙不再凭着过去的惯性自信，而是转向耶和华谦卑祈求再一次的力量。",
+      "key_verse_note_en": "Blinded, humiliated, and stripped of his former self-reliance, Samson finally turns back to the LORD in prayer rather than assuming his strength is his own.",
+      "briefing_intro_zh": "欢迎收听士师记第十六章。这是参孙故事的最后一幕，曾扛起迦萨城门的大力士，却一步步走向失守与盲眼。听的时候，请留意他何时失去力量，又在怎样的时刻重新呼求上帝。",
+      "briefing_intro_en": "Welcome to Judges chapter sixteen, the dramatic final act of Samson's story. The man who once lifted the gates of Gaza soon loses everything through compromise and betrayal. As you listen, notice when he forgets the source of his strength, and when he finally cries out to God again.",
+      "briefing_takeaway_zh": "参孙最危险的时刻，是他以为力量仍属于自己，却不知道耶和华已经离开。愿我们常常警醒，记得一切力量都在乎上帝。",
+      "briefing_takeaway_en": "Samson's greatest danger was assuming his strength would always remain, not realizing the LORD had departed. May we stay humble, remembering that every true strength still comes from God alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "出去活动身体",
+          "modern_phrase": "挣脱捆绑",
+          "bsb_phrase": "shake myself free",
+          "original_term": "נָעַר (na'ar) — to shake oneself free, break loose",
+          "explanation_zh": "和合本的「出去活动身体」沿用早期译法，在现代语境中容易让人误解为轻松舒展筋骨。现代中文圣经与BSB依希伯来原文动词含义译为「挣脱捆绑」和“shake myself free”，更准确地呈现出参孙以为能再度挣开束缚的盲目自信。",
+          "explanation_en": "The 1919 CUV phrasing sounds casually like going out to stretch, which can obscure the tension of the moment. Both cmncbs and BSB reflect the Hebrew verb more directly, clarifying that Samson expected to shake himself loose from captivity just as before."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "在我们面前戏耍戏耍",
+          "modern_phrase": "让我们消遣消遣",
+          "bsb_phrase": "to entertain us",
+          "original_term": "צָחַק (tsachaq, Piel) — to make sport, entertain, or mock",
+          "explanation_zh": "和合本的「戏耍戏耍」在现代汉语中容易让人以为是参孙在轻松逗趣或嬉戏。现代中文圣经译作「让我们消遣消遣」，与BSB的“to entertain us”相呼应，更清晰地传达出非利士人把失明的俘虏当作笑柄与余兴节目的屈辱处境。",
+          "explanation_en": "In modern Chinese, the 1919 CUV wording can sound like playful joking rather than forced humiliation. Both cmncbs and BSB bring out the harsher intent of the Hebrew term, showing that the Philistines paraded their blinded prisoner strictly for amusement and mockery."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "米迦私设家庙与祭司",
+      "title_en": "Micah’s Private Shrine and Hired Priest",
+      "summary_zh": "米迦归还了他从母亲那里拿走的一千一百块银子，母亲却声称要为他献给耶和华，并拿出二百块交给银匠雕刻、铸造神像；米迦也在家里设立神庙，先指派自己的儿子作祭司。后来，一位离开犹大伯利恒寻找住处的年轻利未人来到米迦家，米迦便用年薪、衣物和饮食聘请他做自己的师父和祭司。米迦满以为这样就必蒙耶和华恩待，但本章以“那时，以色列没有王，人人各行其是”一语道出当时信仰失序的实况。",
+      "summary_en": "After Micah returns the eleven hundred shekels of silver he took from his mother, she declares it dedicated to the LORD and uses two hundred shekels to have idols crafted for a private shrine in his home, where he first ordains one of his sons as priest. When a young Levite from Bethlehem in Judah arrives looking for a place to settle, Micah hires him with yearly pay, clothing, and provisions to serve as his personal father and priest. Micah assumes this guarantees the LORD’s blessing, while the narrator frames the episode with the haunting refrain that there was no king in Israel and everyone did what was right in their own eyes.",
+      "context_zh": "本章开启《士师记》末尾的两段结语（十七至二十一章），镜头从士师的战功转向以法莲山区一户普通人家的宗教生活，由匿名叙述者冷峻地呈现以色列信仰滑坡的日常缩影。",
+      "context_en": "Chapter 17 opens the first of two closing epilogues in Judges (chapters 17–21), shifting from national deliverers to an ordinary household in Ephraim’s hill country. An unnamed narrator recounts the episode to expose how deeply Israel’s worship and social order have unraveled without grounded leadership.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这一句是全书结语的核心主旨，精准概括了当时以色列因缺乏引导而各自按己意定义对错的属灵乱象。",
+      "key_verse_note_en": "This refrain anchors the closing chapters of Judges, diagnosing a society where the absence of faithful leadership leaves everyone defining right and wrong on their own terms.",
+      "briefing_intro_zh": "欢迎收听士师记第十七章。从这里开始，全书进入尾声，镜头转向以法莲山区的一户普通人家。米迦把拿走的银子还给母亲，却引出私造的神像和受雇的祭司。听时请留意，在没有王的日子里，人人如何各行其是。",
+      "briefing_intro_en": "Welcome to Judges chapter seventeen. As the book enters its closing chapters, the story zooms in on an ordinary household in the hill country of Ephraim. Follow how a stolen stash of silver leads to a private shrine, carved idols, and a hired priest—and listen for the refrain explaining why.",
+      "briefing_takeaway_zh": "米迦以为有了利未人作祭司，耶和华就一定恩待他。今天也值得问问自己：我们是在真诚听从神，还是照着自己的想法打造信仰？",
+      "briefing_takeaway_en": "Micah thought hiring a Levite would guarantee God’s favor, yet he shaped worship entirely around his own wishes. It is a quiet invitation to ask whether we truly listen to God or design faith on our own terms.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "你因此咒诅，并且告诉了我",
+          "modern_phrase": "你因此说了咒诅的话，我都听见了",
+          "bsb_phrase": "about which I heard you utter a curse",
+          "original_term": "בְּאָזְנָי (be-oznai) — spoken in my ears / within my hearing",
+          "explanation_zh": "和合本沿用较字面的译法“并且告诉了我”，容易让人误以为母亲是私下对米迦诉说。希伯来文直译是“说在我的耳中”，2022版现代中文与BSB都清楚表达出米迦是在旁听见了母亲所发的咒诅，这也更合理地解释了他为何急忙招认并归还银子。",
+          "explanation_en": "The 1919 CUV wording sounds as though the mother deliberately informed Micah. The Hebrew idiom literally means saying it in his ears, so the modern Chinese and BSB renderings clarify that he overheard her curse, which makes his sudden confession much easier to follow."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "各人任意而行",
+          "modern_phrase": "人人各行其是",
+          "bsb_phrase": "everyone did what was right in his own eyes",
+          "original_term": "הַיָּשָׁר בְּעֵינָיו (hayashar be-einav) — what is right in one’s own eyes",
+          "explanation_zh": "和合本的“任意而行”侧重随心所欲，语气偏重放纵；但希伯来原文更强调“行自己眼中看为正的事”。现代中文的“各行其是”与BSB的直译都精准传达出那种以自我为道德标准的混乱——正如米迦其实还以为自己在讨耶和华喜悦。",
+          "explanation_en": "While the 1919 CUV phrase conveys doing whatever one pleases impulsively, the Hebrew literally describes doing what seems right in one’s own eyes. Both the modern Chinese and BSB capture this deeper irony of self-defined righteousness, seen clearly in Micah’s belief that his irregular worship honored the LORD."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "但支派迁徙与拜偶像",
+      "title_en": "Dan’s Migration and Tribal Idolatry",
+      "summary_zh": "在以色列没有王的时期，尚未得地的但支派派出五个勇士北上窥探，途中遇到米迦雇用的利未祭司，并得到了他看似属灵的祝福。随后六百名武装的但人强行夺走米迦的神像、以弗得与祭司，在武力威胁下逼退追赶的米迦，进而屠杀并焚毁了毫无防备的拉亿城。他们在那里重建新城并改名为但，公然将米迦的偶像立为全支派的崇拜中心，使原本私人的迷信演变为整族的背道。",
+      "summary_en": "With no king in Israel, the tribe of Dan—still lacking an inheritance—sent five scouts north to spy out land, stopping at Micah’s house to receive a vague blessing from his hired Levite priest. Soon afterward, six hundred armed Danites stole Micah’s idols, ephod, and priest by intimidation, then slaughtered the unsuspecting people of Laish and burned their city. They rebuilt the town as Dan and set up Micah’s graven image for tribal worship, turning one household’s private idolatry into an entire tribe’s apostasy.",
+      "context_zh": "本章属于《士师记》结尾处的附录故事（第17—21章），紧接米迦私设神像与雇用利未人一事。叙述者以冷静的笔触展示，缺乏神治与王权的以色列如何从个人宗教混乱堕落为整支派的掠夺与偶像崇拜。",
+      "context_en": "Chapter 18 continues the closing appendix of Judges (chapters 17–21), picking up immediately after Micah’s private shrine and hired Levite in chapter 17. The narrator shows how Israel’s moral collapse escalates from one man’s home-grown idolatry into a whole tribe’s banditry and public apostasy.",
+      "key_verse_ref": "30-31",
+      "key_verse_note_zh": "在神的会幕仍设立于示罗期间，但支派却长期供奉米迦雕刻的偶像，甚至由摩西的后裔主持祭祀，凸显出以色列从个人迷信走向全族背道的深重悲剧。",
+      "key_verse_note_en": "Even while God’s house stood at Shiloh, Dan maintained Micah’s carved idol as a permanent tribal shrine served by Moses’ own grandson—exposing how deeply compromise had hollowed out Israel’s worship.",
+      "briefing_intro_zh": "欢迎阅读士师记第十八章。上一章米迦在家私设神像，今天我们将看到这场宗教混乱如何蔓延至整个但支派。请留意，在没有王的日子里，人们如何一边挂着信仰的名义，一边凭武力行掠夺之事。",
+      "briefing_intro_en": "Welcome to Judges chapter eighteen. After seeing Micah build a private shrine in chapter seventeen, we now watch that compromise spread to an entire tribe. As you listen, notice how Israel’s people use religious language to justify theft, intimidation, and violence in a land without a king.",
+      "briefing_takeaway_zh": "这一章提醒我们，私下的妥协往往不会止步于个人。当信仰脱离神的话语，再动听的祝福也只是空壳。愿我们持守单纯敬拜，不让眼前的便利取代真理。",
+      "briefing_takeaway_en": "This chapter reminds us that private compromise rarely stays private. When faith breaks free from God’s Word, religious blessings become hollow cover for self-interest. May we guard genuine worship rather than trading truth for convenience.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "你们所行的道路是在耶和华面前的",
+          "modern_phrase": "耶和华会一路眷顾你们",
+          "bsb_phrase": "The LORD is watching over your journey",
+          "original_term": "נֹכַח יְהוָה (nokach YHWH) — directly before / under the gaze of the LORD",
+          "explanation_zh": "1919年和合本忠实直译了希伯来成语“在耶和华面前”，但现代读者容易误解为抽象的空间位置或受审状态。现代译本与BSB将这句祭司的回应清楚地表达为神一路看顾的承诺，使这段表面虔诚、实则缺乏圣约根基的“祝福”更加鲜明。",
+          "explanation_en": "The 1919 CUV faithfully renders the Hebrew idiom “before the LORD” word for word, which can feel vague or even ambiguous to modern readers. Both cmncbs and BSB bring out the intended sense of God’s watchful favor, making the mercenary priest’s pious-sounding but hollow blessing immediately clear."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "恐怕有性暴的人攻击你",
+          "modern_phrase": "不然我们当中性情暴躁的人会攻击你们",
+          "bsb_phrase": "or angry men will attack you",
+          "original_term": "מָרֵי נֶפֶשׁ (marei nefesh) — literally “bitter of soul,” fierce or hot-tempered",
+          "explanation_zh": "和合本将希伯来语“心里苦毒/激愤之人”凝练为略显生硬的“性暴的人”。现代中文译本与BSB以自然口语呈现为“性情暴躁的人”和“angry men”，更准确地还原了但支派战士赤裸裸的武力威吓。",
+          "explanation_en": "The 1919 CUV condenses the Hebrew idiom “bitter of soul” into a stiff, archaic phrase (“性暴的人”). Both cmncbs and BSB translate it into natural contemporary language (“性情暴躁的人” / “angry men”), capturing the blunt threat of hot-tempered warriors ready to strike."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "基比亚之夜的悲剧",
+      "title_en": "Outrage and Tragedy at Gibeah",
+      "summary_zh": "一个住在以法莲山区的利未人前往犹大的伯利恒挽回不忠的妾，岳父热情款待并一再挽留他们。启程回乡后，他们在便雅悯境内的基比亚找不到住处，直到一位同样来自以法莲的老人收留了他们。当夜，城里的恶徒围攻房屋，利未人竟将妾推出去任其终夜凌辱致死，随后将她的尸体切成十二块送往以色列全境，引发全国震惊与公愤。",
+      "summary_en": "A Levite from the hill country of Ephraim travels to Bethlehem in Judah to reconcile with his unfaithful concubine, where her father welcomes him with persistent hospitality. On the journey home they reach Gibeah in Benjamin, where no one offers lodging until an elderly Ephraimite takes them in for the night. Wicked men of the city surround the house, and when the Levite pushes his concubine outside she is raped and abused until she collapses dead at the doorway; he then cuts her body into twelve pieces and sends them throughout Israel, demanding a national reckoning.",
+      "context_zh": "本章开启《士师记》第二段尾声（19至21章），叙事者再次以以色列没有王起笔，将镜头从个人家庭转向整个支派的危机。与伯利恒岳父的盛情款待形成鲜明对比，便雅悯城邑基比亚的暴行揭示了以色列社会在信仰与道德上跌落至谷底。",
+      "context_en": "This chapter opens the second epilogue of Judges (chapters 19 through 21), with the narrator again noting that Israel had no king and shifting the focus from individual lives to tribal crisis. Contrasting Bethlehem's warm hospitality with the atrocity in Benjamite Gibeah, it exposes the lowest point of Israel's remembered moral history.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "全节以众人震惊的呼声收束这桩惨案：自从以色列人出埃及以来从未见过如此恶行。这句话点明基比亚事件已不再是单一家庭的悲剧，而成为撼动整个以色列族群、迫使各支派商议行动的全国性危机。",
+      "key_verse_note_en": "The chapter closes with Israel's stunned verdict that nothing like this had ever been seen since leaving Egypt. This verse turns a harrowing local crime into a national moral crisis that forces all the tribes to deliberate and respond in the chapters ahead.",
+      "briefing_intro_zh": "欢迎收听士师记第十九章。随着以色列没有王的叹息再次响起，这一章记录了一段极其沉重的悲剧。从伯利恒的盛情款待，到基比亚的冷酷与暴行，请带着敬畏和怜悯的心来聆听。",
+      "briefing_intro_en": "Welcome to Judges chapter nineteen. Once again we hear the refrain that Israel had no king, opening one of the darkest chapters in Scripture. Listen thoughtfully as a story of warm hospitality in Bethlehem turns into chilling betrayal and violence in Gibeah.",
+      "briefing_takeaway_zh": "基比亚的悲剧令人痛心，也照出没有王与道德约束的社会跌落得有多深。它提醒我们，当人与人之间失去公义和怜悯，最软弱的人往往承受最深的伤害。",
+      "briefing_takeaway_en": "This painful chapter shows how deeply Israel fell when covenant loyalty collapsed. It reminds us that when leaders fail and communities abandon mercy, the most vulnerable suffer the deepest harm.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "妾行淫离开丈夫",
+          "modern_phrase": "那女子不忠，离开丈夫",
+          "bsb_phrase": "she was unfaithful to him and left him",
+          "original_term": "זָנָה (zanah) — to be unfaithful, act promiscuously",
+          "explanation_zh": "1919年和合本沿用较古旧且生硬的“行淫”，在现代中文语境中显得刺耳且容易窄化语意。新译本“不忠”与BSB的“unfaithful”都准确传达了希伯来动词所指的婚姻背弃与失贞，语义更清晰自然。",
+          "explanation_en": "The 1919 CUV uses the archaic and blunt term for sexual immorality, which can sound harsh or overly narrow to contemporary Chinese readers. Both the modern Chinese wording and BSB faithfully render the Hebrew verb to make the breach of marital faithfulness clear and accessible."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "他们便与她交合，终夜凌辱她",
+          "modern_phrase": "他们强暴她，终夜凌辱她",
+          "bsb_phrase": "they raped her and abused her throughout the night",
+          "original_term": "יָדַע (yada') / עָלַל (alal) — literally 'know,' used here for violent assault and abuse",
+          "explanation_zh": "和合本直译希伯来委婉语“与她交合”，现代读者容易误以为是中性描写，削弱了罪行的残酷程度。现代中文译本译作“强暴她”，与BSB的“raped her”一致，如实显明经文记载的暴力性侵罪行。",
+          "explanation_en": "The 1919 CUV literally mirrors the Hebrew euphemism for knowing someone, which can sound misleadingly neutral in modern Chinese and obscure the severity of the crime. Both the modern Chinese translation and BSB state plainly that they raped her, faithfully reflecting the violent abuse described in the text."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "讨伐便雅悯的内战",
+      "title_en": "Civil War Against the Tribe of Benjamin",
+      "summary_zh": "听完利未人对基比亚惨剧的控诉后，以色列各支派齐聚米斯巴，要求便雅悯交出凶手，却遭拒绝而爆发内战。以色列人虽然兵力占优，头两天仍惨败并折损四万人，直到他们在伯特利禁食、献祭并再次求问上帝，才得着得胜的应许。第三天，以色列人借着伏兵与诈败之计击溃便雅悯，仅余六百名便雅悯人逃往临门岩避难，其余城邑与人畜皆遭毁灭。",
+      "summary_en": "After hearing the Levite's account of the atrocity at Gibeah, the tribes of Israel gather at Mizpah and demand that Benjamin hand over the guilty men, but Benjamin refuses and war erupts. Though vastly outnumbering their brothers, Israel suffers two crushing defeats losing 40,000 men until they weep, fast, offer sacrifices, and inquire of the LORD before the ark at Bethel. On the third day, using an ambush and feigned retreat, Israel defeats Benjamin and burns its cities, leaving only 600 survivors who flee to the rock of Rimmon.",
+      "context_zh": "紧接第十九章基比亚的暴行，本章记录了《士师记》末尾惨烈的全国内战。开篇由受害女子的丈夫利未人在米斯巴大会上向以色列众支派陈述案情，引发各支派联合讨伐便雅悯。",
+      "context_en": "Following the atrocity at Gibeah in chapter 19, this chapter recounts the tragic civil war near the close of Judges. It opens with the Levite addressing the national assembly at Mizpah to explain the crime, sparking a united campaign against the tribe of Benjamin.",
+      "key_verse_ref": "27-28",
+      "key_verse_note_zh": "在两次惨败后，以色列人于伯特利的约柜前禁食献祭，由祭司非尼哈侍立，再次谦卑求问是继续出战还是退兵，上帝这才应许将便雅悯人交在他们手中。",
+      "key_verse_note_en": "After two devastating defeats, Israel fasts and offers sacrifices before the ark at Bethel, where Phinehas serves, and humbly asks whether to fight again or stop; only then does the LORD promise to deliver Benjamin into their hands.",
+      "briefing_intro_zh": "上一章的惨剧震惊了以色列，各支派齐聚米斯巴讨公道。然而这场讨伐却演变成惨烈的内战，以色列接连受挫。听这一章时，请留意众人在两次失败后，如何真正俯伏哀哭、重新寻求上帝。",
+      "briefing_intro_en": "After the horrifying crime in chapter 19, all Israel gathers at Mizpah demanding justice. Yet what begins as a righteous campaign quickly turns into a devastating civil war with staggering losses. As you listen, notice how the nation finally shifts from mere confidence to humble weeping before God.",
+      "briefing_takeaway_zh": "罪恶需要被严肃对待，但公义若没有谦卑与怜悯，也会带来毁灭性的创伤。愿我们在面对冲突时，先学会俯伏在上帝面前。",
+      "briefing_takeaway_en": "Evil must be confronted, yet even the pursuit of justice leaves deep scars when a nation forgets mercy and humility. May we bring every painful conflict before God with humble hearts.",
+      "clarity_notes": [
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "势派甚是凶猛",
+          "modern_phrase": "战事非常激烈",
+          "bsb_phrase": "the battle was fierce",
+          "original_term": "מִלְחָמָה כָּבֵדָה (milchamah kavedah) — the battle was heavy/severe",
+          "explanation_zh": "和合本“势派甚是凶猛”偏重早期书面语，现代读者较难直接体会；新译本与BSB将其直译为“战事非常激烈”与“the battle was fierce”，更清晰地还原了希伯来文形容战况“沉重、惨烈”的原意。",
+          "explanation_en": "The 1919 CUV phrase \"势派甚是凶猛\" reflects older literary diction that feels somewhat opaque today. Modern Chinese and BSB clearly convey the underlying Hebrew idiom for a \"heavy\" or \"severe\" engagement as a fierce battle."
+        },
+        {
+          "verse_ref": "43",
+          "verse_start": 43,
+          "cuv_phrase": "对着日出之地的基比亚",
+          "modern_phrase": "基比亚的东边",
+          "bsb_phrase": "Gibeah on the east",
+          "original_term": "מִזְרַח־שֶׁמֶשׁ (mizrach-shemesh) — sunrise / east",
+          "explanation_zh": "和合本保留了希伯来文“对着日出之地”的字面表达；新译本与BSB则直接译作“基比亚的东边”与“Gibeah on the east”，让读者一眼就能把握逃亡与追击的地理方位。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as \"facing the place of sunrise.\" Modern Chinese and BSB render it naturally as \"east of Gibeah,\" making the geography of the pursuit immediately clear."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "挽救支派与各行其是",
+      "title_en": "A Tribe Preserved, No King",
+      "summary_zh": "以色列人在伯特利痛哭，为便雅悯支派几乎灭绝而难过，却受限于早前在米斯巴起下的誓言，不能将女儿嫁给他们。为了替余民寻找妻子，他们先攻打未出席聚会的基列·雅比并带回四百名处女，随后又指使便雅悯人在示罗的节期里埋伏抢夺跳舞的女子。最终便雅悯人重建城邑、各支派各自回家，全书以“那时以色列没有王，人人各行其是”作结。",
+      "summary_en": "Israel weeps at Bethel over the near loss of the tribe of Benjamin, yet remains trapped by its oath at Mizpah not to give daughters to Benjamites. To find wives for the survivors, the congregation attacks Jabesh-gilead for failing to attend the assembly and takes four hundred young women, then instructs the Benjamites to seize dancing women during the yearly feast at Shiloh. The Benjamites rebuild their cities and the tribes return home, as the book ends with the stark line that there was no king in Israel and everyone did what was right in his own eyes.",
+      "context_zh": "这是《士师记》的最后一章（第17至21章的结尾），由叙述者记录了便雅悯支派战后、以色列各支派在伯特利聚集与长老商议的经过，并点出整个士师时期社会混乱的根源。",
+      "context_en": "This is the closing chapter of Judges (concluding chapters 17–21), where the narrator records the Israelites' assembly at Bethel and the elders' deliberations after the war against Benjamin, summing up the root cause of the era's disorder.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "这一节不仅是全章的收束，更是整卷《士师记》的主题总结，点明缺乏敬虔的王与共同标准所带来的混乱。",
+      "key_verse_note_en": "This verse closes both the chapter and the entire book of Judges, diagnosing the social and moral chaos caused by the absence of a righteous king.",
+      "briefing_intro_zh": "欢迎来到士师记的最后一章。经历了残酷的内战后，以色列人突然意识到十二支派少了一个。听一听他们如何在鲁莽的誓言与绝望的补救中挣扎，以及全书那句发人深省的结语。",
+      "briefing_intro_en": "Welcome to the final chapter of Judges. After a devastating civil war, Israel suddenly realizes a tribe is nearly gone. Listen as the nation struggles to repair the damage while bound by a rash oath, leading to the book's haunting closing line.",
+      "briefing_takeaway_zh": "这一章让我们看到，人的筹算常常制造更多破碎。士师记以以色列没有王作结，却也为我们指向那位真正公义、能带来医治的君王。",
+      "briefing_takeaway_en": "This chapter shows how human shortcuts only deepen the brokenness. Judges closes with a nation without a king, quietly reminding us how deeply we need a righteous King who brings true peace and healing.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "为他们的弟兄便雅悯后悔",
+          "modern_phrase": "为他们的同胞便雅悯人难过",
+          "bsb_phrase": "grieved for their brothers, the Benjamites",
+          "original_term": "נִחַם (nacham) — to grieve, feel deep sorrow or pity",
+          "explanation_zh": "现代汉语里的“后悔”多指责怪自己做错了决定，容易让人误解经文的意思。其实这里的希伯来词表达的是深切的怜悯与悲痛，现代中文译本译作“难过”，与BSB的“grieved”一样，更准确地传达了以色列人看到兄弟支派面临断绝时的痛心。",
+          "explanation_en": "In contemporary Chinese, “后悔” usually means regretting a mistake rather than feeling compassion. The underlying Hebrew verb expresses deep sorrow and pity, so the modern rendering “难过” and BSB’s “grieved” convey far more accurately how brokenhearted the Israelites felt over their fellow tribe."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "各人任意而行",
+          "modern_phrase": "人人各行其是",
+          "bsb_phrase": "everyone did what was right in his own eyes",
+          "original_term": "הַיָּשָׁר בְּעֵינָיו (hayashar be'einav) — what is right in his own eyes",
+          "explanation_zh": "和合本的“任意而行”读起来像是随心所欲、肆意妄为，但希伯来原文的重点是人人都以自己的标准去判断什么是“对的”。现代中文译本“各行其是”以及BSB的直译，更清晰地揭示出这种自我为中心的道德相对主义正是当时悲剧频发的根源。",
+          "explanation_en": "The 1919 CUV wording “任意而行” sounds mainly like doing whatever one feels like on a whim. The Hebrew phrase specifically means doing what seems right by one’s own standard, which both “各行其是” and the literal BSB rendering capture more clearly—highlighting the self-appointed moral relativism behind the chaos."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,665 @@
+{
+  "version": 2,
+  "book_id": "ROM",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "保罗在罗马书中以宏大而严密的论述揭开基督福音的奥秘：全人类都在罪的权势下无力自救，唯独借着信靠耶稣基督，犹太人与外邦人才能同样因恩典被称为义，在圣灵里活出合而为一的新生命。",
+    "big_idea_en": "In Romans, Paul unfolds the breathtaking scope of the gospel: though all humanity stands helpless under sin, both Jews and Gentiles are declared righteous solely by faith in Jesus Christ and empowered by the Spirit to live together as one renewed people of God.",
+    "author_date_zh": "使徒保罗，约公元57年写于哥林多（第三次宣教旅程末期）。",
+    "author_date_en": "The Apostle Paul, written around AD 57 (likely from Corinth near the end of his third missionary journey).",
+    "setting_zh": "罗马的早期家庭教会最初主要由犹太信徒组成，但在公元49年，克劳狄皇帝下令将犹太人驱逐出罗马（参使徒行传18:2），外邦信徒便逐渐成为教会的主导群体。随着禁令解除、犹太信徒陆续返回，双方在如何看待摩西律法与福音延续性的问题上产生了深刻分歧，外邦信徒甚至轻看犹太弟兄姐妹，而犹太信徒则坚持谨守部分律法传统。保罗虽尚未亲访罗马，却借这封书信阐明福音的共同根基，化解神学与群体的裂痕，呼吁犹太人与外邦人在基督里重归合一。",
+    "setting_en": "Rome's earliest house churches began primarily among Jewish believers, but when Emperor Claudius expelled Jews from the city in AD 49 (see Acts 18:2), Gentile Christians naturally assumed leadership as the majority. As Claudius's edict lapsed and Jewish believers returned, theological and social divisions flared over the relationship between Moses' law and the gospel, leaving Gentile Christians tempted to look down on Jewish brothers and sisters while the Jewish minority insisted on certain traditional observances. Though Paul had never visited Rome, he wrote this letter to address that divide, anchoring both groups in the shared foundation of God's Good News in Christ.",
+    "literary_guide_zh": "罗马书是一封极具思辨张力的使徒书信，融合了古代书信传统与“论辩体”修辞风格——保罗常设想一位对话者提出质疑，再以严密的逻辑与深厚的情感予以回应。全书结构层层递进：第1至8章从全人类在罪中的绝望直抵基督与圣灵里稳固的盼望；第9至11章深情探讨神对以色列应许的信实；第12至16章则将宏大教义化为日常的谦卑、相爱与彼此接纳。阅读时建议一口气读完一个大段落，留心“因为”“所以”“这样看来”等逻辑转折词，并体会保罗如何精妙地串联旧约经文，最终在思考的顶峰发出由衷的赞美。",
+    "literary_guide_en": "Romans is a masterwork of epistolary theology shaped by a lively diatribe style, where Paul anticipates objections from an imaginary dialogue partner and answers with penetrating logic and pastoral warmth. The letter unfolds with architectural clarity: chapters 1–8 ascend from humanity's universal plight under sin to unshakable assurance in Christ and the Spirit, chapters 9–11 wrestle tenderly with God's faithfulness to Israel, and chapters 12–16 ground lofty doctrine in everyday humility, love, and mutual welcome. Read whole sections in one sitting, tracking logical hinges like “therefore,” “for,” and “what shall we say then?” while noticing how Paul weaves Old Testament citations into his argument before erupting into praise.",
+    "why_modern_helps_zh": "百余年来，1919年和合本以典雅庄重的译文陪伴无数华人信徒深研罗马书，其中“因信称义”“在基督耶稣里就不定罪了”等经典表达早已深入人心。由于保罗在本书中运用了极其绵密的长句、法庭隐喻与连环辩证，当代译本（cmncbs）以流畅清晰的现代汉语理顺了这些复杂的句法与推进脉络，使“神的义”“罪的权势”与“在圣灵里”等核心概念更易理解；再对照贴近希腊原文语序与重复关键词的 BSB 英文译本，读者便能更精准地捕捉保罗的修辞张力与神学层次。将现代译本与和合本并读，既延续了经典的属灵厚重感，也让这封被称为“最伟大神学文献”的书信焕发出直击心灵的清晰光彩。",
+    "why_modern_helps_en": "For over a century, the 1919 Chinese Union Version (CUV) has shaped Chinese faith with dignified, beloved phrasing in Romans that deserves lasting honor. Because Paul packs this letter with intricate sentences, courtroom metaphors, and rapid rhetorical turns, pairing the CUV with the natural, lucid Chinese of cmncbs untangles complex arguments—illuminating concepts like God's righteousness, the power of sin, and life in the Spirit—while the Berean Standard Bible (BSB) closely mirrors the Greek wording and repeated key terms. Reading cmncbs and BSB alongside the CUV preserves the revered cadence of tradition while letting Paul's logic speak with fresh precision and immediacy.",
+    "outline": [
+      {
+        "range": "1:1-17",
+        "title_zh": "问候与福音主题",
+        "title_en": "Greeting and the Theme of the Gospel"
+      },
+      {
+        "range": "1:18-3:20",
+        "title_zh": "全人类都在罪的权势之下",
+        "title_en": "All Humanity Under the Power of Sin"
+      },
+      {
+        "range": "3:21-4:25",
+        "title_zh": "唯独借着信靠基督称义",
+        "title_en": "Declared Righteous by Faith Alone"
+      },
+      {
+        "range": "5:1-8:39",
+        "title_zh": "在基督与圣灵里的新生命与确据",
+        "title_en": "New Life and Assurance in Christ and the Spirit"
+      },
+      {
+        "range": "9:1-11:36",
+        "title_zh": "神的信实与以色列的未来",
+        "title_en": "God's Faithfulness and the Future of Israel"
+      },
+      {
+        "range": "12:1-16:27",
+        "title_zh": "福音塑造的日常生命与问安",
+        "title_en": "Gospel-Shaped Living and Final Greetings"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "神的义与因信称义",
+        "en": "The Righteousness of God and Justification by Faith"
+      },
+      {
+        "zh": "罪的普遍性与基督里的救赎",
+        "en": "Universal Sin and Redemption in Christ"
+      },
+      {
+        "zh": "在圣灵里胜过罪的自由与确据",
+        "en": "Freedom from Sin and Assurance in the Spirit"
+      },
+      {
+        "zh": "神对以色列与万民的信实应许",
+        "en": "God's Faithfulness to Israel and All Nations"
+      },
+      {
+        "zh": "犹太人与外邦人在基督里的合一接纳",
+        "en": "Unity and Mutual Welcome of Jew and Gentile"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "福音的大能与人类光景",
+      "title_en": "Power of the Gospel and God’s Wrath",
+      "summary_zh": "保罗在开篇自称基督耶稣的奴仆与蒙召的使徒，问候罗马信徒并表达渴望前往与他们彼此激励的心意。他宣告全书核心：福音是上帝拯救一切信徒的大能，显明了从头到尾靠信心领受的上帝之义。随后保罗指出，尽管上帝的大能借着受造之物明明可知，人类却以受造之物取代造物主，因此上帝任凭他们陷入情欲与败坏的心思。",
+      "summary_en": "Paul opens his letter as a servant and apostle of Christ Jesus, greeting the believers in Rome and expressing his long-held desire to visit and mutually encourage them. He states his central theme: the gospel is God’s power for salvation, revealing a righteousness received by faith from start to finish. He then explains that although God’s eternal power is clearly seen in creation, humanity exchanged the Creator for created things and was given over to dishonorable passions and depraved minds.",
+      "context_zh": "本书信为保罗写给罗马教会的书信。第一章是全书的开篇问候、感恩与主题宣告，发言者是保罗自己，他在前往拜访罗马信徒之前先借此信阐述福音的根基。",
+      "context_en": "This is the opening chapter of Paul’s letter to the Christians in Rome. Speaking as an apostle called for the gospel, Paul combines a standard letter greeting and thanksgiving with a foundational thesis on salvation and human accountability.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "这两节是整卷罗马书的核心主题：福音不仅是好消息，更是上帝的大能，要拯救一切相信的人，并显明始于信、终于信的义。",
+      "key_verse_note_en": "These verses introduce the central thesis of Romans: the gospel is God’s saving power for everyone who believes, revealing his righteousness by faith from start to finish.",
+      "briefing_intro_zh": "欢迎来到罗马书第一章。保罗问候罗马的信徒，表达切盼与他们见面的心意，并郑重宣告福音是上帝拯救一切信徒的大能，随后揭示人类为何在明知上帝存在时却偏离真理。请带着安静的心，聆听这封书信的开篇。",
+      "briefing_intro_en": "Welcome to Romans chapter one. Paul opens this letter with warm greetings to believers in Rome whom he has long hoped to visit. He announces his core theme, that the gospel is God’s power for salvation, before examining how humanity turns away from the Creator. Listen closely to this powerful opening.",
+      "briefing_takeaway_zh": "保罗让我们看见，福音之所以珍贵，是因为它如实照亮人类的光景。上帝的永恒大能明明可知，愿我们今天怀着感恩之心，凭信心回应祂。",
+      "briefing_takeaway_en": "Paul reminds us that the gospel shines brightest against honest truth. Since God’s eternal power is clearly seen in creation, may we respond today not with pride, but with gratitude and faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "无论是希腊人、化外人、聪明人、愚拙人，我都欠他们的债",
+          "modern_phrase": "不论是希腊人和非希腊人、智者和愚人，我对他们都有义务",
+          "bsb_phrase": "I am obligated both to Greeks and non-Greeks, both to the wise and the foolish",
+          "original_term": "βάρβαρος (barbaros) — non-Greek speaker; ὀφειλέτης (opheiletēs) — debtor, one under obligation",
+          "explanation_zh": "1919年和合本沿用古汉语“化外人”，容易让人联想到教化之外的蛮族；现代中文译本与BSB译为“非希腊人”，忠实还原希腊文化语境。同时“对他们都有义务”比“欠他们的债”更清楚地表达保罗承接福音使命的责任感，而非字面上的金钱债务。",
+          "explanation_en": "The 1919 CUV term for non-Greeks uses an archaic idiom implying uncivilized outsiders, whereas cmncbs and BSB accurately capture the cultural distinction between Greek and non-Greek speakers. Likewise, rendering Paul’s stance as being obligated clarifies that he is speaking of a gospel responsibility rather than a literal financial debt."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "这义是本于信，以至于信",
+          "modern_phrase": "这义始于信，终于信",
+          "bsb_phrase": "comes by faith from start to finish",
+          "original_term": "ἐκ πίστεως εἰς πίστιν (ek pisteōs eis pistin) — from faith to faith, entirely by faith",
+          "explanation_zh": "和合本直译的“本于信，以至于信”语法偏古奥，初读者常困惑这是什么意思。现代中文译本的“始于信，终于信”与BSB的从头到尾靠信心，准确传达出保罗要强调的重点：上帝的义从起初到终局完全凭信心领受。",
+          "explanation_en": "The classic CUV phrasing closely mirrors the Greek idiom in literary Chinese, which can sound cryptic to modern readers. Both cmncbs and BSB clearly convey Paul’s meaning that God’s righteousness is received entirely through faith from beginning to end."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "公正审判与内心割礼",
+      "title_en": "God's Impartial Judgment and True Circumcision",
+      "summary_zh": "保罗警告那些自以为义、论断他人却做着同样错事的人，指出上帝不偏待人，必按真理和各人的行为公正审判，无论是犹太人还是希腊人。他说明，没有律法的外族人也有刻在心里的律法要求和良心作证；而仅仅拥有律法知识、却违背律法的人反而羞辱上帝的名。最后保罗指出，真正的犹太人在于内心，真正的割礼是借着圣灵在心里受的，而不是只凭外表的肉身或条文。",
+      "summary_en": "Paul confronts anyone who judges others while doing the same wrongs, declaring that God shows no favoritism and will judge both Jews and Greeks impartially according to truth and their deeds. He explains that Gentiles without the law still show its requirements written on their hearts through their consciences, while those who rely on the law yet break it dishonor God's name. Paul concludes that being a true Jew is an inward reality and true circumcision is of the heart, by the Spirit, not merely outward or physical.",
+      "context_zh": "保罗在写给罗马信徒的信中延续前文的论述，采用辩论式的直接对话，面向一位假设中自认优越、倚仗律法的犹太听众发问。",
+      "context_en": "Continuing his argument in the letter to the Romans, Paul uses a debate-style address to speak directly to a hypothetical, complacent Jewish listener who relies on the law and assumes exemption from judgment.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "在人以为上帝的延迟审判意味着自己安全无虞时，保罗点明：上帝丰盛的慈爱、宽容和忍耐并不是纵容，而是为了引导人悔改。",
+      "key_verse_note_en": "When someone mistakes God's patience for approval or exemption from judgment, Paul clarifies that the riches of God's kindness, tolerance, and patience are meant to lead us to repentance.",
+      "briefing_intro_zh": "欢迎收听罗马书第二章。在这一章里，保罗把目光从外部转向内心，直接对话那些自以为比别人更有资格评判他人的人。听的时候，留意他如何谈到上帝的慈爱、公义，以及什么才是真正讨上帝喜悦的生命。",
+      "briefing_intro_en": "Welcome to Romans chapter two. Here Paul shifts the spotlight to a listener who feels confident judging others while doing the same things. As you listen, notice how he speaks of God's kindness, impartial judgment, and the kind of inward faith that truly honors God.",
+      "briefing_takeaway_zh": "拥有律法或外在身份，不能代替真正的遵行。上帝的慈爱是要引导我们悔改，祂看重的是借着圣灵、从心里发出的生命。",
+      "briefing_takeaway_en": "Paul reminds us that knowledge, privilege, and outward labels cannot replace real obedience. God's kindness is meant to lead us to repentance, and He seeks a heart renewed by the Spirit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "结党",
+          "modern_phrase": "自私自利",
+          "bsb_phrase": "self-seeking",
+          "original_term": "ἐριθεία (eritheia) — selfish ambition, self-seeking",
+          "explanation_zh": "1919年和合本沿用早期译法将其译为“结党”，容易让人误以为这里仅指拉帮结派的政治行为。现代译本和BSB更贴近希腊文原词的核心含义，清楚指出拒绝真理的根源在于“自私自利”的心态。",
+          "explanation_en": "The 1919 CUV follows an older rendering (“forming factions”), which can make the verse sound narrowly about partisan cliques. Both cmncbs and BSB reflect the primary sense of the Greek noun more clearly, exposing the root issue as self-seeking ambition."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "互相较量，或以为是，或以为非",
+          "modern_phrase": "有时指控他们，有时为他们辩护",
+          "bsb_phrase": "either accusing or defending them",
+          "original_term": "κατηγορούντων ἢ καὶ ἀπολογουμένων (katēgorountōn ē kai apologoumenōn) — accusing or defending",
+          "explanation_zh": "和合本用较具文言色彩的“互相较量，或以为是，或以为非”，读起来像是在抽象地权衡想法。现代译本与BSB直接还原了原文的法庭意象：人内心的想法就像原告与辩护律师，时而指控自己，时而为自己辩护。",
+          "explanation_en": "The 1919 CUV uses elevated, somewhat abstract wording (“contending with one another, thinking it right or wrong”). The modern Chinese and BSB renderings restore Paul's vivid courtroom verbs, showing how our thoughts act like witnesses accusing or defending us inside."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "世人皆罪与因信称义",
+      "title_en": "Universal Sin and Justification by Faith",
+      "summary_zh": "保罗借着自问自答，先肯定犹太人蒙托付上帝圣言的长处，并强调人的不信绝不会改变上帝的信实。随后他引用多处旧约经文，证明无论犹太人还是外族人都在罪的权势之下，无人能靠遵行律法被称为义人。接着本章迎来全书的关键转折：上帝借着基督耶稣的救赎与赎罪祭显明祂的义，使所有信耶稣的人蒙恩无条件地被称为义人，并借着信巩固而非废掉律法。",
+      "summary_en": "Using a question-and-answer style, Paul affirms the Jewish privilege of being entrusted with God’s words while insisting that human unfaithfulness cannot nullify God’s faithfulness. Drawing on several Old Testament Scriptures, he shows that Jews and Gentiles alike are under sin and that no one can be justified by works of the law. The chapter then reaches a decisive turning point: God reveals His righteousness through the redemption and atoning sacrifice of Christ Jesus, justifying freely by grace all who believe, and upholding rather than nullifying the law.",
+      "context_zh": "在罗马书第三章，保罗承接前两章关于外族人与犹太人在上帝面前同等受审的论述，继续以书信中常见的问答方式回应听众可能的质疑。这一章也标志着他从剖析全人类皆罪的困境，正式转向宣告福音中的因信称义。",
+      "context_en": "In Romans 3, Paul continues his argument from chapters 1 and 2 that both Gentiles and Jews stand equally accountable before God, using a lively question-and-answer style to anticipate objections. This chapter marks the pivot from exposing universal human sin to proclaiming justification by faith.",
+      "key_verse_ref": "23-24",
+      "key_verse_note_zh": "这两节浓缩了全章从审判转向恩典的转折：世人都犯了罪，却能白白靠着基督耶稣的救赎，蒙恩被称为义人。",
+      "key_verse_note_en": "These two verses capture the chapter’s pivot from condemnation to grace: though all have sinned, believers are justified freely through Christ’s redemption.",
+      "briefing_intro_zh": "欢迎来到罗马书第三章。听过前两章，你也许会问，既然人人都面对审判，做犹太人还有什么意义呢？这一章里，保罗坦诚剖析人类共同的罪，随后带来全书最明亮的转折。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Romans chapter three. After hearing that everyone stands accountable before God, you might wonder whether Jewish heritage still matters at all. Here Paul faces that question head on, lays bare our shared human need, and then unveils the bright turning point of the gospel. Let us listen closely.",
+      "briefing_takeaway_zh": "多么释放人心的好消息。我们无须再靠自己的表现去换取认可，因为上帝已经借着基督的恩典，白白称信祂的人为义，这正是我们真正的平安。",
+      "briefing_takeaway_en": "What freeing news this is. We no longer have to boast or earn our standing by performance, because God freely justifies through grace in Christ everyone who trusts Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "神的信",
+          "modern_phrase": "上帝的信实可靠",
+          "bsb_phrase": "God’s faithfulness",
+          "original_term": "τὴν πίστιν τοῦ θεοῦ (tēn pistin tou theou) — God’s faithfulness",
+          "explanation_zh": "和合本直译作“神的信”，现代读者容易与前句人的“不信”混淆，以为是指上帝自己的信仰。现代中文圣经和 BSB 将它明确译为上帝的“信实可靠”，准确传达了原文指上帝坚守应许、永不失信的本性。",
+          "explanation_en": "The 1919 CUV renders this literally with the single character 信, which can look identical to human belief in the same sentence. Modern translations like cmncbs and BSB clarify that the Greek phrase refers to God’s unwavering faithfulness and reliability to His promises."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "作挽回祭",
+          "modern_phrase": "成为赎罪祭",
+          "bsb_phrase": "an atoning sacrifice",
+          "original_term": "ἱλαστήριον (hilastērion) — place or means of atonement",
+          "explanation_zh": "“挽回祭”在今天日常汉语中较为生僻，读者往往需要额外查考才能明白其中的献祭背景。现代中文圣经译作“赎罪祭”，与 BSB 的“atoning sacrifice”相呼应，让读者一眼理解基督流血是为除去世人的罪、恢复人与上帝的和好。",
+          "explanation_en": "The CUV term 挽回祭 preserves a careful older theological nuance but feels unfamiliar to many contemporary readers. Both cmncbs and BSB clarify the Greek term behind it—historically linked to the Old Testament atonement offering—as a sacrifice that deals with sin and restores peace with God."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "亚伯拉罕因信称义",
+      "title_en": "Abraham Justified by Faith Alone",
+      "summary_zh": "保罗借着先祖亚伯拉罕和大卫的话语说明，人在上帝面前被算为义人，不是靠行为、割礼或律法，而是单靠信心。亚伯拉罕在受割礼前就因信上帝的应许被称为义人，因此在毫无指望时仍满怀盼望，成为万族一切信徒的父。本章最后指出，这句话同样写给今天信靠使主耶稣从死里复活的上帝的人。",
+      "summary_en": "Paul points to Abraham and David to prove that God credits people as righteous through faith rather than works, circumcision, or the law. Because Abraham trusted God's promise before he was circumcised, he became the father of all believers, hoping against hope in the God who gives life to the dead. Paul concludes that these words apply to us as well, who believe in the God who raised Jesus from the dead for our justification.",
+      "context_zh": "在《罗马书》的这一章中，保罗向读者展开核心论证，引用先祖亚伯拉罕和大卫的经历来证明因信称义是圣经一贯的真理。",
+      "context_en": "In this chapter of Romans, Paul speaks to his readers by turning to Israel's forefather Abraham and King David to show from Scripture that justification rests on faith rather than human works.",
+      "key_verse_ref": "24-25",
+      "key_verse_note_zh": "这两节把亚伯拉罕的信心故事与福音的核心紧紧相连：亚伯拉罕所信的使无变有的上帝，正是使耶稣复活、使我们被称为义人的上帝。",
+      "key_verse_note_en": "These closing verses unite Abraham's story with the gospel: the promise of being credited as righteous belongs to all who trust the God who raised Jesus for our justification.",
+      "briefing_intro_zh": "欢迎收听罗马书第四章。这一章里，保罗带我们回到先祖亚伯拉罕的故事，解答一个核心问题：人在上帝面前被称为义人，究竟靠行为还是靠信心？听的时候，请留意上帝如何把应许建立在恩典之上。",
+      "briefing_intro_en": "Welcome to Romans chapter four. Here Paul takes us back to Abraham and David to answer a foundational question: do we stand righteous before God by our own record, or by trusting His promise? As you listen, notice how Abraham's quiet faith points forward to Jesus.",
+      "briefing_takeaway_zh": "亚伯拉罕在无望中仍然信靠上帝，这份信心也属于我们。上帝的接纳不是挣来的，而是恩典。今天，我们只需信靠使耶稣从死里复活的上帝。",
+      "briefing_takeaway_en": "Abraham trusted God when every human sign said hope was gone, and that same promise is written for us. We never have to earn acceptance from God; we simply trust the One who raised Jesus for our justification.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "只信称罪人为义的神",
+          "modern_phrase": "只信称不敬虔之人为义人的上帝",
+          "bsb_phrase": "believes in Him who justifies the ungodly",
+          "original_term": "ἀσεβής (asebēs) — ungodly, irreverent",
+          "explanation_zh": "和合本把希腊文“ἀσεβής”译作较笼统的“罪人”，现代中文译本与BSB则忠实呈现其本意“不敬虔之人”，更鲜明地突出上帝恩典的惊人之处——祂接纳并称义的，正是原本不敬畏祂的人。",
+          "explanation_en": "While the 1919 CUV generalizes Greek asebēs as 'sinners,' both cmncbs and BSB preserve the sharper sense of 'the ungodly,' highlighting the astonishing grace of God declaring righteous even those who lacked reverence for Him."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "信就归于虚空，应许也就废弃了",
+          "modern_phrase": "信心就没有价值，上帝的应许也就落了空",
+          "bsb_phrase": "faith is useless and the promise is worthless",
+          "original_term": "κενόω (kenoō) & καταργέω (katargeō) — emptied of value and nullified",
+          "explanation_zh": "和合本的“归于虚空”和“废弃了”带有较强的文言色彩，现代中文译本与BSB用“没有价值”和“落了空”直接传达出保罗严密的逻辑：如果靠遵行律法才能承受应许，信心和应许本身就彻底失去了效力。",
+          "explanation_en": "The 1919 CUV's literary phrasing can sound distant to modern ears; cmncbs and BSB capture the sharp force of the Greek verbs, making Paul's logic unmistakable: if heirs come by the law, both faith and promise lose all effect."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "因信和好与恩典掌权",
+      "title_en": "Peace with God and Reigning Grace",
+      "summary_zh": "保罗宣告，因信被称为义的人已借着主耶稣基督与上帝和好，并站立在恩典中盼望上帝的荣耀。即使在苦难中，信徒也有不落空的盼望，因为圣灵已将上帝的爱倾注在心里，而基督在我们还做罪人时就为我们死了。最后，保罗对比亚当与基督，说明一人的悖逆虽带来罪、定罪与死亡，但耶稣一人的顺服与恩赐却带来了更丰盛的义与永生。",
+      "summary_en": "Paul declares that those justified through faith now have peace with God through Jesus Christ and stand in grace, rejoicing even in suffering because God's love has been poured into their hearts by the Holy Spirit. He emphasizes that God proved His love when Christ died for us while we were still powerless sinners, securing our reconciliation and salvation. Finally, contrasting Adam and Christ, Paul shows that while one man's trespass brought sin, condemnation, and death, the obedience and gift of Jesus Christ bring justification and eternal life.",
+      "context_zh": "使徒保罗在前面阐明人如何因信与上帝建立关系后，从第五章开始转向这份关系的稳固保障。他亲自向罗马信徒写信，借此开启贯穿五至八章的安心与盼望主题。",
+      "context_en": "After explaining how people enter a relationship with God by faith, the apostle Paul turns in Romans 5 to the security of that relationship. Writing directly to the believers in Rome, he opens a major section extending through chapter 8 that grounds their confidence in God's love and Christ's victory.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这一节直击福音的核心：上帝并非等我们变好才接纳我们，而是在我们还做罪人时，借着基督主动为我们舍命，显明祂无条件的爱。",
+      "key_verse_note_en": "This verse captures the heart of the gospel: God did not wait for us to become worthy before loving us, but proved His love by having Christ die for us while we were still sinners.",
+      "briefing_intro_zh": "欢迎来到罗马书第五章。前面保罗说明了人如何因信称义，从这一章开始，他要带我们看见这份关系的稳固。让我们一起听听，在苦难中永不落空的盼望，以及耶稣如何借着恩典带来永恒的生命。",
+      "briefing_intro_en": "Welcome to Romans chapter five. Having explained how we are justified by faith, Paul now turns to the lasting security of our relationship with God. As you listen, notice how Christ's love anchors our hope even in suffering and replaces Adam's reign of death with reigning grace.",
+      "briefing_takeaway_zh": "上帝的爱并不是等我们变好才临到，而是在我们还软弱时就借着基督显明了。今天，愿你安心站立在这份不再动摇的恩典之中。",
+      "briefing_takeaway_en": "Remember that God did not wait for us to become worthy before loving us. Christ died while we were still sinners. Today, rest securely in the grace where you now stand.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "忍耐生老练",
+          "modern_phrase": "忍耐生品格",
+          "bsb_phrase": "perseverance, character",
+          "original_term": "δοκιμή (dokimē) — proven character tested through trial",
+          "explanation_zh": "和合本译作“老练”，今天读起来容易让人联想到世故圆滑或单纯经验丰富。现代译本译为“品格”，与英文的“character”呼应，更准确地传达出在苦难中经受熬炼、被证实可靠的内在生命素质。",
+          "explanation_en": "While the 1919 CUV term 老练 is traditional, modern readers can easily hear it as merely worldly-wise or experienced. Rendering it as 品格 alongside BSB's 'character' more clearly conveys the Greek sense of proven moral integrity forged through endurance."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "盼望不至于羞耻",
+          "modern_phrase": "这种盼望不会落空",
+          "bsb_phrase": "hope does not disappoint us",
+          "original_term": "οὐ καταισχύνει (ou kataischynei) — does not put to shame or disappoint",
+          "explanation_zh": "和合本按字面直译为“不至于羞耻”，当代读者有时会疑惑盼望为何与“羞耻”相连。现代译本译为“不会落空”，配合英文的“does not disappoint us”，清楚点明信徒对上帝荣耀的盼望绝不会让人失望或归于徒然。",
+          "explanation_en": "The 1919 CUV literally renders the Greek as 'will not come to shame,' which can feel opaque to modern readers wondering how hope relates to embarrassment. Modernizing it to 不会落空 alongside BSB's 'hope does not disappoint us' clearly expresses that God-given hope will never fail or prove empty."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "与基督同死同活",
+      "title_en": "Dead to Sin, Alive to God",
+      "summary_zh": "保罗回应一个常见疑问：既然生活在恩典之中，信徒是否可以继续犯罪？他明确否定，并借着洗礼说明信徒已经与基督同死同复活，罪不能再主宰他们的生命。随后保罗呼吁信徒将自己的肢体献给上帝作义的工具，并总结说罪的代价是死亡，而上帝借着主基督耶稣赐下的礼物是永生。",
+      "summary_en": "Paul answers the question of whether living under grace means believers may keep on sinning with a firm no. Pointing to baptism, he explains that believers are united with Christ in His death and resurrection, breaking sin's mastery over them. He urges them to offer themselves and their bodies to God as instruments of righteousness, concluding that sin's wages are death while God's gift in Christ Jesus is eternal life.",
+      "context_zh": "这里是使徒保罗写给罗马信徒的书信第六章。在刚宣告上帝的恩典在罪增多之处更加丰盛之后，保罗随即回应可能出现的误解，转向探讨恩典如何改变信徒与罪的关系。",
+      "context_en": "In chapter six of his letter to believers in Rome, the apostle Paul addresses a misunderstanding that follows his proclamation of abundant grace where sin increases. He turns to show how grace reshapes a believer's everyday relationship with sin.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这一节以鲜明的对比收束全章：罪付给人的代价是死亡，而永生却是上帝借着我们的主基督耶稣白白赐下的礼物。",
+      "key_verse_note_en": "This verse closes the chapter with a vivid contrast: sin pays out death as a wage, while eternal life is God's free gift in Christ Jesus our Lord.",
+      "briefing_intro_zh": "欢迎收听罗马书第六章。既然恩典如此丰富，我们可以继续犯罪吗？保罗坚定地回答绝不可以。他借着洗礼的画面告诉我们，我们已经与基督同死同复活，不再是罪的奴隶，而是拥有新生命、向上帝活着的人。",
+      "briefing_intro_en": "Welcome to Romans chapter six. If grace grows where sin is present, should believers keep on sinning? Paul answers with an emphatic no. Through the picture of baptism into Christ's death and resurrection, he invites us to see ourselves as freed from slavery to sin and alive to God.",
+      "briefing_takeaway_zh": "愿今天的话语提醒你：在基督里，罪不再是你的主人。当你选择将自己献给上帝，你正在活出这份不是靠赚取、而是白白赐下的永生礼物。",
+      "briefing_takeaway_en": "Let this chapter steady your heart today: in Christ, sin is no longer your master. As you offer yourself to God, remember that eternal life is not a wage you earn, but a gift He freely gives.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "使罪身灭绝",
+          "modern_phrase": "使辖制我们身体的罪失去力量",
+          "bsb_phrase": "the body of sin might be rendered powerless",
+          "original_term": "καταργέω (katargeō) — to render powerless, nullify",
+          "explanation_zh": "和合本的“灭绝”在现代汉语中容易让人误解为肉体或罪性被彻底消灭，因而对仍面临试探的信徒造成困惑。现代译本和BSB更贴合希腊文原意，指罪掌控身体的权势被废除、不再具有支配力。",
+          "explanation_en": "The 1919 CUV phrasing sounds like the sinful body is completely eradicated, which can puzzle believers who still face temptation. Both cmncbs and BSB more accurately reflect the Greek verb katargeō, meaning sin's controlling power is nullified rather than physically erased."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "所传给你们道理的模范",
+          "modern_phrase": "所传给你们的教导",
+          "bsb_phrase": "the form of teaching to which you were committed",
+          "original_term": "τύπος διδαχῆς (typos didachēs) — pattern or form of teaching",
+          "explanation_zh": "“模范”在今日中文里通常指值得效法的榜样人物，但原文此处指的是教导的模式或规范体系。现代译本和BSB用平实的语言清晰表达了信徒所衷心顺服的，是所领受的福音教导。",
+          "explanation_en": "In modern Chinese, the CUV word 模范 typically means a moral role model, obscuring the meaning of the phrase. Both cmncbs and BSB clarify that the Greek phrase refers to the pattern or body of teaching that the believers wholeheartedly obeyed."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "脱离律法与内心争战",
+      "title_en": "Released from the Law, Struggling Within",
+      "summary_zh": "保罗先用婚姻关系作比方，说明信徒借着基督的身体已经向律法死了，因此脱离了律法条文的约束，可以按圣灵所赐的新样式事奉上帝。接着他澄清律法本身是圣洁、公义、良善的，真正致人于死的是趁机利用诫命的罪。最后，他坦诚描绘人内心喜爱上帝的律却无力行善的剧烈争战，并宣告唯有借着主耶稣基督才能得救。",
+      "summary_en": "Paul opens with a marriage illustration to explain that believers have died to the law through Christ's body, freeing them to serve God in the new way of the Spirit rather than the written code. He then affirms that the law itself is holy, righteous, and good, while sin exploits the commandment to deceive and bring death. Finally, he vividly portrays the inner conflict of wanting to do good yet failing under sin's power, culminating in thanksgiving for rescue through Jesus Christ.",
+      "context_zh": "在罗马书这一段中，使徒保罗面向罗马教会里熟悉律法的犹太与外邦信徒发言，回应他们关于基督徒与律法关系的疑问，说明脱离律法约束究竟意味着什么，以及为何律法虽善却无法拯救人。",
+      "context_en": "Speaking in this section of Romans to Jewish and Gentile believers in Rome who were familiar with the law, the apostle Paul clarifies what it means to be released from the law and explains why even a good law cannot free humanity from sin.",
+      "key_verse_ref": "24-25",
+      "key_verse_note_zh": "这两节经文将全章从“我想行善却无能为力”的深切哀叹，推向“感谢上帝借着主耶稣基督救了我”的盼望宣告，点出福音是脱离罪恶与死亡捆绑的唯一出路。",
+      "key_verse_note_en": "These closing verses turn the chapter's agonizing cry over human inability into a thankful confession of deliverance through Jesus Christ, highlighting that the gospel alone breaks sin's grip.",
+      "briefing_intro_zh": "欢迎来到罗马书第七章。使徒保罗用婚姻作比方，说明信徒借着基督已脱离律法的约束，能够按着圣灵的新样式事奉上帝。随后他坦诚剖析律法的良善，以及人内心想行善却无力的真实挣扎。让我们安静心来聆听。",
+      "briefing_intro_en": "Welcome to Romans chapter 7. Paul uses a simple marriage illustration to show that believers are released from the law through Christ to serve in the Spirit. He then honestly explores how God's good law exposes sin and our deep inner struggle. Let's listen in.",
+      "briefing_takeaway_zh": "保罗没有粉饰人性的软弱，而是道出“想行善却做不到”的共鸣。但这一章没有停在绝望中，而是在感谢上帝里，指向主耶稣基督的拯救。",
+      "briefing_takeaway_en": "Paul does not hide human weakness; he voices the struggle we all feel between wanting good and falling short. Yet the chapter ends not in despair, but in gratitude for rescue through Jesus Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "按着心灵的新样，不按着仪文的旧样",
+          "modern_phrase": "以圣灵所赐的新样式，而不是按律法条文的旧样式",
+          "bsb_phrase": "in the new way of the Spirit, and not in the old way of the written code",
+          "original_term": "πνεῦμα (pneuma) / γράμμα (gramma) — Spirit vs. written letter/code",
+          "explanation_zh": "和合本中的“心灵”在当代语境里容易被误解为人的内在心理状态，“仪文”也偏向礼仪条规的古旧说法。新译文与BSB明确对照出圣灵所赐的新生命方式与律法书面条文之间的张力，更准确地传达了保罗的原意。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term 心灵 often sounds like the human heart or mind rather than the Holy Spirit, and 仪文 feels archaic and overly focused on ritual. Both cmncbs and BSB clearly restore the contrast between life empowered by the Spirit and mere adherence to the written code of the law."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "脱离这取死的身体",
+          "modern_phrase": "脱离这个被死亡控制的身体",
+          "bsb_phrase": "from this body of death",
+          "original_term": "σῶμα τοῦ θανάτου (sōma tou thanatou) — body of death",
+          "explanation_zh": "和合本“取死”一词颇具古意，现代读者乍看可能误以为是人主动“自取死亡”。现代中文译本译为“被死亡控制的身体”，配合BSB的“body of death”，清楚说明这身体是陷在罪与死亡权势之下、亟待拯救的处境。",
+          "explanation_en": "The archaic CUV phrase 取死 can sound to modern ears like deliberately bringing death upon oneself. Rendering it as “this body controlled by death” alongside BSB's “this body of death” makes clear that Paul is describing a mortal body trapped under sin's deadly dominion and longing for rescue."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "圣灵里的生命与盼望",
+      "title_en": "Life in the Spirit and Unbreakable Love",
+      "summary_zh": "保罗宣告在基督耶稣里的人不再被定罪，因为赐人生命之圣灵的律使信徒脱离罪与死的律，并印证我们是上帝的儿女与继承人。即使受造之物与信徒都在当下的痛苦中叹息等候，圣灵仍在软弱中替圣徒祈祷，上帝也使万事互相效力。全章以凯旋的颂歌收尾：无论是生死、灵界权势还是任何受造之物，都不能使信徒与上帝在基督耶稣里的爱分离。",
+      "summary_en": "Paul declares that there is now no condemnation for those in Christ Jesus, because the law of the life-giving Spirit sets believers free from sin and death and confirms them as God's children and co-heirs with Christ. Although all creation and believers groan through present suffering while eagerly awaiting future redemption, the Spirit intercedes in our weakness and God works all things together for the good of those who love Him. The chapter crescendos in unshakable assurance that nothing in all creation can separate believers from the love of God in Christ Jesus.",
+      "context_zh": "本书信为使徒保罗写给罗马教会的书信，第八章承接第五至七章对永生、罪与律法的论述。保罗在此总结并转向高峰，说明圣灵如何完成律法因人性软弱而无法成就的事。",
+      "context_en": "In this letter from the apostle Paul to the church in Rome, chapter 8 concludes the argument of chapters 5–7 concerning eternal life, sin, and the law. Paul shifts triumphantly to show how God, through Christ and the Spirit, accomplishes what the law could not do because of human weakness.",
+      "key_verse_ref": "38-39",
+      "key_verse_note_zh": "这两节为整章的应许画下坚不可摧的句号：在主基督耶稣里，上帝的爱超越生死、时间、空间与一切受造之物，没有任何力量能够切断。",
+      "key_verse_note_en": "These closing verses seal the entire chapter with unbreakable certainty: God's love in Christ Jesus outlasts death, life, spiritual powers, time, space, and everything else in all creation.",
+      "briefing_intro_zh": "继前面探讨罪与律法的张力之后，保罗在罗马书第八章带来振奋人心的宣告。今天听这一章时，不妨留意圣灵如何释放我们，赐下儿女的名分与盼望，并在最后见证上帝永不隔绝的爱。",
+      "briefing_intro_en": "Following his discussion of sin and the law, Paul opens Romans eight with a triumphant promise of no condemnation. As you listen, notice how the Spirit brings freedom and adoption as God's children, sustains us in hope through suffering, and anchors us in unbreakable love.",
+      "briefing_takeaway_zh": "愿你今天把这句话带进生活：在基督里不再被定罪。哪怕仍有软弱与等候，圣灵正在为你祈祷，也没有任何力量能使你与上帝的爱分离。",
+      "briefing_takeaway_en": "Carry this assurance with you today: in Christ, you are not condemned. Even in weakness and waiting, the Spirit prays for you, and nothing in all creation can separate you from God's love.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "体贴肉体的，就是死",
+          "modern_phrase": "受本性支配的思想会导致死亡",
+          "bsb_phrase": "The mind of the flesh is death",
+          "original_term": "τὸ φρόνημα τῆς σαρκὸς (to phrónēma tēs sarkós) — the mindset of the sinful nature",
+          "explanation_zh": "1919年和合本按当时的汉语习惯译作“体贴肉体”，现代读者容易误解为“照顾身体”或“温柔关切”。现代译本和BSB更清晰地传达出希腊文指的是一种“受罪恶本性支配的思维定势与生命取向”。",
+          "explanation_en": "In 1919 Chinese, the phrase “体贴肉体” conveyed setting one's heart on the flesh, yet to modern readers “体贴” sounds like being considerate toward one's physical body. The modern rendering and BSB clarify that the Greek phrase refers to a whole mindset governed by the sinful nature."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "一同叹息，劳苦",
+          "modern_phrase": "都在呻吟，如同经历分娩之痛",
+          "bsb_phrase": "groaning together in the pains of childbirth",
+          "original_term": "συστενάζει καὶ συνωδίνει (systenázei kaì synōdínei) — groaning and suffering birth pangs together",
+          "explanation_zh": "和合本译为“劳苦”，虽然表达了艰辛，却淡化了原文中极具画面感的希腊文动词“一同经历分娩之痛”。现代译本与BSB还原了这个比喻，让读者看出受造之物的痛苦并非毫无意义的消耗，而是指向新生命即将诞生的盼望。",
+          "explanation_en": "While CUV's “劳苦” faithfully suggests hardship, it softens the vivid Greek image of labor pains. Both the modern Chinese and BSB restore the childbirth metaphor, showing that creation's groaning is not pointless decay but the anticipation of new life."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "上帝的主权与怜悯",
+      "title_en": "God’s Sovereign Mercy and Promise",
+      "summary_zh": "保罗为绝大多数以色列同胞尚未信主而深感忧伤，但他强调上帝的应许并未落空，因为真正的后裔是凭应许而非血缘所生。他借着以撒、雅各、摩西、法老以及陶匠与泥土的比喻，阐明拣选与救恩完全源于上帝主权的怜悯，而非人的行为。最后，保罗引用先知的话指出，上帝不仅存留以色列中的余民，也呼召外族人因信得义，而拒绝信靠基督的人则绊倒在那块磐石上。",
+      "summary_en": "Paul grieves deeply over his fellow Israelites who have not believed in Christ, yet affirms that God’s word has not failed because true children of God come through promise rather than physical descent. Drawing on Isaac, Jacob, Moses, Pharaoh, and the image of the potter and clay, he explains that salvation rests on God’s sovereign mercy rather than human effort. Finally, quoting Hosea and Isaiah, Paul shows that God preserves a remnant of Israel while welcoming Gentiles by faith, whereas those pursuing righteousness by works stumble over Christ.",
+      "context_zh": "本章开启了《罗马书》第9至11章的新段落，保罗在阐述了因信称义和圣灵中的确据之后，正面回应一个关键疑问：既然那么多犹太人没有接受耶稣，上帝对以色列的应许是否落了空。整章以保罗的第一人称口吻写给罗马教会的信徒。",
+      "context_en": "This chapter opens a major section in Romans (chapters 9–11) where Paul directly addresses a pressing question following his teaching on justification and life in the Spirit: if so many Jews have rejected Jesus, has God’s promise to Israel failed? Speaking in the first person, Paul writes to the believers in Rome.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文浓缩了整章的核心神学洞见：人被上帝呼召和接纳，根基不是自己的决心或拼命奔跑，而是出于上帝主动的怜悯。",
+      "key_verse_note_en": "This verse distills the chapter’s core truth: belonging to God does not rest on human willpower or strenuous striving, but on God’s initiative of mercy.",
+      "briefing_intro_zh": "保罗在罗马书第九章敞开心扉，倾诉他对同胞的深深痛惜。如果以色列人大多拒绝了基督，上帝的应许还算数吗？听听保罗如何从旧约历史出发，带我们看见上帝那超越人努力的主权与怜悯。",
+      "briefing_intro_en": "In Romans chapter nine, Paul opens his heart in deep sorrow for his fellow Israelites. If so many rejected Christ, has God’s promise failed? As you listen, notice how Paul traces Israel’s story to reveal God’s sovereign mercy that reaches beyond human effort.",
+      "briefing_takeaway_zh": "救恩的根基从来不是我们的血统或努力，而是上帝信实的应许与怜悯。愿你今天放下靠行为证明自己的重担，安心信靠这位永不使人蒙羞的主。",
+      "briefing_takeaway_en": "Salvation has never rested on our lineage or striving, but on God’s faithful promise and mercy. Today, set down the weight of earning your place, and trust the One who will never put you to shame.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "不在乎那定意的，也不在乎那奔跑的",
+          "modern_phrase": "不在于人的意志和努力",
+          "bsb_phrase": "does not depend on man’s desire or effort",
+          "original_term": "οὐ τοῦ θέλοντος οὐδὲ τοῦ τρέχοντος (ou tou thelontos oude tou trechontos) — not of the one willing or running",
+          "explanation_zh": "和合本忠实直译了希腊文中的赛跑比喻“奔跑的”，但对现代读者来说略显晦涩。当代译本和BSB将其意译为“意志和努力”，准确传达了救恩不靠人主观决心或拼命挣扎的原意。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the literal Greek wording of “the one willing” and “the one running,” an athletic metaphor that can sound obscure to modern ears. Both the modern Chinese version and BSB clarify it directly as “desire or effort,” revealing Paul’s point that salvation cannot be achieved by human determination or striving."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "卑贱的器皿",
+          "modern_phrase": "平凡的器皿",
+          "bsb_phrase": "another for common use",
+          "original_term": "εἰς ἀτιμίαν (eis atimian) — for ordinary or less honorable use",
+          "explanation_zh": "和合本按字面译作“卑贱的器皿”，现代读者容易误解为带有道德贬抑或轻视的意思。当代译本改作“平凡的器皿”，与BSB的“日常普通用途”一致，更贴合陶匠制作宴席用器与日常用器的生活比喻。",
+          "explanation_en": "The 1919 CUV renders this phrase literally as lowly vessels, which can carry a harsh or morally demeaning tone for contemporary readers. The modern Chinese rendering (“ordinary vessels”) and BSB (“for common use”) gently recover the everyday contrast between special-occasion pottery and regular household ware."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "救恩之道近在咫尺",
+      "title_en": "Salvation Near to All Who Believe",
+      "summary_zh": "保罗表达了渴望以色列人得救的心愿，指出他们虽对上帝有热心，却因忽略了基督才是律法的终极目的而试图建立自己的义。接着，保罗阐明救恩的道并不遥远：人只要心里相信上帝使耶稣复活、口里承认耶稣是主，就不分犹太人或希腊人都能得到拯救。然而，信心来自听道，需要有人受差遣传福音，尽管以色列人早已听见，许多人却依然拒绝了上帝伸出的双手。",
+      "summary_en": "Paul expresses his deep longing for Israel's salvation, noting that despite their zeal for God they sought to establish their own righteousness instead of recognizing Christ as the end of the law. He explains that salvation is close at hand: anyone, Jew or Greek, who confesses Jesus as Lord and believes God raised him from the dead will be saved. Because faith comes by hearing the message, God sends preachers with good news, yet Paul laments that although Israel has heard, many remain obstinate toward God's outstretched hands.",
+      "context_zh": "这是使徒保罗在《罗马书》第9至11章中探讨以色列人命运与上帝救恩计划的关键篇章。在这里，保罗亲自倾诉他对同胞得救的深切盼望，并阐明福音如何向所有人敞开。",
+      "context_en": "In this section of his letter to the Romans (chapters 9–11), the apostle Paul addresses Israel's place in God's saving plan. Here he voices his personal longing for his fellow Israelites and explains how the gospel brings salvation to all who believe.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "救恩并非靠遥不可及的善行换取，而是通过内心真实信赖复活的基督，并在口里公开承认耶稣为主。",
+      "key_verse_note_en": "Salvation is not earned through unattainable deeds, but received by trusting in the risen Christ in one's heart and openly confessing him as Lord.",
+      "briefing_intro_zh": "欢迎收听《罗马书》第十章。保罗在这一章倾诉渴望以色列人得救的心愿，并阐明救恩近在咫尺，就在口里和心里。聆听时，请留意福音如何超越族群分别，向所有求告主名的人敞开。",
+      "briefing_intro_en": "Welcome to Romans chapter ten. Here Paul opens his heart with a deep prayer for the Israelites to be saved, showing that salvation is not out of reach but near in your mouth and heart. Listen for how the gospel welcomes everyone who calls on the Lord.",
+      "briefing_takeaway_zh": "我们不必费力凭自己建立义，因为上帝已伸出双手，将救恩赐给每一个信靠基督的人。愿这份好消息也借着我们的脚步，温暖更多尚未听见的人。",
+      "briefing_takeaway_en": "We do not have to earn our own righteousness, for God holds out his hands with salvation to everyone who trusts in Christ. May we be ready to carry that good news to others.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "律法的总结就是基督",
+          "modern_phrase": "基督是律法的终极目的",
+          "bsb_phrase": "Christ is the end of the law",
+          "original_term": "τέλος (telos) — goal, culmination, or completion",
+          "explanation_zh": "和合本译作“总结”，容易让人误解为简单的概括；而希腊文 τέλος 同时含有终点与目标之意。现代中文译本作“终极目的”，配合英文的“end”，更清楚地表达基督不是废除律法，而是成全并实现了律法所指向的目标。",
+          "explanation_en": "The 1919 CUV phrase '律法的总结' ('summary/conclusion of the law') can sound like a mere synopsis. The Greek τέλος (telos) carries the sense of both completion and ultimate goal, which cmncbs ('终极目的') and BSB ('end') capture more accurately: Christ fulfills what the law was pointing toward."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "惹动你们的愤恨",
+          "modern_phrase": "挑起你们的嫉妒",
+          "bsb_phrase": "make you jealous",
+          "original_term": "παραζηλόω (parazēloō) — provoke to jealousy",
+          "explanation_zh": "和合本的“愤恨”偏向负面怒气，而希腊文动词 παραζηλόω 的核心含义是激起嫉妒或羡慕之情。现代中文译本作“挑起你们的嫉妒”，与 BSB 的“make you jealous”一致，更贴合上下文中上帝借外邦人蒙恩来唤醒以色列人的用意。",
+          "explanation_en": "Where the 1919 CUV renders this as '愤恨' ('resentment/hatred'), the Greek verb παραζηλόω specifically means to provoke jealousy or envy. Both cmncbs ('挑起你们的嫉妒') and BSB ('make you jealous') convey this nuance clearly, matching God's aim to awaken Israel's longing through the nations receiving grace."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "橄榄树与上帝的信实",
+      "title_en": "The Olive Tree and God's Faithfulness",
+      "summary_zh": "保罗明确宣告上帝并没有放弃以色列人，正像以利亚时代一样，上帝按恩典留下了忠心的余数。他以外族人被接在好橄榄树上的比喻，提醒外族信徒不可骄傲自大，而要思想上帝既有严厉也有慈爱，并且祂向列祖所赐的应许与呼召绝不会收回。全章最后在一首充满敬畏的颂歌中达到高潮，赞美上帝深不可测的智慧、怜悯与主权。",
+      "summary_en": "Paul firmly declares that God has not rejected Israel, pointing out that just as in Elijah's day, God has preserved a faithful remnant by grace. Using the metaphor of wild olive shoots grafted into a cultivated olive tree, he warns Gentile believers against arrogance and reveals the mystery of God's enduring plan: His gifts and calling remain irrevocable. The chapter culminates in a soaring doxology praising the depth of God's wisdom, mercy, and sovereign glory.",
+      "context_zh": "保罗在致罗马信徒的书信中，于第九至十一章集中探讨以色列人与福音的关系。本章是保罗对这一重大神学问题的总结，从以利亚的典故一路推进到赞美上帝主权的颂歌。",
+      "context_en": "In his letter to the believers in Rome, Paul spends chapters 9 through 11 addressing Israel's place in God's plan of salvation. Speaking as the apostle to the Gentiles, he brings this section to a hopeful and worshipful climax in chapter 11.",
+      "key_verse_ref": "29",
+      "key_verse_note_zh": "这节经文是整章论证的神学根基：尽管人类曾有不信与跌倒，上帝基于恩典所赐下的应许与呼召却永不改变、绝不反悔，使信徒得以在敬畏与安稳中信赖祂。",
+      "key_verse_note_en": "This verse anchors Paul's entire argument in chapter 11: despite human stumbling and unbelief, God's covenant promises and gracious call stand permanently secure, never to be withdrawn.",
+      "briefing_intro_zh": "欢迎来到罗马书第十一章。面对许多以色列人尚未信主的现实，保罗自问：难道上帝放弃了自己的子民吗？他给出了坚定的否定回答。今天让我们顺着橄榄树的比喻，一同听见上帝不离不弃的信实与深邃的怜悯。",
+      "briefing_intro_en": "Welcome to Romans chapter eleven. Faced with the painful reality that many Israelites have not believed, Paul asks whether God has rejected His people, and answers with a resounding no. Listen for the vivid image of the olive tree, reminding us of God's unshakable faithfulness and mercy.",
+      "briefing_takeaway_zh": "听完这一章，最安稳人心的宣告莫过于：上帝的恩赐和呼召绝不会收回。愿我们放下骄傲，怀着谦卑与感恩，在祂难测的智慧中把一切荣耀归给祂。",
+      "briefing_takeaway_en": "As this chapter closes, hold onto its comforting anchor: God's gifts and call are irrevocable. Let that draw us out of pride and into humble gratitude, praising His unsearchable wisdom and boundless mercy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "要激动他们发愤",
+          "modern_phrase": "好使他们心生嫉妒",
+          "bsb_phrase": "to make Israel jealous",
+          "original_term": "παραζηλόω (parazēloō) — to provoke to jealousy or emulation",
+          "explanation_zh": "在现代汉语里，和合本的“发愤”容易被理解为单纯的自我奋发图强；而现代译本与 BSB 直接点出希腊原意中的“嫉妒”之情，更清楚地展现出保罗的思路：当以色列人看见外族人得享救恩祝福时，心生羡慕与渴望，从而回转归向上帝。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrase meaning to stir them to determination can obscure the sharp emotional thrust of the Greek verb parazēloō. Both cmncbs and BSB accurately capture the sense of provoking jealousy—Israel seeing Gentiles enjoy God's blessings and longing to share in them as well."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "是没有后悔的",
+          "modern_phrase": "绝不会收回",
+          "bsb_phrase": "are irrevocable",
+          "original_term": "ἀμεταμέλητα (ametamelēta) — irrevocable, not subject to retraction",
+          "explanation_zh": "和合本沿用古旧表达“没有后悔”，今天的读者容易仅从情绪上的懊悔去理解。现代中文译本译作“绝不会收回”，与 BSB 的 irrevocable 相呼应，准确传达了希腊语中“绝不撤销、永不反悔”的郑重应许。",
+          "explanation_en": "While the 1919 CUV wording sounds to modern ears like an absence of emotional regret, the Greek term ametamelēta conveys binding permanence. Rendering it as will never be taken back (cmncbs) and irrevocable (BSB) clarifies that Paul is talking about God's unbreakable covenant commitment."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "活祭与真诚的爱",
+      "title_en": "Living Sacrifices and Sincere Love",
+      "summary_zh": "保罗呼吁信徒回应上帝的怜悯，将整个人献上作为活祭，不被世界潮流同化，而是借着思想更新来明辨上帝的旨意。他教导教会像一个身体，各人按所领受的恩赐谦卑服侍，彼此联结。最后，保罗描写出真诚之爱的具体行动：热诚款待、与人同乐同哭、不私自报复，反要以善胜恶。",
+      "summary_en": "Paul urges believers to respond to God’s mercy by offering their whole lives as living sacrifices, transformed by renewed minds rather than conformed to the world. He teaches that the church functions like one body with diverse gifts exercised in humility. He concludes with practical marks of sincere love, calling believers to show hospitality, share each other’s joys and sorrows, leave vengeance to God, and overcome evil with good.",
+      "context_zh": "本章是使徒保罗写给罗马教会书信的转折点。在前十一章阐述上帝的救恩与怜悯之后，保罗从本章开始转向福音对日常生活的伦理要求。",
+      "context_en": "This chapter marks a major turning point in Paul’s letter to the church in Rome. After laying out God’s mercy and salvation in chapters 1–11, Paul begins applying the Good News to everyday moral and communal life.",
+      "key_verse_ref": "1-2",
+      "key_verse_note_zh": "这两节概括了全章的核心：基督徒的敬拜不只是外在仪式，而是回应上帝的怜悯，将整个生命献上，并在不断更新的思想中活出上帝良善、纯全的旨意。",
+      "key_verse_note_en": "These opening verses anchor the whole chapter: true worship is not merely a ritual but offering our entire lives in response to God’s mercy, allowing renewed minds to discern his good and pleasing will.",
+      "briefing_intro_zh": "欢迎收听罗马书第十二章。保罗在前十一章讲完上帝的怜悯后，从这一章开始带我们走进日常生活。他邀请我们献上自己作活祭，不随波逐流，而是在教会和人群里活出真诚的爱与谦卑。请静下心来聆听。",
+      "briefing_intro_en": "Welcome to Romans chapter twelve. After spending eleven chapters unpacking God’s mercy, Paul now turns to what that mercy looks like in everyday life. As you listen, notice how true worship moves from a renewed mind into humble service, sincere love, and overcoming evil with good.",
+      "briefing_takeaway_zh": "今天，愿我们不被世界的节奏裹挟，而是在上帝的怜悯中更新心意。无论是默默服侍、热诚款待，还是善待伤害我们的人，都可以成为活祭，以善胜恶。",
+      "briefing_takeaway_en": "Today, let your everyday choices be shaped by God’s mercy rather than the pressure of this world. Whether through quiet service, warm hospitality, or kindness toward someone who hurts you, good can still overcome evil.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "施舍的，就当诚实",
+          "modern_phrase": "施舍的，要慷慨施舍",
+          "bsb_phrase": "if it is giving, let him give generously",
+          "original_term": "ἁπλότης (haplotēs) — simplicity, single-heartedness, generosity",
+          "explanation_zh": "和合本译作“诚实”，保留了希腊文“单纯、无伪”的字面意思，但现代读者容易只联想到不说谎。现代中文译本与 BSB 译为“慷慨”，更清晰地传达了原文中毫无私心、全心大方分享的含义。",
+          "explanation_en": "The 1919 CUV renders this as “honest/sincere,” preserving the literal Greek sense of single-mindedness, which modern readers may narrow to simply telling the truth. Both cmncbs and BSB translate it as giving “generously,” capturing the original nuance of open-handed, unselfish sharing."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "客，要一味地款待",
+          "modern_phrase": "客人来访，要热诚款待",
+          "bsb_phrase": "Practice hospitality",
+          "original_term": "διώκω φιλοξενίαν (diōkō philoxenian) — earnestly pursue love of strangers",
+          "explanation_zh": "和合本中的“一味地”在当时意为一心一意、坚持不懈，对应原文“热切追求”的语气；但在现代汉语里，“一味地”常带有盲目、生硬的贬义。改译为“热诚款待”，既尊重原意，也避免误解。",
+          "explanation_en": "In 1919 Chinese, “一味地” meant wholehearted persistence, echoing the Greek verb for earnestly pursuing hospitality. In contemporary Chinese, however, that phrase often sounds stubborn or unthinking, so rendering it as warmly welcoming guests restores the inviting tone of the original."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "权柄、爱与白昼将临",
+      "title_en": "Authority, Love, and the Approaching Day",
+      "summary_zh": "保罗在本章教导罗马信徒，要出于良心顺服上帝所设立的执政掌权者，履行纳税与尊重等公民义务。随后他将视野转向一切人际关系，指出真正的亏欠是彼此相爱，因为爱邻如己就成全了律法。最后，他提醒信徒救恩的日子已经临近，应当趁早睡醒，除掉黑暗的行为，活出主耶稣基督的荣美。",
+      "summary_en": "Paul teaches the Roman believers to submit to God-appointed governing authorities as a matter of conscience, fulfilling civic obligations such as taxes and respect. He then turns to everyday relationships, urging Christians to remain in debt to no one except in mutual love, since loving one’s neighbor fulfills the law. Finally, recognizing that salvation is drawing near, he calls them to wake up, lay aside deeds of darkness, and clothe themselves with the Lord Jesus Christ.",
+      "context_zh": "这是使徒保罗写给罗马教会的书信。紧接上一章劝勉信徒不要效法这个世界的教导，保罗继续阐明福音如何在社会秩序与公共生活中落实，纠正以为信靠福音便可以无视地上权柄的误解。",
+      "context_en": "In this letter to the Christians in Rome, the apostle Paul moves from calling believers not to conform to this world into how the gospel shapes public life. He addresses how followers of Christ relate to governing authorities, fulfill the law through love, and live ready for the coming day.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "保罗刚劝勉信徒把该得的粮税和尊敬给出去，紧接着用“亏欠”一词把公民义务引向彼此相爱的更高准则：一切债务都要还清，唯独爱人的债永无止境，因为爱成全了全部律法。",
+      "key_verse_note_en": "Right after commanding believers to pay every civic obligation they owe, Paul uses the same metaphor of debt to describe Christian love as the one obligation never fully paid off, fulfilling the entire law.",
+      "briefing_intro_zh": "欢迎来到罗马书第十三章。保罗将信仰带入最现实的社会生活：信徒该如何面对政府与权柄？为什么说爱成全了律法？在白昼将临之际，我们又该怎样保持清醒？让我们一同安静聆听。",
+      "briefing_intro_en": "Welcome to Romans chapter thirteen. Here Paul brings faith directly into public life, showing how believers relate to governing authorities, pay what they owe, and fulfill the entire law through love. As you listen, notice his urgent call to wake up because the new day is near.",
+      "briefing_takeaway_zh": "听完这一章，不妨在今天留心两件事：在日常责任里活出诚实与尊重，并在人际相处中，常常记得自己还欠人一份爱，用光明去迎接新的一天。",
+      "briefing_takeaway_en": "As you step into today, remember that faithful citizenship and active love belong together. Pay every obligation you owe, keep loving your neighbor without ceasing, and live each moment dressed in the light of Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "因为他是神的用人",
+          "modern_phrase": "因为掌权的是上帝的仆人",
+          "bsb_phrase": "For he is God’s servant",
+          "original_term": "διάκονος (diakonos) — servant or minister",
+          "explanation_zh": "1919年和合本所用的“用人”在当时可指受差遣的服事者，但现代汉语里常专指家佣，容易淡化执政者的职责分量。现代译本与BSB译作“上帝的仆人”，更能传达希腊文 διάκονος 在新约中常用来指代服事上帝之人的庄重含义。",
+          "explanation_en": "While 1919 CUV’s phrase reflects older usage, in modern Chinese 用人 sounds like a household domestic worker, obscuring the dignity of the office. Modern Chinese and the BSB capture the Greek diakonos—the same term the New Testament routinely uses for people serving God in various capacities—as God’s servant."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "我们就当脱去暗昧的行为，带上光明的兵器",
+          "modern_phrase": "我们要除掉黑暗的行为，穿上光明的盔甲",
+          "bsb_phrase": "So let us lay aside the deeds of darkness and put on the armor of light",
+          "original_term": "ἐνδυσώμεθα τὰ ὅπλα τοῦ φωτός (endysōmetha ta hopla tou phōtos) — put on the armor (weapons) of light",
+          "explanation_zh": "和合本的“暗昧”在现代汉语中常偏向含糊隐晦，而希腊文表达的是与“白昼”鲜明相对的道德黑暗；同时“带上”容易被听成随身携带，不如现代译本与BSB的“穿上光明的盔甲”那样贴合动词 ἐνδύω“穿戴”的鲜明画面。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term 暗昧 can sound vague or shady rather than starkly contrasting with daylight, and 带上 suggests merely carrying gear along. Modern Chinese and the BSB sharpen the darkness-versus-light contrast and preserve the vivid Greek clothing metaphor of putting on armor."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "在爱中接纳彼此",
+      "title_en": "Welcoming One Another in Love",
+      "summary_zh": "保罗劝勉罗马教会接纳信心软弱的弟兄姊妹，不要在饮食或守日子等非核心问题上彼此轻看或论断。因为无论生死，我们都是属主的人，将来各人都要向上帝交账，所以基督徒的自由必须由爱心指引。上帝的国在于公义、平安和圣灵所赐的喜乐，我们要努力追求和睦与彼此造就，不绊倒别人，并且凡事凭信心而行。",
+      "summary_en": "Paul urges the Roman church to welcome believers who are weak in faith without judging or belittling one another over nonessential matters like food and special days. Because every believer belongs to the Lord in life and death and will give an account to God, personal freedom must always be guided by love. Since the kingdom of God is about righteousness, peace, and joy in the Holy Spirit, Paul calls them to pursue peace and mutual edification, avoid becoming a stumbling block, and act from faith.",
+      "context_zh": "本章是使徒保罗写给罗马教会的书信中关于实践爱心的劝勉。当时教会内部在遵守饮食规定和守日子等问题上出现分歧，保罗直接向信心软弱与刚强的双方说话。",
+      "context_en": "Here the apostle Paul addresses a practical conflict inside the Roman church over differing scruples about diet and special days. Speaking to both the weak and the strong in faith, he calls both groups to mutual tolerance and humility.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这句话点明了全章的核心价值观：福音群体的重心不在于饮食规条的对错，而在于活出公义、平安与圣灵里的喜乐。",
+      "key_verse_note_en": "This verse anchors the entire chapter, shifting the community's focus away from food disputes to righteousness, peace, and joy in the Holy Spirit.",
+      "briefing_intro_zh": "今天我们一起读罗马书第十四章。当教会里大家对吃什么、守什么日子看法不一样时，保罗怎么劝解呢？来听听他怎样提醒我们，比起争论谁对谁错，在爱里彼此接纳、不绊倒弟兄姊妹才是最重要的。",
+      "briefing_intro_en": "Welcome to Romans chapter fourteen. Have you ever wondered how Christians should handle disagreements over everyday choices and personal convictions? Listen as Paul steps into a real conflict in the Roman church, reminding both sides that belonging to the Lord matters far more than winning an argument.",
+      "briefing_takeaway_zh": "读完这一章，也许我们可以问问自己：在看法不同的时候，我是急着争赢对方，还是愿意为了彼此的平安与造就，多留一份爱心和包容呢？",
+      "briefing_takeaway_en": "As you reflect on this chapter, ask yourself: when Christians disagree on nonessential matters, am I eager to prove my point, or willing to lay down my freedom out of love to build someone else up?",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "不要辩论所疑惑的事",
+          "modern_phrase": "不要因为看法不同便彼此争辩",
+          "bsb_phrase": "without passing judgment on his opinions",
+          "original_term": "διακρίσεις διαλογισμῶν (diakriseis dialogismōn) — judgments or disputes over opinions",
+          "explanation_zh": "和合本译作“所疑惑的事”，现代读者容易误解为信仰上的困惑或怀疑；而现代译本与BSB更贴合希腊语原意，清楚指出保罗禁止的是针对个人不同看法的挑剔与争辩。",
+          "explanation_en": "The 1919 CUV phrasing can sound like debating matters of doubt or uncertainty, which slightly obscures Paul's point. Both the modern Chinese and BSB clarify that the Greek refers to passing judgment or quarreling over differing personal opinions."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "彼此建立德行的事",
+          "modern_phrase": "彼此造就的事",
+          "bsb_phrase": "mutual edification",
+          "original_term": "οἰκοδομῆς (oikodomēs) — building up, edification",
+          "explanation_zh": "和合本在翻译时补入了“德行”二字，容易让读者把焦点缩小到个人道德修养；而现代译本与BSB忠实呈现希腊语“建造”的意象，强调在灵命与群体关系上彼此造就、共同成长。",
+          "explanation_en": "The 1919 CUV adds 'virtue' (德行) to fill out the phrase, which narrows the focus to individual moral conduct. The modern Chinese and BSB preserve the broader Greek image of building one another up spiritually as a community."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "彼此接纳与宣教心志",
+      "title_en": "Mutual Welcome and Mission Ahead",
+      "summary_zh": "保罗劝勉信徒效法不专顾自己的基督，在教会里彼此担待、接纳并同声颂赞上帝，又引用旧约经文说明犹太人与外族人同蒙怜悯并共享盼望。随后，他回顾自己向外族人传福音的祭司职分，阐述往耶路撒冷送捐款后再途经罗马去西班牙的行程，并恳求教会与他一同竭力祷告。",
+      "summary_en": "Paul urges believers to follow the example of Christ, who did not please himself, by bearing with and welcoming one another so they may glorify God together. Citing the Old Testament, he shows that Jews and Gentiles alike share in God's mercy and hope. He then explains his priestly ministry of the gospel to the Gentiles, outlines his plans to deliver an offering to Jerusalem before traveling through Rome to Spain, and asks the church to join him in earnest prayer.",
+      "context_zh": "本章延续保罗在第十四章关于坚强者与软弱者如何相处的教导，将讨论推向彼此接纳的高潮。随后保罗直接以第一人称向罗马教会说明自己的宣教呼召与行程，准备在第十六章结束整封书信。",
+      "context_en": "Continuing his guidance from chapter 14 on the strong and the weak, Paul brings his practical call for unity to a climax in the opening half of this chapter. He then speaks personally to the Roman believers about his apostolic calling and travel plans ahead of his final greetings in chapter 16.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "这节祝福汇总了上半章关于圣经、忍耐与外族人盼望的主题，指出真正的喜乐、平安和丰盛盼望源自人对上帝的信靠以及圣灵的大能。",
+      "key_verse_note_en": "This benediction gathers up the chapter's themes of Scripture, endurance, and Gentile hope, showing that overflowing joy, peace, and hope come through faith and the power of the Holy Spirit.",
+      "briefing_intro_zh": "在罗马书第十五章，保罗以基督舍己的榜样劝勉信徒彼此接纳，同心荣耀上帝；接着分享自己往西班牙的宣教心志，并请罗马教会为他祷告。听这一章时，请留意其中的合一与盼望。",
+      "briefing_intro_en": "In Romans chapter 15, Paul turns to Christ's own example to urge believers to welcome one another in unity and bring glory to God. He then opens his heart about his mission plans for Spain and asks for their prayers. As you listen, notice the tone of hope.",
+      "briefing_takeaway_zh": "这一章提醒我们，信仰的成熟不在于迎合自己，而在于像基督一样接纳他人。愿赐盼望的上帝将喜乐和平安充满你的心，伴你走前方的路。",
+      "briefing_takeaway_en": "This chapter reminds us that mature faith does not insist on pleasing itself, but welcomes others as Christ welcomed us. May the God of hope fill you with joy and peace as you move forward today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "作了受割礼人的执事",
+          "modern_phrase": "成为受割礼之人的仆人",
+          "bsb_phrase": "become a servant of the circumcised",
+          "original_term": "διάκονος (diakonos) — servant, minister",
+          "explanation_zh": "和合本使用的“执事”在今天的教会语境中通常指代具体的教会职分，容易让读者误解。现代中文译本与 BSB 将其译为“仆人”和“servant”，更准确地传达了基督谦卑服侍以色列人、成就上帝应许的原意。",
+          "explanation_en": "In contemporary Chinese church usage, the 1919 CUV term '执事' usually denotes the formal office of a deacon, which can obscure Paul's point here. Rendering it as '仆人' alongside BSB's 'servant' clarifies Christ's humble service to confirm God's promises to Israel."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "然后蒙你们送行",
+          "modern_phrase": "然后由你们资助我上路",
+          "bsb_phrase": "you can equip me for my journey",
+          "original_term": "προπέμπω (propempō) — to send forward with support and provisions",
+          "explanation_zh": "现代读者看到和合本的“送行”，往往只会想到在城门口礼貌告别。现代中文译本和 BSB 还原了这个希腊词在新约宣教语境下的实际含义，指教会以物质和经费切实装备并支持保罗前往西班牙。",
+          "explanation_en": "Modern readers seeing the 1919 CUV phrase '送行' tend to picture only a polite farewell. The modern Chinese and BSB renderings faithfully capture the Greek verb's practical missionary sense of providing supplies and funding to send Paul onward to Spain."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "问安、提醒与颂赞",
+      "title_en": "Greetings, Warnings, and Final Praise",
+      "summary_zh": "保罗推荐坚革哩教会的女执事菲比，并逐一向百基拉、亚居拉夫妇及许多罗马教会的弟兄姊妹问好。随后，他提醒信徒防备那些制造分裂、用花言巧语欺骗单纯之人的假教师，勉励大家在善上聪明，在恶上无知。最后，保罗转达身边同工与代笔德特的问候，并以宏伟的颂赞将荣耀归于独一全智的上帝。",
+      "summary_en": "Paul commends Phoebe, a servant of the church in Cenchrea, and personally greets Prisca, Aquila, and many other believers in Rome. He then urges the church to watch out for divisive people who use smooth talk to deceive the naive, encouraging believers to be wise about what is good and innocent about what is evil. After passing along greetings from his companions and his scribe Tertius, Paul closes with a doxology praising the only wise God.",
+      "context_zh": "本章是罗马书的最后一章，由保罗口述、德特代笔写给尚未见面的罗马教会。保罗在结束书信前，以丰富的个人问候、牧者提醒和赞美祷告为全书画上句号。",
+      "context_en": "This is the closing chapter of Romans, spoken by Paul and written down by his scribe Tertius for the church in Rome. Before ending the letter, Paul concludes with personal greetings, a pastoral warning, and a final prayer of praise.",
+      "key_verse_ref": "25-27",
+      "key_verse_note_zh": "这段颂赞概括了整卷罗马书的核心：永恒上帝借着福音和先知的书显明万古隐藏的奥秘，使万族因信顺服，得享坚固。",
+      "key_verse_note_en": "This closing doxology sums up the heart of Romans: the eternal God strengthens believers through the gospel, revealing the mystery once hidden so that all nations may come to the obedience of faith.",
+      "briefing_intro_zh": "欢迎来到罗马书第十六章，这是整卷书的结尾。保罗推荐了姊妹菲比，逐一向罗马教会里的许多同工和亲友问好，也发出真诚的提醒，最后以宏伟的颂赞收尾。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to the final chapter of Romans. Here, Paul commends Phoebe, greets many dear coworkers and friends in Rome by name, offers a careful warning against division, and closes with a majestic song of praise. Let us listen closely to the warmth and hope in his closing words.",
+      "briefing_takeaway_zh": "福音从来不是冰冷的理论，而是把来自不同背景的人连接在一起，彼此扶持、同心服事。愿我们在善上保持聪明，深信独一全智的上帝必坚固我们的心。",
+      "briefing_takeaway_en": "The gospel unites diverse believers into one caring family who risk much and work hard together. May we stay wise about what is good, trusting the only wise God to strengthen our hearts forever.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "将自己的颈项置之度外",
+          "modern_phrase": "将生死置之度外",
+          "bsb_phrase": "risked their lives",
+          "original_term": "τράχηλον ὑποτίθημι (trachēlon hypotithēmi) — literally to lay down one's neck, an idiom for risking one's life",
+          "explanation_zh": "和合本直译了希腊文“颈项”的意象，结合文言表达略显生硬。现代中文译本与 BSB 直接译出其“冒着生命危险”的习语含义，让百基拉和亚居拉夫妇舍己救人的付出更加直观。",
+          "explanation_en": "The 1919 CUV preserves the literal Greek image of one's neck in a somewhat archaic phrasing. Both cmncbs and BSB convey the idiom directly as risking one's life, making the sacrificial courage of Prisca and Aquila immediately clear."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "诱惑那些老实人的心",
+          "modern_phrase": "欺骗单纯幼稚的人",
+          "bsb_phrase": "deceive the hearts of the naive",
+          "original_term": "ἀκάκων (akakōn) — guileless, unsuspecting, naive (without malice or shrewdness against deceit) ",
+          "explanation_zh": "和合本的“老实人”在现代汉语中常指诚实可靠的人，容易模糊原句对缺乏辨别力的提醒。现代中文译本与 BSB 分别译为“单纯幼稚的人”和“the naive”，更准确地呈现了希腊文所指“不设防、容易受骗”的心态。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term 老实人 often sounds like an honest or trustworthy person, which can blur the warning here. Both cmncbs and BSB clarify the Greek word akakōn as naive and unsuspecting, highlighting why such listeners are vulnerable to smooth-talking deceivers."
+        }
+      ]
+    }
+  }
+}

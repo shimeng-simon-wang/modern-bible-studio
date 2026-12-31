@@ -1,0 +1,217 @@
+{
+  "version": 2,
+  "book_id": "MAL",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "面对心灰意冷、信仰麻木的归回百姓，上帝借先知玛拉基重申那句温柔而坚定的宣告：“我向来爱你们”，并呼召他们在敬拜、婚姻与公义上以真诚回应圣约之爱。",
+    "big_idea_en": "To a weary, cynical post-exilic community, God speaks through Malachi with tender resolve—“I have always loved you”—calling his people back to wholehearted worship, faithful relationships, and expectant hope in his coming justice.",
+    "author_date_zh": "玛拉基书由先知玛拉基（意为“我的使者”）写成；除1章1节外，圣经别无其生平记载。全书未注明具体王年，但按语言风格与归回后的处境推断，成书于波斯帝国时期，可能在波斯王大流士一世在位年间（公元前521–486年），或稍晚的公元前五世纪中叶。",
+    "author_date_en": "The book is attributed to the prophet Malachi (meaning “my messenger”), who is otherwise unknown outside the opening verse (1:1). Although it contains no formal date formula, its language and post-exilic backdrop place it in the Persian period—likely during the reign of Darius I (521–486 BC) or slightly later in the mid-fifth century BC.",
+    "setting_zh": "玛拉基向波斯帝国犹大省的犹太群体宣讲，他们大多是从巴比伦归回的遗民与留守当地的百姓。此时圣殿虽已重建，却远不及所罗门圣殿辉煌；哈该和撒迦利亚所预示的大卫王朝复兴与繁荣景象仍未兑现。在宗教犬儒与属灵幻灭之中，祭司失职、百姓献上残缺祭物、忽视十一奉献、违背婚约，甚至怀疑上帝是否仍然公义与信实。",
+    "setting_en": "Malachi addressed Jews living in the Persian province of Judea, a mix of returned Babylonian exiles and those who had remained in the land. The second Temple had been rebuilt, yet it paled beside Solomon’s Temple, and the glorious restoration envisioned by Haggai and Zechariah seemed stalled. Amid religious cynicism and spiritual disillusionment, apathetic priests led lax worship, people brought blemished sacrifices and withheld tithes, marriages fractured, and many wondered whether God had failed them.",
+    "literary_guide_zh": "作为旧约小先知书的收官之作，玛拉基书以鲜明的“辩论体”写成。全书围绕六个信息单元展开：上帝先发出宣告，百姓随即以冷淡或反诘的口吻质疑（如“你在什么事上爱我们呢？”），上帝再以严正的论证、责备与应许作答。阅读时不妨留意百姓“却说”背后的属灵麻木，也体会贯穿全书的牧者心肠——它以“我爱你们”（1:2）开篇，又以“公义的太阳必升起”（4:2）的医治盼望收束。",
+    "literary_guide_en": "Closing the Old Testament prophets, Malachi is structured around six lively disputation speeches. Each follows a courtroom rhythm: God makes a bold declaration, the people answer with a skeptical question (such as “How have you loved us?”), and the Lord replies with incisive reasoning, rebuke, and promise. As you read, listen for the sarcasm beneath the people’s questions, and notice the pastoral arc framing the book—opening with God’s steady love (1:2) and ending with the healing dawn of his righteousness (4:2).",
+    "why_modern_helps_zh": "1919年和合本以典雅庄重的语体滋养了无数代华人信徒，至今仍是极受敬重的参照译本。然而，玛拉基书充满针锋相对的日常辩论、反讽与情感张力；并读现代中文当代译本（cmncbs）与英文BSB译本，能让百姓那份冷嘲式的质疑、上帝如父亲般既痛心又坚定的回应，以及敬拜与婚约中的圣约语汇变得格外鲜明直观，帮助读者更敏锐地把握段落脉络与修辞力度。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) remains a treasured benchmark for Chinese Christians, admired for its dignity and cadence. Pairing it with the contemporary Chinese translation (cmncbs) and the Berean Standard Bible (BSB) brings Malachi’s sharp conversational style into fresh focus. Clear modern phrasing illuminates the people’s skeptical retorts, God’s tender yet piercing covenant rebukes, and the shifting contours of each disputation without diminishing the book’s solemn weight.",
+    "outline": [
+      {
+        "range": "1:1–5",
+        "title_zh": "标题与上帝不变的爱",
+        "title_en": "Superscription and God’s Steadfast Love"
+      },
+      {
+        "range": "1:6–2:9",
+        "title_zh": "责备失职祭司与虚伪敬拜",
+        "title_en": "Rebuke to Corrupt Priests and Empty Worship"
+      },
+      {
+        "range": "2:10–16",
+        "title_zh": "群体与婚姻中的圣约忠诚",
+        "title_en": "Covenant Faithfulness in Community and Marriage"
+      },
+      {
+        "range": "2:17–3:5",
+        "title_zh": "将临的使者与炼净的公义",
+        "title_en": "The Coming Messenger and Refining Justice"
+      },
+      {
+        "range": "3:6–12",
+        "title_zh": "借着忠心奉献归向上帝",
+        "title_en": "Returning to God Through Faithful Stewardship"
+      },
+      {
+        "range": "3:13–4:6",
+        "title_zh": "耶和华的日子与最后的叮嘱",
+        "title_en": "The Day of the Lord and Final Exhortation"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "上帝坚定不移的主动之爱（1:2）",
+        "en": "God’s steadfast, initiating covenant love (1:2)"
+      },
+      {
+        "zh": "真诚尊荣的敬拜胜过敷衍的宗教形式",
+        "en": "Sincere, honoring worship over apathetic ritual"
+      },
+      {
+        "zh": "圣约诚实贯通敬拜、婚姻与社会公义",
+        "en": "Covenant integrity uniting worship, marriage, and justice"
+      },
+      {
+        "zh": "耶和华的日子：审判与医治的终极盼望",
+        "en": "The coming Day of the Lord bringing judgment and healing"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "立约之爱与敷衍献祭",
+      "title_en": "Covenant Love and Contemptible Offerings",
+      "summary_zh": "耶和华借玛拉基向以色列人重申祂的立约之爱，指出祂拣选雅各、使骄傲的以东沦为荒凉，以此回应百姓的质疑。随后，上帝严厉斥责祭司藐视祂的名，把瞎眼、瘸腿、有病甚至抢来的牲畜当作祭物敷衍献上。最后，祂宣告自己是大君王，从日出到日落，祂的名必在列国大受尊崇。",
+      "summary_en": "Through Malachi, the LORD answers Israel's skepticism by reaffirming His covenant love, contrasting His choice of Jacob with the lasting devastation of Esau's descendants in Edom. He then confronts the priests for despising His name by offering blind, lame, sick, and even stolen animals on His altar. As a great King, God declares that from sunrise to sunset His name will be honored and feared among all nations.",
+      "context_zh": "这是《玛拉基书》的开篇，耶和华亲自借先知玛拉基以争辩对话的方式向以色列人和祭司发声。全章展开了全书第一段核心质询，确立了上帝对子民坚定不移的立约之爱与祂至高的君王权柄。",
+      "context_en": "This chapter opens the book of Malachi, where the LORD speaks directly to Israel and its priests through a courtroom-style disputation delivered by the prophet. It launches the first of Malachi's debates, grounding the entire message in God's covenant love and royal authority.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "面对祭司敷衍塞责的献祭，这节经文将视野从一座被玷污的祭坛拉向全世界，宣告耶和华的荣耀与敬拜绝不受限于以色列人的冷漠，祂的名必在列国大受尊崇。",
+      "key_verse_note_en": "In sharp contrast to the priests' careless worship, this verse lifts our eyes from a defiled altar to the whole world, declaring that God's glory cannot be diminished by Israel's apathy because His name will be honored among all nations.",
+      "briefing_intro_zh": "欢迎来到玛拉基书第一章。当百姓怀疑上帝是否还爱他们时，神先重申立约之爱，接着严厉指出祭司们敷衍的献祭。聆听时，请留意祂怎样宣告自己大君王的荣耀与尊严。",
+      "briefing_intro_en": "Welcome to Malachi chapter one. As this book opens, God answers a doubting nation by reaffirming His covenant love, then challenges the priests for bringing careless, second-rate offerings to His altar. As you listen, notice how the LORD reveals Himself as a great King worthy of wholehearted honor.",
+      "briefing_takeaway_zh": "神向来先爱我们，祂配得我们全心且真诚的敬拜。愿我们不再拿生活中剩下的次等之物应付祂，而是在日常里真正尊崇这位大君王。",
+      "briefing_takeaway_en": "God loves us first, and He is worthy of our sincere, wholehearted worship. May we stop offering Him our leftovers and instead honor the great King in every part of daily life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "默示",
+          "modern_phrase": "启示",
+          "bsb_phrase": "burden of the word",
+          "original_term": "מַשָּׂא (massa) — oracle or weighty prophetic burden",
+          "explanation_zh": "1919年和合本译作“默示”，在现代汉语中容易被误解为“暗中暗示”。现代译本的“启示”与英文BSB的“burden of the word”更清晰地还原了希伯来文作为沉重而权威之先知神谕的本意。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term '默示' can sound like a quiet or unspoken hint. The modern '启示' alongside BSB's 'burden of the word' better reflects the Hebrew term for a weighty, authoritative prophetic oracle from God."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "我的名在外邦中必尊为大",
+          "modern_phrase": "我的名在列国必大受尊崇",
+          "bsb_phrase": "My name will be great among the nations",
+          "original_term": "גּוֹיִם (goyim) — the nations, peoples of the earth",
+          "explanation_zh": "1919年和合本的“外邦”在今天略带古老且排外的色彩。现代译本译作“列国”与“大受尊崇”，呼应BSB的“among the nations”，更贴切地传达出希伯来文里神跨越疆界、受普世万国敬仰的格局。",
+          "explanation_en": "The 1919 CUV phrase '外邦' can feel dated and insular to modern ears. Rendering it as '列国' ('among the nations' in BSB) and '大受尊崇' more naturally captures the Hebrew vision of God's majesty extending across every nation on earth."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "祭司失职与背约之民",
+      "title_en": "Unfaithful Priests and Broken Covenants",
+      "summary_zh": "耶和华首先严厉告诫祭司，指出他们违背了与利未所立的生命和平安之约，在教导上偏离正道、偏心待人，使许多人跌倒。接着，先知转向全犹大百姓，斥责他们亵渎圣约、娶信奉外邦神明的女子为妻，并对盟约的发妻不忠甚至休妻。章末百姓又质疑上帝的公义，言语令耶和华厌烦。",
+      "summary_en": "The LORD warns the priests that they have broken the covenant with Levi—a covenant of life, peace, and truthful instruction—by turning aside and showing partiality in the law. Malachi then addresses all Judah, condemning their unfaithfulness in marrying women who worship foreign gods and in betraying or divorcing the wives of their youth. The chapter closes with the people wearying the LORD by questioning His justice.",
+      "context_zh": "玛拉基书是旧约最后的先知书之一。本章延续第一章对献祭敷衍的责备，耶和华先向祭司发出严厉警告，随后先知改以同胞的口吻向犹大百姓痛陈背约之罪。",
+      "context_en": "Following chapter 1's rebuke over blemished sacrifices, the LORD speaks directly to the priests before Malachi shifts from courtroom indictment to an inclusive plea to his fellow Judeans. Throughout the chapter, God confronts covenant unfaithfulness in both worship leadership and marriage.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "此节道出祭司的本分：持守真知识、教导上帝的训诲，作万军之耶和华的使者。",
+      "key_verse_note_en": "This verse defines the priest's calling to preserve God's knowledge and teach His instruction as the messenger of the LORD of Hosts.",
+      "briefing_intro_zh": "欢迎来到玛拉基书第二章。上一章上帝责备了敷衍的献祭，这一章，话锋从祭坛转向立约的忠诚：先向失职的祭司发出警告，再劝勉百姓忠于上帝与婚姻的盟约。让我们带着安静的心，一起聆听。",
+      "briefing_intro_en": "Welcome to Malachi chapter two. After addressing careless sacrifices in chapter one, God now turns to the heart of covenant faithfulness. First He warns the priests who have drifted from truthful teaching, and then He confronts broken promises in worship and marriage. Let's listen thoughtfully.",
+      "briefing_takeaway_zh": "愿这一章提醒我们，信仰不只是外在的仪式，更是对上帝和身边人的忠诚。今天，让我们在言语和关系中都谨慎守约，敬畏祂的名。",
+      "briefing_takeaway_en": "May this chapter remind us that true devotion goes beyond outward ritual to faithful promises before God and others. Today, let's guard our spirits and honor our commitments with integrity and reverence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "在律法上瞻徇情面",
+          "modern_phrase": "在教导上偏心待人",
+          "bsb_phrase": "shown partiality in matters of the law",
+          "original_term": "נָשָׂא פָנִים בַּתּוֹרָה (nasa panim battorah) — showing favoritism in instruction",
+          "explanation_zh": "和合本“瞻徇情面”保留了古雅的书面语，对应希伯来文“抬头看人脸色”的习语；现代译本用“偏心待人”和“教导”更直白地传达出祭司在解释上帝训诲时徇私不公的含义。",
+          "explanation_en": "The 1919 CUV's literary idiom 瞻徇情面 faithfully reflects the Hebrew expression for lifting someone's face, yet modern wording like 'showing partiality' and 'instruction' makes it immediately clear that the priests were playing favorites when teaching God's law."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "用言语烦琐耶和华",
+          "modern_phrase": "说的话使耶和华厌烦",
+          "bsb_phrase": "wearied the LORD with your words",
+          "original_term": "יָגַע (yaga) — to weary, tire out, or exhaust",
+          "explanation_zh": "和合本的“烦琐”在今日容易被误读为“琐碎、复杂”，其实它原意是令人疲惫厌烦；现代中文译本与BSB的措辞更清晰地还原了希伯来文表达上帝因百姓质疑公义而感到疲惫厌倦的语气。",
+          "explanation_en": "In modern Chinese, the 1919 CUV word 烦琐 is easily confused with 'tedious' or 'fussy,' whereas the Hebrew verb literally means to weary or exhaust. The modern renderings capture far more vividly how the people's cynical words wore God down."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "炼净的使者与回转",
+      "title_en": "The Coming Messenger and Faithful Remnant",
+      "summary_zh": "万军之耶和华宣告祂将差遣使者预备道路，那位立约的使者必像炼金之火与漂白之碱般降临，炼净利未人并审判一切不公与不敬畏祂的人。永恒不变的上帝呼召偏离律例的百姓借着忠心献上十分之一转向祂，应许倾倒无处可容的祝福并保护他们的出产。面对有人讥讽事奉上帝毫无益处，耶和华铭记那些敬畏尊崇祂名的人，宣告他们必成为祂宝贵的产业，使义人与恶人的区别再次显明。",
+      "summary_en": "The LORD of Hosts announces that He will send a messenger to prepare the way, and the Messenger of the covenant will suddenly come like a refiner’s fire and a launderer’s soap to purify the sons of Levi and judge injustice and irreverence. Unchanging in His faithfulness, God calls His people to return to Him by bringing the full tithe into His storehouse, promising overflowing blessing and protection for their crops. Even while some claim it is futile to serve God, the LORD listens to those who fear Him, records them in a scroll of remembrance, and promises they will be His treasured possession when He again distinguishes the righteous from the wicked.",
+      "context_zh": "本章接续先知玛拉基在被掳归回后的犹大所传讲的连串辩论，由万军之耶和华亲自发声回应百姓对公义与审判的质疑。全章涵盖关于净化审判、忠心奉献与敬畏耶和华之余民的应许，将上帝不变的立约信实与百姓的偏离和抱怨形成鲜明对比。",
+      "context_en": "In postexilic Judah, this chapter continues Malachi’s series of covenant disputes as the LORD of Hosts speaks directly in response to the people’s doubts about justice. Through images of purification, faithful tithing, and a remnant who fear Him, God contrasts His unchanging faithfulness with Israel’s unfaithfulness and harsh complaints.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "在许多人抱怨事奉上帝毫无益处之际，耶和华亲自留心倾听敬畏祂者的交谈，把他们的名字记在纪念册上，应许他们必成为自己宝贵的产业并蒙父般的怜悯。",
+      "key_verse_note_en": "Even when others claim serving God is futile, the LORD listens attentively to those who fear Him, records them in a scroll of remembrance, and promises to spare them as His treasured possession with a father’s compassion.",
+      "briefing_intro_zh": "欢迎来到玛拉基书第三章。这一章里，面对百姓的质疑与偏离，万军之耶和华先宣告祂的使者将带着炼净之火来到，随后以不变的信实呼召人们回转。聆听时，请留意上帝如何既显明公义，又温柔铭记每一位敬畏祂的人。",
+      "briefing_intro_en": "Welcome to Malachi chapter three. Responding to doubts and unfaithfulness, the LORD promises a coming messenger who will refine His people like silver, then calls them back in faithfulness. As you listen, notice how His purifying justice meets His tender promise to remember those who fear Him.",
+      "briefing_takeaway_zh": "听完这一章，愿你记着：上帝的炼净不是为了毁灭，而是为了洁净与恢复。祂从不改变，也绝不会忘记任何一位在低谷中仍敬畏并尊崇祂名的人。",
+      "briefing_takeaway_en": "As you finish this chapter, remember that God’s refining fire aims to purify and restore, not destroy. He never changes, and He never forgets those who quietly honor His name even when others grow cynical.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "如漂布之人的硷",
+          "modern_phrase": "像漂白衣的碱",
+          "bsb_phrase": "like a launderer’s soap",
+          "original_term": "בֹּרִית (borith) — plant-based alkaline soap or detergent",
+          "explanation_zh": "和合本使用较生僻的古字“硷”与文言表达“漂布之人”，现代读者不易一眼看懂。现代译文“像漂白衣的碱”与BSB的译法更直白地传达了当时用植物制成的强效碱剂，凸显上帝要彻底洁净并恢复百姓忠心的心意。",
+          "explanation_en": "The 1919 CUV uses the archaic character “硷” and the formal phrase “漂布之人,” which can feel unfamiliar to modern readers. The modern Chinese rendering and BSB’s “like a launderer’s soap” more clearly convey the strong plant-based alkaline detergent used to wash garments, highlighting God’s purpose to cleanse and restore covenant faithfulness."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "特特归我",
+          "modern_phrase": "我宝贵的产业",
+          "bsb_phrase": "My treasured possession",
+          "original_term": "סְגֻלָּה (segullah) — prized covenant treasure, personal possession",
+          "explanation_zh": "和合本“特特归我”语带古风，虽表达了专属之意，却较难让现代读者体会其中的珍视与深情。现代译文“我宝贵的产业”与BSB的英文译法精准传达了希伯来语中“王者珍爱之产业”的立约含义，展现上帝对敬畏祂之人的无比看重。",
+          "explanation_en": "The 1919 CUV’s “特特归我” uses archaic phrasing that conveys special belonging but softens the emotional richness of the Hebrew term. Both “我宝贵的产业” and BSB’s “My treasured possession” clearly capture the covenant idea of a king’s prized personal treasure, showing how deeply God values those who fear Him."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "公义的太阳与以利亚",
+      "title_en": "The Sun of Righteousness and Elijah",
+      "summary_zh": "万军之耶和华宣告那日即将来临，狂傲与作恶的人要像碎秸一样被火烧尽，但敬畏祂名的人却必迎来公义的太阳，得着医治、欢欣与胜利。全书最后以呼吁以色列铭记摩西的律法作结，并应许在耶和华大而可畏的日子来临前差遣先知以利亚，使父亲与儿女的心彼此转向，免得这地方遭受彻底毁灭。",
+      "summary_en": "The LORD of Hosts announces a coming day that burns like a furnace, consuming the arrogant and evildoers like stubble while rising as the sun of righteousness with healing and joyful freedom for those who fear His name. The book closes with an epilogue calling Israel to remember the law of Moses and promising to send Elijah the prophet before the great and awesome Day of the LORD, turning the hearts of fathers and children toward each other to avert a devastating curse on the land.",
+      "context_zh": "这是玛拉基书的最后一章，也是小先知书卷末的结语。经文不再采用前文的辩论形式，而是由万军之耶和华亲自发声，给出直接的警告、应许，并以摩西与以利亚这两位信心典范作为全书的呼召。",
+      "context_en": "This is the concluding chapter of Malachi and the epilogue of the book. Shifting away from the earlier disputation format, the LORD of Hosts speaks directly with a final warning and promise, appealing to Moses and Elijah as enduring models of faith representing the Law and the Prophets.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "与第一节审判的烈火形成鲜明对比，这节经文描绘了公义的太阳升起、带来医治与自由的盼望。在古代近东文化中，张开的翅膀象征上帝的保护与拯救，而敬畏祂名的人必像走出圈栏的牛犊般欢欣跳跃。",
+      "key_verse_note_en": "Standing in bright contrast to the consuming fire of verse 1, this verse pictures the sun of righteousness rising to bring healing and joyful freedom. The imagery of outstretched wings reflects God's protection and rescue, echoing the ancient Near Eastern symbol of a winged sun disk while promising restoration for those who revere His name.",
+      "briefing_intro_zh": "欢迎来到玛拉基书最后一章，也是旧约的尾声。在这短短六节经文里，万军之耶和华亲自宣告审判与医治的日子即将来临，并留下关于摩西与以利亚的叮嘱。请静下心来，一起聆听。",
+      "briefing_intro_en": "Welcome to the final chapter of Malachi, the closing page of the Old Testament. In six vivid verses, the Lord of Hosts speaks directly about a coming day of both judgment and healing, ending with a call to remember Moses and await Elijah. Take a breath and listen closely.",
+      "briefing_takeaway_zh": "上帝的公义从不落空，而敬畏祂的人必得着医治与自由。愿我们铭记祂的话语，也把心转向身边的家人，迎接那道带来新生的公义之光。",
+      "briefing_takeaway_en": "God's justice is sure, and healing awaits everyone who reveres His name. As we close Malachi, may we hold fast to His word and turn our hearts toward one another in hope.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "根本枝条一无存留",
+          "modern_phrase": "连根带枝荡然无存",
+          "bsb_phrase": "Not a root or branch will be left to them",
+          "original_term": "שֹׁרֶשׁ וְעָנָף (shoresh ve'anaf) — root and branch",
+          "explanation_zh": "1919年和合本按古汉语字面译作「根本枝条」，现代读者容易把「根本」误读为副词「完全、本来」。现代译本「连根带枝荡然无存」与BSB译文都清晰还原了希伯来文以树根和树枝比喻彻底除净的意象。",
+          "explanation_en": "While the 1919 CUV accurately renders the Hebrew literally with classical vocabulary (「根本枝条」), modern Chinese readers can easily mistake 「根本」 for the adverb meaning 'fundamentally.' Both cmncbs and BSB clearly restore the vivid image of a plant completely eradicated, down to both root and branch."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "免得我来咒诅遍地",
+          "modern_phrase": "免得我来彻底毁灭这地方",
+          "bsb_phrase": "Otherwise, I will come and strike the land with a curse",
+          "original_term": "חֵרֶם (cherem) — ban / utter destruction",
+          "explanation_zh": "和合本沿用传统译法「咒诅遍地」，容易让人只联想到口头上的诅咒或厄运。现代译本译作「彻底毁灭这地方」，更直白地呈现了希伯来文 cherem 所蕴含的严厉审判与彻底灭绝之意，并与BSB保留的圣约咒诅含义彼此呼应。",
+          "explanation_en": "The 1919 CUV's traditional phrase 「咒诅遍地」 can sound like a mere verbal hex to contemporary ears, whereas cmncbs clarifies the severity of the Hebrew term cherem—a judicial decree of utter destruction. Read alongside BSB's 'strike the land with a curse,' the two translations illuminate both the covenant-curse background and its devastating outcome."
+        }
+      ]
+    }
+  }
+}

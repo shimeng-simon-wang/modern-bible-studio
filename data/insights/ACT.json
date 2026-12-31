@@ -1,0 +1,1104 @@
+{
+  "version": 2,
+  "book_id": "ACT",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "复活的基督借着圣灵赋予门徒能力，使福音从耶路撒冷跨越一切族群与疆界，毫无拦阻地传到地中海世界与罗马地极。",
+    "big_idea_en": "Through the power of the Holy Spirit, the risen Christ sends his witnesses from Jerusalem across every ethnic and cultural boundary until the Good News reaches the heart of the Roman Empire unhindered.",
+    "author_date_zh": "路加（保罗的同工，很可能是外邦人医生）；书中多处以第一人称“我们”记述亲历的旅程（如 16:10-18），传统与学界多认为成书于主后 62–64 年间（保罗在罗马软禁两年之际），也有学者倾向稍晚的日期。",
+    "author_date_en": "Luke, a traveling companion of Paul (likely a Gentile physician) who signals his presence through first-person “we” passages (such as 16:10–18); traditionally and commonly dated around AD 62–64 during Paul’s two-year Roman house arrest, though some scholars place it slightly later.",
+    "setting_zh": "《使徒行传》承接《路加福音》，记载了公元一世纪中期福音从犹太文化母体走向罗马帝国多元世界的关键转折。在帝国广阔的交通网络、希腊语通用环境及各地犹太会堂的背景下，早期教会一方面面对犹太宗教与罗马官方的双重审视，另一方面也在内部经历外邦人是否同享应许的重大辨析。路加借此向更广阔的读者阐明：神不偏待人，借着基督赐下的救恩属于万族万民，且基督信仰绝非危及社会秩序的叛乱。",
+    "setting_en": "As the sequel to the Gospel of Luke, Acts traces the pivotal mid-first-century transition of the gospel from its Jewish cradle into the multiethnic world of the Roman Empire. Against a backdrop of Roman roads, shared Greek language, and diaspora synagogues, the early church navigated both Jewish opposition and Roman scrutiny while wrestling internally with the full inclusion of Gentiles. Luke writes for this wider world to show that God shows no favoritism, salvation in Christ is for all nations, and the Christian faith poses no threat to imperial order.",
+    "literary_guide_zh": "本书体裁为富有神学视野的希腊罗马历史叙事，是连接四福音书与新约书信的桥梁。阅读时可抓住三条主线：一是按 1:8 展开的地理推进（耶路撒冷—犹太与撒玛利亚—地极），二是前后两半的核心人物（彼得与保罗），三是穿插其间的多篇公开讲道与申辩（如 2、7、10、13、22、26 章），留意讲员如何针对犹太听众与外邦听众调整论证。同时可标记全书反复出现的“小结句”（如 6:7；9:31；12:24；16:5；19:20），并注意希腊文末词收尾于“毫无拦阻”（28:31），彰显神的话语在逆境中不断前行。",
+    "literary_guide_en": "Written as thematically shaped Greco-Roman historical narrative, Acts serves as the bridge connecting the Gospels to the rest of the New Testament. Read it along three clear tracks: the geographical movement outlined in 1:8 (Jerusalem, Judea and Samaria, the ends of the earth), the twin leadership arcs of Peter (chs. 1–12) and Paul (chs. 13–28), and the strategic speeches and courtroom defenses (chs. 2, 7, 10, 13, 22, 26) tailored to Jewish and Gentile audiences alike. Watch for Luke’s recurring progress summaries (6:7; 9:31; 12:24; 16:5; 19:20) and the book’s final Greek word, “unhindered” (28:31), capturing the unstoppable momentum of the gospel.",
+    "why_modern_helps_zh": "1919 年《和合本》庄重典雅，陪伴了数代华人信徒读经祷告，仍是不可或缺的经典参照。但在《使徒行传》这样兼具紧凑叙事、法庭辩词与跨文化对话的书卷中，并读现代中文译本（cmncbs）与清晰忠实的英文标准译本（BSB），能带来格外鲜活的领受：它们理顺了长篇演说（如司提反的历史回顾、保罗在亚略巴古与亚基帕王前的申辩）中的论证转折，使官职、地名及“我们”行程转换更加一目了然，也帮助读者准确体会路加笔下“不偏待人”与“毫无拦阻”的叙事张力。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version remains a beloved, dignified classic that has nourished generations of Chinese believers and deserves continued reverence as a cross-reference. Yet in a book as dynamic as Acts—packed with brisk travelogues, cultural dialogues, and formal legal defenses—pairing Contemporary Chinese (cmncbs) with the Berean Standard Bible (BSB) brings fresh clarity. Together they untangle the rhetorical flow of lengthy speeches (such as Stephen’s address and Paul’s defenses before Athens and Agrippa), clarify Roman titles, geography, and the shift into “we” eyewitness sections, and highlight Luke’s subtle emphasis on God’s impartiality and the unhindered advance of the message.",
+    "outline": [
+      {
+        "range": "1:1–8:3",
+        "title_zh": "耶路撒冷：圣灵降临与教会兴起",
+        "title_en": "Jerusalem: The Spirit Comes and the Church Grows"
+      },
+      {
+        "range": "8:4–12:25",
+        "title_zh": "犹太与撒玛利亚：福音跨越族群界限",
+        "title_en": "Judea and Samaria: The Gospel Crosses Ethnic Boundaries"
+      },
+      {
+        "range": "13:1–15:35",
+        "title_zh": "安提阿差派与耶路撒冷会议",
+        "title_en": "Antioch’s Mission and the Jerusalem Council"
+      },
+      {
+        "range": "15:36–21:16",
+        "title_zh": "环地中海宣教旅程",
+        "title_en": "Missionary Journeys Across the Mediterranean"
+      },
+      {
+        "range": "21:17–28:31",
+        "title_zh": "罗马：在审讯与申辩中无阻传播",
+        "title_en": "Rome: Unhindered Witness Through Trial and Defense"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "圣灵的能力与差遣",
+        "en": "The Power and Leading of the Holy Spirit"
+      },
+      {
+        "zh": "不偏待人的普世救恩",
+        "en": "Impartial Salvation for All Nations"
+      },
+      {
+        "zh": "复活主耶稣的中心见证",
+        "en": "Witness to the Risen Lord Jesus"
+      },
+      {
+        "zh": "逼迫与申辩中的无阻福音",
+        "en": "The Unhindered Gospel Amid Opposition and Trial"
+      },
+      {
+        "zh": "跨族群的合一与群体生活",
+        "en": "Multiethnic Unity and Shared Community"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "升天应许与补选使徒",
+      "title_en": "Jesus Ascends and Matthias Is Chosen",
+      "summary_zh": "复活后的耶稣在四十天内屡次向使徒显现，吩咐他们留在耶路撒冷等候圣灵的洗，并应许他们必得着能力，从耶路撒冷直到地极做祂的见证人。随后耶稣在橄榄山被提升天，门徒返回城里楼上的房间，与众妇女、耶稣的母亲玛丽亚及弟弟们同心恒切祷告。在约一百二十人的聚会中，彼得引述诗篇说明必须另选一人代替犹大，众人在祷告后抽签选出马提亚，加到十一位使徒的行列。",
+      "summary_en": "Over forty days after his suffering, the risen Jesus appears repeatedly to the apostles with convincing proofs, instructs them to remain in Jerusalem for the promised baptism with the Holy Spirit, and commissions them to be his witnesses to the ends of the earth. After Jesus ascends in a cloud from the Mount of Olives, the followers return to an upper room in Jerusalem to pray together persistently. Among about a hundred and twenty believers, Peter leads the group to replace Judas according to Scripture, and after praying and casting lots, Matthias is added to the eleven apostles.",
+      "context_zh": "本章是使徒行传的开篇，作者路加致信提阿非罗，承接他前书（路加福音）关于耶稣生平与教导的记载。叙述者先引述复活耶稣对使徒的最后叮嘱，随后记录彼得在门徒聚会中的发言。",
+      "context_en": "This chapter opens the book of Acts, as Luke writes to Theophilus to continue the account begun in his first book, the Gospel of Luke. The narrator relays the risen Jesus's final words to the apostles before turning to Peter's address among the gathered believers.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这一节勾勒出整卷使徒行传的地理与使命脉络：福音借着圣灵的能力，从耶路撒冷和犹太全境出发，推进到撒玛利亚，直到地极。",
+      "key_verse_note_en": "This verse maps out the movement of the whole book of Acts, showing how the Spirit empowers the apostles to carry their witness from Jerusalem and Judea to Samaria and to the ends of the earth.",
+      "briefing_intro_zh": "欢迎来到使徒行传第一章。路加在这里接着前书往下写，记录复活的耶稣在升天前留下的最后叮嘱。读这一章时，可以留意耶稣给门徒的使命蓝图，以及他们怎样在祷告中等候圣灵。",
+      "briefing_intro_en": "Welcome to Acts chapter one. Here Luke picks up where his first book left off, capturing the risen Jesus's final instructions before ascending to heaven. As you listen, notice the mission blueprint Jesus gives his followers and how they wait together in prayer.",
+      "briefing_takeaway_zh": "这一章最打动人的，是门徒没有急着自己行动，而是先同心祷告、等候应许。也许今天你面对未知时，也可以先停下来，在祷告中等候上帝的时间和能力。",
+      "briefing_takeaway_en": "What stands out here is that the apostles did not rush ahead on their own; they waited together in prayer. When facing what comes next, take heart and wait for God's timing and power.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "作我的见证",
+          "modern_phrase": "做我的见证人",
+          "bsb_phrase": "My witnesses",
+          "original_term": "μάρτυρες (martyres) — witnesses who testify personally",
+          "explanation_zh": "1919年和合本的“作我的见证”在现代汉语里容易被理解为“成为我的见证故事”，而新译本的“做我的见证人”与BSB的“My witnesses”更准确地还原了希腊文复数名词的含义，强调门徒是亲身作证的人。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV wording can sound like 'be my testimony' in an abstract sense. The modern rendering and BSB's 'My witnesses' faithfully reflect the Greek plural noun for people who personally testify to what they have seen."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "奋锐党的西门",
+          "modern_phrase": "激进党人西门",
+          "bsb_phrase": "Simon the Zealot",
+          "original_term": "ζηλωτής (zēlōtēs) — zealot, fervent radical",
+          "explanation_zh": "和合本保留了早期译名“奋锐党”，对今天的读者来说含义略显生僻；现代中文译作“激进党人”，对照BSB的“Simon the Zealot”，让人一眼就明白西门原本鲜明的政治热忱与激进背景。",
+          "explanation_en": "The 1919 CUV uses the specialized historical label '奋锐党', which is opaque to many modern readers. Pairing the modern phrase '激进党人' with BSB's 'Simon the Zealot' immediately clarifies his fervent, radical background."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "圣灵降临与教会诞生",
+      "title_en": "Pentecost and the Birth of the Church",
+      "summary_zh": "五旬节当天，门徒在聚集时被圣灵充满，伴随风声与火焰般的舌头，说出各国的人都能听懂的语言，诉说上帝的大能作为。彼得站出来回应众人的惊诧与讥笑，引用先知约珥与大卫的话，宣告被钉十字架的耶稣已从死里复活并被立为主、为基督。听众觉得扎心，约有三千人悔改受洗，初代信徒从此同心遵守使徒教导、团契、掰饼、祷告并彼此分享。",
+      "summary_en": "On the day of Pentecost, the gathered disciples are filled with the Holy Spirit amidst a rushing wind and tongues like fire, enabling them to declare God's wonders in the native languages of Jews visiting Jerusalem. Standing with the Eleven, Peter answers the crowd's bewilderment and mockery by citing Joel and David to proclaim that the crucified Jesus is risen, exalted, and made both Lord and Christ. Cut to the heart, about three thousand repent and are baptized, forming a devoted community marked by teaching, fellowship, prayer, shared meals, and generosity.",
+      "context_zh": "本章紧接耶稣升天与赐下圣灵的应许，标志着福音正式走向万国；叙事由《使徒行传》作者记述，主体讲词由使徒彼得代表其余十一位使徒向耶路撒冷的群众发表。",
+      "context_en": "This chapter immediately follows Jesus' ascension and promise of the Spirit, marking the public launch of the church's witness to the nations; the apostle Peter serves as the main speaker, standing with the eleven other apostles to address the festival crowd in Jerusalem.",
+      "key_verse_ref": "38",
+      "key_verse_note_zh": "这节经文凝聚了五旬节讲道的呼召与应许：回应福音的道路是悔改并奉耶稣基督的名受洗，结果则是罪得赦免并领受所赐的圣灵。",
+      "key_verse_note_en": "This verse distills the call and promise of Peter's sermon: turning back to God in repentance and baptism in the name of Jesus Christ brings forgiveness of sins and the gift of the Holy Spirit.",
+      "briefing_intro_zh": "欢迎来到使徒行传第二章。在五旬节这天，来自各国的犹太人聚集在耶路撒冷。让我们一同聆听圣灵降临的那一刻，看彼得如何勇敢宣告耶稣已经复活，以及初代教会如何诞生。",
+      "briefing_intro_en": "Welcome to Acts chapter two. On the day of Pentecost, Jews from across the nations have gathered in Jerusalem. Listen for the sudden arrival of the Holy Spirit, Peter's bold sermon proclaiming the risen Jesus, and the joyful birth of the first Christian community.",
+      "briefing_takeaway_zh": "五旬节告诉我们，福音本是赐给万国的。正如初代信徒在敬拜、祷告与彼此分享中成长，愿我们今天也在圣灵里活出同样温暖而真诚的团契。",
+      "briefing_takeaway_en": "Pentecost reminds us that the good news is meant for people of every language and nation. Like the first believers gathered in prayer, generosity, and gladness, may the same Spirit shape our life together today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "将死的痛苦解释了",
+          "modern_phrase": "为祂解除了死亡的痛苦",
+          "bsb_phrase": "releasing Him from the agony of death",
+          "original_term": "λύσας τὰς ὠδῖνας τοῦ θανάτου (lysas tas ōdinas tou thanatou) — loosening/releasing the pangs of death",
+          "explanation_zh": "1919年和合本中的「解释」沿用了古汉语「解开、解除」之义，现代读者很容易误解为「说明原因」。现代译本与英文译本清楚呈现出原文挣脱束缚、解除痛苦的生动画面。",
+          "explanation_en": "In 1919 CUV, the verb '解释' carried the classical sense of 'to untie or release,' whereas modern Chinese readers naturally take it to mean 'to explain.' Both cmncbs and BSB clearly capture the Greek image of freeing Jesus from death's agonizing grip."
+        },
+        {
+          "verse_ref": "42",
+          "verse_start": 42,
+          "cuv_phrase": "彼此交接",
+          "modern_phrase": "一起团契",
+          "bsb_phrase": "to the fellowship",
+          "original_term": "κοινωνία (koinōnia) — shared fellowship and partnership",
+          "explanation_zh": "在当代中文里，「交接」多指工作或职责的移交，难以传达初代教会彼此相交的亲密关系。现代译本改用「团契」，配合英文的 fellowship，更准确地表达了信徒共同生活、彼此分享的属灵关系。",
+          "explanation_en": "Today, the CUV phrase '彼此交接' sounds like handing off duties or shifts rather than sharing life together. Rendering it as '一起团契' alongside BSB's 'to the fellowship' faithfully conveys the deep relational unity behind the Greek word koinonia."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "美门神迹与圣殿讲道",
+      "title_en": "Healing at the Gate and Sermon",
+      "summary_zh": "彼得和约翰在下午三点祷告时前往圣殿，奉拿撒勒人耶稣基督的名医治了一名生来瘸腿的乞丐。众人惊奇地聚集到所罗门廊下，彼得将荣耀归给那位被他们弃绝却被上帝复活的耶稣。他援引摩西、撒母耳等众先知以及上帝与亚伯拉罕所立的约，呼召以色列人悔改归向上帝。",
+      "summary_en": "Going to the temple for afternoon prayer, Peter and John heal a man lame from birth in the name of Jesus Christ of Nazareth. When the amazed crowd gathers in Solomon's Colonnade, Peter directs all credit to the risen Jesus, whom they had rejected but God glorified. Pointing to Moses, Samuel, the prophets, and God's covenant with Abraham, he calls the people to repent and turn back to God.",
+      "context_zh": "本章记载了使徒行传中使徒奉耶稣之名医治病人的第一个具体神迹，紧接五旬节之后。面对聚集惊叹的百姓，使徒彼得在圣殿东侧的所罗门廊下发表了第二次公开讲道。",
+      "context_en": "This chapter records the first specific healing miracle performed by the apostles in Acts after Pentecost. Addressing the astonished crowd in Solomon's Colonnade at the temple, the apostle Peter delivers his second public sermon.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "这两节是彼得讲道的核心呼召：在宣告耶稣受死与复活之后，他邀请百姓以悔改与归正回应，领受罪得除去、生命焕然一新的恩典，并仰望基督再来。",
+      "key_verse_note_en": "These verses form the heart of Peter's appeal: having proclaimed Jesus' suffering and resurrection, he invites the crowd to respond with repentance so their sins may be wiped away, bringing times of refreshing and anticipation of Christ's return.",
+      "briefing_intro_zh": "欢迎来到使徒行传第三章。彼得和约翰去圣殿祷告，在美门外遇见一位生来瘸腿的乞丐。一场震撼人心的医治即将发生，彼得随后在人群中指向那位赐下能力的耶稣。让我们一起来聆听这一章。",
+      "briefing_intro_en": "Welcome to Acts chapter three. As Peter and John head to the temple for afternoon prayer, they meet a man lame from birth begging outside the Beautiful Gate. What follows is an unmistakable healing and a bold sermon pointing everyone back to Jesus. Let’s listen together.",
+      "briefing_takeaway_zh": "彼得没有把荣耀归给自己，而是把众人的惊奇引向复活的耶稣。愿我们今天也一样，在神迹与日常中见证祂，并带着悔改的心领受祂赐下的更新。",
+      "briefing_takeaway_en": "Notice how Peter refuses to take credit, turning the crowd’s amazement straight to the risen Jesus. May we too point beyond ourselves to Christ and welcome the fresh renewal God offers to those who turn back to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "申初祷告的时候",
+          "modern_phrase": "在下午三点祷告的时间",
+          "bsb_phrase": "at the hour of prayer, the ninth hour",
+          "original_term": "τὴν ὥραν τῆς προσευχῆς τὴν ἐνάτην — the ninth hour of prayer",
+          "explanation_zh": "和合本借用传统时辰“申初”对应犹太人的“第九小时”，在1919年颇为贴切，但现代读者往往需要额外换算。现代中文直接译为“下午三点”，配合BSB保留的“第九小时”，让人立刻明白当时的祷告时刻。",
+          "explanation_en": "The 1919 CUV uses the traditional Chinese time marker “申初” to render the Jewish ninth hour, which requires mental conversion for modern readers. The modern Chinese wording “下午三点” gives the exact afternoon clock time, while BSB preserves the literal phrase “the ninth hour” for historical clarity."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "使你们的罪得以涂抹",
+          "modern_phrase": "祂将除去你们的罪恶",
+          "bsb_phrase": "so that your sins may be wiped away",
+          "original_term": "ἐξαλειφθῆναι (exaleiphthēnai) — to wipe away or blot out",
+          "explanation_zh": "和合本的“涂抹”源自古义“抹去、勾销”，但在现代中文里容易被误解为“涂上、覆盖”。现代中文“除去”与BSB的“wiped away”共同凸显了希腊原文彻底擦净、不再留痕的赦免画面。",
+          "explanation_en": "While the 1919 CUV’s “涂抹” originally meant “to blot out,” in contemporary Mandarin it often sounds like “smearing on” or “covering over.” Rendering it as “除去” alongside BSB’s “wiped away” clarifies the Greek image of ink completely erased from writing material—total forgiveness."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "放胆见证与同心祷告",
+      "title_en": "Bold Witness Before the Council",
+      "summary_zh": "彼得和约翰因宣讲借着耶稣死人可以复活而被捉拿，第二天在公会受审时，彼得被圣灵充满，坦然宣告那残疾人得以痊愈全是靠拿撒勒人耶稣基督的名，除祂以外别无救主。公会因神迹确凿、百姓都赞美上帝而找不到理由惩治他们，只好再次恐吓后将二人释放。回到信徒中间后，众人同心合意高声祷告，求主使他们坦然无惧地传道，随后聚会之处震动，众人都被圣灵充满，共用所有的财物，一无所缺。",
+      "summary_en": "Arrested for proclaiming in Jesus the resurrection of the dead, Peter and John stand before the Jewish council the next day, where Peter, filled with the Holy Spirit, declares that the lame man was healed by the name of Jesus Christ of Nazareth and that salvation exists in no one else. Unable to deny the miracle or find a way to punish them because the people are glorifying God, the council threatens them again and lets them go. Returning to the believers, the church lifts up a united prayer for boldness; the meeting place is shaken, they are filled with the Holy Spirit, and they share everything they own so that none are in need.",
+      "context_zh": "本章紧接前一章圣殿门口医治残疾人的事件，记录了使徒行传中初期教会首次遭遇官方逼迫。全章由路加叙述，依次呈现彼得在公会前的辩词、信徒们同心合意的祷告，以及门徒彼此分享的群像。",
+      "context_en": "Immediately following the healing of the lame man at the temple, this chapter records the first official opposition faced by the early church in Acts. Luke narrates Peter's Spirit-filled defense before the Sanhedrin, the believers' united prayer, and the community's generous sharing.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "面对掌握权势的公会，彼得毫不退缩地将神迹指向基督的救赎，清晰宣告救恩唯独在于耶稣基督。",
+      "key_verse_note_en": "Standing before Jerusalem's highest religious council, Peter points beyond the miracle to declare that salvation is found solely in Jesus Christ.",
+      "briefing_intro_zh": "欢迎来到使徒行传第四章。刚刚行完医治神迹，彼得和约翰就被捉拿，站在了耶路撒冷的公会面前。让我们一起来听，面对威吓，他们如何靠着圣灵放胆见证，并在祷告中得着力量。",
+      "briefing_intro_en": "Welcome to Acts chapter four. Just after the healing of a lame man, Peter and John are arrested and brought before Jerusalem's highest council. As you listen, notice where their surprising courage comes from, and how the early church responds when threats begin to rise.",
+      "briefing_takeaway_zh": "真正的勇敢并非源于地位或学识，而是出于与耶稣同行、被圣灵充满。当我们面对压力时，愿我们也学会回到群体中同心祈祷，彼此守望。",
+      "briefing_takeaway_en": "True boldness does not come from credentials or status, but from being with Jesus and leaning on the Spirit. When pressure comes, may we gather to pray honestly and care generously for one another.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "就很烦恼",
+          "modern_phrase": "他们非常恼怒",
+          "bsb_phrase": "greatly disturbed",
+          "original_term": "διαπονούμενοι (diaponoumenoi) — deeply agitated, provoked, or annoyed",
+          "explanation_zh": "在现代汉语中，和合本的烦恼常被理解为轻轻的忧虑或烦心，容易冲淡经文原本的冲突感。现代译本的非常恼怒与BSB的greatly disturbed更贴近希腊文原意，清晰传达了祭司与撒都该人极度震怒、以致立刻下手捉拿使徒的情绪张力。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term 'fannao' (烦恼) usually sounds like mild worry or bother, softening the confrontation. Modern Chinese 'feichang naonu' (非常恼怒) and BSB 'greatly disturbed' capture the Greek participle's intensity, making clear why the leaders immediately seized Peter and John."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "没有学问的小民",
+          "modern_phrase": "没有学问的平民百姓",
+          "bsb_phrase": "unschooled, ordinary men",
+          "original_term": "ἀγράμματοι καὶ ἰδιῶται (agrammatoi kai idiōtai) — lacking formal scribal training, ordinary laypeople",
+          "explanation_zh": "和合本的小民在今天听起来带有古旧甚至轻蔑的意味。现代译本的平民百姓与BSB的ordinary men更准确地还原了希腊文原意，说明彼得和约翰并非卑微无用之人，而是没有受过拉比正规经学训练的普通信徒。",
+          "explanation_en": "While 1919 CUV's 'xiaomin' (小民) can sound archaic or condescending to modern ears, 'pingmin baixing' (平民百姓) and BSB's 'ordinary men' respectfully reflect the Greek words referring to laypeople without formal scribal training."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "敬畏神与无畏见证",
+      "title_en": "Integrity, Opposition, and Fearless Witness",
+      "summary_zh": "亚拿尼亚和撒非喇在卖地奉献的事上合谋欺骗圣灵，当场倒地而死，使教会和众人深感敬畏；与此同时，主借使徒行了许多神迹，信主的人不断增加。祭司长和撒都该人出于嫉妒将使徒关进监牢，主的使者却在夜间释放了他们，命他们回圣殿继续传讲生命之道。使徒再次在公会前表明必须服从上帝而非人，在迦玛列的劝告下被鞭打释放后，仍欢喜地继续传扬耶稣是基督。",
+      "summary_en": "Ananias and Sapphira conspire to deceive the Holy Spirit over the proceeds of a property sale and fall dead, bringing great fear on the church while the apostles perform many healing signs and believers multiply. Jealous religious leaders arrest the apostles, yet an angel of the Lord opens the jail doors at night and sends them right back to the temple courts to proclaim the message of life. Before the Sanhedrin, the apostles declare that they must obey God rather than men; after Gamaliel counsels restraint, they are flogged and released, yet leave rejoicing and keep proclaiming Jesus as the Christ.",
+      "context_zh": "本章紧接第四章结尾巴拿巴慷慨卖田奉献的正面榜样，由路加继续记录早期耶路撒冷教会的内部考验与外部逼迫。主要发言者包括使徒彼得、大祭司以及法利赛律法教师迦玛列。",
+      "context_en": "Following the positive example of Barnabas's generous giving at the end of chapter 4, Luke recounts both an internal test of integrity and escalating external opposition facing the early Jerusalem church. The main speakers are the apostle Peter, the high priest, and the respected Pharisee teacher Gamaliel.",
+      "key_verse_ref": "29",
+      "key_verse_note_zh": "这句简短而坚定的回答道出全章核心：当人的禁令与上帝的使命冲突时，顺服上帝高于一切。",
+      "key_verse_note_en": "This concise, resolute reply captures the heart of the chapter: when human commands conflict with God's calling, obedience to God comes first.",
+      "briefing_intro_zh": "欢迎收听使徒行传第五章。刚刚见证了早期教会的同心与慷慨，这一章却从一场令人震撼的内部考验开始。随后，神迹与逼迫接连上演。请留意听，使徒们如何在威胁与监禁面前，依然选择单单顺服上帝。",
+      "briefing_intro_en": "Welcome to Acts chapter five. Right after witnessing the early church's unity and generosity, this chapter opens with a sobering test of integrity. From there, healing wonders and fierce opposition unfold side by side. Listen closely to how the apostles choose to obey God above all else.",
+      "briefing_takeaway_zh": "从亚拿尼亚的警示到使徒的喜乐，这一章提醒我们：真诚面对上帝，比人的称赞更重要。今天，不妨安静思考，你是否也在小事上持守真诚，并勇敢顺服祂。",
+      "briefing_takeaway_en": "From Ananias's warning to the apostles' joy, this chapter reminds us that honesty before God matters far more than human approval. Today, pause and consider where you are called to walk in sincerity and quiet courage.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "欺哄圣灵，把田地的价银私自留下几分",
+          "modern_phrase": "欺骗圣灵，私自留下一些卖地的钱",
+          "bsb_phrase": "lie to the Holy Spirit and withhold some of the proceeds from the land",
+          "original_term": "ψεύσασθαι (pseudomai) & νοσφίσασθαι (nosphizomai) — to lie / keep back for oneself",
+          "explanation_zh": "和合本使用“欺哄”“价银”“几分”等带有早期白话色彩的用词，现代读者有时容易觉得疏离；现代中文圣经与 BSB 译作“欺骗”“卖地的钱”和“扣留部分款项”，更直白地传达了原意中蓄意欺瞒并私自截留奉献款的行为。",
+          "explanation_en": "The 1919 CUV's older terms “欺哄” (beguile), “价银” (silver price), and “几分” (portions) sound archaic to modern readers. Modern Chinese and BSB render the Greek more directly as lying to the Spirit and withholding part of the proceeds from the land."
+        },
+        {
+          "verse_ref": "37",
+          "verse_start": 37,
+          "cuv_phrase": "报名上册的时候",
+          "modern_phrase": "在户口登记期间",
+          "bsb_phrase": "in the days of the census",
+          "original_term": "ἀπογραφή (apographē) — official census or tax registration",
+          "explanation_zh": "和合本的“报名上册”容易被现代读者误解为普通活动报名，其实指的是罗马政府进行的全国人口普查与赋税登记。现代中文圣经译为“在户口登记期间”，与 BSB 的“人口普查之日”相呼应，准确点明了这一历史背景。",
+          "explanation_en": "To contemporary Chinese readers, the 1919 CUV's “报名上册” can sound like signing up for a class or roster. Both cmncbs (“在户口登记期间”) and BSB (“in the days of the census”) clearly capture the Greek term's reference to the Roman census and tax registration."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "选立七人与司提凡被捕",
+      "title_en": "The Seven Chosen and Stephen Arrested",
+      "summary_zh": "随着门徒人数激增，讲希腊话的犹太人埋怨自己的寡妇在日常分配食物时受到怠慢。十二使徒没有忽略这一问题，而是请众人选出七位声誉良好、充满圣灵和智慧的人负责膳食，自己则专心祈祷和传道；结果上帝的道更加兴旺，许多祭司也归信了。随后，满有恩典和能力的司提凡行了神迹奇事，在辩论中令反对者无法驳倒，遭到对方唆使人作伪证诬告他亵渎摩西和上帝，并被押到公会，但在座的人见他的面容好像天使。",
+      "summary_en": "As the disciples multiply in Jerusalem, Grecian Jews complain that their widows are overlooked in the daily food distribution. The Twelve wisely instruct the believers to select seven respected men full of the Spirit and wisdom to oversee the tables so the apostles can stay devoted to prayer and the word, and as a result God's message spreads even faster with many priests joining the faith. Meanwhile Stephen, full of grace and power, performs wonders and speaks with unanswerable wisdom, prompting opponents from the Synagogue of the Freedmen to stir up false witnesses and drag him before the Sanhedrin, where his face shines like that of an angel.",
+      "context_zh": "本章位于《使徒行传》早期耶路撒冷教会的快速发展阶段，由路加记述教会在面对内部张力与外部逼迫升级时的转折。主要说话与行动的人物包括十二使徒、门徒群体、司提凡，以及来自“自由人会堂”和公会里的反对者。",
+      "context_en": "This chapter marks a pivotal moment in Acts as the rapidly growing Jerusalem church navigates its first internal conflict alongside escalating outside opposition. Luke narrates the actions and words of the Twelve, the community of disciples, Stephen, and his accusers from the Synagogue of the Freedmen and the Sanhedrin.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这是路加在《使徒行传》中三次强调上帝的道持续兴旺的第一处，显明当教会以智慧化解内部摩擦并坚守祈祷与传道的根基时，福音不仅不受阻碍，连许多祭司也信从了。",
+      "key_verse_note_en": "This is the first of three summary notes in Acts highlighting that God's word kept spreading; by addressing practical injustice wisely while prioritizing prayer and teaching, the church grew even more rapidly, welcoming many Jewish priests.",
+      "briefing_intro_zh": "欢迎来到《使徒行传》第六章。门徒越来越多，教会里出现了分食物的争执。一起听使徒怎样用智慧化解矛盾，也留意司提凡在面对诬告时，为什么面容如同天使一般。",
+      "briefing_intro_en": "Welcome to Acts chapter six. As the early church grows rapidly, its first internal tension arises over caring for widows in the daily food distribution. Listen for how the apostles solve the problem with wisdom, and watch Stephen face false charges with the face of an angel.",
+      "briefing_takeaway_zh": "这一章提醒我们，教会既需要祈祷与传道，也需要充满智慧的日常服事。愿我们在面对压力与误解时，也能像司提凡一样满有恩典和平安。",
+      "briefing_takeaway_en": "This chapter reminds us that healthy growth takes both prayerful teaching and wise, practical care. Even when unfair opposition comes, God gives grace and peace—just as Stephen showed before the Sanhedrin.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "利百地拿会堂",
+          "modern_phrase": "自由人会堂",
+          "bsb_phrase": "Synagogue of the Freedmen",
+          "original_term": "Λιβερτίνων (Libertinōn) — freedmen, liberated slaves or their descendants",
+          "explanation_zh": "1919年和合本采用音译“利百地拿”，现代中文读者难以看出其含义；现代译本按词义译为“自由人会堂”，与BSB一致，清楚指出这是由获释奴隶及其后裔聚集的会堂。",
+          "explanation_en": "The 1919 CUV transliterates the Greek name as \"利百地拿,\" which leaves modern readers guessing its meaning. Translating it as \"自由人会堂\" (\"Synagogue of the Freedmen\") clearly identifies this group as former slaves or their descendants."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "买出人",
+          "modern_phrase": "暗中唆使一些人",
+          "bsb_phrase": "prompted some men",
+          "original_term": "ὑπέβαλον (hypobalō) — to secretly instigate or suborn",
+          "explanation_zh": "和合本的“买出人”带有早期白话色彩，容易让人误解为单纯出钱买通；现代中文译作“暗中唆使一些人”，配合BSB的“prompted some men”，更准确地传达出希腊原文中背后煽动、串通作伪证的阴险意味。",
+          "explanation_en": "The 1919 CUV phrasing \"买出人\" uses older idiom that sounds awkwardly narrow to modern ears. Rendering it as \"暗中唆使一些人\" (alongside BSB's \"prompted some men\") better captures the Greek verb's sense of secretly instigating others to bring false testimony."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "司提凡的答辩与殉道",
+      "title_en": "Stephen's Defense and Martyrdom",
+      "summary_zh": "面对大祭司的质问，司提凡回顾了以色列从亚伯拉罕、约瑟、摩西到大卫与所罗门的历史，指出上帝的同在不受土地与圣殿所局限，也直指祖先和当代领袖屡次抗拒上帝差派的先知与那位义者。众人听后怒火中烧，将他推到城外用石头打死。临终前，司提凡看见上帝的荣耀与站在上帝右边的耶稣，并在祷告中求主宽恕杀害他的人。",
+      "summary_en": "Responding to the high priest's question, Stephen traces Israel's history through Abraham, Joseph, Moses, David, and Solomon to show that God is never confined to a single land or temple, while confronting his listeners for repeatedly rejecting the prophets and the Righteous One. Enraged by his words, the crowd drags him outside the city and stones him as a young man named Saul watches their coats. Before dying, Stephen sees God's glory with Jesus standing at His right hand and prays that the Lord would forgive his killers.",
+      "context_zh": "在《使徒行传》的早期耶路撒冷教会叙事中，本章是司提凡被捕后在大祭司和公会面前的长篇陈述。他是全章的主要发言人，这段历史回顾也引出了教会史上第一位殉道者的见证。",
+      "context_en": "Set in the early Jerusalem church narrative of Acts, this chapter records Stephen's extended speech before the high priest after his arrest. Speaking directly to the council, Stephen delivers a sweeping historical testimony that culminates in the martyrdom of the church's first witness.",
+      "key_verse_ref": "55-56",
+      "key_verse_note_zh": "在充满敌意的围攻中，司提凡被圣灵充满，定睛望天，看见上帝的荣耀和站在上帝右边的人子耶稣。这一幕展现出在极度逼迫中，主亲自与忠心见证祂的人同在。",
+      "key_verse_note_en": "Surrounded by a furious crowd, Stephen looks intently into heaven and sees the glory of God with Jesus, the Son of Man, standing at His right hand. It highlights Christ's faithful presence and vindication of His witness in the darkest moment of persecution.",
+      "briefing_intro_zh": "欢迎收听使徒行传第七章。面对大祭司的质问，司提凡没有急于为自己辩解，而是带我们回顾了以色列从亚伯拉罕到所罗门的历史。请静下心来听一听，这段熟悉的历史，如何照出人心深处真正的回应。",
+      "briefing_intro_en": "Welcome to Acts chapter seven. Pressed by the high priest, Stephen does not rush to defend himself. Instead, he traces Israel's story from Abraham to Solomon, revealing how God repeatedly showed up beyond expected places. Listen closely to see where this powerful testimony leads.",
+      "briefing_takeaway_zh": "愿司提凡在面对逼迫时的定睛仰望给你力量。上帝不被任何建筑或地方局限，今天祂依然与我们同行，也邀请我们存谦卑的心聆听祂的声音。",
+      "briefing_takeaway_en": "May Stephen's steady gaze toward heaven encourage you today. The Most High is never confined to human-made walls. He walks with His people in every season, inviting humble, listening hearts.",
+      "clarity_notes": [
+        {
+          "verse_ref": "38",
+          "verse_start": 38,
+          "cuv_phrase": "活泼的圣言",
+          "modern_phrase": "生命之道",
+          "bsb_phrase": "living words",
+          "original_term": "λόγια ζῶντα (logia zōnta) — living oracles / words",
+          "explanation_zh": "1919年和合本译为“活泼的圣言”，在现代汉语里“活泼”容易让人联想到性格开朗好动。现代译本译作“生命之道”，配合英文的“living words”，能更准确地传达上帝启示历久弥新、赋予生命的特质。",
+          "explanation_en": "In 1919 CUV, the phrase for 'living' carries a flavor that today often means cheerful or lively. Rendering it as 'words of life' alongside BSB's 'living words' clarifies the Greek sense of enduring, life-giving divine revelation."
+        },
+        {
+          "verse_ref": "48",
+          "verse_start": 48,
+          "cuv_phrase": "并不住人手所造的",
+          "modern_phrase": "并不住人造的殿",
+          "bsb_phrase": "does not dwell in houses made by human hands",
+          "original_term": "χειροποίητοις (cheiropoiētois) — made by human hands",
+          "explanation_zh": "和合本贴近希腊文原句省略了宾语名词，读起来略显含蓄。现代中文译本与英文BSB顺着第47节的语境明确补出“殿”和“houses”，让司提凡针对圣殿局限性的核心论点一目了然。",
+          "explanation_en": "While the 1919 CUV follows the Greek closely by omitting the noun, modern Chinese and BSB clearly supply 'temple' and 'houses' from the context of verse 47. This makes Stephen's central argument about God transcending any physical sanctuary immediately clear."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "福音冲出耶路撒冷",
+      "title_en": "The Gospel Breaks Beyond Jerusalem",
+      "summary_zh": "司提反殉道后，耶路撒冷教会遭遇猛烈逼迫，扫罗四处搜捕信徒，但分散的门徒走到哪里就把福音传到哪里。腓利在撒玛利亚宣讲基督并行神迹，随后使徒彼得和约翰前往按手祷告，使信徒领受圣灵，并严厉责备妄图用金钱买能力的术士西门。最后，圣灵引导腓利在通往迦萨的荒凉路上遇见埃塞俄比亚的太监，借着以赛亚书向他阐明耶稣的福音并为他施洗。",
+      "summary_en": "After Stephen's death, severe persecution breaks out in Jerusalem under Saul, scattering believers who preach the gospel wherever they go. Philip proclaims Christ in Samaria with healing signs, leading Peter and John to pray so the new believers receive the Holy Spirit, while sharply rebuking Simon the sorcerer for trying to buy God's gift. Finally, the Spirit leads Philip onto the desert road to Gaza to explain Isaiah to an Ethiopian official and baptize him.",
+      "context_zh": "本章紧接《使徒行传》第7章司提反殉道，叙述者路加记录福音如何突破耶路撒冷，迈向耶稣在1章8节所预言的犹太全地和撒玛利亚。",
+      "context_en": "Immediately following Stephen's martyrdom in chapter 7, Luke shows how persecution propels the gospel outward from Jerusalem into Judea and Samaria, advancing Jesus' words in Acts 1:8.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这节经文道出整章的属灵转折：扫罗企图借逼迫摧毁教会，结果却让福音冲出耶路撒冷，传向更广阔的地方。",
+      "key_verse_note_en": "This verse captures the dramatic irony of the chapter: persecution meant to silence the church ends up scattering the gospel far beyond Jerusalem.",
+      "briefing_intro_zh": "欢迎来到使徒行传第八章。司提反殉道后，教会遭遇巨大逼迫，似乎陷入至暗时刻。但请留意，上帝如何借着这场风暴把福音推向撒玛利亚，又如何引导腓利在荒凉的路上，向一位远道而来的寻道者敞开救恩。",
+      "briefing_intro_en": "Welcome to Acts chapter eight. After Stephen's death, the church faces fierce persecution and seems pushed to the brink. Yet listen closely for how God turns this crisis into movement, carrying the good news into Samaria and guiding Philip down a quiet desert road to meet an unexpected seeker.",
+      "briefing_takeaway_zh": "逼迫没能熄灭福音，反而成了上帝拓展国度的风。今天，无论你身处顺境还是人生的荒凉小路，圣灵依然在引导人相遇，好让渴慕的心听见耶稣的好消息。",
+      "briefing_takeaway_en": "Opposition could not silence the gospel; it carried it further. Wherever you find yourself today, even on a lonely desert road, God's Spirit is still ready to turn open questions into joyful faith in Jesus.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8:21",
+          "verse_start": 21,
+          "cuv_phrase": "你在这道上无分无关",
+          "modern_phrase": "你休想在这事工上有份",
+          "bsb_phrase": "You have no part or share in our ministry",
+          "original_term": "μερὶς οὐδὲ κλῆρος ἐν τῷ λόγῳ τούτῳ — part or lot in this matter",
+          "explanation_zh": "1919年和合本将“这事”译为“道”，配合“无分无关”略显古雅抽象。现代中文译本与BSB澄清彼得所拒绝的，是西门企图用金钱介入按手赐圣灵的服事与事工。",
+          "explanation_en": "The 1919 CUV uses classical wording ('no part or lot in this Way'), which can sound abstract or vague about what is being refused. Both cmncbs and BSB clarify that Peter is speaking specifically about having any share in this ministry."
+        },
+        {
+          "verse_ref": "8:23",
+          "verse_start": 23,
+          "cuv_phrase": "正在苦胆之中",
+          "modern_phrase": "充满苦涩的嫉妒",
+          "bsb_phrase": "poisoned by bitterness",
+          "original_term": "χολὴ πικρίας (cholē pikrias) — gall of bitterness",
+          "explanation_zh": "和合本直译希腊文习语为“正在苦胆之中”，现代读者容易误解为身体器官或单纯悲苦。现代中文译本与BSB点明了它的比喻含义，指内心被苦涩的嫉妒与毒怨侵蚀。",
+          "explanation_en": "The 1919 CUV renders this Greek idiom literally as 'in the gall,' which can sound anatomical or opaque to modern readers. Both cmncbs and BSB bring out the figurative meaning of a heart poisoned by bitter envy and resentment."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "扫罗归主与彼得行神迹",
+      "title_en": "Saul’s Conversion and Peter’s Miracles",
+      "summary_zh": "扫罗前往大马士革搜捕信徒途中被天上的光照倒，亲自遇见复活的耶稣，双眼失明三天，后经门徒亚拿尼亚按手而重见光明、被圣灵充满并受洗。他随即放胆宣讲耶稣是上帝的儿子，虽在大马士革和耶路撒冷先后遭遇暗杀图谋，仍在巴拿巴引荐下与使徒往来，后被送回大数，各地教会则在平安中不断增长。随后叙述转向彼得，他在吕大医好了瘫痪八年的以尼雅，又在约帕使死去的女门徒戴碧达（多加）复活，使许多人归信了主。",
+      "summary_en": "On his way to Damascus to arrest believers, Saul encounters the risen Jesus in a blinding light and is led into the city, where Ananias lays hands on him to restore his sight and see him filled with the Holy Spirit. Baptized and strengthened, Saul immediately proclaims Jesus as the Son of God, escapes plots against his life in both Damascus and Jerusalem—where Barnabas vouches for him before the apostles—and is sent to Tarsus while the church grows in peace. The narrative then turns to Peter, who heals the paralyzed Aeneas in Lydda and raises Tabitha (Dorcas) from the dead in Joppa, leading many to believe in the Lord.",
+      "context_zh": "路加在使徒行传中继续叙述福音从耶路撒冷向外扩展的历程。本章前半段记载了迫害者扫罗被主呼召的决定性转折，后半段则将视线转回使徒彼得在吕大和约帕的服侍。",
+      "context_en": "Luke continues narrating how the gospel expands beyond Jerusalem in the book of Acts. This chapter turns first to Saul’s decisive encounter with Jesus and then back to the apostle Peter’s ministry in Lydda and Joppa.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "这节经文揭示了扫罗归主的核心使命：他不仅从迫害者变为门徒，更被主亲自拣选为器皿，要向外族人、君王和以色列人宣扬耶稣的名。",
+      "key_verse_note_en": "This verse captures the true purpose of Saul’s transformation: the Lord chooses this former persecutor as His instrument to carry Jesus’ name to the Gentiles, their kings, and Israel.",
+      "briefing_intro_zh": "今天我们一起来听使徒行传第九章。曾经迫害教会的扫罗，在去大马士革的路上遇见主耶稣，生命彻底翻转。接着，彼得也在吕大和约帕行出医治与复活的神迹。让我们静下心来聆听。",
+      "briefing_intro_en": "Welcome to Acts chapter nine. In this turning point of the book, Saul meets the risen Jesus on the road to Damascus and begins a new life as a witness. Then the story follows Peter as God brings healing and new life through him. Let us listen.",
+      "briefing_takeaway_zh": "没有任何人的过去能拦阻主的怜悯与改变。无论是在扫罗的归主，还是在彼得所行的神迹中，复活的主依然亲自引导并坚固他的教会。",
+      "briefing_takeaway_en": "No past is beyond the reach of Christ’s mercy and transforming power. Whether calling Saul or restoring Aeneas and Tabitha, the risen Lord personally guides, heals, and strengthens His growing church.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "外邦人",
+          "modern_phrase": "外族人",
+          "bsb_phrase": "the Gentiles",
+          "original_term": "ἔθνη (ethnē) — nations, non-Jewish peoples",
+          "explanation_zh": "1919年和合本的“外邦人”在现代语境中容易带有疏离或政治化的色彩；现代中文译本译作“外族人”，结合BSB的“the Gentiles”，更直接准确地表达了希腊文指代以色列之外各民族的原意，彰显福音面向万民的广度。",
+          "explanation_en": "While the 1919 CUV term “外邦人” can sound dated or vaguely political to modern Chinese readers, the cmncbs rendering “外族人” alongside BSB’s “the Gentiles” clearly communicates the Greek concept of non-Jewish peoples and nations, highlighting the universal scope of Saul’s mission."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "想与门徒结交",
+          "modern_phrase": "曾设法与当地的门徒联络",
+          "bsb_phrase": "he tried to join the disciples",
+          "original_term": "κολλᾶσθαι (kollasthai) — to join closely, unite with",
+          "explanation_zh": "和合本的“结交”在当代汉语里常指普通的社交往来，未必能完全传达扫罗渴望归入教会团契的迫切心意；现代译本“曾设法与当地的门徒联络”与BSB的“he tried to join the disciples”更清晰地还原了他主动寻求接纳与联合的原意。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrase “结交” often suggests casual socializing, which softens the underlying Greek verb’s sense of closely joining a community. The cmncbs wording and BSB’s “he tried to join the disciples” make Saul’s earnest effort to unite with the Jerusalem believers much clearer."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "福音跨越族群的界限",
+      "title_en": "The Gospel Opens to the Nations",
+      "summary_zh": "在凯撒利亚，敬畏上帝的罗马百夫长哥尼流在异象中得指示，派人去约帕请彼得前来；同时，彼得也在异象中领悟不可把上帝所洁净的视为不洁。彼得来到哥尼流家，宣讲上帝不偏待人，并见证耶稣基督的生平、受死、复活与赦罪之道。话音未落，圣灵便降临在外族听众身上，彼得随即吩咐他们奉耶稣基督的名受洗。",
+      "summary_en": "In Caesarea, a devout Roman centurion named Cornelius receives a vision instructing him to send for Peter in Joppa, while Peter receives a vision teaching him not to call impure what God has made clean. Peter visits Cornelius's home, declares that God shows no favoritism, and proclaims Jesus Christ's ministry, crucifixion, resurrection, and forgiveness of sins. While Peter is still speaking, the Holy Spirit falls on the Gentile listeners, and Peter orders them to be baptized in the name of Jesus Christ.",
+      "context_zh": "本章是《使徒行传》的重大转折点，叙述者路加记录福音如何从犹太群体正式跨越族群界限，临到外族人之中；主要发言人是天使、圣灵、哥尼流与使徒彼得。",
+      "context_en": "This chapter marks a pivotal turning point in Acts as Luke records the gospel crossing ethnic boundaries to reach the Gentiles for the first time, with key speeches from the angel, the Spirit, Cornelius, and the apostle Peter.",
+      "key_verse_ref": "34-35",
+      "key_verse_note_zh": "彼得在哥尼流家的这番宣告点明了整章的核心：上帝不偏待人，无论哪一个民族，只要敬畏祂并秉公行义，都蒙祂接纳。",
+      "key_verse_note_en": "Peter's declaration in Cornelius's home captures the heart of the chapter: God shows no favoritism and welcomes people from every nation who fear Him and do what is right.",
+      "briefing_intro_zh": "欢迎收听使徒行传第十章。在这一章里，上帝同时向罗马百夫长哥尼流和使徒彼得显明异象，亲自打破犹太人与外族人之间的隔阂。聆听时，请留意彼得怎样一步步明白，上帝的心意远远超出了他原有的界限。",
+      "briefing_intro_en": "Welcome to Acts chapter ten. In this turning point of the story, God speaks through visions to both a Roman centurion named Cornelius and the apostle Peter, dismantling long-standing barriers. As you listen, notice how Peter gradually learns that God welcomes people from every nation.",
+      "briefing_takeaway_zh": "当彼得还在宣讲时，圣灵就降临在外族听众身上，证实上帝不偏待人。愿我们今天也敞开心胸，欢喜迎接每一位真心敬畏上帝、信靠耶稣的人。",
+      "briefing_takeaway_en": "Before Peter even finished speaking, the Holy Spirit fell on these Gentile listeners, proving God shows no favoritism. May we live with that same open heart, welcoming everyone who turns to Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "彼得魂游象外",
+          "modern_phrase": "彼得进入异象",
+          "bsb_phrase": "he fell into a trance",
+          "original_term": "ἔκστασις (ekstasis) — a trance or visionary state beyond ordinary awareness",
+          "explanation_zh": "和合本的“魂游象外”充满古典文学韵味，但现代读者有时会误解为灵魂出窍；现代中文译本译为“进入异象”，搭配英文“fell into a trance”，更清楚地表达彼得进入的是上帝所赐的异象状态。",
+          "explanation_en": "While the 1919 CUV phrase conveys classical elegance, modern readers can mistake it for an out-of-body experience; the modern Chinese and BSB renderings more clearly express that Peter entered a God-given visionary trance."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "你不可当作俗物",
+          "modern_phrase": "你不可再称之为不洁净",
+          "bsb_phrase": "Do not call anything impure",
+          "original_term": "κοινόω (koinoō) — to declare common, ritually defiled, or impure",
+          "explanation_zh": "在1919年和合本中，“俗物”对今天的读者来说容易听成“世俗或粗俗的东西”；而现代译本的“不洁净”与英文“impure”更准确地传达了旧约律法关于礼仪洁净与否的涵义。",
+          "explanation_en": "To contemporary Chinese readers, the 1919 CUV term for common can sound merely worldly or vulgar, whereas the modern Chinese and BSB renderings clarify the biblical meaning of ritual impurity and defilement."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "外族归主与安提阿",
+      "title_en": "Gentiles Welcomed and the Church at Antioch",
+      "summary_zh": "彼得回到耶路撒冷，面对严守割礼之信徒的指责，详述了上帝如何借异象和圣灵降临亲自接纳外族人，使众人转而归荣耀给上帝。随后，因迫害四散的信徒在安提阿向希腊人传福音，巴拿巴与扫罗共同教导这群首次被称为“基督徒”的门徒。面对先知亚迦布预言的严重饥荒，安提阿门徒各尽所能捐款，委托二人送交犹太当地教会的长老。",
+      "summary_en": "Returning to Jerusalem, Peter answers criticism from circumcised believers by recounting how a vision from God and the outpouring of the Holy Spirit unmistakably welcomed Gentiles, turning their objections into praise. Meanwhile, believers scattered by persecution proclaim the gospel to Greeks in Antioch, where Barnabas and Saul teach a growing church of disciples first called Christians. When the prophet Agabus foretells a severe famine, the Antioch believers respond with generous relief sent to the elders in Judea.",
+      "context_zh": "本章紧接彼得前往凯撒利亚向外族人哥尼流一家传道之后，记载了耶路撒冷教会如何面对并接纳这一突破。随后叙事转向叙利亚的安提阿，标志着早期福音工作进一步扩展至希腊化世界。",
+      "context_en": "Following Peter's groundbreaking visit to Gentiles in Caesarea, Luke records how the Jerusalem church responds to and accepts this unexpected turn. The focus then shifts to Antioch in Syria, marking a pivotal expansion of the gospel into the Greek-speaking world.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "彼得在此道出整章的核心：是上帝主动将同样的恩赐给了外族人，人无权拦阻他的作为；众人因此承认，悔改得永生的机会已向万民敞开。",
+      "key_verse_note_en": "Peter summarizes the heart of the chapter: God Himself initiated this movement by granting Gentiles the same gift of the Spirit, leading the Jerusalem believers to recognize that repentance unto life is open to all nations.",
+      "briefing_intro_zh": "欢迎来到使徒行传第十一章。彼得去外族人家里吃饭的事，传回耶路撒冷后引起了质疑。这一章里，彼得亲自回应争论，福音也随之在安提阿扎根。让我们静心聆听，看看上帝如何打破界限。",
+      "briefing_intro_en": "Welcome to Acts chapter eleven. News of Peter eating with Gentiles has reached Jerusalem, sparking real tension. In this chapter, listen closely to Peter's patient response, and watch how the gospel puts down vibrant roots in Antioch. Let's hear how God keeps opening doors wider than anyone expected.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝的恩典常常超越人的界限。愿我们像巴拿巴一样，看见恩典就由衷欢喜，也像安提阿信徒那样，用切实的行动彼此扶持。",
+      "briefing_takeaway_en": "This chapter reminds us that God's grace moves beyond familiar boundaries. Like Barnabas, may we rejoice whenever we spot His grace in others, and like Antioch, turn that shared faith into tangible care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "你不可当作俗物",
+          "modern_phrase": "你不可再称之为不洁净",
+          "bsb_phrase": "Do not call anything impure",
+          "original_term": "κοινόω (koinoō) — to treat as common or ritually defiled",
+          "explanation_zh": "和合本使用“俗物”一词，在1919年的语境中指礼仪上不洁之物，但现代读者容易误解为“庸俗”或“世俗的东西”。现代译本的“不洁净”与“impure”更精准地传递了希腊文动词 κοινόω 的原意，凸显上帝亲自洁净并接纳外族人的关键信息。",
+          "explanation_en": "While the 1919 CUV term “俗物” accurately pointed to ritual impurity in its day, contemporary Chinese readers often hear it as “vulgar” or “worldly.” Rendering Greek κοινόω as “不洁净” and “impure” restores the clear ritual purity context, highlighting God's decisive act of cleansing and welcoming Gentiles."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "教训了许多人",
+          "modern_phrase": "教导了许多人",
+          "bsb_phrase": "taught large numbers of people",
+          "original_term": "διδάσκω (didaskō) — to teach, instruct",
+          "explanation_zh": "1919年和合本中的“教训”在当时是中性的“教导、培育”之意，忠实对应原文；但在现代汉语中，“教训”往往带有严厉责备的色彩。现代译本改用“教导”并与英文“taught”呼应，更温暖准确地展现了巴拿巴和扫罗在安提阿耐心牧养信徒的画面。",
+          "explanation_en": "In 1919 Chinese, “教训” faithfully meant general instruction, yet today it strongly carries the tone of scolding or reprimanding. Modern wording (“教导” and “taught”) recovers the constructive, encouraging sense of the Greek verb διδάσκω as Barnabas and Saul patiently instruct the young church in Antioch."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "彼得获救与希律陨落",
+      "title_en": "Peter’s Rescue and Herod’s Fall",
+      "summary_zh": "希律王逼迫教会，杀了雅各并重兵囚禁彼得，教会却迫切为彼得祷告。在提审前夜，主的天使奇迹般领彼得穿过守卫和铁门出狱，与祷告中的信徒团聚。随后，骄傲的希律在众人阿谀中未将荣耀归给上帝，被天使击打身亡，而上帝的道却日见兴旺。",
+      "summary_en": "King Herod persecutes the church, executing James and imprisoning Peter under heavy guard while the church prays fervently. On the night before trial, an angel of the Lord miraculously leads Peter past guards and through an iron gate to reunite with the praying believers. Soon after, Herod dies when struck down for failing to give glory to God, yet God’s word continues to spread and multiply.",
+      "context_zh": "使徒行传由路加记述初代教会的发展历程；本章将镜头转回耶路撒冷，呈现教会首次面临政权直接的暴力逼迫。",
+      "context_en": "Written by Luke to trace the growth of the early church, Acts turns back to Jerusalem here, showing believers facing direct violent persecution from royal authority for the first time.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "在残酷的逼迫与希律暴毙之后，路加以这句话总结全章：人的权势终会消逝，唯有上帝的道不可阻挡。",
+      "key_verse_note_en": "Following severe persecution and Herod’s sudden death, Luke summarizes the chapter with this verdict: human power fades, while God’s word cannot be stopped.",
+      "briefing_intro_zh": "欢迎收听使徒行传第十二章。在这一章里，耶路撒冷教会首次面对王权的直接逼迫，雅各殉道，彼得被重兵囚禁。听的时候，请留意教会如何迫切祷告，以及上帝的拯救如何超乎所有人的想象。",
+      "briefing_intro_en": "Welcome to Acts chapter 12. Here, the Jerusalem church faces direct royal violence for the first time: James is killed, and Peter is locked under heavy guard. As you listen, notice how fervently the church prays, and how God’s answer arrives in a way that surprises everyone.",
+      "briefing_takeaway_zh": "权势显赫的希律突然陨落，被锁链捆绑的彼得却蒙拯救。面对看似无解的困境，愿我们也像初代教会那样坚持祷告，相信上帝的道终必兴旺。",
+      "briefing_takeaway_en": "What a striking contrast: a powerful king suddenly falls, while a chained prisoner walks free. Even in impossible moments, keep praying earnestly, trusting that God’s word cannot be stopped.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "过了第一层第二层监牢",
+          "modern_phrase": "穿过第一道和第二道守卫",
+          "bsb_phrase": "passed the first and second guards",
+          "original_term": "φυλακή (phylakē) — guard post, sentry watch, or prison",
+          "explanation_zh": "希腊文 φυλακή 既可指监牢，也可指哨卡或守卫。1919年和合本直译为第一层第二层监牢，容易让现代读者误以为是两层牢房；现代译本与BSB明确译作守卫或哨岗，更准确地还原了彼得在天使带领下连续通过两道警戒的画面。",
+          "explanation_en": "The Greek word phylakē can mean either a prison or a guard post. While the 1919 CUV wording sounds like two levels of jail cells, the modern Chinese and BSB renderings accurately capture that Peter and the angel walked past two sentry posts."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "托了王的内侍臣伯拉斯都的情",
+          "modern_phrase": "先取得宫廷总管伯拉斯都的支持",
+          "bsb_phrase": "Having secured the support of Blastus, the king’s chamberlain",
+          "original_term": "πείσαντες (peisantes) / ὁ ἐπὶ τοῦ κοιτῶνος (ho epi tou koitōnos) — having won over the official over the royal bedchamber",
+          "explanation_zh": "和合本使用较古雅的托了……的情与内侍臣，现代读者容易误解伯拉斯都的身份和泰尔、西顿人的做法。现代译本与BSB清楚呈现他们是先说服并争取到这位宫廷总管的支持，读起来更直观准确。",
+          "explanation_en": "The 1919 CUV relies on older phrasing for both the palace title and the act of winning Blastus over, which can obscure the political dynamic. The modern Chinese and BSB translations clearly show that the delegates first persuaded and secured the support of the king’s chief palace official."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "圣灵差遣与首次宣教",
+      "title_en": "Sent by the Spirit to the Nations",
+      "summary_zh": "安提阿教会在禁食敬拜中顺服圣灵的呼召，差遣巴拿巴和扫罗踏上宣教旅程。他们先在塞浦路斯抵挡行法术的以吕马，引领总督士求·保罗信主；随后保罗在彼西底的安提阿会堂宣讲上帝借着耶稣的复活成就应许、赐下赦罪与称义。面对部分人的拒绝，他们放胆将救恩的好消息转向外族人，虽遭驱逐，门徒仍满心喜乐并被圣灵充满。",
+      "summary_en": "While worshiping and fasting, the church in Antioch obeys the Holy Spirit by setting apart and sending out Barnabas and Saul on their mission. On Cyprus they confront the sorcerer Elymas and the proconsul Sergius Paulus believes; then in Pisidian Antioch, Paul preaches that God has fulfilled His promises through Jesus' resurrection, offering forgiveness and justification by faith. When some reject the message, they boldly turn to the Gentiles, and despite being driven from the city, the disciples remain filled with joy and the Holy Spirit.",
+      "context_zh": "本章开启了《使徒行传》普世宣教的新篇章，叙事重心转向叙利亚的安提阿教会，并记述了保罗（原名扫罗）与巴拿巴受差遣后的首次公开讲道。",
+      "context_en": "This chapter marks a major turning point in Acts as the focus shifts from Jerusalem to the church in Syrian Antioch, launching the outward mission led by Paul (formerly Saul) and Barnabas. Luke records Paul's first full synagogue sermon here.",
+      "key_verse_ref": "38-39",
+      "key_verse_note_zh": "这两节是保罗在彼西底安提阿讲道的核心总结，清晰阐明了赦罪之道与因信称义的福音：救恩不是靠遵行摩西律法赚取的，而是唯独借着信靠复活的耶稣白白领受的。",
+      "key_verse_note_en": "These verses form the climax of Paul's sermon in Pisidian Antioch, summarizing the heart of the gospel: forgiveness of sins and right standing with God come not by keeping the law of Moses, but solely through trusting in the risen Jesus.",
+      "briefing_intro_zh": "欢迎来到使徒行传第十三章。今天，安提阿教会在敬拜禁食中顺服圣灵，差遣巴拿巴和扫罗踏上宣教旅程。让我们一起聆听保罗如何宣告耶稣复活、因信称义的好消息，以及救恩如何转向外族人。",
+      "briefing_intro_en": "Welcome to Acts chapter 13. Today the story widens dramatically as the church in Antioch worships, fasts, and obeys the Holy Spirit by sending out Barnabas and Saul. Listen closely as Paul preaches his first recorded sermon, declaring that forgiveness and new life are found in the risen Jesus.",
+      "briefing_takeaway_zh": "即使遭遇拒绝与驱逐，门徒依然满心喜乐、被圣灵充满。愿我们也在祷告中敏锐聆听圣灵，凭着信心放胆传扬耶稣赐下赦罪与新生命的好消息。",
+      "briefing_takeaway_en": "Even after facing opposition and being driven out of town, the disciples overflow with joy and the Holy Spirit. Today, stay open to the Spirit in prayer, and step out boldly with the good news of Jesus.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "方伯士求·保罗",
+          "modern_phrase": "士求·保罗总督",
+          "bsb_phrase": "the proconsul, Sergius Paulus",
+          "original_term": "ἀνθύπατος (anthypatos) — Roman proconsul / provincial governor",
+          "explanation_zh": "1919年和合本借用中国古代官职“方伯”来翻译罗马行省长官，对今天的读者而言较为陌生。现代中文译本译作“总督”，与英文的 proconsul 相呼应，更直观地展现出士求·保罗在塞浦路斯的行政身份。",
+          "explanation_en": "The 1919 CUV uses the archaic imperial Chinese title 方伯 (regional lord) for a Roman governor, which can sound unfamiliar to modern readers. Rendering it as 总督 (governor) alongside BSB's proconsul clearly communicates Sergius Paulus's actual political office in Cyprus."
+        },
+        {
+          "verse_ref": "39",
+          "verse_start": 39,
+          "cuv_phrase": "你们靠摩西的律法，在一切不得称义的事上信靠这人，就都得称义了。",
+          "modern_phrase": "你们靠遵行摩西律法不能被称为义人，只有信靠耶稣才能被称为义人。",
+          "bsb_phrase": "Through Him everyone who believes is justified from everything from which you could not be justified by the law of Moses.",
+          "original_term": "δικαιωθῆναι (dikaiōthēnai) — to be justified / declared righteous",
+          "explanation_zh": "和合本为贴近希腊语语序，句式较为紧凑拗口，初次朗读容易混淆“律法”与“信靠”的对比。现代中文译本将句子拆分为清晰的两半，并点出“这人”即耶稣，让“因信称义”的核心真理一目了然。",
+          "explanation_en": "The 1919 CUV mirrors the dense Greek word order, making it easy for listeners to lose track of the contrast between the law and faith. The modern Chinese wording splits this into two crisp clauses and clarifies that 'this one' is Jesus, making the message of justification unmistakably clear."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "误认神明与坚固教会",
+      "title_en": "Mistaken for Gods and Strengthening the Churches",
+      "summary_zh": "保罗和巴拿巴在以哥念传道时引发城中分裂，面对谋害后逃往吕高尼的路司得和特庇。在路司得，保罗医治了一名生来瘸腿的人，众人却误将二人当作宙斯和希耳米而要献祭，使徒们竭力拦阻并宣讲创造万物的永活上帝；随后保罗遭外来犹太人煽动群众用石头打伤，却奇迹般起身继续前往特庇。完成传道后，二人冒险原路返回各地坚固门徒、选立长老，最终回到安提阿向教会报告上帝如何为外族人敞开信仰之门。",
+      "summary_en": "In Iconium, Paul and Barnabas's bold preaching divides the city and forces them to flee a plot to stone them, taking the gospel to Lystra and Derbe in Lycaonia. After Paul heals a man lame from birth in Lystra, the crowds mistake them for Zeus and Hermes and try to offer sacrifices; Paul and Barnabas desperately stop them and point to the living Creator, only for agitators to incite the crowd to stone Paul and leave him for dead. Rising up to continue to Derbe, the apostles later retrace their steps through the hostile cities to strengthen the disciples and appoint elders before returning to Antioch to report how God opened the door of faith to the Gentiles.",
+      "context_zh": "本章延续使徒行传中保罗和巴拿巴离开彼西底的安提阿后的宣教旅程，经由以哥念进入吕高尼地区，最后乘船返回当初差派他们的叙利亚安提阿。作者路加以叙述为主，并在路司得事件中记录了二人面向外族群众的公开呼吁。",
+      "context_en": "Following their departure from Pisidian Antioch, this chapter tracks Paul and Barnabas east to Iconium, south into Lycaonia, and eventually back by sea to the sending church in Antioch. Luke narrates their travels and captures their direct appeal to the pagan crowd at Lystra.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "保罗刚刚在路司得险些被石头打死，却立刻回到那些充满敌意的城市鼓励初信者，这句宣告并非空洞的口号，而是他亲身经历后对上帝国度之路的真实见证。",
+      "key_verse_note_en": "Having just survived a stoning in Lystra, Paul returns to the very cities that rejected him to encourage new believers, making this candid statement about hardship a lived testimony rather than an abstract warning.",
+      "briefing_intro_zh": "保罗和巴拿巴继续宣教，来到以哥念、路司得和特庇。这一章转折剧烈：众人先是把他们当作神明献祭，转眼保罗却几乎被石头打死。听的时候，请留意他们如何在赞誉与苦难中始终指向永活的上帝。",
+      "briefing_intro_en": "As Paul and Barnabas continue their journey into Iconium, Lystra, and Derbe, this chapter swings from wild acclaim to brutal violence. One moment crowds try to worship them as gods; the next, Paul is stoned and left for dead. Listen for how they consistently point beyond themselves to the living God.",
+      "briefing_takeaway_zh": "保罗和巴拿巴没有停在掌声里，也没有被苦难吓退。他们重返各城坚固门徒，提醒我们：通往上帝的国或许满有艰难，但祂正敞开信仰之门。",
+      "briefing_takeaway_en": "Neither praise nor stones could pull Paul and Barnabas off course. By returning to strengthen new believers, they remind us that hardship marks the road to God's kingdom, yet God keeps opening the door of faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "我们也是人，性情和你们一样",
+          "modern_phrase": "我们和你们一样只是凡人",
+          "bsb_phrase": "We too are only men, human like you",
+          "original_term": "ὁμοιοπαθεῖς (homoiopatheis) — of the same human nature or condition",
+          "explanation_zh": "和合本的“性情”忠实于当时表达，但在现代汉语里容易被窄化理解为“脾气或性格”。现代译本和 BSB 更清晰地传达出希腊原词的对比意味：他们和听众一样都是会软弱、会受苦的凡人，绝非下凡的神明。",
+          "explanation_en": "While the 1919 CUV faithfully reflected its era, modern Chinese readers often take \"性情\" (xingqing) to mean personality or temperament. The modern Chinese and BSB renderings clearly convey the Greek contrast: the apostles share the exact same fragile, mortal humanity as the crowd and are not gods."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "仅仅地拦住众人不献祭与他们",
+          "modern_phrase": "才勉强制止住人群向他们献祭",
+          "bsb_phrase": "could hardly stop the crowds from sacrificing to them",
+          "original_term": "μόλις (molis) — scarcely, barely, with great difficulty",
+          "explanation_zh": "一百年前的“仅仅地”意为“好不容易才、勉强”，但现代读者常把“仅仅”误解为“只是、不过”，从而冲淡了当时千钧一发的紧张感。现代译本的“才勉强”与 BSB 的“could hardly”准确还原了希腊原词的艰难程度。",
+          "explanation_en": "In 1919 Mandarin, \"仅仅地\" meant \"barely\" or \"with great difficulty,\" whereas today \"仅仅\" usually means \"only\" or \"merely,\" which can soften the urgency of the moment. Both the modern Chinese and BSB translations accurately capture how hard it was to restrain the eager crowd."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "耶路撒冷大会与恩典",
+      "title_en": "The Jerusalem Council and Salvation by Grace",
+      "summary_zh": "有从犹太下来的人主张外族信徒必须受割礼并遵守摩西律法才能得救，引发教会激烈争论。保罗和巴拿巴受派前往耶路撒冷，与使徒和长老召开大会；彼得指出上帝早已将圣灵赐给外族人，雅各引用先知书确认外族人归主符合圣经，大会遂决定不加额外重担，只写信嘱咐他们远避偶像、淫乱、勒死的牲畜和血。书信带回安提阿后众人欢喜；随后保罗和巴拿巴因是否带约翰·马可同行而分道扬镳，分别带着马可和西拉继续坚固各地教会。",
+      "summary_en": "Men from Judea teach that Gentile believers must be circumcised and obey the law of Moses to be saved, sparking sharp debate. Paul and Barnabas travel to Jerusalem to meet the apostles and elders, where Peter testifies that God gave the Holy Spirit to Gentiles by faith and James confirms this agrees with the prophets. The council sends a reassuring letter asking Gentiles only to abstain from idol pollution, sexual immorality, strangled animals, and blood; later, Paul and Barnabas part ways over John Mark and continue strengthening the churches separately with Mark and Silas.",
+      "context_zh": "本章记录教会第一次大会，核心议题是外族人如何在不转入犹太教的情况下被接纳进入基督徒团契。主要发言者包括彼得、巴拿巴、保罗、耶稣的弟弟雅各，以及代表耶路撒冷教会的使徒和长老。",
+      "context_en": "This chapter records the first council of the church in Jerusalem, called to resolve how Gentiles were to be received into Christian fellowship without converting to Judaism. Key voices include Peter, Barnabas, Paul, James the brother of Jesus, and the apostles and elders writing to Antioch.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "彼得在这节经文中直指争论的核心：无论是犹太人还是外族人，得救都不是靠守律法或受割礼，而是单单靠主耶稣的恩典。",
+      "key_verse_note_en": "Peter names the theological heart of the council: Jews and Gentiles alike are saved not by keeping the law or circumcision, but solely through the grace of the Lord Jesus.",
+      "briefing_intro_zh": "欢迎来到使徒行传第十五章。外族人信主后，必须先守摩西的律法、接受割礼才能得救吗？这个尖锐的争论把教会带进了耶路撒冷的第一次大会。让我们一起来听彼得和雅各如何回应，看看福音的核心究竟是什么。",
+      "briefing_intro_en": "Welcome to Acts chapter fifteen. Do Gentile believers have to be circumcised and obey the law of Moses to be saved? That urgent question brings Paul, Barnabas, Peter, and James together at the church's first council in Jerusalem. Listen closely to see how grace shapes their answer.",
+      "briefing_takeaway_zh": "无论背景如何，我们都是靠主耶稣的恩典得救。即使同工之间会有分歧，就像保罗和巴拿巴那样，上帝依然在恩典中推进福音，坚固各地的教会。",
+      "briefing_takeaway_en": "Whatever our background, salvation comes through the grace of the Lord Jesus alone. Even when faithful coworkers disagree like Paul and Barnabas, God keeps strengthening his churches in peace and grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "随处传说外邦人归主的事",
+          "modern_phrase": "沿途详述外族人悔改信主的消息",
+          "bsb_phrase": "recounting the conversion of the Gentiles",
+          "original_term": "ἐκδιηγέομαι (ekdiēgeomai) — to recount or relate in full detail",
+          "explanation_zh": "和合本用“传说”一词，在今天汉语里容易被误解为“未经证实的传闻或神话”。现代中文译本译作“沿途详述”，与 BSB 一样准确传达了希腊原文“详细讲述真实经过”的意思。",
+          "explanation_en": "While the 1919 CUV wording 传说 was natural in its era, modern Chinese readers often hear it as rumor or legend. The updated rendering 沿途详述 matches BSB's recounting and accurately reflects the Greek verb for sharing a detailed, factual report."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "用言语搅扰你们，惑乱你们的心。其实我们并没有吩咐他们。",
+          "modern_phrase": "他们的教导使你们困惑不安。其实我们从来没有授权他们这样做。",
+          "bsb_phrase": "without our authorization and unsettled you, troubling your minds by what they said",
+          "original_term": "οὐ διεστειλάμεθα (ou diesteilametha) — did not commission or authorize",
+          "explanation_zh": "和合本的“吩咐”语气较轻，读起来像普通交代；现代译本用“从来没有授权”与 BSB 的 without our authorization 呼应，更清楚地表达耶路撒冷领袖正式划清界限：那几个人并没有获得使徒的差派与背书。",
+          "explanation_en": "The 1919 CUV 吩咐 sounds like a casual instruction, whereas modern Chinese 授权 and BSB's without our authorization faithfully capture the formal legal and ecclesial weight of the Greek, showing the Jerusalem leaders never commissioned those teachers."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "越海传道与狱中赞歌",
+      "title_en": "The Macedonian Call and Midnight Praise",
+      "summary_zh": "在圣灵的拦阻与异象引导下，保罗与提摩太等人跨越爱琴海，首次进入马其顿地区，来到罗马殖民地腓立比传福音。卖紫色布匹的吕底亚全家归主受洗；后来保罗赶出一个使女身上的巫鬼，却与西拉一同被官长剥衣杖打并关进内牢。半夜他们在狱中祷告唱诗时发生大地震，狱卒全家因此信主得救；翌日官长得知他们是罗马公民后心生畏惧，亲自赔礼领他们出监。",
+      "summary_en": "Guided away from Asia and Bithynia by the Spirit and summoned by a night vision, Paul brings the gospel across the sea into Macedonia, arriving at the Roman colony of Philippi with Timothy and his companions. Lydia, a seller of purple cloth, believes and is baptized with her household, but after Paul casts a spirit of divination out of a slave girl, he and Silas are beaten and thrown into the inner prison. At midnight, as they pray and sing hymns, an earthquake opens the doors and leads to the jailer and his entire household coming to faith, before the frightened magistrates personally escort the Roman citizens out of prison the next day.",
+      "context_zh": "本章紧接耶路撒冷大会之后，保罗带着大会定下的规条重访此前建立的教会，随后在圣灵引导下展开向欧洲宣教的新阶段；自第10节起，叙述人称由“他们”转为“我们”，表明作者开始与团队同行。",
+      "context_en": "Following the Jerusalem council in chapter 15, Paul delivers its decisions to previously established churches before the Spirit redirects the mission toward Europe. Beginning in verse 10, the narrative shifts from third person to first-person plural (“we”), marking the narrator’s arrival alongside the missionary team.",
+      "key_verse_ref": "31",
+      "key_verse_note_zh": "面对战战兢兢、寻求救恩的狱卒，保罗和西拉给出了简洁而核心的福音回应：救恩源于信靠主耶稣，且这恩典临到个人与全家。",
+      "key_verse_note_en": "To a trembling jailer asking how to be saved, Paul and Silas offer a direct and enduring summary of the gospel message: salvation comes through faith in the Lord Jesus, with hope extending to his entire household.",
+      "briefing_intro_zh": "这一章，福音在圣灵引导下跨海进入欧洲。提摩太加入同行，吕底亚敞开心门，保罗和西拉则在腓立比的深夜牢房里唱诗赞美。请留意上帝如何在看似受阻的路上，为人们带来意外的拯救与喜乐。",
+      "briefing_intro_en": "In this chapter, the Spirit guides Paul and his team across the sea into Europe for the first time. As you listen, notice how doors close before new ones open, leading from Lydia’s quiet riverbank gathering to midnight songs and surprising salvation in a Philippian jail.",
+      "briefing_takeaway_zh": "愿这一章提醒你，当眼前的路被关上时，上帝或许正预备新的方向。无论在安静的河边，还是黑夜的牢房里，信靠祂都能带来真正的喜乐。",
+      "briefing_takeaway_en": "May this chapter remind you that when one road closes, God may be guiding you toward something greater. Whether beside a quiet river or in a midnight cell, trusting Jesus brings lasting joy and peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "以为神召我们传福音给那里的人听",
+          "modern_phrase": "确定是上帝呼召我们到马其顿去传福音",
+          "bsb_phrase": "concluding that God had called us to preach the gospel to them",
+          "original_term": "συμβιβάζοντες (symbibazontes) — concluding together, becoming convinced",
+          "explanation_zh": "在1919年的汉语里，“以为”常有“认定、确信”之意，但现代读者容易误解为“误以为”或“猜想”。现代中文译本与BSB更准确地传达出希腊文“经综合判断而确信”的原意，说明团队是明确领受了上帝的呼召。",
+          "explanation_en": "While classical 1919 Chinese used “以为” to mean “deemed” or “concluded,” modern readers often read it as “mistakenly assumed.” Both cmncbs and BSB clearly reflect the Greek verb’s sense of piecing evidence together and reaching a firm conviction that God was calling them."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "两脚上了木狗",
+          "modern_phrase": "双脚上了枷锁",
+          "bsb_phrase": "fastened their feet in the stocks",
+          "original_term": "ξύλον (xylon) — wooden block, stocks",
+          "explanation_zh": "和合本使用的“木狗”是早年方言中对古代木制刑具的称呼，现代读者往往不知所云。现代中文译本改译为“枷锁”，与BSB的“stocks”（足枷）相呼应，让读者立刻明白保罗和西拉当时受困的痛苦处境。",
+          "explanation_en": "The 1919 CUV term “木狗” (literally “wooden dog”) is an archaic dialect expression for wooden leg restraints that confuses contemporary readers. The modern Chinese rendering “枷锁” and BSB’s “stocks” accurately and vividly reflect the Greek word for the painful wooden block locking their feet."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "三城宣讲与雅典演讲",
+      "title_en": "From Thessalonica and Berea to Athens",
+      "summary_zh": "保罗和西拉来到帖撒罗尼迦的会堂讲解圣经，证明耶稣就是基督，使不少人信主，但也招来不信主的犹太人煽动骚乱，迫使耶孙等人缴纳保释金后才获释。弟兄姊妹随即将保罗和西拉送往庇哩亚，当地人乐意领受真道并天天查考圣经；但帖撒罗尼迦的犹太人赶来煽动众人，保罗便被护送到雅典，西拉和提摩太暂时留在庇哩亚。在雅典，保罗看见满城偶像，便在会堂、广场与哲学家辩论，并在亚略·巴古议会借着“献给未知之神”的祭坛，宣讲创造宇宙的主并呼召人悔改，有人嘲笑或推辞，也有包括丢尼修和戴玛丽在内的人信了耶稣。",
+      "summary_en": "Paul and Silas preach in the synagogue in Thessalonica, proving from the Scriptures that Jesus is the Christ and persuading many, until jealous opponents spark a riot and force Jason and other believers to post bond. Sent by night to Berea, they find noble-minded listeners who eagerly examine the Scriptures every day, though agitators from Thessalonica arrive and prompt believers to escort Paul to Athens while Silas and Timothy remain behind. Deeply disturbed by the city's many idols, Paul debates philosophers and addresses the Areopagus—using an altar inscribed to an unknown God to proclaim the Creator, repentance, and the resurrection—and while some mock, others believe, including Dionysius and Damaris.",
+      "context_zh": "这是使徒行传中保罗第二次宣教旅程的重要段落，作者路加记述了福音如何从马其顿的会堂推进到希腊文化中心雅典。本章高潮是保罗亲口在亚略·巴古议会发表的演讲，向希腊听众介绍他们并不认识的独一真神。",
+      "context_en": "Continuing Paul's second missionary journey in Acts, Luke traces the gospel's advance from Macedonian synagogues into Athens, a leading center of Greek thought. The chapter culminates in Paul's own speech before the Areopagus council, introducing the one true God to a pagan audience.",
+      "key_verse_ref": "27-28",
+      "key_verse_note_zh": "保罗在亚略·巴古指明，上帝造出万族并定下疆界，原是为了让人寻求并找到祂；祂并非高高在上、遥不可及，因为“祂原本就离我们各人不远”，我们的生活、行动和存在都靠着祂。",
+      "key_verse_note_en": "In his Areopagus speech, Paul reveals that God's purpose in shaping nations and history is that humanity might seek and find Him. Far from being a distant deity, God is not far from each one of us—the very source in whom we live, move, and have our being.",
+      "briefing_intro_zh": "欢迎来到使徒行传第十七章。保罗从帖撒罗尼迦和庇哩亚，一路走到雅典。无论是会堂里的查考圣经，还是亚略·巴古的公开演讲，我们来看看他怎样向不同背景的人传讲耶稣。一起聆听吧。",
+      "briefing_intro_en": "Welcome to Acts chapter seventeen. In this chapter, Paul travels from Thessalonica and Berea all the way to Athens. From eager Scripture study in the synagogue to a landmark speech at the Areopagus, listen for how Paul shares the message of Jesus with very different audiences. Let's listen together.",
+      "briefing_takeaway_zh": "这一章带来美好的提醒：创造万物的上帝并不遥远，祂其实离我们各人不远。愿我们像庇哩亚人那样，怀着开放的心去查考圣经、认识真神。",
+      "briefing_takeaway_en": "What an encouraging reminder: the Creator of the universe is not distant, for He is not far from each one of us. May we approach God's word with the Bereans' eager, open-minded spirit today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "很敬畏鬼神",
+          "modern_phrase": "非常虔诚",
+          "bsb_phrase": "very religious",
+          "original_term": "δεισιδαιμονεστέρους (deisidaimonesterous) — very religious / devout",
+          "explanation_zh": "在1919年和合本的时代，“鬼神”常泛指各种神灵，但在现代汉语里很容易被误读为贬义的“敬畏妖鬼”。现代中文和BSB译作“非常虔诚”，更贴切地传达了保罗在演讲开头尊重听众、寻求共同点的善意语气。",
+          "explanation_en": "In 1919 Chinese, the phrase '鬼神' referred broadly to deities or spirits, yet to modern readers it can sound harshly negative, like fearing evil ghosts. Both cmncbs and BSB translate the Greek term as 'very religious,' faithfully capturing Paul's respectful, bridge-building opening before the Athenian council."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "从一本造出万族的人",
+          "modern_phrase": "从一人造出万族",
+          "bsb_phrase": "From one man He made every nation of men",
+          "original_term": "ἐξ ἑνός (ex henos) — from one [man]",
+          "explanation_zh": "和合本的“从一本”源自古汉语中指“同一源头”的表达，但现代读者容易误解为“从一本书”。现代中文与BSB将其明晰地译为“从一人”，清楚点出世界各族同源于一位始祖。",
+          "explanation_en": "The 1919 CUV phrase '从一本' uses classical diction meaning 'from one root or origin,' which contemporary readers can easily misread as 'from one book.' Rendering the Greek directly as 'from one man,' cmncbs and BSB make Paul's point unmistakably clear: every nation shares a single human ancestor."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "哥林多宣教与亚波罗",
+      "title_en": "Ministry in Corinth and Apollos",
+      "summary_zh": "离开雅典后，保罗来到哥林多，与同为帐篷匠的亚居拉和百基拉同住做工。虽然遭到犹太人反对并被拉上法庭，但主在夜间异象中坚固保罗，让他在那里安稳教导了一年半，而总督迦流也驳回了控告。随后保罗经以弗所、耶路撒冷回到安提阿，又再次出发坚固门徒；与此同时，亚居拉夫妇在以弗所细心教导口才出众的亚波罗，使他有力地证明耶稣就是基督。",
+      "summary_en": "After leaving Athens, Paul arrives in Corinth, where he lives and works with fellow tentmakers Aquila and Priscilla. Despite Jewish opposition and a court accusation dismissed by the proconsul Gallio, a reassuring vision from the Lord helps Paul teach in Corinth for a year and a half. Paul then travels through Ephesus and Jerusalem back to Antioch before setting out to strengthen the disciples, while Priscilla and Aquila more accurately instruct the eloquent Apollos in Ephesus so he can powerfully testify that Jesus is the Christ.",
+      "context_zh": "本章记录路加所写的保罗第二次宣教旅程进入尾声，并开启第三次旅程。保罗从雅典南下哥林多，期间亚居拉、百基拉、西拉、提摩太与亚波罗等关键同工陆续登场。",
+      "context_en": "Luke narrates the close of Paul's second missionary journey and the beginning of his third. Moving south from Athens to Corinth, the narrative highlights the vital partnership of Aquila, Priscilla, Silas, Timothy, and Apollos.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "面对反对与压力，主在夜间异象中向保罗保证自己的同在与保护，并宣告这城里还有许多属主的子民，成为他在哥林多停留一年半的力量来源。",
+      "key_verse_note_en": "Amid intense opposition, the Lord reassures Paul in a night vision of his presence, protection, and the many people he already has in Corinth, anchoring Paul's eighteen-month stay.",
+      "briefing_intro_zh": "在雅典之后，保罗来到哥林多，结识了同以制造帐篷为业的亚居拉和百基拉。面对反对与拉上法庭的攻击，他并没有退缩。请留意听，主如何在夜间异象中坚固保罗，又如何兴起亚波罗等新的同工。",
+      "briefing_intro_en": "After leaving Athens, Paul arrives in Corinth, where he meets fellow tentmakers Aquila and Priscilla. Even as opposition grows and Paul is dragged before the Roman proconsul, God is quietly at work. Listen closely to how the Lord reassures Paul in a night vision and raises up Apollos.",
+      "briefing_takeaway_zh": "在哥林多，主提醒保罗不要害怕、继续传讲，因为这城里有许多属主的子民。愿我们也能像亚居拉夫妇一样，谦卑扶持他人，忠心完成手上的托付。",
+      "briefing_takeaway_en": "In Corinth, the Lord told Paul not to be afraid because he was with him. Like Priscilla, Aquila, and Paul, may we stay faithful in our daily work and encourage one another in the truth.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "保罗为道迫切",
+          "modern_phrase": "保罗就把全部时间都用来传道",
+          "bsb_phrase": "Paul devoted himself fully to the word",
+          "original_term": "συνείχετο τῷ λόγῳ (syneicheto tō logō) — fully occupied with or constrained by the word",
+          "explanation_zh": "和合本“为道迫切”较为简略，容易被理解为纯粹的情绪急切。现代译本与BSB贴近希腊原文，清楚说明在西拉和提摩太抵达后，保罗得以放下日常劳作，全心投入传道工作。",
+          "explanation_en": "The 1919 CUV rendering reads literally as being urgent for the word, which can sound merely emotional. Both cmncbs and BSB illuminate the Greek idiom, showing that after Silas and Timothy arrived, Paul devoted himself full time to preaching."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "作亚该亚方伯",
+          "modern_phrase": "出任亚该亚总督",
+          "bsb_phrase": "was proconsul of Achaia",
+          "original_term": "ἀνθύπατος (anthypatos) — Roman proconsul (senatorial provincial governor)",
+          "explanation_zh": "“方伯”是1919年沿用的古典官职译名，现代读者较难直观理解。现代中文改用“总督”，与BSB的proconsul相呼应，准确传达迦流作为罗马行省最高行政与司法长官的身份。",
+          "explanation_en": "The 1919 CUV uses an archaic imperial Chinese term for a regional governor that feels unfamiliar to modern readers. Modern Chinese replaces it with the clearer title for governor, matching BSB's proconsul to identify Gallio accurately as Rome's provincial authority."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "以弗所的复兴与骚乱",
+      "title_en": "Revival and Riot in Ephesus",
+      "summary_zh": "保罗重返以弗所，教导约十二名门徒奉主耶稣的名受洗并领受圣灵，随后在会堂和推喇奴学堂持续讲论两年，使亚细亚人都听见主的道。犹太术士擅自冒用耶稣之名赶鬼反遭邪灵制服，促使众人敬畏主名、认罪并焚烧大量邪术书籍。正当保罗计划前往马其顿、耶路撒冷和罗马时，银匠底米丢因生意受损煽动骚乱，最后由城里书记官出面劝散人群并指出应循合法途径解决。",
+      "summary_en": "Returning to Ephesus, Paul teaches about twelve disciples who receive Christian baptism and the Holy Spirit, then preaches in the synagogue and the lecture hall of Tyrannus for two years so that all Asia hears the word. After traveling Jewish exorcists fail violently when invoking Jesus' name, fear sweeps the city, leading believers to confess and burn costly magic books. As Paul plans his journey onward to Jerusalem and Rome, a silversmith named Demetrius sparks a riot over declining Artemis shrine sales until the city clerk calms the crowd and appeals to legal order.",
+      "context_zh": "路加在本章延续保罗在亚细亚一带的宣教行程，时间点正值亚波罗前往哥林多之后。全章以叙述为主，并穿插保罗、邪灵、底米丢和以弗所城书记官的直接发言。",
+      "context_en": "Luke continues recounting Paul's ministry in the province of Asia after Apollos travels to Corinth. The chapter unfolds in narrative prose featuring direct speeches from Paul, an evil spirit, Demetrius, and the city clerk.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "这一节总结了全章前半段的高潮：在圣灵降临、神迹奇事与焚烧邪书之后，主的道在复杂的以弗所城有力地传开并大大兴旺。",
+      "key_verse_note_en": "This verse captures the chapter's climax: after the Spirit's coming, extraordinary miracles, and the burning of magic books, the word of the Lord spread powerfully and prevailed in Ephesus.",
+      "briefing_intro_zh": "欢迎来到使徒行传第十九章。保罗重返热闹的以弗所，在这里，福音既带来圣灵的大能与生命更新，也触动了当地偶像产业的利益。听这一章时，留意主的道如何一步步在复杂的城市里扎根、得胜。",
+      "briefing_intro_en": "Welcome to Acts chapter nineteen. Paul returns to the bustling city of Ephesus, where the gospel brings the power of the Holy Spirit and genuine repentance, yet also disrupts the local trade in idols. As you listen, notice how the word of the Lord steadily prevails amid intense opposition.",
+      "briefing_takeaway_zh": "以弗所的故事提醒我们，信仰不是操控神名的咒语，而是真心悔改的顺服。哪怕面对汹涌的误解与骚乱，主的道依然稳稳向前，不会被人手和喧嚣拦阻。",
+      "briefing_takeaway_en": "Ephesus reminds us that faith is not a formula to control God, but a heart turned in honest repentance. Even when misunderstanding turns into uproar, God's word continues to move forward steadily and unshaken.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "五万块钱",
+          "modern_phrase": "五万银币",
+          "bsb_phrase": "fifty thousand drachmas",
+          "original_term": "ἀργύριον (argyrion) — silver coins",
+          "explanation_zh": "1919年和合本译作“五万块钱”，当时语境指银元，但当代读者容易误以为只是今天的五万元，低估了焚书的巨大代价。现代译文改用“银币”，配合BSB的“drachmas”，更清楚反映出古代银币的价值。",
+          "explanation_en": "The 1919 CUV uses early 20th-century currency phrasing (五万块钱) that reflected silver dollars in its era but can sound like a modest modern sum today. Rendering it as silver coins alongside BSB's 'drachmas' preserves the immense ancient monetary value of the burned books."
+        },
+        {
+          "verse_ref": "38",
+          "verse_start": 38,
+          "cuv_phrase": "自有放告的日子，也有方伯可以彼此对告",
+          "modern_phrase": "大可到法庭或总督那里提出诉讼",
+          "bsb_phrase": "the courts are open and proconsuls are available",
+          "original_term": "ἀγοραῖοι / ἀνθύπατοι (agoraioi / anthypatoi) — court days and proconsuls",
+          "explanation_zh": "1919年和合本沿用了清末民初官府用语“放告的日子”和“方伯”，对今天的读者显得生涩难懂。现代译文“到法庭或总督那里提出诉讼”以及BSB的英文表述，清楚传达了罗马行省合法审理案件的制度。",
+          "explanation_en": "The 1919 CUV relies on late-Qing bureaucratic terms for scheduled complaint days and provincial governors ('放告的日子' and '方伯') that feel archaic to contemporary readers. The modern Chinese and BSB renderings clearly convey Rome's established legal system of open courts and proconsuls."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "保罗辞别以弗所长老",
+      "title_en": "Paul's Farewell to the Ephesian Elders",
+      "summary_zh": "以弗所的风波平息后，保罗巡回勉励马其顿和希腊的门徒，并在特罗亚聚会讲道时使坠楼身亡的少年犹推古复活。随后他赶往耶路撒冷途中停泊米利都，请来以弗所教会的长老发表深情的告别演说。他见证自己忠心传扬福音、虽面临苦难也在所不惜，嘱咐长老警醒牧养教会，防备外来的侵害与内部的谬误，最后众人流泪祷告相送。",
+      "summary_en": "After the uproar in Ephesus ends, Paul travels to encourage believers in Macedonia and Greece, then stops in Troas where young Eutychus is restored to life after a fatal fall during an overnight gathering. Hurrying toward Jerusalem for Pentecost, Paul pauses at Miletus to summon the elders of the Ephesian church for an emotional farewell. He recounts his faithful ministry, faces coming trials with resolve, urges the elders to guard God's flock against savage wolves and internal distortion, and departs after tearful prayer.",
+      "context_zh": "本章位于《使徒行传》保罗第三次宣教旅程的尾声，作者路加重新以第一人称“我们”随行记述（第5—15节）。保罗在米利都召见以弗所长老，留下了全书唯一一段专门面向教会领袖的临别嘱托。",
+      "context_en": "Chapter 20 closes out Paul's third missionary journey, with Luke rejoining the narrative in first-person plural as they sail from Philippi (vv. 5-15). At Miletus, Paul delivers the only farewell address in Acts directed specifically to church elders.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "这节经文道出了保罗一生事奉的核心信念：他并不看重个人安危，唯独渴望跑完当跑的路程，完成主耶稣托付的使命，见证上帝充满恩典的福音。",
+      "key_verse_note_en": "This verse captures the heart of Paul's ministry: treating his own life as secondary to finishing the course Jesus gave him by testifying to the good news of God's grace.",
+      "briefing_intro_zh": "这一章记录了保罗离开以弗所后的行程与动人告别。在特罗亚，少年犹推古坠楼后奇迹般生还；在米利都，保罗召见以弗所长老，倾吐心声并嘱托他们牧养群羊。一起安静聆听。",
+      "briefing_intro_en": "Welcome to Acts chapter twenty. In this moving chapter, Paul travels through Macedonia and Greece, encourages believers in Troas where young Eutychus is restored to life, and gathers the Ephesian elders in Miletus for a heartfelt farewell. Listen closely as he shares his calling and final charge.",
+      "briefing_takeaway_zh": "保罗用生命示范了什么是忠心到底的事奉。他不以性命为念，只在意完成主的使命。愿我们今天也牢记耶稣的话，在舍己与警醒中，体验施比受更有福。",
+      "briefing_takeaway_en": "Paul models what it means to finish the race well, counting the gospel of God's grace more precious than life itself. May we stay watchful, serve faithfully, and discover that it is more blessed to give than to receive.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "心甚迫切",
+          "modern_phrase": "我在圣灵的催促下",
+          "bsb_phrase": "compelled by the Spirit",
+          "original_term": "δεδεμένος τῷ πνεύματι (dedemenos tō pneumati) — bound/compelled by the Spirit",
+          "explanation_zh": "和合本译作“心甚迫切”容易让人误以为只是保罗个人的急切心情。现代译本与BSB更贴近希腊原文“被圣灵捆绑/催促”的含义，清楚显明他的行程源自圣灵的引领与约束。",
+          "explanation_en": "The 1919 CUV phrasing sounds like mere personal eagerness, whereas both cmncbs and BSB reflect the Greek sense of being 'bound' or compelled by the Spirit, making clear that Paul's journey is driven by God's leading rather than impulse."
+        },
+        {
+          "verse_ref": "30",
+          "verse_start": 30,
+          "cuv_phrase": "说悖谬的话",
+          "modern_phrase": "歪曲真理",
+          "bsb_phrase": "distort the truth",
+          "original_term": "λαλοῦντες διεστραμμένα (lalountes diestrammena) — speaking twisted/distorted things",
+          "explanation_zh": "“悖谬”在1919年的书面语中尚属常见，但现代读者容易感到生涩。新译文与BSB直接译为“歪曲真理”，更准确传达出有人从内部篡改福音、误导门徒的危机。",
+          "explanation_en": "While '悖谬' conveyed perversity in 1919 literary Chinese, it feels archaic to modern readers. Rendering the Greek verb as 'distort the truth' clearly captures the danger of insiders twisting the gospel to pull disciples away."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "赴耶路撒冷与被捕",
+      "title_en": "Arrival, Riot, and Arrest in Jerusalem",
+      "summary_zh": "保罗与同伴乘船途经泰尔、多利买和凯撒利亚前往耶路撒冷，沿途信徒和先知亚迦布受圣灵感动，多次警告并苦劝他不要去，但保罗甘愿为主耶稣的名受捆绑甚至舍命。抵达耶路撒冷后，他向雅各和众长老述说上帝在外族人中所行的事，并为平息误解听从建议，陪四位许愿的弟兄行洁净礼。洁净期将满时，从亚细亚来的犹太人误以为保罗带外族人进圣殿而煽动暴乱，罗马千夫长及时救下并锁住保罗，最后允许他站在台阶上用希伯来话向百姓分诉。",
+      "summary_en": "Paul and his companions sail through Tyre, Ptolemais, and Caesarea toward Jerusalem, where believers and the prophet Agabus warn him of coming bondage, yet Paul declares himself ready to suffer or die for the Lord Jesus. In Jerusalem, he shares with James and the elders what God has done among the Gentiles and joins four men under a vow in purification to dispel false rumors. Near the end of the seven days, Jews from Asia falsely accuse him of bringing a Greek into the temple, sparking a mob that the Roman commander breaks up before granting Paul permission to address the crowd in Hebrew.",
+      "context_zh": "本章是使徒行传中“我们”的同行叙事段落之一，作者路加记录保罗在第三次宣教旅程尾声，从米利都一带启程赴耶路撒冷的经过。",
+      "context_en": "This chapter belongs to the “we” travel narrative of Acts, as Luke recounts Paul’s journey toward Jerusalem at the close of his third missionary journey.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "在众人的哭泣与苦劝中，保罗明确表达自己甘愿为主耶稣的名在耶路撒冷受捆绑甚至牺牲，道出他此行义无反顾的根基。",
+      "key_verse_note_en": "Amid the believers’ tears and pleas, Paul calmly states his willingness to be bound or even die in Jerusalem for the name of the Lord Jesus, capturing the heart of his resolve.",
+      "briefing_intro_zh": "欢迎来到使徒行传第二十一章。保罗结束第三次宣教旅程，一路告别各地门徒，毅然前往耶路撒冷。尽管沿途不断有人发出危险警告，他仍决心顺服主的旨意。请一边聆听，一边体会他面对风雨的平安与坚定。",
+      "briefing_intro_en": "Welcome to Acts chapter twenty-one. As Paul wraps up his third missionary journey, he says tender goodbyes and heads steadily toward Jerusalem. Even after repeated warnings of danger ahead, his heart remains fixed on the Lord’s will. Listen for both the believers’ deep love and Paul’s quiet courage.",
+      "briefing_takeaway_zh": "这一章让我们看见，误解与逼迫有时突如其来，但保罗早已将生命交托给主。愿你在面对未知时，也能像他一样存着谦和与勇敢，说出愿主的旨意成就。",
+      "briefing_takeaway_en": "Misunderstanding and danger arrived suddenly, yet Paul’s surrender had already settled his heart. When the road ahead feels uncertain, may you share that humble peace and pray, the Lord’s will be done.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "都是处女",
+          "modern_phrase": "未出嫁的女儿",
+          "bsb_phrase": "unmarried daughters",
+          "original_term": "παρθένοι (parthenoi) — unmarried young women",
+          "explanation_zh": "和合本沿用早期书面语“处女”，现代读者容易将其狭隘理解为生理状态；现代中文与BSB按希腊词原义译作“未出嫁的女儿”，更自然地交代了这四位女先知当时的家庭身份。",
+          "explanation_en": "While the 1919 CUV term often reads strictly as a reference to physical virginity today, the Greek word parthenoi here naturally describes unmarried women living in their father’s household, as clarified by modern Chinese and BSB."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "兄台，你看犹太人中信主的有多少万",
+          "modern_phrase": "弟兄，你知道数以万计的犹太人信了主",
+          "bsb_phrase": "You see, brother, how many thousands of Jews have believed",
+          "original_term": "ἀδελφέ (adelphe) / μυριάδες (myriades) — brother; tens of thousands",
+          "explanation_zh": "和合本的“兄台”是早期文雅敬称，“有多少万”也略带疑问语气；现代译本译为“弟兄”和“数以万计”，既忠实于希腊文原意，也更自然地传达耶路撒冷长老对庞大信徒人数的提醒。",
+          "explanation_en": "The 1919 CUV uses the archaic formal greeting “兄台” and a literal phrasing for myriads that can sound like a question; rendering them as “弟兄/brother” and “数以万计/thousands” makes the elders’ warm, urgent statement immediately clear."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "保罗的见证与公民权",
+      "title_en": "Paul's Defense and Roman Citizenship",
+      "summary_zh": "保罗用希伯来话向耶路撒冷的民众申辩，叙述自己严谨的犹太背景和曾经迫害信徒的过往，以及他在大马士革途中遇见耶稣的强光、亚拿尼亚来看望他并使他重见光明、呼召他受洗的经历。当保罗提到主在圣殿异象中差遣他前往外族人那里时，众人勃然大怒、喧嚷抗议。千夫长原打算用鞭刑拷问他，得知保罗生来就是罗马公民后害怕起来，于是在第二天召集祭司长和全公会查明真相。",
+      "summary_en": "Speaking in Hebrew, Paul defends himself before the crowd in Jerusalem by recounting his strict Jewish upbringing, his former persecution of believers, his encounter with Jesus on the road to Damascus, and Ananias restoring his sight and calling him to be baptized. When Paul declares that the Lord appeared to him in the temple and sent him far away to the Gentiles, the crowd erupts in outrage and demands his death. The Roman commander prepares to flog him for interrogation, but halts in alarm upon learning Paul is a Roman citizen by birth, and convenes the chief priests and the whole Sanhedrin the next day to uncover the truth.",
+      "context_zh": "本章紧接保罗在耶路撒冷面对激动人群的场景，他亲自开口用希伯来话向同胞申辩，随后与罗马百夫长及千夫长展开对话。",
+      "context_en": "Paul addresses the gathered crowd in Jerusalem in Hebrew to defend his life and faith, followed by tense exchanges with a Roman centurion and commander before he is brought to the Sanhedrin.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "亚拿尼亚转达的这番话点明了保罗一生的核心使命：认识上帝的旨意，亲自见那位公义者、听祂的声音，并把所见所闻向万民作见证。",
+      "key_verse_note_en": "Ananias's words capture the core of Paul's calling: to know God's will, to see the Righteous One and hear His voice, and to serve as His witness to everyone.",
+      "briefing_intro_zh": "欢迎收听使徒行传第二十二章。面对耶路撒冷的民众，保罗用亲切的希伯来话，平静地讲述自己的身世与归信经历。让我们一起听听，他如何带着真诚与勇气为自己申辩。",
+      "briefing_intro_en": "Welcome to Acts chapter twenty-two. Facing a turbulent crowd in Jerusalem, Paul speaks in Hebrew to share his story, from a zealous persecutor of the Way to a witness sent far away to the Gentiles. Listen closely to the moment the crowd's quiet attention suddenly breaks.",
+      "briefing_takeaway_zh": "保罗坦然承认自己的过去，也坚定说出上帝的呼召。即使人群再次爆发出敌意，他依然保持冷静与智慧，准备迎接下一场审讯。",
+      "briefing_takeaway_en": "Paul openly owns his past yet refuses to shrink from God's call to the Gentiles. Even when hostility erupts again, he responds with calm wisdom and courage as he prepares for the next hearing.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "魂游象外",
+          "modern_phrase": "进入异象",
+          "bsb_phrase": "fell into a trance",
+          "original_term": "ἔκστασις (ekstasis) — trance or ecstatic vision",
+          "explanation_zh": "和合本使用的「魂游象外」富有古典韵味，但现代读者容易误解为灵魂出窍。现代译本的「进入异象」与英文译本更清晰地传达出希腊原词在祷告中被上帝带入特殊异象状态的含义。",
+          "explanation_en": "The 1919 CUV phrase echoes classical literary style, which can sound like an out-of-body experience to modern Chinese readers. Both the modern Chinese and BSB renderings clarify the Greek term as entering a God-given trance or vision during prayer."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "站在旁边欢喜",
+          "modern_phrase": "站在旁边赞同杀他的人",
+          "bsb_phrase": "stood there giving my approval",
+          "original_term": "συνευδοκέω (syneudokeō) — to consent to or approve",
+          "explanation_zh": "在早期白话中，「欢喜」可指心意赞许，但今天容易被理解为纯粹的情感高兴。现代译本译作「站在旁边赞同杀他的人」，与BSB同样准确地表达了保罗当时对处决司提凡表示同意与认可的态度。",
+          "explanation_en": "While the 1919 CUV word could convey pleased consent in its era, modern readers usually hear it as mere emotional happiness. The modern Chinese and BSB translations more precisely reflect the Greek verb's meaning of formal agreement and approval of Stephen's killing."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "公会受审与连夜护送",
+      "title_en": "Paul on Trial and Escorted by Night",
+      "summary_zh": "保罗在犹太公会前为自己辩护，指出自己因盼望死人复活而受审，引发法利赛人与撒都该人的激烈争执，千夫长只得强行把他带回军营。当夜主亲自站立安慰保罗，坚固他必在罗马作见证。次日四十多名犹太人起誓设伏暗杀保罗，他的外甥听闻后通报千夫长，千夫长随即调派重兵连夜将保罗护送到凯撒利亚的总督腓利斯那里。",
+      "summary_en": "Before the Sanhedrin, Paul declares that he is on trial for his hope in the resurrection, sparking a fierce clash between the Pharisees and Sadducees until the Roman commander pulls him back into the barracks. That night the Lord stands beside Paul and urges him to take courage, promising that he will testify in Rome. When more than forty men swear an oath to ambush and kill Paul, his nephew warns the commander, who dispatches a massive armed escort under cover of night to deliver Paul safely to Governor Felix in Caesarea.",
+      "context_zh": "本章紧接保罗在耶路撒冷被捕及在台阶上申诉之后，叙事重心转向他在犹太公会和罗马官员面前的受审经历。文中依次出现保罗与大祭司亚拿尼亚及公会的对话、主在夜间的显现、保罗外甥的秘密禀告，以及千夫长克劳狄·吕西亚写给总督腓利斯的公文。",
+      "context_en": "Following Paul's arrest in Jerusalem and his address to the crowd, Acts 23 moves the narrative into official legal hearings before Jewish and Roman authorities. Key speakers include Paul, the high priest Ananias, the risen Lord, Paul's nephew, and the commander Claudius Lysias in his letter to Governor Felix.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "在冲突愈演愈烈、阴谋即将展开之际，主亲自鼓励保罗要勇敢，并确认他必在罗马为自己作见证，成为本章乃至后续行程的信心支点。",
+      "key_verse_note_en": "At the height of escalating conflict and just before the assassination plot unfolds, the Lord personally anchors Paul with courage and assures him that his witness will reach Rome.",
+      "briefing_intro_zh": "欢迎来到使徒行传第二十三章。保罗在耶路撒冷被捕后，被带到犹太公会受审，现场剑拔弩张。这一章里，有激烈的争辩、暗中的伏击阴谋，也有主在黑夜里的安慰与连夜护送。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Acts chapter twenty-three. Arrested in Jerusalem, Paul now stands before the Jewish high council as tensions erupt. Listen closely for a sharp debate over the resurrection, a quiet word of courage from the Lord at night, and a dramatic midnight escort that opens the way toward Rome.",
+      "briefing_takeaway_zh": "当冲突和阴谋接踵而来，主却在黑夜里亲自对保罗说：要勇敢。有时候，上帝保护并带领我们的方式，就藏在最意想不到的转折和普通人的行动之中。",
+      "briefing_takeaway_en": "Even amid fierce opposition and secret plots, the Lord spoke courage to Paul in the night. Sometimes God carries His promises forward through unexpected turns and the faithful action of ordinary people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "你这粉饰的墙",
+          "modern_phrase": "你这伪君子",
+          "bsb_phrase": "you whitewashed wall!",
+          "original_term": "τοῖχε κεκονιαμένε (toiche kekoniamene) — literally 'whitewashed wall,' an idiom for hypocrisy",
+          "explanation_zh": "1919年和合本直译古希腊语比喻为“粉饰的墙”，保留了修辞画面，但现代读者未必立刻明白它指外表公正、内心虚伪。现代中文译本直接译出其含义“伪君子”，与BSB保留的直译意象相互参照，让保罗斥责大祭司违背律法的焦点一目了然。",
+          "explanation_en": "The 1919 CUV translates the Greek idiom literally as a 'whitewashed wall,' which preserves the metaphor but can obscure its meaning for modern readers. The modern Chinese rendering states the point plainly as 'hypocrite,' while the BSB retains the vivid imagery so readers see both the picture and its sharp moral critique."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "今夜亥初",
+          "modern_phrase": "今晚九点",
+          "bsb_phrase": "in the third hour of the night",
+          "original_term": "τρίτης ὥρας τῆς νυκτός (tritēs hōras tēs nyktos) — third hour of the night (about 9 p.m.)",
+          "explanation_zh": "和合本采用传统的十二时辰计时法译作“今夜亥初”，对当代中文读者来说需要额外换算。现代中文译本直接换算为“今晚九点”，而BSB忠实呈现希腊文从日落算起的“夜间第三小时”，两者合看既准确又清晰易懂。",
+          "explanation_en": "The 1919 CUV uses the traditional Chinese double-hour system ('first part of the Hai hour'), which is unfamiliar to many modern readers today. Modern Chinese gives the direct clock time ('nine o'clock tonight'), and pairing it with the BSB's literal 'third hour of the night' clearly explains the ancient timekeeping behind the text."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "腓利斯面前的申辩",
+      "title_en": "Paul's Defense Before Felix",
+      "summary_zh": "大祭司亚拿尼亚和长老带着律师帖土罗来到凯撒利亚，在罗马总督腓利斯面前控告保罗煽动闹事、企图玷污圣殿。保罗冷静申辩，指出指控毫无证据，并坦然表明自己按着所谓的道事奉祖先的上帝、盼望死人复活、常存无愧的良心。腓利斯下令休庭拖延判决，后来虽多次召见保罗听道并心生恐惧，却因指望贿赂和讨好犹太人，将保罗留在监牢两年。",
+      "summary_en": "High priest Ananias and the elders bring a lawyer named Tertullus to Caesarea to accuse Paul before Governor Felix of stirring up unrest and attempting to desecrate the temple. Paul calmly refutes the baseless charges, openly affirms his worship of Israel's God according to the Way, and speaks of his hope in the resurrection and commitment to a clear conscience. Felix adjourns the hearing and later trembles as Paul discusses righteousness, self-control, and judgment, yet hoping for a bribe and wanting to please the Jews, he leaves Paul imprisoned for two years.",
+      "context_zh": "保罗在耶路撒冷被捕后被押送到凯撒利亚，本段记录他在罗马法庭上的正式受审。本章主要包含控方律师帖土罗的起诉词、保罗的自我申辩，以及总督腓利斯的裁决与后续反应。",
+      "context_en": "After his arrest in Jerusalem, Paul has been brought to Caesarea for trial before a Roman court. This chapter presents the prosecution speech by Tertullus, Paul's formal defense, and Governor Felix's delayed decision and subsequent conversations with Paul.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "面对毫无根据的控告与不公的囚禁，保罗坚持在复活的盼望中，竭力在上帝和人面前都存无愧的良心。",
+      "key_verse_note_en": "Even under baseless accusations and unjust imprisonment, Paul resolves in light of the coming resurrection to maintain a clear conscience before both God and people.",
+      "briefing_intro_zh": "这一章里，保罗被押到凯撒利亚，在罗马总督腓利斯面前接受审讯。大祭司请来律师，用华丽的辞藻指控保罗煽动暴乱。听一听保罗如何冷静地为自己申辩，又是怎样坦然讲述他所信的道与复活的盼望。",
+      "briefing_intro_en": "In this chapter, Paul stands trial before the Roman governor Felix in Caesarea. The high priest brings a skilled lawyer who uses flattery and serious accusations to frame Paul. As you listen, notice how calmly Paul answers the charges and boldly shares his faith and hope in the resurrection.",
+      "briefing_takeaway_zh": "面对不公的指控和长达两年的囚禁，保罗依然持守无愧的良心。即使环境停滞，他也没有放弃作见证，甚至把信仰带进了总督的宫廷。",
+      "briefing_takeaway_en": "Even under false accusations and two years of stalled justice, Paul keeps a clear conscience. Notice how he turns even a Roman governor's delayed verdict into an opportunity to share faith in Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "一个辩士帖土罗",
+          "modern_phrase": "一位叫帖土罗的律师",
+          "bsb_phrase": "a lawyer named Tertullus",
+          "original_term": "ῥήτωρ (rhētōr) — orator, legal advocate",
+          "explanation_zh": "和合本将希腊文 rhētōr 忠实译为“辩士”，但在现代语境中略显古旧且容易被误解为一般能言善辩之人。现代译本译作“律师”，与BSB一致，清晰表明他是大祭司专门聘请来在罗马法庭提起诉讼的职业法律代表。",
+          "explanation_en": "The 1919 CUV faithfully translates the Greek word rhētōr as '辩士' (orator), which can sound dated today or suggest merely a skilled speaker. Modern Chinese ('律师') and BSB ('a lawyer') make clear that Tertullus was a professional legal advocate hired to prosecute the case in a Roman court."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "就支吾他们说",
+          "modern_phrase": "于是下令休庭，说",
+          "bsb_phrase": "adjourned the hearing and said",
+          "original_term": "ἀνεβάλετο (anebaleto, from ἀναβάλλω) — to defer, adjourn",
+          "explanation_zh": "和合本用“支吾”传达了腓利斯推托拖延的态度，但听起来偏向日常敷衍。现代译本和BSB还原了希腊文在法庭语境中的正式含义，即总督正式宣布休庭、暂缓判决，直到千夫长吕西亚到来。",
+          "explanation_en": "The 1919 CUV's '支吾' conveys Felix's evasiveness, yet sounds more like casual stalling than a courtroom action. Modern Chinese ('下令休庭') and BSB ('adjourned the hearing') capture the precise legal sense of the Greek verb anebaleto—formally postponing the trial pending Lysias's arrival."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "保罗向凯撒上诉",
+      "title_en": "Paul Appeals to Caesar",
+      "summary_zh": "新任总督非斯都上任后，拒绝了犹太领袖把保罗押回耶路撒冷的请求，并在凯撒利亚开庭审讯，却听不到任何确凿证据。为了讨好犹太人，非斯都问保罗是否愿去耶路撒冷受审，保罗断然拒绝并依法向凯撒上诉。随后，非斯都将案件介绍给来访的亚基帕王和百妮姬，并在众权贵面前再次提审保罗，好为上呈皇帝的奏章找到确切罪状。",
+      "summary_en": "When the new governor Festus arrives in Judea, Jewish leaders ask to transfer Paul to Jerusalem while secretly plotting to kill him, so Festus insists on trying him in Caesarea instead. After hearing unproven accusations, Festus tries to win Jewish favor by asking if Paul will go to Jerusalem, prompting Paul to exercise his right and appeal directly to Caesar. Festus later briefs the visiting King Agrippa and Bernice and arranges a royal hearing so he can figure out what concrete charges to send along with his prisoner.",
+      "context_zh": "使徒行传进入保罗在凯撒利亚受审的后半程，前任腓利斯将保罗留在监里，案件如今转交新任总督非斯都处理。本章记叙了非斯都与犹太领袖、保罗以及来访的亚基帕王之间的对话与庭审。",
+      "context_en": "We are near the end of Acts, where Paul remains imprisoned in Caesarea after Felix left him in custody and the new governor Festus takes over. Through Luke’s narrative, we hear Festus interacting with Jerusalem’s leaders, Paul making his courtroom appeal, and King Agrippa agreeing to listen to Paul’s case.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "保罗声明自己若真犯死罪绝不逃避，但在毫无证据的情况下绝不能被交给对方，于是正式向凯撒上诉。这一决定成为全章的转折点，也使他的案件得以呈送至罗马皇帝面前。",
+      "key_verse_note_en": "Paul declares he will not dodge death if truly guilty, yet refuses to be handed over on baseless accusations, appealing straight to Caesar. This decisive stand protects his legal rights and puts his case on the path directly before the Emperor.",
+      "briefing_intro_zh": "欢迎来到使徒行传第二十五章。新总督非斯都上任后，保罗面对着没有证据的控告和政治算计。在这一章里，他将做出一个关键决定，案件也会转到亚基帕王面前。让我们一同聆听这一章。",
+      "briefing_intro_en": "Welcome to Acts chapter twenty-five. A new governor named Festus has just arrived, and Paul once again faces serious accusations without any proof. As political pressure mounts, Paul makes a bold legal choice, and a visiting king asks to hear him. Let’s listen closely together.",
+      "briefing_takeaway_zh": "听完这一章，我们看见非斯都找不出保罗的罪状，却在不经意间提到了耶稣活着。愿你在复杂处境中，也能像保罗一样坦然而冷静。",
+      "briefing_takeaway_en": "Even as Festus struggled to explain the case, he openly noted that the heart of the dispute was Paul’s claim that Jesus is alive. When facing unfair pressure, may you stay calm, truthful, and steady like Paul.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "为他们自己敬鬼神的事",
+          "modern_phrase": "关于他们的宗教",
+          "bsb_phrase": "regarding their own religion",
+          "original_term": "δεισιδαιμονία (deisidaimonia) — religion or reverence for the divine",
+          "explanation_zh": "1919年和合本沿用较旧的表达“敬鬼神的事”，当代读者容易误以为是在谈论迷信或招魂。现代中文与英文BSB译作“宗教”和“religion”，更贴近非斯都作为罗马官员客观提及犹太宗教信仰的原意。",
+          "explanation_en": "The 1919 CUV phrase '敬鬼神的事' (literally matters of revering spirits or gods) can sound like superstition or occultism to modern Chinese ears. Rendering it as '关于他们的宗教' alongside BSB’s 'regarding their own religion' more clearly reflects the neutral sense of a Roman governor referring to Jewish religious belief."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "并没有我所逆料的那等恶事",
+          "modern_phrase": "并非我料想的罪行",
+          "bsb_phrase": "any of the crimes I had expected",
+          "original_term": "ὑπονοέω (hyponoeō) — to expect or suppose; πονηρός (ponēros) — evil or criminal acts",
+          "explanation_zh": "和合本使用文言色彩较浓的“逆料”和泛指的“恶事”，如今读起来不够直观。现代中文的“料想的罪行”呼应BSB的“crimes I had expected”，清晰点出非斯都原以为会看到触犯罗马法律的刑事犯罪。",
+          "explanation_en": "The 1919 CUV uses the literary verb '逆料' (to anticipate) and the broad word '恶事' (bad deeds), which feels dated today. The modern rendering '料想的罪行,' matching BSB’s 'crimes I had expected,' clearly shows Festus meant criminal offenses under Roman law rather than general misbehavior."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "亚基帕王前的申辩",
+      "title_en": "Paul’s Defense Before King Agrippa",
+      "summary_zh": "保罗在亚基帕王和非斯都面前申辩，指出自己受审只是因为坚信上帝给祖先的复活应许。他坦诚回顾自己从前迫害信徒、后来在大马士革途中遇见复活的耶稣并领受差遣的经历，强调所传的正是摩西和众先知所预言的基督受害与复活。面对非斯都的质疑和亚基帕王的打趣，保罗不卑不亢地回应，最后亚基帕王与同坐的人私下认定他没有犯什么该判死刑或监禁的罪。",
+      "summary_en": "Speaking in his own defense before King Agrippa and Governor Festus, Paul explains that he is on trial because of his hope in God’s promise of resurrection made to the ancestors. He recounts his past as a persecutor, his encounter with the risen Jesus on the road to Damascus, and his mission to proclaim the suffering, resurrection, and light of the Christ foretold by Moses and the prophets. When Festus calls him insane and Agrippa questions his swift appeal, Paul responds with calm truthfulness, and the rulers privately agree he has done nothing worthy of death or imprisonment.",
+      "context_zh": "在《使徒行传》后半段的连番审讯中，保罗已经向凯撒上诉，本章几乎完全是他在亚基帕王、总督非斯都与百妮姬面前的正式申辩演说。他借着讲述自己的信仰转变，向罗马官员和熟悉犹太习俗的君王说明福音与旧约应许的一脉相承。",
+      "context_en": "Near the end of Acts, after appealing to Caesar, Paul delivers this formal defense before King Agrippa, Governor Festus, and Bernice. Addressing both Roman authority and a king familiar with Jewish customs, Paul uses his own testimony to show how the gospel fulfills the Scriptures of Israel.",
+      "key_verse_ref": "22-23",
+      "key_verse_note_zh": "保罗点明自己所传讲的并非标新立异，而是完全符合摩西和众先知的预言，核心正是基督必须受害、首先从死里复活，并将光明带给犹太人和外族人。",
+      "key_verse_note_en": "Paul sums up his entire defense by emphasizing that his message adds nothing beyond Moses and the prophets: the Christ would suffer, rise first from the dead, and bring light to both Jews and Gentiles.",
+      "briefing_intro_zh": "欢迎来到《使徒行传》第二十六章。保罗站在亚基帕王和非斯都面前，借着为自己申辩的机会，坦然讲述自己的悔改经历和复活的盼望。听他如何把审判席变成见证信仰的舞台，一起来听今天的经文。",
+      "briefing_intro_en": "Welcome to Acts chapter 26. Standing before King Agrippa and Governor Festus, Paul turns his formal defense into a heartfelt testimony. Listen closely as he shares his past, his encounter with the risen Jesus, and the hope he holds for all people.",
+      "briefing_takeaway_zh": "保罗虽然戴着锁链，内心却充满自由与盼望。愿我们也能像他一样，靠着上帝的帮助，在生活的每个处境中温和而坚定地活出真实信仰。",
+      "briefing_takeaway_en": "Though Paul wore chains, his heart remained free and full of hope. May we, by God’s help, speak the truth with the same gentleness, courage, and conviction wherever we stand.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26:10",
+          "verse_start": 10,
+          "cuv_phrase": "他们被杀，我也出名定案。",
+          "modern_phrase": "他们被判死刑，我也表示赞同。",
+          "bsb_phrase": "when they were condemned to death, I cast my vote against them",
+          "original_term": "κατήνεγκα ψῆφον (katēnenka psēphon) — to cast one’s voting stone/vote",
+          "explanation_zh": "1919年和合本中的「出名定案」是旧时司法用语，意思是具名赞成定罪，但现代读者容易把「出名」误解为「有名气」。现代中文译本译作「表示赞同」，配合英文的「投下反对票」，能清楚传达保罗当时赞成处死信徒的法律态度。",
+          "explanation_en": "The 1919 CUV phrase 出名定案 meant endorsing a verdict with one’s name, yet modern Chinese readers easily misread 出名 as becoming famous. The modern rendering 表示赞同, alongside BSB’s cast my vote against them, accurately clarifies the Greek idiom of placing a voting stone in favor of execution."
+        },
+        {
+          "verse_ref": "26:28",
+          "verse_start": 28,
+          "cuv_phrase": "你想少微一劝，便叫我作基督徒啊！",
+          "modern_phrase": "难道你想三言两语就说服我成为基督徒吗？",
+          "bsb_phrase": "Can you persuade me in such a short time to become a Christian?",
+          "original_term": "ἐν ὀλίγῳ (en oligō) — in a short time or with little effort",
+          "explanation_zh": "和合本的「少微一劝」属于较古雅的书面表达，现代人读起来略显隔阂。现代中文译本以「三言两语就说服我」翻译，并用反问句呈现，贴合希腊文 ἐν ὀλίγῳ 的语感，也更生动地体现亚基帕王略带保留与打趣的语气。",
+          "explanation_en": "The 1919 CUV wording 少微一劝 sounds archaic to contemporary readers. The modern translation 三言两语就说服我 framed as a rhetorical question, together with BSB’s in such a short time, faithfully captures the Greek phrase ἐν ὀλίγῳ and Agrippa’s slightly guarded, wry tone."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "风暴与沉船中的应许",
+      "title_en": "Storm, Shipwreck, and God's Promise",
+      "summary_zh": "保罗与同船囚犯在百夫长犹流的看管下乘船前往罗马。尽管保罗提醒禁食的节期已过、航行危险，船队仍冒险离开克里特的佳澳，随即被猛烈的东北风困住，在海上漂流了十四天。在众人绝望之际，保罗传讲上帝使者的应许并带头祝谢进食；最终船只虽然搁浅撞裂，全船二百七十六人却都平安上岸。",
+      "summary_en": "Under the guard of a centurion named Julius, Paul and other prisoners board a ship bound for Italy. Ignoring Paul's warning that sailing after the Fast is dangerous, the crew leaves Fair Havens in Crete and is caught by a fierce Northeaster for fourteen days. As all hope fades, Paul shares an angel's promise that no life will be lost and urges everyone to eat; though the ship breaks apart on a sandbar, all 276 people reach land safely.",
+      "context_zh": "这是使徒行传最后一段以“我们”自称的纪实段落，由同行的路加以亲历者身份记述保罗被押往罗马的航程。故事在海上危机中推进，保罗虽是囚犯，却成为整艘船的信心支柱。",
+      "context_en": "This chapter begins the final first-person 'we' section of Acts, narrated by Luke as an eyewitness traveling with Paul on his voyage to Rome. Although Paul travels as a prisoner, he emerges as the steady voice of wisdom and faith amid the crisis at sea.",
+      "key_verse_ref": "24-25",
+      "key_verse_note_zh": "上帝不仅确保保罗必要站在凯撒面前，也把全船人的平安赐给他；在最漆黑的风暴里，保罗以对上帝话语的确信稳住众人。",
+      "key_verse_note_en": "God promises not only that Paul will stand before Caesar, but also that everyone sailing with him will be spared; in the darkest storm, Paul anchors the crew in his trust in God's word.",
+      "briefing_intro_zh": "路加以亲历者的视角，记述保罗前往罗马的惊险航程。船队没有听从劝告，在深秋冒险启航，结果陷入狂风巨浪十四天。来听听在众人绝望时，保罗如何带出上帝的平安与应许。",
+      "briefing_intro_en": "In this gripping eyewitness account, Luke describes Paul's perilous voyage to Rome. Against Paul's warning, the crew sails late in the season and is battered by a fierce storm for fourteen days. As you listen, notice how God's promise anchors everyone aboard when all hope fades.",
+      "briefing_takeaway_zh": "二百七十六个人全数平安上岸，正如上帝所应许的那样。风暴虽然摧毁了船只，却拦不住上帝的计划，也让一个囚犯成为全船人在绝境中的稳定力量。",
+      "briefing_takeaway_en": "All 276 people reached shore safely, just as God promised. The storm broke the ship apart, yet it could not derail God's plan or keep one faithful prisoner from steadying everyone else.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "那风名叫「友拉革罗」",
+          "modern_phrase": "一股猛烈的东北风",
+          "bsb_phrase": "a cyclone called the Northeaster",
+          "original_term": "Εὐρακύλων (Eurakylōn) — fierce northeast storm wind",
+          "explanation_zh": "1919年和合本忠实保留了希腊语古风名的音译「友拉革罗」，但现代读者往往很难一眼看出它的含义。现代中文译本结合BSB的译法，直接点明这是一股猛烈的东北风，让人立刻明白当时的险恶海况。",
+          "explanation_en": "The 1919 CUV faithfully transliterates the ancient Greek wind name as '友拉革罗,' which leaves many modern readers uncertain what it means. Translating its sense directly—as cmncbs and BSB do—makes the sudden, violent northeasterly gale immediately vivid."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "探得有十二丈；稍往前行，又探深浅，探得有九丈",
+          "modern_phrase": "结果约三十七米深，过了一会儿再测水深，只有二十七米左右",
+          "bsb_phrase": "twenty fathoms deep. Going a little farther, they took another set of soundings that read fifteen fathoms",
+          "original_term": "ὀργυιά (orgyia) — fathom (ancient nautical measure, approx. 1.85 m)",
+          "explanation_zh": "和合本使用的「丈」是传统旧制长度单位，对今天的读者不太直观。现代中文译本换算为公制「米」，配合BSB标注的英制海深单位（fathoms），能更清楚地呈现水深骤浅、随时触礁的紧迫感。",
+          "explanation_en": "The 1919 CUV uses traditional 'zhang' units, which are unfamiliar to many contemporary readers. Converting the ancient Greek fathom measurements into meters—paralleling the fathoms in BSB—helps readers feel how rapidly the water was growing dangerously shallow."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "从马耳他到罗马传道",
+      "title_en": "From Malta to Unhindered Ministry in Rome",
+      "summary_zh": "保罗和同行者安全登上马耳他岛，受到居民友善接待；保罗被毒蛇咬伤却安然无恙，还祷告医治了岛首领部百流的父亲和岛上许多病人。三个月后，他们启程前往罗马，沿途得到弟兄姊妹迎接和鼓励，保罗抵罗马后获准在卫兵看守下单独居住。他约见当地犹太人首领并从早到晚见证上帝的国，面对部分人的拒绝后引用以赛亚先知的话宣告救恩传给外族人，并在自己租住的房子里连续两年坦然无阻地传道。",
+      "summary_en": "Paul and his companions arrive safely on Malta, where the islanders welcome them warmly; Paul survives a viper bite unharmed and heals the father of Publius, the chief official, along with many other sick islanders. After three months they sail on to Rome, encouraged by believers who come out to meet them, and Paul is permitted to live by himself with a soldier guarding him. He meets with local Jewish leaders, expounds the kingdom of God and Jesus from morning to evening, cites Isaiah regarding those who refuse to believe, and declares that God’s salvation has been sent to the Gentiles before spending two full years in his own rented house boldly proclaiming the gospel without hindrance.",
+      "context_zh": "本章是《使徒行传》的最后一章，由同行见证者路加继续以“我们”的视角记述保罗乘船前往罗马的最终行程。从马耳他脱险到抵达罗马，全书在保罗自由接待访客、放胆传讲上帝的国的画面中收尾。",
+      "context_en": "This is the closing chapter of Acts, narrated by Luke in the first-person plural as he travels with Paul on the final leg to Rome. From safety on Malta to two full years in Rome, the book concludes with Paul boldly teaching about the kingdom of God and the Lord Jesus Christ.",
+      "key_verse_ref": "30-31",
+      "key_verse_note_zh": "这两节为《使徒行传》画下有力而敞开的句点：尽管保罗仍受卫兵看守，他却在自己租的屋里整整两年接待所有来访者，勇敢而毫无拦阻地传讲上帝的国与主耶稣基督的事。",
+      "key_verse_note_en": "These closing verses end Acts on a triumphant, open-ended note: though guarded by a soldier, Paul spends two full years welcoming everyone who visits and proclaiming the kingdom of God boldly and without hindrance.",
+      "briefing_intro_zh": "欢迎来到使徒行传的最后一章。保罗一行安全登上马耳他岛，既经历奇异的保守，也带来医治。随后他们顺利抵达罗马。让我们一起聆听，保罗如何在看守中依然放胆传讲上帝的国。",
+      "briefing_intro_en": "Welcome to the final chapter of Acts. Having made it safely ashore on Malta, Paul and his companions experience extraordinary kindness and God’s healing power before finally reaching Rome. As you listen, notice how the gospel moves forward boldly and freely, even while Paul remains under guard.",
+      "briefing_takeaway_zh": "使徒行传在保罗租住的屋里收尾，但福音从未被拦阻。今天无论身处什么环境，上帝的国仍借着我们的敞开接待与忠心分享不断前行。",
+      "briefing_takeaway_en": "Acts ends in a rented house, not with defeat, but with open doors. Even when circumstances feel confining, nothing can hinder the message of God’s kingdom from going forward through faithful witness and hospitality.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "土人看待我们，有非常的情分",
+          "modern_phrase": "岛上的居民对我们非常友善",
+          "bsb_phrase": "The islanders showed us extraordinary kindness",
+          "original_term": "οἱ βάρβαροι ... οὐ τὴν τυχοῦσαν φιλανθρωπίαν (hoi barbaroi ... ou tēn tychousan philanthrōpian) — non-Greek-speaking locals; extraordinary kindness",
+          "explanation_zh": "1919年和合本用“土人”中性指代当地居民（希腊文原指非希腊语族群），用“有非常的情分”形容厚待，但现代读来略显陈旧且易生误解。现代译本“岛上的居民对我们非常友善”与BSB译文更加自然贴切地传达了原文中热情好客的本意。",
+          "explanation_en": "The 1919 CUV rendered the Greek term for non-Greek-speaking locals neutrally as “natives” (土人) and used a literary phrase for their hospitality, both of which can sound dated today. The modern Chinese and BSB renderings naturally capture the text’s warmth and extraordinary kindness."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "油蒙了心",
+          "modern_phrase": "心灵麻木",
+          "bsb_phrase": "heart has grown callous",
+          "original_term": "ἐπαχύνθη ἡ καρδία (epachynthē hē kardia) — heart grown thick, dull, or callous",
+          "explanation_zh": "和合本直译希腊文“心变肥厚”的比喻为“油蒙了心”，现代读者有时会误解为被油水或贪心蒙蔽。现代中文译本译作“心灵麻木”，与BSB的“heart has grown callous”一致，更清晰地表达了百姓属灵迟钝、失去感知的状态。",
+          "explanation_en": "The 1919 CUV literally echoes the ancient metaphor of a heart coated in fat (“油蒙了心”), which modern readers can misread as greed or distraction. Both modern Chinese (“心灵麻木”) and BSB (“heart has grown callous”) clearly convey the intended meaning of spiritual dullness and insensitivity."
+        }
+      ]
+    }
+  }
+}

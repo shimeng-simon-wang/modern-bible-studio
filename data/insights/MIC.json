@@ -1,0 +1,318 @@
+{
+  "version": 2,
+  "book_id": "MIC",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "面对腐败领袖、假先知与压迫穷人的权贵，上帝的审判必然临到；但废墟之后仍有复兴——他必借着伯利恒而来的君王拯救余民，显明再没有一位神像乐意施怜悯、赦免罪孽的耶和华。",
+    "big_idea_en": "Though God's righteous judgment falls on corrupt leaders, false prophets, and oppressive elites, ruin is never the final word—through a promised ruler from Bethlehem, the Lord will rescue his remnant and prove there is no God like him, who delights in mercy.",
+    "author_date_zh": "摩利沙人弥迦（名字意为“谁像耶和华？”），与以赛亚同时代的乡间先知，于犹大王约坦（公元前750–732年）、亚哈斯（公元前743–715年）和希西家（公元前728–686年）执政期间宣讲神谕，主要活跃于公元前8世纪末（约前740–700年）。",
+    "author_date_en": "Micah of Moresheth (his name means 'Who is like the Lord?'), a village prophet contemporaneous with Isaiah. He prophesied during the reigns of Judah's kings Jotham (750–732 BC), Ahaz (743–715 BC), and Hezekiah (728–686 BC), with his ministry falling roughly between 740 and 700 BC.",
+    "setting_zh": "弥迦的时代横跨北国以色列灭亡（公元前722年）与亚述王西拿基立入侵犹大（公元前701年）的动荡岁月。在约坦容忍邱坛、亚哈斯引入异教恶俗并向亚述求援、希西家推行改革却仍面临危机的背景下，南北两国普遍陷入偶像崇拜、政治阴谋、欺诈与剥削穷人的深渊。弥迦站在乡间百姓的视角，勇敢揭露首都权贵的罪恶，并宣告上帝依然掌管列国的兴衰。",
+    "setting_en": "Micah spoke during a turbulent era marked by Assyria's destruction of Samaria (722 BC) and Sennacherib's devastating invasion of Judah (701 BC). Across the reigns of Jotham (who tolerated high places), Ahaz (who embraced pagan practices and courted Assyria), and righteous Hezekiah, both kingdoms suffered rampant idolatry, political intrigue, deceit, and the economic oppression of the poor. From his rural vantage point, Micah courageously confronted corrupt urban elites while pointing to God's sovereignty over the nations.",
+    "literary_guide_zh": "弥迦书属先知诗歌文学，整体由三个以“你们要听”开启的宣讲循环构成（1:2；3:1；6:1），每个循环都从严厉的控诉与审判急转至灿烂的复兴应许。书中有极具张力的“盟约诉讼”（6:1–8），仿佛把百姓带入上帝主持的法庭，也有大量针对犹大城邑地名的希伯来文谐音哀歌（1:10–16），并在结尾以庄严的赞美诗颂扬上帝的赦罪之恩（7:18–20）。阅读时请留意说话者（上帝、先知、腐败权贵、锡安）的快速切换，并思想审判与盼望如何交织——并非彼此矛盾，而是共同彰显上帝公义与信实的盟约之爱。",
+    "literary_guide_en": "Written largely in vivid prophetic poetry, Micah unfolds in three major cycles introduced by the summons 'Hear!' or 'Listen!' (1:2; 3:1; 6:1), each pivoting sharply from stern indictment and judgment to luminous promises of restoration. Key literary features include the dramatic covenant-lawsuit courtroom scene (6:1–8), poignant Hebrew wordplay on Judean town names (1:10–16), and a closing liturgical hymn celebrating God's pardoning grace (7:18–20). As you read, watch for sudden shifts in speaker—the Lord, the prophet, corrupt leaders, and Zion—and notice how warnings of ruin and pledges of hope work together to reveal God's steadfast covenant faithfulness.",
+    "why_modern_helps_zh": "1919年《和合本》以庄重典雅的文字塑造了华人教会的属灵记忆，例如“行公义，好怜悯，存谦卑的心，与你的神同行”（6:8）及伯利恒的君王预言（5:2）至今仍脍炙人口。然而，先知诗歌往往语言凝练、意象陡转、对话主体频繁变换，也包含古希伯来语的修辞双关与法庭辩论逻辑。将《当代译本》（cmncbs）的自然现代中文与《Berean Standard Bible》（BSB）精准流畅的英文诗歌排版对照阅读，能更清晰地标明说话者与诗歌层次，理顺控诉与应许之间的论证脉络，让读者在敬重《和合本》经典神韵的同时，重新听见弥迦当年的锐利与温柔。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds a deeply cherished place in Chinese Christian life, gifting believers with unforgettable lines like Micah 6:8 and the Bethlehem prophecy of 5:2. At the same time, Hebrew prophetic poetry compresses dense imagery, abrupt shifts in speaker, courtroom rhetoric, and idiomatic wordplay that can feel opaque in older formal prose. Reading Biblica's modern Chinese (cmncbs) alongside the crisp, faithful poetic formatting of the Berean Standard Bible (BSB) clarifies who is speaking, sharpens the flow from indictment to hope, and unpacks vivid metaphors—helping readers appreciate both the enduring dignity of the CUV and the urgent, pastoral clarity of Micah's voice today.",
+    "outline": [
+      {
+        "range": "1:1–2:13",
+        "title_zh": "审判撒马利亚与犹大，应许招聚余民",
+        "title_en": "Judgment on Samaria and Judah; Promise to Gather the Remnant"
+      },
+      {
+        "range": "3:1–5:15",
+        "title_zh": "斥责腐败领袖，预告未来荣耀与伯利恒君王",
+        "title_en": "Corrupt Leaders Condemned; Future Glory and the Ruler from Bethlehem"
+      },
+      {
+        "range": "6:1–6:16",
+        "title_zh": "耶和华的盟约诉讼与真正的敬拜",
+        "title_en": "The Lord's Covenant Lawsuit and True Worship"
+      },
+      {
+        "range": "7:1–7:20",
+        "title_zh": "为败坏哀叹，仰望赦罪施怜悯的上帝",
+        "title_en": "Lament over Corruption; Unshakable Hope in a Pardoning God"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "盟约公义与怜悯同行：反对欺诈与剥削，回应上帝“行公义、好怜悯、存谦卑的心”的要求",
+        "en": "Covenant justice and mercy: rejecting oppression and walking humbly with God"
+      },
+      {
+        "zh": "领袖责任与弥赛亚盼望：斥责贪婪的官长与假先知，指向出自伯利恒的牧者君王",
+        "en": "Leadership and Messianic hope: contrasting corrupt rulers with the coming shepherd-king from Bethlehem"
+      },
+      {
+        "zh": "审判后的复兴与余民：被掳与管教并非终点，上帝必亲自领回并更新他的百姓",
+        "en": "Restoration of the remnant: ruin leads to renewal as the Lord gathers and heals his people"
+      },
+      {
+        "zh": "无可比拟的赦罪之神：“有何神像你？”——上帝乐意施慈爱，将罪孽投入深海",
+        "en": "The incomparable God of grace: 'Who is like you?'—delighting in mercy and casting sins into the sea"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "审判临到两座城",
+      "title_en": "Judgment Comes to Samaria and Jerusalem",
+      "summary_zh": "弥迦书以一场庄严的法庭场景开场：主耶和华离开祂的居所降临，群山在祂脚下熔化，从圣殿作证指控雅各和犹大的叛逆。神宣告北国首都撒玛利亚因罪恶与偶像崇拜必沦为废墟，并警告这场无法救治的创伤已蔓延到犹大和耶路撒冷的城门。先知弥迦为此赤身光脚痛哭哀号，并呼召犹大各地的城镇与居民在儿女被掳前剃头悲伤。",
+      "summary_en": "Micah opens with a dramatic courtroom scene as the Lord leaves His dwelling place, melting the mountains beneath Him to testify against the rebellion of Israel and Judah. God declares that Samaria will be reduced to rubble and its idols destroyed because of its sin, and warns that this incurable wound is spreading straight to the gate of Jerusalem. In deep grief, Micah laments barefoot and naked, calling the towns of Judah to mourn as exile approaches their beloved children.",
+      "context_zh": "本章是《弥迦书》的开篇，记述犹大王约坦、亚哈斯和希西家在位期间（约公元前750至686年），摩利沙人弥迦领受关于北国首都撒玛利亚和南国首都耶路撒冷的异象。先知先宣告主耶和华对两国的审判，随后以自己的哀歌回应即将临到的灾祸。",
+      "context_en": "This opening chapter introduces Micah of Moresheth, who received visions concerning Samaria and Jerusalem during the reigns of Judah’s kings Jotham, Ahaz, and Hezekiah (about 750–686 BC). Micah first announces the Lord’s verdict against both capitals and then voices his own lament over the disaster approaching Judah.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这节经文点出了神降临审判的根本原因：雅各的叛逆与以色列家的罪恶，而这败坏正是集中在撒玛利亚和耶路撒冷这两座首都里。",
+      "key_verse_note_en": "This verse pinpoints the reason for the Lord’s dramatic arrival in judgment: Jacob’s rebellion and Israel’s sins, concentrated in the very heart of both nations in their capitals, Samaria and Jerusalem.",
+      "briefing_intro_zh": "欢迎来到弥迦书第一章。在犹大三位君王执政期间，摩利沙人弥迦领受了关于撒玛利亚和耶路撒冷的异象。我们将看见神降临审判，也听见先知在灾祸前心碎的哀鸣。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to Micah chapter one. During the reigns of three kings of Judah, Micah of Moresheth received a sobering vision about Samaria and Jerusalem. As you listen, picture the Lord stepping out of His heavenly temple in judgment, followed by a prophet weeping deeply for his people.",
+      "briefing_takeaway_zh": "神对罪恶的审判极其严肃，但先知没有冷眼旁观，而是赤脚痛哭、为百姓伤心。面对世界的破碎，愿我们也常存敬畏神的心与怜悯人的泪。",
+      "briefing_takeaway_en": "God takes rebellion seriously, yet His prophet never gloats—he weeps deeply for his people. May this chapter leave us holding together reverence for God’s holiness and tender grief for a broken world.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "众山在他以下必消化",
+          "modern_phrase": "群山在祂脚下熔化",
+          "bsb_phrase": "The mountains will melt beneath Him",
+          "original_term": "מָסַס (masas) — to melt, dissolve",
+          "explanation_zh": "1919年和合本中的「消化」在当时的汉语里有消融之意，但现代读者常会联想到食物消化。当代译本改作「熔化」，与BSB的 melt 一致，也更自然地呼应后文「犹如火中的蜡」的画面。",
+          "explanation_en": "While the 1919 CUV term 消化 once meant dissolve or melt, modern Chinese readers almost exclusively associate it with digesting food. Modern translations render the Hebrew masas as 熔化 (melt), matching BSB and keeping the vivid connection to wax before the fire."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "将礼物送给",
+          "modern_phrase": "赠送告别礼物",
+          "bsb_phrase": "send farewell gifts",
+          "original_term": "שִׁלּוּחִים (shilluchim) — parting or farewell gifts",
+          "explanation_zh": "和合本直译为「礼物」，略显笼统，不易看出其中的离别意味。希伯来文 shilluchim 指临别时的赠礼，当代译本与BSB均译为「告别礼物」，清楚传达出犹大不得不忍痛割舍这座城镇的哀伤。",
+          "explanation_en": "The 1919 CUV renders this noun simply as 礼物 (gifts), which hides the painful undertone of the scene. The Hebrew term shilluchim refers specifically to parting gifts, so modern Chinese and BSB rightly clarify it as farewell gifts as Judah prepares to lose the town."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "权贵欺压与余民归回",
+      "title_en": "Oppression Exposed and the Remnant Gathered",
+      "summary_zh": "弥迦指责那些在床上图谋恶事、天一亮就倚仗权势霸占他人田地和房屋的人，并宣告耶和华必降灾惩罚他们，夺走他们抢来的产业。面对拒绝真预言、只爱听美酒佳酿好话的民众，神揭露他们欺压同胞的罪行，却在章末忽然发出安慰：祂必将以色列的余民如羊群般聚集，亲自作王引领他们冲出城门。",
+      "summary_en": "Micah condemns powerful people who plot evil in bed and seize others' fields and homes at daybreak, announcing that the LORD will repay their wickedness with disaster and remove their land inheritance. Although the people try to silence true preaching and welcome flattering prophets promising wine and drink, God exposes their cruelty toward his vulnerable people—yet closes with a sudden promise to gather the remnant like a flock and lead them out himself as their King.",
+      "context_zh": "在弥迦书第二章中，先知弥迦直接抨击社会中的欺压与贪婪，并在他的控诉、民众与假先知的抵挡，以及耶和华亲自发出的审判与复兴宣告之间交替推进。",
+      "context_en": "In this second chapter of Micah, the prophet confronts social greed and oppression directly, weaving together his own indictments, pushback from the people and their prophets, and direct speeches from the LORD proclaiming both judgment and future restoration.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "全章严厉的审判宣告在此突然转向充满盼望的应许：耶和华不仅要聚集分散的余民，还要亲自作开路者和君王，引领他们冲出受困之地。",
+      "key_verse_note_en": "After unrelenting warnings of judgment, the chapter pivots sharply to hope: the LORD himself promises to gather the scattered remnant and go before them as their breaker and King to lead them to freedom.",
+      "briefing_intro_zh": "欢迎收听弥迦书第二章。在这一章里，先知直面当时权贵贪婪夺地的恶行，也传达了神对虚假先知的严厉斥责。不过在章末，经文画风一转，显出令人惊喜的盼望。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Micah chapter two. In this chapter, the prophet confronts wealthy leaders who plot in bed and steal family lands by morning, and he exposes people who silence truth in favor of pleasant lies. Yet listen closely for the sudden promise of hope at the end.",
+      "briefing_takeaway_zh": "真正的安全感并不在于权势或顺耳的谎言，而在于跟随那位正直的牧者。即使在管教与破碎中，神依然应许亲自聚集并引领祂的余民走出困境。",
+      "briefing_takeaway_en": "True security never comes from raw power or flattering prophecies, but from walking uprightly with God. Even after announcing judgment, the Lord promises to gather his remnant and lead them out himself as their King.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "拈阄拉准绳",
+          "modern_phrase": "抽签分地",
+          "bsb_phrase": "divide the land by lot",
+          "original_term": "חֶבֶל בְּגוֹרָל (chevel begoral) — measuring line / allotted portion by lot",
+          "explanation_zh": "1919年和合本忠实直译了希伯来语动作“拈阄拉准绳”，但现代读者容易对“准绳”一词感到陌生。现代中文圣经与BSB直接点明这正是以色列人分配家族土地的方式，使审判与前文他们抢夺田地的罪行形成清晰呼应。",
+          "explanation_en": "The 1919 CUV faithfully preserves the literal idiom of casting lots and stretching a measuring cord, which can feel archaic today. Both the modern Chinese and BSB clearly convey the meaning—allocating land by lot—highlighting how fittingly this judgment answers their theft of family property."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "如波斯拉的羊",
+          "modern_phrase": "好像羊圈里的羊",
+          "bsb_phrase": "like sheep in a pen",
+          "original_term": "בָּצְרָה (botsrah) — sheepfold / enclosure (also read as the place name Bozrah)",
+          "explanation_zh": "和合本沿用传统读法，将其音译为地名“波斯拉”，容易让读者疑惑它与以色列余民的关系。现代中文译本与BSB采纳了此词作为普通名词“羊圈”的意思，与下半句“草场上的羊群”工整对仗，画面更加生动直观。",
+          "explanation_en": "Following an older reading, the 1919 CUV transliterates this word as the place name Bozrah, which can puzzle readers. The modern Chinese and BSB render it as a sheepfold or pen, creating a natural, vivid parallel with the following line about a flock in its pasture."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "斥责领袖与假先知",
+      "title_en": "Judgment on Corrupt Leaders and False Prophets",
+      "summary_zh": "先知弥迦严厉谴责以色列的首领、祭司和假先知，指出他们贪婪腐败、欺压百姓，甚至把耶路撒冷建立在血腥与罪恶之上。在满目败坏之中，弥迦表明自己倚靠耶和华的灵，充满力量与正义来指明百姓的过犯。由于领袖们一面行恶一面妄称倚靠上帝，弥迦宣告锡安和耶路撒冷终将沦为废墟。",
+      "summary_en": "Micah delivers a sharp indictment against Israel's rulers, priests, and false prophets, accusing them of exploiting the people, perverting justice, and selling spiritual guidance for money while building Jerusalem on bloodshed and corruption. Standing apart from the false prophets who lose God's voice, Micah declares that the Spirit of the LORD fills him with power, justice, and courage to name the nation's sin. Because the leaders falsely presume upon God's presence for protection, Micah announces that Zion and Jerusalem will be reduced to rubble and an overgrown ridge.",
+      "context_zh": "弥迦书第三章开启了全书第二段主要信息（3:1–5:15），聚焦于斥责败坏的领袖，并为后续上帝公义国度的应许铺垫。先知弥迦在这里代表耶和华发声，直接向雅各和以色列家的政治与宗教领袖提出控诉。",
+      "context_en": "Chapter 3 opens the second major message of Micah (3:1–5:15), shifting from initial warnings to a direct confrontation with the nation's evil leaders before later promising a righteous kingdom. Speaking on the LORD's behalf, Micah addresses the political rulers and spiritual leaders of Jacob and Israel.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "第八节将弥迦与贪财失声的假先知（5–7节）形成鲜明对比：真正的勇敢、正义与能力源自耶和华的灵，使先知敢于诚实地指出百姓的罪恶。",
+      "key_verse_note_en": "Verse 8 sharply contrasts Micah with the silent, profit-driven prophets of verses 5–7, showing that genuine power, justice, and moral courage to confront sin come from the Spirit of the LORD.",
+      "briefing_intro_zh": "欢迎来到弥迦书第三章。在这里，弥迦直面欺压百姓的领袖和贪财的假先知，也宣告了上帝严厉的审判。听的时候，请留意第八节：面对黑暗的时代，真正忠于上帝的人靠什么站立得住。",
+      "briefing_intro_en": "Welcome to Micah chapter three. Here, the prophet directly confronts leaders who crush their own people and prophets who sell their messages for money. As you listen, notice the sharp contrast in verse eight, where true courage and justice come from God's own Spirit.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝看重的不是口头上的倚靠，而是公义与诚实。愿我们在生活的每个选择里，都靠着上帝的灵，持守善良与勇敢，不随波逐流。",
+      "briefing_takeaway_en": "This chapter reminds us that claiming God's protection means nothing without justice and integrity. As you go about your day, ask God's Spirit for the courage to choose what is right over what is convenient.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "你们恶善好恶",
+          "modern_phrase": "你们憎恶良善，喜爱邪恶",
+          "bsb_phrase": "You hate good and love evil.",
+          "original_term": "שֹׂנְאֵי טוֹב וְאֹהֲבֵי רָע (sone'e tov ve'ohave ra) — hating good and loving evil",
+          "explanation_zh": "1919年和合本沿用文言压缩表达，连续出现两个多音字“恶”（wù／è），默读时容易混淆词义与读音。当代译本“憎恶良善，喜爱邪恶”与英文BSB一致，清晰还原了希伯来原文直白的对立语气。",
+          "explanation_en": "The 1919 CUV compresses this clause into classical four-character syntax using the character 恶 twice with two different pronunciations (wù, to hate; è, evil), which easily trips up modern readers. Both cmncbs and the BSB unpack the Hebrew contrast plainly as hating good and loving evil."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "祭司为雇价施训诲",
+          "modern_phrase": "祭司为银子而施教",
+          "bsb_phrase": "her priests teach for a price",
+          "original_term": "בִּמְחִיר יוֹרוּ (bimchir yoru) — teaching instruction (torah) for a price",
+          "explanation_zh": "和合本的“雇价”与“施训诲”带有早期书面语色彩，在当代汉语中略显生疏。现代中文译本译作“为银子而施教”，搭配英文BSB的“teach for a price”，更直观地展现出祭司将教导律法的神圣职分明码标价的腐败。",
+          "explanation_en": "In the 1919 CUV, the archaic terms 雇价 (hire/fee) and 施训诲 (impart admonition) feel formal and distant to contemporary readers. Modern Chinese and the BSB render the Hebrew idiom plainly, exposing how priests turned sacred instruction into something sold for money."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "锡安的和平与救赎",
+      "title_en": "Peace in Zion and Redemption from Exile",
+      "summary_zh": "弥迦宣告末后的日子，耶和华殿所在的锡安山将耸立高过群山，万民要涌来领受祂的教导，把刀剑打成犁头，不再学习战事，人人安然居住。上帝也应许招聚瘸腿的、被掳的和受惩罚的，在锡安永远作王，恢复从前的国权。接着先知转回眼前的危机，预告锡安虽要像分娩一样痛苦地被掳到巴比伦，并在列国围攻中受熬炼，却必在那里蒙耶和华救赎，最终如打谷般制胜列国。",
+      "summary_en": "Micah foretells that in the last days Mount Zion will rise above all mountains as nations stream there to learn God's ways, beating swords into plowshares and living in fearless peace. The LORD promises to gather the lame, the outcast, and the afflicted, reigning over them forever and restoring Zion's former dominion. Turning back to the present crisis, the prophet warns of exile to Babylon and invading nations, yet declares that God will redeem Zion right there and turn the enemies' plot into His own harvest of justice.",
+      "context_zh": "在弥迦书第四章中，先知的信息从深沉的绝望转向充满希望的异象，聚焦于耶路撒冷锡安山的未来荣光。全章交替传达先知弥迦的呼声与耶和华亲口的宣告，既指向末后的和平，也回应以色列眼前的困境。",
+      "context_en": "In Micah chapter 4, the prophecy shifts from utter despair to an eruption of hope centered on Mount Zion in Jerusalem. The chapter weaves together Micah's prophetic address and direct declarations from the LORD, linking a distant vision of global peace with the nation's immediate crisis.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节勾勒出上帝和平国度的鲜明画面：在祂的公正审判下，战争武器化为耕作工具，人人在自己的葡萄树和无花果树下安然生活，不再受惊吓。",
+      "key_verse_note_en": "These verses paint the signature portrait of God's coming peace: under His just arbitration, instruments of war become tools for farming, and everyone rests safely under their own vine and fig tree without fear.",
+      "briefing_intro_zh": "欢迎来到弥迦书第四章。先知的话从绝望转向盼望，一方面描绘万民涌向锡安、刀剑打成犁头的和平远景，一方面直面即将临到的被掳危机。请静心聆听，看看上帝如何在动荡中掌权，并应许亲手救赎祂的百姓。",
+      "briefing_intro_en": "Welcome to Micah chapter four. Here the prophet turns from utter despair to radiant hope, picturing a future when nations stream to Zion and turn weapons into farming tools. Yet he also speaks honestly to present exile and conflict. Listen for how God promises lasting peace and redemption.",
+      "briefing_takeaway_zh": "上帝的应许从不回避痛苦。即使在巴比伦，祂仍说“在那里，耶和华必从敌人手中救赎你”。愿你今天安心遵从祂的名。",
+      "briefing_takeaway_en": "Notice how God does not skip past present pain. Even in Babylon, He promises to rescue and redeem His people. May that give you courage today to keep walking in the name of the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "羊群的高台",
+          "modern_phrase": "羊群的瞭望塔",
+          "bsb_phrase": "watchtower of the flock",
+          "original_term": "מִגְדַּל־עֵדֶר (migdal-eder) — watchtower of the flock",
+          "explanation_zh": "1919年和合本将此词译作“高台”，表达稍显宽泛；现代中文与BSB译为“瞭望塔”和“watchtower”，更清晰地还原了牧羊人守望羊群的塔楼画面，恰切呼应上帝在锡安牧养并恢复百姓国权的应许。",
+          "explanation_en": "While the 1919 CUV uses the broader term for a high platform, both cmncbs and BSB restore the vivid image of a shepherd's lookout tower guarding God's vulnerable flock, fitting the chapter's promise of restored rule."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "疼痛劬劳",
+          "modern_phrase": "辗转呻吟",
+          "bsb_phrase": "Writhe in agony",
+          "original_term": "חוּלִי וָגֹחִי (chuli vagochi) — writhe and labor in childbirth",
+          "explanation_zh": "“劬劳”在现代汉语中已是较生僻的书面词，容易弱化经文的画面感。现代译本“辗转呻吟”与BSB的“Writhe in agony”更直观地传达了分娩般剧烈而真实的阵痛，让读者深切体会锡安面临被掳时的痛苦。",
+          "explanation_en": "Because the literary CUV term for painful toil is archaic for many modern readers, both cmncbs and BSB vividly convey the physical writhing of childbirth, bringing home the anguish of Zion's coming exile."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "伯利恒的牧者与复兴",
+      "title_en": "A Ruler from Bethlehem Brings Peace",
+      "summary_zh": "在亚述大军围攻的危机中，弥迦宣告上帝必从不起眼的伯利恒兴起一位根源自亘古的统治者，以耶和华的大能牧养百姓并带来平安。雅各余剩的子孙将在列国中如甘霖般带来滋润，又如狮子般得胜仇敌。最后，上帝亲自宣告将除去他们所倚赖的战马、堡垒、巫术与偶像，并报应不听从祂的列国。",
+      "summary_en": "Amid the threat of an Assyrian siege, Micah announces that God will raise up a ruler from humble Bethlehem whose origins stretch from eternity to shepherd his people and bring peace. The remnant of Jacob will stand among the nations like refreshing dew and like a victorious lion. Finally, the LORD declares that he will strip away military might, sorcery, and idolatry to purify his people while executing wrath on disobedient nations.",
+      "context_zh": "本章处于弥迦书宣告审判与复兴的核心段落，背景是亚述帝国侵袭以色列与犹大的危急局势。先知弥迦向耶路撒冷和以色列百姓传讲信息，并在第2节及第10至15节中直接转达耶和华上帝的宣告。",
+      "context_en": "This chapter sits within Micah's message of judgment and hope against the backdrop of Assyria's invasion of Israel and Judah. The prophet Micah speaks directly to Jerusalem and the people of Israel, conveying the LORD's own voice in verse 2 and verses 10 through 15.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "伯利恒又称以法他，是犹大各城中毫不起眼的小城，却是大卫的故乡。先知在此预言将有一位根源自亘古的君王从这里兴起，为上帝统治以色列并带来超越时代的平安。",
+      "key_verse_note_en": "Bethlehem Ephrathah, though small among Judah's clans, was David's ancient birthplace. Here Micah foretells a far greater ruler from Bethlehem whose origins reach back to eternity.",
+      "briefing_intro_zh": "欢迎聆听弥迦书第五章。在敌人围困的危机中，先知宣告了一个伟大的盼望：一位来自伯利恒的永恒君王，将牧养百姓并带来平安。同时，上帝也将亲自洁净祂余剩的子民。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Micah chapter five. As a devastating siege closes in on Jerusalem, the prophet announces an astonishing promise: out of humble Bethlehem will come an eternal ruler who will shepherd his people in peace. God will also purify and restore his faithful remnant. Let's listen together.",
+      "briefing_takeaway_zh": "弥迦书第五章提醒我们，上帝常常藉着看似微小的事物成就伟大的拯救。真正的平安不在战车或偶像之中，而在于单单倚靠那位永恒的牧者。",
+      "briefing_takeaway_en": "Micah five reminds us that God often brings his greatest deliverance through humble beginnings. True security is never found in military power or idols, but in trusting the eternal Shepherd who brings lasting peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "拆毁一切的保障",
+          "modern_phrase": "拆除你们所有的堡垒",
+          "bsb_phrase": "tear down all your strongholds",
+          "original_term": "מִבְצָר (mivtsar) — fortified stronghold, fortress",
+          "explanation_zh": "和合本忠实沿用了当时常见的书面词「保障」，指军事防御工事；但在现代汉语中，「保障」常被误解为抽象的安全保证或保护。现代译本改译为「堡垒」，与英文的 strongholds 相呼应，更直观地呈现出上帝拆毁人所倚赖的坚固防线的画面。",
+          "explanation_en": "The 1919 CUV uses the older literary term baozhang (保障) for fortified defenses, which modern Chinese readers often confuse with an abstract guarantee or safeguard. Rendering it as baolei (堡垒), matching the BSB's 'strongholds,' makes the physical image of demolished military fortresses immediately clear."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "拔出木偶",
+          "modern_phrase": "铲除亚舍拉神像",
+          "bsb_phrase": "root out the Asherah poles",
+          "original_term": "אֲשֵׁרָה (asherah) — Asherah pole or sacred wooden idol",
+          "explanation_zh": "和合本用「木偶」泛指木制的敬拜器物，但现代读者容易把它联想为普通的玩具或偶戏道具，从而失去原本的宗教背景。现代译本直接指明为「亚舍拉神像」，与英文的 Asherah poles 一致，准确揭示了以色列人所清除的是迦南异教崇拜的柱状神像。",
+          "explanation_en": "While the 1919 CUV respectfully uses mu'ou (木偶, literally wooden doll/figure) to convey a wooden idol, modern readers can easily mistake it for a puppet. Naming it explicitly as 'Asherah idol/image' (亚舍拉神像), alongside the BSB's 'Asherah poles,' clarifies the exact Canaanite cult object being uprooted."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "群山作证与谦卑同行",
+      "title_en": "God’s Case and What Is Good",
+      "summary_zh": "耶和华以法庭控告的方式呼召群山作证，回顾祂拯救以色列人出埃及、差遣摩西等人引领他们，以及化解巴勒阴谋的公义作为。面对百姓询问该献上何等昂贵的祭物甚至长子时，先知阐明上帝真正所要的是行公义、好怜悯，谦卑地与祂同行。然而耶路撒冷却充斥不义之财、不公道的秤和残暴欺骗，因此上帝宣告她将因效法暗利和亚哈家的恶行而遭受荒凉与羞辱。",
+      "summary_en": "Calling the mountains and hills as witnesses in a legal indictment, the Lord reminds Israel of His righteous acts in rescuing them from Egypt, sending Moses, Aaron, and Miriam, and turning back Balak’s plot. When the question arises of whether extravagant sacrifices—even a firstborn child—could please God, the answer points to what is truly good: acting justly, loving mercy, and walking humbly with Him. Because Jerusalem instead practices dishonest commerce, violence, lies, and the wicked ways of Omri and Ahab, God announces coming ruin, futility, and the scorn of the nations.",
+      "context_zh": "本段以古代法庭诉讼的形式展开，受造的群山与丘陵被呼召作见证，听取耶和华向祂子民发出的控告。全章在耶和华的申诉、关于献祭的追问与回应，以及对耶路撒冷罪行的宣判之间推进。",
+      "context_en": "This chapter frames God’s word to Israel as a formal courtroom trial, calling the mountains and hills to serve as witnesses to His case. The speakers move between the Lord’s indictment, a question about what offerings could satisfy Him, and His verdict against Jerusalem’s corruption.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这一节将全章的法庭争辩推向高潮，指出上帝真正悦纳的不是繁复昂贵的祭物，而是公义、怜悯与谦卑同行。",
+      "key_verse_note_en": "This verse crystallizes the chapter’s courtroom argument, showing that God desires justice, mercy, and humble fellowship rather than extravagant rituals.",
+      "briefing_intro_zh": "欢迎收听弥迦书第六章。在这一章里，上帝像在法庭上一样，呼召群山作证，回顾祂昔日拯救以色列的恩典，并指出祂真正看重的不是繁复的祭物，而是公义、怜悯与谦卑同行。让我们安静心来聆听。",
+      "briefing_intro_en": "Welcome to Micah chapter six. In this chapter, God summons the mountains as witnesses in a courtroom scene, reminding His people of His faithful rescue and revealing what He truly desires: justice, mercy, and a humble walk with Him. Let us listen closely.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以停下来问问自己：上帝看重的并非外在的礼仪，而是我们在日常处事中的公义、怜悯，以及谦卑地与祂同行。",
+      "briefing_takeaway_en": "As we reflect on this chapter, remember that God is not looking for empty outward rituals. He invites us into everyday justice, genuine mercy, and a humble life lived closely with Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "耶和华争辩的话",
+          "modern_phrase": "耶和华的控告",
+          "bsb_phrase": "the LORD’s indictment",
+          "original_term": "רִיב (rîb) — legal indictment, covenant lawsuit",
+          "explanation_zh": "和合本的“争辩”在现代汉语中容易被理解为一般的口头辩论；现代译本的“控告”与BSB的“indictment”更准确地传达了原文正式法庭诉讼的语境。",
+          "explanation_en": "While the 1919 CUV wording sounds like an ordinary debate, both the modern Chinese rendering and BSB clearly capture the formal courtroom tone of a covenant lawsuit."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "你的虚弱必显在你中间。你必挪去，却不得救护",
+          "modern_phrase": "仍然腹中空空。你聚敛钱财，却保不住",
+          "bsb_phrase": "your hunger will remain with you. What you acquire, you will not preserve",
+          "original_term": "יֶשַׁח (yeshach) — inner emptiness, gnawing hunger",
+          "explanation_zh": "和合本按较古旧的字面直译，“你的虚弱必显在你中间”和“你必挪去，却不得救护”语义较晦涩；现代中文与BSB结合上下文将其阐明为持续的饥饿与积攒的财物无法保全，更贴合该段劳而无获的审判画面。",
+          "explanation_en": "The 1919 CUV phrasing is quite opaque to modern readers; the modern Chinese and BSB clarify these difficult Hebrew terms as lingering hunger and possessions that cannot be kept safe, fitting the surrounding images of futile labor."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "黑暗中仰望怜悯之神",
+      "title_en": "Hope in the God Who Pardons",
+      "summary_zh": "先知弥迦痛心哀叹社会全面腐败、无人行公义，甚至连至亲之间也失去信任。但在绝望之中，他宣告自己单单仰望耶和华，相信神虽管教却终必领子民进入光明并重建城墙。全章最后以赞美收束，颂扬那位乐于施恩、将一切过犯抛进深海，并按古时誓言向列祖守信的神。",
+      "summary_en": "Micah laments the total moral collapse of society, where bribery and betrayal have poisoned even close family relationships. Yet in the darkness he resolves to wait on the LORD, trusting that God will vindicate His people, rebuild their walls, and humble the nations. The book closes with a soaring hymn to the incomparable God who delights in mercy, casts sins into the sea, and keeps His ancient covenant promises.",
+      "context_zh": "这是弥迦书的最后一章，先知弥迦在社会败坏与审判临近的阴影下，先代表百姓哀叹认罪，随后宣讲复兴的应许，并以一段祈祷与颂赞为全书画上句号。",
+      "context_en": "In the closing chapter of Micah, the prophet speaks amid deep corruption and impending judgment, first lamenting and confessing on behalf of his people before declaring God's restoration and ending with a prayer and hymn of praise.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "“有何神明像你”呼应了“弥迦”名字的含义，在全书的审判警告之后点出核心信息：耶和华不永远发怒，祂乐于施恩并赦免过犯。",
+      "key_verse_note_en": "\"Who is a God like You\" echoes Micah's own name and anchors the book's message: though God judges sin, He does not retain His anger forever and delights in showing mercy and pardoning His people.",
+      "briefing_intro_zh": "欢迎来到弥迦书最后一章。先知像在收割后的果园里四处寻找，却找不到一个正直人。然而，当四周最黑暗时，画面却忽然转亮。请你留意，弥迦如何在认罪与等候中，唱出一段动人的恩典颂歌。",
+      "briefing_intro_en": "Welcome to the final chapter of Micah. The prophet feels like someone searching a harvested orchard and finding no one upright left. Yet right in the deepest darkness, everything turns toward hope. Listen closely as his honest lament opens into one of Scripture's sweetest songs of mercy.",
+      "briefing_takeaway_zh": "记住弥迦最后的祷告吧：耶和华虽管教我们的罪，却不永远发怒。祂把我们的过犯抛进深海，按古时的誓言，以信实和慈爱待我们。",
+      "briefing_takeaway_en": "Hold on to Micah's closing promise: though God disciplines sin, He does not stay angry forever. He delights in mercy, throws our sins into the deepest sea, and remains faithful to every promise He has made.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "我心羡慕初熟的无花果",
+          "modern_phrase": "我心中渴望的初熟无花果",
+          "bsb_phrase": "no early fig that I crave",
+          "original_term": "אָוָה (avah) — intensely desire, crave",
+          "explanation_zh": "在现代汉语中，“羡慕”常指因别人拥有而心里向往甚至妒忌，容易让人误读先知的心境。新译本的“渴望”与BSB的crave更准确地传达出希伯来原文强烈渴求的含义，生动写出弥迦在荒凉社会中对公义的迫切期盼。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term 羡慕 usually suggests envying or admiring someone else, which can soften the urgency here. Both the modern Chinese phrasing and BSB's \"crave\" reflect the Hebrew verb avah, capturing Micah's deep hunger for righteousness in a barren land."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "向雅各发诚实，向亚伯拉罕施慈爱",
+          "modern_phrase": "以信实待雅各，以慈爱待亚伯拉罕",
+          "bsb_phrase": "show faithfulness to Jacob and loving devotion to Abraham",
+          "original_term": "אֱמֶת (emet) & חֶסֶד (chesed) — covenant faithfulness and steadfast love",
+          "explanation_zh": "和合本的“发诚实”带有较早的书面语色彩，现代读者容易仅理解为“说真话、不撒谎”。新译本译作“以信实待”并与BSB的faithfulness相呼应，结合下句的“慈爱”（希伯来文chesed），更清晰地凸显神在圣约中历久不变的信实与守约之爱。",
+          "explanation_en": "The 1919 CUV phrase 发诚实 sounds somewhat archaic today and can be narrowed to simply being honest. Rendering it as 以信实待 alongside BSB's \"faithfulness\" pairs emet with chesed (\"loving devotion\"), bringing out God's unfailing covenant reliability to His ancient promises."
+        }
+      ]
+    }
+  }
+}

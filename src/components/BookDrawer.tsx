@@ -11,6 +11,8 @@ interface BookDrawerProps {
   onClose: () => void;
 }
 
+const FEATURED_FALLBACK = new Set(['RUT', 'LUK', 'JHN', 'ROM', 'PSA', 'GEN', 'MAT', 'PRO']);
+
 export function BookDrawer({
   open,
   books,
@@ -23,7 +25,7 @@ export function BookDrawer({
   const titleId = useId();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [selectedBookId, setSelectedBookId] = useState(currentBookId);
-  const [tab, setTab] = useState<'pilot' | 'OT' | 'NT'>('pilot');
+  const [tab, setTab] = useState<'featured' | 'OT' | 'NT'>('featured');
 
   useEffect(() => {
     setSelectedBookId(currentBookId);
@@ -62,8 +64,14 @@ export function BookDrawer({
     };
   }, []);
 
+  const isFeaturedBook = (b: BookListItem) =>
+    typeof b.is_featured === 'boolean' ? b.is_featured : FEATURED_FALLBACK.has(b.id);
+
+  const featuredCount = books.filter(isFeaturedBook).length || 8;
+  const curatedCount = books.filter((b) => b.has_curated_intro).length;
+
   const filteredBooks = books.filter((b) => {
-    if (tab === 'pilot') return b.is_pilot;
+    if (tab === 'featured') return isFeaturedBook(b);
     return b.testament === tab;
   });
 
@@ -81,7 +89,14 @@ export function BookDrawer({
       data-testid="book-drawer-dialog"
     >
       <div className="modal-header">
-        <h1 id={titleId}>选择经卷与章节 · Choose Book &amp; Chapter</h1>
+        <div>
+          <h1 id={titleId}>选择经卷与章节 · Choose Book &amp; Chapter</h1>
+          {curatedCount > 0 && (
+            <div style={{ fontSize: '0.76rem', color: 'var(--clarity-ink)', marginTop: '0.15rem' }}>
+              ✦ 全本 {curatedCount} 卷均已收录双语导读与现代译文亮点
+            </div>
+          )}
+        </div>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="Close book picker">
             ✕
@@ -90,14 +105,14 @@ export function BookDrawer({
       </div>
 
       <div className="modal-body">
-        <div className="segmented" role="tablist" aria-label="Testament filter">
+        <div className="segmented" role="group" aria-label="Book filter">
           <button
             type="button"
-            aria-pressed={tab === 'pilot'}
-            onClick={() => setTab('pilot')}
-            data-testid="tab-pilot-books"
+            aria-pressed={tab === 'featured'}
+            onClick={() => setTab('featured')}
+            data-testid="tab-featured-books"
           >
-            ✦ 精读试点 (5卷)
+            ✦ 精选推荐 ({featuredCount}卷)
           </button>
           <button
             type="button"
@@ -120,17 +135,22 @@ export function BookDrawer({
         <div className="books-grid">
           {filteredBooks.map((b) => {
             const nameZh = zhScript === 'cmncbt' ? b.name_zh_hant : b.name_zh_hans;
+            const featured = isFeaturedBook(b);
             return (
               <button
                 key={b.id}
                 type="button"
-                className={`book-tile ${b.id === selectedBookId ? 'is-current' : ''} ${b.is_pilot ? 'is-pilot' : ''}`}
+                className={`book-tile ${b.id === selectedBookId ? 'is-current' : ''} ${b.has_curated_intro ? 'is-pilot' : ''}`}
                 onClick={() => setSelectedBookId(b.id)}
                 data-testid={`book-tile-${b.id}`}
               >
                 <div style={{ display: 'flex', width: '100%', justifyContent: 'space-between', alignItems: 'center' }}>
                   <strong style={{ fontSize: '0.94rem' }}>{nameZh}</strong>
-                  {b.is_pilot && <span style={{ fontSize: '0.7rem', color: 'var(--clarity-ink)' }}>✦精读</span>}
+                  {featured ? (
+                    <span style={{ fontSize: '0.7rem', color: 'var(--accent-strong)', fontWeight: 600 }}>★精选</span>
+                  ) : b.has_curated_intro ? (
+                    <span style={{ fontSize: '0.7rem', color: 'var(--clarity-ink)' }}>✦导读</span>
+                  ) : null}
                 </div>
                 <span style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>
                   {b.name_en} · {b.chapter_count} 章

@@ -1,0 +1,253 @@
+{
+  "version": 2,
+  "book_id": "1JN",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "约翰一书将使徒对耶稣基督道成肉身的见证化作生活的检验，向信徒保证：凡在真理、公义与彼此相爱中行在光明里的，就能确信自己与神相交并拥有永生。",
+    "big_idea_en": "First John applies the apostolic witness of Jesus Christ in the flesh to everyday life, assuring believers who walk in the light of truth, righteousness, and mutual love that they share fellowship with God and truly possess eternal life.",
+    "author_date_zh": "传统认为作者是使徒约翰，约公元85至90年写于罗马帝国亚细亚省（今土耳其西部，可能在以弗所一带），寄给他所牧养的众教会。",
+    "author_date_en": "Traditionally attributed to the Apostle John, written around AD 85-90 from the Roman province of Asia (western modern Turkey, likely Ephesus) to the churches under his pastoral care.",
+    "setting_zh": "在罗马围攻耶路撒冷与教会逼迫加剧后，约翰移居亚细亚省，并在外邦人中建立起蓬勃的教会群体。不久，教会内部有人离弃使徒的团契，散布类似早期诺斯底主义（如克林妥派）的错谬教导，否认耶稣是道成肉身的神，并割裂了属灵生命与道德顺服。这封信正是为了澄清错谬的余波、巩固信徒的根基，并带领他们回到真理与相爱的核心。",
+    "setting_en": "Following mounting persecution and the Roman siege of Jerusalem, John relocated to the province of Asia and nurtured thriving Gentile churches there. Before long, a rival faction broke away from the apostolic fellowship, spreading proto-Gnostic teachings (such as those linked with Cerinthus) that denied Jesus was God come in the flesh and decoupled spirituality from moral obedience. John writes to clear away the lingering confusion, anchor believers in the essentials of the faith, and strengthen their assurance in Christ.",
+    "literary_guide_zh": "与保罗书信严密的直线论证不同，约翰一书更像一篇饱含牧者关怀的回旋式讲道。作者略去了传统书信的问安格式，转而围绕“光明与黑暗”、“真理与谎言”、“爱与恨”、“生命与死亡”等鲜明对比反复盘旋，每一次回环都将教义、伦理与确据推向更深处。阅读时不妨放慢节奏，留意“我们知道”、“凡……的”、“住在……里面”等重复语汇，感受他在“孩子们”这类亲切称呼中既坚定护教又温柔牧养的张力。",
+    "literary_guide_en": "Rather than following the linear argument and formal greeting typical of Paul's letters, 1 John reads like a pastoral sermon arranged in spirals. John circles back repeatedly to vivid contrasts—light and darkness, truth and falsehood, love and hatred, life and death—deepening his point about belief, obedience, and assurance with each pass. Read it slowly, watching for recurring anchors like 'we know,' 'whoever,' and 'remain in,' and notice how John pairs uncompromising doctrinal clarity with tender paternal affection ('little children').",
+    "why_modern_helps_zh": "1919年《和合本》以庄重凝练的文风滋养了几代华语信徒，其经典译句早已深植教会记忆。然而，约翰一书极具特色地运用了反复回环的修辞与精微的希腊语动词体态（例如区分偶发的跌倒与持续的犯罪倾向），《当代译本》（cmncbs）以自然流畅的现代汉语厘清了长句层次与牧者亲切的语气，而《庇哩亚标准圣经》（BSB）则以贴近原文的精准度呈现关键词的呼应与动作的持续性。将两者与令人敬重的《和合本》对照阅读，能让人在熟悉的感动中更清晰地体悟约翰既温柔又严谨的论证。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has nourished generations of Chinese believers with dignified, memorable phrasing that deeply shapes Christian vocabulary. Because 1 John weaves together spiraling rhetoric and subtle Greek verb aspects—such as distinguishing isolated lapses from an ongoing pattern of sin—pairing modern translations adds real clarity. The Biblica Open Chinese Contemporary Bible (cmncbs) smooths out complex clauses into warm, natural contemporary Chinese that captures John's pastoral tone, while the Berean Standard Bible (BSB) closely mirrors the Greek syntax and recurring keywords like 'fellowship,' 'remain,' and habitual action. Reading cmncbs and BSB alongside the respected CUV illuminates both the tenderness of John's voice and the precision of his argument.",
+    "outline": [
+      {
+        "range": "1:1-4",
+        "title_zh": "序言：生命的道与使徒的见证",
+        "title_en": "Prologue: The Word of Life and Apostolic Witness"
+      },
+      {
+        "range": "1:5-2:27",
+        "title_zh": "行在光明中：相交、认罪与辨别真理",
+        "title_en": "Walking in the Light: Fellowship, Confession, and Truth"
+      },
+      {
+        "range": "2:28-3:24",
+        "title_zh": "身为神的儿女：活出公义与舍己之爱",
+        "title_en": "Living as God's Children: Righteousness and Sacrificial Love"
+      },
+      {
+        "range": "4:1-21",
+        "title_zh": "辨别诸灵与神就是爱的源头",
+        "title_en": "Testing the Spirits and God as the Source of Love"
+      },
+      {
+        "range": "5:1-21",
+        "title_zh": "胜过世界的信心与永生的确据",
+        "title_en": "Faith That Overcomes and Assurance of Eternal Life"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "神就是光：在真理与圣洁中与神相交",
+        "en": "God Is Light: Fellowship in Truth and Holiness"
+      },
+      {
+        "zh": "道成肉身：耶稣基督是神真实的儿子",
+        "en": "The Incarnation: Jesus Christ Come in the Flesh"
+      },
+      {
+        "zh": "神就是爱：从神而生必以行动彼此相爱",
+        "en": "God Is Love: New Birth Expressed in Practical Love"
+      },
+      {
+        "zh": "辨别真理：倚靠圣灵防备错谬教导",
+        "en": "Spiritual Discernment: Guarding Against False Teaching"
+      },
+      {
+        "zh": "永生的确据：坦然知道自己属乎神",
+        "en": "Assurance of Eternal Life: Knowing We Belong to God"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "活在光明与相交中",
+      "title_en": "Walking in the Light of Fellowship",
+      "summary_zh": "使徒约翰以亲眼所见、亲手摸过的见证开篇，宣告从太初就存在的生命之道已经真实显现，并邀请读者与使徒、天父及祂儿子耶稣基督相交，得着满溢的喜乐。接着他指出上帝就是光、毫无黑暗，真正的相交必须活在光明中，而非口头宣称却行在黑暗里。人若自称无罪便是自欺，但只要坦诚认罪，信实公义的上帝必赦免并洗净一切的不义。",
+      "summary_en": "John opens as an eyewitness who heard, saw, and touched the eternal Word of life, inviting readers into joyful fellowship with the apostles, the Father, and Jesus Christ. He declares that God is light with no darkness at all, meaning genuine fellowship is demonstrated by living in the light rather than merely claiming it. Because denying our sin is self-deception that contradicts God, John assures us that honest confession brings forgiveness and cleansing from our faithful and just God.",
+      "context_zh": "这是约翰一书的开篇，风格呼应约翰福音的序言。使徒约翰代表曾亲身接触耶稣的目击见证人发言，邀请信徒通过领受使徒的教导，进入与天父和耶稣基督的真实相交之中。",
+      "context_en": "This chapter opens the letter of 1 John with a poetic prologue echoing the opening of John's Gospel. Representing the apostles who personally knew and touched Jesus, John writes to invite readers into real fellowship with the Father and his Son.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节把赦免建立在上帝信实和公义的本性之上，而非人的自我掩饰，使坦诚认罪成为通向洁净与恢复相交的可靠途径。",
+      "key_verse_note_en": "This verse anchors forgiveness in God's own faithful and just character rather than human denial, turning honest confession into a sure path toward cleansing and restored fellowship.",
+      "briefing_intro_zh": "欢迎来到约翰一书第一章。在这一章里，使徒约翰以亲眼所见、亲手摸过的见证，宣告生命之道确实显现于人间。他也提醒我们，真正的相交是活在光明中，坦诚认罪并经历上帝信实的赦免。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to First John, chapter one. John opens as an eyewitness, proclaiming the eternal Word of life whom the apostles heard, saw, and touched. He then calls us to genuine fellowship with God by walking in the light and honestly confessing our sins. Let's listen together.",
+      "briefing_takeaway_zh": "亲近上帝不需要伪装完美。当我们活在光明中，坦诚承认自己的罪，信实公义的上帝必赦免我们，洗净我们一切的不义。",
+      "briefing_takeaway_en": "Fellowship with God never asks us to pretend we have no sin. When we walk in the light and confess honestly, our faithful and just God forgives us and cleanses us from all unrighteousness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "却仍在黑暗里行",
+          "modern_phrase": "却仍活在黑暗里",
+          "bsb_phrase": "yet walk in the darkness",
+          "original_term": "περιπατέω (peripateō) — to walk; idiomatically, to live or conduct one's life",
+          "explanation_zh": "1919年和合本直译作“在黑暗里行”，保留了圣经里“行走”的隐喻，但当代读者未必立刻领会它指的是整个人生方式。现代中文译本译为“活在黑暗里”，结合BSB的“walk in the darkness”，更直接地揭示了原文指日常持续的生活态度。",
+          "explanation_en": "The 1919 CUV translates the Greek literally as walking or acting in darkness, which can sound slightly stiff to modern ears. Rendering it as living in darkness alongside BSB's 'walk in the darkness' clearly conveys the Greek idiom for one's ongoing way of life."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "便是以神为说谎的",
+          "modern_phrase": "就是把上帝看作说谎的",
+          "bsb_phrase": "we make Him out to be a liar",
+          "original_term": "ψεύστην ποιοῦμεν αὐτόν (pseustēn poioumen auton) — to treat or portray him as a liar",
+          "explanation_zh": "1919年和合本采用了较具文言色彩的“以……为……”句式。现代中文译本改为自然的“就是把上帝看作说谎的”，与BSB的“we make Him out to be a liar”相互印证，清楚表明否认自己有罪等于把上帝的话语当作虚假。",
+          "explanation_en": "The 1919 CUV uses the classical literary construction 'regard God as a liar,' which feels formal in contemporary Chinese. Both the modern Chinese rendering and BSB's 'we make Him out to be a liar' capture the force of the Greek more vividly, showing that denying our sin treats God's word as false."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "行在真光与坚守真理",
+      "title_en": "Walking in Light and Abiding in Christ",
+      "summary_zh": "使徒约翰指出，真正认识上帝体现在遵行祂的命令、效法耶稣并彼此相爱；恨弟兄姊妹的人仍活在黑暗中。他劝勉各阶段的信徒不要贪爱正在消逝的世界，并提醒他们提防那些否认耶稣是基督的敌基督者。最后，他呼召信徒依靠从圣者领受的恩膏，牢记起初听见的道，常常住在基督里，好在祂再来时坦然无惧。",
+      "summary_en": "The apostle John teaches that truly knowing God shows itself in obeying His commands, walking as Jesus walked, and loving fellow believers, whereas hatred keeps a person in darkness. He encourages believers of every stage not to love the passing world and warns them about antichrists who deny that Jesus is the Christ. He closes by urging them to hold fast to what they first heard and remain in Christ through the anointing they received, so they may be confident when He returns.",
+      "context_zh": "继第一章谈到行在光明中与认罪后，使徒约翰继续以长辈般的口吻向教会写信，回应当时动摇信仰的错谬教导。本章围绕着怎样才算真正认识并住在神里面展开劝勉与提醒。",
+      "context_en": "Following chapter 1's call to walk in the light and confess sin, the apostle John continues writing like a loving elder to address false teachings troubling the church. This chapter centers on what it truly looks like to know God and remain in Him.",
+      "key_verse_ref": "1-2",
+      "key_verse_note_zh": "约翰先立下福音的根基：信徒理当远离罪，但若不小心犯了罪，也不必绝望，因为那位义者耶稣基督在父面前作我们的护慰者，祂自己也为我们和天下人的罪作了赎罪祭。",
+      "key_verse_note_en": "John anchors our pursuit of obedience in grace: believers should turn away from sin, yet when we stumble, Jesus Christ the Righteous One stands as our advocate and atoning sacrifice—not only for our sins, but for the whole world's.",
+      "briefing_intro_zh": "欢迎来到约翰一书第二章。这一章像一位温暖的长辈坐在我们身旁叮嘱，既谈到跌倒时我们有一位护慰者耶稣，也提醒我们怎样活出真爱、远离短暂的世界，并在风波中稳稳住在基督里。让我们静下心来聆听。",
+      "briefing_intro_en": "Welcome to First John, chapter two. Like a caring elder speaking right to our hearts, John reminds us we have an advocate in Jesus when we stumble, then shows how real faith overflows in love, resists a passing world, and abides steadily in Christ.",
+      "briefing_takeaway_zh": "世界和私欲都在消逝，唯独遵行神旨意的人永远长存。今天不妨问问自己：在待人处事中，我是否正在效法耶稣，稳稳地住在祂里面呢？",
+      "briefing_takeaway_en": "The world and its desires are passing away, but whoever does God's will remains forever. Today, take a moment to ask how you can walk a little more like Jesus and remain confidently in Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "我们有一位中保",
+          "modern_phrase": "我们有一位护慰者",
+          "bsb_phrase": "we have an advocate",
+          "original_term": "παράκλητος (paraklētos) — one called alongside as advocate, helper, or comforter",
+          "explanation_zh": "1919年和合本译作“中保”，忠实传达了耶稣代求辩护的法律角色；现代译本用“护慰者”并与BSB的“advocate”对照，能让当代读者同时体会到希腊原词兼具的“辩护者”与“安慰者”双重含义。",
+          "explanation_en": "The 1919 CUV term 中保 accurately conveys Jesus' legal role as mediator, while the modern 中文“护慰者” paired with BSB's “advocate” helps today's readers hear both the defending and comforting warmth inside the Greek term paraklētos."
+        },
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "作了挽回祭",
+          "modern_phrase": "作了赎罪祭",
+          "bsb_phrase": "is the atoning sacrifice",
+          "original_term": "ἱλασμός (hilasmos) — appeasement by means of an atoning sacrifice",
+          "explanation_zh": "和合本经典的“挽回祭”在神学上十分厚重，但对现代读者而言稍显古奥；现代译本的“赎罪祭”与BSB的“atoning sacrifice”更直白地阐明基督藉着献上自己偿还罪债、使人与神和好的意义。",
+          "explanation_en": "While the CUV's classic 挽回祭 carries deep theological weight, it can sound archaic to modern Chinese readers; rendering it 赎罪祭 alongside BSB's “atoning sacrifice” more directly clarifies that Christ's death deals with sin and restores peace with God."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "上帝儿女的爱与圣洁",
+      "title_en": "Children of God and True Love",
+      "summary_zh": "使徒约翰呼召信徒惊叹父上帝的爱，因为我们不仅被称为上帝的儿女，也真正拥有这份身份，并在基督显现时要像祂。这份盼望促使上帝的儿女自洁，远离持续的罪恶，像耶稣那样秉行公义。接着，约翰以该隐和耶稣形成对比，教导我们真正的爱不是停留在口头，而是甘愿为弟兄姊妹付出实际行动，并在上帝的真理与圣灵中得到确据与安心。",
+      "summary_en": "The apostle John invites believers to marvel at the Father's love in calling us His true children, promising that when Christ appears we will be like Him. This hope calls God's children to purify themselves, turn away from habitual sin, and practice righteousness as Christ is righteous. Contrasting Cain with Jesus, John emphasizes that real love moves beyond words into sacrificial action, giving believers quiet assurance before God through His truth and the Spirit He has given us.",
+      "context_zh": "本卷书是使徒约翰写给群体的牧养书信，此时他以长辈般的口吻称读者为“亲爱的弟兄姊妹”和“孩子们”，承接前文关于住在基督里的教导。他在面对世人的不解与敌意以及持续犯罪的诱惑时，阐明上帝儿女的真实标记。",
+      "context_en": "Writing as a caring spiritual father to a Christian community, the apostle John builds on his earlier call to remain in Christ. Addressing them warmly as beloved and little children, he clarifies the unmistakable marks of God's children in the face of deception and worldly hostility.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文以耶稣为我们舍命作为爱的最高定义，使“彼此相爱”不再是抽象的情感要求，而是有具体榜样、甘愿付出的生命行动。",
+      "key_verse_note_en": "This verse defines love through Jesus laying down His life for us, turning the call to love one another from an abstract ideal into costly, concrete imitation of Christ.",
+      "briefing_intro_zh": "欢迎来到约翰一书第三章。使徒约翰先带我们惊叹父上帝的慈爱，祂称我们为祂的儿女；接着教导我们，这份新身份会带来圣洁的生命，以及落实在行动中的彼此相爱。请放松心情，一起聆听。",
+      "briefing_intro_en": "Welcome to First John, chapter three. The apostle John invites us to marvel at the Father's love in calling us His children. From there, he shows how this identity shapes our lives: turning from habitual sin and loving one another in real, practical action. Let's listen together.",
+      "briefing_takeaway_zh": "爱不只是口头的话，而是耶稣舍命的榜样。就算心中自责，上帝也比我们的心大。愿你今天在具体行动中，安心活出祂的真理与爱。",
+      "briefing_takeaway_en": "Real love is never just spoken; it follows Jesus in giving ourselves for others. Even when our hearts accuse us, God is greater than our hearts. Go today resting in His truth and Spirit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "他也不能犯罪",
+          "modern_phrase": "他不能继续犯罪",
+          "bsb_phrase": "he cannot go on sinning",
+          "original_term": "οὐ δύναται ἁμαρτάνειν (ou dynatai hamartanein) — cannot keep on sinning",
+          "explanation_zh": "和合本1919年的“不能犯罪”容易让现代读者误以为重生的信徒绝不可能再犯任何一次错。希腊文此处使用现在时表达持续、反复的动作；现代译本补出“继续”，与BSB一样清楚传达了约翰的原意：从上帝生的生命无法长期停留在习惯性犯罪之中。",
+          "explanation_en": "The 1919 CUV wording can sound as though a believer is literally incapable of committing even a single sin. In Greek, the present tense describes ongoing, repeated action, so the modern rendering and BSB clarify that someone born of God cannot persist in a habitual lifestyle of sin."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "总要在行为和诚实上",
+          "modern_phrase": "总要按真理行出来",
+          "bsb_phrase": "but in action and truth",
+          "original_term": "ἐν ἔργῳ καὶ ἀληθείᾳ (en ergō kai alētheia) — in action and truth",
+          "explanation_zh": "1919年和合本将此处的希腊词译作“诚实”，在今日汉语中多半只让人联想到“不撒谎”，略微削弱了它与下节“属真理的”之间的呼应。现代译本译作“真理”，结合BSB的“truth”，更贴切地显明真实的爱必须扎根在上帝的真理之中，并通过行动活出来。",
+          "explanation_en": "The 1919 CUV uses a term that modern Chinese readers mainly understand as honesty, softening the thematic tie to belonging to the truth in the very next verse. Both the modern Chinese translation and BSB render the Greek word as truth, making clear that authentic love is grounded in God's truth and expressed in action."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "分辨诸灵与上帝的爱",
+      "title_en": "Testing Spirits and Perfect Love",
+      "summary_zh": "约翰先提醒信徒不要轻信一切自称出于上帝的教导，要用“是否承认耶稣基督曾降世为人”来分辨真理的灵与错谬的灵。随后他阐明“上帝就是爱”，上帝差遣独一的儿子成为赎罪祭，显明了爱的源头与本质。最后，他勉励信徒在纯全的爱中除去对审判的恐惧，并以切实爱弟兄姊妹来回应上帝先爱的恩典。",
+      "summary_en": "John first urges believers to test every spiritual claim, distinguishing the Spirit of truth from the spirit of deception by whether someone confesses that Jesus Christ came in the flesh. He then unfolds the heart of the message: God is love, and He showed that love by sending His one and only Son as the atoning sacrifice for our sins. Because God first loved us, His love matures in us to drive out fear and shows itself in genuine love for one another.",
+      "context_zh": "本书信由使徒约翰写给面对假教师困扰的早期信徒群体。紧接着上一章关于圣灵同在的教导，约翰在第4章给出了分辨假先知的具体标准，并再次回到“上帝就是爱”这一核心主题。",
+      "context_en": "The apostle John writes this letter to early believers facing false teachers who denied the truth about Jesus. Following chapter 3's teaching on obedience and the Spirit's presence, John gives a clear test for spiritual claims and returns to the central theme that God is love.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这节经文给“爱”下了最清楚的定义：爱的起点不是人类的努力，而是上帝主动差遣儿子为我们担当罪责。",
+      "key_verse_note_en": "This verse defines love at its source: not our effort toward God, but God's initiative in sending His Son to deal with our sins.",
+      "briefing_intro_zh": "欢迎来到约翰一书第4章。今天约翰给了我们两个很实在的提醒：怎样分辨声音是否出于真理，以及上帝主动的爱怎样赶走心里的恐惧。请放慢脚步，静心聆听这一章。",
+      "briefing_intro_en": "Welcome to 1 John chapter 4. In a world full of competing voices, John gives us a grounded way to test what is truly from God. Then he leads us straight to the heart of the faith: God is love, and His love removes fear. Let us listen together.",
+      "briefing_takeaway_zh": "别忘了，我们能够去爱，从来不是靠咬牙硬撑，而是因为上帝已经先爱了我们。愿这份安心的爱，今天就透过你流向身边的人。",
+      "briefing_takeaway_en": "Remember, loving others does not start with trying harder on our own. We love because God first loved us. May that steady, fearless love flow from you to the people around you today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "为我们的罪作了挽回祭",
+          "modern_phrase": "为我们的罪作了赎罪祭",
+          "bsb_phrase": "as the atoning sacrifice for our sins",
+          "original_term": "ἱλασμός (hilasmos) — atoning sacrifice",
+          "explanation_zh": "和合本的“挽回祭”保留了传统的神学表达，但对今天的读者来说略显古奥。现代译本的“赎罪祭”配合英文 atoning sacrifice，更直接地说明耶稣的献上是为了除去我们的罪债、修复人与上帝的关系。",
+          "explanation_en": "The 1919 CUV term 挽回祭 preserves classic theological wording that can feel opaque to modern readers. Rendering it as 赎罪祭 alongside BSB's 'atoning sacrifice' clarifies that Christ's offering deals with our sins and restores fellowship with God."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "爱他的心在我们里面得以完全了",
+          "modern_phrase": "祂的爱也在我们身上完全流露出来",
+          "bsb_phrase": "His love is perfected in us",
+          "original_term": "ἡ ἀγάπη αὐτοῦ τετελειωμένη (hē agapē autou teteleiōmenē) — His love brought to completion",
+          "explanation_zh": "和合本将其译为“爱他的心”，容易让人只想到我们对上帝的爱。现代译本和 BSB 更贴近原文焦点，强调当我们彼此相爱时，上帝自己的爱就在我们生命中达到了完全并自然流露。",
+          "explanation_en": "The 1919 CUV phrasing 爱他的心 shifts the focus toward our affection for God. Both cmncbs and BSB more closely capture the Greek sense that God's own love reaches its intended fullness and visible expression as we love one another."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "胜过世界与永生确据",
+      "title_en": "Victory, Witness, and Assurance of Life",
+      "summary_zh": "约翰指出，凡信耶稣是基督、是上帝儿子的人，都因信心胜过世界，并借着遵行命令活出对上帝与弟兄姐妹的爱。圣灵、水与血一致见证耶稣是上帝的儿子，上帝已将永生赐在祂儿子里面。最后，约翰鼓励信徒确信自己拥有永生，坦然按上帝的旨意祈求，远离偶像，并在真神耶稣基督里站立得稳。",
+      "summary_en": "John affirms that everyone born of God loves both God and his children, obeys his commands without burden, and overcomes the world through faith in Jesus as the Son of God. The Spirit, the water, and the blood stand in unified testimony that God has given eternal life in his Son. Closing the letter, John assures believers they can know they have eternal life, pray with confidence according to God's will, intercede for straying brothers, and guard themselves from idols.",
+      "context_zh": "这是《约翰一书》的最后一章，使徒约翰以牧者的口吻教导教会信徒，回应当时否认耶稣完全身份的错谬教导。全章收束了爱、顺服与真理的核心主题，赐给信徒明确的永生确据。",
+      "context_en": "This is the closing chapter of 1 John, written by the apostle John to reassure believers amid false teachings that denied Jesus' true identity as the Christ. It gathers the letter's central themes of faith, love, obedience, and eternal life into a confident finale.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "这一节道出了整卷《约翰一书》的写作目的：信靠上帝的儿子带来的不是模糊的猜测，而是可以笃定知道自己拥有永生。",
+      "key_verse_note_en": "This verse states the purpose of the entire letter: faith in the name of God's Son brings not vague hope, but settled assurance of eternal life.",
+      "briefing_intro_zh": "欢迎收听《约翰一书》第五章。在这最后一章，约翰以温暖坚定的口吻，带我们回到信仰的核心：信耶稣是上帝的儿子，就得着胜过世界的力量与永生。请留意那三重见证，和祷告中的确据。",
+      "briefing_intro_en": "Welcome to 1 John chapter 5. In this closing chapter, John speaks with calm assurance, bringing us back to the heart of the faith: believing Jesus is the Son of God gives us victory over the world and eternal life. Listen for the three united witnesses and the peace of confident prayer.",
+      "briefing_takeaway_zh": "听完这一章，愿你带着笃定的平安继续前行：永生不在遥远的将来，而就在耶稣基督里面。今天，放心地按上帝的旨意祈求，也远离一切取代祂的偶像。",
+      "briefing_takeaway_en": "As you finish this chapter, carry this quiet assurance with you: eternal life is not a distant guess, but a present gift in Jesus Christ. Pray boldly according to his will today, and keep your heart free from idols.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "这三样也都归于一",
+          "modern_phrase": "这三者是一致的",
+          "bsb_phrase": "these three are in agreement",
+          "original_term": "εἰς τὸ ἕν εἰσιν (lit. 'they are unto the one' — in unified agreement)",
+          "explanation_zh": "1919年和合本直译作“归于一”，现代读者容易误解为三者融合成单一实体；现代中文圣经与BSB准确译为“是一致的”，凸显圣灵、水与血共同指向耶稣是上帝儿子的统一见证。",
+          "explanation_en": "The 1919 CUV translates the Greek literally as 'return to one,' which can sound like three separate entities merging together. Both cmncbs and BSB clarify that the Spirit, water, and blood stand in unified agreement in testifying about Jesus."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "必不犯罪，从神生的，必保守自己",
+          "modern_phrase": "不会继续犯罪，因为上帝的儿子保护他",
+          "bsb_phrase": "does not keep on sinning; the One who was born of God protects him",
+          "original_term": "οὐχ ἁμαρτάνει ... ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ αὐτόν (does not habitually sin; the One born of God guards him)",
+          "explanation_zh": "和合本“必不犯罪”容易让人以为信徒绝对不会犯罪，且“保守自己”易被读作靠自己防备；现代译本更贴切地传达了希腊文现在时“不会继续犯罪”的持续语态，并点明真正的保护者是上帝的儿子耶稣基督。",
+          "explanation_en": "The 1919 CUV can sound as though believers achieve absolute sinlessness and protect themselves solely by their own strength. Modern renderings clarify the Greek present-tense sense of not continuing in habitual sin and highlight that Christ, the One born of God, actively protects the believer."
+        }
+      ]
+    }
+  }
+}

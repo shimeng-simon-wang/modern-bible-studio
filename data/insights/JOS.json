@@ -1,0 +1,956 @@
+{
+  "version": 2,
+  "book_id": "JOS",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝信实地带领新一代以色列人进入应许之地，藉着争战、分地与立约宣告：惟有倚靠祂的同在并专心顺服，百姓才能安居在祂的应许之中。",
+    "big_idea_en": "God faithfully brings a new generation of Israel into the promised land, showing through conquest, allotment, and covenant renewal that lasting rest belongs to those who trust His presence and obey His word.",
+    "author_date_zh": "传统认为本书核心内容由约书亚本人记录（参24:26），其中关于约书亚去世与安葬等段落则由后来的圣洁先知或祭司（如以利亚撒、非尼哈或其后的编纂者）补记。所载事件发生于以色列人出埃及并旷野漂流四十年之后（保守派学者多置于主前1400年左右或主前1200年代），全书定稿一般认为在士师时代或以色列王国早期。",
+    "author_date_en": "Traditionally rooted in eyewitness records by Joshua himself (see 24:26), the book includes later editorial additions—such as the account of Joshua's death and burial—likely preserved by priests like Eleazar or Phinehas and compiled during the period of the judges or early monarchy. The events unfold immediately after forty years in the wilderness (dated by conservative scholars to either around 1400 BC or the 1200s BC).",
+    "setting_zh": "在旷野漂流四十年后，不信的旧世代已然逝去，成长起来的新一代以色列人安营在约旦河东的什亭，准备跨河进入迦南。当时的迦南由四个南北走向的狭长地理带构成：约旦河东高原、低洼的约旦河谷（含地球陆地最低点的死海沿岸）、从加利利延伸至南地的中央山地，以及地中海沿岸平原。当地并非统一帝国，而是由许多各有君王的小城邦组成，这些城邦在危急时曾结成南方与北方联盟，却仍无法阻挡上帝为以色列争战。",
+    "setting_en": "After forty years in the wilderness, the unbelieving generation has passed away and a new generation stands encamped at Acacia Grove east of the Jordan, ready to enter Canaan. Ancient Canaan comprised four narrow north–south geographical strips: the Transjordan plateau, the deep Jordan Valley ending at the Dead Sea, the central hill country running from Galilee to the Negev, and the Mediterranean Coastal Plain. Rather than a unified empire, the land consisted of small, independent city-states that formed shifting southern and northern coalitions against Israel.",
+    "literary_guide_zh": "《约书亚记》在希伯来圣经中列为「前先知书」之首，它既是庄严的历史叙事，也是神学意义深远的盟约记载。全书结构工整：前半部（1–12章）节奏紧凑，叙述过河、攻城与中南北三路战役；后半部（13–21章）转向详尽的疆界与城邑清单，初读容易显得枯燥，却正是上帝逐一兑现土地应许的法律见证；结尾（22–24章）则以约书亚的告别演说和示剑立约作结。阅读时请留意两个张力：一是上帝的完全信实与人偶尔的违约（如亚干的罪），二是「完全得胜」的宏观宣告与「仍有未得之地」的诚实记载，二者共同呼唤百姓在日常生活中继续信靠顺服。",
+    "literary_guide_en": "Standing first among the Former Prophets in the Hebrew canon, Joshua reads as theological history shaped around covenant faithfulness. Its structure is balanced and deliberate: dramatic narratives of crossing and conquest fill chapters 1–12; detailed tribal boundary lists and town inventories fill chapters 13–21, serving as a legal ledger proving that God kept His land promises; and chapters 22–24 close with worship unity, farewell speeches, and covenant renewal at Shechem. As you read, watch how the narrator holds together God's decisive victories with honest notes about remaining pockets of Canaanite resistance, inviting ongoing faithfulness rather than complacency.",
+    "why_modern_helps_zh": "1919年《和合本》文字典雅庄重，陪伴了一代又一代华人信徒背诵「你当刚强壮胆」等名言，至今仍极具灵修与查阅价值。不过，《约书亚记》包含大量古代地理名词、城邦边界、军事调度以及契约式演讲，早期白话译本中的某些地名与动词在今天读来略显隔阂。将《当代译本》（cmncbs）与《庇哩亚标准版》（BSB）并读，能够让这些细节豁然开朗：cmncbs 以清晰自然的现代汉语还原战争场面、部落分地范围与立约呼吁的语气；BSB 则紧贴希伯来原文的句法与核心词（如「当灭的物」「产业」「安息」），帮助读者一眼看清叙述节奏与神学呼应，与《和合本》相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) remains a beloved landmark of Christian Chinese, carrying timeless weight in familiar passages like Joshua 1:9 and 24:15. Because Joshua is packed with ancient geography, boundary descriptions, military maneuvering, and formal covenant speeches, pairing cmncbs with the Berean Standard Bible (BSB) brings fresh clarity without losing reverence. cmncbs translates complex troop movements, land allotments, and dialogue into crisp, natural modern Chinese, while the BSB faithfully mirrors the Hebrew structure and key theological terms—such as devoted things, inheritance, and rest—making cross-reading richly illuminating alongside the CUV.",
+    "outline": [
+      {
+        "range": "1:1–5:15",
+        "title_zh": "整装过河：跨入应许之地",
+        "title_en": "Entering the Promised Land"
+      },
+      {
+        "range": "6:1–8:35",
+        "title_zh": "中部战役：耶利哥、艾城与盟约纪律",
+        "title_en": "Central Campaign: Jericho, Ai, and Covenant Discipline"
+      },
+      {
+        "range": "9:1–12:24",
+        "title_zh": "南北战役：击败城邦联盟",
+        "title_en": "Southern and Northern Campaigns"
+      },
+      {
+        "range": "13:1–21:45",
+        "title_zh": "拈阄分地：各支派承受产业",
+        "title_en": "Allocating the Land to the Tribes"
+      },
+      {
+        "range": "22:1–24:33",
+        "title_zh": "持守圣约：合一敬拜与临终嘱咐",
+        "title_en": "Witness, Farewell, and Covenant Renewal"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "信实守约的上帝：祂赐下土地与安息，应许的话一句也没有落空。",
+        "en": "God's Covenant Faithfulness: Not one of the good promises God spoke failed to come true."
+      },
+      {
+        "zh": "刚强壮胆源于同在：真正的勇气并非来自兵力，而是来自耶和华的同在和祂的话语。",
+        "en": "Courage Rooted in God's Presence: Strength comes not from military power, but from God being with His people."
+      },
+      {
+        "zh": "顺服与罪的严肃性：以色列靠信心得胜，而亚干事件提醒人，隐秘的违背也会带来审判与挫败。",
+        "en": "Obedience and the Cost of Sin: Victory flows from faithful obedience, while Achan's defiance reveals how sin fractures the community."
+      },
+      {
+        "zh": "恩典临到归信之人：妓女喇合因信心而得拯救，显现上帝救恩的胸怀超越血统与疆界。",
+        "en": "Grace Extended to Outsiders: Rahab's rescue through faith shows that God's mercy reaches beyond ethnic boundaries."
+      },
+      {
+        "zh": "专一事奉的呼召：进入产业不是终点，百姓仍须在「今日选择所要事奉的」上不断回应上帝。",
+        "en": "Wholehearted Devotion: Inheriting the land calls Israel to continual covenant loyalty—choosing this day whom they will serve."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "受命接棒，刚强勇敢",
+      "title_en": "Commissioned to Lead and Cross the Jordan",
+      "summary_zh": "摩西去世后，耶和华正式任命约书亚带领以色列人渡过约旦河，进入祂所应许的土地。上帝连续三次鼓励约书亚要刚强勇敢，强调要昼夜思想并谨遵律法书，并应许无论他走到哪里都必与他同在。约书亚随即动员百姓在三天内备好食物准备过河，又提醒河东的吕便、迦得和玛拿西半个支派履行约定，派勇士先去协助弟兄，各支派齐心宣誓服从。",
+      "summary_en": "After Moses dies, the LORD commissions Joshua to lead Israel across the Jordan into the land promised to their ancestors. Three times God urges Joshua to be strong and courageous, calling him to meditate on and obey the Book of the Law while assuring him of His constant presence. Joshua then instructs the people to prepare provisions to cross within three days and reminds the eastern tribes to send their warriors ahead to help their brothers, receiving their pledge of loyal obedience.",
+      "context_zh": "这是约书亚记的开篇，承接摩西在约旦河东去世后的历史转折点。本章先由耶和华亲自向接班人约书亚发话，接着转由约书亚号令众首领与河东各支派，最后以百姓齐声回应收尾。",
+      "context_en": "This opening chapter marks the pivotal transition after Moses' death east of the Jordan River. The LORD speaks directly to Joshua to confirm him as successor, followed by Joshua's instructions to the tribal officers and eastern tribes and their unified pledge in reply.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "上帝第三次重申要刚强勇敢，并将勇气的根基牢牢建立在祂无论何处都同在的应许上。",
+      "key_verse_note_en": "God repeats the call to be strong and courageous a third time, grounding Joshua's courage not in his own strength but in the LORD's constant presence wherever he goes.",
+      "briefing_intro_zh": "欢迎收听约书亚记第一章。摩西刚刚离世，以色列人正站在约旦河边，面对全新的旅程。上帝亲自委任约书亚接棒带领百姓，并三次叮嘱他要刚强勇敢。让我们放松心情，一起聆听这段充满安慰与力量的经文。",
+      "briefing_intro_en": "Welcome to Joshua chapter one. With Moses gone, Israel stands on the banks of the Jordan facing an uncertain future. In this opening chapter, God commissions Joshua as their new leader and three times calls him to be strong and courageous. Let's listen together to this powerful beginning.",
+      "briefing_takeaway_zh": "听完这一章，愿你带走这份笃定：真正的勇气，不是没有挑战，而是确信上帝必与你同在。今天也愿你在祂的话语中，安心迈出下一步。",
+      "briefing_takeaway_en": "As we finish chapter one, carry this steady promise with you: real courage does not mean the road ahead is easy, only that God walks beside you every step. Rest in His word and step forward today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "大海日落之处",
+          "modern_phrase": "西部的地中海",
+          "bsb_phrase": "west as far as the Great Sea",
+          "original_term": "הַיָּם הַגָּדוֹל מְבוֹא הַשָּׁמֶשׁ (ha-yam ha-gadol mevo ha-shemesh) — the Great Sea toward sunset",
+          "explanation_zh": "和合本忠实直译了希伯来文里“大海”和“日落之处”的古老表达，初读者未必能立刻对应实际方位；当代译本和BSB清楚点明这是西边的地中海，让应许之地的地理边界一目了然。",
+          "explanation_en": "The 1919 CUV preserves the literal Hebrew idiom 'the Great Sea where the sun sets,' which can feel indirect to modern readers. Modern Chinese and BSB clarify the geographic direction and identity, making the western boundary of the Mediterranean clear at a glance."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "使你们得享平安",
+          "modern_phrase": "让你们安居",
+          "bsb_phrase": "will give you rest",
+          "original_term": "נוּחַ (nuach) — to rest, settle securely",
+          "explanation_zh": "和合本译作“得享平安”，容易让现代读者只联想到内心的平静。这里的希伯来动词表达的是结束漂泊、在应许之地安稳定居；BSB的“rest”与当代译本的“安居”更精准地还原了这层扎根落脚的含义。",
+          "explanation_en": "The 1919 CUV renders this as 'enjoy peace,' which modern readers may hear purely as inner calm. The Hebrew verb conveys ending wilderness wandering to settle securely in the land, a concrete promise brought out more vividly by BSB's 'will give you rest' and the modern Chinese 'let you settle securely.'"
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "喇合与两个探子",
+      "title_en": "Rahab and the Two Spies",
+      "summary_zh": "约书亚从什亭暗中派出两个探子侦察耶利哥，他们住在妓女喇合家中，却被耶利哥王察觉。喇合将探子藏在屋顶的麻秆堆里，并告白她因听闻上帝的作为而确信耶和华是天地的主，于是与探子立约，以窗户上的朱红绳子为记号保护全家。探子在山上躲藏三天后平安返回，向约书亚报告迦南居民已因耶和华而胆战心惊。",
+      "summary_en": "Joshua secretly sends two spies from Shittim to scout Jericho, where they stay at the house of a prostitute named Rahab before the king discovers their presence. Rahab hides them under flax stalks on her roof, confesses that the LORD is God of heaven and earth, and secures an oath marked by a scarlet cord to spare her family. After hiding in the hill country for three days, the spies return safely and report to Joshua that the people of the land are melting in fear.",
+      "context_zh": "紧接上帝鼓励约书亚准备过约旦河进入迦南地，以色列人仍驻扎在约旦河东岸的什亭。本章由叙述者记录探子潜入耶利哥城的经历，并以喇合与探子的对话作为核心。",
+      "context_en": "Following God's charge to Joshua to prepare to cross the Jordan River into Canaan, Israel is still camped on the eastern side at Shittim. The narrator follows two spies into Jericho, centering the chapter on the conversation between Rahab and the spies.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "喇合虽然身处迦南城邑之中，却清晰宣告以色列的上帝是天地万物的主宰，成为探子返营报信时最坚定的信心见证。",
+      "key_verse_note_en": "Though living inside a Canaanite stronghold, Rahab boldly confesses that Israel's God rules over heaven and earth, becoming a striking witness of faith before the conquest even begins.",
+      "briefing_intro_zh": "约书亚派出的两个探子悄悄潜入耶利哥，却意想不到地在妓女喇合的家里遇见了惊人的信心。这一章带我们看这位外邦女子如何凭着对上帝的敬畏保护探子，也为自己的全家赢来生路。让我们一起来听。",
+      "briefing_intro_en": "Joshua sends two spies into Jericho to scout the land, and they find an unexpected ally in a prostitute named Rahab. Listen closely to her remarkable confession of faith as she shelters the men and pleads for her family's safety before they return with good news.",
+      "briefing_takeaway_zh": "最先认出上帝大能的，竟是城墙边一位名不见经传的女子。真正改变命运的，不是完美的过去，而是听见上帝作为后愿意信靠的心。",
+      "briefing_takeaway_en": "The first person in Canaan to acknowledge the LORD as God is an outsider on the city wall. Rahab shows us that faith begins when we hear what God has done and trust him completely.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "心都消化了",
+          "modern_phrase": "吓得胆战心惊",
+          "bsb_phrase": "melting in fear",
+          "original_term": "מוּג (mug) — to melt or dissolve in fear",
+          "explanation_zh": "和合本按希伯来原文直译为「心都消化了」，但在现代汉语里「消化」常让人联想到肠胃消化食物。现代中文译本译为「吓得胆战心惊」，既准确传达了原文形容内心崩解的恐惧，又让读者一目了然。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally using a term that in modern Chinese primarily evokes digesting food rather than terror. Modern Chinese renders it as trembling in fright, while BSB preserves the vivid imagery of melting in fear, clarifying the emotional reality behind the idiom."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "我们情愿替你们死",
+          "modern_phrase": "我们愿意用性命担保",
+          "bsb_phrase": "Our lives for your lives!",
+          "original_term": "נַפְשֵׁנוּ תַחְתֵּיכֶם לָמוּת (nafshenu tachteikhem lamut) — pledging our lives in place of yours",
+          "explanation_zh": "和合本的「我们情愿替你们死」在今天听起来像主动代人受死，容易让人误解探子的原意。现代中文译本译作「我们愿意用性命担保」，准确呈现了希伯来誓言中以性命作抵押的严肃承诺。",
+          "explanation_en": "The 1919 CUV phrasing sounds today like a willing sacrificial death on someone's behalf, obscuring the oath formula. Modern Chinese clearly states we guarantee it with our lives, matching BSB's crisp idiom to convey a binding pledge."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "奇迹般横渡约旦河",
+      "title_en": "Crossing the Jordan River",
+      "summary_zh": "约书亚率领以色列人离开什亭来到涨满两岸的约旦河边，吩咐百姓洁净自己，并跟随祭司抬着的约柜前行。正当收割季节河水高涨，抬约柜的祭司刚把脚踏进河水，上游的水便在亚当城那里停住并涨成水墙。以色列全族就这样从干地上走过了约旦河，耶和华也在众人面前尊荣了约书亚，正如从前与摩西同在一样。",
+      "summary_en": "Joshua leads the Israelites from Shittim to the swollen Jordan River, instructing the people to consecrate themselves and follow the ark of the covenant at a respectful distance. During the harvest season when the river overflows its banks, the priests carry the ark right into the water, and the upstream flow stops and backs up near Adam. The priests stand firm on dry ground in the middle of the river until all Israel crosses over opposite Jericho, fulfilling God's promise to exalt Joshua just as He was with Moses.",
+      "context_zh": "本章记录以色列人离开什亭、来到约旦河边准备过河的关键时刻。叙述中穿插着官长向百姓传令、耶和华向约书亚发话，以及约书亚对祭司与全体以色列人的训勉。",
+      "context_en": "This chapter captures the pivotal moment when Israel breaks camp at Shittim and arrives at the Jordan River ready to cross over. The narrative moves between the officers instructing the people, the LORD speaking to Joshua, and Joshua directing both the priests and the nation.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "祭司在河心干地上稳稳站定，直到全体国民平安过河，生动展现了上帝的信实护佑与祂在百姓中间的同在。",
+      "key_verse_note_en": "The priests stand firm on dry ground in the middle of the Jordan until every Israelite has crossed, underscoring God's faithful protection and living presence among His people.",
+      "briefing_intro_zh": "欢迎来到约书亚记第三章。以色列人离开什亭，来到正值收割期、河水暴涨的约旦河边。听这一章时，请留意他们如何跟着约柜前行，以及神怎样在祭司脚一踏入河水的那一刻，展现出祂信实的同在。",
+      "briefing_intro_en": "Welcome to Joshua chapter three. After leaving Shittim, the Israelites stand beside the Jordan River at harvest time, when its waters overflow the banks. As you listen, notice how they follow the ark of the covenant and how God honors their faith the moment the priests step into the water.",
+      "briefing_takeaway_zh": "就像祭司必须先踏进涨满的约旦河，水才止住一样，信心的脚步往往先于眼见的奇迹。今天面对未知的路，愿你也能凭着敬畏与信赖，紧跟上帝的带领。",
+      "briefing_takeaway_en": "Just as the Jordan stopped only after the priests stepped into the water, steps of faith often come before we see God's breakthrough. On unfamiliar roads today, may you follow His leading with reverence and trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "相离要量二千肘",
+          "modern_phrase": "保持九百米的距离",
+          "bsb_phrase": "keep a distance of about two thousand cubits",
+          "original_term": "אַלְפַּיִם אַמָּה (alpayim ammah) — two thousand cubits",
+          "explanation_zh": "1919年和合本忠实保留了古代长度单位「肘」及偏文言的「相离要量」句式，但现代读者不易直观想象有多远；2022年现代中文译本将其换算为「九百米」并用自然口语「保持……的距离」表达，更能让人体会神要求百姓怀着敬畏与约柜拉开明显距离。",
+          "explanation_en": "While the 1919 CUV faithfully preserves the ancient unit of the cubit alongside older phrasing, modern readers cannot easily picture that distance. Rendering it directly as 900 meters in contemporary Chinese alongside BSB's clear phrasing helps readers grasp the wide margin of reverence required before the ark."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "必然断绝，立起成垒",
+          "modern_phrase": "必止住，形成一道水堤",
+          "bsb_phrase": "will be cut off and will stand up in a heap",
+          "original_term": "נֵד אֶחָד (ned echad) — a single heap or dike of water",
+          "explanation_zh": "和合本的「立起成垒」用词凝练古雅，但「垒」字在现代汉语中较少单独用来形容水流；现代译本「形成一道水堤」与BSB的「stand up in a heap」相呼应，直观呈现出奔腾河水被截断、向上堆积如堤坝的壮观画面。",
+          "explanation_en": "The 1919 CUV phrase is dignified and literary, yet the archaic term for a rampart does not immediately evoke a surge of water for contemporary readers. Both the modern Chinese image of a water dike and BSB's 'stand up in a heap' vividly convey how the flowing river piled up miraculously."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "十二块纪念石",
+      "title_en": "Twelve Stones of Remembrance",
+      "summary_zh": "以色列全族过完约旦河后，耶和华吩咐约书亚从十二支派各选一人，从河床取十二块石头搬到吉甲营地，约书亚又另立十二块石头在河床中。抬约柜的祭司刚踏上岸，约旦河水立刻恢复涨过两岸，耶和华也在众人眼前提升了约书亚。这些石头要作永久的纪念，让子孙知道耶和华曾使约旦河干涸，使万民认识祂的大能并让以色列人永远敬畏祂。",
+      "summary_en": "After the whole nation crosses the Jordan, the LORD tells Joshua to have twelve men—one from each tribe—carry twelve stones from the riverbed to their camp at Gilgal, while Joshua also sets up twelve stones in the middle of the river. Once the priests carrying the ark step onto dry land, the Jordan overflows its banks as before, and the LORD exalts Joshua before all Israel. The stones serve as a lasting memorial so future generations remember how God dried up the Jordan like the Red Sea, all peoples know his mighty hand, and Israel always fears him.",
+      "context_zh": "本章紧接以色列人走干地过约旦河的神迹，叙述者记录耶和华通过约书亚向全族发出的吩咐。他们随后在耶利哥东边的吉甲扎营，立下进入应许之地的第一座纪念碑。",
+      "context_en": "Following Israel's miraculous crossing of the Jordan on dry ground, the narrator records the LORD's instructions delivered through Joshua to the nation. Soon afterward, they camp at Gilgal east of Jericho and raise their first memorial inside the promised land.",
+      "key_verse_ref": "23-24",
+      "key_verse_note_zh": "这两节将过约旦河与昔日过红海相连，点明神迹的目的：让天下万民认识耶和华的大能，并引导以色列人永远敬畏祂。",
+      "key_verse_note_en": "These closing verses link the Jordan crossing to the Red Sea deliverance, revealing its purpose: showing all peoples the LORD's mighty hand and calling Israel to lifelong reverence.",
+      "briefing_intro_zh": "欢迎收听约书亚记第四章。刚才以色列全族走过干涸的约旦河，现在河水还没恢复原状，上帝却要先停下来做一件事。请留意那十二块石头，为什么它们不只是地理标记，更是留给下一代的信仰故事。",
+      "briefing_intro_en": "Welcome to Joshua chapter four. Israel has just walked across the dry bed of the Jordan River, and before the waters return, God pauses for something lasting. Listen closely to why twelve ordinary stones become a living story for generations yet to come.",
+      "briefing_takeaway_zh": "真正的纪念不是停留在过去，而是把上帝曾经的作为讲给下一代听。愿我们生命中的关键时刻，也成为提醒家人敬畏上帝的记号。",
+      "briefing_takeaway_en": "True remembrance does not live in the past; it passes God's faithfulness forward to the next generation. May the turning points in your own life become stones that point others to his mighty hand.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "作为证据",
+          "modern_phrase": "作记号",
+          "bsb_phrase": "to serve as a sign",
+          "original_term": "אוֹת (ot) — sign, visual marker, reminder",
+          "explanation_zh": "和合本译作“证据”容易让人联想到法庭上的证明，略显生硬。现代译本的“记号”与BSB的“sign”更贴近希伯来原词的本意，强调这些石头是引发下一代发问、传递信仰记忆的可见标记。",
+          "explanation_en": "The 1919 CUV rendering carries a slightly legalistic tone, like courtroom proof. Both the modern Chinese phrasing and BSB's 'sign' more clearly reflect the Hebrew term ot—a visible marker meant to spark curiosity and pass faith stories to the next generation."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "正月初十日",
+          "modern_phrase": "一月十日",
+          "bsb_phrase": "the tenth day of the first month",
+          "original_term": "בֶּעָשׂוֹר לַחֹדֶשׁ הָרִאשׁוֹן (be'asor lachodesh harishon) — tenth day of the first month",
+          "explanation_zh": "和合本借用传统农历称呼“正月”，容易让现代华人读者误联想到春节。现代译本直接译作“一月十日”，与BSB一致，清晰标明这是以色列历法第一月的第十天，也就是逾越节前几天。",
+          "explanation_en": "The 1919 CUV uses traditional Chinese lunar-calendar terminology ('Zhengyue'), which can unintentionally evoke Chinese New Year for modern readers. The modern Chinese and BSB clearly preserve the Hebrew calendar date—the tenth day of Israel's first month, just a few days before Passover."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "吉甲立约与遇见统帅",
+      "title_en": "Covenant Renewal at Gilgal and the Commander",
+      "summary_zh": "听说耶和华使约旦河水干涸，约旦河西和沿海的众王都陷入极度恐惧。在进攻耶利哥之前，约书亚奉命在吉甲为新一代以色列人行割礼、更新圣约，随后百姓守逾越节并开始吃迦南地的出产，吗哪也就此止住。接着约书亚在耶利哥附近遇见手持拔出之剑的耶和华军队统帅，便俯伏下拜并脱鞋敬畏站立。",
+      "summary_en": "After hearing how the LORD dried up the Jordan, the Amorite and Canaanite kings are paralyzed with fear. Before attacking Jericho, Joshua circumcises the new generation at Gilgal to remove the reproach of Egypt, and Israel celebrates Passover as manna stops and they eat the produce of Canaan. Near Jericho, Joshua meets the Commander of the LORD's army with a drawn sword, falls facedown in worship, and removes his sandals on holy ground.",
+      "context_zh": "以色列人刚刚穿过约旦河进入迦南，本章先由叙述者交代当地众王的惊恐以及耶和华对约书亚的吩咐，随后记录约书亚在耶利哥附近与耶和华军队统帅的对话。",
+      "context_en": "Having just crossed the Jordan River into Canaan, the narrative shifts from the terror of local kings to God's instructions to Joshua at Gilgal, before ending with Joshua's encounter with the Commander of the LORD's army near Jericho.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "面对“帮助我们还是帮助敌人”的提问，耶和华军队的统帅回答“都不是”，提醒约书亚和读者：真正的胜利不在于让上帝配合人的立场，而在于人是否先俯伏归顺于祂的主权。",
+      "key_verse_note_en": "Answering 'Neither' to Joshua's question about taking sides, the Commander of the LORD's army reminds us that victory begins not by enlisting God for our agenda, but by humbly submitting to His sovereign command.",
+      "briefing_intro_zh": "欢迎来到约书亚记第五章。以色列人刚过约旦河，耶利哥近在眼前，耶和华却没有立刻下令攻城，而是先带领新一代更新圣约、守逾越节。让我们一起聆听这个关键的时刻。",
+      "briefing_intro_en": "Welcome to Joshua chapter five. Israel has just crossed the Jordan River with Jericho right ahead, yet before any battle begins, God pauses the nation for covenant renewal and Passover. As you listen, notice how Joshua's stance shifts when he encounters the Commander of the LORD's army.",
+      "briefing_takeaway_zh": "在迎接人生的新挑战之前，本章提醒我们，重要的不是先问上帝站在哪一边，而是像约书亚一样脱下鞋，在敬畏与顺服中归属祂的旨意。",
+      "briefing_takeaway_en": "Before facing what lies ahead, this chapter gently reminds us that we do not recruit God to our side. Like Joshua, our first step is reverent surrender, standing ready on holy ground to follow His lead.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "他们的心因以色列人的缘故就消化了，不再有胆气",
+          "modern_phrase": "都吓得胆战心惊，勇气尽失",
+          "bsb_phrase": "their hearts melted and their spirits failed for fear of the Israelites",
+          "original_term": "וַיִּמַּס לְבָבָם (vayimmas levavam) — their hearts melted",
+          "explanation_zh": "和合本忠实直译了希伯来文“心融化”的比喻，但“消化了”在现代汉语中容易让人联想到肠胃消化。现代译本意译为“都吓得胆战心惊，勇气尽失”，搭配BSB保留的生动意象，让读者一眼看清众王丧失斗志的极度惊恐。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as the heart melting (消化), which in modern Chinese can sound misleadingly like food being digested. The modern Chinese wording expresses the clear sense of utter terror and lost courage, while the BSB preserves the vivid Hebrew imagery."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "我今日将埃及的羞辱从你们身上滚去了。",
+          "modern_phrase": "今天我除去了你们在埃及受的羞辱。",
+          "bsb_phrase": "Today I have rolled away the reproach of Egypt from you.",
+          "original_term": "גָּלַל (galal) — to roll away (wordplay with Gilgal)",
+          "explanation_zh": "和合本直译“滚去了”，忠实保留了地名“吉甲”（Gilgal）与希伯来语“滚动”的双关，但字面上略显生硬。现代译本清晰译出“除去了你们在埃及受的羞辱”，对照BSB则能让读者同时兼得明确含义与地名双关之美。",
+          "explanation_en": "The 1919 CUV keeps the literal phrasing 'rolled away' (滚去了), honoring the Hebrew wordplay connecting Gilgal with galal (to roll), though the expression can feel slightly awkward in modern Chinese. The modern Chinese rendering clarifies the plain meaning of removing Egypt's reproach, while the BSB helps readers retain the original pun."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "耶利哥城墙坍塌",
+      "title_en": "The Fall of Jericho’s Walls",
+      "summary_zh": "面对城门紧闭的耶利哥，耶和华吩咐约书亚带领军队和七位吹号角的祭司抬着约柜，静默绕城六天，每天一圈。第七天他们绕城七圈后吹响号角、高声呐喊，城墙便坍塌，以色列人占领并烧毁全城，将金银铜铁器皿归入耶和华的库房，并按誓言救活妓女喇合全家。最后，约书亚起誓咒诅任何重建耶利哥的人，他的声名随同耶和华的同在传遍各地。",
+      "summary_en": "Confronted by the tightly shut city of Jericho, Joshua obeys the Lord’s unusual plan: armed troops and seven priests blowing rams’ horns lead the ark silently around the city once a day for six days. On the seventh day, after seven circuits, a long horn blast, and a great shout, the walls collapse; Israel captures and burns the city, devotes the precious metals to the Lord’s treasury, and spares Rahab and her household as promised. Joshua then pronounces a solemn oath against rebuilding Jericho, and his fame spreads because the Lord is with him.",
+      "context_zh": "本章紧接着以色列人安营吉甲、准备攻入迦南山地，耶利哥是他们必须首先攻取的战略要塞。经文由叙述者记录，穿插了耶和华对约书亚的应许和吩咐，以及约书亚向祭司、探子与百姓发出的命令和起誓。",
+      "context_en": "As Israel campaigns from its camp at Gilgal into the heart of the hill country, Jericho is the fortified gateway that must be taken first. The narrator recounts the siege, quoting the Lord’s reassurance and battle plan to Joshua alongside Joshua’s directives to the priests, spies, and people, and his concluding oath.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "以色列人的呐喊并不是用来震塌城墙的战术，而是在神已经应许交出此城后，出于信靠与庆贺的回应，凸显这场胜利完全出于耶和华。",
+      "key_verse_note_en": "Israel’s shout is not a tactic meant to knock down the walls, but a call to celebrate a victory the Lord has already granted, underscoring that the battle belongs wholly to God.",
+      "briefing_intro_zh": "欢迎来到约书亚记第六章。面对城门紧闭的耶利哥，神没有吩咐以色列人准备攻城武器，而是让他们抬着约柜、吹着号角绕城行走。请听这一章如何显明，真正的胜利来自耶和华自己。",
+      "briefing_intro_en": "Welcome to Joshua chapter six. Facing the tightly shut city of Jericho, Israel is given a surprising battle plan: carry the ark, blow rams’ horns, and march around the walls in silence. As you listen, notice how this chapter shows that the victory belongs entirely to the Lord.",
+      "briefing_takeaway_zh": "耶利哥的城墙在顺服中坍塌，提醒我们胜利不靠武力，而在乎信靠神。而喇合因保护探子而按誓言获救，也彰显了守约的信实。",
+      "briefing_takeaway_en": "Jericho’s collapse reminds us that victory comes not from military force, but from trusting and obeying the Lord. Meanwhile, the rescue of Rahab and her family shows the enduring faithfulness of keeping one’s sworn promise.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "耶和华晓谕约书亚说",
+          "modern_phrase": "耶和华对约书亚说",
+          "bsb_phrase": "the LORD said to Joshua",
+          "original_term": "וַיֹּאמֶר (wayyomer) — and he said",
+          "explanation_zh": "1919年和合本沿用古典公文用语“晓谕”，带有庄重感，但对当代读者稍显隔阂。现代中文圣经与BSB直译为日常自然的“对……说”（said to），更贴近希伯来原文平实直接的叙事语气。",
+          "explanation_en": "The 1919 CUV uses the formal, archaic term “晓谕” (decreed/informed), which can feel distant to contemporary Chinese readers. Both cmncbs and BSB reflect the straightforward Hebrew verb with clear, everyday phrasing (“said to”)."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "都要在耶和华面前毁灭",
+          "modern_phrase": "毁灭，作为献给耶和华之物",
+          "bsb_phrase": "devoted to the LORD for destruction",
+          "original_term": "חֵרֶם (cherem) — irrevocably devoted to God / banned for destruction",
+          "explanation_zh": "和合本译作“在耶和华面前毁灭”，虽表达了摧毁的结局，却不易看出其中“专归耶和华、不可私留”的献祭含意。现代中文圣经和BSB都清楚点出“作为献给耶和华之物”（devoted to the LORD for destruction），完整呈现希伯来词 cherem 的核心神学意义，也为下文的禁令做了清晰铺垫。",
+          "explanation_en": "While the 1919 CUV accurately conveys destruction (“destroyed before the LORD”), it obscures the sacred consecration implied in the Hebrew term cherem. Both cmncbs and BSB make clear that Jericho was wholly set apart to God rather than treated as ordinary plunder, preparing readers for the warning in the following verse."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "亚干犯罪与艾城败退",
+      "title_en": "Achan's Sin and Defeat at Ai",
+      "summary_zh": "以色列人攻打小城艾城却意外溃败，约书亚悲痛地向耶和华呼求。上帝揭示失败的根源在于有人违背盟约，私拿了本该毁灭之物，使整个群体失去祂的同在。经过逐层抽签，犹大支派的亚干承认贪心偷窃并私藏财物，最终他与家人及一切所有在亚割谷受到严惩，上帝这才息怒。",
+      "summary_en": "Israel unexpectedly flees in defeat at the small town of Ai, driving Joshua to mourn and cry out before the Lord. God reveals that someone broke His covenant by taking things devoted to destruction, costing Israel His presence and protection. Through a step-by-step selection, Achan of the tribe of Judah confesses to coveting and hiding the spoils, and he, his household, and his possessions are destroyed in the Valley of Achor, turning away God's anger.",
+      "context_zh": "本章紧接耶利哥城陷落之后，以色列人正准备推进攻打伯特利东边的艾城。叙述由侦察兵的汇报展开，随后进入约书亚与上帝的对话，以及约书亚当众审问亚干的场景。",
+      "context_en": "Following the capture of Jericho, Joshua prepares to advance toward Ai, east of Bethel. The narrative moves through the spies' report, Joshua's lament and the Lord's rebuke, and Joshua's public confrontation with Achan.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这节经文道出了整章的核心：军事上的挫败并非因为敌人强大，而是因为违背盟约、留存罪恶导致上帝收回同在。圣洁与顺服始终是胜利的前提。",
+      "key_verse_note_en": "This verse captures the heart of the chapter: Israel's defeat came not from enemy strength, but from covenant unfaithfulness causing God to withdraw His presence. Victory always hinges on holiness and obedience.",
+      "briefing_intro_zh": "欢迎来到约书亚记第七章。刚拿下耶利哥，以色列人轻敌攻打小城艾城，却意外惨败。是什么让他们失去了神的同在？让我们一起听听这一章，看隐藏的罪如何影响整个群体，以及神对盟约的看重。",
+      "briefing_intro_en": "Welcome to Joshua chapter seven. Right after the victory at Jericho, Israel expects an easy win at the small town of Ai, yet suffers a shocking defeat. As you listen, notice what cost them God's presence and how seriously the Lord treats hidden sin and His covenant.",
+      "briefing_takeaway_zh": "艾城的失败提醒我们，过去得胜不能取代今天的顺服。真正决定前路的，不是眼前敌人有多小，而是我们内心是否对神保持诚实与圣洁。",
+      "briefing_takeaway_en": "The defeat at Ai reminds us that yesterday's victory cannot replace today's obedience. What truly shapes our path forward is not how small the challenge looks, but whether our hearts stay honest and faithful before God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "放在他们的家具里",
+          "modern_phrase": "放在自己的行囊里",
+          "bsb_phrase": "put these things with their own possessions",
+          "original_term": "כְּלִים (kelim) — vessels, gear, or personal belongings",
+          "explanation_zh": "1919年和合本用家具泛指随身家当，但现代读者容易误解为桌椅等大型物件。现代译本译为行囊，与BSB的possessions一致，更贴合以色列人住帐篷时期的随身物品。",
+          "explanation_en": "In 1919 Chinese, 家具 meant general household goods, but modern readers easily picture bulky furniture. Rendering it as 行囊 (luggage or belongings), matching BSB's possessions, accurately fits tent dwellers storing stolen items among their gear."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "行了愚妄的事",
+          "modern_phrase": "做了可耻的事",
+          "bsb_phrase": "committed an outrage",
+          "original_term": "נְבָלָה (nebalah) — disgraceful outrage or shameless violation",
+          "explanation_zh": "和合本的愚妄在现代汉语中听起来偏向糊涂或鲁莽，容易冲淡罪行的严重性。现代译本改译为可耻的事，对应BSB的outrage，更能体现违背盟约在以色列群体中造成的严重羞辱与亵渎。",
+          "explanation_en": "While CUV's 愚妄 (foolish) sounds merely careless or unwise to modern ears, the Hebrew term denotes a grave moral disgrace. Both cmncbs (可耻的事) and BSB (outrage) convey the serious covenant shame brought upon the community."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "攻占艾城与重申律法",
+      "title_en": "Ai Captured and the Law Renewed",
+      "summary_zh": "耶和华鼓励约书亚不要惧怕，吩咐他在艾城后设下伏兵，并允许以色列人夺取城中的财物与牲畜。约书亚照神指示诱敌出城、举矛为号，伏兵乘虚攻占并焚毁艾城，前后夹攻全歼敌军，使艾城成为废墟。得胜后，约书亚在以巴路山用未经铁器凿过的原石筑坛献祭，把摩西律法刻在石头上，并向男女老幼及寄居的外族人宣读一切祝福与咒诅的话。",
+      "summary_en": "The LORD reassures Joshua and commands him to set an ambush behind Ai, this time permitting Israel to keep the city's plunder and livestock. By feigning retreat and signaling with his battle lance, Joshua draws the defenders out so the ambush seizes and burns the city, trapping and destroying all twelve thousand inhabitants and leaving Ai in ruins. Afterward, Joshua builds an altar of uncut stones on Mount Ebal, offers sacrifices, inscribes the law of Moses on stones, and reads every blessing and curse aloud before the whole assembly, including women, children, and foreigners.",
+      "context_zh": "在初次攻打艾城失利之后，耶和华在约书亚记第八章重新向约书亚说话，赐下鼓励与再次攻城的策略。全章后半段则转向以巴路山和基利心山，由约书亚在全体会众面前重申并宣读摩西的律法。",
+      "context_en": "After Israel's earlier setback at Ai, the LORD speaks to Joshua once more in Joshua 8, offering encouragement and a clear strategy for a second attack. The closing section moves to Mount Ebal and Mount Gerizim, where Joshua reads the law of Moses aloud before the entire assembly.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "在初次失利之后，耶和华首先赐下「不要惊慌害怕」的安慰，随后才交代作战策略；这场胜利源于上帝的应许与同在。",
+      "key_verse_note_en": "In the wake of Israel's earlier setback, God begins not with military tactics but with reassurance—'Do not be afraid or discouraged'—grounding the coming victory firmly in his promise and guidance.",
+      "briefing_intro_zh": "欢迎来到约书亚记第八章。在初次失利之后，上帝再次向约书亚说话，带来鼓励与攻取艾城的策略。本章既记录了设伏得胜的经过，也记载了百姓在山间重申律法、聆听圣言的庄严时刻。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Joshua chapter eight. After an earlier setback at Ai, the LORD speaks to Joshua again with reassurance and a fresh strategy. As you listen, notice how victory on the battlefield gives way to worship and the public reading of God's law before the entire community.",
+      "briefing_takeaway_zh": "得胜并不是终极目标，重回上帝面前敬拜并聆听他的话语才是关键。无论我们刚经历挫折还是迎来突破，愿我们都常以顺服和谦卑的心回应他。",
+      "briefing_takeaway_en": "Victory was never the final destination; returning to worship and hear God's word was. Whether we are recovering from failure or celebrating success, may we pause to listen and respond with humble obedience.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "无力向左向右逃跑",
+          "modern_phrase": "无路可逃",
+          "bsb_phrase": "They could not escape in any direction",
+          "original_term": "יָדַיִם לָנוּס הֵנָּה וָהֵנָּה (yadayim lanus hennah vahennah) — lit. 'hands/power to flee this way and that'",
+          "explanation_zh": "和合本忠实直译了希伯来文成语的字面表达，现代读者读到「无力向左向右」时可能会误以为只是体力不支。现代中文圣经与BSB直接点出这一习语的本意，即艾城人四面受困、根本无路可逃。",
+          "explanation_en": "The 1919 CUV closely echoes a literal Hebrew idiom about having no 'hands' to flee left or right, which can sound to modern ears like mere physical exhaustion. Both cmncbs and BSB convey the idiom's actual force—the defenders were trapped with no escape route in any direction."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "使城永为高堆、荒场，直到今日",
+          "modern_phrase": "使城永远成为一堆废墟，至今仍一片荒凉",
+          "bsb_phrase": "made it a permanent heap of ruins, a desolation to this day",
+          "original_term": "תֵּל עוֹלָם שְׁמָמָה (tel olam shemamah) — permanent ruin mound and desolation",
+          "explanation_zh": "和合本的「高堆、荒场」古雅简略，但今天读起来不容易立刻联想到被彻底毁灭的古城遗址。现代中文译本与BSB将希伯来文「tel」的考古与历史意象译为「废墟」与「荒凉」，更清晰传达了艾城沦为永久瓦砾堆的结局。",
+          "explanation_en": "The CUV phrasing 'high heap, desolate field' is concise and classic, though modern readers may not immediately picture the rubble mound of a demolished city. Both cmncbs and BSB clearly render the Hebrew term 'tel' as a permanent heap of ruins and a lasting desolation."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "基遍人的诡计与盟约",
+      "title_en": "The Gibeonite Deception and Treaty",
+      "summary_zh": "迦南诸王联合起来抗衡以色列时，基遍的居民却假扮远道而来的使者，带着破旧的行装与发霉的饼到吉甲营求和。以色列人虽然一度怀疑对方就住在附近，却只凭眼见接受了食物，没有求问耶和华，便与他们立下和平盟约。三天后真相揭开，首领们因曾凭耶和华的名起誓而不敢杀他们，约书亚遂判定基遍人永远为会众和上帝的殿劈柴挑水，却也保全了他们的性命。",
+      "summary_en": "As the kings of Canaan unite to fight Israel, the people of Gibeon disguise themselves as envoys from a distant land, arriving at the camp in Gilgal with worn-out gear and moldy bread to request a treaty. Although the Israelites initially suspect they live nearby, they take their provisions at face value and make a peace covenant without consulting the LORD. Three days later, when the deception is discovered, Israel's leaders honor their oath by sparing the Gibeonites' lives, while Joshua assigns them perpetually as woodcutters and water carriers for the congregation and the house of God.",
+      "context_zh": "本章紧接以色列人攻取耶利哥和艾城之后，处于征服迦南的进程中。叙述者记录了约旦河西诸王的联合，以及基遍使者、约书亚、会众首领和全体以色列人在吉甲营及基遍各城之间的对话与抉择。",
+      "context_en": "Following Israel's victories over Jericho and Ai, this chapter continues the narrative of entering and settling Canaan. The narrator reports the coalition of western kings and recounts the exchanges between the Gibeonite envoys, Joshua, Israel's leaders, and the congregation at Gilgal and in the Gibeonite cities.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这是全章的转折点：以色列人仅凭表面证据做出判断，却在关键决定前遗漏了求问耶和华。",
+      "key_verse_note_en": "This verse marks the turning point of the chapter: the Israelites rely on outward appearances and fail to seek God's guidance before making a binding decision.",
+      "briefing_intro_zh": "欢迎收听约书亚记第九章。攻克耶利哥和艾城后，迦南诸王联合起来抗衡以色列，而附近的基遍人却选择了一条出人意料的路。聆听时，请留意以色列人面对陌生来客时，究竟漏掉了哪个最关键的举动。",
+      "briefing_intro_en": "Welcome to Joshua chapter nine. After Israel's victories at Jericho and Ai, Canaan's kings unite for war, while nearby Gibeon tries a surprisingly clever strategy instead. As you listen, notice what Israel's leaders overlook when faced with convincing appearances and an urgent plea.",
+      "briefing_takeaway_zh": "即使局势看似清楚，仅凭眼见也可能走偏。以色列人守住了起誓的诚信，却也留下了提醒：做重要决定前，先停下来求问上帝。",
+      "briefing_takeaway_en": "Even when things seem obvious, outward appearances can mislead us. Israel honored its solemn oath before God, yet the chapter reminds us to pause and seek the Lord's counsel before making lasting commitments.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "山地、高原",
+          "modern_phrase": "山区、丘陵",
+          "bsb_phrase": "the hill country, the foothills",
+          "original_term": "הַשְּׁפֵלָה (hashephelah) — lower western foothills between the central hills and coastal plain",
+          "explanation_zh": "和合本将希伯来词 Shephelah 译为“高原”，容易让现代读者误以为是高耸的平地；现代中文译本译作“丘陵”，并与 BSB 的 foothills 相互印证，更准确地呈现了山地与地中海沿岸之间地势较低的丘陵地带。",
+          "explanation_en": "The 1919 CUV renders the Hebrew term Shephelah as a word meaning 'high plateau,' which can give modern readers the wrong picture of the terrain. Both cmncbs and BSB clarify that it refers to the lower foothills lying between the central hill country and the coastal plain."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "你们中间的人必断不了作奴仆",
+          "modern_phrase": "你们要永远做奴仆",
+          "bsb_phrase": "will perpetually serve",
+          "original_term": "לֹא־יִכָּרֵת מִכֶּם עֶבֶד (lo-yikkaret mikem eved) — literally, 'a servant shall not be cut off from you'",
+          "explanation_zh": "和合本忠实直译了希伯来文的否定句式，但“必断不了作奴仆”对当代读者来说略显拗口且不够直观。现代中文译本与 BSB 直接点明其肯定含义，清楚表达这种服事将世代延续。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the Hebrew double-negative idiom, but its wording sounds stiff and less direct to contemporary readers. Both cmncbs and BSB bring out the plain intent of the phrase: ongoing, perpetual service."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "日月停住与南方战役",
+      "title_en": "The Sun Stands Still: Southern Campaign",
+      "summary_zh": "耶路撒冷王亚多尼·洗德因基遍与以色列立约而惊恐，便联合另外四位亚摩利王围攻基遍。约书亚信守盟约，连夜从吉甲出发突袭敌军；耶和华降下大冰雹，又垂听约书亚的祷告使日月停住，以色列人乘胜擒杀五王并接连攻取南地多城。全章反复指出，约书亚能一鼓作气得胜，完全是因为耶和华为以色列争战。",
+      "summary_en": "Alarmed that Gibeon has made peace with Israel, King Adoni-zedek of Jerusalem leads a coalition of five Amorite kings to attack it. Joshua keeps his oath and marches all night from Gilgal to strike them by surprise; the LORD throws the enemy into confusion, sends large hailstones, and listens to Joshua's prayer so the sun and moon stand still. Joshua then executes the five captured kings and sweeps through the southern cities, succeeding because the LORD Himself fights for Israel.",
+      "context_zh": "本章属于约书亚记记载迦南南、北两路战役的第二大部分，紧接艾城被毁与基遍人与以色列缔结盟约之后。叙述者以全知视角记录战事，其间穿插了亚多尼·洗德、基遍使者、耶和华与约书亚的直接对话。",
+      "context_en": "This chapter opens the southern campaign in the book's second major section, right after the fall of Ai and Gibeon's treaty with Israel. A narrator recounts the battle, interweaving direct speech from Adoni-zedek, the Gibeonites, the LORD, and Joshua.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这节经文道出了本章的核心神学信息：日月停住之所以空前绝后，并不是因为约书亚拥有超凡能力，而是因为耶和华亲自垂听人的祈求，为以色列争战（第42节再次呼应此意）。",
+      "key_verse_note_en": "This verse names the theological heartbeat of the chapter: the miracle is unprecedented not because of human greatness, but because the LORD listened to a man's voice and fought for Israel (echoed again in verse 42).",
+      "briefing_intro_zh": "欢迎来到约书亚记第十章。基遍刚与以色列结盟，五王就联军来犯。约书亚信守承诺，连夜驰援。接下来，请听这段震撼的记载，看耶和华怎样回应祈求，亲自为以色列争战。",
+      "briefing_intro_en": "Welcome to Joshua chapter 10. After Gibeon makes peace with Israel, five Amorite kings join forces to attack it. Joshua keeps his covenant and marches all night to help. As you listen, notice how the LORD answers prayer and fights for Israel.",
+      "briefing_takeaway_zh": "这场胜利并不归功于人的强盛，而是因耶和华为以色列争战。面对强敌压境，愿我们也如约书亚一样，不凭眼见惊慌，凭信心刚强前行。",
+      "briefing_takeaway_en": "Joshua succeeded not by sheer human strength, but because the LORD fought for Israel. When overwhelming opposition closes in, we can remember his faithfulness, refuse fear, and step forward with quiet courage.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "猛然临到他们那里",
+          "modern_phrase": "突袭敌人",
+          "bsb_phrase": "caught them by surprise",
+          "original_term": "פִּתְאֹם עָלָה עֲלֵיהֶם (pith'om alah aleihem) — suddenly came upon them",
+          "explanation_zh": "和合本直译希伯来语“突然来到他们那里”，“猛然临到”在现代语境中略显书面甚至神秘；现代中文译本与 BSB 译作“突袭敌人”和“caught them by surprise”，清晰地还原了急行军后的军事奇袭画面。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom quite literally as 'suddenly arrived at them,' which sounds slightly formal or vague to modern ears. Both the modern Chinese version and BSB bring out the vivid tactical sense of a surprise assault after an all-night march."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "没有一人敢向以色列人饶舌",
+          "modern_phrase": "再也没有人敢威胁以色列人了",
+          "bsb_phrase": "no one dared to utter a word against the Israelites",
+          "original_term": "לֹא־חָרַץ ... אֶת־לְשֹׁנוֹ (lo charats ... et-leshono) — did not sharpen his tongue against",
+          "explanation_zh": "“饶舌”在当代中文里常指多话或八卦，容易让人误解经文原意；希伯来成语原指“磨尖舌头反对某人”，意即挑衅或威胁。现代中文译本与 BSB 准确地传达出敌军被彻底震慑、无人再敢发声挑衅的肃穆语境。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV word '饶舌' usually means 'talkative' or 'gossipy,' which can obscure the grave tone of the scene. The underlying Hebrew idiom ('did not sharpen his tongue against') conveys hostile speech or intimidation, which both modern translations clarify accurately."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "北方战役与全地太平",
+      "title_en": "Northern Victory and Rest in the Land",
+      "summary_zh": "夏琐王耶宾联合北方迦南众王，带着大军、马匹和战车在米伦河会师，要对抗以色列人。耶和华鼓励约书亚不要惧怕，以色列人突袭大胜，废去敌军马匹和战车，焚毁夏琐并照摩西的吩咐陆续攻占全地各城、剪除亚衲人。最终约书亚将土地按支派分给以色列人作产业，境内国泰民安，不再有战事。",
+      "summary_en": "King Jabin of Hazor gathers a vast northern Canaanite coalition with horses and chariots at the waters of Merom to fight Israel. Encouraged by the LORD, Joshua launches a surprise attack, defeats the alliance, disables their war gear, burns Hazor, and captures the surrounding cities in full obedience to what Moses commanded. After a long campaign that also removes the Anakim from the hill country, Joshua allots the land to Israel's tribes, and the land rests from war.",
+      "context_zh": "继约书亚记第六至十章的南方战役后，本章转入叙述以色列人北上应对迦南联盟的决战，并总结整个征服阶段的成果。全章由旁白叙述者记录，期间耶和华亲自向约书亚发言，赐下得胜的应许。",
+      "context_en": "Following the southern campaign in chapters 6-10, Joshua 11 shifts to the decisive battle in northern Canaan and summarizes the entire conquest. The narrator tells the story, highlighting the LORD's direct word of reassurance and command to Joshua before the battle.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这一节为全书前半段的争战画下句号：上帝照着对摩西所说的话成就了应许，土地归于各支派为产业，使历经长期征战的百姓终于迎来和平安息。",
+      "key_verse_note_en": "This verse closes the conquest narrative on a note of covenant faithfulness: the LORD fulfills every word spoken to Moses, Israel receives its inheritance by tribe, and the land finally rests from war.",
+      "briefing_intro_zh": "欢迎收听约书亚记第十一章。南方得胜后，以色列人迎来更强大的北方联军和大批战车。请留意耶和华怎样安慰约书亚不要惧怕，并一步步带领他们赢得安息。",
+      "briefing_intro_en": "Welcome to Joshua chapter eleven. After the victories in the south, Israel faces a massive northern coalition equipped with horses and chariots. As you listen, notice how the LORD tells Joshua not to be afraid, fulfills his word to Moses, and brings lasting rest to the land.",
+      "briefing_takeaway_zh": "再庞大的对手也拦不住上帝信实的应许。约书亚不遗漏神的一句吩咐，最终看见战火平息、土地归位。愿这份顺服与平安今天也伴随你。",
+      "briefing_takeaway_en": "No coalition, however vast, can stop God from keeping his promises. Because Joshua trusted the LORD and left nothing undone, war finally gave way to rest. Carry that quiet confidence with you today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "用火焚烧他们的车辆",
+          "modern_phrase": "烧毁他们的战车",
+          "bsb_phrase": "burn up their chariots",
+          "original_term": "רֶכֶב (rekhev) — war chariots",
+          "explanation_zh": "1919年和合本使用的“车辆”在今天容易让人联想到普通运输工具。现代译本改译为“战车”，与BSB的“chariots”一致，更清晰地展现出迦南联军赖以为恃的重型军事装备，以及上帝要求彻底销毁军备的用意。",
+          "explanation_en": "The 1919 CUV uses '车辆' (vehicles or carts), which in everyday modern Chinese can sound like ordinary transport. The modern Chinese rendering '战车' alongside the BSB's 'chariots' immediately clarifies that these were formidable war chariots Israel was commanded to destroy."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "没有一件懈怠不行的",
+          "modern_phrase": "没有遗漏任何耶和华吩咐摩西的事",
+          "bsb_phrase": "leaving nothing undone",
+          "original_term": "לֹא־הֵסִיר דָּבָר (lo-hesir davar) — did not turn aside or omit a single word",
+          "explanation_zh": "1919年和合本的“没有一件懈怠不行的”带有较古雅的语气，重在形容没有懒散推诿。现代译本的“没有遗漏任何”与BSB的“leaving nothing undone”更贴近希伯来原文“没有偏离或略去一件事”的直意，突显约书亚丝毫不差的忠心顺服。",
+          "explanation_en": "The 1919 CUV's '没有一件懈怠不行的' carries an older phrasing focused on not slacking off. The modern Chinese '没有遗漏任何' and the BSB's 'leaving nothing undone' reflect the Hebrew idiom of omitting not a single word or command, underscoring Joshua's complete faithfulness."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "约旦河两岸征服总录",
+      "title_en": "The Kings Defeated East and West",
+      "summary_zh": "本章总结了以色列人在约旦河两岸的征服成果，作为全书从争战转入分地阶段的桥梁。先是回顾摩西带领以色列人在约旦河东击败亚摩利王西宏和巴珊王噩，并将土地分给吕便、迦得和玛拿西半个支派。接着列出约书亚在约旦河西征服的三十一个王，显明神应许的土地已大致平定。",
+      "summary_en": "This chapter summarizes Israel's military victories on both sides of the Jordan River, bridging the conquest narrative and the upcoming division of the land. It first recalls Moses defeating Sihon king of the Amorites and Og king of Bashan east of the Jordan, granting their lands to Reuben, Gad, and the half-tribe of Manasseh. It then lists thirty-one kings conquered by Joshua west of the Jordan, demonstrating that the promised land had been subdued.",
+      "context_zh": "全书叙述者在这里暂停战役细节，在第十三章展开分地之前，用一份涵盖两代领袖的胜利清单总结前面的征服。",
+      "context_en": "The narrator of Joshua pauses the battle accounts here to present a comprehensive victory roster spanning two generations of leadership before land distribution begins in chapter 13.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "这两节将摩西在河东的胜利与约书亚在河西的征服并列，强调神亲自把应许之地按支派赐给以色列全会众作产业。",
+      "key_verse_note_en": "These verses place Moses' victories east of the Jordan alongside Joshua's conquests to the west, emphasizing that God gave the land as an inheritance to all the tribes of Israel.",
+      "briefing_intro_zh": "欢迎收听约书亚记第十二章。前面几章讲述了以色列人一场又一场的战役，现在作者停下来，用一份庄严的清单总结约旦河两岸的全部胜利。听下去时，不妨留意摩西和约书亚如何先后完成神所托付的使命。",
+      "briefing_intro_en": "Welcome to Joshua chapter twelve. After chapters of fast-moving battles, the narrator pauses to roll the credits with a solemn list of conquered kings on both sides of the Jordan. As you listen, notice how Moses and Joshua together carried out the mission God entrusted to Israel.",
+      "briefing_takeaway_zh": "三十一个王的名字，听起来像一份枯燥的名单，却也是神信实的纪念碑。无论我们面前的挑战有多大，回望神过去的带领，就能带着信心迎接新的阶段。",
+      "briefing_takeaway_en": "Thirty-one royal names may sound like a dry roster, yet they stand as a quiet monument to God's faithfulness. Looking back at how he has led us builds courage for whatever chapter comes next.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "约旦河外向日出之地",
+          "modern_phrase": "在约旦河东岸",
+          "bsb_phrase": "beyond the Jordan to the east",
+          "original_term": "מִזְרַח הַשֶּׁמֶשׁ (mizrach hashemesh) — rising of the sun / east",
+          "explanation_zh": "1919年和合本按希伯来文直译作“向日出之地”，保留了古老的方位说法。现代译本与BSB直接译为“东岸”和“to the east”，让今日读者立刻看清地理方位。",
+          "explanation_en": "The 1919 CUV preserves the literal Hebrew idiom meaning toward the rising of the sun. Modern Chinese and the BSB render this directly as east of the Jordan, making the geography immediately clear for contemporary readers."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "毗斯迦的山根",
+          "modern_phrase": "毗斯迦的山麓",
+          "bsb_phrase": "the slopes of Pisgah",
+          "original_term": "אַשְׁדּוֹת הַפִּסְגָּה (ashdot hapisgah) — slopes or foot of Pisgah",
+          "explanation_zh": "和合本使用的“山根”是较早期的中文说法，现今较少用于地理描述。现代译本改作“山麓”，配合BSB的“slopes”，更精准地描绘出毗斯迦山脚的斜坡地带。",
+          "explanation_en": "The CUV wording literally translates as mountain root, an older expression less common in modern geography. The modern Chinese foothills and the BSB slopes more naturally convey the lower incline of Mount Pisgah."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "未得之地与河东产业",
+      "title_en": "Remaining Land and Transjordan Allotments",
+      "summary_zh": "耶和华告诉年事已高的约书亚，虽然还有许多地方有待征服，但他要凭信心着手把这些土地分给九个支派和玛拿西半个支派，并应许必赶走山区的西顿人。随后经文回顾了摩西在约旦河东分给吕便、迦得和玛拿西另一半支派的疆域与城邑，但也诚实记录以色列人没有赶走基述人和玛迦人。全章首尾呼应利未支派没有分到土地，因为献给耶和华的火祭与耶和华上帝本身，就是他们的产业。",
+      "summary_en": "The LORD tells an aging Joshua that although much territory remains unconquered—including Philistine, Canaanite, and Sidonian regions—he must proceed to allot it to the nine tribes and the half-tribe of Manasseh, trusting God to drive out the Sidonians. The chapter then reviews the Transjordan lands Moses had already assigned to Reuben, Gad, and the other half of Manasseh from the defeated kingdoms of Sihon and Og, while noting that Israel did not drive out the Geshurites and Maacathites. Framed by two reminders about the Levites, it concludes that they received no land because the LORD, the God of Israel, is their inheritance.",
+      "context_zh": "本章开启约书亚记中关于各支派分地的长篇记载（13至21章）。开头由耶和华亲自向年迈的约书亚说话，随后由叙述者逐一梳理摩西先前在摩押平原所分的约旦河东产业。",
+      "context_en": "This chapter opens Joshua's major section on dividing the land among Israel's tribes (chapters 13–21). It begins with the LORD speaking directly to an aging Joshua, followed by the narrator's summary of the Transjordan allotments Moses had earlier given on the plains of Moab.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "在详列众多城邑与疆界之后，这一节再次强调利未支派没有分到土地，因为以色列的上帝耶和华就是他们的产业，点出全章最深的属灵重心。",
+      "key_verse_note_en": "After detailing extensive borders and towns, this closing verse repeats that Levi received no territory because the LORD, the God of Israel, is their inheritance—highlighting the chapter's spiritual anchor.",
+      "briefing_intro_zh": "欢迎来到约书亚记第十三章。这一章正式开启分地的篇章。听的时候可以留意，即使约书亚年纪大了、还有许多地方有待征服，上帝依然指示他着手分地，并在结尾提醒我们，谁才是利未支派真正的产业。",
+      "briefing_intro_en": "Welcome to Joshua chapter thirteen. This chapter opens the section on dividing the land among Israel's tribes. As you listen, notice how God calls an aging Joshua to plan ahead in faith for territory still unconquered, and watch for the closing reminder of who truly counts as Levi's inheritance.",
+      "briefing_takeaway_zh": "这一章列出了详尽的疆界与城邑，但最打动人的是结尾的提醒：利未支派没有分到土地，因为耶和华上帝就是他们的产业。",
+      "briefing_takeaway_en": "Amid all the borders and towns in this chapter, the closing sentence stands out most: the tribe of Levi received no land because the Lord, the God of Israel, was their inheritance. Let that promise anchor you today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "还有许多未得之地",
+          "modern_phrase": "但还有许多地方有待征服",
+          "bsb_phrase": "but very much of the land remains to be possessed",
+          "original_term": "יָרַשׁ (yarash) — to take possession of, conquer",
+          "explanation_zh": "和合本以简练的文言表达“未得之地”，虽庄重但容易略过与前句“年纪老迈”的转折以及主动夺取的意味。现代中文译本与 BSB 补出转折并清楚译为“有待征服”和“remains to be possessed”，更能传达希伯来原词需要以色列继续推进占领的紧迫感。",
+          "explanation_en": "The 1919 CUV compresses this clause into the literary phrase 'land not yet obtained,' which softens both the contrast with Joshua's age and the active task ahead. Both the modern Chinese rendering and BSB bring out the explicit 'but' and translate the Hebrew verb yarash clearly as land remaining to be conquered and possessed."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "埃及前的西曷河",
+          "modern_phrase": "埃及东面的西曷河",
+          "bsb_phrase": "the Shihor east of Egypt",
+          "original_term": "עַל־פְּנֵי (al-penei) — literally 'in front of / facing,' idiomatically 'east of'",
+          "explanation_zh": "和合本照字面直译为“埃及前”，现代读者很难一眼分辨是指北面、南面还是东面。现代中文译本与 BSB 按古希伯来语“面朝东方日出”的方位习惯直接译为“埃及东面的西曷河”，让这段迦南西南边界的地理描述一目了然。",
+          "explanation_en": "The 1919 CUV renders this idiom literally as 'in front of Egypt,' leaving modern readers unsure which compass direction is meant. Because ancient Hebrew oriented direction facing the sunrise, both the modern Chinese version and BSB clarify it accurately as 'east of Egypt.'"
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "迦勒获赐希伯仑",
+      "title_en": "Land Allocation Begins; Caleb Receives Hebron",
+      "summary_zh": "约书亚记第十四章开启了约旦河西迦南地的分配，由祭司以利亚撒、约书亚和各支派首领照耶和华借摩西的指示抽签分给九个半支派；利未人没有分到土地，只得居住的城邑和草场。随后，八十五岁的迦勒在吉甲提醒约书亚四十五年前在加低斯·巴尼亚的应许，凭着当年一心追随上帝的忠心，勇敢求取亚衲人所住的山区。约书亚便为他祝福，将希伯仑赐给他作产业，境内从此太平，没有战争。",
+      "summary_en": "Joshua 14 opens the allotment of Canaan west of the Jordan, supervised by Eleazar the priest, Joshua, and the tribal heads by lot for the nine and a half tribes, while the Levites receive cities and pasturelands rather than territorial land. At Gilgal, eighty-five-year-old Caleb reminds Joshua of the promise spoken at Kadesh-barnea forty-five years earlier and asks for the fortified hill country inhabited by the Anakim. Because Caleb wholly followed the LORD, Joshua blesses him and gives him Hebron as his inheritance, and the land rests from war.",
+      "context_zh": "本章开启约旦河西分地记叙的序幕（14:1–19:51），经文先交代抽签分地的原则，再聚焦于犹大支派来到吉甲时，基尼洗族迦勒对约书亚所说的忠心陈述。",
+      "context_en": "This chapter opens the section detailing the allotment of land west of the Jordan (14:1–19:51), first outlining the distribution by lot before turning to Caleb son of Jephunneh the Kenizzite addressing Joshua at Gilgal.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "本节以「因为他一心追随以色列的上帝耶和华」呼应第8至9节，道出迦勒跨越四十五年仍能领受希伯仑产业的根本原因。",
+      "key_verse_note_en": "Echoing verses 8–9, this verse highlights the repeated refrain that Caleb wholly followed the LORD, explaining why Hebron became his lasting inheritance.",
+      "briefing_intro_zh": "欢迎来到约书亚记第十四章。约旦河西的分地工作展开，在记叙的开端，八十五岁的迦勒来到吉甲见约书亚，重提四十五年前的应许。请听他如何凭着一心追随上帝的信心，勇敢求取希伯仑山区。",
+      "briefing_intro_en": "Welcome to Joshua chapter fourteen. As Israel begins distributing the land of Canaan west of the Jordan, an eighty-five-year-old veteran steps forward at Gilgal. Listen as Caleb recalls God's promise from forty-five years earlier and asks for the hill country of Hebron with unwavering loyalty.",
+      "briefing_takeaway_zh": "四十五年的等待没有磨灭迦勒的信心。愿我们也在漫长等待中保持刚强，不被眼前的难处吓倒，始终像迦勒一样一心追随信实的上帝。",
+      "briefing_takeaway_en": "Forty-five years of waiting never dimmed Caleb's trust in God. May we too stay steady through long seasons, refusing to be intimidated by obstacles, and wholly follow the faithful Lord at every stage of life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "我按着心意回报他",
+          "modern_phrase": "我如实禀告他",
+          "bsb_phrase": "I brought back to him an honest report",
+          "original_term": "כַּאֲשֶׁר עִם־לְבָבִי (ka'asher im-levavi) — lit. as was in my heart (honestly, conscientiously) ",
+          "explanation_zh": "和合本直译希伯来成语「按着心意」，现代读者容易误解为按个人喜好发言。现代译本译作「如实禀告」，配合 BSB 的表达，更清楚地展现出迦勒忠于事实、出于诚实良心的汇报。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as reporting 'according to my heart,' which can sound to modern ears like speaking from personal preference. Both cmncbs and BSB clarify that Caleb delivered an honest, conscientious report faithful to what he saw."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "使百姓的心消化",
+          "modern_phrase": "让以色列人胆战心惊",
+          "bsb_phrase": "made the hearts of the people melt with fear",
+          "original_term": "מָסַס (masas) — to melt, lose courage in terror",
+          "explanation_zh": "和合本保留了原文「心融化」的字面比喻，但现代汉语里「消化」通常指肠胃或理解上的吸收，语义不够直观。现代译本译作「胆战心惊」，既准确贴合原意，也让人立刻明白众探子回报所引发的恐慌。",
+          "explanation_en": "The 1919 CUV retains the literal metaphor of hearts melting, yet the Chinese word used now commonly means 'to digest.' Cmncbs clearly expresses the emotional terror as trembling with fear, while BSB preserves the vivid Hebrew image by adding 'with fear.'"
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "犹大的疆界与城邑",
+      "title_en": "Judah's Borders, Caleb, and Inherited Cities",
+      "summary_zh": "本章详尽划定了犹大支派按宗族抽签所得的四方边界，从盐海延伸至地中海。在疆界记录中，穿插了迦勒分得希伯仑、俄陀聂攻取底璧以及押撒勇敢求得上下水泉的动人记载。随后经文按南地、丘陵地带、山地与旷野列出犹大各城邑，并在结尾指出耶布斯人仍住在耶路撒冷，未能被完全赶出。",
+      "summary_en": "This chapter outlines the four boundaries allotted to the clans of Judah, stretching from the Salt Sea to the Mediterranean coast. Nestled within the border list is the story of Caleb claiming Hebron, Othniel capturing Debir, and Acsah boldly asking for upper and lower springs of water. The text then catalogs Judah's towns across the Negev, foothills, hill country, and wilderness, closing with the note that Judah could not drive out the Jebusites from Jerusalem.",
+      "context_zh": "约书亚记已进入分配迦南土地的阶段，本章由叙述者记录犹大支派所得的大片产业。在以色列各支派中，犹大的分地记载最为详尽细致。",
+      "context_en": "As the book of Joshua moves into the division of Canaan, the narrator records the extensive inheritance allotted to the tribe of Judah. Among Israel's tribes, Judah's territory is described in greater detail than any other.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "在干燥的南地，押撒不仅领受了土地，更敞开信心地向父亲求取赖以为生的水源，迦勒随即慷慨赐下上泉与下泉。这段小插曲为长串地名增添了温暖的人情与祝福的画面。",
+      "key_verse_note_en": "In the dry Negev, Acsah asks not just for land but for the life-giving water needed to sustain it, and Caleb generously grants both the upper and lower springs. This quiet moment brings warmth and blessing into the middle of a long geographic record.",
+      "briefing_intro_zh": "欢迎来到约书亚记第十五章。今天我们会读到犹大支派详尽的边界和城邑名单。别被地名列表劝退，在这份地图之中，还藏着迦勒一家人勇敢求泉的温暖故事。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Joshua chapter fifteen. Today we'll hear a detailed map of Judah's borders and towns. Don't let the long list of names rush you past the heart of it, because right in the middle sits a memorable story of Caleb's daughter asking for springs of water.",
+      "briefing_takeaway_zh": "听完这一章，也许你会被押撒的坦率打动。她知道没有水的土地无法滋养生命。你也可以像她一样，向天父坦然求取真正需要的活水与祝福。",
+      "briefing_takeaway_en": "As you finish this chapter, remember Acsah's honesty. She knew dry land needs water to thrive, and she asked her father boldly for both. You can bring your practical needs to God with that same quiet confidence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "拈阄所得之地",
+          "modern_phrase": "抽签分到的土地",
+          "bsb_phrase": "the allotment",
+          "original_term": "גּוֹרָל (goral) — lot, allotted share",
+          "explanation_zh": "1919年和合本使用的“拈阄”是较古老的书面语，现代读者往往不易一眼读懂。现代中文译本改译为“抽签分到的土地”，并对应BSB的“the allotment”，更直白地传达出希伯来文通过抽签确定各支派份额的意思。",
+          "explanation_en": "The 1919 CUV phrase \"拈阄\" (casting lots) uses archaic vocabulary that is less familiar to contemporary Chinese readers. The modern Chinese rendering \"抽签分到的土地\" alongside BSB's \"the allotment\" expresses the Hebrew sense of an assigned tribal share far more clearly."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "在高原",
+          "modern_phrase": "在丘陵地带",
+          "bsb_phrase": "in the foothills",
+          "original_term": "שְׁפֵלָה (shephelah) — lowland, foothills",
+          "explanation_zh": "和合本将希伯来文地名术语译为“高原”，容易让现代读者误以为是地势高耸的平台地区。现代中文译本译作“丘陵地带”，与BSB的“in the foothills”一致，准确呈现了地中海沿海平原与中央山地之间的低缓丘陵地貌。",
+          "explanation_en": "The 1919 CUV renders the Hebrew geographic term as \"高原\" (plateau/highlands), which can mislead modern readers about the actual terrain. Both the modern Chinese \"丘陵地带\" and BSB's \"in the foothills\" accurately reflect the rolling lowlands between the coastal plain and the central hill country."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "约瑟与以法莲的地界",
+      "title_en": "Allotment for Joseph and Ephraim",
+      "summary_zh": "本章记录了约瑟子孙通过抽签所得土地的南界，从耶利哥附近的约旦河一直延伸到地中海，玛拿西和以法莲由此获得了自己的产业。接着经文详细划定了以法莲支派按宗族分得的疆界，以及他们在玛拿西地业中分到的部分城邑。章末指出，以法莲人没有赶走基色的迦南人，而是让他们留下来服劳役。",
+      "summary_en": "This chapter traces the southern boundary of the land allotted to Joseph's descendants, running from the Jordan near Jericho across the hill country to the Mediterranean Sea, providing Ephraim and Manasseh with their inheritance. It then outlines Ephraim's territory by clan along with the towns set apart for them inside Manasseh's allotment. The chapter closes by noting that the Ephraimites did not drive out the Canaanites in Gezer, leaving them as forced laborers.",
+      "context_zh": "这是约书亚记分地篇章的第二部分，叙述者紧接犹大支派之后，介绍以色列北方核心地带中约瑟两个支派所分得的土地。由于玛拿西的半个支派此前已在约旦河东获得产业，这里主要记录约旦河西的疆界。",
+      "context_en": "In this part of Joshua's land-allotment narrative, the narrator turns immediately after Judah's portion to introduce the central territory assigned to Joseph's descendants. Because half of Manasseh had already received land east of the Jordan, this passage focuses on the inheritance west of the river.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这一节揭示了一个看似妥协的伏笔：虽然以法莲获得了战略要地，却未能完全赶走基色城中的迦南人。这不仅反映出当时的不完全顺服，也埋下了以色列后续历史中的隐患。",
+      "key_verse_note_en": "This verse highlights a sobering compromise: although Ephraim received a strategic heartland, they did not completely drive out the Canaanites in Gezer. That unfinished obedience foreshadows recurring tensions throughout Israel's later history.",
+      "briefing_intro_zh": "欢迎来到约书亚记第十六章。在犹大支派分得南方土地之后，叙事转向迦南中部，记录约瑟的后代，特别是以法莲支派的疆界。听读这些地名时，留意他们占据的中心位置，也留意结尾关于基色的提醒。",
+      "briefing_intro_en": "Welcome to Joshua chapter sixteen. Having surveyed Judah's southern territory, the narrative turns north to the heart of the land, tracing the borders allotted to Joseph's descendants and especially Ephraim. As you listen to these place names, notice both their strategic central position and the sobering note about Gezer at the end.",
+      "briefing_takeaway_zh": "神信实地把土地分给了约瑟的后代，但以法莲人没有赶走基色的迦南人。愿我们不只是领受神的应许，也带着完全的顺服走完每一步。",
+      "briefing_takeaway_en": "God faithfully gave Joseph's descendants the heart of the land, yet Ephraim stopped short by leaving the Canaanites in Gezer. May we receive God's promises with wholehearted obedience, not settling halfway.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "拈阄所得之地",
+          "modern_phrase": "抽签所得的地方",
+          "bsb_phrase": "The allotment",
+          "original_term": "גּוֹרָל (goral) — lot or portion assigned by lot",
+          "explanation_zh": "1919年和合本沿用古雅的「拈阄」，对现代读者来说较为生僻；现代译本「抽签」与英文「allotment」清晰地呈现出以抽签方式分配土地的原意。",
+          "explanation_en": "The 1919 CUV uses the literary, archaic phrase '拈阄' (drawing lots), which can sound unfamiliar today; modern Chinese '抽签' and BSB's 'allotment' clearly convey land assigned by casting lots."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "成为做苦工的仆人",
+          "modern_phrase": "为他们服劳役",
+          "bsb_phrase": "they are forced laborers",
+          "original_term": "מַס (mas) — forced labor or corvée",
+          "explanation_zh": "和合本译作「做苦工的仆人」，容易让人以为只是个别干重活的佣人；现代译本「服劳役」与英文「forced laborers」更准确地传达了希伯来文所指的集体强制劳役制度。",
+          "explanation_en": "The 1919 CUV's '做苦工的仆人' (servants doing hard labor) can sound like ordinary household workers, whereas modern Chinese '服劳役' and BSB's 'forced laborers' capture the Hebrew term's meaning of imposed conscripted labor."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "玛拿西分地与开拓",
+      "title_en": "Manasseh’s Allotment and Joseph’s Challenge",
+      "summary_zh": "本章记述了约瑟长子玛拿西支派的产业分配，包括西罗非哈的五个女儿依法在叔伯中获得继承权，以及各宗族的疆界详情。玛拿西人没能彻底赶走境内的迦南人，后来强盛时便让他们服劳役。面对约瑟子孙嫌分地窄小又忌惮铁战车的诉求，约书亚鼓励他们亲自开辟森林覆盖的山区，并应许他们必能胜过迦南人。",
+      "summary_en": "This chapter details the land allotment for Manasseh, including the precedent set when Zelophehad’s five daughters receive an inheritance alongside their father’s brothers. Although the borders and assigned towns are laid out, Manasseh fails to drive out the Canaanites completely and later subjects them to forced labor. When Joseph’s descendants complain that one portion is too small and fear the valley’s iron chariots, Joshua challenges them to clear the forested hill country and promises they can drive the Canaanites out.",
+      "context_zh": "本书正在依次记述各支派在约旦河西分配土地的过程，本章紧接第十六章以法莲的疆界，完成约瑟家（以法莲与玛拿西）的产业记录。叙述中穿插了西罗非哈的女儿们、约瑟的子孙以及约书亚之间的对话。",
+      "context_en": "Part of the book’s record of tribal land allotments west of the Jordan, this chapter follows Ephraim’s border description in chapter 16 to complete the inheritance of Joseph’s house. The narrative includes direct dialogue between Zelophehad’s daughters, the descendants of Joseph, and Joshua.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "约书亚没有否定约瑟后代的困难，而是把他们的人口与实力转化为担当：即便山区密布森林、迦南人拥有铁战车，他们依然有能力开拓疆界并赶走敌人。",
+      "key_verse_note_en": "Rather than dismissing their fears, Joshua calls Joseph’s tribes to turn their numbers and strength into courageous action. Even though the hills are forested and the Canaanites have iron chariots, they can clear the land and drive the enemy out.",
+      "briefing_intro_zh": "欢迎来到约书亚记第十七章。这一章记录了玛拿西支派分地的经过，也见证了西罗非哈的女儿们获得产业。最后，约书亚回应了约瑟后代的诉求，鼓励他们勇敢开拓。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Joshua chapter seventeen. As the tribe of Manasseh receives its inheritance, Zelophehad’s five daughters secure their promised share among their family. Then Joshua responds to Joseph’s descendants, who feel their land is too small and fear iron chariots. Listen for his bold challenge.",
+      "briefing_takeaway_zh": "约书亚提醒约瑟的后代，真正的祝福往往需要亲手去开拓。愿我们面对人生的林地与铁战车时，也能凭信心迈出勇敢的一步。",
+      "briefing_takeaway_en": "God gives generous promises, yet Joshua reminds Joseph’s tribes that real growth takes courage and effort. When challenges look like dense forests or iron chariots, may we step forward with confidence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "还有十分地归玛拿西",
+          "modern_phrase": "玛拿西人还分到十块土地",
+          "bsb_phrase": "ten shares fell to Manasseh",
+          "original_term": "חֶבֶל (chevel) — measuring line, allotted portion or tract of land",
+          "explanation_zh": "1919年和合本按旧时用法将“份”写作“分”，“十分地”容易被现代读者误读为副词“非常”或某种度量单位。现代译本改作“十块土地”，与BSB的“ten shares”相呼应，准确传达了希伯来文指十份独立分地的本意。",
+          "explanation_en": "In the 1919 CUV, “十分地” uses an older character form where “分” means “share” rather than “extremely” or a unit of measure, which easily trips up modern Chinese readers. The 2022 rendering “十块土地” matches the BSB’s “ten shares,” making the Hebrew idea of ten distinct allotted tracts immediately clear."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "你为什么仅将一阄一段之地分给我们为业呢",
+          "modern_phrase": "为什么你只让我们抽一支签，分一份产业呢",
+          "bsb_phrase": "Why have you given us only one portion as an inheritance?",
+          "original_term": "גּוֹרָל (goral) — lot; חֶבֶל (chevel) — allotted portion",
+          "explanation_zh": "和合本沿用古汉语词“阄”来指抽签分地，“一阄一段之地”对当代读者颇显生僻。现代中文“抽一支签，分一份产业”保留了希伯来原文的双重意象，又与BSB的“only one portion as an inheritance”同样平白易懂。",
+          "explanation_en": "The 1919 CUV keeps the archaic word “阄” (lot), making “一阄一段之地” feel dense and unfamiliar to contemporary readers. The modern Chinese rendering “抽一支签，分一份产业” clearly preserves both Hebrew terms behind the complaint while aligning naturally with the BSB’s “only one portion as an inheritance.”"
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "示罗立幕与抽签分地",
+      "title_en": "Tabernacle at Shiloh and Benjamin’s Allotment",
+      "summary_zh": "征服各地之后，以色列全体会众聚集在示罗，设立了会幕。约书亚督促尚未分地的七个支派不要再拖延，差派代表走遍其余土地、分作七份绘制地图，随后在耶和华面前抽签分地。最先抽中签的是便雅悯支派，分得坐落在犹大和约瑟支派之间的土地，共包含耶利哥、伯特利、基遍及耶布斯（即耶路撒冷）等二十六座城及其村庄。",
+      "summary_en": "After the land is subdued, the entire congregation of Israel gathers at Shiloh and sets up the Tent of Meeting. Joshua challenges the seven tribes that have not yet received their inheritance to stop delaying, send representatives to survey and map the remaining land into seven portions, and let him cast lots before the LORD. The first lot falls to the clans of Benjamin, whose central territory between Judah and Joseph encompasses twenty-six cities, including Jericho, Bethel, Gibeon, and Jebus (Jerusalem).",
+      "context_zh": "此时犹大和约瑟支派（以及先前的迦得、吕便和玛拿西半个支派）已有所得地业，全会众聚集在新设立的宗教中心示罗。约书亚在此向尚未分地的七个支派讲话，推动剩余地业的分配。",
+      "context_en": "With Judah and Joseph settled in their territories—and Gad, Reuben, and half of Manasseh already established east of the Jordan—the entire assembly gathers at Shiloh, Israel’s new worship center. Here Joshua addresses the remaining seven tribes to complete the distribution of the land.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "神早已赐下应许之地，但约书亚提醒百姓必须主动回应、踏出行动的脚步去占领。",
+      "key_verse_note_en": "God had already given the promised land, yet Joshua urges the people to respond actively and take possession of it.",
+      "briefing_intro_zh": "欢迎来到约书亚记第十八章。以色列人把会幕设在示罗，约书亚督促尚未分地的七个支派行动起来，绘测地图并在耶和华面前抽签。随后，便雅悯支派首先分得了地业。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Joshua chapter eighteen. At Shiloh, Israel sets up the Tent of Meeting, establishing a new center for worship. Joshua gently challenges the seven remaining tribes to stop delaying and map out the land so lots can be cast before God, beginning with Benjamin. Let's listen in.",
+      "briefing_takeaway_zh": "神早已赐下应许，但百姓仍需主动去领受。今天，愿我们在神面前放下拖延，以信心踏出下一步，迎接他为我们预备的恩典。",
+      "briefing_takeaway_en": "God had already given the land, yet the people still had to step forward and claim it. Today, may we set aside hesitation and trustfully take the next step into what God has prepared.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "你们耽延不去得，要到几时呢？",
+          "modern_phrase": "你们等到什么时候才去占领",
+          "bsb_phrase": "How long will you put off entering and possessing",
+          "original_term": "מִתְרַפִּים (mitrappim, from raphah) — to slacken, hesitate, or put off",
+          "explanation_zh": "和合本的“耽延”与“要到几时呢”带着古典书面语色彩；现代译本用“等到什么时候才去占领”搭配 BSB 的“put off entering and possessing”，更直白地传达出约书亚对百姓迟疑不前的督促。",
+          "explanation_en": "While the 1919 CUV wording carries a classic literary tone, the modern Chinese rendering together with BSB's 'put off entering and possessing' directly conveys Joshua’s urgent push against passive hesitation."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "为你们拈阄",
+          "modern_phrase": "为你们抽签",
+          "bsb_phrase": "cast lots for you",
+          "original_term": "גּוֹרָל (goral) — a sacred lot cast to discern God's allocation",
+          "explanation_zh": "和合本使用的“拈阄”在今天已是较为生僻的旧词，现代译本改用日常熟悉的“抽签”，并与 BSB 的“cast lots for you”相呼应，让当代读者更容易理解约书亚是在神面前以公开公正的方式分配地业。",
+          "explanation_en": "The 1919 CUV term '拈阄' is archaic for many modern readers; rendering it as '抽签' alongside BSB's 'cast lots for you' clarifies that Joshua used a public, impartial practice before the LORD to allocate the tribal territories."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "六支派与约书亚分地",
+      "title_en": "Six Tribes and Joshua Receive Land",
+      "summary_zh": "在示罗的会幕前，祭司以利亚撒、约书亚和各支派首领继续通过抽签，把土地分给西缅、西布伦、以萨迦、亚设、拿弗他利和但这六个支派。其中西缅的产业从犹大过于广大的领地中拨出，而但支派因未能占有原本分得的土地，便攻占利善并改名为但。全地分配完毕后，以色列人遵照耶和华的吩咐，把以法莲山区的亭拿·西拉城分给约书亚，正式完成了分地之举。",
+      "summary_en": "At the Tent of Meeting in Shiloh, Eleazar the priest, Joshua, and the tribal leaders cast lots to assign inheritances to the six remaining tribes: Simeon, Zebulun, Issachar, Asher, Naphtali, and Dan. Simeon's portion is carved out of Judah's oversized territory, while Dan later captures and renames Leshem after losing control of its assigned land. Once every tribe receives its share, the Israelites honor the LORD's command by giving Joshua his requested town of Timnath-serah in the hill country of Ephraim, completing the division of the land.",
+      "context_zh": "本章继续以第三人称记载以色列人在示罗会幕前分地的经过，由祭司以利亚撒、约书亚和各支派首领主持抽签。随着其余六个支派及约书亚本人领受产业，分地的工作就此告一段落。",
+      "context_en": "Continuing the third-person narrative of Israel's land allocation at the Tent of Meeting in Shiloh, Eleazar the priest, Joshua, and the tribal leaders cast lots before the LORD for the remaining tribes. This chapter brings the division of the tribal inheritances to completion, concluding with Joshua's own allotment.",
+      "key_verse_ref": "49-50",
+      "key_verse_note_zh": "约书亚作为带领以色列人并主持分地的领袖，没有抢先为自己挑选肥沃之地，而是等到所有支派都分完产业后，才按耶和华的吩咐领受以法莲山区的亭拿·西拉城，重修并在那里安居。",
+      "key_verse_note_en": "Only after every tribe has received its inheritance does Joshua, the nation's leader, receive his own share—the town of Timnath-serah in the hill country of Ephraim—which he rebuilds and makes his home, in obedience to the LORD's command.",
+      "briefing_intro_zh": "欢迎来到约书亚记第十九章。这一章充满地名与边界，却见证了每个支派都被记念、都有自己的家业。今天我们一同听其余六个支派如何分地，也留意约书亚在最后才为自己领受的产业。",
+      "briefing_intro_en": "Welcome to Joshua chapter nineteen. Long lists of towns and borders can sound routine, yet each name shows that every tribe has a place in the promise. Listen for how the final six tribes receive their land, and notice how Joshua waits until the very end for his own home.",
+      "briefing_takeaway_zh": "约书亚等到所有支派都分好地，才遵照神的吩咐领受亭拿·西拉城并重修居住。这份先人后己的谦卑，提醒我们每个人的产业与位置都在神的记念之中。",
+      "briefing_takeaway_en": "Joshua waits until every other tribe has its inheritance before receiving and rebuilding Timnath-serah. His quiet humility reminds us that faithful leadership puts others first, trusting that God remembers everyone's place.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "约念前的河",
+          "modern_phrase": "约念东边的小河",
+          "bsb_phrase": "the brook east of Jokneam",
+          "original_term": "עַל־פְּנֵי (al-peney) — literally 'in front of,' idiomatically 'east of'",
+          "explanation_zh": "和合本按希伯来文直译为「约念前的河」，现代读者不容易判断「前」指的是哪个方向。现代译本与BSB将古代近东以日出（东方）为「前」的方位习惯语意译出来，清楚指出这是约念东边的小河。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'the river in front of Jokneam,' leaving modern readers unsure which direction 'in front of' means. Modern Chinese and BSB clarify this ancient Near Eastern orientation—where facing the sunrise means east—by translating it as 'the brook east of Jokneam.'"
+        },
+        {
+          "verse_ref": "47",
+          "verse_start": 47,
+          "cuv_phrase": "但人的地界越过原得的地界",
+          "modern_phrase": "但支派无法夺取他们的土地",
+          "bsb_phrase": "when the territory of the Danites was lost to them",
+          "original_term": "וַיֵּצֵא גְבוּל־בְּנֵי־דָן מֵהֶם (wayyetse gebul mehem) — 'the territory went out from them / was lost to them'",
+          "explanation_zh": "和合本直译希伯来文动词「出去」，写作「越过原得的地界」，容易让人误以为但支派是向外扩张领土。其实原文表达的是土地从他们手中流失或未能夺取，现代译本与BSB更清晰地交代了他们北上攻占利善城的原因。",
+          "explanation_en": "By rendering the Hebrew verb 'go out' as 'went beyond their original border,' the 1919 CUV can sound as though Dan expanded past its territory. In context, the Hebrew idiom means the land slipped from their control, so modern Chinese and BSB clarify why the Danites moved north to capture Leshem."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "设立六座避难城",
+      "title_en": "Establishing the Six Cities of Refuge",
+      "summary_zh": "耶和华吩咐约书亚照摩西先前的律例设立六座避难城，让误杀人的人在受会众审讯及在任大祭司离世前免遭报血仇者追杀。百姓便在约旦河西设立基低斯、示剑、希伯仑，在河东设立比悉、拉末、哥兰。这些城邑同等保护以色列人和寄居的外地人，确保每个人在定罪前都能得到公正审理。",
+      "summary_en": "The LORD instructs Joshua to follow the earlier command given through Moses by designating six cities of refuge, where anyone who kills unintentionally may stay safe from the avenger of blood until standing trial before the assembly and until the high priest's death. The people set apart Kedesh, Shechem, and Hebron west of the Jordan, along with Bezer, Ramoth, and Golan to the east. These sanctuaries extend the same legal protection to both native Israelites and foreigners living among them.",
+      "context_zh": "本章位于《约书亚记》土地分配尚未全部完成的阶段，为随后的利未人城邑分配作铺垫。耶和华亲自向约书亚说话，重申借摩西颁布的避难城条例。",
+      "context_en": "This chapter appears while the allotment of the land in Joshua is still underway, leading into the assignment of Levitical cities. The LORD speaks directly to Joshua to reaffirm the law first given through Moses.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "本节表明避难城的保护不仅属于以色列人，也同等惠及从外地来寄居的人，确保所有人都能在会众面前受审，免遭私刑报复。",
+      "key_verse_note_en": "This verse highlights that legal refuge applied equally to native Israelites and resident foreigners, ensuring everyone stood trial before facing vengeance.",
+      "briefing_intro_zh": "在分配土地的进程中，神吩咐约书亚设立六座避难城。这一章虽短，却展现了神对生命与公正的深切关怀。听这一章时，请留意这些城邑如何庇护无意伤人者，又如何向寄居的外人敞开。",
+      "briefing_intro_en": "As the land is being divided, God instructs Joshua to designate six cities of refuge. In just nine verses, we see a striking commitment to both justice and mercy. As you listen, notice how these sanctuaries protect the innocent from vengeance and extend equal fairness to foreigners.",
+      "briefing_takeaway_zh": "公义与怜悯在神的心意中从不冲突。这些遍布各处的避难城提醒我们，神既看重每个生命的价值，也为每个人预备了受保护、获公正对待的归处。",
+      "briefing_takeaway_en": "Justice and mercy belong together in God's design. Spread across the land for native and foreigner alike, these six sanctuaries remind us that every life matters and everyone deserves fair protection.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "为自己设立逃城",
+          "modern_phrase": "设立一些城邑作为避难城",
+          "bsb_phrase": "designate the cities of refuge",
+          "original_term": "עָרֵי מִקְלָט (ʿārê miqlāṭ) — cities of refuge or sanctuary",
+          "explanation_zh": "和合本的“逃城”用词凝练经典，但现代读者有时会误解为罪犯躲藏之地。现代中文译本译作“避难城”，与BSB的“cities of refuge”一致，更清晰地传达了受律法保障的庇护所之意。",
+          "explanation_en": "While the 1919 CUV term '逃城' (literally 'flight city') is concise, modern readers can easily mistake it for a hideout for fugitives. The modern Chinese '避难城' aligns with BSB's 'cities of refuge,' expressing the Hebrew sense of a lawful sanctuary."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "素无仇恨，无心杀了人的",
+          "modern_phrase": "无意杀的，跟被杀者无冤无仇",
+          "bsb_phrase": "killed his neighbor accidentally without prior malice",
+          "original_term": "בִּבְלִי־דַעַת (biblî-daʿat) — unintentionally, without prior hostility",
+          "explanation_zh": "和合本的“素无仇恨”带有文言色彩，现代译本改用口语化的“跟被杀者无冤无仇”，并清楚标明“无意杀的”，与BSB译文呼应，准确呈现了误杀者事先并无恶意与预谋的法律前提。",
+          "explanation_en": "The 1919 CUV phrasing '素无仇恨' uses literary grammar that feels formal today. Both the modern Chinese rendering and BSB clarify that the killing was accidental and free of prior malice, making the legal standard immediately clear."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "利未城邑与应许实现",
+      "title_en": "Levitical Cities and Fulfilled Promises",
+      "summary_zh": "利未人的各族长在示罗请求按摩西的吩咐分得居住的城邑和放牧的草场。以色列各支派随即通过抽签，将包含避难城在内的四十八座城邑及其周围草场，分给了祭司亚伦的子孙和哥辖、革顺、米拉利各宗族。本章最后庄重宣告，耶和华赐下土地与四境安宁的美好应许，没有一句落空，全部实现了。",
+      "summary_en": "At Shiloh, the Levite leaders ask to receive the dwelling cities and grazing pasturelands commanded through Moses. By casting lots, the Israelite tribes assign forty-eight cities with surrounding pasturelands—including the cities of refuge—to Aaron's priestly descendants and the clans of Kohath, Gershon, and Merari. The chapter closes with a solemn summary: God gave Israel the land and rest on every side, and not one of His good promises failed.",
+      "context_zh": "本章是约书亚记分地记述的高潮与收束，利未人的各族长在迦南的示罗向祭司以利亚撒、约书亚和各支派首领提出请求。作为不单独划定领地的支派，利未人分散在各支派中，标志着整片应许之地的分配正式完成。",
+      "context_en": "This chapter brings Joshua's land-allotment section to its climax as the Levite family heads speak to Eleazar, Joshua, and the tribal leaders at Shiloh in Canaan. Because Levi received no single territory of its own, placing its clans throughout Israel marks the completion of the land distribution.",
+      "key_verse_ref": "45",
+      "key_verse_note_zh": "这节经文为前文漫长的分地与城邑名录画上句号，强调以色列人得地与安宁的根源在于耶和华的信实守约。",
+      "key_verse_note_en": "This verse crowns the long allotment lists, emphasizing that Israel's land and peace rested entirely on the LORD's faithfulness to His covenant promises.",
+      "briefing_intro_zh": "欢迎来到约书亚记第二十一章。各支派分地接近尾声，在示罗，轮到没有领地的利未人领取居住的城邑。听读时请留意，在看似平实的地名清单背后，经文怎样一步步指向结尾那句关于神信实的宣告。",
+      "briefing_intro_en": "Welcome to Joshua chapter twenty-one. As the tribal allotments come together at Shiloh, the Levites step forward to receive the cities promised to them. As you listen, notice how this careful list of forty-eight towns leads up to a soaring declaration about God's faithfulness.",
+      "briefing_takeaway_zh": "四十八座城邑与周围草场，看似琐碎的记录，其实见证了每一份应许都被认真兑现。愿我们在日常细节里，也看见神的话语从不落空。",
+      "briefing_takeaway_en": "Those forty-eight towns and pasturelands may sound ordinary, yet each one is a concrete receipt of a promise kept. May we rest today knowing God's good promises still do not fail.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "城邑和城邑的郊野",
+          "modern_phrase": "城邑及其草场",
+          "bsb_phrase": "these cities and their pasturelands",
+          "original_term": "מִגְרָשׁ (migrash) — open pastureland",
+          "explanation_zh": "1919年和合本沿用古典汉语译作“郊野”，现代读者容易以为只是泛指城外荒野；新译与BSB译为“草场 / pasturelands”，更准确地传达了原文保障利未人牧养牲畜的专用牧地含义。",
+          "explanation_en": "The 1919 CUV uses the classical term '郊野' (open outskirts), which can sound vague or wild to modern readers. Modern Chinese ('草场') and BSB ('pasturelands') reflect the Hebrew legal term for designated grazing land surrounding each Levitical town."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "为哥辖族拈阄",
+          "modern_phrase": "首先哥辖宗族抽了签",
+          "bsb_phrase": "The first lot came out for the Kohathite clans",
+          "original_term": "גּוֹרָל (goral) — lot, sacred allotment",
+          "explanation_zh": "和合本使用的“拈阄”在现代汉语中已较少见，“阄”字也较生僻；现代译本用“抽签”对应BSB的“lot”，让读者一眼就明白各宗族是通过神圣抽签来公平分配城邑，而且哥辖宗族抽到了第一签。",
+          "explanation_en": "The CUV phrasing '拈阄' relies on an archaic idiom and rare character unfamiliar to many contemporary readers. The modern rendering ('抽了签') and BSB ('The first lot came out') clearly show that the clans received their cities through sacred lot-casting, with the Kohathites drawing first."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "约旦河边的证坛",
+      "title_en": "The Altar of Witness by the Jordan",
+      "summary_zh": "约书亚祝福并送别已完成助战使命的约旦河东支派，叮嘱他们全心遵守摩西的律法，并与同族弟兄分享战利品。回程途中，他们在约旦河边筑起一座高大的祭坛，引发西岸以色列人的强烈警觉，几乎酿成战争。经过祭司非尼哈与众族长的质询与沟通，东岸支派阐明此坛并非用于献祭，而是留给后世的信仰见证，最终危机化解，众人颂赞耶和华。",
+      "summary_en": "Joshua blesses the eastern tribes after they fulfill their promise to help conquer Canaan, urging them to remain faithful to Moses' law and share the spoils with their brothers. On their return, they build an imposing altar by the Jordan, alarming the western tribes who prepare for war out of fear of rebellion like Peor and Achan. When Phinehas and the tribal chiefs confront them, the eastern tribes explain the altar is a witness rather than a place of sacrifice, averting conflict and leading Israel to praise God.",
+      "context_zh": "本章位于约书亚记尾声的告别段落（22至24章），土地征服与分配已经完成。前半段由约书亚向吕便、迦得和玛拿西半个支派发表送别嘱咐；后半段则在祭司非尼哈率领的代表团与东岸支派的对话中展开。",
+      "context_en": "This chapter opens the closing farewell section of Joshua (chapters 22 to 24), after the conquest and allotment of Canaan are complete. Joshua first addresses the returning eastern tribes, followed by a tense dialogue between Phinehas's delegation from Shiloh and the tribes of Reuben, Gad, and half-Manasseh.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "吕便人和迦得人为祭坛起名“证坛”，既消除了两岸支派的误解，也为后代留下了清晰的信仰宣告：无论约旦河如何分隔，耶和华是所有以色列人共同的上帝。",
+      "key_verse_note_en": "By naming the altar Witness, the Reubenites and Gadites turned a flashpoint of suspicion into a lasting confession that across the Jordan River, the LORD remains God over all Israel.",
+      "briefing_intro_zh": "欢迎来到约书亚记第二十二章。迦南的战事已经告一段落，约书亚祝福并送别来自约旦河东的支派。然而，一座建在河边的祭坛却险些引发一场以色列内战。让我们一起听听他们如何化解这场误会。",
+      "briefing_intro_en": "Welcome to Joshua chapter 22. With the conquest complete, Joshua blesses the eastern tribes and sends them home across the Jordan. But a towering altar built by the river nearly sparks a civil war. Listen closely to see how honest conversation restores peace among God's people.",
+      "briefing_takeaway_zh": "一座看似背叛的祭坛，原来是为了守护后代共同的信仰。面对误解时，与其急着定罪，不如像非尼哈那样先倾听彼此的初衷，好让平安与合一得以长存。",
+      "briefing_takeaway_en": "What looked like rebellion turned out to be a plea for belonging. When misunderstandings arise, pausing to listen before passing judgment opens the door to peace and shared faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "在那当灭的物上犯了罪",
+          "modern_phrase": "私自留下那些耶和华吩咐要毁灭之物",
+          "bsb_phrase": "unfaithful regarding what was set apart for destruction",
+          "original_term": "מָעַל בַּחֵרֶם (ma'al ba-cherem) — breach of faith with devoted things",
+          "explanation_zh": "和合本的“在那当灭的物上犯了罪”较为凝练，现代读者未必立刻明白具体所指。新译表述“私自留下那些耶和华吩咐要毁灭之物”配合BSB译文，更清楚地还原了亚干违背誓约、私藏战利品的背信之举。",
+          "explanation_en": "While the 1919 CUV phrasing is concise, modern readers can miss what Achan actually did. The contemporary Chinese rendering and BSB clarify that he acted unfaithfully by keeping spoils God had expressly set apart for destruction."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "愿你今日不保佑我们",
+          "modern_phrase": "愿祂今天就不放过我们！",
+          "bsb_phrase": "do not spare us today",
+          "original_term": "אַל־תּוֹשִׁיעֵנוּ (al-toshi'enu) — do not save or spare us",
+          "explanation_zh": "和合本译作“愿你今日不保佑我们”，语气偏柔和，且突然转用第二人称容易让人一时不知指代对象。现代译本“愿祂今天就不放过我们！”与BSB一致，准确传递了东岸支派起誓时请求神严正裁决的庄重分量。",
+          "explanation_en": "The 1919 CUV rendering softens this solemn oath and shifts abruptly to second person. Both the modern Chinese wording and BSB clearly express the gravity of the eastern tribes calling on God not to spare them if they were truly rebelling."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "约书亚的临别劝勉",
+      "title_en": "Joshua's Farewell Charge to the Leaders",
+      "summary_zh": "约书亚年事已高，在以色列四境太平多日之后，召集长老、族长、审判官和官长作临别劝勉。他提醒众人回顾耶和华怎样亲自为他们争战、成就一切美好应许，并嘱咐他们刚强谨遵摩西律法、专一爱上帝，不可与剩下的异族混杂通婚或敬拜其神明。同时他也发出严肃警告：若违背与上帝所立的约，上帝必照样降下灾祸，使他们从所赐的美好土地上灭亡。",
+      "summary_en": "In his old age, after a long period of peace, Joshua summons Israel's elders, leaders, judges, and officers for a farewell address. He reminds them that the LORD fought for them and fulfilled every good promise, urging them to obey the Law of Moses carefully, love God wholeheartedly, and avoid associating with the remaining nations or worshiping their gods. Joshua also warns plainly that if Israel turns away and breaks the covenant, the LORD will bring the threatened calamity and remove them from the good land He has given them.",
+      "context_zh": "本章位于约书亚记的结尾部分，此时分地和长期的安宁已经实现，年迈的约书亚面向全体以色列领袖发表临别演讲。",
+      "context_en": "Near the close of the book of Joshua, long after the land has been allotted and rest secured, the aging Joshua speaks to Israel's elders, leaders, judges, and officers.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "约书亚临终前用众人共同的经历作见证：上帝一切美好的应许没有一句落空。这既肯定了上帝过往的信实，也加重了他随后关于守约与警告的分量。",
+      "key_verse_note_en": "Near the end of his life, Joshua points to Israel's shared experience as proof that not one of God's good promises has failed. That faithfulness both anchors their trust and underscores the seriousness of his warning to keep the covenant.",
+      "briefing_intro_zh": "欢迎收听约书亚记第二十三章。历经争战和分地，以色列人终于享有了长期的安宁。此时已经年事已高的约书亚，召集全体领袖说出了他的临别嘱托。让我们一起聆听，他最放心不下的是什么。",
+      "briefing_intro_en": "Welcome to Joshua chapter 23. After long years of peace, an aging Joshua gathers Israel's leaders to share his farewell charge. As you listen, notice how he looks back on every promise God has kept, and why he urges the next generation to hold fast to the LORD.",
+      "briefing_takeaway_zh": "听完这一章，也许最打动人的是约书亚的那句话：上帝的美好应许，没有一句落空。愿我们在安稳的日子里，依然谨慎地爱祂、紧紧倚靠祂。",
+      "briefing_takeaway_en": "What lingers from Joshua's farewell is his quiet certainty that not one of God's good promises has failed. In seasons of peace as much as conflict, staying faithful begins with carefully choosing to love and cling to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "从约旦河起到日落之处的大海",
+          "modern_phrase": "从约旦河到西边地中海",
+          "bsb_phrase": "from the Jordan westward to the Great Sea",
+          "original_term": "הַיָּם הַגָּדוֹל מְבוֹא הַשָּׁמֶשׁ (ha-yam ha-gadol mevo ha-shemesh) — the Great Sea where the sun sets",
+          "explanation_zh": "和合本直译古希伯来语的方位表达「日落之处的大海」，保留了古代诗意，但当代读者未必能立刻对应到具体地理。现代中文译本结合BSB所指的西向大海，直接点明「西边地中海」，让分地范围一目了然。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the ancient Hebrew directional phrase for 'the Great Sea where the sun sets,' though modern readers may not immediately recognize the geography. The modern Chinese rendering clarifies that this refers to the Mediterranean Sea to the west, matching the BSB's 'westward to the Great Sea.'"
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "他们却要成为你们的网罗、机槛、肋上的鞭、眼中的刺",
+          "modern_phrase": "他们还要成为设在你们当中的圈套和陷阱，你们的肉中刺、眼中钉",
+          "bsb_phrase": "they will become for you a snare and a trap, a scourge in your sides and thorns in your eyes",
+          "original_term": "פַּח וּמוֹקֵשׁ (pach u-moqesh) — snare and trap; שֹׁטֵט (shotet) — scourge",
+          "explanation_zh": "和合本忠实保留了原文四个比喻，其中「机槛」一词如今已很少使用，「肋上的鞭」也略显生涩。现代中文译本用自然的「圈套和陷阱」与熟语「肉中刺、眼中钉」来表达同等的警示力度，帮助读者立刻体会那份挥之不去的困扰与危险。",
+          "explanation_en": "The 1919 CUV closely reflects all four Hebrew images (echoed in the BSB), yet the word for trap ('机槛') is now archaic and 'a scourge in your sides' reads quite literally in Chinese. The modern Chinese rendering conveys the same warning using vivid everyday idioms ('snare and trap,' 'a thorn in your flesh and a spike in your eye'), making the ongoing danger immediately felt."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "示剑立约与忠心事奉",
+      "title_en": "Covenant Renewal and Faithful Service",
+      "summary_zh": "约书亚在示剑召聚以色列各支派，代表上帝回顾从亚伯拉罕、出埃及到进入迦南的恩典历史，呼召百姓弃绝外族神明、专心事奉耶和华。百姓多次起誓顺服后，约书亚与他们立约，将话写在律法书上，并立起大石作见证。本章最后记载了约书亚去世、约瑟骸骨葬在示剑以及大祭司以利亚撒去世，同时指出约书亚和那些亲历上帝作为的长老在世时，以色列人都事奉耶和华。",
+      "summary_en": "Joshua gathers all the tribes of Israel at Shechem to recount God's faithful acts from Abraham and the Exodus through the settlement of Canaan, urging the people to put away other gods and serve the LORD sincerely. After the people solemnly pledge their obedience despite Joshua's sober warning, he renews the covenant, records it in the Book of the Law of God, and sets up a large stone as a witness. The chapter closes with the death and burial of Joshua, the burial of Joseph's bones at Shechem, and the death of Eleazar, noting that Israel remained faithful throughout the lifetime of Joshua and the elders who outlived him.",
+      "context_zh": "这是约书亚记的最后一章，发生在他晚年将产业分给各支派之后。约书亚站在示剑，以耶和华代言人的身份向全以色列发表临别演说并主持立约仪式。",
+      "context_en": "This is the closing chapter of Joshua, set after the land has been distributed among the tribes. Speaking as the LORD's messenger at Shechem, Joshua delivers his final charge to all Israel and leads them in renewing the covenant.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "在列举上帝历代恩典后，约书亚把选择摆在百姓面前，并用自己与全家的坚定立志树立了专心事奉的榜样。",
+      "key_verse_note_en": "After rehearsing generations of God's grace, Joshua sets a clear choice before Israel and models wholehearted devotion by declaring the commitment of his own household.",
+      "briefing_intro_zh": "欢迎来到约书亚记的最后一章。年迈的约书亚把各支派召集到示剑，替上帝回顾一路以来的带领。站在历史的十字路口，百姓必须亲自回答一个问题：今天，你要选择事奉谁？",
+      "briefing_intro_en": "Welcome to the final chapter of Joshua. As his life nears its end, Joshua gathers all Israel at Shechem to rehearse God's faithfulness from Abraham to the promised land. Now the people stand at a crossroads and must decide for themselves whom they will serve today.",
+      "briefing_takeaway_zh": "忠心不只是口头的热忱，更是建立在日常选择上的回应。愿我们面对今天的岔路时，也能坚定地说：至于我和我全家，我们必事奉耶和华。",
+      "briefing_takeaway_en": "Faithfulness is never just a moment of enthusiasm, but a daily choice rooted in remembering what God has done. May we echo Joshua's quiet resolve today: as for me and my house, we will serve the LORD.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "住在大河那边事奉别神",
+          "modern_phrase": "住在幼发拉底河那边拜其他神明",
+          "bsb_phrase": "lived beyond the Euphrates and worshiped other gods",
+          "original_term": "עֵבֶר הַנָּהָר (ever han-nahar) — beyond the River (the Euphrates)",
+          "explanation_zh": "和合本忠实保留了希伯来文习惯用法，将“那条河”译作“大河”，但现代读者未必立刻明白所指何河。现代译本与BSB直接点明是“幼发拉底河”，同时将“事奉别神”译作“拜其他神明”，更清晰地交代了亚伯拉罕家族的地理背景与宗教环境。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the Hebrew idiom referring simply to 'the great river,' though modern readers may miss which river is meant. By naming the Euphrates directly and rendering the worship language clearly, cmncbs and BSB illuminate the exact geography and religious background of Abraham's family."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "是忌邪的神",
+          "modern_phrase": "祂痛恨不贞",
+          "bsb_phrase": "He is a jealous God",
+          "original_term": "קַנָּא (qanna) — jealous, passionately demanding exclusive loyalty",
+          "explanation_zh": "和合本的“忌邪”保留了古典庄重的语感，但现代读者容易把它狭义理解为讨厌邪恶。现代译本的“痛恨不贞”与BSB的“jealous God”相互印证，准确揭示了圣约关系中上帝要求子民专一忠诚、不容背叛的深意。",
+          "explanation_en": "The 1919 CUV's dignified phrase '忌邪' can easily sound like a general dislike of evil to modern ears. Together, cmncbs's 'He detests unfaithfulness' and BSB's 'jealous God' uncover the covenant meaning of the Hebrew word: God fiercely calls His people to undivided loyalty."
+        }
+      ]
+    }
+  }
+}

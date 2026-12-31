@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "book_id": "LAM",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "在圣城覆灭、哀痛至极的废墟中，神的子民既承认公义的审判，又以真诚的哀歌紧紧抓住耶和华永不改变的慈爱与信实。",
+    "big_idea_en": "Amid the ruins of Jerusalem and the depths of honest grief, God's people acknowledge His righteous judgment while clinging to His unfailing love and faithfulness.",
+    "author_date_zh": "书卷本身未署作者姓名，但自古以来传统上归于先知耶利米（可能由文士巴录协助记录）。耶利米亲历国破家亡，曾在约西亚王去世时作哀歌（历代志下35:25），且书中情感与神学主题与《耶利米书》高度呼应。写作时间大约在主前586年耶路撒冷陷落后不久，处于亡国余痛最为剧烈的时期。",
+    "author_date_en": "The book itself is anonymous, though ancient tradition attributes it to the prophet Jeremiah, perhaps assisted by his scribe Baruch. Jeremiah witnessed the city's collapse firsthand, composed laments at King Josiah's death (2 Chronicles 35:25), and shares deep emotional and theological parallels with the book that bears his name. These poems were composed shortly after Jerusalem's fall in 586 BC, while the shock of devastation was still raw.",
+    "setting_zh": "经历漫长围困后，巴比伦大军攻破耶路撒冷城墙，焚毁了圣城与上帝的圣殿，将大批犹大人掳往巴比伦。故土上只剩下少数劫后余生的人，先知耶利米也在其中，曾经象征上帝同在的圣所化为焦土，百姓的盼望几乎破灭。整卷书诞生在这场集体创伤之中，也让后世读者得以走入人类最深沉的绝望与哀伤。",
+    "setting_en": "After a grueling siege, the Babylonian army breached Jerusalem's walls, deported much of Judah's population into exile, and destroyed both the city and the Temple of God. Only a small remnant of survivors remained in the land, including Jeremiah, while the hopes of God's people lay nearly extinguished. Written inside that collective trauma, Lamentations offers a point of entry into the darkest depths of human grief and catastrophe.",
+    "literary_guide_zh": "本书由五首结构严谨、情感撕裂的希伯来哀歌组成，属于古老的丧歌与哀悼文学。前四章采用希伯来二十二个字母的离合体（字母诗）结构，虽难以在译文中完全重现，却展现出在混沌苦痛中寻找秩序的匠心：第一、二、四章各二十二节，第三章更以每三节对应一个字母构成六十六节，成为全书的情感与神学中心；第五章同样有二十二节，却不再遵循字母顺序，仿佛在崩溃边缘倾吐最后的祷告。阅读时不妨放慢脚步，留意视角的切换——从旁观者的惊叹、如寡妇般拟人化之锡安的泣诉、亲历苦难者的见证，到群体一同发出“我们”的哀求——也不要急于跳过眼泪去拥抱第三章的盼望，因为这卷书正教导我们如何在上帝面前诚实地哀伤。",
+    "literary_guide_en": "Lamentations consists of five meticulously crafted, emotionally raw Hebrew funeral poems. Chapters 1 through 4 are alphabetical acrostics built on the twenty-two letters of the Hebrew alphabet—a feature necessarily muted in translation, yet vital for shaping chaotic grief into disciplined art. Chapters 1, 2, and 4 have twenty-two verses each, while chapter 3 triples the pattern into sixty-six verses to form the book's emotional and theological heart; chapter 5 keeps the twenty-two-verse length yet drops the acrostic order, closing on a trembling plea rather than a tidy resolution. Read slowly, track the shifting voices—the narrator, personified Lady Zion, the suffering eyewitness, and the praying community—and resist rushing past the pain to reach chapter 3's hope, for these poems teach us how to mourn honestly before God.",
+    "why_modern_helps_zh": "1919年《和合本》辞藻典雅厚重，一百多年来深深陪伴并塑造了华人教会的哀祷与盼望，如“每早晨，这都是新的”等名句早已铭刻人心。但《耶利米哀歌》充满高度浓缩的希伯来诗歌意象、剧烈的情感转折和人称切换，古典化的表达有时会淡化原文那种赤裸而震撼的疼痛感。搭配现代汉语的《当代译本》（cmncbs）与注重原文忠实度和清晰排版的英文《Berean Standard Bible》（BSB），既能借着自然晓畅的现代语言贴近诗人泣血的呼告，又能透过清楚的诗行结构看明修辞对比、隐喻层叠与哀歌节奏，与《和合本》彼此印证、相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) offers timeless, dignified prose that has nourished believers' prayers of grief and hope for over a century, etching phrases such as 'new every morning' deep into memory. Yet Lamentations relies on tightly compressed Hebrew imagery, sharp irony, and abrupt shifts in speaker that older classical phrasing can sometimes obscure for contemporary readers. Pairing the Chinese Contemporary Bible (cmncbs) with the Berean Standard Bible (BSB) preserves the immediacy of the poets' raw emotion in clear modern language while keeping the Hebrew poetic lines, metaphors, and rhetorical contrasts crisp and visible alongside the beloved CUV.",
+    "outline": [
+      {
+        "range": "1:1-22",
+        "title_zh": "倾覆之城：孤寂寡妇的泣诉",
+        "title_en": "The Fallen City: A Widow's Lonely Lament"
+      },
+      {
+        "range": "2:1-22",
+        "title_zh": "烈怒降临：圣殿被毁与严厉审判",
+        "title_en": "Fierce Anger: The Ruined Temple and Severe Judgment"
+      },
+      {
+        "range": "3:1-66",
+        "title_zh": "暗夜微光：苦难见证与信实盼望",
+        "title_en": "Light in the Darkness: Eyewitness Grief and Unfailing Hope"
+      },
+      {
+        "range": "4:1-22",
+        "title_zh": "荣光消逝：围城惨状与无可逃避之罪",
+        "title_en": "Glory Faded: The Horrors of Siege and Inevitable Guilt"
+      },
+      {
+        "range": "5:1-22",
+        "title_zh": "群体哀祷：呈上困境与求主回转复兴",
+        "title_en": "Communal Prayer: Pleading for Mercy and Restoration"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "诚实的哀伤与在神面前的倾诉",
+        "en": "Honest Grief and Lament Before God"
+      },
+      {
+        "zh": "公义的审判与罪的沉重代价",
+        "en": "Righteous Judgment and the Cost of Sin"
+      },
+      {
+        "zh": "永不熄灭的慈爱、怜悯与信实",
+        "en": "Unfailing Love, Mercy, and Faithfulness"
+      },
+      {
+        "zh": "破碎记忆中的社群祷告与复兴盼望",
+        "en": "Communal Prayer and Hope for Restoration"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "荒凉锡安的哀歌",
+      "title_en": "A Lament for Desolate Zion",
+      "summary_zh": "本章将沦陷荒凉的耶路撒冷拟人化为夜间痛哭的寡妇，哀叹她从昔日尊贵沦为奴役、被往日所亲爱的情人和盟友背弃。诗篇直陈这场灾难源于犹大的悖逆与罪恶，是耶和华公义的审判，全城在饥饿、掳掠与讥笑中无人安慰。在深沉的哀伤中，锡安仍仰望呼求神垂顾她的苦难，并照着公义审判那些幸灾乐祸的仇敌。",
+      "summary_en": "This chapter personifies fallen Jerusalem as a weeping widow, mourning her descent from former glory into slavery, betrayed by the lovers and friends she once trusted. It honestly acknowledges that this devastation comes from Judah's rebellion and many transgressions under the LORD's righteous judgment, leaving the city hungry, exiled, and without a comforter. Amid unbearable grief, Zion still cries out for God to look upon her affliction and to repay her gloating enemies with justice.",
+      "context_zh": "这是《耶利米哀歌》的开篇，为耶路撒冷的毁灭与犹大被掳举哀。前半段主要由叙述者描绘拟人化的锡安城（其中第9和11节插有她向神的呼求，并在第17节再次穿插叙述），第12至22节则转为耶路撒冷以第一人称发出的撕心哀告。",
+      "context_en": "This is the opening chapter of Lamentations, mourning the destruction of Jerusalem and the exile of Judah. A narrator describes the personified city of Zion throughout the first half (with brief cries from Zion in verses 9 and 11, and a narrator interjection in verse 17), while verses 12 to 22 voice Jerusalem's own first-person plea to God and passersby.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "在极度的痛苦与哀嚎中，耶路撒冷没有埋怨神不公，反而坦承耶和华是公义的，承认自己的灾难源于违背神的命令。这一节揭示了全章的神学核心：真正的哀叹将诚实的痛哭与对神公义的敬畏结合在一起。",
+      "key_verse_note_en": "Even in overwhelming sorrow, Jerusalem does not accuse God of injustice, but declares that the LORD is righteous and owns up to her rebellion against His command. This verse captures the chapter's theological heart, holding honest grief together with reverence for God's justice.",
+      "briefing_intro_zh": "欢迎来到耶利米哀歌第一章。曾经繁华的耶路撒冷，如今像孤独的寡妇般在夜里痛哭。这首挽歌既道尽被背叛与失落的深沉痛苦，也在泪水中承认神的公义。请放慢脚步，静心聆听这份诚实的哀告。",
+      "briefing_intro_en": "Welcome to Lamentations chapter one. Once proud and full of life, Jerusalem now weeps through the night like a lonely widow, abandoned by those she trusted. Yet even in unbearable sorrow, she confesses that God is righteous. Pause for a moment, and listen gently to this honest cry of grief.",
+      "briefing_takeaway_zh": "哀叹并非失去信心，而是在破碎中仍向神敞开。当我们诚实面对自己的过失与眼泪，依然可以像锡安一样，抬头呼求神垂顾我们的苦难。",
+      "briefing_takeaway_en": "Lament is not the absence of faith, but honesty before God in brokenness. Even when sorrow exposes our own failures, we can still turn our eyes upward and ask the Lord to see our affliction.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "现在成为进贡的",
+          "modern_phrase": "现在却沦为奴婢",
+          "bsb_phrase": "has become a slave",
+          "original_term": "לָמַס (lāmas) — forced labor or servitude",
+          "explanation_zh": "1919年和合本按古义译为“进贡的”，偏向诸侯纳贡的政治措辞；其实希伯来原文强调被迫服苦役的卑微地位。现代译本的“沦为奴婢”与BSB的“slave”更鲜明地呈现出她从尊贵公主跌落到被奴役境地的强烈反差。",
+          "explanation_en": "The 1919 CUV renders this phrase with an older political sense of paying tribute, which softens the harshness of the Hebrew term for forced labor. Modern Chinese and the BSB make the stark reversal from noble princess to enslaved servant unmistakably clear."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "因为仇敌夸大",
+          "modern_phrase": "仇敌已经获胜",
+          "bsb_phrase": "for the enemy has triumphed",
+          "original_term": "הִגְדִּיל (higdil) — to prevail, exalt oneself, or triumph",
+          "explanation_zh": "和合本中的“夸大”在二十世纪初带有“嚣张得意、自居为大”的意思，但当代读者容易误解为“夸大其词”。现代译本译为“已经获胜”，与BSB的“has triumphed”一致，准确传达了仇敌真实得胜、肆意压制锡安的严峻处境。",
+          "explanation_en": "In 1919 Chinese usage, the CUV phrase conveyed acting arrogant or mighty, yet today it is easily misread as merely exaggerating. Both the modern Chinese version and the BSB faithfully show that the enemy has truly prevailed in triumph over Zion."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "烈怒倾倒与深夜呼求",
+      "title_en": "Fierce Wrath and Midnight Cries",
+      "summary_zh": "这一章直面耶路撒冷毁灭背后沉重的审判：主在烈怒中摧毁犹大的堡垒、宫殿、城墙与圣所，使节期和安息日被人遗忘，也让君王、祭司和先知失去以往的地位。诗人因百姓惨遭毁灭、孩童在街头饿昏而痛哭失声，揭露假先知虚假误导的异象，又描述路人和仇敌如何拍掌讥讽锡安。最后，诗人呼唤锡安在夜间交更时起来倾心吐意，并亲自向主发出沉痛质问，求祂垂看圣所与街头发生的惨剧。",
+      "summary_en": "This chapter confronts the sobering reality of Jerusalem’s judgment: in fierce anger the Lord overwhelms Judah’s strongholds, palaces, walls, and sanctuary, causing feasts and Sabbaths to be forgotten while casting aside king, priest, and prophet. The poet weeps bitterly as children faint from hunger in the streets, exposes the empty visions of false prophets who failed to confront guilt, and describes passersby and enemies mocking ruined Zion. Finally, the poem urges Zion to rise in the night watches and pour out her heart like water, closing with a raw plea for the Lord to look upon the unthinkable horrors inside His city and sanctuary.",
+      "context_zh": "耶利米哀歌第二章紧接第一章对锡安孤苦景象的哀叹，将焦点转向主亲自施行审判的画面。全章由一位哀歌诗人以第一人称叙述，先描绘城池与圣所的倾覆，再劝慰并对锡安呼喊，最后直接转向耶和华祷告申诉。",
+      "context_en": "Chapter 2 is the second poem of Lamentations, shifting from chapter 1’s portrait of Zion’s misery to depict the Lord Himself executing judgment against the city and Temple. An unnamed poetic narrator leads the chapter, recounting the destruction, addressing Zion directly, and closing with an urgent lament spoken to the Lord.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "在全章极深的绝望和痛苦中，第19节给出了面对灾难的转折点：在深夜醒起，把内心真实的悲痛像倒水一样毫无保留地倾倒在主面前，为受苦的孩童举手祷告。",
+      "key_verse_note_en": "Amid the chapter’s deepest grief, verse 19 marks the turn from despair to raw prayer: rising in the night to pour out one’s heart like water before the Lord and lifting hands on behalf of suffering children.",
+      "briefing_intro_zh": "欢迎收听耶利米哀歌第二章。这一章直面耶路撒冷毁灭背后最沉重的一幕，诚实描绘了城池倾覆、圣殿被弃与百姓受苦。听的时候，请留意诗人在极深绝望中，如何把悲痛化作深夜向神的呼求。",
+      "briefing_intro_en": "Welcome to Lamentations chapter two. This poem steps straight into the heaviest grief of Jerusalem’s fall, honestly portraying the Lord’s anger as walls crumble, the sanctuary is abandoned, and children suffer. As you listen, notice how raw sorrow gradually turns into a desperate midnight cry of prayer.",
+      "briefing_takeaway_zh": "这一章提醒我们，神从来没有掩饰罪与审判的沉重，也允许我们在破碎中把心如水一样倒在祂面前。真正的祷告，就是把最深的痛带到神面前。",
+      "briefing_takeaway_en": "This chapter reminds us that grief and honesty belong in God’s presence. Even when everything lies in ruins, we are invited to rise in the night and pour out our hearts to Him like water.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "并没有显露你的罪孽，使你被掳的归回",
+          "modern_phrase": "他们没有揭露你的罪恶，以致你被掳",
+          "bsb_phrase": "they did not expose your guilt to ward off your captivity",
+          "original_term": "לְהָשִׁיב שְׁבוּתֵךְ (lehashiv shevutekh) — to restore fortunes or avert captivity",
+          "explanation_zh": "和合本直译古希伯来成语，现代读者容易误以为揭露罪孽本身就能使被掳者归回；现代中文与BSB结合上下文阐明了原意：假先知未曾指出百姓的罪，结果没能扭转局面、避免被掳的结局。",
+          "explanation_en": "The 1919 CUV renders this Hebrew idiom literally, which can sound as though exposing guilt brings exiles back after the fact. Modern Chinese and the BSB clarify the contextual force of the phrase: because the prophets failed to confront the people’s guilt, they did nothing to avert exile."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "自己所生育手里所摇弄的婴孩",
+          "modern_phrase": "自己生养的孩子",
+          "bsb_phrase": "their offspring, the infants they have nurtured",
+          "original_term": "עֹלְלֵי טִפֻּחִים (olelei tippuchim) — tenderly cradled, nurtured infants",
+          "explanation_zh": "一九一九年和合本中的摇弄本指怀中轻摇哄育，但在当代汉语里容易带出粗鲁或玩弄的负面感。现代中文译作生养的孩子，BSB则用nurtured传递出原文温柔抚育的痛心对比。",
+          "explanation_en": "In 1919 Chinese, the term for cradling gently in one’s arms now sounds rough or careless to modern ears. Modern Chinese smooths this naturally while the BSB preserves the tender nuance of nurturing care, sharpening the tragedy of the lament."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "苦难中的盼望与慈爱",
+      "title_en": "Hope and Mercy in Deep Affliction",
+      "summary_zh": "诗人以个人受苦者的口吻倾诉耶路撒冷遭受的深重灾祸，形容自己仿佛被围困在黑暗、枯槁与绝望中。然而在全章的中心，他转而纪念耶和华永不止息的慈爱与每天早晨都是新的怜悯，劝勉百姓默然等候、省察并归向神。最后，他再次为同胞的毁灭哀哭，并在深坑中呼求神搭救，求公义的主为他主持公道。",
+      "summary_en": "Speaking as a single sufferer embodying Judah’s devastation, the poet pours out intense anguish over feeling besieged, broken, and cut off from hope under God’s wrath. At the chapter’s heart, however, he recalls the LORD’s unfailing loving devotion and daily renewed mercies, urging silent endurance, humble self-examination, and repentance. Returning to tears over his city, he ends by calling from the depths of the pit for God to rescue him and bring justice against his mocking enemies.",
+      "context_zh": "本章是《耶利米哀歌》五首哀歌中最长且居于中心的一首。一位亲历亡国之痛的受苦者代表犹大和耶路撒冷发声，带领百姓从极深的绝望走向对神信实的盼望与祷告。",
+      "context_en": "This is the central and longest poem in Lamentations, shifting focus to a single grieving witness who embodies the suffering of Judah and Jerusalem. Speaking on behalf of his devastated people, the poet guides them from deep despair toward renewed hope and prayer.",
+      "key_verse_ref": "22-23",
+      "key_verse_note_zh": "这是整卷哀歌最明亮的转折点：即使置身废墟与痛苦之中，诗人依然紧紧抓住神永不止息的慈爱、怜悯与极其广大的信实。",
+      "key_verse_note_en": "These verses form the luminous hinge of the entire book: even amid ruin and grief, the poet clings to God’s unfailing loving devotion, mercies renewed every morning, and great faithfulness.",
+      "briefing_intro_zh": "欢迎来到耶利米哀歌第三章。诗人从极深的黑暗与苦楚开始倾诉，毫不掩饰心灵的重压。但就在经文的正中央，一道光划破了黑夜。请安静下来，让我们一同聆听这首在废墟中重拾盼望的诗歌。",
+      "briefing_intro_en": "Welcome to Lamentations chapter three. This poem opens in deep darkness, giving honest voice to overwhelming grief and exhaustion. Yet right at its center, a quiet light breaks through the night. Take a breath, and listen as despair gives way to hope.",
+      "briefing_takeaway_zh": "愿你记住，盼望并不是否认眼前的眼泪，而是在黑夜里依然记得，神的慈爱与怜悯每天早晨都是新的。今天就带着这份信实，安心仰望祂吧。",
+      "briefing_takeaway_en": "Remember that biblical hope does not erase our tears. Even in the deepest valley, God’s mercies are truly new every morning. Carry that quiet faithfulness with you as you rest in Him today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "如茵和苦胆",
+          "modern_phrase": "就如苦艾和胆汁一样苦涩",
+          "bsb_phrase": "the wormwood and the gall",
+          "original_term": "לַעֲנָה וָרֹאשׁ (la'anah varosh) — wormwood and bitter poison or gall",
+          "explanation_zh": "和合本将原文植物名译作略称的“茵”，当代读者容易误联想为“绿草如茵”。现代译本的“苦艾和胆汁”与英文BSB的“wormwood and gall”清楚还原了两种剧苦甚至带毒植物的意象，贴切呈现诗人内心难以承受的痛苦。",
+          "explanation_en": "While the 1919 CUV uses the abbreviated and archaic plant name 茵 (easily misread today as soft green grass), both the modern Chinese rendering of bitter wormwood and gall and the BSB wording clarify the original Hebrew imagery of painfully bitter plants symbolizing intense inner agony."
+        },
+        {
+          "verse_ref": "36",
+          "verse_start": 36,
+          "cuv_phrase": "这都是主看不上的",
+          "modern_phrase": "都是主所不容许的",
+          "bsb_phrase": "of these the Lord does not approve",
+          "original_term": "לֹא רָאָה (lo ra'ah) — literally does not see with approval",
+          "explanation_zh": "在和合本成书的时代，“看不上的”表达神不悦纳不公义；但在当代汉语里，这个词听起来容易偏向轻视或挑剔。现代译本译为“都是主所不容许的”，对照BSB的“does not approve”，更准确地传达了神对颠倒是非者的严肃定罪与绝不纵容。",
+          "explanation_en": "In contemporary Mandarin, the 1919 CUV phrasing sounds mildly like disdain or being unimpressed. The modern Chinese rendering alongside BSB’s “does not approve” faithfully brings out the weight of the Hebrew idiom, showing that the Lord firmly rejects and refuses to tolerate injustice."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "黄金失色与流亡将尽",
+      "title_en": "Tarnished Gold and the End of Exile",
+      "summary_zh": "本章以强烈对比哀叹耶路撒冷从昔日如纯金般的尊贵荣光，坠入围城饥荒与首领枯瘦的惨状。诗人指出这场灾难源于先知与祭司流义人血的罪责，以及百姓倚靠无力拯救之国、君王被俘的破灭。结尾转向嘲笑锡安的以东，宣告锡安受罚已足、流亡不再延长，而以东的罪恶也必受公义追讨。",
+      "summary_en": "This lament vividly contrasts Jerusalem's former glory, once like pure gold, with the harrowing famine and suffering of its siege. It traces the catastrophe to prophets and priests who shed innocent blood, as well as misplaced hope in a foreign ally and the capture of the king. The chapter concludes by addressing gloating Edom, declaring that Zion's punishment is complete while Edom's own iniquity will soon be judged.",
+      "context_zh": "这是《耶利米哀歌》的第四首哀歌，记述耶路撒冷被巴比伦攻陷后的惨痛境况。全诗主要由诗人以目击者口吻倾诉，并在第17至20节转为劫后余生群体的“我们”共同哀叹，最后在第21至22节直接向以东和锡安发出宣告。",
+      "context_en": "This is the fourth lament poem in Lamentations, reflecting on the aftermath of Jerusalem's fall. The poet speaks mostly as an anguished eyewitness, shifts to a communal 'we' voice in verses 17–20 to recall their vain hopes and captured king, and closes in verses 21–22 with words addressed to Edom and Zion.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "全章最沉重的哀歌在此出现关键转折：神既宣告锡安的刑罚已经受足、流亡不会无限延长，也保证公义不会放过趁火打劫的以东。",
+      "key_verse_note_en": "The chapter pivots sharply here from devastation to hope: God declares that Zion's punishment is complete and her exile will not be prolonged, while assuring justice against Edom.",
+      "briefing_intro_zh": "欢迎来到耶利米哀歌第四章。这首哀歌用强烈对比，描绘耶路撒冷从昔日如纯金般的荣光，坠入围城与饥荒的惨痛现实。诗人坦诚剖析灾难背后的罪责，也请留意结尾处关于流亡将尽的微光。",
+      "briefing_intro_en": "Welcome to Lamentations chapter four. This haunting poem places Jerusalem's former splendor beside the devastating reality of siege and famine. It refuses easy excuses, tracing the tragedy to broken leadership and misplaced trust. As you listen, watch for the quiet promise of mercy waiting in the final verse.",
+      "briefing_takeaway_zh": "这一章直面失落与问责，却不以绝望收尾。即便人在严峻的管教中，公义的神仍会宣告刑罚已足，亲自结束流亡，显明祂终究信实。",
+      "briefing_takeaway_en": "This chapter faces grief and accountability honestly, yet refuses to end in despair. Even in severe discipline, God sets a limit on judgment, promising to end exile and hold every injustice to account.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "我众民的罪孽比所多玛的罪还大",
+          "modern_phrase": "我的百姓比所多玛受到的惩罚更重",
+          "bsb_phrase": "The punishment of the daughter of my people is greater than that of Sodom",
+          "original_term": "עָוֹן (avon) — guilt, iniquity, or its resulting punishment",
+          "explanation_zh": "1919和合本直译为“罪孽”与“罪”，但希伯来文在此语境中侧重罪所招致的“惩罚”。现代中文译本与BSB皆明确译出“惩罚”，更贴合本节将耶路撒冷漫长围城之苦与所多玛顷刻倾覆相对比的诗意。",
+          "explanation_en": "The 1919 CUV translates the Hebrew terms strictly as 'iniquity' and 'sin,' which is faithful to one side of the word's meaning. However, both cmncbs and BSB clarify that the context focuses on the 'punishment' resulting from sin, making the contrast between Sodom's instant overthrow and Jerusalem's drawn-out siege much clearer."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "仰望人来帮助，以致眼目失明，还是枉然",
+          "modern_phrase": "我们望眼欲穿，盼望援军的到来",
+          "bsb_phrase": "our eyes were failing as we looked in vain for help",
+          "original_term": "תִּכְלֶינָה עֵינֵינוּ (tikhlenah eineinu) — our eyes grow weary / fail with longing",
+          "explanation_zh": "和合本直译“以致眼目失明”，现代读者容易误以为眼睛真的失明。现代中文译本用成语“望眼欲穿”，配合BSB的“eyes were failing”，更准确自然地传达出百姓日夜苦盼援军却终究落空的疲惫与绝望。",
+          "explanation_en": "The 1919 CUV renders the idiom literally as eyes becoming blind, which can sound like physical blindness to modern readers. Both cmncbs's vivid idiom ('straining our eyes until worn out') and BSB's 'our eyes were failing' accurately convey the exhausted longing of watching in vain for allies."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "在废墟中呼求复兴",
+      "title_en": "A Prayer for Restoration from the Ruins",
+      "summary_zh": "《耶利米哀歌》第五章是整卷书最后的集体祷告，百姓向神倾诉亡国后的惨状：土地房屋被占、沦为孤儿寡妇、食不果腹，甚至失去尊严与欢乐。他们诚实承认自己和祖先的罪责，却紧紧抓住耶和华永远掌权的宝座。虽然末尾仍回荡着“难道你完全弃绝了我们”的沉重发问，整章仍以迫切的祈求为中心，盼望神领他们归回并复新他们的日子。",
+      "summary_en": "The final chapter of Lamentations is a communal prayer crying out to God over the wreckage of the exile, from lost land and famine to shattered dignity and silenced joy. The people honestly confess both their ancestors' sins and their own while anchoring their hope in the LORD's eternal throne. Although a haunting question lingers in the closing verse, the chapter centers on a desperate plea for God to restore them and renew their days.",
+      "context_zh": "这是《耶利米哀歌》的最后一章，由耶路撒冷和犹大劫后余生的百姓以群体第一人称向耶和华发出哀告。在前四章逐一诉说圣城倾覆之痛后，本章将一切苦难与忏悔化作直接面向神的祷告。",
+      "context_en": "This closing chapter of Lamentations shifts to a communal first-person prayer spoken by the surviving people of Judah and Jerusalem. After four chapters grieving the city's collapse, they bring their pain and confession directly before the LORD.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "在承认罪责并直面锡安荒凉后，百姓没有声称能靠自己扭转困境，而是仰望永远掌权的耶和华（19节），祈求神亲自领他们归回并恢复昔日的恩典。",
+      "key_verse_note_en": "Having confessed their sin and faced Zion's ruin, the people do not claim the power to rescue themselves; instead, grounded in God's eternal reign (v. 19), they ask the LORD to turn them back and renew their days.",
+      "briefing_intro_zh": "欢迎来到《耶利米哀歌》最后一章。走过漫长的哭泣与悲伤，百姓终于把所有的痛楚、羞辱和悔恨，直接化作向神的群体祷告。接下来聆听时，请留意他们如何把破碎的现实交托在永远掌权的宝座前。",
+      "briefing_intro_en": "Welcome to the final chapter of Lamentations. After pages of raw grief, the surviving people bring their hardship, shame, and confession directly to God in a heartfelt prayer. As you listen, notice how they hold their broken reality right alongside the promise of God's eternal throne.",
+      "briefing_takeaway_zh": "这一章没有给出仓促的答案，却教我们把最深的疑问与祈求诚实带到神面前。愿我们也在低谷中深信，真正能使我们回转并重新开始的，永远是掌权的神。",
+      "briefing_takeaway_en": "This chapter leaves us without a hurried easy answer, yet it teaches us to bring honest questions before God. In our lowest moments, lasting renewal begins when we ask the eternal King to draw us back.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "追赶我们的，到了我们的颈项上",
+          "modern_phrase": "敌人紧追不舍",
+          "bsb_phrase": "We are closely pursued",
+          "original_term": "עַל צַוָּארֵנוּ נִרְדָּפְנוּ ('al tsavvarenu nirdafnu) — literally 'pursued upon our necks'",
+          "explanation_zh": "1919年和合本按希伯来文直译为“到了我们的颈项上”，在现代汉语里略显生硬费解。现代中文译本与BSB将这句习语意译为“紧追不舍”，更清晰地传达出被仇敌步步紧逼、喘不过气的危急处境。",
+          "explanation_en": "The 1919 CUV translates this Hebrew idiom literally as reaching onto our necks, which sounds opaque in contemporary Chinese. Both cmncbs and BSB express its vivid sense of relentless, exhausting pursuit with no room to rest."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "我们的皮肤就黑如炉",
+          "modern_phrase": "皮肤热如烤炉",
+          "bsb_phrase": "Our skin is as hot as an oven",
+          "original_term": "נִכְמָרוּ (nikmaru, from כָּמַר kamar) — to grow scorching hot or glow with heat",
+          "explanation_zh": "希伯来文动词原意指因炽热而灼烧发烫，也可引申为焦黑。和合本侧重呈现色泽（“黑如炉”），而现代中文译本与BSB则呼应同节的“饥饿燥热”，译出滚烫高烧的触感，更贴切地刻画出围城饥荒中的身体折磨。",
+          "explanation_en": "The underlying Hebrew verb conveys growing scorching hot or glowing with intense heat, which can also suggest darkened skin. While the 1919 CUV emphasizes color, cmncbs and BSB highlight the burning temperature, aligning naturally with the fever of famine in the same verse."
+        }
+      ]
+    }
+  }
+}

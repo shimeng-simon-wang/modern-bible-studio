@@ -60,13 +60,14 @@ async function main() {
     ORDER BY verse_start LIMIT 12
   `);
 
+  const forceRefreshAll = process.argv.includes('--refresh-all') || process.argv.includes('--refresh-curated');
   const forcePilotRefresh = process.argv.includes('--refresh-pilot');
   const todo = [];
 
   for (const ch of chapters) {
     const key = `${ch.book_id}:${ch.chapter}`;
     const hasCurated = Boolean(ch.curated_summary_json);
-    if (existingMap.has(key) && !(forcePilotRefresh && hasCurated)) continue;
+    if (existingMap.has(key) && !forceRefreshAll && !(forcePilotRefresh && hasCurated)) continue;
 
     const curated = hasCurated ? JSON.parse(ch.curated_summary_json) : null;
     const headings = getHeadings.all(ch.book_id, ch.chapter).map((h) => h.heading).join(' · ');

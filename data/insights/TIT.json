@@ -1,0 +1,179 @@
+{
+  "version": 2,
+  "book_id": "TIT",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝在基督里白白赐下的救赎恩典，不仅坚立忠心的教会领袖，更更新信徒的生命，使他们在艰难败坏的文化中以美好的善行见证福音。",
+    "big_idea_en": "God's saving grace in Christ establishes steady church leadership and reshapes ordinary lives into compelling witnesses of good deeds, even within a rough and cynical culture.",
+    "author_date_zh": "使徒保罗写给长期同工提多；一般认为成书于公元63至65年间（约与《提摩太前书》同期，在《使徒行传》28章所记的初次罗马囚禁之后、最终殉道之前）。",
+    "author_date_en": "Written by the apostle Paul to his longtime coworker Titus, most likely around AD 63–65—roughly the same time as 1 Timothy, between the Roman imprisonment of Acts 28 and Paul's final imprisonment.",
+    "setting_zh": "保罗在克里特岛建立教会后，因事工行程匆忙尚未按立长老，便委托可靠的同工提多留守岛上，整理教会事务并在各城设立领袖，待亚提马或推基古抵达后再前往尼哥波立与他会合过冬。克里特以粗鄙败坏的社会风气闻名，当地还流传着宙斯原是靠施恩济世而成神的传说，与福音“上帝主动降卑施恩”的核心恰恰相反。与此同时，假教师正搅扰这群年轻的信徒，迫切需要明确的牧养指引。",
+    "setting_en": "After planting churches on the island of Crete, Paul had to leave before appointing elders, so he delegated his trusted coworker Titus to set things in order in every town and then join him for the winter at Nicopolis once Artemas or Tychicus arrived. Cretan society was notorious for crude conduct, and local myth even portrayed Zeus as a human benefactor who earned godhood through good deeds—a worldview directly contradicted by the Good News of God humbling himself in Christ. Meanwhile, disruptive false teachers threatened these young congregations, demanding steady pastoral direction.",
+    "literary_guide_zh": "《提多书》是保罗书信中尤为简练、务实的教牧书信，字里行间透着成熟牧者的干练与分寸。信件主体（1:5–3:11）结构高度工整，连续三个段落都遵循“吩咐—理由—劝勉”的节奏推进：先谈设立长老以抵御假教师（1:5–16），再谈教会内部不同群体的合宜言行（2:1–15），最后谈信徒在公共社会中的美好见证（3:1–11）。建议一次连贯通读，特别留意“纯正的教导”如何紧扣着两段雄浑的恩典颂歌（2:11–14；3:4–7），从而自然流露出日常的善行。",
+    "literary_guide_en": "Titus is crisp, focused, and remarkably practical—a mature missionary writing with brisk pastoral finesse. Its body (1:5–3:11) unfolds in three matching waves, each repeating a clear pattern of command, rationale, and charge: appointing elders against false teachers (1:5–16), cultivating healthy conduct within the household of faith (2:1–15), and modeling honorable citizenship in wider society (3:1–11). Read the whole letter in one sitting to feel how Paul grounds every ethical expectation in two sweeping hymns of grace and mercy (2:11–14; 3:4–7).",
+    "why_modern_helps_zh": "1919年《和合本》庄重隽永，像“洗重生的洗和圣灵的更新”等译句早已深植华语信徒心中，历来备受敬重。然而保罗在本书中句子紧凑、层次绵密，尤其是问安（1:1–4）以及两段神学高峰（2:11–14；3:4–7）在希腊原文里都是长句。将《当代译本》（cmncbs）与《庇哩亚标准译本》（BSB）并读，既能保留《和合本》的经典底蕴，又能更清晰地拆解句法逻辑，准确把握“纯正的教导”、“敬虔”、“好行为”与“无益的争辩”等关键词在当时处境中的鲜明语气。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds a cherished place for its stately, memorable cadence—phrases like its rendering of the washing of rebirth and renewal remain beloved by generations of readers. Yet Titus packs dense theology into brisk, sweeping Greek sentences, especially in the greeting (1:1–4) and the twin doctrinal peaks (2:11–14; 3:4–7). Reading cmncbs alongside the Berean Standard Bible (BSB) honors that classic heritage while opening up Paul's tight logical flow, clarifying subtle contrasts between grace-driven good deeds, sound teaching, and empty quarrels.",
+    "outline": [
+      {
+        "range": "1:1-4",
+        "title_zh": "问安：使徒的使命与永生的盼望",
+        "title_en": "Greeting: Apostolic Mission and Eternal Hope"
+      },
+      {
+        "range": "1:5-16",
+        "title_zh": "在各城设立长老，抵御假教师的搅扰",
+        "title_en": "Appointing Elders and Confronting False Teachers"
+      },
+      {
+        "range": "2:1-15",
+        "title_zh": "教导合乎纯正信仰的生活，彰显救恩之恩典",
+        "title_en": "Healthy Household Conduct Grounded in God's Grace"
+      },
+      {
+        "range": "3:1-11",
+        "title_zh": "在社会中行善作见证，铭记上帝的怜悯",
+        "title_en": "Honorable Public Life Grounded in God's Mercy"
+      },
+      {
+        "range": "3:12-15",
+        "title_zh": "结语：同工行程嘱托与最后的祝福",
+        "title_en": "Final Instructions, Travel Plans, and Blessing"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "救恩纯粹出于上帝的恩典与怜悯，而非人类积攒善行换取",
+        "en": "Salvation flows purely from God's grace and mercy, not from human merit"
+      },
+      {
+        "zh": "耶稣基督是“我们伟大的上帝和救主”，颠覆靠善功成神的世俗神话",
+        "en": "Jesus Christ is our great God and Savior, overturning human-centered myths of greatness"
+      },
+      {
+        "zh": "纯正的信仰教导必然带来可见的品格更新与日常善行",
+        "en": "Sound doctrine naturally produces integrity and practical good deeds"
+      },
+      {
+        "zh": "年轻教会在混乱文化中需要品格端正、坚守真理的属灵领袖",
+        "en": "Young churches in rough cultures need faithful, principled elders to guard the truth"
+      },
+      {
+        "zh": "信徒当在败坏的社会中和平待人、热心行善，为福音作荣美的见证",
+        "en": "Believers adorn the gospel through peaceful, constructive witness in wider society"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "设立长老与捍卫真道",
+      "title_en": "Appointing Elders and Guarding Sound Truth",
+      "summary_zh": "保罗写信给留在克里特岛的同工提多，重申自己作使徒是为要领人相信并明白那带来敬虔生活的真理，带着永生的盼望。他吩咐提多在各城选立品格端正、坚守真道的长老，好能用纯正的教导劝勉信徒并驳倒反对者。随后他指出岛上有许多悖逆、空谈又贪财的人正在毁坏家庭，嘱咐提多严正斥责他们，使教会拥有纯正的信仰。",
+      "summary_en": "Paul writes to Titus, his trusted coworker left in Crete, affirming his apostolic mission to cultivate faith, knowledge of the truth leading to godliness, and the hope of eternal life. He instructs Titus to appoint qualified, blameless elders in every town who hold firmly to the trustworthy message so they can encourage believers and refute opponents. Paul then warns about rebellious deceivers who undermine entire households for dishonest gain, urging Titus to rebuke them sternly so the church remains sound in the faith.",
+      "context_zh": "这是《提多书》的开篇，由使徒保罗写给派驻在地中海克里特岛的同工提多。保罗在问候中确立自己的使徒权柄，并立刻交代提多在当地教会亟待完成的首要任务。",
+      "context_en": "This is the opening chapter of the Letter to Titus, written by the apostle Paul to his delegate serving the churches on the island of Crete in the Mediterranean. After establishing his apostolic authority and warm greeting, Paul immediately sets out Titus's urgent leadership task.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节连接了长老的品格要求与应对反对者的挑战：合格的教会领袖不仅要有好名声，更要紧紧持守所领受的真道，既能用纯正的教导劝勉人，又能有力地驳倒反对的声音。",
+      "key_verse_note_en": "This verse bridges the elder qualifications and the threat of false teachers: faithful church leaders need more than good character—they must hold tightly to the faithful word so they can encourage others with sound teaching and convincingly refute opponents.",
+      "briefing_intro_zh": "欢迎来到《提多书》第一章。保罗把提多留在克里特岛，要他帮助当地教会站稳脚跟。这一章从保罗传扬真理与永生的使命开始，接着交代选立长老的标准，也直面那些毁坏家庭的假教师。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Titus chapter one. Paul left his trusted coworker Titus on the island of Crete to help young churches get established. As you listen, notice how Paul grounds leadership in God's promise of eternal life, outlines the character of faithful elders, and confronts teachers who undermine entire households.",
+      "briefing_takeaway_zh": "保罗提醒我们，真理从来不是空谈，而是要活出敬虔的生命。无论你身处什么角色，都可以求神帮助你持守纯正的信仰，让内心与行为都归于洁净。",
+      "briefing_takeaway_en": "Paul reminds us that knowing God is never just empty talk; real truth shapes our character and daily actions. Wherever you serve today, ask God to keep your heart, conscience, and life firmly grounded in sound faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "凭着神选民的信心与敬虔真理的知识",
+          "modern_phrase": "是为了使上帝拣选的人有信心并明白真理，从而过敬虔的生活",
+          "bsb_phrase": "for the faith of God’s elect and their knowledge of the truth that leads to godliness",
+          "original_term": "κατὰ πίστιν ... τῆς κατ’ εὐσέβειαν (kata ... eusebeian) — for the faith ... truth that leads to godliness",
+          "explanation_zh": "和合本的「凭着」和较为浓缩的「敬虔真理的知识」，容易让人以为这只是抽象的教义。现代中文译本与 BSB 更清晰地呈现出原文的目的与因果关系：保罗作使徒，是为了帮助神拣选的人建立信心、明白真理，并且活出敬虔的生命。",
+          "explanation_en": "The 1919 CUV's '凭着' and compressed phrase '敬虔真理的知识' can sound slightly abstract. Both cmncbs and BSB bring out the Greek structure more clearly: Paul's apostleship serves to foster faith and a knowledge of the truth that actually produces godly living."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "连心地和天良也都污秽了",
+          "modern_phrase": "连他们的思想和良心都是污秽的",
+          "bsb_phrase": "both their minds and their consciences are defiled",
+          "original_term": "ὁ νοῦς (nous) — mind/understanding; ἡ συνείδησις (syneidēsis) — conscience",
+          "explanation_zh": "和合本沿用了较为古雅的「心地」和「天良」，对现代读者而言稍显含糊。现代译本的「思想和良心」与 BSB 一致，更直接地对应希腊文原文，说明污秽与不信如何同时扭曲人的理性判断与道德知觉。",
+          "explanation_en": "While the 1919 CUV uses the classic, literary terms '心地' and '天良', modern readers benefit from the clarity of '思想和良心' alongside BSB's 'minds and their consciences,' accurately reflecting Greek nous and syneidēsis—both reasoning and moral awareness are tainted."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "纯正教导与救赎恩典",
+      "title_en": "Sound Teaching and Saving Grace",
+      "summary_zh": "保罗嘱咐提多用纯正的教义教导克里特教会中的各类人群，包括年长男女、年轻人、奴仆以及提多自己，好在世人面前显出美好的见证。随后保罗阐明这一切善行的根基：上帝拯救世人的恩典已经显明，教导信徒摒弃私欲、敬虔度日，并怀着盼望等候救主耶稣基督的荣耀显现。最后，保罗勉励提多充分运用权柄讲明这些事，不让人轻看。",
+      "summary_en": "Paul urges Titus to apply sound doctrine to every group in the church—older and younger men and women, slaves, and Titus himself—so that their lives protect and adorn the gospel. He then grounds this conduct in the grace of God that has appeared in Jesus Christ, training believers to live godly lives while awaiting his glorious return. Finally, Paul charges Titus to speak these truths with full authority and let no one despise him.",
+      "context_zh": "在给克里特岛同工提多的信中，保罗刚警告提防搅扰家庭的假教师（第1章），接着在本章转而教导教会里的每个群体如何在日常生活中活出纯正的信仰。",
+      "context_en": "Writing to Titus on Crete, Paul moves from warning against false teachers who disrupt whole households (chapter 1) to instructing each group in the church on how sound doctrine shapes daily life.",
+      "key_verse_ref": "11-12",
+      "key_verse_note_zh": "这两节揭示了全章的核心动力：信徒过自律敬虔的生活，并非靠自己去换取救恩，而是因为上帝拯救的恩典已经显明，并在我们生命中亲自教导我们。",
+      "key_verse_note_en": "These verses reveal the engine behind the whole chapter: self-control and good works are not efforts to earn salvation, but the fruit of God's saving grace already at work instructing believers.",
+      "briefing_intro_zh": "欢迎来到提多书第二章。刚提醒提多提防假教师之后，保罗这一章把目光转向教会里的每一个人，从长辈、年轻人到奴仆。听听他怎么把日常的好见证，紧紧连结在耶稣基督的救赎恩典上。",
+      "briefing_intro_en": "Welcome to Titus chapter two. Right after warning about false teachers, Paul turns to everyday life in the church, speaking to older and younger believers, servants, and Titus himself. Listen for how he grounds every call to good character in the saving grace of Jesus Christ.",
+      "briefing_takeaway_zh": "听完这一章，最安心的是我们并非孤军奋战。上帝的恩典不但拯救我们，更亲自教导我们活出自律与盼望，让别人从我们的生活中看见福音的美好。",
+      "briefing_takeaway_en": "What a comfort to hear that we are not left on our own. The same grace that saves us also trains us to live with quiet hope, making God's message unmistakably attractive.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "凡事尊荣我们救主— 神的道",
+          "modern_phrase": "凡事尊崇我们救主上帝的教导",
+          "bsb_phrase": "in every respect they will adorn the teaching about God our Savior",
+          "original_term": "κοσμῶσιν (kosmosin, from kosmeō) — to adorn, beautify, make attractive",
+          "explanation_zh": "和合本使用破折号和文言感较强的“尊荣……神的道”，现代中文译本改为“尊崇我们救主上帝的教导”，语意更自然连贯；BSB译为“adorn”（装饰、增添光彩），更贴近希腊原文通过美好生活让福音显得吸引人的画面。",
+          "explanation_en": "The 1919 CUV uses an older em-dash construction and the formal phrasing \"the Word\" that can feel abrupt to modern readers, whereas cmncbs clarifies it as \"the teaching about God our Savior,\" and BSB's \"adorn\" captures the Greek image of making the gospel visibly attractive through faithful conduct."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "至大的神和我们救主耶稣基督",
+          "modern_phrase": "我们伟大的上帝和救主耶稣基督",
+          "bsb_phrase": "our great God and Savior Jesus Christ",
+          "original_term": "τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ — single article joining \"God and Savior\"",
+          "explanation_zh": "和合本把“我们”放在“救主”前面，句式上容易让人误以为是在分别提及两位；现代中文译本与BSB将“我们”移到句首，清晰呈现出希腊原文用同一个冠词连接“上帝”与“救主”，共同指称耶稣基督。",
+          "explanation_en": "By placing \"our\" before \"Savior,\" the 1919 CUV can sound as though two distinct figures are in view. Both cmncbs and BSB reflect the Greek grammar more clearly, where one article unites \"great God and Savior\" as titles for Jesus Christ."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "靠主怜悯专心行善",
+      "title_en": "Saved by Mercy for Good Deeds",
+      "summary_zh": "保罗教导提多提醒信徒顺服掌权者、谦和待人，因为这源于上帝的恩慈与怜悯——祂并非因我们的义行，而是借着重生之洗和圣灵的更新拯救了我们，使我们因恩称义、怀抱永生的盼望。因此，信徒要避免无益的争论、远离制造分裂的人，并专心行善去供应有急需的人。章末，保罗交代了行程安排，嘱咐妥善送行西纳和亚波罗，并献上问候与祝福。",
+      "summary_en": "Paul instructs Titus to remind believers to respect rulers and treat everyone with gentleness, grounding this ethic in the kindness and mercy of God, who saved us not by righteous deeds but through the washing of new birth and renewal by the Holy Spirit. Justified by grace as heirs of eternal life, believers should devote themselves to good works while avoiding pointless disputes and rejecting divisive troublemakers. The chapter closes with travel plans to Nicopolis, instructions to equip Zenas and Apollos, and warm final greetings.",
+      "context_zh": "这是保罗写给提多的书信最后一章。在上一章论及教会内部的教导与品行后，保罗将视角转向信徒在社会中的见证与全书的结语。",
+      "context_en": "This is the final chapter of Paul's letter to Titus. Having addressed healthy teaching and conduct within the church, Paul now turns to how believers live in wider society before closing the letter.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "救恩并非靠人积攒的义行换取，而是完全出自上帝的怜悯，借着重生之洗和圣灵的更新赐给信徒。",
+      "key_verse_note_en": "Salvation is never earned through human righteousness; it rests entirely on God's mercy through the washing of new birth and renewal by the Holy Spirit.",
+      "briefing_intro_zh": "欢迎来到提多书第三章，这是全书的最后一章。保罗把目光转向教会之外的社会：我们该怎样对待掌权者和周围的人？聆听时，请留意经文如何把行善与谦和，建立在救主上帝白白的怜悯之上。",
+      "briefing_intro_en": "Welcome to Titus chapter three, the closing chapter of Paul's letter. Here Paul turns outward, asking how believers should relate to rulers and neighbors in wider society. As you listen, notice how every call to gentleness and good works flows directly from God's abundant mercy and grace.",
+      "briefing_takeaway_zh": "听完这一章，也许最温暖的提醒是：我们并不是靠表现好才赢得上帝的爱，而是先蒙了祂的怜悯，才学会去温柔待人、帮助有急需的人。",
+      "briefing_takeaway_en": "As this chapter closes, let its core truth linger: we do not do good to earn God's rescue. Having first received His mercy and new life, we are freed to treat everyone gently and meet real needs.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "留心做正经事业",
+          "modern_phrase": "专心行善",
+          "bsb_phrase": "devote themselves to good deeds",
+          "original_term": "καλῶν ἔργων (kalōn ergōn) — good or honorable deeds",
+          "explanation_zh": "和合本1919年译本的“正经事业”在今天常被理解为谋生的正当职业，而原文指的是造福众人的善行。现代中文译本译作“专心行善”，与BSB英译本互相印证，更能准确传达保罗的心意。",
+          "explanation_en": "The 1919 CUV rendering 'proper business/career' (正经事业) can sound like secular employment to modern Chinese readers, whereas the Greek refers to honorable good works. The modern Chinese phrase 'devote themselves to doing good' aligns with the BSB to make Paul's meaning unmistakable."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "自己明知不是，还是去做",
+          "modern_phrase": "自定己罪",
+          "bsb_phrase": "he is self-condemned",
+          "original_term": "αὐτοκατάκριτος (autokatakritos) — self-condemned",
+          "explanation_zh": "和合本为了照顾当时的口语理解，把希腊文意译为“自己明知不是，还是去做”，略微淡化了审判意味。现代译本“自定己罪”与BSB的直译一致，更鲜明地呈现出此人以自身言行定自己罪的严肃含义。",
+          "explanation_en": "To sound natural in 1919, the CUV paraphrased this Greek word as 'knowing it is wrong yet still doing it,' which softens its courtroom tone. Both the modern Chinese ('condemns himself') and the BSB ('self-condemned') reflect the direct weight of the original compound word."
+        }
+      ]
+    }
+  }
+}

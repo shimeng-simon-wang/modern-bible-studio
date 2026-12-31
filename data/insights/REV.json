@@ -1,0 +1,887 @@
+{
+  "version": 2,
+  "book_id": "REV",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "启示录以震撼人心的异象揭开历史背后的属灵真相：尽管信徒在地上经历逼迫与试炼，那位被杀却复活的羔羊已经得胜，全能的上帝必审判邪恶、更新万有，并引领忠心的子民进入永恒的荣耀。",
+    "big_idea_en": "Revelation pulls back the curtain on history to declare a breathtaking truth: though believers face pressure and persecution, the slain yet risen Lamb has already conquered, and almighty God will judge evil, renew creation, and bring his faithful people home.",
+    "author_date_zh": "约翰（教会传统普遍认为是使徒约翰）；多数当代学者倾向成书于主后90年代，也有学者主张写于主后60年代。",
+    "author_date_en": "John (widely identified with the Apostle John); most scholars date the book to the AD 90s, though some place it earlier in the AD 60s.",
+    "setting_zh": "当时罗马帝国亚细亚省（今土耳其）的众教会正承受日益沉重的政治与宗教压力。随着犹太会堂与基督徒日益决裂，信徒失去了罗马法律给予犹太教的合法保护；与此同时，热衷效忠罗马的亚细亚省大力推行皇帝崇拜，拒绝向凯撒献祭的基督徒随时面临严厉迫害。面对看似弱小无助的处境，启示录坚定地提醒信徒：掌管历史的不是地上的帝国，而是坐宝座的全能上帝。",
+    "setting_en": "Churches across the Roman province of Asia (modern-day Turkey) faced intensifying political and religious pressure. As Jewish synagogues increasingly distanced themselves from Christianity, believers lost the legal protections afforded to Judaism, while pro-imperial Asia demanded loyalty through emperor worship, exposing dissenters to severe persecution. To believers who looked small and vulnerable, Revelation proclaimed that almighty God, not Caesar, rules history and holds their future.",
+    "literary_guide_zh": "启示录巧妙融合了书信、先知文学与启示文学三种体裁。它以罕见的三重引言开篇（异象说明、书信问安与历史背景），随后以精妙的“七”重结构推进——七封书信、七印、七号与七碗，其间穿插安慰与盼望的插曲。阅读时不必将所有数字与象征僵化地当作现代新闻来字面解读，而应留意它们与旧约（如但以理书、以西结书和出埃及记）的深层呼应，在戏剧性的对比、象征人物（如大龙与两兽构成的邪恶同盟）以及天上的颂赞中，体会狮子的威严如何借着羔羊的牺牲彰显出来。",
+    "literary_guide_en": "Revelation uniquely blends letter, prophecy, and apocalyptic literature, opening with an unusual threefold introduction—visionary note, epistolary greeting, and historical setting—before unfolding through a finely crafted cycle of sevens: seven letters, seven seals, seven trumpets, and seven bowls, interwoven with interludes of comfort and hope. Rather than flattening its vivid symbols into literal modern headlines, read them as richly textured imagery rooted in the Old Testament (especially Daniel, Ezekiel, and Exodus). Watch for dramatic contrasts—such as the dragon and two beasts forming a counterfeit trinity—and heavenly hymns that show how the Lion's victory is won through the Lamb's sacrifice.",
+    "why_modern_helps_zh": "1919年《和合本》辞句庄重典雅，深深塑造了中文教会对“宝座”“羔羊”与“新耶路撒冷”等经典意象的敬畏记忆。然而，启示录充满层层嵌套的异象、急促的视角切换与穿插其间的诗歌赞美，较为古雅的表达有时容易让人在密集的象征叙事中迷失脉络。将《当代译本》（cmncbs）与《庇哩亚标准圣经》（BSB）并读，能够借着自然流畅的现代汉语、精准清晰的英文用词以及分明的诗歌排版，让书信与异象的转折、旧约典故的呼应以及天上敬拜的韵律一目了然，与《和合本》相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version carries a timeless solemnity that has shaped generations of believers' awe before images like the throne, the Lamb, and the New Jerusalem. Yet Revelation's layered visions, rapid shifts in scene, and soaring liturgical hymns can feel dense in older literary phrasing. Reading cmncbs alongside the BSB brings fresh clarity—natural contemporary Chinese, crisp and accurate English wording, and clear poetic formatting—making the book's structural seams, Old Testament echoes, and worship rhythms stand out vividly while honoring the enduring heritage of the CUV.",
+    "outline": [
+      {
+        "range": "1:1-3:22",
+        "title_zh": "三重引言、荣耀基督的异象与七封书信",
+        "title_en": "Threefold Introduction, Vision of Christ, and Seven Letters"
+      },
+      {
+        "range": "4:1-5:14",
+        "title_zh": "天上宝座的敬拜与作为狮子和羔羊的基督",
+        "title_en": "Heavenly Worship and Christ as Lion and Lamb"
+      },
+      {
+        "range": "6:1-11:19",
+        "title_zh": "七印与七号的审判及安慰的插曲",
+        "title_en": "Judgments of Seven Seals and Trumpets with Interludes"
+      },
+      {
+        "range": "12:1-14:20",
+        "title_zh": "大龙、两兽与属灵争战的重大异象",
+        "title_en": "Great Signs: The Dragon, Two Beasts, and Cosmic Conflict"
+      },
+      {
+        "range": "15:1-19:10",
+        "title_zh": "七碗的终极审判与巴比伦的倾覆",
+        "title_en": "The Seven Bowls and the Fall of Babylon"
+      },
+      {
+        "range": "19:11-22:21",
+        "title_zh": "基督凯旋、最后审判与新天新地",
+        "title_en": "Christ's Triumph, Final Judgment, and New Creation"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "全能上帝的主权与对历史的掌管",
+        "en": "The Sovereignty of Almighty God Over History"
+      },
+      {
+        "zh": "借着牺牲而得胜的羔羊基督",
+        "en": "Victory Through the Sacrificial Lamb"
+      },
+      {
+        "zh": "压力与苦难中的忠心见证与警醒持守",
+        "en": "Faithful Witness and Perseverance Under Pressure"
+      },
+      {
+        "zh": "对邪恶权势的公义审判与对世人的严正警戒",
+        "en": "Righteous Judgment on Evil and Stern Warning Against Compromise"
+      },
+      {
+        "zh": "新天新地与上帝同在的永恒盼望",
+        "en": "Eternal Hope in the New Creation and God's Dwelling"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "荣耀基督的异象",
+      "title_en": "Vision of the Glorified Christ",
+      "summary_zh": "《启示录》开篇宣告这是上帝赐给耶稣基督、借天使向约翰显明的启示，并祝福宣读、听见且遵守其中话语的人。约翰问候亚细亚的七间教会，称颂那用自己的血救赎我们、必驾云降临的主耶稣。随后，他在主日拔摩海岛的异象中看见站在七个金灯台中间的荣耀人子，主按手安慰他，宣告自己掌管死亡和阴间的钥匙，并吩咐他记录所见的一切。",
+      "summary_en": "Revelation opens as God's revelation of Jesus Christ, delivered through an angel to John with a blessing for all who read, hear, and obey it. After greeting the seven churches in Asia and praising the returning Christ who released us by his blood, John describes a Lord's Day vision on Patmos. There he encounters the glorified Son of Man standing among seven golden lampstands, who reassures him, claims the keys of Death and Hades, and commands him to write down everything he sees.",
+      "context_zh": "本章是《启示录》的开篇，包含序言、书信问候与历史背景介绍。叙述者是因传扬上帝的道并为主耶稣作见证而身处拔摩海岛上的约翰，他正写信给亚细亚的七间教会。",
+      "context_en": "This opening chapter introduces Revelation with a prologue, a letter greeting, and its historical setting. John, located on the island of Patmos because of God's word and his testimony about Jesus, writes to the seven churches in the province of Asia.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "面对荣耀至极的主，约翰像死了一样仆倒在地；但基督用右手按在他身上，以永活者和掌管死亡阴间钥匙的身份安慰他“不要害怕”。",
+      "key_verse_note_en": "Overwhelmed by the glorified Christ, John falls like a dead man, yet Jesus lays his right hand on him, telling him not to fear because he is the Living One holding the keys of Death and Hades.",
+      "briefing_intro_zh": "欢迎来到《启示录》第一章。在拔摩海岛上，约翰写信给亚细亚的七间教会，并描绘了一幅震撼人心的异象：荣耀的耶稣站在金灯台中间，亲自向敬拜祂的人说话。现在，请静心聆听这一章。",
+      "briefing_intro_en": "Welcome to Revelation chapter one. From the island of Patmos, John writes to seven churches in Asia, introducing a vision meant to be heard and obeyed. Listen as he turns and sees the glorified Jesus standing right among the lampstands, speaking comfort to a fearful servant.",
+      "briefing_takeaway_zh": "这一章最深的安慰，是主把右手按在仆倒的约翰身上说：不要害怕。那位曾经死过、如今永活的基督，正站在教会中间，掌管着死亡和阴间的钥匙。",
+      "briefing_takeaway_en": "Take heart from Christ's gentle touch in this chapter. Laying his right hand on a trembling John, he says not to be afraid, because the Living One stands with his churches and holds the keys of Death and Hades.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "差遣使者晓谕",
+          "modern_phrase": "差遣天使告诉",
+          "bsb_phrase": "made it known by sending His angel",
+          "original_term": "σημαίνω (sēmainō) — to make known / signify; ἄγγελος (angelos) — angel / messenger",
+          "explanation_zh": "1919年和合本沿用文言色彩较浓的“晓谕”和含义较宽的“使者”，在当时庄重典雅；现代译本用“天使”和“告诉”，并呼应BSB的made it known by sending His angel，更直观地呈现上帝借天使传达启示的原意。",
+          "explanation_en": "The 1919 CUV faithfully used literary terms—晓谕 (formal decree/informing) and 使者 (general messenger)—that sounded dignified in its era. Modern Chinese and the BSB clarify both the heavenly messenger (angel) and the straightforward sense of making God's message known."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "在炉中锻炼光明的铜",
+          "modern_phrase": "像炉中冶炼的铜一样光亮",
+          "bsb_phrase": "like polished bronze refined in a furnace",
+          "original_term": "χαλκολίβανον (chalkolibanon) — burnished bronze; πεπυρωμένης (pepyrōmenēs) — refined in a furnace",
+          "explanation_zh": "和合本的“锻炼”在当代中文里多指体能训练，容易让现代读者产生误解，“光明”也略显抽象。新译本改用“冶炼”与“光亮”，配合BSB的like polished bronze refined in a furnace，准确还原了炉火提炼后金属炽亮夺目的异象。",
+          "explanation_en": "In 1919 CUV, 锻炼 meant smelting or refining metal, yet in contemporary Chinese it commonly means physical exercise, and 光明 feels abstract. Both cmncbs and the BSB restore the vivid imagery of bright, polished bronze refined in a furnace."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "致前四间教会的信",
+      "title_en": "Letters to the First Four Churches",
+      "summary_zh": "复活的主分别写信给以弗所、士每拿、别迦摩和推雅推喇四间教会，一一指出她们的优点与隐忧。他既称赞她们的坚忍与忠心，也责备以弗所离弃起初的爱、别迦摩与推雅推喇容忍异端和败坏。同时，他勉励受苦的圣徒不要惧怕，并向得胜者赐下生命树果子、生命冠冕、隐藏的吗哪、白石、列国权柄与晨星等应许。",
+      "summary_en": "The risen Christ addresses personal messages to the churches in Ephesus, Smyrna, Pergamum, and Thyatira, declaring that he knows their exact circumstances. He commends their perseverance and faithfulness while rebuking Ephesus for abandoning its first love and warning Pergamum and Thyatira against false teaching and immorality. To those who suffer or overcome, he promises rich rewards including the tree of life, the crown of life, hidden manna, a white stone, authority over the nations, and the morning star.",
+      "context_zh": "本章紧接第一章的异象，是启示录第二至三章七封教会书信的前半部分。说话的是荣耀的复活基督，他逐一评价罗马亚细亚省的众教会，并命令圣灵向各教会传达劝勉与警告。",
+      "context_en": "Following the opening vision of chapter 1, this chapter begins the seven letters spanning Revelation 2–3. The glorified, risen Christ speaks directly to the first four churches in the Roman province of Asia, delivering both encouragement and corrective judgment.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "士每拿教会正面临监禁与迫害，主没有许诺免除患难，却赐下不惧怕的力量，应许至死忠心者必得生命的冠冕。",
+      "key_verse_note_en": "As the church in Smyrna faces imprisonment and trial, Christ does not promise an escape from suffering, but calls them to fearless faithfulness unto death with the reward of the crown of life.",
+      "briefing_intro_zh": "欢迎来到启示录第二章。在这一章里，复活的主分别写信给以弗所、士每拿、别迦摩和推雅推喇四间教会。他既肯定忠心，也直指软弱。聆听时，请留意每一封信里那句我知道。",
+      "briefing_intro_en": "Welcome to Revelation chapter two. Here, the risen Christ delivers four personal letters to the churches in Ephesus, Smyrna, Pergamum, and Thyatira. He sees every struggle, praises genuine faithfulness, and calls out what needs to change. As you listen, notice how every message begins with the reassuring words, I know.",
+      "briefing_takeaway_zh": "主完全看见我们的处境，也呼唤我们回转、持守起初的爱。无论面对压力还是诱惑，愿我们都听见圣灵的声音，忠心到底，领受他应许的奖赏。",
+      "briefing_takeaway_en": "Christ truly knows where you live and what you carry. Whether you need to rekindle your first love or stand firm under pressure, keep listening to the Spirit and stay faithful to the end.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "有撒但座位之处",
+          "modern_phrase": "撒旦称王的地方",
+          "bsb_phrase": "where the throne of Satan sits",
+          "original_term": "θρόνος (thronos) — royal throne, seat of ruling power",
+          "explanation_zh": "1919年和合本按字面译作“座位”，在现代汉语里容易被理解成普通椅子；新译表达“撒旦称王的地方”与BSB的“throne”更准确地传达出希腊文指代王权与统治宝座的沉重含义。",
+          "explanation_en": "The 1919 CUV uses the literal word for seat, which in modern Chinese can sound like an ordinary chair. Modern rendering as where Satan reigns alongside the BSB translation throne more clearly conveys the Greek word denoting royal authority and hostile dominion."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "我是那察看人肺腑心肠的",
+          "modern_phrase": "我洞察人的心思意念",
+          "bsb_phrase": "I am the One who searches minds and hearts",
+          "original_term": "νεφροὺς καὶ καρδίας (nephrous kai kardias) — literally kidneys and hearts, idiom for inner thoughts and emotions",
+          "explanation_zh": "和合本保留了古希腊文与希伯来文习惯的身体部位比喻“肺腑心肠”，对现代读者略显古奥；现代译文“心思意念”配合BSB的“minds and hearts”直接点明了主鉴察人内心动机与情感的本意。",
+          "explanation_en": "The 1919 CUV preserves the ancient anatomical idiom of inner organs and heart, which feels archaic to contemporary readers. The modern phrasing thoughts and intentions alongside the BSB rendering minds and hearts immediately clarifies Christ's insight into our deepest motives."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "写给最后三间教会的信",
+      "title_en": "Letters to Sardis, Philadelphia, and Laodicea",
+      "summary_zh": "本章是复活的基督写给小亚细亚最后三间教会的书信。撒狄教会徒有虚名、灵性枯竭，受劝警醒悔改；非拉铁非教会力量虽小却忠心坚忍，蒙主应许在敞开的门与未来的试炼中受保护。老底嘉教会自满如温水，受到严厉责备，但主仍满怀慈爱站在门外敲门，呼唤人开门与他同席。",
+      "summary_en": "This chapter contains the final three letters from the risen Christ to churches in Asia Minor. Sardis appears alive by reputation yet is spiritually dead and urged to wake up, while small but faithful Philadelphia is promised an open door and protection during coming testing. Complacent, lukewarm Laodicea receives a sharp rebuke, yet Christ lovingly stands at the door and knocks, inviting anyone who opens to dine with him.",
+      "context_zh": "在启示录第三章中，复活的基督继续向小亚细亚其余三间教会——撒狄、非拉铁非和老底嘉——传递信息，接续第二章对众教会的书信。每封信都以基督自我的启示开篇，以圣灵向各教会的呼唤和给得胜者的应许收束。",
+      "context_en": "Continuing the letters begun in chapter 2, the risen Christ speaks directly to the churches in Sardis, Philadelphia, and Laodicea through messages addressed to each church's angel. Each letter opens with a title revealing Christ's character and closes with a promise to those who overcome and a call to hear the Spirit.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "即便面对自满冷漠的老底嘉教会，主依然主动站在门外敲门，应许向任何愿意开门回应的人敞开亲密同席的关系。",
+      "key_verse_note_en": "Even toward complacent, lukewarm Laodicea, Christ takes the initiative to stand outside and knock, promising intimate fellowship to anyone who hears and opens the door.",
+      "briefing_intro_zh": "欢迎来到启示录第三章。今天我们继续聆听主写给撒狄、非拉铁非和老底嘉三间教会的书信。主的话既有坦诚的提醒，也有温暖的应许。让我们静下心来，听听圣灵向各教会说的话。",
+      "briefing_intro_en": "Welcome to Revelation chapter three. Today we hear the final three letters from the risen Christ, addressed to Sardis, Philadelphia, and Laodicea. Amid honest warnings and steady encouragement, listen closely for the gracious invitation Christ extends to anyone willing to hear the Spirit.",
+      "briefing_takeaway_zh": "这三封信让我们看见，主在乎的不是外表的名声或富足，而是真实、坚忍的爱。愿我们今天回应他的敲门声，敞开心门与他同行同席。",
+      "briefing_takeaway_en": "These three letters remind us that Christ looks past outward reputation and wealth to real, persevering devotion. May we answer his knock today, opening our hearts to walk and dine closely with him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "按名你是活的，其实是死的。",
+          "modern_phrase": "你名义上活着，实际上是死的。",
+          "bsb_phrase": "you have a reputation for being alive, yet you are dead.",
+          "original_term": "ὄνομα (onoma) — name, reputation",
+          "explanation_zh": "和合本直译的“按名”颇具古雅色彩，现代读者容易觉得晦涩；现代中文译本与BSB点明原意是指外在的名声与声誉，更能传达撒狄教会徒有虚名的反差。",
+          "explanation_en": "The 1919 CUV translates the Greek idiom literally as 'according to name,' which can sound cryptic in modern Chinese. Both cmncbs and BSB clarify that the Greek term refers here to outward reputation, sharpening the contrast with Sardis's inner spiritual deadness."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "你既遵守我忍耐的道",
+          "modern_phrase": "因为你遵守我有关坚忍的教导",
+          "bsb_phrase": "Because you have kept My command to persevere",
+          "original_term": "ὑπομονή (hypomonē) — steadfast endurance, perseverance",
+          "explanation_zh": "和合本“我忍耐的道”在现代汉语中语意略显含糊，易被误读为其他含义；现代中文译本与BSB明确指出这是基督颁布的、呼召信徒坚守忍耐的命令与教导。",
+          "explanation_en": "The older phrasing 'my word of patience' leaves the relationship between 'patience' and 'word' somewhat opaque in contemporary Chinese. Both cmncbs and BSB bring out the force of the original Greek: it is Christ's direct command and teaching calling the church to steadfast perseverance."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "天上宝座前的敬拜",
+      "title_en": "Worship Around the Heavenly Throne",
+      "summary_zh": "在开启天门后，约翰被圣灵感动，看见天上的宝座及坐宝座的那位散发出碧玉、红宝石与翡翠彩虹般的光彩，四周环绕着闪电、雷鸣、七把火炬与水晶般的玻璃海。二十四位长老和满有眼睛的四活物昼夜不停地赞美上帝的圣洁与永恒。整章以天庭庄严的敬拜高潮收尾，宣告主上帝因创造万物而配得一切荣耀、尊贵与权能。",
+      "summary_en": "Through an open door in heaven, John is drawn in the Spirit to see God’s majestic throne gleaming like jasper, carnelian, and an emerald rainbow, surrounded by lightning, thunder, seven burning torches, and a crystal sea of glass. Twenty-four elders and four living creatures covered with eyes offer ceaseless praise to the eternal Almighty. The chapter culminates in a grand hymn declaring God worthy of all glory, honor, and power as the Creator of all things.",
+      "context_zh": "启示录第四章开启了全书新的异象段落，介绍随后将要显现的异象与审判。约翰在此承接先前像号角般的声音，受邀以天上的视角见证上帝无比威严的宝座厅。",
+      "context_en": "Revelation 4 opens a new visionary section introducing the visions and judgments to come. Narrating his experience, John responds to the trumpet-like voice inviting him to view reality from God’s perspective inside the heavenly court.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "这一节总结了天上敬拜的核心：上帝之所以配得全部的荣耀、尊贵与权能，是因为祂是万物的创造者，万物都因祂的旨意而存在。",
+      "key_verse_note_en": "This verse captures the heart of heavenly worship: God alone is worthy of glory, honor, and power because every created thing exists by His will.",
+      "briefing_intro_zh": "欢迎来到启示录第四章。在这一章里，约翰应那像号角般响亮的声音呼召，在圣灵感动下看见敞开的天门和壮丽的宝座厅。让我们一边聆听，一边从上帝的视角感受这跨越时空的荣耀与敬拜。",
+      "briefing_intro_en": "Welcome to Revelation chapter four. Called by a trumpet-like voice through an open door in heaven, John is drawn in the Spirit to see God’s breathtaking throne room. As you listen, picture the majesty and pause to look at history from God’s perspective.",
+      "briefing_takeaway_zh": "愿天上昼夜不停的赞美提醒我们，无论世事如何变化，上帝始终坐在宝座上掌管一切。万物因祂的旨意而存在，祂配得我们今天全部的荣耀与敬拜。",
+      "briefing_takeaway_en": "Let heaven’s ceaseless song anchor your heart today. Whatever happens on earth, God remains on the throne. By His will all things exist, and He alone is worthy of our worship, honor, and trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "我初次听见好像吹号的声音",
+          "modern_phrase": "又听见之前那个像号角般响亮的声音",
+          "bsb_phrase": "the voice I had previously heard speak to me like a trumpet",
+          "original_term": "ἡ φωνὴ ἡ πρώτη ἣν ἤκουσα (he phone he prote hen ekousa) — the first/earlier voice that I heard",
+          "explanation_zh": "和合本1919的「我初次听见」容易让现代读者误以为是约翰第一次听到这个陌生的声音。现代译本明确译出「之前那个」，忠实还原了原文指回先前已经听过的号角般声音。",
+          "explanation_en": "In the 1919 CUV, the phrase for 'I first heard' can be misread by modern Chinese readers as hearing a brand-new voice for the very first time. Both cmncbs and BSB clarify that this is the same trumpet-like voice John had heard previously."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "七盏火灯在宝座前点着",
+          "modern_phrase": "宝座前面燃烧着七把火炬",
+          "bsb_phrase": "Before the throne burned seven torches of fire",
+          "original_term": "ἑπτὰ λαμπάδες πυρός (hepta lampades pyros) — seven blazing torches of fire",
+          "explanation_zh": "和合本的「七盏火灯」在现代语境中容易让人联想到室内微弱的油灯。现代译本改用「七把火炬」，更准确地呈现出希腊文所描绘的在威严宝座前熊熊燃烧的火焰景象。",
+          "explanation_en": "While the 1919 CUV wording evokes small indoor oil lamps, the Greek term refers to blazing outdoor torches. Translating it as seven burning torches in cmncbs and BSB vividly preserves the awe-inspiring majesty of God’s throne room."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "配开书卷的羔羊",
+      "title_en": "The Lamb Worthy to Open the Scroll",
+      "summary_zh": "使徒约翰在异象中看见坐宝座的上帝右手拿着一卷用七个印封住的书，天上、地上和地底下却无人有资格打开，使他放声大哭。一位长老安慰他，宣告犹大支派的狮子、大卫的根已经得胜，约翰却看见一只好像被宰杀过却站立着的羔羊上前接过书卷。于是四个活物、二十四位长老、千千万万的天使以及宇宙一切被造之物，都同声唱新歌、俯伏敬拜坐宝座的那位和羔羊。",
+      "summary_en": "In a heavenly vision, John sees a scroll sealed with seven seals in the right hand of the One seated on the throne, and weeps bitterly because no one anywhere is worthy to open it. An elder tells him that the Lion of Judah, the Root of David, has triumphed, yet John sees a standing Lamb who looks as though it had been slain stepping forward to take the scroll. Immediately, the four living creatures, the twenty-four elders, myriads of angels, and every creature in all creation erupt in a new song and universal worship to God and the Lamb.",
+      "context_zh": "本章紧接启示录前面的宝座异象，引入全书核心人物——羔羊耶稣基督。约翰以第一人称叙述所见所闻，期间穿插了大能天使、一位长老、活物与众长老、千千万万天使以及一切受造之物的宣告与颂赞。",
+      "context_en": "Continuing the heavenly throne-room vision in Revelation, this chapter introduces the Lamb, Jesus Christ, as the central figure who carries out God's purposes. John narrates in the first person, weaving together the voices of a mighty angel, an elder, the living creatures and elders, countless angels, and all creation.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "这首新歌道出了羔羊配得打开书卷的根本原因：祂甘愿被杀，以自己的血从各部落、语言族群、民族和国家将人买赎回来归给上帝，并使他们成为上帝的国度与祭司。",
+      "key_verse_note_en": "This new song reveals why the Lamb alone is worthy to open the scroll: by being slain, He purchased people from every tribe, tongue, people, and nation for God, making them a kingdom and priests who will reign upon the earth.",
+      "briefing_intro_zh": "欢迎来到启示录第五章。在这幅震撼人心的天上异象里，一卷用七个印封住的书无人能开，让约翰放声大哭。但请留意，那位被称为狮子、配得揭开封印的得胜者，是以怎样的形象出现在宝座面前的。",
+      "briefing_intro_en": "Welcome to Revelation chapter five. In this breathtaking heavenly scene, John weeps bitterly because no one anywhere can open the scroll sealed with seven seals. As you listen, notice the surprising image of the conquering Lion who steps forward to take the scroll.",
+      "briefing_takeaway_zh": "在天上的敬拜中，上帝救赎历史的钥匙握在被杀却站立的羔羊手中。祂以牺牲赢得胜利，值得一切受造之物永远的颂赞与敬拜。",
+      "briefing_takeaway_en": "In this throne-room vision, history rests in the hands of a Lamb who conquered through sacrifice. Because He redeemed people from every nation, He is forever worthy of all creation's praise.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "从各族、各方、各民、各国",
+          "modern_phrase": "从各部落、各语言族群、各民族、各国家",
+          "bsb_phrase": "from every tribe and tongue and people and nation",
+          "original_term": "φυλή, γλῶσσα, λαός, ἔθνος (phylē, glōssa, laos, ethnos) — tribe, tongue/language, people, nation",
+          "explanation_zh": "1919年和合本按古典四字对仗译作「各方」，在现代汉语里容易被误解为各个方向或各方面。现代译本与BSB忠实还原了希腊文glōssa（舌头、语言）的原意，清晰展现出羔羊所救赎的是跨越所有部落、语言、民族与国界的群体。",
+          "explanation_en": "The classic 1919 CUV uses the terse phrase 各方 (which can sound like directions or factions to modern readers). Both the modern Chinese version and BSB bring out the Greek noun glōssa ('tongue' or 'language'), making clear that the Lamb redeems people across every tribe, language, people, and nation."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "成为国民",
+          "modern_phrase": "成为上帝的国度",
+          "bsb_phrase": "to be a kingdom",
+          "original_term": "βασιλεία (basileia) — kingdom, royal reign",
+          "explanation_zh": "和合本译作「成为国民」，在当代语境下常让人想到一般的国家公民身份。现代译本与BSB清晰传达出希腊文basileia（国度、王权）的群体性与尊贵含义，表明上帝将蒙救赎的人联合在一起，成为属于祂的国度并要执掌王权。",
+          "explanation_en": "The 1919 CUV renders this as 成为国民 ('become citizens of a nation'), which in contemporary Chinese can sound like ordinary citizenship. Both the modern Chinese translation and BSB clarify the Greek term basileia ('kingdom'), emphasizing that the redeemed are formed together into God's royal kingdom."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "羔羊揭开前六印",
+      "title_en": "The Lamb Opens the First Six Seals",
+      "summary_zh": "羔羊开始揭开七印中的前六印，四个活物依次呼唤出四匹马和骑士，分别带来征服、战争厮杀、粮价飞涨与死亡灾祸。第五印揭开时，祭坛下为上帝的道和做见证而被杀之人的灵魂大声呼求申冤，他们获赐白袍，并被嘱咐稍候片刻直到数目满了为止。第六印带来大地震和天地剧变，地上从君王到奴隶的各类人都惊恐躲藏，试图逃避宝座上的那位和羔羊的烈怒。",
+      "summary_en": "As the Lamb opens the first four seals, the four living creatures summon four horses and their riders, bringing conquest, bloody conflict, soaring food prices, and widespread death. At the fifth seal, the souls of those slain for God's word and testimony cry out under the altar for justice; they are given white robes and told to rest a little longer until their full number is reached. The sixth seal unleashes a great earthquake and cosmic upheaval, sending everyone from kings to slaves into caves to hide from the wrath of the One on the throne and the Lamb.",
+      "context_zh": "约翰继续叙述他在启示录中的异象，记录羔羊开始揭开七印书卷的前六印。七印与随后的七号、七碗共同构成启示录的核心异象，从上帝的视角揭示人类历史的真相与审判。",
+      "context_en": "Continuing his vision in Revelation, John narrates what he sees and hears as the Lamb begins breaking the first six of the seven seals. Alongside the trumpets and bowls that follow, these seven seals form the core of Revelation, unveiling the significance of history from God's perspective.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "这两节经文将前六印推向高潮，提醒世人无论地位高低，最终都要面对宝座上那位与羔羊的烈怒，并抛出扣人心弦的问题：谁能站得住呢？",
+      "key_verse_note_en": "These verses bring the first six seals to a sobering climax, confronting people of every rank with the wrath of the One on the throne and the Lamb and posing the pressing question of who can withstand it.",
+      "briefing_intro_zh": "欢迎来到启示录第六章。在这一章里，羔羊开始揭开七印中的前六印。从四匹马的骑士，到祭坛下被杀之人的呼喊，再到天地剧变的震撼景象，让我们一同来听这段揭示历史真相的异象。",
+      "briefing_intro_en": "Welcome to Revelation chapter 6. Here the Lamb begins opening the first six of the seven seals. From the four horses and their riders, to the souls crying out beneath the altar, to the shaking of heaven and earth, listen closely as God reveals the reality behind human history.",
+      "briefing_takeaway_zh": "无论君王还是百姓，都无法靠地上的权力站立。但圣洁真实的主宰听见了呼喊，也赐下白袍与安慰。愿我们把盼望单单放在宝座与羔羊身上。",
+      "briefing_takeaway_en": "No earthly power, from kings to commoners, can withstand the day of the Lamb. Yet the holy and true Lord hears the faithful and gives them white robes. Keep your hope anchored in him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "一钱银子买一升麦子，一钱银子买三升大麦",
+          "modern_phrase": "一升小麦值一个银币，三升大麦也值一个银币",
+          "bsb_phrase": "A quart of wheat for a denarius, and three quarts of barley for a denarius",
+          "original_term": "δηνάριον (dēnarion) — Roman silver coin worth about a day's wage",
+          "explanation_zh": "1919年和合本用传统银两单位「一钱银子」来翻译，现代读者容易感到陌生；当代中文译本改为「一个银币」，BSB则译出罗马货币denarius，并明确区分小麦与大麦，更清楚地展现出黑马所带来的粮价飞涨与生计艰难。",
+          "explanation_en": "The 1919 CUV rendered the currency with a traditional Chinese silver weight unit that can feel archaic and opaque today. Rendering it as a silver coin alongside the BSB's denarius—and specifying wheat rather than generic grain—makes the severe economic pressure symbolized by the black horse much easier to grasp."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "臣宰、将军、富户、壮士，和一切为奴的、自主的",
+          "modern_phrase": "显要、将领、富豪、权贵、一切奴隶和自由人",
+          "bsb_phrase": "the nobles, the commanders, the rich, the mighty, and every slave and free man",
+          "original_term": "ἰσχυρός (ischyros) & ἐλεύθερος (eleutheros) — the powerful and the legally free",
+          "explanation_zh": "和合本中的「壮士」容易让人联想到武夫，「自主的」在现代汉语中则常指独立自治，容易混淆原本的身份含义；现代中文译本与BSB分别译为「权贵／the mighty」和「自由人／free man」，更准确地呈现出涵盖社会各阶层的审判景象。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrasing for mighty men and free people can sound like physical warriors and self-governing citizens rather than social ranks. Together, cmncbs and the BSB clarify that the Greek refers to the powerful and the legally free, emphasizing that no stratum of society escapes the trembling of the sixth seal."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "受印保护与万族敬拜",
+      "title_en": "The Sealed and the Great Multitude",
+      "summary_zh": "四位天使暂扣四方的风，直到永活上帝的印盖在十四万四千位以色列各支派子民的额上，表明上帝亲自记念并保护属于祂的人。随后，约翰看见来自各国、各部落、各民族、各语言族群的无数群众身穿白袍、手拿棕树枝，与众天使一同颂赞宝座上的上帝和羔羊。一位长老解释他们是经过大灾难、用羔羊的血洗净衣裳的人，上帝必庇护他们，羔羊必牧养他们，并擦干他们所有的眼泪。",
+      "summary_en": "Four angels hold back the winds of destruction until the seal of the living God is placed on the foreheads of 144,000 servants from the tribes of Israel, marking them as God's own and protecting them. Next, an uncountable multitude from every nation, tribe, people, and tongue stands before the throne in white robes with palm branches, joining the angels in worshiping God and the Lamb. An elder explains that they have come out of the great tribulation with robes washed white in the Lamb's blood, promising that the Lamb will shepherd them to living water and God will wipe away every tear.",
+      "context_zh": "本章位于启示录第六至十四章之间的第一段插曲，处于第七印揭开之前，回应了谁能在上帝忿怒中站立得住的问题。由叙述者约翰以第一人称记录他在异象中的所见所闻，并穿插天使的呼喊、众人的颂赞与一位长老的问答。",
+      "context_en": "This chapter forms the first of three interludes between chapters 6 and 14, pausing just before the seventh seal is broken to assure God's people of his protection. Written in the first person by John, it records two visions filled with voices from an angel, the worshiping crowd, heavenly beings, and one of the elders.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这一节将全章两幅异象的安慰推向高潮：历经试炼、受上帝印记保护的子民，最终要在宝座前享受羔羊亲自的牧养，再没有眼泪与苦楚。",
+      "key_verse_note_en": "This closing verse brings both visions to their comforting climax: those sealed and brought through tribulation will be shepherded directly by the Lamb himself, free forever from sorrow and pain.",
+      "briefing_intro_zh": "在第七印揭开之前，约翰看见两幅令人安心的异象。上帝暂停了毁灭的风暴，先在子民的额上盖印保护，又展示各族各语言的人齐声敬拜宝座与羔羊。让我们带着盼望，一起聆听这一章。",
+      "briefing_intro_en": "Before the seventh seal is opened, Revelation pauses with two reassuring visions. First, four angels hold back the winds while God seals his servants for protection. Then John sees an uncountable crowd from every nation worshiping God and the Lamb. Let us listen together with quiet hope.",
+      "briefing_takeaway_zh": "无论世上的风浪多大，上帝都记念并庇护属于祂的人。愿我们安息在羔羊的牧养中，信赖祂必引我们到生命泉水边，擦干我们一切的眼泪。",
+      "briefing_takeaway_en": "No matter how fierce life's storms become, God knows and shelters those who belong to him. Rest today in the Lamb who shepherds you to springs of living water and wipes away every tear.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "各民、各方",
+          "modern_phrase": "各民族、各语言族群",
+          "bsb_phrase": "people and tongue",
+          "original_term": "γλῶσσα (glōssa) — language, tongue",
+          "explanation_zh": "1919年和合本中的“各方”原本指“方言、语言”，但当代读者很容易误解为“各个方向或地方”。新译法“各语言族群”与英文“tongue”准确还原了希腊语“舌头／语言”的含义，突出了救恩临及每一种语言群体。",
+          "explanation_en": "In the 1919 CUV, 各方 originally hinted at regional dialects, yet modern Chinese readers easily misread it as all directions or places. Rendering it as 各语言族群 alongside BSB's tongue clarifies the Greek word glōssa, highlighting that the redeemed come from every linguistic group."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "我主，你知道",
+          "modern_phrase": "先生，你知道答案",
+          "bsb_phrase": "“Sir,” I answered, “you know.”",
+          "original_term": "Κύριέ μου (Kyrie mou) — respectful address (Sir / my lord)",
+          "explanation_zh": "在现代汉语教会语境中，“我主”几乎专指上帝或耶稣，因此和合本的直译容易让读者误以为约翰把这位长老当作神来称呼。现代译本改译为“先生”并与英文“Sir”呼应，准确传达了原文中对尊者的礼貌敬称。",
+          "explanation_en": "In contemporary Chinese church usage, 我主 almost exclusively refers to God or Jesus, which can confuse readers hearing John address an elder that way. Modernizing it to 先生, matching BSB's Sir, accurately reflects the polite, respectful greeting intended by the Greek expression."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "寂静与前四枝号角",
+      "title_en": "Silence and the First Four Trumpets",
+      "summary_zh": "羔羊揭开第七印后，天上寂静约半小时，另一位天使将香与众圣徒的祈祷一同献在宝座前的金坛上，随后把坛火倒在地上引发雷鸣、闪电与地震。接着前四位天使陆续吹响号角，灾祸重创了三分之一的陆地与植被、海洋与船只、河流与水泉，以及日、月和星辰的光辉。章末，一只鹰在半空中飞翔，向世人宣告剩余三位天使吹号前接连三声的哀叹与祸患。",
+      "summary_en": "When the Lamb opens the seventh seal, heaven falls silent for about half an hour, and another angel offers incense with the prayers of all the saints before casting altar fire to the earth amid thunder, lightning, and an earthquake. The first four angels then sound their trumpets, striking a third of the earth and greenery, the sea and ships, the rivers and springs, and the light of the sun, moon, and stars. At the close, an eagle flying overhead shouts three warnings of woe for those who dwell on the earth because of the three trumpets still to come.",
+      "context_zh": "使徒约翰在启示录异象中记述第一幕“七印”的终结与第二幕“七号”的开启。天上的敬拜与祷告先于审判的号角响起，呼应前面圣徒在祭坛下的祈求。",
+      "context_en": "The apostle John narrates the transition from the first cycle of judgments, the seven seals, to the second cycle, the seven trumpets. Heavenly worship and answered prayer precede the trumpet blasts, continuing the cry of the saints for justice.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "众圣徒的祷告与香的烟一同升到上帝面前，显明上帝垂听并回应他子民的呼求，然后才展开地上的审判。",
+      "key_verse_note_en": "The prayers of all the saints rise with the incense directly before God, showing that he hears and responds to his people before judgment begins on earth.",
+      "briefing_intro_zh": "欢迎来到启示录第八章。羔羊揭开第七印时，天上突然寂静了大约半小时。在震动大地的号角吹响之前，请特别留意天使如何把众圣徒的祷告与香一同献在上帝面前，因为接下来的审判正是从那里开始的。",
+      "briefing_intro_en": "Welcome to Revelation chapter eight. As the Lamb opens the seventh seal, heaven falls silent for about half an hour. Before the first four trumpets shake the earth, notice how an angel lifts the prayers of all the saints before God, setting the entire scene in motion.",
+      "briefing_takeaway_zh": "这一章在震耳的号角声之前，先让我们看见天上的安静与垂听。上帝并没有忽略圣徒的祈祷，哪怕在动荡的时刻，他依然掌控着历史的节奏。",
+      "briefing_takeaway_en": "Before the dramatic trumpet blasts begin, this chapter shows us a heaven that pauses and listens. God has not forgotten the prayers of his people, and even amid upheaval, he holds every moment in his hands.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "天上寂静约有二刻",
+          "modern_phrase": "天上寂静无声，约半小时",
+          "bsb_phrase": "silence in heaven for about half an hour",
+          "original_term": "ἡμίωρον (hēmiōron) — half an hour",
+          "explanation_zh": "1919年和合本沿用传统计时单位“二刻”来表达时间长度，现代读者容易感到陌生。现代译本译作“约半小时”，既精准还原了希腊文原意，也让这片戏剧性的寂静更容易感知。",
+          "explanation_en": "The 1919 CUV uses the traditional time unit '二刻' (two quarters of an hour), which feels unfamiliar to modern readers. Rendering it as 'about half an hour' faithfully reflects the Greek hēmiōron and makes the dramatic pause immediately clear."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "你们住在地上的民，祸哉！祸哉！祸哉！",
+          "modern_phrase": "有祸了！有祸了！世上的居民有祸了！",
+          "bsb_phrase": "Woe! Woe! Woe to those who dwell on the earth",
+          "original_term": "οὐαί (ouai) — woe, an exclamation of grief and impending judgment",
+          "explanation_zh": "和合本使用文言感叹词“祸哉”，虽庄重却带着时代距离感。现代译本改为直白的“有祸了”，并调整语序，更清晰地传达鹰在半空中发出的紧迫警示与哀叹。",
+          "explanation_en": "While the 1919 CUV captures gravity with the classical exclamation '祸哉', the phrasing can feel distant to contemporary Chinese readers. Modern translations use direct language ('有祸了' / 'Woe') to preserve the urgent lament and warning proclaimed across the sky."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "五六号灾与顽梗人心",
+      "title_en": "Two Woes and Unrepentant Hearts",
+      "summary_zh": "第五位天使吹号时，坠落的星打开无底坑，冒出遮暗日空的浓烟与似蝎子的蝗虫，它们在亚巴顿率领下折磨额上没有上帝印记的人五个月，却不得伤害草木或致人死亡。第六位天使吹号后，来自上帝面前金祭坛四角的声音下令释放幼发拉底大河的四位天使，二亿口喷火、烟和硫磺的骑兵杀掉了人类三分之一。然而，其余幸存的人仍旧不肯悔改，继续拜鬼魔和不能看听行走的偶像，也不离弃凶杀、邪术、淫乱和偷盗。",
+      "summary_en": "When the fifth angel sounds his trumpet, a fallen star opens the pit of the Abyss, unleashing sky-darkening smoke and scorpion-like locusts under Abaddon to torment—but not kill—those without God's seal for five months while sparing all plant life. At the sixth trumpet, a voice from the four horns of God's golden altar releases four angels bound at the Euphrates, sending two hundred million mounted troops whose lion-headed horses kill a third of mankind with fire, smoke, and sulfur. Yet the survivors still refuse to repent, continuing to worship demons and lifeless idols along with their murder, sorcery, sexual immorality, and theft.",
+      "context_zh": "在启示录的号角异象中，约翰继续记录他在灵里所见所闻。本章呈现第五和第六位天使吹响号角的审判，对应第12节所说即将接连而来的“三样灾祸”中的前两样。",
+      "context_en": "Within the trumpet visions of Revelation, John continues recording what he sees and hears. This chapter presents the fifth and sixth trumpet judgments, forming the first two of the three woes noted in verse 12.",
+      "key_verse_ref": "20-21",
+      "key_verse_note_zh": "这两节点明全章最沉痛的属灵真相：如此剧烈的审判本应唤起悔改，但人被罪恶捆绑得如此之深，宁可继续跪拜毫无生命的偶像并陷入罪行，也不肯转向上帝。",
+      "key_verse_note_en": "These closing verses expose the tragic heart of the chapter: judgments severe enough to awaken the world fail to break sin's grip, as survivors cling to lifeless idols and evil deeds rather than turning back to God.",
+      "briefing_intro_zh": "欢迎来到启示录第九章。第五和第六位天使将陆续吹响号角，带出无底坑的蝗虫与二亿骑兵这两场灾祸。这些沉重的异象揭示了抵挡上帝的徒劳。聆听时，请特别留意上帝印记的保护，以及世人最后的回应。",
+      "briefing_intro_en": "Welcome to Revelation chapter nine. As the fifth and sixth angels sound their trumpets, John sees locusts rise from the Abyss and a vast mounted army released at the Euphrates. Heavy as these visions are, they reveal the futility of resisting God. Listen for how people respond at the end.",
+      "briefing_takeaway_zh": "最令人警醒的，是人们历经灾祸后仍抓着偶像与罪恶不肯悔改。愿我们常存谦卑柔软的心，及时回转向这位掌管一切的上帝。",
+      "briefing_takeaway_en": "The most sobering moment in this chapter is that survivors still clung to idols and sin rather than repenting. Today, may we answer God with humble, soft hearts instead of stubbornly resisting his rule.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "到某年某月某日某时",
+          "modern_phrase": "为了此年、此月、此日、此刻",
+          "bsb_phrase": "for this hour and day and month and year",
+          "original_term": "τὴν ὥραν καὶ ἡμέραν καὶ μῆνα καὶ ἐνιαυτόν (tēn hōran kai hēmeran kai mēna kai eniauton) — the appointed hour, day, month, and year",
+          "explanation_zh": "1919年和合本译作“某年某月某日某时”，在现代汉语中容易显得时间含糊不定；现代译本和BSB还原了希腊文定冠词的限定语气，让人清楚看见这一刻是上帝早已精确命定的时刻。",
+          "explanation_en": "The 1919 CUV phrasing translates loosely as 'some year, month, day, and hour,' which can sound vague to modern Chinese ears. Both cmncbs and BSB preserve the force of the Greek definite article, highlighting that this exact moment was specifically appointed by God."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "马军有二万万",
+          "modern_phrase": "共有二亿骑兵",
+          "bsb_phrase": "mounted troops was two hundred million",
+          "original_term": "δύο μυριάδες μυριάδων (dyo myriades myriadōn) — two myriads of myriads (two hundred million, lit. 20,000 × 10,000 = 200,000,000; note Greek phrasing denotes a staggering number, rendered here as 200 million in both translations.)",
+          "explanation_zh": "和合本采用民国时期通行的计数法“二万万”及较古朴的“马军”，现代读者需要换算；现代译本改用通行的“二亿骑兵”，与BSB一样让人立刻体会异象中这支大军的庞大规模。",
+          "explanation_en": "The 1919 CUV faithfully used the early twentieth-century Chinese numeral 'two ten-thousands of ten-thousands' and the older term 'horse troops,' which requires mental conversion today. Updating this to 'two hundred million cavalry' alongside BSB conveys the staggering scale immediately."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "大能天使与小书卷",
+      "title_en": "The Mighty Angel and the Little Scroll",
+      "summary_zh": "在第六号与第七号之间的插曲中，约翰看见一位大能的天使手拿展开的小书卷，脚踏海洋与陆地从天而降。天使呼喊后有七声雷鸣，但天上的声音命令约翰封存雷鸣的内容；随后天使凭着永活的造物主起誓，宣告不再耽延，等到第七位天使吹号时，上帝奥秘的计划就会实现。约翰遵命吃下小书卷，口中甘甜如蜜、腹中却感到苦涩，并再次领受向列邦君王说预言的使命。",
+      "summary_en": "In this interlude between the sixth and seventh trumpets, John sees a mighty angel descend from heaven holding a small open scroll, standing with one foot on the sea and one on the land. Seven thunders follow his lion-like shout, yet a heavenly voice forbids John from writing down what they said. The angel swears by the eternal Creator that there will be no more delay before God fulfills His mystery at the seventh trumpet, and John is told to eat the scroll—sweet in his mouth yet bitter in his stomach—as he is commissioned to prophesy again.",
+      "context_zh": "本章位于启示录第六号与第七号之间的插曲（10:1–11:14）前半部分，由使徒约翰以第一人称叙述他在异象中所见所听。",
+      "context_en": "Chapter 10 opens the first half of the interlude between the sixth and seventh trumpets (10:1–11:14), narrated in the first person by John as he recounts the vision.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "在七声雷鸣被封存、等待似乎漫长之际，这节经文是天使誓言的核心：第七号吹响时，上帝向众先知所宣告的奥秘计划必要实现。",
+      "key_verse_note_en": "Even though the seven thunders remain sealed, this verse anchors the angel's solemn oath: when the seventh trumpet sounds, the mystery God proclaimed to His prophets will be fulfilled.",
+      "briefing_intro_zh": "在第六号和第七号之间，启示录先带我们停下来喘口气。这一章里，约翰看见一位大能的天使手拿展开的小书卷从天降下。听的时候，留意他那句郑重的誓言，也感受一下书卷又甜又苦的奇妙滋味。",
+      "briefing_intro_en": "Before the seventh trumpet sounds, Revelation pauses for a vivid interlude. John sees a mighty angel descend from heaven holding a small open scroll. As you listen, pay attention to the angel's solemn oath and what happens when John tastes the scroll: sweet at first, yet bitter inside.",
+      "briefing_takeaway_zh": "上帝保留了七雷的奥秘，却借着天使起誓祂的计划绝不耽延。愿我们在等待中品尝祂话语的甘甜，即使伴随苦涩，仍忠心向前。",
+      "briefing_takeaway_en": "God keeps the seven thunders hidden, yet the angel swears by the Creator that His plan will not be delayed. As we wait, His word remains sweet with promise, even when bitter to carry.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "不再有时日了",
+          "modern_phrase": "必不再耽延了",
+          "bsb_phrase": "There will be no more delay",
+          "original_term": "χρόνος οὐκέτι ἔσται (chronos ouketi estai) — no more delay",
+          "explanation_zh": "和合本的「不再有时日了」是早期直译，现代读者容易误解为时间本身就此终止。现代译本与 BSB 清楚呈现出希腊文在此处的原意，指上帝履行应许前不再继续耽延等待。",
+          "explanation_en": "The 1919 CUV wording can sound to modern readers as though time itself ceases to exist. Both the modern Chinese translation and BSB clarify the Greek idiom here: there will be no further delay before God carries out His plan."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "多民、多国、多方、多王",
+          "modern_phrase": "许多民族、国家、语言族群和君王",
+          "bsb_phrase": "many peoples and nations and tongues and kings",
+          "original_term": "γλῶσσα (glōssa) — tongue, language group",
+          "explanation_zh": "和合本沿用古典简称「多方」，在现代汉语中很容易被误读为「许多地方」或「许多方面」。现代译本把它译作「语言族群」，准确传达了希腊文 γλῶσσα（即 BSB 所保留的 tongues）指代不同语言群体的意思。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV shorthand for tongues sounds like many places or directions. The modern Chinese rendering clarifies the underlying Greek word glōssa (literally tongues, as kept by BSB) as distinct language groups."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "两位见证人与第七号",
+      "title_en": "Two Witnesses and the Seventh Trumpet",
+      "summary_zh": "约翰受命量度上帝的圣殿、祭坛和敬拜的人，外院则留给外族人践踏四十二个月。随后上帝差遣两位拥有奇异权柄的见证人身穿麻衣传道一千二百六十天；他们在完成见证后被无底坑的兽杀害，但三天半后因上帝赐下生命之气而复活升天，引发大地震。接着第二样灾难过去，第七位天使吹响号角，天上宣告世上的国度归属于主和祂的基督，二十四位长老俯伏敬拜，天上圣殿敞开露出约柜。",
+      "summary_en": "John is instructed to measure God's temple, altar, and worshipers while excluding the outer courtyard given to the nations for 42 months. God then empowers two witnesses to prophesy in sackcloth for 1,260 days; after finishing their testimony, the beast from the Abyss kills them, but three and a half days later God breathes life back into them and calls them up to heaven amid a great earthquake. As the second woe passes, the seventh angel sounds his trumpet, heaven proclaims that the kingdom of the world belongs to the Lord and His Christ, the twenty-four elders worship, and God's heavenly temple opens to reveal the ark of His covenant.",
+      "context_zh": "本章处于启示录的号角异象之中，紧接第二样灾难的尾声，并引出第七位天使吹号与第三样灾难的到来。使徒约翰以第一人称记述他所领受的命令与异象，其中包括对圣殿与两位见证人的宣告，以及随后天上众声与二十四位长老的颂赞。",
+      "context_en": "This chapter stands near the climax of Revelation's trumpet visions, marking the transition between the second woe and the coming third woe sounded by the seventh trumpet. John narrates the visions in the first person, recording divine instructions concerning the temple and the two witnesses followed by loud heavenly voices and the worship of the twenty-four elders.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "第七号吹响时，天上的宣告揭晓了全章乃至整卷书的核心盼望：尽管地上的敌对与逼迫看似嚣张，世上的国度终究归属于我们的主和祂所立的基督，祂要做王直到永永远远。",
+      "key_verse_note_en": "At the blast of the seventh trumpet, heaven announces the central hope of this chapter and the entire book: despite fierce earthly opposition, the kingdom of the world has decisively become the kingdom of our Lord and His Christ, who will reign forever.",
+      "briefing_intro_zh": "欢迎来到启示录第十一章。约翰受命量度圣殿，见证两位先知在艰难世代中勇敢传道。即便他们一度倒下，上帝的掌权并未停止。请静心聆听，看第七位天使吹响号角，宣告世上的国度归属于我们的主。",
+      "briefing_intro_en": "Welcome to Revelation chapter eleven. Amid visions of judgment, John is told to measure God's temple and sees two witnesses faithfully testify during a time of fierce opposition. As you listen, notice how the story moves from apparent defeat to the triumphant blast of the seventh trumpet.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝从未失去对历史的掌控。即使忠心的见证看起来受挫，祂仍赐下生命，并终将让世上的国度归属于祂和基督，直到永远。",
+      "briefing_takeaway_en": "This chapter reminds us that faithful witness is never wasted. Even when evil seems to win, God raises His people up and guarantees that the kingdom of the world will belong to His Christ forever.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "穿着毛衣",
+          "modern_phrase": "身穿麻衣",
+          "bsb_phrase": "clothed in sackcloth",
+          "original_term": "σάκκος (sakkos) — coarse sackcloth of mourning and repentance",
+          "explanation_zh": "和合本忠实地使用了民初语汇中的“毛衣”来指粗糙的粗布衣，但在当代汉语里极易被误解为保暖的针织毛衫。现代中文译本改译为“身穿麻衣”，与英文“clothed in sackcloth”一致，更清晰地传达了先知哀恸与呼召悔改的庄重姿态。",
+          "explanation_en": "The 1919 CUV accurately used its era's term 毛衣 for coarse haircloth, but in contemporary Chinese that word commonly means a knitted wool sweater. Rendering it as 身穿麻衣, alongside the BSB's 'clothed in sackcloth,' restores the solemn prophetic sign of mourning and repentance."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "有生气",
+          "modern_phrase": "生命之气",
+          "bsb_phrase": "the breath of life",
+          "original_term": "πνεῦμα ζωῆς (pneuma zōēs) — breath or spirit of life",
+          "explanation_zh": "和合本中的“生气”在当时指生命活力，但在现代日常口语中几乎总被理解为“发怒”。现代译本改为“生命之气”，与英文“the breath of life”精准对应，避免了误读，也更鲜明地呈现出上帝使死人复活的权能。",
+          "explanation_en": "In 1919 Chinese, 生气 referred to vitality or life breath, whereas today it almost universally means 'to be angry.' Updating it to 生命之气, matching the BSB's 'the breath of life,' removes that distraction and highlights God's resurrection power."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "妇人与巨龙的争战",
+      "title_en": "The Woman, the Dragon, and War",
+      "summary_zh": "本章描绘天上出现的两个异象：一位身披太阳的妇人生下将要治理万国的男婴，一条代表魔鬼撒旦的红色巨龙企图吞掉婴孩，男婴却被提到上帝宝座那里，妇人则逃入旷野受上帝照顾。接着天上爆发战争，米迦勒和他的天使击败巨龙，将它摔到地上，天上有声音宣告上帝的救赎和基督的权柄已经来到。落败的巨龙转而迫害妇人，并去攻击她其余坚守上帝命令、为耶稣做见证的儿女。",
+      "summary_en": "This chapter presents a cosmic vision of a woman clothed in the sun who gives birth to a male child destined to rule all nations, while a huge red dragon—identified as the devil and Satan—waits to devour him, only for the child to be caught up to God's throne and the woman to flee into the wilderness. War then erupts in heaven, where Michael and his angels defeat and hurl the dragon down to earth, prompting a heavenly voice to declare the arrival of God's salvation, power, and Christ's authority. Furious over its defeat, the dragon pursues the woman—who is protected in the wilderness—and turns to wage war against the rest of her children, those who keep God's commandments and hold to the testimony of Jesus.",
+      "context_zh": "本章开启《启示录》12至14章关于上帝子民遭受魔鬼攻击的新段落，指出魔鬼虽已落败仍企图抵挡上帝的计划。叙述者以第一人称记录天上的异象，并在中段传述天上响亮声音对救赎与得胜的宣告。",
+      "context_en": "This chapter opens a major new section of Revelation (12:1–14:20) revealing how God's people, pictured as a woman, face the devil's attacks even though he is already defeated. Told in the first person by the visionary narrator, it moves between scenes of cosmic conflict interrupted by a loud voice proclaiming victory in heaven.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "这节经文揭示了属灵得胜的真正根基：不是靠自身武力，而是靠羔羊的血、忠实的见证，以及面对死亡仍不退缩的委身。",
+      "key_verse_note_en": "This verse reveals the secret of spiritual victory: God's people overcome Satan not through force, but by the blood of the Lamb, the word of their testimony, and courage even unto death.",
+      "briefing_intro_zh": "欢迎来到启示录第十二章。在这一章里，我们将看见一幅震撼人心的属灵图画：妇人生下男婴，巨龙咆哮拦阻，天上随后爆发争战。读的时候不妨留意，真正的得胜从何而来。让我们一起进入今天的经文。",
+      "briefing_intro_en": "Welcome to Revelation chapter twelve. Here we step into a sweeping cosmic vision of a woman giving birth, a red dragon lying in wait, and a dramatic battle in heaven. As you listen, notice what truly defeats the accuser and brings joy to heaven. Let's hear the chapter.",
+      "briefing_takeaway_zh": "巨龙虽仍在地上怒气冲冲地攻击，但它的败局已定。愿我们今天靠着羔羊的血和忠实的见证，在任何挑战中都站立得稳，满怀盼望。",
+      "briefing_takeaway_en": "Though the dragon still rages on earth, his defeat is already sealed. May we face today's trials with steady hope, overcoming not by fear, but by the blood of the Lamb and our faithful witness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "要用铁杖辖管万国的",
+          "modern_phrase": "要用铁杖治理万国的",
+          "bsb_phrase": "will rule all the nations with an iron scepter",
+          "original_term": "ποιμαίνειν (poimainein) — to shepherd, rule",
+          "explanation_zh": "和合本的“辖管”在现代汉语中容易显得带有强制管束的意味，而现代中文译本译作“治理”，与BSB的“rule”相呼应。希腊原文动词带有“牧养、统治”的双重含义，既表明弥赛亚至高的王权，也体现了稳固的治理。",
+          "explanation_en": "The 1919 CUV uses “辖管,” which can sound harsher or overly restrictive to modern Chinese readers, whereas the modern rendering “治理” aligns smoothly with the BSB’s “rule.” The underlying Greek verb carries the sense of shepherding and governing, conveying sovereign authority rather than mere control."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "被养活一载二载半载",
+          "modern_phrase": "被照顾三年半",
+          "bsb_phrase": "nourished for a time, and times, and half a time",
+          "original_term": "καιρὸν καὶ καιροὺς καὶ ἥμισυ καιροῦ — a time, times, and half a time",
+          "explanation_zh": "和合本直译古语“一载二载半载”，现代读者往往不易立刻明白时长，且“养活”偏重温饱。现代中文译本意译为“被照顾三年半”，直接呼应第6节的“一千二百六十天”，让人一眼看清上帝在患难时期的持续看顾；BSB则保留了原文的象征句式。",
+          "explanation_en": "The 1919 CUV retains the archaic phrase “一载二载半载,” which obscures the duration for many modern Chinese readers. The modern Chinese translation renders it plainly as “被照顾三年半,” directly matching the 1,260 days in verse 6, while the BSB preserves the literal idiomatic rhythm of the Greek phrase."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "两只怪兽与圣徒坚忍",
+      "title_en": "Two Beasts and Faithful Perseverance",
+      "summary_zh": "约翰看见一只来自海中的怪兽从巨龙领受能力、王位和大权柄，它在四十二个月内亵渎上帝、攻打圣徒并受到普世崇拜。随后另一只角像羔羊、说话却像龙的怪兽从地里上来，借奇迹迷惑世人去拜头一只兽的塑像，并强迫众人在右手或额上接受带有兽名或代号六百六十六的印记。在压迫与迷惑之中，经文呼召圣徒持守坚忍、信心与智慧。",
+      "summary_en": "John sees a beast rising from the sea that receives power, a throne, and great authority from the dragon; it blasphemes God, wages war against the saints for 42 months, and draws worldwide worship. Then a second beast rises from the earth, looking like a lamb but speaking like a dragon; it performs deceptive signs, commands people to worship an image of the first beast, and requires everyone to bear a mark with its name or number, 666, in order to buy or sell. In the face of such pressure and deception, the chapter calls God's people to perseverance, faith, and wisdom.",
+      "context_zh": "在《启示录》这段异象中，约翰继前文提及巨龙后，继续叙述他看见的两只怪兽。第一只兽象征像罗马帝国那样受撒但驱使的世俗政权，本章借此揭露邪恶权势如何借政治压迫与虚假奇迹迷惑世人、敌对圣徒。",
+      "context_en": "Continuing his vision in Revelation after introducing the dragon, John describes two beasts that serve the dragon's purposes on earth. The first beast likely reflects Roman imperial power backed by Satan, showing how worldly authority and deception unite to oppose God and his people.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "面对巨兽看似压倒性的权势与逼迫，这节经文坦诚面对患难的现实，并把圣徒的视线引向最关键的回应：不是惊惶或妥协，而是在有限的黑暗时期里持守坚忍与信心。",
+      "key_verse_note_en": "In the face of overwhelming power and persecution, this verse confronts suffering honestly while calling God's people to their defining response: steady perseverance and faith while evil's time remains limited.",
+      "briefing_intro_zh": "欢迎来到启示录第十三章。这一章展现了两只怪兽的异象：一只从海中上来并逼迫圣徒，另一只角像羔羊、说话却像龙，迷惑世人崇拜强权。聆听时，请留意经文如何呼召圣徒持守坚忍与信心。",
+      "briefing_intro_en": "Welcome to Revelation chapter thirteen. Here John sees two striking beasts: one rising from the sea to persecute God's people, and another looking like a lamb yet speaking like a dragon, deceiving the world into worship. As you listen, notice the steady call to perseverance, faith, and wisdom.",
+      "briefing_takeaway_zh": "虽然怪兽看似横行全地，但经文提醒它只是获准行事，权柄也有期限。真正掌管生命册的，是被杀的羔羊。愿我们在压力下，仍持守坚忍与信心。",
+      "briefing_takeaway_en": "Even when the beasts seem unstoppable, the text repeats that they only act as permitted and for a limited time. The Lamb who was slain holds the Book of Life. Take heart, and hold fast in perseverance and faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "掳掠人的，必被掳掠",
+          "modern_phrase": "该被掳的人必被掳",
+          "bsb_phrase": "If anyone is destined for captivity",
+          "original_term": "εἰς αἰχμαλωσίαν (eis aichmalōsian) — into captivity (echoing Jeremiah 15:2)",
+          "explanation_zh": "和合本依循较晚的抄本传统，译成宛如报应律的「掳掠人的，必被掳掠」。现代中文圣经与 BSB 依据更古老的希腊文抄本，呼应《耶利米书》15:2 的背景，更清楚地表达这是对患难现实的严肃宣告，以此衬托圣徒持守坚忍与信心的呼召。",
+          "explanation_en": "The 1919 CUV follows a later manuscript tradition that reads like poetic retribution against oppressors. Following the earlier Greek text and echoing Jeremiah 15:2, cmncbs and BSB clarify that this is a sober declaration of impending suffering, grounding the call for the saints to endure with perseverance and faith."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "叫兽像有生气",
+          "modern_phrase": "给怪兽的塑像生命气息",
+          "bsb_phrase": "give breath to the image of the first beast",
+          "original_term": "πνεῦμα (pneuma) — breath, life, spirit",
+          "explanation_zh": "在1919年和合本中，「生气」指生命的气息或活力，对应希腊文 pneuma；但现代汉语里「生气」几乎专指发怒，容易引起误解。现代中文圣经与 BSB 分别译为「生命气息」和 breath，准确传达了塑像仿佛活过来的诡异景象。",
+          "explanation_en": "In 1919 Mandarin, '生气' (shengqi) meant vital breath or life, reflecting Greek pneuma, whereas in modern Chinese it almost always means 'to get angry.' Rendering it as '生命气息' (breath of life) alongside BSB's 'breath' removes that ambiguity and preserves the eerie scene of the image coming to life."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "羔羊、三天使与收割",
+      "title_en": "The Lamb, Three Angels, and the Harvest",
+      "summary_zh": "约翰看见羔羊与额上有祂和父之名的十四万四千人站在锡安山上，唱着只有被赎者才能学会的新歌。随后三位天使先后飞过空中，向万民宣告永远的福音、巴比伦大城的倒塌，以及对拜兽之人的严厉审判，并呼召圣徒在患难中坚忍。最后，好像人子的那一位与另一位天使挥动锋利的镰刀，分别收割地上的庄稼与葡萄，完成上帝公义而终局的审判。",
+      "summary_en": "John sees the Lamb standing on Mount Zion with 144,000 redeemed followers bearing His name and His Father's name on their foreheads as they sing a new song no one else can learn. Next, three angels announce the eternal gospel to all nations, the fall of Babylon the great, and severe judgment on those who worship the beast, followed by a call for the saints' perseverance and a blessing on those who die in the Lord. Finally, One like the Son of Man and an angel swing sharp sickles to reap the earth's grain and grapes, completing God's decisive judgment.",
+      "context_zh": "这一章紧接第十三章兽掌权并强迫人接受兽印的黑暗异象之后。使徒约翰以第一人称叙述天上展开的新异象，用锡安山上纯洁忠心的群体与地上的拜兽势力形成鲜明对比。",
+      "context_en": "This chapter immediately follows chapter 13, where the beast exercises brutal power and enforces its mark. Narrated in the first person by John, the vision shifts upward to contrast the Lamb's faithful followers on Mount Zion with the doomed powers of the earth.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "在兽的逼迫与终末审判的夹缝中，这两节经文道出了整章的核心盼望：圣徒的坚忍体现在持守上帝命令与耶稣真道，而为主而死的人绝非失败，反要在圣灵应许中得享安息，他们工作的成果必随着他们。",
+      "key_verse_note_en": "Positioned between severe warnings of judgment and the final harvests, these verses anchor the chapter's hope: faithful endurance keeps God's commands and Jesus' faith, and those who die in the Lord are promised true rest with deeds that endure.",
+      "briefing_intro_zh": "欢迎来到启示录第十四章。刚刚见识了地上权势的压迫，约翰把我们的目光抬向锡安山：羔羊与忠心的跟随者同在。接着三位天使宣告福音与审判，并以末日收割作结。让我们安静倾听。",
+      "briefing_intro_en": "Welcome to Revelation chapter fourteen. Right after the dark pressure of the beast and its mark, John lifts our eyes to Mount Zion, where the Lamb stands with his faithful followers. Three angels announce the eternal gospel and coming judgment before two final harvests unfold. Let us listen closely.",
+      "briefing_takeaway_zh": "这一章在动荡中给人深深的安慰：邪恶终有尽头，圣徒的坚忍不会被忘记。愿我们忠心跟随羔羊，在盼望中安然前行。",
+      "briefing_takeaway_en": "This chapter offers steady comfort amid turmoil: evil will not have the final word, and faithful endurance is never forgotten. May we follow the Lamb wholeheartedly, resting in the promise that our labors in him truly last.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "各国、各族、各方、各民",
+          "modern_phrase": "各国家、各部落、各语言族群、各民族",
+          "bsb_phrase": "every nation and tribe and tongue and people",
+          "original_term": "γλῶσσα (glōssa) — tongue, language",
+          "explanation_zh": "和合本中的「各方」在近代汉语里容易被误解为「各个方向或地区」，其实它对应希腊文「舌头/语言」一词。现代译本改为「各语言族群」，与 BSB 的 tongue 呼应，更清晰地表达福音是超越语言界限、传给全人类的。",
+          "explanation_en": "In the 1919 CUV, 各方 can easily be misread today as 'every direction' or 'region,' whereas the Greek γλῶσσα literally means 'tongue' or 'language.' Rendering it as 各语言族群 alongside the BSB's 'tongue' makes clear that the eternal gospel reaches across every human language group."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "纯一不杂",
+          "modern_phrase": "毫无掺杂的烈酒",
+          "bsb_phrase": "poured undiluted",
+          "original_term": "ἀκράτου (akratou) — unmixed, undiluted",
+          "explanation_zh": "「纯一不杂」听起来像是在形容品格纯粹，容易让人忽略古人饮酒的典故。当时人们通常会将葡萄酒兑水稀释，而这里的希腊文是指没有兑水的全浓度烈酒；现代译本「毫无掺杂的烈酒」与 BSB 的 poured undiluted 准确传达出审判毫无保留、严厉彻底的画面。",
+          "explanation_en": "The archaic CUV idiom 纯一不杂 can sound like moral single-mindedness to modern readers, obscuring the ancient wine-mixing metaphor. In Greco-Roman times wine was normally diluted with water; the modern Chinese wording and BSB's 'poured undiluted' clearly convey full-strength, unmitigated judgment."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "玻璃海颂歌与七碗",
+      "title_en": "Song of Victory and Seven Bowls",
+      "summary_zh": "约翰看见天上有七位天使掌管最后的七种灾祸，宣告上帝的烈怒将要发尽。随后，那些战胜怪兽、兽像及兽名代号的人站在夹杂着火的玻璃海上，手持竖琴齐唱摩西与羔羊的歌，称颂上帝作为伟大奇妙、道路公义真实，万民都必来敬拜祂。接着，天上存放约柜的圣幕打开，七位身穿白细麻布衣、胸束金带的天使走出圣殿，从四个活物之一手中接过盛满永活上帝烈怒的七只金碗；上帝的荣耀与权能化作烟雾弥漫全殿，在七灾降完之前没有人能够进入。",
+      "summary_en": "John sees seven angels in heaven holding the final seven plagues that bring God’s wrath to completion. Standing beside a sea of glass mixed with fire, those who have conquered the beast hold harps and sing the song of Moses and the Lamb, praising God’s great works, just and true ways, and holiness before all nations. Afterward, the heavenly temple—the tabernacle of the Testimony—opens, and the seven angels emerge in clean linen and golden sashes to receive seven golden bowls full of God’s wrath, while smoke from God’s glory and power fills the temple so that no one can enter until the plagues are completed.",
+      "context_zh": "本章开启了《启示录》第三个、也是最后一个“七重审判”的循环，引出即将降下的七碗灾祸。使徒约翰以第一人称叙述他在天上看到的异象，并记录了得胜者们献给上帝的赞美诗。",
+      "context_en": "This chapter opens the third and final cycle of seven judgments in Revelation, introducing the seven angels who carry out God’s final plagues. John narrates the heavenly vision in the first person, recording the hymn of praise sung by the victorious believers.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "摩西的歌与羔羊的歌合而为一，象征新旧约中上帝的旨意完全一致。在逼迫与不公之中，宣告全能上帝是公义真实的万国之王、惟一圣洁的主，带给信徒莫大的安慰与盼望。",
+      "key_verse_note_en": "Uniting the song of Moses and the song of the Lamb signifies that God’s will is one across both old and new covenants. For believers facing persecution in an unjust world, proclaiming the Almighty as the just, true, and uniquely holy King of the nations brings deep comfort and assurance.",
+      "briefing_intro_zh": "欢迎来到启示录第十五章。在最后的七种灾祸降下之前，天上先响起了一首得胜的赞美诗。历经逼迫仍站立得稳的人们，手握竖琴高声歌颂上帝。现在，让我们一起进入这幅庄严的天上异象。",
+      "briefing_intro_en": "Welcome to Revelation chapter fifteen. Before the final seven plagues are poured out, heaven pauses for a breathtaking moment of worship. Those who endured testing and overcame the beast stand by a fiery sea of glass, singing praise. Let us listen closely to this majestic heavenly scene.",
+      "briefing_takeaway_zh": "这首摩西与羔羊的歌提醒我们，即使身处不公与动荡，上帝的作为依然公义真实。祂是惟一圣洁的万国之王，值得我们一生敬畏与赞美。",
+      "briefing_takeaway_en": "The song of Moses and the Lamb reminds us that even in an unjust, shaken world, God’s ways remain just and true. He alone is holy and reigns over all nations, worthy of our fearless praise.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "万世之王啊",
+          "modern_phrase": "万国的王啊",
+          "bsb_phrase": "O King of the nations!",
+          "original_term": "ὁ βασιλεὺς τῶν ἐθνῶν (ho basileus tōn ethnōn) — King of the nations",
+          "explanation_zh": "和合本依另一抄本译作“万世之王”，而现代中文译本与BSB均采纳更有力的希腊原文抄本 reading τῶν ἐθνῶν（万国），译作“万国的王”。这一译法更清楚地凸显上帝并非局限于一地一国的神明，而是统管天下所有民族与国家的至高君王。",
+          "explanation_en": "While the 1919 CUV reflects a variant meaning 'King of the ages,' both modern translations follow the stronger Greek reading tōn ethnōn ('of the nations'). This more clearly emphasizes that God is not a localized deity, but the supreme, universal King over every nation."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "那存法柜的殿开了",
+          "modern_phrase": "圣殿，就是存放约柜的圣幕打开了",
+          "bsb_phrase": "the temple — the tabernacle of the Testimony — was opened",
+          "original_term": "ὁ ναὸς τῆς σκηνῆς τοῦ μαρτυρίου (ho naos tēs skēnēs tou martyriou) — temple of the tabernacle of the Testimony",
+          "explanation_zh": "和合本精炼地译作“存法柜的殿”，略去了原文中“会幕／圣幕”（σκηνή）的意象，且“法柜”一词略显古雅。现代译本将“圣殿”与“存放约柜的圣幕”并列呈现，让读者更清楚地联想到旧约中见证上帝同在的圣幕与约柜。",
+          "explanation_en": "The 1919 CUV condenses this phrase and uses the somewhat archaic term '法柜' (law chest), leaving out the explicit image of the tent or tabernacle (skēnē). Both modern renderings restore the full expression, clearly connecting this heavenly sanctuary with the Old Testament tabernacle and ark of the covenant."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "倾倒烈怒的七碗",
+      "title_en": "The Seven Bowls of Wrath",
+      "summary_zh": "殿中的声音吩咐七位天使依次倾倒盛满上帝烈怒的七个碗，带来毒疮、海水与江河变血、烈日炙烤、黑暗、河水干涸聚集争战，以及剧烈地震与巨型冰雹等最终审判。面对接连的灾祸，掌管众水的天使与祭坛齐声宣告上帝的判决真实公义，而背叛上帝的世人却依然亵渎神，不肯悔改。在第六碗的争战集结中，经文插入警醒等候的祝福，最后随着第七碗倾倒，宝座发出“成了！”的宣告，巴比伦大城分裂倒塌。",
+      "summary_en": "A voice from the temple commands seven angels to pour out the seven bowls of God’s wrath, unleashing malignant sores, bloodied seas and rivers, scorching heat, darkness, a dried-up Euphrates for the gathering armies, and an unprecedented earthquake with massive hailstones. Amid these judgments, the angel of the waters and the altar declare God’s verdicts true and just, while the rebellious people refuse to repent and instead curse God. Before the final bowl announces “It is done!” and shatters Babylon the great, a brief warning blesses those who remain awake and clothed for Christ’s sudden coming.",
+      "context_zh": "紧接上一章七位天使领受最后七灾的异象，使徒约翰继续记录这些灾祸实际倾倒在世上的经过。本章穿插着天上天使、祭坛以及主耶稣亲自发出的简短宣告。",
+      "context_en": "Following the previous chapter’s vision of seven angels receiving the final plagues, John now witnesses those bowls poured out across the earth. The unfolding scene is punctuated by brief declarations from an angel, the altar, and the Lord himself.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "在列王受污鬼煽动、前往哈米吉多顿争战的紧张时刻，主耶稣突然插入这句祝福，提醒信徒在终末风暴中保持警醒、持守圣洁与忠心，免得在主意外临到时蒙羞。",
+      "key_verse_note_en": "Right as demonic spirits gather the kings toward Armageddon, Christ interrupts the scene to bless believers who stay awake and clothed—calling his followers to faithful readiness before his sudden return.",
+      "briefing_intro_zh": "今天我们来到启示录第十六章。殿中响起宏亮的声音，七位天使即将把盛满上帝烈怒的七个碗倾倒在地上。这些灾祸虽然震撼，经文也提醒我们上帝的判决公义真实。让我们带着警醒的心一起聆听。",
+      "briefing_intro_en": "Today we enter Revelation chapter sixteen. A loud voice from the temple sends out seven angels to pour out the bowls of God’s final wrath on the earth. Even amid fierce judgment, this chapter affirms God’s justice and calls us to stay awake. Let’s listen carefully.",
+      "briefing_takeaway_zh": "世人在剧烈灾祸中仍不肯悔改，这让我们看见人心的刚硬。愿我们牢记第十五节的提醒，在等候主来的日子里时刻警醒，持守忠心。",
+      "briefing_takeaway_en": "Even under overwhelming plagues, the rebellious refuse to repent. May the quiet warning in verse fifteen stay with us today: keep watch, remain faithful, and live ready for Christ’s return.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "你的判断义哉！诚哉！",
+          "modern_phrase": "你的判决真实公义。",
+          "bsb_phrase": "true and just are Your judgments.",
+          "original_term": "ἀληθιναὶ καὶ δίκαιαι αἱ κρίσεις σου (alēthinai kai dikaiai hai kriseis sou) — true and righteous verdicts",
+          "explanation_zh": "1919年和合本沿用文言感叹词“义哉！诚哉！”，语势庄重古典，但当代读者不易一眼看清其法律含义。现代译本译为“你的判决真实公义”，更清楚地呈现希腊文形容上帝法庭裁决既完全属实又公正无误的意思。",
+          "explanation_en": "The 1919 CUV uses classical exclamatory phrasing (“义哉！诚哉！”) that sounds dignified yet feels archaic to modern ears. Rendering it as “your verdicts are true and just” in cmncbs and BSB brings out the courtroom force of the Greek, emphasizing that God’s rulings are both completely faithful and righteous."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "每一个约重一他连得",
+          "modern_phrase": "四十公斤重的巨型冰雹",
+          "bsb_phrase": "great hailstones weighing almost a hundred pounds each",
+          "original_term": "ταλαντιαία (talantiaia) — weighing about one talent",
+          "explanation_zh": "和合本音译古代重量单位“一他连得”，对当代读者来说缺乏直观概念。现代译本直接换算为“四十公斤”（BSB 译为近一百磅），保留了和合本的忠实本意，也让经文描绘的惊人雹灾分量一目了然。",
+          "explanation_en": "While the 1919 CUV respectfully transliterates the ancient weight unit “talent” (一他连得), few modern readers know how heavy it was. Converting it to “forty kilograms” in cmncbs and “almost a hundred pounds” in BSB preserves the text’s accuracy while letting listeners feel the staggering scale of the hail."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "大淫妇与怪兽的奥秘",
+      "title_en": "The Great Prostitute and the Beast",
+      "summary_zh": "拿着七碗的一位天使带约翰在圣灵里进入旷野，向他展示坐在众水之上的大巴比伦及所骑七头十角朱红怪兽即将面临的审判。这妇人象征统治世上众王的大城，她以奢华与淫乱迷惑列国，并因喝了圣徒与耶稣见证人的血而沉醉。天使揭开怪兽、七山七王、十角与众水的奥秘，宣告敌对势力虽联合与羔羊争战，却终将沦为完成上帝旨意的工具，羔羊必赢得最终胜利。",
+      "summary_en": "One of the seven bowl angels carries John in the Spirit into the wilderness to show him the coming punishment of Babylon the Great, seated on a scarlet beast with seven heads and ten horns. Representing the great city ruling over earth's kings, she intoxicates the nations with corruption and is drunk with the blood of the saints and witnesses for Jesus. The angel interprets the beast, the seven mountains and kings, the ten horns, and the waters, declaring that even though hostile powers unite against the Lamb, they ultimately fulfill God's purpose and the Lamb will triumph.",
+      "context_zh": "本章开启启示录17至19章关于神敌对势力受审的大剧，在七碗灾祸之后重点描绘“大巴比伦”（象征罗马）在倾覆前的罪恶与神对它的评判。整章由拿着七碗的七位天使之一向处于异象中的约翰发出宣告并逐一解谜。",
+      "context_en": "This chapter opens the section of Revelation (17:1–19:10) examining the powers hostile to God, detailing the sins and judgment of Babylon the Great—a coded symbol for Rome—before describing its fall in chapter 18. One of the seven angels carrying the seven bowls serves as narrator and interpreter, guiding John through the vision.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "在充满帝国权势与敌对压迫的异象中，本节一锤定音地揭示历史的结局：羔羊必胜过联合争战的众王，因为祂是万主之主、万王之王，那些蒙召、被选、忠心的子民将与祂同行。",
+      "key_verse_note_en": "Amid alarming symbols of imperial power and hostility, this verse anchors the entire chapter with certainty: the Lamb will triumph over the united kings because He is Lord of lords and King of kings, accompanied by His called, chosen, and faithful people.",
+      "briefing_intro_zh": "欢迎来到启示录第十七章。一位拿着七碗的天使带约翰进入旷野，向他揭开大巴比伦与七头十角怪兽的奥秘。这幅画面令人震撼，却也带着安慰：请留意无论世上的权势如何嚣张，最终得胜的究竟是谁。",
+      "briefing_intro_en": "Welcome to Revelation chapter seventeen. One of the angels with the seven bowls carries John into the wilderness to reveal the mystery of Babylon the Great and the scarlet beast. As these vivid symbols unfold, listen closely for who truly holds victory and final authority over history.",
+      "briefing_takeaway_zh": "读完这一章，最让人安心的是历史并没有失控。即使敌对的权势暂时联合，仍在完成上帝的旨意；万主之主、万王之王的羔羊必将得胜。",
+      "briefing_takeaway_en": "What a steadying truth to carry from this chapter: history is never out of God's hands. Even hostile powers ultimately fulfill his purpose, and the Lamb, who is Lord of lords and King of kings, will triumph.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "多方",
+          "modern_phrase": "各语言族群",
+          "bsb_phrase": "tongues",
+          "original_term": "γλῶσσαι (glōssai) — languages, tongues",
+          "explanation_zh": "和合本用凝练的旧式译法“多方”，现代读者容易误解为“多个方向或各方势力”。现代中文译本译作“各语言族群”，与BSB的“tongues”一致，更清晰地还原了希腊原文指代“语言”的含义。",
+          "explanation_en": "The 1919 CUV uses the terse archaic term “多方,” which modern Chinese readers can easily mistake for “many directions” or “multiple parties.” Rendering it as “各语言族群” alongside BSB’s “tongues” clearly reflects the Greek word glōssai, meaning distinct languages."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "使她冷落赤身",
+          "modern_phrase": "使她赤身露体、景况凄凉",
+          "bsb_phrase": "leave her desolate and naked",
+          "original_term": "ἠρημωμένην (ērēmōmenēn) — laid waste, made desolate",
+          "explanation_zh": "在现代汉语里，“冷落”常指社交上的疏远或怠慢，削弱了经文描绘审判的严厉程度。现代中文译本的“景况凄凉”与BSB的“desolate”更贴切地传达了原文中“沦为荒凉废墟、惨遭毁灭”的强烈意象。",
+          "explanation_en": "In contemporary Chinese, “冷落” usually suggests mere social neglect or a cold shoulder, which softens the severity of the judgment imagery. Both “景况凄凉” and BSB’s “desolate” faithfully capture the Greek participle ērēmōmenēn, depicting utter devastation and ruin."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "巴比伦的倾覆与哀歌",
+      "title_en": "The Fall and Lament of Babylon",
+      "summary_zh": "启示录第18章宣告巴比伦大城突然倾覆，并呼召上帝的子民离开那城，免得沾染她的罪恶与灾祸。曾借着她致富的地上君王、商人和靠海为生的人在远处目睹她被火焚烧，为她顷刻间化为乌有的繁华哭泣哀号。最后，天上为上帝替圣徒申冤而欢喜，大能的天使将一块大磨石扔进海里，象征这座腐败大城永远消失。",
+      "summary_en": "Revelation 18 announces the sudden downfall of Babylon the great and calls God's people to leave her so they will not share in her sins or plagues. Watching the smoke rise from her burning, the kings, merchants, and seafarers who profited from her luxury stand at a distance and mourn the instant collapse of her wealth. Heaven then rejoices because God has judged her and vindicated his people, while a mighty angel throws a great millstone into the sea to symbolize her permanent end.",
+      "context_zh": "承接第17章的异象，约翰在本章听见几位天使与天上声音的宣告，描绘象征罗马帝国与骄傲世俗势力的巴比伦大城彻底崩塌。全章交织着天上的警告、世俗盟友的哀歌与天上众圣徒的欢呼。",
+      "context_en": "Following the vision of Babylon in chapter 17, John hears mighty angels and a voice from heaven announcing the judgment of this great city, which represents Rome and corrupt worldly power. The chapter weaves together heaven's urgent call to God's people, laments from earthly kings, merchants, and sailors, and a final chorus of rejoicing in heaven.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "在繁华却腐败的世俗体系中，这节经文呼召信徒保持清醒与分别，不与她的罪恶同流合污。",
+      "key_verse_note_en": "Even inside a dazzling and powerful worldly system, God calls his people to stay spiritually distinct and refuse to share in its corruption.",
+      "briefing_intro_zh": "欢迎来到启示录第十八章。上一章我们看见巴比伦的奢华与骄傲，这一章，天上的声音响起，宣告这座大城突然崩塌。听的时候，留意哪些人站在远处哭泣，也留心上帝给子民发出的紧急呼召。",
+      "briefing_intro_en": "Welcome to Revelation chapter 18. After seeing Babylon's wealth and arrogance, heaven now announces her sudden collapse. As you listen, notice who stands at a distance weeping over lost profit, and listen closely to the urgent call God gives his own people amid the ruin.",
+      "briefing_takeaway_zh": "世上最炫目的繁华可能在一瞬间化为乌有，但上帝从不忘记不义，也不会丢下祂的子民。愿我们守住清醒，不再依附转瞬即逝的虚荣。",
+      "briefing_takeaway_en": "The world's proudest empire can vanish in a single hour, yet God neither forgets injustice nor abandons his people. May this chapter steady our hearts not to cling to wealth and status that cannot last.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "她的不义，神已经想起来了",
+          "modern_phrase": "上帝没有忘记她的不义",
+          "bsb_phrase": "God has remembered her iniquities",
+          "original_term": "μνημονεύω (mnēmoneuō) — to remember, actively keep in mind for justice",
+          "explanation_zh": "和合本照字面译作「神已经想起来了」，在现代汉语中容易让人误以为上帝曾暂时遗忘、此刻才回想起来。现代中文译本改译为「上帝没有忘记她的不义」，更准确地传达希腊原文中上帝始终鉴察并必施行公义审判的意思。",
+          "explanation_en": "The 1919 CUV phrasing translates the Greek literally as God 'has thought of' her wrongs, which in modern Chinese can sound as if he temporarily forgot. The modern Chinese rendering 'has not forgotten' faithfully clarifies the judicial force behind BSB's 'remembered': God continuously sees evil and acts in justice."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "这么大的富厚就归于无有了",
+          "modern_phrase": "你这一切的繁华都化为乌有了",
+          "bsb_phrase": "such fabulous wealth has been destroyed",
+          "original_term": "πλοῦτος (ploutos) — wealth, abundance, riches",
+          "explanation_zh": "和合本的「富厚」与「归于无有」偏重古典书面语，当代读者听起来略显生硬。现代中文译本使用「繁华」和「化为乌有」，配合BSB清晰的表达，更生动直观地展现出巴比伦庞大财富瞬间毁灭的震撼。",
+          "explanation_en": "In the 1919 CUV, the literary terms for 'abundance' and 'returned to nothing' sound somewhat archaic and distant to modern ears. The contemporary Chinese phrasing 'all this splendor has vanished into nothing' aligns clearly with BSB and captures the sudden collapse of Babylon's immense wealth with vivid naturalness."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "哈利路亚与白马骑士",
+      "title_en": "Hallelujah and the Victorious King",
+      "summary_zh": "天上响起接连不断的哈利路亚赞美声，众人、长老与四活物一同颂赞上帝公义地审判了大淫妇、为祂的奴仆申冤，并宣告全能的上帝已经执掌王权、羔羊的婚期到了。天使嘱咐约翰将受邀参加婚宴者的福分写下来，并制止约翰向自己下拜，提醒人只当敬拜上帝。随后天开了，名为诚信真实、上帝的道及万王之王的白马骑士率领天军显现，将怪兽与假先知活活扔进硫磺火湖，并用口中的利剑胜过地上的众王与军队。",
+      "summary_en": "Heaven erupts with repeated shouts of Hallelujah as a vast multitude, the twenty-four elders, and the four living creatures praise God for justly judging the great prostitute, avenging His servants, and reigning as the Almighty. Celebrating the coming marriage of the Lamb, an angel commands John to record the blessing on those invited and refuses John's worship, redirecting all worship to God alone. Heaven then opens as the Rider on a white horse—called Faithful and True, The Word of God, and King of kings and Lord of lords—leads heaven's armies, captures the beast and false prophet to throw them alive into the burning lake of sulfur, and defeats the remaining armies with the sword from His mouth.",
+      "context_zh": "本章紧接此前对邪恶势力倾覆的宣告，由使徒约翰以第一人称记录他在天上所听见的多重赞美与所见的异象。发言者依次包括天上大群人、二十四位长老、四个活物、宝座发出的声音，以及宣告婚宴与呼唤飞鸟的天使。",
+      "context_en": "Following the judgment announced against the great prostitute, the apostle John narrates what he hears and sees in heaven as the book moves toward decisive triumph. Speakers include a great multitude, the twenty-four elders, the four living creatures, a voice from the throne, and angels announcing both the Lamb's wedding supper and God's judgment.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文以最高的尊荣揭开白马骑士的真正身份：无论地上的君王与怪兽如何结盟对抗，唯有祂是统管一切的万王之王、万主之主。",
+      "key_verse_note_en": "This verse unveils the supreme authority of the Rider on the white horse: no matter how fiercely earthly kings and the beast unite in opposition, He reigns unrivaled as King of kings and Lord of lords.",
+      "briefing_intro_zh": "欢迎收听启示录第十九章。天上响起阵阵哈利路亚，庆祝上帝公义的审判与羔羊婚期的到来。随后天门打开，名为诚信真实的白马骑士率领天军现身。请留心聆听这一章里的荣耀与胜利。",
+      "briefing_intro_en": "Welcome to Revelation chapter nineteen. Heaven erupts with shouts of hallelujah, celebrating God's just judgment and the coming marriage of the Lamb. Then heaven opens, and a rider called Faithful and True leads the armies of heaven. Listen for the shift from thunderous praise to decisive victory.",
+      "briefing_takeaway_zh": "这一章提醒我们，唯独上帝配得敬拜。面对世上的邪恶与动荡，万王之王必以公义得胜。愿羔羊婚宴的应许，带给你踏实的盼望与力量。",
+      "briefing_takeaway_en": "This chapter reminds us that God alone is worthy of worship. In a world of deception and conflict, the King of kings conquers with righteousness. Carry the steady hope of the Lamb's wedding supper with you today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "预言中的灵意乃是为耶稣作见证",
+          "modern_phrase": "预言的真谛就是为耶稣做见证",
+          "bsb_phrase": "the testimony of Jesus is the spirit of prophecy",
+          "original_term": "τὸ πνεῦμα τῆς προφητείας (to pneuma tēs prophēteias) — the spirit or core essence of prophecy",
+          "explanation_zh": "1919年和合本译作「灵意」，在当代中文里容易让人误解为隐晦的寓意解经；现代中文译本作「真谛」，准确传达了希腊语在这里强调预言的核心本质与真正目的。",
+          "explanation_en": "The 1919 CUV wording can sound to modern Chinese readers like an obscure allegorical meaning, whereas the modern rendering accurately captures the Greek sense that witnessing to Jesus is the core essence and true purpose of prophecy."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "他穿着溅了血的衣服",
+          "modern_phrase": "祂穿着被血浸透的衣服",
+          "bsb_phrase": "He is dressed in a robe dipped in blood",
+          "original_term": "βεβαμμένον αἵματι (bebammenon haimati, from βάπτω) — dipped or soaked in blood",
+          "explanation_zh": "和合本「溅了血」听起来像零星飞溅，而希腊语分词源自「浸入、染透」之意；现代译本「被血浸透」与英文 dipped in blood 更贴切地还原了原文鲜明的画面。",
+          "explanation_en": "While the 1919 CUV phrase suggests scattered splatters, the Greek participle comes from a verb meaning to dip or immerse; both the modern Chinese rendering and BSB vividly reflect the robe being thoroughly dipped or soaked in blood."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "千年国度与最后审判",
+      "title_en": "The Thousand Years and Final Judgment",
+      "summary_zh": "一位天使从天而降，将撒旦捆绑并封在无底坑里一千年；同时，忠心为基督作见证的圣徒复活，与祂共掌王权一千年。一千年期满后，撒旦短暂获释，最后一次迷惑列国围攻圣城，却被天降烈火彻底消灭并扔进硫磺火湖。随后，白色大宝座设立，所有死去的人都按行为和生命册受审判，死亡与阴间也被扔进火湖。",
+      "summary_en": "An angel comes down from heaven to bind Satan and seal him in the Abyss for a thousand years, while faithful martyrs and believers come to life and reign with Christ for that same period. After the thousand years end, Satan is briefly released to deceive the nations for one final battle, only to be defeated by fire from heaven and thrown into the lake of fire and sulfur. Finally, the great white throne appears, the dead are judged according to their deeds and the Book of Life, and Death and Hades are thrown into the lake of fire.",
+      "context_zh": "本章节位于启示录接近尾声之处，紧接怪兽与假先知已被扔进火湖之后。使徒约翰继续以第一人称记录他所看见的终末异象，宣告上帝对邪恶势力的最终胜利。",
+      "context_en": "This chapter stands near the close of Revelation, following the defeat of the beast and the false prophet who have already been cast into the lake of fire. The apostle John continues narrating the end-time visions he sees, proclaiming God's decisive victory over evil.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这节经文为受苦和忠心的信徒带来深切安慰：他们不仅得享复活与圣洁，而且脱离了第二次死亡的权势，还要永远事奉上帝并与基督同作王。",
+      "key_verse_note_en": "This verse speaks deep reassurance to faithful believers: they share in resurrection and holiness, stand beyond the reach of the second death, and are honored to serve God and reign with Christ.",
+      "briefing_intro_zh": "欢迎来到启示录第二十章。在这一章，撒旦被捆绑一千年，忠心的圣徒与基督同掌王权；随后，白色大宝座的审判宣告邪恶与死亡的彻底终结。让我们带着盼望，一起聆听。",
+      "briefing_intro_en": "Welcome to Revelation chapter twenty. Here, John sees an awe-inspiring vision of God's final victory: Satan is bound for a thousand years, faithful saints reign with Christ, and the great white throne brings the end of evil and death itself. Let's listen with hope.",
+      "briefing_takeaway_zh": "邪恶的力量看似强大，但在上帝面前甚至抵挡不住一位天使。愿生命册上的名字和永不止息的盼望，今天依然坚定你的心。",
+      "briefing_takeaway_en": "Evil may seem overwhelming, yet it cannot withstand even a single angel sent by God. May the promise of vindication and a name written in the Book of Life steady your heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "无论大小",
+          "modern_phrase": "不论尊卑",
+          "bsb_phrase": "great and small",
+          "original_term": "τοὺς μεγάλους καὶ τοὺς μικρούς (tous megalous kai tous mikrous) — those of high and low standing",
+          "explanation_zh": "1919年和合本直译为“无论大小”，现代读者容易误解为身材高矮或年龄长幼。现代译本“不论尊卑”与BSB的“great and small”呼应，更清楚地表达出希腊原文所指的社会地位高低与显赫卑微之分。",
+          "explanation_en": "The 1919 CUV's literal rendering \"无论大小\" (big and small) can sound to modern Chinese readers like age or physical size. The modern rendering \"不论尊卑\" (high and low in status) aligns with the Greek idiom reflected in BSB's \"great and small,\" clarifying that God's judgment embraces every rank of society."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "再无可见之处了",
+          "modern_phrase": "消失得无影无踪",
+          "bsb_phrase": "no place was found for them",
+          "original_term": "τόπος οὐχ εὑρέθη αὐτοῖς (topos ouch heurethē autois) — literally \"no place was found for them\"",
+          "explanation_zh": "和合本“再无可见之处了”带有较浓的文言色彩，读来稍显生硬。BSB忠实保留了希腊原文“再也找不到容身之处”的画面，而现代中文译本“消失得无影无踪”则自然地道地传达出天地在上帝荣面面前彻底退去的震撼感。",
+          "explanation_en": "The 1919 CUV phrase \"再无可见之处了\" reads in an elevated literary register that feels somewhat archaic today. While BSB preserves the literal Greek idiom \"no place was found for them,\" the modern Chinese rendering \"消失得无影无踪\" (vanished without a trace) vividly conveys the sense of earth and heaven disappearing before God's majestic presence."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "新天新地与圣城",
+      "title_en": "New Creation and the Holy City",
+      "summary_zh": "约翰看见新天新地，旧天地和海洋都消逝了，圣城新耶路撒冷如同妆饰整齐的新娘从天而降。宝座上的声音宣告上帝将亲自与人同住、擦干所有眼泪、更新一切，并向口渴者和得胜者赐下生命的福分，同时也警惕众人远离罪恶与第二次的死。随后，拿着最后七灾碗的一位天使带约翰登高观看圣城：城由纯金、碧玉与宝石建成，十二门刻着以色列十二支派之名，十二根基刻着使徒之名；城中没有圣殿也没有黑夜，因为全能的上帝和羔羊亲自成为城的殿与光，万民在光中行走，只有名字记在羔羊生命册上的人得以进入。",
+      "summary_en": "John sees a new heaven and a new earth where the sea is no more, and the new Jerusalem comes down from God like a bride adorned for her husband. From the throne, God promises to dwell with humanity, wipe away every tear, make all things new, and freely give the water of life to the thirsty and an inheritance to those who overcome, while warning that the unrepentant face the second death. One of the angels holding the seven final bowls then shows John the holy city up close—foursquare and radiant with jasper, pure gold, pearls, and precious stones, inscribed with the twelve tribes of Israel and the twelve apostles—with no temple and no night, because the Lord God Almighty and the Lamb are its temple and light, open to those written in the Lamb’s Book of Life.",
+      "context_zh": "本章位于启示录接近尾声之处，紧接在旧天地消逝之后，开启关于新创造与圣城的最终异象（也与前面巴比伦的审判形成鲜明对比）。异象中发声的包括来自宝座的响亮声音、坐在宝座上的上帝，以及手持盛满最后七灾之碗的七位天使之一。",
+      "context_en": "Positioned near the close of Revelation after the former heaven and earth pass away, this chapter opens the final vision of God’s renewed creation and the holy city as a home for His people. Speaking to John are a loud voice from the throne, the One seated on the throne, and one of the seven angels who carried the bowls of the seven final plagues.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节经文浓缩了整本圣经最深沉的盼望：上帝亲自降临与人同住，彻底终结死亡、忧伤、哭泣与痛苦。",
+      "key_verse_note_en": "These verses capture the central hope of the whole chapter: God Himself coming to dwell with His people and permanently ending death, mourning, crying, and pain.",
+      "briefing_intro_zh": "欢迎来到启示录第二十一章。在经历了旧天地的消逝后，约翰看见一幅充满盼望的画面：新天新地、从天而降的圣城，以及上帝亲自与人同住的应许。请放慢脚步，一起聆听这一章的安慰与荣耀。",
+      "briefing_intro_en": "Welcome to Revelation chapter twenty-one. After the former heaven and earth pass away, John sees a breathtaking promise unfold: a new creation, the holy city coming down from God, and God Himself making His home with humanity. Take a breath, and listen for the hope woven through these verses.",
+      "briefing_takeaway_zh": "这一章最动人的应许，是上帝没有遥远地停留在天上，而是要亲自与我们同在，擦干每一滴眼泪。愿这份更新万物的盼望，今天就温柔地托住你。",
+      "briefing_takeaway_en": "The heart of this chapter is astonishingly tender: God does not stay distant, but comes to dwell with His people and wipe away every tear. Let that promise of renewal steady your heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "神的帐幕在人间",
+          "modern_phrase": "上帝的居所设立在人间",
+          "bsb_phrase": "the dwelling place of God is with man",
+          "original_term": "σκηνή (skēnē) — tent, tabernacle, dwelling place",
+          "explanation_zh": "1919年和合本直译为「帐幕」，忠实呼应了旧约会幕的典故，但现代读者有时会误解为临时搭起的帐篷。现代中文译本与BSB译为「居所」与「dwelling place」，更清晰地表达上帝永远与人同住的家园之意。",
+          "explanation_en": "While the 1919 CUV faithfully echoes the Old Testament tabernacle with the archaic word for tent, modern readers may picture something temporary. Both cmncbs and BSB translate it as God's dwelling place, highlighting the permanent home God establishes with humanity."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "地上的君王必将自己的荣耀归与那城",
+          "modern_phrase": "地上的君王也要将他们的荣耀带进圣城",
+          "bsb_phrase": "into it the kings of the earth will bring their glory",
+          "original_term": "φέρουσιν ... εἰς αὐτήν (pherousin ... eis autēn) — bring into it",
+          "explanation_zh": "和合本的「归与」听起来偏抽象，容易让人只想到口头上的赞美或归功。现代中文译本与BSB更准确地还原了希腊文「带进里面」的动作画面，与下节城门昼夜敞开的场景彼此呼应。",
+          "explanation_en": "The older CUV phrasing reads somewhat abstractly, as if kings merely ascribe glory to the city. Both cmncbs and BSB preserve the concrete Greek motion of bringing their glory right into the city, echoing the open gates described in the very next verse."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "生命水河与主必快来",
+      "title_en": "The River of Life and Christ's Return",
+      "summary_zh": "在圣城中央，生命水的河从上帝和羔羊的宝座流出，两岸的生命树月月结果，叶子医治万民，咒诅与黑夜从此永不再有，上帝的子民要见祂的面并永远作王。随后，天使确认这些预言真实可靠并嘱咐约翰不可封书，主耶稣也亲自宣告祂是阿拉法和俄梅加、明亮的晨星，必快来按各人行为施行赏罚。全章以圣灵和新娘向口渴者发出白白享用生命水的邀请作结，在严正警告不可增删预言之后，以“主耶稣啊，我愿你来”和恩典的祝福圆满收尾。",
+      "summary_en": "From the throne of God and the Lamb flows a crystal-clear river of life lined with the tree of life, whose monthly fruit and healing leaves end every curse and night forever as God's people see his face and reign eternally. The angel affirms these words are faithful and commands John not to seal the prophecy, while Jesus declares himself the Alpha and the Omega and the bright Morning Star who is coming soon to repay each person according to their deeds. The chapter closes with an urgent invitation from the Spirit and the bride for the thirsty to drink freely, a solemn warning against altering the book, a plea for Jesus to come, and a final blessing of grace.",
+      "context_zh": "这是启示录的最后一章，延续了新耶路撒冷的异象并作为全书结语。天使、约翰、主耶稣以及圣灵和新娘依次发声，为整卷书画下充满盼望的句点。",
+      "context_en": "This final chapter of Revelation completes the vision of the New Jerusalem and serves as the book's epilogue. The angel, John, Jesus himself, and the Spirit and the bride all speak, bringing the entire book to a hopeful close.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "全书在末日审判与荣耀异象之后，以最温柔宽广的呼召收束：圣灵和新娘同声邀请所有口渴的人白白享用生命水，显明上帝救赎的门仍向一切愿意回应的人敞开。",
+      "key_verse_note_en": "After majestic visions of judgment and glory, the book ends with a remarkably open invitation: the Spirit and the bride call anyone who is thirsty to drink the water of life freely, showing that God's grace remains open to all who come.",
+      "briefing_intro_zh": "欢迎来到启示录的最后一章。走过漫长的试炼与异象，今天我们终于来到故事的终点：生命水的河缓缓流淌，咒诅彻底消失。请放松心灵，带着盼望，一起聆听主耶稣最后的应许与呼唤。",
+      "briefing_intro_en": "Welcome to the final chapter of Revelation. After visions of trial and triumph, we arrive at a restored garden city where the river of life flows freely and every curse is gone forever. Open your heart with hope as we listen to Jesus' final promise and invitation.",
+      "briefing_takeaway_zh": "圣经的最后一句话不是恐惧，而是恩典与邀请。无论今天你是否感到干渴，生命的水依然白白为你敞开。愿主耶稣的恩典常与你同在，阿们。",
+      "briefing_takeaway_en": "The Bible does not end in fear, but in grace and open arms. If you feel thirsty today, the water of life is still offered freely to you. May the grace of the Lord Jesus be with you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "主就是众先知被感之灵的神",
+          "modern_phrase": "赐圣灵感动众先知的主上帝",
+          "bsb_phrase": "The Lord, the God of the spirits of the prophets",
+          "original_term": "ὁ θεὸς τῶν πνευμάτων τῶν προφητῶν (ho theos tōn pneumatōn tōn prophētōn) — God who governs the spirits of the prophets",
+          "explanation_zh": "和合本沿用偏文言的压缩语序，现代读者初看容易疑惑“被感之灵”是什么意思。现代中文译本结合BSB所忠实呈现的希腊文原意，清楚表达出上帝是赐下圣灵、感动并掌管众先知的主。",
+          "explanation_en": "The 1919 CUV's compressed, classical phrasing makes it hard for modern readers to grasp what it means for a spirit to be inspired. Together, the modern Chinese rendering and the BSB clarify the Greek phrase as the Lord God who governs and inspires the prophets through his Spirit."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "那些犬类",
+          "modern_phrase": "那些如同恶犬的败类",
+          "bsb_phrase": "the dogs",
+          "original_term": "οἱ κύνες (hoi kynes) — literally 'the dogs,' a moral reproach for depraved outsiders",
+          "explanation_zh": "在现代汉语里，和合本的“犬类”听起来像生物学分类，容易让人误以为是在指字面上的动物。现代中文译本配合BSB的直译，忠实点出这节经文是用当时严厉的比喻指称品行败坏、污秽不洁之人。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV's word for 'dogs' sounds like a zoological classification rather than a figurative warning. By spelling out the metaphor alongside the BSB's literal wording, the modern translation makes clear that John is speaking of morally corrupt people, not animals."
+        }
+      ]
+    }
+  }
+}

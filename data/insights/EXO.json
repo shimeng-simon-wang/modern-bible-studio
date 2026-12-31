@@ -1,0 +1,1544 @@
+{
+  "version": 2,
+  "book_id": "EXO",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝在埃及国力鼎盛之时施行拯救，领以色列人走出奴役、走进西奈山之约，并在会幕中与他们同住——显明祂不仅救人脱离捆绑，更渴望亲自与人建立长久而圣洁的相交关系。",
+    "big_idea_en": "God delivers Israel at the height of Egypt's power—bringing them out of bondage, into covenant at Sinai, and into his dwelling presence in the Tabernacle—showing that he rescues people not merely from slavery, but into enduring, holy fellowship with himself.",
+    "author_date_zh": "传统认为摩西是包括《出埃及记》在内的摩西五经作者，尽管现代学者对成书过程亦有不同探讨。关于出埃及的年代，学界主要围绕公元前1446年（早期说）与公元前1270年（晚期说）展开讨论（常借列王纪上14章提及埃及王示撒公元前926年入侵犹大作为推算锚点），而圣经本身更侧重事件的先后次序与神学意义。",
+    "author_date_en": "Moses is traditionally regarded as the author of the Pentateuch, including Exodus, though modern scholars debate the details of its composition. The date of the Exodus is commonly placed around either 1446 BC (early date) or 1270 BC (late date)—anchored backward from Pharaoh Shishak's raid in 926 BC (1 Kings 14:25-26)—with the biblical text emphasizing theological sequence and meaning over strict chronology.",
+    "setting_zh": "出埃及事件发生于公元前1450至1250年之间，正值埃及在第十八王朝扩张疆域、大兴土木的鼎盛时期。在法老王室日益强盛、多神教中的太阳神阿蒙-拉备受尊崇的背景下，以色列人因“不认识约瑟的新王”兴起而沦为苦役（这很可能与外族喜克索斯人被驱逐后的王朝更替有关）。上帝并没有趁埃及衰弱时暗中带走祂的百姓，而是在这个世界强权如日中天之际，公开施行大能的拯救。",
+    "setting_en": "The Exodus unfolded between 1450 and 1250 BC, when Egypt stood at the height of its military and cultural power—building vast monuments and expanding its empire during the Eighteenth Dynasty. In a staunchly polytheistic land where the royal god Amon-Re reigned supreme, the Israelites were enslaved under a 'new king who knew nothing about Joseph,' likely reflecting the dynastic shift after the expulsion of the Hyksos. Remarkably, God did not sneak his people out during a moment of Egyptian weakness, but led them forth openly at the peak of imperial strength.",
+    "literary_guide_zh": "《出埃及记》虽归入律法书，实则巧妙融合了史诗般的叙事、庄严的诗歌（如第15章的〈海之歌〉）、立约律例与精密的建筑规制。希腊文书名 exodos 意为“出路”：第1至15章讲述上帝如何为百姓开辟脱离奴役的出路，第16至24章转向西奈山的立约与律法，显明百姓更需要脱离罪恶并认识上帝的性情，而第25至40章则借着会幕的蓝图与建造（中间穿插金牛犊的危机与更新），描绘上帝如何与人恢复亲密相交。阅读时不妨把律法条文与会幕细节当作爱的约章和同住的邀请，留意“救赎—立约—同在”这一层层推进的脉络。",
+    "literary_guide_en": "Though classified as Law, Exodus weaves together dramatic narrative, soaring poetry (such as the Song of the Sea in chapter 15), covenant stipulations, and intricate architectural plans. Its Greek title, exodos, means 'the way out': chapters 1–15 trace Israel's rescue from Egyptian bondage, chapters 16–24 move to Sinai where the people learn who God is through his covenant, and chapters 25–40 unfold the Tabernacle blueprints and construction (framed around the crisis and renewal of the golden calf). Rather than reading the laws or measurements as dry lists, read them as covenant vows and the architecture of divine presence—watching the book move steadily from deliverance, to covenant, to God dwelling with his people.",
+    "why_modern_helps_zh": "1919年的《和合本》文辞典雅、影响深远，至今仍是我们深表敬重的中文圣经传统。但在阅读《出埃及记》时，现代译本《新普及译本》（cmncbs）与英文 Berean Standard Bible（BSB）并读能带来极大的清晰度：对于第21至23章的判例律法、第15章的诗歌节奏，以及会幕建造中大量古奥的度量衡、宝石、织物与器具名称（第25至31章、35至40章），《新普及译本》以自然流畅的现代汉语化繁为简，而 BSB 则精准呈现希伯来原文的逻辑衔接与修辞层次。两者与《和合本》互参，能让我们既体味经典的厚重，又清晰把握整卷书的叙事张力与建筑蓝图。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) remains a deeply respected literary landmark that has shaped generations of Chinese readers. Pairing it with the contemporary Chinese cmncbs and the English Berean Standard Bible (BSB) brings fresh clarity to Exodus's most demanding passages—smoothing out the case-law clauses of chapters 21–23, highlighting the poetic cadence of the Song of the Sea in chapter 15, and rendering ancient weights, gemstones, fabrics, and Tabernacle furnishings (chapters 25–31, 35–40) in crisp, accessible terms. Read together, the modern pair illuminates the book's structure and rhetoric while honoring the enduring gravitas of the CUV.",
+    "outline": [
+      {
+        "range": "1:1–15:21",
+        "title_zh": "脱离奴役的出路：受压、十灾与逾越节",
+        "title_en": "The Way Out of Bondage: Oppression, Plagues, and Passover"
+      },
+      {
+        "range": "15:22–18:27",
+        "title_zh": "旷野中的供应与试炼",
+        "title_en": "Provision and Testing in the Wilderness"
+      },
+      {
+        "range": "19:1–24:18",
+        "title_zh": "西奈山之约：十诫与约书",
+        "title_en": "The Covenant at Sinai: Ten Words and Book of the Covenant"
+      },
+      {
+        "range": "25:1–31:18",
+        "title_zh": "同在的蓝图：会幕与祭司的规制",
+        "title_en": "Blueprints for Presence: Instructions for the Tabernacle and Priesthood"
+      },
+      {
+        "range": "32:1–40:38",
+        "title_zh": "背约、更新与荣耀降临会幕",
+        "title_en": "Covenant Broken, Renewed, and Glory Filling the Tabernacle"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "救赎与释放：上帝主动介入人类的困局，以大能打破强权与奴役，为百姓开辟出路。",
+        "en": "Redemption and Deliverance: God takes the initiative to confront oppressive power and forge a way out for his people."
+      },
+      {
+        "zh": "圣约与关系：十诫与律法并非冷冰冰的束缚，而是上帝迎娶百姓、教导他们如何活在爱与公义中的约章。",
+        "en": "Covenant Relationship: The law is not a cold burden, but the gracious framework teaching a redeemed people how to live in faithful relationship with God."
+      },
+      {
+        "zh": "圣洁的同在：从燃烧的荆棘、西奈的云柱到充满荣耀的会幕，上帝渴望亲自住在百姓中间。",
+        "en": "God's Dwelling Presence: From the burning bush and Sinai's cloud to the glory-filled Tabernacle, God desires to dwell intimately among his people."
+      },
+      {
+        "zh": "恩典与更新：即便百姓铸造金牛犊背约，上帝仍宣告自己是有怜悯、有恩典的神，亲手恢复盟约关系。",
+        "en": "Grace and Renewal: Even after the rebellion of the golden calf, God reveals his compassionate mercy and graciously renews the covenant."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "受奴役却越发繁盛",
+      "title_en": "Oppression and Multiplication in Egypt",
+      "summary_zh": "本章回顾雅各和众子共七十人移居埃及，并在约瑟那一代去世后迅速繁盛、遍布那地。随后，一位不认识约瑟的新王登基，因恐惧以色列人强大而残酷奴役他们，强迫他们建城并做苦工，却发现他们越受压迫增长越快。最后，法老先命令接生婆施弗拉和普阿杀害男婴，遭到她们因敬畏上帝而违抗后，便下令全埃及人将所有希伯来男婴抛进尼罗河。",
+      "summary_en": "This chapter recalls how Jacob and his sons, numbering seventy in all, settled in Egypt and multiplied rapidly after Joseph's generation passed away. A new king who did not know Joseph rose to power, grew afraid of their strength, and imposed brutal forced labor, yet the more the Israelites were oppressed, the more they multiplied. Finally, after the God-fearing Hebrew midwives Shiphrah and Puah refused his order to kill newborn boys, Pharaoh commanded all his people to throw every Hebrew son into the Nile.",
+      "context_zh": "这是出埃及记的开篇，承接雅各一家因约瑟而在埃及避难定居的历史，也带出上帝昔日对列祖应许的背景。叙述者在此铺陈以色列人陷入奴役的危机，为后续上帝的拯救作好准备。",
+      "context_en": "This opening chapter of Exodus bridges from Jacob's family finding refuge in Egypt through Joseph to a crisis that tests God's earlier promises to the patriarchs. The narrator sets the stage for the Israelites' desperate need for deliverance under an oppressive Pharaoh.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这一节揭示了本章的核心张力：埃及人越用苦役压迫以色列人，他们的人口和分布反而越发扩展，凸显人的权势无法阻挡上帝使他们繁盛的心意。",
+      "key_verse_note_en": "This verse captures the chapter's central reversal: the harder Egypt tries to crush Israel through forced labor, the more the nation multiplies, showing that human oppression cannot overturn God's purposes.",
+      "briefing_intro_zh": "欢迎来到出埃及记第一章。故事从雅各一家七十人来到埃及说起。几代之后，不认识约瑟的新王登基，残酷奴役不断繁衍的以色列人。请特别留意两位敬畏上帝的接生婆，如何在压迫中展现勇气。",
+      "briefing_intro_en": "Welcome to Exodus chapter one. The story picks up with Jacob's family of seventy settling in Egypt. Generations later, a new king who did not know Joseph rises and forces the growing nation into harsh slavery. As darkness deepens, listen for two God-fearing midwives who quietly defy his cruelty.",
+      "briefing_takeaway_zh": "即便压迫一步步升级，法老的权势也无法阻挡以色列人继续繁盛。而施弗拉和普阿因敬畏上帝而行出的善，在最黑暗的时刻守住了希望。",
+      "briefing_takeaway_en": "Even as Pharaoh's cruelty escalates to the Nile River, human power cannot stop the Israelites from multiplying. Shiphrah and Puah remind us that quiet reverence for God shines brightest in the darkest times.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "埃及人就因以色列人愁烦",
+          "modern_phrase": "令埃及人感到恐惧",
+          "bsb_phrase": "the Egyptians came to dread the Israelites",
+          "original_term": "וַיָּקֻצוּ (quts) — to feel dread, loathing, or deep distress",
+          "explanation_zh": "和合本的“愁烦”在今天听来容易像一般的烦恼或不安，弱化了埃及人内心深处的惊慌与敌意。现代中文译本的“恐惧”与BSB的“dread”更贴近希伯来原文的强烈情绪，也让法老后续的残酷手段更具说服力。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term '愁烦' can sound like mild annoyance or worry, understating Egypt's alarm. Both cmncbs ('恐惧') and BSB ('dread') capture the intense fear and aversion behind the Hebrew verb."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "严严地使以色列人做工",
+          "modern_phrase": "残酷地奴役他们",
+          "bsb_phrase": "worked the Israelites ruthlessly",
+          "original_term": "בְּפָרֶךְ (bephārekh) — with ruthlessness, harshness, or brutal rigor",
+          "explanation_zh": "和合本的“严严地”在现代汉语中常让人联想到要求严格，难以直接传达奴役的冷酷无情。现代中文译本的“残酷地奴役”与BSB的“ruthlessly”忠实还原了原文所表达的暴虐与无情压榨。",
+          "explanation_en": "Today, the 1919 CUV adverb '严严地' often suggests being merely strict or demanding. Rendering the Hebrew term as '残酷地奴役' in cmncbs and 'worked the Israelites ruthlessly' in BSB clearly conveys the merciless brutality of forced labor."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "摩西获救与神垂顾",
+      "title_en": "Moses Rescued, Exiled, and God Remembers",
+      "summary_zh": "本章讲述一个利未族男婴在母亲的遮护与尼罗河边的安排下，被法老的女儿救起并取名摩西，奇妙地由亲生母亲领工钱哺养。长大后，摩西因打死一名殴打同胞的埃及人而逃往米甸，在那里帮助祭司流珥的七个女儿，最终迎娶西坡拉并生子革舜。多年后埃及王去世，受尽奴役的以色列人哀叹呼求，上帝听见他们的哀声，顾念与列祖所立的约并垂顾体恤他们。",
+      "summary_en": "A Levite woman hides her newborn son and places him in a papyrus basket among the Nile reeds, where Pharaoh's daughter rescues him, names him Moses, and unknowingly pays his own mother to nurse him. After growing up, Moses kills an Egyptian who is beating a Hebrew and flees to Midian, where he defends the priest Reuel's seven daughters, marries Zipporah, and names their son Gershom. Years later, when the king of Egypt dies and the enslaved Israelites groan for deliverance, God hears their cry, remembers his covenant with Abraham, Isaac, and Jacob, and takes notice of them.",
+      "context_zh": "出埃及记第二章承接第一章以色列人受压迫、亟需拯救的背景，聚焦拯救者摩西的出生、获救与早年预备。叙述者以第三人称带领读者走过摩西在埃及与米甸的经历，最终将目光引向上帝。",
+      "context_en": "Following chapter 1, which established Israel's urgent need for rescue, chapter 2 focuses on the birth, preservation, and early preparation of Moses, the rescuer. An omniscient narrator guides us from Egypt to Midian before turning attention to God's response.",
+      "key_verse_ref": "24-25",
+      "key_verse_note_zh": "在全章看似由人的谋算、冲突与逃亡推动之后，这两节揭示了真正的转折点：上帝听见哀声、顾念盟约，并亲自垂顾体恤受苦的百姓。",
+      "key_verse_note_en": "After a chapter driven by human effort, conflict, and exile, these closing verses reveal the true turning point: God hears his people's groaning, remembers his covenant, and takes notice of them.",
+      "briefing_intro_zh": "欢迎来到出埃及记第二章。在以色列人亟需拯救的处境中，一个利未族的男婴在尼罗河芦苇丛里奇迹般获救，名叫摩西。请听故事如何从他的成长与逃亡，走向结尾处上帝听见哀声、顾念盟约的时刻。",
+      "briefing_intro_en": "Welcome to Exodus chapter two. Against the backdrop of Israel's urgent need for rescue, a Levite baby boy is hidden in the reeds of the Nile and miraculously saved. Listen as Moses grows up, flees to Midian, and notice how the chapter ends with God hearing his people's groaning and remembering his covenant.",
+      "briefing_takeaway_zh": "这一章让我们看见，即使摩西一时挫败、流落米甸异乡，上帝却从未缺席。在以色列人最深沉的哀叹中，祂垂顾他们，也牢记自己的应许。",
+      "briefing_takeaway_en": "Even when Moses' own efforts fail and he becomes a foreigner in Midian, God is never absent. Beneath Israel's deepest groaning, he sees them, remembers his covenant, and takes notice.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "蒲草箱，抹上石漆和石油",
+          "modern_phrase": "蒲草篮子，外面涂上防水的沥青和柏油",
+          "bsb_phrase": "papyrus basket and coated it with tar and pitch",
+          "original_term": "תֵּבַת גֹּמֶא / חֵמָר וָזֶפֶת (tevah of gomeh; chemar and zafet) — papyrus basket sealed with bitumen and pitch",
+          "explanation_zh": "和合本写作「石漆和石油」，在一百年前尚能指天然沥青与焦油，但现代读者极易将「石油」误解为燃料原油。现代译本与 BSB 清楚标明这是用沥青和柏油做防水处理的蒲草篮子，准确还原了古人防渗水的工艺。",
+          "explanation_en": "While the 1919 CUV wording accurately reflected early twentieth-century usage, modern Chinese readers naturally read 石油 as crude oil rather than natural sealant. The modern Chinese and BSB renderings clarify that Moses' mother waterproofed a woven papyrus basket with tar/asphalt and pitch."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "摩西甘心和那人同住",
+          "modern_phrase": "摩西同意住在那人家里",
+          "bsb_phrase": "Moses agreed to stay with the man",
+          "original_term": "וַיּוֹאֶל (wayyo'el, from יָאַל) — to consent, decide, or agree",
+          "explanation_zh": "在现代汉语里，「甘心」常带有一种牺牲自我或勉为其难的顺服色彩；而和合本此处本意是表示自愿答应。现代译本的「同意」与 BSB 的「agreed」简明地还原了希伯来文动词的本意，即摩西决定接受邀请并留居下来。",
+          "explanation_en": "In contemporary Chinese, 甘心 often carries an emotional nuance of sacrificial resignation or eager devotion that goes beyond the Hebrew verb. Both the modern Chinese rendering and the BSB simply convey that Moses consented to stay with Reuel's household."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "燃烧荆棘中的呼召",
+      "title_en": "The Call at the Burning Bush",
+      "summary_zh": "摩西在何烈山牧羊时，上帝从燃烧却未烧毁的荆棘中呼唤他，宣告自己已看见以色列人在埃及的苦难，并决定拯救他们进入流奶与蜜的应许之地。上帝差遣摩西去见法老带领百姓离开，面对摩西的退缩，祂应许必与他同在，并启示自己是“自有永有者”耶和华。最后，上帝嘱咐摩西先招聚以色列长老再去见埃及王，预告祂必伸手行神迹使法老放人，百姓离开时也将不致空手。",
+      "summary_en": "While shepherding near Horeb, Moses encounters God in a burning bush that is not consumed and hears that the Lord has seen Israel's suffering in Egypt and come down to rescue them. God commissions Moses to confront Pharaoh, reassuring his doubts with the promise of His presence and revealing His covenant name, I AM, the Lord. He instructs Moses to gather Israel's elders before appealing to the king of Egypt, foretelling mighty wonders that will compel Pharaoh to release the people with plunder.",
+      "context_zh": "这是出埃及记从摩西早期经历转向以色列拯救行动的转折点。故事发生在米甸旷野的何烈山，由耶和华上帝在燃烧的荆棘中直接向摩西显现并说话。",
+      "context_en": "This chapter marks the turning point in Exodus as the narrative shifts from Moses' early life to the mission to rescue Israel from Egypt. Speaking directly from within the burning bush at Horeb, the Lord God calls and commissions Moses.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "上帝不仅应许拯救受苦的百姓，更亲自启示祂的名字与本性，表明祂是历代祖宗所信靠、永不改变并始终同在的上帝。",
+      "key_verse_note_en": "God not only promises to rescue His suffering people, He also reveals His own name and nature—the ever-present, faithful God of Abraham, Isaac, and Jacob.",
+      "briefing_intro_zh": "欢迎收听出埃及记第三章。在远离埃及的旷野里，牧羊的摩西忽然遇见一团烧着却不毁灭的火焰。上帝在其中呼唤他的名字，也要扭转他的一生。请静下心来，一起听祂如何回应受苦之人的呼求。",
+      "briefing_intro_en": "Welcome to Exodus chapter three. Far out in the wilderness, Moses notices a bush blazing with fire yet never burning up. From inside the flames, God calls him by name and invites him into a mission that changes everything. Listen closely as God answers His people's cries.",
+      "briefing_takeaway_zh": "摩西问上帝，我是谁呢？但上帝的回答不是夸赞摩西，而是说，我必与你同在。今天面对难题时，真正决定结果的也是这位信实同在的上帝。",
+      "briefing_takeaway_en": "When Moses asks who he is, God does not point Moses back to his own strength. He simply promises, I will surely be with you. Whatever feels too big today, His faithful presence is enough.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "这也是我的纪念，直到万代",
+          "modern_phrase": "世世代代的人都要这样称呼我",
+          "bsb_phrase": "and this is how I am to be remembered in every generation",
+          "original_term": "זֵכֶר (zeker) — memorial name or title of remembrance",
+          "explanation_zh": "和合本沿用较古朴的直译“这也是我的纪念”，现代读者容易误解为纪念物或纪念日。现代中文圣经与 BSB 分别译为“世世代代的人都要这样称呼我”与“how I am to be remembered”，更清晰地传达出希伯来文 zeker 指代世世代代用以称呼、铭记上帝的圣名。",
+          "explanation_en": "The 1919 CUV faithfully follows the literal phrasing 'this is my memorial,' which sounds slightly opaque to modern ears. Together, cmncbs and BSB illuminate the Hebrew term zeker as the living title by which every generation invokes and remembers God."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "虽用大能的手，埃及王也不容你们去",
+          "modern_phrase": "除非我用大能的手向他施压，不然埃及王不会让你们离开",
+          "bsb_phrase": "will not allow you to go unless a mighty hand compels him",
+          "original_term": "וְלֹא בְּיָד חֲזָקָה (velo b'yad chazaqah) — unless by a mighty hand",
+          "explanation_zh": "和合本将此句译作让步语气“虽用大能的手……也不容”，读来似乎连大能也无法撼动法老，容易与第20节上帝伸手行神迹后法老放人的下文冲突。现代中文圣经与 BSB 均采纳上下文更通顺的条件译法“除非……”，清楚说明唯有上帝亲自施展大能，埃及王才会放人。",
+          "explanation_en": "The 1919 CUV renders this clause concessively as 'even with a mighty hand, he will not let you go,' which sits awkwardly beside verse 20 where God's outstretched hand forces Pharaoh to release Israel. Both cmncbs and BSB clarify the sense conditionally—'unless a mighty hand compels him'—matching the logic of the rescue that follows."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "神赐神迹与重返埃及",
+      "title_en": "Signs, Aaron, and the Return to Egypt",
+      "summary_zh": "面对摩西担心百姓不信与自认不善言辞的顾虑，耶和华赐下杖变蛇、手生麻风复原以及河水变血三个神迹，并派摩西的哥哥亚伦做他的发言人。随后摩西告别岳父叶特罗，带着妻儿和上帝的杖启程返回埃及，途中西坡拉为儿子行割礼。抵达后，摩西与亚伦向以色列众长老传达上帝的话并施行神迹，百姓相信上帝已眷顾他们的苦难，便俯伏敬拜。",
+      "summary_en": "When Moses protests that Israel will not believe him and that he cannot speak well, the LORD gives him three signs—a staff becoming a snake, a hand turning leprous and being restored, and Nile water turning to blood—and appoints his brother Aaron as his spokesman. Moses then takes leave of Jethro and sets out for Egypt with his family and the staff of God, while Zipporah circumcises their son along the way. Moses and Aaron gather Israel's elders, share God's message, and perform the signs, and the people believe, bow down, and worship.",
+      "context_zh": "本章紧接上帝在米甸向摩西显现并差遣他的对话，前半段继续记录摩西与耶和华的问答。随后摩西离开米甸踏上返回埃及的旅程，并在上帝的山与前来迎接的亚伦会合，一同面对以色列众长老。",
+      "context_en": "This chapter continues the conversation between Moses and the LORD as God commissions him to return to Egypt. After departing from Midian with his family, Moses meets his brother Aaron at the mountain of God, and together they address the elders of Israel.",
+      "key_verse_ref": "11-12",
+      "key_verse_note_zh": "摩西以拙口笨舌推辞使命，耶和华却直接提醒他：创造人口舌、掌管一切能力的正是上帝自己，并应许必赐他口才、教导他当说的话。",
+      "key_verse_note_en": "When Moses tries to excuse himself as slow of speech, the LORD reminds him that God Himself created the human mouth and promises to help him speak and teach him what to say.",
+      "briefing_intro_zh": "在出埃及记第四章，摩西仍然充满顾虑，担心百姓不信自己，也嫌自己拙口笨舌。上帝却耐心赐下三个神迹，并派哥哥亚伦同行。让我们一同聆听，看上帝如何带着摩西踏上返回埃及的旅程，重燃以色列人的盼望。",
+      "briefing_intro_en": "In Exodus chapter four, Moses is still hesitant, worrying that the Israelites will doubt him and that he cannot speak well. Yet God patiently responds with three powerful signs and sends his brother Aaron to help. Let us listen as Moses sets out for Egypt, where hope begins to return.",
+      "briefing_takeaway_zh": "上帝呼召人，从来不是看我们多有口才或本领，而是亲自补足我们的软弱。就像以色列人听见祂眷顾他们便俯伏敬拜，愿我们在挑战中也信靠祂的同在。",
+      "briefing_takeaway_en": "God's call does not rest on our eloquence or strength, but on His promise to equip us. Just as Israel worshiped when they heard He had seen their affliction, we can trust His faithful presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "主啊，你愿意打发谁，就打发谁去吧！",
+          "modern_phrase": "主啊，请派其他人去吧。",
+          "bsb_phrase": "Please, Lord, send someone else.",
+          "original_term": "שְׁלַח־נָא בְּיַד־תִּשְׁלָח (shelach-na beyad-tishlach) — idiom meaning send someone else",
+          "explanation_zh": "1919年和合本按希伯来文直译，字面上容易读成摩西在顺从或允许上帝决定差派人选。现代中文圣经与BSB则清楚传达出这句希伯来惯用语的本意，即摩西在恳求上帝改派别人去。",
+          "explanation_en": "The 1919 CUV closely follows the literal Hebrew wording, which can sound like Moses is leaving the choice open to God. Both cmncbs and BSB accurately bring out the force of the Hebrew idiom as Moses pleading to be excused in favor of someone else."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "你要以他当作口，他要以你当作神。",
+          "modern_phrase": "做你的发言人，你对他来说就像上帝一样。",
+          "bsb_phrase": "He will be your spokesman, and it will be as if you were God to him.",
+          "original_term": "פֶּה (peh) / אֱלֹהִים (elohim) — mouth or spokesman / acting as God's representative",
+          "explanation_zh": "和合本忠实保留了「口」和「当作神」的古老比喻，但现代读者容易困惑摩西怎么能被当作神。现代译本将亚伦的职分明确译为发言人，并用「就像上帝一样」清楚表达这只是权威传递的比喻，而非神化摩西。",
+          "explanation_en": "The 1919 CUV preserves the literal ancient metaphors of being a mouth and acting as God, which can puzzle modern readers. Both cmncbs and BSB clarify that Aaron serves as a spokesman and that Moses simply conveys God's authoritative message to him."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "法老拒放与苦役加重",
+      "title_en": "Pharaoh Defies God and Intensifies Labor",
+      "summary_zh": "摩西和亚伦向法老传达耶和华的命令，要求释放以色列人去旷野守节，法老却傲慢拒绝并声称不认识耶和华。他反过来指责百姓懒惰，下令停止供应制砖用的草，却照旧要求完成每日砖数，并鞭打以色列工头。在工头们的怨恨和指责中，摩西回到神面前，困惑地质疑为何顺服反而招致更大的苦待。",
+      "summary_en": "Moses and Aaron deliver the LORD's command for Pharaoh to let Israel go into the wilderness to hold a feast, but Pharaoh defiantly claims he does not know the LORD and refuses. Accusing the people of laziness, he stops supplying straw for brickmaking while enforcing the same daily quota and having Israelite foremen beaten. Blamed by the distressed foremen, Moses returns to the LORD and honestly questions why obedience has brought deeper oppression instead of deliverance.",
+      "context_zh": "本章紧接摩西回到埃及之后，叙述他与亚伦首次奉命进入王宫，直面埃及统治者法老。在接下来的对话中，冲突在摩西、法老、以色列工头以及耶和华之间层层展开。",
+      "context_en": "This chapter captures Moses and Aaron's first confrontation with Pharaoh after returning to Egypt to speak in the LORD's name. Tension unfolds across exchanges between Moses and Aaron, Pharaoh, the Israelite foremen, and finally Moses speaking directly to God.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "法老这句“耶和华是谁”，直指整卷出埃及记的核心争战：究竟是谁真正掌权，是埃及的王，还是以色列的上帝耶和华。",
+      "key_verse_note_en": "Pharaoh's defiant question, \"Who is the LORD?\", frames the central struggle of Exodus: whether human authority or the God of Israel truly reigns.",
+      "briefing_intro_zh": "欢迎收听出埃及记第五章。摩西和亚伦去见法老，传达神释放以色列人的命令。法老不仅一口拒绝，还停供制砖的草，让百姓的苦役更加沉重。一起来听这场交锋，以及摩西在挫败中向神的呼喊。",
+      "briefing_intro_en": "Welcome to Exodus chapter five. Moses and Aaron step before Pharaoh to deliver God's command to release Israel. Instead of freedom, Pharaoh answers with defiance and makes their forced labor even harsher. Listen as hope turns to crisis, and Moses brings his honest pain back to God.",
+      "briefing_takeaway_zh": "当顺服神之后处境反而变糟，我们很容易像摩西一样困惑质疑。但请留意，摩西没有独自咽下失望，而是转身回到神面前诚实倾诉。",
+      "briefing_takeaway_en": "When obeying God makes life harder at first, confusion feels natural. Yet notice what Moses does in his crisis: he refuses to walk away, and brings his raw questions straight back to the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "督工的和官长",
+          "modern_phrase": "埃及监工和以色列人的工头",
+          "bsb_phrase": "taskmasters of the people and their foremen",
+          "original_term": "נֹגְשִׂים / שֹׁטְרִים (nogesim / shoterim) — taskmasters and subordinate foremen",
+          "explanation_zh": "和合本将后者译为“官长”，在现代汉语里容易让人误以为是埃及的高级官员；现代译本明确译出“以色列人的工头”，结合BSB的“foremen”，让读者一眼看懂第14节为何是他们被埃及监工鞭打。",
+          "explanation_en": "The 1919 CUV's phrase for the subordinate officers can sound to modern Chinese ears like high government magistrates. Rendering the pair as Egyptian taskmasters and Israelite foremen clarifies the exact labor hierarchy and prepares readers for why the foremen are beaten in verse 14."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "去担你们的担子吧",
+          "modern_phrase": "快回去服劳役",
+          "bsb_phrase": "Get back to your labor",
+          "original_term": "סִבְלֹת (sivlot) — forced burdens, compulsory labor",
+          "explanation_zh": "和合本直译的“担子”听起来略像日常生活的重担；现代译本译作“服劳役”，与BSB的“labor”相呼应，更直接地呈现了法老命令以色列人回去从事强制苦役的严厉口气。",
+          "explanation_en": "The literal wording in the 1919 CUV can sound like an abstract call to bear everyday burdens. The modern Chinese and BSB renderings convey the concrete force of the Hebrew term, showing Pharaoh harshly ordering the people back to compulsory labor."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "耶和华重申救赎之约",
+      "title_en": "The LORD Renews His Covenant Promises",
+      "summary_zh": "面对以色列人因残酷劳役而陷入的绝望，上帝再次宣告自己的圣名耶和华，并重申祂与亚伯拉罕、以撒、雅各所立的约，应许救赎他们、审判埃及、接纳他们作子民并领他们进入迦南。虽然百姓过于沮丧不肯听从，摩西也自认拙口笨舌，上帝仍坚定地差遣他和亚伦前去。本章还记录了吕便、西缅尤其是利未的族谱，以确认摩西和亚伦正是上帝所拣选、领以色列人出埃及的领袖。",
+      "summary_en": "As the Israelites groan under cruel bondage, God declares his name as the LORD and reaffirms the covenant he established with Abraham, Isaac, and Jacob, promising to redeem Israel, execute judgment on Egypt, take them as his own people, and lead them into Canaan. Although the people are too broken in spirit to listen and Moses still doubts his ability to speak, God firmly commissions him and Aaron to carry out the mission. The chapter closes with a genealogical record of Reuben, Simeon, and especially Levi, anchoring Moses and Aaron's identity as the leaders chosen to bring Israel out of Egypt.",
+      "context_zh": "紧接法老质疑“耶和华是谁”（5:2）之后，以色列人的苦役愈发沉重。本章主要是上帝亲自向摩西说话，再次宣告自己的身份与救赎计划，并借着家谱正式确立摩西与亚伦的使命。",
+      "context_en": "Following Pharaoh's defiant question of who the LORD truly is (5:2), the Israelites are crushed under harsh labor. In this chapter, God speaks directly to Moses to reaffirm his covenant promises and formally confirms Moses and Aaron through Israel's family records.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这是上帝连串救赎应许的高峰：祂救以色列人脱离埃及的辖制，最终目的不只是赐下自由，更是要建立“你们做我的子民、我做你们的上帝”的立约关系，使他们真正认识祂。",
+      "key_verse_note_en": "This verse is the climax of God's renewed promises: rescuing Israel from Egyptian bondage serves an even greater goal—bringing them into a living covenant relationship where they truly know the LORD as their God.",
+      "briefing_intro_zh": "当现实沉重得让人听不进盼望时，上帝会怎样回应？在出埃及记第六章，百姓无比沮丧，摩西也很挫败，但上帝重申自己的名字和古老的约。让我们听听，祂如何亲口赐下救赎的应许。",
+      "briefing_intro_en": "What does God say when life feels too heavy to even hear a word of hope? In Exodus chapter six, the Israelites are crushed by bondage and Moses feels unfit to speak, yet God solemnly renews his covenant promises. Listen for how he defines who he really is.",
+      "briefing_takeaway_zh": "今天记住一点：上帝的救赎不只是带你脱离困境，更是要接纳你作祂的子民。即使你现在疲惫沮丧、口拙无力，祂仍然信实地记念祂的约。",
+      "briefing_takeaway_en": "Take this with you today: God does not only rescue us from hardship; he claims us as his own people. Even when our spirits feel broken and our words fall short, his covenant promises stand firm.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "因苦工愁烦",
+          "modern_phrase": "因为残酷的劳役无比沮丧",
+          "bsb_phrase": "on account of their broken spirit and cruel bondage",
+          "original_term": "קֹצֶר רוּחַ וַעֲבֹדָה קָשָׁה (qotser ruach va'avodah qashah) — shortness of spirit and harsh bondage",
+          "explanation_zh": "和合本“因苦工愁烦”在今天听起来略显轻淡，像是为工作发愁。现代中文译本的“残酷的劳役无比沮丧”与 BSB 的 broken spirit and cruel bondage 更准确地传达出原文“气息短促、心力交瘁”的深层绝望，解释了百姓为何连救赎的好消息都听不进去。",
+          "explanation_en": "The 1919 CUV phrasing sounds comparatively mild today, almost like ordinary worry over hard work. Both the modern Chinese rendering and BSB faithfully reflect the Hebrew imagery of a crushed, breathless spirit under brutal oppression, clarifying why Israel could not even receive Moses' hopeful message."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "重重地刑罚埃及人",
+          "modern_phrase": "大行审判",
+          "bsb_phrase": "mighty acts of judgment",
+          "original_term": "שְׁפָטִים גְּדֹלִים (shephatim gedolim) — great acts of judgment",
+          "explanation_zh": "和合本译作“重重地刑罚埃及人”容易让人只想到惩罚的严厉。现代中文译本的“大行审判”和 BSB 的 mighty acts of judgment 保留了原文的法庭与主权色彩，说明上帝将作为公义的审判者，公开施行大能以救赎百姓。",
+          "explanation_en": "The 1919 CUV wording emphasizes severe punishment alone, which narrows the original nuance. Rendering the Hebrew as great or mighty acts of judgment (as in cmncbs and BSB) restores the legal, sovereign force of the phrase, presenting God as the righteous Judge delivering his people."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "杖变蛇与河水变血",
+      "title_en": "Staff to Serpent, Nile to Blood",
+      "summary_zh": "耶和华再次坚固摩西和亚伦的使命，预先宣告法老的心必刚硬，但神必借着神迹奇事领以色列人出埃及，使埃及人认识祂是耶和华。随后，亚伦在法老面前掷杖变蛇，虽然埃及的智者、巫师和术士如法炮制，亚伦的杖却吞噬了他们的杖。面对法老的顽固，耶和华差遣他们到尼罗河边降下第一灾，将埃及全地的水变为血，鱼死水臭，然而法老依然若无其事，不肯听从。",
+      "summary_en": "The Lord reassures Moses and Aaron of their mission, foretelling that Pharaoh will refuse to listen even as God performs signs so the Egyptians will know He is the Lord. Before Pharaoh and his officials, Aaron throws down his staff and it becomes a serpent, swallowing the staffs of Egypt's wise men, sorcerers, and magicians who try to match the act. Because Pharaoh remains unyielding, the Lord sends the first plague by turning the Nile and waters across Egypt into blood for seven days, killing the fish and making the river undrinkable, yet Pharaoh turns back to his palace unmoved.",
+      "context_zh": "本章承接摩西在第五、六章受挫后重新领受差遣的对话，是耶和华与法老正面交锋的开端，也正式拉开了埃及灾祸的序幕。耶和华亲自指示八十岁的摩西与八十三岁的亚伦，在法老和众臣仆面前行事。",
+      "context_en": "Following Moses' renewed commission after the setbacks of chapters 5 and 6, this chapter opens the direct confrontation with Pharaoh and launches the plagues on Egypt. The Lord Himself directs eighty-year-old Moses and eighty-three-year-old Aaron as they appear before Pharaoh and his court.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这一节揭示了整个出埃及行动与降灾的核心目的：神不仅要拯救祂的子民，更要让埃及人亲眼看见并承认耶和华是至高的主。",
+      "key_verse_note_en": "This verse states the core purpose of both the plagues and the Exodus: not only to rescue God's people, but to make the Egyptians know that the Lord alone is sovereign.",
+      "briefing_intro_zh": "欢迎来到出埃及记第七章。摩西和亚伦终于再度站在法老面前，神迹与灾祸的较量正式开始。听这一章时，不妨留意耶和华反复强调的一句话，看看祂施行这一切究竟是为了让法老知道什么。",
+      "briefing_intro_en": "Welcome to Exodus chapter seven. After seasons of hesitation, Moses and Aaron finally stand before Pharaoh, and the great contest of signs begins. As you listen, notice what the Lord keeps repeating about Pharaoh's hard heart, and what God wants all Egypt to know.",
+      "briefing_takeaway_zh": "埃及术士看似能模仿神迹，但亚伦的杖吞噬了他们的杖。愿你记得，真正的权柄始终属于耶和华，任何顽固的阻拦都无法胜过祂的计划。",
+      "briefing_takeaway_en": "Egypt's magicians could imitate signs, yet Aaron's staff swallowed theirs. Even when opposition looks stubborn and strong, true authority belongs to the Lord alone, and nothing can overturn His plan to rescue.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "代替神",
+          "modern_phrase": "像上帝一样",
+          "bsb_phrase": "like God",
+          "original_term": "אֱלֹהִים (elohim) — God / representing God",
+          "explanation_zh": "1919年和合本译作“代替神”，在现代语境中容易让人误解为摩西取代了神的地位；现代译本和BSB译作“像上帝一样”，更清晰地传达了原意，指摩西在法老面前代表神行使权威，而非成为神。",
+          "explanation_en": "The 1919 CUV phrase '代替神' (literally 'in place of God') can sound as if Moses replaces God Himself. Both cmncbs and BSB clarify the Hebrew sense: Moses stands before Pharaoh with delegated divine authority, acting like God's representative."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "博士和术士",
+          "modern_phrase": "智者和巫师",
+          "bsb_phrase": "the wise men and sorcerers",
+          "original_term": "חֲכָמִים וּמְכַשְּׁפִים (chakhamim u-mekhashfim) — wise men and sorcerers",
+          "explanation_zh": "和合本沿用百年前的旧词“博士”，在今天常指现代学位，容易引起误读。现代译本的“智者和巫师”与BSB呼应，准确点明了法老宫廷中的顾问与行法术者。",
+          "explanation_en": "A century ago, '博士' referred to learned sages, whereas in modern Chinese it means a PhD. Rendering the pair as '智者和巫师' ('wise men and sorcerers') accurately conveys the role of Pharaoh's court sages and occult practitioners."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "蛙灾、虱灾与蝇灾",
+      "title_en": "Frogs, Gnats, and Flies",
+      "summary_zh": "上帝继续通过摩西和亚伦向法老施压，接连降下蛙灾、虱灾和蝇灾。埃及巫师虽勉强模仿蛙灾，却无法变出虱子，只得承认这是上帝的作为；在蝇灾中，上帝更特别分别出以色列人居住的歌珊地。尽管法老屡次求情并试图讨价还价，但灾难一停，他就再次硬着心肠拒绝放人。",
+      "summary_en": "God presses Pharaoh further through Moses and Aaron with three escalating plagues: frogs, gnats, and swarms of flies. While the Egyptian magicians mimic the frogs, they cannot produce the gnats and admit that this is the finger of God; during the plague of flies, God sets Goshen apart to protect His people. Each time Pharaoh begs for relief and tries to negotiate, yet hardens his heart as soon as the plague lifts.",
+      "context_zh": "本章紧接尼罗河变血的第一灾，在出埃及记的十灾叙事中继续记录耶和华与法老的交锋。上帝向摩西颁布指令，摩西和亚伦则多次进入王宫或前往河边向法老传递神的话语。",
+      "context_en": "Following the first plague of the Nile turning to blood, this chapter continues the confrontation between the LORD and Pharaoh in Exodus. God directs Moses with each warning and sign, while Moses and Aaron confront Pharaoh in his palace and along the river.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "摩西让法老自己决定蛙灾结束的时间，以此表明耶和华掌控万事、独一无二。",
+      "key_verse_note_en": "Moses lets Pharaoh choose when the frogs should leave, demonstrating that the LORD alone commands creation and has no equal.",
+      "briefing_intro_zh": "欢迎来到出埃及记第八章。尼罗河变血后，法老依然不肯放人。接下来，蛙灾、虱灾和蝇灾接连降临埃及。聆听时，请留意巫师们在哪一刻认输，也看看上帝如何保护自己的子民。",
+      "briefing_intro_en": "Welcome to Exodus chapter 8. After the Nile turned to blood, Pharaoh still refused to let Israel go. Now frogs, gnats, and flies sweep across Egypt. As you listen, notice the turning point when the magicians finally give up, and how God sets His people apart.",
+      "briefing_takeaway_zh": "这一章让我们看见，真正的掌权者不只是行神迹，更是掌控时机与界线的上帝。即使法老一再食言，上帝对子民的分别与守护却从未动摇。",
+      "briefing_takeaway_en": "This chapter reminds us that God holds authority not just over power, but over timing and boundaries. Even when Pharaoh repeatedly breaks his word, God faithfully distinguishes and protects His own people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "这是神的手段",
+          "modern_phrase": "这是上帝的作为",
+          "bsb_phrase": "This is the finger of God",
+          "original_term": "אֶצְבַּע אֱלֹהִים (etsba Elohim) — finger of God",
+          "explanation_zh": "1919年和合本用「手段」指代神圣的作为与能力，但现代汉语里「手段」常带贬义或权谋色彩，容易让人误解巫师是在讽刺。现代译本译作「作为」，与希伯来原文「上帝的指头」相呼应，更准确地传达出巫师面对神圣大能时的震撼。",
+          "explanation_en": "In 1919 CUV, shouduan meant 'act or power,' but in contemporary Chinese it often carries a negative sense of manipulation or trickery. Rendering it as 'God's doing' alongside BSB's literal 'finger of God' faithfully captures the magicians' stunned acknowledgment of unmistakable divine power."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "抟面盆",
+          "modern_phrase": "揉面盆",
+          "bsb_phrase": "kneading bowls",
+          "original_term": "מִשְׁאֲרוֹת (mish'arot) — kneading troughs/bowls",
+          "explanation_zh": "和合本使用「抟面盆」，其中的「抟」字在现代日常汉语中已相当生僻。现代译本改为「揉面盆」，与英文译本清晰对应，让人立刻明白青蛙竟跳进了埃及人日常准备食物的器具里。",
+          "explanation_en": "The 1919 CUV uses the rare, archaic character tuan ('to shape dough by hand'), which many modern Chinese readers no longer encounter. Updating it to the everyday phrase 'kneading bowl' mirrors BSB and makes the intrusive, household impact of the plague immediately vivid."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "瘟疫、毒疮与冰雹",
+      "title_en": "Livestock Plague, Boils, and Hail",
+      "summary_zh": "本章记述了埃及十灾中的第五、第六和第七灾：牲畜染上严重瘟疫、人畜起疱长疮，以及夹杂雷电火光的史无前例大冰雹。在牲畜瘟疫与冰雹之灾中，上帝特别分别保护歌珊地的以色列人，埃及的巫师甚至无法在摩西面前站立。面对毁灭性的冰雹，上帝借摩西宣告自己彰显权能、使名传遍天下的目的，但法老在认错求祷、风雨止息后再次硬着心拒绝放行。",
+      "summary_en": "This chapter records the fifth, sixth, and seventh plagues in Egypt: a severe plague on field livestock, festering boils on people and animals, and an unprecedented hailstorm with thunder and lightning. God clearly distinguishes Israel in Goshen from Egypt during the livestock plague and hailstorm, while Egypt's magicians can no longer even stand before Moses. Before the hail strikes, God warns Egyptians to shelter their servants and livestock and declares that His purpose is to proclaim His name in all the earth, yet Pharaoh breaks his confession and hardens his heart once the storm ceases.",
+      "context_zh": "本书正处于摩西和亚伦奉耶和华之命在埃及对抗法老、催促他释放以色列人的连环灾祸叙事中。本章主要是耶和华向摩西发布指令并借他向法老宣告审判与警告，同时记录了法老在危机中的暂时悔意与反复违背。",
+      "context_en": "In the book of Exodus, we are in the heart of the escalating confrontation between the LORD and Pharaoh over releasing the Israelites to worship Him. Throughout the chapter, the LORD instructs Moses—and Aaron for the boils—to announce judgment and warnings to Pharaoh, culminating in Pharaoh's brief confession and immediate reversal.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这一节揭示了整场灾祸的核心神学目的：耶和华没有立刻用瘟疫除灭法老，而是存留他直到此时，好在全地彰显独一无二的权能，让自己的名传遍天下。",
+      "key_verse_note_en": "This verse uncovers the theological center of the plagues: rather than wiping Pharaoh out immediately, the LORD preserved him to display His unmatched power and make His name known throughout the earth.",
+      "briefing_intro_zh": "欢迎来到出埃及记第九章。法老依旧不肯放人，上帝便接连降下牲畜瘟疫、毒疮和大冰雹，同时保护歌珊地的以色列人。让我们安静聆听，留意上帝如何显明他独一无二的权能。",
+      "briefing_intro_en": "Welcome to Exodus chapter 9. As Pharaoh still refuses to release Israel, the LORD sends three escalating judgments: a livestock plague, festering boils, and a terrifying hailstorm. Listen for how God protects Goshen and explains why He displays His unmatched power across the earth.",
+      "briefing_takeaway_zh": "第九章让我们看见，面对风波时的悔意若没有敬畏，很快就会退缩。愿我们把上帝的话放在心上，真心敬畏这位掌管全地的主。",
+      "briefing_takeaway_en": "Chapter 9 shows how quickly regret fades without true reverence. Even Pharaoh's officials had to choose whether to heed God's warning. May we take the LORD's word to heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "我叫你存立",
+          "modern_phrase": "我让你活到现在",
+          "bsb_phrase": "I have raised you up",
+          "original_term": "הֶעֱמַדְתִּיךָ (he'emadtika, from עָמַד 'amad) — to cause to stand, keep alive, or raise up",
+          "explanation_zh": "1919年和合本直译的“叫你存立”措辞较古雅抽象，现代读者容易一时难以体会其具体含义。现代中文译本结合第15节“早就灭亡”的语境译为“我让你活到现在”，配合BSB的“I have raised you up”，更清晰地传达了上帝特意存留法老在历史舞台上以彰显权能的旨意。",
+          "explanation_en": "The 1919 CUV phrasing “我叫你存立” is somewhat archaic and abstract for contemporary readers. By pairing the modern Chinese rendering “我让你活到现在” (matching verse 15's point that Egypt could already have been wiped out) with BSB's “I have raised you up,” the verse clearly conveys God's sovereign purpose in keeping Pharaoh standing on history's stage."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "向我的百姓自高",
+          "modern_phrase": "在我的子民面前狂傲自大",
+          "bsb_phrase": "you lord it over My people",
+          "original_term": "מִסְתּוֹלֵל (mistolel, from סָלַל salal) — to exalt oneself like a barrier or dominate arrogantly",
+          "explanation_zh": "和合本的“向我的百姓自高”用语简省而偏文言，未能充分呈现原文中如筑起高墙阻挡他人的傲慢姿态。现代中文译本的“在我的子民面前狂傲自大”与BSB的“you lord it over My people”，更生动准确地传达出法老凌驾并阻挠上帝百姓的骄狂态度。",
+          "explanation_en": "The CUV's terse expression “向我的百姓自高” understates the forceful imagery of the Hebrew participle, which pictures lifting oneself up as an arrogant obstacle. Both the modern Chinese “在我的子民面前狂傲自大” and BSB's “you lord it over My people” vividly capture Pharaoh's proud, domineering refusal to let Israel go."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "蝗灾与黑暗之灾",
+      "title_en": "Plagues of Locusts and Darkness",
+      "summary_zh": "上帝降下第八灾蝗灾，吞噬冰雹过后埃及剩下的一切青绿植物；面对臣仆劝阻，法老虽短暂认罪并屡次讨价还价，却始终拒绝让以色列全家连同牲畜离开。随后第九灾临到，埃及全境陷入三天伸手不见五指的黑暗，唯独以色列人住处有光。法老再次让步却仍扣留牲畜，最终威胁摩西再见其面必死，两人就此决裂。",
+      "summary_en": "God sends the eighth plague, an unprecedented swarm of locusts that devours everything left after the hail. Though his officials warn that Egypt lies in ruins and Pharaoh briefly confesses his sin, he repeatedly tries to bargain by holding back either the families or the livestock. After the ninth plague covers Egypt in three days of palpable darkness while Israel has light, Pharaoh drives Moses away under threat of death, and Moses agrees never to see his face again.",
+      "context_zh": "本段位于《出埃及记》十灾叙事的后半段，紧接第七灾冰雹之后，记述摩西与亚伦继续奉耶和华之命与法老对峙。这是最后一灾降临前，摩西与法老在埃及的最后一次交锋。",
+      "context_en": "Following the seventh plague of hail, this chapter continues the escalating confrontation between Moses and Aaron, speaking for the LORD, and Pharaoh in Egypt. It recounts the eighth and ninth plagues, ending with the final break before the tenth plague.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这节经文揭示了十灾不仅是对埃及的严惩，更是为了让以色列世世代代铭记并传扬上帝所行的神迹，从而真正认识祂是耶和华。",
+      "key_verse_note_en": "This verse reveals that the plagues were not only severe judgments on Egypt, but miraculous signs meant to be retold across Israel's generations so that all would know the LORD.",
+      "briefing_intro_zh": "欢迎收听出埃及记第十章。上一章的冰雹刚过，法老的心却依然刚硬。这一章，蝗虫和三天漆黑的黑暗将接连席卷埃及，法老也在压力下一次次讨价还价。请留意上帝为什么要行这些神迹，以及摩西最后的回答。我们开始吧。",
+      "briefing_intro_en": "Welcome to Exodus chapter ten. After the devastation of the hail, Pharaoh's heart remains hard. In this chapter, swarms of locusts and three days of deep darkness sweep over Egypt, while Pharaoh tries to bargain his way out. Listen for God's purpose behind these signs, and Moses' final word.",
+      "briefing_takeaway_zh": "真正的顺服从不打折扣。法老想讨价还价，留住筹码；摩西却坚持全家和牲畜都归给上帝。愿我们也不在信仰中留半步退路，全心信靠耶和华。",
+      "briefing_takeaway_en": "True obedience does not negotiate halfway. Pharaoh kept trying to hold something back, yet Moses insisted that every person and animal belonged to the LORD. May we offer God our whole lives without holding anything back.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "自卑",
+          "modern_phrase": "谦卑下来",
+          "bsb_phrase": "humble yourself",
+          "original_term": "עָנָה (anah) — to humble oneself, submit",
+          "explanation_zh": "和合本翻成「自卑」，在1919年的语境中指虚己降卑，但现代中文里「自卑」多指缺乏自信或心理自卑感。现代译本改译为「谦卑下来」，并对照BSB的humble yourself，更能准确传达上帝要求法老放下骄傲、伏在祂主权之下的原意。",
+          "explanation_en": "In 1919 Chinese, the CUV term 自卑 meant to lower oneself in humility, but in modern Mandarin it usually implies an inferiority complex or low self-esteem. Rendering it as 谦卑下来 alongside the BSB's 'humble yourself' accurately conveys God's call for Pharaoh to lay aside his pride and submit."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "埃及已经败坏了",
+          "modern_phrase": "埃及快被毁灭了",
+          "bsb_phrase": "Egypt lies in ruins",
+          "original_term": "אָבַד (avad) — to perish, be ruined or destroyed",
+          "explanation_zh": "和合本的「败坏了」在当时可指国家残破衰败，但现代读者很容易误解为道德沦丧。结合现代译本的「快被毁灭了」与BSB的Egypt lies in ruins，就能清楚看出臣仆谈的是接连灾害给埃及带来的实质摧毁与荒芜。",
+          "explanation_en": "While the CUV's 败坏了 could denote physical ruin in 1919, modern Chinese readers almost always associate the word with moral corruption. Together, the modern rendering 快被毁灭了 and the BSB's 'Egypt lies in ruins' make clear that Pharaoh's officials are warning of the physical devastation gripping the nation."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "宣告最后一场灾难",
+      "title_en": "Warning of the Final Plague",
+      "summary_zh": "耶和华告诉摩西，祂要再降下一场灾难，之后法老必彻底赶走以色列人，并吩咐百姓向邻近的埃及人索取金器银器。摩西随即向法老宣告：半夜埃及所有长子和头生牲畜都将死亡，唯独以色列人连狗都不会向他们吠叫。然而正如神对摩西所说的，法老的心依然刚硬，不肯让以色列人离开。",
+      "summary_en": "The LORD tells Moses that after one final plague Pharaoh will drive Israel out completely, and instructs the people to ask their Egyptian neighbors for articles of silver and gold. Moses then declares to Pharaoh that at midnight every firstborn in Egypt will die, while among the Israelites not even a dog will snarl. Yet just as God said, Pharaoh’s heart remains hardened and he refuses to let the people leave his land.",
+      "context_zh": "本章接续摩西和亚伦在埃及法老面前行了这一切神迹之后，是最后一场灾难临到前的庄严宣告。耶和华先向摩西交代接下来的事，随后摩西在怒气中向法老传达神的警告。",
+      "context_en": "Set after Moses and Aaron have performed all the preceding wonders before Pharaoh, this chapter delivers the solemn announcement before the final plague. The LORD speaks first to Moses, and Moses then confronts Pharaoh with God’s final warning.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这节经文以“连狗也不会向人或牲畜吠叫”的生动画面，凸显耶和华把埃及人和以色列人清楚区分开来，显明这场审判绝非偶然灾祸，而是出自神的主权与保护。",
+      "key_verse_note_en": "Using the vivid picture that not even a dog will snarl at man or beast, this verse highlights that the LORD deliberately distinguishes Egypt from Israel, showing these events are His direct sovereign act rather than chance tragedy.",
+      "briefing_intro_zh": "在行了许多神迹奇事之后，法老依然心硬不肯放以色列人离开。现在来到出埃及记第十一章，耶和华要宣告最后一场灾难。请留意神如何向法老发出最后的警告，并在审判中保护祂自己的百姓。",
+      "briefing_intro_en": "After many wonders before Pharaoh, his heart remains hardened and he still refuses to let Israel go. Here in Exodus chapter eleven, the LORD announces one final plague. Listen for how God gives His solemn warning to Pharaoh while clearly setting His own people apart.",
+      "briefing_takeaway_zh": "这一章让我们看见，生与死都在耶和华手中。即使法老拒不听从，神依然掌权，祂清楚区分埃及人与以色列人，信实地守护属于祂的百姓。",
+      "briefing_takeaway_en": "This chapter reminds us that both life and death belong to the LORD. Even while Pharaoh resists, God remains in full control, clearly distinguishing and faithfully protecting His people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "在埃及地、法老臣仆，和百姓的眼中看为极大",
+          "modern_phrase": "法老的臣仆和百姓极其尊重摩西",
+          "bsb_phrase": "highly regarded in Egypt by Pharaoh’s officials and by the people",
+          "original_term": "גָּדוֹל (gadol) — great, highly esteemed (idiomatically with בְּעֵינֵי, in the eyes of)",
+          "explanation_zh": "和合本直译希伯来语成语“在……眼中看为极大”，在现代汉语中显得有些生硬且略带文言色彩。现代中文译本与 BSB 分别意译为“极其尊重”和“highly regarded”，更自然准确地传达出埃及官民对摩西的敬重。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as 'regarded as extremely great in the eyes of,' which sounds somewhat stiff in modern Chinese. Both cmncbs and BSB smoothly capture its true sense of deep honor and high esteem."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "连狗也不敢向他们摇舌",
+          "modern_phrase": "连狗也不会向人或牲畜吠叫",
+          "bsb_phrase": "not even a dog will snarl at man or beast",
+          "original_term": "לֹא יֶחֱרַץ־כֶּלֶב לְשֹׁנוֹ (lo yecheratz-kelev leshono) — a dog will not sharpen/move its tongue",
+          "explanation_zh": "和合本保留了希伯来文直译“摇舌”，容易让现代读者感到费解，甚至误解为摇舌或闲话。现代中文译本译作“吠叫”，配合 BSB 的“snarl”，清晰展现出连恶犬都不敢发声惊扰的绝对平安。",
+          "explanation_en": "The 1919 CUV mirrors the Hebrew literally as 'wag/move its tongue,' an idiom that can feel obscure to contemporary readers. By rendering it as 'bark' and 'snarl,' cmncbs and BSB vividly convey complete stillness and protection without any threat."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "逾越节设立与出埃及",
+      "title_en": "The Passover and the Exodus",
+      "summary_zh": "耶和华在埃及向摩西和亚伦颁布逾越节与除酵节的条例，指示以色列人将羊羔的血涂在门框和门楣上作为记号，好在祂巡行击杀埃及长子和头生牲畜之夜得以保全。半夜灾祸降临后，法老连夜催促以色列人连同牛羊离开，百姓带着未发酵的面团与埃及人给的金银衣物，在寄居满四百三十年那一天正式离开埃及。最后，耶和华规定以色列人世世代代要守这夜，并明确外族人唯有受割礼后方可同吃逾越节羊羔。",
+      "summary_en": "The Lord gives Moses and Aaron instructions for the Passover and the Feast of Unleavened Bread, directing each household to mark its doorframe with a lamb's blood as a sign of protection. When the Lord strikes down every firstborn in Egypt at midnight, Pharaoh and the Egyptians urgently send the Israelites away with their flocks, unleavened dough, and silver, gold, and clothing, ending their 430-year stay in Egypt. The chapter concludes with lasting statutes for observing this night and rules specifying that only circumcised foreigners may eat the Passover lamb.",
+      "context_zh": "这一章是出埃及记的重大转折点，以色列人历经在埃及的四百三十年寄居后迎来真正获释的夜晚。耶和华在埃及地直接对摩西和亚伦说话，随后摩西召集以色列众长老传达逾越节的吩咐。",
+      "context_en": "This chapter is the decisive turning point of Exodus, bringing the night of Israel's release after 430 years in Egypt. The Lord speaks directly to Moses and Aaron in the land of Egypt, and Moses then summons Israel's elders to pass on the Passover instructions.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "门框和门楣上的血是救恩与分别的记号；上帝见到这血就越过以色列人的家门，使他们免遭击杀。",
+      "key_verse_note_en": "The blood on the doorframes serves as a visible sign of deliverance; seeing it, the Lord passes over Israel's homes and spares them from judgment.",
+      "briefing_intro_zh": "欢迎来到出埃及记第十二章。这是一个历史性的夜晚，耶和华在埃及向摩西和亚伦设立了逾越节和除酵节，并应许以羊羔的血为记号，越过并拯救以色列各家。让我们一起聆听这出埃及的夜晚。",
+      "briefing_intro_en": "Welcome to Exodus chapter twelve, a turning point in Israel's story. In Egypt, the Lord tells Moses and Aaron how to keep the Passover and the Feast of Unleavened Bread, promising to pass over every home marked with the lamb's blood. Listen as deliverance finally arrives.",
+      "briefing_takeaway_zh": "这一章让我们看见，以色列人世世代代要借着节期向儿女诉说上帝的拯救。愿我们也常怀感恩，铭记祂信实的守护与带领，时刻预备好跟随祂前行。",
+      "briefing_takeaway_en": "Passover was meant to be remembered and retold whenever children asked what it meant. As you reflect on this chapter, recall God's faithfulness in your own life and stay ready to follow where He leads.",
+      "clarity_notes": [
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "把抟面盆包在衣服中",
+          "modern_phrase": "放在揉面盆里，用衣服包起来",
+          "bsb_phrase": "in kneading bowls wrapped in clothing",
+          "original_term": "מִשְׁאֶרֶת (mish'eret) — kneading trough or bowl",
+          "explanation_zh": "和合本使用的「抟」字在当代汉语中相当生僻，一般读者容易感到陌生。现代译本改译为「揉面盆」，并与 BSB 的「kneading bowls」相呼应，准确传达出百姓仓促启程、把装有未发酵面团的器皿包进衣物里扛在肩上的真实画面。",
+          "explanation_en": "The 1919 CUV uses the archaic character '抟' (tuan, to knead or shape), which is rarely seen by modern Chinese readers. The contemporary rendering '揉面盆' (kneading bowl) aligns clearly with BSB's 'kneading bowls' and makes the rushed departure vivid and immediately understandable."
+        },
+        {
+          "verse_ref": "38",
+          "verse_start": 38,
+          "cuv_phrase": "许多闲杂人",
+          "modern_phrase": "许多外族人",
+          "bsb_phrase": "a mixed multitude",
+          "original_term": "עֵרֶב רַב (erev rav) — a mixed crowd or multitude",
+          "explanation_zh": "在现代汉语里，「闲杂人」常带有贬义，容易让人误解为无所事事或不受欢迎的人。希伯来原文指的是背景各异的混杂人群；现代译本译作「外族人」，配合 BSB 的「a mixed multitude」，更忠实地说明这是一群随同以色列人离开埃及的非以色列民众。",
+          "explanation_en": "In modern Chinese, '闲杂人' often sounds dismissive, suggesting loafers or unwanted intruders. Respectfully reflecting the Hebrew 'erev rav', cmncbs clarifies these were 'foreigners' alongside BSB's 'a mixed multitude'—a diverse group of non-Israelites who chose to leave Egypt with Israel."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "献上头生与云柱火柱",
+      "title_en": "Consecrating the Firstborn and Wilderness Guidance",
+      "summary_zh": "耶和华吩咐摩西将以色列人中一切长子和头生的牲畜分别为圣，并教导百姓日后在亚笔月守七天无酵节，好向子孙讲述神以大能的手带他们脱离埃及为奴之地的拯救；其中头生的公驴要以羊羔赎回，所有长子也都要赎回。随后，神体恤百姓的软弱，没有领他们走经非利士地的捷径，而是绕道旷野前往红海，摩西也照约瑟当年的誓言带走他的骸骨。耶和华亲自走在百姓前面，白天用云柱引路，晚上用火柱光照，昼夜不离。",
+      "summary_en": "The LORD commands Moses to consecrate every firstborn male among the Israelites, human and animal, and to observe the seven-day Feast of Unleavened Bread each year in Abib so future generations remember His mighty deliverance from Egypt; firstborn donkeys must be redeemed with a lamb, and all firstborn sons must be redeemed. Knowing the people might turn back if they faced war, God leads them around the shorter Philistine road into the wilderness toward the Red Sea, while Moses carries Joseph's bones as sworn. The LORD Himself goes ahead of them in a pillar of cloud by day and a pillar of fire by night, never leaving His place before them.",
+      "context_zh": "本章紧接逾越节之夜和以色列人获准离开埃及之后。前半段由耶和华吩咐摩西、再由摩西向百姓颁布守节与赎回长子的条例，后半段则转入叙述，记录百姓启程进入旷野并蒙神昼夜引领。",
+      "context_en": "This chapter follows the Passover night and Israel's release from Egypt. First the LORD speaks to Moses and Moses instructs the people on remembering their rescue and consecrating the firstborn, and then the narrative follows Israel out into the wilderness under God's direct guidance.",
+      "key_verse_ref": "21-22",
+      "key_verse_note_zh": "这两节是出埃及记中最温暖的画面之一：耶和华没有把刚刚获救的百姓独自留在旷野，而是以云柱和火柱昼夜走在他们前面，彰显祂信实且不离不弃的同在。",
+      "key_verse_note_en": "These verses give one of the most reassuring images in Exodus: the LORD does not leave His newly freed people to navigate the wilderness alone, but goes before them day and night in faithful, unfailing presence.",
+      "briefing_intro_zh": "告别数百年的奴役，以色列人正踏上出埃及的旅程。在第十三章里，上帝教导他们如何把拯救的故事传给下一代，也亲自领他们避开险路、走向旷野。请留意，那昼夜不离的云柱与火柱。",
+      "briefing_intro_en": "Leaving centuries of slavery behind, Israel is finally stepping out of Egypt. In chapter thirteen, God shows them how to remember this rescue and pass its meaning to their children. Then He leads them along an unexpected wilderness path. Listen for how God stays close day and night.",
+      "briefing_takeaway_zh": "上帝深知百姓的软弱，宁可领他们绕路，也不让他们贸然面对争战。愿我们铭记祂过去的拯救，信靠那昼夜不离的同在，今天依然引领我们。",
+      "briefing_takeaway_en": "God knew His people were not yet ready for battle, so He gently took them the longer way around. Remember His past faithfulness, and trust that His steady presence still guides you step by step today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "法老几乎不容我们去",
+          "modern_phrase": "法老硬着心不肯放我们走",
+          "bsb_phrase": "Pharaoh stubbornly refused to let us go",
+          "original_term": "קָשָׁה (qashah) — to harden oneself, be stubborn",
+          "explanation_zh": "和合本中的「几乎」沿用了旧式用法（类似古英文 hardly），表达「强硬地、好不容易才」放人，但现代读者很容易误解为「差一点就不让走」。现代中文译本「硬着心不肯放我们走」与 BSB 的 \"stubbornly refused\" 更准确地传达出希伯来文动词的刚硬与固执之意。",
+          "explanation_en": "In 1919 CUV, 几乎 carried an older sense akin to \"hardly/with difficulty,\" yet today readers easily mistake it to mean \"almost.\" Both cmncbs and BSB clearly capture the Hebrew verb qashah, showing Pharaoh's willful, stubborn refusal."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "在你额上作经文",
+          "modern_phrase": "额上的标记",
+          "bsb_phrase": "a symbol on your forehead",
+          "original_term": "טוֹטָפֹת (totafot) — frontlets, bands, reminder symbols",
+          "explanation_zh": "和合本在第9节译为「纪念」，而在第16节依据后来犹太人在额匣中置放经卷的传统译为「经文」，容易让读者以为这里直指书写文字。现代译本的「标记」与 BSB 的 \"symbol\" 更贴近希伯来文原词的意思，强调这是一个戴在额前、令人时刻铭记神拯救的可见记号。",
+          "explanation_en": "While CUV uses 纪念 (reminder) in verse 9, it renders verse 16 as 经文 (scripture text), reflecting the later practice of placing written scrolls in phylacteries. The modern phrase 标记 and BSB's \"symbol\" more transparently convey the Hebrew word totafot as a visible emblem of remembrance on the forehead."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "红海边的拯救与得胜",
+      "title_en": "Deliverance Through the Divided Sea",
+      "summary_zh": "耶和华指示以色列人在海边扎营，法老反悔并率领精锐战车大军追击，看似将百姓逼入绝境。面对百姓的惊恐埋怨，摩西呼召他们站稳等候神的拯救，随后神借大东风分开海水，让以色列人踏着干地安全通过。天亮时海水回流淹没埃及全军，以色列人亲眼看见神的大能，便敬畏耶和华，并信服祂和摩西。",
+      "summary_en": "The LORD directs Israel to camp by the sea, and Pharaoh changes his mind, pursuing them with his elite chariot army until they appear trapped. As the terrified Israelites complain to Moses, he urges them to stand firm and watch God fight for them; God then divides the sea with a strong east wind so Israel crosses on dry ground. At daybreak the waters sweep back over Pharaoh’s army, and seeing the LORD’s great power, the people fear Him and trust both Him and Moses.",
+      "context_zh": "紧接以色列人离开埃及启程之际，本章讲述出埃及记拯救行动的高潮时刻。耶和华亲自向摩西颁布指令，摩西也在海边的危机中向百姓宣告神的拯救。",
+      "context_en": "Just as Israel marches out of Egypt, this chapter brings the exodus deliverance to its dramatic climax by the sea. The narrator records the LORD’s direct commands to Moses, Pharaoh’s pursuit, the people’s anxious complaints, and Moses’ steady call to trust God.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "在恐惧与绝境的夹击中，摩西提醒百姓：真正的拯救并非来自人的力量，而是站稳脚步，信靠耶和华亲自为他们争战。",
+      "key_verse_note_en": "Trapped between Pharaoh’s army and the sea, Moses redirects Israel’s panic into trust: deliverance belongs to the LORD, who fights for His people while they stand firm.",
+      "briefing_intro_zh": "欢迎来到出埃及记第十四章。刚走出埃及的以色列人，转眼被法老的大军逼到海边，看似走投无路。聆听时，请留意神如何借着这场危机，亲自为百姓争战，并显明祂拯救的大能。让我们一起听吧。",
+      "briefing_intro_en": "Welcome to Exodus chapter fourteen. Newly freed from Egypt, Israel suddenly finds itself trapped between Pharaoh’s charging chariots and the sea. As you listen, notice how the LORD turns an apparent dead end into the defining moment where He fights for His people and reveals His saving power.",
+      "briefing_takeaway_zh": "红海没有成为绝路，反而成了以色列人见证神大能的地方。今天当你感到被困住时，愿你记得：耶和华必为你争战，你可以安静信靠祂。",
+      "briefing_takeaway_en": "The sea did not become Israel’s grave, but the place where they witnessed God’s power firsthand. When you feel boxed in today, remember that the LORD fights for you, and you can stand firm in trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "在地中绕迷了",
+          "modern_phrase": "走迷了路",
+          "bsb_phrase": "wandering the land in confusion",
+          "original_term": "נְבֻכִים (nevukhim) — perplexed, entangled, wandering in confusion",
+          "explanation_zh": "和合本忠实直译了原文，但“在地中绕迷了”在现代汉语中稍显生硬。当代译本与BSB用自然清晰的表达，准确传达法老以为以色列人惊慌失措、在荒野中兜圈迷路的误判。",
+          "explanation_en": "The 1919 CUV uses a stiff, literal expression for the Hebrew participle meaning entangled or bewildered. The modern Chinese and BSB renderings naturally capture Pharaoh’s mistaken belief that Israel is panicked and hopelessly lost."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "终夜两下不得相近",
+          "modern_phrase": "彼此整夜都无法接近对方",
+          "bsb_phrase": "all night long neither camp went near the other",
+          "original_term": "לֹא־קָרַב זֶה אֶל־זֶה כָּל־הַלָּיְלָה (lo-qarav zeh el-zeh kol-halaylah) — neither side approached the other all night",
+          "explanation_zh": "和合本的“终夜两下不得相近”带有浓厚的半文言色彩，“两下”在今天已不常用来指代双方。当代译本与BSB用流畅的白话说明，这根云柱保护以色列人，使敌我两营整夜无法接触。",
+          "explanation_en": "The 1919 CUV phrase reflects semi-classical Mandarin—especially “两下” for both sides—which can slow down modern readers. Both cmncbs and BSB express the Hebrew idiom plainly, clarifying how the cloud kept the two camps apart throughout the night."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "海边颂歌与苦水变甜",
+      "title_en": "Song of the Sea and Bitter Waters",
+      "summary_zh": "在平安渡过红海后，摩西和以色列人齐声献上颂歌，颂扬耶和华如战士般击碎法老的军兵车马，并宣告祂必以不变的爱引领所救赎的子民前往圣所、永永远远做王。女先知米利暗也手持小鼓，带领妇女击鼓跳舞唱和。随后百姓进入书珥旷野，三天无水；他们在玛拉因水苦而埋怨，耶和华便指示摩西将一棵树扔进水中使水变甜，在那里颁布律例试验他们并宣告自己是医治他们的上帝，最终领他们到有水泉和棕树的以琳安营。",
+      "summary_en": "After passing safely through the Red Sea, Moses and the Israelites sing a song praising the LORD as a warrior who cast Pharaoh's chariots and army into the sea, trusting Him to lead His redeemed people to His sanctuary and reign forever. Miriam the prophetess then leads the women with tambourines and dancing, echoing the refrain. Leaving the sea for the Desert of Shur, the people go three days without water and grumble at bitter Marah, where the LORD sweetens the water with a log, issues a statute while revealing Himself as the One who heals them, and guides them on to camp at the springs and palms of Elim.",
+      "context_zh": "本章紧接出埃及记第十四章红海分开、法老全军覆没的神迹之后，标志着以色列人正式脱离埃及为奴之地、踏上旷野旅程的开始。前半章由摩西、以色列众民及女先知米利暗轮流颂唱，后半章则回到叙述者视角，记录上帝在玛拉向百姓亲自发出的训诲。",
+      "context_en": "Following directly after the miraculous parting of the Red Sea and defeat of Pharaoh's army in chapter 14, this chapter marks Israel's transition from Egyptian bondage into the wilderness journey. The first half features the voices of Moses, the Israelites, and the prophetess Miriam in song, while the second returns to narrative with the LORD speaking directly to the people at Marah.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这一节在全章最具个人信仰的分量，将先祖口中的上帝转为“我的力量”“我的诗歌”和“我的拯救”，并在后来的诗篇一百一十八篇十四节与以赛亚书十二章二节中被反复引用。",
+      "key_verse_note_en": "This verse captures the personal turning point of faith: the God of their ancestors has become \"my God,\" \"my strength,\" \"my song,\" and \"my salvation.\" Its importance is echoed later in Scripture, being quoted in both Psalm 118:14 and Isaiah 12:2.",
+      "briefing_intro_zh": "刚刚走出红海，摩西和以色列人便齐声高歌，赞美拯救他们的上帝，米利暗也带着妇女击鼓唱和。不过，欢歌很快就迎来旷野的缺水考验。一起来听出埃及记第十五章。",
+      "briefing_intro_en": "Fresh from crossing the Red Sea on dry ground, Moses and the Israelites lift their voices in a sweeping song of praise, echoed by Miriam and the women with tambourines. Yet the celebration soon meets the hard reality of the desert. Let us listen to Exodus chapter fifteen.",
+      "briefing_takeaway_zh": "得胜的高歌与玛拉的苦水往往相距不远。但正如本章所宣告的，那位在海中施行拯救的上帝，也是在旷野中医治并引领子民的耶和华。",
+      "briefing_takeaway_en": "Triumphant praise and bitter water are often just a few days apart. Yet this chapter reminds us that the God who rescues at the sea is the same faithful Lord who heals and leads in the wilderness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "大水直立如垒",
+          "modern_phrase": "洪涛便堆起水墙",
+          "bsb_phrase": "like a wall the currents stood firm",
+          "original_term": "נֵד (ned) — heap, mound, or wall of water",
+          "explanation_zh": "1919年和合本用偏文言的“垒”（原指军营壁垒或高墙）来形容立起的海水，对现代读者略显生疏。现代中文译本译为“洪涛便堆起水墙”，配合BSB的“like a wall the currents stood firm”，直观传达出希伯来文所描绘的海浪高筑如墙的壮观画面。",
+          "explanation_en": "The 1919 CUV renders the standing waters with the classical term \"垒\" (a rampart or earthen wall), which can feel literary and opaque to modern readers. The modern Chinese rendering \"洪涛便堆起水墙\" (\"surging waves piled up into a water wall\"), together with the BSB's \"like a wall the currents stood firm,\" brings out the vivid imagery of the Hebrew immediately."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "你凭慈爱",
+          "modern_phrase": "你以不变的爱",
+          "bsb_phrase": "With loving devotion",
+          "original_term": "חֶסֶד (chesed) — steadfast covenant love, loyal devotion",
+          "explanation_zh": "和合本译作“慈爱”，虽温暖敬虔，却容易被理解为一般的仁慈怜悯。现代中文译本改译为“不变的爱”，与BSB的“With loving devotion”呼应，更贴切地传达出希伯来文chesed中坚定守约、始终不渝的爱。",
+          "explanation_en": "While the 1919 CUV's \"慈爱\" (kindness or mercy) is classic and reverent, it can sound more general in contemporary usage. Rendering the phrase as \"不变的爱\" (\"unchanging love\"), alongside the BSB's \"With loving devotion,\" better highlights the steadfast, covenant-keeping loyalty behind the Hebrew term chesed."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "天降吗哪与安息日",
+      "title_en": "Manna, Quail, and the Sabbath",
+      "summary_zh": "以色列人来到汛旷野后，因缺粮而埋怨摩西和亚伦，怀念在埃及的日子。耶和华听见他们的怨言，就在傍晚赐下鹌鹑，早晨降下如白霜般的食物“吗哪”，吩咐百姓每天按需拾取，并在第六天拾取双倍，好在第七天守安息日。虽然有人不听吩咐而留食物过夜或在安息日外出寻找，上帝仍信实地供应了他们四十年，教导他们每日倚靠祂。",
+      "summary_en": "After entering the Desert of Sin, the Israelites grumble against Moses and Aaron, longing for the food they had in Egypt. The LORD hears them and provides quail each evening and morning bread called manna, instructing them to gather only enough for each day and a double portion on the sixth day so they can rest on the Sabbath. Though some disobey by hoarding food overnight or searching on the seventh day, God faithfully sustains them for forty years and teaches them daily dependence.",
+      "context_zh": "这是以色列人离开埃及后第二个月的十五日，他们正行进在以琳与西奈之间的汛旷野。本章记录了叙述者对旷野供应的记载，以及耶和华、摩西、亚伦与以色列会众之间的对话。",
+      "context_en": "It is the fifteenth day of the second month after the exodus, and Israel has moved into the Desert of Sin between Elim and Sinai. The narrator frames the scene around conversations among the grumbling congregation, Moses, Aaron, and the LORD.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "上帝在旷野赐下每日所需的粮食，并非让人囤积自保，而是温柔地操练百姓每天信靠并遵行祂的吩咐。",
+      "key_verse_note_en": "By providing just enough food for each day, God trains His people to release their anxiety about tomorrow and learn daily trust in His care and instructions.",
+      "briefing_intro_zh": "欢迎来到出埃及记第十六章。离开埃及刚满一个月，百姓就在旷野里因饥饿发怨言，甚至怀念起埃及。请留意上帝如何回应他们：祂赐下鹌鹑和吗哪，并借着每天按需拾取，教导百姓学习信靠与安息。",
+      "briefing_intro_en": "Welcome to Exodus chapter 16. A month out of Egypt, the Israelites grumble about hunger and even look back fondly on slavery. Listen for how gently yet firmly God answers them, sending quail and manna and using a daily rhythm of gathering to teach trust and Sabbath rest.",
+      "briefing_takeaway_zh": "吗哪提醒我们，抱怨常会美化过去，而真正的平安来自每天领受上帝所赐的恩典。在忙碌的日子里，你也可以安心停下脚步，享受祂赐给你的安息。",
+      "briefing_takeaway_en": "The story of manna reminds us that grumbling can distort the past, while true peace comes from receiving God’s provision one day at a time, and resting when He says enough.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "露水上升之后",
+          "modern_phrase": "露水蒸发以后",
+          "bsb_phrase": "When the layer of dew had evaporated",
+          "original_term": "עָלָה (alah) — to go up, lift, or evaporate",
+          "explanation_zh": "希伯来原文的字面意思是露水层往上升起。1919年和合本忠实地保留了直译，但现代读者听起来略显生硬；现代中文译本与BSB直接译为“蒸发”，清楚呈现出露水散去后露出薄霜般食物的画面。",
+          "explanation_en": "The Hebrew literally says the layer of dew went up. While the 1919 CUV preserves that literal wording, both the modern Chinese rendering and BSB clarify it as evaporation, vividly picturing the dew dissipating to reveal the flakes of manna."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "就消化了",
+          "modern_phrase": "食物就融化了",
+          "bsb_phrase": "it melted away",
+          "original_term": "מָסַס (masas) — to melt or dissolve",
+          "explanation_zh": "百年前“消化”可以指固体消散融解，但今天人们读到食物“消化了”往往会误以为是肠胃消化。现代中文译本与BSB都清楚译作“融化”，忠实还原了阳光下吗哪消融的原意。",
+          "explanation_en": "A century ago, the Chinese term used by the CUV could mean dissolve, yet today readers naturally take it to mean bodily digestion of food. Both the modern Chinese version and BSB clarify the Hebrew verb as melting away in the heat of the sun."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "磐石出水与举手得胜",
+      "title_en": "Water from the Rock and Amalek Defeated",
+      "summary_zh": "以色列人在利非订因没有水喝而与摩西争闹，甚至质疑耶和华是否在他们当中；耶和华吩咐摩西用杖击打何烈的磐石，使水涌流出来供应众人，摩西称那地方为玛撒和米利巴。随后亚玛力人前来攻击，约书亚奉命在山下迎战，摩西则在山顶举手，在亚伦和户珥扶持下稳住双手直到日落，以色列人因而得胜。摩西筑坛纪念这场胜利，取名叫“耶和华尼西”，并宣告耶和华必世代与亚玛力人争战。",
+      "summary_en": "Camping at Rephidim without water, the Israelites quarrel with Moses and question whether the LORD is truly among them; the LORD tells Moses to strike the rock at Horeb so water flows out for everyone, and the place is named Massah and Meribah. Soon afterward, the Amalekites attack, and Joshua leads the battle below while Moses stands on the hilltop with Aaron and Hur holding up his hands until sunset, securing victory. Moses records God's promise to war against Amalek across generations and builds an altar named The LORD Is My Banner.",
+      "context_zh": "出埃及记第17章紧接以色列人离开汛旷野、向何烈山方向继续前行的旅程。本章由叙述者交代百姓与摩西的争闹、耶和华的吩咐，以及摩西对约书亚的临战部署。",
+      "context_en": "Exodus 17 follows Israel's journey onward from the Desert of Sin to Rephidim, near the rock at Horeb, before reaching Mount Sinai. The narrator frames exchanges between the thirsty people, Moses, and the LORD, followed by Moses' instructions to Joshua during the Amalekite attack.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "“耶和华尼西”意思是“耶和华是我的旌旗”。它回应了第7节百姓怀疑“耶和华是否在我们当中”的质问，也提醒以色列人：这场胜利不是靠兵力，而是靠耶和华亲自与他们同在。",
+      "key_verse_note_en": "“The LORD Is My Banner” directly answers the people's earlier doubt in verse 7, “Is the LORD among us or not?” The altar marks the victory not as a triumph of Israel's military strength, but as a lasting sign of the LORD's active presence.",
+      "briefing_intro_zh": "欢迎收听出埃及记第17章。以色列人在利非订遇上两场考验：先是断水，接着遭亚玛力人袭击。听这一章时，留意神如何回应人的软弱，以及山顶上彼此扶持的画面。让我们安静聆听。",
+      "briefing_intro_en": "Welcome to Exodus chapter 17. At Rephidim, Israel faces two sudden crises: no water to drink, and an attack from the Amalekites. As you listen, notice how the LORD responds to human doubt, and picture Aaron and Hur holding up Moses' hands on the hilltop. Let's listen together.",
+      "briefing_takeaway_zh": "百姓曾怀疑神是否同在，但磐石里的水和山顶上的得胜，都见证了他的看顾。愿我们在疲倦时彼此扶持，仰望这位名叫耶和华尼西的神。",
+      "briefing_takeaway_en": "Israel doubted whether the LORD was among them, yet water from the rock and victory on the hill proved his presence. When you grow weary, lean on trusted friends and look to the LORD, your banner.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "按着站口",
+          "modern_phrase": "一程一程往前行",
+          "bsb_phrase": "moving from place to place",
+          "original_term": "לְמַסְעֵיהֶם (le-mas'eihem) — by their stages or encampments",
+          "explanation_zh": "“按着站口”是1919年和合本借用的旧式驿站说法，现代读者往往不太明白。新译本的“一程一程往前行”与BSB的表达，更自然地传达出以色列人按营地分段迁徙的意思。",
+          "explanation_en": "The 1919 CUV phrase borrows archaic Chinese postal-station language that can feel obscure today. Both the modern Chinese and BSB renderings naturally capture the Hebrew sense of traveling stage by stage from one encampment to the next."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "杀了亚玛力王和他的百姓",
+          "modern_phrase": "杀败了亚玛力人",
+          "bsb_phrase": "overwhelmed Amalek and his army",
+          "original_term": "חָלַשׁ (chalash) — to weaken, disable, or defeat",
+          "explanation_zh": "和合本译作“杀了”容易让人误以为约书亚彻底歼灭了亚玛力人，并多加了“王”的称谓。现代译本和BSB更贴近希伯来原文“击溃、打败”的含义，也与第16节“世代争战”前后呼应。",
+          "explanation_en": "The 1919 CUV phrasing reads like total annihilation and adds the title “king.” The modern Chinese and BSB renderings more accurately reflect the Hebrew verb for weakening or defeating an opponent, fitting verse 16's note that the conflict continues across generations."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "叶特罗来访与分工",
+      "title_en": "Jethro's Visit and Wise Advice",
+      "summary_zh": "摩西的岳父叶特罗带着摩西的妻子和两个儿子来到旷野，听闻耶和华拯救以色列人出埃及的作为后，赞美上帝并献祭共餐。次日，他见摩西独自从早到晚审理百姓纠纷，便劝他设立各级领袖分担小案，自己则专注于代表百姓求问上帝、教导律例和审理大事。摩西虚心接纳了这份智慧建议，随后送别了岳父。",
+      "summary_en": "Moses' father-in-law Jethro brings Moses' wife and two sons to the camp in the desert, and after hearing how the LORD rescued Israel from Egypt, he praises God and shares a sacrificial meal with Aaron and the elders. The next day, seeing Moses exhaust himself judging disputes alone from morning till evening, Jethro advises him to delegate minor cases to trustworthy leaders while focusing on representing the people before God, teaching His laws, and handling major issues. Moses follows this wise counsel and sends Jethro back home.",
+      "context_zh": "以色列人离开埃及后，正在旷野上帝的山安营。本章记录了摩西与岳父米甸祭司叶特罗的重聚与对话，呈现了他们对上帝作为的颂赞与旷野治理的调整。",
+      "context_en": "After leaving Egypt, Israel is encamped in the desert at the mountain of God. This chapter centers on the reunion and conversation between Moses and his father-in-law Jethro, the priest of Midian, as they celebrate God's deliverance and reorganize Israel's leadership.",
+      "key_verse_ref": "21-22",
+      "key_verse_note_zh": "摩西不仅要教导上帝的律例，还要挑选敬畏上帝、有才干、诚实并憎恶不义之财的领袖来分担日常判案，这确立了品格为先、权责分明的共同治理原则。",
+      "key_verse_note_en": "Alongside teaching God's laws, Moses is advised to appoint capable, God-fearing, trustworthy leaders who hate dishonest gain to share the daily judging, establishing a model of character-first, shared leadership.",
+      "briefing_intro_zh": "欢迎来到出埃及记第十八章。刚走出埃及，摩西在旷野与岳父叶特罗和妻儿重聚。这一章既有感恩敬拜，也有一堂实用的治理课。让我们一起听听，叶特罗如何提醒疲惫的摩西学会分担责任。",
+      "briefing_intro_en": "Welcome to Exodus chapter 18. After the long journey out of Egypt, Moses is reunited in the desert with his wife, sons, and father-in-law Jethro. This chapter blends joyful worship with practical wisdom. Listen for how Jethro helps an exhausted Moses learn to share the load.",
+      "briefing_takeaway_zh": "再有能力的领袖也无法独自承担一切。今天，不妨想想你手里有没有可以交给别人分担的事，在谦卑倾听与合作中，你和身边的人都会更轻省。",
+      "briefing_takeaway_en": "Even the strongest leader was never meant to carry everything alone. Today, notice where humility and wise delegation might lighten the load, bringing peace to both you and the people you serve.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "我便在两造之间施行审判",
+          "modern_phrase": "我为双方定夺是非",
+          "bsb_phrase": "to judge between one man and another",
+          "original_term": "בֵּין אִישׁ וּבֵין רֵעֵהוּ (bên ʾîš ûbên rēʿēhû) — between a man and his neighbor",
+          "explanation_zh": "和合本使用的“两造”是古老的司法用语，指诉讼中的原告与被告，当代读者容易感到陌生。新译表达“为双方定夺是非”贴近希伯来原文“在人与邻舍之间判断”的含义，清晰自然地传达出日常调解纠纷的画面。",
+          "explanation_en": "The 1919 CUV uses the archaic legal term \"两造\" (the two litigants), which many modern readers find unfamiliar. The contemporary Chinese rendering \"为双方定夺是非\" (decide right and wrong for both sides) and the BSB capture the plain Hebrew idiom of judging between one person and another."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "他们也可以同当此任",
+          "modern_phrase": "有他们分担你的责任",
+          "bsb_phrase": "as they share it with you",
+          "original_term": "וְנָשְׂאוּ אִתָּךְ (wĕnāśĕʾû ʾittāk) — and they shall carry it with you",
+          "explanation_zh": "和合本的“同当此任”偏向文言风格，虽然准确却略显正式疏离。现代译文“分担你的责任”直接呼应希伯来文动词“一同扛起、背负”的画面感，让读者更能体会叶特罗体恤摩西重担的温情。",
+          "explanation_en": "While accurate, the 1919 CUV's four-character classical phrase \"同当此任\" (jointly hold this office) sounds formal and distant. Both the modern Chinese \"分担你的责任\" and the BSB restore the vivid Hebrew verb of literally carrying the burden alongside Moses."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "西奈山下预备立约",
+      "title_en": "Preparing to Meet God at Sinai",
+      "summary_zh": "以色列人离开埃及满三个月后抵达西奈旷野，在山下安营。上帝透过摩西回顾他如鹰般拯救百姓的作为，并邀请他们遵守他的约，成为宝贵的产业、祭司之国和圣洁之邦。随后百姓按照吩咐自洁两天、在山脚划定界限，第三天早晨上帝在雷电、密云、烈火与角声中庄严降临，召摩西上山领受进一步的吩咐。",
+      "summary_en": "Three months after leaving Egypt, the Israelites reach the Wilderness of Sinai and camp before the mountain. Through Moses, God reminds them how he carried them out of Egypt on eagles' wings and invites them to keep his covenant as his treasured possession, a kingdom of priests, and a holy nation. After two days of consecration and setting boundaries around the mountain, the people tremble on the third morning as the LORD descends in fire, smoke, thunder, lightning, and the blast of the ram's horn, calling Moses up to the summit.",
+      "context_zh": "本章紧接以色列人离开利非订之后，开启了整卷出埃及记核心的西奈立约段落。耶和华从西奈山上向摩西说话，再由摩西向长老与百姓转达上帝的吩咐，并回报百姓的承诺。",
+      "context_en": "Following Israel's departure from Rephidim, this chapter opens the pivotal Sinai covenant section of Exodus. The LORD speaks from Mount Sinai to Moses, who acts as mediator—relaying God's words to the elders and people and bringing their response back to God.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节是整卷书的神学高峰之一：上帝在颁布律法前先以恩典立约，宣告顺服他的以色列民要在普世万民中成为他珍贵的产业、代表他服事万国的祭司之国与圣洁之邦。",
+      "key_verse_note_en": "These verses form one of the theological summits of Exodus: before giving the law, God frames the covenant around relationship and mission, calling obedient Israel his treasured possession, a kingdom of priests, and a holy nation belonging to the Lord of the whole earth.",
+      "briefing_intro_zh": "欢迎来到出埃及记第十九章。以色列人离开埃及三个月后，来到西奈山下安营。上帝在这里向他们发出立约的邀请，呼召他们成为宝贵的产业和祭司之国。请放松下来，一起聆听这场庄严的相遇。",
+      "briefing_intro_en": "Welcome to Exodus chapter 19. Three months after leaving Egypt, Israel finally arrives at Mount Sinai. Here, God invites a newly freed people into covenant, calling them his treasured possession and a kingdom of priests. Take a breath, and listen in to this awe-inspiring meeting.",
+      "briefing_takeaway_zh": "愿这段经文提醒我们，在立约的庄严与敬畏背后，是上帝先用恩典将百姓背在翅膀上带到自己面前。今天，我们也在他的接纳里学习顺服。",
+      "briefing_takeaway_en": "Notice how grace comes before awe. God first carries Israel on eagles' wings, then calls them into reverent obedience. May that same blend of tenderness and holiness anchor your heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "作属我的子民",
+          "modern_phrase": "做我宝贵的产业",
+          "bsb_phrase": "My treasured possession",
+          "original_term": "סְגֻלָּה (segullah) — treasured personal possession",
+          "explanation_zh": "1919年和合本译为「作属我的子民」，忠实表达了归属关系，但略微淡化了希伯来文 segullah 中「君王亲自珍藏之珍宝」的情感分量。现代中文译本与 BSB 分别译作「做我宝贵的产业」与 My treasured possession，更鲜明地展现出上帝对立约百姓的珍爱。",
+          "explanation_en": "While the 1919 CUV faithfully conveys belonging with 'my people,' it softens the vivid warmth of the Hebrew word segullah, which pictures a king's uniquely cherished treasure. Both cmncbs and BSB bring out that precious, personal value more clearly."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "神有声音答应他",
+          "modern_phrase": "上帝用雷鸣回应他",
+          "bsb_phrase": "God answered him in the thunder",
+          "original_term": "בְּקוֹל (b'qol) — in a voice / sound of thunder",
+          "explanation_zh": "和合本直译希伯来文 b'qol 为「神有声音答应他」，读起来略显平淡。结合第16节雷电大作的显现场景，此处指的是震撼人心的雷声；现代中文译本与 BSB 译出「雷鸣」与 thunder，帮助读者准确感受上帝在西奈山降临时的威严。",
+          "explanation_en": "The 1919 CUV renders the Hebrew phrase b'qol literally as 'God answered him with a voice,' which can sound understated to modern ears. In light of the storm imagery in verse 16, cmncbs and BSB make the context unmistakable by translating it as thunder, capturing the sheer awe of the encounter at Sinai."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "十诫与敬拜条例",
+      "title_en": "The Ten Commandments and True Worship",
+      "summary_zh": "在西奈山下，上帝亲口颁布十诫，以曾领以色列人出埃及的救恩为前提，确立了专一敬拜、安息日、孝敬父母与邻舍伦理等核心约法。百姓在雷电与号角声中惊惧颤抖，恳求摩西代为传话，摩西却安慰他们，上帝的威严是为了激发长久的敬畏。随后上帝重申不可造金银神像，并规定以朴素的土坛或未经凿刻的石坛献祭。",
+      "summary_en": "Speaking directly from Sinai, God delivers the Ten Commandments, grounding exclusive loyalty, Sabbath rest, and community ethics in His rescue of Israel from Egypt. Overwhelmed by thunder, lightning, and the ram's horn, the people beg Moses to mediate while he reassures them that God's awe is meant to keep them from sin. God concludes by forbidding silver and gold idols and instructing Israel to build simple altars of earth or uncut stone.",
+      "context_zh": "紧接以色列人在西奈山下迎接上帝降临之后，本章是西奈之约的核心开篇。上帝亲自向全体百姓宣讲十诫，并在后半段吩咐摩西转达敬拜与筑坛的规定。",
+      "context_en": "Following Israel's arrival and preparation at Mount Sinai, this chapter opens the formal covenant between God and His people. God speaks the Ten Commandments directly to the assembly before instructing Moses on worship and altars.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "上帝颁布一切诫命前，首先宣告自己是把以色列人从受奴役之地领出来的拯救者；立约的顺服源自恩典，而非交换恩典的条件。",
+      "key_verse_note_en": "Before giving a single command, God identifies Himself as the liberator who brought Israel out of slavery, showing that covenant obedience is a response to grace rather than a way to earn it.",
+      "briefing_intro_zh": "欢迎收听出埃及记第二十章。我们常把十诫看作一串严肃的规条，但请留意开篇的话：在颁布诫命前，上帝先宣告祂把百姓从受奴役之地领出来。让我们静心聆听西奈山上的这段训示。",
+      "briefing_intro_en": "Welcome to Exodus chapter twenty. It is easy to hear the Ten Commandments as a list of strict rules, yet listen carefully to how God begins. Before asking anything of His people, He reminds them that He rescued them from slavery. Let us listen closely to these words from Sinai.",
+      "briefing_takeaway_zh": "听完这一章，请记得上帝渴望的不是华丽的神像或精雕的石坛，而是基于救恩与敬畏的专一心意。愿这份安息与忠诚，陪伴你今天的每一步。",
+      "briefing_takeaway_en": "As you step away from this chapter, notice that God asks not for golden idols or polished stones, but for faithful hearts shaped by grace and reverence. May His rest and faithfulness steady you today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "忌邪的神",
+          "modern_phrase": "痛恨不贞",
+          "bsb_phrase": "a jealous God",
+          "original_term": "אֵל קַנָּא (el qanna) — a jealous God guarding exclusive covenant loyalty",
+          "explanation_zh": "和合本的“忌邪的神”用词古雅，现代读者容易误解为避开邪祟或心胸狭隘。现代中文译本译为“痛恨不贞”，配合英文的“a jealous God”，更清楚地表达出上帝如忠贞伴侣般不容背弃、极其珍视与子民专属立约关系的原意。",
+          "explanation_en": "The 1919 CUV phrase conveys covenant exclusivity in older literary wording that can sound obscure to modern ears. Together, the modern Chinese rendering and BSB clarify that God is passionately intolerant of unfaithfulness because He guards an exclusive, devoted relationship with His people."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "因你在上头一动家具，就把坛污秽了",
+          "modern_phrase": "因为用工具凿刻的石头会玷污祭坛",
+          "bsb_phrase": "for if you use a chisel on it, you will defile it",
+          "original_term": "חֶרֶב (cherev) — blade, iron tool, or chisel",
+          "explanation_zh": "早期白话文中“家具”可泛指工具或器具，但在现代汉语里已专指桌椅橱柜等居家用品，容易造成困扰。现代中文译本直接译为“工具”，英文译为“chisel”（凿子），准确还原了禁止以人为凿刻工具加工祭坛石料的意思。",
+          "explanation_en": "In early twentieth-century Chinese, the CUV term could mean tools or implements, whereas today it almost exclusively means household furniture. The modern Chinese wording and BSB remove that confusion by specifying a tool or chisel used to shape the stones of the altar."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "保护生命与公义法令",
+      "title_en": "Laws on Servants, Justice, and Restitution",
+      "summary_zh": "上帝在颁布十诫之后，继续向摩西启示具体的案例法令，涵盖奴仆的释放与权益、蓄意与过失伤人、孝敬父母以及财产损失的赔偿原则。这些条例保障了古时最脆弱群体的基本尊严，例如规定希伯来男仆不可沦为永久财产、受重伤的仆婢须获自由，并确保婢女享有饮食、衣物与婚姻权利。同时，律法确立了与伤害相称的公正裁决原则，要求以色列人在日常生活中为他人的生命与财物负责。",
+      "summary_en": "Following the Ten Commandments, God gives Moses specific case-law ordinances covering the treatment and release of servants, violent crimes, respect for parents, and restitution for injuries or property loss. These laws protect vulnerable people within ancient society by limiting servitude, guaranteeing a female servant's basic provisions and marital rights, and freeing servants permanently injured by a master. They also establish proportional justice and hold individuals accountable for negligence that harms a neighbor's life or livestock.",
+      "context_zh": "紧接第二十章的十诫，以色列人仍驻扎在西奈山下，上帝亲自向摩西颁布第一批具体典章，好让他转告百姓。这一章开启了圣约中的生活细则，把十诫的原则落实到日常社会与司法案件中。",
+      "context_en": "Immediately after delivering the Ten Commandments in chapter 20, God speaks to Moses to set out detailed ordinances for Israel at Mount Sinai. This chapter begins the practical case laws that apply the covenant's moral principles to everyday life and justice.",
+      "key_verse_ref": "23-24",
+      "key_verse_note_zh": "“以命偿命，以眼还眼，以牙还牙”确立了相称而公正的裁决原则，既制止不公的伤害，也防止惩罚演变成过度的报复。",
+      "key_verse_note_en": "The principle of a life for a life and an eye for an eye establishes proportional justice, ensuring penalties fit the harm rather than spiraling into excessive retaliation.",
+      "briefing_intro_zh": "刚颁布完十诫，上帝接着向摩西讲起非常具体的生活法令。这一章读起来像是古老的法律条文，涉及奴仆、冲突和赔偿。但留意听，你会发现上帝格外关心弱势者的尊严，也在教导百姓如何公正地为彼此负责。",
+      "briefing_intro_en": "Right after giving the Ten Commandments, God shares very practical laws with Moses. At first glance, this chapter reads like an ancient legal code about servants, conflicts, and damages. Listen closely, though, and you will hear God protecting vulnerable people and teaching Israel fair responsibility toward every neighbor.",
+      "briefing_takeaway_zh": "这一章提醒我们，信仰不只停留在庄严的诫命里，也落脚在怎么对待弱者、怎么公正赔偿，以及是否愿意为自己的疏忽负责。",
+      "briefing_takeaway_en": "This chapter reminds us that faithful living reaches beyond grand ideals into everyday justice. How we treat vulnerable people, handle conflict, and take responsibility for negligence all reflect whether we truly honor God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "并好合的事",
+          "modern_phrase": "并履行同房的义务",
+          "bsb_phrase": "marital rights",
+          "original_term": "עֹנָה (onah) — marital or conjugal rights",
+          "explanation_zh": "和合本沿用早期委婉语“好合的事”，当代读者未必立刻看出这是明确的法律义务；现代中文与BSB分别译为“履行同房的义务”和“marital rights”，更清晰地还原了希伯来文对妻子合法婚姻权益的保障。",
+          "explanation_en": "The 1919 CUV uses the archaic euphemism for marital relations, which can obscure the legal force of the verse for modern readers. Both cmncbs and BSB state the conjugal duty plainly, faithfully reflecting the Hebrew term protecting a wife's lawful rights."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "乃是神交在他手中",
+          "modern_phrase": "而是上帝许可那人死在他手里",
+          "bsb_phrase": "but God allowed it to happen",
+          "original_term": "אִנָּה לְיָדוֹ (innah le-yado) — allowed it to happen by his hand",
+          "explanation_zh": "和合本直译“神交在他手中”，容易让现代读者误以为上帝主动促成杀人；现代中文与BSB用“许可那人死在他手里”与“allowed it to happen”清楚区分了意外过失与蓄意谋杀，帮助读者准确理解此处设立逃避之地的原意。",
+          "explanation_en": "The 1919 CUV renders this Hebrew idiom literally, which can sound to modern ears as though God actively delivered someone to be killed. Both cmncbs and BSB clarify that the text speaks of unintentional manslaughter permitted to happen rather than premeditated murder."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "公平赔偿与怜悯弱者",
+      "title_en": "Restitution, Justice, and Compassion",
+      "summary_zh": "本章先规定偷窃、火灾、寄物和借用牲畜等纠纷中的赔偿与责任原则，接着重申有关婚姻、邪术与偶像崇拜的严格界线。随后，律法特别保护寄居者、寡妇、孤儿和贫苦的邻舍，并吩咐以色列人以敬畏、献祭和洁净的生活作上帝圣洁的子民。",
+      "summary_en": "This chapter sets out practical laws of restitution and accountability for theft, property damage, safekeeping, and borrowed animals, followed by strict boundaries on sexual conduct, sorcery, and idolatry. It then calls Israel to protect foreign residents, widows, orphans, and poor neighbors, and to live in reverence as God's holy people through timely offerings and purity.",
+      "context_zh": "在出埃及记西奈山颁布律法的段落中，上帝继续向摩西陈明被称为约书的具体案例，将十诫原则落实到以色列人的日常生活里。",
+      "context_en": "Still on Mount Sinai in Exodus, God continues speaking to Moses to apply the Ten Commandments to everyday community life through practical case laws.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "这一节揭示了整章律法的根基：公平不只是冰冷的条文，而是源于上帝对弱小者听闻呼求、满有怜悯的本性。",
+      "key_verse_note_en": "This verse reveals the heart behind the entire chapter: covenant justice is not cold legalism, but flows directly from God's compassionate readiness to hear the cries of the vulnerable.",
+      "briefing_intro_zh": "欢迎来到出埃及记第二十二章。在西奈山上，上帝继续通过日常案例教导以色列人如何生活。这一章既有关于赔偿、借贷和财物的公正律例，也有对弱势群体的深切体恤。聆听时，请留意律法背后上帝的怜悯与公义。",
+      "briefing_intro_en": "Welcome to Exodus chapter twenty-two. Still on Mount Sinai, God continues shaping Israel's daily life through practical case laws. Alongside fair rules for theft, property, and borrowed animals, you will hear striking protections for the vulnerable. As you listen, notice how every law reflects God's compassion and holiness.",
+      "briefing_takeaway_zh": "听完这一章，我们会看见真正的信仰不仅体现在献祭上，更体现在公平对待邻舍和保护弱小之中。愿我们今天也带着这份诚实与怜悯去生活。",
+      "briefing_takeaway_en": "This chapter reminds us that honoring God is never separate from how we treat our neighbors. True holiness shows up in fairness, honesty, and quiet compassion for anyone who is vulnerable today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "遇见贼挖窟窿",
+          "modern_phrase": "正入屋偷窃的贼",
+          "bsb_phrase": "a thief is caught breaking in",
+          "original_term": "מַחְתֶּרֶת (machteret) — breaking in (digging through a wall)",
+          "explanation_zh": "和合本忠实直译了古代泥砖房屋中盗贼“挖洞”入室的画面；现代译本和BSB则用当代读者熟悉的“入屋偷窃”“breaking in”来表达，让人一眼就明白这是一条关于夜间入室盗窃的自卫律例。",
+          "explanation_en": "The 1919 CUV faithfully preserves the literal image of digging through a mud-brick wall to enter a home; the modern Chinese and BSB smoothly translate the idiom as breaking in to steal, making the legal scenario immediately clear to contemporary readers."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "只有这一件当盖头，是他盖身的衣服",
+          "modern_phrase": "只有这件蔽体的衣服",
+          "bsb_phrase": "the only covering he has for his body",
+          "original_term": "כְּסוּת (kesut) — covering or outer garment",
+          "explanation_zh": "在现代汉语里，和合本的“当盖头”容易让人误想到新娘的头巾；现代译本改译为“蔽体的衣服”，与BSB相互印证，准确传达了穷人夜晚御寒的外袍这一原意，也让上帝要求日落前归还抵押品的怜悯更生动。",
+          "explanation_en": "In modern Chinese, the 1919 CUV's archaic phrase '当盖头' can sound like a bridal head-covering rather than a sleeping cloak; the modern Chinese rendering and BSB clarify that it refers to the poor neighbor's only outer garment for covering his body, bringing out the warmth of God's compassion."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "公义安息与引路应许",
+      "title_en": "Justice, Sacred Feasts, and God's Guidance",
+      "summary_zh": "本章总结了西奈山之约的律法要求，先阐明法庭上要公正诚实、不随波逐流、不收贿赂，并善待仇敌与寄居者。接着颁布安息年、每周安息日以及一年三次的朝圣节期，呼召百姓把工作、土地与敬拜的节奏都交托给上帝。最后，上帝应许差遣使者在前面保护引导，带领以色列人进入应许之地，并叮嘱他们单单事奉祂，不与当地偶像立约。",
+      "summary_en": "God concludes the covenant laws given at Sinai by calling Israel to uphold honesty and fairness in court, reject bribes, help even their enemies, and care for foreigners. He then establishes the seventh-year rest for the land, the weekly Sabbath, and three annual pilgrimage feasts centered on gratitude and exclusive worship. Finally, God promises to send His angel ahead to protect and guide Israel into the promised land, warning them to reject local idols and remain faithful to Him alone.",
+      "context_zh": "在出埃及记西奈山立约的段落中，上帝继续向摩西颁布约书里的各项条例。本章承接前两章的民事与道德律法，并过渡到以色列人即将启程前往应许之地的应许与警戒。",
+      "context_en": "At Mount Sinai, God continues speaking to Moses to complete the collection of laws known as the Book of the Covenant. This chapter wraps up those practical commands and transitions toward God's promises for the journey into the promised land.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "上帝在颁布一系列严明公义与敬拜的律法后，紧接着赐下同行保护的应许：祂不仅提出要求，也亲自差遣使者引领百姓前往所预备之地。",
+      "key_verse_note_en": "After giving demanding commands about justice and worship, God reassures Israel that they will not walk alone—He Himself sends His angel to guard and lead them to the place He has prepared.",
+      "briefing_intro_zh": "欢迎收听出埃及记第二十三章。今天上帝在西奈山继续颁布律法，讲到法庭上的诚实、善待仇敌与寄居者，以及安息和三大节期。聆听时，请留意结尾上帝差遣使者引路的应许。我们一起来听。",
+      "briefing_intro_en": "Welcome to Exodus chapter 23. As God wraps up His covenant laws at Sinai, He calls Israel to honest justice, kindness toward enemies and foreigners, and rhythms of rest and celebration. Listen closely for His closing promise to send an angel ahead to guide and protect them.",
+      "briefing_takeaway_zh": "上帝的律法从来不只是冷冰冰的规条，它关乎公义、怜悯与安息，更伴随祂亲自引路的应许。今天，愿我们也在诚实与感恩中，放心跟随祂的带领。",
+      "briefing_takeaway_en": "God's commands are never cold rules; they weave together justice, mercy, and restorative rest, backed by His guiding presence. Today, may we walk with integrity, show quiet kindness, and trust the God who goes before us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "坠胎的，不生产的",
+          "modern_phrase": "流产或不育",
+          "bsb_phrase": "miscarry or be barren",
+          "original_term": "מְשַׁכֵּלָה וַעֲקָרָה (meshakelah va-aqarah) — suffering miscarriage or being barren",
+          "explanation_zh": "1919年和合本使用的“坠胎”在现代汉语里容易被误读为人为堕胎；现代译本译作“流产或不育”，更准确传达了希伯来原文中意外流产与无法生育的祝福应许，与英文BSB一致。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term '坠胎' can sound like intentional abortion rather than involuntary loss. The modern rendering '流产或不育' aligns closely with BSB's 'miscarry or be barren,' clearly reflecting God's promise of protection over childbirth."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "又从旷野直到大河",
+          "modern_phrase": "从旷野到幼发拉底河",
+          "bsb_phrase": "from the desert to the Euphrates",
+          "original_term": "הַנָּהָר (ha-nahar) — \"the River,\" a standard designation for the Euphrates",
+          "explanation_zh": "希伯来原文直译是“那大河”，在古代近东特指幼发拉底河；和合本保留字面译法“大河”，现代读者未必一眼辨认，而现代译本与BSB直接点明“幼发拉底河”，地理边界立刻清晰。",
+          "explanation_en": "Hebrew simply calls the boundary 'the River,' which to ancient Israelites unambiguously meant the Euphrates. While the 1919 CUV keeps the literal '大河,' modern Chinese and the BSB explicitly name the Euphrates so today's readers can immediately picture the promised borders."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "西奈山立约与荣耀",
+      "title_en": "The Covenant Confirmed at Sinai",
+      "summary_zh": "摩西将耶和华的命令和法令向百姓宣读并记录下来，以色列人两次齐声承诺遵行。借着筑坛献祭、洒立约之血以及长老们在神面前同席吃喝，西奈山之约正式确立。随后，摩西在耶和华的荣耀与密云中登上山顶，停留四十昼夜，准备领受写有律法和诫命的石版。",
+      "summary_en": "Moses reads and writes down all the words and ordinances of the LORD, and the Israelites twice pledge unanimously to obey. Through the altar, sacrifices, the blood of the covenant, and a sacred meal before God with Israel's leaders, the covenant is formally ratified. Afterward, Moses enters the cloud covering the glory of the LORD on Mount Sinai, remaining forty days and nights to receive the tablets of stone.",
+      "context_zh": "本章位于《出埃及记》西奈山启示段落的转折点，耶和华向摩西发出呼召，以色列全体百姓与上帝正式缔结盟约。",
+      "context_en": "At this pivotal moment at Mount Sinai in Exodus, the LORD speaks through Moses as Israel formally enters into covenant relationship with Him.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "立约的血将百姓与耶和华的应许紧密相连，确立了上帝与以色列之间的正式盟约；新约中耶稣在最后的晚餐上也曾呼应这句宣告。",
+      "key_verse_note_en": "The blood of the covenant seals God's formal agreement with Israel, and Jesus later echoed this declaration almost verbatim at the Last Supper.",
+      "briefing_intro_zh": "欢迎来到《出埃及记》第24章。站在西奈山下，以色列人即将通过一场庄严的仪式与上帝正式立约。请静下心来，聆听摩西如何宣读约书、洒下立约的血，并见证耶和华在山顶显现的荣耀。",
+      "briefing_intro_en": "Welcome to Exodus chapter 24. Standing at the foot of Mount Sinai, Israel prepares to seal a sacred relationship with God. Listen closely as Moses writes and reads the Book of the Covenant, sprinkles the blood of the covenant, and ascends into the glory of the Lord.",
+      "briefing_takeaway_zh": "上帝没有止步于遥远的律法，而是用盟约邀请百姓进入亲密的关系。今天，愿我们也在回应祂的话语时，怀着顺服与敬畏，安心领受祂的同在。",
+      "briefing_takeaway_en": "God does not keep His people at a distance with cold rules, but binds Himself to them in covenant fellowship. May you meet His faithfulness today with willing obedience and quiet awe.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "耶和华所吩咐的，我们都必遵行。",
+          "modern_phrase": "我们愿意遵行耶和华的一切吩咐，我们愿意顺服。",
+          "bsb_phrase": "All that the LORD has spoken we will do, and we will be obedient.",
+          "original_term": "שָׁמַע (shama) — to hear and obey",
+          "explanation_zh": "和合本在此简译为「我们都必遵行」，与第3节的表述几乎相同；而现代中文译本圣经与BSB忠实还原了希伯来文动词的第二个承诺「我们愿意顺服」，展现出百姓不仅愿意行动，更愿存心听从。",
+          "explanation_en": "The 1919 CUV condenses the people's second vow to match verse 3, omitting the final Hebrew verb. Both cmncbs and BSB preserve that second pledge—to listen and be obedient—highlighting heartfelt responsiveness alongside outward action."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "他的手不加害在以色列的尊者身上",
+          "modern_phrase": "上帝没有伸手杀这些以色列的首领",
+          "bsb_phrase": "did not lay His hand on the nobles of Israel",
+          "original_term": "אֲצִילֵי (atsilei) — nobles / leaders; לֹא שָׁלַח יָדוֹ — did not stretch out His hand",
+          "explanation_zh": "和合本的「尊者」属于较古雅的书面称谓，且「不加害在……身上」略显拗口；现代译本用「首领」准确对应希伯来文的贵族领袖概念，并清晰地传达出上帝在此立约筵席中施恩保护、未向他们伸手降罚的恩典。",
+          "explanation_en": "The 1919 CUV uses the archaic title '尊者' and stiff phrasing that can obscure the scene. Modern Chinese and BSB render the Hebrew term naturally as 'leaders' or 'nobles,' clearly expressing God's gracious restraint in sparing them during the covenant meal."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "甘心献礼与圣所蓝图",
+      "title_en": "Offerings and Blueprints for God's Dwelling",
+      "summary_zh": "耶和华吩咐摩西接受以色列百姓甘心乐意献上的各样珍贵材料，用来建造一座圣所，好使上帝住在他们中间。随后，上帝从最核心的器具开始，详细指示了放置约版的约柜、带有基路伯天使的施恩座、常摆供饼的桌子，以及用一块纯金打造的七盏灯台。最后，上帝再次叮嘱摩西，务必完全照着在山上指示他的样式来制造一切器具。",
+      "summary_en": "The Lord instructs Moses to accept willing offerings of fine materials from the Israelites to build a sanctuary where God may dwell among them. Working from the center outward, God gives detailed blueprints for the ark holding the Testimony, the mercy seat overshadowed by two cherubim, the table for the Bread of the Presence, and the hammered pure-gold lampstand with seven lamps. God concludes by reminding Moses to make everything exactly according to the pattern shown to him on the mountain.",
+      "context_zh": "本章开启了出埃及记的最后一大段落（25至40章），地点在山上，耶和华亲自向摩西颁布建造圣幕的指示。这些圣幕不仅是敬拜之处，更是这位神圣君王住在子民中间的居所。",
+      "context_en": "This chapter opens the final major section of Exodus (chapters 25–40), as the Lord speaks directly to Moses on the mountain with instructions for the tabernacle. Rather than merely a meeting hall, the tabernacle served as the residence of God, the divine King dwelling among his people.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这一节揭示了整个出埃及与建造圣幕的核心目的：上帝拯救以色列人，是为了亲自住在他们中间，与他们同行同住。",
+      "key_verse_note_en": "This verse captures the heart of the entire Exodus story and the tabernacle plans: God rescued Israel in order to dwell personally among his people.",
+      "briefing_intro_zh": "出埃及的终极目的，是上帝要住在百姓中间。这一章，耶和华向摩西发出甘心献礼的呼召，并描绘了约柜、施恩座、供饼桌和金灯台的蓝图。请听上帝如何预备与人相会的居所。",
+      "briefing_intro_en": "God did not rescue Israel to leave them alone; he longed to dwell right among them. In this chapter, the Lord invites willing offerings and reveals detailed blueprints for the ark, mercy seat, table, and golden lampstand. Listen closely as God designs a sacred place to meet his people.",
+      "briefing_takeaway_zh": "圣所从最里面的约柜开始设计，提醒我们核心是上帝的同在。他喜悦甘心乐意献上礼物的人，也按自己的心意预备与我们相会。",
+      "briefing_takeaway_en": "Notice that these plans begin at the very center, with the ark and mercy seat. God longs to meet with us, welcoming gifts from a willing heart and inviting us into his presence on his terms.",
+      "clarity_notes": [
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "座和干与杯、球、花",
+          "modern_phrase": "灯座、灯柱、油杯、花萼和花瓣",
+          "bsb_phrase": "base and shaft, its cups, and its buds and petals",
+          "original_term": "כַּפְתֹּר וָפֶרַח (kaphtor va-ferach) — calyx/bud and blossom",
+          "explanation_zh": "1919年和合本用单字“干”与略显抽象的“球”来描述灯台的构造，现代读者不容易看出其中的植物造型。现代译本与BSB将原文的植物意象准确译为“灯柱、花萼和花瓣”（buds and petals），让我们一眼就能明白金灯台宛如一棵盛开的杏树。",
+          "explanation_en": "While the 1919 CUV uses the terse \"干\" and the geometric word \"球\" (ball), modern Chinese and the BSB preserve the botanical imagery of buds and petals. This makes it far clearer that the golden lampstand was sculpted to resemble a living, blossoming almond tree."
+        },
+        {
+          "verse_ref": "37",
+          "verse_start": 37,
+          "cuv_phrase": "使灯光对照",
+          "modern_phrase": "照亮前面的地方",
+          "bsb_phrase": "illuminate the area in front of it",
+          "original_term": "עַל־עֵבֶר פָּנֶיהָ (al-ever paneha) — across the area in front of it",
+          "explanation_zh": "和合本的“对照”在现代汉语中常被理解为“对比”或“核对”，容易让读者费解。现代译本“照亮前面的地方”与BSB的“illuminate the area in front of it”忠实传达了希伯来文的空间方位，清楚说明七盏灯是为了照亮灯台正前方的区域。",
+          "explanation_en": "In contemporary Chinese, \"对照\" usually means to compare or contrast, which obscures the sense of the 1919 CUV phrasing. Both the modern Chinese rendering and the BSB faithfully clarify the Hebrew spatial idiom, showing that the seven lamps were positioned to light up the space directly in front of the lampstand."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "圣幕的结构与幔子",
+      "title_en": "Blueprints for the Tabernacle Structure",
+      "summary_zh": "神继续向摩西详述圣幕的建造结构，先是绣有基路伯的细麻幔子、山羊毛罩棚和两层保护性的皮盖，接着是包金的皂荚木板、带凹槽的银底座和横闩。最后，神指示用精工织成的幔子隔开圣所与至圣所，并将约柜与施恩座安放在至圣所内，而桌子和灯台则分列圣所两侧。",
+      "summary_en": "God gives Moses detailed instructions for building the tabernacle itself, starting with layered coverings of embroidered linen, goat hair, ram skins, and fine leather. Next come upright acacia wood frames overlaid with gold, set in silver bases and locked together by horizontal crossbars. Finally, God prescribes an embroidered veil to separate the Holy Place from the Most Holy Place, where the ark of the Testimony and its mercy seat belong, plus an embroidered curtain for the entrance.",
+      "context_zh": "神在山上继续向摩西颁布指示，详细说明建造圣幕外壳、框架以及划分内部圣所的具体样式。",
+      "context_en": "Continuing His instructions to Moses on the mountain, God now specifies how to build the tabernacle structure itself and divide its sacred interior.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "这一节道出了整套精巧构造的核心目的：通过幔子划分圣所与至圣所，为神的同在（以约柜为代表）划出分别出来的神圣空间。",
+      "key_verse_note_en": "This verse reveals the purpose behind all the intricate architecture: using the veil to separate the Holy Place from the Most Holy Place, creating a set-apart space for the ark of the Testimony.",
+      "briefing_intro_zh": "欢迎来到出埃及记第二十六章。今天我们继续聆听神在山上对摩西的指示。这一章宛如一份精细的建筑蓝图，从幔子、皮盖到包金的木板框架，处处显出秩序与用心。让我们一起听读，看看神如何为自己预备居所。",
+      "briefing_intro_en": "Welcome to Exodus chapter twenty-six. Today we hear God continue speaking to Moses on the mountain with detailed blueprints for the tabernacle itself. From embroidered linen curtains to sturdy gold-overlaid frames, every measurement matters. Listen along and notice how thoughtfully God prepares a space for His presence.",
+      "briefing_takeaway_zh": "读完这一章，也许你会感受到神对秩序与美的重视。每一根横闩、每一个银底座，都是为了稳稳托起神的居所。愿你在今天的日常里，也以同样的用心迎接神的同在。",
+      "briefing_takeaway_en": "As this chapter closes, notice how deeply God cares about both beauty and order. Every loop, clasp, and silver base works together to form one unified dwelling. May today's small details also invite His presence into your life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "做蓝色的钮扣",
+          "modern_phrase": "钉上蓝色的扣环",
+          "bsb_phrase": "Make loops of blue material",
+          "original_term": "לֻלָאֹת (lulaʾot) — loops or eyes",
+          "explanation_zh": "1919年和合本用“钮扣”翻译希伯来原词，虽然当时可泛指扣结，但现代读者容易误以为是衣服上的纽扣。现代中文译本的“扣环”与英文BSB的“loops”更准确地还原了幔子边缘用于穿钩连接的环状结构。",
+          "explanation_en": "While the 1919 CUV rendering '钮扣' (buttons) made sense in earlier Chinese usage, modern readers easily picture shirt buttons. Rendering the term as '扣环' (cmncbs) and 'loops' (BSB) clearly shows how these fabric eyes received the clasps to link the curtains together."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "带卯的银座，两卯接这块板上的两榫",
+          "modern_phrase": "带凹槽的银底座，每块木板下面有两个，套在木板的两个接榫上",
+          "bsb_phrase": "silver bases under the twenty frames — two bases for each frame, one under each tenon",
+          "original_term": "אֶדֶן (ʾeden) & יָד (yad) — socket/base & peg/tenon",
+          "explanation_zh": "和合本沿用传统木工术语“卯”与“榫”，表述凝练古雅，但对不熟悉木作的现代读者较难一眼看懂。现代中文译本改用“带凹槽的银底座”和“套在……接榫上”，配合BSB的“silver bases”与“tenon”，让木板如何稳固嵌合的画面一目了然。",
+          "explanation_en": "The 1919 CUV uses compact traditional joinery terms ('卯' and '榫') that can feel opaque to readers unfamiliar with classical carpentry. Both cmncbs ('slotted silver bases' fitting over 'two tenons') and BSB ('silver bases' under each 'tenon') make the interlocking support structure immediately clear."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "祭坛、外院与长明灯",
+      "title_en": "The Altar, Courtyard, and Lamps",
+      "summary_zh": "上帝继续向摩西启示会幕的建造蓝图，视线从圣所内部向外延伸。他先详细规定了包铜祭坛的尺寸、四角、铜网、器具与抬杠，接着说明围绕圣幕的外院帷幔、银钩银箍的柱子、铜底座及东面绣花门帘。章末则吩咐以色列人供应纯橄榄油，由亚伦和他的子孙照看会幕里的灯，使灯从晚到早持续发光。",
+      "summary_en": "God continues revealing the blueprints for the tabernacle, moving outward from the inner sanctuary to the outer spaces. He gives detailed instructions for the bronze-overlaid altar, its four horns, grate, utensils, and carrying poles, followed by the linen courtyard curtains, posts with silver bands and hooks, bronze bases, and embroidered eastern gate curtain. The chapter concludes by commanding the Israelites to supply pure pressed olive oil so Aaron and his sons can keep the lamps burning from evening until morning.",
+      "context_zh": "本段处于上帝在西奈山上向摩西颁布圣幕建造蓝图的过程中，紧接前两章圣所内部器物与幔子的说明。说话者是耶和华上帝，他将蓝图从中心向外围逐层展开。",
+      "context_en": "In this section of Exodus, God is speaking to Moses on Mount Sinai, continuing the architectural blueprints for the tabernacle. Following the instructions for the sanctuary furnishings and curtains in chapters 25 and 26, the focus now moves outward to the courtyard.",
+      "key_verse_ref": "20-21",
+      "key_verse_note_zh": "以色列人供应纯橄榄油，祭司从晚到早照看灯光，象征百姓与祭司世代同心维持在神面前的持续敬拜。",
+      "key_verse_note_en": "The people supply pure oil while the priests tend the lamps overnight, establishing an ongoing rhythm of faithful worship across generations.",
+      "briefing_intro_zh": "出埃及记第二十七章，上帝继续在西奈山吩咐摩西，视线从圣幕内部向外延伸。本章介绍铜祭坛与外院的建造细节，并在最后嘱咐以色列人预备纯橄榄油，使会幕里的灯从晚到早持续发光。",
+      "briefing_intro_en": "In Exodus chapter twenty-seven, God continues speaking to Moses on Mount Sinai, moving outward from the sanctuary itself. Here we hear instructions for the bronze altar and the surrounding courtyard, ending with a call for pure olive oil so the lamps keep shining before the Lord.",
+      "briefing_takeaway_zh": "在所有精确的尺寸与铜制器具背后，最动人的画面是那盏不灭的灯。从晚到早守候在神面前的灯光，提醒我们敬拜是一种世代持续的日常忠心。",
+      "briefing_takeaway_en": "Amid all the measurements and bronze fittings, the chapter ends with one enduring image. Pure oil keeps the lamps burning from evening until morning, reminding us that worship is faithful, ongoing devotion before God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "肉锸子",
+          "modern_phrase": "肉叉",
+          "bsb_phrase": "meat forks",
+          "original_term": "מִזְלְגֹתָיו (mizlegotav) — flesh-hooks or meat forks",
+          "explanation_zh": "1919年和合本所用的“锸”字在现代汉语中已十分生僻，普通读者不易立刻明白其用途。现代译本与BSB译为“肉叉”与“meat forks”，直接清晰地还原了希伯来语原词所指的祭祀用具。",
+          "explanation_en": "The character 锸 used in the 1919 CUV is rare and unfamiliar to most modern Chinese readers. Rendering the term as 肉叉 alongside the BSB phrase “meat forks” directly clarifies the practical bronze utensil described by the Hebrew word."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "经理",
+          "modern_phrase": "负责照看",
+          "bsb_phrase": "tend",
+          "original_term": "עָרַךְ (arak) — to arrange, set in order, tend",
+          "explanation_zh": "在现代汉语里，“经理”通常指企业主管这一名词，但在1919年和合本中它是动词，意为“打理、照管”。现代中文译本调整语序并译作“负责照看”，与BSB的“tend”相呼应，准确传达了祭司细致整理和守护灯光的职分。",
+          "explanation_en": "In contemporary Chinese, 经理 almost always refers to a business manager, whereas the 1919 CUV used it as a verb meaning to manage or look after. The modern rendering 负责照看 matches the BSB verb “tend,” clearly expressing the priests' attentive care for the lamps."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "祭司的圣衣与职分",
+      "title_en": "Holy Garments for the Priests",
+      "summary_zh": "上帝吩咐摩西立哥哥亚伦和他的四个儿子拿答、亚比户、以利亚撒、以他玛为祭司，并指示巧手匠人为他们制作显明荣耀与尊贵的圣衣。本章详述大祭司的以弗得、镶有十二支派宝石并存放乌陵和土明的胸牌、缀有石榴与金铃铛的蓝色外袍，以及系在礼冠前刻着「耶和华的圣物」的金牌。亚伦穿戴整齐，他与众子也要穿上细麻内袍、腰带、头饰与裤子并受膏分别为圣，好在会幕中安全且合宜地事奉上帝。",
+      "summary_en": "The Lord instructs Moses to set apart his brother Aaron and Aaron's four sons—Nadab, Abihu, Eleazar, and Ithamar—as priests, and to have skilled craftsmen make sacred garments of glory and splendor. Detailed instructions follow for the ephod, the breastpiece of judgment holding the Urim and Thummim and twelve engraved gemstones, the blue robe edged with pomegranates and gold bells, and the gold plate inscribed HOLY TO THE LORD on the turban. Completing the ensemble with woven linen tunics, sashes, headwear, and undergarments, Moses is to clothe and anoint Aaron and his sons so they may serve safely in the sanctuary.",
+      "context_zh": "耶和华继续向摩西颁布会幕的建造指示，话题从建筑与圣具转向在其中事奉的祭司。本章由上帝亲自发言，规定大祭司亚伦及其众子的圣衣规制。",
+      "context_en": "Continuing His instructions to Moses on the mountain, the Lord shifts from the Tabernacle structure and furnishings to the priests who will serve within it. Speaking directly to Moses, God details the sacred garments for Aaron and his sons.",
+      "key_verse_ref": "29",
+      "key_verse_note_zh": "胸牌不只是华美的装饰，更表明大祭司进圣所时，是将以色列十二支派常带在心头，在耶和华面前作纪念。",
+      "key_verse_note_en": "More than ornate attire, the breastpiece shows that whenever Aaron enters the Holy Place, he carries the twelve tribes over his heart before the Lord.",
+      "briefing_intro_zh": "在出埃及记第二十八章，上帝为亚伦和他的儿子们亲自设计了祭司的圣衣。这些精美的服饰不只是外在的华丽，更是把以色列十二支派常带在肩上与胸前的神圣标记。一起来细读这些细节吧。",
+      "briefing_intro_en": "Welcome to Exodus chapter 28. Here God gives detailed instructions for the holy garments of Aaron and his sons. Far more than royal attire, these vestments carry the names of Israel on the priest's shoulders and heart before the Lord. Let's listen closely.",
+      "briefing_takeaway_zh": "从刻着支派名字的宝石到额上「耶和华的圣物」金牌，祭司圣衣提醒我们：上帝既看重祂的圣洁，也时刻把祂的子民记挂在心头。",
+      "briefing_takeaway_en": "From engraved gemstones over the heart to the golden plate on the forehead, these garments show how deeply God cares to represent His people and make them acceptable in His holy presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "仿佛刻图书",
+          "modern_phrase": "用工匠刻图章的方法",
+          "bsb_phrase": "the way a gem cutter engraves a seal",
+          "original_term": "חֹתָם (chotham) — engraved seal or signet",
+          "explanation_zh": "在1919年和合本成书的时代，「图书」常用来指个人印章，但当代读者容易误解为书籍。现代译本改用「刻图章」，配合BSB的 engraves a seal，忠实且清晰地还原了希伯来文雕刻玺印的工艺含义。",
+          "explanation_en": "In early 20th-century Chinese, the 1919 CUV term '图书' referred to a personal seal, though modern readers almost always take it to mean books. Both the modern Chinese '刻图章' and the BSB 'engraves a seal' respectfully clarify the true Hebrew meaning of signet engraving."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "长一虎口，宽一虎口",
+          "modern_phrase": "长宽各二十二厘米",
+          "bsb_phrase": "a span long and a span wide",
+          "original_term": "זֶרֶת (zereth) — hand-span (about 22 cm / 9 in.)",
+          "explanation_zh": "和合本沿用古汉语度量词「虎口」，现代读者多半只将其理解为拇指与食指间的部位，难以直观掌握胸牌尺寸。现代中文译本直接换算为「二十二厘米」，BSB也以清晰的英文单位 a span 呈现，让读者一眼看明胸牌的实际大小。",
+          "explanation_en": "The 1919 CUV uses the archaic measure '一虎口,' which most modern Chinese readers only know as the webbing between thumb and index finger, obscuring the chestpiece's real size. Converting directly to '二十二厘米' alongside the BSB's 'a span' makes the ancient measurement immediately concrete."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "祭司就职与神的同在",
+      "title_en": "Ordaining Priests to Dwell with God",
+      "summary_zh": "本章记载上帝指示摩西，如何通过用水洁净、穿戴圣衣、膏抹和一系列献祭，为亚伦父子举行七天的授圣职礼。经文也规定了日常早晚所献的燔祭、素祭与奠祭，并宣告这一切礼仪的终极目的：上帝要亲自住在以色列人中间，作他们的上帝。",
+      "summary_en": "God instructs Moses on a seven-day ordination ceremony to consecrate Aaron and his sons as priests through washing, vesting, anointing, and a series of offerings. The chapter also establishes the daily morning and twilight sacrifices of lambs, flour, oil, and wine. All of these sacred rituals serve one overarching purpose: that the LORD may dwell among the Israelites as their God.",
+      "context_zh": "在《出埃及记》关于会幕与祭司圣衣的蓝图之后，上帝继续向摩西颁布具体的授圣职礼仪。全章皆为耶和华对摩西的直接吩咐，为以色列人正式建立敬拜与献祭的体系。",
+      "context_en": "Following the instructions for the Tabernacle and priestly garments in Exodus, the LORD speaks directly to Moses to prescribe how the priests are to be ordained. This chapter bridges the blueprint of sacred objects with the living rhythm of Israel's daily worship.",
+      "key_verse_ref": "45-46",
+      "key_verse_note_zh": "全章以令人震撼的神学宣言收尾：祭司、祭坛和每日献祭都不是为了繁琐的宗教仪式，而是因为上帝拯救以色列人出埃及的根本目的，就是要亲自住在他们中间。",
+      "key_verse_note_en": "The chapter reaches its theological climax here: the entire system of priests, altars, and daily sacrifices exists because God rescued Israel from Egypt specifically to dwell among them.",
+      "briefing_intro_zh": "欢迎来到《出埃及记》第二十九章。今天我们要听的是一场庄严的七天授圣职礼，看上帝如何借着洁净、膏抹与献祭，把亚伦父子分别为圣。请特别留意章节末尾，上帝亲口说出这一切仪式的真正原因。",
+      "briefing_intro_en": "Welcome to Exodus chapter twenty-nine. Today we hear God's instructions for a solemn seven-day ceremony to ordain Aaron and his sons as priests, followed by the rhythm of daily sacrifices. As you listen, pay special attention to the very end, where God reveals the heart behind it all.",
+      "briefing_takeaway_zh": "这些繁复的献祭条例最终指向一个温暖的应许：上帝救赎我们，从来不是要我们远远守规矩，而是渴望亲自住在我们中间，与我们相会并和我们说话。",
+      "briefing_takeaway_en": "All these intricate sacrifices point to one tender promise: God did not rescue his people just to keep distant rules, but so he could meet with them, speak with them, and dwell among them.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "又要将亚伦和他儿子分别为圣",
+          "modern_phrase": "你要这样把圣职授予他们",
+          "bsb_phrase": "In this way you are to ordain Aaron and his sons",
+          "original_term": "מִלֵּאתָ יַד (mill'ta yad) — literally 'fill the hand,' to ordain",
+          "explanation_zh": "1919年和合本译作“分别为圣”，偏重强调洁净与归属；其实这里的希伯来文片语直译是“充满双手”，是专门指正式授职的术语。现代译本“把圣职授予他们”与BSB的“ordain”更精准地呈现了托付祭司使命的含义。",
+          "explanation_en": "While the 1919 CUV uses the broader phrase “set apart as holy,” the Hebrew idiom here literally means “to fill the hand,” a technical term for installing someone into office. Both the modern Chinese rendering and BSB’s “ordain” clearly capture this formal commissioning to priestly service."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "肝上的网子，并两个腰子",
+          "modern_phrase": "肝叶、两个肾脏",
+          "bsb_phrase": "the lobe of the liver, and both kidneys",
+          "original_term": "יֹתֶרֶת עַל-הַכָּבֵד (yoteret al-hakaved) & כְּלָיוֹת (kelayot) — liver lobe and kidneys",
+          "explanation_zh": "和合本沿用早期译名“肝上的网子”和“腰子”，现代读者容易感到陌生或误解。现代译本改译为“肝叶、两个肾脏”，与BSB的“the lobe of the liver, and both kidneys”完全一致，更准确易懂地表达献祭所用的部位。",
+          "explanation_en": "The 1919 CUV uses older anatomical terms (“net on the liver” and “waist-organs,” an archaic word for kidneys) that can puzzle contemporary readers. Modern Chinese “lobe of the liver, both kidneys” aligns with the BSB and makes the sacrificial instruction immediately clear."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "香坛、赎银与圣物",
+      "title_en": "Incense Altar, Ransom Silver, and Sacred Formulas",
+      "summary_zh": "耶和华继续向摩西颁布会幕最后几项关键设施与礼仪的条例，包括每日早晚烧香的香坛、人口统计时人人平等缴纳的赎命银，以及供祭司洗手洗脚的铜洗濯盆。随后，上帝亲定圣膏油与圣香的专属配方，要求将一切会幕器具与祭司分别出来归祂为圣。整章凸显了持续的敬拜，以及上帝绝对圣洁、不可随意仿效的威严。",
+      "summary_en": "The LORD completes His instructions to Moses for the Tabernacle with directions for the gold-overlaid altar of incense, an equal census ransom paid by every man twenty and older, and a bronze washing basin for the priests. He then gives exclusive formulas for the sacred anointing oil and sacred incense, setting the sanctuary, its furnishings, and its priests apart as holy. Throughout the chapter, continual worship and God's absolute holiness stand front and center.",
+      "context_zh": "本章延续出埃及记第二十五章起的西奈山会幕蓝图，由耶和华亲自向摩西颁布。在安排好圣所核心器具与祭司条例之后，这里补足了香坛、洗濯盆以及圣物专属膏油与香的制作规范。",
+      "context_en": "Continuing God's Tabernacle blueprint on Mount Sinai begun in chapter 25, the LORD speaks directly to Moses. Following the primary furnishings and priestly instructions, this chapter details the incense altar, washing basin, and sacred oil and incense formulas.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "无论是富足还是贫穷，每个人缴纳的赎命银完全相同。这表明在上帝眼中，每个人的生命都拥有同等的价值，赎命之礼从不按财富高低定价。",
+      "key_verse_note_en": "Rich and poor alike paid the exact same half-shekel ransom. Every human life carries equal worth before God, and the ransom is never scaled by wealth.",
+      "briefing_intro_zh": "欢迎来到出埃及记第三十章。这一章带我们走近会幕里最后的细节：每天升起的香烟、人人平等的赎命银、祭司洁净双手的铜盆，还有绝不可仿制的圣膏油与圣香。一起听听上帝如何教导百姓，在日常敬拜中尊祂为圣。",
+      "briefing_intro_en": "Welcome to Exodus chapter 30. Here, God puts the finishing touches on the Tabernacle: an altar of fragrant incense, an equal ransom payment from every man, a bronze basin for priestly washing, and exclusive formulas for sacred oil and incense. Listen for what makes worship truly holy.",
+      "briefing_takeaway_zh": "这一章提醒我们，亲近圣洁的上帝绝非随兴之举。无论是清晨黄昏的祷告、洁净的心手，还是人人平等的救赎，祂配得我们最专一、最敬畏的献上。",
+      "briefing_takeaway_en": "Chapter 30 reminds us that drawing near to a holy God is never casual. Through daily prayer, clean hands, and equal redemption, He calls for our undivided reverence and devotion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "异样的香",
+          "modern_phrase": "别的香料",
+          "bsb_phrase": "unauthorized incense",
+          "original_term": "קְטֹרֶת זָרָה (qetoret zarah) — foreign or unauthorized incense",
+          "explanation_zh": "和合本译作“异样的香”，在现代汉语里容易被理解为气味古怪或奇特的香。结合现标译“别的香料”与BSB的“unauthorized incense”，可以清楚看出这里禁止的是未经上帝授权、偏离圣所专属配方的香。",
+          "explanation_en": "The 1919 CUV phrase can sound like incense that merely smells odd or strange to modern ears. Reading it alongside cmncbs and BSB's 'unauthorized incense' clarifies that the Hebrew forbids any unprescribed incense outside God's authorized formula."
+        },
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "拿他弗、施喜列、喜利比拿；这馨香的香料和净乳香",
+          "modern_phrase": "苏合香、香螺、白松香和纯乳香",
+          "bsb_phrase": "gum resin, onycha, galbanum, and pure frankincense",
+          "original_term": "נָטָף (nataf), שְׁחֵלֶת (shecheleth), חֶלְבְּנָה (chelbnah) — aromatic resin, onycha, and galbanum",
+          "explanation_zh": "和合本保留了三种罕见希伯来香料的音译，现代读者很难知道它们究竟是什么。现标与BSB则直接译出其实际原料名称，让上帝为圣香所指定的珍贵配方一目了然。",
+          "explanation_en": "The 1919 CUV relies on phonetic transliterations of three rare Hebrew spice names that are opaque to modern Chinese readers. Both cmncbs and BSB translate their actual natural identities, making the sacred incense formula immediately understandable."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "工匠蒙召与安息日",
+      "title_en": "Gifted Craftsmen and the Sabbath Sign",
+      "summary_zh": "神亲自点名犹大支派的比撒列，以自己的灵充满他，并委派但支派的亚何利亚伯协助他，同时赐智慧给其他工匠，好照吩咐建造会幕、器具、圣衣、膏油和香。随后，神再次吩咐以色列人务必守安息日，将其作为神与子民之间世世代代永久的约与记号，违背者必被处死，因神用六天创造天地、第七天停工休息。说完这些话，神就把自己用指头刻上诫命的两块石版交给摩西。",
+      "summary_en": "God calls Bezalel of Judah by name, fills him with His Spirit, appoints Oholiab of Dan as his assistant, and gives skill to all the craftsmen to build the Tent of Meeting, its furnishings, the priestly garments, anointing oil, and incense. He then commands Israel to keep the Sabbath strictly as a permanent covenant and sign between Himself and His people, echoing God's six days of creation and rest on the seventh day. When the LORD finishes speaking on Mount Sinai, He hands Moses the two stone tablets inscribed by the finger of God.",
+      "context_zh": "本章位于西奈山会幕建造吩咐的结尾，耶和华仍在山上直接对摩西说话。在详述了会幕蓝图与祭司制度之后，神紧接着安排执行这项圣工的人选，并在颁布石版前再次强调安息日。",
+      "context_en": "This chapter concludes God's instructions on Mount Sinai for the Tabernacle, with the LORD still speaking directly to Moses. After detailing the sanctuary's design and worship, God appoints the builders and reaffirms the Sabbath before handing over the stone tablets.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "这节经文点出安息日不仅是停止劳作，更是神与以色列之间世世代代的立约记号，显明真正使子民成为圣洁的是耶和华自己。",
+      "key_verse_note_en": "This verse reveals the Sabbath as far more than a pause from labor: it is a generational covenant sign pointing to the LORD Himself as the one who makes His people holy.",
+      "briefing_intro_zh": "欢迎来到出埃及记第三十一章。在西奈山吩咐完会幕的蓝图后，神亲自点名并赐下圣灵，赋予工匠所需的智慧与手艺。接着，神再次重申安息日的意义。请带着安静的心，一起聆听本章经文。",
+      "briefing_intro_en": "Welcome to Exodus chapter thirty-one. As God finishes giving Moses the plans for the Tabernacle on Mount Sinai, He appoints and empowers skilled craftsmen by His Spirit, then underscores the Sabbath as a lasting sign of His covenant. Let us listen with a quiet heart.",
+      "briefing_takeaway_zh": "神不仅发出呼召，更赐下能力去完成托付。而安息日提醒我们，真正的圣洁与安歇不靠自己劳苦，乃在于信靠那位使我们成圣的主。",
+      "briefing_takeaway_en": "God never calls His people to a task without providing the skill to fulfill it. And the Sabbath invites us to pause, remembering that holiness and rest come from depending on Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "有智慧，有聪明，有知识，能做各样的工",
+          "modern_phrase": "有聪明智慧，精于各种技能和手艺",
+          "bsb_phrase": "with skill, ability, and knowledge in all kinds of craftsmanship",
+          "original_term": "חָכְמָה וּתְבוּנָה וְדַעַת (chokmah, tevunah, da'at) & מְלָאכָה (melakah) — practical skill and craftsmanship",
+          "explanation_zh": "和合本忠实直译了希伯来文这三个名词，但在现代汉语里容易被理解为偏重抽象的头脑聪明。新译本与BSB结合上下文将其译为技能、手艺与工艺，更清楚地展现出神的灵也赋能于实际的艺术与手工创作。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the literal Hebrew nouns, which can sound purely intellectual to modern readers. Modern renderings clarify that in this context God's Spirit grants hands-on skill, ability, and mastery of craftsmanship."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "世世代代的证据",
+          "modern_phrase": "世世代代的记号",
+          "bsb_phrase": "a sign between Me and you for the generations to come",
+          "original_term": "אוֹת (ot) — covenant sign or distinguishing mark",
+          "explanation_zh": "在现代汉语中，“证据”多带有法庭举证的意味，容易让人误解安息日只是某种证明材料。译作“记号”与英文“sign”，更贴合希伯来文指代立约双方专属标记的原意。",
+          "explanation_en": "While the older CUV term reads like legal proof to modern ears, both the contemporary Chinese and English renderings clarify that the Hebrew word refers to a covenant sign or visible marker identifying God's relationship with His people."
+        }
+      ]
+    },
+    "32": {
+      "title_zh": "金牛犊与摩西代求",
+      "title_en": "The Golden Calf and Moses' Intercession",
+      "summary_zh": "摩西迟迟未下山时，以色列百姓要求亚伦铸造了一头金牛犊，并筑坛献祭狂欢。耶和华因百姓迅速败坏而发烈怒，摩西却援引神与列祖所立的约恳求怜悯，使神不将所说的灾祸降下。下山后，摩西摔碎两块石版、销毁牛犊，并召聚利未人处决了约三千人；次日他再次回到神面前为百姓求赦免，但神仍因他们的罪击杀惩戒他们。",
+      "summary_en": "While Moses is delayed on the mountain, the Israelites urge Aaron to fashion a golden calf, build an altar, and indulge in revelry. The Lord threatens to destroy them for turning aside so quickly, yet Moses appeals to God's power, reputation before Egypt, and covenant oath to Abraham, Isaac, and Israel, and the Lord relents. Descending, Moses shatters the tablets, destroys the calf, rallies the Levites to slay about three thousand, and returns the next day to seek atonement while God still holds the people accountable with a plague.",
+      "context_zh": "紧接上帝在西奈山上向摩西颁布圣所指示之后，本章镜头切换于山下的百姓与亚伦、山上的耶和华与摩西之间，并记述了摩西下山后对亚伦和利未人的说话。",
+      "context_en": "Set after Moses has spent many days receiving God's instructions on Mount Sinai, the chapter shifts between the Israelites and Aaron below, the Lord and Moses above, and Moses confronting Aaron and calling the Levites.",
+      "key_verse_ref": "32",
+      "key_verse_note_zh": "摩西在严厉审判之后再次回到耶和华面前，宁愿自己的名字从神的册子上被抹掉，也恳求神赦免百姓的大罪，展现了他舍己代求的深沉心肠。",
+      "key_verse_note_en": "After the severe judgment in the camp, Moses returns to the Lord willing to be blotted out of God's book if the people cannot be forgiven—a striking portrait of costly, selfless intercession.",
+      "briefing_intro_zh": "摩西在山上迟迟没有下来，山下的以色列人等不及了，就找亚伦造了一头金牛犊来代替神带领他们。听这一章时，请留意百姓如何迅速偏离，也聆听摩西如何站在神面前恳切为他们代求。",
+      "briefing_intro_en": "With Moses delayed on the mountain, the Israelites wonder what happened to him and ask Aaron to craft a golden calf. As you listen to this chapter, notice how quickly the people turn aside and how earnestly Moses pleads with the Lord to show them mercy.",
+      "briefing_takeaway_zh": "这一章让我们看见背离神带来的严重后果，也让我们看见上帝乐意垂听摩西的代求。愿我们不凭自己的意思造偶像，而是在等待中学习专一仰望祂。",
+      "briefing_takeaway_en": "This chapter reminds us how serious it is to turn away from God, yet also how readily the Lord hears faithful intercession. Even in waiting, our hope belongs in Him alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "于是耶和华后悔",
+          "modern_phrase": "耶和华听了摩西的话，就施怜悯",
+          "bsb_phrase": "So the LORD relented",
+          "original_term": "נָחַם (nacham) — to relent, turn back from judgment, or be moved to compassion",
+          "explanation_zh": "1919年和合本按字面译作“后悔”，在现代汉语中容易让人误解为上帝像人一样承认自己做错了事。当代译本译为“施怜悯”并与英文“relented”相呼应，更清晰地表达了希伯来原词在此指神垂听代求、收回原定灾祸的怜悯之心。",
+          "explanation_en": "While the classic 1919 CUV uses “后悔” (regret/repent), which today can mistakenly imply admitting a mistake, both cmncbs (“施怜悯”, showed mercy) and BSB (“relented”) accurately convey the Hebrew sense of turning back from threatened judgment out of compassion."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "起来玩耍",
+          "modern_phrase": "起来狂欢",
+          "bsb_phrase": "got up to indulge in revelry",
+          "original_term": "צָחַק (tsachaq) — to engage in wild revelry, carousing, or unrestrained play",
+          "explanation_zh": "和合本的“玩耍”在今日听起来像是孩童轻松嬉戏，难以体现当时祭拜金牛犊后失控放肆的气氛。当代译本的“狂欢”和英文“indulge in revelry”更贴切地还原了百姓纵情享乐、逾越界限的原意。",
+          "explanation_en": "The 1919 CUV phrase “玩耍” sounds like innocent child's play to modern ears, softening the disorder in the camp. Rendering it as “狂欢” (wild festivity) and “indulge in revelry” captures the Hebrew verb's true force of unrestrained, idolatrous carousing."
+        }
+      ]
+    },
+    "33": {
+      "title_zh": "祈求神的同在与荣耀",
+      "title_en": "Seeking God's Presence and Glory",
+      "summary_zh": "耶和华命令百姓前往应许之地，却因他们顽固不化而不愿亲自同行，百姓听后哀伤并摘下饰物。摩西在营外的会幕中如朋友般与神面对面交谈，恳切祈求神亲自同去，并蒙神应允。最后摩西请求瞻仰神的荣耀，神应许彰显自己的美善与主权怜悯，并在石缝中护庇他，让他看见自己的背影。",
+      "summary_en": "The LORD commands the Israelites to depart for the promised land but warns that He will not go with them because of their stubbornness, leading the people to mourn and remove their jewelry. At the Tent of Meeting outside the camp, Moses speaks with God face to face like a friend and successfully pleads for God's own presence to accompany them. Moses then asks to see God's glory, and the LORD agrees to reveal His goodness and sovereign mercy while shielding Moses in a cleft of the rock so he sees only God's back.",
+      "context_zh": "本章位于出埃及记在何烈山经历金牛犊事件之后、会幕尚未完工之前。全章记载耶和华与摩西在营外临时会幕中的对话，回应神是否继续与百姓同行。",
+      "context_en": "This chapter takes place at Mount Horeb after the golden calf crisis and before the Tabernacle is completed. It records direct conversations between the LORD and Moses at a temporary Tent of Meeting outside the camp regarding whether God will continue traveling with Israel.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "这一对经文是全章转折点：神应许亲自同行并赐下平安稳妥，回应了摩西把神的同在看得比应许之地本身更重要的信念。",
+      "key_verse_note_en": "These verses mark the turning point of the chapter: God promises His own Presence and rest, answering Moses' conviction that God's company matters far more than reaching the land without Him.",
+      "briefing_intro_zh": "欢迎来到出埃及记第三十三章。百姓面临失去神亲自同行的危机，摩西却在会幕中像朋友般与神对话。请留意他如何拒绝离开神的同在，并勇敢请求看见神的荣耀。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Exodus chapter thirty-three. Facing the painful warning that God might not travel with them, the Israelites mourn and strip off their jewelry. Listen closely as Moses speaks with the LORD like a friend, pleads for God's own presence, and asks to behold His glory.",
+      "briefing_takeaway_zh": "摩西深知，没有神的同在，连奶蜜之乡也失去意义。愿我们今天也看重神的同在，胜过一切外在的保障，在祂的美善与怜悯中得享平安。",
+      "briefing_takeaway_en": "Moses knew that even a land flowing with milk and honey means nothing without God himself. May we treasure God's presence above every other promise, resting in His goodness and mercy today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "硬着颈项的百姓",
+          "modern_phrase": "顽固不化的百姓",
+          "bsb_phrase": "a stiff-necked people",
+          "original_term": "קְשֵׁה־עֹרֶף (qesheh-oreph) — stiff-necked, stubborn",
+          "explanation_zh": "和合本忠实直译了希伯来文成语「硬着颈项」，形象如同不肯套轭的牲畜；现代中文译本译为「顽固不化的百姓」，让今天的读者一眼就能明白其中拒不顺服的含义。",
+          "explanation_en": "The 1919 CUV faithfully preserves the literal Hebrew idiom 'hard-necked,' picturing an ox resisting its yoke. Modern Chinese renders the sense directly as 'stubborn, unyielding people,' making the idea of covenant defiance immediately clear alongside the BSB's 'stiff-necked.'"
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "使我可以知道怎样待你们",
+          "modern_phrase": "我再决定怎样处置你们",
+          "bsb_phrase": "I will decide what to do with you",
+          "original_term": "וְאֵדְעָה מָה אֶעֱשֶׂה־לָּךְ (ve'ed'ah mah e'eseh-lakh) — so I may know/determine what to do with you",
+          "explanation_zh": "和合本按希伯来文字面译为「使我可以知道」，现代读者容易误解为神缺乏知识；新译文与 BSB 都译作「决定怎样处置」，准确传达了神在回应百姓悔意时施行裁决的本意。",
+          "explanation_en": "The 1919 CUV translates the Hebrew verb literally as 'so that I may know,' which can sound to modern readers as though God lacked information. Both modern Chinese and the BSB clarify the idiomatic force as 'decide what to do,' faithfully reflecting God's sovereign deliberation in response to Israel's repentance."
+        }
+      ]
+    },
+    "34": {
+      "title_zh": "宣示神名与重立圣约",
+      "title_en": "God's Name Revealed and Covenant Renewed",
+      "summary_zh": "摩西按上帝的吩咐凿出两块新石版再上西奈山，耶和华在云中降临，宣告祂的名是有怜悯、有恩典、充满慈爱与信实却也公义的上帝。基于这份性情，上帝再次与以色列人立约，重申不可拜偶像、守安息日与三大节期等吩咐，并将十条诫命写在石版上。摩西在山上停留四十昼夜后下山，因曾与耶和华说话而脸上发光，此后说完话便用帕子遮脸，直到下次进去与神说话。",
+      "summary_en": "Following God's command, Moses chisels two new stone tablets and returns to Mount Sinai, where the LORD descends in a cloud and proclaims His character as compassionate, gracious, faithful, forgiving, and just. Out of that character, God renews His covenant with Israel, calling them away from idolatry to observe the Sabbath and annual feasts, and writes the Ten Commandments on the tablets. After forty days and nights with God, Moses comes down with a radiant face, wearing a veil after speaking to the people until he goes back in to speak with the LORD.",
+      "context_zh": "此前百姓违背了圣约，摩西摔碎石版，又在上一章恳求上帝亲自同行并显出祂的荣耀。本章由耶和华在西奈山上主动回应并宣告祂的名与重立之约，叙述中记录了摩西的祈求与下山后的情形。",
+      "context_en": "After the people broke the covenant and Moses shattered the first tablets, Moses interceded and asked to see God's glory in the previous chapter. Here on Mount Sinai, the LORD speaks directly to reveal His name and renew the covenant, framed by Moses' plea and his return to the camp.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "这是旧约中上帝对自身性情最核心的宣告：祂首先强调怜悯、恩典、不轻易发怒、充满慈爱与信实并赦免罪恶，同时也坚守公义，决不免除罪责。",
+      "key_verse_note_en": "This is the foundational self-revelation of God's character in the Old Testament: He leads with compassion, grace, patience, unfailing love, faithfulness, and forgiveness, while still upholding justice and accountability for sin.",
+      "briefing_intro_zh": "上一章摩西祈求看见上帝的荣耀，今天上帝亲自回应了他。请静下心来听，当新石版带上西奈山，耶和华如何宣告自己的名，又为何在人背约之后重立恩典之约。",
+      "briefing_intro_en": "In the previous chapter, Moses asked to see God's glory, and now God answers. As you listen, pay attention to the words the LORD uses to introduce Himself on Mount Sinai, and how His mercy becomes the foundation for renewing the covenant with a flawed people.",
+      "briefing_takeaway_zh": "听完这一章，请记住神最先宣告的不是怒气，而是怜悯、恩典与信实。愿我们在面对自己的软弱时，依然敢像摩西那样靠近祂、祈求赦免与同行。",
+      "briefing_takeaway_en": "As you finish this chapter, hold onto this: God leads not with anger, but with compassion, grace, and faithfulness. Even when we stumble, His mercy invites us to return and walk with Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "打碎他们的柱像，砍下他们的木偶",
+          "modern_phrase": "打碎他们的神柱，砍下他们的亚舍拉神像",
+          "bsb_phrase": "smash their sacred stones, and chop down their Asherah poles",
+          "original_term": "מַצֵּבֹת (matstsevot) — sacred stone pillars; אֲשֵׁרִים (asherim) — Asherah poles",
+          "explanation_zh": "1919年和合本译作“木偶”，现代读者容易误以为是演戏用的玩偶；现代译本明确指出它是指异教敬拜所用的亚舍拉神像，而“神柱”也比“柱像”更清楚地表达了当地用于敬拜的立石。",
+          "explanation_en": "The 1919 CUV term 木偶 ('wooden puppet') can confuse modern Chinese readers today. Both cmncbs and BSB clarify that the Hebrew refers specifically to Canaanite Asherah poles and sacred standing stones used in pagan worship."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "忌邪的神，名为忌邪者",
+          "modern_phrase": "痛恨不贞的上帝，祂名为‘痛恨不贞’",
+          "bsb_phrase": "whose name is Jealous, is a jealous God",
+          "original_term": "קַנָּא (qanna) — jealous, passionately demanding exclusive loyalty",
+          "explanation_zh": "和合本的“忌邪”在现代汉语中常被理解为“痛恨邪恶”，容易淡化圣约关系里的专属之爱。现代译本的“痛恨不贞”与英文jealous相呼应，紧扣下文第15至16节的语境，凸显上帝要求百姓保持专一的忠诚。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase 忌邪 is often read simply as 'hating evil,' which softens the covenant metaphor. Rendering it as 'detests unfaithfulness' alongside BSB's 'jealous' connects directly to verses 15-16, portraying God's passionate desire for exclusive loyalty."
+        }
+      ]
+    },
+    "35": {
+      "title_zh": "甘心奉献与巧匠建造",
+      "title_en": "Willing Offerings and Skilled Craftsmen",
+      "summary_zh": "摩西招聚以色列全体会众，重申在第七天完全休息的安息日条例，随后宣布建造圣幕及其中一切器具的命令，呼吁大家甘心乐意地奉献材料并参与建造。百姓随即带着受感动的心踊跃献上金饰、布料、木材、香料与宝石，擅长纺织的妇女也亲手纺线。最后，摩西宣布耶和华已提名呼召犹大支派的比撒列和但支派的亚何利亚伯，以神的灵充满他们，使他们精于各样工艺并能教导别人。",
+      "summary_en": "Moses gathers the entire congregation of Israel to reaffirm the Sabbath command of complete rest on the seventh day, then conveys the LORD's instructions to build the tabernacle by inviting voluntary gifts and skilled labor. With stirred and willing hearts, men, women, and leaders generously bring jewelry, textiles, metals, wood, spices, and gemstones, while skilled women spin yarn and goat hair. Finally, Moses announces that the LORD has called Bezalel of Judah and empowered both him and Oholiab of Dan with the Spirit of God to craft the sanctuary and teach others.",
+      "context_zh": "本章开启了圣幕建造的记载（35:1–40:38），摩西向以色列全会众重申先前的命令（25:1–31:18）。在经历了金牛犊事件带来的灾难后，百姓如今按上帝的心意，以甘心乐意的方式预备迎接祂的同在。",
+      "context_en": "This chapter opens the building report of the tabernacle (35:1–40:38), as Moses speaks to the whole congregation of Israel and reiterates earlier commands (25:1–31:18). After the disaster of the golden calf, the people now prepare to build God's dwelling place in His way rather than their own.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "与造金牛犊时亚伦要求众人摘下耳环不同，建造圣幕的呼召完全基于甘心乐意；百姓因心里受感动而主动献上各样礼物。",
+      "key_verse_note_en": "Unlike the golden calf episode where Aaron demanded a single type of material, the call for the tabernacle relies entirely on hearts stirred and spirits prompted to give freely.",
+      "briefing_intro_zh": "欢迎收听出埃及记第三十五章。在经历金牛犊的风波后，摩西招聚会众，重申安息日的嘱咐，并邀请百姓甘心奉献。请听这一章，看大家如何从心底受感动，一同献上礼物与手艺，建造上帝的圣幕。",
+      "briefing_intro_en": "Welcome to Exodus chapter thirty-five. After the disaster of the golden calf, Moses gathers the whole community of Israel, reminds them to rest on the Sabbath, and invites voluntary offerings for the tabernacle. As you listen, notice how freely the people respond with both their treasures and their God-given skills.",
+      "briefing_takeaway_zh": "上帝看重的从不是勉强的付出，而是受感动、甘心乐意的心。今天无论我们拥有多少，只要愿意交在祂手中，祂的灵就能使平凡的才能成为美好的服事。",
+      "briefing_takeaway_en": "God never demands reluctant giving; He delights in willing hearts. Whatever resources or everyday skills you carry today, His Spirit can shape them into meaningful work that honors His presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "心里有智慧的",
+          "modern_phrase": "能工巧匠",
+          "bsb_phrase": "skilled craftsman",
+          "original_term": "חֲכַם־לֵב (chakam-lev) — wise of heart / skilled artisan",
+          "explanation_zh": "和合本直译为「心里有智慧的」，现代读者容易将其理解为抽象的哲学或属灵聪明。现代中文译本译作「能工巧匠」，与BSB的“skilled craftsman”呼应，准确传达出希伯来文中“智慧”也包含精湛的手艺与创造才能。",
+          "explanation_en": "While the 1919 CUV translates the idiom literally as \"wise in heart,\" modern readers may assume it refers only to intellectual or spiritual insight. The modern Chinese wording \"skilled artisans\" alongside BSB's \"skilled craftsman\" accurately captures the Hebrew sense of practical, artistic mastery."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "带卯的座",
+          "modern_phrase": "带凹槽的底座",
+          "bsb_phrase": "bases",
+          "original_term": "אֶדֶן (eden) — socket base / pedestal",
+          "explanation_zh": "1919年和合本使用传统木工术语「带卯的座」，其中「卯」指榫卯的凹槽，当代读者未必熟悉。现代中文译本改译为「带凹槽的底座」，配合BSB简洁的“bases”，更直观地呈现圣幕立柱插入稳固底座的结构。",
+          "explanation_en": "The 1919 CUV uses the specialized carpentry term for a mortise socket, which can be unfamiliar to modern Chinese readers. The contemporary rendering \"grooved bases\" together with BSB's straightforward \"bases\" makes it immediately clear how the tabernacle posts were firmly seated."
+        }
+      ]
+    },
+    "36": {
+      "title_zh": "停收奉献与建造圣幕",
+      "title_en": "Overflowing Offerings and Building the Tabernacle",
+      "summary_zh": "摩西召来比撒列、亚何利亚伯和所有蒙耶和华赐智慧与技能的工匠，正式开工建造圣所。以色列百姓每天早晨甘心献上礼物，材料多到工匠不得不停下工作禀报，摩西遂传令全营停止奉献。随后，工匠们依循吩咐精工制作圣幕的十幅细麻幔子、十一幅山羊毛罩棚幔子、公羊皮与海狗皮顶盖、包金的皂荚木墙板与横闩，以及挂在柱上的内层幔子与外层门帘。",
+      "summary_en": "Moses summons Bezalel, Oholiab, and every skilled artisan gifted by the LORD to begin building the sanctuary. Because the Israelites bring freewill offerings morning after morning until there is more than enough, Moses orders a proclamation across the camp restraining the people from bringing more. The craftsmen then construct the tabernacle's ten linen curtains, the eleven goat-hair tent curtains and outer skin coverings, the gold-overlaid acacia wood frames with silver bases and crossbars, the inner veil, and the embroidered entrance curtain.",
+      "context_zh": "本章接续耶和华对圣所建造的吩咐与百姓的筹备，进入正式施工阶段。开篇由摩西直接向比撒列、亚何利亚伯及众工匠发表委任讲话，随后由叙述者逐项记录施工过程。",
+      "context_en": "This chapter moves Exodus from the LORD's instructions for the sanctuary into the actual construction phase. Moses opens by commissioning Bezalel, Oholiab, and the skilled craftsmen, followed by the narrator's detailed record of the work.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "摩西罕见地向全营下令停止奉献，因为百姓甘心献上的材料不仅充足，而且绰绰有余。",
+      "key_verse_note_en": "In a remarkable moment, Moses orders the camp to stop bringing offerings because the people's willing gifts are already more than enough for all the work.",
+      "briefing_intro_zh": "欢迎收听出埃及记第三十六章。前文交代了圣幕的建造蓝图与筹备，这一章工匠们终于正式动工。请留意一个令人惊喜的插曲：百姓甘心奉献的材料竟然多到用不完，摩西只好传令大家别再送了。",
+      "briefing_intro_en": "Welcome to Exodus chapter thirty-six. After receiving the LORD's instructions for the sanctuary, the skilled artisans finally begin their work. As you listen, notice a remarkable problem at the start of the chapter: the people bring freewill offerings so generously that Moses actually has to order them to stop.",
+      "briefing_takeaway_zh": "摩西下令停止奉献，真是动人的一幕。每一幅精细的幔子和包金的木板都在提醒我们：当众人怀着甘心与智慧同工，神的居所就在充裕中成形。",
+      "briefing_takeaway_en": "It is rare to hear a leader tell people to stop giving. Behind every carefully woven curtain and gold-overlaid frame is a quiet reminder: when willing hearts and God-given skill work together, there is more than enough.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "蓝色的钮扣",
+          "modern_phrase": "蓝色的扣环",
+          "bsb_phrase": "loops of blue material",
+          "original_term": "לֻלָאוֹת (lula'ot) — fabric loops",
+          "explanation_zh": "和合本沿用较早的译词「钮扣」，现代读者容易误以为是缝在衣物上的硬质纽扣。现代中文译本译为「扣环」，与BSB的「loops of blue material」一致，准确还原了用来套住五十个金钩的布质圆环。",
+          "explanation_en": "The 1919 CUV uses the older term 'buttons' (钮扣), which can picture solid fasteners today. Both the modern Chinese 'loops' (扣环) and the BSB 'loops of blue material' clarify that these were stitched fabric loops designed to receive the fifty gold clasps."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "带卯的银座",
+          "modern_phrase": "带凹槽的银底座",
+          "bsb_phrase": "silver bases",
+          "original_term": "אֶדֶן (eden) — pedestal or socket base",
+          "explanation_zh": "和合本采用传统木工术语「带卯的银座」，「卯」字对不熟悉古法榫卯结构的现代读者略显生僻。现代中文译本直白地译为「带凹槽的银底座」，结合BSB的「silver bases」，清楚说明这是托住木板下端两个接榫、用以稳固墙板的银质底座。",
+          "explanation_en": "The 1919 CUV borrows the classical joinery term 'mortise' (卯), which is unfamiliar to many modern Chinese readers. The modern Chinese rendering 'grooved silver bases' alongside BSB's 'silver bases' immediately pictures the sockets beneath each upright frame that held its two tenons securely in place."
+        }
+      ]
+    },
+    "37": {
+      "title_zh": "制作约柜与圣所器具",
+      "title_en": "Crafting the Ark and Sanctuary Furnishings",
+      "summary_zh": "本章记述比撒列打造会幕内的各样圣器：包金的皂荚木约柜、连带基路伯的纯金施恩座、摆放器具的包金桌子、由一整块纯金打成的七盏杏花灯台，以及包金的方形香坛。此外，他还按调制香料的方法制作了圣膏油和纯净芬芳的香。其中约柜、桌子和香坛都配有金环与包金横杠，便于搬运，展现出兼顾庄严与实用的精细工艺。",
+      "summary_en": "This chapter records Bezalel crafting the furnishings for the sanctuary: the gold-overlaid acacia ark with its pure gold mercy seat and cherubim, the overlaid table with pure gold utensils, the lampstand hammered from one piece of pure gold, and the square incense altar. He also prepares the sacred anointing oil and pure, fragrant incense using a perfumer's craft. The ark, table, and altar are each fitted with gold rings and overlaid poles so they can be carried.",
+      "context_zh": "本章是出埃及记叙述圣所建造过程的关键篇章，由叙述者记录各项圣器的完工。虽然经文多次说比撒列亲自制作，但按研经注释理解，这很可能表明他是负责人，统筹并指导其他工匠共同完成这些工程。",
+      "context_en": "The narrator recounts the construction of the sanctuary furnishings in this portion of Exodus. Though the text repeatedly credits Bezalel with making each item, this likely indicates that he held overall responsibility and directed the other skilled craftsmen.",
+      "key_verse_ref": "6-9",
+      "key_verse_note_zh": "纯金打造的施恩座与面对面展开翅膀遮盖它的基路伯，是整章工艺的焦点，象征神威严而满有怜悯的同在。",
+      "key_verse_note_en": "The pure gold mercy seat, overshadowed by the wings of cherubim facing each other toward it, stands at the heart of the chapter's craftsmanship as the focal point of God's glorious presence.",
+      "briefing_intro_zh": "欢迎收听出埃及记第三十七章。这一章带我们仔细观看会幕内部器具的打造过程。比撒列用皂荚木和纯金制作约柜、施恩座、桌子、灯台和香坛，并调制圣膏油和香。听的时候，不妨留意每一处精巧而庄严的细节。",
+      "briefing_intro_en": "Welcome to Exodus chapter thirty-seven. Here, the narrative slows down to show Bezalel crafting the sacred furnishings: the ark and mercy seat, the table, the one-piece golden lampstand, and the incense altar, along with sacred oil and incense. As you listen, picture the beauty and care woven into every detail.",
+      "briefing_takeaway_zh": "这一章满是纯金、杏花与展开的翅膀。这提醒我们，每一个用心完成的细节都珍贵无比。愿你在今天的日常事务里，也带着敬畏与忠心，认真做好每一件小事。",
+      "briefing_takeaway_en": "From the hammered gold cherubim to the delicate almond blossoms, this chapter reminds us that careful craftsmanship matters. May you bring that same quiet reverence and faithful attention to the ordinary work in your hands today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "奠酒的瓶和爵",
+          "modern_phrase": "献酒用的杯和瓶",
+          "bsb_phrase": "bowls and pitchers for pouring drink offerings",
+          "original_term": "נָסַךְ (nasakh) — to pour out a drink offering",
+          "explanation_zh": "1919年和合本保留了古典礼制用词“奠酒”和古代酒器名“爵”，现代读者不易一眼看懂其用途；现代中文圣经与BSB直译为献酒用的杯和瓶，清晰呈现了倒出奠祭之酒的功能。",
+          "explanation_en": "The 1919 CUV uses archaic ritual wording and the ancient bronze vessel term \"jue\" to describe these gold utensils. Both cmncbs and BSB replace that opaque terminology with plain bowls or cups and pitchers used for pouring drink offerings, making the original purpose immediately clear."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "蜡剪和蜡花盘",
+          "modern_phrase": "灯剪和灯花盘",
+          "bsb_phrase": "wick trimmers, and trays",
+          "original_term": "מֶלְקָחַיִם (melqachayim) & מַחְתֹּת (machtot) — tongs/wick trimmers and ash trays",
+          "explanation_zh": "和合本的“蜡剪”“蜡花盘”容易让现代读者误以为灯台点的是蜡烛；实际上圣所灯台燃的是油灯，现代中文圣经改用“灯剪和灯花盘”，与BSB的灯芯修剪器和托盘相呼应，准确还原了护理油灯的器具。",
+          "explanation_en": "The 1919 CUV speaks of wax trimmers and candle-ash trays, which can inadvertently evoke modern candles. Both cmncbs and BSB correctly avoid candle imagery, clarifying that these pure gold tools were used to trim wicks and collect debris for an oil lampstand."
+        }
+      ]
+    },
+    "38": {
+      "title_zh": "外院建造与材料清点",
+      "title_en": "The Courtyard and Sanctuary Inventory",
+      "summary_zh": "比撒列照着吩咐造好了铜包皂荚木的燔祭坛及其铜器具，并用会幕门前服侍妇女的铜镜造了铜盆和盆座，随后用细麻帷幔、铜底座与银质钩箍围起圣幕的院子。接着，以他玛指挥利未人清点圣幕所用的一切材料，并记明由比撒列与亚何利亚伯共同完成了建造工作。结尾详列了百姓奉献的金、银、铜总量，特别说明六十万三千五百五十名二十岁以上被登记者的银子如何铸造成一百个底座和柱上的配件。",
+      "summary_en": "Bezalel constructs the bronze-overlaid altar of burnt offering and its utensils, fashions the bronze basin and stand from the mirrors of the women serving at the Tent of Meeting, and builds the courtyard with finely spun linen curtains, bronze bases, and silver hooks and bands. Ithamar then directs the Levites in compiling a careful inventory of the tabernacle materials, confirming that Bezalel and Oholiab completed everything the LORD commanded Moses. The chapter closes by listing the donated gold, silver, and bronze, detailing how the silver collected from 603,550 registered men was cast into one hundred bases and the fittings for the posts.",
+      "context_zh": "本章属于出埃及记后半部建造圣幕的叙事段落（35至40章），紧接前章圣所内部器具的完工记录。叙述者在这里转向圣幕外院的建造，并在末尾附上由以他玛监督的官方材料账目。",
+      "context_en": "This chapter continues the construction narrative of the Tabernacle (Exodus 35–40), immediately following the completion of the inner sanctuary furnishings. The narrator shifts outside to the courtyard and concludes with an official material inventory overseen by Ithamar.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "全章从繁复的尺寸记录收束于这一句简洁的评语：比撒列做好了耶和华吩咐摩西的一切物品，彰显出工匠对神心意的忠心顺服。",
+      "key_verse_note_en": "Amid detailed measurements and accounting, this verse captures the heart of the chapter: Bezalel faithfully completed every single thing the LORD had commanded Moses.",
+      "briefing_intro_zh": "欢迎来到出埃及记第三十八章。工匠们造好了铜祭坛、用妇女铜镜做成的洗濯盆，还有细麻帷幔围成的院子，并仔细清点了百姓奉献的金、银、铜。请带着平和的心，感受这份忠心与透明。",
+      "briefing_intro_en": "Welcome to Exodus chapter thirty-eight. Here the builders complete the courtyard, including the bronze altar, the basin made from women's mirrors, and the fine linen curtains. Then they record an open inventory of all the donated gold, silver, and bronze. Listen for faithful craftsmanship and careful stewardship.",
+      "briefing_takeaway_zh": "神看重工匠对每一个尺寸的顺服，也看重奉献账目的公开透明。愿我们今天手上的每一点付出，也都带着这样的忠心与诚实。",
+      "briefing_takeaway_en": "God honors both exact obedience in craft and honest transparency in accounting. Today, whatever ordinary gifts or resources you steward, bring them with that same quiet faithfulness and open integrity.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "带卯的铜座二十个；柱子上的钩子和杆子都是用银子做的",
+          "modern_phrase": "二十个带凹槽的铜底座，柱子上的钩和箍都是银的",
+          "bsb_phrase": "twenty bronze bases, and with silver hooks and bands on the posts",
+          "original_term": "אֶדֶן / חָשֻׁק (eden / chashuq) — socketed base and silver band",
+          "explanation_zh": "和合本中的「带卯的」借用了传统木工榫卯术语，而「杆子」容易让现代读者误以为是长棍。新译词「带凹槽的铜底座」与「箍」结合英文 bands，更准确地呈现出承托柱脚的凹槽底座和套在柱身上的银环饰带。",
+          "explanation_en": "The 1919 CUV uses traditional carpentry language (带卯的) and the word 杆子 (rods/poles), which can obscure the actual construction. The modern rendering (带凹槽的铜底座 and 箍), matching BSB's bases and bands, clearly pictures recessed socket bases and silver bands encircling the posts."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "按圣所的平，每人出银半舍客勒，就是一比加",
+          "modern_phrase": "每人交六克银子，以圣所的秤为准",
+          "bsb_phrase": "a beka per person, that is, half a shekel, according to the sanctuary shekel",
+          "original_term": "בֶּקַע / שֶׁקֶל הַקֹּדֶשׁ (beqa / sheqel haqqodesh) — half-shekel by the sanctuary standard",
+          "explanation_zh": "和合本用古语「平」指代天平秤，并音译了古代重量单位「舍客勒」与「比加」，现代读者难以直观体会分量。新译本改用「秤」并直接换算为「六克银子」，让人一眼就能明白每人所缴银税的实际重量与圣所的统一标准。",
+          "explanation_en": "The 1919 CUV uses the archaic term 平 for scale alongside transliterated ancient weights (舍客勒 and 比加) unfamiliar to most readers today. The modern Chinese rendering updates 平 to 秤 and converts the weight to six grams, while BSB preserves and pairs the ancient terms clearly."
+        }
+      ]
+    },
+    "39": {
+      "title_zh": "祭司圣衣与圣幕完工",
+      "title_en": "Priestly Garments and Tabernacle Completed",
+      "summary_zh": "比撒列等工匠按照耶和华对摩西的吩咐，用金线、细麻与各色毛线精工制作了以弗得、镶有十二支派宝石的胸牌、蓝色外袍、亚伦父子的内袍与礼冠，以及刻有「耶和华的圣物」的纯金圣冠牌。随后圣幕全部完工，以色列人将圣幕和所有器具呈交摩西；摩西逐一察看，确认一切都照耶和华的吩咐做成，就给他们祝福。",
+      "summary_en": "Following the LORD's commands to Moses, Bezalel and the craftsmen fashion the ephod, the breastpiece set with twelve tribal gemstones, the blue robe, the linen garments for Aaron and his sons, and the gold plate inscribed HOLY TO THE LORD. With all work on the tabernacle completed, the Israelites bring every furnishing and garment to Moses, who inspects it, sees that everything was done as commanded, and blesses them.",
+      "context_zh": "本章由第三人称叙述，记录以色列人落实出埃及记28章关于祭司圣衣的指示，并标志整座圣幕建造工程的圆满落幕。与金牛犊事件中百姓按己意行事形成鲜明对比，本章反复强调他们完全顺服神的吩咐。",
+      "context_en": "Written in third-person narrative, this chapter fulfills the instructions for the priestly garments first given in Exodus 28 and brings the construction of the tabernacle to completion. In contrast to earlier moments when Israel tried to worship on their own terms, the repeated refrain highlights complete obedience to God's command.",
+      "key_verse_ref": "43",
+      "key_verse_note_zh": "第43节为整座圣幕的建造画上句号：摩西察看一切工作，确认百姓完全照耶和华的吩咐做成，便赐下祝福，而非审判。",
+      "key_verse_note_en": "Verse 43 crowns the entire building project: Moses inspects the finished work, confirms that the people obeyed the LORD's instructions, and responds with blessing rather than judgment.",
+      "briefing_intro_zh": "欢迎来到出埃及记第三十九章。在这一章，工匠们缝制祭司的圣衣，并将圣幕的一切器具呈交摩西。阅读时，请留意那句反复出现的顺服告白：他们完全照耶和华的吩咐去做了。",
+      "briefing_intro_en": "Welcome to Exodus chapter thirty-nine. Here, the craftsmen finish the ornate garments for Aaron and his sons, and the people bring every piece of the tabernacle to Moses. As you listen, notice the quiet refrain repeating again and again: they did everything just as the Lord commanded.",
+      "briefing_takeaway_zh": "全章最温暖的一幕在结尾：摩西察看一切，见百姓确实照神的吩咐做好了，便为他们祝福。忠心顺服，总是迎来神的同在和祝福。",
+      "briefing_takeaway_en": "The chapter closes on a deeply reassuring note. Moses inspects the finished work, confirms that the people obeyed the Lord completely, and blesses them. Faithful obedience always opens the way for blessing.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "仿佛刻图书",
+          "modern_phrase": "用刻图章的方法",
+          "bsb_phrase": "engraved like a seal",
+          "original_term": "פִּתּוּחֵי חֹתָם (pittuḥê ḥotam) — engravings like a signet seal",
+          "explanation_zh": "1919年和合本沿用旧时用法，将印章称为「图书」，当代读者容易误解为书籍。新译文改为「用刻图章的方法」，与BSB的「engraved like a seal」相呼应，准确传达了如同雕刻古代印玺般精细庄重的工艺。",
+          "explanation_en": "The 1919 CUV uses an older Chinese word for a personal stamp that modern readers commonly mistake for books. Both the modern Chinese rendering and BSB clarify that the gemstones were finely carved like ancient signet seals."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "长一虎口，宽一虎口",
+          "modern_phrase": "长宽各二十二厘米",
+          "bsb_phrase": "a span long and a span wide",
+          "original_term": "זֶרֶת (zeret) — hand-span (about 22 cm)",
+          "explanation_zh": "和合本的「一虎口」指张开拇指与小指的距离，但现代汉语里「虎口」通常只指两指间的部位，容易让人低估胸牌的实际尺寸。新译文直接换算为「二十二厘米」，配合BSB的「a span」，让读者一眼就能想象胸牌的大小。",
+          "explanation_en": "While the 1919 CUV uses an archaic measure that today sounds like the narrow gap between thumb and index finger, the Hebrew word means a full outstretched hand-span. The modern Chinese gives the exact metric equivalent of 22 cm, and BSB keeps the clear measure a span, helping readers picture the true size of the breastpiece."
+        }
+      ]
+    },
+    "40": {
+      "title_zh": "支起圣幕与荣光充满",
+      "title_en": "The Tabernacle and God's Glory",
+      "summary_zh": "出埃及记的最后一章记录了神命令摩西在第二年新年立起圣幕、安放器具，并膏立圣幕和亚伦父子作祭司。摩西一丝不苟地遵照耶和华的吩咐完成了全部工作，随后云彩遮盖会幕，耶和华的荣光充满圣幕，连摩西也不能进入。此后，神以白天的云彩和夜间的火光亲自引领以色列人走过每一段旅程。",
+      "summary_en": "In the closing chapter of Exodus, the LORD commands Moses to set up the tabernacle on the first day of the new year, arrange its furnishings, and anoint both the sanctuary and Aaron's family as priests. Moses carries out every instruction faithfully until the work is complete, and the glory of the LORD immediately fills the tabernacle so that even Moses cannot enter. From that day forward, the LORD's cloud by day and fire by night guide Israel through every stage of their journey.",
+      "context_zh": "本章是《出埃及记》的结尾，时间距第一个逾越节刚好满一年，耶和华在此亲自向摩西颁布最后的安放指示。随着圣幕建成，原本停留在西奈山上的神圣荣光正式进入以色列营中，成为与百姓同行的居所。",
+      "context_en": "This closing chapter of Exodus takes place one year after the first Passover, as the LORD speaks directly to Moses with final instructions to erect the sanctuary. With the tabernacle finished, the divine glory that once rested on Mount Sinai moves right into the center of Israel's camp.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "这是全书的高潮：神拯救以色列人不只是让他们脱离奴役，更要让祂的荣光亲自充满圣幕、住在百姓中间。",
+      "key_verse_note_en": "This marks the climax of Exodus: God rescued Israel not merely to free them from bondage, but to fill their sanctuary with His glory and dwell among them.",
+      "briefing_intro_zh": "欢迎来到《出埃及记》最后一章。出埃及满一年后，立起圣幕的日子终于到来。请留意摩西怎样一遍遍照着神的吩咐完成每一项工作，以及最后耶和华的荣光怎样降临在百姓中间。",
+      "briefing_intro_en": "Welcome to the final chapter of Exodus. One year after the first Passover, the day has finally arrived to set up the tabernacle. As you listen, notice how faithfully Moses carries out every instruction, and watch for the breathtaking moment when God's glory fills the center of Israel's camp.",
+      "briefing_takeaway_zh": "神拯救以色列人，不只是带他们离开奴役，更是要亲自住在他们中间。祂的荣光伴随他们每一步旅程，也提醒我们，真正的盼望在于与神同行。",
+      "briefing_takeaway_en": "God did not rescue Israel simply to free them from slavery, but to dwell among them. His presence travels with them at every stage, reminding us that our deepest hope is knowing God personally.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "安上带卯的座",
+          "modern_phrase": "装上带凹槽的底座",
+          "bsb_phrase": "laid its bases",
+          "original_term": "אֶדֶן / אֲדָנִים (eden / adanim) — socketed bases or pedestals",
+          "explanation_zh": "和合本沿用传统木工术语“卯”，对现代读者而言略显生僻；现代中文译本改为“带凹槽的底座”，与英文译本相呼应，能让人立刻看清底座是用凹槽来稳稳托住木板的结构。",
+          "explanation_en": "The 1919 CUV uses the classical carpentry term for a mortise, which can feel obscure to contemporary readers. The modern Chinese rendering clarifies that these are grooved bases built to hold the frames securely, echoing the BSB's plain description."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "使他成圣，可以给我供祭司的职分",
+          "modern_phrase": "使他分别出来，做圣洁的祭司事奉我",
+          "bsb_phrase": "consecrate him, so that he may serve Me as a priest",
+          "original_term": "קָדַשׁ (qadash) — to set apart, consecrate; כָּהַן (kahan) — to serve as a priest",
+          "explanation_zh": "和合本的“供祭司的职分”带有较浓的文言与公文色彩；现代译本将原词展开为“分别出来”与“事奉我”，与英文译本一致，更清楚地表达出膏立不是仅仅授与头衔，而是分别出来亲自服事神。",
+          "explanation_en": "The older CUV phrasing reads somewhat formally as supplying a priestly office. Together with the BSB, the modern Chinese wording brings out the active meaning of the Hebrew verbs—setting Aaron apart for holy service to God Himself."
+        }
+      ]
+    }
+  }
+}

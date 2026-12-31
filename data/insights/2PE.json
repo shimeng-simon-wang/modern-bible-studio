@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "book_id": "2PE",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "在充满竞争声音与价值观的世界里，彼得后书劝勉信徒在基督的恩典与知识中不断长进，警觉假教师的妥协诱惑，并笃定盼望基督荣耀的再来。",
+    "big_idea_en": "Amid competing voices and cultural compromise, 2 Peter urges believers to grow steadily in the grace and knowledge of Christ, stand firm against false teaching, and await his promised return with steadfast hope.",
+    "author_date_zh": "使徒西门·彼得（1:1）；一般认为写于公元64—65年左右，即彼得在罗马皇帝尼禄逼迫下殉道前不久。本书文风虽与彼得前书有所差异，但这可合理归因于面对的教会危机不同，以及可能由不同的书吏代笔（参彼前5:12的西拉）。同时，第二章与犹大书在罕见用词与意象上高度相似，显示两者之间存在有意的文学关联，用以共同回应类似的错谬。",
+    "author_date_en": "The apostle Simon Peter (1:1), likely writing from Rome around AD 64–65 shortly before his martyrdom under Emperor Nero. While its style differs from 1 Peter, this is reasonably explained by a very different crisis and the possible use of a different scribe (compare Silvanus in 1 Pet 5:12). Second Peter also shares striking verbal parallels with Jude, pointing to a deliberate literary relationship addressing similar threats.",
+    "setting_zh": "本书很可能写给彼得前书同一群分散在小亚细亚的基督徒（彼后3:1；参彼前1:1）。随着第一代使徒逐渐离世（1:13-15），教会不仅要面对外部多元世界观与文化价值的冲击，更遭遇内部假教师对基督再来及末日审判的嘲讽与道德放纵。彼得带着临别嘱咐般的紧迫感写下此信，盼望坚固信徒的记忆，使他们扎根于纯正的信仰中。",
+    "setting_en": "Second Peter was likely addressed to the same believers scattered across Asia Minor who received 1 Peter (2 Pet 3:1; cf. 1 Pet 1:1). As the first generation of apostles neared the end of life (1:13–15), these churches faced not only the pull of competing worldviews and cultural values, but also internal false teachers who mocked Christ's return and excused moral compromise. Writing with the urgency of a farewell testament, Peter seeks to anchor their memory firmly in the gospel truth.",
+    "literary_guide_zh": "作为一封带有临终嘱托色彩的普通书信，彼得后书首尾呼应，以“在恩典和知识上长进”作为全书的框架（1:3-11；3:18）。阅读时可把握三个清晰的推进层次：第一章以使徒亲历主荣光的见证和先知的确言筑牢根基；第二章用锐利的修辞分四步揭露并宣告假教师的结局（2:1-3、2:4-10、2:10-16、2:17-22）；第三章回应嘲笑者的质疑，重新点亮对新天新地的盼望。若将第二章与犹大书对照阅读，更能体会作者如何善用旧约历史典故来警戒教会。",
+    "literary_guide_en": "Read as a General Epistle shaped like an apostolic farewell testament, 2 Peter is framed by a matching call to grow in the grace and knowledge of Christ (1:3–11; 3:18). Follow its three-part movement: chapter 1 grounds faith in eyewitness testimony and prophetic Scripture; chapter 2 unfolds a vivid, four-stage denunciation of false teachers (2:1–3, 4–10, 10–16, 17–22); and chapter 3 answers skeptics about Christ's delay while pointing toward a renewed creation. Comparing chapter 2 alongside Jude will also sharpen your eye for how Old Testament history is woven into urgent warning.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅、历久弥新，至今仍是华人教会极为珍视的属灵基石。然而，彼得后书的希腊原文句式繁复、用词考究且修辞密度极高，例如第一章层层递进的品格操练长句（1:5-7）以及第二章激烈的驳斥。将当代中文译本（cmncbs）与Berean Standard Bible（BSB）对照阅读，能以更清晰的现代句法和自然的段落结构拆解这些复杂的论证，帮助读者理顺彼得从神圣恩赐到生命长进、再到末世盼望的脉络，从而更深刻地体会和合本的凝练之美。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds a deeply honored place for its dignity and enduring devotional warmth. Yet 2 Peter is composed in famously dense, ornate Greek filled with long sentences, rare vocabulary, and sharp polemic—from the soaring ladder of virtues (1:5–7) to the biting imagery of chapter 2. Reading cmncbs alongside the BSB clarifies those complex sentence structures and brings the letter's rhetorical rhythm into focus, helping readers trace Peter's argument cleanly while gaining fresh appreciation for the classic CUV.",
+    "outline": [
+      {
+        "range": "1:1-15",
+        "title_zh": "问安、长进的呼召与临别嘱托",
+        "title_en": "Greeting, Call to Grow, and Farewell Urgency"
+      },
+      {
+        "range": "1:16-21",
+        "title_zh": "基督荣耀再来的确据与先知的预言",
+        "title_en": "Certainty of Christ's Coming and Prophetic Word"
+      },
+      {
+        "range": "2:1-22",
+        "title_zh": "揭露并斥责假教师的妄行与结局",
+        "title_en": "Denunciation of False Teachers and Their Doom"
+      },
+      {
+        "range": "3:1-13",
+        "title_zh": "回应质疑：主的日子必然来临",
+        "title_en": "Answering Skeptics: The Day of the Lord Will Come"
+      },
+      {
+        "range": "3:14-18",
+        "title_zh": "末后的警醒、结语与颂赞",
+        "title_en": "Final Exhortation to Steadfastness and Doxology"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "在基督的恩典与知识中不断长进（1:3-8；3:18）",
+        "en": "Growing in Christ's Grace and Knowledge (1:3–8; 3:18)"
+      },
+      {
+        "zh": "使徒见证与圣经的可靠权威（1:16-21；3:15-16）",
+        "en": "Eyewitness Testimony and the Authority of Scripture (1:16–21; 3:15–16)"
+      },
+      {
+        "zh": "慎防假教师与信仰的妥协（2:1-22）",
+        "en": "Guarding Against False Teachers and Compromise (2:1–22)"
+      },
+      {
+        "zh": "基督再来、末日审判与新天新地（3:1-13）",
+        "en": "Christ's Return, Judgment, and New Creation (3:1–13)"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "生命成长与真确预言",
+      "title_en": "Growth in Christ and Sure Prophecy",
+      "summary_zh": "彼得首先指出，上帝借着神圣的能力，已经将生命与敬虔所需的一切和宝贵的应许赐给了我们，因此鼓励信徒加倍努力，在信心上不断培养美德、知识、自制、忍耐、敬虔、弟兄之爱与众人之爱，免得失足。他提到自己离世的日子不远，盼望信徒常记这些真理。最后，彼得见证自己曾在圣山上亲眼见过耶稣的威荣、亲耳听见天上的声音，并强调先知的预言如同暗处的明灯，出于圣灵的感动，绝不可随人的私意解释。",
+      "summary_en": "Peter begins by reminding believers that God's divine power has already given them everything needed for life and godliness through His precious promises. Because of this gift, he urges them to grow steadily in qualities like virtue, knowledge, self-control, perseverance, godliness, brotherly kindness, and love, so their calling remains secure. Knowing his death is near, Peter testifies as an eyewitness to Christ's majesty on the holy mountain and affirms that Scripture's prophecies, carried along by the Holy Spirit, are a trustworthy lamp in the dark and never open to private human invention.",
+      "context_zh": "彼得后书的开篇，使徒西门·彼得写信给与他同得宝贵信心的信徒，在自己即将离世之际留下最后叮嘱。",
+      "context_en": "As 2 Peter opens, the apostle Simon Peter writes to believers who share the same precious faith, offering final reminders because he knows his death is near.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节经文是整章劝勉的根基：基督徒追求美德与成长，不是靠自己的苦修，而是因为上帝已经先借着祂的能力和伟大的应许，把生命与敬虔所需的一切白白赐给了我们。",
+      "key_verse_note_en": "These two verses anchor the entire chapter's call to growth: Christian character does not rest on self-effort alone, but flows from God's prior gift of everything we need for life and godliness through His promises.",
+      "briefing_intro_zh": "欢迎来到彼得后书第一章。写这封信时，使徒彼得知道自己离世的日子不远了。他用极其诚恳的语气告诉我们：在追求成长之前，先看清上帝已经赐给我们何等丰盛的恩典，以及我们所信的真道何等可靠。",
+      "briefing_intro_en": "Welcome to Second Peter, chapter one. Knowing his time on earth is almost over, the apostle Peter shares a heartfelt final reminder. Before urging believers to grow in virtue and love, he anchors them in God's generous power and the eyewitness certainty of Christ's glory.",
+      "briefing_takeaway_zh": "愿你今天带着平安往前走：你的成长并非凭空努力，而是建立在上帝的应许和可靠的话语之上。把这些真理当作暗处的明灯，一步一步扎实前行。",
+      "briefing_takeaway_en": "Carry this encouragement with you today: spiritual growth begins with what God has already given you. Keep practicing love, and hold fast to Scripture as a steady lamp shining in a dark place.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "随从乖巧捏造的虚言",
+          "modern_phrase": "根据巧妙虚构的传说",
+          "bsb_phrase": "follow cleverly devised fables",
+          "original_term": "σεσοφισμένοις μύθοις (sesophismenois mythois) — cleverly devised myths or fables",
+          "explanation_zh": "1919年和合本中的「乖巧」在旧时指聪明、巧妙，但现代中文里常指听话温顺，容易让读者误解。现代译本的「巧妙虚构的传说」与BSB译文一致，更准确地传达出使徒并非在讲人为编造的故事。",
+          "explanation_en": "In 1919 Chinese, 乖巧 meant clever or cunning, whereas today it usually means obedient or well-behaved, which can obscure the meaning for modern readers. The modern Chinese wording and BSB clearly capture the Greek warning against cleverly fabricated myths."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "我们并有先知更确的预言",
+          "modern_phrase": "这使我们更加确信先知的预言",
+          "bsb_phrase": "We also have the word of the prophets as confirmed beyond doubt",
+          "original_term": "βεβαιότερον τὸν προφητικὸν λόγον (bebaioteron ton prophētikon logon) — the prophetic word made more certain",
+          "explanation_zh": "和合本沿用文言句式「并有……更确的」，容易让人疑惑预言是和什么相比才「更确」。现代译本与BSB把上下文衔接清楚：彼得亲眼见证基督的威荣，这正使先知的预言得到进一步印证，更加可靠可信。",
+          "explanation_en": "The 1919 CUV preserves compact classical phrasing that can leave readers wondering what makes the prophets' word 'more certain.' Both the modern Chinese version and the BSB smoothly clarify the logic: Peter's eyewitness experience confirms the prophetic word beyond doubt."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "警惕假教师与审判",
+      "title_en": "False Teachers and Certain Judgment",
+      "summary_zh": "彼得严厉警告信徒，教会中将出现假教师，用欺骗与贪婪扭曲真理并引人放纵私欲。他引用堕落天使、挪亚洪水与所多玛覆灭的例子，表明神既会审判不义之人，也懂得拯救敬虔之人。最后他剖析假教师看似许诺自由、实则受败坏奴役的本质，提醒信徒切勿重返世俗的污秽。",
+      "summary_en": "Peter warns believers that false teachers will arise within the community, using greed and deception to distort the truth and promote corrupt living. Drawing on the examples of the sinning angels, the flood in Noah’s day, and the destruction of Sodom and Gomorrah, he affirms that God both judges the unrighteous and rescues the godly. He concludes by exposing these teachers as slaves to depravity who promise freedom, urging believers not to turn back to the world’s corruption.",
+      "context_zh": "彼得后书由使徒彼得写给信徒，在第一章确认真先知所传的真理后，本章转而揭露并警告混入群体的假教师。",
+      "context_en": "Written by the apostle Peter to believers, this chapter pivots from his affirmation of true prophecy in chapter 1 to a direct warning against false teachers infiltrating the community.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这节经文总结了前面三个旧约历史例子的核心：主既有能力搭救敬虔的人脱离试炼，也必将不义的人留在审判之下。",
+      "key_verse_note_en": "This verse anchors the three Old Testament examples just cited, affirming that the Lord reliably rescues the godly from trials while reserving the unrighteous for judgment.",
+      "briefing_intro_zh": "欢迎来到彼得后书第二章。上一章彼得谈到了真先知所传的真理，这一章他话锋一转，提醒我们要警惕教会里的假教师。听的时候，请留意神如何既审判败坏的恶人，又细心搭救敬虔的人。",
+      "briefing_intro_en": "Welcome to Second Peter chapter two. After affirming true prophecy, Peter turns to a sober warning about false teachers arising within the community. As you listen, notice both the seriousness of his warning and the comforting promise that God knows how to rescue the godly.",
+      "briefing_takeaway_zh": "假教师许诺自由，却让人再次陷入捆绑；唯有认识主耶稣，才能走上真正的自由之路。愿我们持守真理，依靠那位懂得拯救敬虔之人的主。",
+      "briefing_takeaway_en": "False teachers promise freedom while leading people back into slavery, yet God remains faithful to rescue those who honor him. Hold fast to the truth of Christ, where true freedom is found.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "轻慢主治之人",
+          "modern_phrase": "轻视权柄",
+          "bsb_phrase": "despise authority",
+          "original_term": "κυριότης (kyriotēs) — lordship, ruling authority",
+          "explanation_zh": "和合本将希腊文原词译作古雅的“主治之人”，现代读者容易误解为某个具体的人，甚至联想到“主治医生”。现代译本“轻视权柄”与BSB的“despise authority”直接点出原意，指这些假教师蔑视神所设立的统治权柄。",
+          "explanation_en": "The 1919 CUV uses the archaic phrase “主治之人,” which modern Chinese readers can easily take to mean a specific individual or misread through modern idioms like “attending physician.” Both cmncbs (“轻视权柄”) and BSB (“despise authority”) faithfully convey the abstract Greek noun kyriotēs—lordship or ruling authority."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "好像没有灵性",
+          "modern_phrase": "好像没有理性",
+          "bsb_phrase": "like irrational animals",
+          "original_term": "ἄλογος (alogos) — without reason, irrational",
+          "explanation_zh": "和合本的“没有灵性”在当代汉语中常指缺乏属灵悟性，但此处希腊文原词强调的是缺乏理智与判断力，如同单凭本能行事的野兽。现代译本“好像没有理性”配合BSB的“like irrational animals”，更准确地传达了彼得斥责假教师妄加毁谤的荒谬。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrase “没有灵性” can sound like lacking spirituality or spiritual insight, whereas the Greek term alogos refers to being devoid of reason. Both cmncbs (“好像没有理性”) and BSB (“like irrational animals”) clarify that Peter is comparing these slanderous teachers to unreasoning creatures driven by instinct."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "主的宽容与新天新地",
+      "title_en": "The Lord's Patience and New Creation",
+      "summary_zh": "面对末世冷嘲热讽、质疑主再临应许的人，彼得提醒信徒，上帝曾凭话语创造并审判世界，如今也正以祂的时间表保守天地。主看似拖延，其实是出于长久的宽容，盼望人人都悔改得救；但主的日子终必如贼般突然临到，引向有公义同在的新天新地。因此，彼得勉励读者持守圣洁与警醒，留意不法之徒曲解经文，并在耶稣基督的恩典与认识上不断长进。",
+      "summary_en": "Addressing scoffers who mock the promise of Christ's return, Peter reminds believers that God created and judged the world by His word and now keeps the present heavens and earth for judgment. What looks like delay is actually the Lord's patient mercy, desiring everyone to repent before the Day of the Lord arrives suddenly like a thief and ushers in a new heaven and new earth where righteousness dwells. Peter concludes by urging believers to live holy and blameless lives, guard against those who distort Scripture, and keep growing in the grace and knowledge of Jesus Christ.",
+      "context_zh": "这是彼得后书的最后一章，彼得本人正写信劝勉当时的教会。他从前文斥责假教师转向温柔地勉励信徒，呼吁他们记起先知和使徒传下的教导。",
+      "context_en": "This is the closing chapter of 2 Peter, written directly by Peter to encourage the churches. Here he shifts from denouncing false teachers to exhorting believers to remember the message of the prophets and apostles.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节正面回应了嘲笑者对主再临的质疑，点出上帝的等待并非迟延失信，而是出于不愿一人灭亡的宽容与怜悯。",
+      "key_verse_note_en": "This verse directly answers the scoffers' doubt about Christ's return, revealing that God's waiting is not broken slowness but patient mercy inviting everyone to repent.",
+      "briefing_intro_zh": "在这一章，彼得从揭露假教师转向劝勉信徒。面对嘲笑主再临迟迟未实现的声音，他提醒我们，上帝看一日如千年，等待其实是祂的宽容。让我们带着盼望，一起聆听彼得后书第三章。",
+      "briefing_intro_en": "In this final chapter, Peter shifts from warning about false teachers to encouraging believers. When scoffers mock the promise of Christ's return, Peter reminds us that God's apparent delay is really patient mercy, giving everyone time to repent. Let's listen to Second Peter chapter three together.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以停下来想一想：主的日子终必到来，而在等待新天新地的日子里，愿我们在基督的恩典中扎根，过圣洁又安然的生活。",
+      "briefing_takeaway_en": "As we reflect on this chapter, take heart that God's patience means there is still grace and time. While we wait for the new heaven and new earth, let's keep growing in Christ's grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "他们故意忘记",
+          "modern_phrase": "他们故意忽略",
+          "bsb_phrase": "they deliberately overlook",
+          "original_term": "λανθάνω (lanthanō) — to escape notice / intentionally ignore",
+          "explanation_zh": "和合本的“故意忘记”容易让人联想到先记住再抹去记忆，而现代中文译本的“故意忽略”与 BSB 的 deliberately overlook 更贴切地传达出希腊原文的本意，即嘲笑者明明有证据却蓄意视而不见。",
+          "explanation_en": "While the 1919 CUV wording can sound like deliberately forgetting something once memorized, the modern rendering and BSB more clearly reflect the Greek idea of willfully shutting one's eyes to evident truth."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "从自己坚固的地步上坠落",
+          "modern_phrase": "失去原本坚定的立场",
+          "bsb_phrase": "fall from your secure standing",
+          "original_term": "στηριγμός (stērigmos) — firm footing / secure standing",
+          "explanation_zh": "在现代汉语里，“地步”常带有处境或余地的含义，读起来略显晦涩。现代译本的“失去原本坚定的立场”结合 BSB 的 fall from your secure standing，清晰表达了信徒在真理中稳固站立、避免摇动的含义。",
+          "explanation_en": "In contemporary Chinese, the archaic phrase used in the 1919 CUV feels vague because the term for footing now commonly implies a plight or margin of room. The modern Chinese wording and BSB clearly convey the Greek sense of losing one's firm, steady footing in the truth."
+        }
+      ]
+    }
+  }
+}

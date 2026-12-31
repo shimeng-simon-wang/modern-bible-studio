@@ -1,0 +1,133 @@
+{
+  "version": 2,
+  "book_id": "HAG",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "哈该书呼吁灰心丧志的归回余民放下对个人安逸的执着、省察自己的道路，因为他们一旦优先重建神的殿，便会经历神的同在、复兴的赐福，以及借着大卫后裔成就的荣耀盼望。",
+    "big_idea_en": "Haggai calls a discouraged remnant to shift their priorities from personal comfort to rebuilding God's house, promising his abiding presence, renewed blessing, and a glorious future secured through the line of David.",
+    "author_date_zh": "本书未明言作者姓名，但传统与学界普遍认为系先知哈该本人记录或在其讲论后不久整理成书。除哈该书外，以斯拉记五章1节及六章14节亦提到他与撒迦利亚一同劝勉百姓。书内四篇信息皆有精确纪年，集中于波斯王大流士二年的短短四个月内（主前520年8月底至12月中），而圣殿最终于主前515年竣工。",
+    "author_date_en": "Although the book does not explicitly name its author, it is widely attributed to the prophet Haggai himself, either written directly by him or compiled shortly after his ministry. Little is known about his personal life, though Ezra 5:1 and 6:14 note his partnership with Zechariah. All four messages are precisely dated within a four-month span in 520 BC, during the second year of King Darius of Persia, leading to the Temple's completion in 515 BC.",
+    "setting_zh": "主前538年，波斯王居鲁士颁布谕旨准许被掳的犹大人返回家园，然而重建圣殿的工程在初期遇阻后便停滞了近二十年。到了主前520年，回归的余民人数寥寥，身处波斯帝国辖下，饱受旱灾、歉收与周遭敌意的困扰。面对残破的圣殿，百姓陷入冷漠与自顾自的生活，忙着装修自己有天花板遮盖的房屋，却任由神的殿荒凉。",
+    "setting_en": "After King Cyrus of Persia permitted Jewish exiles to return home in 538 BC, initial enthusiasm for rebuilding the Temple quickly stalled under local opposition for nearly twenty years. By 520 BC, the small remnant living as Persian subjects endured drought, failing harvests, and lingering discouragement. Rather than face the daunting rubble of God's house, the people grew apathetic and invested their energy into their own paneled homes.",
+    "literary_guide_zh": "全书仅两章，由四篇日期清晰、主旨鲜明的先知信息组成（1:1-15；2:1-9；2:10-19；2:20-23），并穿插简短的叙事记载。阅读时可留意先知犀利的反问句、反复出现的呼召（如「你们要省察自己的行为」），以及2章10至14节中祭司关于圣洁与污秽的问答。与许多发出警告却无人理会的先知书不同，哈该书记载了领袖和百姓罕见而迅速的顺服回应，并在末了将现实的重建工作升华到末世与大卫之约的宏大视野中。",
+    "literary_guide_en": "Across just two chapters, Haggai unfolds as four precisely dated prophetic messages (1:1-15; 2:1-9; 2:10-19; 2:20-23) framed by concise narrative notes. Notice the prophet's sharp rhetorical questions, his repeated refrain urging the people to give careful thought to their ways, and the priestly ruling on holiness and defilement in 2:10-14. Unlike many prophetic books met with stubborn resistance, Haggai highlights immediate obedience and lifts a humble construction project into the sweeping horizon of God's cosmic kingdom and Davidic promise.",
+    "why_modern_helps_zh": "1919年和合本译文庄重优美，诸如「我与你们同在」「我要震动万国」等经典句式早已深入人心。将新译本风格的当代译本中文（cmncbs）与现代英文（BSB）并列对照阅读，能更清晰地呈现哈该如现场布道般紧凑利落的口语张力，理顺第二章关于圣洁与污秽的律例对话逻辑，并帮助读者更准确地把握波斯纪年、农事灾荒词汇，以及2章7节「万国所珍爱的」（或财宝）与2章23节「印章」等关键意象的丰富涵义。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) carries enduring dignity in beloved phrases such as God's promise to be with his people and to shake the nations. Reading cmncbs and BSB alongside it adds crisp clarity to Haggai's brisk, spoken sermon style, untangles the legal reasoning of the priestly dialogue on purity and defilement in 2:10-14, and illuminates Persian date formulas, agricultural idioms, and key theological phrases like the treasures of all nations (2:7) and the royal signet ring (2:23).",
+    "outline": [
+      {
+        "range": "1:1-15",
+        "title_zh": "省察己行，立志重建圣殿",
+        "title_en": "Consider Your Ways and Rebuild the Temple"
+      },
+      {
+        "range": "2:1-9",
+        "title_zh": "圣殿将来的荣光与神的同在",
+        "title_en": "The Coming Glory of the Temple"
+      },
+      {
+        "range": "2:10-19",
+        "title_zh": "圣洁的律例与转逆为福的应许",
+        "title_en": "A Ruling on Purity and Renewed Blessing"
+      },
+      {
+        "range": "2:20-23",
+        "title_zh": "震动万国与大卫家的印信",
+        "title_en": "Shaking the Nations and the Signet Ring"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "更新优先次序与即刻顺服",
+        "en": "Right Priorities and Immediate Obedience"
+      },
+      {
+        "zh": "神信实的同在胜过灰心与匮乏",
+        "en": "God's Faithful Presence Overcomes Discouragement"
+      },
+      {
+        "zh": "外在敬拜须与内在圣洁相符",
+        "en": "True Worship Requires Holiness of Heart"
+      },
+      {
+        "zh": "指向弥赛亚的大卫之约与荣耀国度",
+        "en": "Davidic Covenant Hope Pointing to the Messiah"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "省察与重建圣殿",
+      "title_en": "A Call to Rebuild God’s House",
+      "summary_zh": "在波斯王大流士执政第二年，耶和华借着先知哈该责备归回的百姓忙于营造私宅，却以时机未到为由任凭圣殿荒废。他呼召他们省察自己的行为与收成匮乏的缘由，并上山伐木重建圣殿。所罗巴伯、约书亚和众百姓敬畏顺服，在得到上帝同在的应许后，于六月二十四日动工兴建。",
+      "summary_en": "In the second year of King Darius, the LORD sends the prophet Haggai to confront the people for claiming it is not yet time to rebuild his house while busying themselves with their own homes. He calls them to examine their ways and recognize that their poor harvests stem from neglecting his temple. Responding with fear and obedience, Zerubbabel, Joshua, and the remnant are assured of God’s presence and begin rebuilding on the twenty-fourth day of the sixth month.",
+      "context_zh": "这是哈该书的开篇，时间明确记载在大流士王执政第二年六月一日。耶和华借着先知哈该，向犹大省长所罗巴伯、大祭司约书亚以及被掳归回后的众余民发出第一段劝勉。",
+      "context_en": "This opening chapter records the first dated message of Haggai, delivered on the first day of the sixth month in the second year of King Darius of Persia. The LORD speaks through Haggai to Governor Zerubbabel, High Priest Joshua, and all the remnant who had returned from exile.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "百姓刚刚表现出敬畏与顺服，上帝立刻借先知赐下“我与你们同在”的简短应许，坚固他们在艰难处境中重建圣殿的信心。",
+      "key_verse_note_en": "As soon as the leaders and people turn in reverence and obedience, God sends the concise assurance, I am with you, giving them strength to begin the work of rebuilding.",
+      "briefing_intro_zh": "欢迎收听哈该书第一章。百姓忙着经营自己的生活，却一再推迟重建圣殿。上帝借着先知哈该提醒他们省察优先次序，也带来同在的应许。让我们静下心来，一同聆听。",
+      "briefing_intro_en": "Welcome to Haggai chapter one. In the second year of King Darius, the people are busy with their own homes while the LORD’s house lies in ruins. Through the prophet Haggai, God calls them to examine their priorities and promises his presence. Let us listen thoughtfully.",
+      "briefing_takeaway_zh": "百姓听见后，就敬畏并顺服上帝，在六月二十四日动工重建。今天，愿“我与你们同在”的应许，带给我们力量，把心先放在上帝的事上。",
+      "briefing_takeaway_en": "Notice how quickly the leaders and people respond in obedience, starting the work that very month. May God’s promise, I am with you, give us courage to honor him first today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "住天花板的房屋",
+          "modern_phrase": "住在华丽的房子里",
+          "bsb_phrase": "live in your paneled houses",
+          "original_term": "סְפוּנִים (sephunim) — overlaid or paneled with fine wood",
+          "explanation_zh": "1919年和合本直译为“天花板的房屋”，当时普通人家少有木质顶棚，尚可显出考究；但今天读来容易误以为只是有屋顶的寻常住宅。现代中文译本译作“华丽的房子”，BSB译作“paneled houses”，更清晰地传达出百姓装修精致私宅、却任凭圣殿荒废的强烈对比。",
+          "explanation_en": "The 1919 CUV rendering “天花板的房屋” (“houses with ceilings”) conveyed wealth in an era when finished wood ceilings were rare, yet modern readers may mistake it for an ordinary house. Both cmncbs (“华丽的房子”) and BSB (“paneled houses”) more clearly capture the luxury of wood-paneled homes set against the LORD’s ruined house."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "将工钱装在破漏的囊中",
+          "modern_phrase": "挣来的工钱却放在破漏口袋中",
+          "bsb_phrase": "earn wages to put into a bag pierced through",
+          "original_term": "צְרוֹר נָקוּב (tzeror naquv) — a pouch or moneybag pierced through",
+          "explanation_zh": "和合本使用典雅的“囊”字和“得工钱的”表达，文风庄重，但对当代读者略显隔阂。现代中文译本改为“挣来的工钱却放在破漏口袋中”，BSB也准确译出被刺穿的袋子，生动呈现出辛劳所得不断流失的处境。",
+          "explanation_en": "The 1919 CUV preserves an elevated literary tone with older terms such as “囊” (pouch) and “得工钱的” (wage-earner), which feel slightly distant today. Modern Chinese (“破漏口袋中”) and BSB (“a bag pierced through”) render the Hebrew image vividly, illustrating hard-earned wages slipping away."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "圣殿后来的荣耀",
+      "title_en": "Greater Glory for the Rebuilt Temple",
+      "summary_zh": "耶和华借先知哈该先后三次发出信息，安慰因新殿看似简陋而灰心的百姓。神鼓励所罗巴伯、约书亚和众民刚强动工，因为祂的灵依然住在他们当中，并且应许将震动万国、使这殿后来的荣耀大过从前，同时赐下平安。随后神借着祭司对圣洁与不洁净的判例指出过去劳苦无果的原因，并宣告从圣殿奠基的日子起必赐福给他们，且必使所罗巴伯作祂盖印的戒指。",
+      "summary_en": "Through three messages delivered by Haggai, the LORD encourages a community discouraged by how small the rebuilt temple appears compared to the past. He urges Zerubbabel, Joshua, and the people to be strong and work because His Spirit remains among them, promising to shake the nations, fill this house with greater glory than before, and grant peace. After using a priestly ruling on holiness and defilement to show why their earlier harvests failed, God pledges to bless them from the day the temple foundation was laid and declares that He will make Zerubbabel like His signet ring.",
+      "context_zh": "这是哈该书的第二章，也是全书的最后一章，记载了神在大流士王第二年七月二十一日和九月二十四日借先知哈该所传的三次话语。听众是犹大省长所罗巴伯、大祭司约书亚以及剩下的百姓，当时住棚节的最后一天刚提醒了他们昔日所罗门圣殿的辉煌。",
+      "context_en": "This final chapter of Haggai records three messages the LORD spoke through Haggai to Governor Zerubbabel, High Priest Joshua, and the remnant of the people on the twenty-first day of the seventh month and the twenty-fourth day of the ninth month in Darius's second year. The first message arrives on the last day of the Festival of Tabernacles, when memories of Solomon's Temple deepened the people's discouragement.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节是全章鼓励的核心，万军之耶和华向气馁的余民保证，尽管眼前重建的圣殿看似无足轻重，但祂亲自掌管金银与万国，必使这殿后来的荣耀超越从前，并在此赐下平安。",
+      "key_verse_note_en": "This verse anchors the chapter's encouragement: even though the rebuilt temple looked like nothing in comparison to the former one, the LORD of Hosts who owns all silver and gold promises greater glory ahead and peace in this place.",
+      "briefing_intro_zh": "欢迎来到哈该书第二章。看着重建中的圣殿远不如从前辉煌，百姓难免失落。这一章里，神借哈该三次发出信息，鼓励他们刚强动工，并应许这殿后来的荣耀将超越从前。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Haggai chapter two. As the people look at the rebuilt temple, it seems painfully small compared to the past. Through three messages from the Lord, Haggai lifts their eyes beyond disappointment, reassuring them of God's presence and promising a future glory far greater than before. Let's listen in.",
+      "briefing_takeaway_zh": "神看重的不是眼前外表的规模，而是祂子民的忠心与回转。哪怕今天的起点看起来微不足道，只要神与我们同在，未来的盼望与赐福就永远在祂手中。",
+      "briefing_takeaway_en": "Even when our present efforts look small compared to the past, God is not finished. When we turn to Him in faithful obedience, His Spirit remains with us and His blessing marks a new beginning.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "那时，我的灵住在你们中间",
+          "modern_phrase": "我的灵仍住在你们当中",
+          "bsb_phrase": "My Spirit remains among you",
+          "original_term": "עֹמֶדֶת (omedet) — stands / remains present",
+          "explanation_zh": "1919年和合本在此加上「那时」，容易让人误以为神的灵只在出埃及的历史时期与以色列人同在。现代中文圣经和BSB依据希伯来文分词的持续含义，清楚表明神的灵此刻仍然住在他们当中，这正是他们今天不必惧怕的力量所在。",
+          "explanation_en": "The 1919 CUV adds 'at that time,' which can sound as though God's Spirit dwelt with Israel only back during the Exodus. Following the ongoing force of the Hebrew participle, both cmncbs and BSB make clear that God's Spirit still remains among them right now, giving them present assurance not to fear."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "我必以你为印",
+          "modern_phrase": "我必使你作我盖印的戒指",
+          "bsb_phrase": "I will make you like My signet ring",
+          "original_term": "חוֹתָם (chotam) — royal signet ring",
+          "explanation_zh": "和合本简练的「印」字，对现代读者而言可能只联想到普通的印章。现代中文圣经与BSB明确译出这是「盖印的戒指」，更能传达古近东君王随身佩戴印戒所代表的尊贵地位、权威托付与亲密拣选。",
+          "explanation_en": "The concise CUV wording 'a seal' can sound like an ordinary office stamp to modern readers. Rendering the Hebrew as 'signet ring' in cmncbs and BSB captures the rich royal imagery of a personal ring worn by a king—symbolizing chosen status, delegated authority, and close relationship."
+        }
+      ]
+    }
+  }
+}

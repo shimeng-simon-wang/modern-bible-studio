@@ -1,0 +1,845 @@
+{
+  "version": 2,
+  "book_id": "JHN",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "约翰福音邀请读者凝视那道成肉身的圣言，借着耶稣不容置疑的神迹与甘愿牺牲的荣耀，使我们信他是上帝的儿子，并在他的名里得着永恒的生命。",
+    "big_idea_en": "The Gospel of John invites readers to behold the Word made flesh—through Jesus’ unmistakable signs and sacrificial glory—so that we may believe he is the Son of God and receive eternal life in his name.",
+    "author_date_zh": "传统认定由使徒约翰（书中自称“耶稣所爱的门徒”）所写，约于公元85至95年间晚年定居以弗所时完成，是一份基于亲眼见证的回忆与神学阐述（参约翰福音19:35；21:24）。",
+    "author_date_en": "Traditionally attributed to the apostle John (“the disciple Jesus loved”), written in Ephesus around AD 85–95 as a seasoned eyewitness account of Jesus’ life and ministry (see John 19:35; 21:24).",
+    "setting_zh": "公元一世纪末，以弗所的小型基督徒群体在向同胞宣讲福音时，面临当地犹太会堂拉比的尖锐质疑，争论耶稣究竟是不是弥赛亚和上帝的儿子。随着信主的人增多、逼迫加剧，教会后来又经历了内部异端带来的动荡。晚年迁居此地的使徒约翰，怀着牧者与神学家的胸襟，把亲历的见证记录下来，好坚定那些没有亲眼见过耶稣的信徒的信心（约翰福音20:29）。",
+    "setting_en": "In late first-century Ephesus, a small Christian community faced sharp debates with local synagogue rabbis over whether Jesus could truly be the Messiah and Son of God. As more people turned to Christ, opposition intensified, later compounded by internal conflict from false teachers. Having settled in Ephesus in his later years, the apostle John wrote down his firsthand recollections to strengthen believers who had never seen Jesus in person (John 20:29).",
+    "literary_guide_zh": "约翰福音将亲历叙事与悠长深邃的讲论交织在一起，并善用光与暗、活水、生命的粮、葡萄树等日常意象来揭示属灵真相。全书清晰分为两大篇章：第1至12章常被称为“神迹书”，记录耶稣向犹太世界公开显现自己的七个神迹与“我是”宣告；第13至21章则被称为“荣耀书”，聚焦他与门徒的私密谈话、十字架受难与复活。阅读时不妨放慢脚步，留意尼哥底母夜访、撒马利亚妇人打水等对话中的双关与反讽，并始终牢记约翰在20:31点明的写作目的。",
+    "literary_guide_en": "John weaves eyewitness storytelling together with long, contemplative discourses and layered symbols such as light and darkness, living water, bread, and the vine. He shapes the Gospel into two grand movements: chapters 1–12 (“The Book of Signs”), recording Jesus’ public self-revelation through remarkable signs and “I am” declarations, and chapters 13–21 (“The Book of Glory”), focusing on his intimate farewell teaching, cross, and resurrection. Read slowly, watch for subtle wordplay and irony in encounters like Nicodemus or the Samaritan woman, and keep John’s stated purpose (20:31) in view throughout.",
+    "why_modern_helps_zh": "1919年《和合本》文字典雅隽永，“太初有道”“我就是道路、真理、生命”等经文滋养了一代又一代华人信徒，至今仍是值得敬重的经典。不过，约翰福音的希腊原文包含丰富的修辞层次与细腻的双关语（例如第3章兼有“重生”与“从上头生”的双重含义），且长篇讲论中的逻辑转折与对话语调颇为紧凑。将现代汉语《当代译本》（cmncbs）与清晰忠实的英文《庇哩亚标准译本》（BSB）对照阅读，能更准确地呈现序言的诗歌对称感、人物对话的真实张力，以及约翰那既亲切温暖又直击人心的神学论证。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds a deeply honored place in Chinese faith, offering timeless phrasing like “In the beginning was the Word” that has shaped generations. At the same time, John’s Greek relies on delicate theological wordplay (such as “born again / born from above” in chapter 3), poetic symmetry in the prologue, and flowing argument across long farewell discourses. Pairing the modern Chinese Contemporary Bible (cmncbs) alongside the crisp, faithful Berean Standard Bible (BSB) clarifies who is speaking, unpacks nuanced dialogue with figures like Nicodemus and Pilate, and brings out both the intimate warmth and penetrating logic of John’s Gospel.",
+    "outline": [
+      {
+        "range": "1:1-18",
+        "title_zh": "序言：太初的圣言道成肉身",
+        "title_en": "Prologue: The Eternal Word Made Flesh"
+      },
+      {
+        "range": "1:19-4:54",
+        "title_zh": "神迹书（上）：早期见证与个人相遇",
+        "title_en": "Book of Signs (I): Early Witnesses and Encounters"
+      },
+      {
+        "range": "5:1-12:50",
+        "title_zh": "神迹书（下）：节期中的神迹与公开辩论",
+        "title_en": "Book of Signs (II): Signs and Debates at the Feasts"
+      },
+      {
+        "range": "13:1-17:26",
+        "title_zh": "荣耀书（上）：临别教导与大祭司的祷告",
+        "title_en": "Book of Glory (I): Farewell Discourse and Prayer"
+      },
+      {
+        "range": "18:1-21:25",
+        "title_zh": "荣耀书（下）：十字架、复活与使命托付",
+        "title_en": "Book of Glory (II): Cross, Resurrection, and Commissioning"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "道成肉身：耶稣即是上帝的完整自我启示",
+        "en": "The Incarnate Word: Jesus as God’s full self-revelation"
+      },
+      {
+        "zh": "指向信心的神迹与见证",
+        "en": "Signs and eyewitness testimony that invite faith"
+      },
+      {
+        "zh": "当下即可得着的永恒生命",
+        "en": "Eternal life available here and now"
+      },
+      {
+        "zh": "在十字架上显明的颠覆性荣耀",
+        "en": "Divine glory revealed paradoxically through the cross"
+      },
+      {
+        "zh": "彼此相爱与圣灵（保惠师）的常驻同在",
+        "en": "Abiding love and the promised presence of the Spirit"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "道成肉身与首批门徒",
+      "title_en": "The Word Made Flesh and First Disciples",
+      "summary_zh": "约翰福音第一章先以庄严的序言揭示太初的“道”就是上帝，万物借祂而造，而祂道成肉身住在我们中间，带来恩典与真理。随后，施洗约翰明确否认自己是基督，在约旦河东岸见证耶稣是除去世人罪恶的上帝的羔羊。章节结尾记述了安得烈、西门、腓力和拿但业回应呼召、跟从耶稣的经过。",
+      "summary_en": "John opens with a sweeping prologue revealing that the eternal Word was with God and was God, created all things, and became flesh to dwell among us full of grace and truth. John the Baptist then testifies beyond the Jordan, denying he is the Christ and pointing to Jesus as the Lamb of God who takes away the sin of the world. The chapter concludes as the first disciples—Andrew, Simon Peter, Philip, and Nathanael—answer the call to come and follow Jesus.",
+      "context_zh": "这是约翰福音的开篇章节。作者先以庄严的序言介绍太初就存在并道成肉身的耶稣，随后记述施洗约翰的见证，以及耶稣呼召首批门徒的对话与经历。",
+      "context_en": "This is the opening chapter of the Gospel of John. The narrator begins with a majestic prologue introducing Jesus as the eternal Word made flesh, then shifts to the testimony of John the Baptist and the earliest conversations between Jesus and his first disciples.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "全章的核心转折点：太初创世的“道”并没有停留在遥远的天上，而是亲自成为肉身住在人类中间，把上帝的恩典、真理与荣耀真实地显明出来。",
+      "key_verse_note_en": "The pivotal verse of the chapter: the eternal Word who made all things stepped into history in human flesh, dwelling among us and visibly revealing God's grace, truth, and glory.",
+      "briefing_intro_zh": "欢迎来到约翰福音第一章。这一章带我们回到太初，看见与上帝同在的“道”如何照亮黑暗、来到我们中间，并呼召首批门徒。聆听时，不妨留意“光”与“见证”这两个核心主题。",
+      "briefing_intro_en": "Welcome to the first chapter of John. We begin before creation itself, discovering how the eternal Word steps into our world as light in the darkness and invites the very first disciples to follow. As you listen, notice the recurring themes of light and testimony.",
+      "briefing_takeaway_zh": "这一章留给我们最温暖的邀请，就是“你们来看吧”。上帝没有只停留在高远的概念里，而是走进我们的生活，期待我们亲自认识祂、跟随祂。",
+      "briefing_takeaway_en": "The chapter leaves us with a warm, simple invitation: come and see. God did not remain a distant idea. He stepped into our world, inviting ordinary people to know him firsthand.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "黑暗却不接受光",
+          "modern_phrase": "黑暗不能吞灭光",
+          "bsb_phrase": "the darkness has not overcome it",
+          "original_term": "κατέλαβεν (katelaben) — to overcome, seize, or comprehend",
+          "explanation_zh": "1919年和合本译作“不接受”，读起来像是一种被动的拒绝。现代中文与BSB则忠实呈现了希腊原文动词“胜过、抓住、扑灭”的张力，表明黑暗虽然敌对，却永远无法吞灭真光。",
+          "explanation_en": "The 1919 CUV rendering 'did not accept' sounds like passive refusal. Both cmncbs and BSB capture the active force of the Greek verb katelaben—to seize, overcome, or extinguish—showing that darkness opposes the light yet can never defeat it."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "反成了在我以前的，因他本来在我以前",
+          "modern_phrase": "却比我位分高，因为祂在我之前已经存在了",
+          "bsb_phrase": "has surpassed me because He was before me",
+          "original_term": "ἔμπροσθέν μου ... πρῶτός μου (emprosthen mou ... prōtos mou) — ahead of me in rank ... prior to me in existence",
+          "explanation_zh": "和合本两处都译为“在我以前”，虽然贴近字面，但初读者容易觉得语义重复、略显费解。现代中文与BSB清楚区分了两个不同的希腊词组：前半句指耶稣的地位与位分超越约翰，后半句则指祂在时间与太初里早已存在。",
+          "explanation_en": "By repeating the exact same phrase ('before me') twice, the 1919 CUV can read like a puzzle to modern listeners. Modern Chinese and BSB clearly distinguish the two Greek expressions: the first speaks of Jesus surpassing John in rank, while the second grounds that supremacy in Jesus' prior, eternal existence."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "迦拿婚宴与洁净圣殿",
+      "title_en": "Wedding Wine and the Cleansed Temple",
+      "summary_zh": "在加利利迦拿的婚宴上，耶稣应母亲所提的难处，将六口洁净礼仪用的石缸之水变成上等美酒，行出祂的第一个神迹并彰显荣耀。随后在耶路撒冷过逾越节时，祂赶出圣殿外院的商贩和牲畜，并以“三天内重建这殿”暗指自己的身体与复活。面对因神迹而信祂的众人，耶稣并未轻易信任，因为祂洞悉人的内心。",
+      "summary_en": "At a wedding in Cana of Galilee, Jesus turns six stone jars of purification water into fine wine—His first sign, revealing His glory so that His disciples believe in Him. Afterward, during Passover in Jerusalem, He drives sellers and livestock from the temple courts and speaks of raising a destroyed temple in three days, pointing to His own body. Although many see His signs and believe, Jesus does not entrust Himself to them because He knows every human heart.",
+      "context_zh": "本段位于约翰福音开篇，由使徒约翰叙述。呼召首批门徒后，耶稣藉着婚宴与逾越节圣殿这两个犹太标志性场合，正式展开公开事工并显明祂的身份。",
+      "context_en": "Early in the Gospel of John, the narrator follows Jesus from the calling of His first disciples into His public ministry. Through two iconic Jewish settings—a village wedding and the Passover temple—Jesus reveals who He is and the meaning of His mission.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "这是约翰福音中耶稣所行的头一个“神迹”，重点不仅在于神奇本身，更在于彰显祂的荣耀，引导门徒生发真实的信心。",
+      "key_verse_note_en": "This summarizes the purpose of Jesus’ first miraculous sign in John: not merely to impress a crowd, but to reveal His glory and bring His disciples to believe in Him.",
+      "briefing_intro_zh": "欢迎来到约翰福音第二章。耶稣走进犹太人的日常生活，用两个行动显明祂的身份：在迦拿婚宴上把水变为美酒，又在逾越节期间洁净圣殿。听的时候，请留意祂怎样回应人群，以及祂说的“殿”究竟指什么。",
+      "briefing_intro_en": "Welcome to John chapter two. Jesus steps into everyday Jewish life with two striking moments: turning purification water into fine wine at a Cana wedding, and clearing the temple courts during Passover. As you listen, notice how He reveals His glory and what He means by rebuilding the temple.",
+      "briefing_takeaway_zh": "无论是把最好的酒留到最后，还是以自己的身体作为真正的圣殿，耶稣带来的不是小修小补，而是全新的生命与荣耀。愿你今天也信靠祂。",
+      "briefing_takeaway_en": "From saving the best wine for last to speaking of His own body as the temple, Jesus does not simply patch up old customs. He reveals fresh glory and invites a deeper trust that sees straight to the heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "母亲，我与你有什么相干？",
+          "modern_phrase": "女士，何必把我牵扯进去？",
+          "bsb_phrase": "Woman, what is that to you and to Me?",
+          "original_term": "γύναι, τί ἐμοὶ καὶ σοί (gynai, ti emoi kai soi) — respectful address and relational distance",
+          "explanation_zh": "和合本译作“母亲”是柔和化处理，而“我与你有什么相干”带有较生的文言腔，容易让人误以为耶稣态度严厉。现代译本与BSB忠实呈现了希腊文既尊重（女士）又表明使命界限（不按人的时间表行事）的语气。",
+          "explanation_en": "While the 1919 CUV softens the address to “Mother” and uses a stiff phrase for the idiom, both cmncbs and BSB reflect the original Greek more accurately: a respectful form of address (“Woman”) paired with a gentle boundary clarifying that Jesus acts on His Father’s timing, not human pressure."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "每口可以盛两三桶水。",
+          "modern_phrase": "每口可以盛约一百升水。",
+          "bsb_phrase": "Each could hold from twenty to thirty gallons.",
+          "original_term": "μετρητὰς δύο ἢ τρεῖς (metrētas dyo ē treis) — two or three liquid measures (~39 liters each, about 10 gallons each in ancient terms, so two to three metretai is roughly 80–120 liters / 20–30 gallons per jar).",
+          "explanation_zh": "和合本的“两三桶”容易让现代读者误以为是普通家用小水桶，低估了这个神迹的惊人分量。现代中文译本换算为“约一百升”，BSB换算为二十至三十加仑，六口缸合起来足有六百升左右，画面立刻清晰震撼。",
+          "explanation_en": "The 1919 CUV’s “two or three buckets” can mislead modern readers into picturing small household pails. By converting the ancient liquid measure into roughly one hundred liters (or twenty to thirty gallons) per jar, cmncbs and BSB make the astonishing abundance of the sign immediately clear."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "重生与上帝的爱",
+      "title_en": "New Birth and God's Saving Love",
+      "summary_zh": "法利赛人尼哥德慕在夜间来见耶稣，耶稣教导他必须从水和圣灵重生，才能进入上帝的国，并预告人子将如旷野铜蛇般被举起。随后，本章阐明上帝差独一的儿子来到世上并非定罪，而是因爱世人、赐下光与永生，邀请人凭信心接受。章末，施洗约翰以伴郎自喻，欢喜宣告祂必兴旺、我必衰微，并见证从天上来的圣子拥有父所赐的一切权柄。",
+      "summary_en": "When Nicodemus, a Pharisee and Jewish leader, visits Jesus at night, Jesus teaches that one must be born again of water and the Spirit to enter God's kingdom and foretells that the Son of Man will be lifted up like Moses' snake in the wilderness. The chapter then proclaims that God sent His one and only Son not to condemn the world but to save it through faith, calling people out of darkness into the Light. It closes with John the Baptist rejoicing like the bridegroom's friend as Jesus' ministry grows, declaring that the One from above must increase and testifying that believing in the Son brings eternal life.",
+      "context_zh": "本章紧接耶稣在犹太地行神迹之后，记载了耶稣与犹太领袖尼哥德慕的夜间对话，以及施洗约翰在哀嫩施洗时对门徒发表的见证。",
+      "context_en": "Following Jesus' early signs witnessed by many, this chapter records His nighttime conversation with Nicodemus and John the Baptist's humble witness to his disciples near Salim.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这一节将全章核心与整部福音书的主旨浓缩为一句话：上帝的爱是救恩的源头，独一儿子的赐下是代价，而信心是领受永生、免于灭亡的道路。",
+      "key_verse_note_en": "This verse distills the heart of the chapter and the entire Gospel: God's love initiates salvation, the gift of His one and only Son provides it, and faith is the way to receive eternal life.",
+      "briefing_intro_zh": "欢迎来到约翰福音第三章。夜深人静时，犹太人的官尼哥德慕私下来见耶稣，听到了关于重生的震撼教导。随后，施洗约翰也献上谦卑的见证。请静下心来，一起聆听上帝的爱与光。",
+      "briefing_intro_en": "Welcome to John chapter three. Under the cover of night, a respected leader named Nicodemus visits Jesus and hears a startling call to be born again. Soon after, John the Baptist offers his humble testimony. As you listen, notice the themes of love, light, and eternal life.",
+      "briefing_takeaway_zh": "新生命不是靠人的努力挣来的，而是上帝从上头白白赐下的恩典。像施洗约翰说的那样，愿我们学习退后一步，让那位从天上来的光越发明亮。",
+      "briefing_takeaway_en": "New life is not achieved by human effort, but freely given from above through God's love. Like John the Baptist, may we gladly step back so that Christ, the true Light, shines brighter in our lives.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "独生子",
+          "modern_phrase": "独一的儿子",
+          "bsb_phrase": "one and only Son",
+          "original_term": "μονογενής (monogenēs) — one and only, unique",
+          "explanation_zh": "1919和合本的“独生子”在现代汉语中容易被单纯理解为生理上的独生子女。新译本译为“独一的儿子”，与BSB相呼应，更清晰地传达出希腊原词强调耶稣独一无二、无可替代的身份。",
+          "explanation_en": "In modern ears, the traditional phrasing can sound strictly biological, as if emphasizing birth order. Both the modern Chinese rendering and BSB clarify that the Greek term highlights Jesus' unique, one-of-a-kind relationship with the Father."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "恐怕他的行为受责备",
+          "modern_phrase": "恐怕他们的罪行暴露出来",
+          "bsb_phrase": "for fear that his deeds will be exposed",
+          "original_term": "ἐλέγχω (elenchō) — to expose, bring to light, convict",
+          "explanation_zh": "和合本译作“受责备”，主要侧重于口头批评。现代中文与BSB将焦点准确还原为“暴露出来”，贴切地呈现了黑暗与光的对比——光会把隐藏在暗处的罪行照亮、显露无遗。",
+          "explanation_en": "While the 1919 CUV wording sounds mainly like receiving a verbal scolding, both the modern Chinese version and BSB capture the visual force of the Greek verb here, showing how the Light uncovers and exposes deeds hidden in darkness."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "井旁活水与第二神迹",
+      "title_en": "Living Water, True Worship, and a Healing",
+      "summary_zh": "耶稣在回加利利途中经过撒玛利亚，在叙加的雅各井旁向一位撒玛利亚妇人显明自己是赐下活水的弥赛亚，并教导真正的敬拜在于心灵与真理。妇人回城作见证，使许多撒玛利亚人亲耳听道后信祂是世人的救主。随后耶稣重返加利利迦拿，仅凭一句话远程医治了一位大臣病危的儿子，成就了祂在加利利的第二个神迹。",
+      "summary_en": "On His way back to Galilee, Jesus stops at Jacob's well in Samaria, reveals Himself as the Messiah who gives living water, and teaches a Samaritan woman that true worship is in spirit and in truth. Her testimony brings many townspeople to hear Jesus firsthand and confess Him as the Savior of the world. Returning to Cana in Galilee, Jesus heals a royal official's dying son from afar with a single word, performing His second sign there.",
+      "context_zh": "在约翰福音第四章，耶稣离开犹太返回加利利，途中经过撒玛利亚。与前一章夜访的尼哥底母形成鲜明对比，本章记载了祂向一位被社会边缘化的撒玛利亚妇人、门徒以及一位大臣的谈话。",
+      "context_en": "In John chapter 4, Jesus leaves Judea for Galilee and passes through Samaria, contrasting sharply with His earlier conversation with Nicodemus. The narrator records Jesus's dialogues with a marginalized Samaritan woman, His disciples, and a royal official seeking healing for his son.",
+      "key_verse_ref": "23-24",
+      "key_verse_note_zh": "这两节阐明了真正敬拜的核心：敬拜不再受限于基利心山或耶路撒冷等特定地点，因上帝是灵，人必须在心灵里并按真理敬拜祂，这正是天父所寻找的敬拜者。",
+      "key_verse_note_en": "These verses express the heart of true worship: because God is Spirit, worship is no longer tied to a specific mountain or temple, and the Father seeks those who worship Him in spirit and in truth.",
+      "briefing_intro_zh": "欢迎来到约翰福音第四章。烈日当午，旅途疲乏的耶稣坐在撒玛利亚的雅各井旁，主动向一位通常被避开的妇人要水喝。请留心听祂如何一步步跨越隔阂，把解渴的活水与真敬拜的奥秘带进她的生命。",
+      "briefing_intro_en": "Welcome to John chapter four. Tired from His journey at midday, Jesus sits beside Jacob's well in Samaria and asks a local woman for a drink. Listen closely to how He crosses social barriers to offer her living water and reveal what true worship really means.",
+      "briefing_takeaway_zh": "耶稣不因人的出身或过往而设限。无论是井旁的妇人，还是焦急求医的大臣，只要相信祂的话，就能得着超越环境的活水与新生命。",
+      "briefing_takeaway_en": "Jesus never lets background or past mistakes limit His grace. Whether for an outcast woman at a well or a desperate official seeking healing, taking Jesus at His word brings lasting life and hope.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "必须用心灵和诚实拜他",
+          "modern_phrase": "必须用心灵、按真理敬拜祂",
+          "bsb_phrase": "must worship Him in spirit and in truth",
+          "original_term": "ἀλήθεια (alētheia) — truth; πνεῦμα (pneuma) — spirit",
+          "explanation_zh": "1919年和合本将希腊文 alētheia 译为“诚实”，在今日汉语中容易被单纯理解为态度真诚。现代译文“按真理”与 BSB 的 in truth 更准确地传达了敬拜不仅关乎内心的真挚，更必须建立在上帝所启示的真理之上。",
+          "explanation_en": "The 1919 CUV renders Greek alētheia as 诚实, which modern Chinese readers often take simply as personal sincerity. The modern Chinese rendering 按真理 alongside BSB's 'in truth' more clearly captures that true worship aligns with God's revealed truth, not just genuine emotion."
+        },
+        {
+          "verse_ref": "52",
+          "verse_start": 52,
+          "cuv_phrase": "昨日未时热就退了。",
+          "modern_phrase": "昨天下午一点钟烧就退了。",
+          "bsb_phrase": "The fever left him yesterday at the seventh hour.",
+          "original_term": "ὥρα ἑβδόμη (hōra hebdomē) — the seventh hour (about 1:00 p.m.)",
+          "explanation_zh": "和合本沿用传统地支计时“未时”与较书面的“热”，现代读者往往需要换算。现代译文结合当时自清晨约六点起算的“第七小时”（BSB 直译为 the seventh hour），直接译出“昨天下午一点钟”并改为日常说法“烧就退了”，让时间与病情一目了然。",
+          "explanation_en": "The 1919 CUV uses the traditional Chinese double-hour 未时 and the literary term 热 for fever, which require decoding for contemporary readers. Following the ancient daytime count from sunrise—reflected literally in BSB's 'the seventh hour'—the modern Chinese text clearly renders it as 1:00 p.m. yesterday and uses everyday phrasing for the fever breaking."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "安息日治病与见证",
+      "title_en": "Healing on the Sabbath and Jesus’ Witnesses",
+      "summary_zh": "耶稣在安息日于毕士大池边医治了一位病了三十八年的病人，引发犹太领袖的敌意与迫害。随后，耶稣面对指控发表辩护，阐明自己与父神同工、拥有赐生命和施行审判的权柄。最后，他指出施洗约翰、他所行的工作、父神自己以及旧约圣经都为他作见证。",
+      "summary_en": "On the Sabbath, Jesus heals a man who had been an invalid for thirty-eight years at the pool of Bethesda, sparking fierce opposition from Jewish leaders. In response, Jesus explains his unique unity with the Father, including his authority to give life and execute judgment. He then presents the witnesses testifying on his behalf: John the Baptist, his own works, the Father, and the Scriptures written by Moses.",
+      "context_zh": "本段开启了约翰福音中耶稣在多个犹太节期自我启示的叙事，地点回到耶路撒冷。耶稣在毕士大池边行神迹后，亲自向质疑并逼迫他的犹太领袖申辩。",
+      "context_en": "This chapter opens a section in John where Jesus reveals himself during several Jewish festivals, here returning to Jerusalem. Following the miracle at Bethesda, Jesus speaks directly in his own defense to the Jewish leaders opposing him.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "这节经文是整篇辩护的核心，宣告信靠耶稣的人此刻就能跨越死亡、得着永生。",
+      "key_verse_note_en": "This verse anchors Jesus’ defense, declaring that eternal life is not merely future but begins the moment someone trusts his word and the Father who sent him.",
+      "briefing_intro_zh": "欢迎来到约翰福音第五章。这一次，耶稣来到耶路撒冷的毕士大池边，在安息日医治了一位病了三十八年的病人。随着反对的声音响起，请静下心来，听耶稣如何回应质疑，阐明自己与父神的关系。",
+      "briefing_intro_en": "Welcome to John chapter five. In Jerusalem, beside the pool of Bethesda, Jesus heals a man who has been ill for thirty-eight years—right on the Sabbath. As opposition builds, listen closely to how Jesus responds, revealing his unity with the Father and the witnesses who testify about him.",
+      "briefing_takeaway_zh": "在这一章里，耶稣没有停留在争辩中，而是直接向人发出得生命的邀请。愿我们今天也愿意听见他的声音，信靠他，活出从死入生的新生命。",
+      "briefing_takeaway_en": "In this chapter, Jesus moves past the courtroom debate to offer a personal invitation. Today, may we not merely study words about him, but listen to his voice and step into the life he freely gives.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "血气枯干的",
+          "modern_phrase": "瘫痪的",
+          "bsb_phrase": "the paralyzed",
+          "original_term": "ξηρός (xēros) — withered, dried up, paralyzed",
+          "explanation_zh": "1919年和合本按古汉语直译为“血气枯干的”，现代读者容易误解为贫血或虚弱。现代中文译本译为“瘫痪的”，与BSB的“the paralyzed”一致，更准确地传达了肢体萎缩、丧失行动能力的处境。",
+          "explanation_en": "The 1919 CUV uses the archaic literal phrase “dried up in blood and breath,” which can confuse modern readers into thinking of anemia or weakness. Both cmncbs and BSB clarify that the Greek term refers to being physically paralyzed."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "我的见证就不真",
+          "modern_phrase": "我的见证是无效的",
+          "bsb_phrase": "My testimony is not valid",
+          "original_term": "ἀληθής (alēthēs) — legally valid or admissible (in court)",
+          "explanation_zh": "在1919年和合本中，“不真”容易被误读为耶稣若自我见证就是在说谎。其实这里是律法语境下孤证不立的概念，现代译本“是无效的”与BSB的“not valid”忠实呈现了法庭上的真实含义。",
+          "explanation_en": "Reading “not true” in the 1919 CUV can make it sound as though Jesus would be lying if he spoke for himself. In this legal context, the modern renderings “invalid” and “not valid” accurately clarify that standalone self-testimony is not legally admissible."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "五饼二鱼与生命之粮",
+      "title_en": "Five Loaves and the Bread of Life",
+      "summary_zh": "在逾越节临近时，耶稣用五个大麦饼和两条鱼喂饱了约五千男人，众人却想强行立祂做王。傍晚耶稣独自退去，随后在狂风波涛中履海走向门徒。次日，耶稣在迦百农会堂宣告自己就是从天降下的生命之粮，导致许多门徒因难以接受而离开，唯独彼得代表十二门徒告白耶稣有永生之道。",
+      "summary_en": "As Passover draws near, Jesus feeds about five thousand men with five barley loaves and two small fish, then withdraws when the crowd tries to force Him to become king. That evening He walks across a stormy sea to meet His disciples in their boat. The next day in Capernaum, Jesus teaches that He is the living bread from heaven; many disciples turn away at His hard words, while Peter confesses that Jesus alone has the words of eternal life.",
+      "context_zh": "本章发生在犹太人逾越节前夕的加利利湖两岸及迦百农会堂。叙述者约翰记录了耶稣与门徒、跟随的众人、犹太人以及西门·彼得之间的对话与互动。",
+      "context_en": "This chapter takes place just before the Jewish Passover around the Sea of Galilee and inside the synagogue at Capernaum. The Gospel writer John recounts Jesus’ interactions and dialogues with His disciples, the pursuing crowds, the Jewish listeners, and Simon Peter.",
+      "key_verse_ref": "35",
+      "key_verse_note_zh": "耶稣宣告“我就是生命的粮”，点明本章所有神迹与教导的核心：祂不仅赐下满足身体的饼，更是赐下永生、使信祂之人永远不饿不渴的主。",
+      "key_verse_note_en": "Jesus’ declaration “I am the bread of life” anchors the entire chapter, revealing that He is more than a provider of physical bread—He is the source of eternal life who satisfies all who come to Him in faith.",
+      "briefing_intro_zh": "欢迎来到约翰福音第六章。在逾越节临近时，耶稣用五饼二鱼喂饱了众人，又在狂风大浪的海面上走向门徒。随后，祂在迦百农会堂宣告自己就是生命的粮。让我们带着安静的心，一起聆听这一章的经文。",
+      "briefing_intro_en": "Welcome to John chapter six. As Passover approaches, Jesus feeds a vast crowd with five loaves and two fish, then walks across a stormy sea to His disciples. Soon after, in Capernaum, He declares Himself the bread of life. Let us listen closely to this pivotal chapter.",
+      "briefing_takeaway_zh": "面对许多人的离开，彼得代表十二门徒说出了信心之言：主啊，你有永生之道，我们还跟从谁呢？愿我们今天也凭着信心，转向赐下生命之粮的耶稣。",
+      "briefing_takeaway_en": "When many turn away from Jesus’ difficult teaching, Peter voices the heart of faith: Lord, to whom shall we go? You have the words of eternal life. May we trust Christ, our living bread, today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "二十两银子的饼",
+          "modern_phrase": "二百个银币的饼",
+          "bsb_phrase": "Two hundred denarii would not buy enough bread",
+          "original_term": "δηνάριον (denarion) — Roman silver coin",
+          "explanation_zh": "1919年和合本为了方便当时读者理解，将希腊文的罗马货币单位换算成传统度量衡“二十两银子”。现代译本和BSB保留“二百个银币/denarii”，不仅更贴近原文字面，也避免了古代“两银子”概念在今天的模糊感。",
+          "explanation_en": "The 1919 CUV adapted the Roman currency into a traditional Chinese unit (“twenty taels of silver”) for its early twentieth-century audience. Both cmncbs and BSB preserve the exact Greek count of “two hundred denarii,” making the original historical setting much clearer for modern readers."
+        },
+        {
+          "verse_ref": "41",
+          "verse_start": 41,
+          "cuv_phrase": "就私下议论他",
+          "modern_phrase": "就嘀嘀咕咕",
+          "bsb_phrase": "began to grumble about Jesus",
+          "original_term": "γογγύζω (gongyzō) — murmur, grumble",
+          "explanation_zh": "和合本的“私下议论”语气相对中性、正式；而现代译本的“嘀嘀咕咕”与BSB的“began to grumble”更传神地还原了希腊文自带的不满与抱怨色彩，也恰如其分地呼应了本章反复提及的祖先在旷野吃吗哪时的埋怨。",
+          "explanation_en": "The 1919 CUV wording sounds somewhat neutral and formal (“discussed him privately”). By contrast, cmncbs (“muttered/grumbled”) and BSB (“began to grumble”) vividly capture the complaining tone of the Greek verb, echoing the wilderness grumbling recalled in this chapter."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "住棚节的活水应许",
+      "title_en": "Living Water at the Feast",
+      "summary_zh": "在犹太人的住棚节期间，耶稣起初拒绝了不信祂的弟弟们的催促，随后悄悄前往耶路撒冷，在圣殿公开教导众人。面对民众对祂身份的种种争论以及祭司长和法利赛人的捉拿企图，耶稣指出自己的教导来自差祂来的父，并在节期最后一天高声邀请干渴的人来领受象征圣灵的活水。就连来捉拿祂的差役也被祂的话折服，而议会中的尼哥德慕也站出来为公义的审讯发声。",
+      "summary_en": "During the Jewish Feast of Tabernacles, Jesus initially declines the urging of His unbelieving brothers before going quietly to Jerusalem to teach openly in the temple courts. Amid fierce debate over His identity and plots by the chief priests and Pharisees to arrest Him, Jesus insists His teaching comes from the Father who sent Him and cries out on the final day inviting the thirsty to receive living water, pointing to the Spirit. Even the temple officers return empty-handed, moved by His words, while Nicodemus urges the council to give Him a fair hearing.",
+      "context_zh": "本章紧接耶稣在加利利的教导，将场景转到犹太的秋季大节住棚节。故事在耶稣与弟弟们、耶路撒冷民众、犹太宗教领袖，以及暗中为祂说话的尼哥德慕之间展开。",
+      "context_en": "Following His Galilean ministry, this chapter shifts the action to Jerusalem during the autumn Feast of Tabernacles. The narrative unfolds through tense exchanges between Jesus and His brothers, the festival crowds, the religious leaders, and Nicodemus.",
+      "key_verse_ref": "37-38",
+      "key_verse_note_zh": "在节期最盛大的最后一天，耶稣以干渴与活水发出公开呼召，作者在第39节解释这活水是指信祂的人后来要领受的圣灵。",
+      "key_verse_note_en": "On the climactic final day of the feast, Jesus issues a public call to the thirsty, which verse 39 explains as a promise of the Holy Spirit for those who believe in Him.",
+      "briefing_intro_zh": "欢迎收听约翰福音第七章。住棚节快到了，耶稣却面临重重杀机与误解，连弟弟们也不信祂。这章里，祂悄悄上耶路撒冷过节，在圣殿公开教导，并在节期高潮发出一个震动人心的呼召。让我们一起安静倾听。",
+      "briefing_intro_en": "Welcome to John chapter seven. As the Feast of Tabernacles approaches, tension rises and even Jesus’ own brothers do not believe in Him. Yet He goes quietly to Jerusalem, teaches openly in the temple, and makes a bold promise on the festival’s climactic day. Let’s listen in.",
+      "briefing_takeaway_zh": "众人对耶稣众说纷纭，但祂的邀请依然清晰。今天，如果你心里干渴，不需要先有完美的答案，只要来到祂面前，就能领受从里面涌流的活水。",
+      "briefing_takeaway_en": "Crowds argued over who Jesus was, and leaders tried to silence Him, yet His invitation remains simple and open. Whenever your soul feels thirsty, you can come to Him and receive His living Spirit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "没有学过，怎么明白书呢？",
+          "modern_phrase": "没上过学，怎么懂得这么多呢？",
+          "bsb_phrase": "attain such learning without having studied",
+          "original_term": "γράμματα οἶδεν μὴ μεμαθηκώς (grammata oiden mē memathēkōs) — knowing letters/Scriptures without formal rabbinic study",
+          "explanation_zh": "和合本的「明白书」在现代读者听来容易误解为仅仅识字或读懂某本书；现代中文与BSB清楚地传达出众人真正惊讶的，是耶稣未曾接受拉比的正规学问训练，却拥有如此渊博的经学造诣。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrasing can sound like basic literacy or understanding a single book; the modern Chinese and BSB renderings clearly convey the leaders’ amazement at Jesus’ deep scriptural learning despite having no formal rabbinic training."
+        },
+        {
+          "verse_ref": "38",
+          "verse_start": 38,
+          "cuv_phrase": "从他腹中",
+          "modern_phrase": "从他里面",
+          "bsb_phrase": "from within him",
+          "original_term": "ἐκ τῆς κοιλίας αὐτοῦ (ek tēs koilias autou) — literally from his belly, an idiom for the innermost being",
+          "explanation_zh": "希腊原文直译确为「腹中」，古人常借此指代人的内心深处；现代中文与BSB将其意译为「从他里面」和「from within him」，既忠实于圣经比喻，又避免了直译在现代语境中带来的字面违和感。",
+          "explanation_en": "While the Greek literally says 'from his belly,' it functions as an idiom for a person’s innermost being; modern renderings respectfully clarify the spiritual meaning as 'from within him' rather than leaving an awkward physical image."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "世界的光与真自由",
+      "title_en": "Light of the World and True Freedom",
+      "summary_zh": "耶稣在圣殿教导时，面对律法教师和法利赛人带来自称在通奸时被捉的女人并设下陷阱；祂以一句省察人心的话化解指控，既不轻看罪，也以恩典赦免并嘱咐她不再犯罪。随后耶稣宣告自己是世界的光，并与宗教领袖就见证的效力、祂从父而来的起源、真理带来的真自由，以及亚伯拉罕的盼望展开激烈辩论。最后，当耶稣宣告亚伯拉罕出生以前祂就已经存在时，众人拿起石头要打祂，祂却避开并离开了圣殿。",
+      "summary_en": "While teaching in the temple courts, Jesus faces a trap set by scribes and Pharisees who bring forward a woman caught in adultery; He silences her accusers by pointing to their own sin, refusing to condemn her while calling her to sin no more. Jesus then declares Himself the light of the world, sparking an escalating debate with the religious leaders over valid testimony, His origin from the Father, true freedom from slavery to sin, and Abraham's longing to see His day. When Jesus declares that He existed before Abraham was born, the crowd picks up stones to kill Him, but He slips away from the temple.",
+      "context_zh": "本章延续第七章在耶路撒冷住棚节期间的冲突，地点位于圣殿的院落和库房一带。讲话的主要是耶稣，并与律法教师、法利赛人及犹太领袖展开一连串针锋相对的对话。",
+      "context_en": "Continuing the tensions from chapter 7 during the Festival of Shelters in Jerusalem, this chapter unfolds in the temple courts near the treasury. Jesus teaches the gathered crowds and engages in a sharp back-and-forth with scribes, Pharisees, and Jewish leaders.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "在圣殿中，耶稣公开宣告自己就是世界的光，呼召跟随者离开属灵的黑暗，得到生命的光，这一宣告也成为整章辩论的核心。",
+      "key_verse_note_en": "Standing in the temple courts, Jesus declares Himself the light of the world, promising life-giving light to all who follow Him and setting the theme for the entire debate that follows.",
+      "briefing_intro_zh": "欢迎来到约翰福音第八章。清晨的圣殿里，耶稣以怜悯与智慧回应了律法教师设下的陷阱，接着宣告自己是世界的光，并与犹太领袖展开一场关于真理、自由与祂真实身份的深刻对话。",
+      "briefing_intro_en": "Welcome to John chapter 8. Early in the temple courts, Jesus responds with mercy and wisdom to a trap set around a condemned woman. He then declares Himself the light of the world, opening a tense debate with the Jewish leaders about truth, freedom, and who He truly is.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的自由不在于血统，而在于持守耶稣的道、认识真理。跟随世界的光，恩典既赦免过去，也带领我们离开罪恶。",
+      "briefing_takeaway_en": "This chapter reminds us that true freedom comes not from heritage, but from holding to Jesus’ word and knowing the truth. Following the light of the world, His grace forgives us and calls us into new life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "你的见证不真",
+          "modern_phrase": "你的见证无效",
+          "bsb_phrase": "Your testimony is not valid",
+          "original_term": "ἀληθής (alēthēs) — legally valid or admissible",
+          "explanation_zh": "在现代汉语中，和合本的「不真」容易让人以为法利赛人只是在指责耶稣说谎。现代译本译为「无效」，更贴近当时犹太律法的法庭语境——他们是在质疑单独一人的见证不具备法律效力。",
+          "explanation_en": "In everyday language, the older Chinese rendering 'not true' can sound as if the Pharisees were merely accusing Jesus of lying. The modern renderings 'invalid' and 'not valid' better capture the legal sense of the Greek here: under Jewish law, a single person's self-testimony was not admissible in court."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "你们若不信我是基督",
+          "modern_phrase": "你们如果不相信我就是那一位",
+          "bsb_phrase": "unless you believe that I am He",
+          "original_term": "ἐγώ εἰμι (egō eimi) — I am (echoing the divine name in Exodus 3:14)",
+          "explanation_zh": "希腊原文此处并无「基督」一词，只有庄重的「我是」（ἐγώ εἰμι）。和合本为便于理解补译了「基督」，而现代译本保留了原文开放而震撼的表达，让读者更容易听出耶稣对旧约上帝自称的呼应。",
+          "explanation_en": "The Greek text does not contain the word 'Christ' here, only the solemn phrase 'I am.' The 1919 CUV supplied 'Christ' to help readers follow the meaning, whereas the modern Chinese and BSB preserve the original open-ended phrasing, keeping alive the echo of God's divine self-revelation."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "盲人复明与真光明",
+      "title_en": "A Blind Man Sees the Light",
+      "summary_zh": "耶稣在安息日用泥抹眼，医治了一个生来瞎眼的人，并宣告自己是世界的光。面对法利赛人一再的盘问、怀疑与驱逐，这位康复者反而愈发坚定地认识耶稣，最终俯伏敬拜他。耶稣借此指出属灵的反转：承认自己看不见的人得着光明，自以为看得见的人反倒陷在瞎眼中。",
+      "summary_en": "On a Sabbath, Jesus heals a man born blind with mud and water from the Pool of Siloam, declaring himself the light of the world. Repeatedly interrogated and finally thrown out by the Pharisees, the healed man grows in clarity until he worships Jesus as Lord. Jesus concludes by revealing a reversal of judgment: those who admit their blindness receive sight, while those who claim to see remain blind.",
+      "context_zh": "紧接住棚节期间耶稣宣告自己是世界的光之后，约翰记述了耶稣在路上遇见并医治生来瞎眼者的神迹。本章主要通过耶稣、门徒、康复者、其父母以及法利赛人之间的对话展开。",
+      "context_en": "Following Jesus' teaching at the Festival of Shelters, where he declared himself the light of the world, John records a sign showing Jesus giving both physical and spiritual sight. The chapter unfolds through conversations among Jesus, his disciples, the healed man, his parents, and the Pharisees.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "在法利赛人反复施压和定罪的盘问下，康复者没有陷入复杂的争辩，而是坦然见证亲身经历的改变，这句话成为本章最有力量的信仰宣告之一。",
+      "key_verse_note_en": "Pressed to label Jesus a sinner, the healed man refuses to be drawn into speculation and simply testifies to his transformed life—a steady witness that anchors the entire chapter.",
+      "briefing_intro_zh": "欢迎来到约翰福音第九章。耶稣在安息日治好了一位生来瞎眼的人，却引来法利赛人的层层盘问。听这一章时，请留意这位普通人如何一步步认清耶稣是谁，而自以为明白的人却渐渐迷失在偏见里。",
+      "briefing_intro_en": "Welcome to John chapter nine. Here Jesus heals a man born blind on the Sabbath, sparking a tense investigation by the Pharisees. As you listen, notice the quiet contrast: the man gains sharper spiritual sight with every question, while his confident critics grow blind to what stands right before them.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的看见不只是肉眼复明，而是谦卑地认出耶稣。当我们愿意放下偏见、诚实面对自己的不足，世界的光就愿意寻找我们、亲近我们。",
+      "briefing_takeaway_en": "True sight begins with humility. Even when others push us out, Jesus seeks us out. Whenever we admit our blindness instead of defending our certainty, the light of the world welcomes us into clearer faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "他已经成了人",
+          "modern_phrase": "他现在已经长大成人",
+          "bsb_phrase": "He is old enough to speak for himself.",
+          "original_term": "ἡλικίαν ἔχει (hēlikian echei) — to be of age / an adult",
+          "explanation_zh": "1919年和合本直译的“成了人”在现代汉语中容易让人费解，其实希腊文指的不是“变成人”，而是“已达成年、可以自行作证”。现代中文译法与BSB一致，清楚传达出父母希望让成年儿子自己回答的语气。",
+          "explanation_en": "The 1919 CUV renders this idiom literally as having become a person, which can sound obscure to contemporary readers. The modern Chinese rendering and BSB clearly express the Greek idiom meaning he is of age and responsible to speak for himself."
+        },
+        {
+          "verse_ref": "36",
+          "verse_start": 36,
+          "cuv_phrase": "主啊",
+          "modern_phrase": "先生",
+          "bsb_phrase": "Sir",
+          "original_term": "κύριε (kyrie) — polite address (sir) or reverent title (Lord)",
+          "explanation_zh": "希腊文“κύριε”既可用于礼貌地称呼“先生”，也可用于敬称“主”。和合本在第36和38节都译作“主啊”，而现代中文译法与BSB在第36节译作“先生”或“Sir”，直到第38节他认出耶稣并敬拜时才改称“主啊”，更细腻地呈现出他信心逐步升华的过程。",
+          "explanation_en": "The Greek address kyrie can mean either a polite Sir or a worshipful Lord. While the 1919 CUV translates it as Lord in both verses 36 and 38, the modern Chinese wording and BSB use Sir here before he recognizes Jesus and reserve Lord for his confession and worship in verse 38."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "好牧人与父本为一",
+      "title_en": "The Good Shepherd, One with the Father",
+      "summary_zh": "耶稣以羊圈、门与牧羊人为比喻，宣告自己是羊的门和为羊舍命的好牧人，并说自己还要领圈外的羊合成一群。到了冬天耶路撒冷的修殿节，耶稣在所罗门廊下回应犹太人的追问，表明赐给羊群的永生无人能夺去，并宣告“我和父本为一”。面对拿石头打祂的敌意，耶稣援引律法书并指向父所交托的工作为自己辩护，随后回到约旦河东岸，许多人因想起约翰的见证而信了祂。",
+      "summary_en": "Using the imagery of a sheepfold, gate, and shepherd, Jesus declares that He is both the gate for the sheep and the good shepherd who freely lays down His life and gathers other sheep into one flock. During the winter Feast of Dedication in Jerusalem, Jewish leaders corner Him in Solomon's Colonnade, where He promises His sheep secure eternal life and declares, 'I and the Father are one.' When they pick up stones to accuse Him of blasphemy, Jesus defends His identity through Scripture and His Father's works, then withdraws across the Jordan, where many remember John's testimony and believe.",
+      "context_zh": "本章延续耶稣在耶路撒冷的节期讲论，前段仍在回应医治瞎眼之人后引发的争议，后段则来到冬天的修殿节，主要说话者是耶稣，对象则是围观的人群与质疑祂的犹太领袖。",
+      "context_en": "This chapter continues Jesus' series of festival teachings in Jerusalem, moving from the controversy surrounding the healed blind man into the winter Feast of Dedication (Hanukkah), with Jesus speaking to the crowds and questioning Jewish leaders.",
+      "key_verse_ref": "10-11",
+      "key_verse_note_zh": "这两节凝练了耶稣道成肉身的目的与好牧人的核心特征：祂来不是像盗贼那样掠夺毁坏，而是甘心舍命，赐给羊群丰盛的生命。",
+      "key_verse_note_en": "These two verses capture both the purpose of Jesus' coming and the heart of the good shepherd: unlike thieves who exploit and destroy, He gives His life freely so His flock may have life in all its fullness.",
+      "briefing_intro_zh": "欢迎收听约翰福音第十章。耶稣用牧人与羊群的比喻，宣告自己是羊的门，也是甘心舍命的好牧人。在冬天的修殿节，面对人群的质问，祂更直接宣告了自己与父的关系。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to John chapter ten. Here Jesus draws on a familiar picture of sheep and shepherds, calling Himself both the gate and the good shepherd who lays down His life. Later, at the winter Feast of Dedication, He faces sharp questions in the temple. Let us listen closely.",
+      "briefing_takeaway_zh": "这一章让我们看见，好牧人不仅按名字认识自己的羊，更甘心为他们舍命，并赐下无人能夺走的永生。愿你今天也留心倾听祂的声音，安心跟随祂。",
+      "briefing_takeaway_en": "This chapter shows us a shepherd who knows His sheep by name, lays down His life freely, and holds them securely forever. May you listen for His voice today and follow Him with peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "你叫我们犹疑不定到几时呢？",
+          "modern_phrase": "你让我们猜到什么时候呢？",
+          "bsb_phrase": "How long will You keep us in suspense?",
+          "original_term": "τὴν ψυχὴν ἡμῶν αἴρεις (tēn psychēn hēmōn aireis) — idiomatically holding someone in suspense",
+          "explanation_zh": "1919年和合本的“犹疑不定到几时”语感偏古雅，容易让现代读者以为仅仅是自己拿不定主意。现代中文译本译作“让我们猜到什么时候”，与BSB的“keep us in suspense”相呼应，更生动地传达出希腊文成语里那种被吊着胃口、迫切追问的张力。",
+          "explanation_en": "The 1919 CUV phrasing leans formal and literary, sounding slightly like mere indecision. Both cmncbs and BSB capture the vivid Greek idiom of keeping someone's soul lifted up in suspense, conveying the crowd's mounting impatience as they press Jesus for a plain answer."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "说僭妄的话",
+          "modern_phrase": "说了亵渎的话",
+          "bsb_phrase": "for blasphemy",
+          "original_term": "βλασφημία (blasphēmia) — blasphemy, speaking irreverently against or usurping God's honor",
+          "explanation_zh": "和合本使用的“僭妄”在古汉语中指超越本分、狂妄自大，但今天已较少使用，许多读者难以一眼读出其中的宗教指控意味。现代译本改用“亵渎”，与BSB的“blasphemy”精准对应，清楚点明了犹太人指控耶稣冒犯上帝尊荣的实质。",
+          "explanation_en": "The 1919 CUV word 僭妄 (presumptuous arrogance) is archaic and obscures the specific legal and religious charge for many contemporary readers. Modern Chinese 亵渎 matches BSB's 'blasphemy,' making it immediately clear that the leaders accused Jesus of dishonoring God by claiming equality with Him."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "拉撒路复活与杀机",
+      "title_en": "Lazarus Raised and the Plot Begins",
+      "summary_zh": "拉撒路病重去世后，耶稣特地延迟两天前往伯大尼，在痛哭的玛大、玛丽亚和众人面前，宣告自己是复活与生命，随后大声呼唤已在坟墓里四天的拉撒路走出来。这震撼的神迹使许多犹太人信了耶稣，却也促使祭司长和法利赛人召开公会。大祭司该亚法无意间预言耶稣将替民族和四散的上帝儿女死，众人也从此正式计划杀害耶稣。",
+      "summary_en": "After His friend Lazarus falls ill and dies, Jesus waits two days before returning to Bethany, where He consoles grieving Martha and Mary, declares Himself the resurrection and the life, and calls the four-days-dead Lazarus out of the tomb. This astonishing sign leads many Jews to believe in Him, while also prompting the chief priests and Pharisees to convene the Sanhedrin. High priest Caiaphas unwittingly prophesies that Jesus will die for the nation and the scattered children of God, and from that day on the leaders plot to kill Him.",
+      "context_zh": "本章位于约翰福音公开事工的高潮与转折处，记述耶稣在逾越节临近时重返犹太的伯大尼，直接引向随后的受难叙事。对话主要发生在耶稣与门徒、拉撒路的两位姊妹玛大与玛丽亚之间，以及结尾处宗教领袖和大祭司该亚法召集的公会会议上。",
+      "context_en": "This chapter marks the decisive turning point of Jesus' public ministry in the Gospel of John, as He returns to Bethany near Jerusalem ahead of Passover and triggers the events leading to His death. The narrative centers on Jesus' conversations with His disciples and the sisters Martha and Mary, before shifting to the Sanhedrin council and high priest Caiaphas.",
+      "key_verse_ref": "25-26",
+      "key_verse_note_zh": "耶稣向沉浸在丧亲之痛中的玛大宣告：“我是复活，我是生命。”这一直白的自我启示，把末日复活的遥远盼望拉到了此时此刻信靠祂的人面前。",
+      "key_verse_note_en": "Jesus tells grieving Martha, “I am the resurrection and the life,” bringing the distant hope of the final resurrection directly into the present reality of trusting in Him.",
+      "briefing_intro_zh": "欢迎来到约翰福音第十一章。得知挚友拉撒路病重，耶稣却两天后才动身前往伯大尼。在悲伤与坟墓前，耶稣宣告自己是复活与生命，而这场震撼的神迹，也将引发宗教领袖对他的杀机。",
+      "briefing_intro_en": "Welcome to John chapter eleven. Hearing that His close friend Lazarus is sick, Jesus waits two days before heading to Bethany. Facing deep grief at a sealed tomb, He declares Himself the resurrection and the life. This breathtaking sign will comfort His friends, and set the plot against Him in motion.",
+      "briefing_takeaway_zh": "这一章提醒我们，耶稣并非冷漠地延迟，而是陪我们一同落泪，并亲口呼唤死去的人出来。愿我们在等待与失落中，依然信靠那位掌管复活与生命的主。",
+      "briefing_takeaway_en": "As we reflect on this chapter, notice that Jesus does not stay distant from sorrow. He weeps beside the grieving and speaks life into the tomb. In seasons of waiting, we can trust His timing and power.",
+      "clarity_notes": [
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "复活在我，生命也在我。",
+          "modern_phrase": "我是复活，我是生命。",
+          "bsb_phrase": "I am the resurrection and the life.",
+          "original_term": "ἐγώ εἰμι ἡ ἀνάστασις καὶ ἡ ζωή (egō eimi hē anastasis kai hē zōē) — I am the resurrection and the life",
+          "explanation_zh": "1919年和合本沿用偏文言的“复活在我，生命也在我”，语气较含蓄；而现代中文标准译本与BSB忠实再现了希腊文“我是”的直白宣告，凸显耶稣并非只是赐下复活，祂本身就是复活与生命的源头。",
+          "explanation_en": "The 1919 CUV's classical phrasing (“复活在我，生命也在我,” literally “resurrection is in me”) expresses the claim indirectly, whereas cmncbs and BSB directly preserve the Greek “I am” self-identification, showing that Jesus does not merely grant resurrection and life—He Himself is both."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "心里悲叹，又甚忧愁",
+          "modern_phrase": "心中非常激愤和难过",
+          "bsb_phrase": "deeply moved in spirit and troubled",
+          "original_term": "ἐμβριμάομαι (embrimaomai) — to be deeply stirred, moved with intense indignation or grief",
+          "explanation_zh": "和合本的“心里悲叹”容易让人误以为耶稣只是轻声叹息；现代中文标准译本译为“激愤和难过”，配合BSB的“deeply moved in spirit and troubled”，更贴近希腊文动词原意，展现出耶稣面对死亡权势和众人哀痛时强烈的震动与义愤。",
+          "explanation_en": "The 1919 CUV's “心里悲叹” can sound like quiet sighing, while cmncbs's “激愤和难过” alongside BSB's “deeply moved in spirit and troubled” better captures the intense Greek verb embrimaomai, highlighting Jesus' forceful agitation and grief before death's grip."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "受膏、进城与麦子",
+      "title_en": "Anointing, Entry, and the Hour of Glory",
+      "summary_zh": "逾越节前六天，耶稣在伯大尼接受玛丽亚用极贵的纯哪哒香膏抹脚，随后骑着驴驹荣进耶路撒冷，受到众人欢呼迎接，也激起祭司长和法利赛人更深的敌意。当几位希腊人前来求见时，耶稣宣告人子得荣耀的时刻已到，以一粒麦子落在地里死了才结出许多子粒，阐明舍命与跟从的道路。本章最后，作者指出尽管神迹众多，仍有许多人因害怕被赶出会堂而不敢公开承认，耶稣则高声发出最后的公开呼召，表明信祂就是信差祂来的父。",
+      "summary_en": "Six days before Passover, Jesus is anointed in Bethany by Mary with costly pure nard and then enters Jerusalem on a young donkey to the crowds' acclaim, even as the chief priests and Pharisees grow more hostile. When several Greeks ask to see him, Jesus announces that his hour of glory has arrived, using the image of a kernel of wheat that dies to bear much fruit to explain his coming death and the call to follow him. John closes the chapter by noting the widespread refusal to believe despite Jesus' signs and recording Jesus' final public appeal that believing in him means believing in the Father who sent him.",
+      "context_zh": "本章位于约翰福音上半部公开事工的尾声，紧接拉撒路复活之后，记录耶稣进入最后一周、面对十字架之前的三件关键事件与最后一次公开宣告。大部分教导由耶稣亲自向门徒、过节的人群与宗教领袖发出，作者约翰也在其间穿插了神学评注与以赛亚书的应验。",
+      "context_en": "Standing at the close of Jesus' public ministry right after the raising of Lazarus, this chapter recounts three pivotal events during the final days before Passover and Jesus' last public appeal before the cross. Jesus speaks directly to his disciples, the festival crowds, and the onlookers, while John weaves in explanatory comments and quotations from Isaiah.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "耶稣用一粒麦子的比喻，将自己即将来临的死亡重新定义为得荣耀与结果子的起点，也揭示了门徒舍己跟从的生命法则。",
+      "key_verse_note_en": "With the image of a kernel of wheat, Jesus reframes his approaching death as the pathway to glory and abundant life, setting the pattern for all who follow him.",
+      "briefing_intro_zh": "欢迎来到约翰福音第十二章。逾越节前六天，耶稣在伯大尼接受玛丽亚用香膏抹脚，随后骑驴进入耶路撒冷。当希腊人来求见时，祂宣告得荣耀的时刻已到。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to John chapter twelve. Six days before Passover, Jesus is anointed by Mary in Bethany and then enters Jerusalem riding a young donkey. When several Greeks ask to see him, Jesus announces that his hour of glory has arrived. Let’s listen closely to these turning-point words.",
+      "briefing_takeaway_zh": "愿我们记得那一粒落在地里的麦子。真正的荣耀不是来自世人的称赞，而是像耶稣那样，在顺服与舍己中结出永存的生命果实。",
+      "briefing_takeaway_en": "May we carry the image of that single kernel of wheat with us today. True honor does not come from human applause, but from following Jesus into self-giving love that bears lasting fruit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "三十两银子",
+          "modern_phrase": "三百个银币",
+          "bsb_phrase": "three hundred denarii",
+          "original_term": "τριακοσίων δηναρίων (triakosiōn dēnariōn) — three hundred Roman denarii, roughly a year's wages",
+          "explanation_zh": "一九一九年和合本为了照顾当时华语读者的理解，将罗马货币折换为传统重量单位「三十两银子」。现代译本与BSB忠实还原为「三百个银币」，更能让今天读者体会其历史背景及约等于一年工资的昂贵价值。",
+          "explanation_en": "The 1919 CUV thoughtfully adapted the Roman currency into traditional Chinese silver weights for its era. The modern Chinese and BSB renderings restore 'three hundred denarii,' preserving the historical currency and helping readers sense the perfume's immense cost—roughly a year's wages."
+        },
+        {
+          "verse_ref": "43",
+          "verse_start": 43,
+          "cuv_phrase": "爱人的荣耀过于爱神的荣耀",
+          "modern_phrase": "爱从世人而来的荣耀，胜过爱从上帝而来的荣耀",
+          "bsb_phrase": "loved praise from men more than praise from God",
+          "original_term": "δόξα (doxa) — glory, honor, or praise granted by someone",
+          "explanation_zh": "和合本「爱人的荣耀」忠实于简练古文，但在当代汉语中容易产生歧义（既可能被误读为「爱人」，也不易看出「人」是荣耀的来源）。现代译本加上「从世人而来的」，配合BSB的「praise from men」，清楚点明这些官员更看重世人的称赞与认可。",
+          "explanation_en": "While the 1919 CUV faithfully mirrors the compact phrasing of the original, in modern Chinese '爱人的荣耀' can sound ambiguous regarding both '爱人' (spouse) and whose honor is meant. Both cmncbs and BSB clarify that the leaders prized approval and praise coming from people more than honor coming from God."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "洗脚服事与彼此相爱",
+      "title_en": "Washing Feet and Loving One Another",
+      "summary_zh": "在逾越节前的晚餐上，耶稣知道自己归父的时候到了，便谦卑地为门徒洗脚，以此立下彼此服事的榜样。随后祂忧伤地预告犹大将出卖自己，并在犹大离席后勉励门徒彼此相爱，将其作为门徒的标志。最后，面对彼得的誓死追随，耶稣预言鸡叫以前他会三次不认主。",
+      "summary_en": "At the dinner just before Passover, Jesus knows His time to return to the Father has come and humbly washes His disciples' feet as an example of mutual service. Troubled in spirit, He reveals that Judas will betray Him, and after Judas leaves into the night, He gives the remaining disciples a new commandment to love one another. When Peter insists he will lay down his life for Jesus, Jesus foretells that Peter will deny Him three times before the rooster crows.",
+      "context_zh": "本章开启了约翰福音下半部关于十字架荣耀的核心篇章，记录了耶稣在受难前最后的逾越节晚餐上，用行动和话语预备门徒面对即将到来的分离与考验。",
+      "context_en": "This chapter opens the closing half of John's Gospel focused on the cross, taking place at Jesus' final Passover meal on Thursday evening as He prepares His disciples for His coming departure and suffering.",
+      "key_verse_ref": "34-35",
+      "key_verse_note_zh": "在即将面对背叛与十字架的时刻，耶稣将彼此相爱确立为新命令。这种爱以祂的舍己和谦卑服事为标准，也是世人认出祂门徒最鲜明的记号。",
+      "key_verse_note_en": "Facing betrayal and the cross, Jesus sets mutual love as a new commandment. Modeled on His own humble, steadfast love, this love becomes the defining mark by which the world recognizes His disciples.",
+      "briefing_intro_zh": "在最后的逾越节晚餐上，耶稣明知自己即将离世，也将被门徒出卖，却依然爱他们到底。祂拿起毛巾，谦卑地为门徒洗脚。现在一起听约翰福音第十三章，看祂如何用行动诠释真正的爱与服事。",
+      "briefing_intro_en": "At His final Passover meal, Jesus knows His hour has come and that betrayal is close, yet He loves His disciples to the very end. He wraps a towel around His waist and washes their feet. Let us listen to John chapter thirteen.",
+      "briefing_takeaway_zh": "真正的荣耀不在于高高在上，而在于甘愿弯腰服事。愿我们在日常里记住耶稣的新命令，像祂爱我们一样彼此相爱，成为祂真实的见证。",
+      "briefing_takeaway_en": "True greatness in God's kingdom looks like stooping low to serve. May Jesus' new commandment linger with you today: love one another with the same steady, humble love He showed us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "脱了衣服",
+          "modern_phrase": "脱了外衣",
+          "bsb_phrase": "laid aside His outer garments",
+          "original_term": "τὰ ἱμάτια (ta himatia) — outer garments or cloaks",
+          "explanation_zh": "在现代汉语中，“脱了衣服”容易让人误以为耶稣脱得赤身裸体。希腊原文指的只是外袍，现代译本译作“脱了外衣”，与英文相呼应，准确还原了当时仆人束腰服事前的常见举动。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV wording can sound as though Jesus stripped completely naked. The Greek noun refers specifically to outer garments or cloaks, so both the modern Chinese rendering and the BSB accurately capture the customary posture of a servant preparing to work."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "小子们",
+          "modern_phrase": "孩子们",
+          "bsb_phrase": "Little children",
+          "original_term": "τεκνία (teknia) — little children (affectionate address)",
+          "explanation_zh": "在1919年和合本的时代，“小子们”是表达亲切的称呼，但在今天的语境里却容易听起来轻慢甚至粗鲁。希腊原文带有深厚的疼爱与温柔，现代译本改译为“孩子们”，忠实地传达了耶稣临别前对门徒的关怀。",
+          "explanation_en": "While the 1919 CUV phrase carried warmth a century ago, in modern Chinese it can sound dismissive or rude. The Greek diminutive expresses tender affection, which both the modern Chinese rendering and the BSB faithfully restore in Jesus' farewell words."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "道路、真理与护慰者",
+      "title_en": "The Way, the Advocate, and Peace",
+      "summary_zh": "耶稣安慰心里忧愁的门徒，应许去父家里为他们预备地方，并会回来接他们与自己同在。面对多马和腓力的疑问，耶稣宣告自己就是道路、真理、生命，看见他就是看见父。随后他把爱他与遵守他的命令相连，应许父会赐下永远同在的真理之灵作为护慰者，并将不同于世人的平安留给门徒。",
+      "summary_en": "Jesus comforts his troubled disciples, promising to prepare a place for them in his Father's house and return to welcome them into his presence. Responding to Thomas and Philip, he declares himself the way, the truth, and the life, affirming that whoever has seen him has seen the Father. Linking love for him to obedience, he promises that the Father will send the Spirit of truth as another Advocate to live with them forever, and he leaves them a peace unlike anything the world gives.",
+      "context_zh": "在约翰福音第十四章中，耶稣面对门徒因他先前提到即将离开而产生的忧愁与不安，亲自开口安慰他们，并逐一回应多马、腓力和犹大（不是加略人犹大）的提问。",
+      "context_en": "In John chapter 14, Jesus speaks directly to his troubled disciples after words about his impending departure, answering questions from Thomas, Philip, and Judas (not Iscariot).",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这节经文是本章的核心宣告：通往父那里的唯一道路不是某种抽象规则，而是耶稣自己——他本身就是道路、真理和生命。",
+      "key_verse_note_en": "This verse forms the chapter's central declaration: access to the Father comes not through a mere method or philosophy, but exclusively through Jesus himself as the way, the truth, and the life.",
+      "briefing_intro_zh": "听到耶稣说即将离开，门徒心里满是忧愁。在约翰福音第十四章，耶稣温柔安慰他们，宣告自己就是道路、真理、生命，并应许赐下永远同在的护慰者与平安。让我们一起聆听这段温暖的对话。",
+      "briefing_intro_en": "Hearing that Jesus is about to leave, the disciples are deeply troubled. In John chapter 14, Jesus gently reassures them, declaring Himself the way, the truth, and the life, and promising an Advocate who will stay forever. Let us listen closely to these words of peace.",
+      "briefing_takeaway_zh": "即使前路充满未知，我们也不必忧愁害怕。借着耶稣和住在我们里面的圣灵，我们不是孤儿，祂把不同于世人的平安留给了我们。",
+      "briefing_takeaway_en": "Even when the road ahead feels uncertain, we are never left as orphans. Through Jesus and the Spirit living within us, we are welcomed into the Father's presence and given a peace the world cannot offer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "一位保惠师",
+          "modern_phrase": "一位护慰者",
+          "bsb_phrase": "another Advocate",
+          "original_term": "παράκλητος (paraklētos) — one called alongside to help, defend, or comfort",
+          "explanation_zh": "1919年和合本所用的“保惠师”是古典神学译词，现代读者单看字面不易直接领会其保护、安慰与同行的含义。现代中文译为“护慰者”，搭配英文的“another Advocate”，更直观地展现出圣灵在信徒身边扶持、辩护与安慰的双重角色。",
+          "explanation_en": "The 1919 CUV term 保惠师 is a classical theological coinage whose sense is no longer immediately transparent to modern Chinese readers. Rendering it as 护慰者 alongside BSB's 'another Advocate' more clearly expresses the Greek concept of one who stands beside believers to protect, comfort, and advocate for them."
+        },
+        {
+          "verse_ref": "30",
+          "verse_start": 30,
+          "cuv_phrase": "他在我里面是毫无所有",
+          "modern_phrase": "他根本没有力量胜过我",
+          "bsb_phrase": "he has no claim on Me",
+          "original_term": "ἐν ἐμοὶ οὐκ ἔχει οὐδέν (en emoi ouk echei ouden) — literally 'in me he has nothing,' meaning no hold, claim, or power",
+          "explanation_zh": "和合本直译希腊文习语“他在我里面是毫无所有”，在现代汉语里略显生硬晦涩。现代译本“他根本没有力量胜过我”结合BSB的“he has no claim on Me”，清楚传达出世界的王对耶稣既无合法权利，也无能力胜过他。",
+          "explanation_en": "The 1919 CUV translates the Greek idiom literally as 'he has nothing in me,' which sounds awkward and opaque in contemporary Chinese. The modern rendering 'he has no power to overcome me' paired with BSB's 'he has no claim on Me' clarifies that the ruler of this world holds neither rightful authority nor power over Jesus."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "常在真葡萄树里",
+      "title_en": "Remain in the True Vine",
+      "summary_zh": "耶稣以真葡萄树和枝子的比喻，教导门徒唯有常在他里面，才能结出丰盛且荣耀天父的果子。他呼召门徒遵守他的命令、在他的爱中彼此相爱，并从奴仆成为他的朋友。面对世界的恨恶与迫害，他应许差遣真理之灵护慰者来为他作见证，门徒也要与他一同见证。",
+      "summary_en": "Using the image of the true vine and its branches, Jesus teaches his disciples that they can bear fruit that glorifies the Father only by remaining closely connected to him. He calls them to remain in his love, obey his commands, and love one another as friends rather than mere servants. As he prepares them for the world's hatred and persecution, he promises to send the Spirit of truth, the Advocate, to testify about him alongside the disciples.",
+      "context_zh": "本段记载在约翰福音中，耶稣正为自己的离去预备门徒。他亲自向门徒讲话，教导他们在他离开后如何继续与他保持亲密的连结。",
+      "context_en": "In this chapter of the Gospel of John, Jesus is preparing his disciples for his coming departure. Speaking directly to them, he teaches how they can stay closely connected to him and endure opposition ahead.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这节经文凝聚了整章的核心真理：离开基督我们什么都不能做，但若常在他里面，生命就会结出丰盛的果子。",
+      "key_verse_note_en": "This verse captures the heart of the chapter: apart from Christ we can do nothing, yet remaining in him brings forth abundant, life-giving fruit.",
+      "briefing_intro_zh": "欢迎来到约翰福音第十五章。在临别之际，耶稣用真葡萄树和枝子的比喻，向门徒揭示生命结果子的秘诀。聆听时，请留意反复出现的常在一词，感受他如何呼召我们在爱里彼此相依，并勇敢迎接未来的挑战。",
+      "briefing_intro_en": "Welcome to John chapter fifteen. As Jesus prepares his disciples for his departure, he shares a vivid picture of a true vine and its branches. As you listen, notice the repeated call to remain in him, in his love, and in his joy, even when the world pushes back.",
+      "briefing_takeaway_zh": "听完这一章，不妨安静问问自己：此刻我是否真正停留在基督的爱里？丰盛的果子不是靠拼命挣扎，而是在他里面常住、彼此相爱时，自然结出来的。",
+      "briefing_takeaway_en": "As you finish listening, pause and ask yourself: where am I striving on my own instead of staying close to Christ? Lasting fruit grows not from sheer effort, but from resting in his love and loving others well.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "修理干净",
+          "modern_phrase": "修剪它",
+          "bsb_phrase": "prunes",
+          "original_term": "καθαίρει (kathairei) — to prune, trim, or cleanse",
+          "explanation_zh": "和合本的修理干净在今天听来容易像修理损坏的东西，但当代译本修剪它与BSB的prunes更准确地呈现出园丁修剪健康枝条、好叫它结更多果子的画面，也呼应了下一节洁净一词的双关。",
+          "explanation_en": "While the 1919 CUV phrasing 修理干净 can sound to modern Chinese ears like fixing something broken, cmncbs 修剪它 and BSB prunes faithfully capture the vivid gardening image of trimming healthy branches to yield more fruit, while echoing the Greek word for clean in verse 3."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "保惠师",
+          "modern_phrase": "护慰者",
+          "bsb_phrase": "Advocate",
+          "original_term": "παράκλητος (paraklētos) — Advocate, helper, or comforter called alongside",
+          "explanation_zh": "和合本经典的保惠师译法虽然庄重，但对现代读者而言含义不够直观；当代译本护慰者与BSB的Advocate更清楚地表达了圣灵站在信徒身旁、给予保护、辩护与安慰的角色。",
+          "explanation_en": "The classic 1919 CUV rendering 保惠师 is deeply revered yet often opaque to contemporary readers; cmncbs 护慰者 and BSB Advocate immediately convey someone called alongside believers to defend, help, and comfort them."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "真理之灵与胜过世界",
+      "title_en": "The Spirit of Truth and Lasting Peace",
+      "summary_zh": "耶稣提醒门徒将来会遭遇排斥甚至逼迫，但祂离去反倒对他们有益，因为祂会差派护慰者——真理之灵来，让世人知罪，并引导门徒进入一切真理。耶稣又用妇人分娩作比喻，应许短暂的离别与哀痛终将变为无人能夺去的喜乐，也教导他们奉祂的名直接向父祈求。最后祂坦言门徒即将分散，却鼓励他们安心，因为祂已经胜过这个世界。",
+      "summary_en": "Jesus warns His disciples that fierce opposition is coming, yet assures them that His departure is for their good because He will send the Advocate, the Spirit of truth, to convict the world and guide them into all truth. Comparing their coming grief to childbirth, He promises that a brief separation will give way to unshakable joy and direct prayer to the Father in His name. Although He foretells that the disciples will soon scatter, He leaves them with courage and peace because He has overcome the world.",
+      "context_zh": "本章接续上一章关于世人恨恶门徒的教导，仍是耶稣在受难前夕对门徒所作的临别谈话。说话者主要是耶稣，中间穿插了门徒因听不懂而彼此议论与回应。",
+      "context_en": "Continuing His farewell discourse after warning about the world's hatred in chapter 15, Jesus speaks directly to His disciples shortly before His arrest and crucifixion. A few disciples briefly confer and respond in the second half of the chapter.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "这节经文为整段临别教导画上温暖而坚定的句号：耶稣没有隐瞒世上的苦难，却以自己已经胜过世界为根基，赐下真正的平安与勇气。",
+      "key_verse_note_en": "This closing verse anchors the entire farewell discourse: Jesus does not minimize real hardship in the world, yet He grounds lasting peace and courage in His victory over it.",
+      "briefing_intro_zh": "欢迎来到约翰福音第十六章。面对即将到来的离别，门徒满心忧愁。耶稣坦诚提醒他们前路会有艰难，但也应许差派护慰者来引导他们，并将忧愁变为喜乐。请静心聆听这一章。",
+      "briefing_intro_en": "Welcome to John chapter sixteen. With sorrow filling the disciples' hearts as Jesus speaks of leaving, He offers honest warnings alongside deep reassurance. Listen for His promise of the Advocate who guides into all truth, and the unshakable joy waiting on the other side of grief.",
+      "briefing_takeaway_zh": "耶稣没有隐瞒世上的苦难，却始终以平安托住我们。当你感到忧愁或孤单时，请记得护慰者正与你同行，耶稣也早已胜过这个世界。",
+      "briefing_takeaway_en": "Jesus never hides the reality of trouble, yet He anchors us in His peace. When sorrow or uncertainty weighs on you, remember the Spirit walks with you, and Jesus has already overcome the world.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "保惠师",
+          "modern_phrase": "护慰者",
+          "bsb_phrase": "the Advocate",
+          "original_term": "παράκλητος (paraklētos) — one called alongside to help, defend, and comfort",
+          "explanation_zh": "1919年和合本译作“保惠师”，是当年特造的神学术语，如今读起来较难直接明白字面含义。现代译本译为“护慰者”，与英文“the Advocate”（辩护者、援助者）相呼应，更直观地呈现出圣灵在门徒身旁保护、支持并安慰的角色。",
+          "explanation_en": "The 1919 CUV coined the specialized term “保惠师” (protector-grace-teacher), which can feel opaque to modern Chinese readers. Rendering it “护慰者” (guardian-comforter) alongside BSB’s “the Advocate” more directly communicates the Greek sense of a helper called alongside to defend, support, and comfort."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "叫世人为罪、为义、为审判，自己责备自己",
+          "modern_phrase": "让世人在罪、义和审判方面知罪",
+          "bsb_phrase": "convict the world in regard to sin and righteousness and judgment",
+          "original_term": "ἐλέγχω (elenchō) — to expose, cross-examine, and convict in a legal sense",
+          "explanation_zh": "和合本的“自己责备自己”容易让现代读者以为只是人内心的自责。其实希腊原文带有法庭用语的意味，指圣灵如审判中的见证者般显明真相、判定过错；现代译本的“知罪”与英文“convict”都更准确地还原了这层定罪与显明的含义。",
+          "explanation_en": "The 1919 CUV phrasing “自己责备自己” (“reproach themselves”) can sound like purely internal self-blame. The Greek verb carries a courtroom sense of exposing truth and proving guilt, which cmncbs’s “知罪” and BSB’s “convict” express with much greater clarity."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "耶稣为门徒合一祈祷",
+      "title_en": "Jesus Prays for His Followers",
+      "summary_zh": "约翰福音第十七章记载了耶稣最长的一段祷告，常被称为大祭司的祷告。耶稣先向父神祈求荣耀，回顾自己已经完成地上的工作并显明了父的名（1-8节）；接着他为留在世上的门徒祈求保守、喜乐与真理中的圣洁（9-19节）；最后他为历代因门徒的话而信他的所有人祈求合一，使世人认出耶稣是父神差来的，并经历父神如同爱子一样的爱（20-26节）。",
+      "summary_en": "John 17 records Jesus' longest prayer, often called his high priestly prayer. Jesus begins by asking the Father for glory as he completes his earthly work and reveals the Father's name (vv. 1-8). He then prays for his disciples remaining in the world—for protection, joy, and sanctification in truth (vv. 9-19)—before praying that all future believers would be united in love so the world may recognize that the Father sent him (vv. 20-26).",
+      "context_zh": "本章为约翰福音十三章31节开始的临别教导画上句号，是耶稣公开受难前在门徒面前发声向天父献上的祷告。",
+      "context_en": "This chapter closes Jesus' farewell discourse that began in John 13:31, capturing his aloud prayer to the Father in the traditional Jewish posture of looking up to heaven.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "耶稣在这里指出，永生不只是时间的长久，而是亲密地认识独一的真神以及他差来的耶稣基督。在希伯来思想中，“认识”包含真实的经历、爱与顺服。",
+      "key_verse_note_en": "Jesus defines eternal life not merely as endless time, but as intimately knowing the one true God and Jesus Christ whom he sent. In Hebrew thought, knowing conveys lived experience, love, and obedience.",
+      "briefing_intro_zh": "欢迎收听约翰福音第十七章。临别之际，耶稣举目望天，向父神献上全书最长的祷告。他先为即将完成的使命祈求荣耀，接着牵挂门徒，也为后世所有信徒祈求保护、真理与合一。让我们一同安静聆听。",
+      "briefing_intro_en": "Welcome to John chapter seventeen. As his farewell comes to a close, Jesus lifts his eyes to heaven in his longest recorded prayer. He prays first for the glory of his completed mission, then for his disciples and every future believer to share truth, protection, and unity. Let us listen closely.",
+      "briefing_takeaway_zh": "最动人的是，耶稣不仅为眼前的门徒祷告，也为我们这些后来的信徒祈求合一与爱。愿你今天记得，认识父神并活在他的爱里，就是永生。",
+      "briefing_takeaway_en": "Notice that Jesus prays not only for his first disciples, but for everyone who would believe through their message. Take heart today that eternal life begins right now, in deeply knowing the Father and sharing his love.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "凡有血气的",
+          "modern_phrase": "世人",
+          "bsb_phrase": "all people",
+          "original_term": "πάσης σαρκός (pasēs sarkos) — literally 'all flesh,' an idiom for all humanity",
+          "explanation_zh": "1919年和合本直译希腊文习语“凡有血气的”，对现代读者而言略显生硬。现代中文译本译作“世人”，并与BSB的“all people”相呼应，直接阐明了耶稣执掌管辖全人类权柄的意思。",
+          "explanation_en": "The 1919 CUV translates the Greek idiom literally as 'all with blood and breath,' which feels archaic today. Both the modern Chinese '世人' and BSB's 'all people' clearly express the original sense of all humanity."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "自己分别为圣",
+          "modern_phrase": "我献上自己",
+          "bsb_phrase": "I sanctify Myself",
+          "original_term": "ἁγιάζω (hagiazō) — to consecrate, set apart, or dedicate to God",
+          "explanation_zh": "和合本的“自己分别为圣”容易让现代读者误以为只是道德上的自我洁净，但耶稣本是无罪的。现代中文译本译为“我献上自己”，鲜明地呈现出他为门徒甘心奉献自己的含义；BSB保留的“I sanctify Myself”则凸显了这节与后半句“因真理成圣”在用词上的呼应。",
+          "explanation_en": "The CUV phrase '自己分别为圣' can sound to modern ears like moral self-purification, though Jesus was already sinless. The modern Chinese '我献上自己' clarifies his sacrificial self-dedication for his disciples, while BSB's 'I sanctify Myself' preserves the verbal parallel with their being sanctified by the truth."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "被捕、不认与受审",
+      "title_en": "Arrest, Denial, and Trial Before Pilate",
+      "summary_zh": "耶稣祷告完毕，在汲沦溪旁的园中被犹大带领的兵丁和差役逮捕。在被押往亚那和该亚法受审期间，彼得在院子里烤火时三次否认认识耶稣，随后鸡叫了。天亮后众人将耶稣交给罗马总督彼拉多，耶稣宣告祂的国不属于这个世界、祂是为真理作见证而生，但众人却喊叫着要求释放巴拉巴。",
+      "summary_en": "After praying, Jesus enters a garden across the Kidron Valley, where Judas leads soldiers and Temple officers to arrest Him calmly as He protects His disciples. While Jesus is interrogated before Annas and sent to Caiaphas, Peter warms himself by a charcoal fire and denies knowing Him three times before a rooster crows. At dawn Jesus is brought to the Roman governor Pilate, where He declares that His kingdom is not of this world and that He came to testify to the truth, yet the crowd shouts to release Barabbas instead.",
+      "context_zh": "本章紧接耶稣在楼上房间的告别讲论与祷告（约翰福音13至17章），正式拉开受难叙事的序幕。使徒约翰以叙述者身份记录了耶稣与追捕者、彼得、大祭司差役以及彼拉多之间的对话。",
+      "context_en": "Following Jesus' farewell discourse and prayer in the upper room (John 13–17), this chapter opens the Gospel's passion narrative. John narrates the key exchanges between Jesus, the arresting party, Peter, the high priest's officer, and Pilate.",
+      "key_verse_ref": "36-37",
+      "key_verse_note_zh": "面对罗马总督的审判，耶稣清晰地界定了祂王权的性质：祂的国不属这个世界，也不靠武力争战，而是为了在世上为真理作见证。",
+      "key_verse_note_en": "Standing on trial before the Roman governor, Jesus defines the true nature of His kingship: His kingdom is not of this world and does not advance by fighting, but comes to testify to the truth.",
+      "briefing_intro_zh": "在约翰福音第十八章，告别祷告结束了，耶稣迈向十字架的时刻到来。这一章对比鲜明：耶稣在园中从容面对兵丁，彼得却在火旁三次退缩；地上的政权问真理是什么，真正的王就站在眼前。",
+      "briefing_intro_en": "In John chapter 18, the farewell prayer ends and Jesus steps calmly into the hour of His arrest and trial. Notice the striking contrasts throughout: Jesus stands bold before soldiers while Peter falters by a charcoal fire, and Pilate questions truth while the true King stands right before him.",
+      "briefing_takeaway_zh": "读完这一章，最动人的是耶稣的从容与守护：祂甘愿喝下父赐的杯，也顾念软弱的门徒。在今天的困惑与压力中，愿我们听见真理之王的声音。",
+      "briefing_takeaway_en": "What lingers from this chapter is Jesus' quiet strength and care. Even while being arrested, He protected His friends and embraced the Father's cup. Amid our own uncertainties, listen for the voice of the King of truth.",
+      "clarity_notes": [
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "往衙门内解去",
+          "modern_phrase": "押往总督府",
+          "bsb_phrase": "into the Praetorium",
+          "original_term": "πραιτώριον (praitōrion) — Roman governor's headquarters",
+          "explanation_zh": "1919年和合本借用了清末常见的“衙门”与“解去”来翻译罗马总督的官邸和押送程序，在当时便于理解，但如今带有古代县衙色彩；现代中文圣经改译为“押往总督府”，并与英文的 Praetorium 呼应，更准确地还原了罗马帝国的政治与司法场景。",
+          "explanation_en": "The 1919 CUV rendered the Roman headquarters with '衙门' (a traditional Chinese imperial magistrate's office), which was familiar to early twentieth-century readers but feels archaic today. The modern Chinese wording '押往总督府' and BSB's 'into the Praetorium' more accurately capture the Roman governor's official residence and legal setting."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "我们没有杀人的权柄",
+          "modern_phrase": "我们无权处死人",
+          "bsb_phrase": "We are not permitted to execute anyone",
+          "original_term": "ἀποκτεῖναι (apokteinai) — to put to death, execute legally",
+          "explanation_zh": "在现代汉语中，“杀人”容易让人联想到非法的谋杀行为，而和合本此处其实指的是司法处决权。现代译本“我们无权处死人”配合英文的 execute，清晰地说明犹太领袖在罗马统治下没有执行死刑的法定权力。",
+          "explanation_en": "In contemporary Chinese, '杀人' can sound like unlawful murder, whereas the dialogue concerns judicial authority. The modern rendering '我们无权处死人' alongside BSB's 'execute' clarifies that the Jewish leaders lacked legal permission under Roman rule to carry out capital punishment."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "十架受难与安葬",
+      "title_en": "The Crucifixion, Finished Work, and Burial",
+      "summary_zh": "彼拉多虽屡次表示查不出耶稣有罪，最终仍在政治压力下将祂交去钉十字架。在各各他，耶稣将母亲托付给所爱的门徒，饮了酸酒后宣告“成了”便交出灵魂，士兵刺祂肋旁等事也一一应验了圣经。随后，暗中作门徒的亚利马太人约瑟与尼哥德慕领回遗体，照犹太规矩用香料和细麻布裹好，安放在附近园子里的新坟墓中。",
+      "summary_en": "Although Pilate repeatedly declares he finds no basis for a charge against Jesus, he gives in to political pressure and hands Him over to be crucified. At Golgotha, Jesus entrusts His mother to the disciple He loves, takes sour wine, declares 'It is finished,' and yields up His spirit, with Scripture fulfilled in His garments, His unbroken bones, and His pierced side. Afterward, Joseph of Arimathea and Nicodemus wrap His body in linen cloths with spices and lay Him in a new tomb in a nearby garden.",
+      "context_zh": "本章紧接第18章耶稣在彼拉多面前受审，是约翰福音受难叙事的高潮，记录了从宣判到安葬的全过程。叙事在彼拉多、祭司长与耶稣的对话中推进，并由站在十字架旁的目击者亲自作见证。",
+      "context_en": "Continuing Jesus' trial before Pilate from the previous chapter, John 19 brings the Gospel's passion narrative to its climax, moving from sentencing to burial. The scene unfolds through exchanges among Pilate, the chief priests, and Jesus, attested by an eyewitness standing near the cross.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "耶稣饮了酸酒后说“成了！”，这不是绝望的放弃，而是宣告一切救赎工作已完全成就，祂主动将灵魂交给上帝。",
+      "key_verse_note_en": "After receiving the sour wine, Jesus declares 'It is finished!'—not a cry of defeat, but the triumphant announcement that everything entrusted to Him is now accomplished as He willingly yields up His spirit.",
+      "briefing_intro_zh": "欢迎来到约翰福音第十九章。今天我们要走进全书最庄重的一幕，从彼拉多的总督府来到各各他的十字架下。聆听时，请留意耶稣在剧痛中依然显出的主权，以及祂对母亲的托付和最后那句宣告。",
+      "briefing_intro_en": "Welcome to John chapter nineteen. Today we step into the most solemn moment of the Gospel, moving from Pilate's judgment seat to the cross at Golgotha. As you listen, notice Jesus' quiet authority amid suffering, His tender care for His mother, and the final word He speaks.",
+      "briefing_takeaway_zh": "耶稣在十字架上说“成了”，随后亲自将灵魂交给上帝。愿这份已经完成、无需我们再添什么的工作，今天带给你深沉的安息与信心。",
+      "briefing_takeaway_en": "Jesus declared 'It is finished' and willingly yielded up His spirit. May the quiet assurance of His completed work bring deep rest and steady trust to your heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "盛满了醋",
+          "modern_phrase": "盛满了酸酒",
+          "bsb_phrase": "A jar of sour wine",
+          "original_term": "ὄξος (oxos) — cheap sour wine or wine vinegar",
+          "explanation_zh": "和合本译作“醋”，在现代汉语中容易让人联想到厨房调味醋；希腊原文指罗马士兵常饮用的廉价酸酒，现代译本改译为“酸酒”（同时将旧词“海绒”更新为“海绵”），更准确地还原了当时的生活场景。",
+          "explanation_en": "The 1919 CUV uses the word for vinegar, which modern Chinese readers often picture as cooking vinegar. The Greek oxos refers to the cheap sour wine Roman soldiers commonly drank, so rendering it as sour wine (alongside updating the archaic term for sponge) paints a much clearer historical picture."
+        },
+        {
+          "verse_ref": "39",
+          "verse_start": 39,
+          "cuv_phrase": "约有一百斤",
+          "modern_phrase": "重约三十四公斤",
+          "bsb_phrase": "about seventy-five pounds",
+          "original_term": "λίτρας ἑκατόν (litras hekaton) — one hundred Roman pounds",
+          "explanation_zh": "和合本沿用传统单位“斤”来对应罗马磅，现代读者容易误以为是五十公斤。现代中文与英文译本将其折算为“三十四公斤”和“七十五磅”，既忠实于古罗马度量衡，也让人直观感受到尼哥德慕所献香料之丰厚。",
+          "explanation_en": "The 1919 CUV maps the Roman pound onto the traditional Chinese jin, which modern readers may misread as fifty kilograms. Converting it directly to about thirty-four kilograms and seventy-five pounds faithfully reflects the ancient Roman weight and conveys the extraordinary generosity of Nicodemus's burial spices."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "复活显现与多马认信",
+      "title_en": "The Empty Tomb and Risen Jesus",
+      "summary_zh": "周日清晨，抹大拉的玛丽亚发现坟墓空了，彼得和耶稣所爱的门徒随即前去察看，见细麻布和裹头巾分开放在那里。复活的耶稣先后向哭泣的玛丽亚和紧闭门窗的门徒显现，赐给他们平安与圣灵，并差遣他们出去。八天后，祂再次显现化解多马的疑惑，使多马认信祂为主、为上帝；约翰最后说明写书的目的，是要让人相信耶稣是基督，从而靠祂的名得生命。",
+      "summary_en": "Early on the first day of the week, Mary Magdalene finds Jesus' tomb empty, and Peter and the beloved disciple inspect the separate linen cloths inside. The risen Jesus appears first to the weeping Mary, then to the fearful disciples behind locked doors, granting them peace, the Holy Spirit, and His mission. Eight days later He resolves Thomas's doubt, drawing forth the confession of His lordship and divinity, and John closes by stating he wrote so readers may believe and have life in Jesus' name.",
+      "context_zh": "紧接着耶稣被钉十字架与埋葬，约翰福音在此进入复活的高潮。作者约翰以见证人的视角，记述复活当天及随后八天内耶稣向门徒显现的经过。",
+      "context_en": "Following Jesus' crucifixion and burial, John's Gospel reaches its climax in the resurrection. Writing as a witness, John recounts the events of resurrection morning and Jesus' appearances to His followers over the next eight days.",
+      "key_verse_ref": "31",
+      "key_verse_note_zh": "全书的写作宗旨在此揭晓：这些神迹与见证被记录下来，是为了引导读者相信耶稣是基督、是上帝的儿子，并因信在祂里面获得生命。",
+      "key_verse_note_en": "This verse states the purpose of the entire Gospel: these signs and eyewitness accounts were written to invite readers to believe Jesus is the Christ, the Son of God, and receive life through His name.",
+      "briefing_intro_zh": "欢迎来到约翰福音第二十章。经过十字架的黑暗，周日清晨天还没亮，抹大拉的玛丽亚来到坟墓前，却发现石头已经挪开。这一章将带我们见证复活的耶稣如何一一呼唤、安慰并差遣祂恐惧的门徒，一起来听吧。",
+      "briefing_intro_en": "Welcome to John chapter twenty. Before dawn on the first day of the week, Mary Magdalene arrives at the tomb and finds the stone rolled away. Listen as the risen Jesus meets His grieving followers one by one, turning fear into peace, doubt into confession, and calling us to believe.",
+      "briefing_takeaway_zh": "复活的耶稣知道我们的软弱与疑惑。无论是在眼泪中还是紧闭的门后，祂依然带着平安临到我们，呼唤我们的名字，邀请我们凭信得着生命。",
+      "briefing_takeaway_en": "The risen Jesus meets us right where we are—in our grief, behind locked doors, or amid honest doubt. He speaks peace, calls us by name, and invites us into lasting life through faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "不要摸我",
+          "modern_phrase": "不要拉着我",
+          "bsb_phrase": "Do not cling to Me",
+          "original_term": "μή μου ἅπτου (mē mou haptou) — stop holding on to / clinging to me",
+          "explanation_zh": "和合本译作“不要摸我”忠实于字面，但容易让读者困惑，尤其是第27节耶稣又主动叫多马去摸祂。现代中文译本译为“不要拉着我”，配合BSB的“cling to Me”，更贴切地传达了原文中“不要一直抓着、留恋不放”的语气。",
+          "explanation_en": "While the 1919 CUV's literal rendering 'do not touch me' is faithful to the root verb, it can puzzle readers since Jesus invites Thomas to touch Him in verse 27. Both the modern Chinese ('do not hold on to me') and BSB ('cling to Me') capture the Greek nuance of ceasing to cling tightly to someone."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "留下谁的罪，谁的罪就留下了",
+          "modern_phrase": "不赦免谁的罪，谁的罪就得不到赦免",
+          "bsb_phrase": "withhold forgiveness from anyone, it is withheld",
+          "original_term": "κρατέω (krateō) — to hold fast, retain, withhold",
+          "explanation_zh": "和合本沿用直译“留下……罪”，在现代汉语里语义略显隐晦。现代中文译本和BSB明确点出这一动词与“赦免”相对，意思是“不予赦免、暂留不赦”，帮助读者更清晰地理解上下文的对照。",
+          "explanation_en": "The 1919 CUV preserves the literal wording 'retain/leave someone's sins,' which sounds somewhat opaque in contemporary Chinese. The modern Chinese and BSB clarify that this stands in direct contrast to forgiving, expressing the withholding of forgiveness."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "湖边显现与牧羊托付",
+      "title_en": "Breakfast by the Sea and Peter's Restoration",
+      "summary_zh": "复活后的耶稣在提比哩亚湖边第三次向门徒显现，使他们在一无所获的夜晚后奇迹般打满一百五十三条大鱼，并亲自为他们准备了炭火早餐。饭后，耶稣连续三次询问彼得是否爱祂，将牧养群羊的使命重新托付给他，也预告了他将来怎样死来使上帝得荣耀，并再次呼召他跟从自己。最后，作者澄清了关于“耶稣所爱的那个门徒”不会死的传言，见证这些记载都是真实可信的。",
+      "summary_en": "The risen Jesus appears to his disciples a third time by the Sea of Tiberias, granting a miraculous catch of 153 large fish after a fruitless night and serving them breakfast over a charcoal fire. Afterward, Jesus asks Peter three times if he loves him, entrusting him with feeding and shepherding his sheep, indicating how Peter will glorify God by his death, and calling him to follow. The chapter closes by correcting a rumor that the disciple whom Jesus loved would not die and affirming that his eyewitness testimony is true.",
+      "context_zh": "这是《约翰福音》的最后一章，延续耶稣从死里复活后的显现记载，场景来到提比哩亚湖边。经文记述复活的耶稣亲自向彼得等几位门徒显现并与彼得对话，最后由“耶稣所爱的那个门徒”作见证收尾。",
+      "context_en": "This is the final chapter of the Gospel of John, continuing the accounts of Jesus's appearances after rising from the dead, now set by the Sea of Tiberias. It records the risen Jesus speaking with Simon Peter and several disciples, ending with the testimony of the disciple whom Jesus loved.",
+      "key_verse_ref": "15-17",
+      "key_verse_note_zh": "吃过早餐后，耶稣三次询问彼得是否爱祂，并三次托付他喂养、牧养自己的羊，重新确认了彼得跟从并服事的使命。",
+      "key_verse_note_en": "After breakfast, Jesus asks Peter three times whether he loves him and three times commissions him to feed and shepherd his sheep, renewing Peter's calling to serve.",
+      "briefing_intro_zh": "欢迎来到《约翰福音》第二十一章。天将破晓，门徒在提比哩亚湖打了一夜的鱼却一无所获，复活的耶稣正站在岸边等着他们。一起聆听这场温暖的海边重逢，看耶稣怎样三次询问彼得“你爱我吗”。",
+      "briefing_intro_en": "Welcome to John chapter 21. As dawn breaks by the Sea of Tiberias, the disciples have caught nothing all night, not knowing that the risen Jesus is standing on the shore. Listen closely to this breakfast reunion, and hear how Jesus speaks to Peter about love, service, and following him.",
+      "briefing_takeaway_zh": "在一顿简单的早餐后，耶稣三次问彼得“你爱我吗？”，并把牧养羊群的使命托付给他。今天，主也提醒我们：不必担忧别人的路，你只管跟从祂吧。",
+      "briefing_takeaway_en": "After sharing breakfast, Jesus asks Peter three times if he loves him and entrusts him with his sheep. Today, he gives us the same simple invitation: stop worrying about someone else's path, and follow me.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "小子！你们有吃的没有？",
+          "modern_phrase": "孩子们，打到鱼没有？",
+          "bsb_phrase": "Children, do you have any fish?",
+          "original_term": "παιδία (paidia) — children/friends; προσφάγιον (prosphagion) — fish or relish eaten with bread",
+          "explanation_zh": "1919年和合本译作“小子”，在现代汉语里容易显得生硬甚至带有轻蔑色彩，而“有吃的没有”也显得泛泛。现代译本与BSB更贴近希腊文温暖亲切的称呼以及捕鱼的语境，明确呈现出耶稣是在关切地问他们打到鱼没有。",
+          "explanation_en": "The 1919 CUV's “小子” can sound abrupt or dismissive to modern Chinese ears, while “有吃的没有” leaves the context vague. Both cmncbs and BSB convey the warmth of the Greek address paidia and clarify that prosphagion specifically refers to the fish they were trying to catch."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "约有二百肘",
+          "modern_phrase": "约有一百米",
+          "bsb_phrase": "only about a hundred yards",
+          "original_term": "πήχυς (pēchys) — cubit (roughly 45 cm / 18 in); ἀπὸ πηχῶν διακοσίων — about two hundred cubits",
+          "explanation_zh": "和合本保留了古代长度单位“肘”，现代读者很难直观想象具体有多远。现代译本换算为“约有一百米”，BSB译作“约一百码”，让人立刻能看清门徒离岸其实非常近。",
+          "explanation_en": "The 1919 CUV retains the ancient unit of measurement (“cubits”), which is unfamiliar to most modern readers. Converting it to roughly 100 meters in cmncbs and 100 yards in BSB immediately helps listeners picture how close to shore the boat was."
+        }
+      ]
+    }
+  }
+}

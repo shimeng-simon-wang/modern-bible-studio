@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "book_id": "1TH",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝借着耶稣基督的福音在信徒生命中大能动工，使这群在逼迫中刚起步的年轻教会，靠着忠心牧者的榜样、纯正的教导与等候主再来的盼望，在信心、爱心与圣洁中站立得稳。",
+    "big_idea_en": "Through faithful leaders, sound teaching, and the living hope of Christ's return, God actively empowers a young, persecuted church to stand firm in faith, love, and holiness.",
+    "author_date_zh": "使徒保罗与西拉、提摩太联名致信（1:1），约主后50至51年保罗第二次宣教旅程期间写于哥林多，是现存最早的新约书信之一。",
+    "author_date_en": "The apostle Paul, joined by co-senders Silas and Timothy (1:1), written from Corinth around AD 50–51 during Paul's second missionary journey, making it one of the earliest surviving New Testament letters.",
+    "setting_zh": "帖撒罗尼迦是马其顿省的繁华重镇，深得罗马青睐，享有免税、自铸钱币且城内无需驻扎罗马军队的特权，居民涵盖马其顿人、罗马侨民、犹太人及往来商旅。保罗在该城犹太会堂传道后，虽有部分犹太人归信，但多数信徒是离弃偶像归向真神的外邦人；因反对者煽动骚乱并诬告使徒扰乱治安，保罗被迫匆匆离城，留下一群信仰根基尚浅且饱受逼迫的初信者。保罗屡次试图返回未果，便从雅典差派提摩太前往探望坚固他们，直到在哥林多听见信徒依然坚守信仰的好消息，遂欣喜挥笔写成此信。",
+    "setting_en": "Thessalonica was a prosperous political and commercial hub in Macedonia favored by Rome—exempt from Roman taxation, permitted to mint its own coins, and free from a permanent Roman garrison—with a diverse population of Macedonians, Roman settlers, travelers, and a local Jewish synagogue. After Paul preached there, some Jews believed, though most converts were Gentiles who turned from idols to the living God; hostile opponents sparked a riot accusing the apostles of civil disturbance, forcing Paul to flee and leave behind a very young, persecuted congregation. Unable to return himself, Paul sent Timothy from Athens to strengthen them, and upon receiving Timothy's joyful report in Corinth that the believers were standing firm, Paul wrote this deeply relieved letter.",
+    "literary_guide_zh": "本书属保罗书信，洋溢着罕见的温情与喜乐：前三章以大段感恩与关系回顾展开，保罗借乳母、慈父与痛失亲人的孤儿等生动比喻，阐明自己并非当时四处谋利求名的游方演说家，而是全心爱护他们的牧者；后两章则转向关于圣洁生活、弟兄相爱与主再来的实际劝勉。阅读时可留意一个巧妙的文学脉络——全书每一章的结尾都指向主耶稣基督的再来（1:10；2:19；3:13；4:13–18；5:23）。不妨将它当作一封充满释怀与牵挂的家书来通读，体会当下伦理操守如何从未来的荣耀盼望中自然生发。",
+    "literary_guide_en": "This Pauline epistle stands out for its extraordinary warmth and personal relief. Rather than opening with a short greeting before heavy doctrine, chapters 1–3 form an extended thanksgiving and relational defense—using tender family metaphors of a nursing mother, a loving father, and orphaned siblings to distinguish Paul from greedy traveling orators—before chapters 4–5 pivot to practical exhortations on holy living, mutual love, and Christ's return. As you read, notice a striking structural refrain: every single chapter closes with a look forward to the coming of the Lord Jesus (1:10; 2:19; 3:13; 4:13–18; 5:23). Read it straight through in one sitting as an affectionate pastoral letter, watching how present obedience flows directly from future hope.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅、深入人心，如“常常喜乐，不住地祷告，凡事谢恩”（5:16–18）等经句早已成为中文信徒的属灵瑰宝。然而，保罗在希腊文原稿中常使用一气呵成的长句，如1:2–10节的连环感恩、2:1–12节针对动机的修辞辩护，以及4:3–8节关于身体圣洁的细腻劝诫；若仅凭偏重书面韵味的译文，初读者有时不易理清逻辑转折。将当代译本（cmncbs）的自然流畅中文与BSB对希腊文词义和结构的精准还原搭配对照，能更清晰地呈现保罗语气中的关切、慰藉与脉络层次，并与和合本相得益彰，使整封书信焕发鲜活的温度。",
+    "why_modern_helps_en": "The respected 1919 Chinese Union Version (CUV) preserves a dignified cadence cherished across generations—its classic phrasing in passages like 5:16–18 has shaped Chinese Christian devotion for over a century. At the same time, Paul wrote in energetic, tightly woven Greek sentences, such as the sweeping thanksgiving of 1:2–10, the careful rhetorical self-defense in 2:1–12, and the nuanced counsel on sexual holiness in 4:3–8. Pairing the clear, idiomatic modern Chinese of cmncbs with the transparent Greek fidelity of the Berean Standard Bible (BSB) clarifies Paul's paragraph transitions, emotional warmth, and eschatological comfort alongside the CUV, helping modern readers grasp every turn of his argument effortlessly.",
+    "outline": [
+      {
+        "range": "1:1–10",
+        "title_zh": "问候与为信徒生命见证的感恩",
+        "title_en": "Greeting and Thanksgiving for Active Faith"
+      },
+      {
+        "range": "2:1–3:13",
+        "title_zh": "保罗的纯正心志、眷念与提摩太的回报",
+        "title_en": "Paul's Integrity, Longing, and Timothy's Good Report"
+      },
+      {
+        "range": "4:1–12",
+        "title_zh": "过圣洁生活、弟兄相爱与安静做工",
+        "title_en": "Exhortations to Holiness, Love, and Quiet Industry"
+      },
+      {
+        "range": "4:13–5:11",
+        "title_zh": "基督再来的安慰与警醒预备",
+        "title_en": "Comfort and Readiness for Christ's Return"
+      },
+      {
+        "range": "5:12–28",
+        "title_zh": "教会相处、喜乐敬拜与结语祝福",
+        "title_en": "Community Life, Joyful Worship, and Final Benediction"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "信心、爱心与盼望的实践（1:3；5:8）",
+        "en": "Faith, Love, and Hope in Action (1:3; 5:8)"
+      },
+      {
+        "zh": "真诚无私、如父母般温柔的牧养心志（2:1–12）",
+        "en": "Authentic, Tender, Unselfish Pastoral Leadership (2:1–12)"
+      },
+      {
+        "zh": "上帝大能保守信徒在逼迫中站立得稳（1:6；3:1–8）",
+        "en": "Standing Firm Through Persecution by God's Power (1:6; 3:1–8)"
+      },
+      {
+        "zh": "主再来盼望所生发的安慰与圣洁生活（3:13；4:1–18；5:23）",
+        "en": "Holiness and Comfort in Light of Christ's Return (3:13; 4:1–18; 5:23)"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "信望爱的榜样教会",
+      "title_en": "Thanksgiving for a Model Church",
+      "summary_zh": "保罗、西拉和提摩太向帖撒罗尼迦教会问安，并为他们因信而做的工作、因爱而受的劳苦，以及因盼望而有的忍耐不断感谢上帝。他们指出，福音带着上帝的能力、圣灵和充分的确据临到信徒，使他们在苦难中仍怀着喜乐效法使徒和主。这群信徒离弃偶像、事奉又真又活的上帝，等候耶稣再来，成了马其顿和亚该亚所有信徒的榜样。",
+      "summary_en": "Paul, Silvanus, and Timothy greet the church in Thessalonica and continually thank God for their work of faith, labor of love, and enduring hope. They recall how the gospel came in power, in the Holy Spirit, and with great conviction, enabling the believers to welcome it with joy amid great suffering and imitate both the apostles and the Lord. Having turned from idols to serve the living and true God while awaiting Jesus from heaven, the church became an example to believers throughout Macedonia and Achaia.",
+      "context_zh": "这是《帖撒罗尼迦前书》的开篇，由保罗、西拉和提摩太共同署名写给帖撒罗尼迦教会。按照古代书信的格式，作者在简短问安之后，便率先为这群信徒的见证献上感恩。",
+      "context_en": "This is the opening chapter of 1 Thessalonians, written by Paul, Silvanus, and Timothy to the church in Thessalonica. Following the style of ancient letters, the authors begin with a brief greeting before offering the first of their thanksgivings for the believers.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "这两节浓缩了帖撒罗尼迦信徒真实的悔改见证：他们离弃偶像、转而事奉又真又活的上帝，并在盼望中等候从死里复活、救人脱离将来审判的耶稣降临。",
+      "key_verse_note_en": "These verses capture the heart of the Thessalonians' transformation: turning from idols to serve the living and true God while awaiting Jesus, whom God raised from the dead to deliver us from the coming wrath.",
+      "briefing_intro_zh": "欢迎来到《帖撒罗尼迦前书》第一章。保罗、西拉和提摩太以温暖的问安开启这封信，并为这群信徒献上诚挚的感恩。接下来听经文时，请留意他们如何在苦难中活出信、望、爱，成为各地信徒的榜样。",
+      "briefing_intro_en": "Welcome to chapter one of First Thessalonians. Writing alongside Silvanus and Timothy, Paul opens this letter with a warm greeting and heartfelt gratitude for the Thessalonian believers. As you listen, notice how their faith, love, and hope shine even through great suffering.",
+      "briefing_takeaway_zh": "福音不只是言语，更是带着能力的真实改变。愿我们在困境中怀着圣灵的喜乐，事奉又真又活的上帝，怀抱盼望等候主来。",
+      "briefing_takeaway_en": "The gospel is not just spoken words; it brings real power and lasting change. May we also serve the living and true God with joy amid hardship, waiting hopefully for Jesus.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "因信心所做的工夫",
+          "modern_phrase": "因信我们主耶稣基督而做的工作",
+          "bsb_phrase": "your work of faith",
+          "original_term": "ἔργον (ergon) — active work or deed",
+          "explanation_zh": "和合本保留了民国时期的用词“工夫”，现代读者容易误解为“时间”或“技巧”。现代译本改为“工作”，与英文的“work”呼应，更清楚地表达出由信心生发出来的实际行动，同时还将“我们主耶稣基督”一并联系到他们的信、爱与盼望。",
+          "explanation_en": "In 1919 Chinese, the term '工夫' meant effort or labor, yet modern readers can easily mistake it for spare time or skill. Both the modern Chinese ('工作') and BSB ('work') clearly convey the active, tangible deeds produced by faith, while the modern Chinese also connects 'our Lord Jesus Christ' closely with that faith."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "不独在乎言语，也在乎权能和圣灵，并充足的信心",
+          "modern_phrase": "不只是靠言语，也靠上帝的能力、圣灵的同在和充分的确据",
+          "bsb_phrase": "not only in word, but also in power, in the Holy Spirit, and with great conviction",
+          "original_term": "πληροφορία (plērophoria) — full assurance, deep conviction",
+          "explanation_zh": "和合本的“不独在乎”略显古旧，而且将这个词译为“充足的信心”，容易与第3节一般意义上的“信心”混淆。现代译本用“不只是靠”和“充分的确据”，对应英文的“great conviction”，更准确地展现出福音临到时让人深信不疑的笃定力量。",
+          "explanation_en": "The 1919 CUV phrasing '不独在乎' sounds archaic today, and rendering this term as '充足的信心' risks confusing it with the more common word for 'faith' in verse 3. Both '充分的确据' and BSB's 'great conviction' clarify the Greek sense of deep, unwavering certainty accompanying the gospel."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "真诚服侍与渴望重逢",
+      "title_en": "Sincere Ministry and Longing to Return",
+      "summary_zh": "保罗回顾自己在帖撒罗尼迦的服侍，说明他们虽曾在腓立比受苦，仍放胆传讲福音，行事如温柔的母亲与劝勉的父亲，不求人的赞扬，也不成为教会的负担。他为信徒把所听的道当作上帝的道并产生果效而感谢上帝，同时指出他们在迫害中与犹太地区的众教会有着相似的遭遇。最后，保罗表达了被迫分离后的深切思念，称信徒就是主耶稣再来时他们的盼望、荣耀和喜乐。",
+      "summary_en": "Paul recalls his ministry in Thessalonica, showing that despite suffering in Philippi, he and his companions spoke the gospel boldly, cared for believers like a nursing mother and a guiding father, and worked to avoid becoming a burden. He thanks God that the Thessalonians welcomed the message as God's own word now at work in them, enduring persecution from their countrymen just as churches in Judea did. Finally, he voices his deep longing to return despite Satan's hindrance, calling the believers his hope, crown of boasting, glory, and joy when Christ comes.",
+      "context_zh": "保罗在这里进入信件的正文，回应外界对他仓促离开与久未重返帖撒罗尼迦的质疑，并再次提及他和同工此前在腓立比遭受迫害与凌辱的经历。他向帖撒罗尼迦的信徒倾诉心声，见证自己服侍的真诚与对他们深切的关爱。",
+      "context_en": "Opening the main body of his letter to the Thessalonians, Paul responds to criticism over his abrupt departure and prolonged absence by defending the character and motives of himself and his associates. He speaks warmly to the believers, reminding them of the persecution he had already endured in Philippi before bringing them the gospel.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这节经文道出了保罗服侍的核心动力：传福音不只是传递一套道理，而是带着深情将自己的生命也倾注在所爱的人身上。",
+      "key_verse_note_en": "This verse captures the heart of Paul's ministry: sharing the gospel is never merely delivering information, but pouring out one's very life in genuine affection for others.",
+      "briefing_intro_zh": "欢迎来到帖撒罗尼迦前书第二章。在这一章里，保罗回应外界对他匆忙离开的质疑，真诚回顾自己与同工的服侍。请留心听听，他如何像温柔的母亲和耐心的父亲一样爱着教会，又怎样满怀思念渴望重逢。",
+      "briefing_intro_en": "Welcome to First Thessalonians, chapter two. Responding to doubts about his sudden departure, Paul opens his heart and reminds the believers of how he served among them. As you listen, notice his tender picture of a mother and father, and his deep longing to see this young church again.",
+      "briefing_takeaway_zh": "听完这一章，不妨想一想：真正的关怀从来不是高高在上，而是像保罗一样带着真诚与忍耐，把时间、爱心甚至生命都分享给身边的人。",
+      "briefing_takeaway_en": "As this chapter closes, take a quiet moment to reflect. Genuine care is never about impressing people or seeking praise, but about faithfully walking alongside others with gentleness, honesty, and love that lasts.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "不是出于污秽",
+          "modern_phrase": "不良动机",
+          "bsb_phrase": "ulterior motives",
+          "original_term": "ἀκαθαρσία (akatharsia) — impurity or impure motives",
+          "explanation_zh": "和合本直译作“污秽”，现代读者很容易仅将其理解为道德或情欲上的不洁。结合上下文中对传道初衷的辩白，现代译本译为“不良动机”，与BSB的“ulterior motives”相呼应，更清晰地表达了保罗否认自己心怀私心或图谋不轨的原意。",
+          "explanation_en": "The 1919 CUV literally renders this term as “污秽” (filth or impurity), which modern readers often narrow to sexual immorality. In Paul's defense of his preaching motives, modern Chinese “不良动机” and BSB's “ulterior motives” respectfully clarify that he is ruling out selfish or tainted intentions."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "面目离别，心里却不离别",
+          "modern_phrase": "身体暂时与你们分离，心灵却与你们在一起",
+          "bsb_phrase": "in person, not in heart",
+          "original_term": "προσώπῳ οὐ καρδίᾳ (prosōpō ou kardia) — in face or presence, not in heart",
+          "explanation_zh": "和合本按希腊文直译为“面目离别”，但现代汉语中“面目”多指容貌或形象，读起来略显生涩。现代译本改为“身体暂时与你们分离，心灵却与你们在一起”，与BSB的“in person, not in heart”一致，更自然准确地传达了人虽不在场、心却始终相连的深情。",
+          "explanation_en": "The 1919 CUV faithfully follows the Greek literally with “面目离别” (separated in face), yet in contemporary Chinese “面目” typically refers to appearance or reputation. Modern Chinese and BSB's “in person, not in heart” smoothly convey Paul's intended contrast between physical absence and unbroken affection."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "提摩太带回好消息",
+      "title_en": "Timothy's Good News and Paul's Prayer",
+      "summary_zh": "保罗因无法忍受思念与牵挂，便留在雅典，派提摩太前往帖撒罗尼迦坚固信徒，免得他们在患难中动摇或受那诱惑人的影响。提摩太如今回来报信，说他们信心和爱心都稳固如初，这使保罗在困苦中无比振奋、满心感谢。章末，保罗恳切祈求上帝引领他再访教会，并使众人的爱彼此满溢，在主耶稣再来时心里刚强、完全圣洁。",
+      "summary_en": "Unable to bear the separation any longer, Paul stayed in Athens and sent Timothy back to Thessalonica to strengthen the believers in the face of trials and temptation. Timothy has now returned with good news of their enduring faith, love, and longing to see Paul, bringing deep relief and joy amid his own distress. The chapter closes with Paul's earnest prayer to visit them again and for the Lord to make their love overflow, establishing their hearts blameless and holy before God at Christ's return.",
+      "context_zh": "保罗在哥林多写下这封信，当时提摩太刚从帖撒罗尼迦回来报信。本章回顾了他此前在雅典因放心不下而派提摩太去探望教会的经过，并以一段代祷作结。",
+      "context_en": "Paul is writing from Corinth just after Timothy has returned from visiting Thessalonica. Here he recalls sending Timothy from Athens out of deep concern for the young church and closes with a heartfelt prayer for them.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这两节将整章的牵挂升华为祷告的高峰：保罗祈求他们的爱不仅留在教会内部，更满溢到众人身上，好叫他们在主耶稣带着众圣徒再来时，在父上帝面前心里坚固、圣洁无瑕。",
+      "key_verse_note_en": "These closing verses turn Paul's concern into a soaring prayer: that their love will grow and overflow both within the church and to everyone else, strengthening their hearts in blamelessness and holiness until Jesus returns with all His saints.",
+      "briefing_intro_zh": "在帖撒罗尼迦前书第三章里，保罗因实在放心不下，便留在雅典，派提摩太回去探望帖撒罗尼迦教会。没想到提摩太带回的，是满怀信心的好消息。听这一章时，不妨留意那份患难中彼此守望的深情。",
+      "briefing_intro_en": "In First Thessalonians chapter three, Paul cannot bear the suspense any longer, so he sends Timothy from Athens to check on the young church. Timothy returns with wonderful news. As you listen, notice the deep affection between them and the heartfelt prayer that closes the chapter.",
+      "briefing_takeaway_zh": "真正的信仰不只是个人的坚持，更是在患难中彼此牵挂、互相鼓励。愿今天的你也像保罗祷告的那样，在爱里彼此成长，心意坚定，满有盼望。",
+      "briefing_takeaway_en": "Real faith grows best in caring community, where we encourage one another through trials. May your love for others keep overflowing, strengthening your heart before God as you await the return of Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "叫我们的劳苦归于徒然",
+          "modern_phrase": "使我们的心血都白费了",
+          "bsb_phrase": "that our labor might have been in vain",
+          "original_term": "ὁ κόπος … εἰς κενόν (ho kopos … eis kenon) — toil ending in emptiness / in vain",
+          "explanation_zh": "和合本的“归于徒然”忠实保留了原文“归于空虚”的字面色彩，但带有较重的文言感；现代中文译本译作“心血都白费了”，既贴近日常口语，也更鲜明地传达出保罗担心牧养付出落空的痛惜。",
+          "explanation_en": "The 1919 CUV's literal phrasing \"归于徒然\" (turn to futility) sounds somewhat archaic today, while the modern Chinese rendering \"心血都白费了\" naturally conveys the heartfelt fear captured in Greek and BSB that all their hard work might have gone to waste."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "我们就活了",
+          "modern_phrase": "我们现在无比振奋",
+          "bsb_phrase": "For now we can go on living",
+          "original_term": "νῦν ζῶμεν (nyn zōmen) — now we truly live / are revived",
+          "explanation_zh": "和合本直译“我们就活了”简洁有力，但初读时容易让人疑惑保罗此前是否遭遇性命之忧。现代中文译本译为“无比振奋”，BSB译作“now we can go on living”，共同阐明这指的是得知教会站稳后精神上的复苏与安慰。",
+          "explanation_en": "The 1919 CUV's abrupt literal wording \"我们就活了\" (then we live) can puzzle modern readers into wondering about physical survival. Together, the modern Chinese rendering \"无比振奋\" (deeply revived/energized) and BSB's \"For now we can go on living\" clarify that Paul means renewed emotional strength and relief."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "圣洁生活与复活盼望",
+      "title_en": "Holiness, Love, and the Lord's Return",
+      "summary_zh": "本章前半部分，保罗敦促帖撒罗尼迦信徒以讨上帝喜悦的方式生活，具体包括持守身体的圣洁、远避淫乱、彼此相爱，以及过安分守己、亲手做工的日子。后半部分，他安慰为已离世信徒忧伤的教会：正如耶稣死了又复活，主必亲自从天降临，已安息的信徒必先复活，活着的信徒随后与他们一同在空中与主相遇，永远与主同在。",
+      "summary_en": "In the first half of this chapter, Paul urges the Thessalonian believers to keep living in a way that pleases God through sexual purity, deepening brotherly love, and quiet, self-supporting work. In the second half, he comforts a grieving church about believers who have died, affirming that because Jesus died and rose again, the Lord will descend from heaven, raise the dead in Christ first, and gather all believers to be with Him forever.",
+      "context_zh": "本段进入帖撒罗尼迦前书书信主体的第二部分，保罗在听取提摩太带回的教会消息后，回应信徒们面临的道德挑战与具体疑问。说话者是保罗，他凭着主耶稣的权柄向年轻的帖撒罗尼迦教会发出牧养劝勉与安慰。",
+      "context_en": "This chapter opens the second main section of the letter's body, where Paul responds to Timothy's report about the church and the questions raised by the Thessalonians. Speaking with the authority of the Lord Jesus, Paul addresses both their daily conduct and their concerns about believers who have died.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "这两节经文道出了基督徒面对死亡的核心盼望：因着耶稣的死与复活，信徒虽仍会悲伤，却不再像没有盼望的人一样绝望，因为上帝必将安息的信徒与耶稣一同带来。",
+      "key_verse_note_en": "These verses capture the heart of Christian hope in the face of death: because Jesus died and rose again, believers do not grieve without hope, trusting that God will bring those who have fallen asleep with Jesus.",
+      "briefing_intro_zh": "欢迎来到帖撒罗尼迦前书第四章。保罗劝勉信徒以圣洁、彼此相爱和踏实做工来讨上帝喜悦，随后温柔解答他们对已离世信徒的担忧，带出复活与重逢的盼望。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to First Thessalonians, chapter four. Here Paul turns to practical encouragement, urging the church to honor God through holiness, steady work, and love for one another. Then he answers a deeply personal question about believers who have already died, offering lasting comfort and hope. Let’s listen together.",
+      "briefing_takeaway_zh": "这一章把日常信仰与永恒盼望连在一起：愿我们在今天过圣洁、勤勉、彼此相爱的生活，面对别离时，也因终将与主永远同在而彼此安慰。",
+      "briefing_takeaway_en": "This chapter joins everyday faithfulness with eternal hope. As you go through today, pursue holiness, quiet diligence, and deeper love—and hold onto the comfort that in Christ, death never has the final word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "越分，欺负他的弟兄",
+          "modern_phrase": "越轨，亏负弟兄姊妹",
+          "bsb_phrase": "violate or exploit his brother",
+          "original_term": "ὑπερβαίνω (hyperbainō) / πλεονεκτέω (pleonekteō) — to transgress / to exploit",
+          "explanation_zh": "和合本的表达相当忠实，但现代读者容易把「越分、欺负」听成普通的礼貌欠妥或小摩擦。现代中文译本的「越轨，亏负弟兄姊妹」与 BSB 的 violate or exploit 更清楚地传达了原文中越过道德界线、在两性与人际关系上侵犯或占他人便宜的严肃含意。",
+          "explanation_en": "While the 1919 CUV accurately reflects the sense, modern readers can easily hear those words as mere rudeness or minor bullying. Both the contemporary Chinese rendering and the BSB make clear the gravity of the Greek terms—crossing moral boundaries and taking unfair advantage of a fellow believer."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "睡了的人",
+          "modern_phrase": "安息的信徒",
+          "bsb_phrase": "those who sleep in death",
+          "original_term": "κοιμάομαι (koimaomai) — to fall asleep (euphemism for death in Christ, awaiting resurrection) ",
+          "explanation_zh": "和合本直译了希腊文中的「睡了」，保留了古代书信的委婉语气，但初次阅读的读者可能不易立刻明白这是指已离世的基督徒。现代中文译本的「安息的信徒」与 BSB 的 those who sleep in death 既保留了温柔的比喻色彩，也直接点明了上下文谈论的是死去却怀有复活盼望的信徒。",
+          "explanation_en": "The 1919 CUV translates the Greek metaphor literally, preserving the ancient euphemism, though modern readers may not immediately catch its reference to deceased believers. The modern Chinese wording and the BSB retain the gentle tone while clearly showing that Paul is speaking about believers who have died and await resurrection."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "警醒迎主与圣洁生活",
+      "title_en": "Living Awake Until the Lord Returns",
+      "summary_zh": "本章指出主的日子会像夜间的贼一样突然临到，劝勉信徒不要沉睡，而要作为光明之子保持清醒，穿戴信心、爱心与得救盼望的装备，彼此鼓励、互相造就。随后给出群体生活的指引：敬重辛勤服事的领袖，耐心扶持灰心与软弱的人，不可冤冤相报，并要常常喜乐、不断祷告、凡事谢恩、察验善恶。全章以祈愿信实的上帝使信徒完全圣洁、在主再来时无可指责，以及问安和祝福作结。",
+      "summary_en": "This chapter explains that the Day of the Lord will come unexpectedly like a thief in the night, calling believers as children of the light to stay awake, sober, and equipped with faith, love, and the hope of salvation while encouraging one another. It then offers practical guidance for church life: honoring diligent leaders, patiently supporting the fainthearted and weak, refusing to repay evil for evil, rejoicing always, praying continually, giving thanks, and testing all things to hold fast to what is good. The letter closes with a prayer that the faithful God of peace will sanctify believers completely until Christ returns, followed by final greetings and a blessing of grace.",
+      "context_zh": "这是保罗写给帖撒罗尼迦教会的书信尾声，作者代表团队（以「我们」或「我」）继续回应关于主再来的关切。本章将重点从日期转向当下如何警醒生活，并为教会的日常秩序画上句号。",
+      "context_en": "This is the closing chapter of Paul's first letter to the church in Thessalonica, written on behalf of his team. Here the focus shifts from the timing of the Lord's return to how believers should live watchfully today, concluding with final instructions and blessings.",
+      "key_verse_ref": "16-18",
+      "key_verse_note_zh": "这三句简短的叮嘱把信徒面对未来与日常的态度凝练为一：在基督耶稣里，上帝的旨意体现在持续的喜乐、不间断的祷告和凡事感恩之中。",
+      "key_verse_note_en": "These three concise commands distill the everyday posture of faith: in Christ Jesus, God's will is expressed through steady joy, continual prayer, and gratitude in every circumstance.",
+      "briefing_intro_zh": "欢迎来到帖撒罗尼迦前书第五章。保罗谈到主的日子会像夜间的贼一样突然临到，但他鼓励我们作为光明之子保持清醒。接着，他带来关于喜乐、祷告、感恩与互相鼓励的提醒。让我们带着盼望，一起聆听。",
+      "briefing_intro_en": "Welcome to First Thessalonians chapter five. Here, the letter closes by turning from the sudden arrival of the Day of the Lord to how we live today as children of the light. Listen for its warm calls to stay alert, encourage one another, rejoice, pray, and give thanks.",
+      "briefing_takeaway_zh": "我们不必焦虑猜测未来的日期，因为呼召我们的主是信实可靠的。今天，愿你在喜乐、祷告与感恩中保持清醒，用信心、爱心和盼望去鼓励身边的人。",
+      "briefing_takeaway_en": "We do not need to anxiously guess the future, because the One who calls us is faithful. Today, stay clear-headed in faith, love, and hope, walking in steady joy, prayer, and gratitude.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "就应当谨守",
+          "modern_phrase": "就应当保持清醒",
+          "bsb_phrase": "let us be sober",
+          "original_term": "νήφωμεν (nēphōmen) — to be sober, clear-headed",
+          "explanation_zh": "和合本的「谨守」在现代汉语里容易被理解为小心遵守规矩，但结合上一节醉酒的对比，希腊文原词强调的是头脑清醒、节制不迷糊。新译本「保持清醒」与 BSB 的「be sober」更准确地传达了这份属灵的警醒状态。",
+          "explanation_en": "While the 1919 CUV phrasing 「谨守」 can sound to modern readers like strict rule-keeping, the Greek verb directly contrasts with the drunkenness mentioned in verse 7. Both the modern Chinese 「保持清醒」 and the BSB's 'let us be sober' capture the intended sense of clear-headed, self-controlled alertness."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "不要消灭圣灵的感动",
+          "modern_phrase": "不要抑制圣灵的感动",
+          "bsb_phrase": "Do not extinguish the Spirit.",
+          "original_term": "σβέννυτε (sbennyte) — to extinguish, quench, or stifle",
+          "explanation_zh": "希腊文动词原指扑灭火焰，和合本使用的「消灭」在当代中文里语气偏向彻底毁灭，容易让人困惑。现代汉语译本改用「抑制」，贴切地表达了不要压制或阻断圣灵工作的意思，而 BSB 直译「extinguish」也保留了熄灭火焰的生动比喻。",
+          "explanation_en": "The Greek verb pictures putting out a fire, so the 1919 CUV choice 「消灭」 sounds overly harsh to contemporary ears, as if suggesting total destruction. The modern Chinese 「抑制」 clarifies the warning against stifling or holding back the Spirit's prompting, while the BSB's 'Do not extinguish the Spirit.' faithfully preserves the vivid imagery of quenching a flame."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "version": 2,
+  "book_id": "EST",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "即使上帝的名字从未在字里行间出现，祂隐秘而信实的主权仍在波斯宫廷的危机与反转中暗自运筹，借着以斯帖的智慧、勇气与顺服，将灭族之灾逆转为全民的拯救。",
+    "big_idea_en": "Even where God's name never appears on the page, his hidden yet faithful providence orchestrates every reversal in the Persian court, using Esther's wisdom, courage, and obedience to turn threatened annihilation into national deliverance.",
+    "author_date_zh": "书卷未署名作者，早期传统曾推测为以斯拉或末底改，但均无定论。由于书中保留了大量波斯语借词，且未受希腊文化影响，成书时间多推定在亚哈随鲁王（薛西斯一世）统治结束后至亚历山大大帝征服波斯之前，约公元前460至331年间。",
+    "author_date_en": "The text does not name its author; early traditions suggested figures such as Ezra or Mordecai, though the question remains open. Its abundance of Persian loanwords and absence of Greek influence point to a composition date after Xerxes' reign and before Alexander the Great's conquest of Persia, roughly 460–331 BC.",
+    "setting_zh": "故事发生在波斯王亚哈随鲁（即历史上的薛西斯一世，公元前486至465年）统治时期。此前约五万名犹太人已从巴比伦回归犹大，但包括以斯帖家族在内的许多犹太人仍散居在帝国各地。彼时波斯国势鼎盛，定都书珊，宫廷奢华而王权专横反复；以斯帖正是在这样的异教宫廷中，直面信仰认同与民族存亡的严峻考验。",
+    "setting_en": "The narrative unfolds during the reign of King Xerxes I of Persia (Ahasuerus, 486–465 BC). Although about fifty thousand exiles had returned to Judea a generation earlier, many Jewish families—including Esther's—remained scattered across the empire. At the height of Persia's wealth and splendor in Susa, beneath a capricious and tyrannical ruler, Esther faced the urgent tension of remaining faithful to God and her people within a pagan court.",
+    "literary_guide_zh": "以斯帖记是一部结构精巧的历史传记叙事，在笔法上与约瑟的故事及路得记相近。全书以接连登场的“宴席”为骨架，借由对称布局、克制的反讽与剧烈反转（如哈曼立起的高木架、末底改意外受尊荣、反制诏书的颁布）推进情节。阅读时请留意作者刻意的留白：全文虽未明文提及“上帝”或“祷告”，但每一场看似偶然的“巧合”、全族禁食与化险为夷，都在邀请读者看见幕后掌管历史的那只主权之手。",
+    "literary_guide_en": "Esther is a finely crafted historical narrative akin to the account of Joseph and the book of Ruth. Built around a sequence of banquets, the book uses deliberate symmetry, restrained irony, and sharp reversals—Haman's pole, Mordecai's sudden honor, and the royal counter-decree—to drive its plot. As you read, notice the narrator's intentional silence: although neither God nor prayer is named outright, every timely coincidence, communal fast, and narrow escape invites you to trace the hidden hand of providence steering history behind the curtain.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅、深入人心，一直是华人教会极其珍贵的译本。不过，以斯帖记高度依赖波斯宫廷礼制、行政语汇与暗藏锋芒的外交辞令，和合本部分偏古朴的句式（如“御前”、“挂在木架上”的处决语境）有时会略微掩盖人物对话的机巧与叙事节奏。搭配《当代译本》（cmncbs）与英文《Berean Standard Bible》（BSB）同读，能更清晰地映照出亚哈随鲁的反复无常、哈曼的傲慢失态，以及以斯帖在宴席间步步为营的智慧措辞，帮助读者鲜活领略这卷书原有的文学张力。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) remains a beloved, dignified classic that has nourished Chinese-speaking churches for generations. Yet Esther relies heavily on Persian court protocol, administrative terminology, and tightly coiled diplomatic dialogue where subtle shifts in tone carry dramatic weight. Reading the contemporary cmncbs alongside the crisp, faithful Berean Standard Bible (BSB) clarifies Xerxes' impulsiveness, Haman's wounded pride, and Esther's razor-sharp tact at the banquets, restoring the narrative's humor, pacing, and structural symmetry while keeping the CUV warmly in view.",
+    "outline": [
+      {
+        "range": "1:1-2:18",
+        "title_zh": "瓦实提失位与以斯帖立后",
+        "title_en": "Vashti Deposed and Esther Made Queen"
+      },
+      {
+        "range": "2:19-3:15",
+        "title_zh": "末底改立功与哈曼的灭族阴谋",
+        "title_en": "Mordecai's Loyalty and Haman's Plot"
+      },
+      {
+        "range": "4:1-5:14",
+        "title_zh": "禁食守望与以斯帖冒险晋见",
+        "title_en": "Fasting, Courage, and the First Banquet"
+      },
+      {
+        "range": "6:1-7:10",
+        "title_zh": "局势大反转与哈曼自食其果",
+        "title_en": "The Great Reversal and Haman's Downfall"
+      },
+      {
+        "range": "8:1-10:3",
+        "title_zh": "反制诏书、全民得救与普珥节",
+        "title_en": "Counter-Decree, Deliverance, and Purim"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "隐秘却信实的神圣护理",
+        "en": "Hidden Yet Steadfast Providence"
+      },
+      {
+        "zh": "危难中的勇气与群体的同心守望",
+        "en": "Courage in Crisis and Community Solidarity"
+      },
+      {
+        "zh": "反讽中的大反转与公义伸张",
+        "en": "Ironic Reversals and Vindicating Justice"
+      },
+      {
+        "zh": "散居处境里的身份认同与忠心",
+        "en": "Diaspora Identity and Faithful Witness"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "盛宴与瓦实提被废",
+      "title_en": "The Royal Banquet and Vashti's Removal",
+      "summary_zh": "亚哈随鲁王统治着从印度到古实的一百二十七个省，他在执政第三年于书珊城先后举办长达一百八十天和七天的盛大宴席，尽显帝国的财富与威荣。第七天，王酒兴正浓，派七位太监召瓦实提王后来展示美貌，却遭王后拒绝，顿时怒火中烧。在米慕干的建议下，王降下波斯和玛代永不更改的谕旨废除瓦实提的王后位分，并通告全国丈夫要做一家之主。",
+      "summary_en": "King Xerxes, ruling over 127 provinces from India to Cush, hosts a lavish 180-day display of imperial wealth followed by a seven-day feast for all residents of the citadel of Susa. On the seventh day, merry with wine, he orders his seven eunuchs to summon Queen Vashti to display her beauty, and burns with anger when she refuses. On Memucan's advice, the king issues an irrevocable decree of Persia and Media barring Vashti from his presence, stripping her royal position, and declaring that every man should be master of his own household.",
+      "context_zh": "这是《以斯帖记》的开篇，以叙述者的视角在波斯帝国的冬宫书珊城拉开序幕。本章发生在亚哈随鲁王执政第三年，尚未提到以斯帖，却借着王室盛宴与废后诏令为后续剧情铺下舞台。",
+      "context_en": "This opening chapter sets the stage for the Book of Esther inside the citadel of Susa, the winter capital of the Persian Empire, told from the narrator's perspective. Taking place in the third year of King Xerxes' reign, before Esther appears, it introduces the empire's grandeur and the royal crisis that opens the way for the story to unfold.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "米慕干的建议将一场宫廷尴尬转化为写入波斯和玛代律法、永不更改的王旨，不仅废除瓦实提的位分，也宣告要把王后的位置赐给另一位女子，为全书埋下关键转折。",
+      "key_verse_note_en": "Memucan's proposal turns a personal embarrassment into an unrepealable law of Persia and Media, removing Vashti and promising her royal position to another woman—a turning point that drives the rest of the book.",
+      "briefing_intro_zh": "欢迎来到以斯帖记第一章。在波斯帝国的书珊城，亚哈随鲁王大摆盛宴，尽显财富与威荣。然而到了第七天，一个意外的拒绝打破了场面，也揭开了整卷书的序章。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Esther chapter one. In the citadel of Susa, King Xerxes throws an extravagant feast to showcase the wealth and power of his vast empire. Yet on the seventh day, an unexpected refusal disrupts the celebration and sets the whole book in motion. Let's listen in.",
+      "briefing_takeaway_zh": "看着这场盛大却脆弱的宫廷风波，权力似乎声势浩大，却也容易被一句拒绝动摇。随着王后之位空出，一个更大的故事正悄然展开。愿你带着期待继续前行。",
+      "briefing_takeaway_en": "Notice how dazzling yet fragile human power looks here—one refusal rattles an entire empire. As the royal position stands open, a larger story is quietly ready to begin. Carry that curiosity with you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "红、白、黄、黑玉石的铺石地上",
+          "modern_phrase": "各色斑岩、大理石、珍珠贝壳及其他贵重石头铺成的地上",
+          "bsb_phrase": "a mosaic pavement of porphyry, marble, mother-of-pearl, and other costly stones",
+          "original_term": "בַּהַט, שֵׁשׁ, דַּר, סֹחָרֶת (bahat, shesh, dar, sochereth) — porphyry, marble, mother-of-pearl, and costly mosaic stones",
+          "explanation_zh": "1919年和合本将原文中几种罕见的宫廷建材统译为「红、白、黄、黑玉石」，让读者只能笼统想象几种颜色的石头。现代译本与BSB更准确地译出斑岩、大理石、珍珠贝壳等珍贵石材，生动呈现了书珊城御花园镶嵌地面的奢华气派。",
+          "explanation_en": "The 1919 CUV respectfully condensed several rare Hebrew architectural terms into four generic colors of jade stone. Both cmncbs and BSB specify the actual luxury materials—porphyry, marble, mother-of-pearl, and costly stones—vividly conveying the opulent mosaic courtyard of Susa."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "使为丈夫的在家中作主，各说本地的方言",
+          "modern_phrase": "丈夫要做一家之主，说话有权柄",
+          "bsb_phrase": "proclaiming that every man should be master of his own household",
+          "original_term": "וּמְדַבֵּר כִּלְשׁוֹן עַמּוֹ (umedabber kilshon ammo) — speaking in the language of his own people (holding final say)",
+          "explanation_zh": "和合本直译出句末希伯来语为「各说本地的方言」，紧接在家中作主之后，容易令现代读者疑惑为何突然要求人说方言。现代中文圣经将其意译为「说话有权柄」，准确传达出原文强调一家之主拥有决定权的意思，BSB也紧扣这一核心将全句凝练为在家中作主。",
+          "explanation_en": "The 1919 CUV rendered the closing Hebrew idiom literally as speaking local dialects, which can puzzle modern readers right after a decree on household authority. cmncbs brings out the idiom's intended meaning—speaking with authority—while BSB distills the decree cleanly around every man being master of his own household."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "以斯帖被立为王后",
+      "title_en": "Esther Is Crowned Queen",
+      "summary_zh": "亚哈随鲁王怒气平息后，采纳侍臣建议，从各省召聚年轻女子入书珊城女宫，预备另立王后。由末底改收养的犹太孤女以斯帖也被送入宫中，她遵照嘱咐隐瞒身世，顺从希该的安排，最终赢得王的喜爱并被立为王后。此后，末底改在宫门供职时察觉两名守门太监图谋害王，通过以斯帖禀告查实，功劳被写入史书。",
+      "summary_en": "After his anger subsides, King Xerxes accepts his attendants' advice to gather young women from every province to find a new queen. Esther, a Jewish orphan adopted by her cousin Mordecai, is brought into the harem at Susa, keeps her lineage secret as instructed, follows Hegai's guidance, and is eventually crowned queen in Vashti's place. Later, while sitting at the king's gate, Mordecai uncovers an assassination plot by two royal eunuchs; Esther reports it in his name, the plotters are executed, and the deed is recorded in the royal chronicles.",
+      "context_zh": "本章紧接第一章瓦实提被废之事，由叙述者以历史记事的口吻展开，把镜头从奢华的宫廷宴席转向住在书珊城的犹太人末底改和以斯帖。",
+      "context_en": "Picking up after Queen Vashti's removal in chapter 1, the narrator shifts from royal banquets to introduce the Jewish exiles living in Susa, Mordecai and Esther.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "王爱以斯帖胜过其他女子，把后冠戴在她头上，立她为王后，代替瓦实提。这一转折让这位隐瞒身世的犹太孤女意外踏入王宫权力的核心。",
+      "key_verse_note_en": "The king loves Esther above all the other women and places the royal crown on her head, unexpectedly bringing a young Jewish woman who has kept her identity hidden into the heart of the royal court.",
+      "briefing_intro_zh": "欢迎来到以斯帖记第二章。瓦实提被废后，国王准备另立王后。这一章介绍末底改和他收养的孤女以斯帖。请留意他们在异乡宫廷里如何行事为人，以及末底改怎样在无意间立下救王之功。",
+      "briefing_intro_en": "Welcome to Esther chapter two. With Queen Vashti removed, King Xerxes searches the kingdom for a new queen. Here we meet Mordecai and his adopted cousin Esther. As you listen, notice their quiet wisdom inside a foreign court and the loyal act recorded in the royal chronicles.",
+      "briefing_takeaway_zh": "听完这一章，也许你会感受到一种安静的铺陈。以斯帖没有炫耀自己，末底改也只是忠心守住岗位，但他们的善意与顺服，已经悄悄写进了王宫的史书。",
+      "briefing_takeaway_en": "As you finish this chapter, notice its quiet momentum. Esther makes no extra demands, and Mordecai simply stays faithful at his post, yet both of them end up right where they matter most, written into the king's record.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "想念瓦实提和她所行的，并怎样降旨办她",
+          "modern_phrase": "想起瓦实提和她的所作所为，并怎样降旨惩罚她的事",
+          "bsb_phrase": "remembered Vashti and what she had done, and what had been decreed against her",
+          "original_term": "זָכַר (zakar) — to remember / recall to mind",
+          "explanation_zh": "1919年和合本按当时的白话用“想念”和“办她”，但今天读者容易把“想念”误解为思念眷恋，“办她”也略显含蓄。现代译本译为“想起”与“惩罚”，更贴近希伯来语“回想”的本义和国王回忆判决的语境。",
+          "explanation_en": "In 1919 Mandarin, 'xiangnian' could mean calling someone to mind and 'ban ta' meant dealing with her judicially, yet today those phrases suggest affectionate longing or vague shorthand. The modern wording and BSB clearly reflect the Hebrew sense of simply remembering Vashti and the decree passed against her."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "需用的香品和她所当得的分",
+          "modern_phrase": "需用的美容用品和膳食",
+          "bsb_phrase": "beauty treatments and the special diet",
+          "original_term": "תַּמְרוּקִים (tamruqim) — beauty treatments; מָנוֹת (manot) — allotted food portions",
+          "explanation_zh": "和合本忠实保留了“分”（份）的字面意思，但“香品”和“所当得的分”在今日中文里略显笼统。现代译本与BSB结合原文和语境，直接点明那是“美容用品”与特别安排的“膳食”，让希该优待以斯帖的细节更加鲜明。",
+          "explanation_en": "The 1919 CUV stayed literal with 'portion' and 'fragrant items', phrases that feel vague to contemporary readers. Together, cmncbs and BSB clarify that these were cosmetic treatments and a special food ration, highlighting the exceptional favor Hegai showed Esther."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "哈曼阴谋灭绝犹太人",
+      "title_en": "Haman's Plot Against the Jews",
+      "summary_zh": "亚哈随鲁王提拔亚甲人哈曼为众臣之首，但末底改以犹太人身份拒绝向他跪拜。哈曼恼羞成怒，不满足于只报复末底改一人，而是通过抽签选定亚达月十三日，并用重金许诺和片面指控说服王降下灭绝全境犹太人的谕旨。命令被火速送往各省后，王和哈曼坐下饮酒，书珊城却陷入一片慌乱。",
+      "summary_en": "King Xerxes elevates Haman the Agagite above all his officials, but Mordecai, having identified himself as a Jew, refuses to bow to him. Enraged, Haman scorns targeting Mordecai alone; he casts the lot to select the thirteenth day of Adar and persuades the king with accusations and a massive offer of silver to decree the destruction of all Jews across the empire. As couriers rush the edict to every province, the king and Haman sit down to drink while Susa falls into confusion.",
+      "context_zh": "本章接续亚哈随鲁王宫廷先前发生的事件，将叙述焦点转向新受重用的权臣哈曼与在宫门供职的末底改。主要叙述者以客观笔触记述了臣仆、哈曼与王之间的对话，揭示危机如何迅速升级为帝国法令。",
+      "context_en": "Following the earlier events in King Xerxes' court, the narrative shifts to the newly elevated official Haman and Mordecai at the king's gate. Through the narrator's account and dialogues among the servants, Haman, and the king, the chapter traces how a personal grudge escalates into an imperial edict.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "这一节以强烈的反差收束全章：王与哈曼漠然饮酒作乐，而被法令笼罩的书珊城百姓却陷入恐慌，凸显出权力失控所带来的冷酷现实。",
+      "key_verse_note_en": "This closing verse ends the chapter on a chilling contrast: the king and Haman casually sit down to drink while the city of Susa is thrown into confusion, underscoring the human cost of reckless power.",
+      "briefing_intro_zh": "欢迎收听以斯帖记第三章。故事在这里急转直下，新受提拔的哈曼因为末底改不肯跪拜而怀恨在心，竟然筹划起针对整个犹太民族的阴谋。让我们一起听听，这场危机是如何在书珊城爆发的。",
+      "briefing_intro_en": "Welcome to Esther chapter three. The story takes a dark turn here. Newly promoted Haman is enraged when Mordecai refuses to bow, and his wounded pride quickly grows into a plot against all Jewish people in the empire. Let us listen to how this crisis unfolds.",
+      "briefing_takeaway_zh": "哈曼和王坐下举杯饮酒，整座城却陷入慌乱。这幅画面提醒我们，当权力失去节制，无辜者往往首当其冲；但别忘了，故事才刚刚开始。",
+      "briefing_takeaway_en": "Haman and the king sit down to drink while Susa falls into confusion. That chilling contrast shows how reckless power hurts the innocent, yet in this story, the darkest hour is not the final word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "掣普珥，就是掣签",
+          "modern_phrase": "抽普珥，也就是抽签",
+          "bsb_phrase": "the Pur (that is, the lot) was cast",
+          "original_term": "פּוּר (pur) — Akkadian loanword for lot",
+          "explanation_zh": "1919年和合本所用的“掣”字在现代汉语中已较少使用；新译文“抽普珥，也就是抽签”配合BSB译法，让读者一眼看懂这正是类似掷骰子抽签决定日期的举动。",
+          "explanation_en": "The 1919 CUV uses the archaic verb 掣 (to draw or cast), which is uncommon in everyday Chinese today. The modern rendering 抽普珥，也就是抽签, aligned with the BSB, immediately clarifies the casting of a lot to determine the date."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "一万他连得银子交给掌管国帑的人",
+          "modern_phrase": "六百八十万两银子交给管理国事的人",
+          "bsb_phrase": "ten thousand talents of silver into the royal treasury to pay those who carry it out",
+          "original_term": "כִּכָּר (kikkār) & עֹשֵׂי הַמְּלָאכָה — talent of silver; administrators of state business",
+          "explanation_zh": "和合本音译了重量单位“他连得”，并使用较古雅的“国帑”一词，现代读者不易体会其分量；现代译文将其换算为“六百八十万两银子”并改译为“管理国事的人”，更直观地展现出哈曼为达到目的所开的惊人筹码。",
+          "explanation_en": "The 1919 CUV transliterates 'talent' (他连得) and uses the classical term 国帑 (state treasury), which can obscure the scale and meaning for modern readers. Converting the sum to six million eight hundred thousand taels and using 管理国事的人 makes the staggering bribe and administrative context instantly clear, complementing the BSB wording."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "为今日之时挺身而出",
+      "title_en": "For Such a Time as This",
+      "summary_zh": "得知灭绝犹太人的谕旨后，末底改披麻蒙灰放声痛哭，各地犹太人也悲伤禁食。以斯帖派太监哈他革查明原委，末底改将谕旨抄本交给她，催促她冒死进宫见王为同胞求情，并提醒她或许正是为了今日之时才得王后之位。最终以斯帖请求书珊城的犹太人与她一同禁食三天三夜，决心违例见王，哪怕为此丧命。",
+      "summary_en": "Upon learning of the decree to destroy the Jews, Mordecai puts on sackcloth and ashes and wails in public while Jews across the provinces fast and mourn. Through the eunuch Hathach, Mordecai sends Esther a copy of the decree and urges her to plead with the king, reminding her she may have reached royalty for this very moment. Asking all Jews in Susa to join her and her maidens in a three-day fast, Esther resolves to enter the king’s court against the law even if it costs her life.",
+      "context_zh": "在以斯帖记第四章中，书珊城刚颁布了哈曼策划的灭绝犹太人谕旨。全章通过末底改与王后以斯帖借太监哈他革往来传递的对话，将故事推向关键转折。",
+      "context_en": "In Esther chapter 4, the decree engineered by Haman to destroy the Jews has just been issued in Susa. Through urgent messages carried by the eunuch Hathach between Mordecai and Queen Esther, the narrative reaches its decisive turning point.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "虽然全章没有直接提及神的名字，末底改确信犹太人必从别处得解脱、蒙拯救，并以“为了今日之时”提醒以斯帖，她所处的王后之位背后蕴含着关键的使命与责任。",
+      "key_verse_note_en": "Though God is never named directly in this chapter, Mordecai expresses confidence that deliverance will arise from another place and challenges Esther to see her royal position as purposeful preparation for this critical hour.",
+      "briefing_intro_zh": "今天我们来到以斯帖记第四章。灭绝犹太人的谕旨已经传开，各地一片哀号与禁食。末底改透过太监哈他革，敦促宫中的以斯帖去见王求情。让我们一起聆听，看她如何在生死风险面前作出抉择。",
+      "briefing_intro_en": "Welcome to Esther chapter four. A decree to destroy the Jews has spread across the provinces, plunging the people into mourning and fasting. From outside the king’s gate, Mordecai urges Queen Esther to plead for her people. Listen as she faces mortal danger and chooses whether to speak.",
+      "briefing_takeaway_zh": "真正的勇气不是没有恐惧，而是在看清代价后仍愿意担当。愿我们像以斯帖那样，先安静预备自己，再思考：我们此刻所在的位置，是否正是为了今日之时？",
+      "briefing_takeaway_en": "Real courage is not the absence of fear, but stepping forward despite the cost. Like Esther, we may pause to prepare in humility and ask whether our place today was meant for a moment just like this.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "你莫想在王宫里强过一切犹大人，得免这祸。",
+          "modern_phrase": "你别以为在宫里就比其他犹太人安全。",
+          "bsb_phrase": "Do not imagine that because you are in the king’s palace you alone will escape the fate of all the Jews.",
+          "original_term": "לְהִמָּלֵט (lehimmalet) — to escape to safety",
+          "explanation_zh": "和合本受文言表达影响，用“莫想”和“强过”表达比较意味，现代读者容易误以为是在谈地位高低。现代中文译本与 BSB 直接点出王宫并不能保障她独自逃脱危机，更清楚还原了希伯来动词“逃脱、幸免”的原意。",
+          "explanation_en": "The 1919 CUV uses archaic phrasing that can make the sentence sound like a comparison of status rather than safety. Modern Chinese and BSB clarify that the Hebrew verb simply warns Esther not to assume the palace lets her alone escape the coming danger."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "焉知你得了王后的位分不是为现今的机会吗？",
+          "modern_phrase": "谁知道你得了王后之位不是为了今日之时呢？",
+          "bsb_phrase": "And who knows if perhaps you have come to the kingdom for such a time as this?",
+          "original_term": "לְעֵת כָּזֹאת (le'et kazot) — for a time like this",
+          "explanation_zh": "和合本“焉知”属于较古雅的书面语，而“现今的机会”容易被理解为偶然碰上的机遇。现代中文译本改为“谁知道”与“今日之时”，与 BSB 相呼应，更贴近希伯来语中“此时此刻、正当其时”的严肃呼召。",
+          "explanation_en": "The 1919 CUV uses classical phrasing and renders the moment as a present opportunity, which can sound like mere good fortune. Both modern Chinese and BSB preserve the Hebrew sense of a pivotal, appointed moment."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "王后设宴与哈曼造架",
+      "title_en": "Esther's Banquet and Haman's Gallows",
+      "summary_zh": "以斯帖身穿朝服站在内院，王见她便施恩伸出金杖，并承诺即使半壁江山也必赐给。她并未立刻提出请求，而是接连两次邀请王带哈曼赴宴，并约定次日才说明心意。另一边，哈曼因受邀赴宴而得意忘形，却因末底改在宫门前不肯敬畏起身而怒火中烧，听从妻子和朋友的建议筑起二十二米半高的木架，企图除掉末底改。",
+      "summary_en": "Dressed in royal robes, Esther enters the inner court, wins the king's favor as he extends his gold scepter, and hears his generous offer of up to half the kingdom. Instead of stating her request right away, she invites the king and Haman to a banquet and asks them to return tomorrow. Elated by the honor yet enraged when Mordecai refuses to rise or tremble before him, Haman listens to his wife and friends and builds a towering gallows to execute Mordecai.",
+      "context_zh": "第三天，禁食刚结束，以斯帖决定冒着生命危险未经宣召进见波斯王。本章展现她在内院及宴席上与王的对话，随后转向哈曼回家后与妻子和朋友的密谋。",
+      "context_en": "On the third day, after fasting ends, Esther risks her life by entering the Persian king's presence uninvited. The chapter follows her audience and banquet with the king before shifting to Haman boasting and plotting at home with his wife and friends.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "未经宣召进见波斯王本有死罪，王伸出金杖不仅保住了以斯帖的性命，也开启了扭转局势的契机。",
+      "key_verse_note_en": "Entering the king's court uninvited carried the threat of death, so the extended gold scepter meant both Esther's survival and an open door for her plea.",
+      "briefing_intro_zh": "欢迎收听以斯帖记第五章。未经宣召进见波斯王本是死罪，这一章里，以斯帖勇敢迈出了这一步。但她没有急于摊牌，而是冷静地设下宴席。与此同时，哈曼的傲慢和怒火却在家里失控。一起听听这充满张力的一幕。",
+      "briefing_intro_en": "Welcome to Esther chapter five. Stepping before the Persian king uninvited could cost Esther her life, yet today she takes that risk. Watch how calmly she paces her request over two banquets, even as Haman's wounded pride turns deadly at home. Let's listen in.",
+      "briefing_takeaway_zh": "多么鲜明的对比啊。以斯帖沉着忍耐，懂得等待时机；哈曼虽享尽荣华，却容不下一个不肯低头的末底改。真正的力量，往往藏在克制与智慧里。",
+      "briefing_takeaway_en": "What a striking contrast. Esther acts with poise and patient timing, while Haman possesses great wealth yet cannot stomach one defiant man. True strength is often found in restraint, not pride.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "不站起来，连身也不动",
+          "modern_phrase": "既不起身，也不对他表示畏惧",
+          "bsb_phrase": "did not rise or tremble in fear at his presence",
+          "original_term": "זָע (zua) — to tremble or quake in fear/deference",
+          "explanation_zh": "和合本的连身也不动容易让人误以为只是静止不动，但希伯来原文描绘的是因畏惧权威而颤抖致敬。新译表达与BSB都更准确地传递出末底改拒绝向哈曼表达敬畏的态度，也更清楚地解释了哈曼为何如此恼火。",
+          "explanation_en": "The 1919 CUV phrasing sounds like mere physical stillness, whereas the underlying Hebrew verb describes trembling with fear or deference before a superior. Both cmncbs and BSB bring out Mordecai's deliberate refusal to show Haman fearful honor, sharpening the reason for Haman's rage."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "五丈高的木架",
+          "modern_phrase": "二十二米半高的木架",
+          "bsb_phrase": "a gallows fifty cubits high",
+          "original_term": "חֲמִשִּׁים אַמָּה (chamishim ammah) — fifty cubits",
+          "explanation_zh": "和合本沿用传统度量单位五丈，对现代读者来说不够直观。现代中文版直接换算为二十二米半，BSB则保留圣经原有的五十肘，两相参照更能让人感受到哈曼为羞辱末底改而特意打造的木架有多么耸人听闻。",
+          "explanation_en": "The traditional Chinese measure in the 1919 CUV is unfamiliar to many contemporary readers. Converting it to twenty-two and a half meters in cmncbs, alongside the biblical fifty cubits in BSB, immediately conveys the staggering, exaggerated height Haman chose to make a public spectacle of Mordecai."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "失眠之夜的惊人逆转",
+      "title_en": "A Sleepless Night Turns the Tables",
+      "summary_zh": "亚哈随鲁王一夜失眠，吩咐人朗读史书，意外发现末底改曾揭发刺杀阴谋却未受奖赏。次日一早，哈曼进宫本想请求将末底改吊死，反被王问及如何赏识所重用之人，结果他为自己设想的王袍、御马与游行宣告全都落在了末底改头上。羞愤归家的哈曼听到妻子和谋士警告，意识到自己在犹太人末底改面前已开始败落，随即又被太监催去赴以斯帖的宴席。",
+      "summary_en": "Unable to sleep, King Xerxes orders the royal chronicles read and discovers that Mordecai exposed an assassination plot but was never rewarded. Just as Haman arrives early to request Mordecai's execution, the king asks how to honor someone he delights in—and commands Haman to give that very royal robe, horse, and public parade to Mordecai. Humiliated, Haman rushes home where his wife Zeresh and advisers warn that his downfall before Mordecai has begun, just before the king's eunuchs summon him to Esther's banquet.",
+      "context_zh": "本章是《以斯帖记》的关键转折点，发生在以斯帖筹备宴席、哈曼预备好木架想处死末底改之时。全章通过亚哈随鲁王与臣仆、哈曼，以及哈曼与妻子细利斯和谋士之间的对话，推动局势骤然反转。",
+      "context_en": "This chapter marks the decisive turning point of Esther, taking place as Haman prepares gallows for Mordecai and just before the banquet Esther has arranged. The narrator moves through tense dialogues between King Xerxes, his attendants, Haman, and finally Haman's wife Zeresh and advisers.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这句命令瞬间翻转了全书的走向：哈曼为满足私欲而设计的至高尊荣，竟被王原封不动地转赐给他的死敌末底改，而且还要由他亲手执行。",
+      "key_verse_note_en": "This command flips the entire plot in an instant: the royal honor Haman designed for himself is ordered straight onto his rival Mordecai, with Haman himself forced to carry out every detail.",
+      "briefing_intro_zh": "欢迎收听以斯帖记第六章。这是一个充满戏剧性反转的夜晚。王睡不着觉，吩咐人拿史书来念，而哈曼一早进宫，正打算除掉末底改。在这一问一答之间，请听局势如何骤然翻转。",
+      "briefing_intro_en": "Welcome to Esther chapter six, the turning point of the entire story. One sleepless night, the king asks for the royal records to be read, just as Haman arrives early plotting Mordecai's death. Listen closely to the ironic conversation that unfolds and flips their fortunes upside down.",
+      "briefing_takeaway_zh": "哈曼本想除掉末底改，却亲手替他牵马、宣告尊荣。连他的妻子和谋士也看出他开始败落。看似寻常的失眠之夜，却成了命运彻底翻转的起点。",
+      "briefing_takeaway_en": "Haman came to destroy Mordecai and ended up leading him through the city in royal honor. Even his wife and advisers recognized that his downfall had begun. Sometimes an ordinary sleepless night is where everything turns around.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "王常穿的朝服和戴冠的御马",
+          "modern_phrase": "王穿过的袍子，牵来王骑过的戴冠御马",
+          "bsb_phrase": "a royal robe that the king himself has worn and a horse on which the king himself has ridden",
+          "original_term": "אֲשֶׁר רָכַב עָלָיו הַמֶּלֶךְ (asher rakav alav hamelech) — a horse the king himself rode",
+          "explanation_zh": "和合本以「常穿的朝服」表达，且省略了原文中「王骑过的」这一修饰语。现代译本与BSB忠实还原了希伯来文细节，凸显哈曼真正渴望的，是体验穿王袍、骑御马、仿佛一日为王的至高尊荣。",
+          "explanation_en": "The 1919 CUV compresses the verse by omitting the detail that the king himself had ridden the horse and renders the garment simply as regular court attire. Both the modern Chinese version and BSB preserve the Hebrew emphasis, vividly showing that Haman wanted the king's own robe and horse—to be treated as king for a day."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "你在末底改面前始而败落",
+          "modern_phrase": "你开始在末底改面前败落",
+          "bsb_phrase": "before whom your downfall has begun",
+          "original_term": "הַחִלּוֹתָ לִנְפֹּל (hachilota linpol) — you have begun to fall",
+          "explanation_zh": "和合本沿用文言色彩较浓的「始而败落」，现代读者阅读时略显古奥。现代译本改译为「你开始在末底改面前败落」，与BSB的「before whom your downfall has begun」相呼应，准确传达了希伯来文动词表达「跌落已经开始」的紧迫感。",
+          "explanation_en": "The 1919 CUV uses the literary, archaic phrasing '始而败落' ('begin-and-then fall'), which sounds stiff to contemporary ears. The modern Chinese rendering and BSB express the Hebrew verb directly, capturing the immediate sense that Haman's collapse is already underway."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "第二次宴席揭露哈曼",
+      "title_en": "Haman Exposed at the Second Banquet",
+      "summary_zh": "以斯帖在第二次宴席上向亚哈随鲁王求取自己与本族的性命，并勇敢指认恶人哈曼就是企图灭绝他们的仇敌。王勃然大怒离开酒席，回来时又见哈曼伏在王后所靠的榻上求饶，误以为他要侮辱王后，随即下令处置。太监哈波拿禀告哈曼为救驾有功的末底改预备了高耸的木架，王便命人将哈曼吊在上面，怒气这才平息。",
+      "summary_en": "At her second banquet, Queen Esther petitions King Xerxes for her life and the lives of her people, boldly identifying Haman as the wicked enemy plotting their destruction. Furious, the king leaves for the palace garden, and upon returning finds Haman falling on Esther's couch to beg for mercy, which the king takes as an assault on the queen. The eunuch Harbonah reports the towering gallows Haman built for Mordecai, who had saved the king, and Xerxes orders Haman hanged on it, settling his anger.",
+      "context_zh": "本章处于以斯帖记的高潮转折处，承接哈曼花重金买通灭族谕旨及末底改曾救驾有功的伏笔。场景设在以斯帖为王与哈曼预备的第二次宴席上，主要对话发生在以斯帖、亚哈随鲁王与太监哈波拿之间。",
+      "context_en": "This chapter marks the dramatic climax of Esther, building on Haman's paid decree to destroy Esther's people and Mordecai's past report that saved the king. The scene unfolds at Esther's second banquet, with Esther, King Xerxes, and the eunuch Harbonah speaking.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "以斯帖毫不退缩地直指身旁的哈曼为敌人和仇家，瞬间打破了宴席的表面和谐，让一直掌权的哈曼立刻陷入惊恐，拉开了整卷书命运大反转的序幕。",
+      "key_verse_note_en": "Esther openly names Haman right beside her as the adversary and enemy, shattering the banquet's calm and plunging the powerful official into sudden terror as the book's great reversal begins.",
+      "briefing_intro_zh": "欢迎来到以斯帖记第七章。经过漫长的等待，以斯帖终于在第二次宴席上面对国王和哈曼。这一次，国王再次承诺满足她的请求。让我们静心聆听，看她如何勇敢开口，迎来震撼的命运反转。",
+      "briefing_intro_en": "Welcome to Esther chapter seven. At her second banquet, Queen Esther sits face to face with King Xerxes and Haman. Once again, the king promises to grant her request, even up to half his kingdom. Listen closely as she finally speaks up and everything turns upside down.",
+      "briefing_takeaway_zh": "哈曼原本为末底改竖起高高的木架，最终却自己受罚。这个惊人的反转提醒我们，傲慢终究站立不住，在看似绝望的时刻，公义仍会得胜。",
+      "briefing_takeaway_en": "Haman built a towering gallows for Mordecai, yet ended up hanging on it himself. This sudden reversal reminds us that arrogant schemes cannot stand forever, and justice prevails even in dark moments.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "但王的损失，敌人万不能补足。",
+          "modern_phrase": "因为那样的痛苦不值得来打扰王。",
+          "bsb_phrase": "because no such distress would justify burdening the king.",
+          "original_term": "הַצָּר (ha-tzar) — distress/trouble or adversary; נֵזֶק הַמֶּלֶךְ (nezek ha-melekh) — loss/trouble to the king",
+          "explanation_zh": "希伯来文此处用词一语双关，和合本按「敌人」理解，使句子显得突兀难懂；现代译本与BSB将其译作「痛苦/苦难」，清晰还原了以斯帖谦逊的语气——若只是沦为奴婢，还不值得打扰国王。",
+          "explanation_en": "The underlying Hebrew term can mean either adversary or distress, which led the 1919 CUV to render it somewhat cryptically as the enemy being unable to compensate the king's loss. Both cmncbs and BSB translate it as distress, clearly capturing Esther's humble claim that mere slavery would not warrant troubling the king."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "五丈高的木架",
+          "modern_phrase": "二十二米半高的木架",
+          "bsb_phrase": "a gallows fifty cubits high",
+          "original_term": "חֲמִשִּׁים אַמָּה (chamishim amah) — fifty cubits",
+          "explanation_zh": "1919年和合本沿用传统度量衡「五丈」，现代读者往往难以直观想象其高度；现代中文译本换算为「二十二米半」，与BSB保留的古代肘尺单位相互映照，立刻展现出木架耸立如楼房般的压迫感。",
+          "explanation_en": "The 1919 CUV converts the measurement into the older Chinese unit of five zhang, which is hard for many modern readers to picture. By rendering it as 22.5 meters alongside BSB's literal fifty cubits, the modern Chinese instantly conveys the towering, intimidating height of Haman's structure."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "反败为胜的新谕旨",
+      "title_en": "A Counter-Decree Brings Joy and Honor",
+      "summary_zh": "亚哈随鲁王将哈曼的家产赐给以斯帖，并把王的戒指交给了末底改。以斯帖再次流泪恳求王废除哈曼的灭族阴谋，但由于波斯王室盖印的谕旨无法废除，王准许他们奉王的名颁布新谕旨，让各地犹太人在亚达月十三日聚集自卫、反击仇敌。末底改身穿朝服出宫，从书珊城到帝国一百二十七省的犹太人都欢喜快乐、设宴庆祝，许多当地人也因惧怕犹太人而入了犹太籍。",
+      "summary_en": "King Xerxes gives Haman's estate to Esther and hands his royal signet ring to Mordecai, whom Esther places over Haman's property. Esther pleads in tears to undo Haman's plot, and because a decree sealed with the king's ring cannot be revoked, the king authorizes Esther and Mordecai to issue a new decree allowing the Jews to assemble and defend themselves on the thirteenth day of Adar. Mordecai leaves the palace in royal robes, Susa rejoices, Jews across all 127 provinces celebrate with feasting, and many locals become Jews out of fear of them.",
+      "context_zh": "本章紧接哈曼被处决的当天，由叙述者交代亚哈随鲁王、以斯帖王后和末底改之间的对话与行动，是整卷书从危机迈向反转的关键转折点。",
+      "context_en": "This chapter takes place on the very day Haman is executed, following exchanges among King Xerxes, Queen Esther, and Mordecai that mark the book's decisive shift from peril to deliverance.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "经过数月的绝望与惊恐，这节经文凝练地呈现出命运的大反转——新谕旨带给犹太人的是“光明、欢喜、快乐与尊贵”（BSB直译为light and gladness, of joy and honor）。",
+      "key_verse_note_en": "After months under a death sentence, this concise verse captures the dramatic reversal as dread gives way to light, gladness, joy, and honor.",
+      "briefing_intro_zh": "哈曼已经被吊在木架上，但灭绝犹太人的谕旨却无法撤回。在以斯帖记第八章，以斯帖再次流泪哀求，末底改接过王的戒指，一场关乎生死的反转即将展开。让我们安静聆听。",
+      "briefing_intro_en": "Haman is gone, yet his deadly decree still hangs over the Jewish people because royal law cannot be undone. In Esther chapter eight, Esther pleads again through tears, Mordecai receives the king's signet ring, and a remarkable reversal begins. Let's listen in together.",
+      "briefing_takeaway_zh": "这道无法废除的法令并没有成为终点。在绝望之处，勇气与智慧打开了新的出路，让哀哭变为欢呼与光荣，提醒我们在困境中仍能怀抱盼望。",
+      "briefing_takeaway_en": "An irreversible law did not have the final word. Through courage and wisdom, a new decree gave threatened people the chance to stand firm, turning dread into celebration, joy, and lasting hope.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "骑御马圈快马的驿卒",
+          "modern_phrase": "让信差骑王室快马",
+          "bsb_phrase": "mounted couriers riding on swift horses bred from the royal mares",
+          "original_term": "הָרָצִים (ha-ratsim) & הָאֲחַשְׁתְּרָנִים בְּנֵי הָרַמָּכִים — swift royal couriers and post-horses bred from royal mares",
+          "explanation_zh": "和合本使用的“御马圈”“驿卒”忠实反映了古代官制，但对现代读者略显生僻。现代译本改译为“信差”和“王室快马”，并对照BSB所译的王室良马，让读者立刻体会到新谕旨十万火急的传递速度。",
+          "explanation_en": "The 1919 CUV uses traditional imperial terms for royal stables and post-riders that sound archaic today. Modern Chinese and BSB clearly convey mounted couriers riding specially bred swift royal horses, highlighting the urgency of delivering the counter-decree."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "设摆筵宴，以那日为吉日",
+          "modern_phrase": "设宴庆祝",
+          "bsb_phrase": "with feasting and celebrating",
+          "original_term": "מִשְׁתֶּה וְיוֹם טוֹב (mishteh ve-yom tov) — feasting and a good/festive day",
+          "explanation_zh": "和合本的“吉日”在当代中文里容易令人联想到占卜择吉，但希伯来文原文直译是“好日子”，指的是欢庆的节日或假期。现代中文“设宴庆祝”配合BSB的译法，更准确地表达了犹太人摆设宴席、共同庆贺得救的喜悦。",
+          "explanation_en": "The 1919 CUV phrase translated literally as auspicious day can sound like fortune-telling in contemporary Chinese, whereas the Hebrew phrase means a good day, that is, a holiday or festival. Modern Chinese and BSB capture the straightforward joy of feasting and celebrating deliverance."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "反败为胜与普珥节",
+      "title_en": "Victory and the Festival of Purim",
+      "summary_zh": "亚达月十三日来到，原本想消灭犹太人的仇敌反被制伏，各省官员也因敬畏末底改而支持犹太人。犹太人在书珊城和各省自卫获胜，却没有动用战利品，随后在十四、十五日休息并设宴欢庆。末底改和以斯帖王后写信记录这一切，将这两天确立为世代记念、互赠礼物并周济穷人的“普珥节”。",
+      "summary_en": "When the thirteenth day of Adar arrives, the tables turn: the enemies who hoped to destroy the Jews are overpowered, and imperial officials side with the Jews out of fear of Mordecai. After defending themselves in Susa and the provinces without taking any plunder, the Jews rest and celebrate on the fourteenth and fifteenth days. Mordecai and Queen Esther then send letters establishing Purim as an annual festival of feasting, gift-giving, and caring for the poor.",
+      "context_zh": "本章紧接第八章亚哈随鲁王准许犹太人自卫的新谕旨，由叙述者交代亚达月十三日到来时的最终结局。这也是整卷以斯帖记的高潮与收束，见证危机如何转为制度化的庆典。",
+      "context_en": "Following the king’s counter-edict in chapter 8 permitting Jewish self-defense, the narrator brings the story to its climax on the fateful day of Adar 13. The chapter closes the crisis by showing how deliverance becomes an enduring communal celebration.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "这一节道出了普珥节的核心意义：脱离仇敌、化忧为乐、转悲为喜，并把感恩化作彼此馈赠与周济穷人的实际行动。",
+      "key_verse_note_en": "This verse captures the heart of Purim: deliverance from enemies turns sorrow into joy and mourning into celebration, expressed through generosity toward neighbors and the poor.",
+      "briefing_intro_zh": "欢迎来到以斯帖记第九章。还记得哈曼当年抽签定下的灭族之日吗？今天，到了亚达月十三日，局势迎来了彻底的逆转。听一听犹太人如何从危机中脱身，并由此定下流传至今的普珥节。",
+      "briefing_intro_en": "Welcome to Esther chapter 9. The thirteenth day of Adar, once chosen by Haman to wipe out the Jews, has finally arrived. As we listen, notice how fear turns to courage, sorrow shifts into celebration, and a lasting festival called Purim is born.",
+      "briefing_takeaway_zh": "这一章见证了绝境如何反转为欢喜。令人动容的是，他们在庆祝中依然彼此馈赠、周济穷人。愿这份化忧为乐的平安，也伴随今天的你。",
+      "briefing_takeaway_en": "Notice how the Jews celebrated deliverance not only with feasting, but by sending gifts and caring for the poor. May their story remind you that sorrow can turn to joy, and gratitude always overflows to others.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "王的谕旨将要举行",
+          "modern_phrase": "是执行王谕旨的日子",
+          "bsb_phrase": "the king’s command and edict were to be executed",
+          "original_term": "לְהֵעָשׂוֹת (lehe'asot) — to be carried out / executed",
+          "explanation_zh": "在现代汉语中，“举行”通常用来指举办典礼或活动，容易让人误解句意；而1919年和合本沿用的是早期“施行”的意思。现代译本改用“执行”，与BSB的“executed”一致，更清楚地表达法律谕旨正式生效、付诸实施。",
+          "explanation_en": "In contemporary Chinese, “举行” usually means holding a ceremony or event, though in 1919 Mandarin it could mean putting something into effect. The modern rendering “执行” (to execute/carry out), matching the BSB, accurately conveys the legal force of the Hebrew verb."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "掣普珥，就是掣签",
+          "modern_phrase": "抽普珥，即抽签",
+          "bsb_phrase": "had cast the Pur (that is, the lot)",
+          "original_term": "הִפִּיל פּוּר (hippil pur) — to cast the lot",
+          "explanation_zh": "和合本使用的“掣”字较为书面且古老，现代读者日常很少使用。“抽普珥，即抽签”用自然直白的口语动作说明了哈曼如何掷签择日，也让读者一眼明白“普珥节”名称的由来。",
+          "explanation_en": "The 1919 CUV verb “掣” (to draw/pull) is literary and unfamiliar to many modern readers. Rendering it as “抽普珥，即抽签” (drawing/casting the lot) naturally mirrors the BSB and instantly clarifies the origin of the festival’s name, Purim."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "末底改的高升与福祉",
+      "title_en": "The Greatness and Care of Mordecai",
+      "summary_zh": "以斯帖记以短短三节收尾，记录亚哈随鲁王使内陆和沿海的人民都进贡，并将相关的丰功伟绩与提拔末底改的事记在玛代和波斯的史书上。犹太人末底改的地位仅次于国王，却始终致力于本族人的益处，为他们谋求福祉。因此，他在犹太人中深受尊崇，得到同胞的爱戴。",
+      "summary_en": "Esther closes in three concise verses, noting that King Xerxes imposed tribute across the land and its farthest shores, and that these achievements along with Mordecai's elevation were written in the royal chronicles of Media and Persia. Second only to the king, Mordecai the Jew continually sought the good and peace of his people. As a result, he was held in high esteem and deeply favored by his fellow Jews.",
+      "context_zh": "本章是以斯帖记的最后一章，由叙述者以简练的史笔为全书作结。它概括了亚哈随鲁王的统治，并交代末底改在波斯朝廷与犹太群体中的最终地位。",
+      "context_en": "This brief concluding chapter closes the book of Esther in the voice of the narrator. It summarizes King Xerxes's reign and records Mordecai's enduring standing in both the Persian court and the Jewish community.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "末底改拥有仅次于国王的显赫地位，却始终致力于本族人的益处与福祉，显出忠信领袖的品格，也赢得同胞长久的尊崇与爱戴。",
+      "key_verse_note_en": "Holding rank second only to King Xerxes, Mordecai devoted his influence to seeking the good and peace of his people, modeling faithful leadership and earning their lasting affection.",
+      "briefing_intro_zh": "欢迎来到以斯帖记的最后一章。这一章虽然只有短短三节，却为整段跌宕起伏的故事画上了温暖的句号。请留意作者如何记述波斯帝国的史册，以及末底改在显赫高位上，怎样依然心系同胞的福祉。",
+      "briefing_intro_en": "Welcome to the closing chapter of Esther. In just three brief verses, the narrator brings this dramatic story to a calm and reassuring end. As you listen, notice how the royal chronicles preserve Mordecai's rise, and how his lasting legacy rests on caring for his people.",
+      "briefing_takeaway_zh": "真正的尊荣，不只是站得多高，而是愿不愿意为身边人的益处着想。愿我们也像末底改一样，在所处的位置上，为他人带来和平与祝福。",
+      "briefing_takeaway_en": "True greatness is measured not only by how high we rise, but by how faithfully we seek the good of others. Like Mordecai, may we bring peace and care wherever we serve.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "旱地和海岛的人民",
+          "modern_phrase": "内陆和沿海的人民",
+          "bsb_phrase": "throughout the land, even to its farthest shores",
+          "original_term": "הָאָרֶץ וְאִיֵּי הַיָּם (ha-aretz ve-iyyei ha-yam) — the land and the coastlands of the sea",
+          "explanation_zh": "和合本直译为“旱地和海岛”，在现代语境中容易让人以为仅指干旱之地与零散岛屿；其实希伯来词“אִי”（iy）也指沿海地带或远方海岸。现代译文改作“内陆和沿海”，配合BSB的“遍及全地乃至最远海岸”，更清晰地展现波斯帝国征税范围之广。",
+          "explanation_en": "The 1919 CUV renders this phrase literally as dry land and sea islands, which can sound overly narrow to modern readers. Because the Hebrew word iy also refers to coastlands and distant shores, both the modern Chinese rendering and the BSB make clear that the king's tribute reached across the whole empire."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "作亚哈随鲁王的宰相",
+          "modern_phrase": "地位仅次于亚哈随鲁王",
+          "bsb_phrase": "second only to King Xerxes",
+          "original_term": "מִשְׁנֶה לַמֶּלֶךְ (mishneh la-melekh) — second in rank to the king",
+          "explanation_zh": "和合本借用中国传统官名“宰相”，虽便于古今读者理解，却带有特定朝代色彩。现代译文“地位仅次于亚哈随鲁王”与BSB的“second only to King Xerxes”都更贴近希伯来原文“מִשְׁנֶה”（mishneh，居次位者）的本意，准确交代末底改在波斯王庭的尊贵地位。",
+          "explanation_en": "The 1919 CUV uses the traditional Chinese court title zaixiang (prime minister), a helpful cultural adaptation that nonetheless carries imperial Chinese associations. Both the modern Chinese rendering and the BSB stay closer to the Hebrew mishneh, literally second in rank, transparently expressing Mordecai's elevated position directly beneath the king."
+        }
+      ]
+    }
+  }
+}

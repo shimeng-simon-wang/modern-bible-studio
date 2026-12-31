@@ -1,13 +1,18 @@
 /**
- * Real-time streaming + cached audio engine for Modern Bible Studio.
+ * Real-time streaming + prefetched cached audio engine for Modern Bible Studio.
  *
- * Handles:
- *  - Live 24 kHz 16-bit LE PCM streams from Gemini 3.8 TTS via Web Audio API gapless scheduling
- *  - Instant cached MP3/WAV playback (Cache HIT)
- *  - Direct BSB public-domain human narration MP3s (Bob Souer, Barry Hays, David)
- *  - Sequential queues for verse-synced continuous reading, Bilingual Alternating (ZH <-> EN),
- *    and 5-Minute Chapter Audio Briefings (Intro -> Verbatim Scripture -> Takeaway).
+ * Features:
+ *  - Live 24 kHz 16-bit LE PCM streaming from Gemini 3.8 TTS via Web Audio API gapless scheduling
+ *  - Next-segment background prefetching so transitions across verse chunks, Bilingual Alternating
+ *    (ZH <-> BSB), Chapter Briefings (Intro -> Scripture -> Takeaway), and Multi-Voice Dramatic
+ *    Casts play with zero gap
+ *  - Instant cached MP3/WAV playback (Local Cache HIT / GCS Cache HIT)
+ *  - 1-click Voice Audition preview (`previewVoice`)
+ *  - Auto-Advance to Next Chapter hook (`onQueueComplete`)
+ *  - Sleep Timer (`off` | `15m` | `30m` | `chapter`) with live countdown
+ *  - Media Session API (`navigator.mediaSession`) lock-screen / Bluetooth metadata & controls
  */
+import type { DramaticSpeaker, DramaticTurn, SleepTimerMode } from './types';
 
 export interface AudioSegment {
   id: string;
@@ -16,7 +21,16 @@ export interface AudioSegment {
   text: string;
   lang: 'zh' | 'zh-Hant' | 'en';
   style?: string;
+  voice?: string;
   directUrl?: string;
+  turns?: DramaticTurn[];
+  speakers?: DramaticSpeaker[];
+}
+
+export interface ChapterMediaInfo {
+  title: string;
+  artist?: string;
+  album?: string;
 }
 
 export interface PlayerStatus {
@@ -26,6 +40,38 @@ export interface PlayerStatus {
   activeSegment: AudioSegment | null;
   cacheState: string;
   errorMessage: string | null;
+  prefetchedNext: boolean;
+  isPreviewing: boolean;
+  sleepTimerMode: SleepTimerMode;
+  sleepRemainingSec: number | null;
+}
+
+interface PrefetchedAudio {
+  kind: 'blob' | 'pcm';
+  blob?: Blob;
+  pcmBytes?: Uint8Array;
+  sampleRate?: number;
+  cacheState: string;
+}
+
+export function formatSleepRemaining(sec: number | null): string {
+  if (sec == null || sec <= 0) return '';
+  const mins = Math.floor(sec / 60);
+  const rem = sec % 60;
+  return `${mins}:${String(rem).padStart(2, '0')}`;
+}
+
+export function buildMediaSessionMetadata(
+  segment: AudioSegment | null,
+  chapterInfo: ChapterMediaInfo | null,
+  voiceLabel = 'Gemini 3.8 TTS',
+) {
+  return {
+    title: segment?.label || chapterInfo?.title || 'Modern Bible Studio',
+    artist: chapterInfo?.artist || `现代读经室 · ${voiceLabel}`,
+    album: chapterInfo?.album || 'Modern Bible Studio (cmncbs + BSB)',
+    artwork: [{ src: '/icon.svg', sizes: '512x512', type: 'image/svg+xml' }],
+  };
 }
 
 export class ScriptureAudioEngine {
@@ -37,35 +83,119 @@ export class ScriptureAudioEngine {
   private currentIdx = 0;
   private playbackRate = 1.0;
   private model = 'gemini-3.8-flash-lite-tts';
-  private voice = 'Sulafat';
+  private voice = 'voice_lce9ffuevaxv';
+  private voiceLabel = 'Voice Design';
   private isStopped = true;
+  private isPreviewing = false;
+  private chapterInfo: ChapterMediaInfo | null = null;
   private onStatus: (status: PlayerStatus) => void;
+  private onQueueComplete?: () => void;
 
-  constructor(onStatus: (status: PlayerStatus) => void) {
+  // Next-segment background prefetch state
+  private prefetchMap = new Map<string, Promise<PrefetchedAudio | null>>();
+  private prefetchControllers = new Map<string, AbortController>();
+
+  // Sleep timer state
+  private sleepMode: SleepTimerMode = 'off';
+  private sleepDeadlineMs: number | null = null;
+  private sleepInterval: ReturnType<typeof setInterval> | null = null;
+  private lastCacheState = '';
+  private lastState: PlayerStatus['state'] = 'idle';
+
+  constructor(
+    onStatus: (status: PlayerStatus) => void,
+    opts: { onQueueComplete?: () => void } = {},
+  ) {
     this.onStatus = onStatus;
+    this.onQueueComplete = opts.onQueueComplete;
+    this.registerMediaSessionHandlers();
+  }
+
+  private getSleepRemainingSec(): number | null {
+    if (this.sleepMode === '15m' || this.sleepMode === '30m') {
+      if (!this.sleepDeadlineMs) return null;
+      return Math.max(0, Math.ceil((this.sleepDeadlineMs - Date.now()) / 1000));
+    }
+    return null;
   }
 
   private emit(partial: Partial<PlayerStatus>) {
-    this.onStatus({
-      state: 'idle',
+    if (partial.state) this.lastState = partial.state;
+    if (partial.cacheState !== undefined) this.lastCacheState = partial.cacheState;
+    const nextSeg = this.queue[this.currentIdx + 1];
+    const status: PlayerStatus = {
+      state: this.lastState,
       segmentIndex: this.currentIdx,
       totalSegments: this.queue.length,
       activeSegment: this.queue[this.currentIdx] || null,
-      cacheState: '',
+      cacheState: this.lastCacheState,
       errorMessage: null,
+      prefetchedNext: Boolean(nextSeg && this.prefetchMap.has(nextSeg.id)),
+      isPreviewing: this.isPreviewing,
+      sleepTimerMode: this.sleepMode,
+      sleepRemainingSec: this.getSleepRemainingSec(),
       ...partial,
-    });
+    };
+    this.onStatus(status);
+    this.syncMediaSession(status);
   }
 
-  setOptions(opts: { model?: string; voice?: string; playbackRate?: number }) {
+  setCallbacks(opts: { onQueueComplete?: () => void }) {
+    this.onQueueComplete = opts.onQueueComplete;
+  }
+
+  setChapterInfo(info: ChapterMediaInfo | null) {
+    this.chapterInfo = info;
+  }
+
+  setOptions(opts: { model?: string; voice?: string; voiceLabel?: string; playbackRate?: number }) {
+    const voiceOrModelChanged =
+      (opts.model && opts.model !== this.model) || (opts.voice && opts.voice !== this.voice);
     if (opts.model) this.model = opts.model;
     if (opts.voice) this.voice = opts.voice;
+    if (opts.voiceLabel) this.voiceLabel = opts.voiceLabel;
     if (opts.playbackRate) {
       this.playbackRate = opts.playbackRate;
       if (this.activeHtmlAudio) {
         this.activeHtmlAudio.playbackRate = opts.playbackRate;
       }
     }
+    if (voiceOrModelChanged) {
+      this.clearPrefetchCache();
+    }
+  }
+
+  setSleepTimer(mode: SleepTimerMode) {
+    this.sleepMode = mode;
+    if (this.sleepInterval) {
+      clearInterval(this.sleepInterval);
+      this.sleepInterval = null;
+    }
+
+    if (mode === '15m' || mode === '30m') {
+      const minutes = mode === '15m' ? 15 : 30;
+      this.sleepDeadlineMs = Date.now() + minutes * 60 * 1000;
+      this.sleepInterval = setInterval(() => {
+        const rem = this.getSleepRemainingSec();
+        if (rem !== null && rem <= 0) {
+          this.setSleepTimer('off');
+          this.stop();
+          return;
+        }
+        this.emit({});
+      }, 1000);
+    } else {
+      this.sleepDeadlineMs = null;
+    }
+    this.emit({});
+  }
+
+  private clearPrefetchCache() {
+    for (const ctrl of this.prefetchControllers.values()) {
+      ctrl.abort();
+    }
+    this.prefetchControllers.clear();
+    this.prefetchMap.clear();
   }
 
   private ensureAudioContext(): AudioContext {
@@ -78,10 +208,61 @@ export class ScriptureAudioEngine {
     return this.ctx;
   }
 
-  stop() {
+  private registerMediaSessionHandlers() {
+    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) return;
+    const safeSet = (action: MediaSessionAction, handler: MediaSessionActionHandler | null) => {
+      try {
+        navigator.mediaSession.setActionHandler(action, handler);
+      } catch {
+        // Browser may not support a specific action
+      }
+    };
+    safeSet('play', () => {
+      if (this.lastState === 'paused') {
+        this.togglePause().catch(() => {});
+      }
+    });
+    safeSet('pause', () => {
+      if (this.lastState === 'playing') {
+        this.togglePause().catch(() => {});
+      }
+    });
+    safeSet('previoustrack', () => {
+      this.skip(-1).catch(() => {});
+    });
+    safeSet('nexttrack', () => {
+      this.skip(1).catch(() => {});
+    });
+    safeSet('stop', () => {
+      this.stop();
+    });
+  }
+
+  private syncMediaSession(status: PlayerStatus) {
+    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) return;
+    try {
+      if (status.state === 'idle' || status.state === 'error') {
+        navigator.mediaSession.playbackState = 'none';
+        return;
+      }
+      navigator.mediaSession.playbackState = status.state === 'paused' ? 'paused' : 'playing';
+      if (typeof MediaMetadata !== 'undefined') {
+        navigator.mediaSession.metadata = new MediaMetadata(
+          buildMediaSessionMetadata(status.activeSegment, this.chapterInfo, this.voiceLabel),
+        );
+      }
+    } catch {
+      // Ignore MediaSession metadata errors in headless/restricted environments
+    }
+  }
+
+  stop(opts: { keepSleepTimer?: boolean } = {}) {
     this.isStopped = true;
+    this.isPreviewing = false;
     this.abortController?.abort();
     this.abortController = null;
+    this.clearPrefetchCache();
+
     if (this.activeHtmlAudio) {
       this.activeHtmlAudio.pause();
       this.activeHtmlAudio.src = '';
@@ -95,7 +276,18 @@ export class ScriptureAudioEngine {
       }
     }
     this.scheduledSources = [];
-    this.emit({ state: 'idle', activeSegment: null, segmentIndex: 0, totalSegments: 0, cacheState: '' });
+    if (!opts.keepSleepTimer && this.sleepMode === 'chapter') {
+      // keep user choice unless triggered at end
+    }
+    this.emit({
+      state: 'idle',
+      activeSegment: null,
+      segmentIndex: 0,
+      totalSegments: 0,
+      cacheState: '',
+      prefetchedNext: false,
+      isPreviewing: false,
+    });
   }
 
   async togglePause() {
@@ -121,38 +313,158 @@ export class ScriptureAudioEngine {
   }
 
   async playQueue(segments: AudioSegment[], startIndex = 0) {
-    this.stop();
+    this.stop({ keepSleepTimer: true });
     if (!segments.length) return;
     this.queue = segments;
     this.currentIdx = Math.max(0, Math.min(startIndex, segments.length - 1));
     this.isStopped = false;
+    this.isPreviewing = false;
     await this.playCurrentSegment();
+  }
+
+  /**
+   * 1-click voice audition preview via POST /api/tts/preview (writes through to cache).
+   */
+  async previewVoice(opts: { voice: string; model: string; label?: string }) {
+    this.stop({ keepSleepTimer: true });
+    this.isStopped = false;
+    this.isPreviewing = true;
+    const previewSeg: AudioSegment = {
+      id: `preview-${opts.voice}-${opts.model}`,
+      label: `试听音色 · ${opts.label || opts.voice}`,
+      text: '',
+      lang: 'zh',
+      voice: opts.voice,
+    };
+    this.queue = [previewSeg];
+    this.currentIdx = 0;
+    this.emit({ state: 'loading', cacheState: '', isPreviewing: true });
+
+    try {
+      const controller = new AbortController();
+      this.abortController = controller;
+      const response = await fetch('/api/tts/preview', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
+        body: JSON.stringify({ voice: opts.voice, model: opts.model }),
+      });
+      await this.consumeTtsResponse(response, controller);
+    } catch (err) {
+      if (this.isStopped || (err instanceof DOMException && err.name === 'AbortError')) return;
+      this.emit({
+        state: 'error',
+        errorMessage: err instanceof Error ? err.message : 'Voice preview failed',
+        isPreviewing: false,
+      });
+      return;
+    }
+
+    if (!this.isStopped) {
+      this.stop({ keepSleepTimer: true });
+    }
   }
 
   async skip(delta: number) {
     if (!this.queue.length) return;
     const target = this.currentIdx + delta;
     if (target < 0 || target >= this.queue.length) {
-      this.stop();
+      this.stop({ keepSleepTimer: true });
       return;
     }
     await this.playQueue(this.queue, target);
   }
 
+  private buildRequestBody(segment: AudioSegment) {
+    if (segment.turns?.length && segment.speakers?.length) {
+      return {
+        lang: segment.lang,
+        model: this.model,
+        turns: segment.turns,
+        speakers: segment.speakers,
+      };
+    }
+    return {
+      text: segment.text,
+      lang: segment.lang,
+      model: this.model,
+      voice: segment.voice || this.voice,
+      style: segment.style,
+    };
+  }
+
+  /**
+   * Background-prefetches the next segment in the queue so transitions are completely seamless.
+   */
+  private prefetchSegmentAt(index: number) {
+    const seg = this.queue[index];
+    if (!seg || seg.directUrl || this.prefetchMap.has(seg.id)) return;
+
+    const controller = new AbortController();
+    this.prefetchControllers.set(seg.id, controller);
+
+    const promise = (async (): Promise<PrefetchedAudio | null> => {
+      try {
+        const res = await fetch('/api/tts/stream', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: controller.signal,
+          body: JSON.stringify(this.buildRequestBody(seg)),
+        });
+        if (!res.ok) return null;
+
+        const contentType = res.headers.get('content-type') || '';
+        const cacheState = res.headers.get('x-audio-cache') || 'PREFETCH';
+        if (contentType.includes('audio/mpeg') || contentType.includes('audio/wav')) {
+          const blob = await res.blob();
+          return { kind: 'blob', blob, cacheState: `${cacheState} · PREFETCH` };
+        }
+        const sampleRate = Number(res.headers.get('x-sample-rate') || 24000);
+        const buf = new Uint8Array(await res.arrayBuffer());
+        return { kind: 'pcm', pcmBytes: buf, sampleRate, cacheState: `${cacheState} · PREFETCH` };
+      } catch {
+        return null;
+      } finally {
+        this.prefetchControllers.delete(seg.id);
+      }
+    })();
+
+    this.prefetchMap.set(seg.id, promise);
+    promise.then(() => {
+      if (!this.isStopped) this.emit({});
+    });
+  }
+
   private async playCurrentSegment() {
     if (this.isStopped || this.currentIdx >= this.queue.length) {
-      this.stop();
+      this.stop({ keepSleepTimer: true });
       return;
     }
 
     const segment = this.queue[this.currentIdx];
     this.emit({ state: 'loading', cacheState: '' });
 
+    // Kick off next-segment background prefetch immediately for zero-gap transitions
+    if (this.currentIdx + 1 < this.queue.length) {
+      this.prefetchSegmentAt(this.currentIdx + 1);
+    }
+
     try {
       if (segment.directUrl) {
         await this.playUrlAudio(segment.directUrl, 'DIRECT-BSB');
       } else {
-        await this.streamOrPlayTtsSegment(segment);
+        const prefetchedPromise = this.prefetchMap.get(segment.id);
+        if (prefetchedPromise) {
+          this.prefetchMap.delete(segment.id);
+          const prefetched = await prefetchedPromise;
+          if (!this.isStopped && prefetched) {
+            await this.playPrefetchedAudio(prefetched);
+          } else if (!this.isStopped) {
+            await this.streamOrPlayTtsSegment(segment);
+          }
+        } else {
+          await this.streamOrPlayTtsSegment(segment);
+        }
       }
 
       if (!this.isStopped) {
@@ -160,7 +472,15 @@ export class ScriptureAudioEngine {
         if (this.currentIdx < this.queue.length) {
           await this.playCurrentSegment();
         } else {
-          this.stop();
+          // Natural end of chapter queue!
+          const stoppedByChapterTimer = this.sleepMode === 'chapter';
+          if (stoppedByChapterTimer) {
+            this.setSleepTimer('off');
+          }
+          this.stop({ keepSleepTimer: true });
+          if (!stoppedByChapterTimer && this.onQueueComplete) {
+            this.onQueueComplete();
+          }
         }
       }
     } catch (err) {
@@ -169,6 +489,28 @@ export class ScriptureAudioEngine {
       }
       const message = err instanceof Error ? err.message : 'Audio playback error';
       this.emit({ state: 'error', errorMessage: message });
+    }
+  }
+
+  private async playPrefetchedAudio(prefetched: PrefetchedAudio) {
+    if (prefetched.kind === 'blob' && prefetched.blob) {
+      const objUrl = URL.createObjectURL(prefetched.blob);
+      try {
+        await this.playUrlAudio(objUrl, prefetched.cacheState);
+      } finally {
+        URL.revokeObjectURL(objUrl);
+      }
+      return;
+    }
+    if (prefetched.kind === 'pcm' && prefetched.pcmBytes) {
+      const controller = new AbortController();
+      this.abortController = controller;
+      await this.playRawPcmBuffer(
+        prefetched.pcmBytes,
+        prefetched.sampleRate || 24000,
+        prefetched.cacheState,
+        controller,
+      );
     }
   }
 
@@ -193,6 +535,45 @@ export class ScriptureAudioEngine {
     });
   }
 
+  private async playRawPcmBuffer(
+    bytes: Uint8Array,
+    sampleRate: number,
+    cacheState: string,
+    controller: AbortController,
+  ) {
+    const evenLen = bytes.length - (bytes.length % 2);
+    if (evenLen < 2) return;
+    const ctx = this.ensureAudioContext();
+    const sampleCount = evenLen / 2;
+    const view = new DataView(bytes.buffer, bytes.byteOffset, evenLen);
+    const buffer = ctx.createBuffer(1, sampleCount, sampleRate);
+    const channel = buffer.getChannelData(0);
+    for (let i = 0; i < sampleCount; i++) {
+      channel[i] = view.getInt16(i * 2, true) / 32768;
+    }
+
+    const src = ctx.createBufferSource();
+    src.buffer = buffer;
+    src.playbackRate.value = this.playbackRate;
+    src.connect(ctx.destination);
+    this.scheduledSources = [src];
+    src.start(ctx.currentTime + 0.01);
+    this.emit({ state: 'playing', cacheState });
+
+    const durationMs = Math.ceil((buffer.duration / this.playbackRate) * 1000) + 40;
+    await new Promise<void>((resolve) => {
+      const timer = setTimeout(resolve, durationMs);
+      controller.signal.addEventListener(
+        'abort',
+        () => {
+          clearTimeout(timer);
+          resolve();
+        },
+        { once: true },
+      );
+    });
+  }
+
   private async streamOrPlayTtsSegment(segment: AudioSegment) {
     const controller = new AbortController();
     this.abortController = controller;
@@ -201,15 +582,13 @@ export class ScriptureAudioEngine {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       signal: controller.signal,
-      body: JSON.stringify({
-        text: segment.text,
-        lang: segment.lang,
-        model: this.model,
-        voice: this.voice,
-        style: segment.style,
-      }),
+      body: JSON.stringify(this.buildRequestBody(segment)),
     });
 
+    await this.consumeTtsResponse(response, controller);
+  }
+
+  private async consumeTtsResponse(response: Response, controller: AbortController) {
     if (!response.ok) {
       let msg = `TTS error (${response.status})`;
       try {
@@ -289,7 +668,6 @@ export class ScriptureAudioEngine {
       }
     };
 
-    // Buffer small packets (~6 KB = ~125ms) to avoid micro-seams while keeping start instant
     let pending: Uint8Array[] = [];
     let pendingBytes = 0;
     const FLUSH_THRESHOLD = 9600;
@@ -328,7 +706,6 @@ export class ScriptureAudioEngine {
       schedulePcmBytes(combined);
     }
 
-    // Wait for the last scheduled Web Audio buffer to finish playing
     const remainingSec = Math.max(0, nextStartTime - ctx.currentTime);
     if (remainingSec > 0) {
       await new Promise<void>((resolve) => {

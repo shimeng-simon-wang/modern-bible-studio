@@ -12,9 +12,12 @@ import { BibleStore } from './db.mjs';
 import {
   TTS_MODELS,
   VOICE_PRESETS,
+  getAvailableVoices,
   getCacheStats,
+  handleTtsPreviewRequest,
   handleTtsStreamRequest,
 } from './tts.mjs';
+import { buildChapterDramaticScript } from './dramatic.mjs';
 import {
   applyPronunciationLexicon,
   deletePronunciationEntry,
@@ -60,6 +63,24 @@ export function createApp({ dbPath } = {}) {
     const data = store.getChapter(req.params.bookId, req.params.chapter);
     if (!data) return res.status(404).json({ error: 'Chapter not found' });
     return res.json(data);
+  });
+
+  // Verbatim multi-voice dramatic narration script for any narrative chapter
+  app.get('/api/chapters/:bookId/:chapter/dramatic-script', (req, res) => {
+    const data = store.getChapter(req.params.bookId, req.params.chapter);
+    if (!data) return res.status(404).json({ error: 'Chapter not found' });
+    const lang = String(req.query.lang || 'zh');
+    const zhScript = String(req.query.script || 'cmncbs');
+    const usePrebuiltFallback = req.query.prebuilt === '1';
+    const script = buildChapterDramaticScript({
+      bookId: data.book.id,
+      chapter: data.chapter,
+      verses: data.verses,
+      lang: lang === 'en' ? 'en' : lang === 'zh-Hant' ? 'zh-Hant' : 'zh',
+      zhScript: zhScript === 'cmncbt' ? 'cmncbt' : 'cmncbs',
+      usePrebuiltFallback,
+    });
+    return res.json(script);
   });
 
   app.get('/api/interlinear/:bookId/:chapter', async (req, res) => {
@@ -109,16 +130,19 @@ export function createApp({ dbPath } = {}) {
     });
   });
 
-  // TTS streaming + write-through cache
-  app.get('/api/tts/config', (_req, res) => {
+  // TTS config (with live /v1beta/voices custom Voice Design discovery), preview, and streaming
+  app.get('/api/tts/config', async (req, res) => {
+    const forceRefresh = req.query.refresh === '1';
+    const voices = await getAvailableVoices({ forceRefresh });
     res.json({
       configured: Boolean(process.env.GEMINI_API_KEY),
       models: TTS_MODELS,
-      voices: VOICE_PRESETS,
+      voices,
       cache: getCacheStats(),
     });
   });
 
+  app.post('/api/tts/preview', handleTtsPreviewRequest);
   app.post('/api/tts/stream', handleTtsStreamRequest);
 
   // Pronunciation lexicon API (TTS-only overrides)

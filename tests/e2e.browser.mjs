@@ -4,9 +4,12 @@
  * Launches the real Express server serving built dist/, opens Chrome, and verifies:
  *  - Side-by-side cmncbs + BSB rendering with zero console/page errors
  *  - Simplified (cmncbs) <-> Traditional (cmncbt) script toggle
- *  - Inline CUV cross-reference peek + 3-Column CUV comparison mode
- *  - Curated Book Intro, Chapter Brief, and Modern Clarity Spotlight cards
- *  - CUV-to-Modern bridge search ("必不致缺乏" -> Psalm 23)
+ *  - Inline CUV cross-reference peek + 3-Column CUV comparison mode + Berean Interlinear
+ *  - Curated Book Intro, Chapter Brief, and Modern Clarity Spotlight cards (including newly curated books like Genesis)
+ *  - CUV-to-Modern bridge search ("必不致缺乏" -> Psalm 23) + dynamic document.title updates
+ *  - Featured 8-book Book Drawer tab & full 66-book navigation
+ *  - Audio Studio Bar: Voice Design selector (`voice_lce9ffuevaxv`), Preview Voice button,
+ *    Dramatized Cast mode (`dramatic`), Sleep Timer countdown, Auto-Advance switch, and Media Session readiness
  *  - Pronunciation Lexicon modal & Bilingual Share Card modal
  *  - Light/Dark theme switcher via <meta name="color-scheme">
  */
@@ -58,13 +61,15 @@ async function main() {
     await page.waitForSelector('[data-testid="chapter-heading"]');
     const heading = await page.textContent('[data-testid="chapter-heading"]');
     assert.ok(heading.includes('路得记') && heading.includes('1'), `Unexpected heading: ${heading}`);
+    const ruthTitle = await page.title();
+    assert.ok(ruthTitle.includes('路得记') && ruthTitle.includes('Ruth 1'), `Unexpected page title: ${ruthTitle}`);
 
     // Verify cmncbs + BSB both visible side-by-side on Ruth 1:16
     const v16Text = await page.textContent('[data-testid="verse-row-16"]');
     assert.ok(v16Text.includes('不要逼我撇你而去'), 'cmncbs text missing');
     assert.ok(v16Text.includes('wherever you go'), 'BSB text missing');
 
-    // Verify Pilot Chapter Brief & Modern Clarity Spotlight rendered
+    // Verify Curated Chapter Brief & Modern Clarity Spotlight rendered
     await page.waitForSelector('[data-testid="chapter-brief-details"]');
     const clarityCount = await page.locator('[data-testid="clarity-card"]').count();
     assert.ok(clarityCount >= 1, 'Expected at least 1 Modern Clarity Spotlight card on Ruth 1');
@@ -73,9 +78,9 @@ async function main() {
     await page.click('[data-testid="script-toggle-btn"]');
     const v16Hant = await page.textContent('[data-testid="verse-row-16"]');
     assert.ok(v16Hant.includes('路得說'), 'Expected Traditional Chinese cmncbt after script toggle');
-    await page.click('[data-testid="script-toggle-btn"]'); // back to Simplified
+    await page.click('[data-testid="script-toggle-btn"]');
 
-    // 3. Inline CUV cross-reference peek + 3-Column mode
+    // 3. Inline CUV cross-reference peek + 3-Column mode + Berean Interlinear
     await page.click('[data-testid="peek-cuv-16"]');
     const cuvDrawer = await page.textContent('[data-testid="cuv-drawer-16"]');
     assert.ok(cuvDrawer.includes('不要催我回去'), 'Expected CUV 1919 cross-reference drawer');
@@ -84,7 +89,6 @@ async function main() {
     await page.waitForSelector('[data-testid="cuv-col-16"]');
     await page.click('[data-testid="cuv-col-toggle-btn"]');
 
-    // 3b. Open Berean Interlinear drawer on Ruth 1:2 and verify Hebrew Strong's H5281
     await page.click('[data-testid="interlinear-btn-2"]');
     await page.waitForFunction(() =>
       document.querySelector('[data-testid="interlinear-drawer-2"]')?.textContent?.includes('H5281'),
@@ -95,7 +99,44 @@ async function main() {
     const bookIntroText = await page.textContent('[data-testid="book-intro-details"]');
     assert.ok(bookIntroText.includes('核心信息') || bookIntroText.includes('Big Idea'));
 
-    // 5. Open Search Modal, test CUV bridge ("必不致缺乏") -> jump to Psalm 23!
+    // 5. Audio Studio Bar: Voice Design selector, Preview Voice button, Dramatic Cast, Sleep Timer, Auto-Advance, Media Session
+    await page.waitForSelector('[data-testid="audio-voice-select"]');
+    const voiceOptionValues = await page
+      .locator('[data-testid="audio-voice-select"] option')
+      .evaluateAll((els) => els.map((e) => e.getAttribute('value')));
+    assert.ok(voiceOptionValues.includes('voice_lce9ffuevaxv'), 'Voice Design narrator voice_lce9ffuevaxv should be selectable');
+    assert.ok(voiceOptionValues.includes('Sulafat'), 'Prebuilt Sulafat voice should be selectable');
+    await page.waitForSelector('[data-testid="voice-preview-btn"]');
+
+    // Switch to Dramatized Cast mode on Ruth 1 and verify multi-voice cast status
+    await page.selectOption('[data-testid="audio-mode-select"]', 'dramatic');
+    await page.waitForFunction(() =>
+      document.querySelector('[data-testid="audio-studio-bar"]')?.textContent?.includes('声部'),
+    );
+    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
+
+    // Test Sleep Timer (15m countdown & chapter end)
+    await page.selectOption('[data-testid="sleep-timer-select"]', '15m');
+    await page.waitForSelector('[data-testid="sleep-timer-badge"]');
+    const timerText15 = await page.textContent('[data-testid="sleep-timer-badge"]');
+    assert.ok(/\d+:\d{2}/.test(timerText15 || ''), `Expected mm:ss countdown badge, got ${timerText15}`);
+
+    await page.selectOption('[data-testid="sleep-timer-select"]', 'chapter');
+    const timerTextCh = await page.textContent('[data-testid="sleep-timer-badge"]');
+    assert.ok((timerTextCh || '').includes('本章后停'), `Expected end-of-chapter badge, got ${timerTextCh}`);
+    await page.selectOption('[data-testid="sleep-timer-select"]', 'off');
+
+    // Test Auto-Advance switch persists to localStorage
+    await page.check('[data-testid="auto-advance-toggle"]');
+    const storedAuto = await page.evaluate(() => localStorage.getItem('mbs-auto-advance'));
+    assert.equal(storedAuto, 'true', 'Auto-advance preference should persist to localStorage');
+    await page.uncheck('[data-testid="auto-advance-toggle"]');
+
+    // Verify Media Session API support present in Chromium with no errors
+    const hasMediaSession = await page.evaluate(() => 'mediaSession' in navigator);
+    assert.equal(hasMediaSession, true, 'Expected navigator.mediaSession in Chromium');
+
+    // 6. Open Search Modal, test CUV bridge ("必不致缺乏") -> jump to Psalm 23!
     await page.click('[data-testid="search-btn"]');
     await page.waitForSelector('[data-testid="search-input"]');
     await page.fill('[data-testid="search-input"]', '必不致缺乏');
@@ -110,26 +151,30 @@ async function main() {
     const ps23Text = await page.textContent('[data-testid="verse-row-1"]');
     assert.ok(ps23Text.includes('一无所缺'), 'Expected cmncbs Psalm 23:1 after CUV jump');
 
-    // 6. Test Book Drawer modal switching to Romans 8
+    // 7. Test Book Drawer Featured 8-book tab switching to Genesis 1 (newly curated non-pilot book!)
     await page.click('[data-testid="book-picker-btn"]');
-    await page.waitForSelector('[data-testid="book-tile-ROM"]');
-    await page.click('[data-testid="book-tile-ROM"]');
-    await page.click('[data-testid="chapter-btn-ROM-8"]');
+    await page.waitForSelector('[data-testid="tab-featured-books"]');
+    await page.waitForSelector('[data-testid="book-tile-GEN"]');
+    await page.click('[data-testid="book-tile-GEN"]');
+    await page.click('[data-testid="chapter-btn-GEN-1"]');
     await page.waitForFunction(() =>
-      document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('罗马书'),
+      document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('创世记'),
     );
+    await page.waitForSelector('[data-testid="chapter-brief-details"]');
+    const genClarityCount = await page.locator('[data-testid="clarity-card"]').count();
+    assert.ok(genClarityCount >= 1, 'Expected curated Modern Clarity Spotlight cards on Genesis 1');
 
-    // 7. Test Pronunciation Lexicon modal
+    // 8. Test Pronunciation Lexicon modal
     await page.click('[data-testid="audio-lexicon-btn"]');
     await page.waitForSelector('[data-testid="lexicon-entry-拿俄米"]');
     await page.keyboard.press('Escape');
 
-    // 8. Test Bilingual Share Card modal
+    // 9. Test Bilingual Share Card modal
     await page.click('[data-testid="share-verse-1"]');
     await page.waitForSelector('[data-testid="share-card-dialog"][open]');
     await page.keyboard.press('Escape');
 
-    // 9. Test Dark Mode toggle updates <meta name="color-scheme">
+    // 10. Test Dark Mode toggle updates <meta name="color-scheme">
     await page.click('[data-testid="settings-btn"]');
     await page.click('[data-testid="theme-dark-btn"]');
     const scheme = await page.getAttribute('meta[name="color-scheme"]', 'content');
@@ -137,7 +182,7 @@ async function main() {
 
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join('; ')}`);
-    console.log('E2E headless browser suite PASSED (9 end-to-end checks, 0 errors).');
+    console.log('E2E headless browser suite PASSED (10 end-to-end checks, 0 errors).');
   } finally {
     await browser.close();
     await new Promise((resolve) => server.close(resolve));

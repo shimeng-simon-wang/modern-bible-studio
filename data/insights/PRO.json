@@ -1,0 +1,1220 @@
+{
+  "version": 2,
+  "book_id": "PRO",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "敬畏耶和华是真智慧的根基，它宛如人生的罗盘，引导我们在日常抉择、人际关系与处境试炼中活出稳健、正直而丰盛的生命。",
+    "big_idea_en": "True wisdom begins with reverent awe of the LORD, serving as a compass that guides daily decisions, relationships, and character toward integrity and flourishing.",
+    "author_date_zh": "本书主体由以色列智慧之王所罗门撰写并收集（公元前10世纪，参1:1；王上4:29-32），并收录了其他“智慧人的言语”（22:17-24:34）、亚古珥（30章）以及利慕伊勒王之母的教诲（31章）。希西家王的文士在公元前8世纪末进一步整理誊录了部分所罗门箴言（25:1），全书约在被掳前或被掳后初期汇编定型。",
+    "author_date_en": "Primarily composed and collected by King Solomon in the 10th century BC (1:1; 1 Kgs 4:29–32), alongside sayings of the wise (22:17–24:34), Agur (ch. 30), and the mother of King Lemuel (ch. 31). King Hezekiah’s officials compiled an additional Solomonic collection in the late 8th century BC (25:1), with the complete anthology reaching its final form by the late monarchic or early postexilic period.",
+    "setting_zh": "《箴言》汇集了古以色列不同时期与社会阶层的智慧结晶，其背景横跨王室宫廷的处事礼仪、农耕家庭的日常伦理以及商贸往来的诚信原则。书中许多教导面向正要踏入社会、肩负职责的年轻人，帮助他们在生活的各个领域作出明智判断。尽管植根于古代近东的教育传统与希伯来社群文化，这些洞察却跨越时代，对今天的读者依然极具指导意义。",
+    "setting_en": "Proverbs gathers wise sayings from diverse eras and social contexts across ancient Israel, spanning the royal court, agricultural households, and the world of trade and commerce. Much of the book is addressed to young adults entering mature responsibility, offering practical guidance for navigating every sphere of life. Though rooted in the educational traditions of the ancient Near East, its insights remain timeless and deeply relevant today.",
+    "literary_guide_zh": "《箴言》既是古代智慧格言集，也是凝练优美的希伯来诗歌。阅读时宜把握两个要点：第一，箴言表达的是上帝所造秩序中的一般性规律与审慎劝诫，而非绝无例外的宿命应许；第二，留意希伯来诗歌的对偶结构——同义对偶深化同一意念（如16:13），反义对偶鲜明对比智慧与愚昧（如14:1），比较对偶凸显真正价值（如15:16）。全书先以父亲劝勉儿子的训诲（1–9章）奠定属灵根基，再展开主题丰富的格言合集（10–31章），放慢脚步细细咀嚼，更能领会其精妙比喻与深厚韵味。",
+    "literary_guide_en": "Proverbs is both an anthology of practical wisdom and finely crafted Hebrew poetry. Two keys unlock its meaning: first, proverbs state general truths and observations about life in God’s ordered world rather than unconditional, exceptionless guarantees; second, attentive reading catches its poetic parallelism—synonymous lines that sharpen a thought (16:13), antithetical lines that contrast opposites (14:1), and comparative lines that weigh true value (15:16). Beginning with extended father-to-son talks (chs. 1–9) before turning to crisp sayings (chs. 10–31), the book rewards slow, reflective meditation rather than hurried reading.",
+    "why_modern_helps_zh": "1919年《和合本》语言古朴典雅，“敬畏耶和华是智慧的开端”等名句早已深入人心，成为华语教会珍贵的共同记忆。然而，面对浓缩的希伯来对偶句以及古代农业、宫廷的生动意象，文言式的简省有时会让当代读者不易迅速捕捉句中的对比与机锋。搭配现代流畅的《当代译本》（cmncbs）与译笔清晰、保留诗歌排版的 Berean Standard Bible（BSB），能更直观地呈现反讽、修辞与平行结构；三译对照，既致敬《和合本》的经典底蕴，也让这卷古老的智慧书在当代语境中焕发清晰光彩。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) carries stately, memorable cadences that have shaped generations of Chinese readers and remain deeply respected. Because Proverbs relies on tightly compressed Hebrew couplets, ancient imagery, and sharp contrasts, older phrasing can occasionally obscure a saying’s logical turn or poetic force. Reading the natural modern Chinese of the Chinese Contemporary Bible (cmncbs) alongside the crisp, poetically formatted Berean Standard Bible (BSB) brings synonymous, antithetical, and comparative parallelisms into sharp relief, deepening clarity while honoring the enduring legacy of the CUV.",
+    "outline": [
+      {
+        "range": "1:1–9:18",
+        "title_zh": "智慧的呼唤：父亲对儿子的训诲",
+        "title_en": "The Call of Wisdom: A Father’s Instructions"
+      },
+      {
+        "range": "10:1–22:16",
+        "title_zh": "所罗门的箴言（第一辑）",
+        "title_en": "Proverbs of Solomon (First Collection)"
+      },
+      {
+        "range": "22:17–24:34",
+        "title_zh": "智慧人的言语",
+        "title_en": "Sayings of the Wise"
+      },
+      {
+        "range": "25:1–29:27",
+        "title_zh": "希西家文士誊录的所罗门箴言",
+        "title_en": "Proverbs of Solomon Copied by Hezekiah’s Officials"
+      },
+      {
+        "range": "30:1–33",
+        "title_zh": "亚古珥的言语",
+        "title_en": "The Sayings of Agur"
+      },
+      {
+        "range": "31:1–31",
+        "title_zh": "利慕伊勒王之母的训言与贤德妇人",
+        "title_en": "The Sayings of King Lemuel and the Virtuous Woman"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "敬畏耶和华是真智慧的源头",
+        "en": "The Fear of the LORD as the Source of Wisdom"
+      },
+      {
+        "zh": "生命的两条道路：智慧与愚昧的抉择",
+        "en": "Two Paths of Life: Choosing Wisdom over Folly"
+      },
+      {
+        "zh": "诚实、勤勉、公义与健康的财富观",
+        "en": "Integrity, Diligence, Justice, and Wealth"
+      },
+      {
+        "zh": "言语的权能与和谐的人际关系",
+        "en": "The Power of Speech and Healthy Relationships"
+      },
+      {
+        "zh": "谦卑受教与稳健品格的塑造",
+        "en": "Humility, Teachability, and Character Formation"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "智慧的开端与呼唤",
+      "title_en": "The Beginning and Call of Wisdom",
+      "summary_zh": "本章开篇说明所罗门箴言的写作目的，在于培养人的智慧、教诲、公平与明辨力，并指出知识始于敬畏耶和华。随后，一位父亲劝诫孩子听从父母的教导，切莫随从恶人去埋伏害人、贪爱不义之财，因为他们的道路终将自取灭亡。最后，智慧化身在大街和城门口高声呼唤，警告轻视劝诫的愚昧人将自食其果，惟有听从智慧的人必安然居住。",
+      "summary_en": "Proverbs opens by stating its purpose: to cultivate wisdom, discipline, righteousness, and discernment, grounded in the fear of the LORD as the beginning of knowledge. A father then warns his child to heed parental instruction and refuse sinners who lure others into ambush and greedy violence, since their path destroys themselves. Finally, Wisdom calls aloud in the streets and city gates, warning that those who reject her counsel will face calamity while those who listen will live in safety.",
+      "context_zh": "这是箴言全书的开篇序言与第一篇劝谕，归于大卫之子以色列王所罗门名下。全章先后以编者引言、父母对孩子的叮嘱，以及拟人化智慧的街头宣告三种声音展开。",
+      "context_en": "This opening chapter launches the book of Proverbs, ascribed to Solomon, son of David and king of Israel. It moves across three voices: an introductory prologue on the book's purpose, a father's counsel to his child, and personified Wisdom addressing the crowds in public places.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "全书的核心根基：真正的知识并非仅仅是聪明才智，而是从敬畏耶和华开始。",
+      "key_verse_note_en": "The foundational thesis of the entire book: genuine knowledge begins with reverent dependence on the LORD.",
+      "briefing_intro_zh": "欢迎来到箴言第一章。这一章像一扇敞开的大门，先用简明的话告诉我们为什么要学习智慧，又让我们听到父亲对孩子的叮咛，以及智慧在闹市中的呼喊。请带着敞开的心聆听，看看真正的知识从何开始。",
+      "briefing_intro_en": "Welcome to Proverbs chapter one. This opening chapter sets the stage for the whole book, inviting us to learn true wisdom, hear a father's earnest warning to his child, and listen as Wisdom calls out in the busy streets. Notice where real knowledge begins.",
+      "briefing_takeaway_zh": "听完这一章，也许你可以静下来想一想：在日常的选择中，你正在听从哪一种声音？愿我们都从敬畏耶和华出发，在智慧的指引下安然前行。",
+      "briefing_takeaway_en": "As you finish this chapter, pause and ask yourself which voices shape your daily choices. May we begin with the fear of the Lord and find peace by listening closely to his wisdom.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "好像飞鸟，网罗设在眼前仍不躲避。",
+          "modern_phrase": "在飞鸟眼前设网罗，徒劳无功。",
+          "bsb_phrase": "How futile it is to spread the net",
+          "original_term": "חִנָּם (chinnam) — in vain, futilely",
+          "explanation_zh": "1919年和合本将这句意译为飞鸟不懂躲避网罗，容易让人误以为只是形容人糊涂上当。现代中文译本与BSB更贴近希伯来原文“徒劳无功”的语气，点出在飞鸟眼前设网本来就是白费力气，反衬出恶人自投罗网的荒谬。",
+          "explanation_en": "The 1919 CUV renders this as a bird failing to avoid a visible net, which can obscure the proverb's irony. Modern Chinese and the BSB capture the Hebrew term for futility more clearly, emphasizing that setting a trap in plain sight of a bird is pointless, exposing how absurdly sinners trap themselves."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "愚顽人安逸，必害己命。",
+          "modern_phrase": "愚顽人逍遥自在，毁掉自己。",
+          "bsb_phrase": "and the complacency of fools will destroy them.",
+          "original_term": "שַׁלְוָה (shalvah) — ease, careless complacency",
+          "explanation_zh": "在现代汉语中，1919年和合本的“安逸”容易让人联想到和平与舒适的正面含义。现代译本的“逍遥自在”与BSB的 'complacency'（自满、麻痹大意）更清楚地还原了希伯来词的警示意味：毫无警觉的盲目安心，终会毁掉自己。",
+          "explanation_en": "In modern Chinese, the 1919 CUV word for ease ('安逸') often carries a positive sense of comfort and peace. The modern Chinese rendering and the BSB's 'complacency' more clearly convey the Hebrew warning against careless, self-satisfied security that leads to ruin."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "寻求智慧远离恶道",
+      "title_en": "Seeking Wisdom and Its Protection",
+      "summary_zh": "父亲呼唤孩子像寻找银子和隐藏的宝藏一样全心寻求智慧与悟性，指出真正的智慧源于耶和华，使人懂得敬畏并认识上帝。智慧进入内心后，会成为保护的盾牌，让人明白仁义、公平与正直，救人脱离言行扭曲的恶人和背弃盟约的诱惑。最终，正直与纯全的人必在地上安居长存，恶人与奸诈之人却必被铲除。",
+      "summary_en": "A father urges his son to treasure his commands and search for wisdom and understanding like silver and hidden treasure, promising that this quest leads to the fear and knowledge of God. Because wisdom comes from the LORD, it enters the heart as a protective shield, teaching righteousness and justice while rescuing the seeker from perverse men and the forbidden woman. In the end, the upright will inhabit and remain in the land, while the wicked and unfaithful will be uprooted.",
+      "context_zh": "本章是箴言开篇教诲的一部分，由一位父亲对孩子说话。紧接着第一章对敬畏耶和华的提醒，本章集中讲论为何要全心寻求智慧，以及智慧如何守护人生。",
+      "context_en": "Part of the opening instructions of Proverbs, this chapter is spoken by a father to his son. Building on chapter 1's call to fear the LORD, it focuses on seeking wisdom earnestly and the protection wisdom provides.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节经文把人的全力寻求与上帝的恩赐紧密相连：唯有耶和华赐人智慧，真正寻求智慧的终点正是敬畏并认识上帝。",
+      "key_verse_note_en": "These verses hold together human effort and divine gift: true wisdom comes from the LORD's mouth, and the quest for it leads directly to fearing and knowing God.",
+      "briefing_intro_zh": "今天我们一起读箴言第二章。如果智慧像隐藏的宝藏，我们需要用怎样的态度去寻找它呢？在这一章里，父亲带着深厚的关爱，告诉孩子该如何全心渴慕智慧，以及智慧会怎样守护我们的人生。",
+      "briefing_intro_en": "Welcome to Proverbs chapter two. If true wisdom were hidden treasure, how eagerly would you search for it? In this chapter, a loving father urges his son to pursue wisdom with his whole heart, and shows how God's wisdom protects those who walk in it.",
+      "briefing_takeaway_zh": "愿我们像寻找宝藏一样渴慕上帝的智慧，记住这份智慧是祂亲自赐下的。当祂的话语进入心里，就会成为保护我们远离弯路的盾牌。",
+      "briefing_takeaway_en": "True wisdom is both sought with earnest effort and received as a gift from God. As we treasure His words, His wisdom guards our steps and leads us along the path of life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "谋略必护卫你",
+          "modern_phrase": "明辨力必护佑你",
+          "bsb_phrase": "Discretion will watch over you",
+          "original_term": "מְזִמָּה (mezimmah) — discretion, sound judgment",
+          "explanation_zh": "和合本忠实保留了“谋略”一词，但在当代中文里它常带有“权谋、算计”的负面联想。现代译本与BSB将希伯来词译为“明辨力”和“Discretion”，更清晰地传达了审慎判断与属灵分辨力的正面意思。",
+          "explanation_en": "The 1919 CUV faithfully used '谋略' (strategy/scheme), which in modern Chinese can carry a connotation of cunning calculation. Both the modern Chinese version and the BSB render this Hebrew term as '明辨力' and 'Discretion,' clarifying its positive sense of sound judgment and protective discernment."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "在他们的路上偏僻",
+          "modern_phrase": "行径扭曲",
+          "bsb_phrase": "whose ways are devious",
+          "original_term": "נָלוֹז (naloz) — devious, crooked, turned aside",
+          "explanation_zh": "和合本使用“偏僻”本意是指偏离正路、走向邪曲，但当代读者容易把它理解为地理位置“荒凉、远离市区”。现代译本的“行径扭曲”与BSB的“whose ways are devious”，准确还原了希伯来词在道德上背离正道的含义。",
+          "explanation_en": "The 1919 CUV used '偏僻' in its older literary sense of morally deviated or crooked, whereas modern readers naturally understand it as geographically remote. The modern Chinese rendering '行径扭曲' and BSB's 'whose ways are devious' restore the original moral sense of departing from the straight path."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "信靠上帝与珍爱智慧",
+      "title_en": "Wholehearted Trust and Priceless Wisdom",
+      "summary_zh": "本章由父亲劝勉孩子开始，教导他牢记诫命、持守慈爱与信实，全心信靠耶和华并以初熟的物产尊崇祂，同时甘心接受祂出于爱的管教。随后经文赞美智慧比金银珠宝更珍贵，是赐予长寿平安的生命树，也是耶和华奠立大地与铺设诸天的根基。最后，作者指出守护智慧与明辨力带来安全与甜睡，并吩咐人及时帮助有需要的邻舍、远离争竞与残暴，因为上帝赐福正直、谦卑与智慧的人。",
+      "summary_en": "This chapter opens with a father urging his son to keep his teachings, hold fast to loving devotion and faithfulness, trust the Lord wholeheartedly, honor him with wealth and firstfruits, and welcome his loving discipline. It then praises wisdom as more valuable than silver, gold, and jewels—a tree of life and the very means by which the Lord founded the earth and established the heavens. Finally, it promises safety and sweet sleep to those who guard discernment, calling readers to do good promptly to neighbors and avoid envy or violence, since the Lord blesses the upright, humble, and wise.",
+      "context_zh": "本书位于箴言开篇第一部分（第一至九章）的父亲教诲系列中。本章继续由父亲以温柔而坚定的口吻向孩子说话，将敬畏耶和华、珍爱智慧与待人处事串联起来。",
+      "context_en": "This chapter sits within the opening collection of parental speeches in Proverbs (chapters 1–9). A father continues speaking tenderly and firmly to his son, weaving together reverence for the Lord, the beauty of wisdom, and practical care for others.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节是整章的属灵核心，邀请人在一切事上放下自恃，把内心与道路完全交托给耶和华，相信祂必亲自指引正路。",
+      "key_verse_note_en": "These verses anchor the entire chapter, calling us to lay aside self-reliance and entrust every path to the Lord, confident that he himself makes our way straight.",
+      "briefing_intro_zh": "欢迎来到箴言第三章。在这一章里，父亲再次语重心长地劝勉孩子。他从全心信靠耶和华谈起，带我们看见智慧比金银更珍贵，甚至参与了天地创造，最后回到善待邻舍的日常选择。让我们安静心灵，一起聆听。",
+      "briefing_intro_en": "Welcome to Proverbs chapter three. Here, a father tenderly speaks to his son about a life anchored in God. Listen as he moves from wholehearted trust and the priceless value of wisdom to simple, loving choices toward our neighbors. Let us settle in and listen.",
+      "briefing_takeaway_zh": "愿这一章陪伴你度过今天：不必单靠自己的聪明抓紧一切，而是全心信靠祂，在手能行善的时候，立刻向身边的人伸出援手。",
+      "briefing_takeaway_en": "Carry this with you today: you do not have to figure everything out alone. Trust the Lord wholeheartedly, receive his steady guidance, and look for one practical way to do good today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "医治你的肚脐",
+          "modern_phrase": "医治你的身体",
+          "bsb_phrase": "healing to your body",
+          "original_term": "שֹׁר (shor) — literally navel, used idiomatically for the body",
+          "explanation_zh": "1919年和合本按字面译作“肚脐”，反映希伯来原文的古老意象，但现代读者容易感到困惑。现代中文与BSB译作“身体”，更清楚地传达敬畏上帝带来身心整体健康与活力的原意。",
+          "explanation_en": "The 1919 CUV translates the Hebrew term literally as 'navel,' which reflects the ancient idiom but can puzzle modern readers. Both cmncbs and BSB render it as 'body,' more clearly expressing the promise of whole-body vitality and health."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "有聪明",
+          "modern_phrase": "享有美誉",
+          "bsb_phrase": "high regard",
+          "original_term": "שֵׂכֶל־טוֹב (sekhel-tov) — good standing, sound repute",
+          "explanation_zh": "和合本直译为“有聪明”，容易让人误以为只是头脑灵光。现代译本与BSB结合上下文将其意译为“享有美誉”（high regard），更准确地说明持守慈爱信实将在上帝与世人眼前赢得敬重与好名声。",
+          "explanation_en": "The 1919 CUV renders this literally as 'have cleverness/understanding,' which can sound like mere intellect. In context, cmncbs ('enjoy a good reputation') and BSB ('high regard') capture the relational sense of earning genuine respect before God and people."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "追寻智慧，谨守己心",
+      "title_en": "Pursue Wisdom and Guard Your Heart",
+      "summary_zh": "父亲勉励孩子们留心听从教诲，回忆自己年幼时受到父亲嘱咐，要不惜一切追寻并拥抱智慧，因为智慧会护佑并尊荣寻求她的人。随后，他鲜明对比了两条道路：义人的路如同黎明曙光越照越亮，而恶人的路一片幽暗、步步绊跌。最后，他叮嘱孩子用心守护生命之泉，说诚实的话，目光直视前方，稳妥行走在远离恶事的正路上。",
+      "summary_en": "A father calls his children to pay attention and remembers his own father teaching him to prize and embrace wisdom, who protects and honors those who cherish her. He then contrasts two paths: the way of the righteous shines brighter from dawn until midday, while the way of the wicked is deep gloom filled with stumbling. The chapter concludes with a call to guard the heart as the source of life, reject deceptive speech, look straight ahead, and keep away from evil.",
+      "context_zh": "本书前九章由一系列呼吁倾听的教导组成。在第四章中，一位父亲以亲切的口吻向孩子们传授智慧，并引述自己父亲当年对他的叮嘱。",
+      "context_en": "Proverbs chapters 1 through 9 feature a series of discourses urging the listener to heed instruction. In chapter 4, a father speaks earnestly to his children, passing down wisdom he once received from his own father.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这一节道出了全章的核心劝勉：生命的一切都从内心涌流而出，因此比其他任何事更需要细心守护内心的方向。",
+      "key_verse_note_en": "This verse captures the heart of the chapter's appeal: because everything in life flows from within, protecting the posture of the heart requires our greatest care.",
+      "briefing_intro_zh": "欢迎来到箴言第四章。在这一章里，父亲再次唤起孩子留心听教，并回忆起年幼时父亲怎样教导他追求智慧。听下去，留意他如何描绘光明与幽暗两条截然不同的道路，并提醒我们用心守护生命的源头。",
+      "briefing_intro_en": "Welcome to Proverbs chapter four. Here, a father urges his children to listen carefully, recalling how his own father taught him to treasure wisdom above all else. As you listen, notice the vivid contrast between two paths and his final call to guard your heart.",
+      "briefing_takeaway_zh": "这一章提醒我们，生命的方向始于内心。愿我们把智慧视作最珍贵的财富，警惕偏离的脚步，让自己的心成为涌出生命活水的源头，稳妥走在光明正路上。",
+      "briefing_takeaway_en": "This chapter reminds us that the direction of our lives begins inside. May we prize wisdom above everything else, guard our hearts with care, and keep our eyes fixed straight ahead on the bright path.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "脚步必不致狭窄",
+          "modern_phrase": "脚下不受阻碍",
+          "bsb_phrase": "your steps will not be impeded",
+          "original_term": "לֹא־יֵצַר (lo-yetsar) — not cramped or impeded",
+          "explanation_zh": "1919年和合本按字面译作“狭窄”，在现代汉语里容易让人联想到步幅大小或空间拥挤。新译文与BSB都直接点出希伯来原文“不受拘束、没有阻碍”的本意，让智慧之道的畅通画面更清晰。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as 'narrow' (狭窄), which sounds awkward and unclear to modern readers. Both cmncbs and BSB convey the idiom's true sense of walking freely without restriction or hindrance."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "一生的果效是由心发出",
+          "modern_phrase": "生命之泉从心中涌出",
+          "bsb_phrase": "from it flow springs of life",
+          "original_term": "תּוֹצְאוֹת חַיִּים (totse'ot chayyim) — outgoings or springs of life",
+          "explanation_zh": "1919年和合本将此句意译为较抽象的“一生的果效”，读起来偏于结果与成效。现代译本与BSB忠实还原了希伯来文关于水源“涌流而出”的意象，形象地说明心是整个生命的源头。",
+          "explanation_en": "The 1919 CUV renders this phrase abstractly as 'the effects of a lifetime' (一生的果效), losing the poetic imagery. Both cmncbs and BSB restore the vivid Hebrew metaphor of water bursting forth, picturing the heart as the very wellspring of life."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "远离诱惑，忠于婚姻",
+      "title_en": "Flee Temptation and Cherish Marriage",
+      "summary_zh": "箴言第五章是一位父亲对儿子的谆谆告诫，提醒他分辨甜言蜜语背后的危险，远离淫妇，以免耗尽精力、财富与名誉，最终在悔恨中哀叹。随后，作者以喝自己池中之水比喻婚姻，鼓励人专一珍爱年轻时所娶的妻子。全章最后指出，人一切的道路都在耶和华眼前，恶人终将被自己的罪恶捆绑。",
+      "summary_en": "In Proverbs 5, a father urges his son to discern the deadly bitterness hidden beneath flattering temptation and to stay far from an immoral woman, warning that compromise drains vigor, wealth, and dignity into bitter regret. Using vivid imagery of drinking from one's own well, he then calls the young man to delight solely in the wife of his youth. The chapter closes with a sobering anchor: the LORD sees and examines every human path, and those who reject discipline are trapped by their own sin.",
+      "context_zh": "本章位于箴言前九章父亲教导儿子的智慧讲论之中，延续了第二章关于远离不道德女子的劝戒。说话者是一位充满关爱的父亲或导师，向初入社会的年轻人传授人生的明辨之道。",
+      "context_en": "Set within the opening nine chapters of parental wisdom instructions, this chapter expands on earlier warnings such as chapter 2 about immoral temptation. A loving father or mentor addresses a young man, teaching him discernment as he navigates adulthood.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "即使隐秘的诱惑可以瞒过家人与社会，人的所作所为也逃不过耶和华的鉴察。这一节为全章的警告与忠贞呼召奠定了最终的敬畏根基。",
+      "key_verse_note_en": "Even if an illicit choice stays hidden from family and society, nothing escapes the eyes of the LORD. This verse anchors the chapter's warnings and call to faithfulness in reverence before God.",
+      "briefing_intro_zh": "欢迎来到箴言第五章。这是一位父亲对儿子的恳切叮咛：诱惑的言辞虽甜如蜂蜜，却会把人引向悔恨；真正的满足属于忠实的婚姻。读的时候，请特别留意结尾处关于耶和华鉴察人一切道路的提醒。",
+      "briefing_intro_en": "Welcome to Proverbs chapter five. Here a wise father speaks candidly to his son, contrasting the deceptive sweetness of temptation with the lasting joy of a faithful marriage. As you listen, notice both the vivid warnings about regret and the reassuring reminder that God sees every path we walk.",
+      "briefing_takeaway_zh": "这一章不只是警告，更是在保护我们的喜乐。愿我们珍惜身边的盟约与信任，远离暗处的诱惑，因为我们所行的每一步都在耶和华眼前。",
+      "briefing_takeaway_en": "Chapter five is not just a warning; it protects lasting joy. May we cherish the trust and covenant we already have, turning away from hollow shortcuts, knowing the LORD sees and examines every path we take.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "几乎落在诸般恶中",
+          "modern_phrase": "我几乎身败名裂",
+          "bsb_phrase": "on the brink of utter ruin",
+          "original_term": "בְכָל־רָע (bekhol-ra) — utter ruin or complete calamity",
+          "explanation_zh": "1919年和合本直译的“诸般恶中”，容易让现代读者误以为是在说犯下各种罪恶；其实希伯来文在这里表达的是遭遇彻底的灾祸与败坏。现代中文译本译作“我几乎身败名裂”，配合BSB的“on the brink of utter ruin”，准确传达了在会众面前名誉扫地的悔恨。",
+          "explanation_en": "The 1919 CUV wording literally reads as falling into 'all kinds of evil,' which can sound like committing many sins rather than suffering disaster. By rendering the Hebrew idiom as public disgrace ('身败名裂') and 'on the brink of utter ruin,' the modern translations faithfully capture the speaker's shame before the community."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "他也修平人一切的路",
+          "modern_phrase": "祂必鉴察人一切所行之道",
+          "bsb_phrase": "the LORD examines all his paths",
+          "original_term": "פָּלַס (palas) — to weigh, measure, or examine carefully",
+          "explanation_zh": "和合本将希伯来文动词译作“修平”，在上下文的警戒语境中，容易让人误解为神替所有人的道路铺平障碍。现代中文译本的“鉴察”与BSB的“examines”还原了该词“衡量、细察”的核心含义，表明神公义地审视人所走的每一步。",
+          "explanation_en": "Because this Hebrew verb can mean 'to level a path' in other passages, the 1919 CUV rendering 'levels all his paths' can puzzle readers in a warning about accountability. Both the modern Chinese ('鉴察') and BSB ('examines') recover the sense of carefully weighing and inspecting every course a person chooses."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "处世警惕与生命之光",
+      "title_en": "Four Warnings and the Light of Wisdom",
+      "summary_zh": "这一章接连发出四项切身警告：不要轻易替人作保，要像蚂蚁一样勤奋免得陷入贫穷，远离专爱挑起纷争的无赖恶人，并列出耶和华所憎恶的七件事。随后，父亲再次叮嘱孩子谨守父母的诫命与训诲，因为它们如同明灯指引生命之路。最后，经文用将火藏在怀中和走在火炭上的比喻，深刻警示通奸必带来难以挽回的后果。",
+      "summary_en": "This chapter delivers urgent warnings against guaranteeing another person's debt, slipping into laziness instead of learning from the ant, and becoming a deceitful troublemaker, culminating in a list of seven things the LORD hates. The father then urges his child to treasure parental commandments and teaching as a guiding lamp and the way to life. Finally, using vivid images of embracing fire and walking on hot coals, the chapter warns that adultery brings devastating, irreversible consequences.",
+      "context_zh": "在《箴言》开篇父亲对孩子的系列教导中，本章插入了几段贴近日常生活的处世警示，紧接着第五章关于远离淫妇的劝戒。全章仍以父母对孩子的口吻娓娓道来，把家庭伦理与日常理财、工作和人际交往连在一起。",
+      "context_en": "In the opening father-to-son discourses of Proverbs, this chapter weaves practical warnings about daily life alongside the ongoing call to avoid sexual immorality from chapter 5. A parent's voice speaks directly to a child, connecting wisdom with finances, work ethic, integrity, and relationships.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "父母的诫命与训诲不是束缚，而是照亮前路的灯与光，管教和责备也能引领人避开各种致命陷阱、走上生命之道。",
+      "key_verse_note_en": "Godly instruction and discipline are not mere restrictions; they serve as a lamp and light that steer us away from destructive traps and onto the path of life.",
+      "briefing_intro_zh": "欢迎来到箴言第六章。今天，智者像牵挂孩子的父亲，提醒我们避开生活里的几个常见陷阱：轻率作保、懒惰拖延、制造纷争，以及婚姻之外的试探。请留意经文如何把诫命比作灯和光，一起安静聆听吧。",
+      "briefing_intro_en": "Welcome to Proverbs chapter six. Like a caring parent, wisdom warns us about some of life's most common traps: risky financial pledges, laziness, stirring up discord, and the temptation of adultery. As you listen, notice how godly instruction becomes a lamp and a light for the road ahead.",
+      "briefing_takeaway_zh": "听完这一章，提醒我们别等陷入困境才追悔。无论是财务、时间还是关系，今天就把智慧的训诲系在心上，它必像灯一样引领并护卫你。",
+      "briefing_takeaway_en": "The invitation of chapter six is to act before the trap closes. Whether in money, daily work, or relationships, hold wisdom's teaching close to your heart today, and let its light guard every step.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "自卑",
+          "modern_phrase": "谦卑地",
+          "bsb_phrase": "humble yourself",
+          "original_term": "הִתְרַפֵּס (hithrappes) — humble oneself urgently",
+          "explanation_zh": "1919年和合本用的“自卑”在当时指谦抑自己，但现代汉语里常带有“缺乏自信、看轻自己”的意思。新译文“谦卑地”与BSB的“humble yourself”更准确地传达了原文中主动放下身段、诚恳求情的态度。",
+          "explanation_en": "In 1919 Chinese, 自卑 meant voluntarily humbling oneself, though today it usually means low self-esteem or an inferiority complex. Modern Chinese 谦卑地 and BSB's humble yourself clearly preserve the Hebrew sense of setting aside pride to plead earnestly."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "怀里搋火",
+          "modern_phrase": "将火藏在怀中",
+          "bsb_phrase": "embrace fire",
+          "original_term": "חָתָה (chathah) — scoop up or hold fire in one's lap",
+          "explanation_zh": "和合本沿用古白话动词“搋”，对今天的读者来说生僻且不易读出。现代汉语“将火藏在怀中”与BSB的“embrace fire”直白有力，立刻让人体会到放纵情欲就像把火贴身抱住一样危险。",
+          "explanation_en": "The 1919 CUV uses the archaic character 搋 (chuai, meaning to tuck or carry inside one's clothes), which is unfamiliar to many modern readers. Both modern Chinese 将火藏在怀中 and BSB's embrace fire make this vivid warning immediately clear."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "警惕诱惑，持守智慧",
+      "title_en": "Guarded by Wisdom Against Seduction",
+      "summary_zh": "一位父亲再次恳切劝导孩子珍藏他的训诲，把智慧与悟性当作亲人，借此抵御甜言蜜语的诱惑。接着，他讲述自己在窗前目睹的一幕：一个无知的青年趁着黄昏走到淫妇门前，被她精心铺陈的借口与巧言所吸引，浑然不知自己正步向死亡。全章以庄严的告诫作结，提醒众人不要偏向她的道路，因为她的家通往阴间与死亡。",
+      "summary_en": "A father urgently instructs his child to treasure his teachings and treat wisdom and understanding as close kin for protection against seductive words. He then illustrates the warning with a scene observed from his window: a young man lacking judgment drifts near an immoral woman's corner at twilight, gives in to her flattery and carefully prepared allure, and follows her without realizing it will cost him his life. The chapter closes with a sober plea not to stray onto her path, since her house leads straight down to Sheol and death.",
+      "context_zh": "本篇位于《箴言》第1至9章父亲训导儿子的段落中，是四次警告远离放荡女子（另见2:16-22；5:1-23；6:20-35）的最后一次。全章由父亲以亲切的口吻向孩子讲述。",
+      "context_en": "Within the opening section of Proverbs (chapters 1–9), this is the fourth and final warning against the dangers of promiscuous women (see also 2:16–22; 5:1–23; 6:20–35). A father speaks throughout, addressing his son and children.",
+      "key_verse_ref": "4-5",
+      "key_verse_note_zh": "这两节揭示了胜过诱惑的核心秘诀：不是仅靠外在约束，而是像亲近姊妹与家人一样主动爱慕智慧与悟性，让她们从内心守护我们远离甜言蜜语的陷阱。",
+      "key_verse_note_en": "These verses reveal the chapter's core safeguard: resisting temptation requires more than avoidance—it means embracing wisdom and understanding with the intimacy of close family so they guard your heart from flattery.",
+      "briefing_intro_zh": "欢迎来到箴言第七章。在这一章里，父亲透过一幕生动的街景，再次劝戒孩子亲近智慧、远离诱惑。请一边听，一边留意无知青年是如何一步步落入陷阱的，以及智慧如何成为保护生命的防线。",
+      "briefing_intro_en": "Welcome to Proverbs chapter seven. In this vivid lesson, a father looks out his window and warns his son against the smooth words of temptation. As you listen, notice how closely the father links holding on to wisdom with protecting your very life.",
+      "briefing_takeaway_zh": "听完这一章，请记住：诱惑往往包装得体面又迷人，却暗藏致命的代价。唯有把智慧当作亲密的伙伴、刻在心里，才能看清歧途，守住自己的脚步。",
+      "briefing_takeaway_en": "Here is the heart of chapter seven: temptation often wears a respectable face, yet hides a deadly cost. Keep wisdom close like a trusted sibling so your heart never strays onto that road.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "必到月望才回家",
+          "modern_phrase": "月圆才回来",
+          "bsb_phrase": "will not return till the moon is full",
+          "original_term": "לְיוֹם הַכֶּסֶא (leyom hakkese) — the day of the full moon",
+          "explanation_zh": "和合本使用的“月望”是古代历法术语，指农历十五月圆之日，现代读者未必一眼就懂。现代中文与BSB直接译为“月圆”与“full moon”，清楚传达了妇人暗示丈夫还要很久才会回家的诱惑语境。",
+          "explanation_en": "The 1919 CUV term '月望' is a classical calendrical expression for the fifteenth day of the lunar month, which feels opaque to many modern readers. Both cmncbs and BSB translate the Hebrew plainly as 'full moon,' immediately clarifying the woman's reassurance that her husband will be away for a long time."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "又像愚昧人带锁链去受刑罚",
+          "modern_phrase": "又像掉入陷阱的雄鹿",
+          "bsb_phrase": "like a deer bounding into a trap",
+          "original_term": "וּכְעֶכֶס אֶל־מוּסַר אֱוִיל (ukhe'ekes el-musar evil) — a difficult Hebrew line often read with ancient versions as a deer going into a trap",
+          "explanation_zh": "此处希伯来文词义素有争议，和合本按字面传统译作愚昧人戴锁链受刑。现代中文与BSB参考古译本及上下文平行意象，译为“掉入陷阱的雄鹿”，与前句“公牛”和后句“飞鸟”的动物比喻浑然一体，更生动地凸显青年自投罗网的无知。",
+          "explanation_en": "This Hebrew clause is notoriously difficult, and the 1919 CUV follows the traditional literal reading of a fool bound for punishment. Drawing on ancient versions and the poetic parallelism, cmncbs and BSB render it as a deer stepping into a trap, harmonizing vividly with the ox going to slaughter and the bird darting into a snare in the next line."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "智慧的呼唤与起源",
+      "title_en": "Wisdom's Call and Eternal Origin",
+      "summary_zh": "拟人化的智慧站在高处、十字街头和城门旁，向所有世人公开呼唤，宣告她的言语正直真实，比金银宝石更加珍贵。她阐明自己与谨慎、公义和敬畏耶和华相连，并借此赋予君王与首领治理天下的能力。随后智慧回顾自己在创世以先便已存在，在神身旁喜乐地见证并参与创造，最后敦促听众留心等候她，因为寻得她就寻得了生命与神的恩惠。",
+      "summary_en": "Personified Wisdom stands on the heights, crossroads, and city gates, calling out openly to all humanity with words of truth and righteousness more precious than silver, gold, or jewels. She explains that she dwells with prudence and the fear of the LORD, empowering kings and rulers to govern justly. Wisdom then recounts her existence before creation, rejoicing as a skilled craftsman at God's side, and urges listeners to watch at her doorway because finding her brings life and the favor of the LORD.",
+      "context_zh": "本章开启了箴言第一部分的高潮段落（八至九章），面对智慧与愚昧的两种邀请，读者必须做出抉择。全章以拟人化的智慧亲自发言，在城门等古时审案和经商的公共场所向天下人发出呼吁。",
+      "context_en": "This chapter opens the climax of the first part of Proverbs (chapters 8 and 9), where readers must choose between the invitations of Wisdom and Folly. Personified Wisdom speaks throughout the chapter, appealing publicly at the crossroads and city gates where ancient legal and business affairs took place.",
+      "key_verse_ref": "35",
+      "key_verse_note_zh": "这节经文总结了全章的公开邀请：寻求智慧不仅是获得知识或财富，更是得着生命并蒙耶和华恩惠的道路。",
+      "key_verse_note_en": "This verse sums up the chapter's public invitation: finding wisdom is not merely about gaining knowledge or wealth, but about discovering life and receiving the favor of the LORD.",
+      "briefing_intro_zh": "欢迎收听箴言第八章。智慧不再隐匿，而是站在高处、十字街头和城门旁向世人大声呼唤。让我们静心聆听，看她如何谈论比金银更珍贵的真理，以及她在创世之前便与神同在的荣美。",
+      "briefing_intro_en": "Welcome to Proverbs chapter eight. Here, wisdom steps into the open, calling out from hilltops, crossroads, and city gates to anyone willing to listen. Let us hear how she speaks of truth more precious than gold, and of standing beside the Lord before creation began.",
+      "briefing_takeaway_zh": "智慧向所有人敞开大门，她珍贵过一切财富，却只需一颗愿意聆听的心。愿我们今天都在她的门口等候，寻得生命与耶和华的恩惠。",
+      "briefing_takeaway_en": "Wisdom leaves her door wide open to everyone, offering something far richer than silver or gold. May we listen closely today, wait at her doorway, and discover life and the favor of the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "会悟灵明",
+          "modern_phrase": "学会谨慎",
+          "bsb_phrase": "learn to be shrewd",
+          "original_term": "עָרְמָה (ormah) — prudence, shrewdness, sound judgment",
+          "explanation_zh": "和合本沿用了一百多年前的书面表达，会悟灵明对现代读者来说略显晦涩。新译文将其译为学会谨慎，对照英文的审慎精明，更准确贴切地传达了原文中踏实处事、懂得明辨的含义。",
+          "explanation_en": "The classic 1919 CUV uses archaic literary phrasing here that can feel opaque to contemporary readers. Rendering it as learning prudence or shrewdness in the modern Chinese and BSB texts much more clearly captures the practical, discerning sense of the Hebrew noun ormah."
+        },
+        {
+          "verse_ref": "36",
+          "verse_start": 36,
+          "cuv_phrase": "得罪我的",
+          "modern_phrase": "没找到我",
+          "bsb_phrase": "he who fails to find me",
+          "original_term": "חָטָא (chata) — to miss the mark, fail to find (also to sin against or offend someone).",
+          "explanation_zh": "和合本取了该动词常见的得罪含义，但容易让人忽略它与前一节找到我的严密对仗。新译文和英文直译为没找到我，恰当地还原了原文偏离目标、错过智慧的意象。",
+          "explanation_en": "While the venerable 1919 CUV renders this Hebrew verb as offending Wisdom, doing so softens its sharp poetic contrast with finding her in verse 35. The modern Chinese and BSB renderings preserve the root image of missing the mark and failing to find her."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "智慧与愚昧的邀请",
+      "title_en": "The Competing Invitations of Wisdom and Folly",
+      "summary_zh": "智慧建造宏伟的房屋，预备丰盛的宴席，在城中高处呼唤愚昧人抛弃无知、走上存活与悟性之道。穿插其间的教导指出，纠正嘲讽者只会招致羞辱和恨恶，而智者与义人乐意接受指教并更加明智；敬畏耶和华正是智慧的开端。最后，愚昧的妇人也在城中高处模仿智慧的呼唤，用偷来的水与暗中享用的饼引诱过客，却不知她的客人已陷入阴间的深处。",
+      "summary_en": "Wisdom builds a grand house with seven pillars, prepares a banquet, and calls from the city heights for the simple to leave folly behind and walk in understanding. Between the two invitations, the chapter warns that correcting a mocker brings shame and hatred, whereas the wise welcome instruction, and declares that the fear of the LORD is the beginning of wisdom. In contrast, the woman Folly loudly mimics Wisdom's exact call, enticing passersby with stolen water and bread eaten in secret while her unsuspecting guests lie in the depths of Sheol.",
+      "context_zh": "本章是《箴言》一至九章导论部分的结尾，在全书主体格言展开前作出总结性的呼召。作者以拟人化的手法，让智慧与愚昧两位女子先后开口发言，并在中间穿插了关于受教与敬畏耶和华的核心教导。",
+      "context_en": "This chapter concludes the nine-chapter prologue of Proverbs, summarizing its call to pursue wisdom before the main collection begins. The teacher personifies Wisdom and Folly as rival speakers, framing brief sayings on teachability and the fear of the Lord between their invitations.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "本章的核心宣言，也是全书导论的基石：真正的智慧始于敬畏耶和华，而认识至圣者才是真正的明智。",
+      "key_verse_note_en": "The theological anchor of both this chapter and the prologue of Proverbs, grounding true wisdom and understanding not in mere cleverness, but in reverence for the LORD and knowledge of the Holy One.",
+      "briefing_intro_zh": "《箴言》第九章是全书开篇的高潮。智慧与愚昧都在城中高处呼唤，对无知者发出几乎相同的邀请：一边是精心预备的宴席与生命之道，另一边却暗藏通往阴间的陷阱。听听她们的声音，辨别真正的智慧。",
+      "briefing_intro_en": "Proverbs chapter nine brings the opening section of the book to a dramatic climax. Two hosts stand on the city heights, calling out the very same invitation to anyone who lacks judgment. As you listen, notice how Wisdom and Folly mirror each other, yet lead their guests to opposite destinies.",
+      "briefing_takeaway_zh": "这一章把人生的抉择摆在我们面前：真正的智慧始于敬畏耶和华，也体现在愿意接受指教的谦卑上。今天，你会回应哪一场宴席的邀请呢？",
+      "briefing_takeaway_en": "This chapter leaves us with a clear choice. True wisdom begins with the fear of the Lord and shows itself in a teachable heart. Today, whose invitation will you accept at the table?",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "走光明的道",
+          "modern_phrase": "转向悟性之道",
+          "bsb_phrase": "walk in the way of understanding",
+          "original_term": "דֶּרֶךְ בִּינָה (derekh binah) — the way of understanding or discernment",
+          "explanation_zh": "和合本意译作「走光明的道」，虽然流畅优美，却略微模糊了原文的核心词汇。现代中文译文「转向悟性之道」与BSB译文更忠实地呈现了希伯来文「悟性／分辨力」的含义，强调智慧赋予人辨明人生方向的能力。",
+          "explanation_en": "The 1919 CUV renders this phrase freely as 'walk the bright path' (走光明的道), which captures the positive tone but softens the specific wisdom term underneath. Both the modern Chinese rendering and the BSB preserve the Hebrew sense of 'understanding' or discernment, highlighting Wisdom's promise to help people navigate life rightly."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "指斥亵慢人的，必受辱骂",
+          "modern_phrase": "纠正嘲讽者，必自招羞辱",
+          "bsb_phrase": "He who corrects a mocker brings shame on himself",
+          "original_term": "לֵץ (lets) — mocker, scoffer; קָלוֹן (qalon) — shame, dishonor",
+          "explanation_zh": "和合本沿用「指斥」和「亵慢人」等较具书面感的旧词，现代读者不易立刻抓准含义。现代中文译文改作「纠正嘲讽者，必自招羞辱」，与BSB译文相呼应，鲜明地传递出原文的意思：好意纠正轻蔑真理的嘲讽者，往往只会让自己蒙羞。",
+          "explanation_en": "The 1919 CUV uses archaic literary wording—'指斥' (denounce) and '亵慢人' (insolent scoffer)—that can feel distant to modern readers. The contemporary Chinese phrasing and the BSB's 'corrects a mocker brings shame on himself' vividly clarify the warning that offering correction to someone who sneers at wisdom only invites public disgrace."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "智慧与愚昧的对比",
+      "title_en": "Wisdom and Folly in Contrast",
+      "summary_zh": "本章以鲜明的正反平行句式，将义人、智者与恶人、愚人的言行及结局一一对照。从家庭关系、勤劳与懒惰、财富得失，到言语的建造或毁灭，箴言反复提醒我们品格如何塑造日常生命与长久名声。全章最终指向耶和华的祝福与道路，唯独敬畏祂、行正道的人才能稳固长存。",
+      "summary_en": "Using vivid antithetical parallelism, this chapter contrasts the habits and outcomes of the righteous and the wise with those of the wicked and the foolish. Across family life, diligence, wealth, and speech, it shows how character shapes everyday living and lasting reputation. Ultimately, these sayings anchor stability and true prosperity in the LORD's blessing, way, and fear.",
+      "context_zh": "本章开启《箴言》中“所罗门的箴言”这一长篇核心辑录（10:1—22:16）。告别了前九章的父子劝勉长篇演讲，这里转入简短精炼、正反对比的日常智慧格言。",
+      "context_en": "This chapter opens the main collection titled the proverbs of Solomon (10:1–22:16). Shifting from the extended parental speeches of chapters 1–9, it delivers crisp, standalone sayings built on sharp contrasts.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "在谈论勤劳、财富与结局的诸多箴言中，本节点出真正的富足源于耶和华的赐福，免于焦虑与愁苦的缠绕。",
+      "key_verse_note_en": "Amid many sayings on work and wealth, this verse highlights that lasting enrichment comes from the LORD's blessing, unburdened by sorrow.",
+      "briefing_intro_zh": "欢迎来到箴言第十章。从这里开始，我们进入所罗门的箴言辑录。这一章用一句句鲜明的对比，照出智慧与愚昧、勤劳与懒惰的不同结局。聆听时，不妨留意关于言语的提醒，让今日的心多一份沉稳。",
+      "briefing_intro_en": "Welcome to Proverbs chapter 10. Here begins the classic collection of Solomon's proverbs. Each short saying pairs a vivid contrast between wisdom and folly, diligence and laziness, integrity and deceit. As you listen, pay special attention to how our words either give life or cause harm.",
+      "briefing_takeaway_zh": "读完这一章，也许不必急着记住每一句格言。今天只选一个小提醒带进生活就好，比如在开口前先停一停，用温和滋养的话去祝福身边的人。",
+      "briefing_takeaway_en": "You do not need to carry all thirty-two proverbs at once. Take just one small step today: pause before you speak, and let your words become a steady fountain of encouragement to someone near you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "以眼传神的，使人忧患",
+          "modern_phrase": "挤眉弄眼，带来忧伤",
+          "bsb_phrase": "He who winks the eye causes grief",
+          "original_term": "קֹרֵץ עַיִן (qorets ayin) — winking or pinching the eye deceitfully",
+          "explanation_zh": "和合本的“以眼传神”在当代中文里常被理解为含情脉脉或眼神灵动，容易让人误解经文原意。现代中文译本与 BSB 直接还原希伯来语“眨眼/挤眼”这一带有欺瞒、纵容或暗算意味的手势，使警戒之意一目了然。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase '以眼传神' often sounds romantic or expressively charming, obscuring the warning. Both cmncbs and BSB clearly restore the Hebrew idiom of a sly, deceitful wink that signals mischief or evades confronting wrong."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "义人的口教养多人",
+          "modern_phrase": "义人的口滋养众人",
+          "bsb_phrase": "The lips of the righteous feed many",
+          "original_term": "רָעָה (ra'ah) — to shepherd, tend, or feed",
+          "explanation_zh": "和合本所用的“教养”在旧式书面语中有培育、供养之义，但现代读者多半只想到礼貌规矩或管教。现代中文译本的“滋养”与 BSB 的“feed”更贴切地传达了原文如牧人喂养羊群般的形象，也呼应了本章第十一节“生命之泉”的比喻。",
+          "explanation_en": "While 1919 CUV '教养' originally encompassed nurturing and upbringing, modern readers usually hear it only as manners or discipline. Rendering the Hebrew pastoral verb as '滋养' (nourish) and 'feed' vividly preserves the image of life-sustaining words, echoing the fountain metaphor in verse 11."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "正直品格与慷慨之道",
+      "title_en": "Integrity, Generosity, and a Thriving City",
+      "summary_zh": "本章以一系列鲜明对比，教导人在商业、言语与金钱上的智慧。诚实的天平、谦卑的心、保守秘密与乐意施舍，不仅使个人蒙福并脱离危难，更能使整座城邑兴盛；相反，傲慢、传舌、囤积财物与残酷行为，最终只会招致羞辱、倾覆与空虚。",
+      "summary_en": "Through a series of sharp contrasts, this chapter applies wisdom to business ethics, speech, and the use of wealth. Honest scales, humility, discretion, and openhanded generosity bring security and make an entire city thrive, while pride, gossip, hoarding, and cruelty end in disgrace, ruin, and emptiness.",
+      "context_zh": "本章属于箴言中段所罗门箴言的短句教导部分，承接前章对义人与恶人的对比，进一步把智慧落实到日常经济往来与社区生活中。",
+      "context_en": "Set within the central collection of Solomon's proverbs, this chapter continues contrasting the righteous and the wicked, bringing wisdom straight into commerce, speech, and community life.",
+      "key_verse_ref": "24-25",
+      "key_verse_note_zh": "这两节道出与直觉相反却真实的属灵法则：乐善好施与恩待他人反而带来昌盛与滋润，而过度吝啬却使人陷入穷乏。",
+      "key_verse_note_en": "These verses capture a striking paradox: giving freely and refreshing others leads to lasting abundance, while hoarding tightly only leads to poverty.",
+      "briefing_intro_zh": "欢迎来到箴言第十一章。这一章聚焦日常的诚实、言语与金钱观，提醒我们公平待人、谨慎开口，并看见慷慨施舍所带来的丰盛。听的时候，不妨留意哪些品格能祝福你和你的社区。",
+      "briefing_intro_en": "Welcome to Proverbs chapter eleven. These short sayings bring wisdom straight into everyday business, speech, and money. Listen for how honest scales, quiet restraint, and surprising generosity shape not just one life, but an entire city, and notice where pride quietly leads in the opposite direction.",
+      "briefing_takeaway_zh": "这一章最温暖的提醒或许是：真正的安全感不在于囤积财物，而在于正直与慷慨。今天，你可以从一句造就人的话或一份乐意的分享开始。",
+      "briefing_takeaway_en": "The quiet promise of this chapter is that lasting security comes not from hoarding wealth, but from integrity and openhandedness. Today, choose one small act of honesty or generosity that refreshes someone around you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "恨恶击掌的",
+          "modern_phrase": "厌恶当保人",
+          "bsb_phrase": "the one who hates indebtedness",
+          "original_term": "תָּקַע (taqa) — striking the palm to seal a pledge",
+          "explanation_zh": "和合本直译了古代“击掌立约作保”的动作，现代读者容易误解为欢呼或击掌庆祝。现代中文译本与 BSB 直接点明这是拒绝贸然背负担保债务的谨慎态度，意思一目了然。",
+          "explanation_en": "The 1919 CUV faithfully translates the ancient gesture of striking palms to seal a pledge, which modern Chinese readers can easily mistake for cheering or applauding. Both cmncbs and BSB clarify that the proverb is warning against risky debt guarantees."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "必承受清风",
+          "modern_phrase": "必一无所有",
+          "bsb_phrase": "will inherit the wind",
+          "original_term": "רוּחַ (ruach) — wind, breath; idiom for emptiness",
+          "explanation_zh": "在现代汉语里，“清风”容易听成凉爽惬意的微风，反而弱化了警告的力度。BSB 保留了“承受风”的比喻，现代中文译本则直接译出“一无所有”，准确传达了希伯来文表达的虚空与落空。",
+          "explanation_en": "To modern Chinese ears, the CUV phrase sounds pleasantly poetic, like enjoying a cool breeze. BSB keeps the stark image of inheriting empty wind, while cmncbs states the idiom's plain meaning directly: ending up with nothing at all."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "正直之路与智慧之言",
+      "title_en": "Wise Words and the Upright Life",
+      "summary_zh": "箴言第十二章通过一系列两两相对的格言，鲜明地对比了义人与恶人、智者与愚人的生活方式。本章尤其强调言语的力量，指出谎言和草率的话会伤人毁己，而诚实、明智的良言却能拯救生命、医治创伤、振奋人心。同时，这些经文也提醒我们虚心受教、公平待人、爱惜牲畜，并靠着殷勤踏实而非投机取巧来建立稳固的生活。",
+      "summary_en": "Proverbs 12 presents a series of crisp two-line contrasts between the righteous and the wicked, the wise and the foolish. The chapter places strong emphasis on speech, showing how lies and rash words harm others and trap the speaker, while truthful, wise, and encouraging words rescue, heal, and lift the heart. Alongside speech, it commends humility, teachability, fair judgment, care for animals, and steady diligence over empty shortcuts.",
+      "context_zh": "本章位于《箴言》中“所罗门的箴言”核心辑录（始于10:1）的前段，由28节独立的平行对句组成。它延续了前两章对正直品格与日常生活智慧的教导，面向渴望在言行中活出敬畏与明哲的读者。",
+      "context_en": "This chapter sits within the main collection of the proverbs of Solomon, which begins at Proverbs 10:1, and consists of twenty-eight standalone couplets. It continues the book's practical guidance on upright character and everyday wisdom for those seeking to live faithfully.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "第18节浓缩了本章对言语的核心洞见：冲动不慎的言辞锋利如剑，而出于智慧的话语却拥有医治人心的力量。",
+      "key_verse_note_en": "Verse 18 distills the chapter's central theme on speech: careless words cut like a sword, whereas words spoken with wisdom bring real healing.",
+      "briefing_intro_zh": "欢迎来到箴言第十二章。所罗门用一系列鲜明的对比，带我们思想日常的智慧：从虚心受教、勤劳踏实，到如何用诚实温暖的言语建造人。请放慢脚步聆听，看看哪一句话最贴近你的今天。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twelve. Here Solomon shares a series of vivid contrasts for everyday life, touching on humility, steady work, and the power of honest, gentle words. As you listen, notice which proverb speaks most directly to what you are facing right now.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以留心今天的说话方式：少一句仓促伤人的话，多一句带来医治和鼓励的良言，让正直与平安从口中流露出来。",
+      "briefing_takeaway_en": "As you step back into your day, pay attention to the weight of your words. Choose one honest, encouraging thing to say today that lifts someone up instead of cutting them down.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "却是畜类",
+          "modern_phrase": "愚不可及",
+          "bsb_phrase": "is stupid",
+          "original_term": "בַּעַר (ba'ar) — brutish, senseless, foolish",
+          "explanation_zh": "1919年和合本按古义直译希伯来词为“畜类”，在现代中文里容易显得像辱骂或贬低人的词。当代译本和BSB更清晰地传达出原文的重点，是指拒绝责备的人在认知和判断上是愚钝糊涂的。",
+          "explanation_en": "The 1919 CUV renders the Hebrew term literally as beast-like, which can sound harsh or confusing to modern Chinese readers. The contemporary Chinese rendering and BSB clarify that the proverb is describing senselessness and refusal to learn."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "想得坏人的网罗",
+          "modern_phrase": "贪恋坏人的赃物",
+          "bsb_phrase": "desire the plunder of evil men",
+          "original_term": "מְצוֹד (metsod) — hunter's net, catch, or plunder",
+          "explanation_zh": "和合本译为“网罗”，容易让现代读者疑惑为什么恶人会渴望陷阱。希伯来原词既可指猎网，也可转指网中捕获的猎物与不义之财，因此现代译本与BSB的“赃物”或“plunder”让整节经文的对比一目了然。",
+          "explanation_en": "The CUV follows the literal sense of a snare or net, leaving modern readers wondering why the wicked would want one. Because the Hebrew word can denote what is caught in a net, modern translations clarify the meaning as ill-gotten gain or plunder, contrasting sharply with the lasting fruit of the righteous."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "智慧管教与处世之道",
+      "title_en": "Wisdom, Discipline, and Daily Integrity",
+      "summary_zh": "箴言第十三章透过一系列简洁而对比鲜明的格言，探讨倾听管教、谨慎言语、盼望得偿、诚实理财与交友选择如何塑造人生。本章也坦诚指出世上的现实张力：外表未必反映真相，穷人的辛勤收获也可能因不公而被掠夺。然而整体依然坚信，公义、勤勉与与智者同行终将带来生命与满足。",
+      "summary_en": "Proverbs 13 gathers crisp, contrasting sayings on how teachability, careful speech, fulfilled hope, honest wealth, and companionship shape a person’s life. The chapter stays realistic about a broken world where appearances can deceive and even a poor farmer’s abundant harvest can be swept away by injustice. Still, it holds firmly to the wisdom that integrity, diligence, and walking with the wise lead to life and lasting reward.",
+      "context_zh": "本章位于箴言书中段所罗门箴言汇编（10章起）内，延续以义人与恶人、智慧人与愚昧人对比教导的体裁。内容多为独立的日常智慧格言，引导读者在家庭、职场与群体中实践敬畏神的处世方式。",
+      "context_en": "This chapter sits within the central collection of Solomonic proverbs (beginning in chapter 10), continuing its format of brief two-line contrasts between the wise and the foolish, the righteous and the wicked. These standalone sayings guide everyday discernment in speech, family discipline, work, wealth, and friendship.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "此节道出本章的核心洞见：智慧不仅靠个人意志获得，更是在长期同行与群体熏陶中悄然养成。",
+      "key_verse_note_en": "This verse captures a central insight of the chapter: wisdom is rarely formed in isolation, because the companions we choose deeply shape who we become.",
+      "briefing_intro_zh": "欢迎来到箴言第十三章。这一章用鲜明的对比，展现智慧如何落在日常的每个选择里。聆听时，请留意经文怎样谈论倾听管教、谨慎言语、诚实对待财富，以及同行者对我们生命的深远影响。",
+      "briefing_intro_en": "Welcome to Proverbs chapter thirteen. Through crisp everyday contrasts, this chapter shows how wisdom takes root in the choices we make. As you listen, pay attention to how it connects teachability, careful speech, honest work, and the company we keep to a life that truly flourishes.",
+      "briefing_takeaway_zh": "这一章提醒我们：智慧是在愿意受教、谨慎说话、诚实耕耘和与智者同行中养成的。今天，不妨想想你想向谁学习，与谁同行。",
+      "briefing_takeaway_en": "Proverbs thirteen reminds us that wisdom grows quietly through daily habits: staying teachable, guarding our words, working honestly, and walking with wise companions. Today, notice who is shaping your path.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "奸诈人必遭强暴",
+          "modern_phrase": "奸徒贪行残暴事",
+          "bsb_phrase": "but the desire of the faithless is violence",
+          "original_term": "נֶפֶשׁ בֹּגְדִים חָמָס (nefesh bogdim chamas) — appetite of the treacherous is violence",
+          "explanation_zh": "和合本译作奸诈人会遭遇强暴，读起来像在描写他们受到的报应；而现代中文译本与 BSB 贴近希伯来文原词 nefesh（欲望、胃口），更清楚地揭示出奸诈人内心真正贪求并践行的正是残暴。",
+          "explanation_en": "While the 1919 CUV frames the clause passively as violence coming upon the treacherous, both cmncbs and BSB reflect the Hebrew noun nefesh (appetite or desire), clarifying that violence is what the faithless actually crave and pursue."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "但因不义，有消灭的",
+          "modern_phrase": "因不公而被抢掠一空",
+          "bsb_phrase": "but without justice it is swept away",
+          "original_term": "לֹא מִשְׁפָּט (lo mishpat) — lack of justice; נִסְפֶּה (nispeh) — swept away",
+          "explanation_zh": "和合本的“有消灭的”语义较为含糊，读者不易看清究竟是什么遭到毁坏；现代中文译本与 BSB 将希伯来文表达得更直白，点明穷人辛勤耕种所出的丰收，是因为社会缺乏公义而被掠夺一空。",
+          "explanation_en": "The 1919 CUV’s wording leaves vague what is lost and how it happens. Both cmncbs and BSB make the Hebrew sense unmistakably clear: the poor person’s abundant harvest is swept away specifically because of injustice."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "智慧处世与辨别正道",
+      "title_en": "Discerning the Way of Wisdom",
+      "summary_zh": "本章透过一系列两行对比的箴言，展示智慧与愚昧在家庭建立、言语诚实、情绪节制与人际相处中的截然不同。它提醒我们，人内心的苦乐难以被外人完全理解，看似正确的道路也可能通向死亡。最后，经文将智慧与敬畏耶和华、怜悯穷人以及邦国公义紧密相连。",
+      "summary_en": "Through a series of sharp couplets, this chapter contrasts wisdom and folly across family life, honest speech, emotional self-control, and daily relationships. It reminds readers that the heart carries private sorrows and joys, and that a path appearing right can still end in death. The closing verses tie true wisdom directly to the fear of the LORD, kindness toward the poor, and righteousness in national life.",
+      "context_zh": "本章属于《箴言》主体部分（第10至22章）的智慧短句集，以日常生活的观察对比义人与恶人、智者与愚人的不同选择。",
+      "context_en": "This chapter sits within the core collection of brief proverbs (chapters 10–22), offering grounded observations that contrast the paths of the wise and upright with those of the foolish and wicked.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这一节道出本章的核心警醒：单凭表面直觉判断往往靠不住，人需要借着智慧与敬畏耶和华来辨别真正的生命之道。",
+      "key_verse_note_en": "This verse captures a central warning of the chapter: appearances and instinct alone are unreliable, so we need wisdom rooted in the fear of the LORD to discern the true path of life.",
+      "briefing_intro_zh": "欢迎来到箴言第十四章。这一章像一面镜子，照出智慧与愚昧在言语、情绪与待人处事中的不同走向。听的时候，请特别留意第十二节的提醒：看似正确的路，未必通向生命。让我们安静聆听。",
+      "briefing_intro_en": "Welcome to Proverbs chapter fourteen. These crisp proverbs hold up a mirror to everyday life, contrasting wisdom and folly in our words, emotions, relationships, and leadership. As you listen, pay special attention to verse twelve's warning that what looks right can still lead astray. Let's listen together.",
+      "briefing_takeaway_zh": "真正的智慧不只是聪明，而是怀着敬畏耶和华的心，在日常中谨慎辨别、怜悯弱小、保持内心平和。愿这份清醒陪伴你今天的每一个决定。",
+      "briefing_takeaway_en": "True wisdom goes deeper than appearances. It flows from fearing the Lord, guiding us to walk carefully, care for the poor, and keep a peaceful heart. Carry that quiet discernment into your decisions today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "亵慢人",
+          "modern_phrase": "嘲讽者",
+          "bsb_phrase": "A mocker",
+          "original_term": "לֵץ (lets) — mocker, scoffer",
+          "explanation_zh": "1919年和合本沿用较古雅的“亵慢人”一词，现代读者容易感到生疏或含糊。新译本的“嘲讽者”与BSB的 'A mocker' 更直接地传达出原词嘲弄、轻视智慧的态度。",
+          "explanation_en": "The 1919 CUV preserves the archaic term 亵慢人, which can feel unfamiliar to modern readers. Modern Chinese 嘲讽者 and BSB's 'A mocker' directly convey the Hebrew picture of someone who scoffs at and dismisses wisdom."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "愚昧人的愚妄乃是诡诈",
+          "modern_phrase": "愚人被愚昧欺骗",
+          "bsb_phrase": "the folly of fools deceives them",
+          "original_term": "מִרְמָה (mirmah) — deceit, self-deception",
+          "explanation_zh": "和合本忠实保留了希伯来文名词“诡诈”的字面表达，但读者不易分辨是谁被欺骗。现代中译本与BSB把这一含义清楚地展开：愚昧最终欺骗的正是愚人自己。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the literal Hebrew noun for deceit (乃是诡诈), though it leaves unclear who is misled. Both cmncbs and BSB clarify the intended sense: a fool's own folly ends up deceiving them."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "温和言语与谦卑之心",
+      "title_en": "Gentle Words and a Humble Heart",
+      "summary_zh": "箴言第十五章以一连串鲜明的对比，阐明智慧如何塑造人的言语、态度与内在平安。全章反复提醒读者：温和的回应与谦卑受教的心带来生命和喜乐，而暴躁、嘲讽与贪恋不义之财则招致争端与祸患。同时，经文将这一切置于耶和华鉴察万事的目光之下，指出敬畏祂与彼此相爱远胜过物质富足。",
+      "summary_en": "Proverbs 15 offers a series of vivid contrasts showing how wisdom shapes our speech, attitude, and inner peace. It reminds readers that gentle answers, humility, and openness to correction lead to life and joy, while harsh words, mockery, and greed invite strife and trouble. Grounding every choice under the all-seeing eyes of the LORD, the chapter teaches that reverence for God and love for one another are worth far more than great wealth.",
+      "context_zh": "本章位于《箴言》中段以简洁对句呈现的格言集里，通常归于所罗门名下，借由鲜明对比教导读者在日常生活中分辨智慧与愚昧。",
+      "context_en": "This chapter sits in the central collection of Proverbs attributed to Solomon, using crisp contrasting couplets to compare the daily choices of the wise and the foolish.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "作为全章开篇，这节经文以极具日常感的方式道出核心智慧：克制情绪、温和回应，能化解冲突，而粗暴的话语只会点燃怒火。",
+      "key_verse_note_en": "Opening the chapter, this memorable couplet captures a core theme of Proverbs 15: gentle, measured words cool rising anger, while harsh speech fuels conflict.",
+      "briefing_intro_zh": "欢迎来到箴言第十五章。今天这章经文像一面温柔的镜子，提醒我们话语有多大的力量。它教导我们缓和情绪，谦卑听取劝诫，也记得神鉴察人的心思。让我们带着安静的心，一起聆听。",
+      "briefing_intro_en": "Welcome to Proverbs chapter fifteen. These crisp, everyday sayings remind us how deeply our words shape the peace around us. As you listen, notice the invitation to stay calm, welcome correction, and remember that the Lord sees every hidden heart. Take a breath, and let us listen together.",
+      "briefing_takeaway_zh": "听完这章，不妨记住这句提醒：粗茶淡饭但彼此相爱，胜过美酒佳肴却互相憎恨。今天开口之前，先缓一缓，用温和的话语带来平安，在谦卑中敬畏神。",
+      "briefing_takeaway_en": "As you finish, hold onto this quiet truth: better a little with the fear of the Lord than great treasure with turmoil. Before speaking today, pause, stay humble, and choose a gentle answer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "阴间和灭亡",
+          "modern_phrase": "阴间和死地",
+          "bsb_phrase": "Sheol and Abaddon",
+          "original_term": "שְׁאוֹל וַאֲבַדּוֹן (Sheol wa-Abaddon) — realm of the dead and place of destruction",
+          "explanation_zh": "1919年和合本将这组希伯来文对偶词译为「阴间和灭亡」，其中「灭亡」容易被理解为抽象的消亡状态。现代译本译作「阴间和死地」，BSB 则音译为「Sheol and Abaddon」，清楚呈现两者是并列的亡者之地，使「连最隐秘的幽暗之处都在神面前无法隐藏，何况人心」的对比更加鲜明。",
+          "explanation_en": "The 1919 CUV translates the Hebrew pair as 'Sheol and destruction' (灭亡), which can sound like an abstract state of ruin. Rendering it as 'Sheol and the realm of the dead' (死地) alongside BSB's 'Sheol and Abaddon' clarifies that both are parallel names for the underworld, sharpening the point that if even the hidden abode of the dead lies open before God, no human heart can hide."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "亵慢人不爱受责备",
+          "modern_phrase": "嘲讽者不爱听责备",
+          "bsb_phrase": "A mocker does not love to be reproved",
+          "original_term": "לֵץ (lets) — scoffer, mocker",
+          "explanation_zh": "「亵慢人」在1919年和合本里是颇具文言色彩的旧词，现代读者未必能立刻把握其神态。现代中文译本改为「嘲讽者」，对应 BSB 的「A mocker」，生动刻画出讥笑排斥劝诫的人；同节后半的「不就近智慧人」也更自然地显明为「不愿请教智者」，让人一目了然。",
+          "explanation_en": "The traditional CUV term 亵慢人 feels archaic and opaque to many contemporary Chinese readers. Modern Chinese's 嘲讽者 ('scoffer') and BSB's 'A mocker' vividly picture someone who derides correction, while the second half of the verse likewise clarifies 'not drawing near to the wise' (不就近) as refusing to 'consult the wise' (不愿请教智者)."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "计划在人，决定在主",
+      "title_en": "Human Plans and God's Sovereignty",
+      "summary_zh": "本章围绕上帝的主权展开，提醒我们人虽然可以筹划道路与应对之言，最终的决定权和审察人心的标准都在耶和华手中。紧接着，箴言论述了公义君王的治理与诚实的商贸原则，强调智慧与谦卑远胜金银和狂傲。章末将目光转向日常言语与自我约束，指出良言如蜜、不轻易发怒的品格胜过攻城略地的勇士。",
+      "summary_en": "This chapter centers on the sovereignty of the LORD, reminding us that although people make plans and weigh their own ways, God examines motives and directs every step. It then turns to righteous kingship and honest scales before exalting wisdom and humility far above gold, silver, and pride. The closing proverbs apply these truths to everyday speech and self-control, teaching that pleasant words bring healing and mastering one's temper surpasses capturing a city.",
+      "context_zh": "本章位于箴言书核心格言集的中段，由智者以简短有力的对句传达处世与敬畏上帝之道。这里的教导将目光从外在行为深入到人的内心动机与上帝掌权的大局之中。",
+      "context_en": "Placed in the heart of Proverbs' collection of wise sayings, these short couplets guide readers in living faithfully before God. Here the teacher shifts attention from outward actions to inward motives and the LORD's overarching rule.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "全章核心的总结：人虽能筹划自己的道路，但每一步的指引与成就都在耶和华手中（参第1、3、33节）。",
+      "key_verse_note_en": "This verse captures the chapter's heartbeat: we are invited to plan responsibly, yet the LORD holds final authority over every step (see also verses 1, 3, and 33).",
+      "briefing_intro_zh": "欢迎收听箴言第十六章。这一章提醒我们，尽管人可以筹划道路，真正掌管全局的是耶和华。听的时候，请留意它如何谈论君王、智慧与言语，也想想哪一句正贴近你今天的决定。",
+      "briefing_intro_en": "Welcome to Proverbs chapter sixteen. This chapter gently reminds us that while we map out our plans, the LORD directs our steps and sees into every heart. As you listen, notice how reverence for God shapes leadership, wisdom, everyday speech, and self-control.",
+      "briefing_takeaway_zh": "听完这一章，或许可以试着把你正牵挂的计划交托给耶和华。今天的功课不在于抓紧一切，而在于谦卑存心、说温暖造就人的话、不轻易发怒。",
+      "briefing_takeaway_en": "As you step back into your day, try committing one pressing plan to the LORD. Real strength here looks quiet and steady: walking in humility, speaking words like honey, and staying slow to anger.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "虽然连手，他必不免受罚",
+          "modern_phrase": "他们必逃不过祂的责罚",
+          "bsb_phrase": "be assured that he will not go unpunished",
+          "original_term": "יָד לְיָד (yad leyad) — idiom: 'hand to hand' (assuredly, certainly)",
+          "explanation_zh": "和合本直译古希伯来语成语“连手”，现代读者容易误解为“即使联手结盟”。现代中文译本意译为“必逃不过”，BSB 译作“be assured”，更清楚地传达了“绝无例外、必然受罚”的肯定语气。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom 'hand to hand' literally as joining hands, which can puzzle modern readers. Both cmncbs and BSB bring out its true idiomatic force, reassuring us that the proud will certainly not escape judgment."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "怜悯诚实",
+          "modern_phrase": "慈爱和忠信",
+          "bsb_phrase": "loving devotion and faithfulness",
+          "original_term": "חֶסֶד וֶאֱמֶת (chesed ve-emet) — covenant love and faithfulness",
+          "explanation_zh": "和合本译作“怜悯诚实”虽然庄重，但容易被狭义理解为同情心与不说谎。对照现代译本的“慈爱和忠信”以及 BSB 的“loving devotion and faithfulness”，更能显现这对圣约用语背后坚定不变的爱与忠诚。",
+          "explanation_en": "While the 1919 CUV rendering is venerable, its terms can sound like simple pity and honesty today. The modern renderings in cmncbs and BSB capture the deeper covenant bond behind chesed ve-emet: steadfast, loyal love paired with enduring faithfulness."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "和睦、公义与慎言",
+      "title_en": "Peace, Integrity, and Wise Speech",
+      "summary_zh": "箴言第十七章用一系列短小精悍的对比句，勾勒出智慧与愚昧在日常生活中的鲜明差异。本章强调和睦胜过争竞、饶恕维系友谊、耶和华试炼人心，并提醒人远离贿赂与不义，在家庭中承担责任、保持喜乐与节制。它同时坦诚指出，愚昧不仅带来自身祸患，也会让父母陷入深切的忧伤。",
+      "summary_en": "Proverbs 17 gathers crisp contrasts that highlight how wisdom and folly play out in everyday life. It champions peace over strife, forgiveness over nursing grudges, fairness over bribery, and steady loyalty alongside a joyful heart. It also warns that reckless speech fuels conflict and that foolish choices bring lasting grief to a family.",
+      "context_zh": "本章属于《箴言》中段以单句对比为主的箴言合集，延续了关于敬畏上帝、追求智慧的教导，将视线聚焦在家庭关系、朋友情谊、司法公正与日常言语上。",
+      "context_en": "This chapter sits within the central collection of concise contrasting sayings in Proverbs, applying foundational wisdom to family life, friendship, justice, and everyday speech.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "真正的忠诚不会在顺境结束后消失；这一节道出深厚情谊与手足之情的核心，就是在患难与共中依然彼此关爱。",
+      "key_verse_note_en": "Genuine loyalty outlasts easy seasons; this verse captures how true friendship and family solidarity prove their strength during adversity.",
+      "briefing_intro_zh": "欢迎来到箴言第十七章。这一章用简短有力的智慧提醒我们：平安胜过丰盛，饶恕守护友谊，喜乐如良药滋养生命，而节制言语往往最有智慧。聆听时，不妨留意哪一句最触动你。",
+      "briefing_intro_en": "Welcome to Proverbs chapter seventeen. These short, vivid sayings invite us into everyday wisdom: choosing peace over rivalry, forgiving offenses to protect friendship, welcoming a joyful heart, and practicing calm, careful speech. As you listen, notice which proverb speaks most closely to your day.",
+      "briefing_takeaway_zh": "也许今天可以从一件小事做起：在争端扩大前及时止步，少一点急躁，多一份饶恕与关爱。真正的智慧，往往就藏在冷静温柔的回应里。",
+      "briefing_takeaway_en": "Perhaps today starts with one quiet choice: stepping back before a dispute flares up, letting an old offense go, and meeting the people around you with calm, steady love.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "愚昧人既无聪明",
+          "modern_phrase": "愚人无心求智慧",
+          "bsb_phrase": "with no intention of buying wisdom?",
+          "original_term": "וְלֵב־אָיִן (ve-lev ayin) — no heart, desire, or intention",
+          "explanation_zh": "和合本译作「既无聪明」，容易让人误以为只是指智力不足；现代中文译本与 BSB 更准确地呈现了希伯来文「无心」的本意，指出愚昧人的问题在于根本没有求智慧的意愿与追求。",
+          "explanation_en": "The 1919 CUV phrasing reads as having no cleverness or intelligence, which can blur the point of the proverb. Both cmncbs and BSB reflect the Hebrew idiom of having no heart for it, clarifying that the fool simply lacks any intention or desire to pursue wisdom."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "性情温良的，有聪明。",
+          "modern_phrase": "温和冷静的有悟性。",
+          "bsb_phrase": "a man of understanding maintains a calm spirit.",
+          "original_term": "קַר־רוּחַ (qar ruach) — cool of spirit, calm and composed",
+          "explanation_zh": "和合本用「性情温良」表达温和，语义偏重和善；现代中文译本加上「冷静」，与 BSB 的「calm spirit」呼应，更贴合希伯来文「心灵凉爽镇定」、不易动怒冲动的形象。",
+          "explanation_en": "The 1919 CUV renders this as a gentle disposition, which captures warmth but softens the idea of self-control. Adding 'calm' in cmncbs alongside BSB's 'calm spirit' brings out the vivid Hebrew image of being 'cool of spirit'—composed and steady under pressure."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "言语的重量与真保障",
+      "title_en": "The Power of Words and True Refuge",
+      "summary_zh": "本章围绕言语、安全感与人际关系展开一系列精炼的智慧格言。它指出口舌能够带来纷争、毁灭或滋养，甚至定人生死，劝诫人戒除闲言、未听先答与偏听偏信。同时，经文将财富营造的虚幻高墙与耶和华坚固的保障作对比，并提醒我们在骄傲与谦卑、破碎心灵与公义判断、冲突和解与忠实友谊之间作出明智抉择。",
+      "summary_en": "This chapter gathers crisp sayings about speech, security, and relationships. It warns that words can stir strife, spread harmful gossip, mislead with half-truths, and ultimately carry the power of life and death. Contrasting the illusion of wealth with the true refuge of the Lord, it calls readers toward humility, fair judgment, reconciliation, and faithful friendship.",
+      "context_zh": "本章位于《箴言》中段所罗门箴言的主体格言集，以一系列独立而凝练的警句呈现日常智慧。发言者如同经验丰富的智慧导师，引导读者在言行、判断与关系中分辨愚昧与真知。",
+      "context_en": "This chapter belongs to the central collection of Solomon's proverbs, offering standalone maxims for everyday life. Speaking like a seasoned teacher of wisdom, it guides listeners to discern folly from sound judgment in speech, character, and community.",
+      "key_verse_ref": "10-11",
+      "key_verse_note_zh": "这两节构成鲜明对比：义人奔向上主的名，得着真实稳固的庇护；而富人所依赖的钱财，不过是想象中坚不可摧的高墙。",
+      "key_verse_note_en": "These paired verses contrast real refuge with an illusion: the righteous find genuine safety in the name of the Lord, whereas wealth forms a fortified wall only in the rich person's imagination.",
+      "briefing_intro_zh": "欢迎来到箴言第十八章。这一章像一面明镜，照出我们说话、倾听与待人的方式。聆听时，请特别留意两种保障的对比：财富高墙只是幻想，而上主的名才是坚固的避风港。让我们开始吧。",
+      "briefing_intro_en": "Welcome to Proverbs chapter eighteen. These crisp sayings hold up a mirror to how we speak, listen, and treat the people around us. As you listen, notice the striking contrast between imaginary security built on wealth and true refuge found in the Lord. Let's begin.",
+      "briefing_takeaway_zh": "愿今天的话语提醒我们：先倾听再开口，用温柔的话语建造人。当你觉得脆弱或疲惫时，别忘了投奔耶和华这坚固保障，在祂里面得着真正的安稳。",
+      "briefing_takeaway_en": "Today, slow down before you speak, listen to both sides, and use your words to bring life. And whenever life feels fragile, run to the Lord as your true strong tower.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "与浪费人为弟兄",
+          "modern_phrase": "与毁坏者意气相投",
+          "bsb_phrase": "is brother to him who destroys.",
+          "original_term": "אָח לְבַעַל מַשְׁחִית (ach leva'al mashchit) — brother to a master of destruction",
+          "explanation_zh": "1919年和合本按旧义将原文译作“浪费人”，今日容易被误解为只是花钱铺张之人。现代译本与BSB更准确地呈现其“毁坏者”的力度，并把希伯来语“为弟兄”的比喻自然意译为“意气相投”，说明懈怠与破坏同样危险。",
+          "explanation_en": "The 1919 CUV term '浪费人' reads today as someone merely wasteful, softening the Hebrew warning. Both cmncbs ('毁坏者') and BSB ('him who destroys') convey the harsher force of mashchit, while cmncbs renders the Hebrew idiom 'brother to' as sharing the same destructive mindset."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "但邻舍来到，就察出实情",
+          "modern_phrase": "一经对质真相大白",
+          "bsb_phrase": "until another comes and cross-examines him.",
+          "original_term": "רֵעֵהוּ וַחֲקָרוֹ (re'ehu vachaqaro) — his counterpart comes and examines him",
+          "explanation_zh": "和合本直译为“邻舍来到”，在诉讼语境里显得略为费解；该希伯来词也可指争端中的对方或另一方当事人。现代译本与BSB清晰点出“对质”与盘问的过程，让人一眼看懂听取双方陈述的重要性。",
+          "explanation_en": "The 1919 CUV translates re'ehu literally as 'neighbor,' which can feel unclear in a legal dispute. Both cmncbs and BSB illuminate that this refers to the opposing party stepping forward to cross-examine the first claim, clarifying why hearing both sides uncovers the truth."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "诚实与神的旨意",
+      "title_en": "Integrity, Wisdom, and God's Sovereign Purpose",
+      "summary_zh": "箴言第十九章以一系列简练的格言对比诚实与欺骗、勤奋与懒惰、耐心与暴躁，也坦白描绘了财富如何吸引朋友而穷困却使人孤立。本章同时提醒我们善待穷人、管教儿女、虚心听劝，并指出人的计划虽多，唯有耶和华的旨意必然成就。",
+      "summary_en": "Proverbs 19 gathers concise sayings that contrast integrity with deceit, diligence with laziness, and patience with anger, while observing honestly how wealth draws friends and poverty isolates. The chapter urges kindness to the poor, timely discipline for children, and openness to wise counsel, affirming that although people make many plans, the LORD’s purpose prevails.",
+      "context_zh": "本章位于箴言中段，由一连串独立又彼此呼应的对偶格言组成，聚焦日常品格与人际关系。在第27节中，口吻短暂转为父亲或师长对儿女的直接劝勉，提醒不可离弃知识与教诲。",
+      "context_en": "This chapter sits in the middle of Proverbs as a series of concise, parallel sayings focused on everyday character and relationships. In verse 27, the tone briefly shifts to a direct appeal from a parent or teacher urging a son not to stray from instruction.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "此节概括了整章的智慧根基：人虽有诸多盘算与努力，最终仍须在谦卑中顺服耶和华的旨意。",
+      "key_verse_note_en": "This verse anchors the chapter’s wisdom: human planning has its place, yet ultimate stability rests in the sovereign purpose of the LORD.",
+      "briefing_intro_zh": "欢迎来到箴言第十九章。这一章像一面镜子，映照出诚实与撒谎、耐心与暴躁、勤奋与懒惰之间的差距。聆听时，请特别留意善待穷人与顺服神旨意的提醒，让古老的智慧照亮你今天的决定。",
+      "briefing_intro_en": "Welcome to Proverbs chapter nineteen. These crisp sayings hold up an honest mirror to everyday life, contrasting integrity with deceit, patience with anger, and diligence with laziness. As you listen, notice how the chapter weaves kindness toward the poor together with humble trust in God’s sovereign purpose.",
+      "briefing_takeaway_zh": "今天，我们可以带着一个简单的问题前行：我是否愿意在诚实和耐心上多走一步，在制定计划之余信靠神的旨意？愿你在敬畏耶和华中得享安稳与满足。",
+      "briefing_takeaway_en": "As you step into your day, carry this gentle reminder with you: hold your plans loosely, speak what is true, and show kindness to those in need. Rest content in the fear of the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "人心多有计谋",
+          "modern_phrase": "人心中有许多计划",
+          "bsb_phrase": "Many plans are in a man’s heart",
+          "original_term": "מַחֲשָׁבוֹת (machashavot) — thoughts, plans, or designs",
+          "explanation_zh": "在现代汉语里，“计谋”往往带有算计或阴谋的贬义，但原文词义是中性的“心思、计划”。现代译本和BSB将之译为“计划”和“plans”，更忠实地展现了经文的核心对比：人一切正当的筹划最终也须顺服神的旨意。",
+          "explanation_en": "In modern Chinese, “计谋” often carries the negative sense of a cunning scheme, whereas the underlying Hebrew term is neutral. The modern Chinese rendering (“计划”) and the BSB (“plans”) clarify the real contrast: all human planning, not just wicked plotting, must yield to the LORD’s sovereign purpose."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "施行仁慈的，令人爱慕",
+          "modern_phrase": "人心爱慕忠诚",
+          "bsb_phrase": "The desire of a man is loving devotion",
+          "original_term": "חֶסֶד (chesed) — steadfast love, covenant loyalty, loving devotion",
+          "explanation_zh": "和合本的“施行仁慈的，令人爱慕”句式偏文言，略显迂回。现代译本“人心爱慕忠诚”与BSB的“loving devotion”直接还原了原文中人对忠诚与慈爱（chesed）的渴望，也更自然地引出下半句“受穷胜过撒谎”的正直品格。",
+          "explanation_en": "The 1919 CUV wording is formal and somewhat indirect, describing someone who performs benevolence as desirable. Both the modern Chinese (“人心爱慕忠诚”) and the BSB (“The desire of a man is loving devotion”) capture the Hebrew concept of chesed more plainly, showing the loyal devotion people truly long for."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "正直、明辨与信靠",
+      "title_en": "Integrity, Discernment, and Trusting God",
+      "summary_zh": "箴言第20章围绕日常生活中的智慧展开，警示人远离酒醉、争吵、懒惰与传舌，同时强调经商诚信、审慎许愿和孝敬父母。本章也谈到明君当以慈爱、忠信与公正治国，并提醒人在看不透前路时不要以恶报恶，而要谦卑等候耶和华的引导与申冤。",
+      "summary_en": "Proverbs 20 offers practical sayings for everyday wisdom, warning against drunkenness, quarreling, laziness, and gossip while calling for honest commerce, careful vows, and honoring one's parents. It also highlights wise kingship rooted in justice, loyalty, and faithfulness, reminding readers not to avenge evil but to trust the Lord who searches the heart and directs every step.",
+      "context_zh": "本章属于所罗门箴言主体合集（10章至22章16节）的后半段，由一系列精炼独立的格言组成，继续以智者教导的口吻回应职场、家庭与治理中的现实抉择。",
+      "context_en": "This chapter falls in the heart of Solomon's main collection of short sayings (10:1-22:16), presenting standalone proverbs in the voice of a sage addressing everyday choices in business, family, and leadership.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "本章列举了无数现实抉择，第24节将这些教导收束在对神主权的谦卑信靠中：人虽尽力谋划，却无法完全看透自己的前路。",
+      "key_verse_note_en": "Amid dozens of practical warnings and choices, verse 24 anchors the chapter in humble trust in God's sovereignty, acknowledging that human understanding alone cannot see the whole path ahead.",
+      "briefing_intro_zh": "欢迎来到箴言第二十章。这一章带我们走进日常的集市、法庭与家庭，提醒我们远离酒醉和争闹，做生意讲诚信，也不轻易许愿。听的时候，留意经文如何把生活的每一步，都交托在神的手里。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty. These crisp sayings step right into everyday life, from honest scales in the market to restraint with wine, gossip, and rash vows. As you listen, notice how practical wisdom stays anchored in humility and quiet trust in the Lord.",
+      "briefing_takeaway_zh": "真正的智慧藏在日常小事里：诚实的交易、克制的言语，还有不急于报复。即使看不清前路，我们也能安心信靠指引每一步的神。",
+      "briefing_takeaway_en": "Real wisdom shows up in ordinary choices like honest work, guarded lips, and holding back from revenge. Even when the path ahead feels unclear, you can trust the Lord who guides your steps.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "两样的法码，两样的升斗",
+          "modern_phrase": "缺斤少两、尺寸不足",
+          "bsb_phrase": "Differing weights and unequal measures",
+          "original_term": "אֶבֶן וָאֶבֶן / אֵיפָה וְאֵיפָה (eben / ephah) — differing weights and measures",
+          "explanation_zh": "和合本保留了“法码”与“升斗”等古时度量衡译词，字面忠实；现代译本用“缺斤少两、尺寸不足”搭配英文对应译法，更直接点出商人暗中用两套量具欺骗顾客的弊端。",
+          "explanation_en": "The 1919 CUV faithfully preserves traditional weight-and-measure terms (fama and shengdou), which feel dated to modern readers; both cmncbs and BSB make the ethical issue unmistakable, highlighting deceptive, unequal market measures condemned by the Lord."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "用碌碡滚轧他们",
+          "modern_phrase": "用石磙碾轧他们",
+          "bsb_phrase": "drives the threshing wheel over them",
+          "original_term": "אוֹפָן (ophan) — threshing wheel",
+          "explanation_zh": "“碌碡”是古代农具名称，今日少见且容易读错；现代译本改用更通俗的“石磙”，并呼应BSB的“打谷轮”，清晰还原了用脱粒农具将恶人如糠秕般筛除的审判比喻。",
+          "explanation_en": "The 1919 CUV uses the rare archaic agricultural term luzhou (stone roller), which many contemporary readers no longer recognize; cmncbs and BSB render it clearly as a stone roller or threshing wheel, illuminating the vivid judgment image of separating chaff from grain."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "公义之主掌管万事",
+      "title_en": "The LORD Weighs Hearts and Rules Victory",
+      "summary_zh": "箴言第21章开篇与结尾都高举耶和华的主权：祂掌管君王的心与人真实的动机，也没有任何谋略能敌挡祂，最终的胜败都在乎祂。在日常伦理上，本章不断对比公义、勤劳、慷慨、谨慎口舌的智者与骄傲、懒惰、暴力、伪善的恶人，并强调秉公行义远胜于虚有其表的献祭。",
+      "summary_en": "Proverbs 21 opens and closes by affirming the sovereignty of the LORD, who directs the hearts of kings, weighs human motives, and decides the outcome of battle beyond all human strategy. Between these bookends, the chapter contrasts righteous diligence, generosity, household peace, and guarded speech with pride, laziness, violence, and greed, emphasizing that lived justice pleases God far more than empty sacrifice.",
+      "context_zh": "本章位于箴言书主体部分“所罗门的箴言”之中，以简短有力的格言汇集了在耶和华面前过智慧生活的日常洞见。",
+      "context_en": "This chapter sits within the main collection of Solomon's proverbs, presenting standalone sayings that guide everyday choices before God.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "这一节奠定了全章的核心价值：上帝喜悦从正直之心流露出来的公义与善行，而不是脱离道德实践的宗教仪式，这与第27节责备恶人存恶意献祭互相呼应。",
+      "key_verse_note_en": "This verse sets the ethical anchor of the chapter: God delights in lived righteousness and justice rather than outward ritual disconnected from the heart, a truth echoed in verse 27's warning against wicked sacrifices.",
+      "briefing_intro_zh": "欢迎来到箴言第二十一章。这一章带我们回到一切智慧的起点：上帝不仅掌管君王的心和争战的胜败，更看重我们每日的动机与公义。聆听时，留意经文如何把虔诚的宗教外衣与真诚的品格作对比。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-one. This chapter reminds us that the LORD governs every corner of life, from a king's heart to the outcome of battle, and that He weighs our true motives. As you listen, notice how genuine justice matters far more to God than empty religious ritual.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以停下来问自己：今天我最想用行动去追求怎样的公义与慈爱？让我们尽己所能做好准备，把最终的结果安心交给耶和华。",
+      "briefing_takeaway_en": "As you reflect on this chapter, ask yourself where God is inviting you to choose quiet justice and loving devotion today. Prepare faithfully for what lies ahead, and trust the final victory to the LORD.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "怀中搋的贿赂",
+          "modern_phrase": "塞进怀里的贿赂",
+          "bsb_phrase": "a covert bribe",
+          "original_term": "שֹׁחַד בַּחֵק (shochad bacheq) — a bribe tucked into the fold of one's garment",
+          "explanation_zh": "和合本使用的“搋”字在现代汉语中已很少见，容易让读者卡住；现代中文译本译为“塞进怀里的贿赂”，配合 BSB 的“a covert bribe”，更直观地传达出将礼物暗中藏在衣襟里以平息怒气的画面，同时也更忠实地保留了原文描述秘密贿赂的语气。",
+          "explanation_en": "The 1919 CUV verb “搋” (tucking into one's robe) is archaic and unfamiliar to many modern Chinese readers. Both the modern Chinese rendering and BSB clarify this as a secretly tucked bribe, faithfully reflecting the Hebrew picture of slipping a covert gift into the fold of a garment."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "义人",
+          "modern_phrase": "公义的上帝",
+          "bsb_phrase": "The Righteous One",
+          "original_term": "צַדִּיק (tsaddiq) — the Righteous One (also translatable as a righteous person)",
+          "explanation_zh": "原文“义者”既可指公义的人（如和合本忠实保留的译法），在上下文中更常被学者理解为指上帝自己；现代译本译为“公义的上帝”并配合“鉴察”，比和合本易被误读为“想法”的古义“思想”，更能清楚呈现神察看并审判恶人家室的含义。",
+          "explanation_en": "While the CUV faithfully renders the Hebrew noun as a righteous person—a valid reading noted by commentators—modern translations like cmncbs and BSB highlight the widely favored sense that it refers to God Himself, clarifying that the verse speaks of divine scrutiny and judgment over the house of the wicked."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "美名胜财与智者之言",
+      "title_en": "A Good Name and Thirty Wise Sayings",
+      "summary_zh": "本章前半部分（1至16节）汇集了一系列关于品格与日常处世的箴言，强调美名胜过财富、富人与穷人同为耶和华所造，并劝勉人谦卑、慷慨、审慎管教孩童以及远离欺压与懒惰。从17节起，内容转向智者的“三十条”教诲，提醒听众不可剥削贫穷人、不与暴怒之人结交、不轻率作保、不挪移祖先界石，并以精明能干之人在君王面前侍立作为鼓励。",
+      "summary_en": "The first half of this chapter (verses 1–16) gathers practical proverbs on character and daily living, teaching that a good name outweighs great riches, that the Lord is Maker of both rich and poor, and that humility, generosity, careful child-rearing, and diligence lead to blessing. Beginning at verse 17, the chapter introduces the thirty sayings of the wise, urging listeners not to exploit the poor, avoid hot-tempered companions, refrain from guaranteeing debts, respect ancient boundary stones, and pursue excellence in their work.",
+      "context_zh": "本章1至16节延续了全书以短句呈现的日常智慧教导。自17节起，箴言进入一个名为“智者之言”的新段落，由一位老师向受教者传授这“三十条”关乎谋略与知识的训诲，引导人专心倚靠耶和华。",
+      "context_en": "Verses 1–16 continue the collection of concise proverbs on everyday wisdom. At verse 17, the book transitions into a new section known as the words of the wise, where a teacher speaks directly to a student and presents thirty sayings meant to anchor trust in the Lord.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "全章以这句掷地有声的提醒开篇：良好的声誉与神眼中的恩宠，远比金银财富更珍贵。它也为本章随后关于公平、慷慨、诚实劳作与不剥削穷人的教导定下了价值基调。",
+      "key_verse_note_en": "This opening proverb establishes the chapter's core value: a trustworthy reputation and God's favor are worth far more than silver and gold. It frames the warnings that follow against greed, bribery, oppressive lending, and exploiting the poor.",
+      "briefing_intro_zh": "欢迎聆听箴言第二十二章。前半章用简明金句告诉我们，美名胜过财富，谦卑与慷慨使人蒙福。从第十七节起，话锋一转，一位智者邀请我们侧耳倾听关乎谋略与知识的三十条训诲。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-two. The opening half gathers timeless snapshots of character, reminding us that a good name outweighs wealth and that humility guides our steps. At verse seventeen, the tone shifts as a wise teacher invites us to hear thirty sayings meant to anchor our trust in the Lord.",
+      "briefing_takeaway_zh": "读完这一章，不妨问问自己：我们最看重的是财富，还是美名与正直？愿我们铭记这些教诲，远离暴躁与欺压，在日常工作与关系中倚靠耶和华。",
+      "briefing_takeaway_en": "As you finish this chapter, pause and ask whether you treasure a good name more than quick gain. Choose generosity over greed, peace over anger, and skilled faithfulness in everything God gives you to do.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "眼目慈善的",
+          "modern_phrase": "慷慨的人",
+          "bsb_phrase": "A generous man",
+          "original_term": "טוֹב־עַיִן (tov ayin) — lit. 'good of eye', meaning generous",
+          "explanation_zh": "1919年和合本直译了希伯来语“好眼目”这一习语，在现代中文里略显生硬。现代中文译本与BSB直接点出其本义“慷慨的人”，让人一眼就明白本节与后半句“给穷人食物”的紧密关联。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom 'good of eye' literally, which can sound awkward or opaque to modern readers. Rendering it as 'a generous man' (cmncbs and BSB) brings out the idiom's clear meaning and connects seamlessly with sharing food with the poor."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "站在下贱人面前",
+          "modern_phrase": "效力于泛泛之辈",
+          "bsb_phrase": "stand before obscure men",
+          "original_term": "חֲשֻׁכִּים (chashukkim) — obscure, ordinary, or unknown people",
+          "explanation_zh": "和合本中的“下贱人”在当代汉语中带有强烈的贬低与侮辱色彩，容易让人误解经文轻视底层民众。希伯来原词的意思是“寂寂无名或平凡之人”，现代译本改译为“泛泛之辈”与“obscure men”，更忠实地传达了精明能干者必受重用的对比。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV wording '下贱人' carries a harsh, demeaning tone that can wrongly suggest contempt for people of low status. The Hebrew term actually refers to unknown or ordinary people, so '泛泛之辈' and 'obscure men' convey the intended contrast between royal service and obscurity much more accurately."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "节制欲望与敬畏之道",
+      "title_en": "Self-Control, Truth, and Warnings Against Excess",
+      "summary_zh": "这一章汇聚了一系列关乎日常节制的智慧劝诫，教导人在官长席间保持克制、不劳碌追逐转瞬即逝的钱财，也不接受吝啬之人的虚假款待。经文同时提醒人不可侵占孤儿的田地、要孝敬年老父母、买真理而不羡慕罪人，并以生动的比喻警惕淫妇的陷阱与酗酒带来的祸害。",
+      "summary_en": "This chapter gathers practical wisdom sayings calling for self-control in the presence of rulers, fleeting wealth, and stingy hosts. It urges fairness toward the fatherless, devotion to instruction and aging parents, and continuing in the fear of the LORD rather than envying sinners. The closing verses paint vivid warnings against the trap of sexual immorality and the destructive cycle of drunkenness.",
+      "context_zh": "本章延续《箴言》中“智者之言”的单元，以父母或长辈对“孩子”恳切叮嘱的口吻，教导年轻人如何在官场、财务与人际往来中持守智慧。",
+      "context_en": "Continuing the collection of wise sayings in Proverbs, these verses speak in the warm voice of a parent or mentor addressing a young person—including those entering government service.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "在充满贪欲、算计与诱惑的环境中，终日敬畏耶和华是保持清醒的根基，让人的前途光明、盼望不会幻灭。",
+      "key_verse_note_en": "Amid temptations to crave luxury, wealth, or sinful shortcuts, continuing in the fear of the LORD anchors a secure future and a hope that will not be cut off.",
+      "briefing_intro_zh": "欢迎来到箴言第二十三章。面对丰盛宴席、转瞬即逝的钱财和各种诱惑，人很容易失去分寸。这一章像长辈温和却坦诚的叮咛，提醒我们在欲望面前守住节制，把心交给真理与敬畏。让我们安静下来一起聆听。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-three. Between lavish banquets, fleeting wealth, and tempting escapes, it is easy to lose our footing. In these verses, a caring mentor speaks honestly about self-control, integrity, and choosing truth over empty appetite. Let us listen closely to this timeless wisdom.",
+      "briefing_takeaway_zh": "愿今天的话语提醒我们，真正的安稳不在一时的满足或金钱里，而在清醒的节制与敬畏耶和华之中。持守真理，你的盼望就不会幻灭。",
+      "briefing_takeaway_en": "Lasting security is never found in chasing wealth or numbing ourselves with excess. It grows when we invest in truth, honor those who shaped us, and keep walking in the fear of the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "因为他心怎样思量，他为人就是怎样",
+          "modern_phrase": "因为他总是精于算计",
+          "bsb_phrase": "inwardly counting the cost",
+          "original_term": "שָׁעַר (sha'ar) — to calculate or keep track",
+          "explanation_zh": "1919年和合本沿用传统译法，容易让人脱离上下文，误以为这节经文是在泛谈心态决定性格。现代中文译本与BSB贴合希伯来语“计算、衡量”的语境，说明吝啬的主人虽然嘴上请吃请喝，心里却一直在盘算每口饭的代价。",
+          "explanation_en": "The 1919 CUV follows an older rendering that is often quoted out of context as a general maxim about mindset shaping character. Both cmncbs and BSB reflect the Hebrew verb's sense of calculating, clarifying that the stingy host is secretly tallying the cost of every bite while urging the guest to eat."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "外女",
+          "modern_phrase": "淫妇",
+          "bsb_phrase": "an adulteress",
+          "original_term": "נָכְרִיָּה (nokriyyah) — strange or foreign woman, i.e., an adulteress",
+          "explanation_zh": "和合本直译为“外女”，对现代读者来说含义模糊，容易误解为仅指外邦女子。现代中文译本与BSB直接点明它在《箴言》语境中的含义，指婚姻之外不忠的淫妇，让这句警示更加清晰。",
+          "explanation_en": "The literal 1919 CUV wording can sound vague to modern readers, as if referring only to nationality or an outsider. Both cmncbs and BSB clarify its specific role in Proverbs as an adulteress—a woman outside the marriage covenant—sharpening the verse's warning."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "智慧立家与公正勤勉",
+      "title_en": "Wisdom, Resilience, and Honest Living",
+      "summary_zh": "本章完成了“智者三十箴言”的教导，并附加上五则补充箴言。经文勉励我们不要羡慕恶人、不要对仇敌幸灾乐祸，而要以智慧立家、抢救遇险之人，并确信义人即使跌倒七次仍会重新站起。最后，智者劝诫人公正判案、诚实相待、先备妥根基再建房屋，并借着荒废的田园警戒人远离懒惰。",
+      "summary_en": "This chapter wraps up the thirty sayings of the wise and adds five further proverbs as a brief addendum. It urges readers not to envy the wicked or gloat over enemies, but to build their homes on wisdom, rescue those in danger, and trust that the righteous rise again after falling. It concludes with practical counsel on impartial justice, honest speech, wise planning, avoiding revenge, and guarding against laziness.",
+      "context_zh": "本章属于《箴言》中的“智者箴言”选集，第1至22节结束自22章17节开始的三十则教导，第23至34节则是附加的五则箴言，整体延续师长向“孩子”传授处世智慧的口吻。",
+      "context_en": "Proverbs 24 closes the thirty sayings of the wise that began in 22:17, followed in verses 23 to 34 by a five-saying addendum. An unnamed sage speaks in the warm, paternal voice of a mentor instructing a student in daily wisdom.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文用“七次”象征反复的挫折，指出义人不会因跌倒而被彻底击垮，而恶人在灾祸中却站立不住，凸显了属神生命的韧性。",
+      "key_verse_note_en": "Using seven as a symbol for many setbacks, this verse contrasts the enduring resilience of the righteous with the collapse of the wicked in times of trouble.",
+      "briefing_intro_zh": "欢迎来到箴言第二十四章。今天我们读完智者三十箴言的结语，并听见五则实用的生活提醒。从面对逆境与恶人，到公正待人、远离懒惰，让我们一起聆听这份如蜜般甘甜的智慧。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-four. Today we finish the thirty sayings of the wise and hear five practical bonus proverbs. From facing adversity and refusing to envy the wicked, to practicing honest justice and avoiding laziness, let us listen together for wisdom that is sweet to the soul.",
+      "briefing_takeaway_zh": "今天的经文提醒我们，真正站得稳的人生不靠羡慕恶人或一时侥幸，而靠日常的智慧、诚实与勤勉。愿你跌倒时仍有勇气站起，怀着盼望走向前途。",
+      "briefing_takeaway_en": "Today reminds us that a steady life is never built on envy or shortcuts, but on daily wisdom, honesty, and diligence. May you rise again whenever you stumble, walking forward with lasting hope.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "至终必有善报",
+          "modern_phrase": "前途必光明",
+          "bsb_phrase": "there is a future for you",
+          "original_term": "אַחֲרִית (acharit) — outcome, end, or future",
+          "explanation_zh": "和合本的“善报”在现代语境中容易被理解为狭义的报酬；而希伯来原词重在指长远的“结局与前途”，现代译本“前途必光明”与第20节“恶人毫无前途”形成更鲜明的呼应。",
+          "explanation_en": "The older CUV phrasing sounds mainly like receiving a moral reward, whereas the Hebrew term emphasizes a lasting outcome and future. The modern renderings bring out the direct contrast with verse 20, where the evil man has no future."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "不要与反复无常的人结交",
+          "modern_phrase": "不要跟叛逆之徒为伍",
+          "bsb_phrase": "do not associate with the rebellious",
+          "original_term": "שׁוֹנִים (shonim) — dissenters, changers, or rebels",
+          "explanation_zh": "“反复无常”在现代汉语里通常指性格摇摆或情绪多变，容易弱化本节涉及的政治与秩序层面的警示；现代译本结合上文“敬畏耶和华和君王”的语境，明确指出这是指反叛、煽动动乱的人。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrase suggests someone who is merely fickle or moody. In the context of fearing both the Lord and the king, the Hebrew word points more pointedly to rebels and revolutionaries who threaten rightful order."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "合宜之言与自制之道",
+      "title_en": "Humility, Wise Speech, and Self-Control",
+      "summary_zh": "本章开启了由犹大王希西家的人所抄录的所罗门箴言辑录，首先聚焦在君王的权柄、宫廷的公义与谦卑之道。接着以鲜明的生活比喻探讨处世智慧，包括慎重诉讼、保守秘密、合宜的言语、诚实守信、适度节制以及以善报仇敌。全章最后提醒人，义人若向恶人妥协就会失去纯洁，而缺乏自制的人就像城墙倒塌、毫无防备的城市。",
+      "summary_en": "This chapter opens a collection of Solomon’s proverbs copied by King Hezekiah’s men, beginning with God’s glory, the discernment and justice expected of kings, and humility before rulers. Using vivid everyday imagery, it then teaches practical wisdom about settling disputes wisely, keeping confidences, speaking fitting words, practicing moderation, honoring trustworthiness, and showing kindness to enemies. It closes by warning that a righteous person who yields to the wicked becomes like a polluted spring, and a person without self-control is as vulnerable as a city with broken walls.",
+      "context_zh": "从箴言25章起，书卷进入一段延续至29章的新辑录，收录了由犹大王希西家（主前728至686年）身边的智者所抄录的所罗门箴言。这些教导最初面向准备入朝服事或处理公共与邻里事务的年轻听众。",
+      "context_en": "Chapter 25 begins a new section of Proverbs spanning chapters 25 through 29, containing sayings of Solomon compiled and copied by wise advisers under King Hezekiah of Judah (728–686 BC). These reflections speak directly to those navigating royal service, legal disputes, and everyday relationships.",
+      "key_verse_ref": "21-22",
+      "key_verse_note_zh": "在充满竞争与冲突的人际关系中，这两节经文给出令人意外的智慧：以食物和饮水善待饥渴的仇敌，并把公义的赏赐交给耶和华。这种主动的怜悯比怒气更有力量，也呼应了新约罗马书12章20节的教导。",
+      "key_verse_note_en": "Amid conflict and rivalry, these verses offer counterintuitive wisdom: meet a hungry or thirsty enemy’s practical needs and entrust the reward to the LORD. Active compassion proves far more powerful than anger, an insight later echoed in Romans 12:20.",
+      "briefing_intro_zh": "欢迎来到箴言第二十五章。这一章开启了犹大王希西家时期抄录的所罗门箴言。在这里，你会听到关于宫廷谦卑、邻里相处和言语分寸的生动比喻。让我们静下心来，一起听听这些历经千年的生活智慧。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-five. This chapter opens a fresh collection of Solomon’s sayings copied by the men of King Hezekiah. Using vivid everyday imagery, it guides us through humility, honest relationships, timely words, and self-control. Take a breath, and let this timeless wisdom meet you right where you are.",
+      "briefing_takeaway_zh": "今天的智慧落在温柔与分寸里：说一句合宜的话，给仇敌递杯水，也管好自己的情绪。稳固的人生不是靠强硬防卫，而是靠从内而外的自制。",
+      "briefing_takeaway_en": "Notice how quiet strength runs through this chapter: a fitting word, a cup of water for an enemy, and steady self-control. Today, choose gentleness over haste, and guard your heart like a well-kept wall.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "银网子里",
+          "modern_phrase": "银器里",
+          "bsb_phrase": "settings of silver",
+          "original_term": "מַשְׂכִּיּוֹת (maskiyyot) — finely wrought or engraved silver settings",
+          "explanation_zh": "和合本的“银网子里”忠实于当时对镂空银饰的表达，但现代读者容易误以为是粗糙的网袋。现代中文译本的“银器里”与BSB的“settings of silver”更清楚地呈现出精工雕刻的银托盘或银框，用来衬托金苹果的珍贵与美感。",
+          "explanation_en": "The 1919 CUV phrase “银网子里” reflects an older rendering of openwork silver, yet modern readers can mistake it for an ordinary net. Rendering it “银器里” and “settings of silver” better captures crafted silver vessels or filigree mounts that showcase golden apples with beauty and honor."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "又如硷上倒醋",
+          "modern_phrase": "伤口撒盐",
+          "bsb_phrase": "vinegar poured on a wound",
+          "original_term": "חֹמֶץ עַל־נָתֶר (chometz al-nater) — vinegar on natron (alkali/soda), producing a harsh stinging reaction",
+          "explanation_zh": "和合本的“又如硷上倒醋”贴近希伯来原文的化学反应意象，但“硷”属于较生僻的旧字，现代读者未必能立刻感受到那股刺痛感。现代中文译本借用熟悉的“伤口撒盐”，BSB也译为“vinegar poured on a wound”，让人直观体会对忧伤者唱歌是多么刺耳伤人。",
+          "explanation_en": "The 1919 CUV literally preserves the Hebrew image of vinegar reacting with natron (alkali), using the archaic character “硷,” which feels unfamiliar to many readers today. Both modern renderings capture the sharp, stinging effect implied by the proverb, making the insensitivity of singing to a grieving heart immediately clear."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "愚人、懒人与谎言",
+      "title_en": "Fools, Slackers, and Destructive Speech",
+      "summary_zh": "本章通过一连串鲜活的比喻，勾勒出三类需要警惕的人：先谈愚人不配得尊荣、反复行愚昧事，以及自以为聪明比愚人更难挽回；接着刻画懒惰人找借口、贪睡怠工却自视甚高；最后警戒插手争端、欺骗他人、传播闲话和口蜜腹剑所带来的毁灭性后果。",
+      "summary_en": "Through a series of vivid comparisons, this chapter profiles three cautionary character types. It warns first against fools who misuse honor and repeat their folly, then sketches the slacker full of excuses yet wise in his own eyes, and finally exposes how meddling, reckless jokes, gossip, and deceptive flattery fuel conflict and bring ruin.",
+      "context_zh": "本章位于《箴言》后半段的智慧格言合集中，以旁观者的视角汇集了多则简短警句。全章没有单一对话场景，而是借日常画面教导读者辨识人的品格与言语。",
+      "context_en": "Situated in the latter collection of wisdom sayings in Proverbs, this chapter gathers brisk third-person maxims rather than a single speech. It draws on everyday scenes to train readers to discern character and speech.",
+      "key_verse_ref": "4-5",
+      "key_verse_note_zh": "这两节看似矛盾，却共同点明智慧的核心在于看清情境与分寸：有时不与愚人纠缠是为了守住自己，有时直面回应则是为了拆穿他的自以为是。",
+      "key_verse_note_en": "These two seemingly opposite lines sit side by side to teach discernment: knowing whether to stay silent or push back against a fool depends on the person and the moment.",
+      "briefing_intro_zh": "欢迎来到箴言第二十六章。这一章用鲜活的比喻，描绘了愚人、懒惰人和爱传闲话的人。听的时候，请特别留意第四、第五节，感受智慧人如何拿捏应对的时机。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-six. Using vivid, memorable imagery, this chapter sketches three cautionary portraits: the fool, the slacker, and the deceptive or gossipy speaker. As you listen, notice verses four and five, where two contrasting lines reveal how true wisdom depends on the moment.",
+      "briefing_takeaway_zh": "听完这一章，不妨想想：遇到争端或闲话时，我是火上加柴，还是让火慢慢熄灭？愿我们在日常的言行里，活出清醒而节制的智慧。",
+      "briefing_takeaway_en": "As you pause after listening, consider your own words and responses: when tension rises or gossip spreads, do you add fuel to the fire, or let it go out? May wisdom guide your speech today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "把石子包在机弦里",
+          "modern_phrase": "把石子绑在甩石器上",
+          "bsb_phrase": "binding a stone into a sling",
+          "original_term": "צָרַר ... בְּמַרְגֵּמָה (margemah) — binding into a sling",
+          "explanation_zh": "和合本使用的“机弦”是较古老的书面词，不少现代读者一时难以联想到投石工具。“绑在甩石器上”与英文“binding a stone into a sling”更直观地还原了把石子绑死导致无法甩出、完全适得其反的比喻画面。",
+          "explanation_en": "The 1919 CUV uses the archaic term 机弦 (an older literary word for a sling) that many modern readers no longer recognize. Rendering it as 绑在甩石器上 alongside the BSB's binding a stone into a sling immediately clarifies the image of fastening a stone uselessly inside a sling."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "管理不干己的争竞",
+          "modern_phrase": "插手他人的纠纷",
+          "bsb_phrase": "meddles in a quarrel not his own",
+          "original_term": "מִתְעַבֵּר עַל־רִיב (mit'abber al-riv) — getting worked up to meddle in a dispute",
+          "explanation_zh": "和合本的“管理”在现代汉语里容易被听成正常治理或协调，“不干己的争竞”也偏书面化。“插手他人的纠纷”与英文“meddles in a quarrel not his own”更准确地传达出贸然卷入他人冲突的莽撞意味。",
+          "explanation_en": "In modern Chinese, the CUV verb 管理 sounds like orderly management rather than unwanted interference, and 不干己的争竞 reads somewhat stiffly. Both 插手他人的纠纷 and the BSB's meddles in a quarrel not his own capture the reckless intrusion behind the Hebrew."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "真挚友谊与勤勉管家",
+      "title_en": "Faithful Friends and Diligent Stewardship",
+      "summary_zh": "本章汇集了关于谦卑、友谊与日常处世的智慧箴言，提醒人不要为明天自夸或自我吹嘘，并指出坦诚的责备与朋友间的互相切磋胜过虚伪的亲近。篇末以照料羊群为喻，劝勉人因为钱财和冠冕难以长久，应当勤勉踏实地看顾眼前所托付的一切。",
+      "summary_en": "This chapter gathers practical wisdom on humility, genuine friendship, and everyday discernment, cautioning against boasting about tomorrow or praising oneself while valuing honest rebuke and mutual sharpening. It concludes with a pastoral call to tend one's flocks carefully, reminding us that riches and crowns do not endure forever.",
+      "context_zh": "箴言第二十七章延续了全书以智慧师长向孩子殷勤劝勉的口吻，将目光聚焦在人际相处、自我省察与生计照料等贴近生活的课题上。",
+      "context_en": "Proverbs 27 continues the book's warm voice of a wise teacher instructing a son, turning its attention to everyday relationships, honest self-examination, and faithful care for one's livelihood.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "真正的友谊不是一味迎合，而是像铁磨铁一样彼此砥砺、互相成就。",
+      "key_verse_note_en": "True friendship is not mere flattery; like iron against iron, faithful friends challenge and refine one another.",
+      "briefing_intro_zh": "欢迎来到箴言第二十七章。我们常以为明天尽在掌握，也更爱听顺耳的赞美。但今天这章智慧之言会温柔地提醒我们什么才是真正的友谊，以及怎样在日常里踏实生活。一起来聆听吧。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-seven. It is easy to assume we control tomorrow or to prefer flattering words over honest truth. Today's chapter gently reframes what real friendship looks like and calls us to steady, faithful care for what is right in front of us. Let's listen.",
+      "briefing_takeaway_zh": "听完这一章，也许你可以想一想，身边有没有那位愿意说真话的挚友？愿我们常怀谦卑，珍惜真诚的彼此切磋，也用心看顾今天交托在我们手中的一切。",
+      "briefing_takeaway_en": "As you pause after listening, think of a friend whose honesty has shaped you for the better. May we walk humbly, welcome faithful counsel, and care diligently for what has been entrusted to us today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "朋友相感",
+          "modern_phrase": "朋友互相切磋",
+          "bsb_phrase": "one man sharpens another",
+          "original_term": "יַחַד (yachad, from חָדַד chadad) — to sharpen",
+          "explanation_zh": "和合本的“相感”在现代汉语里略显含蓄，容易被读作单纯的情感共鸣。现代中文译本与BSB更清晰地传达出原文动词重复“磨利”的双关意象，指朋友彼此砥砺、互相激发成长。",
+          "explanation_en": "The 1919 CUV phrase suggests a gentle mutual feeling, which can obscure the vivid metaphor in modern Chinese. Both the modern Chinese version and BSB clearly capture the Hebrew wordplay on sharpening, describing friends who actively refine and strengthen one another."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "人与人，心也相对",
+          "modern_phrase": "心能反映人的本相",
+          "bsb_phrase": "the heart reflects the true man",
+          "original_term": "לֵב־הָאָדָם לָאָדָם (lev-ha'adam la'adam) — a person's heart mirrors the person",
+          "explanation_zh": "和合本的“人与人，心也相对”容易让人误以为是在比较两个不同人之间的心意。现代中文译本与BSB明确还原了“水面映面、人心映人”的类比，指出人的内心如实照出他真正的品格。",
+          "explanation_en": "The 1919 CUV wording can sound like comparing one person's heart against another's. The modern Chinese rendering and BSB clarify the mirror analogy, showing that just as water reflects a face, a person's heart reveals who they truly are."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "公义治理与正直之道",
+      "title_en": "Righteous Leadership and Honest Living",
+      "summary_zh": "本章通过一系列鲜明对比，阐明遵守律法与背弃公义在个人及国家层面的截然不同后果。经文谴责暴虐统治、贪婪欺压和急于发财，同时赞扬正直、周济穷人以及寻求耶和华的智慧。它也呼召人们不要遮掩过犯，而要诚实认罪悔改，在坦然与谦卑中得享平安与怜悯。",
+      "summary_en": "Through a series of sharp contrasts, this chapter highlights the opposite outcomes of keeping the law and abandoning justice in both personal and national life. It condemns oppressive rulers, greed, and schemes for quick riches, while commending integrity, generosity toward the poor, and seeking the Lord. It also calls readers not to hide their sins, but to confess and turn from them to receive mercy and security.",
+      "context_zh": "本章位于《箴言》后半部分的智慧格言集中，虽未具名指明讲者，但延续了全书以对比手法教导敬畏之道的传统。经文聚焦于社会公义、君王治理以及个人诚实生活的实际准则。",
+      "context_en": "This chapter sits in the latter portion of the Book of Proverbs, presented as a collection of unnamed wisdom sayings rather than a narrative speech. It continues the book's tradition of sharp contrasts, applying the fear of the Lord to leadership, justice, and daily integrity.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "这节经文道出了本章的核心属灵原则：逃避和遮掩只会让人陷入困局，而诚实认罪并离弃恶行，才能真正领受神的怜悯。",
+      "key_verse_note_en": "This verse captures the spiritual heart of the chapter: hiding wrongdoings blocks flourishing, whereas honest confession and genuine repentance open the door to God's mercy.",
+      "briefing_intro_zh": "欢迎来到箴言第二十八章。这一章像一面清澈的镜子，把公义与邪恶、正直与贪婪摆在我们面前。聆听时，请留意经文如何谈论领导力、财富与律法，也听听面对过犯时那句充满盼望的提醒。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-eight. This chapter holds up a clear mirror, setting righteousness beside wickedness and integrity beside greed. As you listen, notice what these proverbs teach about leadership, wealth, and the law, and keep an ear out for a hopeful promise about how to handle our failures.",
+      "briefing_takeaway_zh": "愿这一章提醒我们：真正让人稳妥的，不是财富或遮掩，而是敬畏主、心存正直并诚实认罪。今天，不妨带着这份坦然，去善待身边有需要的人。",
+      "briefing_takeaway_en": "May this chapter remind us that true security comes not from wealth or hiding our faults, but from reverence, integrity, and honest confession. Today, walk with that quiet boldness and show kindness to someone in need.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "谁也不可拦阻他",
+          "modern_phrase": "谁也不要帮他",
+          "bsb_phrase": "let no one support him",
+          "original_term": "תָּמַךְ (tamakh) — to support, uphold, or assist",
+          "explanation_zh": "和合本将此动词译为“拦阻”，容易让人理解为不要挡住他自寻死路。现代译本与BSB更贴近希伯来原词的本义，指出这是呼吁众人不要包庇或协助背负血债的杀人犯。",
+          "explanation_en": "The 1919 CUV renders this verb as 'stop' or 'hinder,' which can sound like stepping aside to let someone rush to death. Both cmncbs and BSB reflect the Hebrew verb tamakh more clearly as a command not to support, assist, or shield a murderer from justice."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "人有恶眼",
+          "modern_phrase": "贪婪的人",
+          "bsb_phrase": "A stingy man",
+          "original_term": "רַע עָיִן (ra' ayin) — lit. 'evil eye,' an idiom for stinginess or greed",
+          "explanation_zh": "和合本直译了希伯来成语“恶眼”，现代中文读者容易误解为凶恶或诅咒的眼神。现代译本与BSB直接点出其习惯用法的真实含义，即吝啬、眼红他人的贪婪之人。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as 'having an evil eye,' which can confuse modern readers into picturing malice or a curse. Both cmncbs and BSB convey its actual idiomatic meaning: a person who is stingy and greedy."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "公义、管教与信靠主",
+      "title_en": "Justice, Discipline, and Trusting the Lord",
+      "summary_zh": "本章围绕义人与恶人的鲜明对比，论及国家治理、家庭教养与个人情绪管理。公义的君王与正直人守护穷人、平息纷争，而受管教、谦卑并遵守神律法的人得享平安与尊荣。全章以强有力的提醒作结：惧怕人如同陷入网罗，唯有信靠耶和华的人才能真正安稳。",
+      "summary_en": "This chapter contrasts the righteous and the wicked across leadership, family discipline, and personal self-control. Just rulers and upright people protect the poor and calm conflict, while those who welcome correction, walk in humility, and keep God's Law find peace and honor. The chapter anchors these choices in a timeless truth: fearing people sets a trap, but trusting the Lord brings lasting security.",
+      "context_zh": "箴言第二十九章是所罗门箴言汇编的最后一章，承接前面关于王权与人际智慧的教导，紧接着将进入亚古珥与利慕伊勒的箴言。本章通过简练的对句，向君王、父母与每一位读者展现敬畏神如何落实在日常秩序中。",
+      "context_en": "Proverbs 29 concludes the main collection of Solomon's proverbs before the closing sayings of Agur and Lemuel. Through crisp contrasts, it addresses rulers, parents, and ordinary people alike on how faithfulness to God shapes daily life and society.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "这一节道出了许多人在人际压力下的挣扎：过度在意人的眼光或威胁，会让人像落入网罗一样失去自由；唯有把心安放在耶和华身上，生命才能稳固在高处。",
+      "key_verse_note_en": "This proverb exposes the quiet trap of living for human approval or intimidation: fear of people strips away our freedom, while trusting the Lord lifts us to secure ground.",
+      "briefing_intro_zh": "欢迎收听箴言第二十九章。这一章聚焦于掌权者、家庭与个人品格的日常选择。请留心听：公义如何稳固社会，智慧如何克制怒气，而真正让人心里安稳的，又是信靠谁。",
+      "briefing_intro_en": "Welcome to Proverbs chapter twenty-nine. This chapter holds up a mirror to everyday choices in leadership, family life, and personal character. As you listen, notice how justice strengthens a community, how wisdom calms anger, and where true safety is found.",
+      "briefing_takeaway_zh": "愿今天的一句箴言留在心里：不必靠讨好人或硬撑着寻找安全感，因为惧怕人是网罗，信靠耶和华的人，必得安稳。",
+      "briefing_takeaway_en": "Let this truth stay with you today: you do not need to live trapped by what others think. When we trust the Lord instead of fearing people, we stand on safe ground.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "智慧人忍气含怒",
+          "modern_phrase": "智者默然克制怒气",
+          "bsb_phrase": "a wise man holds it back",
+          "original_term": "בְּאָחוֹר יְשַׁבְּחֶנָּה (be'achor yeshabbechennah) — quieting and holding back anger",
+          "explanation_zh": "和合本的“忍气含怒”在现代汉语里容易被误解为压抑委屈或心怀怨恨。现代译本的“默然克制怒气”与BSB的“holds it back”更清晰地传达了希伯来文原意：智慧人能沉着地平息、管住自己的情绪，而不是把怒气闷在心里积怨。",
+          "explanation_en": "The 1919 CUV phrasing literally sounds like bottling up resentment in modern Chinese. Modern Chinese and BSB clearly capture the Hebrew nuance of calmly quieting and restraining anger rather than nursing a grudge."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "没有异象，民就放肆",
+          "modern_phrase": "百姓无神谕便任意妄为",
+          "bsb_phrase": "Where there is no vision, the people cast off restraint",
+          "original_term": "חָזוֹן (chazon) — prophetic revelation or divine oracle",
+          "explanation_zh": "和合本的“异象”常被现代读者误解为个人理想或团队愿景，但希伯来文“chazon”指的是神借先知赐下的启示，与下半句的“律法”形成工整平行。现代译本译作“神谕”，配合BSB“cast off restraint”，清楚说明没有神话语的引导，百姓就会失去节制、任意而行。",
+          "explanation_en": "Modern readers often mistake both CUV's '异象' and English 'vision' for personal goals or organizational strategy, yet the Hebrew word refers specifically to God's prophetic revelation, paralleling 'the Law' in the next line. Rendering it as '神谕' (divine oracle) alongside 'cast off restraint' clarifies that a society unguided by God's word loses its moral boundaries."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "亚古珥的智慧与祷告",
+      "title_en": "Agur’s Humility, Prayer, and Observations",
+      "summary_zh": "亚古珥首先谦卑承认自己的有限与无知，赞美上帝全能的创造与祂句句真实、作人盾牌的话语，并祷告求神赐他诚实以及不贫不富、恰如所需的饮食。随后，他警诫人不可毁谤仆人或陷入忘恩、自义、傲慢与欺压弱者的罪中，并借着多组“三样……四样”的诗歌，生动描绘了永不知足的事物、令人惊叹的奥秘、动摇大地的颠倒秩序，以及微小却充满智慧的受造物。",
+      "summary_en": "Agur opens by humbly acknowledging his own limits and ignorance before praising God’s sovereign creation and flawless, protective word, then praying for honesty and neither poverty nor riches. He goes on to warn against slandering servants and against generations marked by ingratitude, self-righteousness, pride, and oppression of the poor, before closing with vivid numerical proverbs observing insatiable forces, mysteries too wonderful to grasp, unsettling reversals, and small creatures full of wisdom.",
+      "context_zh": "接近箴言尾声时，经文从所罗门的箴言辑录转向雅基的儿子亚古珥。这位在圣经其他处未曾提及的智者，以真诚自省的口吻分享对神与生活的洞察。",
+      "context_en": "Near the end of Proverbs, the book shifts from Solomon’s collections to the sayings of Agur son of Jakeh. Otherwise unknown in Scripture, this sage speaks candidly about human limits before God and wisdom for daily life.",
+      "key_verse_ref": "7-9",
+      "key_verse_note_zh": "亚古珥向神求诚实与“不贫穷也不富足”，清醒地看见饱足可能使人骄傲忘神，穷困也可能诱人犯罪亵渎神的名。",
+      "key_verse_note_en": "Agur asks God for integrity and neither poverty nor riches, wisely recognizing that both abundance and scarcity carry distinct temptations against trusting God.",
+      "briefing_intro_zh": "箴言来到倒数第二章，作者换成了谦卑真诚的智者亚古珥。他坦承自己的有限，献上一个既真实又清醒的祷告，并带我们从蚂蚁、鹰鸟等受造界中，看见隐藏的智慧。让我们安静心，一同聆听。",
+      "briefing_intro_en": "Welcome to Proverbs chapter thirty, where we meet a humble sage named Agur. Before sharing vivid observations from nature and everyday life, he confesses his own limits and prays for honesty and enough for today. Let’s listen closely to his grounded wisdom.",
+      "briefing_takeaway_zh": "真正的智慧始于承认自己不知道。愿我们今天也像亚古珥一样，不贪多、不惧少，远离虚伪，以知足和谦卑领受每日所需，活在神信实的话语里。",
+      "briefing_takeaway_en": "True wisdom begins by admitting what we do not know. Today, may Agur’s prayer shape our hearts: free from falsehood, content with what we need, and resting securely in God’s trustworthy word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "石胎",
+          "modern_phrase": "不孕的妇人",
+          "bsb_phrase": "the barren womb",
+          "original_term": "עֹצֶר רָחַם (otser racham) — closed or barren womb",
+          "explanation_zh": "1919年和合本沿用古旧表达“石胎”，现代读者未必能立刻明白其意；当代中文与BSB将其清晰译为“不孕的妇人”和“the barren womb”，准确传达出渴望子嗣却无法生育的深切煎熬，贴合本段“从不知足”的诗歌意象。",
+          "explanation_en": "The 1919 CUV uses the archaic Chinese idiom “石胎” (literally “stone womb”), which can feel opaque to modern readers; both the modern Chinese version and the BSB clearly render the Hebrew as a barren womb, immediately conveying the deep, unfulfilled longing behind Agur’s poetic list."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "沙番",
+          "modern_phrase": "石獾",
+          "bsb_phrase": "the rock badgers",
+          "original_term": "שְׁפַנִּים (shephannim) — rock badgers / hyraxes",
+          "explanation_zh": "和合本的“沙番”直接音译自希伯来文，现代读者往往不知所指；当代中文译为“石獾”，对应BSB的“the rock badgers”，清楚指出这是一种体型小巧、栖身岩石缝隙的动物，让“弱小却懂得筑窝避难”的智慧画面一目了然。",
+          "explanation_en": "The 1919 CUV’s “沙番” is an older transliteration of the Hebrew word that leaves many modern Chinese readers guessing what creature is meant; rendering it as “石獾” alongside the BSB’s “the rock badgers” clearly identifies this small, rock-dwelling animal and brings the proverb’s lesson about prudent shelter to life."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "公正君王与贤德之妻",
+      "title_en": "A Just King and a Noble Wife",
+      "summary_zh": "本章先记载了利慕伊勒王母亲的教诲，劝他不要在女人身上耗费精力，也不要喝酒以致忘记律例，反倒要开口为不能自辩者和困苦人申冤。随后，箴言以一首完整的诗歌收尾，赞美贤德之妻的勤劳、经营智慧、周济穷人与慈爱训言，并指出唯有敬畏耶和华的女子才配得持久的称赞。",
+      "summary_en": "First, King Lemuel shares his mother's counsel not to spend his strength on women or numb his judgment with wine, but to speak up and judge righteously for the voiceless and oppressed. The book then closes with a poem celebrating a wife of noble character who works with diligence and foresight, cares for the poor, speaks with wisdom and kindness, and embodies the fear of the LORD.",
+      "context_zh": "这是箴言的最后一章。第1至9节是利慕伊勒王复述他母亲对君王的教诲，第10至31节则是一首希伯来文离合体赞美诗，首尾呼应全书关于敬畏耶和华的核心主题。",
+      "context_en": "This is the closing chapter of Proverbs. Verses 1 to 9 record King Lemuel repeating his mother's counsel on just leadership, and verses 10 to 31 present an acrostic poem celebrating the noble wife and returning to the book's foundational theme of fearing the LORD.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "这节经文为整卷箴言画上点睛之笔：外表的艳丽与美貌都是短暂的，唯有敬畏耶和华的生命才拥有超越时间、值得称赞的价值。",
+      "key_verse_note_en": "This verse brings both the poem and the entire book of Proverbs full circle, contrasting deceptive, fleeting beauty with the lasting honor of a life that fears the LORD.",
+      "briefing_intro_zh": "欢迎来到箴言最后一章。这里先是利慕伊勒王母亲的教诲，提醒君王不要沉迷女色与烈酒、要为困苦人伸冤；接着以一首诗歌颂赞贤德之妻的智慧与勤劳。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to the final chapter of Proverbs. First, King Lemuel shares his mother's wise counsel to stay clear-headed and defend those who have no voice. Then the book closes with a rich poem honoring a wife of noble character. Take a breath, and let's listen together.",
+      "briefing_takeaway_zh": "真正的智慧从不只停留在头脑里。无论是在公义发声，还是在日常的勤劳与慈爱中，敬畏耶和华的生命自然会散发出超越外貌的持久光彩。",
+      "briefing_takeaway_en": "Proverbs ends right where it began. Charm fades and beauty passes, but a life shaped by reverence for the Lord shows itself in justice, steady labor, and kindness that endures.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "为哑巴开口，为一切孤独的伸冤",
+          "modern_phrase": "为不能自辩者说话，为一切不幸的人申冤",
+          "bsb_phrase": "for those with no voice, for the cause of all the dispossessed",
+          "original_term": "אִלֵּם (illem) & בְּנֵי חֲלוֹף (benei chaloph) — the voiceless and the dispossessed",
+          "explanation_zh": "1919和合本直译为哑巴与孤独的，容易被误解为仅指失语者或独居之人。现代译本与BSB清晰地传达出原文的社会公义含义：那些在权势面前没有发言权、无力为自己辩护以及身处困境的人。",
+          "explanation_en": "The 1919 CUV translates these terms literally as the mute and the lonely, which can sound narrower than the text intends. Both cmncbs and BSB bring out the wider legal and social sense of defending those who have no voice and are vulnerable or dispossessed."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "她舌上有仁慈的法则",
+          "modern_phrase": "她的训言充满慈爱",
+          "bsb_phrase": "faithful instruction is on her tongue",
+          "original_term": "תּוֹרַת־חֶסֶד (torat chesed) — instruction shaped by faithful, covenant love",
+          "explanation_zh": "1919和合本将原文直译为仁慈的法则，现代读者可能会觉得像冰冷的规条。现代中文译本结合BSB，把这里充满恩慈与信实之爱的教导表达得更加温润清楚。",
+          "explanation_en": "The older CUV phrasing translates literally as a law of kindness, which can sound somewhat stiff or legalistic today. Modern Chinese and BSB clarify that this Hebrew phrase describes wise, loving teaching marked by steadfast faithfulness."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1400 @@
+{
+  "version": 2,
+  "book_id": "NUM",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "旷野不是神遗忘百姓的荒原，而是祂借着管教、信实与恩典熬炼并更新下一代，好带领他们踏入应许之地的熔炉。",
+    "big_idea_en": "The wilderness is not a detour where God forgets his people, but the crucible where his justice, patience, and covenant faithfulness refine a new generation to enter the Promised Land.",
+    "author_date_zh": "传统上，犹太与基督教界皆认摩西为《民数记》的主要作者，其核心内容形成于旷野漂流与摩押平原驻营期间（学术界对出埃及年代多有主前十五世纪约1445–1406年与主前十三世纪约1280–1240年两种主要看法）；旧约与新约均见证摩西的著述传统，后期亦可能经过敬虔的文士整理编订，以便世世代代铭记。",
+    "author_date_en": "Traditionally attributed to Moses across both Jewish and Christian scholarship—echoed by the Old and New Testaments as well as ancient Jewish literature—Numbers reflects the wilderness sojourn and final encampment on the plains of Moab (commonly dated around 1445–1406 BC or 1280–1240 BC), likely preserved and arranged with the help of later faithful scribes.",
+    "setting_zh": "以色列人离开埃及后在西奈山驻扎约一年，领受律法并建造会幕，随后拔营穿越旷野前往约旦河东的摩押平原，准备跨河进入迦南。在近四十年的漂流中，第一代出埃及的百姓因不信与悖逆陆续倒毙，新的一代则在摩西的教导与神的管教中逐渐成长。本书正是面向驻扎在摩押平原的新一代写成，呼吁他们铭记历史教训，不再重蹈前人的覆辙。",
+    "setting_en": "After leaving Egypt and spending roughly a year at Mount Sinai receiving the law and building the tabernacle, Israel journeyed through the wilderness into Transjordan to camp on the plains of Moab opposite Canaan. During those wilderness years, the exodus generation passed away through unbelief while a new generation was shaped and purified to inherit the land. Numbers instructed this new generation on the plains of Moab to obey the Lord and preserved Israel's memory so future generations could learn from the past.",
+    "literary_guide_zh": "《民数记》并非枯燥的人口账簿（希伯来书名实为“在旷野”），而是以行程为骨架、将历史叙事与律法条例交织而成的属灵编年史。全书以两次军力与利未人普查（1–4章；26章）前后呼应，相近的人数表明忠心的新一代完整替代了悖逆的旧一代。阅读时可顺着三大地理阶段把握脉络：西奈山整编（1:1–10:10）、旷野行程与连番试炼（10:11–22:1）以及摩押平原的筹备（22:2–36:13）；也要留意律法常紧随危机出现，说明圣约条例是在日常挣扎中指引百姓如何与圣洁之神同行。遇到亚伦祝福词（6:24–26）与巴兰神谕（23–24章）时，不妨放慢节奏，细品其中的诗歌张力与救赎远景。",
+    "literary_guide_en": "Far from a dry ledger (its Hebrew title simply means \"In the Wilderness\"), Numbers weaves historical narrative, census lists, statutes, itineraries, and soaring poetry along Israel's travel route. Watch how the two military and Levitical registrations (chs. 1–4 and ch. 26) frame the book with quiet hope: nearly identical totals show that a new generation completely replaced the rebellious first. Follow the three main stages—Mount Sinai (1:1–10:10), the wilderness trek (10:11–22:1), and the plains of Moab (22:2–36:13)—seeing how laws act as a real-life case study in keeping the covenant during daily hardship. Slow down for the book's poetic highlights as well, especially the Aaronic blessing (6:24–26) and Balaam's oracles (chs. 23–24).",
+    "why_modern_helps_zh": "百余年来，《和合本》（1919）以庄重典雅的文风陪伴无数华人信徒走过信仰旅途，始终是值得敬重的经典译本。然而，《民数记》穿插了大量扎营布局、利未人职分、祭祀规制、地界清单以及高古的巴兰诗歌，古雅的措辞和紧凑的长句有时会让现代读者难以理清叙事与条例之间的转换。并排阅读《当代译本》（cmncbs）与英文《庇哩亚标准圣经》（BSB），能以自然流畅的现代汉语和精准清晰的当代英语，直观呈现文本的段落结构、礼仪术语和诗歌对仗，既方便与《和合本》互相参照，也帮助读者在细读中更清楚看见神的圣洁与耐性。",
+    "why_modern_helps_en": "For over a century, the 1919 Chinese Union Version (CUV) has served Chinese believers with dignified, enduring language and remains a deeply respected cross-reference. Because Numbers blends camp blueprints, Levitical duties, ritual instructions, tribal lists, boundary descriptions, and elevated poetry, older phrasing and dense sentence structures can sometimes obscure how one section flows into the next. Reading cmncbs alongside the Berean Standard Bible (BSB) brings crisp contemporary clarity to cultic and military terms, marks shifts between narrative and statute, and highlights poetic parallelism in passages like the priestly blessing and Balaam's oracles—enriching your study alongside the CUV tradition.",
+    "outline": [
+      {
+        "range": "1:1–10:10",
+        "title_zh": "西奈山：首次普查与启程预备",
+        "title_en": "At Sinai: First Census and Preparation to Depart"
+      },
+      {
+        "range": "10:11–20:13",
+        "title_zh": "从西奈至加低斯：旷野试炼与连番悖逆",
+        "title_en": "From Sinai to Kadesh: Wilderness Testing and Rebellion"
+      },
+      {
+        "range": "20:14–22:1",
+        "title_zh": "前往摩押平原：重踏征程与初尝胜果",
+        "title_en": "Toward the Plains of Moab: Renewed March and Early Victories"
+      },
+      {
+        "range": "22:2–25:18",
+        "title_zh": "巴兰的神谕与毗珥之罪",
+        "title_en": "Balaam's Oracles and Israel's Failure at Peor"
+      },
+      {
+        "range": "26:1–36:13",
+        "title_zh": "第二次普查与进入迦南前的筹备",
+        "title_en": "Second Census and Preparation to Enter Canaan"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "旷野熔炉中的试炼与造就",
+        "en": "Testing and Formation in the Crucible of the Wilderness"
+      },
+      {
+        "zh": "人的悖逆与神不离不弃的信实",
+        "en": "Human Rebellion Answered by God's Patient Faithfulness"
+      },
+      {
+        "zh": "圣洁同在下的营地与敬拜秩序",
+        "en": "God's Holy Presence and Ordered Worship"
+      },
+      {
+        "zh": "跨世代的更新与应许延续",
+        "en": "Generational Renewal and an Unstoppable Promise"
+      },
+      {
+        "zh": "日常圣约中的忠心与外邦视野下的祝福",
+        "en": "Everyday Covenant Obedience and Blessing Beyond Borders"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "旷野数点与利未职分",
+      "title_en": "The First Census and Levites' Duty",
+      "summary_zh": "耶和华在西奈旷野的会幕中吩咐摩西和亚伦，在十二位各支派首领的协助下，按宗族、家系和名字逐一登记所有二十岁以上、有作战能力的男子，总计六十万三千五百五十人。利未支派未被列入军中统计，而是蒙指派专责管理、拆卸、搬运和看守放约柜的圣幕。以色列人遵照耶和华的吩咐各归本营本旗，由利未人在圣幕四周扎营守卫。",
+      "summary_en": "From the Tent of Meeting in the Wilderness of Sinai, the LORD commands Moses and Aaron, assisted by twelve tribal leaders, to register every Israelite man twenty years old or older who can serve in the army, totaling 603,550. The tribe of Levi is excluded from this military count and instead appointed to care for, transport, set up, and guard the tabernacle of the Testimony. Israel obeys completely, camping by divisions around the Levites and the sacred tabernacle.",
+      "context_zh": "民数记开篇记述以色列人出埃及后第二年二月一日，他们在西奈旷野准备启程前往应许之地。本章由耶和华在会幕中对摩西说话，吩咐他与亚伦及十二位支派首领组织人口统计。",
+      "context_en": "Numbers opens on the first day of the second month of the second year after the exodus, as Israel prepares to depart the Wilderness of Sinai for the Promised Land. Here the LORD speaks to Moses from the Tent of Meeting, issuing commands carried out by Moses, Aaron, and twelve tribal leaders.",
+      "key_verse_ref": "52-53",
+      "key_verse_note_zh": "这两节道出整次统计与编组的属灵核心：以色列各支派虽按军队各归本营，营地最中心却是安放约柜的圣幕，并由利未人在四周看守，免得百姓触怒神。",
+      "key_verse_note_en": "These verses reveal the spiritual heart of the census: Israel camps in military order, yet the tabernacle of the Testimony stands at the center, guarded by the Levites so that no wrath falls on the congregation.",
+      "briefing_intro_zh": "欢迎来到民数记第一章。以色列人出埃及一年多后，在西奈旷野准备启程。神吩咐摩西按宗族数点能作战的男子，并把利未人分别出来看守圣幕。听的时候，请留意神怎样有条理地组织祂的百姓。",
+      "briefing_intro_en": "Welcome to Numbers chapter one. Just over a year after leaving Egypt, Israel is preparing to leave the Wilderness of Sinai for the Promised Land. God calls Moses to count every fighting-age man by family, while setting the Levites apart to guard the tabernacle. Notice how carefully God organizes his people.",
+      "briefing_takeaway_zh": "这章虽然有很多数字和名字，却提醒我们：在神眼中每个人都被记名认识。祂既呼召百姓整齐前行，也把圣幕和祂自己的同在放在营地最中心。",
+      "briefing_takeaway_en": "Behind all these numbers and names lies a quiet assurance: God knows every person by name. As he forms Israel for the journey ahead, he places his sacred tabernacle right at the heart of their camp.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "从二十岁以外",
+          "modern_phrase": "二十岁以上",
+          "bsb_phrase": "twenty years of age or older",
+          "original_term": "מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה (miben esrim shanah vama'lah) — from twenty years old and upward",
+          "explanation_zh": "1919年和合本沿用早期书面语“以外”表示“往上、以上”，现代读者容易误会为不包含二十岁或二十岁之外。现代中文译本译作“二十岁以上”，与希伯来原文及BSB一致，清楚传达包括二十岁及更年长的男子。",
+          "explanation_en": "In early twentieth-century Chinese, the 1919 CUV phrasing meant upward from twenty, which modern readers can easily misread as excluding twenty-year-olds. Both cmncbs and BSB clearly convey the Hebrew inclusive sense: twenty years of age or older."
+        },
+        {
+          "verse_ref": "52",
+          "verse_start": 52,
+          "cuv_phrase": "各归本纛",
+          "modern_phrase": "各归本旗",
+          "bsb_phrase": "under his own standard",
+          "original_term": "דֶּגֶל (degel) — military standard or banner",
+          "explanation_zh": "和合本保留了古代军中大旗的专称“纛”（读音dào），这个字非常古雅，但现代读者往往陌生难认。现代中文译本改译为“旗”，与BSB的“standard”相呼应，让人一眼明白各支派依本旗扎营的景象。",
+          "explanation_en": "The 1919 CUV preserves the classical military term for a large command banner, a rare character unfamiliar to many contemporary readers. Rendering it simply as flag in cmncbs matches BSB's standard and immediately clarifies how each division camped under its own emblem."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "安营与启行的次序",
+      "title_en": "Order of the Camp and March",
+      "summary_zh": "耶和华吩咐摩西和亚伦，将以色列十二支派分为四个营区，分别驻扎在会幕四围的东南西北，并按规定次序启行。犹大、吕便、以法莲和但各领三个支派，依次成为前队、第二队、第三队和后队，而会幕和利未人居中同行。除利未人外，总计六十万三千五百五十人，以色列人照着神的吩咐顺利安营并启行。",
+      "summary_en": "The Lord instructs Moses and Aaron to arrange the twelve tribes of Israel into four three-tribe camps around the east, south, west, and north sides of the Tent of Meeting, each with its own marching order. Judah leads first, followed by Reuben, with the Tent of Meeting and the Levites traveling in the center, and Ephraim and Dan following behind. Excluding the Levites, the numbered troops total 603,550, and the Israelites faithfully camp and set out exactly as the Lord commanded.",
+      "context_zh": "继第一章完成人口普查后，耶和华再次对摩西和亚伦说话，为以色列人在旷野的集体生活建立空间布局与行军秩序。本章记录的是神直接颁布的营地与启行规定。",
+      "context_en": "Following the census in chapter 1, the Lord speaks directly to Moses and Aaron to organize Israel's wilderness camp and line of march. The entire chapter records God's spatial and operational blueprint for the community.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这一节揭示了整个营地安排的核心：会幕并非边缘的建筑，而是位于各营正中央，在安营与启行时都居于以色列人当中。",
+      "key_verse_note_en": "This verse reveals the heart of the camp layout: the Tent of Meeting is not tucked away on the margins, but travels right in the middle of the people, anchoring both their rest and their journey.",
+      "briefing_intro_zh": "读民数记第二章时，你可能会觉得像在听一份军事名单。但其实神正在为刚出埃及的以色列人画出一张秩序井然的生活蓝图。听的时候不妨留意，在这四个方阵的正中央，究竟安置着什么。",
+      "briefing_intro_en": "At first glance, Numbers chapter two can sound like a roll call of numbers and names. Yet God is carefully arranging a newly freed nation into a structured, protected community. As you listen, notice what sits right at the very center of every camp and march.",
+      "briefing_takeaway_zh": "十二支派各有本位，而会幕始终在他们中间。今天的我们也一样，在忙碌与迁移的日子里，可以把神放在生活的中心，彼此守望前行。",
+      "briefing_takeaway_en": "Every tribe had its place, and the Tent of Meeting remained right in their midst. In the same way, our lives find steady order when we keep God at the center of our daily movement.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "对着会幕的四围安营",
+          "modern_phrase": "在会幕四围稍远的地方安营",
+          "bsb_phrase": "camp around the Tent of Meeting at a distance from it",
+          "original_term": "מִנֶּגֶד (minneged) — opposite, at a respectful distance",
+          "explanation_zh": "和合本译作「对着会幕的四围」，忠实传达了面对会幕的方向感；现代中文圣经与BSB进一步译出希伯来原文包含的「稍远的地方」这层含义，帮助读者看出这是出于对神圣洁同在的敬畏而保持的安全距离。",
+          "explanation_en": "The 1919 CUV captures the directional sense of facing the Tent of Meeting, while the modern Chinese rendering and BSB bring out the Hebrew nuance of keeping a respectful distance—reflecting Israel's reverence for God's holiness."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "各按本位，各归本纛",
+          "modern_phrase": "各就各位，各归本旗",
+          "bsb_phrase": "each in his own place under his standard",
+          "original_term": "דֶּגֶל (degel) — standard, camp banner or division",
+          "explanation_zh": "和合本沿用古雅用字「纛」（dào，指大旗），在当时颇具军旅庄重感；现代中文圣经改用浅显易懂的「旗」，与BSB的「standard」相呼应，让今天读者一眼就能明白这是识别各营区的旗帜。",
+          "explanation_en": "The 1919 CUV uses the rare, classical character 纛 (dào) to convey a grand military banner, which can be opaque to modern readers. Rendering it simply as 旗 alongside the BSB's 'standard' immediately clarifies its function as a camp-identifying banner."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "利未人的拣选与职分",
+      "title_en": "The Levites Appointed and Firstborn Redeemed",
+      "summary_zh": "本章先记述亚伦的儿子，说明拿答与亚比户因献凡火死在耶和华面前，只剩以利亚撒和以他玛辅助亚伦。接着，耶和华拣选利未支派协助祭司看守圣幕，代替以色列人一切头生的长子归给祂。摩西随后统计一个月以上的利未男性，安排革顺、哥辖、米拉利三族驻守圣幕西、南、北三面，而摩西与亚伦家族驻守东面，最后登记以色列长子并为多出利未人数的二百七十三人收取赎银。",
+      "summary_en": "This chapter introduces Aaron's sons, noting that Nadab and Abihu died offering unauthorized fire, leaving Eleazar and Ithamar to serve alongside Aaron. The LORD assigns the tribe of Levi to assist the priests and take the place of every Israelite firstborn son, whom He consecrated at the Exodus. Moses then numbers the Levite males a month old or more, stations the Gershonite, Kohathite, and Merarite clans around the tabernacle with Moses and Aaron on the east, and collects redemption silver for the 273 Israelite firstborn who outnumber the Levites.",
+      "context_zh": "本章位于《民数记》西奈旷野的编组记载中，紧接营盘安排之后，转而确立圣幕的服事与守护秩序。全章主要由耶和华向摩西颁布祭司与利未人的职分及人口统计吩咐。",
+      "context_en": "Set in the Wilderness of Sinai near the start of Numbers, this chapter moves from the camp arrangement to the sacred order of tabernacle service. The LORD is the primary speaker, instructing Moses on the priesthood, the Levites, and the redemption of Israel's firstborn.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这两节揭示了拣选利未人的核心缘由：耶和华曾在埃及击杀长子时把以色列一切头生的分别为圣归给自己，如今由利未人代替他们专职服事。",
+      "key_verse_note_en": "These verses explain the reason behind choosing the Levites: because the LORD consecrated every Israelite firstborn on the day He struck down Egypt's firstborn, the Levites now serve as their dedicated substitutes.",
+      "briefing_intro_zh": "欢迎来到民数记第三章。在安排好各支派后，上帝接着确立谁来守护圣幕的圣洁。在这一章里，你会看到利未三族怎样细致分工，也会明白上帝为何拣选他们代替以色列所有的长子归给自己。",
+      "briefing_intro_en": "Welcome to Numbers chapter three. Having arranged the tribes around the camp, God now establishes who will care for the holiness of the tabernacle. As you listen, notice the solemn reminder from Aaron's family, the careful duties given to each Levite clan, and why they stand in place of Israel's firstborn.",
+      "briefing_takeaway_zh": "上帝的圣洁借着秩序得到守护。利未人不论看守约柜还是照管绳索与木板，都在替全体会众守护上帝同在的圣所，每一份忠心都极其珍贵。",
+      "briefing_takeaway_en": "God's holiness is guarded through faithful order. Whether caring for the ark or tending pegs and cords, every Levite served on behalf of the whole nation. No task devoted to God's presence is ever too small.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "凡一个月以外的男子",
+          "modern_phrase": "所有年龄在一个月以上的男性",
+          "bsb_phrase": "every male a month old or more",
+          "original_term": "מִבֶּן־חֹדֶשׁ וָמָעְלָה (mibben-chodesh wama'lah) — from a month old and upward",
+          "explanation_zh": "和合本的“一个月以外”是早年汉语表达，现代读者容易误解为“排除一个月大的婴儿”；新译文本“年龄在一个月以上”与英文“a month old or more”准确还原了希伯来文“从满一个月起往上算”的原意。",
+          "explanation_en": "The 1919 CUV phrasing '一个月以外' can sound to modern Chinese readers like 'other than one month old.' Both the modern Chinese '年龄在一个月以上' and BSB's 'a month old or more' accurately convey the Hebrew sense of counting upward from one month old."
+        },
+        {
+          "verse_ref": "36",
+          "verse_start": 36,
+          "cuv_phrase": "板、闩、柱子、带卯的座",
+          "modern_phrase": "木板、横闩、柱子、带凹槽的底座",
+          "bsb_phrase": "frames, crossbars, posts, bases",
+          "original_term": "קְרָשִׁים / בְּרִיחִים / עַמּוּדִים / אֲדָנִים (kerashim, berichim, ammudim, adanim) — frames, crossbars, posts, socketed bases",
+          "explanation_zh": "和合本中的单字“板”“闩”以及传统木工术语“带卯的座”对当代读者略显生涩；现代译本具体化为“木板、横闩”和“带凹槽的底座”，结合英文的“frames, crossbars, posts, bases”，让圣幕可拆卸的骨架结构一目了然。",
+          "explanation_en": "The 1919 CUV uses terse single-character terms and the traditional carpentry phrase '带卯的座' (mortised sockets), which can feel opaque today. Modern Chinese '木板、横闩、柱子、带凹槽的底座' alongside BSB's 'frames, crossbars, posts, bases' vividly pictures the portable framework of the tabernacle."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "利未三族职责与统计",
+      "title_en": "Duties and Census of Three Levite Clans",
+      "summary_zh": "耶和华向摩西和亚伦详细交代了利未三个宗族搬运会幕的具体职责：哥辖子孙须等祭司将约柜、供饼桌、灯台和坛等至圣之物妥善遮盖后才能抬运，不可触摸或观看以免死亡；革顺子孙负责帷幔、顶盖与门帘；米拉利子孙负责木板、柱子、底座与橛子。随后完成人口统计，三十至五十岁可司职的利未男子共八千五百八十人。",
+      "summary_en": "The LORD gives Moses and Aaron detailed transport assignments for the three Levitical clans: the Kohathites must carry the most holy objects only after the priests cover them, never touching or looking at them lest they die; the Gershonites carry the curtains, coverings, and screens; and the Merarites carry the frames, posts, bases, and pegs. A census of qualified men aged thirty to fifty follows, totaling 8,580 Levites assigned specific tasks.",
+      "context_zh": "本章延续第三章对利未三族分工的记载，由耶和华亲自向摩西和亚伦颁布搬运圣幕的细则与壮年服事者的统计命令。第21节起转由耶和华直接向摩西交代革顺与米拉利宗族的职责，最后由摩西、亚伦及以色列首领共同完成统计。",
+      "context_en": "Continuing the overview of the Levitical clans begun in chapter 3, this chapter records the LORD speaking to Moses and Aaron to specify how the Tabernacle is to be packed, carried, and staffed. Beginning in verse 21, the LORD addresses Moses directly regarding the Gershonites and Merarites before the leaders complete the census.",
+      "key_verse_ref": "49",
+      "key_verse_note_zh": "这一节总结了整章的核心：每一位被统计的利未人都在神的命令下领受了明确的职责与当抬的器具，体现出神在圣幕服事中既重视圣洁秩序，也让每个人各司其职。",
+      "key_verse_note_en": "This closing verse captures the chapter's heart: under the LORD's command through Moses, every registered Levite received a specific task and burden, uniting holiness and order with purposeful service.",
+      "briefing_intro_zh": "欢迎来到民数记第四章。继前一章安排利未人的整体分工后，神在此详细交代哥辖、革顺和米拉利三族搬运会幕的职责，并统计三十到五十岁可司职的男子人数。听读时，请留意神对圣物的敬畏与护卫。",
+      "briefing_intro_en": "Welcome to Numbers chapter four. Following the broad overview of the Levites in chapter three, God now gives Moses and Aaron detailed instructions for how the Kohathites, Gershonites, and Merarites are to transport the Tabernacle, along with a census of men aged thirty to fifty. As you listen, notice God's holiness and careful protection.",
+      "briefing_takeaway_zh": "这一章让我们看见，神的圣洁值得敬畏，他也在细致安排中护卫服事他的人。八千五百八十名利未人各司其职，在神眼中，每份忠心的服事都不可或缺。",
+      "briefing_takeaway_en": "This chapter shows that God's holiness calls for reverence, yet his careful order also protects those who serve him. Among all 8,580 registered Levites, each person had a named task, showing every faithful role matters.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "肉锸子、铲子、盘子",
+          "modern_phrase": "肉叉、铲、碗",
+          "bsb_phrase": "meat forks, shovels, and sprinkling bowls",
+          "original_term": "מִזְלָג (mizlag) — meat fork; מִזְרָק (mizraq) — sprinkling bowl",
+          "explanation_zh": "1919年和合本使用的“肉锸子”属于较为生僻的古旧器物名称，且“盘子”容易让人误解为盛放食物的平盘。现代译本的“肉叉”与“碗”，配合英文的 meat forks 和 sprinkling bowls，更准确清晰地还原了祭坛上用来叉肉与洒血的礼仪器具。",
+          "explanation_en": "The 1919 CUV uses the rare, archaic term 肉锸子 (flesh-prong) and the general word 盘子 (plates), which can obscure the utensils' function. Modern Chinese (肉叉、碗) alongside BSB (meat forks, sprinkling bowls) immediately clarifies these altar tools used for handling sacrificial meat and liquid offerings."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "连片时不可进去观看圣所",
+          "modern_phrase": "不可进去看圣物，一刻都不可",
+          "bsb_phrase": "not to go in and look at the holy objects, even for a moment",
+          "original_term": "הַקֹּדֶשׁ (ha-qodesh) — the holy objects; כְּבַלַּע (ke-valla) — even for a moment / while being covered",
+          "explanation_zh": "和合本的“片时”略显文言，且译为“观看圣所”容易让读者以为禁令仅指整座会幕空间。现代中文译本改为“看圣物，一刻都不可”，并与BSB的 holy objects 和 even for a moment 相呼应，更贴切地传达出严禁窥看至圣器具的警戒。",
+          "explanation_en": "The 1919 CUV uses the slightly literary phrase 连片时 (not even a brief instant) and renders the object as 圣所 (sanctuary). Modern Chinese (看圣物，一刻都不可) and BSB (look at the holy objects, even for a moment) more precisely reflect the warning against glancing at the sacred furnishings themselves."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "营地洁净与信实条例",
+      "title_en": "Purity, Restitution, and Marital Faithfulness",
+      "summary_zh": "耶和华向摩西颁布三项关乎以色列全营圣洁与道德的条例。首先，将患麻风病、漏症及因碰过死尸而不洁净的人送到营外，以维护神所居住营地的洁净。其次，若有人亏负他人并失信于神，必须认罪并加赔五分之一；最后设立怀疑妻子不贞的条例，将隐秘的指控带到耶和华面前由神审断。",
+      "summary_en": "The LORD gives Moses three laws to protect the purity and moral integrity of Israel's camp. First, anyone ceremonially unclean from a skin disease, bodily discharge, or contact with a dead body must stay outside the camp where God dwells. Second, those who wrong another person must confess and make full restitution plus a fifth; finally, a husband's suspicion of marital unfaithfulness is brought before the LORD through the priest for judgment.",
+      "context_zh": "本章开启《民数记》5章1节至10章10节关于礼仪洁净与社群秩序的律法段落，由耶和华亲自吩咐摩西转告以色列人。",
+      "context_en": "This chapter opens a section of legal instructions (Numbers 5:1–10:10) aimed at guarding the holiness of Israel, as the LORD speaks to Moses for the people.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "亏负邻舍不只关乎人与人的纠纷，更是失信于神；这句经文把日常伦理与对神的忠诚紧密连在一起。",
+      "key_verse_note_en": "Wronging another person is not merely a social offense; it is an act of unfaithfulness against the LORD, tying everyday ethics directly to covenant loyalty.",
+      "briefing_intro_zh": "欢迎来到民数记第五章。以色列人在旷野安营，神住在他们中间。这一章通过三个条例，带我们看见神如何看重营地的圣洁、人与人之间的诚实赔偿，以及婚姻中的忠诚。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to Numbers chapter five. As Israel camps around the tabernacle, God dwells right in their midst. This chapter brings three laws that show how deeply God cares about a holy camp, honest restitution, and faithfulness in marriage. Let us listen closely to these words.",
+      "briefing_takeaway_zh": "愿今天的经文提醒我们：神看重我们与祂的关系，也同样看重我们怎样对待身边的人。亏负别人就是失信于神，愿我们以诚实、洁净和忠诚回应祂的同在。",
+      "briefing_takeaway_en": "May this chapter remind us that holiness touches everyday relationships. How we treat our neighbors and keep our promises matters to God. Let us respond to His presence with honesty, integrity, and faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "若犯了人所常犯的罪，以致干犯耶和华",
+          "modern_phrase": "若亏负别人，以致失信于耶和华",
+          "bsb_phrase": "acts unfaithfully against the LORD by committing any sin against another",
+          "original_term": "מַעַל (ma'al) — breaking faith / unfaithfulness",
+          "explanation_zh": "和合本译作“人所常犯的罪”，容易让现代读者以为是指常见的过失；现代译本与BSB更清晰地传达了“亏负别人”就是“失信于耶和华”的关系背叛。",
+          "explanation_en": "The 1919 CUV phrasing sounds like a reference to common human sins, whereas the modern Chinese and BSB clearly capture that committing any wrong against another person is literally breaking faith with the LORD."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "疑恨的素祭，是思念的素祭，使人思念罪孽",
+          "modern_phrase": "因疑心而献上的素祭，是让人回忆过犯的素祭",
+          "bsb_phrase": "a grain offering for jealousy, an offering of memorial as a reminder of iniquity",
+          "original_term": "זִכָּרוֹן (zikkaron) — memorial / reminder",
+          "explanation_zh": "在现代汉语中，“思念”通常带有想念、眷恋之意，且“疑恨”容易让人联想到仇恨。现代译本改用“疑心”和“回忆过犯”，与BSB及希伯来原文更贴切。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term for memorial (思念) usually means fondly missing someone, and 疑恨 implies hatred. The modern rendering and BSB clarify that the offering simply brings potential iniquity to remembrance in a case of jealousy or suspicion."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "拿细耳之愿与祝福",
+      "title_en": "The Nazirite Vow and Priestly Blessing",
+      "summary_zh": "耶和华向摩西颁布了拿细耳人的条例：无论男女都可以自愿许愿把自己献给上帝，在期间内禁戒酒类与葡萄制品、不剃头发，也不挨近死尸。若有人因身边暴毙而沾染不洁，需按洁净之礼重新开始；期满后则要在会幕门口献祭剃发，结束誓愿并履约。最后，上帝指示亚伦父子奉他的名为以色列人祝福，祈求他的保护、恩典与平安。",
+      "summary_en": "The LORD gives Moses the regulations for the Nazirite vow, allowing any man or woman to voluntarily dedicate themselves to God by abstaining from grape products, leaving their hair uncut, and avoiding contact with corpses. The chapter also outlines purification and renewal if someone is unexpectedly defiled by a sudden death, as well as the offerings and shaving ritual that conclude the vow. It closes with the LORD teaching Aaron and his sons to bless the Israelites in his name with protection, grace, favor, and peace.",
+      "context_zh": "本章属于《民数记》前段关于会幕与营中秩序的条例，耶和华继续对摩西说话，向以色列人颁布自愿奉献与祭司祝福的指示。",
+      "context_en": "Set within the camp regulations at the opening of Numbers, the LORD continues speaking directly to Moses with instructions for the Israelites and the priesthood regarding voluntary devotion and the priestly blessing.",
+      "key_verse_ref": "24-26",
+      "key_verse_note_zh": "这三句层层递进的祭司祝福是圣经中最广为人知的祝祷，宣告上帝亲自带下保护、光照、恩典与平安。",
+      "key_verse_note_en": "This threefold priestly benediction is one of the best-known blessings in Scripture, declaring God's active protection, shining grace, favor, and peace over his people.",
+      "briefing_intro_zh": "欢迎来到民数记第六章。在这里，无论男女都能自愿许下拿细耳人的愿，通过一段特别的奉献生活归向耶和华。章末，上帝亲自教导亚伦父子为百姓祝福。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Numbers chapter six. Here, God opens a way for any man or woman to make a voluntary Nazirite vow, setting themselves apart in special devotion to him. Then the chapter closes with the timeless blessing Aaron and his sons speak over Israel. Let us listen together.",
+      "briefing_takeaway_zh": "这一章让我们看见，全心奉献本是甘心的回应，而耶和华也乐意藉着祭司将他的名归给百姓，用光照、恩典与平安守护他们。",
+      "briefing_takeaway_en": "This chapter reminds us that wholehearted devotion is freely offered, and even more, God delights to place his name on his people and cover them with his grace, protection, and peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "要离俗归耶和华",
+          "modern_phrase": "把自己献给耶和华",
+          "bsb_phrase": "to separate himself to the LORD",
+          "original_term": "נָזִיר (nazir) — separated, consecrated",
+          "explanation_zh": "和合本传统译词“离俗”在现代汉语中容易让人联想到远离红尘的隐修生活。现代译本译为“把自己献给耶和华”，配合英文直译“分别出来归给耶和华”，更清晰地传达出拿细耳人是甘心将自己分别出来、专心委身于上帝的含义。",
+          "explanation_en": "The traditional 1919 CUV term 离俗 ('leave the secular world') can unintentionally sound like permanent monastic withdrawal to modern Chinese readers. Both the modern Chinese rendering ('dedicate oneself to the LORD') and the BSB ('to separate himself to the LORD') more clearly capture the Hebrew sense of voluntary, focused consecration to God."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "愿耶和华向你仰脸",
+          "modern_phrase": "愿耶和华笑颜垂顾你",
+          "bsb_phrase": "may the LORD lift up His countenance toward you",
+          "original_term": "יִשָּׂא פָנָיו (yissa panav) — lifting one's face in favor",
+          "explanation_zh": "和合本照希伯来文直译“向你仰脸”，现代读者初看容易觉得动作生硬或含义不明。现代译本将其意译为“笑颜垂顾你”，对照英文保留的古典表达，清楚地显明这是上帝转脸眷顾、赐予接纳与喜悦的温暖祝福。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 向你仰脸 ('tilt his face upward toward you'), which can feel obscure or awkward in contemporary Chinese. While the BSB preserves the classic English phrasing, the modern Chinese rendering ('look upon you with a smiling face') warmly clarifies the Hebrew image of God's attentive favor and delight."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "圣幕落成与支派献礼",
+      "title_en": "Offerings for the Tabernacle Dedication",
+      "summary_zh": "摩西支好并膏抹圣幕与祭坛后，以色列十二支派的首领首先献上六辆篷车和十二头公牛，按需要分给革顺和米拉利子孙用于搬运，哥辖子孙则须用肩扛圣物。随后十二天里，各支派首领每天一人轮流献上完全相同的金银器皿、香与各类祭牲，作为献坛之礼。全章在摩西进入会幕、听见耶和华从施恩座上与他说话的静谧场景中收束。",
+      "summary_en": "After Moses finishes setting up and anointing the tabernacle and its altar, Israel's twelve tribal leaders present six covered carts and twelve oxen, which Moses distributes to the Gershonites and Merarites while the Kohathites continue carrying the holy objects on their shoulders. Over the next twelve days, each leader comes forward one by one with an identical offering of silver and gold vessels, incense, and sacrificial animals to dedicate the altar. The chapter closes with Moses entering the Tent of Meeting and hearing the LORD speak to him from between the two cherubim above the atonement cover.",
+      "context_zh": "本章紧接利未人搬运圣幕的分工安排，将时间回溯至摩西立好圣幕、膏抹成圣的那一天，记录以色列全体十二支派如何共同参与奉献。叙述主要记录了各支派的供物清单，并穿插了耶和华对摩西的指示。",
+      "context_en": "Following the instructions for the Levites' camp duties, this chapter looks back to the day Moses finished setting up and consecrating the tabernacle, recording how all twelve tribes shared in its dedication. It blends the LORD's brief instructions to Moses with a full, formal inventory of every leader's gift.",
+      "key_verse_ref": "89",
+      "key_verse_note_zh": "在冗长的十二日献礼清单之后，全章以这一安静而荣耀的时刻收尾：所有礼仪与奉献的最终目的，是让神能亲自在施恩座上与人相遇、向人说话。",
+      "key_verse_note_en": "After twelve days of carefully listed offerings, the chapter concludes with this quiet, breathtaking moment: every vessel and sacrifice serves a greater purpose—the LORD meeting and speaking with Moses from above the atonement cover.",
+      "briefing_intro_zh": "欢迎来到民数记第七章。今天我们回到圣幕立好并膏抹成圣的日子，看十二支派如何依次献上篷车、公牛与献坛之礼。听读时不妨留意这份看似重复的清单所体现的平等尊荣，以及全章末尾那句温暖的回应。",
+      "briefing_intro_en": "Welcome to Numbers chapter seven. Today we step back to the day the tabernacle was consecrated and watch all twelve tribal leaders bring their offerings over twelve days. Listen for the quiet dignity in the repetition, and stay tuned for the gentle, unforgettable voice waiting at the very end.",
+      "briefing_takeaway_zh": "神不偏待任何支派，每一份按次序献上的礼物都被一一铭记。而所有预备与奉献的终点，不过是祂亲自从施恩座上向我们说话的同在。",
+      "briefing_takeaway_en": "Not a single tribe's gift is overlooked; every offering is recorded with equal honor. And all this careful preparation leads to one simple wonder: God speaking directly to Moses from the atonement cover.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "都是按圣所的平",
+          "modern_phrase": "重量都以圣所的秤为准",
+          "bsb_phrase": "both according to the sanctuary shekel",
+          "original_term": "בְּשֶׁקֶל הַקֹּדֶשׁ (besheqel haqodesh) — sanctuary shekel standard",
+          "explanation_zh": "1919年和合本用古雅的“平”指称衡重的标准器具，现代读者容易感到陌生。现代译本改译为“以圣所的秤为准”，并结合英文“按圣所舍客勒的标准”，让人一眼明白这是指以圣所统一核定的法码为准，确保十二支派的银器分量公正一致。",
+          "explanation_en": "The 1919 CUV uses the archaic single character 平 for a standard balance, which can puzzle modern Chinese readers. Both the modern Chinese rendering ('measured by the sanctuary scale') and the BSB clarify that these vessels were weighed against the sanctuary's official shekel standard."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "一个金盂，重十舍客勒，盛满了香",
+          "modern_phrase": "一个重一百一十克盛满香的金碟子",
+          "bsb_phrase": "one gold dish weighing ten shekels, filled with incense",
+          "original_term": "כַּף (kaph) & שֶׁקֶל (sheqel) — palm-shaped dish & weight unit",
+          "explanation_zh": "和合本译作“金盂”，在古汉语中指盛器，但当代读者不太常用，且“十舍客勒”也难以直观想象多重。现代中文译本用“金碟子”对应浅碟状香器，并将重量换算成“一百一十克”，使读者能立刻在脑海中还原这件供物的形制与分量。",
+          "explanation_en": "The 1919 CUV term 金盂 (golden bowl/basin) sounds literary and unfamiliar today, and 'ten shekels' gives little sense of weight on its own. Modern Chinese renders it as a 'gold dish'—matching the BSB and the palm-shaped Hebrew term kaph—and converts the weight to 110 grams so readers can immediately picture it."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "点灯与献上利未人",
+      "title_en": "The Lampstand and Consecration of the Levites",
+      "summary_zh": "耶和华首先吩咐亚伦安放七盏金灯，使灯光照亮用金子锤制而成的灯台前方。接着，神指示摩西和亚伦洁净利未人，借以色列人按手、献上赎罪祭与燔祭，将他们当作摇祭归给神，以代替以色列人所有的长子，并在会幕中协助亚伦父子司职，免得百姓因接近圣所遭祸。最后，神规定了利未人服事的年限：二十五岁以上进入会幕司职，五十岁退休，之后仍可协助弟兄看守会幕。",
+      "summary_en": "The LORD first directs Aaron to arrange the seven lamps so they illuminate the front of the hammered gold lampstand made according to the pattern shown to Moses. Next, God outlines the cleansing and dedication of the Levites through sprinkling, shaving, washing, laying on of hands, and sacrifices, presenting them as a wave offering and a gift to Aaron and his sons in place of Israel's firstborn. Finally, the LORD sets the term of Levite service, calling men twenty-five and older to serve at the Tent of Meeting until retiring at fifty, after which they may assist their brothers in fulfilling their duties.",
+      "context_zh": "本章位于《民数记》前半段关于会幕安排与旷野预备的段落之中，紧接前文对圣所事务与奉献的规定。全章由耶和华三次对摩西说话组成，内容涉及亚伦安放金灯台以及利未人正式进入会幕服事的程序。",
+      "context_en": "Within the opening section of Numbers organizing Israel around the Tent of Meeting, this chapter records three direct speeches from the LORD to Moses. He gives instructions for Aaron's lighting of the lampstand and establishes how the Levites enter, carry out, and eventually retire from sanctuary service.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "此节概括了利未人奉献的核心意义：他们是神从以色列人中赐给亚伦父子的礼物，代替百姓在会幕中司职并赎罪，使以色列人在亲近神圣所时免受灾祸。",
+      "key_verse_note_en": "This verse captures the heart of the Levites' calling: given by God as a gift to Aaron and his sons, they serve and make atonement on Israel's behalf so the people may remain safe from plague when approaching the sanctuary.",
+      "briefing_intro_zh": "欢迎来到民数记第八章。这一章先讲亚伦如何安放七盏金灯，照亮灯台前方；接着，神吩咐洁净利未人，把他们当作摇祭献上，代替长子在会幕服事。让我们一起聆听这章关于光与奉献的吩咐。",
+      "briefing_intro_en": "Welcome to Numbers chapter eight. Here, God first instructs Aaron to position the seven lamps so they illuminate the space before the golden lampstand. Then the Levites are cleansed and presented as a wave offering, serving in place of Israel's firstborn. Listen for how light and dedicated service belong together.",
+      "briefing_takeaway_zh": "读完这一章，我们看见神连灯光方向和服事年限都细心安排。五十岁退休的利未人仍能协助弟兄，可见在神家中，每个阶段都有合宜的位置。",
+      "briefing_takeaway_en": "As we finish this chapter, notice God's care in every detail, from how the lamps shine to when the Levites retire. Even after stepping back from regular work, they still assist their brothers.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "用除罪水弹在他们身上",
+          "modern_phrase": "把洁净水洒在他们身上",
+          "bsb_phrase": "Sprinkle them with the water of purification.",
+          "original_term": "נָזָה (nazah) — to sprinkle; מֵי חַטָּאת (mei chattat) — water of purification",
+          "explanation_zh": "1919年和合本沿用古白话的「弹」字表示挥洒液体，当代读者容易误解为弹出或弹射；现代中文译本改译为「洒」，并与BSB的“sprinkle”呼应，准确传达洁净仪式中洒水的动作。同时，「洁净水」也清楚点出这水在礼仪上使人洁净的用意。",
+          "explanation_en": "The 1919 CUV uses the archaic verb 弹 (tan) for flicking liquid, which can puzzle modern readers who associate it with bouncing or shooting. Rendering it as 洒 (sa, sprinkle) alongside the BSB makes the ritual action unmistakable, and 洁净水 (water of purification) clarifies its ceremonial purpose."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "从二十五岁以外，他们要前来任职",
+          "modern_phrase": "二十五岁以上的利未人都要到会幕司职",
+          "bsb_phrase": "Men twenty-five years of age or older shall enter to perform the service",
+          "original_term": "מִבֶּן חָמֵשׁ וְעֶשְׂרִים שָׁנָה וָמַעְלָה (miben chamesh ve'esrim shanah vama'lah) — from twenty-five years old and upward",
+          "explanation_zh": "和合本的「二十五岁以外」按旧时习惯指「二十五岁及以上」，但在现代汉语里很容易被误读为排除二十五岁或二十五岁之外。现代中文译本直接译为「二十五岁以上」，与BSB的“twenty-five years of age or older”完全一致，忠实还原希伯来文「向上算起」的原意。",
+          "explanation_en": "In 1919 Chinese idiom, 二十五岁以外 meant twenty-five and upward, yet today readers often misread 以外 as excluding twenty-five. The modern Chinese rendering 二十五岁以上 matches the BSB and cleanly expresses the Hebrew phrase meaning from twenty-five years old and upward."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "逾越节与云彩的引领",
+      "title_en": "The Second Passover and the Guiding Cloud",
+      "summary_zh": "耶和华吩咐以色列人在一月十四日黄昏守逾越节，但有几个人因接触死尸而不洁净，无法如期参加。摩西求问神后，神设立了补守条例，允许因不洁或出远门的人在二月十四日补守，同时警告无故不守者必须自负罪责，并允许寄居的外族人按同一律例参与。随后经文记述圣幕支起后，白天遮盖、夜间如火的云彩持续停留，以色列人无论停留两天、一个月还是一年，都完全遵照耶和华的吩咐安营或启行。",
+      "summary_en": "The LORD commands Israel to observe the Passover on the fourteenth day of the first month, but several men unclean from a dead body cannot participate and bring their dilemma to Moses. After inquiring of God, Moses delivers a provision allowing those who are unclean or traveling to observe a makeup Passover one month later, while warning clean residents not to neglect it and welcoming foreigners under the same statute. The chapter concludes with the cloud appearing like fire by night over the tabernacle; whether it stays two days, a month, or a year, Israel camps and sets out strictly at the LORD's command.",
+      "context_zh": "以色列人出埃及后第二年一月，仍停留在西奈旷野。耶和华在圣幕支起后的这段时期对摩西说话，回应百姓关于逾越节的疑问，并指示他们如何跟随云彩的引领。",
+      "context_en": "In the first month of the second year after leaving Egypt, Israel is still encamped in the Wilderness of Sinai. The LORD speaks to Moses in response to a practical question about the Passover and details how His cloud directs the camp's movements.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "本节点出了全章乃至旷野旅程的核心节奏：无论是停留还是前行，以色列人的安全感与方向感都系于耶和华借摩西所赐的吩咐。",
+      "key_verse_note_en": "This concluding verse captures the rhythm of the entire wilderness journey: Israel's security and direction rested entirely on obeying the LORD's command to stay or to move.",
+      "briefing_intro_zh": "欢迎来到民数记第九章。以色列人离开埃及满一年，在西奈旷野准备守逾越节。有人因不洁净无法如期参加，神会怎样回应？随后，他们也将借着白天遮盖、夜间如火的云彩，学习按神的吩咐起行或安营。",
+      "briefing_intro_en": "Welcome to Numbers chapter nine. One year after leaving Egypt, Israel prepares to observe the Passover at Sinai. When some men cannot participate due to impurity, God makes a gracious provision. Then, through a cloud appearing like fire by night, Israel learns to move and camp solely at his command.",
+      "briefing_takeaway_zh": "神既看重逾越节的记念，也体恤人的困境，为不能如期守节的人另作安排。在人生旷野中，愿我们也学习不抢跑、不拖延，照着神的引领安营或启行。",
+      "briefing_takeaway_en": "God values remembrance yet compassionately provides for those hindered by hardship. In our own wilderness seasons, may we wait patiently and move promptly, trusting the Lord's timing whether we stay camped or set out.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "应该担当他的罪",
+          "modern_phrase": "就必须自负罪责",
+          "bsb_phrase": "will bear the consequences of his sin",
+          "original_term": "חֵטְאוֹ יִשָּׂא (chet'o yissa) — bear the consequences of his sin",
+          "explanation_zh": "和合本直译希伯来语习语为“应该担当他的罪”，现代读者容易觉得含义较抽象。现代中文译本与BSB将这一法律习语清晰地表达为承担后果、自负罪责，准确传达了故意忽视逾越节的严肃性。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'ought to bear his sin,' which can sound abstract to modern ears. Both the modern Chinese version and the BSB bring out the concrete legal meaning—bearing full responsibility for the consequences of deliberately neglecting the Passover."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "几时从帐幕收上去，以色列人就几时起行",
+          "modern_phrase": "什么时候从圣幕上升起，以色列人就启行",
+          "bsb_phrase": "Whenever the cloud was lifted from above the Tent, the Israelites would set out",
+          "original_term": "הֵעָלוֹת (he'alot) — to be lifted up / ascend",
+          "explanation_zh": "和合本的“几时”和“收上去”带有早期白话色彩，“收上去”也容易让人联想到物品被收起。现代译本的“什么时候……升起”与BSB的“was lifted”更贴合希伯来语动词“上升”的画面，生动呈现云彩引领启程的动态。",
+          "explanation_en": "The 1919 CUV uses the dated conjunction 'whenever' (几时) and the phrase 'collected up' (收上去), which can obscure the visual motion of the cloud. The modern Chinese wording 'rises up' and the BSB's 'was lifted' more vividly capture the Hebrew verb for ascending, clarifying how the cloud signaled departure."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "银号引路，离开西奈",
+      "title_en": "Silver Trumpets and Departure from Sinai",
+      "summary_zh": "上帝吩咐摩西打造两支银号，由祭司负责吹响，用来招聚会众、发出拔营号令，以及在作战和节期中蒙上帝眷顾。第二年二月二十日，云彩从圣幕升起，以色列各支派便按照次序离开西奈旷野，前往巴兰旷野。启程前摩西挽留熟悉旷野的何巴做向导，而约柜与云彩始终引领队伍，摩西则在约柜出发和停驻时献上祷告。",
+      "summary_en": "The LORD instructs Moses to make two hammered silver trumpets for the priests to assemble the community, signal the camps to move, call for God’s remembrance in battle, and mark joyous festivals and new moons. On the twentieth day of the second month of the second year, the cloud lifts from the tabernacle, and Israel departs the Wilderness of Sinai in ordered divisions toward the Wilderness of Paran. Moses urges Hobab to serve as their wilderness guide, while the ark and cloud lead the three-day journey, framed by Moses’ prayers whenever the ark sets out or rests.",
+      "context_zh": "本段紧接民数记前九章在西奈旷野的律例与编组安排，标志着以色列人正式启程前往上帝应许之地。前半部分是耶和华对摩西的直接吩咐，后半部分叙述全会众拔营前行的次序及摩西与何巴的对话。",
+      "context_en": "Following the camp organization and preparations in the Wilderness of Sinai, this chapter marks Israel’s pivotal departure toward the land God promised them. It opens with the LORD speaking to Moses about the trumpets and then recounts the marching order, Moses’ conversation with Hobab, and the ark leading the way.",
+      "key_verse_ref": "35-36",
+      "key_verse_note_zh": "这两节记录了摩西在约柜每次启程和停住时的祷告，凝练出本章的核心信念：以色列的前进与安歇，都仰赖耶和华亲自开路、胜过仇敌并回到百姓中间同住。",
+      "key_verse_note_en": "These twin prayers capture the theological heart of the chapter: Israel’s every departure and rest depends on the LORD rising ahead to scatter enemies and returning to dwell among His people.",
+      "briefing_intro_zh": "来到第二年二月二十日，以色列人终于要离开西奈旷野了。这一章里，上帝先吩咐摩西打造两支银号来统一号令，随后记载各支派依序拔营启程。听的时候，请特别留意摩西在约柜出发和停下时的简短祷告。",
+      "briefing_intro_en": "It is a turning point in Israel’s journey: time to leave Mount Sinai. In Numbers chapter ten, God commands Moses to make two silver trumpets to guide the camp, and then the tribes finally set out in order. As you listen, notice Moses’ short prayers whenever the ark moves or rests.",
+      "briefing_takeaway_zh": "踏上未知的旷野并不容易，但以色列人并非独自摸索。银号、云彩和约柜提醒我们：无论前路如何，上帝走在前面，也停驻在我们中间。",
+      "briefing_takeaway_en": "Stepping into the wilderness was daunting, yet Israel did not walk blindly. The trumpets, the cloud, and the ark remind us that God leads His people forward and rests right among them.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "吹出大声",
+          "modern_phrase": "吹响拔营的号令",
+          "bsb_phrase": "sound short blasts",
+          "original_term": "תְּרוּעָה (teru'ah) — alarm blast or signal blast",
+          "explanation_zh": "1919年和合本直译为“吹出大声”，现代读者容易以为只是音量大小的区别。现代译本与BSB清晰地传达出这是一种不同于平缓长音的特殊短促号声，专门用来发出拔营或紧急行动的信号。",
+          "explanation_en": "The 1919 CUV translates the Hebrew term literally as 'blow a loud sound,' which can sound like a matter of volume alone. The modern Chinese and BSB renderings clarify that this was a distinct, staccato alarm blast signaling the camps to break camp and move out."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "犹大营的纛",
+          "modern_phrase": "犹大旗下的营队",
+          "bsb_phrase": "divisions of the camp of Judah set out under their standard",
+          "original_term": "דֶּגֶל (degel) — standard, banner, or military division",
+          "explanation_zh": "和合本保留了古汉语军旗用字“纛”（dào），对当代读者来说十分生僻难懂。现代译本与BSB将其译为“旗下的营队”和“under their standard”，准确且一目了然地表达了各支派在旗帜下编队行进的画面。",
+          "explanation_en": "The 1919 CUV uses the rare archaic character 纛 (dào) for a military banner, which most contemporary readers cannot easily recognize. The modern Chinese and BSB renderings clearly convey the sense of tribal divisions marching together beneath their identifying standard."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "旷野怨言与神的供应",
+      "title_en": "Complaints, Seventy Elders, and Quail",
+      "summary_zh": "以色列人在旷野行进时接连发怨言，先因艰难抱怨引来火烧营边，后又贪恋埃及美食、厌倦吗哪。面对不堪重负的摩西，耶和华一方面招聚七十位长老领受祂的灵来分担重任，另一方面降下海量鹌鹑回应百姓的索求。然而因百姓心怀贪欲、厌弃耶和华，他们在肉尚未嚼烂时便遭受了大灾。",
+      "summary_en": "As Israel marches through the wilderness, their complaints about hardship trigger a consuming fire at the camp's edge, followed by weeping over manna and cravings for the food of Egypt. When an overwhelmed Moses begs for relief, God shares his Spirit with seventy elders to help carry the leadership burden and promises a month's supply of quail. Yet because the people rejected the Lord in their craving, a severe plague strikes them while the meat is still between their teeth.",
+      "context_zh": "本章承接以色列人离开西奈山后的旷野行程，记述他们在路上的抱怨与摩西的挣扎。叙述者以第三人称记事，当中记载了百姓的哭诉、摩西的哀告、约书亚的建言以及耶和华的话语。",
+      "context_en": "Set during Israel's wilderness journey after leaving Mount Sinai, this chapter introduces the cycle of complaint and judgment that marks much of Numbers. Told by the narrator, it alternates between the weeping people, an exhausted Moses, Joshua's zealous warning, and the Lord's replies.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "当摩西怀疑如何在旷野喂饱六十万男子时，耶和华以这句话反问他，提醒人不要用眼前有限的资源去衡量神的应许与能力。",
+      "key_verse_note_en": "When Moses wonders how 600,000 men can be fed with meat in the wilderness, God asks this piercing question to remind him that human scarcity never limits divine power.",
+      "briefing_intro_zh": "欢迎收听民数记第十一章。旷野的艰辛让以色列人开始怨声载道，甚至怀念起埃及的食物。这一章既有百姓的哭诉，也有摩西筋疲力尽的祷告。请留意神怎样分担领袖的重担，又如何回应人的不信与贪心。",
+      "briefing_intro_en": "Welcome to Numbers chapter eleven. Out on the tough wilderness road, Israel starts complaining and longing for Egypt's menu, while Moses hits his breaking point. As you listen, notice how God gently shares the leadership burden with seventy elders and confronts human doubt with astonishing power.",
+      "briefing_takeaway_zh": "这一章提醒我们，神体恤像摩西那样精疲力尽的仆人，会差派同伴与我们同行；同时，祂的臂膀从未缩短，愿我们在缺乏中学会感恩与信靠。",
+      "briefing_takeaway_en": "This chapter reminds us that God cares for weary leaders, raising up helpers to share the load. May we remember that his arm is never too short and choose gratitude over restless craving.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "现在我们的心血枯竭了",
+          "modern_phrase": "我们现在毫无胃口",
+          "bsb_phrase": "But now our appetite is gone",
+          "original_term": "נַפְשֵׁנוּ יְבֵשָׁה (nafshenu yeveshah) — lit. our soul/throat is dried up, meaning appetite is gone",
+          "explanation_zh": "1919年和合本直译希伯来语“魂”为“心血”，现代读者容易误解为心力交瘁或绝望。实际上这里的原词常指咽喉或食欲，现代中文译本与BSB译为“毫无胃口”，更精准地道出了百姓因只吃吗哪而产生的厌腻感。",
+          "explanation_en": "The 1919 CUV translates the Hebrew word nephesh here in a way that sounds to modern ears like deep emotional exhaustion. Because nephesh often refers to the throat or physical appetite, the modern Chinese rendering and the BSB make clear that the people are simply complaining that their appetite for manna has dried up."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "惟愿耶和华的百姓都受感说话",
+          "modern_phrase": "愿耶和华的子民都成为先知",
+          "bsb_phrase": "I wish that all the LORD’s people were prophets",
+          "original_term": "נְבִיאִים (nevi'im) — prophets",
+          "explanation_zh": "和合本为保持文意连贯，将此处的名词译为“受感说话”，但略显笼统，容易弱化其身份含义。现代中文译本与BSB忠实还原了希伯来语“先知”一词，更鲜明地展现出摩西宽广的胸怀：他盼望神的灵降在所有子民身上。",
+          "explanation_en": "To preserve smooth phrasing, the 1919 CUV paraphrases this noun as 'moved to speak,' which sounds somewhat general to contemporary readers. Both the modern Chinese version and the BSB directly translate the Hebrew term for 'prophets,' highlighting Moses' generous longing that God's Spirit would rest on all the people."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "神亲口为摩西辩护",
+      "title_en": "God Defends His Faithful Servant Moses",
+      "summary_zh": "米利暗和亚伦因摩西娶古实女子而批评他，并借机质疑只有摩西代表耶和华说话。耶和华在云柱中降临会幕，亲自肯定摩西在祂家里忠信可靠，表明祂与摩西面对面清晰交谈，远超一般先知的异象与梦境。米利暗随后患上麻风病，亚伦恳求摩西代求，摩西呼求上帝医治，米利暗在营外隔离七天后获接回，百姓继续前往巴兰旷野。",
+      "summary_en": "Miriam and Aaron criticize Moses over his Cushite wife and challenge his unique role as the LORD's spokesperson. Coming down in a pillar of cloud at the Tent of Meeting, the LORD affirms that Moses is faithful in all His house and speaks with Him face to face, unlike other prophets who receive visions and dreams. Miriam is struck with leprosy, Aaron pleads for mercy, and Moses cries out for her healing; after seven days confined outside the camp, Miriam returns and Israel moves on to the Wilderness of Paran.",
+      "context_zh": "接续民数记第十一章百姓在旷野的抱怨，反抗这一次来自摩西自己的家人米利暗和亚伦。故事发生在哈洗录的会幕前，由耶和华、亚伦和摩西相继发言，之后百姓起行前往巴兰旷野。",
+      "context_en": "Following Israel's grumbling in Numbers 11, rebellion now surfaces inside Moses' own family through Miriam and Aaron. The confrontation unfolds at the Tent of Meeting in Hazeroth, featuring the LORD, Aaron, and Moses, before the camp departs for the Wilderness of Paran.",
+      "key_verse_ref": "7-8",
+      "key_verse_note_zh": "这两节是全章的核心，上帝亲自将摩西与一般先知区分开来：祂在异象与梦中向先知显现，却因摩西忠信可靠而与他面对面明说，确立了摩西不可替代的属灵地位。",
+      "key_verse_note_en": "These verses anchor the chapter as God personally distinguishes Moses from ordinary prophets: while others receive visions and dreams, Moses is faithful in all God's house and speaks with Him face to face.",
+      "briefing_intro_zh": "欢迎来到民数记第十二章。百姓的抱怨刚过，这一次，批评竟然来自摩西的家人米利暗和亚伦。听的时候，请留意十分谦和的摩西如何回应，也听一听上帝怎样亲自站出来，为忠信的仆人发声。",
+      "briefing_intro_en": "Welcome to Numbers chapter twelve. After the camp's earlier complaints, opposition now hits close to home, coming from Moses' own siblings, Miriam and Aaron. As you listen, notice the quiet humility of Moses and hear how God personally steps in to defend his faithful servant.",
+      "briefing_takeaway_zh": "面对亲人的质疑，摩西没有自我辩护，而是转身替米利暗恳求医治。愿我们今天也学会把委屈交给上帝，用谦和与饶恕去爱身边的人。",
+      "briefing_takeaway_en": "When criticized by family, Moses never defended himself. Instead, he cried out to God to heal Miriam. Today, may we leave our defense to the Lord and respond with quiet humility and mercy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "就毁谤他",
+          "modern_phrase": "而批评他",
+          "bsb_phrase": "criticized Moses",
+          "original_term": "דָּבַר בְּ (dabar be-) — speak against, oppose verbally",
+          "explanation_zh": "和合本译作「毁谤」，容易让人只联想到捏造谣言或恶意诽谤；现代译本「批评」与BSB的criticized更准确地传达出希伯来文「出言反对」的本义，指米利暗和亚伦公开质疑摩西的决定与地位。",
+          "explanation_en": "The 1919 CUV term '毁谤' sounds like malicious slander or spreading falsehoods, whereas the underlying Hebrew simply means to speak against. Both cmncbs ('批评') and BSB ('criticized') better reflect Miriam and Aaron's open verbal opposition to Moses' marriage and leadership."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "便将这罪加在我们身上",
+          "modern_phrase": "而惩罚我们",
+          "bsb_phrase": "do not hold against us this sin",
+          "original_term": "שִׁית עָלֵינוּ חַטָּאת (shith alenu chattat) — lay sin upon us (hold accountable)",
+          "explanation_zh": "和合本直译希伯来习语为「将这罪加在我们身上」，现代读者可能会误解为把罪恶转移到人身上。现代中文圣经译为「而惩罚我们」，搭配BSB的do not hold against us this sin，清楚点明亚伦是在恳求摩西不要追究或降罚他们的过错。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'lay this sin upon us,' which can sound confusing to modern readers. Translating it as 'punish us' (cmncbs) and 'do not hold against us this sin' (BSB) clarifies that Aaron is pleading not to be held accountable for their foolish act."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "十二探子窥探迦南",
+      "title_en": "Twelve Spies Explore the Land of Canaan",
+      "summary_zh": "耶和华吩咐摩西从每个支派选出一位首领，共十二人从巴兰旷野出发打探迦南，其中摩西为嫩的儿子何西阿改名为约书亚。他们用了四十天考察土地、城邑和居民，在以实各谷砍下一串需要两人抬着的葡萄，回到加低斯后证实那里果然流奶与蜜。然而除了迦勒呼吁立刻上去得胜之外，其余探子却因城邑坚固和亚衲人身材高大而危言耸听，使众人陷入恐惧。",
+      "summary_en": "The LORD instructs Moses to send twelve tribal leaders from the Wilderness of Paran to spy out Canaan, and Moses gives Hoshea son of Nun the name Joshua. Over forty days they assess the land, cities, and inhabitants, returning to Kadesh with a huge cluster of grapes carried on a pole from the Valley of Eshcol and confirming the land flows with milk and honey. While Caleb urges the people to go up and conquer it, the other spies spread an alarming report about fortified cities and the towering descendants of Anak, saying they felt like grasshoppers before them.",
+      "context_zh": "本章承接以色列人在旷野的行程，此时全会众驻扎在迦南南境外的巴兰旷野加低斯。耶和华在开篇向摩西下达侦察指令，随后叙述摩西的嘱咐以及探子回报时的对话。",
+      "context_en": "This chapter catches up with Israel camped at Kadesh in the Wilderness of Paran on the southern border of Canaan. It opens with the LORD speaking to Moses to commission the mission, followed by Moses's instructions and the spies' competing responses.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "面对众人被恐惧淹没的时刻，迦勒没有否认城邑坚固或敌人强悍的事实，却以坚定的信心号召百姓立刻上去占领那地。",
+      "key_verse_note_en": "Even without denying the strength of the inhabitants or their cities, Caleb steadies the crowd and calls Israel to step forward in confident action.",
+      "briefing_intro_zh": "欢迎收听民数记第十三章。以色列人来到迦南边缘，耶和华吩咐摩西派十二位首领前去打探。接下来，请留意他们带回怎样的消息，以及面对同样的挑战时，迦勒与众人的眼光为何如此不同。",
+      "briefing_intro_en": "Welcome to Numbers chapter thirteen. At the edge of the promised land, the Lord tells Moses to send twelve tribal leaders to explore Canaan. As you listen, notice what everyone sees in the land, and how Caleb responds very differently from the fear around him.",
+      "briefing_takeaway_zh": "同样的事实，却引出两种眼光。众人只看见高大的敌人，觉得自己如蚱蜢；迦勒却确信能够得胜。愿我们今天也带着信心面对眼前的挑战。",
+      "briefing_takeaway_en": "The same facts produced two very different responses. While others felt like grasshoppers before the giants, Caleb spoke with bold confidence in victory. Today, let faith shape how you view the challenges before you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "是营盘是坚城",
+          "modern_phrase": "坚固的城池还是不设防的营地",
+          "bsb_phrase": "open camps or fortifications",
+          "original_term": "מַחֲנִים / מִבְצָרִים (machanim / mivtzarim) — camps vs. fortifications",
+          "explanation_zh": "和合本用较古旧的军事词「营盘」且省略了选择连词，读起来略显简略。现代中文译本与 BSB 清楚点出摩西要探查的战术重点：当地居民住的是不设防的露天营地，还是设防坚固的城池。",
+          "explanation_en": "The 1919 CUV uses the dated military term 营盘 in a clipped classical structure. Both the modern Chinese translation and the BSB make Moses's reconnaissance question immediately clear: whether the inhabitants lived in unwalled open camps or in fortified strongholds."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "就是伟人；他们是伟人的后裔",
+          "modern_phrase": "他们是巨人的后裔",
+          "bsb_phrase": "We even saw the Nephilim there— the descendants of Anak that come from the Nephilim!",
+          "original_term": "נְפִילִים (nephilim) — the Nephilim, ancient giants or mighty ones",
+          "explanation_zh": "在现代汉语里，「伟人」通常指品德或功绩卓著的杰出人物，很容易让人误解和合本的原意。现代中文译本改译为「巨人」准确传达了身形硕大的惊惧感，而 BSB 则保留了希伯来文专有名词 Nephilim（拿非林），让读者看见探子刻意援引上古巨人传说来渲染恐慌。",
+          "explanation_en": "In contemporary Chinese, 伟人 almost always means a noble or great historical figure, which obscures the 1919 CUV's intended sense of colossal stature. The modern Chinese rendering 巨人 removes that confusion, while the BSB preserves the Hebrew term Nephilim so readers can see how the spies invoked legendary giant figures to heighten fear."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "百姓叛逆与摩西代求",
+      "title_en": "Israel Rebels and Moses Intercedes",
+      "summary_zh": "探子归来后，以色列全会众因恐惧哭号埋怨，甚至图谋重返埃及并用石头打死劝说他们的约书亚和迦勒。耶和华的荣光显现并宣告审判，摩西以神的威名和丰盛慈爱代求，神虽赦免百姓免遭全灭，仍起誓二十岁以上发怨言的一代必倒毙旷野，儿女要飘泊四十年才能承受应许之地，惟有迦勒和约书亚得以进入。随后其余报恶信的探子遭瘟疫死亡，百姓翌日违命强行上山攻打，被亚玛力人和迦南人击溃至何珥玛。",
+      "summary_en": "After the spies' return, the Israelites weep in despair, talk of appointing a leader to go back to Egypt, and threaten to stone Joshua and Caleb for urging trust in the Lord. When the glory of the Lord appears and God threatens to destroy the nation, Moses intercedes by appealing to God's reputation among the nations and His own covenant mercy. The Lord pardons Israel yet decrees that everyone twenty and older who grumbled will die during forty years in the wilderness—leaving only Joshua and Caleb to enter—while the other spies die of plague and the people's presumptuous assault ends in defeat at Hormah.",
+      "context_zh": "本章位于民数记旷野行程的转折点，接续探子窥探迦南后的汇报，围绕会众、约书亚与迦勒、摩西以及在会幕显现的耶和华之间的对话展开。",
+      "context_en": "This chapter marks a turning point in Israel's wilderness journey following the exploration of Canaan, centered on exchanges among the congregation, Joshua and Caleb, Moses, and the Lord appearing at the Tent of Meeting.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "摩西援引神自己关于不轻易发怒、充满慈爱却决不免除罪责的宣告为百姓代求，奠定了本章神既施赦免又施行管教的基调。",
+      "key_verse_note_en": "Moses appeals directly to God's own declaration—slow to anger, abounding in loving devotion, yet not leaving the guilty unpunished—framing the chapter's tension between divine pardon and real discipline.",
+      "briefing_intro_zh": "欢迎来到民数记第十四章。探子带回迦南的消息后，百姓在恐惧中哭号埋怨，甚至想重回埃及。请特别留意约书亚和迦勒的劝告，以及摩西如何在危机中为百姓代求，祈求神的慈爱与赦免。",
+      "briefing_intro_en": "Welcome to Numbers chapter fourteen. As fear grips the camp, the Israelites weep, rebel, and talk of returning to Egypt. Listen closely to Joshua and Caleb's plea for courage, and to how Moses intercedes by reminding God of His own merciful character and faithful promises.",
+      "briefing_takeaway_zh": "神垂听代求并赐下赦免，但百姓仍须承担不信的后果。愿我们效法迦勒全心跟从主，在恐惧来临时，依然信靠神的同在。",
+      "briefing_takeaway_en": "God hears Moses and pardons the people, yet unbelief still brings real consequences. May we follow the Lord wholeheartedly like Caleb, trusting His faithful presence even when fear feels overwhelming.",
+      "clarity_notes": [
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "从二十岁以外",
+          "modern_phrase": "二十岁以上",
+          "bsb_phrase": "everyone twenty years of age or older",
+          "original_term": "מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה (mibben esrim shanah wamalah) — from twenty years old and upward",
+          "explanation_zh": "1919年和合本沿用早期书面表达「从二十岁以外」，今天的读者很容易误解为不包含二十岁。现代译本与BSB明确译作「二十岁以上」，忠实还原了希伯来文年满二十岁及往上的含意。",
+          "explanation_en": "The 1919 CUV uses the older idiom '从二十岁以外' (literally beyond twenty), which modern readers can easily misread as excluding twenty-year-olds. Both the modern Chinese rendering and the BSB make the Hebrew sense unmistakably clear: everyone aged twenty and older."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "担当你们淫行的罪",
+          "modern_phrase": "为你们的不忠而受苦",
+          "bsb_phrase": "suffer for your unfaithfulness",
+          "original_term": "זְנוּת (zenut) — covenant unfaithfulness (lit. prostitution / whoredom) ",
+          "explanation_zh": "和合本直译希伯来文隐喻作「淫行的罪」，容易让现代读者误以为指男女之间的性犯罪。现代译本与BSB将其意译为「不忠」，更准确地传达了旧约语境下背弃与神圣约的属灵不忠。",
+          "explanation_en": "The 1919 CUV translates the Hebrew metaphor literally as 'the sin of your fornication,' which can mislead modern readers into thinking of sexual immorality. Both the modern Chinese text and the BSB clarify the intended covenant meaning: unfaithfulness to the Lord."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "献祭条例与衣角穗子",
+      "title_en": "Offerings, Unintentional Sin, and Tassels",
+      "summary_zh": "耶和华借着摩西颁布以色列人进入应许之地后的献祭条例，包括素祭、奠祭与初熟麦面的举祭，并规定以色列人与寄居的外族人同守一例。本章随后区分无心之过与任意妄为：前者可借赎罪祭蒙赦免，后者则必被铲除，并记述了一名在安息日捡柴的人被用石头打死的案例。最后，上帝吩咐百姓在衣角缝上系有蓝带的穗子，时常记念并遵行祂的一切命令。",
+      "summary_en": "Through Moses, the LORD delivers laws for grain offerings, drink offerings, and firstfruits bread to be presented once Israel settles in the Promised Land, applying equally to native-born Israelites and resident foreigners. The chapter then distinguishes unintentional sin, which receives atonement and forgiveness, from defiant rebellion, which brings judgment, followed by the execution of a man caught gathering wood on the Sabbath. Finally, God commands the Israelites to sew tassels with a blue cord onto the corners of their garments to remember His commandments and live as His holy people.",
+      "context_zh": "本章开启了以色列人在旷野长期漂流的岁月，说话者是借着摩西向会众颁布条例的耶和华上帝。这些面向未来定居生活的律例，显明上帝仍为以色列人的后代保留着进入应许之地的盼望。",
+      "context_en": "This chapter opens the long period of Israel's wilderness wandering, with the LORD speaking directly to Moses to instruct the people. By giving laws for life in the Promised Land, the passage affirms that hope still awaited Israel's descendants.",
+      "key_verse_ref": "39-40",
+      "key_verse_note_zh": "衣角上的穗子不只是外在记号，更是日常的灵性提醒，引导百姓不随从自己的私欲，而是铭记上帝的命令，成为归于祂的圣洁之民。",
+      "key_verse_note_en": "The tassels serve as more than an outward badge; they act as a daily spiritual reminder turning the people away from self-directed desires toward wholehearted obedience and holiness before God.",
+      "briefing_intro_zh": "在漫长旷野岁月的开端，民数记第十五章却把目光投向应许之地。上帝借着摩西颁布献祭条例，区分无心之过与任意妄为，最后吩咐百姓在衣角缝上穗子，铭记祂的命令。让我们一起聆听。",
+      "briefing_intro_en": "As Israel's long wilderness journey begins, Numbers fifteen turns our eyes forward to the Promised Land. Through Moses, the Lord gives laws on offerings, contrasts unintentional sin with defiant rebellion, and tells His people to wear tassels as a daily reminder. Let us listen closely.",
+      "briefing_takeaway_zh": "上帝既有恩典遮盖无心之过，也看重百姓存敬畏之心遵行祂的话。愿我们在日常生活中，也时常提醒自己牢记上帝的引导，做祂圣洁的子民。",
+      "briefing_takeaway_en": "The Lord extends mercy for unintentional failure yet calls His people to reverent, faithful obedience. May we too build simple daily reminders that keep our hearts anchored in His word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "你们有错误的时候",
+          "modern_phrase": "如果你们无意间违背了",
+          "bsb_phrase": "if you stray unintentionally",
+          "original_term": "שָׁגָה (shagah) — to go astray, err inadvertently",
+          "explanation_zh": "和合本译作“有错误的时候”，语气较为宽泛，容易让人误以为泛指一切过错；现代中文圣经与BSB译出“无意间违背”及“stray unintentionally”，更准确传达希伯来原词指非蓄意偏离正路的意思。",
+          "explanation_en": "While the 1919 CUV phrasing reads broadly like simply making a mistake, both cmncbs and BSB accurately capture the Hebrew verb for inadvertently straying off course, clearly framing the contrast with willful defiance in verse 30."
+        },
+        {
+          "verse_ref": "30",
+          "verse_start": 30,
+          "cuv_phrase": "擅敢行事的",
+          "modern_phrase": "若任意妄为",
+          "bsb_phrase": "sins defiantly",
+          "original_term": "בְּיָד רָמָה (beyad ramah) — literally 'with a high hand'",
+          "explanation_zh": "和合本的“擅敢行事的”属较古雅书面语，现代读者不容易立刻体会其严重性；现代中文圣经的“任意妄为”与BSB的“sins defiantly”，更鲜明地呈现希伯来成语“高举双手”所表达的公然挑衅与蓄意悖逆。",
+          "explanation_en": "The 1919 CUV phrase is somewhat archaic and muted for contemporary readers. By rendering it as reckless defiance, cmncbs and BSB vividly reflect the Hebrew idiom 'with a high hand,' denoting open, willful rebellion against God."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "可拉叛乱与亚伦赎罪",
+      "title_en": "Korah's Rebellion and Aaron's Atonement",
+      "summary_zh": "利未人可拉联合吕便支派的大坍、亚比兰、安以及二百五十名有声望的首领反叛摩西和亚伦，质疑他们的领导与祭司职分。耶和华使地裂开吞没大坍、亚比兰的家眷和所有可拉一伙的人与财物，又降火烧死那二百五十名献香的人，并命以利亚撒把铜香炉打成薄片包祭坛以为警戒。第二天全会众再度埋怨而遭瘟疫击打，死了一万四千七百人，直到亚伦照摩西吩咐带着香炉站在活人和死人之间为民众赎罪，瘟疫才止住。",
+      "summary_en": "The Levite Korah joins Reubenites Dathan, Abiram, and On along with 250 renowned leaders to rebel against Moses and Aaron, challenging their leadership and priesthood. The LORD opens the earth to swallow Dathan, Abiram, their households, and all Korah's men and possessions, sends fire to consume the 250 men offering incense, and has their bronze censers hammered into sheets to overlay the altar as a warning. When the congregation grumbles again the next day and a plague kills 14,700 people, Aaron runs into the assembly with incense at Moses' command, stands between the living and the dead, and makes atonement so the plague stops.",
+      "context_zh": "本章位于民数记旷野漂流时期，继前几次百姓抱怨与窥探迦南失败之后，叙事转向一场更严峻的内部权柄危机。经文由叙述者讲述，主要记录了可拉一伙、大坍和亚比兰、摩西以及耶和华之间的对话与交锋。",
+      "context_en": "Situated during Israel's wilderness wanderings after earlier grumblings and the failed entry into Canaan, this chapter marks a sharper internal crisis over leadership and priestly duties. A narrator frames direct exchanges among Korah's faction, Dathan and Abiram, Moses, and the LORD.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "摩西点出这场叛乱的实质：反对神所设立的仆人，归根结底是在合谋反叛耶和华自己。",
+      "key_verse_note_en": "Moses exposes the heart of the rebellion: conspiring against God's appointed servants is ultimately a protest against the LORD Himself.",
+      "briefing_intro_zh": "欢迎来到民数记第十六章。今天我们要听一段充满张力的旷野故事：可拉和一些领袖联合反对摩西和亚伦，质疑神所设立的职分。聆听时，请留意摩西怎样在怒火与审判面前，依然俯伏为百姓代求。",
+      "briefing_intro_en": "Welcome to Numbers chapter sixteen. Today we hear a tense wilderness episode in which Korah and several leaders challenge Moses and Aaron and question the roles God appointed. As you listen, notice how Moses responds to rebellion not with pride, but by falling facedown to intercede for the people.",
+      "briefing_takeaway_zh": "反对神所设立的秩序带来了沉重的代价，但更动人的是亚伦急忙拿香炉站在活人和死人之间。愿我们珍惜各自领受的呼召，也常为身边的人代祷。",
+      "briefing_takeaway_en": "Resisting God's appointed order carried a heavy cost, yet just as striking is Aaron running with incense to stand between the living and the dead. May we treasure our own calling and intercede with mercy for others.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "不要享受他们的供物",
+          "modern_phrase": "不要接纳他们的祭物",
+          "bsb_phrase": "Do not regard their offering.",
+          "original_term": "אַל־תֵּפֶן (al-tephen, from פָּנָה panah) — do not turn toward or look favorably upon",
+          "explanation_zh": "1919年和合本用“享受”来译神悦纳祭物，对现代读者容易显得口吻突兀或过于拟人。现代译本“接纳”与BSB的“regard”更贴近希伯来原文“转向、眷顾”的意思，清楚表达摩西祈求神不要垂顾反叛者的供物。",
+          "explanation_en": "The 1919 CUV phrasing literally sounds like asking God not to enjoy their offering, which feels unusually anthropomorphic to modern Chinese readers. Both the modern Chinese rendering and BSB's \"regard\" reflect the Hebrew verb panah (to turn toward or look favorably upon) more clearly."
+        },
+        {
+          "verse_ref": "38",
+          "verse_start": 38,
+          "cuv_phrase": "犯罪、自害己命之人",
+          "modern_phrase": "因犯罪而丧命之人",
+          "bsb_phrase": "sinned at the cost of their own lives",
+          "original_term": "הַחַטָּאִים הָאֵלֶּה בְּנַפְשֹׁתָם (hachatta'im ha'elleh benaphshotam) — those who sinned at the cost of their lives",
+          "explanation_zh": "1919年和合本的“自害己命”容易让现代读者误以为这些人自寻短见。现代译本与BSB明确指出，他们是因犯罪招致审判而付出生命代价，更忠实地传达了原文的因果关系。",
+          "explanation_en": "The older CUV wording can sound to contemporary readers as though the rebels committed suicide. The modern Chinese and BSB renderings clarify the Hebrew idiom: these men did not take their own lives, but lost them as the consequence of their sin."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "亚伦的杖发芽结果",
+      "title_en": "Aaron's Staff Sprouts and Bears Almonds",
+      "summary_zh": "耶和华吩咐摩西从十二个支派的首领那里各取一根杖，写上名字，放在会幕的约柜前。第二天，唯有代表利未支派的亚伦的杖发了芽、长了花蕾、开了花，还结出熟杏。神借着这件神迹确认自己的拣选，并命人将这根杖放回约柜前警戒叛逆者，以色列人却因敬畏神的圣洁而惊呼担心灭亡。",
+      "summary_en": "The LORD instructs Moses to collect twelve staffs—one from each tribal leader with his name written on it—and place them in the Tent of Meeting before the Testimony. The next day, only Aaron's staff for the house of Levi has sprouted, budded, blossomed, and produced almonds. God commands that it be kept there as a warning to stop further grumbling, leaving the Israelites overwhelmed with fear at the danger of approaching His holy tabernacle.",
+      "context_zh": "本章紧接第十六章的争端与教训，继续巩固神所设立的祭司职分，并为第十八章的条例作铺垫。耶和华亲自向摩西颁布试验的指示，章末则记录了以色列众人因敬畏而向摩西发出的惊呼。",
+      "context_en": "This chapter follows the incidents in chapter 16 to reinforce God's chosen leadership and introduce the instructions of chapter 18. The LORD speaks directly to Moses throughout the test, while the Israelites close the chapter by crying out to Moses in alarm.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "枯干的木杖在一夜之间同时发芽、长蕾、开花并结出熟杏，超越自然规律地印证了神对亚伦和利未支派的明确拣选。",
+      "key_verse_note_en": "An ordinary wooden staff sprouting, budding, blossoming, and yielding ripe almonds overnight provides unmistakable proof that God has chosen Aaron and the tribe of Levi.",
+      "briefing_intro_zh": "接续前一章的风波，以色列人仍在质疑神所立的领袖。这一章里，神亲自安排了一场奇妙的试验，要以此明确他的拣选，平息众人的怨言。请静心聆听这十二根杖在会幕里过了一夜之后，发生了什么。",
+      "briefing_intro_en": "Following the events of chapter sixteen, the Israelites are still questioning the leaders God chose. In this brief chapter, the Lord sets up a quiet, unmistakable test inside the Tent of Meeting to settle the matter and end their grumbling. Listen closely to what happens to twelve ordinary staffs overnight.",
+      "briefing_takeaway_zh": "亚伦发芽结果的杖让人无可辩驳地看见神的拣选，也让百姓深切敬畏他的圣洁。愿我们同样尊重神的心意，以顺服止息埋怨。",
+      "briefing_takeaway_en": "Aaron's blossoming, almond-bearing staff leaves no doubt about whom God has chosen, while reminding Israel to revere His holiness. May we honor God's wisdom and trade grumbling for humble trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "你晓谕以色列人",
+          "modern_phrase": "你要吩咐以色列人",
+          "bsb_phrase": "Speak to the Israelites",
+          "original_term": "דַּבֵּר (dabber) — speak to, instruct",
+          "explanation_zh": "1919年和合本沿用早期书面语“晓谕”，语气偏向古代诏令，现代读者略感生疏；现代中文译本改为“吩咐”，配合BSB的“Speak to”，更自然地传达神指示摩西向百姓转达命令的原意。",
+          "explanation_en": "The 1919 CUV uses the archaic decree-style verb “晓谕” (proclaim/notify officially), which sounds distant to modern ears. Both the modern Chinese “吩咐” and BSB's “Speak to” render the direct command of the Hebrew verb dabber with natural clarity."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "给这些背叛之子留作记号",
+          "modern_phrase": "让叛逆之徒引以为戒",
+          "bsb_phrase": "to be kept as a sign for the rebellious",
+          "original_term": "לְאוֹת לִבְנֵי־מֶרִי (le'ot livne-meri) — a sign for the sons of rebellion",
+          "explanation_zh": "和合本忠实直译了希伯来成语“背叛之子”，并将“记号”按字面译出，但未充分凸显其警示意味；现代中文译本将其意译为“叛逆之徒”与“引以为戒”，与BSB的“a sign for the rebellious”呼应，让人一眼明白保留亚伦之杖是为了警戒后来心生怨言的人。",
+          "explanation_en": "The 1919 CUV faithfully preserves the literal Hebrew idiom “背叛之子” (sons of rebellion) and the neutral word “记号” (sign/mark). The modern Chinese rendering clarifies both the idiom and its deterrent purpose as a warning example, aligning well with BSB's “to be kept as a sign for the rebellious.”"
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "祭司与利未人的职分",
+      "title_en": "Duties and Provision for Priests and Levites",
+      "summary_zh": "神向亚伦明确祭司与利未人在圣所的职责与界限：祭司负责祭坛和至圣所事务，利未人协助看守会幕，外人不得靠近。作为酬劳，神将至圣供物、初熟之物、头生祭牲的部分以及以色列人的十分之一赐给祭司和利未人，并宣告神自己就是亚伦的产业。最后，神吩咐摩西转告利未人，要从所得的十分之一中拿出至好的一份作为举祭献给神并归给亚伦。",
+      "summary_en": "God defines clear sanctuary duties and boundaries for Aaron's priestly line and the Levites: priests tend the altar and inner sanctuary, Levites guard and assist at the Tent of Meeting, and outsiders must stay away. Because neither group receives land inheritance, God provides portions of the sacred offerings, firstfruits, and firstborn for the priests—promising to be Aaron's own portion—and grants Israel's tithes to the Levites. Finally, God tells Moses that the Levites must present a tithe of their tithe, giving the very best portion to Aaron the priest.",
+      "context_zh": "本章紧接第十六至十七章的事件之后，针对百姓、利未人与祭司之间需要明确界限的情况，神先直接对亚伦颁布条例（1至24节），随后再对摩西颁布利未人献十分之一的条例（25至32节）。",
+      "context_en": "Following the need for clear boundaries shown in chapters 16 and 17, God addresses Aaron directly regarding sanctuary responsibilities and priestly provision (vv. 1-24), then instructs Moses concerning the Levites' tithe of the tithe (vv. 25-32).",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "在分给以色列各支派土地之外，神亲自成为亚伦和祭司的产业与所得之份，显明服事神之人最根本的保障来自神自己。",
+      "key_verse_note_en": "Though Aaron receives no territorial inheritance in Israel's land, the Lord himself promises to be his portion and inheritance, grounding priestly ministry in God's own sufficiency.",
+      "briefing_intro_zh": "欢迎来到民数记第十八章。在经历了前两章的动荡之后，神亲自向亚伦和摩西划清圣所里的界限。你会看到，神把尊贵的职分交托给祭司和利未人，同时也用丰盛的供给托住他们。让我们安静心，听这一章。",
+      "briefing_intro_en": "Welcome to Numbers chapter eighteen. After the tension of the previous two chapters, God speaks directly to Aaron and Moses to set clear boundaries around the Tabernacle. Listen for how God pairs weighty responsibility with generous provision, promising to be Aaron’s very own portion and inheritance.",
+      "briefing_takeaway_zh": "这一章提醒我们，神从不让人空着手服事他。即使没有地上的产业，神自己仍是最大的产业。愿我们把最好的献给神，在他里面得享满足。",
+      "briefing_takeaway_en": "Notice that God never asks his servants to labor without care. Even without land of their own, the Lord himself is their portion. May we gladly offer him our best and find our security in him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "担当干犯圣所的罪孽",
+          "modern_phrase": "承担触犯圣所的罪责",
+          "bsb_phrase": "bear the iniquity involving the sanctuary",
+          "original_term": "עָוֺן (avon) — guilt, liability, or iniquity",
+          "explanation_zh": "1919年和合本的“干犯”与“罪孽”偏重书面旧语，容易让人只联想到个人道德过犯；现代译本译作“承担触犯圣所的罪责”，更清楚地表达出祭司和利未人在看守圣所一事上负有庄严的法定问责责任，与BSB所保留的字面结构彼此呼应。",
+          "explanation_en": "The 1919 CUV phrasing sounds archaic and purely moral in tone, whereas cmncbs clarifies that priests and Levites carry concrete custodial liability for any violation against the sanctuary, complementing the BSB's more literal rendering."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "永远的盐约",
+          "modern_phrase": "永世之约",
+          "bsb_phrase": "permanent covenant of salt",
+          "original_term": "בְּרִית מֶלַח (berit melach) — covenant of salt",
+          "explanation_zh": "和合本与BSB忠实保留了古代近东“盐约”的字面意象，盐象征防腐、长存与不可更改；现代译本则直接意译为“永世之约”，帮助不熟悉这一古谚背景的读者立刻把握经文所强调的永久有效性。",
+          "explanation_en": "Both CUV and BSB preserve the ancient Near Eastern metaphor of a covenant of salt, where salt represents permanence and incorruptibility; cmncbs translates that idiom plainly as an everlasting covenant so modern readers immediately grasp its enduring force."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "红母牛与除秽之水",
+      "title_en": "The Red Heifer and Purification Water",
+      "summary_zh": "耶和华向摩西和亚伦颁布红母牛的条例：在营外当着以利亚撒祭司的面宰杀并焚烧一头毫无残疾、从未负轭的红母牛，将香柏木、牛膝草和朱红色线投入火中，收存其灰作配制除秽水之用。凡因接触尸体、骸骨、坟墓或身处死人帐篷而七天不洁净的人，都必须在第三天和第七天洒上掺有此灰的清水并洗衣沐浴，才能得着洁净。拒绝自洁者会玷污耶和华的圣幕与圣所并被铲除，而参与制灰和洒水的人也要洗衣沐浴，等到傍晚才能洁净。",
+      "summary_en": "The LORD instructs Moses and Aaron on the red heifer ritual: an unblemished, unyoked red heifer is slaughtered and burned outside the camp in the presence of Eleazar the priest, along with cedar wood, hyssop, and scarlet wool, and its ashes are saved to prepare the water of purification. Anyone made unclean for seven days by touching a corpse, bone, grave, or entering a tent where someone died must be sprinkled with fresh water mixed with these ashes on the third and seventh days, then wash and bathe to become clean. Anyone who refuses purification defiles the LORD's tabernacle and sanctuary and is cut off from Israel, while even those involved in preparing or sprinkling the water remain unclean until evening.",
+      "context_zh": "在《民数记》关于旷野律例的段落中，耶和华向摩西和亚伦说话，为全体以色列会众及寄居的外族人设定处理死亡污秽的永久条例，以守护神同在之圣幕的圣洁。",
+      "context_en": "Within the wilderness laws of Numbers, the LORD speaks to Moses and Aaron to establish a permanent statute for the Israelites and resident foreigners, showing how ordinary people regain purity after contact with death so God's tabernacle remains undefiled.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "本节点明红母牛仪式的核心目的：将母牛灰收存在营外洁净之地，供以色列会众配制除秽水，作为除罪与洁净礼的常备之用。",
+      "key_verse_note_en": "This verse captures the central purpose of the red heifer ritual: storing the ashes in a clean place outside the camp so the congregation can prepare the water of purification for cleansing from sin.",
+      "briefing_intro_zh": "欢迎收听《民数记》第十九章。在旷野中，死亡无可避免，但圣洁的神仍住在百姓中间。本章中，耶和华吩咐摩西和亚伦设立红母牛的条例，用除秽水帮助接触尸体的人重新得着洁净。",
+      "briefing_intro_en": "Welcome to Numbers chapter nineteen. In wilderness life, death was an unavoidable reality, yet a holy God dwelt right in the midst of Israel. Here the Lord gives Moses and Aaron the remarkable statute of the red heifer, providing water of purification so ordinary people can be restored to cleanness.",
+      "briefing_takeaway_zh": "这一章让我们看见，神既严谨守护圣所的圣洁，也为百姓预备洁净的道路。即使沾染污秽，人仍能藉着神设立的条例重获洁净，回到神同在的群体中。",
+      "briefing_takeaway_en": "Notice the balance of holiness and grace in this chapter. God firmly guards the purity of His dwelling, yet He lovingly provides a lasting way for defiled people to be cleansed and restored to His congregation.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "被刀杀的，或是尸首",
+          "modern_phrase": "被杀或自然死亡之人的尸体",
+          "bsb_phrase": "killed by the sword or has died of natural causes",
+          "original_term": "חֲלַל־חֶרֶב אוֹ בְמֵת (chalal-cherev o vemet) — slain by the sword or one who died (naturally) ",
+          "explanation_zh": "1919年和合本直译作“尸首”，紧接在“被刀杀的”之后容易让人觉得语义重复。现代中译本与BSB依据上下文明确区分了暴力致死与自然死亡，使条例的涵盖范围更加清晰准确。",
+          "explanation_en": "The 1919 CUV's literal rendering ('or a corpse') can read awkwardly right after 'killed by the sword.' Both cmncbs and BSB clarify the intended contrast between violent death and natural death, making the scope of the statute unmistakable."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "倒上活水",
+          "modern_phrase": "倒上清水",
+          "bsb_phrase": "pour fresh water over them",
+          "original_term": "מַיִם חַיִּים (mayim chayyim) — literally 'living water', meaning fresh, running water",
+          "explanation_zh": "1919年和合本按希伯来字面直译为“活水”，现代读者有时会误解为带有神秘色彩的术语。现代中译本译为“清水”，BSB译为'fresh water'，清楚地传达出这里指的是新鲜、流动的干净水源，而非死水。",
+          "explanation_en": "The 1919 CUV keeps the literal Hebrew idiom ('living water'), which can sound mysterious to contemporary readers. Rendering it as '清水' (clear water) and 'fresh water' faithfully reflects the practical ancient sense of clean, flowing water rather than stagnant water."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "米利巴泉与亚伦离世",
+      "title_en": "Water from the Rock and Aaron’s Death",
+      "summary_zh": "以色列人抵达加低斯后，米利暗离世，百姓又因缺水与摩西和亚伦争闹。神吩咐摩西向磐石说话出水，摩西却怒斥百姓并击打磐石两下，导致他和亚伦失去进入应许之地的资格。随后以东王拒绝借道，以色列人只好绕行至何珥山，在那里亚伦将圣衣传给儿子以利亚撒后离世，全会众为他哀悼三十天。",
+      "summary_en": "When Israel arrives at Kadesh, Miriam dies and the people once again quarrel with Moses and Aaron over a lack of water. God instructs Moses to speak to the rock, but Moses rebukes the crowd and strikes it twice, forfeiting entry into the promised land for both himself and Aaron. After Edom refuses Israel passage through its territory, Aaron transfers his priestly garments to Eleazar on Mount Hor and dies, mourned by the entire nation for thirty days.",
+      "context_zh": "本章标志着旷野一代逐渐落幕，以色列人再次驻扎在旷野边缘的加低斯。叙事主要记录抱怨的百姓、神、摩西、亚伦以及以东王之间的对话与冲突。",
+      "context_en": "This chapter marks the passing of the wilderness generation as Israel camps at Kadesh near the border of Edom. The narrator records pivotal exchanges between the complaining Israelites, God, Moses, Aaron, and the king of Edom.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这一节揭示了摩西与亚伦受罚的根本原因：他们并非缺乏带领能力，而是在关键时刻没有以信赖和顺服在以色列人面前尊神为圣。",
+      "key_verse_note_en": "This verse reveals the heart of the discipline: Moses and Aaron lose entry into the land not because God withheld water, but because they failed to trust Him and honor His holiness before Israel.",
+      "briefing_intro_zh": "欢迎收听民数记第二十章。这一章充满转折与告别：以色列人再次因缺水争闹，摩西和亚伦却在关键时刻失足，而米利暗与亚伦也相继离世。请留意神如何既供应百姓，又坚持自己的圣洁。",
+      "briefing_intro_en": "Welcome to Numbers chapter twenty. This is a deeply poignant turning point filled with farewells and sobering lessons. Miriam and Aaron pass away, Israel complains for water once again, and Moses stumbles at the rock. As you listen, notice how God faithfully provides while still upholding his holiness.",
+      "briefing_takeaway_zh": "即使最忠心的领袖也会软弱，但神的信实从未改变。祂依然赐水供应百姓，并安排下一代接续职责。愿我们日常也以信赖尊祂为圣。",
+      "briefing_takeaway_en": "Even faithful leaders falter, yet God never breaks his promise. He still gives water to his people and raises up the next generation to carry the work forward. May we honor him through quiet trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "我为你们使水从这磐石中流出来吗？",
+          "modern_phrase": "非要我们叫磐石给你们流出水来吗？",
+          "bsb_phrase": "must we bring you water out of this rock?",
+          "original_term": "נוֹצִיא (notzi) — shall we bring out (1st person plural verb reflecting Moses and Aaron speaking jointly in God’s place).",
+          "explanation_zh": "和合本译作单数的“我”，容易让人忽略摩西这句话其实把亚伦也牵涉在内。现代译本与BSB忠实还原希伯来文第一人称复数“我们”，更清楚解释为何神随后对摩西和亚伦两人一并施行管教。",
+          "explanation_en": "The 1919 CUV uses the singular pronoun, obscuring the fact that Moses implicated Aaron in his exasperated question. Modern Chinese and BSB faithfully preserve the Hebrew first-person plural “we,” clarifying why God disciplines both Moses and Aaron together."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "因为你们不信我",
+          "modern_phrase": "你们对我没有足够的信心",
+          "bsb_phrase": "Because you did not trust Me",
+          "original_term": "לֹא־הֶאֱמַנְתֶּם בִּי (lo-he’emantem bi) — you did not rely firmly on me / trust me faithfully.",
+          "explanation_zh": "在现代汉语中，和合本的“不信我”容易听起来像是完全否认神的存在。现代译本的“没有足够的信心”与BSB的“did not trust Me”更准确传达了希伯来文在信心上动摇、未全心倚靠神而违命的含义。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrasing can sound like outright disbelief in God. The modern rendering and BSB better capture the Hebrew nuance of failing to trust and rely faithfully on God enough to obey His exact command."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "铜蛇与征战凯歌",
+      "title_en": "The Bronze Snake and Victories",
+      "summary_zh": "以色列人击败南地迦南人亚拉得王后，绕过以东前行，却因路途艰辛再次抱怨，遭到毒蛇攻击；在百姓认罪、摩西代求后，上帝吩咐他造一条铜蛇挂在杆子上，使仰望的人得以存活。随后他们经过旷野多处站点，歌唱耶和华在比珥赐下的水井，并一路抵达摩押境内的毗斯迦山顶。当亚摩利王西宏拒绝借道并发兵攻击时，以色列人击溃了他，随后又攻取雅谢并击败巴珊王噩，夺取了约旦河东的大片土地。",
+      "summary_en": "After defeating the Canaanite king of Arad, Israel bypasses Edom, grows impatient, and complains, leading to an attack of venomous snakes; when the people confess and Moses intercedes, the LORD has him mount a bronze snake on a pole so anyone bitten who looks at it lives. Israel then journeys through several wilderness stations, singing over the well God provides at Beer, until reaching the valley in Moab beneath Pisgah. When Sihon king of the Amorites refuses peaceful passage and attacks, Israel defeats him, captures Jazer, and goes on to conquer Og king of Bashan, taking possession of their lands.",
+      "context_zh": "本章紧接以色列人离开何珥山、绕行以东的行程，推进他们迈向摩押平原和应许之地的旅程。全章主要由叙述者记录行程、诗歌与战事，其间穿插百姓的呼求、耶和华对摩西的吩咐以及以色列人向西宏发出的交涉。",
+      "context_en": "This chapter continues Israel's march from Mount Hor around Edom toward the plains of Moab and the Promised Land. A third-person narrator records the itinerary, songs, and battles, weaving in the people's pleas, the LORD's instructions to Moses, and Israel's diplomatic request to King Sihon.",
+      "key_verse_ref": "8-9",
+      "key_verse_note_zh": "在百姓因抱怨而受罚、随即认罪求饶之时，耶和华吩咐摩西造铜蛇挂在杆子上，让被咬的人仰望而得活。这两节经文鲜明地展现了上帝在审判中的怜悯与拯救。",
+      "key_verse_note_en": "After judgment falls on Israel's complaining and the people confess, the LORD instructs Moses to mount a bronze snake on a pole so the bitten may look and live. These verses highlight God's mercy and deliverance right in the midst of human failure.",
+      "briefing_intro_zh": "欢迎来到民数记第二十一章。以色列人绕行旷野，在疲惫中再次抱怨，却也经历了上帝奇特的医治与拯救。今天我们要听见铜蛇的盼望，以及他们在东进路上的连场得胜。",
+      "briefing_intro_en": "Welcome to Numbers chapter twenty-one. As Israel detours through the wilderness, impatience turns to complaint, yet God meets them with unexpected healing. Listen today for the bronze snake on a pole, songs of water in the desert, and decisive victories on the road toward the land.",
+      "briefing_takeaway_zh": "即使以色列人在旷野软弱抱怨，上帝依然回应他们的悔改与祷告。从举起的铜蛇到赐水的井，他一路带领并保护着自己的子民。",
+      "briefing_takeaway_en": "Even when Israel falters and complains, God answers their confession and intercession. From the bronze snake to the springing well and the defeats of Sihon and Og, he faithfully leads them forward.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "火蛇",
+          "modern_phrase": "毒蛇",
+          "bsb_phrase": "venomous snakes",
+          "original_term": "שָׂרָף (saraph) — venomous, literally burning one",
+          "explanation_zh": "和合本直译作“火蛇”，现代读者有时会误解为传说中喷火的怪物。现代中文译本与 BSB 分别译作“毒蛇”和“venomous snakes”，更清楚地表达了希伯来原词指蛇毒令人灼痛致命的含义。",
+          "explanation_en": "While the 1919 CUV renders the Hebrew literally as fiery snakes, which can sound mythical to modern readers, the modern Chinese translation and the BSB capture the likely sense of serpents whose venom causes a fierce burning sensation."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "用圭用杖所挖所掘的",
+          "modern_phrase": "用令牌和权杖挖掘的",
+          "bsb_phrase": "with their scepters and with their staffs",
+          "original_term": "מְחֹקֵק (mechoqeq) — commander's staff or scepter",
+          "explanation_zh": "和合本使用了“圭”这一古代中国礼器名称，现代读者往往感到陌生。现代译本的“令牌和权杖”与 BSB 的“scepters and staffs”更贴近希伯来语中领袖权杖与手杖的本义，读来一目了然。",
+          "explanation_en": "The 1919 CUV uses the archaic term 圭 (a traditional Chinese jade tablet) that many contemporary readers find unfamiliar. The modern Chinese wording and BSB clearly convey the Hebrew picture of leaders using their staffs of authority and walking staffs."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "巴勒召巴兰与驴开口",
+      "title_en": "Balak Summons Balaam and the Talking Donkey",
+      "summary_zh": "以色列人击败亚摩利人后在摩押平原安营，摩押王巴勒惊恐万状，联合米甸长老重金召请巴兰来咒诅以色列。起初上帝禁止巴兰同行，但在巴勒再次加码礼聘后，上帝准他前往却又在途中派天使拔刀拦阻；巴兰的驴三次躲避并开口责问，直到上帝开了巴兰的眼，他才悔悟并答应只按上帝的指示说话。最终巴兰抵达摩押，巴勒带他登上巴末·巴力眺望以色列营地。",
+      "summary_en": "After Israel defeats the Amorites and camps in the plains of Moab, a terrified King Balak joins with Midian's elders to summon Balaam to curse Israel. God initially forbids him from going, and after a more distinguished second delegation persuades Balaam to check again, God allows the trip but sends the angel of the LORD to oppose him on the road. Balaam's donkey sees the angel three times and speaks aloud before God opens Balaam's eyes; humbled, Balaam proceeds to Moab, where Balak brings him up to Bamoth-baal to view the edge of Israel's camp.",
+      "context_zh": "本章开启民数记中巴勒与巴兰的叙事段落，紧接以色列人战胜亚摩利人并在约旦河东、耶利哥对面安营之后。叙述在巴勒、米甸与摩押长老、巴兰、巴兰的驴以及耶和华（及其天使）之间展开，凸显上帝对以色列人不可动摇的祝福。",
+      "context_en": "This chapter opens the dramatic narrative of Balak and Balaam, set right after Israel's victories over the Amorites as the nation camps east of the Jordan across from Jericho. The narrative shifts between King Balak and his officials, Balaam, his donkey, and God (including the angel of the LORD), highlighting God's unshakable blessing over Israel.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这一节奠定了整段巴兰叙事的神学核心：以色列人之所以无法被咒诅，并非依靠自身强大，而是因为上帝已经赐福给他们。",
+      "key_verse_note_en": "This verse establishes the theological anchor of the entire Balaam narrative: Israel cannot be cursed by any human scheme because God himself has blessed them.",
+      "briefing_intro_zh": "欢迎收听民数记第二十二章。以色列人驻扎在摩押平原，让摩押王巴勒惊恐万状，便派人重金召请巴兰来咒诅他们。在这段充满张力与幽默的经文中，请留意上帝如何一步步护卫他的子民。",
+      "briefing_intro_en": "Welcome to Numbers chapter 22. With Israel camped in the plains of Moab, King Balak is terrified and sends messengers to hire Balaam to curse them. As you listen to this dramatic and darkly funny chapter, notice who truly sees clearly and who controls every spoken word.",
+      "briefing_takeaway_zh": "这段经文提醒我们，没有人的计谋或咒诅能推翻上帝的祝福。愿我们谦卑睁开眼睛，听从上帝的声音，而不是追逐眼前的利益与声望。",
+      "briefing_takeaway_en": "This chapter reminds us that no human scheme or curse can undo what God has blessed. May we walk with humble, open eyes, listening to God above every promise of reward.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "手里拿着卦金",
+          "modern_phrase": "带着占卜的礼金",
+          "bsb_phrase": "with the fees for divination in hand",
+          "original_term": "קְסָמִים (qesamim) — divination / fees for divination",
+          "explanation_zh": "1919年和合本所用的“卦金”是较古老的书面词，现代读者未必立刻明白其含义。现代中文译本译作“占卜的礼金”，与英文BSB一致，清楚交代了巴勒是用酬金聘请外邦占卜者来施咒的历史背景。",
+          "explanation_en": "The 1919 CUV term 卦金 (divination fee) is archaic and unfamiliar to many modern Chinese readers. Both the modern Chinese rendering (占卜的礼金) and the BSB make clear that Moab and Midian were bringing payment to hire a professional diviner."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "因你所行的，在我面前偏僻",
+          "modern_phrase": "因为你走的路在我眼中是邪路",
+          "bsb_phrase": "because your way is perverse before me",
+          "original_term": "יָרַט (yarat) — reckless, perverse, or contrary",
+          "explanation_zh": "和合本中的“偏僻”在现代汉语里通常指地理位置荒凉偏远，容易让人误解原意。现代中文译本改译为“邪路”，与BSB的“perverse”相呼应，准确传达了巴兰执意同行在道德和属灵上背离上帝心意的意思。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV word 偏僻 almost always means geographically remote or isolated, obscuring the moral rebuke. The modern Chinese rendering (邪路) aligns with the BSB's 'perverse,' capturing the Hebrew sense of a reckless, contrary path before God."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "巴兰两次祝福以色列",
+      "title_en": "Balaam Blesses Israel Twice",
+      "summary_zh": "摩押王巴勒两次指示巴兰筑起七座祭坛、献上公牛和公绵羊，试图借着祭祀和更换地点咒诅以色列。但耶和华亲自向巴兰显现并将话放在他口中，使巴兰连续发表两首祝福的预言诗，宣告上帝信守承诺、无任何邪术能伤害以色列。本章最后，巴勒不甘心地把巴兰带到俯瞰旷野的毗珥山顶，再次筑坛献祭。",
+      "summary_en": "Twice King Balak of Moab has seven altars built and offers bulls and rams so Balaam might curse Israel from different vantage points. Each time, the LORD meets Balaam and puts a message in his mouth, turning the occasion into poetic oracles of blessing that declare God's faithfulness and Israel's protection from every spell. The chapter closes as Balak brings Balaam to the top of Peor overlooking the wasteland and repeats the sacrifices a third time.",
+      "context_zh": "本章接续摩押王巴勒从亚兰请来占卜者巴兰企图咒诅以色列的情节；全文主要记录巴勒与巴兰的对话，以及耶和华借巴兰之口向以色列发出的头两首预言诗。",
+      "context_en": "Following Moab's summons of the diviner Balaam from Aram to curse Israel, this chapter centers on the exchanges between King Balak and Balaam and the first two poetic oracles spoken in the LORD's name.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "全章的核心神学宣告：上帝与反复无常的巴勒和受限的世人截然不同，祂既不撒谎也不反悔，所赐下的祝福坚定不移、必然兑现。",
+      "key_verse_note_en": "The theological anchor of the chapter: unlike fickle kings and limited mortals, God does not lie or reverse His word, guaranteeing that His blessing stands firm.",
+      "briefing_intro_zh": "欢迎收听民数记第二十三章。摩押王巴勒一心想请巴兰咒诅以色列，却接连献祭、更换地点也无法得逞。听这一章时，请留意耶和华如何亲自掌管巴兰的口，把原本的咒诅转化为坚定的祝福。",
+      "briefing_intro_en": "Welcome to Numbers chapter twenty-three. King Balak of Moab wants Balaam to curse Israel, building seven altars and changing hilltops to force the result. As you listen, notice how the LORD takes full control of Balaam's words, turning intended curses into unshakable blessings.",
+      "briefing_takeaway_zh": "这一章最令人安心的真理是：上帝并非世人，祂不撒谎，也不是会反悔的凡人。无论人心怎样反复算计，祂言出必行，所赐的祝福无人能改变。",
+      "briefing_takeaway_en": "This chapter leaves us with a steadying truth: God is not human, so He never lies or changes His mind. No scheme or shifting vantage point can undo the blessing He has spoken.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "于是巴兰上一净光的高处。",
+          "modern_phrase": "巴兰就上到一处光秃秃的高地。",
+          "bsb_phrase": "So Balaam went off to a barren height",
+          "original_term": "שֶׁפִי (shephi) — barren height, bare hill",
+          "explanation_zh": "和合本沿用早期书面语“净光”，意思其实是光秃秃、寸草不生，但现代读者容易误把“光”理解为发光或圣洁；现代译本“光秃秃的高地”和 BSB 的 barren height 准确还原了荒凉山岭的画面。",
+          "explanation_en": "In 1919 Chinese, the phrase jingguang literally meant stripped bare, yet modern readers can easily mistake the character for light or radiance. Both the contemporary Chinese rendering and BSB's barren height restore the clear sense of a treeless hilltop."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "也非人子，必不致后悔。",
+          "modern_phrase": "上帝不是凡人，祂不反悔。",
+          "bsb_phrase": "or a son of man, that He should change His mind.",
+          "original_term": "בֶּן־אָדָם (ben-adam) — mortal/human being; נָחַם (nacham) — to change one's mind",
+          "explanation_zh": "和合本忠实直译了希伯来文“人子”，但现代读者常把该词只联系到新约中耶稣的称谓，这里其实是指一般“凡人”；同时“反悔”也比“后悔”更准确表达上帝不会改变心意、违背承诺。",
+          "explanation_en": "While the 1919 CUV literally renders the Hebrew as son of man, modern readers often associate that phrase solely with the New Testament title for Jesus, whereas here it simply means a mortal human. Rendering the verb as change His mind rather than mere regret also clarifies that God never goes back on His promise."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "巴兰的祝福与未来异象",
+      "title_en": "Balaam's Blessings and the Rising Star",
+      "summary_zh": "巴兰不再像先前两次那样去求兆头，而是在神的灵降临时，对着按支派扎营的以色列人发出第三次壮丽的祝福，宣告他们蒙福且必胜过仇敌。摩押王巴勒大怒并拒发重赏，驱逐巴兰回家，但巴兰重申自己只能说耶和华吩咐的话。临别前，他又连续发出关于未来的预言，宣告将有一颗星和一位君王从雅各与以色列兴起，并述及摩押、以东、亚玛力、基尼人与基提等列邦的命运。",
+      "summary_en": "No longer seeking omens as before, Balaam looks out over Israel encamped tribe by tribe as the Spirit of God comes upon him, delivering a third sweeping blessing that celebrates Israel's flourishing and victory over enemies. Furious at being blessed three times instead of cursed, King Balak dismisses Balaam without reward, yet Balaam insists he can only speak what the LORD commands. Before returning home, Balaam delivers final oracles foretelling a star and a ruler arising from Jacob and Israel, along with the future downfall of Moab, Edom, Amalek, the Kenites, and other nations.",
+      "context_zh": "本书是《民数记》中摩押王巴勒雇请外邦先知巴兰咒诅以色列的叙事高潮。本章紧接前两次祝福之后，巴兰直接受上帝的灵启示，向巴勒说出最后的祝福与关于未来列国的预言。",
+      "context_en": "This chapter marks the climax of the Numbers account in which Moabite King Balak hires the prophet Balaam to curse Israel. Following two previous blessings, Balaam now speaks directly under the Spirit of God to deliver his final blessings and oracles concerning the nations to Balak.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "巴兰在异象中望见遥远的将来：有一颗星要从雅各升起，一位君王要从以色列兴起，制服摩押等敌对势力，展现上帝借以色列成就的长远计划。",
+      "key_verse_note_en": "Balaam envisions a distant future in which a star comes forth from Jacob and a royal scepter rises from Israel to subdue Moab and rival nations, highlighting God's enduring plan through Israel.",
+      "briefing_intro_zh": "欢迎收听民数记第二十四章。这一次，巴兰不再像先前那样去求兆头，而是面向旷野，看见按支派扎营的以色列人。神的灵临到他，让他说出更壮丽的祝福，也预见遥远未来的君王。一起静心聆听吧。",
+      "briefing_intro_en": "Welcome to Numbers chapter twenty-four. This time, Balaam gives up seeking omens and simply faces the wilderness, looking out over Israel encamped tribe by tribe. As the Spirit of God comes upon him, he delivers a sweeping blessing and a vision of a future ruler. Let us listen closely.",
+      "briefing_takeaway_zh": "巴勒本想花重金咒诅以色列，最终却无法得偿所愿。真正掌管未来的不是人的算计，而是守约赐福的上帝。愿这份信实，带给你今天的平安。",
+      "briefing_takeaway_en": "Balak hoped to buy a curse, yet every scheme turned into a blessing. History rests not in human bargaining, but in the hands of a faithful God. May that quiet assurance steady your heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "眼目闭住的人",
+          "modern_phrase": "眼睛明亮者",
+          "bsb_phrase": "a man whose eyes are open",
+          "original_term": "שְׁתֻם הָעָיִן (shetum ha'ayin) — opened/uncovered eye (a rare, debated Hebrew phrase)",
+          "explanation_zh": "希伯来文这个罕见词组传统上有“眼目闭住”（对外界闭眼沉思）或“眼目敞开”两种理解。和合本忠实保留了前一种字面译法，而现代中文译本与BSB则呼应第4节“眼目睁开得见全能者的异象”，突显巴兰领受神异象时的属灵清明。",
+          "explanation_en": "This rare Hebrew phrase has traditionally been interpreted either as eyes closed to the physical world or eyes opened to divine truth. While the 1919 CUV faithfully reflects the former literal rendering, both the modern Chinese version and BSB align with the parallel statement in verse 4 (eyes wide open) to make Balaam's spiritual clarity immediately understandable."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "有杖要兴于以色列",
+          "modern_phrase": "一位君王要从以色列兴起",
+          "bsb_phrase": "a scepter will arise from Israel",
+          "original_term": "שֵׁבֶט (shevet) — scepter, royal staff, emblem of a ruler",
+          "explanation_zh": "和合本将原文直译为“杖”，在现代汉语里容易被理解为普通手杖。BSB译作象征王权的权杖（scepter），现代中文译本则直接点出其君王的喻意，使这段关于未来掌权者的预言更加清晰易懂。",
+          "explanation_en": "The 1919 CUV translates shevet literally as a generic staff, which can sound ordinary to modern readers. BSB specifies it as a royal scepter, while the modern Chinese translation directly conveys the intended metaphor of a rising king, clarifying the royal thrust of the prophecy."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "毗珥背道与平安之约",
+      "title_en": "Apostasy at Peor and Phinehas's Covenant",
+      "summary_zh": "以色列人在什亭陷入与摩押女子的淫乱，并参与跪拜巴力·毗珥的祭祀，引发耶和华的烈怒与致命瘟疫，造成两万四千人死亡。当西缅支派族长心利公然将米甸首领之女哥斯比带进帐篷时，亚伦的孙子非尼哈挺身而出，以枪刺透二人，止息了瘟疫。耶和华因非尼哈维护立约之忠诚而赐他平安之约与永远的祭司职分，并命令摩西攻打设计陷害以色列的米甸人。",
+      "summary_en": "While camped at Shittim, Israelite men commit sexual immorality with Moabite women and join in worshiping Baal of Peor, provoking the LORD's wrath and a plague that kills 24,000 people. When Zimri, a Simeonite leader, brazenly brings a Midianite chief's daughter named Cozbi into his tent during the congregation's weeping, Phinehas son of Eleazar intervenes with a spear and halts the plague. God rewards Phinehas's zeal with a covenant of peace and permanent priesthood, and commands Moses to strike the Midianites for their deceitful scheme at Peor.",
+      "context_zh": "以色列人此时驻扎在约旦河东岸、耶利哥对面的什亭，正站在攻占应许之地的前夕。本章紧接巴兰试图咒诅以色列却未果之后，以叙述者的视角记录耶和华向摩西所说的话，以及上帝对背道事件的公义审判。",
+      "context_en": "Israel is camped at Shittim across the Jordan from Jericho, on the eve of entering the Promised Land. Immediately following Balaam's failed attempt to curse Israel, the narrative records the LORD speaking to Moses and delivering swift judgment against idolatry and unfaithfulness.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "在一片背道与哀痛之中，耶和华向非尼哈立下平安之约，使他和后代永远担任祭司。这不仅肯定了他为神维护忠诚、为会众赎罪的行动，也表明上帝在审判中仍主动维系与百姓和好的恩约。",
+      "key_verse_note_en": "In the midst of apostasy and grief, the LORD grants Phinehas a covenant of peace and a lasting priesthood for his descendants. This confirms that Phinehas acted to make atonement for Israel and highlights God's ongoing commitment to restore peace with His people even through judgment.",
+      "briefing_intro_zh": "欢迎来到民数记第二十五章。刚刚躲过巴兰咒诅的以色列人，却在什亭迎来了最危险的试探。当诱惑来自眼前的欢宴与情欲，他们能否守住对上帝的忠诚？让我们带着敬畏之心，一同聆听这段警醒人心的历史。",
+      "briefing_intro_en": "Welcome to Numbers chapter twenty-five. Camped at Shittim on the threshold of the Promised Land, Israel faces a crisis far subtler than an outside curse: the lure of compromise and idolatry. Let us listen thoughtfully to this sobering chapter about loyalty, grief, and God's covenant peace.",
+      "briefing_takeaway_zh": "外敌的咒诅未能伤及以色列，内部的妥协却带来深重代价。愿我们今天在日常的试探里，依然珍惜与上帝的约，以清醒的心守住忠诚。",
+      "briefing_takeaway_en": "No outside curse could undo Israel, yet quiet compromise brought painful loss. May this chapter remind us to guard our devotion to God each day, finding steady grace in the covenant of peace He freely offers.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "对着日头悬挂",
+          "modern_phrase": "在大白天处死他们",
+          "bsb_phrase": "execute them in broad daylight",
+          "original_term": "יָקַע (yaqa') & נֶגֶד הַשָּׁמֶשׁ (neged hash-shemesh) — execute publicly in broad daylight",
+          "explanation_zh": "和合本按字面译作“对着日头悬挂”，容易让现代读者误以为是一种特定的朝向仪式。其实希伯来语“在太阳对面”是“当众、在大白天”的习语，现代中文译本与 BSB 直接译出公开处决的含义，使这段命令的警示意味更清晰。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as hanging facing the sun, which can puzzle modern readers into imagining a ritual orientation. Both cmncbs and BSB convey the real force of the Hebrew—a public execution carried out in broad daylight—making its warning to the entire camp unmistakable."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "以我的忌邪为心",
+          "modern_phrase": "他与我一样痛恨不贞",
+          "bsb_phrase": "he was zealous for My sake",
+          "original_term": "קָנָא (qana') / קִנְאָה (qin'ah) — jealous devotion, covenant zeal",
+          "explanation_zh": "和合本的“忌邪”是经典的古雅译法，但现代读者常容易将其误解为忌讳邪灵或迷信。现代中文译本译作“痛恨不贞”，BSB 译作“为我热心”，更准确地呈现出希伯来原词对立约忠诚的热切守护与对背叛的零容忍。",
+          "explanation_en": "Although 忌邪 in the 1919 CUV is a revered classical rendering, modern Chinese readers often mistake it for avoiding evil spirits or superstition. Rendering it as abhorring unfaithfulness (cmncbs) and being zealous for God's sake (BSB) restores the covenant passion of the Hebrew term: devoted loyalty that refuses to tolerate betrayal."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "新一代人数登记",
+      "title_en": "A Second Census for a New Generation",
+      "summary_zh": "瘟疫过后，神吩咐摩西和祭司以利亚撒在摩押平原重新统计二十岁以上能作战的以色列男子，各支派共登记了六十万一千七百三十人，利未人中一个月以上的男性则另计两万三千人且不分地业。神指示要按各支派人数多寡并以抽签方式分配应许之地。这次登记标志着世代更替的完成：除了迦勒和约书亚，西奈旷野登记的那一代人无一存活。",
+      "summary_en": "After the plague ends, God instructs Moses and the priest Eleazar to conduct a second military census on the plains of Moab, counting 601,730 Israelite men aged twenty and older alongside a separate count of 23,000 Levite males a month old or more who receive no land allotment. The LORD directs that the promised land be distributed by lot in proportion to each tribe's size. This registration marks a complete generational turnover, as none of those counted at Sinai survived except Caleb and Joshua.",
+      "context_zh": "紧接上一章的瘟疫事件，距离西奈旷野的第一次人口普查已近四十年，以色列人驻扎在约旦河边、耶利哥对面的摩押平原。本章由耶和华向摩西与继任亚伦的祭司以利亚撒发话，随后摩西与以利亚撒向以色列人传达登记指令。",
+      "context_en": "Following the plague and nearly forty years after the first census at Sinai, Israel is now camped on the plains of Moab across from Jericho. The LORD speaks to Moses and Eleazar, who has succeeded Aaron as priest, and they pass the census command to the congregation.",
+      "key_verse_ref": "64-65",
+      "key_verse_note_zh": "这两节为全章定下庄重的属灵结论：神对背叛世代的审判完全应验，唯有信靠神的迦勒与约书亚存留，新一代正站在应许之地门前。",
+      "key_verse_note_en": "These verses summarize the chapter's solemn turning point: God's judgment on the rebellious generation came to pass, while Caleb and Joshua alone survived to stand beside the new generation.",
+      "briefing_intro_zh": "民数记第二十六章是一次全新的出发。经历瘟疫与近四十年的旷野漂流后，新一代以色列人在摩押平原重新接受人数登记。听这份名单时，不妨留意神如何信实地保守了这个民族，预备他们进入应许之地。",
+      "briefing_intro_en": "Numbers chapter twenty-six marks a fresh beginning. After the plague and nearly forty years in the wilderness, a new generation of Israel is counted on the plains of Moab. As you listen to these clans and numbers, notice how faithfully God preserved this people to enter the promised land.",
+      "briefing_takeaway_zh": "虽然上一代几乎全数倒在旷野，总人数却依然稳固。神严厉审判背叛，也信实守住应许，带领新一代站上应许之地门前。",
+      "briefing_takeaway_en": "Though the previous generation died in the wilderness, the nation's total remained nearly unchanged. God judged rebellion faithfully, yet kept his promise and brought a new generation to the border of their inheritance.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "从二十岁以外、能出去打仗的",
+          "modern_phrase": "所有二十岁以上、有作战能力的男子",
+          "bsb_phrase": "all those twenty years of age or older who can serve in the army of Israel",
+          "original_term": "מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה (miben esrim shanah vamalah) — twenty years old and upward",
+          "explanation_zh": "和合本沿用早期书面语“从二十岁以外”，现代读者容易误解为“排除二十岁”。现代中文圣经与BSB都清楚译为“二十岁以上”，准确传达希伯来原文包含二十岁在内并往上计数的含义。",
+          "explanation_en": "The 1919 CUV uses the older phrasing '从二十岁以外,' which contemporary Chinese readers can misread as excluding age twenty. Both cmncbs and BSB clarify it as 'twenty years of age or older,' faithfully capturing the Hebrew idiom for twenty and upward."
+        },
+        {
+          "verse_ref": "55",
+          "verse_start": 55,
+          "cuv_phrase": "拈阄分地",
+          "modern_phrase": "抽签分地",
+          "bsb_phrase": "divided by lot",
+          "original_term": "בְּגוֹרָל (begoral) — by casting lots",
+          "explanation_zh": "和合本的“拈阄”用字较为古奥，今天不少读者并不熟悉“阄”字。现代中文圣经改用日常词“抽签”，与BSB的“divided by lot”相呼应，让读者一眼明白以色列人是借着公开抽签来寻求神指引并公平分地。",
+          "explanation_en": "The 1919 CUV phrase '拈阄分地' relies on an archaic character unfamiliar to many modern readers. The contemporary rendering '抽签分地' aligns with BSB's 'divided by lot,' clarifying how Israel sought God's guidance and avoided favoritism when allocating land."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "女儿承业与立约书亚",
+      "title_en": "Inheritance Laws and Joshua's Commission",
+      "summary_zh": "西罗非哈的五个女儿因父亲去世且无子，在会幕门口请求继承父亲的产业，耶和华肯定她们的请求，并借此确立了以色列人的产业继承律例。随后，耶和华指示摩西上亚巴琳山遥望应许之地，并告知他即将像亚伦一样离世。摩西立刻求神为会众设立首领，神便吩咐他按手在心中有圣灵的约书亚头上，当众任命他接替带领百姓，并借着祭司以利亚撒的乌陵求问耶和华。",
+      "summary_en": "The five daughters of Zelophehad approach the Tent of Meeting to request their late father's inheritance because he left no sons, prompting the LORD to affirm their appeal and establish statutory inheritance laws for Israel. Afterward, the LORD instructs Moses to climb the Abarim range to view the Promised Land before dying, because of the earlier rebellion at the waters of Meribah. Moses immediately prays for a leader so the people will not be like sheep without a shepherd, and the LORD directs him to lay hands on Joshua son of Nun—a man with the Spirit in him—and publicly commission him to lead Israel alongside Eleazar the priest.",
+      "context_zh": "以色列人正站在进入迦南的门槛上。本章前半段记载了西罗非哈的女儿们在会幕门口向摩西、祭司以利亚撒、众首领及全体会众陈情，后半段则是耶和华与摩西之间关于死亡与交接的对话。",
+      "context_en": "Israel stands on the threshold of entering Canaan. At the entrance to the Tent of Meeting, the daughters of Zelophehad present their case to Moses, Eleazar, the leaders, and the whole congregation, followed by a dialogue between the LORD and Moses concerning Moses' death and succession.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "摩西刚得知自己无法进入应许之地，却没有沉溺在个人遗憾中，反而第一时间恳求神为会众兴起牧人般的领袖，显出深厚的牧者心肠。",
+      "key_verse_note_en": "Immediately after learning he will not enter the Promised Land, Moses sets aside personal disappointment and prays for a shepherd-like leader to guide the congregation, revealing the heart of a faithful servant.",
+      "briefing_intro_zh": "欢迎来到民数记第二十七章。以色列人即将进入迦南，西罗非哈的女儿们勇敢地为家族争取产业，而得知自己即将离世的摩西，第一时间牵挂的是百姓需要新的牧人。一起安静聆听。",
+      "briefing_intro_en": "Welcome to Numbers chapter 27. As Israel stands on the threshold of Canaan, two defining moments unfold. The five daughters of Zelophehad step forward to appeal for their father's inheritance, and Moses, told he will soon die, immediately prays for a new leader to guide the people. Let's listen together.",
+      "briefing_takeaway_zh": "这一章让我们看见神的公义与信实。他倾听女儿们合理的诉求，也为百姓预备了心中有圣灵的约书亚。面对交替，愿我们也能把未来安心交托在神手里。",
+      "briefing_takeaway_en": "In this chapter, we see a God who hears rightful appeals and faithfully provides for the next generation. Just as Moses trusted the LORD with Israel's future, may we walk forward confident in our true Shepherd.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "嘱咐他",
+          "modern_phrase": "任命他做首领",
+          "bsb_phrase": "commission him",
+          "original_term": "צָוָה (tsavah) — to command, charge, or formally commission",
+          "explanation_zh": "和合本的“嘱咐他”忠实于动词的常规含义，但在现代汉语中容易被听成私下的叮嘱或提醒；现代中文译本与 BSB 则清楚呈现了这个词在公开仪典中的正式涵义，即赋予职分与使命。",
+          "explanation_en": "While the 1919 CUV rendering conveys the sense of giving instructions, in modern Chinese it can sound like casual advice rather than a formal installation. Both cmncbs and BSB illuminate the ceremonial weight of the Hebrew verb, clearly showing that Joshua is being publicly commissioned into leadership."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "将你的尊荣给他几分",
+          "modern_phrase": "把你的权柄赐给他",
+          "bsb_phrase": "Confer on him some of your authority",
+          "original_term": "הוֹד (hod) — splendor, dignity, or invested authority",
+          "explanation_zh": "和合本的“尊荣”古雅且保留了“几分”的细致层次，但现代读者未必能立刻联系到治权。结合现代中文译本的“权柄”与 BSB 的表达，可以更明白这节经文讲的是摩西将部分领导威望与实际权柄移交给约书亚，好叫全会众听从他。",
+          "explanation_en": "The 1919 CUV preserves the nuance of sharing a portion of Moses' majestic dignity, though modern readers may not immediately connect that phrase with governance. Reading cmncbs alongside BSB clarifies that this conferral carries real, recognized leadership authority so that the whole congregation will obey Joshua."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "定期献祭与节期条例",
+      "title_en": "Daily, Monthly, and Spring Festival Offerings",
+      "summary_zh": "耶和华指示摩西按规定时间献上馨香火祭，为以色列建立有序的敬拜日程。本章详列了每日早晚的常献燔祭、安息日加献的祭物，以及每月朔日的献祭条例。随后，经文规定了正月逾越节与七天无酵节，以及庄稼初熟之日七七收获节的献祭、圣会与歇工安排。",
+      "summary_en": "The LORD instructs Moses to ensure Israel presents scheduled food offerings at their appointed times as a pleasing aroma. The chapter outlines the regular daily offerings morning and twilight, additional Sabbath sacrifices, and monthly new moon offerings. It then details the sacrifices, sacred assemblies, and rest from regular work for Passover, the seven-day Feast of Unleavened Bread, and the Feast of Weeks at firstfruits.",
+      "context_zh": "民数记第28至29章记录了以色列人的宗教历法与定期献祭条例。本章由耶和华直接向摩西说话，系统规定了日常、每周、每月及春季各节期的献祭秩序。",
+      "context_en": "Numbers 28–29 sets out Israel's ritual calendar of scheduled worship offerings. Here the LORD speaks directly to Moses, establishing the required daily, weekly, monthly, and spring festival sacrifices.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这节经文为整章定下基调：献祭并非随意之举，而是按上帝“规定的时间”献上，祂以比喻性的“馨香火祭”和“我的食物”来表达对百姓敬拜与奉献的悦纳。",
+      "key_verse_note_en": "This verse sets the tone for the entire chapter: offerings are not improvised, but brought at their appointed times, and God figuratively calls them a pleasing aroma and His food to express His acceptance of Israel's worship.",
+      "briefing_intro_zh": "欢迎来到民数记第二十八章。上帝向摩西颁布了一份清晰的敬拜日程表，涵盖每日早晚、安息日、月初，以及逾越节和七七节的献祭。听的时候，留意敬拜如何融入以色列人日常的时间节奏。",
+      "briefing_intro_en": "Welcome to Numbers chapter twenty-eight. Here the Lord gives Moses a clear calendar of worship, from daily morning and twilight offerings to the Sabbath, each new moon, and the spring festivals. As you listen, notice how devotion to God shapes the steady rhythm of everyday life.",
+      "briefing_takeaway_zh": "这些看似繁复的条例，其实是在提醒百姓，时间属于上帝。停下工作、按时献祭，是对祂信实与同在的回应。今天，你也可以为与上帝相遇留出固定的时刻。",
+      "briefing_takeaway_en": "Beneath these detailed instructions is a simple truth, Israel's calendar belonged to the Lord. Setting aside work and keeping appointed times reminded them of His faithfulness. Today, you too can carve out regular rhythms to meet with God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "细面伊法十分之一，并捣成的油一欣四分之一",
+          "modern_phrase": "一公斤细面粉，并调上一升橄榄油",
+          "bsb_phrase": "a tenth of an ephah of fine flour as a grain offering, mixed with a quarter hin of oil from pressed olives",
+          "original_term": "אֵיפָה (ephah) / הִין (hin) / כָּתִית (katit) — ancient dry and liquid measures, and beaten olive oil",
+          "explanation_zh": "1919年和合本忠实音译了希伯来度量单位“伊法”和“欣”，但现代读者不易直观理解分量，也不易看出“捣成的油”是指橄榄油。现代中文译本将单位换算为公制（一公斤、一升）并点明“橄榄油”，BSB也明确译出“from pressed olives”，让读者立刻看清实际献祭的规模与用料。",
+          "explanation_en": "The 1919 CUV faithfully transliterates the ancient units ephah and hin, yet modern readers rarely know their actual volume or realize that “捣成的油” specifically means olive oil. Rendering them in metric weights and specifying pressed olive oil, matched by BSB's phrasing, makes the real scale and substance of the daily offering immediately clear."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "什么劳碌的工都不可做",
+          "modern_phrase": "不可做日常工作",
+          "bsb_phrase": "you must not do any regular work",
+          "original_term": "מְלֶאכֶת עֲבֹדָה (meleket avodah) — ordinary occupational labor",
+          "explanation_zh": "和合本的“劳碌的工”容易让人误以为只是禁绝特别繁重或辛苦的体力活，而原文词组强调的是日常谋生的职业性工作。现代中文译本的“日常工作”和BSB的“regular work”更准确地传达出节期停工、专心敬拜的本意。",
+          "explanation_en": "The 1919 CUV phrase “劳碌的工” can sound as if only exhausting, heavy labor is forbidden, whereas the Hebrew phrase refers to ordinary occupational work. Both the modern Chinese wording “日常工作” and BSB's “regular work” capture the true intent of setting aside everyday jobs to honor the sacred assembly."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "七月节期与献祭条例",
+      "title_en": "Offerings for the Seventh Month's Festivals",
+      "summary_zh": "本章详细列出以色列人在七月三大节期所当献的祭物：七月初一吹角日、初十赎罪日，以及十五日起连续七天并加上第八天庄严聚会的住棚节。这些节期要求百姓停下工作、举行圣会，并在日常与月朔献祭之外献上额外的燔祭、素祭、奠祭与赎罪祭，其中住棚节七天的公牛从十三头逐日递减到七头。最后经文说明这些节期祭物并不取代个人许愿和自愿献的祭，摩西随即将耶和华的一切吩咐传达给以色列人。",
+      "summary_en": "Numbers 29 details the sacrificial schedule for Israel's seventh-month festivals: the Festival of Trumpets on day one, the Day of Atonement on day ten, and the seven-day Festival of Shelters beginning on day fifteen followed by a solemn eighth-day assembly. On these days the people cease from work, hold sacred assemblies, and offer additional burnt, grain, drink, and sin offerings, including young bulls that step down from thirteen on the first day of Shelters to seven on the seventh. The chapter closes by clarifying that these appointed public offerings come in addition to personal vow and freewill offerings, and Moses relays every command from the Lord to the Israelites.",
+      "context_zh": "民数记第二十九章延续前一章的献祭日历，仍是耶和华向摩西颁布的律例，并由摩西在章末统一传达给以色列全会众。",
+      "context_en": "Numbers 29 continues the sacrificial calendar begun in chapter 28, consisting of instructions spoken by the Lord through Moses and delivered to the Israelites at the chapter's close.",
+      "key_verse_ref": "39",
+      "key_verse_note_zh": "这节经文总结了整章的节期献祭安排，同时点出公众按期守节并不取代个人发自内心的许愿祭与自愿祭。",
+      "key_verse_note_en": "This verse sums up the entire chapter's festival calendar while reminding Israel that public appointed offerings complement rather than replace personal vows and freewill devotion.",
+      "briefing_intro_zh": "欢迎收听民数记第二十九章。耶和华在这里颁布七月节期的献祭条例，涵盖吹角日、赎罪日和连续八天的住棚节。听的时候，可以留意这些重复的数字背后，神如何引导百姓停下工作，在庄严与欢庆中亲近祂。",
+      "briefing_intro_en": "Welcome to Numbers chapter twenty-nine. Here the Lord outlines the offerings for Israel's seventh-month festivals, from the Festival of Trumpets and the Day of Atonement to the eight-day Festival of Shelters. As you listen, notice how stopping regular work makes room for both humble repentance and joyful gratitude.",
+      "briefing_takeaway_zh": "这一章以摩西忠心传达神的话收尾。在规定的祭物之外，神依然珍视百姓甘心自愿的献上。愿我们在忙碌中，也留出停下脚步、向神感恩的时间。",
+      "briefing_takeaway_en": "This chapter closes with Moses faithfully relaying every command to Israel. Beyond the required public sacrifices, God also welcomed voluntary, freewill gifts. Even today, our steady rhythms of worship make room for heartfelt, willing gratitude.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "要刻苦己心",
+          "modern_phrase": "禁食",
+          "bsb_phrase": "you shall humble yourselves",
+          "original_term": "עָנָה נֶפֶשׁ (anah nefesh) — to humble or afflict oneself, practiced by fasting",
+          "explanation_zh": "1919年和合本直译的“刻苦己心”在现代中文里容易被误解为笼统的自我苛待。现代中文译本结合传统实行将其明晰为“禁食”，而BSB译为“humble yourselves”（谦卑自己），两者合看能准确呈现赎罪日禁食悔改的内在姿态与外在操练。",
+          "explanation_en": "The 1919 CUV's literal rendering 'afflict one's heart' can sound archaic or vaguely like self-punishment to contemporary readers. Paired together, cmncbs ('fast') clarifies the concrete Day of Atonement practice while BSB ('you shall humble yourselves') preserves the heart posture behind the Hebrew idiom."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "为一只公牛要献伊法十分之三",
+          "modern_phrase": "每头公牛犊需献三公斤素祭",
+          "bsb_phrase": "three-tenths of an ephah with the bull",
+          "original_term": "אֵיפָה (ephah) — ancient Hebrew dry measure for grain",
+          "explanation_zh": "1919年和合本保留古音译单位“伊法”，现代读者往往难以想象实际分量。现代中文译本直接换算为“三公斤”，与BSB保留的原始单位互相印证，让献祭的数量和敬拜的诚意变得直观可感。",
+          "explanation_en": "The 1919 CUV transliterates the ancient unit 'ephah,' which leaves modern readers guessing the actual quantity of flour required. Rendering it as 'three kilograms' in cmncbs alongside the literal unit in BSB makes the scale of the grain offering immediately tangible."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "许愿与起誓的条例",
+      "title_en": "Laws Concerning Vows and Oaths",
+      "summary_zh": "摩西向以色列各支派的首领传达耶和华关于许愿和起誓的吩咐，强调人向神许诺就不可食言，必须履行誓言。经文接着规定，未出嫁的少女、带愿出嫁的女子及已婚妇女的誓言，父亲或丈夫若在得知当天反对或否定便可使之无效，神也不追究她；若当天沉默默认，誓言就必须履行，丈夫若事后反悔则需承担妻子的罪责。至于寡妇或被休的妇人，她们所许的愿和起的誓都直接有效，必须亲自履行。",
+      "summary_en": "Moses delivers the Lord's commands regarding vows and oaths to the leaders of Israel's tribes, establishing that a promise made to the Lord must never be broken. The text then specifies that a father or husband may nullify the vow of an unmarried daughter or wife on the day he hears of it, releasing her from obligation, while silence confirms it; if a husband tries to cancel it later, he bears her iniquity. By contrast, every vow or pledge made by a widow or a divorced woman is directly binding on her.",
+      "context_zh": "说话的是摩西，对象是以色列各支派的首领。本章位于民数记后半部，专门阐明向耶和华许愿和起誓的效力，以及家庭中的权柄与责任。",
+      "context_en": "Moses is speaking to the heads of the tribes of Israel in the later portion of Numbers, relaying the Lord's instructions. Building on earlier references to vows and offerings, this chapter defines when spoken pledges are binding and how family authority applies.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这是全章的核心原则：向神开口许愿或起誓，就不可食言，必须切实履行。",
+      "key_verse_note_en": "This verse establishes the chapter's core principle: any vow or oath spoken to the Lord must be faithfully kept.",
+      "briefing_intro_zh": "今天我们来读民数记第三十章。摩西向以色列各支派的首领传达耶和华关于许愿和起誓的吩咐。听的时候，请留意经文如何既强调向神许下的诺言不可轻慢，也说明父亲与丈夫在家庭中的权柄与担当。",
+      "briefing_intro_en": "Welcome to Numbers chapter thirty. Moses gathers the leaders of Israel's tribes to share the Lord's instructions on vows and oaths. As you listen, notice how seriously God treats every spoken promise, while also providing thoughtful protection and shared accountability within the family.",
+      "briefing_takeaway_zh": "这一章提醒我们，向神开口的承诺无比郑重，不可轻易食言。而在家庭关系里，权柄从来不是控制，而是愿意倾听、及时回应，并共同承担责任。",
+      "briefing_takeaway_en": "This chapter reminds us that our words before God matter deeply and should never be taken lightly. Within a family, real authority means listening attentively, responding promptly, and stepping up to bear responsibility together.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "耶和华也必赦免她",
+          "modern_phrase": "耶和华必不追究她",
+          "bsb_phrase": "The LORD will absolve her",
+          "original_term": "סָלַח (salach) — to forgive, pardon, or absolve from obligation",
+          "explanation_zh": "1919年和合本译作“赦免”，容易让人误以为少女许愿后被父亲劝阻是犯了罪。现代译本“不追究”搭配BSB的“absolve”更准确地传达出神免除她履约责任与法律后果的意思。",
+          "explanation_en": "The 1919 CUV wording can sound as though the daughter committed a moral sin needing forgiveness. The modern Chinese rendering and BSB's \"absolve\" more clearly convey that the Lord releases her from the obligation and any penalty."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "刻苦约束自己所起的誓",
+          "modern_phrase": "禁食所许的愿或起的誓",
+          "bsb_phrase": "sworn pledge to deny herself",
+          "original_term": "עָנָה נֶפֶשׁ (anah nephesh) — to afflict/deny oneself, often meaning fasting",
+          "explanation_zh": "和合本直译古希伯来文习惯用法为“刻苦约束自己”，对现代读者较为晦涩。现代译本结合上下文与旧约背景直接点明“禁食”，并与BSB的“deny herself”相互印证，使誓言的具体含义一目了然。",
+          "explanation_en": "The CUV renders the Hebrew idiom literally as afflicting and restraining oneself, which sounds opaque to modern readers. Modern Chinese specifies \"fasting\" in light of biblical usage, and BSB's \"deny herself\" clarifies the exact sense of self-denial behind the vow."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "讨伐米甸与感恩献礼",
+      "title_en": "Judgment on Midian and Offerings of Gratitude",
+      "summary_zh": "耶和华吩咐摩西在离世前向米甸人执行审判，回应他们在毗珥事件中诱惑以色列人的罪。摩西从十二支派各派一千人，共一万二千名军兵，由非尼哈随行出征，击杀了米甸五王和巴兰，随后按吩咐处理俘虏并在营外完成七天的洁净礼。神又指示将战利品平分给战士与会众，分别抽出贡物交给祭司与利未人，而众将领因全军未失一兵一卒，便自愿献上金器放在会幕作纪念。",
+      "summary_en": "Before Moses is gathered to his people, the Lord commands him to take vengeance on Midian for the Peor crisis. Moses sends twelve thousand men, a thousand from each tribe, accompanied by Phinehas; they defeat the five kings of Midian and kill Balaam, then carry out strict instructions regarding the captives and seven-day purification outside the camp. God directs that the plunder be divided equally between the soldiers and the congregation with portions given to Eleazar and the Levites, and the officers present gold articles as a memorial in the Tent of Meeting because not one soldier was missing.",
+      "context_zh": "以色列人仍在约旦河东的摩押平原安营，故事延续第二十五章毗珥事件之后。本章通过耶和华向摩西的吩咐，以及摩西、祭司以利亚撒和军队将领之间的互动展开叙述。",
+      "context_en": "Israel remains encamped on the plains of Moab east of the Jordan, following the earlier crisis at Peor in chapter 25. The narrative unfolds through the Lord's commands to Moses, alongside Moses, Eleazar the priest, and the returning army officers.",
+      "key_verse_ref": "49-50",
+      "key_verse_note_zh": "在一场大战之后，全军竟未折损一人，将领们以感恩与敬畏之心自愿献上金器赎罪并作纪念，提醒我们面对神的保守常存谦卑感恩。",
+      "key_verse_note_en": "After an entire military campaign, not a single Israelite soldier was lost, prompting the officers to bring voluntary gold offerings for atonement and remembrance—a quiet testimony to God's protection and the call to humble gratitude.",
+      "briefing_intro_zh": "欢迎收听民数记第三十一章。摩西在离世前奉命派军回应毗珥事件，讨伐米甸人。这段经文记载了严肃的审判、战后洁净礼与战利品分配，也显出神的信实保守。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Numbers chapter 31. Here, before his death, Moses sends Israelite troops to execute the Lord's judgment against Midian after the crisis at Peor. Though the passage is sobering, it also highlights ritual purification, fair sharing, and God's faithful protection. Let's listen together.",
+      "briefing_takeaway_zh": "战事结束后，将领清点人数，发现未失一兵一卒，便主动献上金器作为纪念。即使在严肃的历史篇章中，也请留意神信实的保守，并常怀感恩与敬畏之心。",
+      "briefing_takeaway_en": "When the battle ended, the commanders found not one soldier missing and brought gold offerings in humble gratitude. Even in sobering chapters, notice God's faithfulness and respond with reverence and thanksgiving.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "得罪耶和华",
+          "modern_phrase": "背叛耶和华",
+          "bsb_phrase": "turn unfaithfully against the LORD",
+          "original_term": "מַעַל (ma'al) — unfaithfulness or treachery",
+          "explanation_zh": "和合本译作“得罪”，表达上较为宽泛；当代译本的“背叛”与BSB的“turn unfaithfully against”更贴近希伯来原文的盟约失信之意，凸显了毗珥事件对神忠诚关系的严重破坏。",
+          "explanation_en": "The 1919 CUV uses the general word for offending God (得罪), whereas the modern Chinese rendering and BSB more closely reflect the Hebrew term ma'al—breaking covenant faith through deliberate treachery."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "凡能见火的",
+          "modern_phrase": "凡耐火之物",
+          "bsb_phrase": "everything that can withstand the fire",
+          "original_term": "אֲשֶׁר יָבֹא בָאֵשׁ — what enters or passes through the fire",
+          "explanation_zh": "和合本的“能见火的”保留了早期直译表达，对现代读者稍显晦涩；当代译本的“耐火之物”与BSB的“can withstand the fire”清晰传达了原文区分金属等耐高温器具与易损物品的洁净原则。",
+          "explanation_en": "The 1919 CUV phrase literally means 'able to see fire,' which sounds archaic to modern Chinese readers. Both the modern Chinese ('fire-resistant items') and BSB clearly convey the practical distinction between metals that can endure flames and items that cannot."
+        }
+      ]
+    },
+    "32": {
+      "title_zh": "河东分地与出战誓约",
+      "title_en": "Two Tribes Request Land East of Jordan",
+      "summary_zh": "牲畜众多的吕便和迦得两个支派见约旦河东的雅谢与基列适于放牧，便请求留在这里作产业。摩西严厉提醒他们，若因此动摇以色列人的军心，就会重演上一代在加低斯·巴尼亚的失败。两支派承诺安顿家小与牲畜后，必武装率先行在众同胞前头过河作战，直到众人各得产业；摩西遂按此条件将西宏和噩的国土赐给他们及玛拿西半个支派。",
+      "summary_en": "Seeing that Jazer and Gilead are ideal for their vast herds and flocks, the tribes of Reuben and Gad ask to settle east of the Jordan River. Moses initially rebukes them, fearing they will discourage Israel and repeat the rebellion of the previous generation at Kadesh-barnea. The two tribes pledge to leave their families and livestock in fortified cities and march armed ahead of their brothers until all Israel takes possession of Canaan, so Moses grants the kingdoms of Sihon and Og to Reuben, Gad, and the half-tribe of Manasseh.",
+      "context_zh": "本章发生在以色列人即将渡过约旦河进入迦南的前夕，记录了吕便和迦得支派与摩西之间的对话，以及摩西对祭司以利亚撒、约书亚和各支派族长所作的嘱咐。",
+      "context_en": "Set just before Israel crosses the Jordan into Canaan, this chapter captures the dialogue between the tribes of Reuben and Gad and Moses, followed by Moses' instructions to Eleazar the priest, Joshua, and the tribal family leaders.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "摩西郑重告诫两支派：在耶和华面前许下的承诺绝不能轻废，若违背誓言，罪责终究无法逃避。",
+      "key_verse_note_en": "Moses solemnly warns the two tribes that a vow made before the LORD carries real accountability, and failing to keep their word cannot be hidden.",
+      "briefing_intro_zh": "欢迎来到民数记第三十二章。以色列人正准备渡过约旦河，吕便和迦得两个支派却请求留在河东。摩西担心这会重演上一代的失败，听听他们如何立下关乎同胞合一与责任的誓约。",
+      "briefing_intro_en": "Welcome to Numbers chapter 32. As Israel prepares to cross the Jordan, the tribes of Reuben and Gad ask to settle on the eastern side. Fearing a repeat of past rebellion, Moses confronts them. Listen for how they forge a solemn promise of unity and shared duty.",
+      "briefing_takeaway_zh": "这一章提醒我们，神百姓的祝福从不只关乎个人安逸。当我们先想到同胞、甘愿并肩前行并信守承诺时，便是在耶和华面前真正尽上了自己的责任。",
+      "briefing_takeaway_en": "This chapter reminds us that God's blessings are never meant only for our own comfort. True faithfulness means standing beside our community, honoring our commitments before the Lord, and sharing the work until everyone finds rest.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "增添罪人的数目",
+          "modern_phrase": "你们这群罪人的后代",
+          "bsb_phrase": "a brood of sinners",
+          "original_term": "תַּרְבּוּת אֲנָשִׁים חַטָּאִים (tarbut anashim chatta'im) — brood or breed of sinful men",
+          "explanation_zh": "1919年和合本将希伯来词按字面译作“增添罪人的数目”，容易让人误以为只是在计算人数；现代中文与BSB准确传达了该词在此处的集合名词含义，指这一代人如同前人的翻版，重蹈覆辙。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as adding to the count of sinners, which can sound merely statistical. Both the modern Chinese and BSB clearly capture the collective idiom referring to a new generation repeating their ancestors' rebellion."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "向耶和华和以色列才为无罪",
+          "modern_phrase": "才算在耶和华和以色列人面前尽了自己的责任",
+          "bsb_phrase": "be free of obligation to the LORD and to Israel",
+          "original_term": "נְקִיִּים (neqiyyim) — cleared, discharged, free of obligation or guilt",
+          "explanation_zh": "在现代汉语中，和合本的“无罪”容易被理解为法庭上的无罪判决；而现代中文与BSB更清晰地揭示了原词在立约语境下的含义——履行了对神和对同胞应尽的义务，从而坦然归回。",
+          "explanation_en": "In contemporary Chinese, the CUV's phrase for being without sin can sound strictly like a courtroom acquittal. The modern Chinese and BSB illuminate the covenantal sense of the Hebrew term, showing that once they fight alongside their brothers, they are discharged from further obligation."
+        }
+      ]
+    },
+    "33": {
+      "title_zh": "旷野行程与迦南吩咐",
+      "title_en": "Israel's Wilderness Itinerary and Entering Canaan",
+      "summary_zh": "本章前半部分记载摩西遵照耶和华的吩咐，按顺序列出以色列人从兰塞出发、经旷野到达摩押平原的各处安营地点，并追记了逾越节后出埃及、亚伦在何珥山离世等关键节点。后半部分转到约旦河东的摩押平原，耶和华吩咐以色列人进入迦南后必须赶走当地居民、拆毁偶像与丘坛，并按宗族抽签公平分配土地，同时严厉警告若不彻底遵行必自食其果。",
+      "summary_en": "At the LORD's command, Moses records the stages of Israel's forty-year journey from Rameses in Egypt to the plains of Moab by the Jordan, noting milestones such as the departure after Passover and Aaron's death on Mount Hor. The chapter then shifts to God's direct instructions for entering Canaan: drive out the inhabitants, demolish their idols and high places, and divide the land fairly by lot according to clan size. God warns that any inhabitants left behind will become constant thorns and barbs, bringing the promised judgment back onto Israel itself.",
+      "context_zh": "以色列人此时已抵达约旦河边、耶利哥对面的摩押平原，即将结束四十年的旷野漂流。本章先以摩西奉命整理的历史行程记录呈现，随后记载耶和华在摩押平原直接向摩西发出的进迦南指令。",
+      "context_en": "Israel is now camped on the plains of Moab across the Jordan from Jericho, near the end of their forty-year wilderness journey. The chapter presents Moses' written travel record commanded by the LORD, followed by the LORD's spoken instructions to Moses for entering Canaan.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这一节点明了长串地名的用意：记录行程并不是枯燥的流水账，而是出于耶和华的吩咐，好让百姓牢记自己一路怎样走过来。",
+      "key_verse_note_en": "This verse reveals why the long list of place names matters: Moses records each stage at the LORD's command so Israel will remember every step of how God brought them through the wilderness.",
+      "briefing_intro_zh": "欢迎来到民数记第三十三章。本章由摩西记录以色列人离开埃及后的每一段行程，一直来到约旦河边的摩押平原。请留意这串地名背后四十年的同行历程，以及上帝在进迦南前的郑重吩咐。",
+      "briefing_intro_en": "Welcome to Numbers chapter 33. At the Lord's command, Moses looks back and records every stage of Israel's forty-year journey from Egypt to the plains of Moab. Listen past the unfamiliar place names to hear a record of faithfulness, ending with God's clear instructions for entering Canaan.",
+      "briefing_takeaway_zh": "回顾长长的一串地名，我们会看见上帝从未丢下祂的百姓。如今他们站在应许之地门前，既要记住过去的带领，也要顺服未来的呼召。",
+      "briefing_takeaway_en": "Behind this long list of camps stands a steady truth: God guided his people through every mile of the wilderness. Remembering where he has brought us prepares our hearts to obey where he leads next.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "耶和华也败坏他们的神",
+          "modern_phrase": "并惩罚了他们的众神明",
+          "bsb_phrase": "for the LORD had executed judgment against their gods",
+          "original_term": "עָשָׂה שְׁפָטִים (asah shefatim) — to execute judgment",
+          "explanation_zh": "1919年和合本用“败坏”表达击败与审判定罪，但现代汉语里“败坏”多指道德腐化，容易产生误解。现代中文译本译为“惩罚了他们的众神明”，配合BSB的“executed judgment”，更贴近希伯来原文实施审判的含义。",
+          "explanation_en": "The 1919 CUV uses “败坏,” which in modern Chinese typically means moral corruption rather than defeat or condemnation. Both the modern Chinese rendering (“punished their gods”) and the BSB (“executed judgment against their gods”) more clearly reflect the Hebrew legal phrase for executing judgment."
+        },
+        {
+          "verse_ref": "54",
+          "verse_start": 54,
+          "cuv_phrase": "按家室拈阄",
+          "modern_phrase": "按宗族抽签分配土地",
+          "bsb_phrase": "divide the land by lot according to your clans",
+          "original_term": "גּוֹרָל (goral) — lot; מִשְׁפָּחָה (mishpachah) — clan",
+          "explanation_zh": "和合本的“拈阄”在今天已属生僻古语，而“家室”也容易被窄化理解为小家庭。现代译本改用“按宗族抽签分配土地”，与BSB的“by lot according to your clans”一致，更准确地传达了按支派宗族抽签定产的制度。",
+          "explanation_en": "The 1919 CUV term “拈阄” is archaic and unfamiliar to many modern readers, and “家室” can sound like a single nuclear household. The modern rendering “按宗族抽签分配土地” matches the BSB cleanly and accurately conveys Israel's system of casting lots by extended clan."
+        }
+      ]
+    },
+    "34": {
+      "title_zh": "迦南四境与分地首领",
+      "title_en": "Borders of Canaan and Land Leaders",
+      "summary_zh": "耶和华向摩西划定迦南地东南西北四面的疆界，这片土地将作为产业分给以色列人。由于吕便、迦得和玛拿西半个支派已在约旦河东得地，这片迦南地将通过抽签分给其余九个半支派。最后，神指定祭司以利亚撒、约书亚和各支派的首领共同负责分地事务。",
+      "summary_en": "The LORD defines the southern, western, northern, and eastern borders of the land of Canaan that Israel is to inherit. Because Reuben, Gad, and the half-tribe of Manasseh have already received territory east of the Jordan, this land will be apportioned by lot to the remaining nine and a half tribes. God then names Eleazar the priest, Joshua son of Nun, and one leader from each tribe to oversee the distribution.",
+      "context_zh": "民数记接近尾声，以色列人即将进入应许之地，耶和华在前一章重申得地应许后，于本章亲自向摩西颁布疆界与分地安排。",
+      "context_en": "Near the close of Numbers, as Israel prepares to enter the Promised Land, the LORD follows his earlier promise of possession by speaking directly to Moses with the boundaries and leadership plan for dividing Canaan.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "这节经文点出详列疆界的真正目的：迦南是耶和华照着自己的心意、用抽签方式公平赐给各支派的产业。",
+      "key_verse_note_en": "This verse highlights the purpose of the detailed border list: Canaan is an inheritance apportioned by lot according to the LORD's own command.",
+      "briefing_intro_zh": "欢迎来到民数记第三十四章。在漫长的旷野行程接近尾声时，神亲自为以色列人划出应许之地的四面疆界，并任命分地的首领。聆听时不妨留意，这些地名与名单背后，是神信实的应许与公平的安排。",
+      "briefing_intro_en": "Welcome to Numbers chapter thirty-four. As Israel nears the end of its wilderness journey, God maps out the borders of the Promised Land and names the leaders who will divide it. As you listen, notice how even geography and rosters reflect a faithful God keeping his promises.",
+      "briefing_takeaway_zh": "边界与名单也许显得枯燥，却提醒我们：神从不给空洞的承诺。他照着心意预备产业，也兴起领袖一同落实。愿神的细致与信实，带给你今天的安心。",
+      "briefing_takeaway_en": "Borders and rosters may feel quiet on the page, yet they show a God who makes concrete promises. He sets the land in order and calls trusted leaders to share the work of distributing it faithfully.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "晓谕摩西说",
+          "modern_phrase": "对摩西说",
+          "bsb_phrase": "said to Moses",
+          "original_term": "דָּבַר (dabar) — to speak",
+          "explanation_zh": "1919年和合本沿用古汉语“晓谕”，带有帝王颁布诏令的庄重语气，而原文只是平实地表达“说话”。现代译本改为“对摩西说”，更贴近原文简洁直接的叙述，也让当代读者感到亲切自然。",
+          "explanation_en": "The 1919 CUV uses the archaic imperial term '晓谕' (proclaim by edict), whereas the Hebrew verb dabar simply means 'to speak.' Both the modern Chinese and BSB renderings restore the direct, natural tone of the original narrative."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "拈阄",
+          "modern_phrase": "用抽签的方式",
+          "bsb_phrase": "by lot",
+          "original_term": "גּוֹרָל (goral) — lot, allotment",
+          "explanation_zh": "和合本的“拈阄”是较古旧的表达，许多现代读者不易立刻明白其含义。现代中文译本译作“用抽签的方式”，配合英文“by lot”，清晰地传达出以色列人借由抽签交由神掌管、公平分配土地的做法。",
+          "explanation_en": "The 1919 CUV term '拈阄' is an older idiom unfamiliar to many contemporary readers. The modern Chinese rendering '用抽签的方式' alongside BSB's 'by lot' transparently conveys the ancient practice of casting lots to discern God's fair distribution of the land."
+        }
+      ]
+    },
+    "35": {
+      "title_zh": "利未人城邑与避难城",
+      "title_en": "Levite Cities and Cities of Refuge",
+      "summary_zh": "耶和华吩咐以色列人进入迦南后，按各支派产业的比例分出四十八座城邑及其周围草场给利未人居住和放牧，其中六座设立为避难城，约旦河东岸和迦南各三座。避难城供误杀人者逃去避难，以免未经会众审判便遭报血仇者杀害，同时律法清楚区分故意杀人与无意误杀。本章也规定处决谋杀犯须凭多名证人作证，且不得以赎金免除死罪或让误杀人者在大祭司逝世前返家，好洁净神所居住的土地。",
+      "summary_en": "The LORD commands the Israelites to give forty-eight cities with surrounding pasturelands from their inheritance to the Levites, scaled proportionally to each tribe's territory, including six cities of refuge split evenly between the east side of the Jordan and Canaan. These refuge cities protect anyone—Israelite or foreigner—who kills unintentionally, ensuring a fair trial before the assembly and clearly distinguishing accidental manslaughter from premeditated murder. The chapter closes by requiring multiple witnesses for capital convictions and forbidding ransoms for murderers or early release for manslayers, preserving the purity of the land where God dwells.",
+      "context_zh": "本段位于民数记结尾部分，以色列人正驻扎在耶利哥对面、约旦河边的摩押平原，准备进入迦南。耶和华亲自向摩西颁布分配利未人城邑和设立避难城的律例。",
+      "context_en": "Near the close of Numbers, Israel is camped on the plains of Moab by the Jordan across from Jericho, preparing to enter Canaan. Here the LORD speaks directly to Moses to establish laws for Levite towns and cities of refuge.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "这一节揭示了整套司法与避难城制度的属灵根基：土地的洁净与社会公义之所以如此重要，是因为耶和华亲自住在以色列人中间。",
+      "key_verse_note_en": "This verse reveals the theological foundation behind the chapter's justice system: bloodshed defiles the land and fair judgment matters deeply because the LORD Himself dwells among His people.",
+      "briefing_intro_zh": "我们来到民数记第三十五章，以色列人正驻扎在摩押平原，准备过约旦河进入迦南。这一章神颁布了两项关乎公义与怜悯的重要安排：把四十八座城分给利未人，并在其中设立六座避难城。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Numbers chapter 35. Camping on the plains of Moab, Israel is preparing to cross the Jordan. In this chapter, God establishes forty-eight cities for the Levites and designates six cities of refuge to balance justice and mercy. Let's listen together.",
+      "briefing_takeaway_zh": "这一章提醒我们，神非常看重人的生命与公平审判。避难城保护无心犯错的人，而严明律法防止土地被冤屈玷污，因为神就住在百姓中间。",
+      "briefing_takeaway_en": "This chapter shows how deeply God values human life and fair judgment. Cities of refuge protect those who act without malice, while strict justice honors the land where God dwells.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "从城根起，四围往外量一千肘",
+          "modern_phrase": "从城墙往外延伸四百五十米",
+          "bsb_phrase": "extend a thousand cubits from the wall on every side",
+          "original_term": "אַמָּה (ammah) — ancient cubit (about 45 cm / 18 in); קִיר (qir) — wall",
+          "explanation_zh": "和合本忠实保留了古希伯来语“肘”的度量单位和较古典的“城根”一词，现代译本将其换算为“四百五十米”并改译为“城墙”，让当代读者一眼就能想象出草场的实际范围。",
+          "explanation_en": "While the 1919 CUV faithfully retains the ancient unit of measurement (cubits) and the older phrase for the base of a city wall, the modern Chinese rendering converts it to 450 meters and uses everyday wording so contemporary readers can immediately picture the distance."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "作逃城，使误杀人的可以逃到那里",
+          "modern_phrase": "作为你们的避难城，供误杀人者逃去避难",
+          "bsb_phrase": "cities of refuge, so that a person who kills someone unintentionally may flee there",
+          "original_term": "עָרֵי מִקְלָט (arey miqlat) — cities of refuge",
+          "explanation_zh": "和合本经典的“逃城”在现代汉语中容易显得简略，甚至令人误解为逃离的城；现代译本与BSB的“cities of refuge”相呼应，译为“避难城”并点明“逃去避难”，更清楚传达这些城邑是提供合法庇护与公平审判的场所。",
+          "explanation_en": "The classic CUV term literally reads \"escape-cities,\" which can feel cryptic to modern readers. Translating it as \"cities of refuge\" aligns with the BSB and more clearly conveys the legal purpose of these towns as sanctuaries offering protection and due process for unintentional killers."
+        }
+      ]
+    },
+    "36": {
+      "title_zh": "守住各支派的祖业",
+      "title_en": "Preserving Each Tribe's Inherited Land",
+      "summary_zh": "玛拿西支派基列宗族的族长们向摩西提出担忧：如果西罗非哈的女儿们嫁给其他支派的人，她们所继承的土地就会归入夫家支派，甚至到了禧年也无法归还。摩西传达耶和华的吩咐，肯定他们的顾虑，并规定所有继承产业的女子都可以自由嫁人，但必须嫁给本支派的人，使各支派守住祖业。五位女儿照命嫁给叔伯的儿子，民数记就在耶和华于摩押平原颁布的律例中圆满收尾。",
+      "summary_en": "The family heads of Gilead's clan in Manasseh raise a concern to Moses: if Zelophehad's daughters marry outside their tribe, their inherited land will permanently transfer to their husbands' tribes, even in the Year of Jubilee. Speaking for the Lord, Moses affirms their petition and rules that any inheriting daughter may marry freely, provided she marries within her father's tribe so no tribal allotment shifts. Zelophehad's five daughters obey by marrying cousins on their father's side, and Numbers concludes with the Lord's closing summary of the laws given on the plains of Moab.",
+      "context_zh": "这是民数记的最后一章，以色列人扎营在约旦河边、耶利哥对面的摩押平原。基列的族长们在先前西罗非哈女儿获准继承父业的基础上，向摩西和众首领提出后续的土地归属问题。",
+      "context_en": "This final chapter of Numbers takes place on the plains of Moab by the Jordan across from Jericho. Building on the earlier ruling that granted Zelophehad's daughters their father's inheritance, the clan leaders of Gilead bring a follow-up legal question to Moses and Israel's leaders.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这节经文道出整章的核心原则：神赐给各支派的土地并非可随意转移的私产，而需要世代守护，以维持各支派的稳定与延续。",
+      "key_verse_note_en": "This verse states the chapter's guiding principle: each tribe's God-given allotment must remain within its ancestral line to ensure lasting stability and continuity for Israel.",
+      "briefing_intro_zh": "欢迎来到民数记最后一章。以色列人正站在摩押平原，准备进入应许之地。基列各族长提出关于西罗非哈女儿产业继承的难题。一起听神如何既保障女子权益，又守住各支派祖业。",
+      "briefing_intro_en": "Welcome to the final chapter of Numbers. Camped on the plains of Moab across from Jericho, Israel prepares to enter the promised land. As Gilead's leaders raise a practical question about land inheritance, listen for how the Lord balances personal freedom with keeping every tribe's inheritance secure.",
+      "briefing_takeaway_zh": "西罗非哈的女儿们遵行了神的吩咐，产业也留在了玛拿西支派。民数记就这样在秩序与公平中圆满收尾，以色列人整装待发，准备踏入应许之地。",
+      "briefing_takeaway_en": "By obeying the Lord's word, Zelophehad's daughters keep their father's land within Manasseh. Numbers closes here on the plains of Moab with justice, stability, and order as Israel stands ready to enter the land.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "拈阄分地",
+          "modern_phrase": "用抽签的方式把土地分给",
+          "bsb_phrase": "give the land as an inheritance to the Israelites by lot",
+          "original_term": "גּוֹרָל (goral) — lot, allotted share",
+          "explanation_zh": "1919年和合本使用的“拈阄”是较古老的书面语，现代读者未必立刻明白。新译本改作“用抽签的方式”，配合英文“by lot”，直观呈现当时以色列人借抽签分配应许之地的做法。",
+          "explanation_en": "The 1919 CUV term '拈阄' is archaic and unfamiliar to many contemporary Chinese readers. Modern Chinese renders it clearly as 'by drawing lots' alongside the BSB's 'by lot,' accurately capturing how the land was apportioned."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "可以随意嫁人，只是要嫁同宗支派的人",
+          "modern_phrase": "可以自由嫁人，但必须嫁给本支派的人",
+          "bsb_phrase": "They may marry anyone they please, provided they marry within a clan of the tribe of their father.",
+          "original_term": "לַטּוֹב בְּעֵינֵיהֶם (latov be'eineihem) — to whomever is good in their eyes",
+          "explanation_zh": "在现代汉语中，“随意”容易带出轻率或马虎的意味，而“自由嫁人”更贴合希伯来原文“嫁给她们眼中看为好的人”的本意。同时，“必须”与“本支派”也比和合本的“只是要”和“同宗支派”更清晰地传达了这一规定的约束力与范围。",
+          "explanation_en": "In modern Chinese, the CUV's '随意' can carry a careless nuance, whereas '自由嫁人' (marry freely) better matches the Hebrew sense of marrying whomever they please. Pairing '必须' (must) with '本支派' (their own tribe) also makes the legal boundary clearer and more direct."
+        }
+      ]
+    }
+  }
+}

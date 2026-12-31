@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "book_id": "JOL",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "面对毁灭性的灾难与“耶和华的日子”，约珥呼召子民撕裂心肠而非衣服，因为那位掌管历史与审判的神满有怜悯，必要施恩复兴大地并倾降祂的灵。",
+    "big_idea_en": "In the face of devastating catastrophe and the coming Day of the Lord, Joel calls God's people to rend their hearts rather than their garments, confident that the sovereign Judge is rich in mercy and will restore his land and pour out his Spirit.",
+    "author_date_zh": "约珥（毗土珥的儿子）；写作年代不详。全书未提及任何犹大或以色列君王的名号，也没有明确的历史坐标，因此学者对其成书年代众说纷纭，多认为介于被掳前早期（主前九世纪）至被掳后时期（主前五至四世纪）之间。正因未绑定于单一历史时刻，本书的信息超越了时代限制。",
+    "author_date_en": "Joel, son of Pethuel; date uncertain. Because the book names no reigning kings (unlike Amos 1:1 or Micah 1:1) and offers no definitive historical markers, scholars propose dates ranging from the early pre-exilic period (9th century BC) to the post-exilic era (5th–4th centuries BC). That lack of a fixed historical anchor gives Joel's message a timeless resonance.",
+    "setting_zh": "约珥向正处于生死存亡危机的犹大和耶路撒冷民众传讲神的话语。一场空前绝后的蝗灾席卷大地，紧接着又遭遇严重干旱，蔬果、庄稼、葡萄园和牧草悉数毁灭，连圣殿献祭也因无物可献而被迫中断。在没有杀虫剂、没有应急粮仓和救济机构的古代世界，这场灾难引发了对神公义、慈悲与信实的深刻拷问。",
+    "setting_en": "Joel prophesied to the people of Judah and Jerusalem amid an existential crisis. An unprecedented locust plague, compounded by severe drought, stripped the land of every green plant—grains, vines, fruit trees, and pastures—even halting the daily offerings at the Temple. In an ancient world without insecticides, emergency food reserves, or relief agencies, this catastrophe prompted urgent questions about God's justice, mercy, and faithfulness.",
+    "literary_guide_zh": "约珥书以铿锵有力的希伯来先知诗歌写成，全书以第2章18节为转折点分为两大部分。前半部（1:1–2:17）从真实的蝗灾与旱灾（部分解经家也视之为末世大军入侵的启示性比喻）切入，层层推导出“耶和华的日子”的凛冽警钟，并在2:12–17发出悔改呼召；后半部（2:18–3:21）转为应许的凯歌，先宣告眼前的物质与农产复兴（2:18–27），继而望向遥远的末后——神将祂的灵浇灌凡有血气的，并审判列国（2:28–3:21）。阅读时可留意不同发声者（长老、祭司与耶和华本人）的交替，以及“耶和华的日子”这一主旋律从警告到欢呼的情感递进。此外，希伯来文传统将2:28–32编为第3章、第3章编为第4章，而当代译本、BSB与和合本均采用三章划分。",
+    "literary_guide_en": "Written in vivid Hebrew prophetic poetry, Joel pivots dramatically at 2:18 into two nearly equal halves. The first half (1:1–2:17) moves from devastating locusts and drought—which some commentators also read as apocalyptic imagery for an invading human army—to the urgent alarm of the Day of the Lord, culminating in a call to repent (2:12–17). The second half (2:18–3:21) shifts from lament to promise: immediate material restoration of the land (2:18–27), followed by a sweeping vision of the distant future when God pours out his Spirit on all people and judges the nations (2:28–3:21). As you read, listen for the shifting speakers (elders, priests, and the Lord himself) and the recurring motif of the Day of the Lord. Note also that Hebrew manuscripts split 2:28–3:21 into chapters 3 and 4, whereas cmncbs, BSB, and CUV follow the standard three-chapter division.",
+    "why_modern_helps_zh": "1919年和合本以典雅庄重的笔触守护了华人教会百余年的读经记忆，“撕裂心肠，不撕裂衣服”“剪虫剩下的，蝗虫来吃”等名句至今脍炙人口。在和合本旁对照阅读当代译本（cmncbs）与Berean Standard Bible（BSB），能带来更鲜活的清晰度：当代译本以流畅自然的现代汉语厘清了几种蝗灾侵袭的层层递进、农作物的具体损失以及圣殿祭礼中断的紧迫感，减少了古汉语词义带来的理解门槛；而BSB忠实保留希伯来原文的诗歌平行结构与修辞转折，使“耶和华的日子”从警报转向应许的脉络一目了然。三者并读，既延续和合本的属灵厚重，也让先知的呼声更清晰地叩响今天的耳畔。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has rightly earned deep affection across Chinese churches for its dignified, memorable cadence—phrases like rending hearts rather than garments echo richly in Chinese Christian memory. Reading it alongside the Chinese Contemporary Bible (cmncbs) and the Berean Standard Bible (BSB) adds fresh clarity without diminishing that reverence. cmncbs renders the rapid succession of locust terms, agricultural losses, and urgent Temple lament in crisp, natural modern Chinese, removing archaic phrasing that can obscure the raw immediacy of the disaster. Meanwhile, BSB stays closely aligned with the Hebrew poetic lineation and rhetorical shifts, making the turn from warning to joyful promise effortless to trace. Together, they unite the timeless gravity of the CUV with the vivid urgency of Joel's poetry.",
+    "outline": [
+      {
+        "range": "1:1–1:20",
+        "title_zh": "蝗灾与旱灾中的哀歌",
+        "title_en": "Lament over Locusts and Drought"
+      },
+      {
+        "range": "2:1–2:11",
+        "title_zh": "警钟鸣响：耶和华的日子临近",
+        "title_en": "Sound the Alarm: The Day of the Lord Approaches"
+      },
+      {
+        "range": "2:12–2:17",
+        "title_zh": "呼召归回：撕裂心肠，祈求怜悯",
+        "title_en": "Call to Return: Rend Your Hearts for Mercy"
+      },
+      {
+        "range": "2:18–2:27",
+        "title_zh": "神的回应：土地与生计的复兴",
+        "title_en": "The Lord's Response: Immediate Physical Restoration"
+      },
+      {
+        "range": "2:28–3:21",
+        "title_zh": "末后的应许：浇灌圣灵与审判列国",
+        "title_en": "The Distant Future: Outpouring of the Spirit and Judgment of the Nations"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "耶和华的日子：既是公义的审判，也是拯救的黎明",
+        "en": "The Day of the Lord: Both righteous judgment and the dawn of deliverance"
+      },
+      {
+        "zh": "真诚的悔改与神的慈悲：撕裂心肠而非仅存外在礼仪",
+        "en": "Genuine repentance and God's compassion: Rending the heart rather than outward ritual"
+      },
+      {
+        "zh": "整全的复兴与圣灵的浇灌：从眼前的田园恢复到万民领受圣灵的应许",
+        "en": "Comprehensive restoration and the Spirit: From renewed fields to God's Spirit poured out on all people"
+      },
+      {
+        "zh": "神在历史与列国中的主权：祂是独一掌管天地并伸张公义的君王",
+        "en": "God's sovereignty over the nations: The one Lord who rules creation and executes final justice"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "蝗灾之痛与禁食呼求",
+      "title_en": "A Locust Plague and Call to Lament",
+      "summary_zh": "约珥向长老和全地居民宣告一场前所未有的蝗灾，成群蝗虫接连吞灭葡萄树、无花果树与田间五谷，导致祭司无法献上素祭和奠祭，农夫、牲畜与大地一同哀号。面对溪水枯干与烈火烧尽草场的荒凉，先知呼召祭司披上麻衣，召集百姓宣告禁食的圣日，在耶和华的殿中向祂呼求。他提醒众人，那可怕的耶和华的日子已经近了。",
+      "summary_en": "Joel calls the elders and residents of the land to witness an unprecedented locust plague that strips vines and trees bare, ruins the harvest, and halts the grain and drink offerings at the house of the LORD. Farmers, priests, livestock, and the land itself join in mourning as fields lie ruined, streams dry up, and fire consumes the open pastures. Warning that the Day of the LORD is near, Joel urges the priests to consecrate a fast and gather the people to cry out to God.",
+      "context_zh": "本书开篇，耶和华的话临到毗土珥的儿子约珥，关乎一场重创犹大和耶路撒冷的蝗灾。约珥从眼前这场史无前例的灾祸切入，直接向长老、居民、饮酒者、农夫和祭司发出层层呼唤。",
+      "context_en": "At the opening of the book, the word of the LORD comes to Joel son of Pethuel regarding a catastrophic locust plague afflicting Judah and Jerusalem. Joel directly addresses the elders, residents, drunkards, farmers, and priests, calling the entire community to pay attention and lament.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "在空前的灾祸与断绝中，约珥呼吁全地宣告禁食的圣日、在神殿前向祂呼求，并将眼前的蝗灾指向那临近且可怕的“耶和华的日子”。",
+      "key_verse_note_en": "In the wake of total agricultural collapse, Joel summons the entire community to consecrate a fast and cry out at God's house, framing the crisis as a sobering herald of the approaching Day of the LORD.",
+      "briefing_intro_zh": "欢迎来到约珥书第一章。先知约珥一开篇，就请众人直面一场前所未有的蝗灾。从田间五谷到圣殿祭坛，欢乐骤然消逝。请留意他如何唤醒哀伤的人群，带领大家转向耶和华呼求。",
+      "briefing_intro_en": "Welcome to Joel chapter one. The prophet opens by calling the elders and every resident of the land to reckon with an unprecedented locust plague. As you listen, notice how the grief ripples from the fields all the way to the altar, leading the community to gather and cry out to the Lord.",
+      "briefing_takeaway_zh": "约珥没有掩饰灾祸的惨痛，而是引导众人把心碎化作祷告。当我们感到无助、失去盼望时，同样可以回到上帝面前，真诚地向祂呼求。",
+      "briefing_takeaway_en": "Joel never minimizes the devastation, yet he refuses to leave the people in despair. He turns grief into prayer, reminding us that when everything seems stripped away, we can still gather and cry out honestly to God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "你们要惭愧",
+          "modern_phrase": "你们要忧伤",
+          "bsb_phrase": "Be dismayed",
+          "original_term": "בּוֹשׁ (bosh) — dismayed, devastated, put to shame",
+          "explanation_zh": "和合本“惭愧”在现代汉语里容易让人误解为农夫因做错事而内疚；其实原文在此表达的是收成尽毁带来的绝望与惊恐，现代中文译作“忧伤”，与英文“Be dismayed”一样，更贴切地传达了这种无助的哀痛。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term '惭愧' (ashamed) can sound as if the farmers did something morally wrong. The Hebrew verb here conveys shock and devastation over failed harvests, which '忧伤' and BSB's 'Be dismayed' capture much more clearly."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "廪也破坏",
+          "modern_phrase": "谷仓被拆毁",
+          "bsb_phrase": "the granaries are broken down",
+          "original_term": "מַמְּגֻרוֹת נֶהֶרְסוּ (mammegurot neherasu) — granaries are broken down",
+          "explanation_zh": "和合本的“廪”是古汉语里指粮仓的生僻字，“破坏”在现代汉语中也常指人为蓄意毁坏。改译为“谷仓被拆毁”并与英文“the granaries are broken down”对照，读者能立刻明白这里描写的是粮仓荒废坍塌的景象。",
+          "explanation_en": "The 1919 CUV uses the rare archaic character '廪' (granary) and '破坏', which today usually suggests deliberate vandalism. Both '谷仓被拆毁' and BSB's 'the granaries are broken down' immediately convey the picture of collapsing, ruined storage buildings."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "呼召悔改与应许复兴",
+      "title_en": "Call to Repentance, Restoration, and the Spirit",
+      "summary_zh": "约珥在锡安吹响号角，宣告耶和华的日子如同势不可挡的大军即将临近，大地在浩劫中陷入荒凉与颤抖。随后，上帝呼召百姓举行庄严聚会、全心痛悔归向祂，并应许在怜悯中驱散北方敌军、赐下秋雨春雨与丰盛收成，补偿蝗灾带来的损失。章末将视野推向未来，应许上帝的灵将浇灌所有人，而在可怕的日子来临之前，凡求告耶和华之名的都必得救。",
+      "summary_en": "Joel sounds the alarm in Zion, announcing that the Day of the LORD is near like an unstoppable army bringing darkness and devastation. God then calls the nation to a sacred assembly and wholehearted repentance, promising in compassion to banish the northern army, restore the autumn and spring rains, and repay the years lost to locusts. The chapter culminates with the promise that God will pour out His Spirit on all people, and everyone who calls on the name of the LORD will be saved.",
+      "context_zh": "承接第一章过去蝗灾的惨状，约珥在第二章进一步面向锡安与犹大居民发出警示，并在后半章转达耶和华亲自发出的悔改呼召与复兴应许。",
+      "context_en": "Following the devastating locust plague lamented in chapter 1, Joel addresses the people of Zion and Judah in chapter 2 before conveying the LORD's own call to repentance and promises of restoration.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这两节是全章的转折核心：真正的归回不在于外在的仪式，而在于内在全心的痛悔，其根基是上帝充满恩典与怜悯的本性。",
+      "key_verse_note_en": "These verses form the turning point of the chapter: genuine return to God is marked by inward repentance rather than outward display, grounded in the LORD's gracious and compassionate character.",
+      "briefing_intro_zh": "欢迎来到约珥书第二章。先知再次吹响号角，警示耶和华的日子如大军般临近。但请留意中段的转折：上帝渴望的不是外在的哀伤，而是人全心悔改，因为祂即将赐下意想不到的怜悯与应许。",
+      "briefing_intro_en": "Welcome to Joel chapter two. The prophet sounds the alarm again, picturing the coming Day of the LORD as an unstoppable army sweeping the land. Yet listen for the turning point midway through, where God invites genuine repentance and unfolds astonishing promises of restoration and His poured-out Spirit.",
+      "briefing_takeaway_zh": "这一章从警讯走向盼望。无论失去多少，上帝应许补偿并浇灌祂的灵。愿我们全心转向祂，因为凡求告耶和华之名的都必得救。",
+      "briefing_takeaway_en": "This chapter moves from a sober warning to overflowing hope. God promises to repay what was lost, pour out His Spirit on all people, and save everyone who calls on His name.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "后悔不降所说的灾",
+          "modern_phrase": "不忍心降灾祸",
+          "bsb_phrase": "relents from sending disaster",
+          "original_term": "נִחַם (nicham) — to relent or be moved with compassion",
+          "explanation_zh": "和合本忠实直译的“后悔”在当代中文里容易让人误解为承认犯错或感到懊恼。现代译本“不忍心降灾祸”与BSB的“relents from sending disaster”更准确传达了希伯来原词的意思：因怜悯人的悔改而回心转意、收回灾祸。",
+          "explanation_en": "While the 1919 CUV's literal rendering 后悔 (“regret”) reflects classic idiom, in modern Chinese it can imply admitting a mistake. Both cmncbs (“could not bear to bring disaster”) and BSB (“relents from sending disaster”) clearly express the Hebrew sense of God compassionately turning back from calamity when people repent."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "前队赶入东海，后队赶入西海",
+          "modern_phrase": "把他们的领头部队赶进死海，再把他们的殿后部队赶进地中海",
+          "bsb_phrase": "its front ranks into the Eastern Sea, and its rear guard into the Western Sea",
+          "original_term": "הַיָּם הַקַּדְמֹנִי / הַיָּם הָאַחֲרוֹן — Eastern Sea (Dead Sea) & Western Sea (Mediterranean Sea)",
+          "explanation_zh": "和合本按字面译作“东海”和“西海”，当代中文读者容易联想到其他海域。新译文直接点明地理实指“死海”和“地中海”，配合BSB首字母大写的专有地理名称，让敌军被东西两面彻底驱除的画面一目了然。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as “East Sea” and “West Sea,” which can confuse modern Chinese readers unfamiliar with ancient Judean geography. While BSB capitalizes them as the Eastern and Western Seas, cmncbs helpfully clarifies the exact locations—the Dead Sea and the Mediterranean Sea—vividly showing the invading army driven completely away."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "审判列国与锡安复兴",
+      "title_en": "Judgment of Nations and Zion Restored",
+      "summary_zh": "上帝宣告在复兴犹大和耶路撒冷之日，将在约沙法谷召集并审判所有欺压、瓜分及贩卖祂子民的列国，并特别追讨泰尔、西顿和非利士掠夺圣殿珍宝与贩卖人口的罪责。经文以反讽的征战号角与收割踹酒的意象描绘耶和华的日子，宣告天地虽震动，上帝却作百姓的避难所。最后，全章以永恒的应许收尾：耶路撒冷必成为圣城不再受侵犯，犹大必流水丰沛、存到万代，因耶和华住在锡安。",
+      "summary_en": "The LORD declares that when He restores Judah and Jerusalem from captivity, He will gather all nations to the Valley of Jehoshaphat to judge them for scattering Israel, dividing His land, and trading His people as slaves, calling out Tyre, Sidon, and Philistia for looting His treasures and selling captives to the Greeks. Through an ironic call to war and imagery of harvest and winepress, the chapter pictures the awe-inspiring Day of the LORD when heaven and earth tremble yet God shields His people. It closes with lasting promise: Jerusalem will remain holy and safe, Judah will overflow with abundance, Egypt and Edom will lie desolate for their violence, and the LORD will dwell in Zion forever.",
+      "context_zh": "这是《约珥书》的最后一章，将全书对“耶和华的日子”的宣告推向终极高潮。本章大部分内容是耶和华以第一人称发出的审判与复兴神谕，中间穿插先知向列国的宣告与祈求（第9、11节）以及对最终景象的描绘。",
+      "context_en": "This is the closing chapter of Joel, bringing the book's message about the Day of the LORD to its grand climax. The LORD speaks primarily in the first person throughout these oracles of judgment and restoration, framed by the prophet's proclamation, brief plea (v. 11), and concluding vision.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "在万国受审、天地威严震动的时刻，本节揭示了上帝话语的双重面貌：对敌对势力而言是如雷的咆哮，对祂的子民而言则是坚固的避难所与堡垒。",
+      "key_verse_note_en": "At the peak of cosmic judgment, this verse captures the twofold nature of God's voice: a terrifying roar against injustice, yet a secure refuge and stronghold for His own people.",
+      "briefing_intro_zh": "欢迎来到《约珥书》第三章，这也是全书的最后一章。面对曾压迫神子民的列国，上帝宣告将在约沙法谷施行公义审判。听的时候，请留意这章如何从万国集结的震撼场面，转向锡安的安慰与永恒复兴。",
+      "briefing_intro_en": "Welcome to chapter three of Joel, the closing chapter of the book. In a sweeping vision, God announces His righteous judgment on the nations that mistreated His people. As you listen, notice how the scene moves from gathering armies and cosmic awe to deep shelter and lasting restoration in Zion.",
+      "briefing_takeaway_zh": "愿第16节的话留存在你心里：即便天地震动，耶和华仍是祂子民的避难所与堡垒。在动荡的时代里，上帝的公义与同在从未动摇。",
+      "briefing_takeaway_en": "Carry verse sixteen with you today: even when heaven and earth tremble, the LORD remains a refuge and stronghold for His people. In uncertain times, His justice and His dwelling presence stand completely unshaken.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "断定谷",
+          "modern_phrase": "审判谷",
+          "bsb_phrase": "the valley of decision",
+          "original_term": "חָרוּץ (charuts) — verdict, decision, strict judgment",
+          "explanation_zh": "和合本保留了“断定谷”的直译，现代读者有时容易误以为是人做决定的地方。新普及译本译作“审判谷”，更直接呼应了第2节和第12节的约沙法谷，清楚表明这里是上帝作出最终裁决的所在。",
+          "explanation_en": "The 1919 CUV's literal rendering can sound like a place where people make personal choices. Modern Chinese clearly renders it as the valley of judgment, pairing with BSB to reflect the Hebrew sense of God's final verdict and directly echoing the Valley of Jehoshaphat in verses 2 and 12."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "外邦人不再从其中经过",
+          "modern_phrase": "外族人必不再侵犯它",
+          "bsb_phrase": "never again to be overrun by foreigners",
+          "original_term": "עָבַר (avar) — to pass through, march across, invade",
+          "explanation_zh": "和合本的“不再从其中经过”按字面直译，容易让人误以为和平的外邦旅客也不能踏足耶路撒冷。新普及译本译作“必不再侵犯它”，BSB也译作不被外邦人践踏，准确传达了希伯来文在军事语境下指敌军不再入侵的应许。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as foreigners no longer passing through, which can sound like peaceful visitors are barred from Jerusalem. Both modern Chinese and BSB accurately capture the military sense of the original promise: invading armies will never again overrun or violate the holy city."
+        }
+      ]
+    }
+  }
+}

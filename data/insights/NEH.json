@@ -1,0 +1,545 @@
+{
+  "version": 2,
+  "book_id": "NEH",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "尼希米以祷告、勇气与诚信带领归回的百姓重建耶路撒冷的城墙与信仰秩序，见证上帝如何在看似不可能的废墟中复兴祂的群体。",
+    "big_idea_en": "Through prayer, courage, and integrity, Nehemiah leads the returning exiles to rebuild both Jerusalem's walls and its covenant community, showing how God restores His people from the ruins.",
+    "author_date_zh": "本书主体源自尼希米的个人回忆录（传统上认为与以斯拉记合为一卷，成书于公元前五世纪末），记载了约公元前445年波斯王亚达薛西二十年至公元前432年以后的事件。",
+    "author_date_en": "Drawn largely from Nehemiah's first-person memoirs and traditionally compiled alongside Ezra in the late 5th century BC, the book covers events from roughly 445 BC (the twentieth year of Artaxerxes I) until after 432 BC.",
+    "setting_zh": "犹太百姓自巴比伦归回近一个世纪后，虽然圣殿已重建，祭司以斯拉也曾于公元前458年带领群体进行宗教整顿，但耶路撒冷的城墙依然残破不堪，百姓士气低落且屡受四围敌对势力的侵扰。在波斯王亚达薛西一世统治时期，担任王宫酒政的尼希米听闻故土荒凉，遂毅然告别安逸的宫廷职务，携王命归回协助百姓重塑安全、经济与信仰秩序。",
+    "setting_en": "Nearly a century after the first Jews returned from Babylon—and despite the rebuilt Temple and Ezra's earlier reforms in 458 BC—Jerusalem's walls still lay in ruins, leaving the community vulnerable, demoralized, and pressured by hostile neighbors. Under Persia's King Artaxerxes I, Nehemiah left his comfortable post as royal cupbearer to help restore Jerusalem's security, economic vitality, and spiritual integrity.",
+    "literary_guide_zh": "在希伯来圣经中，本书与以斯拉记原属一卷，属于融合了个人回忆录、历史记述、名单档案与公祷文的历史书。阅读时可留意全书由“外在重建”（1至6章）转向“内在更新”（7至13章）的双重结构，并关注穿插于叙事间的简短“呼求祷告”，它们揭示了尼希米行事的真正动力。长串的修墙与名录虽看似枯燥，却真实记录了各个家庭在神家重建中的参与；第9章宏伟的认罪祷告则是一段浓缩的以色列救恩史，值得放慢脚步细细品读。",
+    "literary_guide_en": "Originally united with Ezra in the Hebrew Bible, Nehemiah blends history, first-person memoir, archival lists, and public liturgy. Notice its clear two-part movement from rebuilding the physical wall (chapters 1–6) to renewing the covenant community (chapters 7–13), punctuated by Nehemiah's quick, spontaneous prayers that anchor his action in God. Treat the lists of builders and returnees as testimonies to real families sharing the work, and slow down for the sweeping prayer of confession in chapter 9, which retells Israel's story of grace and failure.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅、影响深远，而尼希米记包含大量波斯宫廷职衔、城防建筑术语、第5章涉及债务与利息的经济措辞，以及第8至10章复杂的立约细节与第9章的诗歌体祷文。将《当代译本》（cmncbs）与《Berean Standard Bible》（BSB）与和合本对照阅读，能更清晰地呈现对话的语气、行政运作的脉络与认罪祷告的层次，让读者更自然地体会这段历史中鲜活的人情与信仰张力。",
+    "why_modern_helps_en": "The 1919 CUV remains a deeply respected classic, yet Nehemiah is rich in Persian court titles, construction vocabulary, economic disputes over debt and interest (chapter 5), detailed covenant pledges, and elevated liturgical Hebrew (chapter 9). Pairing cmncbs and BSB alongside CUV brings the book's administrative clarity, lively dialogue, and poetic rhythm into sharper focus without losing reverence for the traditional text.",
+    "outline": [
+      {
+        "range": "1:1–2:20",
+        "title_zh": "闻讯祷告与重返耶路撒冷",
+        "title_en": "Prayer, Commission, and Inspecting the Walls"
+      },
+      {
+        "range": "3:1–6:19",
+        "title_zh": "众志成城与应对内外阻挠",
+        "title_en": "Rebuilding the Walls Amid Opposition and Crisis"
+      },
+      {
+        "range": "7:1–73",
+        "title_zh": "巩固城防与核查归回名录",
+        "title_en": "Securing the City and Registering the Returnees"
+      },
+      {
+        "range": "8:1–10:39",
+        "title_zh": "宣读律法与百姓更新立约",
+        "title_en": "Reading the Law, Confession, and Covenant Renewal"
+      },
+      {
+        "range": "11:1–13:31",
+        "title_zh": "城中定居、献墙与持续改革",
+        "title_en": "Repopulating Jerusalem, Dedication, and Final Reforms"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "祷告与行动并重：每逢危机先向神呼求，同时以周密筹划积极回应。",
+        "en": "Prayerful Dependence and Action: Turning first to God in every crisis while stepping forward with wise planning."
+      },
+      {
+        "zh": "兼具勇气与诚信的领导力：不惧外敌威吓，也勇于调解内部剥削并严于律己。",
+        "en": "Courageous, Integrity-Filled Leadership: Standing firm against external threats while confronting internal injustice with personal sacrifice."
+      },
+      {
+        "zh": "外在建设与内在复兴：重建城墙只是起点，归回神的话语与圣约才是群体长存的根基。",
+        "en": "Walls and Renewal: Restoring physical security serves the deeper goal of renewing worship and obedience to God's Word."
+      },
+      {
+        "zh": "持续的属灵警醒：信仰改革非一蹴而就，在安逸与压力中仍需不断回到上帝面前校准方向。",
+        "en": "Ongoing Spiritual Vigilance: Lasting reform requires humble persistence, since the human heart easily drifts back toward old compromises."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "尼希米的悲伤与祷告",
+      "title_en": "Nehemiah's Grief and Prayer",
+      "summary_zh": "在波斯王亚达薛西二十年，尼希米在书珊城从兄弟哈拿尼等人那里得知耶路撒冷城墙倒塌、城门被烧、归回的犹太余民深陷苦难与凌辱的消息。他痛哭悲伤、禁食祈祷，称颂上帝守约施慈爱的属性，并为自己、家族及以色列众民的罪真诚认罪。最后，他援引上帝借摩西所赐的悔改与召集应许，恳求主垂听祷告，使他在王面前蒙恩。",
+      "summary_en": "In the twentieth year of King Artaxerxes, while serving in the citadel of Susa, Nehemiah learns from his brother Hanani and visitors from Judah that Jerusalem's wall is broken down, its gates are burned, and the returned exiles face great trouble and disgrace. Heartbroken, he weeps, fasts, and prays—praising God's covenant faithfulness and humbly confessing his own sins along with those of his family and all Israel. He concludes by appealing to God's promise through Moses to gather the repentant and asking for mercy before the king.",
+      "context_zh": "本书开篇即由哈迦利亚的儿子尼希米以第一人称记述，时间定在波斯王亚达薛西二十年基斯流月，地点位于波斯王室冬宫所在的书珊城。作为王的酒侍，尼希米身处权力中心，却心系远方犹大省和耶路撒冷的困境。",
+      "context_en": "The book opens with the first-person account of Nehemiah son of Hacaliah in the month of Chislev during the twentieth year of Persian king Artaxerxes, written from the citadel of Susa. Serving as the king's cupbearer near the heart of the empire, Nehemiah directs his concern toward the struggling remnant in Judah and Jerusalem.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "尼希米的整个祷告都建立在这节经文对上帝属性的认识上：耶和华虽是伟大而可畏的天上上帝，却信实守约，向爱他并遵守他诫命的人施予慈爱。",
+      "key_verse_note_en": "Nehemiah's entire prayer rests on God's character here: although the LORD is the great and awesome God of heaven, he faithfully keeps his covenant of loving devotion with those who love him and obey his commandments.",
+      "briefing_intro_zh": "欢迎来到尼希米记第一章。波斯王亚达薛西二十年，身为王室酒侍的尼希米在书珊城听闻耶路撒冷城墙倒塌、百姓受辱的消息。请听他如何在禁食痛哭中献上一段充满悔改与信心的祷告。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter one. Living in the citadel of Susa during the twentieth year of King Artaxerxes, Nehemiah hears devastating news that Jerusalem's walls lie broken and its people suffer disgrace. Listen closely as he responds with mourning, fasting, and a deeply humble prayer.",
+      "briefing_takeaway_zh": "尼希米没有急于行动，而是先承认自己和百姓的罪，抓住上帝守约施慈爱的应许。愿我们面对困境时，也先安静祷告，信靠这位信实的主。",
+      "briefing_takeaway_en": "Before rushing to act, Nehemiah grieves deeply, confesses shared sin, and appeals to God's covenant promises. Whenever we face brokenness, may we begin with honest prayer, trusting our faithful God for mercy and guidance.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "你们若犯罪",
+          "modern_phrase": "如果你们不忠",
+          "bsb_phrase": "If you are unfaithful",
+          "original_term": "מָעַל (ma'al) — to act unfaithfully or treacherously",
+          "explanation_zh": "和合本译为「犯罪」，意思准确但较为宽泛；现代译本「不忠」与 BSB 的 unfaithful 更贴近希伯来原文，强调的是违背与上帝立约的背信行为，正好与第5节上帝「守约」的信实形成鲜明呼应。",
+          "explanation_en": "The 1919 CUV uses the general phrase for committing sin, whereas the modern Chinese rendering and BSB 'unfaithful' more accurately reflect the Hebrew term for covenant breach and betrayal, directly contrasting with God's covenant loyalty in verse 5."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "作王酒政的",
+          "modern_phrase": "王的酒侍",
+          "bsb_phrase": "cupbearer to the king",
+          "original_term": "מַשְׁקֶה (mashqeh) — cupbearer, royal drink attendant",
+          "explanation_zh": "和合本沿用古官名「酒政」，在现代汉语中容易让人误解为掌管酒业政策的官员；「王的酒侍」与 BSB 的 cupbearer to the king 清晰点明这是贴身服侍君王饮酒的亲信职分，也帮助读者理解为何他能直接面对亚达薛西王。",
+          "explanation_en": "The archaic 1919 CUV title '酒政' can sound to modern ears like an administrator of alcohol policy, whereas '王的酒侍' and BSB 'cupbearer to the king' clearly identify Nehemiah's trusted court role serving the king's drink, explaining his close access to Artaxerxes."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "获准返乡与夜察城墙",
+      "title_en": "Permission to Return and Inspecting the Walls",
+      "summary_zh": "尼希米在向亚达薛西王献酒时面带愁容，便先向天上的上帝祷告，随即勇敢请求获准返乡重建祖坟所在的城邑，并求王赐下通行诏书与木材。在护送抵达耶路撒冷后，他于夜间暗自察看倒塌的城墙与烧毁的城门，随后向犹太人、祭司、贵族和官员述说上帝施恩的帮助与王的话，激励众人齐心动工。面对参巴拉、多比雅和基善的讥笑与指责，尼希米坚定宣告天上的上帝必使他们亨通。",
+      "summary_en": "When King Artaxerxes notices Nehemiah's sadness while serving him wine, Nehemiah prays to the God of heaven and boldly asks permission to return and rebuild his ancestral city, along with letters for safe passage and timber. After arriving in Jerusalem under escort, he secretly inspects the broken walls and burned gates at night before sharing how God's gracious hand moved the king, uniting the people to begin rebuilding. When Sanballat, Tobiah, and Geshem mock them and accuse them of rebellion, Nehemiah confidently declares that the God of heaven will grant them success.",
+      "context_zh": "本章记述尼希米在亚达薛西王二十年尼散月向王陈情获准、前往耶路撒冷并筹备重建城墙的经过，全章由尼希米以第一人称自述。",
+      "context_en": "Set in the month of Nisan in the twentieth year of King Artaxerxes, this chapter continues Nehemiah's first-person account as he petitions the king, travels to Jerusalem, and initiates the rebuilding of its walls.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "面对对手的讥笑与背叛指控，尼希米没有争辩政治权谋，而是将重建的成败全然交托给天上的上帝，并划清反对者在耶路撒冷并无份、无权、无业的界限。",
+      "key_verse_note_en": "Facing mockery and accusations of rebellion, Nehemiah anchors the mission not in human politics but in the God of heaven who grants success, firmly reminding his opponents that they hold no rightful stake in Jerusalem.",
+      "briefing_intro_zh": "亚达薛西王二十年尼散月，一向不在王面前露愁容的尼希米，迎来了开口陈情的时刻。这一章记录他如何在祷告中获准返乡，夜间悄然巡查城墙，并激励百姓面对反对、同心重建。",
+      "briefing_intro_en": "In the twentieth year of King Artaxerxes, Nehemiah—who has never appeared sad before the king—faces a pivotal moment. Watch how silent prayer and courage win royal permission to return to Jerusalem, where a quiet nighttime inspection sparks unity to rebuild despite fierce opposition.",
+      "briefing_takeaway_zh": "尼希米将祷告与筹划结合，靠着上帝施恩的手勇敢回应阻拦，迈出重建的第一步。愿我们在重任面前，也先仰望祂，再踏实行动。",
+      "briefing_takeaway_en": "Nehemiah pairs prayer with careful planning, trusting God's gracious hand to turn royal favor and local opposition into a fresh start. When facing daunting work, we too can look to God first and step forward steadily.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "为奴的亚扪人多比雅",
+          "modern_phrase": "官长亚扪人多比雅",
+          "bsb_phrase": "Tobiah the Ammonite official",
+          "original_term": "עֶבֶד (eved) — servant; royal official",
+          "explanation_zh": "1919年和合本按字面译作“为奴的”，容易让现代读者疑惑为何一名奴隶能与参巴拉联手阻挠重建工程。在古代宫廷语境中，此词指身居要职的王室仆臣或官员，新译作“官长”与“official”更能准确传达多比雅的政治身份与影响力。",
+          "explanation_en": "The 1919 CUV translates this term literally as enslaved or servant, which can puzzle modern readers wondering why a slave wielded enough power to oppose the rebuilding. In ancient royal contexts the Hebrew word designates a titled official or high-ranking crown servant, so rendering it as official makes Tobiah's political influence immediately clear."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "无分、无权、无纪念",
+          "modern_phrase": "无份、无权、无业",
+          "bsb_phrase": "no portion, right, or claim",
+          "original_term": "זִכָּרוֹן (zikkaron) — memorial, lasting claim",
+          "explanation_zh": "和合本直译作“无纪念”，现代读者容易误解为“没有人会记得你们”。在契约与城邦语境中，这个希伯来词指合法的归属、产业或历史声明权，译作“无业”与“claim”更能忠实表达尼希米对反对者毫无正当权益的严正宣告。",
+          "explanation_en": "The literal CUV rendering no memorial can sound to modern ears like simply being forgotten. In legal and covenantal usage the Hebrew term conveys a recognized stake, heritage, or historical claim, so modern phrasing like no claim clarifies Nehemiah's firm declaration that his opponents have no legitimate standing in Jerusalem."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "齐心协力重建城墙",
+      "title_en": "Rebuilding the Walls Together",
+      "summary_zh": "本章按逆时针方向绕城一周，从羊门开始，详尽记录了重建耶路撒冷各段城墙与城门的名单。大祭司、利未人、各区官长、金匠、制香人、商户、周边城镇居民以及许多家庭纷纷各尽其职，多半在自家门前动工；唯有提哥亚的贵族拒绝接受督工分派的工作。整章展现了神的子民放下身份隔阂、分工协作的动人画面。",
+      "summary_en": "This chapter moves in a circle around Jerusalem, starting at the Sheep Gate, to record who rebuilt each gate and section of the wall. The high priest, Levites, district rulers, goldsmiths, perfumers, merchants, neighboring towns, and entire families—including daughters—worked side by side, often right in front of their own homes. Only the nobles of Tekoa refused to submit to the work assigned by their supervisors, highlighting by contrast the broad unity and faithfulness of the community.",
+      "context_zh": "承接第二章尼希米夜巡城墙并号召众人开工之后，本章转入一份详实的工程记录，按地理顺序依次列出各处施工的负责人与群体，交代了重建工程是如何从北面羊门出发、最终回到羊门闭环完成的。",
+      "context_en": "Following Nehemiah’s night inspection and call to rebuild in chapter 2, the narrative presents a detailed construction ledger moving geographically around Jerusalem from the Sheep Gate and back again.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "大祭司以利亚实带头动工，并在羊门与城墙建成后将其献给上帝，表明城墙重建不只是一项防卫工程，更是一场分别归神的敬拜行动。",
+      "key_verse_note_en": "High priest Eliashib leads the rebuilding from the very start and dedicates both the Sheep Gate and the wall to God, framing the entire project as an act of worship and consecration rather than mere civic repair.",
+      "briefing_intro_zh": "欢迎来到尼希米记第三章。这章就像一份充满温度的施工名单，记录了不同背景的人们如何绕着耶路撒冷城墙接力施工。听的时候，请留意他们如何各守岗位、彼此协作，把家园和敬拜重新建立起来。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter three. Think of this chapter as a heartfelt roll call of builders working side by side around Jerusalem. As you listen, notice how priests, craftsmen, officials, and whole families each took ownership of a section, turning a ruined wall into a shared calling.",
+      "briefing_takeaway_zh": "哪怕名单读起来有些重复，但上帝记住了每一个默默修补城墙的名字。愿你今天也安心守好自己门前的那一小段，因为忠诚的协作最有力量。",
+      "briefing_takeaway_en": "Even if the long list of names feels repetitive, God remembers every faithful hand that built. Take heart today and repair the small section right in front of you, because steady teamwork still rebuilds communities.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "但是他们的贵胄不用肩担他们主的工作",
+          "modern_phrase": "但他们的贵族不肯做督工所分派的工作",
+          "bsb_phrase": "but their nobles did not put their shoulders to the work under their supervisors",
+          "original_term": "אֲדֹנֵיהֶם (adoneyhem) — their lords/supervisors",
+          "explanation_zh": "和合本的“贵胄”是较旧的书面语，而“他们主的工作”在中文里容易被误解为上帝的圣工。现代中文译本与BSB将复数名词明确译为“督工”或“supervisors”，准确还原了这些贵族不肯服从工地管理者的原意。",
+          "explanation_en": "The 1919 CUV uses the archaic term 贵胄 for nobles, and its literal wording 他们主的工作 can sound to Chinese readers like the Lord's work. Both cmncbs and BSB accurately clarify the plural Hebrew term as human supervisors directing the rebuilding."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "尼提宁和商人的房屋",
+          "modern_phrase": "殿役和商人的房子",
+          "bsb_phrase": "the house of the temple servants and the merchants",
+          "original_term": "נְתִינִים (netinim) — temple servants (lit. those given)",
+          "explanation_zh": "和合本将希伯来词直接音译为“尼提宁”，现代读者单看字面很难明白他们的身份。现代中文译本与BSB直接意译为“殿役”和“temple servants”，让人一目了然地看出这群人是协助圣殿事务的服事人员。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew word directly as 尼提宁 (Nethinim), which obscures who these people were for most modern readers. Rendering it as 殿役 and temple servants immediately clarifies their role assisting in the temple."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "警醒祈祷，持械筑墙",
+      "title_en": "Prayer, Vigilance, and Armed Rebuilding",
+      "summary_zh": "当耶路撒冷的城墙修筑至一半时，参巴拉、多比雅及其同盟从嘲讽转为密谋袭击，百姓也因劳累与瓦砾繁多而心生沮丧。尼希米没有退缩，而是带领众人一边向神祷告，一边设立守卫、按宗族持械戒备，并激励大家记住主伟大而可畏。此后，一半人修墙，一半人持兵器守卫，搬运工一手做工一手拿兵器，众人日夜警惕，使工程稳步推进。",
+      "summary_en": "When Jerusalem's wall reaches half its height, Sanballat, Tobiah, and their allies escalate from mockery to plotting an attack, while exhaustion and heavy rubble dampen the builders' morale. Nehemiah responds by uniting prayer with practical action, posting day-and-night guards, stationing armed families at vulnerable gaps, and urging the people to remember the great and awesome Lord. From then on, half the workers guard while the other half build, with laborers carrying weapons as they keep working from dawn until the stars appear.",
+      "context_zh": "本章位于《尼希米记》重建城墙叙事的中段，继续由尼希米以第一人称记述外部敌意与内部疲惫交织的时刻。",
+      "context_en": "This chapter sits in the middle of Nehemiah's account of rebuilding Jerusalem's walls, narrated in the first person by Nehemiah as external opposition and internal fatigue intensify.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这节经文凝聚了全章的核心节奏：面对敌人的阴谋，既专心仰望上帝祷告，也务实地设立昼夜防卫，二者缺一不可。",
+      "key_verse_note_en": "This verse captures the rhythm of the entire chapter: facing enemy plots with both earnest prayer to God and practical, round-the-clock vigilance.",
+      "briefing_intro_zh": "在尼希米记第四章，城墙刚修到一半，嘲笑与袭击的威胁便接踵而至。面对疲惫和恐惧，尼希米没有退缩，而是带着百姓一边仰望上帝，一边昼夜戒备。让我们一同听听他们如何在压力中稳步前行。",
+      "briefing_intro_en": "In Nehemiah chapter four, the wall is only halfway up when ridicule turns into the threat of attack. Facing exhaustion and fear, Nehemiah does not retreat. Instead, he leads the people to both pray to God and stay on guard. Let us listen to how they keep building under pressure.",
+      "briefing_takeaway_zh": "真正的信心从不回避现实挑战，而是把祷告化为脚踏实地的守护。愿我们在压力中记住主伟大而可畏，稳稳守住手中托付。",
+      "briefing_takeaway_en": "True faith does not ignore real danger. It turns prayer into steady, practical vigilance. Whenever pressure rises, remember the Lord who is great and awesome, and keep building what matters.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "就是狐狸上去也必跐倒",
+          "modern_phrase": "一只狐狸上去就能踩倒",
+          "bsb_phrase": "If even a fox were to climb up on what they are building, it would break down their wall of stones!",
+          "original_term": "וּפָרַץ (u-faratz) — to breach, break through, or knock down",
+          "explanation_zh": "和合本使用的“跐倒”保留了较古雅生僻的字眼，现代读者容易停顿猜意；新译本“踩倒”与BSB的“break down”直接而传神地还原了多比雅讽刺城墙不堪一击的语气。",
+          "explanation_en": "The 1919 CUV uses the rare, archaic character 跐 (to step or slip on and collapse), which can pause modern readers; cmncbs's 踩倒 and BSB's break down immediately capture the sharp sarcasm of Tobiah's taunt."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "你们必要回到我们那里。",
+          "modern_phrase": "说敌人会从各方来袭击我们。",
+          "bsb_phrase": "“Wherever you turn, they will attack us.”",
+          "original_term": "אֲשֶׁר־תָּשׁוּבוּ עָלֵינוּ (asher-tashuvu aleinu) — elliptical clause: where you return or turn against us",
+          "explanation_zh": "此处希伯来文措辞十分精炼省略，和合本按字面译出“你们必要回到我们那里”，缺少上下文时显得颇为突兀；现代汉语译本与BSB将焦点明朗化为四面受袭的紧急警报，更清晰地衔接了尼希米随即布防的行动。",
+          "explanation_en": "The underlying Hebrew clause is famously terse and elliptical. While the 1919 CUV translates it literally as a call to return, which reads abruptly without extra context, cmncbs and BSB express the urgent warning of attack from every side, clarifying why Nehemiah immediately posts armed guards."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "公义解困与无私领袖",
+      "title_en": "Ending Economic Oppression by Fearing God",
+      "summary_zh": "在修筑城墙期间，饥荒与王室重税使贫困的犹太民众被迫抵押田产，甚至让儿女沦为奴婢。尼希米听闻后深思熟虑，当众斥责贵族和官员向同胞放高利贷，要求他们归还产业与利息并在祭司面前起誓遵守。最后，尼希米记述了自己担任省长十二年间拒绝领取俸禄、专心修墙并自费款待百余人的榜样，祈求上帝记念他的善行。",
+      "summary_en": "During the rebuilding of the wall, famine and royal taxes force poor Jewish families to mortgage their property and even subject their children to slavery. After careful thought, Nehemiah rebukes the nobles and officials for charging interest to their own brothers, calls an assembly demanding restoration of land and interest, and binds them with an oath before the priests. He concludes by recalling his own twelve years as governor, refusing the allotted food allowance, devoting himself to the wall, hosting over 150 guests at his table, and praying that God would remember him favorably.",
+      "context_zh": "本章是尼希米以第一人称记录的回忆，时间跨及他在亚达薛西王二十年至三十二年担任犹大省长的时期。在推进城墙工程的过程中，他暂停手头工作处理群体内部爆发的严重债务与剥削危机。",
+      "context_en": "This chapter continues Nehemiah's first-person account, spanning his twelve-year appointment as governor of Judah from the twentieth to the thirty-second year of King Artaxerxes. In the middle of building the wall, he confronts a severe internal crisis of debt and exploitation among his own people.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节道出了尼希米斥责权贵的核心准则，也与第15节他自己的榜样前后呼应：敬畏上帝不仅带来对弱者的公义，也避免让外邦仇敌抓住把柄凌辱神的百姓。",
+      "key_verse_note_en": "This verse captures the moral heart of Nehemiah's rebuke and echoes his own conduct in verse 15: living in the fear of God protects justice inside the community and guards its witness before foreign enemies.",
+      "briefing_intro_zh": "今天我们来读《尼希米记》第五章。在修筑城墙期间，饥荒与重税让许多百姓陷入困境，甚至被迫卖儿女为奴。请留意尼希米如何凭着敬畏上帝的心责备权贵、解除压迫，并以身作则。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter five. While rebuilding the wall, famine and royal taxes push poor families into crushing debt and even slavery. Listen closely to how Nehemiah confronts the nobles out of fear of God, restores what was taken, and leads by selfless example for twelve years.",
+      "briefing_takeaway_zh": "尼希米让我们看见，真正的敬畏上帝体现在对待身边有需要之人的态度上。他不收取俸禄、不图私利，提醒我们用公义和慷慨回应他人的重担。",
+      "briefing_takeaway_en": "Nehemiah shows that genuine fear of God shapes how we treat vulnerable neighbors. Rather than taking privileges he could claim, he carried others' burdens, inviting us to practice justice and generosity in daily life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "我们典了田地、葡萄园、房屋",
+          "modern_phrase": "将田地、葡萄园和房屋作抵押",
+          "bsb_phrase": "We are mortgaging our fields, our vineyards, and our homes",
+          "original_term": "עָרַב (arab) — to give as a pledge or mortgage",
+          "explanation_zh": "和合本的“典了”是较旧的法律与商业用语，对现代读者不够直观；现代中文译本译作“作抵押”，BSB译作“are mortgaging”，清楚传达了百姓将赖以维生的产业押出换粮的绝境，同时也补明了“饥荒”的背景。",
+          "explanation_en": "The 1919 CUV term '典了' is archaic commercial language that can feel unfamiliar today. Both cmncbs ('作抵押') and BSB ('are mortgaging') clearly convey that families were pledging their livelihood for grain, while also restoring the explicit context of famine."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "你们各人向弟兄取利",
+          "modern_phrase": "你们竟然向同胞放高利贷",
+          "bsb_phrase": "You are exacting usury from your own brothers",
+          "original_term": "מַשָּׁא (massa) — debt or interest exacted on a loan",
+          "explanation_zh": "和合本凝练的“取利”在现代汉语里容易被误读为普通的做生意赚钱，甚至掩盖了其中的剥削意味；现代译本的“放高利贷”与BSB的“exacting usury”准确还原了权贵趁饥荒向同胞强索利息的罪行。",
+          "explanation_en": "In contemporary Chinese, the terse 1919 CUV phrase '取利' can sound like earning ordinary profit rather than exploiting desperate neighbors. Rendering it as '放高利贷' (cmncbs) and 'exacting usury' (BSB) faithfully clarifies the oppressive debt-lending Nehemiah condemns."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "排除阻力城墙竣工",
+      "title_en": "Resisting Plots and Finishing the Wall",
+      "summary_zh": "敌人在城墙即将合龙之际接连设下陷阱：四次诱骗尼希米离开岗位、散播谋反谣言，甚至收买假先知设法引诱他进入圣殿犯罪并败坏名声。尼希米凭着清醒的分辨力一一拒绝，祈求上帝坚固他的手，最终在五十二天内完成了城墙工程。尽管犹大贵族与多比雅暗中结盟并不断施压，四围仇敌仍不得不承认这工作是在上帝的帮助下完成的。",
+      "summary_en": "As the wall nears completion, Nehemiah's enemies escalate their schemes through four deceptive invitations to the plain of Ono, an unsealed letter alleging rebellion, and a hired prophet trying to lure him into the temple to sin and lose credibility. Standing firm through discernment and prayer, Nehemiah completes the wall in just fifty-two days. Even though nobles in Judah remain allied with Tobiah and keep up the pressure, the surrounding nations grow afraid and recognize that God accomplished the work.",
+      "context_zh": "本书由尼希米以第一人称记述；在第五章平息了犹太人内部的经济危机后，叙事再次回到外部仇敌对重建工程的阻挠与恐吓。",
+      "context_en": "Written in Nehemiah's first-person voice, chapter 6 picks up after the internal financial crisis in chapter 5 is resolved, returning to the enemies' attempts to intimidate or stop the rebuilding effort.",
+      "key_verse_ref": "15-16",
+      "key_verse_note_zh": "城墙在短短五十二天内竣工，不仅印证了尼希米抵挡干扰的坚定与祷告，更让周围的敌人亲眼看到这项工程是在上帝的帮助下完成的。",
+      "key_verse_note_en": "Finishing the wall in fifty-two days crowns Nehemiah's resolve and prayerful leadership, leaving even surrounding enemies convinced that God made the work succeed.",
+      "briefing_intro_zh": "欢迎来到尼希米记第六章。上一章解决了内部的经济危机，这一章敌人再次出手，用诱骗、造谣和收买假先知来恐吓尼希米。听听他如何保持清醒，坚定靠着上帝，在短短五十二天内完成城墙。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter six. With the internal financial crisis resolved, the enemies return with traps, false rumors, and even a hired prophet to intimidate Nehemiah. Listen for how he stays focused, leans on God for strength, and finishes the wall in just fifty-two days.",
+      "briefing_takeaway_zh": "这一章提醒我们，成就上帝的事不仅要勤劳，更要分辨干扰。面对流言和恐吓，愿我们也像尼希米那样祷告：上帝啊，求你使我的手有力量。",
+      "briefing_takeaway_en": "This chapter reminds us that faithful work requires both diligence and discernment against distractions. Even when rumors or fear press in, we can pray Nehemiah's simple prayer: my God, strengthen my hands.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "外邦人中有风声，迦施慕也说",
+          "modern_phrase": "各国都在谣传，基善也说",
+          "bsb_phrase": "It is reported among the nations— and Geshem agrees—",
+          "original_term": "גַּשְׁמוּ (Gashmu) / גֶּשֶׁם (Geshem) — variant form of the name Geshem",
+          "explanation_zh": "和合本在此音译作「迦施慕」，容易让读者误以为出现了新人物，实际上它只是前文「基善」的希伯来文名字变体。现代译本统一译作「基善」，并将「外邦人中有风声」改写为「各国都在谣传」，人物与语境都更一目了然。",
+          "explanation_en": "The 1919 CUV transliterates this name as '迦施慕' (Gashmu), which can look like a new character, though it is simply a Hebrew variant of '基善' (Geshem) from verses 1-2. Both cmncbs and BSB harmonize the name and replace the older phrase '风声' with clearer wording about rumors spreading among the nations."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "便惧怕，愁眉不展",
+          "modern_phrase": "都感到惧怕和气馁",
+          "bsb_phrase": "were afraid and disheartened",
+          "original_term": "וַיִּפְּלוּ מְאֹד בְּעֵינֵיהֶם (vayipplu me'od be'eineihem) — lit. fell greatly in their own eyes",
+          "explanation_zh": "希伯来原文直译是「在自己眼中大大跌落」，描绘仇敌信心崩塌、士气尽失的状态。和合本的「愁眉不展」偏重神情发愁，而现代中文的「气馁」与 BSB 的「disheartened」更能传达那种受挫失落的内心震撼。",
+          "explanation_en": "The Hebrew idiom literally means 'they fell greatly in their own eyes,' conveying a collapse of confidence and morale. While the 1919 CUV's '愁眉不展' suggests merely looking worried, both '气馁' and 'disheartened' capture the enemies' deeper sense of defeat and loss of heart."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "城门防卫与回归家谱",
+      "title_en": "Securing Jerusalem and Recording the Returnees",
+      "summary_zh": "城墙完工并安好门扇后，尼希米指派守卫、歌乐手和利未人，并委任兄弟哈拿尼与忠心敬畏上帝的哈拿尼雅治理耶路撒冷，严格规定开关城门与居民轮守的制度。因城邑广大而人口稀少、房屋尚未重建，上帝感动尼希米召集民众按家谱登记，并记录了当年随所罗巴伯等人首批回归的家族、城镇、圣殿服事者及捐献数目。全章以祭司、利未人、圣殿服事者与以色列众人各归本城安居作结。",
+      "summary_en": "After finishing the wall and hanging the gates, Nehemiah appoints gatekeepers, singers, and Levites, then places his brother Hanani and the faithful, God-fearing Hananiah over Jerusalem with strict orders for guarding the gates. Because the city is large yet sparsely populated with houses still unbuilt, God moves Nehemiah to assemble the people for genealogical registration, recording the original list of exiles who returned with Zerubbabel and their leaders, including families, towns, temple personnel, and voluntary gifts for the work. The chapter closes with the priests, Levites, temple servants, and Israelites settled in their own towns by the seventh month.",
+      "context_zh": "紧接城墙重建完工之后，尼希米记第七章仍由尼希米以第一人称叙述。故事的重心从防御工事的修建转向城市治理、安全秩序与归回社群的身份确认。",
+      "context_en": "Set immediately after the completion of Jerusalem's wall, Nehemiah chapter seven continues in Nehemiah's first-person voice. The narrative shifts from physical construction to city governance, security, and confirming the identity of the returning community.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "在重建秩序的关键时刻，尼希米选拔领袖的标准不是权势，而是哈拿尼雅比众人更忠心、更敬畏上帝的品格。",
+      "key_verse_note_en": "At this pivotal moment of restoring order, Nehemiah chooses leadership not by status, but by Hananiah's character—faithfulness and a fear of God greater than most.",
+      "briefing_intro_zh": "城墙终于建好了，但重建一座城市远远不只是砌砖垒石。在尼希米记第七章里，尼希米一边安排忠心的人守卫城门，一边翻开当年第一批回归者的家谱，为重聚百姓做好准备。让我们一起安静倾听这一章。",
+      "briefing_intro_en": "Jerusalem's wall is finally finished, yet rebuilding a community takes far more than stone and gates. In Nehemiah chapter seven, Nehemiah puts trustworthy leaders on guard and opens the genealogy of the first returnees to gather God's people again. Let's listen closely to this chapter together.",
+      "briefing_takeaway_zh": "一长串看似枯燥的名字，其实记录着上帝对每个家庭的铭记与信实。愿我们也在今天忠心、敬畏地守好上帝托付给我们的那一份责任。",
+      "briefing_takeaway_en": "What reads like a long roll call is really a record of God remembering every returning family by name. May we likewise stay faithful and God-fearing in the quiet posts entrusted to us today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "等到太阳上升",
+          "modern_phrase": "在太阳升高、天气变热后",
+          "bsb_phrase": "until the sun is hot",
+          "original_term": "עַד־חֹם הַשֶּׁמֶשׁ (ad-chom hashemesh) — until the heat of the sun",
+          "explanation_zh": "和合本的表达容易让人以为天刚亮、太阳升起就能开城门。现代译本与BSB更贴近希伯来原文的“炎热”之意，让人清楚明白要等到太阳升高、天气变热、城中戒备就绪后才开门，更能凸显防卫上的谨慎。",
+          "explanation_en": "While the 1919 CUV phrasing is understandable, it can sound like opening the gates right at sunrise. Both cmncbs and BSB more clearly reflect the Hebrew expression referring to the heat of the day, highlighting Nehemiah's cautious security measure to keep the gates closed until the city was fully awake and ready."
+        },
+        {
+          "verse_ref": "60",
+          "verse_start": 60,
+          "cuv_phrase": "尼提宁",
+          "modern_phrase": "殿役",
+          "bsb_phrase": "temple servants",
+          "original_term": "נְתִינִים (Nethinim) — those given or dedicated; temple servants",
+          "explanation_zh": "1919年和合本在此采用音译“尼提宁”，现代读者单看字面往往不易明白其身份。现代译本与BSB直接译出该词的含义，让人一眼看出他们是奉献在圣殿中协助服事的人员。",
+          "explanation_en": "The 1919 CUV transliterates this Hebrew term directly as a proper noun, which can leave modern readers unsure of what group it describes. Both cmncbs and BSB faithfully translate its meaning, clarifying that these were workers dedicated to assisting in the Temple."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "聆听律法，喜乐守节",
+      "title_en": "Reading the Law and Celebrating With Joy",
+      "summary_zh": "七月初一，归回的以色列民众齐聚水门前的广场，请以斯拉从清早到正午宣读律法书，并由利未人解释清楚，使众人明白。百姓听后一度哭泣，但省长尼希米、以斯拉和利未人劝慰他们不要悲伤，要去吃喝、分给没有预备的人，在从耶和华而来的喜乐中得着力量。第二天，族长、祭司和利未人又聚集深入研究律法，发现住棚节的吩咐，于是全民搭棚欢庆七天，并在第八天举行庄严的聚会。",
+      "summary_en": "On the first day of the seventh month, the returned Israelites gather in the square before the Water Gate to hear Ezra read the Law from daybreak until noon while the Levites explain it clearly. Though the people weep when they hear the words of the Law, Nehemiah, Ezra, and the Levites urge them not to grieve, but to feast, share with those unprepared, and find strength in the joy of the Lord. The next day, community leaders gather around Ezra to study the Law, discover the command to celebrate the Feast of Booths, and lead the whole assembly in seven days of joyful celebration followed by a solemn assembly on the eighth day.",
+      "context_zh": "本章记录了从流亡之地归回耶路撒冷的百姓在七月初一（新年与吹角节）齐聚水门前广场的场景。叙述以第三人称展开，聚焦祭司兼律法教师以斯拉、省长尼希米以及教导百姓的利未人如何带领会众重新聆听并遵行耶和华借摩西颁布的律法。",
+      "context_en": "This chapter portrays the exiles who have returned to Jerusalem gathering in the open square before the Water Gate on the first day of the seventh month, marking the new year and Festival of Trumpets. Told in third-person narrative, it highlights how Ezra the priest and scribe, Nehemiah the governor, and the Levites lead the community to hear, understand, and obey the Law of Moses.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "当百姓因听懂律法而自责痛哭时，尼希米宣告这一天是圣日，呼召众人分享食物并牢记“从耶和华而来的喜乐是你们的力量”，显明真正明白上帝的话语会带来慷慨与坚固。",
+      "key_verse_note_en": "As the people weep in conviction after hearing the Law, Nehemiah declares the day holy, calling them to share food with the unprepared and rest in the truth that the joy of the Lord is their strength—showing that true understanding of God's word produces generosity and resilience.",
+      "briefing_intro_zh": "欢迎来到尼希米记第八章。七月初一，归回的百姓齐聚水门前，请以斯拉宣读律法书。聆听时，请留意他们如何从听懂话语后的痛哭，被引导进入分享、庆贺与来自耶和华的喜乐之中。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter eight. On the first day of the seventh month, the returned exiles gather before the Water Gate to hear Ezra read the Law from daybreak until noon. Listen closely for how their tears of conviction are turned into generosity, celebration, and strength from the Lord.",
+      "briefing_takeaway_zh": "听懂上帝的话语，最终会带来喜乐而不只是愧疚。愿我们今天也能像当时的百姓一样，在明白真理后，把这份喜乐化作对他人的慷慨与力量。",
+      "briefing_takeaway_en": "Truly understanding God's word leads not just to tears, but to deep joy and openhanded generosity. As you step into today, remember that the joy of the Lord is your strength.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "要留心听律法上的话",
+          "modern_phrase": "要深入研究律法上的话",
+          "bsb_phrase": "to study the words of the Law",
+          "original_term": "הַשְׂכִּיל (haskil, from sakal) — to gain insight into, ponder carefully",
+          "explanation_zh": "1919年和合本译作“留心听”，容易让人以为领袖们只是再次被动地仔细聆听。现代译本与BSB更准确地呈现了希伯来原文动词主动探究、寻求洞见的含义，说明他们聚集是为了深入研读律法。",
+          "explanation_en": "The 1919 CUV phrasing (“listen carefully”) can sound like passive attentiveness, whereas both the modern Chinese rendering (“study deeply”) and the BSB (“to study”) capture the active Hebrew verb for seeking insight and closely examining the Law."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "第八日照例有严肃会",
+          "modern_phrase": "第八天根据典章举行庄严的聚会",
+          "bsb_phrase": "on the eighth day they held an assembly, according to the ordinance",
+          "original_term": "עֲצֶרֶת כַּמִּשְׁפָּט (atseret kammishpat) — solemn closing assembly according to the regulation",
+          "explanation_zh": "和合本的“照例”和“严肃会”在现代汉语中显得简略且略微生硬，“严肃会”也不易直接理解。现代译本与BSB将原文的律法依据（“典章”）和礼仪性质（“庄严的聚会”）清晰地表达了出来。",
+          "explanation_en": "The concise 1919 CUV phrase uses archaic wording (“as usual” and the opaque compound “serious meeting”) that obscures the liturgical meaning. The modern Chinese and BSB clarify both the legal basis (“according to the ordinance”) and the reverent nature of this closing festival gathering."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "认罪祷告与重立圣约",
+      "title_en": "Confession, History, and a Renewed Covenant",
+      "summary_zh": "以色列人禁食披麻聚集，先花三个小时宣读律法书，再用三个小时认罪敬拜。随后利未人带领会众献上长篇祷告，回顾上帝从创造、呼召亚伯拉罕、出埃及、赐律法到赐下应许之地的信实与怜悯，并坦承祖先屡次背叛导致今日沦为奴仆的处境。在承认上帝公义信实之后，众首领、利未人和祭司郑重立下书面圣约并盖印。",
+      "summary_en": "Gathering in fasting and sackcloth, the Israelites spend a quarter of the day reading the Law and another quarter confessing their sins and worshiping. The Levites then lead a sweeping prayer recounting God’s faithfulness from creation, Abraham, the Exodus, and Sinai to the promised land, contrasting His mercy with their ancestors’ repeated rebellion. Acknowledging that God is just in their present hardship under foreign kings, the leaders, Levites, and priests make a binding written covenant and seal it.",
+      "context_zh": "继前章宣读律法并欢度住棚节之后，本章来到同月二十四日的全民认罪聚会。在以色列会众聚集之时，利未人耶书亚、甲篾等人站在台上大声呼求，并代表全体百姓向耶和华献上这番回顾历史的祷告。",
+      "context_en": "Following the public reading of the Law and celebration in the previous chapter, the community gathers on the twenty-fourth day of the same month for solemn confession. The Levites Jeshua, Kadmiel, and their companions stand and lead the assembly in this sweeping historical prayer before God.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "本节集中体现了整篇祷告的核心对照：尽管祖先顽固不化、拒绝听从，上帝依然乐意饶恕、有恩典、好怜悯、不轻易发怒且充满慈爱。",
+      "key_verse_note_en": "This verse captures the central contrast of the entire prayer: even when the people stubbornly refused to listen, God remained forgiving, gracious, compassionate, slow to anger, and rich in loving devotion.",
+      "briefing_intro_zh": "欢迎来到尼希米记第九章。这一天，以色列人披麻禁食，先花三小时听律法，再用三小时认罪敬拜。接下来，利未人将献上一篇长祷告，把先祖的屡次背叛与上帝不变的怜悯娓娓道来。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter nine. On this solemn day, the Israelites gather in fasting, spend hours hearing the Law, and turn to confession and worship. Listen as the Levites trace their long history, setting Israel’s repeated rebellion beside God’s unwavering mercy and faithfulness.",
+      "briefing_takeaway_zh": "回顾历史让人看清自己的软弱，却更让人看见上帝的信实。即使在困境之中，我们仍可以坦诚认罪，依靠这位守约施慈爱的上帝，重新出发。",
+      "briefing_takeaway_en": "Remembering the past exposes human weakness, yet it reveals God’s steadfast mercy even more clearly. Even amid hardship, His people can confess honestly and renew their commitment to the God who keeps His covenant.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "这一切都是你所保存的",
+          "modern_phrase": "你赐给万物生命",
+          "bsb_phrase": "You give life to all things",
+          "original_term": "מְחַיֶּה (mechayyeh) — actively giving and sustaining life",
+          "explanation_zh": "和合本译作“保存”，在现代汉语里容易被理解为静态地保管物品；现代译本与BSB更贴近希伯来语分词的动态含义，表达出上帝不断赐予并维系万物的生命。",
+          "explanation_en": "The 1919 CUV phrasing ('preserve' or 'keep') can sound like statically storing an object. Both cmncbs and BSB reflect the active Hebrew participle, showing that God continually gives and sustains life to all creation."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "大大惹动你的怒气",
+          "modern_phrase": "大大亵渎了你",
+          "bsb_phrase": "committed terrible blasphemies",
+          "original_term": "נֶאָצוֹת גְּדוֹלֹת (ne'atsot gedolot) — great blasphemies or contempt",
+          "explanation_zh": "和合本意译为“惹动你的怒气”，侧重描述引发的结果；现代译本与BSB则直指希伯来语原文的核心，强调铸造牛犊的行为本身是对上帝极大的轻蔑与亵渎。",
+          "explanation_en": "The 1919 CUV interprets the phrase by its emotional outcome ('greatly provoked Your anger'). Both cmncbs and BSB capture the direct Hebrew noun phrase, highlighting the act itself as severe blasphemy and contempt against God."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "盖印立约护持圣殿",
+      "title_en": "Sealing the Covenant and Supporting the Temple",
+      "summary_zh": "尼希米与祭司、利未人及民众首领代表全族在盟约上盖印，其余百姓与家眷也随同赌咒起誓，承诺谨守摩西律法。他们的誓言涵盖具体生活与敬拜责任，包括不与当地人通婚、严守安息日交易禁令、每逢第七年休耕免债，以及通过年度捐银、抽签供柴、献初熟物产和十分之一来维持圣殿运作。全章以百姓的共同决心收束，承诺不忽略上帝的殿。",
+      "summary_en": "Nehemiah joins priests, Levites, and leaders of the people in sealing a written covenant, and the rest of the community commits with a sworn oath to obey the Law of Moses. Their pledge spells out practical faithfulness in daily life and worship, including refusing intermarriage with the people of the land, halting Sabbath trade, observing the seventh-year rest and debt cancellation, and funding the temple through annual silver contributions, wood lots, firstfruits, and tithes. The chapter concludes with their unified resolve not to neglect the house of God.",
+      "context_zh": "本章紧接在百姓认罪祷告之后，将悔改落实为一份盖印的书面盟约。经文先以第三人称列出八十四位盖印代表的名单，随后转为全体百姓的共同誓言。",
+      "context_en": "Coming right after the community's confession and prayer, this chapter turns repentance into a sealed written covenant. It opens with a third-person list of eighty-four signatories before shifting into the collective first-person oath of the people.",
+      "key_verse_ref": "39",
+      "key_verse_note_zh": "这节经文总结了全章各项捐献、供物与律法承诺的核心目标：百姓齐心维持圣殿的敬拜与供应，不忽略上帝的殿。",
+      "key_verse_note_en": "This closing verse captures the heart behind all the offerings, taxes, and promises in the chapter: a whole community united in sustaining worship and refusing to neglect God's house.",
+      "briefing_intro_zh": "欢迎来到尼希米记第十章。在这一章，百姓把悔改落实为盖印的书面盟约。前面列出省长、祭司、利未人与首领的名字，后面是众人的共同誓言。请留意他们如何用具体行动，守住信仰并供养圣殿。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter ten. Here, the returning community turns repentance into a sealed, written promise. After listing the governor, priests, Levites, and leaders who put their seal on the document, the chapter shifts to their shared oath. Listen for how deeply their faith shapes everyday life and temple worship.",
+      "briefing_takeaway_zh": "这一章提醒我们，真诚的承诺不只停留在口头。从守安息日到献上十分之一，百姓用最后一句话表达决心：我们便不会忽略我们上帝的殿。",
+      "briefing_takeaway_en": "This chapter reminds us that real devotion moves from words into daily habits. From honoring the Sabbath to giving their firstfruits, the people close with one lasting commitment: they will not neglect the house of God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "守门的、歌唱的、尼提宁",
+          "modern_phrase": "殿门守卫、歌乐手、殿役",
+          "bsb_phrase": "gatekeepers, singers, temple servants",
+          "original_term": "הַנְּתִינִים (netinim) — dedicated temple servants",
+          "explanation_zh": "一九一九年和合本将希伯来词直接音译为尼提宁，现代读者若不查注释往往难以明白其含义。现代译本意译为殿役，并与英文译本的圣殿仆役相呼应，同时也将守门的与歌唱的表达得更加清晰自然。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew term literally as Netining, which is opaque to modern readers without a footnote. Both cmncbs and BSB translate its meaning directly as temple servants while also updating the adjacent temple roles into clear, contemporary phrasing."
+        },
+        {
+          "verse_ref": "39",
+          "verse_start": 39,
+          "cuv_phrase": "我们就不离弃我们神的殿",
+          "modern_phrase": "我们便不会忽略我们上帝的殿",
+          "bsb_phrase": "we will not neglect the house of our God",
+          "original_term": "עָזַב (azav) — to forsake, abandon, or neglect",
+          "explanation_zh": "和合本的不离弃忠实传达了原文不背弃之意，但在中文语境里偏重情感与关系。结合前文关于捐银、木柴、初熟物产和十分之一的安排，现代译本译为不会忽略，更贴合此处不疏忽照料圣殿供应与运作的实际含义。",
+          "explanation_en": "While the 1919 CUV rendering conveys faithful attachment, it can sound primarily relational in modern Chinese. Because this verse concludes detailed provisions for taxes, wood, firstfruits, and tithes, both cmncbs and BSB accurately capture the practical sense of the Hebrew verb here: refusing to neglect the ongoing care and support of the temple."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "耶路撒冷的新居民",
+      "title_en": "Repopulating Jerusalem and Surrounding Towns",
+      "summary_zh": "城墙重建后，耶路撒冷需要足够居民来守护与运作，因此民众首领率先迁入，其余百姓抽签决定十分之一的人口移居圣城，众人也为所有自愿迁入的人祝福。本章接着列出居住在耶路撒冷的犹大人、便雅悯人、祭司、利未人、殿门守卫和殿役的名单与人数。最后记录了其余以色列人分别定居在犹大和便雅悯各地的城镇与村庄。",
+      "summary_en": "To repopulate the holy city of Jerusalem, the leaders settle there first while the remaining people cast lots to bring one in ten into the city, blessing all who volunteer to move. The chapter then records the families and leaders from Judah, Benjamin, the priests, Levites, gatekeepers, and temple servants stationed in Jerusalem. It concludes by listing the surrounding towns and villages of Judah and Benjamin where the rest of the Israelites settle on their own property.",
+      "context_zh": "本章出自尼希米记中重建与更新的记录，回到前文第七章尚未解决的耶路撒冷人口不足问题。叙事者以户籍与定居名单的方式，交代以色列人如何在圣城与周边城镇重新安顿下来。",
+      "context_en": "This chapter in Nehemiah returns to the unresolved task of repopulating the secure city of Jerusalem, first raised in chapter 7. Written as a third-person administrative record, it documents how the returning exiles distributed themselves between the holy city and their ancestral towns.",
+      "key_verse_ref": "1-2",
+      "key_verse_note_zh": "重建圣城不仅需要城墙，也需要愿意放下原有生活、甘心迁入的人；抽签与自愿同行，显出群体对圣城使命的共同承担与彼此祝福。",
+      "key_verse_note_en": "Rebuilding a city takes more than walls—it takes people willing to relocate and stay. Pairing sacred lots with volunteers who receive the people's blessing captures shared responsibility for the holy city.",
+      "briefing_intro_zh": "欢迎收听尼希米记第十一章。城墙修好了，但圣城耶路撒冷还需要人们搬进来生活与守望。接下来我们会听到一份居民名单，请留意在枯燥的名字背后，其实是许多家庭甘心搬迁、共同重建信仰家园的真实故事。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter eleven. The walls of Jerusalem are standing again, yet a city needs people to bring it to life. As you listen to these names and towns, notice the quiet courage of families who volunteered to move in and rebuild their community together.",
+      "briefing_takeaway_zh": "这一章提醒我们，重建从来不是少数人的事。愿我们在日常岗位上，也像那些甘心迁入圣城的人一样，带着忠心彼此扶持，成为身边人的祝福。",
+      "briefing_takeaway_en": "Lists like this remind us that restoration is never a solo project. May you carry that same willing spirit into your own community today, quietly blessing those around you through faithful presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "掣签",
+          "modern_phrase": "用抽签的方式",
+          "bsb_phrase": "cast lots",
+          "original_term": "גּוֹרָלוֹת (goralot) — lots cast to discern God's choice",
+          "explanation_zh": "和合本沿用较古雅的“掣签”，许多现代读者对“掣”字感到陌生。现代译本用“用抽签的方式”配合BSB的“cast lots”，更直观地呈现当时以色列人透过抽签公平分配迁居名额的做法。",
+          "explanation_en": "The 1919 CUV uses the archaic term 掣签 (zhè qiān), which is unfamiliar to many modern readers. Modern Chinese 用抽签的方式 alongside BSB's 'cast lots' makes it immediately clear how the people drew lots to assign relocation fairly."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "尼提宁",
+          "modern_phrase": "殿役",
+          "bsb_phrase": "temple servants",
+          "original_term": "הַנְּתִינִים (netinim) — those given or assigned to temple service",
+          "explanation_zh": "和合本将希伯来语词直接音译为“尼提宁”，若不查阅注释很难明白他们的身份。现代译本意译为“殿役”，与BSB的“temple servants”一致，清楚说明他们是在圣殿服事的人员。",
+          "explanation_en": "The 1919 CUV transliterates this Hebrew term phonetically as 尼提宁 (Nethinim), leaving its meaning obscure without a footnote. Translating it as 殿役 alongside BSB's 'temple servants' immediately clarifies their role serving at the temple."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "城墙落成与感恩庆典",
+      "title_en": "Dedicating the Wall with Joyful Praise",
+      "summary_zh": "本章先列出从被掳归回的祭司与利未人名册，以及历任大祭司和圣殿事奉人员的记录，见证敬拜的合法传承从未中断。随后叙述耶路撒冷城墙的洁净与落成典礼，两队称颂的歌乐手分头登上城墙游行赞美，最终汇合在圣殿献上大祭，全城欢声远传。结尾记载以色列人遵照律法和大卫、所罗门的吩咐，持续供应祭司、利未人、歌乐手和殿门守卫的日常需用。",
+      "summary_en": "This chapter opens with official lists of returning priests, Levites, and successive high priests, confirming the unbroken continuity of temple worship. It then recounts the joyous purification and dedication of Jerusalem's rebuilt wall, where two thanksgiving choirs march along the wall in opposite directions before uniting at the house of God with sacrifices and widespread rejoicing. The chapter closes by noting Israel's faithful support of the priests, Levites, singers, and gatekeepers in keeping with the Law and the ordinances of David and Solomon.",
+      "context_zh": "紧接第十一章居民迁入耶路撒冷后，尼希米记在此补充祭司与利未人的事奉名册，以确保圣殿敬拜的正统延续。从第三十一节起，叙事转为尼希米的第一人称回忆，记录重修城墙后最盛大的敬拜庆典。",
+      "context_en": "Following the resettlement of Jerusalem in chapter 11, Nehemiah compiles records of the priestly and Levitical families who legitimized temple service. Starting in verse 31, the narrative shifts into Nehemiah's own first-person account of the grand dedication of the rebuilt wall.",
+      "key_verse_ref": "43",
+      "key_verse_note_zh": "全书最动人的欢庆时刻：这份喜乐源于上帝的赐予，涵盖全城包括妇女和孩童在内的每一个人，声音大到远处都能听见。",
+      "key_verse_note_en": "This verse captures the emotional climax of the dedication: true joy flows from God, includes the entire community down to the women and children, and resounds far beyond the city walls.",
+      "briefing_intro_zh": "欢迎来到尼希米记第十二章。本章先列出回归的祭司与利未人名册，见证敬拜传承未曾中断；随后展开城墙落成典礼。两队歌乐手登上城墙赞美上帝，全城喜乐远传。一起聆听这充满欢庆的一章。",
+      "briefing_intro_en": "Welcome to Nehemiah chapter twelve. First, we see careful lists of priests and Levites, showing that worship remained rooted across generations. Then the mood bursts into celebration as two choirs march atop Jerusalem's newly rebuilt wall. Listen for the joy that echoes far beyond the city.",
+      "briefing_takeaway_zh": "从忠实保存的名册到响彻远方的欢声，尼希米记提醒我们：上帝的信实值得被铭记，更值得被欢庆。愿今天的你，也在日常中为上帝所赐的喜乐献上感恩。",
+      "briefing_takeaway_en": "From carefully preserved names to songs heard from afar, Nehemiah reminds us that God's faithfulness deserves both remembrance and joyful celebration. May you carry that same grateful praise into your everyday life today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "记在历史上",
+          "modern_phrase": "记录在历代志上",
+          "bsb_phrase": "recorded in the Book of the Chronicles",
+          "original_term": "סֵפֶר דִּבְרֵי הַיָּמִים (sepher divrei ha-yamim) — book of chronicles or official annals",
+          "explanation_zh": "和合本译作“记在历史上”，容易让现代读者理解为泛泛的“留在历史中”。现代译本与英文BSB忠实传达出希伯来原文是指一部具体的官方编年档案书册，说明这些族长的世系有着严谨的文献依据。",
+          "explanation_en": "The 1919 CUV phrasing can sound like a general reference to 'being recorded in history.' Both cmncbs and BSB clarify that the Hebrew points to a specific written archive or chronicle, highlighting the formal documentation behind these Levitical family heads."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "祭司文士以斯拉",
+          "modern_phrase": "律法教师以斯拉祭司",
+          "bsb_phrase": "Ezra the priest and scribe",
+          "original_term": "סֹפֵר (sopher) — scribe, skilled copyist and teacher of the Law",
+          "explanation_zh": "在1919年和合本中，“文士”一词对今日读者而言常容易被误解为普通抄写员或读书人。现代中文译本结合圣经背景将其译为“律法教师”，清晰呈现以斯拉作为权威解释与教导上帝律法之祭司的双重身分，也帮助读者准确理解BSB中 scribe 的含义。",
+          "explanation_en": "While the classic CUV term '文士' accurately parallels 'scribe,' modern Chinese readers often associate it with a mere clerk or literary figure. Rendering it as '律法教师' (teacher of the Law) respectfully unpacks Ezra's vital biblical role as an authoritative interpreter of Scripture."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "尼希米再次整顿改革",
+      "title_en": "Nehemiah Returns to Restore Order",
+      "summary_zh": "民众听完摩西律法书后将外族人逐出，但尼希米返回亚达薛西王那里期间，大祭司以利亚实把圣殿库房让给亲戚多比雅，利未人也因失去应得供养而回田耕作。尼希米重返耶路撒冷后立刻整顿：清理库房并恢复十分之一奉献与库房管理，关闭城门制止安息日买卖，又严厉纠正与外族通婚的问题。他在每个环节都向上帝祷告，求上帝记念自己为圣殿与敬拜礼仪所做的事。",
+      "summary_en": "After the people hear the Book of Moses and exclude foreigners, Nehemiah leaves to report to King Artaxerxes, only for Eliashib the priest to turn a temple storeroom over to his relative Tobiah and for Levite support to collapse. Returning to Jerusalem, Nehemiah clears the storeroom and reestablishes tithes, shuts the city gates to halt Sabbath trading, and forcefully confronts intermarriage, including within the high priest's own family. Throughout these reforms, he repeatedly prays for God to remember him and show him mercy for his devotion to the temple and its worship.",
+      "context_zh": "本章是尼希米记的最后一章，由尼希米以第一人称叙述他在亚达薛西三十二年离城面王、随后重返耶路撒冷的经历。刚建立的圣殿与敬拜秩序在他离开后迅速松懈，凸显出守约需要持续的警醒。",
+      "context_en": "This is the final chapter of Nehemiah, narrated in the first person by Nehemiah as he returns to Jerusalem after a stay with King Artaxerxes in the king's thirty-second year. It shows how quickly the newly restored temple order eroded in his absence, closing the book on a sober call to lasting faithfulness.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "尼希米在清理圣殿后首次发出“求你记念我”的祷告（第22、31节再次呼应）。这句祈祷贯穿整章，显明他推动改革并非出于个人威权，而是出于对上帝圣殿与敬拜秩序的忠诚。",
+      "key_verse_note_en": "This is the first of Nehemiah's recurring 'remember me' prayers in this chapter (echoed in verses 22 and 31). It reveals that his forceful reforms flowed not from personal ambition, but from loyal devotion to God's house and its worship.",
+      "briefing_intro_zh": "欢迎来到尼希米记最后一章。民众刚听完律法书，可尼希米暂时离开后，圣殿库房、安息日和婚姻却接连失守。接下来，我们一起听他重返耶路撒冷后如何果断整顿，并在每一步向上帝祷告。",
+      "briefing_intro_en": "Welcome to the final chapter of Nehemiah. Right after hearing the law, the people begin to slip while Nehemiah is away. Listen as he returns to Jerusalem to confront compromise in the temple, on the Sabbath, and in marriage, anchoring every step in prayer.",
+      "briefing_takeaway_zh": "这一章提醒我们，守约不是一时的热情，而是持续的警醒。愿我们在忙碌与诱惑中，也常怀尼希米那句简单的祷告：上帝啊，求你眷顾我，施恩于我。",
+      "briefing_takeaway_en": "This chapter reminds us that faithfulness is never a one-time victory; it takes ongoing care. As you guard what God has entrusted to you, hold on to Nehemiah's honest closing prayer: remember me, O my God, with favor.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "与一切闲杂人绝交",
+          "modern_phrase": "逐出所有外族人",
+          "bsb_phrase": "excluded from Israel all of foreign descent",
+          "original_term": "עֵרֶב (erev) — mixed multitude, people of foreign descent",
+          "explanation_zh": "1919年和合本的“闲杂人”在现代汉语里容易被误读为游手好闲或不相干的人，且“绝交”多指个人断交。现代中文译本与BSB更清晰地传达出，原文是指在以色列会众层面将所有外族血统之人分别出去。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term '闲杂人' sounds like idle loafers or random bystanders, and '绝交' suggests personal estrangement. Both cmncbs and BSB make it clear that the Hebrew refers to excluding people of foreign descent from Israel's worshiping assembly."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "其中的礼节",
+          "modern_phrase": "其中的敬拜礼仪",
+          "bsb_phrase": "its services",
+          "original_term": "מִשְׁמָר (mishmar) — assigned duties, watches, or temple services",
+          "explanation_zh": "在当代汉语中，和合本的“礼节”常让人联想到日常社交礼貌，淡化了圣殿敬拜的庄重含义。现代中文译本译作“敬拜礼仪”，与BSB的“its services”相呼应，准确点出这是指圣殿中受托进行的敬拜职事。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV word '礼节' usually means everyday social etiquette, which can obscure the sacred context here. The modern rendering '敬拜礼仪' aligns with BSB's 'its services,' clearly expressing the ordered duties and worship of God's temple."
+        }
+      ]
+    }
+  }
+}

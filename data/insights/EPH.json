@@ -1,0 +1,295 @@
+{
+  "version": 2,
+  "book_id": "EPH",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝在基督里倾倒丰盛的恩典，将犹太人与外邦人联合为一个全新的群体——基督的身体教会，并呼召他们活出与这荣耀身份相称的合一与圣洁生命。",
+    "big_idea_en": "Through overflowing grace in Christ, God unites Jews and Gentiles into one new community—the church, his body—and calls them to live out that glorious identity in unity, love, and holiness.",
+    "author_date_zh": "使徒保罗；约公元60—62年，写于狱中",
+    "author_date_en": "The Apostle Paul; c. AD 60–62, written from prison",
+    "setting_zh": "公元53至57年第三次宣教旅程中，保罗在亚细亚行省繁华的港口首府以弗所停留了两三年；这座罗马帝国第四大城市以宏伟的亚底米神庙闻名。期间福音传遍整个行省，各地兴起许多以外邦初信者为主的家庭教会，但他们也面临着犹太人与外邦人之间的族群隔阂以及周边异教文化的影响。后来保罗在狱中写下这封很可能是巡回传阅的书信，盼望这些信徒准确理解自己在基督里所得的一切，并以迥然不同的生命回应上帝。",
+    "setting_en": "During his third missionary journey (AD 53–57), Paul spent two to three years in Ephesus, the bustling port capital of Roman Asia and home to the famed temple of Artemis. From there the gospel spread across the province, birthing house churches made up largely of new Gentile believers who faced lingering ethnic tensions with Jewish Christians and pressure from surrounding pagan culture. Writing later from prison—likely as a circular letter for several churches—Paul longs for these believers to grasp all God has given them in Christ and to live distinctly different lives in response.",
+    "literary_guide_zh": "以弗所书是一封充满赞美与喜乐的保罗书信，结构匀称清晰，前后分为两大半：前三章聚焦于“信仰与身份”（上帝在基督里已经成就了什么），后三章转向“实践与回应”（信徒应当怎样“行事为人”）。全书开篇（1:3–14）在希腊原文中是一气呵成、磅礴壮阔的长句颂赞，第1章和第3章又各有一段深沉的祷告，奠定了整封信敬拜与感恩的基调。阅读时不妨留意反复出现的“在基督里”和“行事”等关键词，体会保罗如何将宏大的救恩蓝图落实到合一、言语、家庭、职场和属灵争战之中。",
+    "literary_guide_en": "Ephesians is a joyful, worship-filled Pauline letter balanced neatly into two halves: chapters 1–3 celebrate identity and grace (what God has accomplished in Christ), while chapters 4–6 unpack practice and response (how believers are to walk in light of it). Notice how the letter opens with a soaring hymn of praise (1:3–14—a single sweeping sentence in Greek) and anchors its teaching in two heartfelt prayers (1:15–23; 3:14–21). As you read, trace the recurring phrases “in Christ” and “walk,” watching how Paul weaves cosmic theology directly into everyday unity, speech, family life, work, and spiritual battle.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅、辞采丰赡，如“丰盛的恩典”“在基督里”等译法早已深植华人信徒心中，始终是值得珍视的经典。不过，以弗所书以希腊原文中极长、极富层次感的复句著称（如1:3–14、3:1–13），古雅的句读有时容易让人在密集的神学概念中迷失脉络。现代中文译本（cmncbs）以流畅自然的现代汉语适度断句，清晰呈现保罗的论证节奏与赞美张力；搭配忠实精炼的 Berean Standard Bible（BSB），读者更能精准对照原文介词、分词逻辑与修辞呼应，让这段宏大的福音乐章既触动心灵，又清晰易懂。",
+    "why_modern_helps_en": "The 1919 CUV remains a deeply cherished classic whose dignified cadence and memorable phrases (such as 在基督里) have shaped generations of Chinese believers. Because Ephesians contains some of the longest, most intricate sentences in the Greek New Testament (especially 1:3–14 and 3:1–13), classic phrasing and punctuation can occasionally obscure how Paul’s clauses build on one another. Pairing the natural, clearly structured modern Chinese of cmncbs with the crisp, accurate English of BSB illuminates Paul’s logical flow, poetic rhythm, and repeated motifs—deepening appreciation for both the beauty and clarity of the letter.",
+    "outline": [
+      {
+        "range": "1:1–2",
+        "title_zh": "问安",
+        "title_en": "Greeting"
+      },
+      {
+        "range": "1:3–23",
+        "title_zh": "为属灵福气赞美与祷告",
+        "title_en": "Praise and Prayer for Spiritual Blessings"
+      },
+      {
+        "range": "2:1–22",
+        "title_zh": "恩典中的新生命与合一",
+        "title_en": "New Life by Grace and One New Humanity"
+      },
+      {
+        "range": "3:1–21",
+        "title_zh": "福音的奥秘与能力的祷告",
+        "title_en": "The Mystery of the Gospel and Prayer for Strength"
+      },
+      {
+        "range": "4:1–5:21",
+        "title_zh": "行事为人与蒙召的恩相称",
+        "title_en": "Walking Worthy in Unity and Light"
+      },
+      {
+        "range": "5:22–6:24",
+        "title_zh": "家庭、职场、属灵军装与祝福",
+        "title_en": "Household, Spiritual Armor, and Blessing"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "上帝在基督里丰盛的恩典",
+        "en": "God’s Overflowing Grace in Christ"
+      },
+      {
+        "zh": "犹太人与外邦人在教会中合而为一",
+        "en": "Jew and Gentile United as One Body"
+      },
+      {
+        "zh": "与蒙召的恩相称的新生活",
+        "en": "A New Life Worthy of the Calling"
+      },
+      {
+        "zh": "圣灵的大能与属灵争战的得胜",
+        "en": "The Spirit’s Power and Spiritual Victory"
+      },
+      {
+        "zh": "敬拜、赞美与感恩的回应",
+        "en": "A Response of Praise, Prayer, and Thanksgiving"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "在基督里的属灵恩福",
+      "title_en": "Spiritual Blessings in Christ",
+      "summary_zh": "保罗向以弗所的圣徒问安后，以一段洋溢赞美的话语，颂赞上帝在基督里赐下天上各样属灵的恩福，包括创世前的拣选、成为儿女的名分、借爱子宝血而来的救赎、奥秘旨意的显明以及圣灵的印记与担保。接着，保罗为读者对主耶稣的信心和对众圣徒的爱心感恩，并祈求上帝赐下智慧和启示的灵，照亮他们心中的眼睛，使他们认识上帝呼召的盼望、丰盛的荣耀和浩大的能力。这能力正是上帝使基督复活、升高并远超一切权势的大能，祂也使基督为教会作万物的元首，教会则是蕴涵着祂丰盛的身体。",
+      "summary_en": "After greeting the saints in Ephesus, Paul lifts up a sweeping hymn of praise to God for every spiritual blessing in Christ, including election before creation, adoption as His children, redemption through His blood, the revelation of His mystery, and the seal and pledge of the Holy Spirit. He then gives thanks for the believers' faith and love and prays that God would grant them a spirit of wisdom and revelation, enlightening the eyes of their hearts to grasp the hope of His calling, His glorious inheritance, and His surpassing power. That same mighty strength raised Christ from the dead and seated Him far above all rule and authority, appointing Him head over everything for the church, His body.",
+      "context_zh": "这是《以弗所书》的开篇第一章，属于全书第一大部分（第1至3章），核心是为上帝奇妙的恩典献上赞美。使徒保罗按照古代希腊书信的格式自报家门并问候信徒，特别强调万事都照上帝的旨意成就。",
+      "context_en": "This opening chapter begins the first major section of Ephesians (chapters 1 to 3), which focuses on praising God for His amazing grace. Writing in the style of an ancient Greek letter, the apostle Paul greets the believers as God's holy and faithful people, repeatedly highlighting God's sovereign will.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "这一节开启了保罗气势磅礴的赞美长句（第3至14节），将整章乃至前半卷书的主题凝聚在一起：一切属灵的恩福都已经在基督里赐给了我们。",
+      "key_verse_note_en": "This verse launches Paul's sweeping song of praise (verses 3 to 14) and anchors the central theme of the chapter: God has already blessed believers with every spiritual blessing in Christ.",
+      "briefing_intro_zh": "欢迎来到以弗所书第一章。保罗先用一段洋溢赞美的话，细数上帝在基督里赐下的拣选、救赎与圣灵印记，随后为读者献上深切的祷告。听的时候，不妨留意反复出现的在基督里，感受这份坚固的恩典。",
+      "briefing_intro_en": "Welcome to Ephesians chapter one. Paul opens this letter with a sweeping song of praise, celebrating how God has chosen, redeemed, and sealed believers in Christ, followed by a heartfelt prayer for spiritual insight. As you listen, notice how every blessing flows through being in Christ.",
+      "briefing_takeaway_zh": "这一章提醒我们，信仰的根基不是靠自己的努力，而是上帝早已在基督里预备的恩典与大能。愿祂照亮我们心中的眼睛，让我们活出那份坚定的盼望。",
+      "briefing_takeaway_en": "This chapter reminds us that our faith rests not on our own effort, but on God's eternal grace and resurrection power in Christ. May He open the eyes of our hearts to live in that hope today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "得基业的凭据",
+          "modern_phrase": "领受产业的担保",
+          "bsb_phrase": "the pledge of our inheritance",
+          "original_term": "ἀρραβών (arrabōn) — deposit, down payment, pledge",
+          "explanation_zh": "和合本的“凭据”忠实传达了确认之意，但在现代汉语中略显静态；现代译本的“担保”与英文“pledge”更鲜明地体现了希腊词 arrabōn 原指“定金、首付款”的含义，表明圣灵是上帝保证我们必将完全领受将来产业的切实保障。",
+          "explanation_en": "While the 1919 CUV term roughly means a proof or receipt, the modern phrasing 'guarantee' and the BSB 'pledge' better reflect the Greek arrabōn—a commercial down payment or deposit. It clarifies that the Holy Spirit is God's active, binding assurance that believers will receive the full inheritance yet to come."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "是那充满万有者所充满的",
+          "modern_phrase": "蕴涵着那无所不在、充满万物者的丰盛",
+          "bsb_phrase": "the fullness of Him who fills all in all",
+          "original_term": "πλήρωμα (plērōma) — fullness, completeness",
+          "explanation_zh": "和合本句式偏重古白话，“充满……所充满的”读起来颇为绕口；现代译本改用名词“丰盛”，并与英文“the fullness of”呼应，清晰地还原了希腊词 plērōma 的意思，让读者更容易理解教会与基督之间紧密相连的关系。",
+          "explanation_en": "The 1919 CUV phrase repeats the verb 'fill' in a passive construction that can feel tangled to modern Chinese readers. Rendering the Greek noun plērōma as 'fullness' alongside the BSB makes the relationship far clearer: the church is the body that embodies the fullness of Christ, who fills all things."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "靠恩得救，合而为一",
+      "title_en": "Saved by Grace, United in Christ",
+      "summary_zh": "本章首先回顾信徒从前死在过犯和罪恶中、受今世风俗与邪灵影响的旧光景，转而宣告富有怜悯的上帝因大爱叫我们与基督一同活过来。得救不是靠行为，乃是靠恩典、凭信心领受的礼物，使我们成为上帝在基督里创造的杰作去行善。接着，本章阐明基督借着十字架拆毁以色列人与外族人之间充满敌意的隔墙，使双方合而为一，并与上帝和好，共同被建造成上帝借着圣灵居住的圣殿。",
+      "summary_en": "This chapter begins by recalling the believers' former state of spiritual death in trespasses and sins under the power of evil, then proclaims that God, rich in mercy and love, made them alive with Christ. Salvation is not earned by works but is God's gift received by grace through faith, making believers God's workmanship created for good works. Finally, it explains that Christ tore down the dividing wall of hostility through the cross, uniting Israelites and Gentiles into one new humanity and building them together into God's household and dwelling place.",
+      "context_zh": "这是保罗在以弗所书第二章中对信徒说的话，紧接他关于基督复活与教会祝福的论述，重点对比信徒信主前后的处境，并特别提醒原本被称为外族人的读者如何被纳入上帝的大家庭。",
+      "context_en": "Speaking in the second chapter of Ephesians, Paul reflects directly on the believers' condition before trusting in Christ and the mercy that rescued them. He especially addresses Gentile readers, reminding them how Christ brought them near alongside Israel into one spiritual family.",
+      "key_verse_ref": "8-9",
+      "key_verse_note_zh": "这两节精炼概括了福音的核心：得救完全出于上帝的恩典并凭着信心领受，不是出于人的行为，因此没有任何人可以自夸。",
+      "key_verse_note_en": "These two verses concisely summarize the heart of the gospel: salvation is God's gift by grace through faith rather than human works, leaving no room for boasting.",
+      "briefing_intro_zh": "欢迎收听以弗所书第二章。在这一章里，保罗带我们回顾人在罪中的光景，并宣告上帝凭怜悯和恩典赐下的新生命。接着请留意，基督如何拆毁隔墙，把以色列人和外族人建成上帝的家。",
+      "briefing_intro_en": "Welcome to Ephesians chapter two. Here we move from spiritual death to new life, made possible by God's mercy and grace. As you listen, notice how Christ saves us through faith and tears down hostility, building Israelites and Gentiles together into one dwelling place for God.",
+      "briefing_takeaway_zh": "读完这一章，愿你记起自己并非靠行为赢得拯救，而是上帝在基督里创造的杰作。愿我们凭着这份恩典彼此合一，活出祂预先安排的美好工作。",
+      "briefing_takeaway_en": "As you finish this chapter, remember you are saved by grace through faith, not your own efforts. You are God's workmanship in Christ, welcomed into His family to walk in good works.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "我们原是他的工作",
+          "modern_phrase": "我们是上帝的杰作",
+          "bsb_phrase": "we are God’s workmanship",
+          "original_term": "ποίημα (poiēma) — handiwork, masterpiece, crafted work",
+          "explanation_zh": "和合本忠实直译了希腊文名词，但现代汉语里“工作”容易让人误解为“差事或劳动”。当代译本译为“杰作”，并呼应英文的 workmanship，更清晰地传达了信徒是上帝亲手雕琢、精心创造的作品。",
+          "explanation_en": "While the 1919 CUV translated the Greek noun literally as \"工作,\" modern Chinese readers usually understand that word as a job or task rather than a crafted object. Rendering it as \"杰作\" (masterpiece) alongside the BSB's \"workmanship\" clarifies that believers are God's intentionally fashioned creation."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "将两下合而为一",
+          "modern_phrase": "使双方合而为一",
+          "bsb_phrase": "who has made the two one",
+          "original_term": "τὰ ἀμφότερα (ta amphotera) — both groups, the two (Israelites and Gentiles)",
+          "explanation_zh": "和合本使用的“两下”是百年前的书面表达，现代读者未必一眼就能看懂其指代关系。当代译本改用“双方”，与英文“the two”相呼应，并结合上下文点明这是指以色列人与外族人两个群体。",
+          "explanation_en": "The 1919 CUV phrase \"两下\" is an archaic literary expression that can feel opaque to contemporary readers. Updating it to \"双方\" mirrors the BSB's \"the two\" and makes unmistakably clear that Christ unites the two distinct groups of Israelites and Gentiles."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "福音奥秘与爱的祷告",
+      "title_en": "The Gospel Mystery and Paul's Prayer",
+      "summary_zh": "保罗虽因向外族人传福音而成为囚犯，仍阐明上帝启示给他的奥秘：借着基督耶稣的福音，外族人与以色列人得以同做后嗣、同为一体、同享应许。他指出上帝要透过教会向天上的执政者和掌权者彰显丰富的智慧，并鼓励信徒因信坦然来到上帝面前，不要为他的受苦而沮丧。最后，保罗跪在天父面前祷告，祈求圣灵刚强信徒内在的生命，使他们领悟基督那超越认知、长阔高深的爱，并把荣耀归给能成就远超所求所想的上帝。",
+      "summary_en": "Even as a prisoner for bringing the gospel to the Gentiles, Paul explains the mystery revealed to him: through the gospel, Gentiles share equally with Israel as fellow heirs, fellow members of one body, and fellow partakers of God's promise in Christ. He notes that through the church, God displays his manifold wisdom to heavenly rulers and authorities, urging believers to approach God boldly without losing heart over his sufferings. Paul then kneels before the Father, praying that the Spirit will strengthen their inner being to grasp Christ's vast, surpassing love, and closing with praise to God who can do immeasurably more than all we ask or imagine.",
+      "context_zh": "承接前两章论述上帝的救恩与外族人加入上帝家庭的真理，使徒保罗在监狱中执笔，本想立刻为信徒祈祷，却先插叙了自己领受恩典、传讲福音的使命。",
+      "context_en": "Building on chapters 1 and 2 about God's salvation and the inclusion of Gentiles in his family, the apostle Paul writes from prison, pausing his intended prayer to explain his own calling to proclaim God's grace.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "保罗在祷告尾声发出宏大的颂赞：上帝不仅回应我们的祈求，更能照着运行在我们里面的大能，丰丰富富地成就超过我们所求所想的一切。",
+      "key_verse_note_en": "Paul concludes his prayer with a sweeping doxology: God does not merely meet our requests, but works through his power within us to accomplish immeasurably more than all we ask or imagine.",
+      "briefing_intro_zh": "欢迎来到以弗所书第三章。承接前两章，保罗在狱中暂停原本的祷告，先分享他所领受的福音奥秘：外族人也能同享上帝的应许。聆听时，请感受他如何从谦卑的见证，转入为信徒祈求刚强与爱。",
+      "briefing_intro_en": "Welcome to Ephesians chapter three. Writing from prison, Paul pauses the prayer he is about to begin to explain the gospel mystery entrusted to him: that Gentiles share equally in God's promise. As you listen, notice how his humble reflection builds into a tender, soaring prayer for love and strength.",
+      "briefing_takeaway_zh": "愿保罗的祷告也成为你今天的安慰。基督的爱超越人的认知，上帝运行在你里面的大能，更丰丰富富地超过你所求所想。安心信靠祂吧。",
+      "briefing_takeaway_en": "May Paul's prayer steady your heart today. Christ's love surpasses all human knowledge, and God's power at work within you is able to do immeasurably more than you ask or imagine. Rest in his grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "神百般的智慧",
+          "modern_phrase": "上帝丰富的智慧",
+          "bsb_phrase": "the manifold wisdom of God",
+          "original_term": "πολυποίκιλος (polypoikilos) — many-colored, richly varied",
+          "explanation_zh": "和合本将原文直译为“百般的”，但现代汉语中“百般”常带有负面联想（如百般无奈）；新译的“丰富的”配合英文“manifold”（多姿多彩、丰富多元），更贴近原文赞叹上帝智慧缤纷绚丽的本意。",
+          "explanation_en": "While the 1919 CUV faithfully translated the term as 'hundred-fold/varied' (百般的), that phrase often carries negative connotations in contemporary Chinese; 'rich' (丰富的) alongside BSB's 'manifold' better reflects the vibrant, multifaceted beauty of God's wisdom in Greek."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "借着他的灵，叫你们心里的力量刚强起来",
+          "modern_phrase": "借着祂的灵，以大能使你们内在的生命刚强起来",
+          "bsb_phrase": "strengthen you with power through His Spirit in your inner being",
+          "original_term": "δυνάμει ... εἰς τὸν ἔσω ἄνθρωπον (dynamei ... eis ton esō anthrōpon) — with power ... in the inner person",
+          "explanation_zh": "和合本的“心里的力量”把“力量”与“内心”揉合在一起；现代中文译本与BSB则清晰区分了赐下刚强的途径（“以大能”）与被更新的对象（“内在的生命”），更精准地呈现保罗与外在受苦形成对比的祷告。",
+          "explanation_en": "The 1919 CUV blends 'power' and 'inner person' into 'the strength in your hearts,' slightly obscuring Paul's structure. Both the modern Chinese and BSB clearly distinguish the means ('with power') from the sphere of renewal ('your inner being'), illuminating the contrast with Paul's outward suffering."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "在合一中成长与更新",
+      "title_en": "Unity, Maturity, and the New Self",
+      "summary_zh": "保罗呼吁蒙召的信徒以谦卑、温柔和和平彼此联结，持守圣灵所赐的合一，并在基督赐下的各样恩赐中彼此装备、一同长进。随后，他敦促信徒脱去败坏的旧人，穿上照着上帝形象造的新人，以诚实、饶恕、勤劳和造就人的言语活出基督的生命。",
+      "summary_en": "Paul urges called believers to preserve the unity of the Spirit through humility, patience, and peace, noting that Christ gives diverse gifts to equip the whole church for maturity. He then calls them to put off the corrupt old self and put on the new self created like God, expressing this renewal through truthfulness, honest work, gracious speech, and forgiveness.",
+      "context_zh": "以弗所书从第4章进入下半部，被囚的使徒保罗从阐明福音转向呼召教会如何活出相应的生活。他以书信口吻向曾被称为外族人的信徒发言，说明犹太与外族信徒如何在基督里合而为一。",
+      "context_en": "Chapter 4 marks the shift to the second half of Ephesians, where the imprisoned apostle Paul moves from explaining the Good News to applying it to everyday Christian life. Writing to believers from both Jewish and Gentile backgrounds, he shows how God's grace shapes one united church.",
+      "key_verse_ref": "1-3",
+      "key_verse_note_zh": "这三节是全书从教义转向实践的转折点：信徒并非靠行为赚取救恩，而是在领受呼召后，以谦卑、宽容与和平回应上帝的恩典。",
+      "key_verse_note_en": "These opening verses pivot the letter from doctrine to practice: believers do not earn salvation, but respond to God's calling with humility, patience, and peace.",
+      "briefing_intro_zh": "欢迎来到以弗所书第四章。从这里开始，被囚的保罗把目光从福音转向日常生活。他呼吁我们用谦卑与和平守住合一，也提醒我们脱去旧我、穿上新人。聆听时，不妨留意基督怎样装备每个人。",
+      "briefing_intro_en": "Welcome to Ephesians chapter four. Here, the imprisoned apostle Paul turns from explaining the Good News to showing what it looks like in everyday life. He calls us to guard unity in humility, grow together in Christ, and put on a renewed way of living. Let us listen.",
+      "briefing_takeaway_zh": "新生命的改变，不是靠孤单硬撑，而是在彼此装备和饶恕中一起成长。今天，试着说一句造就人的好话，或向一位身边的人伸出和平的手。",
+      "briefing_takeaway_en": "Growth in Christ never happens alone; it grows as we equip, encourage, and forgive one another. Today, choose one conversation where your words can build someone up in grace and peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "为要成全圣徒，各尽其职",
+          "modern_phrase": "为要装备圣徒，使他们各尽其职",
+          "bsb_phrase": "to equip the saints for works of ministry",
+          "original_term": "καταρτισμός (katartismos) — equipping, preparing",
+          "explanation_zh": "1919年和合本译作“成全”，现代读者容易误以为是让人达到完美或满足心愿；新译文“装备”与BSB的“equip”更清楚地说明，牧者与教师的职责是训练并预备每一位信徒投入服侍。",
+          "explanation_en": "The 1919 CUV term 成全 can sound to modern readers like bringing someone to perfection or granting a wish; pairing 装备 with the BSB's 'equip' clarifies that leaders prepare every believer to serve."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "联络得合式，百节各按各职",
+          "modern_phrase": "巧妙地结合在一起，筋骨相连，各部位各尽其职",
+          "bsb_phrase": "fitted and held together by every supporting ligament",
+          "original_term": "ἁφή (haphē) — supporting joint or ligament; συναρμολογέω (synarmologeō) — closely fitted together",
+          "explanation_zh": "和合本的“合式”和“百节”保留了百年前的文言色彩，读起来较为抽象；现代译法“巧妙地结合在一起，筋骨相连”配合BSB，让保罗所描绘的身体紧密相连、各尽其职的画面更加鲜活清晰。",
+          "explanation_en": "The older CUV phrasing 合式 and 百节 carries a classical literary tone that can feel abstract today; the modern rendering '筋骨相连' alongside the BSB's 'fitted and held together by every supporting ligament' vividly restores Paul's anatomical picture."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "活在爱与光明之中",
+      "title_en": "Walk in Love and Light",
+      "summary_zh": "保罗呼召信徒作为上帝疼爱的儿女效法上帝，以基督舍己的爱待人，远离淫乱、污秽、贪婪和粗俗言语，改说感恩的话。他劝勉信徒活在主的光明中，结出良善、公义和真理的果子，把握光阴、明白主旨、被圣灵充满。最后，保罗谈到存敬畏基督的心彼此顺服，并以基督爱教会、为教会舍己的关系，阐明夫妻间顺服、敬重与舍己之爱的奥秘。",
+      "summary_en": "Paul calls believers to imitate God as beloved children, walking in Christ's sacrificial love while leaving behind sexual immorality, impurity, greed, and coarse talk in favor of thanksgiving. He urges them to live as children of light, bearing goodness, righteousness, and truth, making wise use of their time, understanding the Lord's will, and being filled with the Spirit. Finally, he calls for mutual submission out of reverence for Christ and illustrates marriage through the profound mystery of Christ's sacrificial love for the church.",
+      "context_zh": "本段出自使徒保罗写给以弗所教会的书信，位于全书后半段关于信徒生活实践的劝勉之中。保罗在此面向当地教会，具体教导如何在道德、敬拜与家庭关系中活出新生命。",
+      "context_en": "This chapter is part of the Apostle Paul's letter to the believers in Ephesus, continuing the practical exhortations in the second half of the book. Here Paul instructs the church on how their new life in Christ should shape everyday ethics, worship, and marriage.",
+      "key_verse_ref": "1-2",
+      "key_verse_note_zh": "这两节经文为整章定下基调：信徒模仿上帝的核心就是像基督一样凭爱心行事，并以舍己的爱回应上帝的恩典。",
+      "key_verse_note_en": "These opening verses anchor the whole chapter: imitating God means walking in love modeled on Christ's own sacrificial offering.",
+      "briefing_intro_zh": "欢迎来到以弗所书第五章。保罗在这一章呼召信徒像蒙爱的儿女一样效法上帝，活在光明与爱里。无论是日常言语、把握光阴，还是夫妻间的彼此顺服与舍己之爱，让我们一起静心聆听这一章的教导。",
+      "briefing_intro_en": "Welcome to Ephesians chapter five. Here, Paul calls believers to imitate God as beloved children, walking in love and light. From our everyday speech and how we spend our time, to mutual submission and sacrificial love in marriage, let us listen closely to what this chapter teaches.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以安静想一想：今天在言语、时间或亲近的关系里，我怎样更能活出光明的果子，像基督那样用舍己的爱对待身边的人？",
+      "briefing_takeaway_en": "As we finish this chapter, take a quiet moment to reflect: in your words, your time, or your closest relationships today, how can you reflect Christ's light and sacrificial love to those around you?",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "倒要责备行这事的人",
+          "modern_phrase": "反而要揭发",
+          "bsb_phrase": "but rather expose them",
+          "original_term": "ἐλέγχω (elenchō) — to expose or bring to light",
+          "explanation_zh": "原文动词针对的是前文那些“黑暗无益的事”，而非直接指人。和合本为了行文通顺补上了“行这事的人”，容易读作责骂个人；现代译本更贴近原文，强调把黑暗的恶行揭露在光下。",
+          "explanation_en": "The Greek verb refers back to the fruitless deeds of darkness rather than directly targeting the people. CUV supplied \"行这事的人\" (those who do these things) to smooth the sentence, which can sound like rebuking individuals, whereas the modern Chinese and BSB renderings more clearly reflect exposing the deeds themselves to the light."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "所以主说",
+          "modern_phrase": "因此有人说",
+          "bsb_phrase": "So it is said",
+          "original_term": "διὸ λέγει (dio legei) — therefore it says",
+          "explanation_zh": "原文只用“因此说”引出这段类似早期教会赞美诗或劝勉词的话，并没有指明说话者是“主”。和合本为了明确主语而译作“所以主说”，现代译本保留了原文开放的引用语气，更忠实于文本原貌。",
+          "explanation_en": "The Greek text simply says \"therefore it says\" without specifying \"the Lord\" as the speaker, introducing what many scholars recognize as an early Christian hymn or call to renewal. While CUV supplied \"主\" (Lord) for clarity, the modern Chinese and BSB translations stay closer to the open-ended wording of the original."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "家庭秩序与属灵军装",
+      "title_en": "Household Relationships and the Armor of God",
+      "summary_zh": "保罗教导儿女要孝敬父母，父亲要按主的教导温和养育儿女，奴仆与主人都要明白天上同有一位不偏待人的主人。接着他提醒信徒，真正的争战并非针对血肉之躯，因此要靠主的大能穿戴上帝赐予的全副军装，并靠着圣灵随时多方祷告。最后保罗请大家为身带锁链仍忠心传福音的他祷告，交代推基古前往报信，并送上平安、爱心、信心与恩典的祝福。",
+      "summary_en": "Paul instructs children to honor and obey their parents and fathers to raise them gently in the Lord, while reminding both slaves and masters that they answer to the same impartial Master in heaven. He then calls believers to stand firm not against human opponents, but by putting on the full armor of God and persevering in prayer through the Spirit. Closing as an ambassador in chains, Paul asks for prayer to proclaim the gospel boldly, sends Tychicus with news to encourage them, and offers a benediction of peace, love, faith, and grace.",
+      "context_zh": "本章是以弗所书的最后一章，使徒保罗在书信末尾延续家庭与日常关系的教导，随后以“带锁链的使者”的身份发出穿戴属灵军装与祷告的勉励。",
+      "context_en": "This is the final chapter of Ephesians, where the apostle Paul concludes his instructions on everyday relationships before writing as an ambassador in chains to urge spiritual readiness, prayer, and farewell greetings.",
+      "key_verse_ref": "10-11",
+      "key_verse_note_zh": "全章的属灵转折点：信徒站稳脚跟的力量不是出于自己，而是来自主的大能和上帝所赐的全副军装。",
+      "key_verse_note_en": "The chapter's turning point: believers stand firm not by their own willpower, but in the Lord's mighty power and the full armor God provides.",
+      "briefing_intro_zh": "欢迎来到以弗所书第六章，这是全书的最后一章。保罗先谈亲子与主仆的相处之道，提醒我们都要如同服侍主一般生活。接着，他勉励信徒穿戴上帝的全副军装，随时祷告，在主里刚强站立。",
+      "briefing_intro_en": "Welcome to Ephesians chapter six, the closing chapter of Paul's letter. He begins with everyday relationships between parents, children, slaves, and masters, framing all of them around serving the Lord. Then he urges believers to put on the full armor of God, stand firm, and keep praying.",
+      "briefing_takeaway_zh": "无论是日常的家庭与工作，还是面对属灵的挣扎，我们都不必独自硬撑。靠着主的大能，拿起祂赐的真理、信心与救恩，随时祷告，就能安然站稳。",
+      "briefing_takeaway_en": "Whether in daily family and work life or in unseen spiritual struggles, you do not have to stand alone. Rely on the Lord's strength, take up His truth, faith, and salvation, and stay watchful in prayer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "不要只在眼前事奉",
+          "modern_phrase": "不要只做讨好人的表面工夫",
+          "bsb_phrase": "not only to please them while they are watching",
+          "original_term": "ὀφθαλμοδουλία (ophthalmodoulia) — eye-service",
+          "explanation_zh": "1919年和合本直译希腊文为「眼前事奉」，但现代汉语里的「眼前」容易被误解为时间上的「目前」。新译本改译为「只做讨好人的表面工夫」，配合英文 BSB 的「while they are watching」，更贴切地传达出只在主人盯着看时才卖力的原意。",
+          "explanation_en": "The 1919 CUV translates the Greek literally as serving 'before the eyes', which modern Chinese readers can misread as serving 'for the present moment'. The modern Chinese rendering 'superficial work just to please people', echoed by BSB's 'while they are watching', clearly captures the original sense of performing only under supervision."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "属血气的",
+          "modern_phrase": "这世上的血肉之躯",
+          "bsb_phrase": "flesh and blood",
+          "original_term": "αἷμα καὶ σάρκα (haima kai sarka) — blood and flesh, mortal humans",
+          "explanation_zh": "在现代汉语中，「血气」常指脾气冲动或匹夫之勇，容易让人误解和合本的「属血气的」是在谈论人的情绪或私欲。现代译本译作「这世上的血肉之躯」，与英文 BSB 的「flesh and blood」一致，准确点明保罗是在说我们的对手并不是世上有限的人类。",
+          "explanation_en": "In modern Chinese, the CUV phrase '属血气的' can sound like hot-headedness or impulsive temper rather than mortal people. The modern Chinese phrase 'flesh and blood of this world', matching BSB's 'flesh and blood', makes immediately clear that Paul means human opponents rather than spiritual evil."
+        }
+      ]
+    }
+  }
+}

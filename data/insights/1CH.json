@@ -1,0 +1,1137 @@
+{
+  "version": 2,
+  "book_id": "1CH",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "《历代志上》借着跨越世代的家谱与大卫筹建圣殿的宏大叙事，向被掳归回后迷茫脆弱的百姓重申：上帝从未遗忘祂的圣约子民，敬拜与盼望仍立足于祂永恒的国度。",
+    "big_idea_en": "Through sweeping genealogies and David's preparations for the Temple, 1 Chronicles reminds a fragile post-exilic community that God has not forgotten His covenant people and that their true hope and identity endure in His eternal kingdom.",
+    "author_date_zh": "作者不详，犹太传统常将之与以斯拉联系起来，现代学者多称之为“历代志作者”。因书中的家谱延续至主前约400年，本书通常被定年于波斯时期后期（主前五世纪末至四世纪初）。",
+    "author_date_en": "Anonymous, traditionally linked with Ezra and commonly known as the Chronicler; because the genealogies reach down to about 400 BC, the book was likely composed in the late Persian period (late fifth to early fourth century BC).",
+    "setting_zh": "主前539年，波斯王居鲁士灭亡巴比伦，准许被掳的犹太人重返犹大故土，在耶路撒冷周围重建圣殿与社区。然而，归回的百姓身处帝国统治之下，毫无政治自主权，又面对周边民族的轻视与敌对，很容易陷入灰心与麻木。本书正是回应他们最深层的困惑：一个不再拥有独立王国的群体，如何仍能确信自己是上帝的选民，并持守大卫之约的永恒盼望。",
+    "setting_en": "After the Persian king Cyrus conquered Babylon in 539 BC, he allowed Jewish exiles to return to Judea and rebuild Jerusalem and the Temple. Yet this vulnerable community had virtually no political autonomy under imperial rule and faced scorn and opposition from surrounding peoples, leaving many tempted by despondency and apathy. First Chronicles addresses their deepest questions: how a subordinate people could remain the covenant people of God and still trust the promise of David's eternal throne.",
+    "literary_guide_zh": "这是一部富有神学深度的历史书，结构清晰地分为两大部分：前半部（1-9章）以家谱勾勒以色列的身份脉络，将大卫家（3章）与利未支派（6章）置于显著中心；后半部（10-29章）则聚焦大卫如何迎回约柜、建立圣殿敬拜体制并把建殿大业托付给所罗门。阅读前九章时，建议先把握族系推进的宏观蓝图，并留意藏在名单中的属灵微光（如雅比斯的祷告）；读后半部时，不妨与《撒母耳记》对照，体会作者为何特别凸显敬拜、悔改与圣殿的中心地位。",
+    "literary_guide_en": "First Chronicles is theological history structured in two distinct halves: genealogies tracing Israel's identity from Adam to the return (chapters 1–9), intentionally highlighting the house of David (chapter 3) and the tribe of Levi (chapter 6), followed by David's reign centered on bringing up the ark, organizing worship, and preparing for the Temple and Solomon (chapters 10–29). When reading the opening genealogies, focus on the overarching design and watch for brief narrative gems tucked among the names rather than getting stalled by unfamiliar lineages. In the second half, compare the Chronicler's emphases with Samuel to see how deliberately he spotlights worship, covenant faithfulness, and the Temple.",
+    "why_modern_helps_zh": "1919年《和合本》文字典雅庄重，陪伴了几代华人信徒领受《历代志上》的厚重历史。不过，本书包含大量族谱、祭司与利未人的职分名单以及繁复的建殿筹备细节，较古雅的句式和专有名词有时会让今天的读者难以顺畅把握脉络。并读《当代译本》（cmncbs）与《Berean Standard Bible》（BSB），能借着更清晰的语序、现代词汇与明朗的诗歌排版（如第16章与第29章的颂赞和祷文），帮助我们理清族系与礼仪结构，让经典译本的庄严与现代译本的通透相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has served generations with dignity and enduring beauty, preserving the solemn weight of Chronicles' sacred history. Because 1 Chronicles abounds in genealogies, priestly rosters, liturgical poetry, and detailed Temple preparations, however, older phrasing and dense lists of names can sometimes obscure the flow for contemporary readers. Reading it alongside the Chinese Contemporary Bible (cmncbs) and the Berean Standard Bible (BSB) brings fresh clarity to lineages, administrative terms, and poetic prayers (such as David's songs in chapters 16 and 29), allowing modern lucidity to complement the CUV's timeless reverence.",
+    "outline": [
+      {
+        "range": "1:1-9:44",
+        "title_zh": "以色列的神圣家谱：从亚当到归回",
+        "title_en": "Israel's Sacred Genealogies: From Adam to the Return"
+      },
+      {
+        "range": "10:1-12:40",
+        "title_zh": "扫罗的结局与大卫登基",
+        "title_en": "The Fall of Saul and the Rise of David"
+      },
+      {
+        "range": "13:1-17:27",
+        "title_zh": "迎回约柜与大卫之约",
+        "title_en": "The Ark Brought to Jerusalem and the Davidic Covenant"
+      },
+      {
+        "range": "18:1-21:30",
+        "title_zh": "大卫的得胜与建殿祭坛的选定",
+        "title_en": "David's Victories and the Site of the Temple"
+      },
+      {
+        "range": "22:1-29:30",
+        "title_zh": "圣殿筹备、敬拜制度与传位所罗门",
+        "title_en": "Preparations for the Temple, Worship, and Solomon's Succession"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "帝国阴影下的圣约身份与盼望",
+        "en": "Covenant Identity and Hope Under Empire"
+      },
+      {
+        "zh": "大卫之约与上帝永恒的国度",
+        "en": "The Davidic Covenant and God's Eternal Kingdom"
+      },
+      {
+        "zh": "以圣殿为中心的整全敬拜",
+        "en": "Temple-Centered and Wholehearted Worship"
+      },
+      {
+        "zh": "跨越世代信实延续的救赎历史",
+        "en": "God's Faithfulness Across the Generations"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "从亚当到以色列家谱",
+      "title_en": "Genealogies From Adam to Esau and Israel",
+      "summary_zh": "本章从亚当一路追溯到挪亚及其三个儿子闪、含、雅弗的后代，交代了世界万族的起源与分布。随后镜头收窄至闪的后裔亚伯拉罕，先列出以实玛利和基土拉的子孙，再聚焦到以撒的两个儿子以扫和以色列。章末详细记录了以扫后裔、西珥的子孙，以及以色列有君王之前在以东作王和做族长的人。",
+      "summary_en": "This opening chapter traces humanity from Adam through Noah and the descendants of Japheth, Ham, and Shem, sketching the backdrop of the nations. It then narrows through Shem to Abraham, recording the lines of Ishmael and Keturah before turning to Isaac’s sons, Esau and Israel. Finally, it lists Esau’s descendants, the line of Seir, the early kings who ruled in Edom before Israel had a monarchy, and the chiefs of Edom.",
+      "context_zh": "这是《历代志上》的开篇，作者作为叙述者，整合《创世记》的族谱记录，将以色列置于世界万族的大背景中。",
+      "context_en": "At the very start of 1 Chronicles, the Chronicler compiles genealogical records drawn from Genesis to locate Israel within the broader story of the nations.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "全章从亚当铺陈到万族，最终在这里聚焦到亚伯拉罕、以撒，并明确点出“以色列”之名，为第二章起展开以色列支派的家谱搭建了关键桥梁。",
+      "key_verse_note_en": "After sweeping from Adam across the nations, the genealogy converges here on Abraham, Isaac, and specifically Israel—serving as the hinge into the tribes of Israel in chapter 2.",
+      "briefing_intro_zh": "欢迎来到历代志上第一章。面对一长串人名，别急着跳过。作者正从亚当开始，带我们穿过万族，一路聚焦到亚伯拉罕、以撒和以色列。让我们一起听见这些名字背后的历史脉络。",
+      "briefing_intro_en": "Welcome to First Chronicles, chapter one. A long list of names can feel daunting at first, so take a quiet breath. The Chronicler is zooming in from Adam and the nations right down to Abraham, Isaac, and Israel. Listen for how God anchors his story in real families.",
+      "briefing_takeaway_zh": "这一章提醒我们，每一个看似陌生的名字，都是真实的人生与族群。在万族的延续与更替中，神始终清楚记得自己所拣选的家族，并稳稳引领着历史。",
+      "briefing_takeaway_en": "This opening chapter reminds us that God writes history through real families, not abstract myths. Even among vast nations and rising kings, every name matters as the story moves steadily toward Israel.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "他为世上英雄之首",
+          "modern_phrase": "宁录是世上第一位勇士",
+          "bsb_phrase": "who began to be a mighty one on the earth",
+          "original_term": "גִּבּוֹר (gibbor) — mighty one / warrior",
+          "explanation_zh": "1919年和合本的“英雄之首”文风凝练，但容易让人误读为宁录是众英雄的统领。新译文与BSB更清晰地传达了希伯来文表达他“开始成为”世上第一位强有力勇士的历史含义。",
+          "explanation_en": "The 1919 CUV phrasing “head of heroes” is dignified and concise, yet can sound as though Nimrod ranked above all heroes. Both cmncbs and BSB more clearly reflect the Hebrew sense that he was the first to become a mighty warrior on earth."
+        },
+        {
+          "verse_ref": "43",
+          "verse_start": 43,
+          "cuv_phrase": "以色列人未有君王治理之先",
+          "modern_phrase": "以色列人有君王统治之前",
+          "bsb_phrase": "before any king reigned over the Israelites",
+          "original_term": "לִפְנֵי מְלָךְ־מֶלֶךְ (lifnei melokh-melekh) — before a king reigned",
+          "explanation_zh": "和合本采用“未有……之先”的文言句式，读来虽古雅但对现代读者略显拗口。现代中文和BSB以平实直白的时间表达，清楚交代了以东设立王权早于以色列出现君王这一背景。",
+          "explanation_en": "The 1919 CUV uses the classical negative construction “not yet having… before,” which carried literary weight in its day but feels stiff today. Both cmncbs and BSB express the timeline plainly, showing that Edom already had kings prior to Israel’s monarchy."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "犹大支派与大卫家谱",
+      "title_en": "The Line of Judah to David",
+      "summary_zh": "本章从以色列的十二个儿子出发，随即聚焦于犹大支派，梳理出经由法勒斯、希斯仑、兰、波阿斯到耶西与大卫的直系家谱。同时，作者也记录了希斯仑另外两位儿子耶拉篾和迦勒的后裔，其中穿插着亚干连累以色列人、示珊将女儿嫁给埃及仆人耶哈，以及雅比斯的基尼人文书世家等片段。整章名单既保存了犹大支派各城邑与宗族的根源，也把大卫确立为这一系的核心。",
+      "summary_en": "Beginning with the twelve sons of Israel, this chapter narrows its focus to the tribe of Judah and traces the direct line through Perez, Hezron, Ram, Boaz, and Jesse down to David, listed as Jesse's seventh son. It also records the wider branches of Hezron's sons Jerahmeel and Caleb, noting figures and families such as Achar who troubled Israel, Sheshan who married his daughter to his Egyptian servant Jarha, and the Kenite scribes living at Jabez. Together, these genealogies preserve Judah's town and clan roots while spotlighting the ancestry of David.",
+      "context_zh": "历代志上以家谱展开以色列的历史，本章由编纂者以旁白方式叙述，位于全书第二章。在概括以色列的十二个儿子之后，叙述随即优先聚焦犹大支派，为大卫的家族背景奠定基础。",
+      "context_en": "First Chronicles opens by anchoring Israel's story in genealogies, narrated in the Chronicler's editorial voice. Immediately after listing Israel's twelve sons in chapter 2, the narrator gives priority to the tribe of Judah to establish the family line of David.",
+      "key_verse_ref": "13-15",
+      "key_verse_note_zh": "整章从以色列十二子一路收束至耶西的七个儿子，并以大卫压轴，点明这一大段犹大家谱的核心焦点。",
+      "key_verse_note_en": "The sweeping lineage from Israel's twelve sons narrows here to Jesse's seven sons, culminating in David as the central focus of this genealogy.",
+      "briefing_intro_zh": "欢迎来到历代志上第二章。作者先列出以色列的十二个儿子，随即聚焦犹大支派，梳理出通往大卫的家族脉络。听这些名字时，不妨留意其中跨越族群的接纳与延续。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter two. After naming the twelve sons of Israel, the writer zooms in on the tribe of Judah, tracing the family line all the way to King David. As you listen to these names, notice the unexpected people included along the way.",
+      "briefing_takeaway_zh": "这一章的家谱不只是一串名字，更是一幅真实的家族画卷。无论出身高低，也不论经历过怎样的跌倒，神依然在历史中稳步推进他的应许。",
+      "briefing_takeaway_en": "This genealogy is more than a list of names; it is a real family story. Despite setbacks and unexpected outsiders, God faithfully weaves every generation into the unfolding line of David.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "在当灭的物上犯了罪",
+          "modern_phrase": "私藏本该毁灭之物",
+          "bsb_phrase": "violating the ban on devoted things",
+          "original_term": "חֵרֶם (cherem) / מָעַל (ma'al) — unfaithfulness regarding things devoted to destruction",
+          "explanation_zh": "和合本的「当灭的物」属于较古老的紧缩说法，现代读者未必能立刻看懂具体犯了什么错。当代译本改为「私藏本该毁灭之物」，搭配BSB的「violating the ban on devoted things」，清楚呈现出违背神禁令、私留本应完全毁灭之物的原意。",
+          "explanation_en": "The 1919 CUV's compressed phrasing (roughly, \"sinned in the thing to be destroyed\") can feel opaque to modern readers. Together, cmncbs (\"privately kept what ought to be destroyed\") and BSB (\"violating the ban on devoted things\") make the nature of Achar's offense against the cherem ban unmistakable."
+        },
+        {
+          "verse_ref": "42",
+          "verse_start": 42,
+          "cuv_phrase": "长子米沙，是西弗之祖玛利沙的儿子，是希伯之祖",
+          "modern_phrase": "长子是西弗的父亲米沙，希伯伦的父亲玛利沙也是迦勒的儿子",
+          "bsb_phrase": "Mesha his firstborn, who was the father of Ziph, and Mareshah his second son, who was the father of Hebron",
+          "original_term": "אֲבִי (abi) — father / founder of a town",
+          "explanation_zh": "和合本简洁的文言断句容易让人误以为米沙是「玛利沙的儿子」，也将「希伯伦」简译作「希伯」。当代译本与BSB把并列的辈分关系理顺，明确指出米沙和玛利沙都是迦勒的儿子，分别作西弗和希伯伦的父亲（或宗族建立者），读来清楚得多。",
+          "explanation_en": "The 1919 CUV's compact phrasing and punctuation can make Mesha look like Mareshah's son and shortens Hebron to \"Heber.\" Both cmncbs and BSB clarify the parallel structure so readers immediately see that Mesha and Mareshah are both sons of Caleb, serving as the fathers or founders of Ziph and Hebron respectively."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "大卫家族与王室谱系",
+      "title_en": "The Family and Royal Line of David",
+      "summary_zh": "本章完整记录了大卫的家谱，按三个阶段展开：先列出大卫在希伯仑和耶路撒冷所生的儿子与女儿她玛，再按父子顺序梳理从所罗门到约西亚及亡国前犹大诸王的世系，最后记载被掳巴比伦的耶哥尼雅及其后裔直至所罗巴伯等数代子孙。通过这份详实的名单，历代志作者表明大卫的王室血脉在历经王朝兴衰与被掳之后依然得以延续。",
+      "summary_en": "This chapter records David's genealogy in three clear sections: his sons and daughter Tamar born during his reigns in Hebron and Jerusalem, the father-to-son line of the kings of Judah from Solomon down to Josiah and the final monarchs before exile, and the descendants of the exiled Jeconiah continuing through Zerubbabel and several generations afterward. Through this careful record, the Chronicler shows that David's royal family line endured even through the fall of the monarchy and the Babylonian exile.",
+      "context_zh": "承接第二章犹大支派兰的谱系（大卫列为耶西的第七子），历代志作者在此专门聚焦于大卫王的直系家族。全章以编年史家的叙述视角呈现，没有人物对话，意在梳理王室传承。",
+      "context_en": "Continuing the genealogy of Ram from the tribe of Judah in chapter 2, where David was introduced as the seventh son of Jesse, this chapter zooms in directly on David's own household. Told in the narrator's archival voice with no spoken dialogue, it traces the royal lineage from David's early reign past the Babylonian exile.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "耶哥尼雅被掳巴比伦看似标志着犹大王室的终结，但历代志作者仍郑重记下他的儿子和后裔。这表明大卫的家族并没有在亡国中中断，而是跨过被掳时期延续下去。",
+      "key_verse_note_en": "Although Jeconiah's captivity in Babylon looked like the end of Judah's monarchy, the Chronicler carefully records his sons and later descendants. Even in exile, David's family line was not cut off but carried forward across generations.",
+      "briefing_intro_zh": "欢迎来到历代志上第三章。这一章像一张展开的王室家谱，从大卫在希伯仑和耶路撒冷的儿女，一路延伸到犹大诸王，直到被掳巴比伦之后的几代子孙。听的时候，留意这段家谱如何跨越兴衰，始终没有中断。",
+      "briefing_intro_en": "Welcome to First Chronicles, chapter three. This chapter unfolds like a royal family tree, moving from David's children in Hebron and Jerusalem, through the kings of Judah, and down to generations born after the exile. As you listen, notice how this family line keeps moving forward even after everything collapses.",
+      "briefing_takeaway_zh": "听完这串名字，最动人的是它的延续。王国虽曾倾覆，耶哥尼雅虽曾被掳，但大卫的家谱没有画上句号。即使在低谷之中，故事依然在一代代往前推进。",
+      "briefing_takeaway_en": "What stands out at the end of this list is continuity. Even though Judah fell and Jeconiah was taken captive, David's family line did not stop there. It carried quietly onward, generation after generation, past the exile.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "亚米利的女儿拔·书亚生的",
+          "modern_phrase": "母亲是亚米利的女儿拔示巴",
+          "bsb_phrase": "by Bathsheba daughter of Ammiel",
+          "original_term": "בַּת־שׁוּעַ (Bathshua) — alternate spelling of Bathsheba (בַּת־שֶׁבַע)",
+          "explanation_zh": "1919年和合本按希伯来文少见的拼写直译为“拔·书亚”，读者容易以为是另一位陌生女子。现代中文译本与BSB统一译为“拔示巴”，让人一眼认出她就是所罗门的母亲，与撒母耳记的记载衔接清楚。",
+          "explanation_en": "The 1919 CUV transliterates the less common Hebrew spelling Bathshua literally as 拔·书亚, which can easily confuse readers into thinking she is someone else. Both cmncbs and BSB use her familiar name, Bathsheba, clearly connecting this genealogy to the mother of Solomon."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "还有利法雅的众子，亚珥难的众子，俄巴底亚的众子，示迦尼的众子。",
+          "modern_phrase": "耶筛亚生利法雅，利法雅生亚珥南，亚珥南生俄巴底亚，俄巴底亚生示迦尼，",
+          "bsb_phrase": "The descendants of Hananiah: Pelatiah, Jeshaiah, and the sons of Rephaiah, of Arnan, of Obadiah, and of Shecaniah.",
+          "original_term": "בְּנֵי / בְּנוֹ (beney / beno) — sons of / his son",
+          "explanation_zh": "和合本依希伯来文传统抄本将四处重复的 beney 直译为“众子”，使这几个名字看似互不相干、难以厘清辈分。现代中文译本参采古译本支持的 beno（“他的儿子”），将其理顺为跨越数代的连续家谱，BSB也以“哈拿尼雅的后裔”统摄全句，清晰呈现出王室后代如何代代绵延。",
+          "explanation_en": "The 1919 CUV translates the repeated Hebrew word beney literally as four separate phrases meaning 'sons of,' leaving the relationship between these names unclear. Following ancient manuscripts that read beno ('his son'), cmncbs clarifies this as a multi-generational chain, while BSB introduces the entire line as 'The descendants of Hananiah,' showing how the royal family continued over several generations."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "雅比斯与西缅族谱",
+      "title_en": "Judah's Clans, Jabez, and Simeon",
+      "summary_zh": "本章先接续并收束犹大支派的家族记录，提及户珥、俄陀聂、迦勒、米列以及示拉后代的织布与陶艺家族，并在名单中特别记载了雅比斯的生平与祷告。随后转入西缅支派，列述其人口不如犹大众多，记录他们直到大卫作王时的城邑，以及在犹大王希西迦年间向基多谷和西珥山拓展牧场与定居点的经历。",
+      "summary_en": "This chapter concludes Judah's genealogies by recording clans linked to Hur, Othniel, Caleb, Mered, and Shelah's linen-working and pottery families, pausing to highlight the story and prayer of Jabez. It then turns to the tribe of Simeon, noting that they were fewer than Judah, listing their towns up to David's reign, and describing how their leaders later expanded to the valley of Gedor and Mount Seir during the days of King Hezekiah.",
+      "context_zh": "《历代志上》正由编撰者汇编以色列各支派的家谱，本章承接第2至3章的犹大族谱，并正式开启西缅至便雅悯等支派的记载。",
+      "context_en": "As the Chronicler compiles the genealogies of Israel's tribes, this chapter continues the line of Judah begun in chapters 2 and 3 before turning to Simeon at the start of the remaining tribal records.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "雅比斯的名字原与母亲分娩的痛苦相连，但他向以色列的上帝诚挚祈求赐福、扩展疆域并蒙手扶持远离痛苦，上帝应允了他的祷告。",
+      "key_verse_note_en": "Though named for the pain of his birth, Jabez turned to the God of Israel for blessing, expanded territory, God's sustaining hand, and relief from pain, and God granted his request.",
+      "briefing_intro_zh": "这一章继续记录犹大支派的各家族，并在名字清单中插述雅比斯著名的祷告；随后转向西缅支派，记述他们的城邑与迁徙扩疆。聆听时，不妨留意上帝如何垂听卑微者的呼求，并在历史中眷顾他的百姓。",
+      "briefing_intro_en": "This chapter continues Judah's family record, pausing unexpectedly in the middle of a long genealogy to share the brief, heartfelt prayer of Jabez. It then turns to the tribe of Simeon, tracing their towns and later expansion. As you listen, notice how God sees every single family.",
+      "briefing_takeaway_zh": "看似平淡的家谱里，其实藏着生命被改写的见证。哪怕名字带着痛苦的印记，只要谦卑向神祈求，上帝仍愿以恩典回应，带领我们走出困境。",
+      "briefing_takeaway_en": "Even inside an ordinary family record, God highlights a life reshaped by prayer. Though Jabez's name carried the memory of pain, God answered his humble cry, reminding us that our past never limits his grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "扩张我的境界",
+          "modern_phrase": "扩展我的疆域",
+          "bsb_phrase": "enlarge my territory",
+          "original_term": "גְּבוּל (gebul) — border, boundary, territory",
+          "explanation_zh": "和合本的「境界」在1919年尚可指地界，但现代中文里常被误解为抽象的精神或属灵修养。现代中文译本译作「疆域」，与BSB的“territory”一致，更清晰地还原了希伯来文祈求实际产业与土地界限的原意。",
+          "explanation_en": "While the 1919 CUV term '境界' originally denoted a boundary, contemporary Chinese readers often hear it as an abstract spiritual state. The modern rendering '扩展我的疆域', matching BSB's 'enlarge my territory', restores the concrete Hebrew sense of land and tribal inheritance."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "与王同处，为王做工",
+          "modern_phrase": "他们在那里为王效力",
+          "bsb_phrase": "They lived there in the service of the king",
+          "original_term": "עִם־הַמֶּלֶךְ בִּמְלַאכְתּוֹ (im-hamelekh bimla'khto) — in the king's service or work",
+          "explanation_zh": "和合本直译的「与王同处，为王做工」容易让人误以为这些陶匠住在王宫里与君王同居。现代中文译本和BSB将这个希伯来成语意译为「在那里为王效力」，清楚表明他们是住在尼他英和基低拉两地、隶属王室差遣的手工匠人。",
+          "explanation_en": "The 1919 CUV phrase '与王同处，为王做工' can sound as if these potters lived directly inside the royal palace with the king. Modern Chinese and BSB clarify this Hebrew idiom by showing they remained in Netaim and Gederah while working as royal artisans in the king's service."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "河东三支派的兴衰",
+      "title_en": "The Transjordan Tribes: Victory and Exile",
+      "summary_zh": "本章记载了定居在约旦河东岸的吕便、迦得和玛拿西半个支派的家谱与历史，并说明吕便虽是长子，名分却归了约瑟，君王则出自犹大。这三个支派曾组建四万四千七百六十人的精兵与夏甲人等争战，因信靠并呼求上帝而大获全胜。然而后来他们背弃祖先的上帝、敬拜当地神明，上帝便驱使亚述王普勒（即提革拉·毗尼色）将他们掳到异乡。",
+      "summary_en": "This chapter traces the genealogies and history of the tribes that settled east of the Jordan River: Reuben, Gad, and the half-tribe of Manasseh, noting that Reuben forfeited his birthright to Joseph's sons while a ruler came from Judah. These tribes fielded 44,760 trained warriors and defeated the Hagrites and their allies because they trusted God and cried out to Him in battle. Yet because they later turned unfaithful and worshiped local gods, God stirred up Pul, king of Assyria (Tiglath-pileser), to carry them into exile.",
+      "context_zh": "本章位于历代志上开篇家谱（一至九章）之中，历代志作者在此转向记载约旦河东岸的三个支派，阐明他们在战场上的得胜与最终被掳的属灵原因。",
+      "context_en": "Within the opening genealogies of 1 Chronicles (chapters 1–9), the Chronicler turns here to the tribes living east of the Jordan River, explaining the spiritual reasons behind both their military victory and their eventual exile.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "这一节揭示了三个支派大获全胜的真正关键：不是因为兵多将广，而是因为他们在作战时信靠上帝、向上帝求助，上帝就应允了他们的祈求，这与第25节的背弃形成鲜明对比。",
+      "key_verse_note_en": "This verse reveals the real secret behind the tribes' overwhelming victory: not sheer military might, but crying out to God and trusting Him in battle—standing in stark contrast to their later unfaithfulness in verse 25.",
+      "briefing_intro_zh": "今天来到历代志上第五章，记述约旦河东岸的吕便、迦得和玛拿西半个支派。他们曾因在战场上信靠上帝而大获全胜，后来却因背弃上帝而被掳去。一起带着敞开的心来聆听这段兴衰历史。",
+      "briefing_intro_en": "Welcome to First Chronicles, chapter five. Here the Chronicler records the families of Reuben, Gad, and the half-tribe of Manasseh, who settled east of the Jordan River. Listen for the sharp contrast between their victorious trust in God and the unfaithfulness that later led them into exile.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的保障不在兵力强大，而在于信靠上帝。愿我们常常在难处中呼求祂，也始终持守对祂的忠心，不让别的事物取代祂的位置。",
+      "briefing_takeaway_en": "This chapter reminds us that lasting security never comes from military strength alone, but from trusting and staying faithful to God. Today, let us call on Him in our battles and keep our hearts loyal to Him alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "得罪了他们列祖的神",
+          "modern_phrase": "背弃他们祖先的上帝",
+          "bsb_phrase": "were unfaithful to the God of their fathers",
+          "original_term": "מָעַל (ma'al) — covenant unfaithfulness, treachery",
+          "explanation_zh": "和合本的“得罪”虽无错，但语气偏轻；现代译本“背弃”与BSB的“were unfaithful to”更精准地传达了希伯来文ma'al的沉重含义，指在圣约关系中的背信与不忠，解释了随后被掳的严重后果。",
+          "explanation_en": "While the 1919 CUV's 'offended/sinned against' is not wrong, it softens the Hebrew verb ma'al. Both the modern Chinese 'forsook/betrayed' and BSB's 'were unfaithful to' capture the grave sense of covenant treachery that led to exile."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "亚述王普勒和亚述王提革拉·毗列色",
+          "modern_phrase": "亚述王普勒，即提革拉·毗尼色",
+          "bsb_phrase": "Pul king of Assyria (that is, Tiglath-pileser king of Assyria",
+          "original_term": "וְ (epexegetical waw) — 'that is / namely' identifying Pul with Tiglath-pileser",
+          "explanation_zh": "和合本把连接词译为“和”并在后文写作“他们”，容易让人误以为这是两位不同的亚述王。现代中文与BSB准确体现了希伯来文连接词的同位解释用法，表明“普勒”其实就是提革拉·毗尼色的另一个称号。",
+          "explanation_en": "The 1919 CUV joins the two names with 'and' followed by 'they,' which makes it sound like two separate Assyrian kings. Modern Chinese ('namely') and BSB ('that is') accurately reflect the explanatory Hebrew waw, clarifying that Pul and Tiglath-pileser are the same ruler."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "利未人的谱系与城邑",
+      "title_en": "Levites: Genealogies, Worship, and Cities",
+      "summary_zh": "本章完整记录了利未支派的谱系，先列出从亚伦直到被掳巴比伦的约萨答这一脉大祭司家谱，再分述革顺、哥辖与米拉利三族的世系。随后记载大卫安放约柜后，设立希幔、亚萨、以探负责会幕歌乐，并明确亚伦子孙在至圣所献祭赎罪的专职。最后详列利未各族抽签分得的城邑与周围草场，使祭司与利未人分散住在以色列各支派之中。",
+      "summary_en": "This chapter centers on the tribe of Levi, tracing the high priestly lineage from Aaron to Jehozadak at the Babylonian exile alongside the three clans of Gershon, Kohath, and Merari. It records David appointing Heman, Asaph, and Ethan to lead worship in song before the tabernacle, while distinguishing the atoning work of Aaron and his sons in the Most Holy Place. Finally, it details the cities and surrounding pasturelands allotted by lot to each Levitical clan throughout the tribes of Israel.",
+      "context_zh": "本章位于历代志上开篇家谱（第1至9章）的中心位置，由历代志作者以叙述者口吻编撰，旨在帮助被掳归回后的群体确认祭司与利未人的合法传承。",
+      "context_en": "Standing at the heart of the opening genealogies of 1 Chronicles (chapters 1–9), this chapter is narrated by the Chronicler to establish the legitimate ancestry of the priests and Levites for the post-exilic community.",
+      "key_verse_ref": "49",
+      "key_verse_note_zh": "在繁长的名单中间，本节清晰点出祭司职分的核心使命：依循摩西的吩咐献祭烧香、进入至圣所，为以色列人赎罪。",
+      "key_verse_note_en": "Amid extensive lists of names, this verse captures the core calling of the priesthood: offering sacrifices and incense and serving in the Most Holy Place to make atonement for Israel, just as Moses commanded.",
+      "briefing_intro_zh": "欢迎来到历代志上第六章。这是开篇家谱的核心，聚焦于负责敬拜的利未支派。你会听见大祭司的传承、大卫设立的歌乐班次，以及分散在各支派里的利未城邑。让我们安静下来，一同聆听。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter six. Placed at the heart of the opening genealogies, this chapter focuses on the tribe of Levi. As you listen, you will trace the high priestly line, David's appointed musicians, and the cities set apart across Israel for God's worship.",
+      "briefing_takeaway_zh": "一长串名字和地名背后，是神在数百年历史中从未中断的安排。愿你记得，无论时代怎样变迁，神始终看重属祂子民的敬拜与忠心服事。",
+      "briefing_takeaway_en": "Beneath these long lists of names and towns lies God's steady provision across generations. Even after exile, worship endured, reminding us that faithful service matters deeply to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "54",
+          "verse_start": 54,
+          "cuv_phrase": "先拈阄得地",
+          "modern_phrase": "他们抽中第一签",
+          "bsb_phrase": "the first lot fell to them",
+          "original_term": "גּוֹרָל (goral) — lot, allotted share",
+          "explanation_zh": "和合本的“拈阄”是早期白话文表达，现代读者未必熟悉。现代中文圣经改译为“抽中第一签”，与英文译本相呼应，更清楚地表达亚伦后代首先通过抽签分得住处。",
+          "explanation_en": "The 1919 CUV term '拈阄' is archaic Chinese for casting lots and can sound unfamiliar today. The modern rendering '抽中第一签' aligns closely with the BSB, clearly expressing that Aaron's descendants received the first allotted share."
+        },
+        {
+          "verse_ref": "64",
+          "verse_start": 64,
+          "cuv_phrase": "与其郊野",
+          "modern_phrase": "及其周围的草场",
+          "bsb_phrase": "and their pasturelands",
+          "original_term": "מִגְרָשׁ (migrash) — pastureland, common grazing land around a town",
+          "explanation_zh": "和合本将希伯来词译作“郊野”，容易让人误解为荒郊野外或现代意义上的郊区。现代译本译为“周围的草场”，准确传达出城邑外围供利未人放牧牲畜的公共用地。",
+          "explanation_en": "The 1919 CUV wording '郊野' can suggest vague outskirts or wilderness rather than its specific agricultural role. The modern rendering '周围的草场' matches the BSB's 'pasturelands,' accurately capturing the open grazing ground surrounding each Levitical town."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "其余各支派的家谱",
+      "title_en": "Genealogies of the Remaining Tribes",
+      "summary_zh": "本章继续记录以色列其余各支派的族谱，依次涵盖以萨迦、便雅悯、拿弗他利、玛拿西、以法莲和亚设，但未列出西布伦和但。以萨迦、便雅悯和亚设的记载侧重于各宗族的族长与军兵名册，而拿弗他利的记录十分简短。在约瑟之子以法莲的支派中，经文特别插入了一段关于他丧子悲伤、得到安慰并再生比利亚的故事，也提到建造城邑的女儿舍伊拉，以及最终引向约书亚的家系和他们的住地。",
+      "summary_en": "This chapter records the genealogies of several remaining tribes of Israel: Issachar, Benjamin, Naphtali, Manasseh, Ephraim, and Asher, while omitting Zebulun and Dan. The sections for Issachar, Benjamin, and Asher emphasize family heads and military counts, whereas Naphtali receives only a brief listing. Within Ephraim's line, the record pauses to tell how he mourned two slain sons, was comforted by his family, and named a new son Beriah, before noting his town-building daughter Sheerah, the lineage leading to Joshua, and the settlements of Joseph's descendants.",
+      "context_zh": "本段位于历代志上开篇的家谱总录中，由编者以史官视角继续汇编以色列各支派的宗族与军籍记录。",
+      "context_en": "This passage sits in the opening genealogical section of 1 Chronicles, where the Chronicler compiles the ancestral and military records of Israel's tribes.",
+      "key_verse_ref": "22-23",
+      "key_verse_note_zh": "在严整的家谱与战力数字之间，这两节经文罕见地流露出家庭的哀恸与温暖。以法莲因儿子被杀而悲伤多日，亲族前来安慰，随后新生命比利亚诞生，提醒我们神不仅数算家族的规模，也看顾人在伤痛中的恢复。",
+      "key_verse_note_en": "Amid tight lists of names and battle counts, these verses offer a tender glimpse of family grief and renewal. Ephraim mourns his slain sons, his relatives come to comfort him, and a new son, Beriah, is born—reminding us that God sees both human sorrow and fresh beginnings.",
+      "briefing_intro_zh": "欢迎来到历代志上第七章。这一章记录了以萨迦、便雅悯、拿弗他利、玛拿西、以法莲和亚设等支派的家谱。在长长的名单与战士人数之间，请留意以法莲丧子后得到安慰并迎来新生命的一幕。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter seven. Here we trace the family lines of Issachar, Benjamin, Naphtali, Manasseh, Ephraim, and Asher. Amid the tribal records and lists of warriors, listen closely for a quiet story of grief, comfort, and new life in Ephraim's household.",
+      "briefing_takeaway_zh": "家谱不只是冰冷的名字。无论是英勇守望的战士，还是在悲伤中重新出发的父母，甚至建造城邑的女儿舍伊拉，每一个生命都被神细心记念。",
+      "briefing_takeaway_en": "Genealogies are more than names on a page. From faithful warriors to a grieving father comforted by family, and Sheerah who built whole towns, every story matters to God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "是他妾亚兰人所生的，又生了基列之父玛吉。",
+          "modern_phrase": "玛拿西的妾是亚兰人，她给玛拿西生的儿子是亚斯烈，另外还生了基列的父亲玛吉。",
+          "bsb_phrase": "through his Aramean concubine. She also gave birth to Machir the father of Gilead.",
+          "original_term": "פִּילַגְשׁוֹ הָאֲרַמִּיָּה (pilagsho ha-arammiyyah) — his Aramean concubine",
+          "explanation_zh": "1919年和合本沿用古汉语紧凑的句式，使“又生了基列之父玛吉”的主语显得不够清晰。现代中文译本与BSB拆分句子并明确主语“她”，一眼就能看出亚斯烈和玛吉都是这位亚兰妾为玛拿西所生。",
+          "explanation_en": "The 1919 CUV closely mirrors the compact Hebrew syntax, leaving the subject of 'also bore Machir' slightly ambiguous in Chinese. Both the modern Chinese rendering and BSB split the sentence to clarify immediately that the Aramean concubine was the mother of both Asriel and Machir."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "玛拿西的次子名叫西罗非哈；西罗非哈但有几个女儿。",
+          "modern_phrase": "玛拿西另一个后代名叫西罗非哈，西罗非哈只有几个女儿。",
+          "bsb_phrase": "Another descendant was named Zelophehad, who had only daughters.",
+          "original_term": "הַשֵּׁנִי (ha-sheni) — the second / next listed",
+          "explanation_zh": "1919年和合本里的“但有”保留了文言用法（“但”意为“只、仅”），现代读者容易误读为转折；同时“次子”容易让人以为西罗非哈是玛拿西的亲生二儿子。现代译本改译为“另一个后代”和“只有几个女儿”，既贴合西罗非哈在宗谱中的实际辈分，也让意思一目了然。",
+          "explanation_en": "In the 1919 CUV, classical Chinese '但' means 'only,' which modern readers easily misread as 'but,' and '次子' ('second son') can make Zelophehad sound like Manasseh's literal second son. Updating these to 'another descendant' and 'had only daughters' matches Zelophehad's place in the broader lineage and removes the archaic hurdle."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "便雅悯与扫罗的家谱",
+      "title_en": "Benjamin's Clans and Saul's Line",
+      "summary_zh": "本章记录了便雅悯支派的完整家谱，涵盖比拉、以忽和沙哈连的后裔，以及定居在基遍与耶路撒冷的各族长。最后一段聚焦于基士的儿子扫罗王及其后裔，从约拿单、米力·巴力一路延续到亚悉、以设与善射的乌兰子孙。",
+      "summary_en": "This chapter traces the full genealogy of the tribe of Benjamin, listing the descendants of Bela, Ehud, and Shaharaim along with the family heads who settled in Gibeon and Jerusalem. It concludes with the lineage of King Saul, following his line through Jonathan and Merib-baal down to the families of Azel, Eshek, and the archers descended from Ulam.",
+      "context_zh": "历代志上以犹大支派（大卫的支派）作为家谱记录的开篇，而在本章转入便雅悯支派（扫罗的支派），由历代志作者以叙述者视角串连王国前后的各家族脉络。",
+      "context_en": "The Chronicler opened the tribal genealogies with Judah, the tribe of David, and now brings them to a close with Benjamin, the tribe of Saul, speaking as the historian connecting Israel's families across generations.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "本节将便雅悯各宗族引向以色列第一位君王扫罗的家系，并带出他延续多代的后裔，展现扫罗在支派历史中的位置。",
+      "key_verse_note_en": "This verse anchors Benjamin's broader tribal record in the lineage of Saul, Israel's first king, connecting him to a family line that endured for generations.",
+      "briefing_intro_zh": "欢迎来到历代志上第八章。本章完整记录便雅悯支派的家谱，从早期的族长和定居耶路撒冷、基遍的家族，一路写到扫罗王及其后裔。听这些名字时，不妨留意神如何保存每个家族的记忆。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter eight. Here the Chronicler traces the tribe of Benjamin, moving from early clan leaders settled in Gibeon and Jerusalem straight to the lineage of King Saul. As you listen, notice how every family holds a lasting place in Israel's story.",
+      "briefing_takeaway_zh": "就算在王朝更迭之后，神依然没有忘记便雅悯人。从扫罗到善射的乌兰子孙，每个名字都在见证历史的延续与信实。",
+      "briefing_takeaway_en": "Even after Saul's reign ended, his tribe and family line endured for generations. Through every listing of names, Chronicles quietly honors the people and stories that shaped Israel's history.",
+      "clarity_notes": [
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "著名的族长",
+          "modern_phrase": "按照家谱记载，以上这些人都是族长",
+          "bsb_phrase": "the chiefs according to their genealogies",
+          "original_term": "לְתֹלְדוֹתָם (le-toledotam) — according to their genealogies",
+          "explanation_zh": "1919年和合本将原文“按他们的家谱作首领”意译为“著名的族长”，略去了“家谱”这一关键依据。现代译本和BSB都忠实呈现出他们是以家谱记载而被确认的族长。",
+          "explanation_en": "The 1919 CUV paraphrases this phrase as \"famous chiefs,\" leaving out the explicit mention of genealogical records. Both cmncbs and BSB clearly restore the Hebrew sense that these men were recognized as clan heads according to their genealogies."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "和他们的弟兄在耶路撒冷对面居住",
+          "modern_phrase": "也住在耶路撒冷，与他们的亲族为邻",
+          "bsb_phrase": "They too lived alongside their relatives in Jerusalem.",
+          "original_term": "נֶגֶד אֲחֵיהֶם (neged acheihem) — opposite/alongside their relatives",
+          "explanation_zh": "和合本直译为“在耶路撒冷对面居住”，容易让人误以为他们住在耶路撒冷城外。现代译本与BSB说明“对面/相邻”是指与亲族相邻而居，他们本身就住在耶路撒冷。",
+          "explanation_en": "The 1919 CUV phrasing sounds as though these families lived across from Jerusalem rather than inside it. Both cmncbs and BSB clarify that the spatial term applies to their relatives—they lived in Jerusalem alongside their own kin."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "归回者与圣殿的职分",
+      "title_en": "Returned Exiles and Temple Duties",
+      "summary_zh": "本章总结了从巴比伦归回耶路撒冷的首批百姓名单，包括犹大、便雅悯、以法莲和玛拿西支派的后代，以及一千七百六十位祭司和众多利未人，展现出归回群体与以色列过往历史的延续。随后详细记述了守门人、器皿管理员、配香的祭司、烤饼的利未人和昼夜供职的乐师等分工，并指出守门人的重任早在大大卫与先见撒母耳时期便已设立。章末记录了基遍人耶利以及扫罗王的家谱，为接下来转入以色列君王的历史叙事做好铺垫。",
+      "summary_en": "This chapter concludes the opening genealogies by listing the first exiles who returned from Babylon to resettle Jerusalem and their ancestral towns, including members of Judah, Benjamin, Ephraim, and Manasseh alongside 1,760 priests and numerous Levites. It details the restored temple organization—gatekeepers rotating every seven days under four chief guardians, caretakers of sacred vessels and supplies, priests mixing spices, bakers of the sacred bread, and musicians on duty day and night—connecting these roles back to David and Samuel the seer. The chapter closes with the genealogy of Jeiel of Gibeon and King Saul, preparing the transition to the narrative of Israel’s monarchy.",
+      "context_zh": "本章位于《历代志上》前九章家谱段落的末尾，历代志作者借此说明被掳归回后的犹大群体承接了过去全部以色列的历史与圣殿制度。本章末尾重新列出扫罗的谱系，以便自然衔接下一章开始的历史叙事。",
+      "context_en": "Chapter 9 closes the nine-chapter genealogical opening of 1 Chronicles, as the Chronicler demonstrates that the post-exilic community in Jerusalem stood in direct continuity with all Israel and its historic temple order. Repeating Saul’s genealogy at the end bridges smoothly into the narrative beginning in the next chapter.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "全章围绕着归回群体的重建展开，祭司、利未人、殿役与其他以色列人共同回到城邑和地业，显明敬拜秩序在群体复兴中的核心地位。",
+      "key_verse_note_en": "This verse sets the theme for the entire chapter, naming priests, Levites, temple servants, and Israelites together as they resettle their cities and place temple worship back at the center of restored community life.",
+      "briefing_intro_zh": "欢迎来到历代志上第九章。这一章把长达九章的家谱画上句号，带我们看见从巴比伦归回耶路撒冷的百姓如何重建秩序。请留意祭司、利未人和守门人各司其职，让敬拜重新成为群体生活的中心。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter nine. This chapter brings the long opening genealogies to a close, showing how those who returned from Babylon resettled Jerusalem and restored worship. As you listen, notice how priests, Levites, gatekeepers, and musicians each stepped faithfully into their assigned duties.",
+      "briefing_takeaway_zh": "从守门看库房、清点器皿，到烤制供饼和昼夜歌乐，每一项看似平凡的服事都维系着圣殿的敬拜。愿我们也在日常的本分中忠心摆上。",
+      "briefing_takeaway_en": "From guarding the gates and counting vessels to baking bread and singing day and night, every quiet task sustained the worship of God. May we serve with that same steady faithfulness in our daily responsibilities.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "尼提宁",
+          "modern_phrase": "殿役",
+          "bsb_phrase": "temple servants",
+          "original_term": "נְתִינִים (nethinim) — appointed ones, temple servants",
+          "explanation_zh": "一九一九年和合本直接音译了希伯来文名词，现代中文读者往往难以凭字面理解其身份；现代中文译本与BSB将其意译为殿役，清楚说明了他们是在圣殿协助服事的人员。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew term directly as 尼提宁, which leaves many modern readers unsure who these people were. Translating its meaning as 殿役 (temple servants) immediately clarifies their supporting role in the temple."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "管理盘中烤的物",
+          "modern_phrase": "负责烤祭饼",
+          "bsb_phrase": "entrusted with baking the bread",
+          "original_term": "חֲבִתִּים (chabittim) — flat cakes or bread baked in a pan",
+          "explanation_zh": "和合本采用非常字面的说法，读起来略显生硬晦涩；现代中文译本结合上下文将其清晰地表达为负责烤祭饼，与BSB一样直观呈现出玛他提雅在圣殿中的具体职责。",
+          "explanation_en": "The 1919 CUV renders this Hebrew term very literally as 管理盘中烤的物, which feels somewhat opaque in contemporary Chinese. Both the modern Chinese version and the BSB make Mattithiah’s entrusted role in baking sacred bread immediately clear."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "扫罗败亡与王位更替",
+      "title_en": "Saul’s Fall and Royal Transition",
+      "summary_zh": "非利士人在基利波山击败以色列军，杀了扫罗的三个儿子；重伤的扫罗与其拿兵器的人先后伏刀自尽，以色列人弃城逃跑。非利士人将扫罗的盔甲和头颅分别置入神庙与大衮庙炫耀，基列·雅比的勇士冒死抢回尸骨，安葬在雅比的橡树下并禁食七天。章末总结指出，扫罗之所以败亡，是因为他对耶和华不忠、去求问灵媒而不求问耶和华，因此神将王位转交给耶西的儿子大卫。",
+      "summary_en": "The Philistines defeat Israel on Mount Gilboa, killing Saul’s three sons; gravely wounded, Saul and his armor-bearer fall on their own swords while Israelites in the valley abandon their cities. The Philistines display Saul’s armor in their gods’ temple and hang his head in the temple of Dagon, until the men of valor from Jabesh-gilead retrieve the bodies, bury them under the oak in Jabesh, and fast seven days. The chapter concludes that Saul died for his unfaithfulness in consulting a medium instead of inquiring of the LORD, who turned the kingdom over to David son of Jesse.",
+      "context_zh": "历代志上前九章以漫长的家谱铺陈以色列历史，本章由叙述者正式拉开王国历史的序幕。扫罗王的败亡在此作为转折点，直接为后续大卫的兴起做准备。",
+      "context_en": "After nine chapters of genealogies (1 Chronicles 1–9), the narrator opens the historical account of Israel’s monarchy here. King Saul’s defeat serves as a pivotal transition clearing the way for David’s reign.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "这两节是整章的神学核心，揭示扫罗覆灭的根本原因并非仅是军事失利，而是对耶和华不忠、转去求问灵媒。作者借此显明神的主权，祂终结了扫罗的王朝，并亲自把国度交给大卫。",
+      "key_verse_note_en": "These closing verses provide the chapter’s theological lens, revealing that Saul’s downfall stemmed not merely from military defeat but from unfaithfulness and seeking a medium instead of the LORD. They underscore God’s sovereignty in ending Saul’s line and handing the kingdom to David.",
+      "briefing_intro_zh": "欢迎来到历代志上第十章。经过前九章的家谱铺陈，叙事终于在这里展开。今天我们会读到扫罗王在基利波山的悲惨落幕，也请留意作者在结尾如何点明这一切背后的属灵缘由，为大卫的登场拉开序幕。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter ten. After nine chapters of genealogies, the story of Israel’s monarchy finally begins here. As you listen to the tragic end of King Saul on Mount Gilboa, notice how the narrator closes by revealing the deeper spiritual reason behind this turning point.",
+      "briefing_takeaway_zh": "扫罗的悲剧提醒我们，真正的王权不在于战场上的成败，而在于是否忠心求问耶和华。即使旧的时代落幕，神仍信实地推进祂的计划，预备新的开始。",
+      "briefing_takeaway_en": "Saul’s downfall reminds us that what truly defines a life before God is faithfulness and seeking Him. Even when a chapter ends in defeat, the LORD remains sovereign and is already preparing a new beginning through David.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "势派甚大",
+          "modern_phrase": "扫罗周围战事激烈",
+          "bsb_phrase": "When the battle intensified against Saul",
+          "original_term": "כָּבֵד (kaved) / מִלְחָמָה (milchamah) — the battle grew heavy/intense",
+          "explanation_zh": "1919年和合本的“势派甚大”属早期白话文用法，现代读者较难直观理解，且未点明战火集中于扫罗；现代中文译本与BSB忠实呈现了原文战事急剧升温、直逼扫罗的紧张画面。",
+          "explanation_en": "The 1919 CUV phrase “势派甚大” is archaic and vague to contemporary readers, and it leaves out Saul as the target of the pressure. Both cmncbs and BSB faithfully capture the Hebrew sense of heavy fighting surging specifically against Saul."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "干犯耶和华",
+          "modern_phrase": "对耶和华不忠",
+          "bsb_phrase": "his unfaithfulness to the LORD",
+          "original_term": "מַעַל (ma'al) — covenant unfaithfulness, treachery",
+          "explanation_zh": "和合本的“干犯”偏重一般性的冒犯或违逆，而原文核心词 ma'al 在历代志中特指违背盟约、背信弃义；现代中文译本与BSB译为“不忠 / unfaithfulness”，更精准传达了扫罗背离神盟约关系的本质。",
+          "explanation_en": "While CUV’s “干犯” reads like a general offense, the underlying Hebrew keyword ma'al—a major theological theme in Chronicles—specifically denotes treachery or breaking faith. Rendering it as “对耶和华不忠” and “his unfaithfulness to the LORD” restores the covenantal weight of Saul’s failure."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "大卫作王与众勇士",
+      "title_en": "David Crowned King and His Mighty Warriors",
+      "summary_zh": "以色列全体长老和百姓聚集到希伯仑，照着耶和华借撒母耳所说的话与大卫立约并膏立他作王。随后大卫率众攻取耶路撒冷作为首都，约押因率先进攻成为元帅，大卫因万军之耶和华同在而日渐强盛。本章后半段详细记录了雅朔班、以利亚撒、亚比筛、比拿雅及众多勇士的事迹与名单，包括约旦河东各支派与外族人，彰显神借着忠勇之士坚立大卫的国度。",
+      "summary_en": "All the elders and people of Israel gather at Hebron to make a covenant with David and anoint him king, fulfilling the LORD’s word through Samuel. David then captures Jerusalem (Jebus) as his capital, makes Joab chief commander for leading the assault, and grows greater because the LORD of Hosts is with him. The chapter concludes with the exploits and roster of David’s mighty men—including warriors from east of the Jordan and foreign allies—showing the broad support backing God’s chosen king.",
+      "context_zh": "本章由历代志作者以叙述者口吻记录大卫统治全以色列的开端，直接从他在希伯仑与全国长老立约说起，略去了他此前在希伯仑作犹大王七年半的经历。除叙述者外，本章还记录了以色列百姓、耶布斯人和大卫本人的话语。",
+      "context_en": "Written by the Chronicler as narrator, this chapter marks the start of David’s reign over the entire nation of Israel, passing over his earlier seven and a half years over Judah to focus on his covenant with all Israel’s elders. Along with the narrator’s account, it records speeches from the people of Israel, the Jebusites, and David himself.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节揭示了大卫王位稳固、国势渐盛的真正原因：不是单靠军事才干或众人拥戴，而是万军之耶和华与他同在。",
+      "key_verse_note_en": "This verse points to the true source of David’s rising strength: not merely military prowess or popular backing, but the abiding presence of the LORD of Hosts.",
+      "briefing_intro_zh": "欢迎来到历代志上第十一章。在这里，全以色列聚集到希伯仑，照着神的应许立大卫作王，随后攻取耶路撒冷作首都。请留意神如何坚立他的国度，以及那群甘愿冒死相随的忠勇战士。",
+      "briefing_intro_en": "Welcome to 1 Chronicles chapter 11. Here all Israel gathers at Hebron to anoint David king according to the Lord’s promise, and together they capture Jerusalem as their capital. As you listen, notice both God’s faithfulness and the fierce loyalty of David’s mighty warriors.",
+      "briefing_takeaway_zh": "大卫能日渐强盛，是因为万军之耶和华与他同在。而他把勇士冒死打来的水浇奠在神面前，更显出好领袖珍视同伴的谦卑与敬畏。",
+      "briefing_takeaway_en": "David grew great because the Lord of Hosts was with him. Yet when he poured out the water his warriors risked their lives to bring, he modeled humble reverence and deep care for those who served beside him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "摩押人亚利伊勒的两个儿子",
+          "modern_phrase": "摩押的两个勇猛战士",
+          "bsb_phrase": "two champions of Moab",
+          "original_term": "אֲרִיאֵל (ariel) — lion-like warrior / champion",
+          "explanation_zh": "1919年和合本依古译本将希伯来词音译为人名「亚利伊勒」，容易让现代读者疑惑此人是谁。新译本与BSB将其表达为「勇猛战士 / champions」，更清晰地传达了原文中「如狮子般勇猛的战士」这一形象。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew term as a personal name (‘two sons of Ariel’), following an older textual tradition that can puzzle modern readers. Both cmncbs and BSB convey the idiom directly as ‘mighty warriors / champions,’ reflecting the vivid Hebrew sense of lion-like fighters."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "手里拿着枪，枪杆粗如织布的机轴",
+          "modern_phrase": "拿着织布机轴般粗的长矛",
+          "bsb_phrase": "had a spear like a weaver’s beam",
+          "original_term": "חֲנִית (chanit) — spear",
+          "explanation_zh": "和合本中的「枪」在旧时汉语里指冷兵器长枪，但现代读者极易误解为火器。现代译本改用「长矛」，配合BSB的 spear，更准确清晰地还原了埃及巨人所持的武器。",
+          "explanation_en": "In 1919 Chinese, the word 枪 meant a traditional lance or spear, but modern readers naturally associate it with firearms. Using 长矛 (‘spear’) alongside BSB’s ‘spear’ faithfully clarifies the ancient weapon the Egyptian giant carried."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "众支派同心拥立大卫",
+      "title_en": "All Israel Unites to Crown David",
+      "summary_zh": "本章先回溯大卫在洗革拉和旷野堡垒躲避扫罗时，来自便雅悯、迦得、犹大及玛拿西等支派的勇士如何陆续投奔他，使他的队伍壮大如上帝的军队；其中亚玛撒受上帝的灵感动，代表众人宣誓效忠。随后经文记录各支派照着耶和华的应许齐聚希伯仑，在以色列各地亲族的供应下摆设三天盛宴，诚心拥立大卫作全以色列的王，全国充满欢乐。",
+      "summary_en": "This chapter looks back to David's exile at Ziklag and in the wilderness stronghold, showing how mighty warriors from Benjamin, Gad, Judah, and Manasseh joined him until his camp grew like the army of God, marked by Amasai's Spirit-inspired pledge of loyalty. It then records the vast, armed contingents from all the tribes gathering at Hebron according to the word of the LORD, united in one mind to crown David king and celebrating for three days with abundant joy and provisions.",
+      "context_zh": "历代志上第十二章由历代志作者叙述，先回溯大卫在扫罗仍在位、自己尚处于流亡时期所汇聚的支持力量，再转向扫罗死后全以色列在希伯仑公开确认大卫王位的历史时刻。",
+      "context_en": "Narrated by the Chronicler, this chapter steps back to trace the growing coalition that rallied around David while he was still fleeing Saul, before culminating in the unified assembly of all twelve tribes at Hebron to transfer the kingdom to David.",
+      "key_verse_ref": "38",
+      "key_verse_note_zh": "全章高潮在于各支派放下昔日对立与猜忌，甚至包括扫罗的亲族在内，都诚心诚意、齐心一致地拥立大卫做以色列王，显明人心归附正是耶和华应许成就的见证。",
+      "key_verse_note_en": "This verse captures the Chronicler's central theme: warriors from every tribe—even Saul's former loyalists—overcame past divisions and came to Hebron fully determined and of one mind to enthrone David over all Israel.",
+      "briefing_intro_zh": "欢迎来到历代志上第十二章。这一章带我们回到大卫还在逃亡的日子，看各支派的勇士如何陆续投奔他，甚至连扫罗的亲族也转而效忠。让我们听听他们如何在希伯仑齐心拥立大卫做王。",
+      "briefing_intro_en": "Welcome to 1 Chronicles chapter twelve. Here we watch David's following grow from scattered fugitives into a great army like the army of God, including warriors from Saul's own tribe. Listen for how God brings all twelve tribes together at Hebron with one united purpose.",
+      "briefing_takeaway_zh": "大卫的王位不是靠争斗强夺的，而是按着耶和华的应许由众支派同心拥立。真正的合一，往往就始于愿意顺服上帝、彼此真诚同行。",
+      "briefing_takeaway_en": "David did not have to seize the throne by force; God gathered even former rivals to unite behind him. True unity begins when we trust God's promises and bring wholehearted loyalty to one another.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "我心就与你们相契",
+          "modern_phrase": "我就与你们结盟",
+          "bsb_phrase": "my heart will be united with you",
+          "original_term": "לֵבָב לְיָחַד (levav l'yachad) — a heart united as one",
+          "explanation_zh": "1919年和合本用的“相契”富有文言韵味，意指心意契合，但对现代读者而言稍显书面与疏离。新译句“结盟”配合英文“united with you”，更清晰地传达了大卫向这些投奔者发出结成同心盟约的郑重承诺。",
+          "explanation_en": "The 1919 CUV phrase conveys mutual harmony in classical literary style, which can feel slightly distant to contemporary readers. Together, the modern Chinese rendering and the BSB make clear that David is offering a firm, wholehearted alliance in response to their peaceful arrival."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "册上有名的",
+          "modern_phrase": "被点名选出来",
+          "bsb_phrase": "designated by name",
+          "original_term": "נִקְּבוּ בְשֵׁמוֹת (niqevu v'shemot) — singled out or designated by name",
+          "explanation_zh": "和合本的“册上有名”在现代汉语中容易被理解为名列普通花名册或声名显赫。现代中文和BSB更贴切地还原了希伯来文原意，指明这群玛拿西勇士是特意逐一点名委派、前来拥立大卫做王的代表。",
+          "explanation_en": "While faithful in its era, the 1919 CUV wording can sound to modern readers like merely being listed on a general register or enjoying fame. The modern Chinese and BSB clarify the Hebrew sense that these 18,000 men were intentionally singled out and appointed by name for the mission of making David king."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "迎运约柜与乌撒之死",
+      "title_en": "Moving the Ark and Uzzah's Death",
+      "summary_zh": "大卫与全体以色列领袖和会众商议，决定把在扫罗执政期间未曾求问的上帝约柜从基列·耶琳迎运回来，众人欢歌奏乐随行。然而他们用新车运送约柜，当拉车的牛失蹄、乌撒伸手去扶约柜时，他因触碰神圣的约柜遭耶和华击杀当场身亡。欢乐瞬间转为敬畏与震惊，大卫不敢再把约柜运进大卫城，只好暂存在迦特人俄别·以东家中三个月，结果他全家及一切所有的都蒙受上帝赐福。",
+      "summary_en": "David consults Israel's leaders and whole assembly to bring back the ark of God from Kiriath-jearim, noting that they had not sought God through it during Saul's reign. As the crowd celebrates joyfully, the oxen pulling the new cart stumble, and Uzzah is struck down by the LORD when he reaches out to steady the ark. Overwhelmed with fear, David redirects the ark to the house of Obed-edom the Gittite, where it stays for three months and brings God's blessing to his entire household.",
+      "context_zh": "历代志上第十三至十七章记载大卫如何将耶路撒冷建立为以色列的政治与宗教中心，本章是这一过程的开端。叙述者记录了大卫首次尝试迎回约柜的经过，并呈现了大卫对会众的倡议以及事变后的敬畏自问。",
+      "context_en": "Chapters 13 through 17 of 1 Chronicles trace how Jerusalem became Israel's political and religious center, opening with this first attempt to relocate the ark. The Chronicler narrates the events, framing David's initial call to the assembly and his sobering response after tragedy strikes.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "乌撒之死让喧腾的庆典骤然停顿，大卫从满怀热忱转为敬畏上帝。这一问流露了他对自身不配的醒悟，也为后续更慎重地迎接约柜埋下伏笔。",
+      "key_verse_note_en": "Uzzah's sudden death abruptly halts the celebration and turns David's enthusiasm into reverent fear of God. His question reflects a sobering awareness of his own inadequacy before a holy God, setting the stage for greater care in bringing the ark to Jerusalem.",
+      "briefing_intro_zh": "欢迎收听历代志上第十三章。大卫召集全国百姓，满怀热忱地要把上帝的约柜迎回中心。然而，在欢歌与鼓声之中，一场意外突然发生。聆听时，请留意大卫心境的转变，体会敬畏上帝的分量。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter thirteen. David gathers all Israel with tremendous excitement to bring back the ark of God. Yet right in the middle of the music and dancing, an unexpected tragedy stops everything. As you listen, notice how David's joy gives way to reverent fear.",
+      "briefing_takeaway_zh": "这一章提醒我们，神圣的同在既带来赐福，也要求敬畏。就像俄别·以东的家因接待约柜而蒙福一样，只要怀着谦卑与顺服，上帝的同在终究是丰盛的恩典。",
+      "briefing_takeaway_en": "This chapter reminds us that God's holy presence calls for both joyful longing and deep reverence. As Obed-edom's household discovered, when welcomed rightly, the ark brings abundant blessing rather than fear.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "见我们未来的弟兄",
+          "modern_phrase": "把其他同胞",
+          "bsb_phrase": "the rest of our brothers",
+          "original_term": "אֲחֵינוּ הַנִּשְׁאָרִים (acheinu hanish'arim) — our remaining brothers",
+          "explanation_zh": "1919年和合本中的「未来」是文言用法，指「尚未到来」，并非今天所说的「将来」。现代译本与BSB改译为「其他同胞」和「其余的弟兄」，准确传达了大卫派人召集留守各地的以色列同胞的意思。",
+          "explanation_en": "In 1919 Chinese, 「未来」 (wèilái) literally meant 'not yet arrived,' which modern readers easily misread as 'future.' Both the modern Chinese rendering and BSB clearly capture the Hebrew sense of the remaining Israelites across the land."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "坐在二基路伯上耶和华神留名的约柜",
+          "modern_phrase": "以坐在基路伯天使上面的耶和华的名字命名",
+          "bsb_phrase": "enthroned between the cherubim — the ark that is called by the Name",
+          "original_term": "יֹשֵׁב הַכְּרוּבִים אֲשֶׁר־נִקְרָא שֵׁם (yoshev hakeruvim asher-niqra shem) — enthroned on the cherubim, called by the Name",
+          "explanation_zh": "和合本的「留名的约柜」表述较为凝练，容易让人误解为单纯在器物上留名；现代译本补明「基路伯天使」，并与BSB一致译出「以……的名字命名」，更清楚地凸显约柜象征着那位圣洁真神的临在。",
+          "explanation_en": "The compressed 1919 phrase 'ark where God left His name' can feel cryptic to contemporary readers. Clarifying 'cherubim' as angels and rendering the clause as 'called by the Name' more faithfully conveys that the ark bears Yahweh's holy presence and identity."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "王权稳固与蒙神得胜",
+      "title_en": "David Established and Victorious Over Philistines",
+      "summary_zh": "泰尔王希兰差遣工匠运来香柏木，为大卫建造宫殿，大卫因此确信耶和华为以色列百姓坚立了他的王权，他在耶路撒冷也添了许多儿女。随后非利士人听说大卫受膏作全以色列王，便两次袭击利乏音谷。大卫每次都先求问上帝，遵从祂不同的战术指引，在巴力·毗拉心和桑林前大获全胜，并烧毁敌军丢弃的神像，最终名扬列国。",
+      "summary_en": "King Hiram of Tyre sends cedar logs and craftsmen to build David a palace, confirming to David that the LORD has established his kingdom for Israel's sake as his family grows in Jerusalem. Hearing that David is anointed over all Israel, the Philistines twice raid the Valley of Rephaim. Each time, David inquires of God and obeys His specific strategy, winning decisive victories at Baal-perazim and before the balsam trees, burning the abandoned idols, and seeing his fame spread across all nations.",
+      "context_zh": "本章由历代志的叙述者记述，紧接第十三章搬运约柜受阻的事件之后、第十五章迎约柜入耶路撒冷之前。作者藉此表明，即使约柜尚未运进耶路撒冷，上帝依然在宫殿、家庭与战事上不断赐福并坚立大卫的王权。",
+      "context_en": "Narrated by the Chronicler, this chapter falls between the delayed attempt to move the Ark in chapter 13 and its joyful arrival in Jerusalem in chapter 15. It shows that even before the Ark entered the city, God was already blessing David's household and confirming his reign.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "大卫在战前主动求问上帝并等待祂的应允，与扫罗先前不求问耶和华而招致失败（十章13节）形成鲜明对比，揭示了王权蒙福与得胜的真正根基。",
+      "key_verse_note_en": "David actively seeks God's guidance before battle and waits for His answer, standing in stark contrast to Saul's failure to inquire of the LORD (10:13) and revealing the true secret behind David's victory.",
+      "briefing_intro_zh": "你好，欢迎来到历代志上第十四章。虽然约柜尚未迎回耶路撒冷，上帝依然赐福大卫的宫殿、家庭与王权。当非利士人接连来犯时，请留意大卫如何一次次停下脚步、求问上帝，而不是只凭自己的经验出战。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter fourteen. Even before the Ark arrives in Jerusalem, God affirms David with a palace, a growing family, and favor before neighboring kings. As the Philistines attack twice, notice how David pauses to seek God before every move rather than relying on his own strength.",
+      "briefing_takeaway_zh": "愿我们像大卫一样，明白一切稳固与得胜都源于上帝的同在。面对重复的挑战，先停下来求问祂，听见祂的引领再行动，祂必亲自走在我们前头。",
+      "briefing_takeaway_en": "David shows us that lasting security and victory come from God alone. Even when challenges repeat, pause to ask for His direction and wait for Him to go out before you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "布散在利乏音谷",
+          "modern_phrase": "前来袭击利乏音谷",
+          "bsb_phrase": "raided the Valley of Rephaim",
+          "original_term": "פָּשַׁט (pashat) — to raid, make a sudden hostile incursion",
+          "explanation_zh": "1919年和合本的「布散」保留了较早期的书面语表达，容易让现代读者只想到分散驻扎；现代译本「前来袭击」与BSB的「raided」更准确地传达了希伯来词 pashat 发动突袭、劫掠侵入的军事含义。",
+          "explanation_en": "The 1919 CUV rendering 'spread out' feels slightly literary and can sound like mere deployment to modern readers. Modern Chinese and the BSB capture the sharper military sense of the Hebrew verb pashat—sweeping in for an aggressive raid."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "神借我的手冲破敌人，如同水冲去一般",
+          "modern_phrase": "上帝借我的手击溃敌人，如洪水冲垮堤岸",
+          "bsb_phrase": "Like a bursting flood, God has burst out against my enemies by my hand",
+          "original_term": "פָּרַץ (paratz) — to burst forth, break through like floodwaters",
+          "explanation_zh": "和合本「如同水冲去一般」语义相对平淡；现代译本「如洪水冲垮堤岸」与BSB的「Like a bursting flood, God has burst out」鲜活地还原了动词 paratz 如山洪决堤般的震撼力，也清楚呼应了地名「巴力·毗拉心」（意为冲破的主）的文字双关。",
+          "explanation_en": "Whereas the 1919 CUV phrase reads somewhat plainly as 'like water rushing away,' the modern Chinese and BSB vividly convey the Hebrew verb paratz—waters bursting through a barrier—bringing out the powerful wordplay behind the place name Baal-perazim."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "按规矩欢喜迎约柜",
+      "title_en": "Bringing the Ark With Order and Joy",
+      "summary_zh": "大卫在大卫城为上帝的约柜支搭帐幕，并纠正前一次搬运时的疏失，规定惟有利未人可以肩抬约柜。他召集祭司和利未人洁净自己、按摩西的命令抬柜，同时周密编排歌乐手、乐团指挥、吹号祭司与守门人。随着上帝恩待抬柜的利未人，以色列人在献祭、奏乐与欢呼中把约柜迎入耶路撒冷，而扫罗的女儿米甲却在窗边观看大卫跳舞时心里轻视他。",
+      "summary_en": "After building houses in the City of David and pitching a tent for the ark, David corrects past mistakes by instructing that only Levites may carry the ark on their shoulders as Moses commanded. He summons the priests and Levites to consecrate themselves and organizes a full ministry of singers, instrumentalists, trumpet-blowing priests, and ark guardians. God helps the Levites, prompting sacrifices and a jubilant procession into Jerusalem, though Saul’s daughter Michal looks down from a window and despises David for celebrating.",
+      "context_zh": "本章承接第十三章搬运约柜失败的经历，叙述大卫在耶路撒冷安顿下来后第二次迎回约柜。全章以叙述者的视角为主，记录了大卫向祭司、利未人族长发布的具体指示以及详细的服事名单。",
+      "context_en": "Following the failed first attempt to move the ark in chapter 13, this chapter recounts David’s thoroughly prepared second procession to bring it to Jerusalem. A narrator frames the scene around David’s instructions to the priests and Levitical heads, accompanied by organized rosters of worship leaders.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "大卫坦诚指出先前的失败并非偶然，而是因为没有让利未人按规矩抬柜并求问上帝，这句反省促成了本章由挫折转向蒙福的转折。",
+      "key_verse_note_en": "David candidly identifies why the earlier attempt failed—neglecting God’s prescribed order and failing to consult Him—marking the turning point from judgment to joyful blessing.",
+      "briefing_intro_zh": "欢迎收听历代志上第十五章。经历前一次的挫折后，大卫这次做了周密准备。他召集祭司和利未人，坦承先前未按规矩求问上帝，随后按命令安排抬柜与敬拜乐团。一起聆听这场欢欣的迎柜盛典。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter fifteen. After an earlier attempt to move the ark failed, David carefully prepares a second procession. He summons the priests and Levites, acknowledges past neglect, and organizes musicians for worship. Listen closely as reverence and joy come together in Jerusalem.",
+      "briefing_takeaway_zh": "真正的喜乐源于敬畏与顺服。大卫按规矩迎回约柜时，上帝赐下恩典，众民满心欢唱；唯独米甲在窗边轻视他，留下鲜明而发人深省的对比。",
+      "briefing_takeaway_en": "True joy flourishes when enthusiasm is paired with reverence. As Israel honors God’s order, His blessing fills the celebration with music and praise, standing in sharp contrast to Michal’s quiet contempt.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "没有抬这约柜，按定例求问",
+          "modern_phrase": "没有抬约柜，我们也没有按规矩求问",
+          "bsb_phrase": "we did not consult Him about the proper order",
+          "original_term": "כַּמִּשְׁפָּט (kammishpat) — according to the prescribed order or ordinance",
+          "explanation_zh": "1919年和合本将两个否定分句紧缩在一处，现代读者容易误以为「按定例求问」是肯定的动作。现代中文圣经与BSB都补明了第二个「没有」，准确传达出以色列人此前未按上帝吩咐的规矩行事。",
+          "explanation_en": "The 1919 CUV compresses both clauses under one negation, which can momentarily mislead modern readers into reading “consulted according to ordinance” positively. Both cmncbs and BSB make the second negation explicit, clarifying that Israel had failed to seek God according to His prescribed order."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "调用女音",
+          "modern_phrase": "调用高音",
+          "bsb_phrase": "according to Alamoth",
+          "original_term": "עֲלָמוֹת (alamoth) — “young women,” likely referring to a soprano or high musical register",
+          "explanation_zh": "和合本直译古希伯来乐理词为「调用女音」，容易令现代读者疑惑为何这群男乐手要用「女音」。BSB音译专名Alamoth，现代中文圣经则意译为「调用高音」（并与第21节「调用低音」相呼应），清晰传达出高低声部的配搭。",
+          "explanation_en": "The 1919 CUV renders this ancient musical term literally as “calling for women’s voices,” which can puzzle readers seeing a list of male musicians. BSB transliterates Alamoth while cmncbs clearly translates the musical sense as a high register, pairing neatly with the lower register (Sheminith) in verse 21."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "约柜安放与感恩赞歌",
+      "title_en": "A Song of Praise Before the Ark",
+      "summary_zh": "众人把上帝的约柜安放在大卫搭建的帐幕中，献祭、祝福并分赐食物给所有以色列人。大卫随即指派亚萨等利未人在约柜前奏乐赞美，并献上一首融合历史回顾与普世宣扬的感恩诗歌，呼召万民称谢创造诸天、信实守约的耶和华。最后，大卫为耶路撒冷约柜前和基遍圣幕前的日常祭司与利未人事奉做了妥善安排，众人各自欢喜回家。",
+      "summary_en": "The people place the ark of God in the tent David pitched in Jerusalem, offering sacrifices and sharing food with all Israel after David blesses them. David appoints Asaph and fellow Levites to lead ongoing praise and delivers a sweeping song of thanksgiving that recalls God’s covenant faithfulness and calls all nations to honor the Creator who reigns. Finally, David establishes daily worship schedules both before the ark in Jerusalem and at the tabernacle in Gibeon before everyone returns home.",
+      "context_zh": "本章紧接约柜迎回耶路撒冷的庆典，是历代志上记述大卫建立敬拜秩序的核心段落。叙述者记录了庆典流程与事奉安排，主体则是大卫委托亚萨和他的亲族在约柜前初次献唱的感恩诗歌。",
+      "context_en": "Following the transfer of the ark to Jerusalem, this chapter stands at the heart of 1 Chronicles’ account of David organizing Israel’s worship. The Chronicler frames the daily ministry arrangements around a central thanksgiving psalm that David commits to Asaph and his associates.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "这句脍炙人口的副歌既是整首赞歌的高潮，也在第41节被再次提及作为日常敬拜的主题。它简洁地道出以色列称谢上帝的根本缘由：祂本为美善，祂立约的慈爱永不止息。",
+      "key_verse_note_en": "This iconic refrain anchors both the climax of David’s song and the ongoing ministry summarized in verse 41. It captures the core reason Israel worships: the LORD is fundamentally good, and His covenant love never ends.",
+      "briefing_intro_zh": "欢迎来到历代志上第十六章。今天，约柜终于安放在大卫搭建的帐幕中，全民迎来了一场盛大的敬拜。让我们静下心来，聆听大卫献上的感恩赞歌，感受上帝跨越世代的信实与慈爱。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter sixteen. Today, the ark of God is finally placed inside the tent David pitched in Jerusalem, marking a joyful milestone for Israel. Listen carefully to David’s heartfelt song of thanksgiving, celebrating God’s enduring covenant and faithfulness to every generation.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的敬拜不只是热闹的庆典，更是日常持守的感恩与忠心。愿我们今天也数算上帝的信实，在平凡日子里不断称谢祂。",
+      "briefing_takeaway_en": "This chapter reminds us that true worship is more than a single celebration; it is a daily rhythm of gratitude and faithfulness. May you remember God’s goodness and give thanks in every ordinary moment today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "外邦的神都属虚无",
+          "modern_phrase": "列邦的神明都是假的",
+          "bsb_phrase": "For all the gods of the nations are idols",
+          "original_term": "אֱלִילִים (elilim) — worthless idols, false gods",
+          "explanation_zh": "1919年和合本译作“虚无”，偏重抽象的空洞感；且“外邦”在当代汉语中略带疏离语气。新译本“列邦的神明都是假的”与BSB的“idols”更直接地道出原文带有双关意味的批判：相较于创造诸天的真神，万民所拜的神明不过是虚假无用的偶像。",
+          "explanation_en": "While the 1919 CUV renders this term with the somewhat abstract word for nothingness and uses an older outsider phrase for the nations, the modern Chinese “false gods of the nations” and BSB’s “idols” clearly bring out the Hebrew wordplay contrasting worthless man-made idols with the living Creator."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "以赞美你为夸胜",
+          "modern_phrase": "以赞美你为荣",
+          "bsb_phrase": "that we may glory in Your praise",
+          "original_term": "הִשְׁתַּבֵּחַ (histabbeach) — to glory in, take pride in",
+          "explanation_zh": "和合本的“夸胜”属于早期书面语，现代读者容易误解为炫耀军事上的胜利。新译本“以赞美你为荣”与BSB的“glory in Your praise”更加贴近希伯来语原意，清晰表达了神的子民以颂赞祂为最大荣耀与喜乐的心态。",
+          "explanation_en": "The 1919 CUV phrasing sounds archaic to modern readers and can easily be misread as boasting about military victory. Both the modern Chinese rendering and the BSB accurately convey the Hebrew sense of finding one’s highest honor, pride, and joy in praising God."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "大卫王朝的永恒应许",
+      "title_en": "God Promises David an Eternal Dynasty",
+      "summary_zh": "大卫入住香柏木王宫后，想为耶和华的约柜建造一座殿宇，先知拿单起初表示赞同。但当晚神却启示拿单：建造圣殿的不是大卫，而是他亲生的后裔；神反而应许要为大卫建立一个永远稳固的王朝，使他的后裔永远作神的儿子并蒙受不离不弃的慈爱。听完这番惊人的应许，大卫谦卑地坐在神面前献上感恩与赞美，祈求神信守诺言，使神的名永远被尊崇。",
+      "summary_en": "After settling into his cedar palace, David wants to build a temple for the ark of the covenant, and the prophet Nathan initially approves. That night, however, God reveals that David will not build His house; instead, God will raise up one of David's own sons to build the temple and will establish David's dynasty and throne forever. Overwhelmed by grace, David sits before the LORD in humble gratitude, praising God's uniqueness and praying that He fulfill His eternal promise.",
+      "context_zh": "本章为《历代志上》第13至17章这一大段的结尾，记述大卫入住王宫后的心愿与转折。主要声音是先知拿单所传达的上帝启示，随后转入大卫在耶和华面前的感恩祷告。",
+      "context_en": "This chapter concludes the larger section of 1 Chronicles 13–17, taking place after David has settled into his palace. The prophet Nathan relays God's direct promise to David, followed by David's own spoken prayer of thanks before the LORD.",
+      "key_verse_ref": "11-12",
+      "key_verse_note_zh": "上帝反转了大卫的心愿：大卫虽不能亲自建殿，但上帝应许兴起他亲生的后裔来建造殿宇，并坚立他的王位直到永远，这正是大卫之约的核心。",
+      "key_verse_note_en": "God turns David's plan upside down: instead of David building a temple for God, God promises to raise up one of David's own sons to build the temple and establish his royal throne forever.",
+      "briefing_intro_zh": "欢迎聆听《历代志上》第十七章。大卫住进香柏木王宫，想为约柜建一座殿宇。但当晚，上帝给出了意想不到的回应，反转了人与神的主次关系。一起静心听这段关于永恒应许与谦卑感恩的经文。",
+      "briefing_intro_en": "Welcome to First Chronicles, chapter seventeen. Settled in his cedar palace, David wants to build a temple for the ark of God. That night, however, God responds with an unexpected reversal, promising to build something far greater for David instead. Let's listen closely to this promise and David's humble prayer.",
+      "briefing_takeaway_zh": "上帝并不缺一座房子，他乐意先向人施恩。大卫没有因被婉拒而失落，反而在应许中谦卑感恩。愿我们今天也先领受恩典，勇敢地向他祷告。",
+      "briefing_takeaway_en": "God does not need a grand building from us; He delights in giving grace first. Instead of disappointment, David answered with humble gratitude. Today, rest in what God has promised, and pray with that same quiet courage.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "反在幔子里",
+          "modern_phrase": "却还在帐幕里",
+          "bsb_phrase": "is under a tent",
+          "original_term": "יְרִיעוֹת (yeri'ot) — tent curtains, portable tent",
+          "explanation_zh": "1919年和合本沿用古雅的「幔子」，在现代汉语里常让人误以为只是一幅布帘。现代中文译本译作「帐幕」，与BSB的「tent」一致，更清晰地呈现约柜当时仍安放在可移动的帐棚里，与大卫的香柏木王宫形成鲜明对比。",
+          "explanation_en": "The 1919 CUV uses the archaic term for curtain (幔子), which in modern Chinese can sound like a mere drape. Rendering it as 帐幕 alongside BSB's 'under a tent' clarifies the Hebrew image of a portable tent dwelling, sharpening the contrast with David's cedar palace."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "必为你建立家室",
+          "modern_phrase": "必为你建立王朝",
+          "bsb_phrase": "will build a house for you",
+          "original_term": "בַּיִת (bayit) — house, household, or royal dynasty",
+          "explanation_zh": "在现代汉语中，「家室」通常专指妻儿或小家庭，容易淡化原文的政治与盟约分量。此处希伯来文巧妙使用一词双关：大卫想为神建「殿宇」，神却应许为大卫建「王朝」（现代中文译本），准确点出永恒王系的核心含义。",
+          "explanation_en": "In modern Chinese, 家室 usually means a spouse or immediate family, which softens the royal promise here. Both Hebrew and BSB echo 'house' to play against David's desire to build a temple, and the modern Chinese rendering 王朝 ('dynasty') makes that covenant promise immediately unmistakable."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "大卫四方得胜与治国",
+      "title_en": "David's Victories and Just Rule",
+      "summary_zh": "大卫接连击败非利士人、摩押人、琐巴王哈大底谢以及前来支援的大马士革亚兰人，又通过部将亚比筛征服以东，在多处驻军使各国臣服进贡。他将夺来的大量金银和哈马王陀乌赠送的器皿奉献给耶和华，并把从提巴和均夺来的铜留待日后所罗门建造圣殿器具。在全以色列掌权期间，大卫对百姓秉公行义，任命元帅、史官、祭司长、书记和近卫统领等人共同治理国家，而经文两次强调这一切都源于耶和华使他无往而不胜。",
+      "summary_en": "David defeats the Philistines, Moabites, King Hadadezer of Zobah, and the Arameans of Damascus, and through Abishai conquers Edom, stationing garrisons so surrounding nations submit and pay tribute. He dedicates the captured silver, gold, and gifts from King Tou of Hamath to the LORD, while keeping bronze from Tibhath and Cun that Solomon later uses for temple furnishings. Reigning over all Israel with justice and righteousness, David appoints key military, priestly, and administrative officials, while the narrator twice credits the LORD for making him victorious wherever he went.",
+      "context_zh": "这段经文由历代志的叙述者记载，开启了大卫对外征战与疆界扩张的记述（历代志上18至20章，平行于撒母耳记下8章）。全章以简洁的战史与朝廷名录，展现大卫在国家稳固时期的对外胜利与内部治理。",
+      "context_en": "Narrated by the Chronicler, this chapter opens the section recounting David’s wars and expanding kingdom (1 Chronicles 18–20, paralleling 2 Samuel 8). Using concise military summaries and an official roster, it highlights both David’s external victories and his well-ordered administration.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "这两节将全章两大主题紧密连结：一切胜利归根结底源于耶和华的作为（与第6节呼应），而大卫在得胜之后并非穷兵黩武，而是向全以色列百姓秉公行义。",
+      "key_verse_note_en": "These two verses unite the chapter’s twin themes: every victory comes from the LORD (echoing verse 6), and David responds to that success by reigning over all Israel with justice and righteousness.",
+      "briefing_intro_zh": "欢迎来到历代志上第十八章。这一章记录大卫接连击败四周强敌、扩展疆界，并将战利品奉献给耶和华。聆听时，请留意作者反复强调的得胜之源，以及大卫在胜利之后怎样治理百姓。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter eighteen. Here we see David defeat surrounding nations, expand Israel’s borders, and dedicate captured treasures to the LORD. As you listen, notice the repeated reason behind every victory, and pay attention to how David governs his people once the battles are won.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的得胜来自耶和华，而不单靠军力。大卫把战利品奉献给神，又对百姓秉公行义，让胜利结出公义与秩序的果子。",
+      "briefing_takeaway_en": "This chapter reminds us that lasting security comes from the LORD, not military strength alone. By dedicating the spoils to God and ruling with justice and righteousness, David turns victory into steady care for his people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "要坚定自己的国权",
+          "modern_phrase": "要巩固他在幼发拉底河一带的势力",
+          "bsb_phrase": "to establish his dominion along the Euphrates River",
+          "original_term": "לְהַצִּיב יָדוֹ (lehatziv yado) — literally, to set up or establish his hand/power",
+          "explanation_zh": "1919年和合本的“坚定自己的国权”在现代汉语中略显书面且抽象，容易被听成内心的决心。现代中文译本结合“幼发拉底河一带的势力”，与BSB译文同样清晰地传达出哈大底谢在边境确立政治与军事控制权的原意。",
+          "explanation_en": "The 1919 CUV phrasing sounds slightly formal and abstract, almost like an inward resolve to uphold royal rights. Both cmncbs and BSB more clearly capture the concrete geopolitical force of the Hebrew idiom—securing military and political control along the Euphrates."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "都分别为圣献给耶和华",
+          "modern_phrase": "都分别出来，奉献给耶和华",
+          "bsb_phrase": "dedicated these to the LORD",
+          "original_term": "הִקְדִּישׁ (hiqdish) — to consecrate or set apart for sacred use",
+          "explanation_zh": "由于对象是金银和各样器皿，和合本的“分别为圣”有时会让现代读者先想到道德意义上的圣洁。现代译本译为“分别出来，奉献给耶和华”，与BSB的“dedicated these to the LORD”一样，更直观地说明大卫将这些战利品和礼物专款专用地归给神。",
+          "explanation_en": "Because the objects here are gold, silver, and captured vessels, the traditional phrase “set apart as holy” can feel abstract to modern readers. Rendering it as “set apart and offered” (cmncbs) and “dedicated these to the LORD” (BSB) clearly conveys setting these treasures aside specifically for God’s sacred use."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "使臣受辱与击败亚兰",
+      "title_en": "Humiliated Envoys and Victory Over Aram",
+      "summary_zh": "亚扪王拿辖去世后，大卫念及旧日恩情，派使臣安慰新王哈嫩，却遭对方疑心并受尽剃须割衣的羞辱。亚扪人随即耗费巨资雇来亚兰联军挑起战事，约押与弟弟亚比筛分兵两路、彼此援应，靠着刚强信靠耶和华击退了敌军。亚兰人随后再次调来幼发拉底河那边的援军，大卫亲自率军渡过约旦河彻底击败他们，斩杀将军朔法，迫使亚兰人向大卫求和臣服，不再支援亚扪人。",
+      "summary_en": "After King Nahash of Ammon dies, David sends envoys to console his son Hanun out of gratitude for past kindness, but Hanun suspects espionage and deeply humiliates them by shaving their beards and cutting off their garments. Anticipating war, the Ammonites spend a huge sum of silver to hire Aramean forces, prompting Joab and his brother Abishai to split Israel's army on two fronts and rout them while trusting in the Lord. When the Arameans summon reinforcements from beyond the Euphrates, David personally leads all Israel across the Jordan to decisively defeat them and kill their commander Shophach, compelling Hadadezer's subjects to make peace and abandon Ammon.",
+      "context_zh": "本章延续《历代志上》对大卫军事胜利的记载，记录了他与亚扪及亚兰联军爆发冲突的起因和经过。叙述以客观的第三人称展开，穿插了大卫的善意、约押战前的激励以及双方交战的结局。",
+      "context_en": "This chapter continues 1 Chronicles' account of David's military victories, tracing how a diplomatic gesture sparked a major conflict with the Ammonites and Arameans. Told in third-person narrative, it highlights David's intended kindness, Joab's battlefield encouragement, and the decisive outcome of both campaigns.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "在腹背受敌的危急关头，约押一面与兄弟周密协作、奋勇迎战，一面将最终的胜负完全交托在耶和华的旨意之下，展现出勇敢与信靠并行的典范。",
+      "key_verse_note_en": "Facing battle lines both in front and behind, Joab pairs careful teamwork and courageous action with humble trust in the Lord's sovereign will, leaving the ultimate outcome to God.",
+      "briefing_intro_zh": "让我们一起走进历代志上第十九章。本来是一次出于善意的吊唁，却因猜疑酿成一场双线大战。聆听时，请特别留意大卫的厚道与约押在腹背受敌时的信心。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter nineteen. What begins as an honest gesture of kindness quickly turns into a fierce two-front war fueled by suspicion. As you listen, notice David's care for his humiliated men and Joab's steady trust in God when surrounded on every side.",
+      "briefing_takeaway_zh": "读完这一章，约押的话格外动人。面对前后的压力，我们尽己所能彼此支援、勇敢迎战，同时安静信靠，愿神成全祂自己的旨意。",
+      "briefing_takeaway_en": "As we close this chapter, Joab's words stay with us. When pressure comes from every direction, we do our part bravely alongside one another, and trust the Lord to do what is good.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "作大丈夫",
+          "modern_phrase": "奋勇作战",
+          "bsb_phrase": "fight bravely",
+          "original_term": "חָזַק (chazaq) — to be strong, act courageously",
+          "explanation_zh": "和合本沿用了百年前偏古雅且带有男性色彩的成语作大丈夫来表达刚强；现代中文译本译为奋勇作战，BSB译为fight bravely，更清晰直接地还原了原文在战阵中彼此勉励、刚强奋战的本义。",
+          "explanation_en": "The 1919 CUV uses the dated, gendered idiom 作大丈夫 (literally, act like a great man) to convey courage in battle. Modern renderings—奋勇作战 in cmncbs and fight bravely in BSB—more directly express the Hebrew call to show strength and resolve together."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "大河那边",
+          "modern_phrase": "幼发拉底河那边",
+          "bsb_phrase": "beyond the Euphrates",
+          "original_term": "הַנָּהָר (han-nahar) — the River, specifically the Euphrates",
+          "explanation_zh": "和合本直译希伯来文为大河那边，容易让现代读者一时不知所指；现代中文译本与BSB均明确指明是幼发拉底河，准确交代了亚兰人跨区域调兵的宏大地理背景。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as 大河那边 (beyond the Great River), leaving modern readers unsure which river is meant. Both cmncbs and BSB clarify that it refers specifically to the Euphrates, bringing the vast geography of Aram's coalition into sharp focus."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "攻克亚扪与击败巨人",
+      "title_en": "Victory Over Ammon and the Giants",
+      "summary_zh": "在约押率军围攻并摧毁亚扪首都拉巴后，大卫夺取了亚扪王镶嵌宝石、重达三十四公斤的金冠冕和大量战利品，并命令城中居民从事劳役。随后，以色列人又在与非利士人的数次交战中大获全胜，大卫的部下先后击败了包括歌利亚兄弟拉哈米在内的三位迦特巨人后裔。",
+      "summary_en": "After Joab leads the army to besiege and demolish Rabbah, the Ammonite capital, David takes their king's heavy, jeweled gold crown and abundant plunder, putting the captives to forced labor. In subsequent battles with the Philistines, David's warriors sequentially kill three descendants of the giants from Gath, including Goliath's brother Lahmi and a man with twenty-four fingers and toes.",
+      "context_zh": "本段位于历代志上记述大卫军事成就的部分，由叙述者回顾以色列战胜亚扪与非利士的战役。与撒母耳记下11至12章不同，历代志作者在此省略了大卫与拔示巴犯罪的事件。",
+      "context_en": "This chapter continues the Chronicler's narrative account of King David's major military victories over surrounding nations. Notably, the Chronicler omits David's sin with Bathsheba, which occurred during this same Ammonite campaign in 2 Samuel 11–12.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这节经文总结了前文的三场胜利，强调无论敌人的身材多么魁梧、兵器多么惊人，最终都在大卫和他忠心的部下面前倒下。",
+      "key_verse_note_en": "This closing verse ties together the three Philistine duels, underscoring that even legendary giant warriors fell before David and his loyal servants.",
+      "briefing_intro_zh": "欢迎来到历代志上第二十章。这一章记载了大卫王接连得胜的战绩：先是攻克亚扪的拉巴城，接着是他的勇士们在非利士接连击败三位巨人后裔。让我们一起聆听这群人如何战胜强敌。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter twenty. This short chapter highlights David's decisive victories over two fierce rivals, first capturing the Ammonite capital of Rabbah, and then seeing his faithful warriors defeat three descendants of the giants in Philistia. Listen closely to how seemingly unbeatable foes fall.",
+      "briefing_takeaway_zh": "读完这一章，我们看到再强壮的巨人、再坚固的城邑，都无法阻挡以色列前进的脚步。靠着同心的勇士与坚定的带领，大卫的团队战胜了重重强敌。",
+      "briefing_takeaway_en": "No fortress too strong and no giant too tall could stop Israel's advance. Through loyal teamwork and steadfast leadership, David and his servants overcame every formidable enemy they faced.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "放在锯下，或铁耙下，或铁斧下",
+          "modern_phrase": "命他们用锯、铁耙和斧头做工",
+          "bsb_phrase": "put them to work with saws, iron picks, and axes",
+          "original_term": "בְּ (be-) — preposition meaning 'with' or 'at' (used with tools of labor or craft in Hebrew warfare contexts).",
+          "explanation_zh": "和合本直译为“放在……下”，容易让现代读者误以为是对俘虏施以残酷的处决。现代译本和BSB根据希伯来文介词可表示“使用某种工具”的含义，阐明大卫是命令俘虏从事劳役，更贴近经文原意。",
+          "explanation_en": "The 1919 CUV wording literally reads 'placed them under,' which can sound like brutal torture or execution. Because the Hebrew preposition can mean 'with,' both the modern Chinese translation and BSB clarify that David likely put the Ammonite captives to forced labor using those tools."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "伟人的一个儿子细派",
+          "modern_phrase": "一个叫细派的巨人后裔",
+          "bsb_phrase": "Sippai, a descendant of the Rephaim",
+          "original_term": "הָרְפָאִים (Rephaim) — an ancient lineage of giant warriors.",
+          "explanation_zh": "和合本沿用早期译法“伟人”，但现代汉语中的“伟人”多指杰出崇高的人物，容易造成误解。现代译本译作“巨人后裔”，并与BSB的“Rephaim”相呼应，准确传达出细派属于身材魁梧的远古巨人族群的后代。",
+          "explanation_en": "The 1919 CUV uses 伟人, a phrase that in contemporary Chinese refers to a noble hero or great statesman rather than someone of gigantic stature. Rendering it as 'descendant of the giants' alongside BSB's 'Rephaim' accurately communicates both Sippai's ancient lineage and his towering build."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "数点人口与麦场祭坛",
+      "title_en": "David's Census and Ornan's Altar",
+      "summary_zh": "撒旦挑动大卫违背约押的规劝，下令统计以色列与犹大的兵力，引来上帝降下三天瘟疫，导致七万人死亡。正当毁灭的天使站在耶布斯人阿珥楠的麦场上准备灭城时，上帝心生怜悯下令住手，大卫也披麻伏地代百姓认罪祈求。大卫遵照先见迦得的指示，坚持付足全价买下麦场并筑坛献祭，上帝从天降火应允祷告，使天使收刀入鞘。",
+      "summary_en": "Incited by Satan, David overrides Joab's warning and orders a military census of Israel and Judah, resulting in a devastating three-day plague that claims seventy thousand lives. As the destroying angel stands at the threshing floor of Ornan the Jebusite ready to strike Jerusalem, the LORD relents in mercy, and David falls facedown to intercede for the people. Following the word of Gad the seer, David insists on paying the full price for Ornan's threshing floor to build an altar; God answers with fire from heaven and commands the angel to sheath his sword.",
+      "context_zh": "本章由历代志作者叙述，承接大卫王国的稳固阶段，并与第22章筹备建殿紧密相连。作者通过记录这场因统计人口引发的危机与阿珥楠麦场的献祭，交代了日后耶和华圣殿选址的由来。",
+      "context_en": "Narrated by the Chronicler, this chapter looks back at a major turning point in David's reign just before he begins preparations for the Temple in chapter 22. It explains how the site of Ornan's threshing floor became the divinely appointed place for the altar and future sanctuary.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "当阿珥楠愿意无偿献出麦场和祭物时，大卫坚定地拒绝免费转赠。他深知真正的敬拜与悔改不应敷衍塞责，而要出于甘心与真实的代价。",
+      "key_verse_note_en": "When Ornan generously offers the land and sacrifices for free, David refuses to take what costs him nothing. Authentic worship and repentance demand personal devotion and genuine sacrifice.",
+      "briefing_intro_zh": "欢迎来到历代志上第二十一章。这一章记录了大卫违背劝告统计人口后，如何面对灾难、承认过错，并在上帝的怜悯中买下阿珥楠的麦场筑坛献祭。听的时候，留意大卫在悔改与奉献中的真诚。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter twenty-one. Here David ignores Joab's warning and orders a census, bringing judgment on Israel. As you listen, notice how David throws himself on God's mercy, intercedes for his people, and insists on offering a sacrifice that truly costs him something.",
+      "briefing_takeaway_zh": "这一章最打动人的是，上帝的怜悯总大过人的软弱。即使在错误带来痛苦之后，真诚的悔改与不敷衍的奉献，依然能成为恩典新的起点。",
+      "briefing_takeaway_en": "What lingers from this chapter is how God's mercy meets sincere repentance. Out of David's failure and costly altar at Ornan's threshing floor, God prepared the very ground where worship and grace would continue.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "激动大卫数点他们",
+          "modern_phrase": "挑动大卫统计以色列人的数目",
+          "bsb_phrase": "incited David to take a census of Israel",
+          "original_term": "סוּת (sut) — to incite, instigate, or provoke",
+          "explanation_zh": "在1919年和合本中，“激动”当时指鼓动或诱使，但现代读者容易误解为“使人兴奋”。现代译本改译为“挑动”并呼应英文 incited，更准确地传达出撒旦蓄意唆使大卫违背上帝心意去统计人口的原意。",
+          "explanation_en": "In 1919 Mandarin, 激动 meant to stir up or instigate, but to modern Chinese readers it usually sounds like making someone emotionally excited. Rendering it as 挑动 alongside BSB's incited faithfully captures the hostile provocation implied by the Hebrew verb sut."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "耶和华看见后悔，就不降这灾了",
+          "modern_phrase": "耶和华见了就心生怜悯",
+          "bsb_phrase": "the LORD saw it and relented from the calamity",
+          "original_term": "נָחַם (nacham) — to relent, feel compassion, or turn back from disaster",
+          "explanation_zh": "和合本译作“后悔”，在现代汉语里容易让人误以为上帝做错了事而懊悔。现代译本的“心生怜悯”结合英文的 relented from the calamity，更清楚地表达出希伯来原文描绘上帝出于慈爱而收回灾难、停止审判的本意。",
+          "explanation_en": "The 1919 CUV term 后悔 sounds to contemporary readers like regretting a mistake. Both cmncbs (心生怜悯, moved with compassion) and BSB (relented from the calamity) better convey the Hebrew nacham, emphasizing God's merciful decision to halt judgment rather than admitting error."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "大卫为建殿做准备",
+      "title_en": "David Prepares for the Temple",
+      "summary_zh": "大卫选定圣殿基址后，召集外族工匠，并预备了大量的石料、铁、铜和香柏木，为建殿做好充分准备。他将建造圣殿的使命郑重托付给儿子所罗门，说明神因自己曾多次打仗流血而不许他建殿，却应许在所罗门太平的统治期间成就这工。最后，大卫吩咐以色列众首领全心全意寻求神，同心协助所罗门建造圣所。",
+      "summary_en": "After designating the site for the temple, David gathers foreign workers and stockpiles vast quantities of stone, iron, bronze, and cedar. He charges his son Solomon with building the house of the Lord, explaining that God prohibited him from building it because of his many wars, while promising a peaceful reign for Solomon. Finally, David urges the leaders of Israel to seek God wholeheartedly and assist Solomon in building the sanctuary.",
+      "context_zh": "承接前章确定圣殿建址之后，大卫在晚年开始为建造耶和华的殿筹备物资，并先后向所罗门和以色列众首领发表嘱托。",
+      "context_en": "Immediately following the selection of the temple site, the aging King David turns to gathering materials and delivers charges to both Solomon and Israel's leaders.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "大卫提醒所罗门，建殿与治国的真正成功并不单靠丰厚的材料或人手，而是源于谨遵神的律法，并在神的应许中刚强勇敢。",
+      "key_verse_note_en": "David reminds Solomon that lasting success in building the temple and ruling Israel depends not merely on vast resources, but on faithfully keeping God's law with courage and trust.",
+      "briefing_intro_zh": "欢迎来到历代志上第二十二章。圣殿的建址刚刚确定，大卫王虽不能亲手建殿，却仍倾尽心力为所罗门预备好一切材料。让我们一起听听，他如何将这份神圣的使命与嘱托交托给下一代。",
+      "briefing_intro_en": "Welcome to 1 Chronicles chapter 22. Now that the site for the temple has been chosen, King David cannot build it himself, yet he pours his heart into preparing every material for his son Solomon. Listen closely as he passes on this sacred calling and a charge of courage.",
+      "briefing_takeaway_zh": "大卫虽然不能亲眼看到圣殿落成，却依然慷慨预备、忠心交托。今天，我们也可以带着同样的忠心与勇气，全心全意寻求神，为下一代的信仰道路铺路搭桥。",
+      "briefing_takeaway_en": "Even though David could not build the temple himself, he prepared generously and entrusted the task faithfully. May we also seek God wholeheartedly today, laying faithful foundations for the generations who follow.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "年幼娇嫩",
+          "modern_phrase": "年纪还轻、阅历尚浅",
+          "bsb_phrase": "young and inexperienced",
+          "original_term": "נַעַר וָרָךְ (na'ar wa-rakh) — young and tender/inexperienced",
+          "explanation_zh": "1919年和合本译作“娇嫩”，在现代汉语中容易被误解为娇生惯养或柔弱无力。结合希伯来原文与现代译本，这里是指所罗门年轻且缺乏治国与建殿的经验。",
+          "explanation_en": "The 1919 CUV phrasing literally sounds like 'delicate' or 'pampered' to modern Chinese readers. Both cmncbs and BSB faithfully clarify that the Hebrew expression refers to Solomon's youth and lack of experience."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "我在困难之中",
+          "modern_phrase": "我历尽艰辛",
+          "bsb_phrase": "I have taken great pains",
+          "original_term": "בְּעָנְיִי (be-onyi) — in my hardship, toil, or painstaking effort",
+          "explanation_zh": "和合本的“在困难之中”容易让人以为大卫是在贫困窘迫时凑出这些材料；其实原文强调的是他付出极大的辛劳与代价，“历尽艰辛”更贴近大卫倾尽心力的本意。",
+          "explanation_en": "While the 1919 CUV reads as though David gathered the supplies amid mere misfortune or poverty, the Hebrew term conveys strenuous labor and sacrifice. Both cmncbs and BSB clearly capture the painstaking effort behind his preparations."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "大卫编组利未人职分",
+      "title_en": "David Organizes the Levites for Temple Service",
+      "summary_zh": "年老的大卫立所罗门为王后，召集首领、祭司与利未人，将三万八千名三十岁以上的利未男子按职责分为四类，分别负责圣殿事务、司法行政、守门与乐器颂赞。随后他按革顺、哥辖、米拉利三大宗族划分班次，明确亚伦子孙专司祭司之职，摩西的子孙则归于利未支派名下。随着耶和华永远安居耶路撒冷，利未人不再需要扛抬圣幕，大卫于是按临终嘱咐将二十岁以上的利未人编入圣殿体系，协助祭司处理日常事务、祭物与早晚的颂赞。",
+      "summary_en": "In his old age, David installs Solomon as king and counts 38,000 Levites aged thirty and older, dividing them into four roles: temple overseers, officers and judges, gatekeepers, and musicians. He then organizes the tribe by its ancestral clans—Gershon, Kohath, and Merari—setting Aaron's descendants apart for priestly ministry while numbering Moses's sons among the Levites. Because the LORD has given Israel rest and dwells permanently in Jerusalem, the Levites no longer carry the tabernacle, so David registers those twenty and older under his final instructions to assist the priests in temple care, offerings, and daily praise.",
+      "context_zh": "本章开启历代志上第二十三至二十七章关于王国与圣殿组织的记载，紧接大卫立所罗门为王之后。叙述者记录了利未人的数点与宗族班次，并直接引述大卫对利未人新使命的宣告。",
+      "context_en": "This chapter opens the detailed organizational section of 1 Chronicles (chapters 23–27), immediately following David's appointment of Solomon as king in verse 1. The narrator records the Levitical census and family divisions while quoting David's instructions about their settled temple duties.",
+      "key_verse_ref": "25-26",
+      "key_verse_note_zh": "这两节揭示了整个编组工作的神学转折点：因耶和华已赐下太平并永远居住在耶路撒冷，利未人从漂泊扛抬圣幕的职责，转为在圣殿中协助祭司、早晚献上赞美的永久服事。",
+      "key_verse_note_en": "These verses highlight the turning point behind the reorganization: because the LORD has granted rest and taken up permanent residence in Jerusalem, the Levites shift from carrying the mobile tabernacle to serving continuously at the temple in worship and priestly support.",
+      "briefing_intro_zh": "欢迎来到历代志上第二十三章。大卫在年老之时立所罗门为王，随即着手安排圣殿的服事架构。本章记录了他如何数点并编组利未人各族，请听这段充满秩序与敬拜心意的交接。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter twenty-three. As David grows old and installs Solomon as king, he carefully prepares the structure for worship in the future temple. Listen closely to how he counts, organizes, and reassigns the Levites as Israel enters a new season of settled peace.",
+      "briefing_takeaway_zh": "耶和华既已使百姓安享太平，利未人便从扛抬圣幕转向守候圣殿、昼夜颂赞。神赋予我们的工作会随季节改变，但忠心协助与献上赞美始终不变。",
+      "briefing_takeaway_en": "Because God had given Israel rest, the Levites moved from carrying the tabernacle to serving the temple and offering daily praise. Our assignments may shift across seasons, yet faithful service and worship remain timeless.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "从三十岁以外的",
+          "modern_phrase": "三十岁以上的",
+          "bsb_phrase": "thirty years of age or older",
+          "original_term": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמָעְלָה (miben sheloshim shanah wama'lah) — from thirty years old and upward",
+          "explanation_zh": "和合本沿用早期书面语“以外”表示“以上、超过”，现代读者容易误解为“排除三十岁的人”。现代中文译本译为“三十岁以上的”，与BSB及希伯来原文的含义完全一致，清晰准确。",
+          "explanation_en": "The 1919 CUV uses the older phrasing '以外' to mean 'and upward,' which modern readers can misread as 'excluding age thirty.' The modern Chinese rendering '三十岁以上的' matches both the BSB and the Hebrew idiom clearly."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "作官长和士师",
+          "modern_phrase": "做官长和审判官",
+          "bsb_phrase": "to be officers and judges",
+          "original_term": "שֹׁטְרִים וְשֹׁפְטִים (shoterim ve-shoftim) — administrative officials and judges",
+          "explanation_zh": "在现代汉语语境里，“士师”常让人只联想到士师记中的军事拯救者；译作“审判官”更能准确传达原文中利未人负责司法裁断与行政管理的日常职能，与BSB译法相呼应。",
+          "explanation_en": "In modern Chinese, '士师' is often associated solely with the military deliverers in the Book of Judges. Rendering it as '审判官' ('judges'), matching the BSB, clarifies the Levites' routine judicial and administrative role in the kingdom."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "祭司与利未人抽签分班",
+      "title_en": "Divisions of Priests and Levites by Lot",
+      "summary_zh": "大卫在撒督和亚希米勒的协助下，把亚伦留存的两脉后代——以利亚撒的十六个族长和以他玛的八个族长——通过抽签公平地编排为二十四个祭司班次，由书记示玛雅记录在案。这些祭司按耶和华借亚伦所定的条例在圣殿轮值司职，随后又补充记录了其他利未人的宗族首领名单，他们同样在大卫王与众领袖面前抽签分班，不分长幼。",
+      "summary_en": "With the help of Zadok and Ahimelech, David organized the surviving descendants of Aaron—sixteen family heads from Eleazar and eight from Ithamar—into twenty-four priestly divisions by casting lots, recorded by the scribe Shemaiah. These divisions served in the house of the LORD according to the regulations given through Aaron, including the eighth division of Abijah that continued into New Testament times. The chapter concludes with a supplementary roster of the remaining Levite family heads, who likewise cast lots before King David and the leaders with equal standing for older and younger alike.",
+      "context_zh": "本章属于《历代志上》叙述大卫晚年筹备圣殿敬拜制度的段落，由历代志作者以史家口吻记录，紧接前文对利未人的整理，进一步明确祭司的二十四个轮值班次及其他利未人家族的次序。",
+      "context_en": "Written by the Chronicler as part of David’s preparations for temple worship, this chapter builds directly on the earlier organization of the Levites by establishing the twenty-four priestly rotations and adding a supplementary list of other Levite family heads.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "这节经文点明整份名单的意义：分班并非单纯的行政安排，而是为了照着以色列的上帝耶和华借亚伦所吩咐的条例，在圣殿中忠心、有序地事奉。",
+      "key_verse_note_en": "This verse anchors the whole list of names in worship: these rotations were not mere bureaucracy, but orderly obedience to the regulations the LORD commanded through Aaron for service in his temple.",
+      "briefing_intro_zh": "欢迎阅读历代志上第二十四章。这一章看似是一长串人名，背后却是圣殿敬拜井然有序的安排。大卫和祭司领袖通过抽签，把亚伦后代分成二十四个班次，其他利未人也不分长幼领受岗位。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter twenty-four. Though this chapter reads like a roll call of names, it reveals a thoughtful plan for orderly worship. Watch how David and the leaders cast lots to divide Aaron’s descendants into twenty-four fair rotations, and treat the remaining Levites with equal fairness.",
+      "briefing_takeaway_zh": "这一章提醒我们，神的事工不靠资历偏心，而是看重公平、秩序与忠心。不论你身在何处，按着托付做好自己那一班的服事，就蒙神悦纳。",
+      "briefing_takeaway_en": "This chapter reminds us that faithful service matters more than status or seniority. Whether prominent or behind the scenes, God values fairness, order, and steady devotion from every person who takes up their turn to serve.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "都掣签分立，彼此一样",
+          "modern_phrase": "用抽签的方法公平地分班",
+          "bsb_phrase": "divided by lot",
+          "original_term": "גּוֹרָל (goral) — lot, casting lots for impartial division",
+          "explanation_zh": "一九一九年和合本使用的“掣签”在现代汉语中较为书面生僻，而“彼此一样”的表达也略显含蓄。现代中文译本译为“用抽签的方法公平地分班”，配合 BSB 的“divided by lot”，清楚传达了借抽签消除偏私、公平分配班次的原意。",
+          "explanation_en": "The 1919 CUV term for casting lots is somewhat archaic in modern Chinese, and its phrase for impartiality reads fairly compactly. Both the modern Chinese wording and BSB clearly convey that lots were cast to assign the priestly divisions fairly without favoritism."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "各族的长者与兄弟没有分别",
+          "modern_phrase": "不分长幼",
+          "bsb_phrase": "the family heads and their younger brothers alike",
+          "original_term": "אָחִיו הַקָּטָן (achiv haqatan) — his younger brother; equal standing regardless of seniority",
+          "explanation_zh": "和合本直译的“各族的长者与兄弟没有分别”在现代语感下容易显得生硬，也较难立刻看出“长幼资历平等”的意思。现代中文译本简洁地译出“不分长幼”，BSB 则保留了“族长与年幼的弟兄一视同仁”的画面，使这一原则一目了然。",
+          "explanation_en": "The 1919 CUV rendering sounds somewhat stiff and slightly obscures the contrast in age and rank. The modern Chinese succinctly captures the point as equal regardless of age, while BSB preserves the concrete Hebrew pairing of family heads and their younger brothers receiving equal standing."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "圣殿乐师的抽签分班",
+      "title_en": "The Twenty-Four Divisions of Temple Musicians",
+      "summary_zh": "大卫和众首领委任亚萨、希幔与耶杜顿的后代负责圣殿的音乐与赞美事奉，并借着乐声宣讲上帝的话。这支由二百八十八名训练有素的乐师组成的队伍，不分长幼师徒，一同通过抽签分为二十四个班次，每班十二人。",
+      "summary_en": "David and the army commanders set apart the sons of Asaph, Heman, and Jeduthun to serve in temple music and to prophesy with instruments. The 288 trained musicians cast lots without favoritism—young and old, teacher and pupil alike—forming twenty-four rotating divisions of twelve.",
+      "context_zh": "本书正记述大卫晚年为未来的圣殿筹备敬拜制度，紧接第二十四章祭司的分班之后，本章由叙述者列出乐师家族与轮值次序。",
+      "context_en": "Within David's final preparations for temple worship following the priestly divisions in chapter 24, the chronicler records the appointment and rotation of the Levitical musicians.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "无论是资深导师还是初学弟子，都借抽签公平分班，表明上帝的敬拜不偏待地位或资历，而是交由上帝亲自安排次序。",
+      "key_verse_note_en": "Casting lots placed teacher and pupil, young and old, on equal footing, ensuring the worship schedule reflected God's direction rather than human favoritism.",
+      "briefing_intro_zh": "欢迎收听历代志上第二十五章。继祭司分班之后，大卫委任亚萨、希幔和耶杜顿的后代负责圣殿音乐事奉。他们用琴瑟敬拜，也宣讲上帝的话。让我们一同聆听他们如何公平分班。",
+      "briefing_intro_en": "Welcome to 1 Chronicles chapter 25. Following the division of the priests, David organizes the temple musicians from the families of Asaph, Heman, and Jeduthun. These trained worshipers proclaim God's word with music and praise. Listen as they cast lots to serve fairly in twenty-four rotating divisions.",
+      "briefing_takeaway_zh": "不论年长年幼、为师为徒，抽签分班提醒我们：在上帝的殿中，每份忠心的事奉都同样宝贵。愿我们今天也带着谦卑与公平的心，在各自的岗位上敬拜祂。",
+      "briefing_takeaway_en": "Casting lots for young and old, teacher and pupil alike reminds us that every faithful role in worship matters equally before God. May we serve humbly and fairly in whatever place He assigns today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "唱歌",
+          "modern_phrase": "宣讲上帝的话",
+          "bsb_phrase": "to prophesy",
+          "original_term": "נָבָא (nābāʾ) — to prophesy / proclaim God's message",
+          "explanation_zh": "和合本将此处的希伯来文意译为“唱歌”，虽贴近音乐背景，却隐去了原词的先知含义；现代译本与BSB忠实呈现了这些乐师同时负有宣讲上帝话语的使命。",
+          "explanation_en": "While the 1919 CUV smoothed this Hebrew verb into 'singing' to fit the musical setting, both cmncbs and BSB preserve its literal force: these musicians served prophetically by proclaiming God's word through music."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "吹角颂赞",
+          "modern_phrase": "上帝恩宠他",
+          "bsb_phrase": "to exalt him",
+          "original_term": "לְהָרִים קָרֶן (lehārîm qeren) — to lift up the horn (exalt, honor)",
+          "explanation_zh": "原文“高举角”是希伯来文常见的习语，比喻赐予尊荣与抬举。和合本从字面推演为“吹角颂赞”，而现代译本与BSB准确传达了上帝以众多儿女尊荣希幔的本意。",
+          "explanation_en": "The 1919 CUV took the Hebrew idiom 'to lift up the horn' literally as blowing a horn in praise, whereas cmncbs and BSB capture its true idiomatic sense of God honoring and exalting Heman."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "守卫、库房与官长",
+      "title_en": "Gatekeepers, Treasurers, and Administrators",
+      "summary_zh": "本章记载大卫在晚年编排利未人的其余三项重要职责：守卫圣殿各门、管理库房与圣物，以及担任官长与审判官。可拉族（含蒙神赐福的俄别·以东）和米拉利族按家族抽签分守东西南北各门与库房，使每日轮值公平有序。大卫也委派能干的利未人看管历代领袖奉献的战利品与圣物，并在约旦河两岸办理有关上帝与王的事务。",
+      "summary_en": "This chapter details how David organized the remaining Levitical duties into three vital roles: gatekeepers, treasurers, and civic administrators. Korahite and Merarite families—including the blessed household of Obed-edom—cast lots fairly for daily watch posts at the temple gates and storehouses. Capable Levites were also entrusted with dedicated war plunder and temple treasuries, as well as serving as officers and judges on both sides of the Jordan for the affairs of God and the king.",
+      "context_zh": "本章位于《历代志上》末尾大卫筹备建殿与王位交接的段落中，紧接前章圣殿乐师的编排。作者在此记述大卫执政第四十年间，如何将利未人妥善安置在守卫、财政与司法岗位上。",
+      "context_en": "Situated near the end of 1 Chronicles as David prepares for Solomon's reign and the temple, this chapter follows the organization of the temple musicians. The Chronicler records how, up to the fortieth year of David's reign, the Levites were positioned across security, treasury, and judicial roles.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "无论家族大小、年纪长幼，都在神殿前按族系抽签分派岗位，显明每个守望之责在上帝眼中都同等尊贵。",
+      "key_verse_note_en": "Young and old, great and small alike cast lots for their posts, showing that in God's house every watch and gatekeeping assignment carries equal honor and trust.",
+      "briefing_intro_zh": "欢迎收听历代志上第二十六章。上一章安排好了圣殿乐师，今天我们看看那些在幕后运转神家的同工：守门的人、管理库房的人，还有各地的官长与审判官。听听看，大卫如何用公平与信任把每个岗位安排得井井有条。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter twenty-six. After arranging the temple musicians, David now organizes the vital behind-the-scenes work: gatekeepers guarding the entrances, treasurers protecting dedicated gifts, and officers serving as judges across Israel. Listen for how fairness, blessing, and faithful capability hold God's house together.",
+      "briefing_takeaway_zh": "这一章提醒我们，服事上帝不只在台前歌唱。守好一扇门、管好一份账、公义地处理日常事务，同样是蒙神纪念的忠心工作。",
+      "briefing_takeaway_en": "This chapter reminds us that serving God reaches far beyond the spotlight. Guarding a door, stewarding resources faithfully, and handling everyday justice with integrity are all honored parts of God's work.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "大能的壮士",
+          "modern_phrase": "很能干",
+          "bsb_phrase": "strong, capable men",
+          "original_term": "גִּבֹּרֵי חַיִל (gibborey chayil) — men of strength, capability, and standing",
+          "explanation_zh": "1919年和合本沿用军事色彩较浓的“壮士”来译希伯来文这个惯用语，容易让人以为他们只是冲锋陷阵的武士。现代中文译本译作“很能干”，配合BSB的“strong, capable men”，更准确传达出他们胜任家族领导与圣殿管理的综合能力。",
+          "explanation_en": "The 1919 CUV renders this Hebrew idiom with a martial phrase literally meaning mighty warriors, which can obscure its administrative sense here. Modern Chinese and BSB clarify that in this context the term highlights dependable strength, competence, and fitness for leadership."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "作官长和士师，管理以色列的外事",
+          "modern_phrase": "做官长和审判官，为以色列管理圣殿以外的事务",
+          "bsb_phrase": "had the outside duties as officers and judges over Israel",
+          "original_term": "שֹׁטְרִים וְשֹׁפְטִים... לַמְּלָאכָה הַחִיצוֹנָה (shoterim ve-shoftim... lammelakhah hachitsonah) — officers and judges for the outside work",
+          "explanation_zh": "和合本中的“士师”容易让人联想到《士师记》里的拯救者，而“外事”在现代汉语里常指外交事务。现代中文译本改用“审判官”与“圣殿以外的事务”，与BSB相互印证，清楚点明这是负责国内民事司法与地方治理的职务。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV terms can inadvertently suggest the deliverers of the Book of Judges or international diplomacy. Both the modern Chinese version and BSB make clear that these Levites served as civic officers and judges handling administrative duties outside the temple precincts."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "军制轮值与王室官长",
+      "title_en": "David's Military Divisions and Royal Officials",
+      "summary_zh": "本章记录了大卫王统治下井然有序的军政与经济架构：十二支各两万四千人的军队按月轮流服侍，各支派设有首领，而未完成的全国人口普查也在此被简略提及。随后，名单列出了掌管王室库房、农田、果园和牲畜的产业总管，以及王身边极具影响力的谋士、书记、王子老师和军队元帅。",
+      "summary_en": "This chapter details the orderly military and civil administration of King David's realm, beginning with twelve rotating divisions of 24,000 soldiers who each served one month a year. It then lists the tribal leaders, briefly recalls the unfinished census that stopped short of counting men twenty and under, and names the stewards managing royal storehouses, farms, orchards, and livestock. The chapter closes with David's trusted inner circle of counselors, scribes, royal tutor, friend, and army commander.",
+      "context_zh": "本书进入大卫晚年行政整顿阶段，由作者以第三人称叙事记录，紧接圣殿祭司与利未人的班次安排之后，转向王国的军事、支派与产业管理体系。",
+      "context_en": "Written in third-person narration by the Chronicler, this chapter follows the organization of priests, Levites, and temple personnel during the closing era of David's reign. It turns from sacred temple orders to the civil, military, and estate administration of the kingdom.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "在充满数字与名单的章节里，这节经文把目光拉回上帝的应许：以色列真正的强盛并非源于人力统计，而在于耶和华信实的赐福。",
+      "key_verse_note_en": "Amid lists of numbers and administrators, this verse lifts our eyes back to God's promise: Israel's true strength rested on the LORD's faithful blessing rather than human counting.",
+      "briefing_intro_zh": "欢迎收听历代志上第二十七章。读完圣殿的班次后，本章转向大卫王的军政治理，从按月轮值的军队、支派首领，到产业管家和王室谋士。听这些名单时，不妨留意秩序背后上帝信实的看顾。",
+      "briefing_intro_en": "Welcome to First Chronicles chapter twenty-seven. After organizing the temple worship, this chapter turns to how David governed the kingdom through rotating army divisions, tribal leaders, estate stewards, and trusted counselors. As you listen to these names, notice the steady order supporting God's people.",
+      "briefing_takeaway_zh": "这章提醒我们，上帝的国度既需要忠心的日常管理，也要始终信靠祂的应许。愿我们今天在自己的本分中忠心摆上，把成果交托给信实的主。",
+      "briefing_takeaway_en": "This chapter reminds us that faithful stewardship matters, yet our ultimate confidence rests in God's promises rather than numbers. Today, serve faithfully in what is entrusted to you and leave the outcome to him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "田野城邑村庄保障之仓库",
+          "modern_phrase": "乡间、城邑、村庄和堡垒的库房",
+          "bsb_phrase": "storehouses in the country, in the cities, in the villages, and in the fortresses",
+          "original_term": "מִגְדָּלוֹת (migdalot) — towers, fortresses",
+          "explanation_zh": "1919年和合本未加顿号，且沿用古汉语“保障”一词（指防卫据点），现代读者容易误解为“安全保证”。现代中文译本加上顿号并译为“堡垒”，与英文BSB一致，清晰呈现出四种存放王室物资的地点。",
+          "explanation_en": "The 1919 CUV strings all four locations together without pauses and uses the archaic term '保障' (defensive stronghold), which modern Chinese readers often confuse with 'guarantee' or 'security.' Rendering it as '堡垒' ('fortresses'), matching BSB, clarifies that these are fortified towers storing royal provisions."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "高原橄榄树和桑树",
+          "modern_phrase": "丘陵的橄榄树和桑树",
+          "bsb_phrase": "olive and sycamore trees in the foothills",
+          "original_term": "שְׁפֵלָה (shephelah) — lowlands, western foothills",
+          "explanation_zh": "希伯来文“示非拉”指位于犹大山地与沿海平原之间的低矮丘陵地带，并非高地。和合本早年译为“高原”，容易与地理实情相反；现代译本改译为“丘陵”，并与BSB的“foothills”呼应，准确点出适合橄榄树和桑树生长的环境。",
+          "explanation_en": "The Hebrew term Shephelah refers to the rolling western foothills between the coastal plain and the Judean hill country, not a high plateau. The 1919 CUV rendering '高原' ('highland/plateau') reverses the topography, while the modern Chinese '丘陵' and BSB 'foothills' accurately reflect the terrain suited for olive and sycamore groves."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "托付所罗门建造圣殿",
+      "title_en": "David Commissions Solomon to Build the Temple",
+      "summary_zh": "大卫召集以色列各支派首领与众官员到耶路撒冷，当众宣告上帝虽因他曾流血而不许他建殿，却拣选了所罗门继承王位并建造圣殿。大卫勉励百姓谨守诫命，又单独叮嘱所罗门要诚心认识并事奉洞察人心的上帝。随后，他将上帝亲手指示的圣殿图样、圣物分量与祭司利未人的安排全数交付所罗门，鼓励他刚强勇敢地完成工程。",
+      "summary_en": "David gathers Israel's leaders in Jerusalem and announces that although God did not permit him to build the temple because he shed blood in war, God has chosen Solomon to reign and build His house. He urges the nation to obey God's commandments and charges Solomon personally to know and serve the LORD wholeheartedly, since God searches every heart. Finally, David hands over the God-given plans for the temple, its vessels, and its priestly service, reassuring Solomon that God will stay with him until the work is finished.",
+      "context_zh": "本章接近《历代志上》尾声，接续前几章对祭司、利未人与军事行政体制的安排。大卫王在全以色列领袖面前发表训勉，正式将建造圣殿的重任交托给儿子所罗门。",
+      "context_en": "Near the close of 1 Chronicles, following the organization of priests, Levites, and royal officials, King David addresses the assembled leaders of Israel. He publicly transfers the commission to build the temple to his son Solomon.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "大卫提醒所罗门，王位与建殿的托付绝不只是特权，更在于专心认识、乐意事奉这位洞察人心的上帝；寻求祂就必寻见，背弃祂必被丢弃。",
+      "key_verse_note_en": "David reminds Solomon that being chosen is not merely a privilege but a call to know and serve the heart-searching God wholeheartedly, promising that those who seek Him will find Him.",
+      "briefing_intro_zh": "欢迎收听历代志上第二十八章。大卫召聚全国领袖，把建殿的图样和责任正式交给所罗门。请留意大卫对儿子的叮嘱：比起宏伟工程，上帝更看重一颗诚心寻求祂的心。",
+      "briefing_intro_en": "Welcome to First Chronicles, chapter twenty-eight. David gathers Israel's leaders in Jerusalem to pass his lifelong dream of building the temple to his son Solomon. As you listen, notice what matters most in David's charge: before the grand architecture or gold, God cares deeply about a willing heart that seeks Him.",
+      "briefing_takeaway_zh": "大卫告诉所罗门，要刚强勇敢，因为上帝必不撇下他。今天面对上帝交给你的责任时，也别忘记：只要诚心寻求祂，祂必与你同在，直到工作完成。",
+      "briefing_takeaway_en": "David tells Solomon to be strong and courageous, because the LORD will never fail or forsake him. Whatever responsibility sits before you today, remember that God stays with a willing heart until the work is done.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "并太监",
+          "modern_phrase": "宫廷侍臣",
+          "bsb_phrase": "court officials",
+          "original_term": "סָרִיס (saris) — court official or royal officer",
+          "explanation_zh": "和合本沿用古时宫廷语境译作“太监”，容易让现代读者以为专指净身的宦官；实际上希伯来文 saris 在旧约中常泛指受信任的宫廷侍臣或王室官员，现代中文译本与英文 BSB 的表达更贴合当时朝会群臣的实情。",
+          "explanation_en": "The 1919 CUV uses a term that today almost exclusively means a castrated eunuch, whereas the Hebrew saris frequently refers more broadly to trusted court officials or royal officers. Both cmncbs and BSB clarify who was gathered in David's assembly."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "精金的肉叉子、盘子，和爵的分两",
+          "modern_phrase": "纯金的叉子、碗、瓶的分量",
+          "bsb_phrase": "the weight of the pure gold for the forks, sprinkling bowls, and pitchers",
+          "original_term": "קְשָׂווֹת (qesawot) — libation pitchers or jars; מִשְׁקָל (mishqal) — weight",
+          "explanation_zh": "和合本中的“爵”是古代中国礼器酒杯的名称，“分两”也是较老旧的说法，现代读者不易立刻联想到圣殿器皿的形制与重量。现代中文译本改用“瓶”和“分量”，并与 BSB 的 pitchers、sprinkling bowls 和 weight 相呼应，使器皿清单更加直观清晰。",
+          "explanation_en": "The 1919 CUV names one vessel after an archaic Chinese bronze goblet and uses an older word for weight. Both cmncbs and BSB use everyday terms—pitchers, sprinkling bowls, and weight—making the temple inventory immediately clear."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "同心奉献与王位交接",
+      "title_en": "Willing Offerings and David's Final Blessing",
+      "summary_zh": "大卫王带头献出个人珍藏的金银以预备建造圣殿，并鼓励众首领甘心奉献，使全会众与王都欢喜不已。随后他献上颂赞与祷告，承认万物都从上帝而来，求上帝坚定百姓的心志，也赐所罗门忠诚的心去遵行诫命、完成建殿工程。次日众人献祭欢宴，再次拥立并膏立所罗门作王、撒督作祭司，大卫在享尽富贵尊荣后安然辞世。",
+      "summary_en": "King David gives his personal treasures of gold and silver for the temple and invites Israel's leaders to contribute, inspiring a joyful, wholehearted response. He then offers a prayer of praise acknowledging that all riches come from God, asking Him to keep the people faithful and give Solomon a whole heart to obey His commands and build the temple. The next day the assembly offers sacrifices, celebrates, and anoints Solomon as king and Zadok as priest before David dies at a ripe old age after a forty-year reign.",
+      "context_zh": "本章是《历代志上》的压轴之章，场景仍在所罗门的加冕集会中。年迈的大卫王面向以色列全体会众发表最后的公开讲话与祷告，稳妥完成建殿筹备与王位交接。",
+      "context_en": "This is the closing chapter of 1 Chronicles, continuing King David's public assembly at Solomon's coronation. Speaking to the gathered leaders and people, David completes preparations for the temple and transitions the throne to his son.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "大卫在面对如此庞大的奉献时，没有夸耀自己或百姓的慷慨，而是谦卑地指出万物都源于上帝，人的奉献只是将上帝所赐的归还给祂。",
+      "key_verse_note_en": "Standing amid enormous wealth gathered for the temple, David refuses to boast in human generosity and humbly confesses that giving is simply returning what already comes from God's hand.",
+      "briefing_intro_zh": "欢迎来到历代志上的最后一章。大卫王在晚年召集以色列众首领，为建造圣殿献上丰厚礼物，并带领会众发出感人的祷告。请留意他如何看待财富、主权与忠诚的心，以及所罗门如何接续王位。",
+      "briefing_intro_en": "Welcome to the closing chapter of First Chronicles. Before handing over the throne, King David gathers Israel's leaders to give generously for the temple and leads a moving prayer of praise. Listen for how he views true ownership and what he asks God to give his son Solomon.",
+      "briefing_takeaway_zh": "愿大卫的祷告也成为我们的提醒：我们所能献上的一切，本都来自上帝。真正的传承不在金银财宝，而在一颗常存忠诚、乐意顺服的心。",
+      "briefing_takeaway_en": "May David's prayer stay with you today. Everything we offer comes first from God's own hand, and the greatest legacy we can leave is a whole, willing heart devoted to obeying Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "还年幼娇嫩",
+          "modern_phrase": "还年轻，缺乏经验",
+          "bsb_phrase": "young and inexperienced",
+          "original_term": "נַעַר וָרָךְ (na'ar varakh) — young and tender/untested",
+          "explanation_zh": "和合本直译作「娇嫩」，在当代汉语里容易让人联想到娇气或柔弱。现代译本与 BSB 准确传达了希伯来文在这里的实际含义：所罗门年纪尚轻，在治理与建殿的重任面前还缺乏历练与经验。",
+          "explanation_en": "The 1919 CUV renders this idiom literally as 'young and tender/delicate,' which in modern Chinese can sound pampered or frail. The modern Chinese and BSB renderings clarify the Hebrew sense: Solomon is young and still lacks practical experience for such a massive undertaking."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "耶和华—我们的父，以色列的神",
+          "modern_phrase": "我们先祖以色列的上帝耶和华",
+          "bsb_phrase": "O LORD, God of our father Israel",
+          "original_term": "אֱלֹהֵי יִשְׂרָאֵל אָבִינוּ (Elohei Yisrael avinu) — God of our father Israel",
+          "explanation_zh": "和合本的破折号与断句容易让现代读者误以为「我们的父」是在直接称呼耶和华。现代译本与 BSB 清楚标明了原文字句的修饰关系：「我们的父／先祖」指的是以色列的祖先雅各（以色列），强调耶和华是列祖立约的上帝，与第 18 节相呼应。",
+          "explanation_en": "The punctuation and word order in the 1919 CUV can easily make modern readers think 'our Father' directly addresses the LORD. Both the modern Chinese text and the BSB make the Hebrew apposition clear: 'our father' describes Israel (Jacob), highlighting God's covenant faithfulness across generations, just as in verse 18."
+        }
+      ]
+    }
+  }
+}

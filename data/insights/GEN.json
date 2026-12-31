@@ -1,0 +1,1918 @@
+{
+  "version": 2,
+  "book_id": "GEN",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝创造了美好的世界，以审判与怜悯回应人类的悖逆，并透过与亚伯拉罕立约，开启借着其后裔赐福万邦的救赎计划。",
+    "big_idea_en": "God creates a good world, confronts humanity's rebellion with judgment and mercy, and sets in motion a covenant plan to bless all nations through Abraham's family.",
+    "author_date_zh": "传统认为作者为摩西；成书于主前约1446至1406年，正值以色列人离开埃及、在旷野行进并准备进入应许之地期间。",
+    "author_date_en": "Traditionally attributed to Moses; written around 1446–1406 BC during Israel's wilderness journey from Egypt to the border of the Promised Land.",
+    "setting_zh": "以色列人在埃及为奴四百年后蒙拯救，在西奈山与耶和华立约，正准备进入应许之地迦南。长期受埃及文化影响，他们对神明、世界和人性形成了一些错误观念，甚至可能怀疑或淡忘了上帝对祖先的应许。创世记帮助他们重新认识独一的创造主、理解世界为何破碎，并找回自己作为亚伯拉罕后裔的身份。",
+    "setting_en": "After four centuries of slavery in Egypt, Israel had been delivered, brought to Mount Sinai to enter a covenant with the Lord, and prepared to enter Canaan. Having absorbed many Egyptian ideas about the gods, nature, and humanity, the people risked forgetting the promises made to their ancestors. Genesis reminded them who the true Creator is, why the world is broken, and what it means to live as Abraham's heirs.",
+    "literary_guide_zh": "创世记是一部神学历史叙事。除开篇的创造序曲（1:1–2:3）外，全书由十个希伯来语“toledoth”（常译作“以下是……的来历”或“以下是……的后代”）标题串联起来。阅读时可留意其反复出现的推进模式：人类的败坏与困境之后，上帝赐福的应许总是更加清晰，焦点也从全人类逐步聚焦到挪亚、亚伯拉罕、以撒、雅各与约瑟的家族。多留意“祝福”、“后裔”、“土地”、“形象”等重复出现的关键词，以及人物对话中隐含的上帝信实。",
+    "literary_guide_en": "Genesis is theological history arranged around ten 'toledoth' headings (often translated 'This is the account of' or 'These are the generations of'), following the creation prologue in 1:1–2:3. Notice the recurring pattern: human decline gives way to renewed focus on God's saving promise, narrowing from all humanity to Noah, Abraham, Isaac, Jacob, and Joseph's family. Read closely for repeated keywords such as blessing, offspring, land, and image, and listen to the dialogue where family conflicts become the stage for God's quiet faithfulness.",
+    "why_modern_helps_zh": "1919年和合本一直是华人教会极其珍贵的经典译本，而将当代译本（cmncbs）与英文标准译本（BSB）与之对读，能为研读创世记带来额外的清晰度。现代语言更生动地呈现希伯来叙事的节奏与人物情感，清楚区分诗歌体祝福（如1:27、49:1–27）与散文叙述，也让立约用语和“toledoth”段落标题等结构线索更前后一致。三本对照阅读，既能保留和合本的庄重底蕴，也能贴近原文故事的自然脉络。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version remains a beloved foundation for Chinese churches, and reading it alongside cmncbs and BSB opens fresh clarity. In Genesis, modern phrasing brings out the brisk rhythm and emotional nuance of Hebrew narrative, distinguishes poetic blessings (such as 1:27 and 49:1–27) from prose, and renders covenant terms and 'toledoth' structural markers consistently. Cross-referencing all three lets readers hear both the timeless reverence of CUV and the natural flow of the original storytelling.",
+    "outline": [
+      {
+        "range": "1:1–2:3",
+        "title_zh": "起初的创造与安息",
+        "title_en": "Creation and God's Rest"
+      },
+      {
+        "range": "2:4–11:26",
+        "title_zh": "人类堕落、洪水与列邦分散",
+        "title_en": "Human Fall, the Flood, and Scattered Nations"
+      },
+      {
+        "range": "11:27–25:18",
+        "title_zh": "亚伯拉罕之约与信心的旅程",
+        "title_en": "Abraham's Covenant and Journey of Faith"
+      },
+      {
+        "range": "25:19–36:43",
+        "title_zh": "以撒与雅各：应许的延续",
+        "title_en": "Isaac and Jacob: The Promise Continues"
+      },
+      {
+        "range": "37:1–50:26",
+        "title_zh": "约瑟与埃及：借苦难存留生命",
+        "title_en": "Joseph in Egypt: Preservation Through Suffering"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "创造与上帝的形象",
+        "en": "Creation and the Image of God"
+      },
+      {
+        "zh": "罪的蔓延与咒诅",
+        "en": "The Spread of Sin and the Curse"
+      },
+      {
+        "zh": "圣约、应许与赐福万邦",
+        "en": "Covenant, Promise, and Blessing to the Nations"
+      },
+      {
+        "zh": "世代传承与信心操练",
+        "en": "Generational Calling and Tested Faith"
+      },
+      {
+        "zh": "上帝的主权与护佑",
+        "en": "God's Sovereign Providence"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "上帝六日创造天地",
+      "title_en": "God Creates the World in Six Days",
+      "summary_zh": "创世记开篇宣告独一的上帝创造了天地万物。祂借着话语在六日内从混沌黑暗中依次造出光、天空、陆地与海洋、日月星辰、水族与飞鸟，以及各类陆地动物。最后，上帝按着自己的形象造了男人和女人，赐福并托付他们治理大地，看着一切所造的都非常美好。",
+      "summary_en": "Genesis opens with the declaration that the one true God created the heavens and the earth. Across six days, He speaks order into darkness and emptiness—forming light, sky, dry land and seas, lights in the sky, sea creatures, birds, and land animals. Creation reaches its peak when God makes humanity in His own image, blesses them, and declares all He has made to be very good.",
+      "context_zh": "本章是整本圣经和摩西五经的开篇序幕，由叙述者向古代以色列人宣告万物的来源。它清晰地回答了是谁创造了世界：不是周遭列邦的众神，而是独一、至高、按秩序施行的上帝。",
+      "context_en": "This chapter opens both the Bible and the Pentateuch, introducing Israel to the true origin of the cosmos. Rather than attributing creation to the gods of surrounding nations, the narrator proclaims that one supreme God brought the entire world into purposeful order.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "这节经文是六日创造的高峰，宣告男人和女人都照着上帝的形象被造，赋予人类无可替代的尊严与共同管理大地的使命。",
+      "key_verse_note_en": "Standing at the climax of the six days of creation, this verse affirms that both male and female are made in God's own image, establishing human dignity and shared stewardship over creation.",
+      "briefing_intro_zh": "欢迎来到创世记第一章。这是整本圣经的开篇，带我们走进宇宙最初的时刻。请放慢脚步，聆听上帝如何用话语在六日之内从混沌中建立秩序、赐下生命，并在最后亲手按着自己的形象造了男人和女人。",
+      "briefing_intro_en": "Welcome to Genesis chapter one, the opening curtain of the entire Bible. As you listen, notice the steady rhythm of God speaking order out of darkness, filling the sky, sea, and land with life, and crowning His creation by making humanity in His own image.",
+      "briefing_takeaway_zh": "这世界并非偶然的产物，而是上帝充满智慧与美好的杰作。今天不妨记住，你被赋予祂的形象，本就拥有被珍视、被托付的尊严与意义。",
+      "briefing_takeaway_en": "The world is not an accident, but the purposeful, good handiwork of one sovereign God. Remember today that you bear His image, created with dignity and entrusted to care for the world He loves.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "诸水之间要有空气",
+          "modern_phrase": "水与水之间要有穹苍",
+          "bsb_phrase": "an expanse between the waters",
+          "original_term": "רָקִיעַ (raqia) — expanse, vaulted canopy",
+          "explanation_zh": "和合本译作「空气」，在1919年的语境中借指高空与大气，但现代读者容易狭隘地理解为呼吸的气体。新译本的「穹苍」与BSB的 expanse 更准确地传达了希伯来文描绘的广阔天幕，将上下的水分隔开来。",
+          "explanation_en": "The 1919 CUV uses the word meaning 'air' (空气), which modern Chinese readers naturally associate with breathable atmosphere rather than cosmic structure. Both the modern Chinese '穹苍' and the BSB 'expanse' better reflect the Hebrew image of a vast sky canopy separating the waters above from those below."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "牲畜、昆虫、野兽",
+          "modern_phrase": "牲畜、爬虫和野兽",
+          "bsb_phrase": "livestock, land crawlers, and beasts of the earth",
+          "original_term": "רֶמֶשׂ (remes) — creeping or crawling creatures",
+          "explanation_zh": "在古汉语中「昆虫」曾泛指各种小虫与爬行之物，和合本据此翻译；但现代中文里「昆虫」通常专指节肢动物的虫类。现代中文「爬虫」与BSB的 land crawlers 更贴近原意，涵盖了所有贴地爬行的生物。",
+          "explanation_en": "In older Chinese usage, the 1919 CUV term '昆虫' broadly included small creeping creatures, though today it almost exclusively means insects. The modern rendering '爬虫' alongside BSB's 'land crawlers' restores the fuller scope of the Hebrew word for creatures that move low along the ground."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "第七日安息与伊甸园",
+      "title_en": "The Seventh Day and Eden's Garden",
+      "summary_zh": "上帝在第七日歇工安息，并将这日定为圣日，标志着创造之工的圆满完成。随后经文聚焦于伊甸园，叙述耶和华上帝用尘土造人并吹入生命的气息，赋予他耕种看管的使命与明确的界限。由于人独自一人不好，上帝又用他的肋骨造了女人，建立起人类最初的相配伴侣与婚姻关系。",
+      "summary_en": "God completes his work of creation by resting on the seventh day and setting it apart as holy. The narrative then zooms in on the Garden of Eden, where the LORD God forms man from dust, breathes life into him, and entrusts him with meaningful work and clear boundaries. Seeing that it is not good for the man to be alone, God creates a woman from his rib as a suitable partner, establishing the bond of marriage.",
+      "context_zh": "本章前半部分（1至3节）为第一章的七日创造画上句号，随后以创世记中第一个「记载」（4节）将视角拉近到人类起源。全章以叙述者的口吻展开，中间穿插了耶和华上帝对亚当的吩咐以及人类说出的第一句赞叹。",
+      "context_en": "Verses 1 to 3 bring the seven-day creation week of chapter 1 to its climax, while verse 4 introduces Genesis's first expanded account focusing on humanity. The narrator guides us through Eden, recording both the LORD God's first commands and the man's first spoken words of joy.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "尘土提醒人受造的谦卑本相，而上帝亲口吹入的生命气息，则赋予每一位受造者无可替代的尊严与活力。",
+      "key_verse_note_en": "Dust reminds us of our humble, earthy origin, while the breath of life blown directly by God gives every human being enduring dignity and vitality.",
+      "briefing_intro_zh": "欢迎来到创世记第二章。这一章先记述上帝在第七日安息，并定为圣日。接着，视角拉近到伊甸园，看上帝如何吹入生命气息，又为人类预备相配的帮手。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Genesis chapter two. After the sweeping panorama of creation, the lens zooms in closely. God rests on the seventh day and sets it apart as holy. Then we step into the Garden of Eden, where God forms humanity from dust and establishes the first relationship. Listen closely.",
+      "briefing_takeaway_zh": "听完这一章，请记得上帝不仅创造了世界，更用生命的气息赋予你价值。他知道独居不好，赐下安息、使命与彼此扶持的关系。",
+      "briefing_takeaway_en": "As you reflect on this chapter, remember that the God who ordered the cosmos also breathed life into you. He offers us meaningful work, sacred rest, and the gift of companionship.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "将生气吹在他鼻孔里，他就成了有灵的活人",
+          "modern_phrase": "把生命的气息吹进他的鼻孔里，他就成了有生命的人",
+          "bsb_phrase": "breathed the breath of life into his nostrils, and the man became a living being",
+          "original_term": "נִשְׁמַת חַיִּים (nishmat chayyim) & נֶפֶשׁ חַיָּה (nephesh chayyah) — breath of life; living being",
+          "explanation_zh": "1919年和合本中的「生气」在今日汉语里常被误解为「发怒」，而现代中文译本与BSB将其还原为「生命的气息」，意思一目了然。同时，「有生命的人」也忠实传达了希伯来文「活人」的整全生命观念，避免与后世灵魂二元论混淆。",
+          "explanation_en": "The 1919 CUV uses shengqi (生气), which in contemporary Chinese commonly means anger rather than breath of life; cmncbs and BSB restore the clear vitality of the Hebrew. Likewise, rendering nephesh chayyah as a living being rather than a living soul reflects the whole-person unity of the original text."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "造一个配偶帮助他",
+          "modern_phrase": "造一个相配的帮手",
+          "bsb_phrase": "make for him a suitable helper",
+          "original_term": "עֵזֶר כְּנֶגְדּוֹ (ezer kenegdo) — a helper corresponding to / suitable for him",
+          "explanation_zh": "和合本将此译为「配偶」，在现代汉语中含义较窄，特指婚姻伴侣，使得第20节在动物中寻找「配偶」显得突兀。现代中文译本与BSB的「相配的帮手」更准确地保留了希伯来文「与他相对应、彼此补足的助手」的丰富含义。",
+          "explanation_en": "The 1919 CUV narrows the Hebrew idiom to peiou (配偶, spouse), which reads awkwardly when verse 20 repeats the phrase while searching among the animals. Modern Chinese and BSB clarify it as a suitable helper, capturing the sense of an equal, corresponding counterpart."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "人类堕落与最初应许",
+      "title_en": "The Fall and the First Promise",
+      "summary_zh": "蛇诱导女人怀疑上帝的话，她和身旁的丈夫违背吩咐吃了禁果，随即陷入羞耻、恐惧并彼此推诿。上帝向蛇、女人和亚当宣告了背逆的后果，却也在审判中应许女人的后裔必伤蛇的头。最后，上帝亲手用皮衣遮盖夫妇二人，并将他们逐出伊甸园，把守通往生命树的路。",
+      "summary_en": "The serpent lures the woman into doubting God's word, and both she and her husband eat the forbidden fruit, immediately plunging into shame, fear, and blame. God pronounces judgment on the serpent, the woman, and Adam, yet within that judgment promises that the woman's seed will crush the serpent's head. Finally, God mercifully makes garments of skin to cover the couple before banishing them from Eden and guarding the way to the tree of life.",
+      "context_zh": "本章紧接前两章上帝美好的创造与伊甸园的吩咐，记录人类关系破裂的转折点。叙述者通过蛇、女人、亚当与耶和华上帝之间的对话，展开了背逆与审判的一幕。",
+      "context_en": "Following the good creation and God's command in Eden in chapters 1 and 2, this chapter marks the tragic turning point of human history. The narrator unfolds the fall and its aftermath through the dialogues among the serpent, the woman, Adam, and the LORD God.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "在宣告罪的后果时，上帝发出了一个充满盼望的应许：尽管蛇与人类将彼此为仇、争战伤痛，但女人的后裔终必击败蛇的头。",
+      "key_verse_note_en": "Right in the midst of announcing the consequences of sin, God speaks a hopeful promise: despite ongoing hostility and wounding, the woman's seed will ultimately crush the serpent's head.",
+      "briefing_intro_zh": "欢迎来到创世记第三章。刚才我们看到伊甸园里充满和谐与信任，但这一章，一切将迎来令人心痛的转折。听的时候，请留意蛇怎样一步步扭曲上帝的话，也留意当人害怕躲藏时，上帝依然主动呼唤“你在哪里”。",
+      "briefing_intro_en": "Welcome to Genesis chapter three. In the first two chapters, we saw a garden of harmony and trust, and now everything shifts in a painful turn. As you listen, notice how the serpent twists God's words, and pay attention to how God still seeks out the hiding couple.",
+      "briefing_takeaway_zh": "虽然违命带来破碎和被逐出伊甸园，但上帝没有放弃人。祂亲手用皮衣遮盖他们的羞耻，更埋下胜利的应许，在审判中依然流露温柔与怜悯。",
+      "briefing_takeaway_en": "Even though disobedience brings brokenness and exile from Eden, God does not abandon humanity. He personally clothes their shame and plants a promise of victory, showing mercy right in the middle of judgment.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "你们不一定死",
+          "modern_phrase": "你们一定不会死！",
+          "bsb_phrase": "You will not surely die",
+          "original_term": "לֹא־מוֹת תְּמֻתוּן (lo-mot temutun) — emphatic negation, meaning 'you will certainly not die'",
+          "explanation_zh": "在现代汉语里，1919年和合本的“不一定死”容易被误听成“未必会死”的委婉猜测。现代译文与BSB英文译本更贴切地传达了希伯来文强烈的否定语气，凸显出蛇是在斩钉截铁地公然否定上帝的警告。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrasing sounds like a hedged 'you might not necessarily die.' Both the modern Chinese rendering and BSB better capture the blunt, emphatic Hebrew negation, showing the serpent flatly contradicting God's warning."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "你所赐给我、与我同居的女人",
+          "modern_phrase": "你赐给我作伴的女人",
+          "bsb_phrase": "The woman whom You gave me",
+          "original_term": "עִמָּדִי (immadi) — 'with me,' expressing companionship",
+          "explanation_zh": "1919年和合本在百年前用“同居”表达“同住在一起”，但这个词在今天常带有未婚同住的歧义。现代译文改为“作伴”，既忠实于希伯来文“在我身旁”的原意，也更自然准确。",
+          "explanation_en": "While the 1919 Chinese phrase simply meant living together a century ago, today it carries the unintended connotation of unmarried cohabitation. The modern rendering meaning 'companion,' alongside BSB's phrasing, faithfully reflects the Hebrew sense of the woman placed 'with' Adam without outdated ambiguity."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "该隐杀弟与新的盼望",
+      "title_en": "Cain, Abel, and a New Beginning",
+      "summary_zh": "亚当和夏娃生下该隐与亚伯，两人先后向耶和华献祭，但上帝只悦纳亚伯的祭物。尽管耶和华提前劝诫该隐要制服罪，他仍在田间杀害弟弟，受到流离漂泊的惩罚，却也蒙上帝留下记号免遭杀害。本章随后记述该隐后代的发展与拉麦的暴力夸耀，最后以塞特和以挪士出生、人开始求告耶和华的名作结。",
+      "summary_en": "Adam and Eve have two sons, Cain and Abel, who both bring offerings to the LORD, though God favors only Abel's. Despite God's warning to master sin, Cain kills his brother in the field and is sentenced to wander, yet still receives a protective mark from the LORD. The chapter traces Cain's descendants and Lamech's boast of escalating vengeance before closing with the birth of Seth and Enosh, when people begin calling on the name of the LORD.",
+      "context_zh": "本章紧接伊甸园的堕落与逐出事件，展现罪如何迅速从父母的违命蔓延到兄弟的谋杀。叙述者交替记录了耶和华与该隐的对话，以及人类早期家族与文明的展开。",
+      "context_en": "Immediately following the Fall and expulsion from Eden, this chapter shows how quickly sin spreads from parental disobedience to violence between brothers. The narrator traces the LORD's dialogue with Cain alongside the early spread of Cain's line and Seth's family.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "耶和华在悲剧发生前，就把罪比作蹲伏在门口的猛兽，提醒该隐仍然拥有行善并制服罪的选择。",
+      "key_verse_note_en": "Before the murder happens, the LORD pictures sin as a beast crouching at the door, reminding Cain that he still has the responsibility to do right and master it.",
+      "briefing_intro_zh": "欢迎来到创世记第四章。亚当和夏娃在伊甸园外迎来两个儿子该隐和亚伯。随着献祭出现落差，怒气很快在兄长心中升起。听的时候，留意耶和华如何先耐心劝诫，又在悲剧后留下一线新的盼望。",
+      "briefing_intro_en": "Welcome to Genesis chapter four. Outside Eden, Adam and Eve welcome two sons, Cain and Abel. When their offerings receive different responses, anger quickly rises. As you listen, notice how the LORD warns Cain before tragedy strikes, and still opens a path of hope afterward.",
+      "briefing_takeaway_zh": "这一章看见失控的怒气怎样走向伤害，但也让我们记住，耶和华在悲剧前早已劝诫，并在塞特和以挪士出生后，开启人求告祂名的盼望。",
+      "briefing_takeaway_en": "This chapter shows how unchecked anger can escalate into violence, yet it reminds us that the LORD warns first and opens hope as people begin to call on His name.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "羊群中头生的和羊的脂油",
+          "modern_phrase": "羊群中头生的羊及其最肥美的部分",
+          "bsb_phrase": "the best portions of the firstborn of his flock",
+          "original_term": "חֵלֶב (chelev) — fat / choicest portion",
+          "explanation_zh": "和合本忠实直译的「脂油」在现代汉语里容易被误解为油腻的剩余肥肉；现代中文圣经与 BSB 结合希伯来语境译出「最肥美的部分」，更清楚地传达了亚伯献上的是最上乘、最珍贵的祭物。",
+          "explanation_en": "The 1919 CUV translates the Hebrew word literally as fat (脂油), which in modern Chinese can sound like unwanted grease; cmncbs and BSB convey the idiomatic sense of the richest, choicest portions, highlighting the costly quality of Abel's offering."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "罪就伏在门前。它必恋慕你，你却要制伏它。",
+          "modern_phrase": "罪就蹲伏在你的门口，要控制你，但你必须制服罪。",
+          "bsb_phrase": "sin is crouching at your door; it desires you, but you must master it.",
+          "original_term": "תְּשׁוּקָה (teshuqah) — desire to dominate / control",
+          "explanation_zh": "和合本的「恋慕」在今日汉语中常带有柔和的爱慕之意，容易削弱警示的张力；现代中文圣经配合 BSB 译为「蹲伏……要控制你」，更准确地还原了罪如猛兽般伺机掌控人的危险意象。",
+          "explanation_en": "In contemporary Chinese, the CUV's 恋慕 often evokes gentle romantic longing, which can obscure the warning; cmncbs makes the underlying predatory image vivid as crouching to control you, clarifying the stark struggle echoed in BSB."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "亚当到挪亚的家谱",
+      "title_en": "From Adam to Noah",
+      "summary_zh": "本章记录了从亚当经由塞特到挪亚的十代家谱，重申上帝照自己的样式造人并赐福给他们。尽管“才去世”如钟声般在每一代人之间反复响起，家谱中却出现两道亮光：以诺与上帝亲密同行三百年后被上帝接去，而拉麦给儿子取名挪亚，盼望他在被咒诅的土地劳苦中带来安慰。全章以挪亚生闪、含、雅弗收尾，为接下来的大洪水叙事做好铺垫。",
+      "summary_en": "This chapter traces ten generations from Adam through Seth to Noah, reaffirming that God made humanity in his own likeness and blessed them. Although the solemn refrain 'and then he died' echoes through nearly every generation, two bright moments break the pattern: Enoch walked closely with God for 300 years and was taken away without dying, and Lamech named his son Noah in hope of comfort from toil on cursed ground. The chapter closes with Noah becoming the father of Shem, Ham, and Japheth, setting the stage for the flood narrative.",
+      "context_zh": "创世记第五章由叙述者开篇，以“亚当后代的记载”正式开启全书的下一个大段落（5:1–6:8），承接前文被造与堕落的故事。它跳过第四章该隐的暴烈世系，转而追溯塞特这一支蒙福的谱系，直达洪水前的人物挪亚，其中第二十九节记录了拉麦对儿子的祝福。",
+      "context_en": "Genesis 5 is spoken by the narrator and opens the next major section of the book (5:1–6:8), formally introducing the written account of Adam's descendants after the stories of creation and the fall. Passing over Cain's violent line from chapter 4, it traces the blessed line of Seth forward to Noah, with Lamech's hopeful words recorded in verse 29.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "在整章反复宣告“才去世”的节奏中，以诺成为唯一的例外。他并非只是遵守规条，而是与上帝建立亲密持续的同行关系，最终被上帝接去，预表了超越死亡的盼望。",
+      "key_verse_note_en": "Amid the chapter's relentless refrain of death, Enoch stands as the lone exception. He lived in close, ongoing fellowship with God and was taken away, pointing toward a hope stronger than the grave.",
+      "briefing_intro_zh": "欢迎来到创世记第五章。许多人看到家谱就想跳过，但这一章其实藏着温暖的线索。请留意那句不断重复的“才去世”，也听听以诺如何与上帝亲密同行，以及拉麦给挪亚取名时怀抱怎样的盼望。",
+      "briefing_intro_en": "Welcome to Genesis chapter five. Genealogies can feel repetitive at first, yet this list of ten generations from Adam to Noah carries a quiet story of mortality and hope. As you listen, notice the steady refrain of death, and watch for two bright interruptions: Enoch and Noah.",
+      "briefing_takeaway_zh": "这一章提醒我们，尽管死亡世代相传，上帝的赐福与同在从未断绝。愿我们像以诺一样，在日常岁月中与上帝亲密同行，活出盼望。",
+      "briefing_takeaway_en": "Even as death echoes through every generation, God's image and blessing endure. May we walk closely with God in our ordinary years, just like Enoch, carrying quiet hope into a weary world.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "以诺与神同行，神将他取去",
+          "modern_phrase": "以诺与上帝亲密同行，后来被上帝接去",
+          "bsb_phrase": "Enoch walked with God, and then he was no more, because God had taken him away",
+          "original_term": "הִתְהַלֵּךְ אֶת־הָאֱלֹהִים (hithallek et-ha'Elohim) — walking in close fellowship with God",
+          "explanation_zh": "和合本“与神同行”庄重凝练，而现代译本加上“亲密”，更贴近希伯来文反身语态所表达的持续、亲近的相交关系。同时，“被上帝接去”也比略显生硬的“将他取去”更温暖清晰地传达出上帝主动迎接以诺的含意。",
+          "explanation_en": "While the 1919 CUV phrasing 'walked with God' is faithfully concise, the modern Chinese wording adds 'closely' (亲密) to reflect the Hebrew Hithpael verb form conveying ongoing, intimate fellowship. Likewise, 'was received/taken up by God' (被上帝接去) reads more warmly and clearly than the older 'took him away' (将他取去)."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "必为我们的操作和手中的劳苦安慰我们",
+          "modern_phrase": "这孩子必使我们从艰辛劳苦中得安慰",
+          "bsb_phrase": "May this one comfort us in the labor and toil of our hands",
+          "original_term": "מַעֲשֶׂה (ma'aseh) — labor/work; נָחַם (nacham) — to comfort, wordplay on Noah",
+          "explanation_zh": "和合本中的“操作”在1919年指体力劳作，但在今天容易被误解为“操作机器”，且前后句重复略显拗口。现代译本结合BSB的语序，改用“艰辛劳苦”，并顺畅地呈现拉麦因“挪亚”之名而寄托的安慰与盼望。",
+          "explanation_en": "In 1919 Chinese, 操作 meant physical labor, whereas today it usually suggests operating a machine or procedure, and the repeated phrasing in CUV feels cumbersome. The modern Chinese rendering uses 'hardship and toil' (艰辛劳苦) and streamlines the sentence so Lamech's wordplay linking Noah's name with comfort shines through clearly, much like the BSB."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "世人败坏与建造方舟",
+      "title_en": "Human Corruption and the Ark",
+      "summary_zh": "人类不断增多后，世间的罪恶和暴行日益深重，使耶和华心中伤痛，决定用洪水毁灭地上的活物。然而，与上帝同行的挪亚在祂面前蒙恩。上帝向挪亚宣告审判并承诺与他立约，详细吩咐他建造三层方舟、贮存食物，带领家人和各类动物存活下来。",
+      "summary_en": "As humanity multiplies, widespread wickedness and violence fill the earth, grieving the LORD so deeply that He resolves to blot out living creatures with a flood. Yet Noah, who walks with God, finds favor in His eyes. God announces the coming judgment, promises to establish a covenant with Noah, and gives detailed instructions to build a three-deck ark to preserve his family and every kind of creature.",
+      "context_zh": "本章承接创世记前五章的创造、堕落与家谱记载，开启了洪水叙事的序幕，并正式引出挪亚一家的故事。叙述者交替呈现耶和华对全地状况的观察与叹息，以及祂直接向挪亚发出的审判宣告与造舟指令。",
+      "context_en": "Following the creation, fall, and early genealogies of chapters 1–5, this chapter opens the flood narrative and introduces the account of Noah. The narrator moves between the LORD’s grief-filled assessment of human corruption and His direct speech instructing Noah to prepare the ark.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "在全地罪恶满盈、审判迫在眉睫的暗夜里，“惟有挪亚”四个字（现代译本“只有挪亚”）成为整章的转折点。挪亚得以存活，根基首先是他在耶和华面前“蒙恩”。",
+      "key_verse_note_en": "Amid sweeping corruption and impending judgment, this verse marks the hopeful hinge of the chapter. Noah’s rescue begins not with human achievement alone, but with finding favor in the eyes of the LORD.",
+      "briefing_intro_zh": "欢迎来到创世记第六章。人类增多，罪恶和暴行却蔓延大地，让上帝心中伤痛。但在一片黑暗中，挪亚在主面前蒙了恩典。今天我们一起来听，上帝如何吩咐挪亚建造方舟，在即将来临的洪水中保存生命。",
+      "briefing_intro_en": "Welcome to Genesis chapter six. As humanity multiplies, wickedness and violence fill the earth, grieving the heart of God. Yet right in the middle of that darkness, one man named Noah finds favor with the Lord. Let us listen as God prepares a flood and calls Noah to build an ark.",
+      "briefing_takeaway_zh": "在遍地暴行之中，挪亚与上帝同行，并且照着祂的吩咐把一切都办好了。愿我们也能在喧嚣的世代里，怀着顺服的心，信靠这位既公义又立约施恩的上帝。",
+      "briefing_takeaway_en": "Amid widespread violence, Noah walked with God and did everything precisely as He commanded. Even in a troubled world, we can trust this righteous, covenant-keeping God and respond with quiet, faithful obedience.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "那时候有伟人在地上",
+          "modern_phrase": "地上出现了巨人",
+          "bsb_phrase": "The Nephilim were on the earth",
+          "original_term": "נְפִלִים (nephilim) — Nephilim, traditionally understood as giants or mighty fallen figures",
+          "explanation_zh": "在现代汉语中，“伟人”通常指功勋卓著的杰出人物，容易让读者误解这节经文的含义。1919年和合本用“伟人”意指身材魁梧高大之人，而现代译本的“巨人”与BSB音译的“Nephilim”都更忠实准确地保留了希伯来原词的语意与神秘色彩。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term weiren (伟人) usually means a noble, admired historical figure, which can easily mislead modern readers. The modern Chinese rendering 'giants' (巨人) alongside the BSB transliteration 'Nephilim' conveys the original Hebrew term much more accurately without adding unintended praise."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "在当时的世代是个完全人",
+          "modern_phrase": "在当时的世代是个纯全无过的人",
+          "bsb_phrase": "blameless in his generation",
+          "original_term": "תָּמִים (tamim) — blameless, wholehearted, possessing integrity",
+          "explanation_zh": "和合本的“完全人”在今天听起来容易被理解为“毫无瑕疵、绝不犯罪的完美人”。现代译本的“纯全无过的人”和BSB的“blameless”更贴切地传达了原词在当时世代中行为正直、全心忠于上帝的意思。",
+          "explanation_en": "To modern ears, the 1919 CUV phrase 'complete/perfect person' (完全人) can sound like sinless perfection. Both 'pure and without reproach' (纯全无过的人) and the BSB’s 'blameless' capture the Hebrew sense of wholeness and moral integrity within Noah’s generation more clearly."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "进入方舟与大洪水",
+      "title_en": "Entering the Ark and the Flood",
+      "summary_zh": "耶和华吩咐挪亚带全家和各类动物进入方舟，其中洁净的动物和飞鸟各带七公七母，不洁净的动物各带一公一母，挪亚完全照办。七天后，在挪亚六百岁那年的二月十七日，深渊的泉源裂开、天上的水闸打开，大雨连降四十昼夜。洪水高出群山七米，淹没大地一百五十天，地上一切有生命气息的活物都被毁灭，只有挪亚和方舟里的生命得以保全。",
+      "summary_en": "The LORD commands Noah to bring his family and the animals into the ark—seven pairs of every clean animal and bird, and one pair of every unclean animal—and Noah does everything commanded. Seven days later, in Noah's six hundredth year on the seventeenth day of the second month, the fountains of the great deep burst forth, the floodgates of the heavens opened, and rain fell for forty days and nights. The waters rose fifteen cubits above the mountaintops and prevailed for 150 days, wiping out every living creature on dry land while preserving Noah and everyone inside the ark.",
+      "context_zh": "本章是《创世记》洪水叙事的高潮，耶和华在开篇亲自发话召唤挪亚全家登船。随后叙述者以庄重的笔调记录了灾难爆发、天地被淹没以及方舟蒙保全的经过。",
+      "context_en": "This chapter marks the climax of the Genesis flood account, opening with the LORD speaking directly to summon Noah and his family aboard. The narrator then solemnly records the sudden onset of the deluge, the covering of the earth, and the preservation of those inside the ark.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "耶和华亲手关上方舟的门，既是公义的审判，也是至深的保护。门外是即将吞没大地的洪水，门内则是挪亚全家和所有活物安稳的避难所。",
+      "key_verse_note_en": "The LORD personally shutting the door captures both solemn judgment and tender protection. Outside lies the coming deluge, while inside rests absolute safety for Noah's family and every creature aboard.",
+      "briefing_intro_zh": "欢迎来到《创世记》第七章。现在到了进入方舟的时刻。这一章将带我们走进深渊裂开、天闸大开的暴雨之日，同时见证挪亚毫无保留的顺服。聆听时，请特别留意是谁亲手关上了方舟的门。",
+      "briefing_intro_en": "Welcome to Genesis chapter seven. The moment has come to step inside the ark. As Noah obeys every command, the fountains of the deep burst forth and the heavens open wide. As you listen, notice the quiet, unforgettable moment right before the floodwaters rise: who shuts the door?",
+      "briefing_takeaway_zh": "洪水翻涌了整整一百五十天，但方舟始终平稳漂浮。上帝亲自关上的那扇门，既是公义的界线，更是恩典的庇护。愿你今天也安息在祂信实的保守之中。",
+      "briefing_takeaway_en": "For one hundred fifty days the waters prevailed, yet the ark stayed safely afloat. The door the LORD closed stood as both solemn judgment and faithful shelter. May you rest today inside the security of his care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "地上一切的昆虫",
+          "modern_phrase": "地上的一切爬虫",
+          "bsb_phrase": "everything that crawls along the ground",
+          "original_term": "רֶמֶשׂ (remes) — crawling or creeping creatures",
+          "explanation_zh": "在现代汉语里，昆虫专指六足节肢动物，容易让读者以为只有虫子上了方舟。现代中文译本译为爬虫，与英译本一致，准确涵盖了希伯来文所指一切在地上爬行的中小动物。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term suggests only insects, which narrows the meaning too far for contemporary readers. Both the modern Chinese rendering and the BSB capture the broader Hebrew category of all creatures that crawl or creep along the ground."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "天上的窗户也敞开了",
+          "modern_phrase": "天上的水闸也打开了",
+          "bsb_phrase": "the floodgates of the heavens were opened",
+          "original_term": "אֲרֻבֹּת הַשָּׁמַיִם (arubbot hashshamayim) — floodgates or sluices of the heavens",
+          "explanation_zh": "和合本的窗户容易让人联想到日常家居的窗口，弱化了洪水倾泻的震撼画面。现代译本的水闸与英译本的 floodgates 精准传达了希伯来文所描绘的大水破闸而出、宇宙界线被打开的磅礴气势。",
+          "explanation_en": "The 1919 CUV wording sounds like ordinary household windows, softening the dramatic force of the scene. Both the modern Chinese and the BSB render the Hebrew metaphor as floodgates, vividly conveying the torrential release of the waters above."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "洪水消退与新的开始",
+      "title_en": "The Waters Recede and a New Start",
+      "summary_zh": "上帝眷顾挪亚和方舟里的万物，使大风吹过大地，洪水渐渐消退，方舟最终停在亚拉腊山上。挪亚先后放出乌鸦和鸽子试探水情，等大地完全干透后，才按上帝的吩咐带领家人和各类动物走出方舟。随后他筑坛献祭，耶和华在心里应许不再因人的缘故咒诅大地，也不再毁灭一切活物，只要大地尚存，四季与昼夜的秩序必不停息。",
+      "summary_en": "Remembering Noah and every creature in the ark, God sends a wind across the earth so the floodwaters recede and the ark comes to rest on the mountains of Ararat. After sending out a raven and then a dove three times to test the ground, Noah leads his family and all the animals out once the earth is fully dry. Noah builds an altar and offers burnt offerings, and the LORD resolves never again to curse the ground or destroy all living creatures, promising that the rhythms of seasons and day and night will endure.",
+      "context_zh": "这是创世记大洪水叙事的转折点与高潮。经历漫长的暴雨和淹没之后，叙事从审判断然转向拯救与重建，主要由叙述者推进，并在结尾记下上帝对挪亚的吩咐与心中的应许。",
+      "context_en": "This chapter marks the turning point in Genesis's flood narrative, shifting from judgment to restoration and a new beginning. The narrator guides us through the receding waters before recording God's command to leave the ark and His inner promise of mercy.",
+      "key_verse_ref": "21-22",
+      "key_verse_note_zh": "即便上帝深知人从小就心存恶念，祂仍在挪亚献祭后应许不再因人而咒诅大地、不再毁灭一切活物，并用播种收割、寒暑昼夜永不停息来保证受造界的稳定秩序。",
+      "key_verse_note_en": "Even while acknowledging that every inclination of the human heart is evil from youth, the LORD responds to Noah's sacrifice with an enduring promise of restraint and mercy, guaranteeing the steady rhythm of seasons, seedtime, harvest, and day and night.",
+      "briefing_intro_zh": "欢迎来到创世记第八章。经历了漫长的洪水之后，这一章以一句温暖的话语拉开序幕：上帝眷顾挪亚。请安静倾听风吹过大地、方舟停靠高山的时刻，感受从漫长等待走向全新开始的希望。",
+      "briefing_intro_en": "Welcome to Genesis chapter eight. After the long storm of the flood, this chapter opens with a tender turning point: God remembered Noah. As you listen, notice the quiet patience of waiting for the waters to recede, and hear God's faithful promise as a renewed world emerges.",
+      "briefing_takeaway_zh": "走出方舟后，挪亚做的第一件事不是盖房子，而是筑坛敬拜。愿我们记住，上帝的怜悯托住人的软弱，祂所立定的生命节奏永不停息。",
+      "briefing_takeaway_en": "Notice that Noah's first act on dry ground is not building a house, but offering worship. May this chapter remind you that God's mercy holds steady even amid human weakness, securing every season ahead.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "渊源和天上的窗户",
+          "modern_phrase": "深渊的泉源和天上的水闸",
+          "bsb_phrase": "The springs of the deep and the floodgates of the heavens",
+          "original_term": "מַעְיְנֹת תְּהוֹם (ma'yenot tehom) / אֲרֻבֹּת הַשָּׁמַיִם (arubbot hashshamayim) — springs of the deep and floodgates of heaven",
+          "explanation_zh": "1919年和合本译作「渊源和天上的窗户」，在现代汉语中「渊源」容易被理解为事物的根源，而「窗户」也弱化了洪水倾泻的震撼意象。现代译本与BSB将原文的宇宙水源意象精准译为「深渊的泉源」和「天上的水闸」，使画面更加清晰直观。",
+          "explanation_en": "The 1919 CUV renders this phrase with terms that today suggest an abstract origin ('渊源') and ordinary windows ('窗户'). Modern Chinese and the BSB capture the vivid ancient imagery behind the Hebrew text—the underground springs of the deep and the massive floodgates of the heavens being shut."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "稼穑",
+          "modern_phrase": "播种收割",
+          "bsb_phrase": "seedtime and harvest",
+          "original_term": "זֶרַע וְקָצִיר (zera' ve-qatsir) — sowing/seedtime and harvest",
+          "explanation_zh": "和合本沿用古汉语典雅词汇「稼穑」指代春耕秋收，但对当代读者来说较为生僻难懂。现代译本与BSB直接译为「播种收割」（seedtime and harvest），忠实保留了希伯来原文描绘农耕循环的朴实画面。",
+          "explanation_en": "The 1919 CUV uses the classical, literary term '稼穑' (jiàsè), which is unfamiliar to most contemporary Chinese readers. Modern Chinese ('播种收割') and the BSB ('seedtime and harvest') render the Hebrew pair plainly and vividly, highlighting the steady annual cycle of planting and reaping."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "彩虹立约与挪亚晚年",
+      "title_en": "The Rainbow Covenant and Noah’s Later Years",
+      "summary_zh": "洪水过后，上帝祝福挪亚和他的儿子们，允许人以动物为食，但严禁吃带血的肉，并因着上帝的形象重申人类生命的宝贵与杀人当受追究的公义原则。接着，上帝与挪亚、他的后代及一切活物立下永约，以云中的彩虹为记号，应许不再用洪水毁灭大地。章末记述了挪亚栽种葡萄园醉酒、三个儿子的不同应对，以及挪亚宣告的咒诅与祝福，他共活了九百五十岁。",
+      "summary_en": "After the flood, God blesses Noah and his sons, permitting them to eat meat while forbidding its lifeblood and affirming the sanctity of human life made in God’s image. He then establishes an everlasting covenant with humanity and every living creature, setting the rainbow in the clouds as a sign that He will never again destroy the earth by flood. The chapter concludes with Noah’s vineyard and drunkenness, his sons’ contrasting responses, his curse on Canaan and blessings for Shem and Japheth, and his death at age 950.",
+      "context_zh": "挪亚一家刚刚走出方舟，面对经历洪水后的新世界。本章前半段是上帝在洪水后向挪亚和他的儿子们发表的第一段讲话，后半段则由叙述者记述挪亚的晚年与三个儿子的结局。",
+      "context_en": "Noah and his family have just stepped out of the ark into a newly cleansed world. The first half records God’s opening post-flood speech to Noah and his sons, while the second half narrates Noah’s later years and his words concerning his three sons.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "上帝把云中的彩虹立为立约的记号，向大地和一切活物显明他的应许信实永存，世界不再会被洪水毁灭。",
+      "key_verse_note_en": "God sets the rainbow in the clouds as a visible pledge of His everlasting covenant with the earth and every living creature, promising that a global flood will never happen again.",
+      "briefing_intro_zh": "洪水退去后，上帝向挪亚重申祝福与生命的神圣，并把彩虹放在云中作为永恒的约。随后，本章也坦诚记述了挪亚的软弱与他对三个儿子的宣告。让我们带着平静的心，一起聆听创世记第九章。",
+      "briefing_intro_en": "Welcome to Genesis chapter nine. After the flood, God renews His blessing, affirms the sacred value of human life, and places a rainbow in the clouds as a lasting covenant. The chapter also speaks honestly about human weakness within Noah’s family. Listen closely as a new world begins.",
+      "briefing_takeaway_zh": "即使在人类依然软弱、世界并不完美的时候，上帝依然信守他的彩虹之约，珍视每一个照他形象所造的生命。愿这份信实，今天也带给你平安。",
+      "briefing_takeaway_en": "Even when human weakness quickly resurfaces, God remains faithful to His covenant and guards the value of life made in His image. May that steady faithfulness bring you peace today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "一切的昆虫",
+          "modern_phrase": "爬虫",
+          "bsb_phrase": "every creature that crawls on the ground",
+          "original_term": "רָמַשׂ (ramas) — to crawl or move along the ground",
+          "explanation_zh": "和合本在百年前用昆虫泛指在地上爬行的小动物，但现代读者容易将它狭义地理解为现代生物学中的昆虫。现代中文圣经的爬虫配合英文的爬行生物，更贴近希伯来语原文描绘一切贴地爬行受造物的本意。",
+          "explanation_en": "The 1919 CUV used a term that modern Chinese readers naturally take to mean insects specifically, though it originally referred more broadly to small ground creatures. The modern Chinese rendering and the BSB phrasing more accurately capture the Hebrew verb for creatures that crawl along the earth."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "我必讨他的罪，就是向各人的弟兄也是如此",
+          "modern_phrase": "凡杀人的，我必追讨他的血债",
+          "bsb_phrase": "I will demand an accounting from anyone who takes the life of his fellow man",
+          "original_term": "דָּרַשׁ (darash) — to require or demand an accounting",
+          "explanation_zh": "和合本保留了希伯来文直译的句式，现代读者读到就是向各人的弟兄也是如此时容易略感费解。新译表达与英文相呼应，清晰点出上帝会为每一个被杀害的人向行凶者追究责任、讨回公道。",
+          "explanation_en": "Because the 1919 CUV follows the Hebrew idiom closely, its final clause about each person’s brother can sound cryptic to modern readers. Both cmncbs and BSB make the meaning unmistakably clear: God holds every person accountable for taking the life of a fellow human being."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "洪水后的列国起源",
+      "title_en": "The Table of Nations After the Flood",
+      "summary_zh": "本章记录洪水以后挪亚三个儿子闪、含、雅弗的后代如何繁衍成地上的各个民族。经文先列出分散在沿海国土的雅弗后裔，再记载含的后代——包括在示拿与亚述建国的宁录以及迦南各族，最后列出希伯的祖先闪的谱系。全章以总结收尾，说明地上的邦国都是按各自的宗族、语言、国土和民族从挪亚三子分散而出。",
+      "summary_en": "This chapter traces how the descendants of Noah's three sons—Shem, Ham, and Japheth—repopulated the earth after the flood. It lists Japheth's maritime descendants first, then Ham's line (including Nimrod's kingdoms from Shinar to Assyria and the Canaanite peoples), and finally Shem's line as the forefather of Eber, Peleg, and Joktan. It concludes by summarizing that all the nations of the earth spread out from these clans and generations.",
+      "context_zh": "创世记的叙述者在洪水事件结束、挪亚家庭重新蒙福之后，展开这份称为「列国表」的族谱。它在叙述顺序上紧接在第十一章巴别塔事件之前，交代洪水后各民族的分布。",
+      "context_en": "The narrator of Genesis presents this genealogy, known as the Table of Nations, right after the flood account and God's renewed blessing on Noah's household. Positioned just before the Tower of Babel story in chapter 11, it maps out the origins and distribution of the post-flood nations.",
+      "key_verse_ref": "32",
+      "key_verse_note_zh": "本节收束整份列国表，概括全章主旨：洪水以后，地上各个民族都源于挪亚的三个儿子，并按着各自的宗族和支派分散立国。",
+      "key_verse_note_en": "This closing verse sums up the entire Table of Nations: after the flood, all the nations of the earth spread out from the clans and generations of Noah's three sons.",
+      "briefing_intro_zh": "欢迎来到创世记第十章。洪水过后，这段经文像展开一张世界地图，记录挪亚的三个儿子雅弗、含和闪的后代如何分散各地，形成列国。聆听时，不妨留意经文如何交代不同民族的语言、疆域与起源。",
+      "briefing_intro_en": "Welcome to Genesis chapter ten. After the flood, this chapter unfolds like an ancient map, tracing how the descendants of Noah's sons, Japheth, Ham, and Shem, spread out across the earth. As you listen, notice the repeated rhythm of clans, languages, lands, and nations taking shape.",
+      "briefing_takeaway_zh": "听完这一长串名字，我们看到地上的各个民族都源于同一个家庭。人类虽按语言和疆域分散各处，却共同出自挪亚的后代，在创世记的宏大叙事里彼此相连。",
+      "briefing_takeaway_en": "Even through a long list of ancient names, this chapter reminds us that the nations of the earth share one family tree. Scattered by language and land, every people group still traces its roots back to Noah's household.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "将各国的地土、海岛分开居住，各随各的方言、宗族立国",
+          "modern_phrase": "各按宗族、语言和民族分散在沿海自己的国土上",
+          "bsb_phrase": "the maritime peoples separated into their territories, according to their languages, by clans within their nations",
+          "original_term": "אִיֵּי הַגּוֹיִם (iyyey haggoyim) — coastlands of the nations; לָשׁוֹן (lashon) — tongue/language",
+          "explanation_zh": "1919年和合本中的「海岛」和「方言」在今天容易让人误解为孤立岛屿与地方口音。现代译本改译为「沿海自己的国土」和「语言」，更准确地传达了希伯来文所指的沿岸地区与不同民族的语言。",
+          "explanation_en": "In 1919 CUV, the older terms rendered as islands and dialects can mislead modern readers into picturing isolated islands and regional accents. Modern translations clarify the Hebrew phrases as coastal/maritime territories and distinct languages."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "他为世上英雄之首",
+          "modern_phrase": "宁录是世上第一位勇士",
+          "bsb_phrase": "who began to be a mighty one on the earth",
+          "original_term": "הֵחֵל לִהְיוֹת גִּבֹּר (hechel lihyot gibbor) — began to be a mighty one/warrior",
+          "explanation_zh": "和合本译作「英雄之首」，在现代汉语里「英雄」带有较强的正面道德赞誉，且「之首」偏文言。现代译本译为「第一位勇士」，与英文「mighty one」相呼应，更贴合希伯来文强调强权与勇武的原意。",
+          "explanation_en": "The 1919 CUV wording sounds classical and uses a term that today strongly implies a noble moral hero. Rendering it as the first warrior or mighty one better preserves the Hebrew sense of formidable strength and power without adding moral praise."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "巴别塔与闪的后代",
+      "title_en": "The Tower of Babel and Shem's Line",
+      "summary_zh": "洪水过后，天下人仍使用同一种语言，他们在示拿平原聚集，烧砖造城并建起高耸入云的塔，想要为自己扬名、免得分散。耶和华下来察看，变乱他们的语言，将他们分散到普天之下，那城因此被称为巴别。随后经文记录从闪到他拉的家谱，并交代他拉带着亚伯兰、罗得和不能生育的撒莱离开迦勒底的吾珥前往迦南，最终在哈兰定居去世。",
+      "summary_en": "After the flood, all humanity shares one language and settles on the plain of Shinar, baking bricks to build a city and a sky-high tower to make a name for themselves and avoid being scattered. The LORD comes down, confuses their language, and disperses them across the earth, giving the city the name Babel. The chapter then traces Shem's lineage to Terah, introducing Abram, Lot, and barren Sarai as Terah leads them from Ur of the Chaldeans toward Canaan before settling and dying in Haran.",
+      "context_zh": "本章是创世记太古历史（第1至11章）的收尾，紧接第十章列国志，回溯并解释了各族语言与分布的由来，同时通过闪与他拉的家谱将叙事引入亚伯兰家族的故事。",
+      "context_en": "This chapter concludes the primeval history of Genesis (chapters 1 to 11). Following the Table of Nations in chapter 10, it explains the origin of divided languages and scattered peoples before narrowing the focus through Shem's and Terah's genealogies to Abram's household.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "人类想靠造城筑塔为自己扬名、拒绝分散，这句自白的骄傲动机成为巴别塔事件的转折点，引出了耶和华变乱语言与分散世人的回应。",
+      "key_verse_note_en": "The builders' stated desire to make a name for themselves and resist being scattered exposes the pride at the heart of Babel, prompting the LORD to confuse their language and disperse them.",
+      "briefing_intro_zh": "今天我们来到创世记第十一章。众人聚集在示拿平原，试图建塔扬名，却被上帝变乱语言而分散。随后经文穿过闪的家谱，带我们走向亚伯兰的家族。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to Genesis chapter eleven. Here we watch humanity gather on the plain of Shinar to build a tower and make a name for themselves, only to be scattered by the Lord. Then the camera zooms in on Shem's family line, introducing Abram and Sarai. Let's listen together.",
+      "briefing_takeaway_zh": "人类渴望靠自己筑起高塔、留住名声，却终究分散在全地。然而上帝并未放弃人类，他正默默预备亚伯兰的家族，新的篇章即将开启。",
+      "briefing_takeaway_en": "Human pride tries to secure its own name through towers of brick and tar, yet God scatters those plans. Even amid loss and Sarai's barrenness, this family's journey toward Canaan prepares the next chapter of Scripture.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "口音、言语都是一样",
+          "modern_phrase": "用同一种语言，讲同一种话",
+          "bsb_phrase": "one language and a common form of speech",
+          "original_term": "שָׂפָה אֶחָת וּדְבָרִים אֲחָדִים (saphah achat u-devarim achadim) — literally 'one lip and one set of words'",
+          "explanation_zh": "和合本的“口音”在现代汉语中容易被误解为说话的腔调或方言口音。现代译本“用同一种语言，讲同一种话”与BSB一致，更准确地传达了希伯来原文“同一种语言”的意思。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term 口音 usually means a regional accent rather than a language. The modern rendering clearly matches the BSB and accurately reflects the Hebrew idiom for sharing a single unified language and vocabulary."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "拿石漆当灰泥",
+          "modern_phrase": "用柏油作灰泥",
+          "bsb_phrase": "tar instead of mortar",
+          "original_term": "חֵמָר (chemar) — natural bitumen or asphalt used as waterproof mortar",
+          "explanation_zh": "和合本的“石漆”是较早的译词，当代读者往往难以理解它指什么材料。现代译本改用“柏油”，呼应BSB的“tar”，清楚点明了古代美索不达米亚平原用于黏合砖块的天然沥青。",
+          "explanation_en": "The 1919 CUV term 石漆 (literally 'stone lacquer') is archaic and opaque to most contemporary readers. Rendering it as 柏油 ('asphalt/tar') alongside the BSB's 'tar instead of mortar' clarifies that the builders used natural Mesopotamian bitumen as waterproof adhesive."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "蒙召应许与下埃及",
+      "title_en": "Abram's Call and Journey to Egypt",
+      "summary_zh": "耶和华呼召亚伯兰离开家乡和父家，应许使他成为大国，并让世上万族因他蒙福。亚伯兰顺服迁往迦南，在示剑和伯特利筑坛敬拜，后来因当地遭遇严重饥荒而下到埃及暂住。在埃及，亚伯兰出于恐惧让妻子撒莱冒充妹妹，导致她被带入法老王宫，但耶和华降下重病干预，使法老将撒莱归还并送走他们一行。",
+      "summary_en": "The LORD calls Abram to leave his homeland and father's household, promising to make him a great nation and bless all families of the earth through him. Abram obeys and journeys into Canaan, building altars at Shechem and near Bethel, until a severe famine drives him down to Egypt. There, fearing for his life, Abram asks Sarai to say she is his sister and she is taken into Pharaoh's palace, but the LORD strikes Pharaoh's household with severe plagues so that Pharaoh returns her and sends them away.",
+      "context_zh": "创世记从这里转入神拣选亚伯兰一家、借以恢复祝福的新阶段。本段由叙述者记载耶和华直接向七十五岁的亚伯兰发出呼召，以及他进入迦南和暂住埃及的经历。",
+      "context_en": "Genesis shifts here to a new stage in which God chooses Abram's family to begin restoring blessing to the world. The narrator records the LORD's direct call to seventy-five-year-old Abram, followed by his arrival in Canaan and temporary stay in Egypt.",
+      "key_verse_ref": "2-3",
+      "key_verse_note_zh": "这两节揭示了神呼召亚伯兰的核心心意：神赐福给他，不只是为了他个人或后裔，更是要借着他的顺服，让世上万族都因他蒙福。",
+      "key_verse_note_en": "These verses capture the heart of Abram's call: God blesses him not only for himself or his descendants, but so that through his obedience every family on earth may share in the blessing.",
+      "briefing_intro_zh": "欢迎来到创世记第十二章。在这一章里，神呼召七十五岁的亚伯兰离开熟悉的家乡，踏上未知的应许之路，要让全地万族因他蒙福。让我们带着盼望，一起聆听这段关于信心、软弱与神信实守护的故事。",
+      "briefing_intro_en": "Welcome to Genesis chapter twelve. In this turning point, God calls seventy-five-year-old Abram to leave everything familiar for a land he has never seen, promising to bless the whole world through him. Listen closely to both his bold obedience and the quiet faithfulness of God when Abram stumbles.",
+      "briefing_takeaway_zh": "这一章提醒我们，神从来不是因为人完美无瑕才拣选使用。即便我们在恐惧中软弱跌倒，神依然信实守约，亲自扭转局面，成就祂祝福万族的美好计划。",
+      "briefing_takeaway_en": "This chapter reminds us that God does not choose people because they are flawless. Even when fear leads Abram to falter, God remains faithful to his promise, stepping in to protect and move his plan of blessing forward.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "你也要叫别人得福",
+          "modern_phrase": "你必成为别人的祝福",
+          "bsb_phrase": "so that you will be a blessing",
+          "original_term": "וֶהְיֵה בְּרָכָה (vehyeh berakhah) — command and promise: be a blessing",
+          "explanation_zh": "1919年和合本“你也要叫别人得福”传达了祝福的结果，但cmncbs与BSB更贴近希伯来语的名词结构（既是命令也是应许），点明亚伯兰本身要成为别人的祝福，使使命感更加鲜明。",
+          "explanation_en": "The 1919 CUV communicates the result ('cause others to be blessed'), while cmncbs and BSB reflect the striking Hebrew noun phrase—functioning as both command and promise—showing that Abram himself is called to become a blessing."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "使我因你得平安",
+          "modern_phrase": "这样他们会因为你而善待我",
+          "bsb_phrase": "so that I will be treated well for your sake",
+          "original_term": "יִיטַב־לִי בַעֲבוּרֵךְ (yitav-li ba'avurekh) — that it may go well with me for your sake",
+          "explanation_zh": "1919年和合本“得平安”在现代中文里显得较为含蓄笼统，容易让人只想到“平安无事”。cmncbs“善待我”与BSB的“be treated well”更准确地呈现了希伯来语动词的原意，与第16节法老厚待亚伯兰形成呼应。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase 'obtain peace' sounds softened and vague. Both cmncbs ('treat me well') and BSB ('be treated well') accurately capture the concrete sense of the Hebrew verb, echoing how Pharaoh later treats Abram well in verse 16."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "谦让与应许的重申",
+      "title_en": "Generous Separation and Renewed Promise",
+      "summary_zh": "亚伯兰带着妻子、罗得和大量牲畜金银从埃及回到迦南，并在从前筑坛的地方再次求告耶和华。由于双方财物太多，牧人间起了纷争，亚伯兰为保亲情主动退让，任凭罗得先选土地；罗得挑中了水源充足的约旦河平原，渐渐迁到邪恶的所多玛附近。罗得离开后，耶和华向亚伯兰重申应许，要把他目光所及之地永远赐给他，并使他的后裔多如地上的尘土，亚伯兰便在希伯仑幔利橡树附近筑坛敬拜。",
+      "summary_en": "Abram returns from Egypt to Canaan with his wife, Lot, and great wealth, renewing his worship at the altar he had built earlier. When their growing flocks lead to quarrels between their herdsmen, Abram generously lets Lot choose first to preserve peace; Lot selects the well-watered plain of the Jordan and moves near wicked Sodom. After Lot departs, the LORD reaffirms his promise to give Abram all the land he can see forever and offspring as numerous as the dust of the earth, and Abram settles near Mamre at Hebron to build an altar.",
+      "context_zh": "本章紧接亚伯兰从埃及返回的旅程，位于创世记亚伯兰蒙召后的早年故事中。叙述者讲述了亚伯兰与罗得的分家经过，并穿插了亚伯兰劝和的话语以及耶和华对亚伯兰的应许。",
+      "context_en": "This chapter follows Abram's return from Egypt in the early portion of the patriarchal narrative in Genesis. The narrator recounts the separation of Abram and Lot, framing direct speeches from Abram appealing for peace and from the LORD renewing his covenant promise.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "在亚伯兰主动放手、让罗得先挑肥沃平原之后，神亲自向他保证，眼前东西南北的一切土地都会永远赐给他和他的后裔，凸显信心与应许的可靠。",
+      "key_verse_note_en": "Right after Abram generously lets Lot take the lush plain, God personally assures him that all the land in every direction will be given to him and his offspring forever, underscoring that trust in God outlasts self-seeking choices.",
+      "briefing_intro_zh": "欢迎收听创世记第十三章。从埃及返回迦南后，亚伯兰和侄儿罗得的牲畜多得难以共处。亚伯兰主动让罗得先挑选土地，自己则信靠神的带领。听一听他放手之后，耶和华向他重申了怎样的应许。",
+      "briefing_intro_en": "Welcome to Genesis chapter thirteen. Returning from Egypt, Abram and his nephew Lot find that their growing flocks can no longer share the land. Rather than fighting, Abram generously invites Lot to choose first. Listen closely for what God promises Abram right after Lot leaves.",
+      "briefing_takeaway_zh": "罗得看重眼前的富饶，亚伯兰却把最好的选择权让给亲人。当我们愿意在纷争中退让、把未来交给神时，神自己的应许往往比我们抓紧的更长久。",
+      "briefing_takeaway_en": "Lot looked for immediate prosperity, while Abram chose peace and trusted God with the rest. When we let go of striving, God reminds us that his promises last far longer than anything we grasp for ourselves.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "使他们不能同居",
+          "modern_phrase": "他们无法住在一起",
+          "bsb_phrase": "they were unable to coexist",
+          "original_term": "לָשֶׁבֶת יַחְדָּו (lashevet yachdav) — to dwell together",
+          "explanation_zh": "和合本中的「同居」在1919年原指一同居住，但如今在现代汉语里容易让人联想到其他含义。新译本「无法住在一起」与BSB的「unable to coexist」更自然准确地传达了土地无法容纳两家人共处的原意。",
+          "explanation_en": "In 1919 Chinese, \"同居\" simply meant dwelling together, but in contemporary usage it carries an unrelated romantic connotation. Rendering it as \"他们无法住在一起\" alongside BSB's \"they were unable to coexist\" clearly reflects the Hebrew sense of sharing the same land."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "在耶和华未灭所多玛、蛾摩拉以先",
+          "modern_phrase": "在耶和华毁灭所多玛和蛾摩拉之前",
+          "bsb_phrase": "before the LORD destroyed Sodom and Gomorrah",
+          "original_term": "לִפְנֵי שַׁחֵת (lifnei shachet) — before destroying",
+          "explanation_zh": "和合本沿用偏文言的「未……以先」句式，当代读者读起来略显拗口。现代译本改为「在……之前」，与BSB的语序一致，让这段历史背景一目了然。",
+          "explanation_en": "The 1919 CUV uses the classical \"未...以先\" construction, which feels somewhat archaic today. The modern Chinese \"在……之前\" and BSB's \"before the LORD destroyed Sodom and Gomorrah\" present the historical timeline clearly and naturally."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "营救罗得与麦基洗德",
+      "title_en": "Abram Rescues Lot and Meets Melchizedek",
+      "summary_zh": "示拿与以拦等四王联合攻打所多玛等五王，在西订谷获胜并掳走了亚伯兰的侄儿罗得。亚伯兰率领三百一十八名壮丁夜袭敌军，成功救回罗得并夺回所有财物。凯旋后，撒冷王兼至高上帝的祭司麦基洗德祝福亚伯兰，亚伯兰献上十分之一，并拒收所多玛王的战利品，唯独尊崇上帝。",
+      "summary_en": "A coalition of four eastern kings defeats five local kings, including Sodom and Gomorrah, and carries off Abram's nephew Lot. Abram mobilizes 318 trained men for a night raid, defeats the invaders, and brings back Lot along with all the captives and goods. Afterward, Melchizedek king of Salem and priest of God Most High blesses Abram and receives a tenth of everything, while Abram refuses to take any spoils from the king of Sodom.",
+      "context_zh": "紧接前章罗得选择迁居所多玛，本章叙述亚伯兰在迦南地卷入列王争战。全文以叙述者视角记录战争、营救与献祭，其中穿插麦基洗德的祝福以及亚伯兰与所多玛王的对话。",
+      "context_en": "Following Lot's move toward Sodom in the previous chapter, this narrative places Abram in the middle of a regional war among ancient kings. The narrator recounts the battle and rescue, framing the closing dialogue between Melchizedek, the king of Sodom, and Abram.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "麦基洗德的祝福道出全章核心：亚伯兰能救回罗得、大败敌军，全靠创造天地、至高上帝的赐福与交付；亚伯兰献上十分之一，并以拒绝所多玛王的财物回应这一告白。",
+      "key_verse_note_en": "Melchizedek's blessing states the theological heart of the chapter: Abram's unlikely victory belongs to God Most High, Creator of heaven and earth. Abram responds both by giving a tenth to Melchizedek and by refusing wealth from the king of Sodom.",
+      "briefing_intro_zh": "欢迎来到创世记第十四章。迁往所多玛的罗得意外卷入列王大战并被掳走。听的时候，留意亚伯兰如何冒险营救侄儿，又在凯旋后面对两位截然不同的王。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Genesis chapter fourteen. After Lot settles in Sodom, a regional war sweeps him away as a captive. As you listen, notice Abram's courageous rescue mission and how he responds to two very different kings after the victory. One brings a blessing, the other offers a deal.",
+      "briefing_takeaway_zh": "真正的胜利来自至高上帝。亚伯兰宁可一无所得，也不愿让别人说自己靠交易致富。愿你今天也像他一样，把荣耀归给上帝，守住内心的清醒与自由。",
+      "briefing_takeaway_en": "True victory comes from God Most High. Abram refuses to let the king of Sodom claim credit for his success. Today, remember who truly provides for you, and walk with that same steady integrity.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "石漆坑",
+          "modern_phrase": "柏油坑",
+          "bsb_phrase": "tar pits",
+          "original_term": "בֶּאֱרֹת חֵמָר (be'erot chemar) — bitumen or tar pits",
+          "explanation_zh": "一九一九年和合本沿用古旧词汇「石漆」来指代天然沥青。现代中文译本改为「柏油坑」，与英文「tar pits」相呼应，让现代读者一眼就能明白西订谷的危险地形。",
+          "explanation_en": "The 1919 CUV uses the archaic term '石漆' (literally stone lacquer) for natural bitumen. Rendering it as '柏油坑' in modern Chinese and 'tar pits' in BSB immediately conveys the hazardous terrain of the Valley of Siddim."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "大马士革左边的何把",
+          "modern_phrase": "大马士革北面的何巴",
+          "bsb_phrase": "Hobah, north of Damascus",
+          "original_term": "מִשְּׂמֹאל לְדַמָּשֶׂק (missmol le-Dammaseq) — to the left of (i.e., north of) Damascus",
+          "explanation_zh": "古希伯来人习惯面向东方辨认方位，因此「左边」其实是指「北面」。和合本直译为「左边」，容易让现代读者感到困惑；现代译本直接译作「北面」，准确还原了亚伯兰追击的真实路线。",
+          "explanation_en": "Ancient Hebrew oriented directions while facing east, so 'to the left' meant 'to the north.' The 1919 CUV preserves the literal wording, which can mislead modern readers, while cmncbs and BSB clearly give the actual compass direction."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "耶和华与亚伯兰立约",
+      "title_en": "God's Covenant With Abram",
+      "summary_zh": "耶和华在异象中安慰仍无子嗣的亚伯兰，应许他将有亲生的儿子，并领他仰望星空，宣告他的后裔将多如繁星；亚伯兰信靠神，神便算他为义人。随后亚伯兰按神吩咐预备祭物，神在异象中预告他的后裔必在异乡被奴役四百年后再重返此地。夜幕降临时，冒烟的火炉与点着的火炬从肉块中经过，耶和华正式与亚伯兰立约，将这片土地赐给他的后裔。",
+      "summary_en": "The LORD appears to Abram in a vision to comfort him about remaining childless, promising an heir from his own body and descendants as numerous as the stars, and Abram's faith is credited to him as righteousness. When Abram asks how he can know he will possess the land, God directs him to prepare halved animal offerings and foretells four hundred years of slavery before his descendants return. At nightfall, a smoking firepot and flaming torch pass between the halves as the LORD formally makes a covenant granting the land to Abram's descendants.",
+      "context_zh": "本章紧接此前发生的事，在亚伯兰领受最初的呼召却仍未有后裔之际展开。全章主要是耶和华在异象中与亚伯兰的对话，回应他对继承人与土地应许的疑问，并确立正式的盟约。",
+      "context_en": "Following earlier events and Abram's initial call, Abram still lacks a son to carry on his line. This chapter unfolds as a dialogue in a vision between the LORD and Abram, addressing his concerns about an heir and the promised land through a solemn covenant.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这是整章乃至整部圣经关于因信称义的核心宣告。经文表明亚伯兰早已是信靠神的人，他回应神的信实，神便算他为义人，新约书信也曾多次引用这节经文。",
+      "key_verse_note_en": "This central verse anchors the entire chapter and is quoted three times in the New Testament to illuminate righteousness by faith. The text highlights Abram's enduring trust in the LORD, who credits that faith to him as righteousness.",
+      "briefing_intro_zh": "你好，今天我们一起读创世记第十五章。在前面的呼召之后，亚伯兰心里依然惦记着没有儿子的忧虑。这一章里，神在异象中亲自安慰他，并用繁星和立约仪式坚固他的信心。",
+      "briefing_intro_en": "Welcome to Genesis chapter fifteen. Though God had already called him, Abram still felt the quiet ache of having no son. In this chapter, God speaks tenderly to his fears, points him to the night sky, and seals His promise with a solemn covenant. Let's listen together.",
+      "briefing_takeaway_zh": "读完这一章，我们看见信心并不是从不提问，而是在困惑中依然信靠神。当未来遥远模糊时，愿我们记得，神亲自以祂的信实担保祂的应许。",
+      "briefing_takeaway_en": "Genesis fifteen reminds us that faith can bring honest questions to God. Even when fulfillment feels far off, God confirms His promises Himself, and His faithfulness never fails.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "耶和华就以此为他的义",
+          "modern_phrase": "耶和华便算他为义人",
+          "bsb_phrase": "it was credited to him as righteousness",
+          "original_term": "חָשַׁב (chashav) — to reckon, count, or credit; צְדָקָה (tsedaqah) — righteousness",
+          "explanation_zh": "和合本「以此为他的义」表述较为凝练典雅，现代中文译本「算他为义人」与BSB的「credited to him as righteousness」则更清楚地还原了希伯来文动词「计入、算作」的核算意味，帮助读者理解义的地位是神所算给信靠祂的人。",
+          "explanation_en": "While the 1919 CUV wording is dignified and compact, both the modern Chinese rendering and the BSB bring out the accounting sense of the Hebrew verb chashav ('count, reckon, credit'), showing clearly that God counts Abram as righteous on the basis of his faith."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "那生在我家中的人就是我的后嗣",
+          "modern_phrase": "我家中的仆人将继承我的产业",
+          "bsb_phrase": "a servant in my household will be my heir",
+          "original_term": "בֶּן־בֵּיתִי (ben-beiti) — literally 'son of my house', meaning a household servant or dependent",
+          "explanation_zh": "和合本直译希伯来习语为「生在我家中的人」，并使用较书面的「后嗣」，现代读者容易误解为亲生子。现代中文译本与BSB将这一习语意译为「家中的仆人」和「继承我的产业」，准确传达了亚伯兰没有亲生儿子、只能由家仆继承家业的忧虑。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as 'one born in my house' and uses the archaic term '后嗣', which can obscure the distinction between a biological child and a dependent. The modern Chinese and BSB clarify that ben-beiti refers to a household servant becoming his heir."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "夏甲与看顾人的上帝",
+      "title_en": "Hagar and the God Who Sees",
+      "summary_zh": "在迦南住了十年仍未生育后，撒莱照当时习俗将埃及婢女夏甲给亚伯兰为妾，但夏甲怀孕后轻视撒莱，最终在苦待中逃入旷野。耶和华的天使在书珥路上的水泉旁找到她，吩咐她回去顺服，并应许赐她众多后裔和儿子以实玛利，意思是耶和华听见了她的苦情。夏甲称呼这位亲自眷顾她的神为“看顾人的上帝”，随后回去为八十六岁的亚伯兰生下了以实玛利。",
+      "summary_en": "After ten years in Canaan without a child, Sarai gives her Egyptian maidservant Hagar to Abram to build a family, but conflict breaks out when Hagar conceives and despises Sarai, leading Hagar to flee harsh treatment into the desert. Along the road to Shur, the angel of the LORD finds Hagar by a spring, instructs her to return and submit, and promises innumerable descendants through her son Ishmael, meaning the LORD has heard her cry of affliction. Hagar responds by calling the LORD the God who sees me, and later she bears Ishmael when Abram is eighty-six years old.",
+      "context_zh": "本章记载了亚伯兰和撒莱在等待应许之子期间，尝试以人的办法解决无子困境的故事，是创世记族长叙事中的重要转折。全章以第三人称叙述，穿插了撒莱、亚伯兰、夏甲与耶和华天使的对话。",
+      "context_en": "In the middle of Abram and Sarai's long wait for God's promised heir, Genesis 16 turns to their attempt to secure a child through a human plan. The narrator moves from tense family dialogue in Canaan to a direct encounter between Hagar and the angel of the LORD in the desert.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "在逃亡无助的旷野中，埃及婢女夏甲亲身经历了神的同在，并称呼耶和华为“看顾人的上帝”，显明神看见并垂听受苦之人的处境。",
+      "key_verse_note_en": "In her isolation as a fleeing servant, Hagar encounters the LORD personally and names him the God who sees her, showing that God notices and hears those in affliction.",
+      "briefing_intro_zh": "欢迎来到创世记第十六章。等待十年仍未得子，撒莱和亚伯兰尝试了自己的办法，却引发了冲突与逃亡。请留意接下来在旷野水泉边，神如何亲自寻找一位受伤的婢女，带来安慰与应许。",
+      "briefing_intro_en": "Welcome to Genesis chapter sixteen. After ten years in Canaan with no child, Sarai and Abram turn to a plan of their own, setting painful conflict in motion. As you listen, notice how the LORD steps into a lonely desert spring to find a runaway servant and speak hope to her.",
+      "briefing_takeaway_zh": "这一章提醒我们，即便在人的急躁与失误中，神依然没有离弃软弱的人。当你觉得孤单、不被看见时，记得旷野里的夏甲，神就是那位看顾你的上帝。",
+      "briefing_takeaway_en": "Even when human plans unravel and create real pain, God does not overlook the vulnerable. Like Hagar at the desert spring, you can rest knowing that the LORD hears your cry and is the God who sees you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "他必住在众弟兄的东边",
+          "modern_phrase": "他必与他所有的弟兄为敌",
+          "bsb_phrase": "he will live in hostility toward all his brothers",
+          "original_term": "עַל־פְּנֵי (al-penei) — literally 'in the face of,' denoting either 'east of' or 'in hostility toward'",
+          "explanation_zh": "希伯来语原词字面是“面对着”，既可指地理方位“在东边”，也可引申为关系上的对立。和合本保留了地理含义，而现代译本结合上文“跟人作对”的语境，更清晰地传达了这种与弟兄长期敌对的张力。",
+          "explanation_en": "The Hebrew idiom literally means 'in the face of,' which can signify either eastward geography or open opposition. While the 1919 CUV chose the geographical sense, modern translations align more clearly with the preceding line to highlight the ongoing relational hostility."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "在这里我也看见那看顾我的吗？",
+          "modern_phrase": "我竟然在这里看见了那位看顾我的。",
+          "bsb_phrase": "Here I have seen the One who sees me!",
+          "original_term": "רֹאִי (ro'i) — 'the One who sees me' (from רָאָה, ra'ah, to see)",
+          "explanation_zh": "希伯来原文在这里是一句充满惊叹的表达。和合本直译为带问号的句子，容易让现代读者误以为夏甲心存疑惑，而现代译本准确地还原了她意识到自己竟亲眼看见神后的惊喜与敬畏。",
+          "explanation_en": "In Hebrew, this line is an expression of stunned amazement rather than uncertainty. The 1919 CUV rendered it strictly as a question, which can sound doubtful to modern ears, whereas modern translations clearly convey Hagar's awe at encountering the God who sees her."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "立约改名与割礼记号",
+      "title_en": "New Names and the Covenant Sign",
+      "summary_zh": "亚伯兰九十九岁时，全能的上帝再次向他显现，与他立下永远的约，并赐给他们夫妇新名字——亚伯拉罕与撒拉。上帝设立割礼作为立约的记号，要求世世代代的男子在出生后第八日受礼，同时应许九十岁的撒拉明年必生儿子以撒，而以实玛利也必蒙福成为大国。亚伯拉罕虽然因惊奇而发笑，却在当天就顺服上帝，为自己、十三岁的以实玛利和全家男子行了割礼。",
+      "summary_en": "When Abram is ninety-nine, God Almighty appears to confirm an everlasting covenant and gives both Abram and Sarai new names—Abraham and Sarah. God establishes circumcision on the eighth day as the covenant sign and promises that ninety-year-old Sarah will bear a son named Isaac, while also assuring Abraham that Ishmael will be blessed and become a great nation. Though Abraham laughs in wonder, he obeys that very day by circumcising himself, thirteen-year-old Ishmael, and every male in his household.",
+      "context_zh": "本章发生在创世记的先祖叙事中，亚伯兰已年届九十九岁、以实玛利十三岁。全章几乎都由耶和华上帝亲自开口说话，重申并正式印证先前赐下的应许。",
+      "context_en": "This chapter falls in the patriarchal narrative of Genesis when Abram is ninety-nine years old and Ishmael is thirteen. The LORD God speaks directly through most of the chapter to formally confirm and seal his earlier promises.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这节经文道出了整份盟约的核心：这不只是土地与后裔的应许，更是上帝主动承诺要永远做亚伯拉罕和他世世代代子孙的上帝。",
+      "key_verse_note_en": "This verse captures the heart of the entire covenant: beyond land and descendants, God commits himself forever to be the God of Abraham and his descendants.",
+      "briefing_intro_zh": "亚伯兰九十九岁那年，上帝再次向他显现，重申永远的约。这一章里，他和妻子撒莱获得新名字，上帝赐下割礼作为记号，并应许撒拉明年生下以撒。让我们静下心来，一起聆听上帝信实的应许。",
+      "briefing_intro_en": "When Abram turns ninety-nine, God appears again to renew his everlasting covenant. In this chapter, God gives Abram and Sarai new names, establishes circumcision as a covenant sign, and promises that Sarah will bear a son named Isaac. Let's listen closely to this faithful promise.",
+      "briefing_takeaway_zh": "面对不可能的年岁，亚伯拉罕虽然笑了，却仍旧照着上帝的吩咐，当天就为全家行了割礼。愿我们也能凭着这份顺服，信靠那位全能且信实守约的上帝。",
+      "briefing_takeaway_en": "Even when God's promise sounded impossible, Abraham obeyed that very day and circumcised his entire household. May we carry that same quiet obedience, trusting that the Almighty God keeps every covenant he makes.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "作完全人",
+          "modern_phrase": "做纯全无过的人",
+          "bsb_phrase": "be blameless",
+          "original_term": "תָּמִים (tamim) — blameless, having wholehearted integrity",
+          "explanation_zh": "和合本忠实直译了原意，但现代读者容易把“完全人”误解为毫无瑕疵的绝对完美；现代中文译本与BSB更清晰地传达出希伯来文关于内心纯全、行事正直忠信的呼召。",
+          "explanation_en": "The 1919 CUV phrasing is literal, but modern Chinese readers can easily take it to mean sinless perfection. Both cmncbs and BSB more clearly reflect the Hebrew sense of wholehearted integrity and blameless devotion."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "但愿以实玛利活在你面前",
+          "modern_phrase": "愿以实玛利蒙你赐福",
+          "bsb_phrase": "O that Ishmael might live under Your blessing!",
+          "original_term": "יִחְיֶה לְפָנֶיךָ (yichyeh lefaneikha) — idiom literally meaning to live before God's face, enjoying his favor",
+          "explanation_zh": "和合本照字面保留了希伯来文“活在你面前”的说法，读者可能误以为亚伯拉罕只是求以实玛利平安存活；现代中文译本与BSB直接点出这一习语的本意，即祈求上帝的眷顾与赐福，这也与第20节上帝“我必赐福给他”的回应紧密呼应。",
+          "explanation_en": "While the 1919 CUV preserves the literal Hebrew idiom, modern readers may think Abraham is merely asking that Ishmael survive. Both cmncbs and BSB clarify that the idiom expresses a plea for God's favor and blessing, matching God's reply in verse 20."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "橡树下的应许与代求",
+      "title_en": "Promise by the Oaks and Bold Intercession",
+      "summary_zh": "耶和华与另外两个人来到幔利的橡树下，亚伯拉罕热情款待他们，神亲自重申撒拉明年必生一个儿子；面对撒拉暗中的发笑，神宣告没有任何事能难得了他。随后，耶和华向亚伯拉罕透露他将察看所多玛和蛾摩拉深重的罪恶，亚伯拉罕便怀着谦卑与敬畏站在耶和华面前，从五十个义人一路代求到十个义人，神每一次都应许为义人的缘故饶恕全城。",
+      "summary_en": "The LORD and two companions visit Abraham by the Oaks of Mamre, where Abraham eagerly welcomes them with a generous meal and God renews the promise that Sarah will bear a son next year. When Sarah laughs to herself in disbelief, the LORD declares that nothing is too difficult for Him. Afterward, God shares His plan to examine the grievous outcry against Sodom and Gomorrah, and Abraham humbly intercedes for the city, lowering his plea from fifty righteous people down to ten, with the LORD agreeing each time to spare the city for their sake.",
+      "context_zh": "本章紧接创世记中神立约与赐予子嗣应许的叙事，将镜头拉回幔利的橡树下，通过旁白与对话展现了耶和华、亚伯拉罕和撒拉之间的亲密交流，并引出下文所多玛的审判。",
+      "context_en": "Following the covenant renewal and promise of a son in the preceding chapters, this scene returns to the Oaks of Mamre, where the narrator records an intimate exchange among the LORD, Abraham, and Sarah that sets the stage for Sodom's judgment.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "面对亚伯拉罕和撒拉年迈无望的现实，这句反问确立了本章的核心信心：神的应许不靠人的能力，而靠耶和华的大能与信实。",
+      "key_verse_note_en": "Against the human impossibility of Abraham and Sarah's advanced age, this rhetorical question anchors the chapter: God's promises rest not on human strength, but on the LORD's power and faithfulness.",
+      "briefing_intro_zh": "在创世记第十八章，耶和华在幔利的橡树下向亚伯拉罕显现，重申撒拉明年得子的应许。听完这个充满温情的故事，我们还将看见亚伯拉罕如何满怀敬畏，为所多玛城向普天下的审判者恳切代求。",
+      "briefing_intro_en": "In Genesis chapter eighteen, the LORD visits Abraham by the Oaks of Mamre in the heat of the day, sharing a meal and renewing the promise that Sarah will bear a son next year. As you listen, notice Abraham's humble, persistent intercession before the Judge of all the earth.",
+      "briefing_takeaway_zh": "这一章提醒我们，在耶和华没有难成的事。祂既看见人心里隐藏的笑与疑惑，也乐意倾听谦卑而勇敢的代求，以公义和怜悯回应每一位寻求祂的人。",
+      "briefing_takeaway_en": "This chapter reminds us that nothing is too difficult for the LORD. He sees even our quiet doubts, yet welcomes humble, bold prayer with steadfast justice and mercy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "我眷顾他",
+          "modern_phrase": "我拣选了他",
+          "bsb_phrase": "I have chosen him",
+          "original_term": "יְדַעְתִּיו (yeda'tiv) — covenantal knowing, choosing",
+          "explanation_zh": "和合本的“我眷顾他”语气温和，容易被理解为一般的照顾或关照；现代中文译本“我拣选了他”与BSB“I have chosen him”更清晰地还原了希伯来文动词在立约语境中“特选、委以使命”的深层含义。",
+          "explanation_en": "While the 1919 CUV phrasing \"我眷顾他\" suggests general care or favor, both the modern Chinese rendering \"我拣选了他\" and BSB's \"I have chosen him\" more clearly capture the Hebrew verb's covenantal sense of intimate selection for a specific mission."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "声闻于我",
+          "modern_phrase": "人们怨声载道",
+          "bsb_phrase": "The outcry against Sodom and Gomorrah is great",
+          "original_term": "זַעֲקָה (za'aqah) — outcry of distress or injustice",
+          "explanation_zh": "和合本“声闻于我”带有文言色彩，未明确说明是什么声音；现代译本“人们怨声载道”与BSB的“The outcry against Sodom and Gomorrah is great”更直白地传达了原意，即受压迫者对不公发出的控诉与呼喊。",
+          "explanation_en": "The 1919 CUV phrase \"声闻于我\" uses concise classical wording that leaves the nature of the sound vague. Modern Chinese \"人们怨声载道\" and BSB's \"The outcry against Sodom and Gomorrah is great\" clearly express the Hebrew idea of a loud cry of distress and protest against injustice."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "所多玛的审判与拯救",
+      "title_en": "The Destruction of Sodom and Lot’s Rescue",
+      "summary_zh": "两位天使来到所多玛，亲眼目睹城中男人的极度恶行，便催促罗得全家逃离即将降临的审判。尽管罗得迟疑不决，天使仍因耶和华的怜悯和顾念亚伯拉罕而强行拉着他们出城，随后天降硫磺与火毁灭了所多玛和蛾摩拉，罗得的妻子因回头观望变成盐柱。劫后余生的罗得与两个女儿躲在山洞中，女儿们因担忧断后而灌醉父亲同寝，分别生下摩押和便·亚米。",
+      "summary_en": "Two angels arrive in Sodom, confront the city’s violent wickedness, and urge Lot to flee before judgment falls. When Lot hesitates, the angels physically pull him, his wife, and his two daughters to safety because of the LORD’s compassion and remembrance of Abraham, just before sulfur and fire destroy Sodom and Gomorrah and Lot’s wife turns into a pillar of salt after looking back. Later, living in a mountain cave, Lot’s daughters get him drunk to preserve his line, giving birth to Moab and Ben-ammi, the ancestors of the Moabites and Ammonites.",
+      "context_zh": "本章紧接上一章亚伯拉罕在幔利橡树下接待耶和华并为所多玛代求的对话。在创世记亚伯拉罕的生平叙事中，镜头转向已定居所多玛城门的罗得，展示上帝如何既施行公义审判，又回应亚伯拉罕的代求施行拯救。",
+      "context_en": "This chapter follows directly from Abraham’s intercession for Sodom in chapter 18, shifting the scene from the oaks of Mamre to the gateway of Sodom. Told by the narrator of Genesis, it reveals how God carries out righteous judgment while honoring Abraham’s plea by sparing Lot.",
+      "key_verse_ref": "29",
+      "key_verse_note_zh": "此节将整场审判与拯救连结回上一章亚伯拉罕的代求：罗得得以幸存，不是靠自己摆脱犹豫的能力，而是因上帝信实地顾念亚伯拉罕、施行怜悯。",
+      "key_verse_note_en": "This verse anchors the entire chapter back to Abraham’s intercession in chapter 18: Lot escapes not through his own decisiveness, but because God faithfully remembered Abraham and acted in mercy.",
+      "briefing_intro_zh": "欢迎收听创世记第十九章。上一章亚伯拉罕为所多玛祈求，现在两位天使走进了这座城。听这一章时，你可以留意上帝的公义如何毫不妥协，而祂的怜悯又是怎样紧紧拉住犹豫的罗得，带他走出即将倾覆的灾难。",
+      "briefing_intro_en": "Welcome to Genesis chapter nineteen. After Abraham’s bold plea for Sodom in the last chapter, the two angels now walk straight into the city. As you listen, notice both God’s uncompromising justice and the remarkable mercy that literally grabs hold of a hesitant Lot to pull him to safety.",
+      "briefing_takeaway_zh": "读完这一章，最触动人心的是罗得虽然迟疑，上帝的怜悯却没有松手。愿我们也不贪恋将要过去的繁华，而在祂的慈爱中勇敢前行。",
+      "briefing_takeaway_en": "Even when Lot lingered at the brink of ruin, God’s compassion refused to let go. May this chapter move us to leave behind what cannot last and walk forward in His steadfast mercy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "任我们所为",
+          "modern_phrase": "我们要跟他们交合",
+          "bsb_phrase": "so we can have relations with them",
+          "original_term": "יָדַע (yada) — literal 'to know', Hebrew euphemism for sexual relations",
+          "explanation_zh": "1919年和合本用较含蓄的「任我们所为」带过希伯来文动词的委婉含义。现代中文译本与BSB更直接地传达出原意，帮助今天的读者看清所多玛众人的暴行性质，以及罗得为何如此惊恐地护卫客旅。",
+          "explanation_en": "The 1919 CUV uses the vague expression 'let us do as we please' to soften the Hebrew idiom, which can obscure the mob’s specific intent. Both cmncbs and BSB accurately capture the sexual connotation of the Hebrew verb yada, clarifying the gravity of Sodom’s aggression."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "娶了他女儿的女婿们",
+          "modern_phrase": "他女儿的未婚夫",
+          "bsb_phrase": "the sons-in-law who were pledged in marriage to his daughters",
+          "original_term": "לֹקְחֵי בְנֹתָיו (loqchei venotav) — 'those taking his daughters', referring to betrothed men",
+          "explanation_zh": "和合本译作「娶了他女儿的女婿们」，容易让人困惑这与第8节说女儿还是处女是否矛盾。现代中文译本与BSB按希伯来文分词的含义译为未婚夫或已订婚的女婿，清楚解开了这个阅读上的疑问。",
+          "explanation_en": "The 1919 CUV phrasing reads as though the daughters were already married, creating apparent tension with verse 8 calling them virgins. Rendering the Hebrew participle as betrothed men or future sons-in-law, cmncbs and BSB resolve that confusion smoothly for modern readers."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "亚伯拉罕在基拉耳",
+      "title_en": "Abraham, Sarah, and Abimelech in Gerar",
+      "summary_zh": "亚伯拉罕迁居基拉耳后，因害怕被害而称妻子撒拉是妹妹，结果撒拉被基拉耳王亚比米勒带进宫中。上帝在梦中警告亚比米勒，肯定他问心无愧，并拦阻他亲近撒拉，吩咐他归还她。亚比米勒责备亚伯拉罕后，赠予牛羊、仆婢和银子公开证明撒拉清白，亚伯拉罕随后祷告，上帝就医治了亚比米勒一家不能生育的灾病。",
+      "summary_en": "After moving to Gerar, Abraham fears for his life and presents his wife Sarah as his sister, prompting King Abimelech to bring her into his household. God intervenes in a dream, acknowledges Abimelech's clear conscience, keeps him from touching Sarah, and orders her return. Abimelech rebukes Abraham, restores Sarah with generous gifts and silver to publicly clear her name, and God heals Abimelech's household when Abraham prays.",
+      "context_zh": "本章发生在创世记应许之子以撒出生前不久，是创世记中第二次出现“称妻为妹”的情节，呼应第十二章在埃及的经历。叙述者记录了上帝与外邦君王亚比米勒的梦中对话，以及亚比米勒与亚伯拉罕、撒拉之间的交涉。",
+      "context_en": "This chapter takes place shortly before Isaac's promised birth and is the second 'sister story' in Genesis, echoing Abraham's earlier deception in Egypt in chapter 12. The narrator recounts God's dream warning to King Abimelech of Gerar, followed by Abimelech's confrontation with Abraham and reassurance to Sarah.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "这两节经文既显明上帝察看人心、公平地承认外邦君王亚比米勒的问心无愧，也显明上帝在人软弱时仍亲自拦阻罪恶、护卫婚姻，并依然使用有缺点的亚伯拉罕作先知为人代祷。",
+      "key_verse_note_en": "These verses highlight both God's fairness in recognizing a foreign king's clear conscience and His sovereign grace in stopping sin before it occurs. Even after Abraham stumbles in fear, God still affirms him as a prophet whose prayer brings life and healing.",
+      "briefing_intro_zh": "刚见证了毁灭与审判，创世记二十章把我们带回亚伯拉罕的软弱。他又一次隐瞒了妻子撒拉的身份，结果把外邦君王亚比米勒卷入危机。听下去时，请留意上帝如何既拦阻罪恶，又守住自己的应许。",
+      "briefing_intro_en": "Just after witnessing judgment in Genesis nineteen, chapter twenty brings us face to face with Abraham's own weakness. Once again, he passes Sarah off as his sister, pulling King Abimelech into crisis. As you listen, notice how God gently prevents sin while keeping His promise safe.",
+      "briefing_takeaway_zh": "这一章让人安心的地方，是上帝的信实不依赖我们的完美。即便亚伯拉罕失误，上帝依然暗中拦阻、保护，并借他的祷告带来医治。",
+      "briefing_takeaway_en": "What stands out most is that God's faithfulness never depends on our perfection. Even when Abraham stumbles in fear, God steps in to protect everyone involved and brings healing through Abraham's prayer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "作为你在合家人面前遮羞的，你就在众人面前没有不是了",
+          "modern_phrase": "在你家人面前证明你清白无过",
+          "bsb_phrase": "It is your vindication before all who are with you; you are completely cleared.",
+          "original_term": "כְּסוּת עֵינַיִם (kesut einayim) — literally a 'covering of the eyes,' an ancient idiom for public vindication",
+          "explanation_zh": "1919年和合本直译近古意象为“遮羞的”，现代读者容易误以为撒拉做了什么羞耻之事需要掩盖。现代中文译本与BSB将这一希伯来习语清晰地表达为“证明你清白无过”，准确传达了亚比米勒赠银是为了公开恢复撒拉的名誉。",
+          "explanation_en": "The 1919 CUV phrase '遮羞的' (covering shame) can mislead modern readers into thinking Sarah had something disgraceful to hide. Both cmncbs and BSB clearly convey the Hebrew idiom as public vindication, showing that Abimelech's silver gift formally cleared Sarah's reputation before everyone."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "这就是你待我的恩典了",
+          "modern_phrase": "这就是你对我的恩情",
+          "bsb_phrase": "This is how you can show your loyalty to me",
+          "original_term": "חֶסֶד (chesed) — steadfast love, covenant loyalty, or faithful kindness",
+          "explanation_zh": "“恩典”在当代汉语教会语境中通常专指上帝对人白白的拯救，用于夫妻间的请求显得有些生疏。现代中文译本的“恩情”与BSB的“loyalty”更准确地还原了希伯来文hesed在人际关系中“忠诚、信实相待”的含义。",
+          "explanation_en": "In contemporary Chinese church usage, the 1919 CUV word '恩典' (grace) is usually reserved for God's unmerited favor, which can sound unusual in a conversation between husband and wife. Rendering chesed as '恩情' and 'loyalty' clarifies Abraham's appeal to Sarah's faithful devotion to him."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "应许之子、旷野与立约",
+      "title_en": "Isaac's Birth, Hagar's Rescue, and Beersheba",
+      "summary_zh": "耶和华按应许使撒拉在亚伯拉罕一百岁时生下以撒，撒拉喜悦欢笑，亚伯拉罕也遵命为孩子行了割礼。以撒断奶后，因以实玛利嘲笑他，撒拉要求赶走夏甲母子；上帝安慰苦恼的亚伯拉罕，并在旷野中垂听孩子的哭声，指示水井拯救了他们，应许使以实玛利成为大国。随后，亚伯拉罕与亚比米勒在别示巴就水井问题起誓立约，并在那里呼求永恒上帝耶和华的名。",
+      "summary_en": "God fulfills His promise as Sarah bears Isaac in Abraham's old age, turning her wait into joyful laughter, and Abraham circumcises him on the eighth day. After Isaac's weaning feast, Sarah sees Ishmael mocking him and insists Hagar and her son be sent away; God comforts Abraham, hears the boy's cry in the wilderness, reveals a well to save them, and promises to make Ishmael a great nation. Afterward, Abraham makes a covenant with Abimelech over a disputed well at Beersheba, plants a tamarisk tree, and calls upon the name of the Eternal God.",
+      "context_zh": "本章迎来《创世记》长期等待的转折点，记载上帝实现赐子给亚伯拉罕与撒拉的应许。全章通过叙述者交代，并穿插撒拉、上帝、亚伯拉罕、夏甲和亚比米勒等人的对话，展现应许落地后的家庭张力与和平立约。",
+      "context_en": "This chapter marks a long-awaited turning point in Genesis as God finally fulfills His promise of a son to Abraham and Sarah. Framed by the narrator, it weaves together dialogue among Sarah, God, Abraham, Hagar, and Abimelech, moving from family tension in the wilderness to a peaceful treaty in the land of the Philistines.",
+      "key_verse_ref": "1-2",
+      "key_verse_note_zh": "全章以“耶和华按着自己说过的话”开篇，点明以撒的出生并非偶然，而是信实的上帝在指定时刻亲自成就应许。",
+      "key_verse_note_en": "The chapter opens by emphasizing that the LORD acted exactly as He had spoken and at the very time He appointed, anchoring Isaac's birth in God's covenant faithfulness.",
+      "briefing_intro_zh": "欢迎聆听《创世记》第二十一章。等待多年的以撒终于诞生，撒拉忍不住欢笑；但不久后，夏甲和以实玛利却被迫走入旷野。请留意听，上帝既在欢笑中成就应许，也在绝境里垂听呼求。",
+      "briefing_intro_en": "Welcome to Genesis chapter twenty-one. After years of waiting, Isaac is finally born, filling Sarah with joyful laughter. Yet family tension soon drives Hagar and Ishmael into the wilderness. As you listen, notice how the faithful God fulfills His promise while also hearing the cry of the outcast.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝从不遗忘他说过的话。无论是应许成真的喜悦、旷野流泪的孤单，还是与邻舍立约的日常，永恒的上帝都在亲眼看顾，也亲自供应。",
+      "briefing_takeaway_en": "This chapter reminds us that God never forgets His word. Whether in the joy of answered prayer, the loneliness of the wilderness, or everyday peace with our neighbors, the Eternal God sees, hears, and faithfully provides.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "戏笑",
+          "modern_phrase": "嘲笑以撒",
+          "bsb_phrase": "mocking her son",
+          "original_term": "מְצַחֵק (metsacheq) — mocking / making fun of (wordplay on Isaac, יִצְחָק 'he laughs')",
+          "explanation_zh": "1919年和合本译作“戏笑”，在现代汉语里容易被理解为无伤大雅的玩笑。现代译本与BSB明确译出“嘲笑”，呼应了希伯来文对“以撒”名字的苦涩双关，更清楚地交代了撒拉为何如此介怀。",
+          "explanation_en": "The 1919 CUV's 戏笑 can sound like harmless joking to modern readers. Both modern Chinese and BSB clarify it as mocking, preserving the Hebrew verb's bitter wordplay on Isaac's name and explaining why Sarah reacted so strongly."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "把童子抱在怀中",
+          "modern_phrase": "扶他起来，用手搀着他",
+          "bsb_phrase": "lift up the boy, and take him by the hand",
+          "original_term": "שְׂאִי אֶת־הַנַּעַר וְהַחֲזִיקִי אֶת־יָדֵךְ בּוֹ — lift up the youth and hold him firmly by your hand",
+          "explanation_zh": "此时以实玛利已是少年而非婴儿，1919年和合本的“抱在怀中”容易引起误解。现代译本与BSB更贴近希伯来文原意，呈现出母亲扶起精疲力竭的儿子、紧握他手的感人画面。",
+          "explanation_en": "Because Ishmael is already a youth rather than an infant here, the 1919 CUV phrase 'hold in your bosom' can confuse readers. Both modern Chinese and BSB reflect the Hebrew idiom more accurately, portraying Hagar lifting up her exhausted son and holding him firmly by the hand."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "上帝考验与预备",
+      "title_en": "God Tests and Provides",
+      "summary_zh": "上帝考验亚伯拉罕，命他将所爱的独生子以撒带到摩利亚山献为燔祭。亚伯拉罕顺服前往，就在举刀的一刻，耶和华的天使制止了他，并预备了一只卡在树丛中的公绵羊代替以撒，亚伯拉罕因此称那地方为耶和华以勒。上帝随后再次起誓重申赐福与后裔之约，而章末提到兄弟拿鹤家族的家谱，引出了利百加的名字。",
+      "summary_en": "God tests Abraham by commanding him to offer his beloved only son, Isaac, as a burnt offering on a mountain in Moriah. Abraham obeys without hesitation, and at the decisive moment the angel of the LORD stops him and provides a ram caught in a thicket as a substitute, leading Abraham to name the place The LORD Will Provide. God then reaffirms His covenant oath to bless all nations through Abraham's offspring, and the chapter closes with news of Nahor's family, introducing Rebekah.",
+      "context_zh": "在送走以实玛利、安居于应许之地后，创世记进入亚伯拉罕生平最核心的信心考验。本章由上帝亲自发声呼唤亚伯拉罕启幕，在父子对话与天使宣告中层层推进。",
+      "context_en": "After sending Ishmael away and settling in the land with the promised child Isaac, Abraham faces the defining test of his faith. The chapter opens with God calling directly to Abraham and unfolds through quiet dialogue between father and son and decisive proclamations from heaven.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "“耶和华以勒”（必有预备）总结了本章的核心信念：在人看似无路可走之处，上帝仍信实地看顾并亲手预备替代的祭物。",
+      "key_verse_note_en": "The name The LORD Will Provide captures the heart of the chapter: at the very place of deepest surrender, God faithfully provides the substitute sacrifice Himself.",
+      "briefing_intro_zh": "欢迎收听创世记第二十二章。在得到应许之子以撒后，亚伯拉罕迎来了人生最艰难的考验。让我们静下心来，听他如何在摩利亚山上顺服上帝，又如何见证“耶和华以勒”的预备。",
+      "briefing_intro_en": "Welcome to Genesis chapter 22. After years of waiting for Isaac, Abraham faces the hardest test of his life. As you listen, notice how he trusts God step by step up Mount Moriah, and watch how the Lord Himself provides at the very last moment.",
+      "briefing_takeaway_zh": "当上帝要求我们交出最珍贵的一切时，祂并非要夺去，而是要显明祂的信实。就像这章提醒我们的：在上帝的山上，必有祂亲手的预备。",
+      "briefing_takeaway_en": "When God asks us to surrender what we treasure most, He is inviting us into deeper trust. As Abraham discovered, on the mountain of the Lord, His faithful provision is always ready.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "神要试验亚伯拉罕",
+          "modern_phrase": "上帝要考验亚伯拉罕",
+          "bsb_phrase": "God tested Abraham",
+          "original_term": "נִסָּה (nissah) — to test or prove faithfulness",
+          "explanation_zh": "和合本的“试验”在现代汉语中容易让人联想到科学实验甚至试探；现代译本的“考验”与BSB的“tested”更准确地传达出上帝检验并炼净亚伯拉罕真实信心的原意。",
+          "explanation_en": "While the 1919 CUV term 'shiyan' (试验) sounds like a laboratory experiment in modern Chinese, the modern rendering 'kaoyan' (考验) alongside BSB's 'tested' more clearly expresses God proving the genuineness of Abraham's faith."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "我与童子往那里去拜一拜",
+          "modern_phrase": "我和孩子到那边敬拜上帝",
+          "bsb_phrase": "The boy and I will go over there to worship",
+          "original_term": "שָׁחָה (shachah) — to bow down in reverent worship",
+          "explanation_zh": "和合本的“拜一拜”在今日口语里略显随意，甚至容易误会为民间祈福；现代译本译为“敬拜上帝”，与BSB的“worship”一致，更庄重地凸显了俯伏敬拜真神的虔诚态度。",
+          "explanation_en": "The 1919 CUV phrase 'bai yi bai' (拜一拜) can sound casual or evoke folk shrine rituals to contemporary readers, whereas 'jingbai Shangdi' (敬拜上帝) and BSB's 'to worship' faithfully convey solemn, reverent devotion to God."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "撒拉去世与购置坟地",
+      "title_en": "Sarah's Death and the Burial Cave",
+      "summary_zh": "撒拉一百二十七岁时在迦南的希伯仑去世，亚伯拉罕为她痛哭哀悼。随后他来到城门口，在当地赫人见证下与以弗仑礼貌周旋，坚持按实价买下麦比拉的整块田地与山洞。最终，这片土地合法归属亚伯拉罕家，成为他在应许之地安葬撒拉的永久坟地。",
+      "summary_en": "Sarah dies at the age of 127 in Hebron in Canaan, and Abraham mourns and weeps for her. Speaking to the local Hittites at the city gate, he politely negotiates with Ephron and insists on paying the full price for the field and cave of Machpelah rather than accepting them as a gift. The property is legally deeded over in public, becoming a permanent family burial site where Abraham buries Sarah.",
+      "context_zh": "本章紧接亚伯拉罕在迦南的试炼及他祖居亲族的消息，标志着一次关键的永久转折。说话的主要是自称异乡客旅的亚伯拉罕，以及当地赫人长老和土地主人以弗仑。",
+      "context_en": "Following Abraham's testing and a brief update on his relatives back in his ancestral homeland, this chapter marks a permanent transition toward Canaan. The dialogue unfolds between Abraham, who introduces himself as a foreigner, the local Hittite community, and the landowner Ephron.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "亚伯拉罕没有将撒拉运回祖居之地安葬，而是正式买下迦南的麦比拉田地与山洞，从此在应许之地拥有了家族第一个永久产业。",
+      "key_verse_note_en": "Rather than returning Sarah to his ancestral homeland for burial, Abraham secures the field and cave of Machpelah in Canaan, gaining his family's first permanent foothold in the promised land.",
+      "briefing_intro_zh": "欢迎来到创世记第二十三章。撒拉在迦南去世后，悲痛的亚伯拉罕没有送她回祖居之地，而是向当地赫人购置一块永久的坟地。让我们一起听这段充满礼节、诚意与信心的交易。",
+      "briefing_intro_en": "Welcome to Genesis chapter 23. After Sarah dies in Canaan, Abraham mourns deeply and steps into the city gate to negotiate a permanent burial site with the local Hittites. Listen closely to the formal courtesy of this conversation, and watch how Abraham anchors his family's future in the promised land.",
+      "briefing_takeaway_zh": "亚伯拉罕虽然仍是异乡客旅，却按足价买下麦比拉洞和整块田地，把撒拉安葬在迦南。这小小一块坟地，正是应许落地生根的第一个记号。",
+      "briefing_takeaway_en": "Though Abraham still calls himself a foreigner, he pays full price for the field and cave of Machpelah. By burying Sarah in Canaan, he quietly claims his family's first lasting foothold in the land God promised.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "我好埋葬我的死人，使她不在我眼前。",
+          "modern_phrase": "我好埋葬我的亡妻。",
+          "bsb_phrase": "so that I can bury my dead.",
+          "original_term": "וְאֶקְבְּרָה מֵתִי מִלְּפָנָי (ve'eqberah meti millephanai) — bury my dead from before my face",
+          "explanation_zh": "1919年和合本忠实直译了希伯来文“使她不在我眼前”的古老习语；现代译本（cmncbs）将其转化为自然而深情的“我的亡妻”，更符合当代读者的情感语境，也清晰传达出亚伯拉罕痛失爱妻的心境。",
+          "explanation_en": "The 1919 CUV faithfully preserves the literal Hebrew idiom 'from before my face,' which can sound stiff or detached in modern Chinese. cmncbs renders the sense warmly as 'my deceased wife,' making Abraham's grief and intent immediately clear."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "把买卖通用的银子平了四百舍客勒",
+          "modern_phrase": "按市价秤了九十两银子",
+          "bsb_phrase": "four hundred shekels of silver, according to the standard of the merchants.",
+          "original_term": "שֶׁקֶל עֹבֵר לַסֹּחֵר (sheqel over lasocher) — weighed shekels, current with the merchant",
+          "explanation_zh": "和合本中的“平了”指古时用天平秤量，“舍客勒”是音译重量单位，今天读者较难直观理解。现代译本改用“按市价秤了”，并将四百舍客勒银子换算为熟悉的“九十两银子”，而BSB则保留原单位并清楚译出“按商人的标准”。",
+          "explanation_en": "In 1919 CUV, '平了' (weighed on a balance) is archaic and '舍客勒' (shekel) is an unfamiliar transliteration. cmncbs clarifies this with modern phrasing and converts the weight into a familiar measure (90 liang of silver), while the BSB retains 'four hundred shekels' and clarifies that it was measured by the merchants' standard."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "神为以撒预备妻子",
+      "title_en": "A Wife Chosen for Isaac",
+      "summary_zh": "年迈的亚伯拉罕让老总管起誓，不从迦南人中娶妻，也不带以撒离开应许之地，而是回故乡亲族中为以撒寻找妻子。老总管抵达拿鹤的城后，在井旁祷告求神引导，勤劳慷慨的利百加随即出现并为他的十匹骆驼打水。利百加的家人拉班与彼土利认出这是耶和华的安排，利百加也欣然答应随行；她回到南地嫁给以撒，成为他在母亲撒拉去世后的安慰。",
+      "summary_en": "In his old age, Abraham has his chief servant swear not to take a wife for Isaac from the Canaanites or take Isaac away from the promised land, but to find a bride among Abraham's relatives. Reaching Nahor's town, the servant prays at the well, and Rebekah immediately appears, generously watering all ten camels and proving to be from Abraham's family. Laban and Bethuel recognize the LORD's hand, Rebekah willingly agrees to go, and Isaac marries and loves her, finding comfort after his mother Sarah's death.",
+      "context_zh": "本章位于创世记族长叙事中，叙述撒拉去世后、亚伯拉罕年迈之时如何延续应许的后裔；主要对话围绕亚伯拉罕、他的老总管、利百加及其家人展开。",
+      "context_en": "Set in the patriarchal narrative after Sarah's death as Abraham grows old, this chapter secures the next generation of the covenant promise, largely told through the words of Abraham, his chief servant, and Rebekah's family.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "老总管的赞美点出全章主题：整段寻亲旅程并非巧合，而是耶和华始终以慈爱与信实亲自引导亚伯拉罕一家。",
+      "key_verse_note_en": "The servant's praise captures the heart of the chapter: the entire journey is not coincidence, but the LORD faithfully guiding Abraham's family with steadfast kindness and faithfulness.",
+      "briefing_intro_zh": "欢迎来到创世记第二十四章。撒拉去世后，年迈的亚伯拉罕派老总管回故乡为以撒寻找妻子。请留意仆人在路上的每一次祷告与敬拜，看看上帝如何借着平凡人的忠心与慷慨，一步步成就祂的应许。",
+      "briefing_intro_en": "Welcome to Genesis chapter twenty-four. As Abraham grows old, he sends his chief servant back to his homeland to find a wife for Isaac. As you listen, notice how the servant prays and worships along the way, watching God quietly guide faithful, generous people to fulfill His promise.",
+      "briefing_takeaway_zh": "上帝往往不靠惊天动地的神迹，而是在日常的祷告、勤劳与善意中安静引领。愿你今天也像老总管和利百加一样，怀着忠心与热情迈出信心的脚步。",
+      "briefing_takeaway_en": "God often guides us not through dramatic miracles, but through ordinary prayer, hard work, and quiet generosity. Like the servant and Rebekah, take your next step today with faithfulness and open-hearted trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "使我今日遇见好机会",
+          "modern_phrase": "让事情今天能够成就",
+          "bsb_phrase": "please grant me success today",
+          "original_term": "הַקְרֵה־נָא (haqreh-na) — cause it to happen / grant success",
+          "explanation_zh": "和合本的「遇见好机会」在今天容易被理解为碰运气，而现代中文译本与 BSB 更准确地传达了原文向神祈求、相信祂能主动成就此行的祷告含义。",
+          "explanation_en": "While the 1919 CUV wording can sound like hoping for lucky chance, both the modern Chinese rendering and the BSB clearly express the Hebrew prayer asking God actively to bring about success."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "要晓得耶和华赐他通达的道路没有",
+          "modern_phrase": "要看看耶和华是否使他此行顺利",
+          "bsb_phrase": "to see whether or not the LORD had made his journey a success",
+          "original_term": "הִצְלִיחַ יְהוָה דַּרְכּוֹ (hitsliach YHWH darko) — whether the LORD made his way prosper/succeed",
+          "explanation_zh": "和合本沿用较古雅的「通达的道路」，现代读者可能觉得抽象；现代中文译本与 BSB 直接译为「此行顺利」与「made his journey a success」，清晰还原了仆人观察旅途是否蒙神成就的实情。",
+          "explanation_en": "The classical CUV phrase for a 'prosperous path' feels abstract to modern readers; the modern Chinese and BSB clearly capture the servant's concrete question of whether God had made this journey succeed."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "传承与双子相争",
+      "title_en": "Abraham's Death and the Twins",
+      "summary_zh": "本章记录了亚伯拉罕再娶基土拉、把全部产业交给以撒后寿终正寝，由以撒和以实玛利一同安葬，随后简述了以实玛利的十二个儿子及后代分布。叙事接着转向以撒家族：利百加蒙上帝应允怀上双胞胎，并在产前得到耶和华“大的要服侍小的”的启示。长大后，以扫因饥饿疲惫而轻看长子的名分，用一碗豆汤将其卖给了弟弟雅各。",
+      "summary_en": "This chapter closes Abraham's story: he marries Keturah, secures Isaac as his heir, dies at 175, and is buried by Isaac and Ishmael, followed by a brief record of Ishmael's twelve sons. The narrative then shifts to Isaac's family, where Rebekah conceives twins in answer to prayer and receives a word from the LORD that the older will serve the younger. Later, an exhausted Esau despises his birthright and trades it to Jacob for bread and lentil stew.",
+      "context_zh": "紧接以撒迎娶利百加之后，本章是创世记的叙事转折点，从亚伯拉罕的生平过渡到以撒的家族记载。叙事者以第三人称记录世代交接，并保留了耶和华对利百加的直接应许。",
+      "context_en": "Following Isaac's marriage to Rebekah, this chapter marks a major structural pivot in Genesis from Abraham's story to the account of Isaac's family. The narrator recounts the generational transition while highlighting a direct oracle spoken by the LORD to Rebekah.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "上帝在双胞胎出生前便揭示“大的要服侍小的”，提前奠定了后续雅各与以扫之争以及上帝拣选应许后裔的主线。",
+      "key_verse_note_en": "Before the twins are born, the LORD reveals that the older will serve the younger, establishing the theme of God's sovereign choice that drives the chapters ahead.",
+      "briefing_intro_zh": "欢迎来到创世记第二十五章。这一章为亚伯拉罕的一生画上句号，也开启了以撒家族的篇章。请留意上帝的应许如何延续，双胞胎以扫和雅各如何自母腹相争，以及一碗红汤如何改写了长子的名分。",
+      "briefing_intro_en": "Welcome to Genesis chapter 25. Here Abraham's long journey draws to a peaceful close, and the spotlight shifts to his son Isaac's family. Listen closely as God's promise continues through the next generation, twins wrestle before birth, and a single bowl of stew changes everything.",
+      "briefing_takeaway_zh": "亚伯拉罕安详离世，上帝却信守应许，持续带领后代。愿我们不像以扫那样因眼前需要轻看长久价值，而是珍视上帝所赐的每一份托付与祝福。",
+      "briefing_takeaway_en": "Even as Abraham passes on, God faithfully carries his promise forward. May we resist trading what is lasting for the urgent cravings of a moment, and treasure what God entrusts to us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "在他众弟兄东边",
+          "modern_phrase": "他们与其他亲属作对",
+          "bsb_phrase": "they lived in hostility toward all their brothers",
+          "original_term": "עַל־פְּנֵי כָל־אֶחָיו נָפָל (al-peney kol-echav naphal) — settled against/in the face of all his brothers",
+          "explanation_zh": "希伯来文片语既可指方位上的「在众弟兄面前或东边」，也可指关系上的「与众弟兄对立」。和合本按地理方位译出，而现代译本与BSB呼应了创世记16:12的预言，更清晰地呈现以实玛利后代与亲族间的紧张关系。",
+          "explanation_en": "The Hebrew idiom can carry either a geographical sense (to the east or in front of) or a relational one (in defiance or against). While the 1919 CUV opted for geography, modern translations and the BSB capture the echo of the prophecy in Genesis 16:12, revealing the strained hostility among Ishmael's relatives."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "若是这样，我为什么活着呢？",
+          "modern_phrase": "怎么会这样？",
+          "bsb_phrase": "Why is this happening to me?",
+          "original_term": "אִם־כֵּן לָמָּה זֶּה אָנֹכִי (im-ken lammah zeh anokhi) — if so, why this for me?",
+          "explanation_zh": "希伯来原文是一句省略句，表达利百加面对剧烈胎动时的困惑与不安。和合本补译出「为什么活着呢」，语气略显绝望；现代中文译本与BSB译为「怎么会这样」，更贴近她当时既惊疑又急切想求问耶和华的心境。",
+          "explanation_en": "The Hebrew is a terse, elliptical exclamation expressing Rebekah's bewildered distress at the violent struggle in her womb. The 1919 CUV fills in 'why am I living,' which sounds overly despairing, whereas cmncbs and BSB convey her natural puzzlement that prompts her to inquire of the LORD."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "以撒蒙福与和平立约",
+      "title_en": "Covenant Renewed and Wells of Peace",
+      "summary_zh": "饥荒中上帝向以撒显现，重申赐给亚伯拉罕的圣约应许，并引领他在基拉耳大获丰收。面对非利士人的嫉妒与争执，以撒曾像父亲一样因害怕而撒谎，却也在水井的争夺中不断退让，直到在利河伯与别示巴得享宽阔与和平。最终亚比米勒主动前来立约，印证上帝的同在，而章末以扫迎娶赫人女子则埋下了家庭愁烦的伏笔。",
+      "summary_en": "During a famine, the LORD appears to Isaac to renew the Abrahamic covenant and blesses him with a hundredfold harvest in Gerar. Although Isaac repeats his father's fearful deception regarding his wife Rebekah, God protects them, and Isaac chooses peace over conflict as Philistines stop up his wells and quarrel over new ones. Eventually Abimelech seeks a peace treaty, recognizing the LORD's favor, before the chapter closes on a sober note as Esau's Hittite marriages bring grief to his parents.",
+      "context_zh": "本章是《创世记》中唯一集中记载以撒生平的篇章，穿插在雅各与以扫的故事之间。叙述者通过以撒在基拉耳与别示巴的经历，展示亚伯拉罕之约如何稳固地传递到下一代身上。",
+      "context_en": "This chapter pauses the story of Jacob and Esau to give Genesis's most focused look at Isaac's life and faith. The narrator traces Isaac's steps in Gerar and Beersheba to show how God's covenant with Abraham faithfully carries forward to the next generation.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "在经历驱逐与多次水井争执后，上帝亲自向以撒重申同在与赐福，将这份盼望稳稳系在信实的圣约上。",
+      "key_verse_note_en": "After repeated displacement and quarrels over wells, God reassures Isaac of his abiding presence and anchors the blessing firmly in his faithful covenant.",
+      "briefing_intro_zh": "欢迎来到创世记第二十六章。这是全书里少有的以撒专章。面对饥荒与邻邦的敌意，以撒曾像父亲一样因害怕而撒谎，却也在争执中选择一再退让。请留意听，上帝的应许如何在他跌撞的脚步中依然稳稳兑现。",
+      "briefing_intro_en": "Welcome to Genesis chapter twenty-six, the one chapter dedicated fully to Isaac's own journey. Facing famine and tense neighbors, he stumbles into his father's old fear, yet responds to hostility with remarkable restraint. As you listen, notice how God's covenant presence turns conflict into unexpected peace.",
+      "briefing_takeaway_zh": "听完这一章，也许最打动人的是以撒面对嫉妒时的退让。他不争一口井，上帝却为他开辟了宽阔之地。愿这份安稳也陪伴今天的你。",
+      "briefing_takeaway_en": "What lingers from Isaac's story is his quiet refusal to fight over every well. When he made room for peace, God made room for him. May that same quiet trust steady your steps today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "见以撒和他的妻子利百加戏玩",
+          "modern_phrase": "看见以撒在爱抚利百加",
+          "bsb_phrase": "see Isaac caressing his wife Rebekah",
+          "original_term": "מְצַחֵק (metsacheq) — playful affection, caressing (wordplay on Isaac's name, Yitschaq/laughing/playing — playful intimacy between spouses, clearly distinct from sibling conduct).",
+          "explanation_zh": "和合本译作“戏玩”偏于古旧，容易让人误解为普通的嬉戏玩耍。现代译本“爱抚”与英文“caressing”更清晰地传达出夫妻间的亲密举动，也解释了亚比米勒为何一眼识破二人并非兄妹。",
+          "explanation_en": "The 1919 CUV term '戏玩' sounds archaic and can easily be misread as ordinary playfulness. Modern renderings like '爱抚' and 'caressing' clearly convey the intimate conjugal affection that revealed they were husband and wife, while the Hebrew also echoes a playful pun on Isaac's own name."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "凡沾着这个人，或是他妻子的",
+          "modern_phrase": "凡伤害他们二人的",
+          "bsb_phrase": "Whoever harms this man or his wife",
+          "original_term": "הַנֹּגֵעַ (hannogea) — the one touching or laying a hand on to harm",
+          "explanation_zh": "和合本直译希伯来语“碰触”为“沾着”，在现代汉语里略显生硬且容易产生歧义。新译本“伤害”与英文“harms”准确表达了原文在王室告示中禁止侵扰与伤害的严厉语气。",
+          "explanation_en": "The 1919 CUV translates the Hebrew verb literally as '沾着' (touching or clinging), which feels opaque in modern Chinese. Modern versions clarify with '伤害' and 'harms,' accurately capturing the royal decree's strict warning against molesting or injuring Isaac and Rebekah."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "雅各骗取父亲祝福",
+      "title_en": "Jacob Deceives Isaac for the Blessing",
+      "summary_zh": "以撒年老昏花，本想在临终前为长子以扫祝福，利百加听见后便设计让雅各穿上以扫的衣服、包上山羊皮冒充哥哥。雅各虽然瞒过父亲并得到关于丰盛与尊荣的祝福，却也导致以扫痛哭怀恨、甚至动了杀机。最终利百加不得不借口婚姻问题，劝雅各逃往哈兰投奔拉班，这个家庭也因此陷入分裂。",
+      "summary_en": "As Isaac grows old and nearly blind, he prepares to bless his older son Esau, prompting Rebekah to devise a scheme disguising Jacob in Esau's clothes and goatskins. Jacob deceives his father and secures the blessing of abundance and supremacy, leaving Esau bitter, weeping, and plotting murder after Isaac's death. To protect Jacob, Rebekah arranges for him to flee to her brother Laban in Haran, fracturing the family.",
+      "context_zh": "本章承接以扫先前失去长子名分的冲突，如今全家人围绕以撒临终前的祝福展开一场充满私心与算计的角力。叙事者以克制的笔触呈现了以撒、利百加、雅各和以扫各自的言行与后果。",
+      "context_en": "Following Esau's earlier loss of his birthright, this chapter centers on Isaac's entire family as each member tries to secure the final blessing on their own terms. The narrator calmly traces the words and choices of Isaac, Rebekah, Jacob, and Esau as the crisis unfolds.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "以撒发觉受骗后惊得剧烈颤抖，却宣告已说出的祝福无法收回，凸显了这场祝福的沉重与不可逆转。",
+      "key_verse_note_en": "When Isaac realizes he has been deceived, he trembles violently yet declares the spoken blessing irrevocable, underscoring the solemn weight of what has happened.",
+      "briefing_intro_zh": "欢迎来到创世记第二十七章。这是一个充满张力又令人叹息的家庭故事。以撒年老昏花，利百加偏心筹谋，雅各步步撒谎，以扫又陷入愤怒。让我们静下心来听，看看人的诡计如何带来深远的裂痕。",
+      "briefing_intro_en": "Welcome to Genesis chapter twenty-seven. In this tense and deeply human story, an aging father prepares to pass on his blessing, setting off a chain of eavesdropping, disguise, and betrayal. As you listen, notice how every member of the family tries to control the outcome, and how costly those choices become.",
+      "briefing_takeaway_zh": "雅各虽然如愿拿到了祝福，却付出了离乡背井和兄弟反目的沉重代价。愿这个故事提醒我们，真正的祝福不必靠欺骗去抢夺，诚实与信靠才带来真正的平安。",
+      "briefing_takeaway_en": "Jacob walked away with the blessing he wanted, yet his deception cost him his home and shattered his family. May this chapter remind us that honest trust brings peace where scheming only brings loss.",
+      "clarity_notes": [
+        {
+          "verse_ref": "39",
+          "verse_start": 39,
+          "cuv_phrase": "地上的肥土必为你所住；天上的甘露必为你所得。",
+          "modern_phrase": "你住的地方必远离肥沃的土地，也不会有天上的甘霖。",
+          "bsb_phrase": "away from the richness of the land, away from the dew of heaven above.",
+          "original_term": "מִן (min) — Hebrew preposition meaning from or away from",
+          "explanation_zh": "希伯来语介词与第二十八节相同，既可解作“来自”，也可解作“远离”。和合本沿用了正面的译法，而现代中文译本和BSB结合上下文以撒已把丰盛全给了雅各的处境，译作“远离”更能准确表达以扫的失落与艰难。",
+          "explanation_en": "The Hebrew preposition mirrors verse 28 and can mean either of/from or away from. While the 1919 CUV respectfully rendered it positively, both cmncbs and BSB reflect the privative sense away from, which better fits Isaac's statement that Jacob has already received the abundant blessing."
+        },
+        {
+          "verse_ref": "40",
+          "verse_start": 40,
+          "cuv_phrase": "到你强盛的时候",
+          "modern_phrase": "到你无法忍受的时候",
+          "bsb_phrase": "But when you rebel",
+          "original_term": "תָּרִיד (tarid, from rud) — to wander restlessly, break loose, or rebel",
+          "explanation_zh": "这里的希伯来动词较为少见，带有不安、挣扎、反抗的含义。和合本译作“强盛的时候”偏向概括，现代中文译本和BSB则更生动地还原了不堪重负、奋起反抗的张力。",
+          "explanation_en": "This rare Hebrew verb carries the sense of growing restless, chafing, and breaking loose. While the 1919 CUV chose a more general phrasing, cmncbs and BSB vividly convey the tension of reaching a breaking point and rebelling."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "雅各梦见天梯",
+      "title_en": "Jacob's Dream of the Ladder",
+      "summary_zh": "以撒正式为雅各祝福，嘱咐他不可娶迦南女子，并打发他前往巴旦·亚兰的舅父拉班家娶妻；以扫见状，便去娶了以实玛利的女儿玛哈拉为妻。雅各离开别示巴往哈兰去，夜里枕石而眠，梦见直通天上的梯子与上下的天使，耶和华亲自重申亚伯拉罕的应许并保证与他同在。雅各醒后敬畏不已，立石浇油并称那地为伯特利，随后向耶和华许愿效忠并承诺献上十分之一。",
+      "summary_en": "Isaac formally blesses Jacob, commands him not to marry a Canaanite woman, and sends him to Paddan-aram to find a wife among Laban's daughters, prompting Esau to marry Ishmael's daughter Mahalath in addition to his other wives. Setting out from Beersheba toward Haran, Jacob sleeps with a stone under his head and dreams of a ladder reaching heaven with angels ascending and descending, while the LORD reaffirms Abraham's promise and pledges His presence. Awakening in awe, Jacob sets up the stone as a pillar, pours oil on it, names the place Bethel, and vows to worship the LORD and give Him a tenth of all he receives.",
+      "context_zh": "本章接续雅各家族的祝福传承，前半段由以撒向雅各叮嘱并赐福，随后视角转向以扫的回应；后半段雅各离开迦南踏上旅程，耶和华在梦中直接向他说话。",
+      "context_en": "This chapter moves the story of the patriarchal blessing forward as Isaac speaks to Jacob and sends him away, followed by Esau's reaction. Once Jacob leaves Beersheba on his journey, the LORD Himself speaks directly to Jacob in a dream.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "雅各即将踏入陌生的异乡，上帝在此应许亲自同在、一路保护并领他返回应许之地，显明亚伯拉罕和以撒的上帝也是雅各信实的上帝。",
+      "key_verse_note_en": "As Jacob departs into the unknown, God personally assures him of His presence, active protection, and safe return, confirming that the God of Abraham and Isaac is also Jacob's faithful God.",
+      "briefing_intro_zh": "欢迎收听《创世记》第二十八章。雅各领受父亲祝福后动身前往巴旦亚兰。日落之后，他只能枕着石头过夜。就在这个孤单的夜晚，上帝在梦中向他显现，亲自重申亚伯拉罕的应许。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Genesis chapter twenty-eight. Sent away to Paddan-aram with his father Isaac's blessing, Jacob spends a night resting his head on a stone. In a dream of a ladder reaching heaven, God personally speaks to him and renews the covenant promise. Let's listen together.",
+      "briefing_takeaway_zh": "雅各曾以为自己独自上路，却惊觉上帝就在那里。无论我们身处何方，那位守约的上帝应许与我们同在，一路保护，决不离弃。",
+      "briefing_takeaway_en": "Jacob woke up astonished that the Lord was in a place where he had not expected Him. Wherever the road takes us, God promises His steady presence, faithful protection, and unfailing commitment.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "我必保佑你",
+          "modern_phrase": "我都会保护你",
+          "bsb_phrase": "I will watch over you",
+          "original_term": "שָׁמַר (shamar) — to guard, keep, watch over",
+          "explanation_zh": "和合本使用的“保佑”在当代语境下容易带有模糊的祈福色彩；新译本般的现代中文译作“保护”，与BSB的“watch over you”呼应，更精准地传达了希伯来文动词shamar所蕴含的主动看顾与守护之意。",
+          "explanation_en": "While the 1919 CUV term '保佑' is venerable, contemporary listeners often associate it with vague good fortune. Rendering it as '保护' (alongside BSB's 'watch over you') captures the active, personal guardianship behind the Hebrew verb shamar."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "这不是别的，乃是神的殿，也是天的门",
+          "modern_phrase": "这里正是上帝的殿，是通天的大门",
+          "bsb_phrase": "This is none other than the house of God; this is the gate of heaven!",
+          "original_term": "בֵּית אֱלֹהִים / שַׁעַר הַשָּׁמָיִם (beit Elohim / sha'ar hash-shamayim) — house of God / gate of heaven",
+          "explanation_zh": "和合本的“这不是别的，乃是”带有较浓的早期白话文文言色彩，“天的门”也略显直译；现代中文“这里正是……是通天的大门”语气更自然饱满，更清晰地呈现出雅各对天地交汇处神圣同在的惊叹与敬畏。",
+          "explanation_en": "The 1919 CUV phrasing '这不是别的，乃是' reflects early-modern literary syntax, and '天的门' is terse. Modern Chinese '这里正是上帝的殿，是通天的大门' reads smoothly and brings out Jacob's awestruck realization that he stands at the meeting place of heaven and earth."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "雅各娶妻与利亚生子",
+      "title_en": "Jacob's Marriages and Leah's Sons",
+      "summary_zh": "雅各来到东方人居住之地，在井边遇见拉结并受到舅父拉班的款待。他因深爱拉结而愿为她工作七年，却在婚夜遭拉班欺骗，先娶了利亚，随后又承诺再工作七年才娶到拉结。耶和华看见利亚失宠，便使她生育，陆续生下吕便、西缅、利未和犹大四个儿子。",
+      "summary_en": "Jacob arrives in the land of the east, meets Rachel at a well near Haran, and is welcomed into his uncle Laban's home. He agrees to serve seven years to marry Rachel, only for Laban to deceive him on the wedding night by substituting Leah, forcing Jacob to work another seven years for Rachel. Seeing that Leah is unloved, the LORD opens her womb, and she bears four sons—Reuben, Simeon, Levi, and Judah—turning finally from longing for Jacob's affection to praising God.",
+      "context_zh": "这一章位于《创世记》雅各家族故事的转折处，叙述者继续讲述雅各前往哈兰投奔舅父拉班的经历，并呈现雅各、拉班、拉结与利亚之间的对话与冲突。继前文伯特利的异象之后，神在雅各受管教与家庭起伏中仍守住赐福的应许。",
+      "context_en": "Written in third-person narrative, this chapter opens the long section detailing Jacob's years with his uncle Laban in Haran, following the vision he received at Bethel. As Jacob seeks the fulfillment of God's promises, the story traces his dialogue and conflict with Laban, Rachel, and Leah.",
+      "key_verse_ref": "35",
+      "key_verse_note_zh": "利亚给第四个儿子取名“犹大”，意在回应她此刻的心声：“这次我要赞美耶和华！”在前三次生子时，她反复盼望丈夫能爱她、依恋她；到了这一次，她的目光转向赞美神。",
+      "key_verse_note_en": "After three sons named out of longing for Jacob's love and attachment, Leah names her fourth son Judah and declares, 'This time I will praise the LORD.' Her quiet shift from seeking human approval to praising God anchors the chapter.",
+      "briefing_intro_zh": "欢迎来到创世记第二十九章。雅各怀着盼望一路前行，在井边遇见美丽的拉结，却不知道舅父拉班正准备着一场出人意料的婚礼。听这一章时，请留意人在算计中的软弱，以及神如何默默眷顾那位不被偏爱的利亚。",
+      "briefing_intro_en": "Welcome to Genesis chapter 29. Jacob arrives in the east full of hope and falls in love with Rachel at a well, unaware that his uncle Laban is about to turn the tables on him. As you listen, notice how God quietly looks after Leah, the overlooked sister.",
+      "briefing_takeaway_zh": "在这一章里，最动人的一幕是利亚生下犹大时说的那句话：这次我要赞美耶和华！即使不被身边的人偏爱，我们依然被神看见，也能在赞美中得到安息。",
+      "briefing_takeaway_en": "As this chapter closes, Leah's story lingers with us. Even when human love feels withheld, God sees our affliction, and turning our hearts to praise—just as she did when naming Judah—brings quiet freedom.",
+      "clarity_notes": [
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "你为什么欺哄我呢？",
+          "modern_phrase": "你为什么骗我？",
+          "bsb_phrase": "Why have you deceived me?",
+          "original_term": "רָמָה (ramah) — to deceive, betray, mislead",
+          "explanation_zh": "和合本使用“欺哄”保留了早期的书面语气，但现代读者有时会误以为只是轻描淡写的哄骗。现代译本的“骗我”搭配英文“deceived me”，更直接有力地传达出希伯来文所指的蓄意欺骗与背信，贴合雅各在婚夜次日发现真相时的震惊与愤怒。",
+          "explanation_en": "While the 1919 CUV term '欺哄' faithfully conveys trickery in older literary Chinese, it can sound mild to contemporary readers. The modern phrasing '骗我' alongside BSB's 'deceived me' sharply captures the deliberate betrayal behind the Hebrew verb ramah and Jacob's raw shock that morning."
+        },
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "他必与我联合",
+          "modern_phrase": "这次我丈夫一定会依恋我",
+          "bsb_phrase": "my husband will become attached to me",
+          "original_term": "לָוָה (lavah) — to be joined or attached (wordplay on Levi)",
+          "explanation_zh": "和合本的“联合”在现代汉语中常让人联想到合作或结盟，语气显得正式而疏离。现代译本的“依恋我”与英文“become attached to me”更贴切地展现了希伯来文表达的亲密连结，也让人深刻感受到利亚渴望丈夫情感靠近的心声。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase '联合' often evokes a formal alliance or partnership rather than personal affection. The modern rendering '依恋我' and BSB's 'become attached to me' restore the intimate relational bond of the Hebrew verb lavah, highlighting Leah's deep longing for closeness with Jacob."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "生育之争与工价之约",
+      "title_en": "Rival Sisters and Jacob’s Wages",
+      "summary_zh": "在拉结与利亚激烈的生育竞争中，两人先后把婢女辟拉和悉帕给雅各做妾，又因风茄发生交易，陆续生下多个儿子和女儿底娜。上帝最终眷顾拉结，使她生下约瑟。随后雅各要求返乡，却在拉班挽留下另定工价，以有斑点、条纹和黑色的羊作为薪酬，并在放牧中靠着剥皮树枝的办法使肥壮的羊归自己，最终变得极其富有。",
+      "summary_en": "Amid intense rivalry over bearing children, Rachel and Leah give their servants Bilhah and Zilpah to Jacob and even trade a night with him for mandrakes, leading to the births of several more sons and a daughter, Dinah. God then remembers Rachel, and she gives birth to Joseph. Afterward, Jacob asks to return home, but agrees to stay and work for Laban in exchange for speckled, spotted, and dark-colored livestock, eventually growing exceedingly prosperous as the stronger animals become his.",
+      "context_zh": "本段紧接创世记第二十九章，雅各仍寄居在舅舅兼岳父拉班家中，并已娶了利亚和拉结两姐妹。叙事围绕姐妹俩的家庭对话展开，随后转向雅各与拉班关于留任与工价的直接交涉。",
+      "context_en": "Following chapter 29, Jacob is still living and working in Laban’s household after marrying sisters Leah and Rachel. The narrative moves from the sisters’ competing remarks as they name their children to Jacob’s direct negotiations with Laban over his wages.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "在姐妹争竞、婢女生子和风茄交易的纷乱中，这节经文把焦点重新带回上帝的主动作为：他眷顾拉结并垂听祷告，由此引出约瑟的出生。",
+      "key_verse_note_en": "Amid bitter rivalry, surrogate childbearing, and the mandrake bargain, this verse turns the focus back to God’s initiative as He remembers Rachel and answers her prayer, opening the way for Joseph’s birth.",
+      "briefing_intro_zh": "欢迎来到创世记第三十章。这一章里，利亚和拉结为生子陷入激烈竞争，雅各也与拉班展开了关于工价的较量。听这段经文时，不妨留意在人性的争竞与算计中，上帝怎样默默眷顾并成就他的计划。",
+      "briefing_intro_en": "Welcome to Genesis chapter thirty. Here, family tension runs deep as Leah and Rachel compete to bear children, and Jacob negotiates his wages with a reluctant Laban. As you listen, notice how God quietly shows mercy and keeps His purposes moving forward even through messy human rivalries.",
+      "briefing_takeaway_zh": "这一章提醒我们，人性的软弱与争竞拦阻不了上帝的眷顾。他听见拉结的呼求，也在艰难处境中赐福雅各。愿你今天安然信靠这位信实的上帝。",
+      "briefing_takeaway_en": "This chapter reminds us that human rivalry and scheming cannot stop God’s grace. He hears Rachel’s prayer and prospers Jacob even under Laban’s hard dealings. Trust His steady faithfulness in your messy moments today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "因为我已算定",
+          "modern_phrase": "因为我占卜得知",
+          "bsb_phrase": "I have learned by divination",
+          "original_term": "נָחַשׁ (nachash) — to practice divination, read omens",
+          "explanation_zh": "和合本忠实地传达了拉班得出结论的意思，但“算定”容易被现代读者理解为普通的盘算或推测。现代译本和BSB还原了希伯来文动词的宗教背景，清楚点明拉班其实是借着占卜察觉上帝因雅各而赐福给自己。",
+          "explanation_en": "While the 1919 CUV conveys that Laban reached a conclusion, its wording sounds like ordinary calculation. Both the modern Chinese version and the BSB capture the Hebrew verb’s actual sense, showing that Laban relied on divination to discern that the Lord was blessing him because of Jacob."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "这样便可证出我的公义来",
+          "modern_phrase": "这样你可以知道我是否诚实",
+          "bsb_phrase": "my honesty will testify for me",
+          "original_term": "צְדָקָה (tsedaqah) — righteousness, integrity, honesty",
+          "explanation_zh": "和合本沿用直译把这里译作“公义”，但在当代语境里这个词偏重抽象的神学或司法意义。现代译本和BSB结合牧羊契约的场景将其译为“诚实”，更准确地呈现出雅各要证明自己清白无欺的原意。",
+          "explanation_en": "The 1919 CUV renders this Hebrew noun literally as righteousness, a word modern readers often hear in a lofty theological sense. In the context of a wage agreement, the modern Chinese rendering and the BSB make clear that Jacob is speaking about his practical honesty and integrity."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "离开拉班与立约见证",
+      "title_en": "Jacob Leaves Laban and Makes a Covenant",
+      "summary_zh": "雅各察觉拉班父子态度转冷，在上帝呼召下说服拉结与利亚，带着全家和牲畜秘密离开巴旦·亚兰。拉班得知后追赶七天，却在梦中受上帝警告不得伤害雅各，随后搜查帐篷也未能找回被拉结偷走的家神像。最后雅各怒斥拉班二十年来的苛刻待己，二人遂堆石立柱、起誓立约，划定界线后和平分手。",
+      "summary_en": "Sensing growing hostility from Laban and his sons, Jacob obeys God's call and convinces Rachel and Leah to depart secretly from Paddan-aram with all their flocks. Laban pursues them for seven days, but God warns him in a dream not to harm Jacob, and his search fails to uncover the household idols Rachel has hidden. After Jacob forcefully recounts twenty years of hardship and unfair wage changes, the two men erect a stone pillar and mound as a covenant witness and part ways in peace.",
+      "context_zh": "本章承接雅各在巴旦·亚兰为拉班服事二十年并成家立业的经历，是雅各踏上重返迦南故土之路的转折点。故事主要围绕雅各、他的两位妻子拉结与利亚，以及岳父拉班之间的对话与对峙展开。",
+      "context_en": "Following Jacob's twenty years of service and family growth in Paddan-aram, this chapter marks the turning point as he begins the journey back to Canaan. The narrative centers on conversations and confrontation among Jacob, his wives Rachel and Leah, and his father-in-law Laban.",
+      "key_verse_ref": "42",
+      "key_verse_note_zh": "雅各在这里点明全章的核心：尽管他辛勤劳作却屡遭剥削，真正护卫他不致空手而归的，是亚伯拉罕和以撒所敬畏的上帝。",
+      "key_verse_note_en": "Jacob names the heart of the chapter: despite his tireless labor and Laban's exploitation, it was the God of Abraham and the Fear of Isaac who saw his affliction and shielded him from leaving empty-handed.",
+      "briefing_intro_zh": "在巴旦亚兰辛勤劳作二十年后，雅各察觉拉班父子对他的态度越来越冷淡。就在这时，上帝呼召他踏上返乡之路。一起听创世记第三十一章，看上帝如何在家庭冲突与追赶中护卫雅各。",
+      "briefing_intro_en": "After twenty hard years working for Laban, Jacob senses the mood turning against him. Then God calls him to return home to Canaan. As we listen to Genesis chapter thirty-one, notice how God shields Jacob through tension, flight, and confrontation, proving that he has kept his promise.",
+      "briefing_takeaway_zh": "拉班多次改变工钱，雅各也曾胆怯逃跑，但上帝始终看见并护卫着他。愿今天你也记得，无论身处怎样的不公或张力，信实的上帝都在暗中看顾你。",
+      "briefing_takeaway_en": "Laban changed Jacob's wages ten times, and Jacob fled in fear, yet God saw every hardship and kept him safe. Wherever you face tension today, remember the faithful God is watching over you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "得了这一切的荣耀",
+          "modern_phrase": "他的财富都是从我们父亲那里得来的",
+          "bsb_phrase": "built all this wealth at our father’s expense",
+          "original_term": "כָּבוֹד (kavod) — wealth, abundance, or honor",
+          "explanation_zh": "希伯来词 kavod 既有“荣耀”也有“财富、丰足”的意思。1919年和合本直译为“荣耀”，容易让人误以为只是名声；现代译本和 BSB 根据上下文译为“财富”，更清楚地反映出拉班的儿子们嫉妒的是雅各积累的牛羊与家产。",
+          "explanation_en": "The Hebrew word kavod can mean both honor or glory and material abundance or wealth. While the 1919 CUV renders it literally as glory, the modern Chinese and BSB renderings clarify that Laban's sons resented Jacob's growing economic prosperity."
+        },
+        {
+          "verse_ref": "37",
+          "verse_start": 37,
+          "cuv_phrase": "我一切的家具",
+          "modern_phrase": "我所有的东西",
+          "bsb_phrase": "all my goods",
+          "original_term": "כֵּלִים (kelim) — vessels, gear, or personal belongings",
+          "explanation_zh": "“家具”在1919年泛指家庭用具与财物，但现代读者容易误解为桌椅橱柜，与游牧帐篷的场景不符。现代译本和 BSB 译为“所有的东西”和“goods”，更准确地表达了希伯来文 kelim（器具、行装、财物）的本意。",
+          "explanation_en": "In 1919 Chinese, the phrase carried the broad sense of household belongings, though modern readers associate it strictly with furniture like tables and chairs. Rendering Hebrew kelim as all my belongings or goods fits the nomadic tent setting much more clearly."
+        }
+      ]
+    },
+    "32": {
+      "title_zh": "迎向以扫与改名以色列",
+      "title_en": "Facing Esau and Renamed Israel",
+      "summary_zh": "雅各在归途上遇见上帝的天使，并给那地方起名叫玛哈念；随后他派使者向哥哥以扫报信，却得知以扫正带着四百人前来。恐惧之中，雅各将人畜分成两队，谦卑地向神祷告求拯救，又分批送出大批牲畜作为礼物，希望能化解哥哥的怨恨。当夜雅各独自留在雅博渡口，有一个人与他摔跤直到黎明，摸他的大腿窝使关节脱臼，并在天亮前为他祝福，将他改名为以色列，雅各因此称那地方为毗努伊勒。",
+      "summary_en": "On his way home, Jacob meets the angels of God and names the place Mahanaim, then sends messengers to Esau only to learn his brother is approaching with four hundred men. Terrified, Jacob divides his company into two camps, prays humbly for deliverance based on God's promises, and sends staggered herds of livestock ahead to appease Esau. Left alone by the Jabbok that night, Jacob wrestles with a man until daybreak, suffers a dislocated hip, refuses to let go without a blessing, and is renamed Israel at Peniel.",
+      "context_zh": "创世记正处于雅各结束在拉班家的寄居、启程返回迦南故土的关键转折点。本章以第三人称叙述，记录了雅各面对哥哥以扫时的忧惧与祷告，以及他在雅博渡口改变一生的角力经历。",
+      "context_en": "Genesis follows Jacob as he leaves Laban's household and journeys back toward his homeland, where he must confront his estranged brother Esau. Told in third-person narrative, this chapter captures Jacob's anxious prayer, strategic gifts, and a transformative nighttime encounter at the Jabbok.",
+      "key_verse_ref": "28",
+      "key_verse_note_zh": "这节经文标志雅各生命的转折：在整夜角力并坚持寻求祝福后，他不再只是旧日抓脚跟的雅各，而是蒙神赐予新名字以色列的人。",
+      "key_verse_note_en": "This verse marks the turning point of Jacob's life: after struggling through the night and clinging for a blessing, he receives the new name Israel from the one he wrestled.",
+      "briefing_intro_zh": "欢迎来到创世记第三十二章。雅各正要回家，却听见哥哥以扫带着四百人迎面而来。他恐惧祷告，又送上厚礼。而就在那个夜晚，雅博渡口发生了一场改变他一生的摔跤。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Genesis chapter 32. As Jacob journeys home, he learns his brother Esau is approaching with four hundred men. Filled with fear, Jacob prays humbly and sends generous gifts ahead. Then, left alone at night by the Jabbok, an unexpected wrestling match changes him forever. Let's listen together.",
+      "briefing_takeaway_zh": "雅各原本害怕失去一切，却在黑夜的角力与瘸腿中，迎来了全新的名字与祝福。当我们走过不安与挣扎时，愿你也记得，上帝依然信实，他会亲自托住你。",
+      "briefing_takeaway_en": "Jacob feared losing everything, yet through a long night of struggle and a lasting limp, he received a new name and blessing. When you face anxiety and wrestling, trust that God remains faithful and close.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "慈爱和诚实",
+          "modern_phrase": "慈爱和信实",
+          "bsb_phrase": "kindness and faithfulness",
+          "original_term": "חֶסֶד וֶאֱמֶת (chesed we'emet) — covenant love and faithfulness",
+          "explanation_zh": "和合本使用的“诚实”在现代汉语中常被理解为“不说谎”，但此处希伯来原文指的是上帝对圣约的可靠与忠诚。新译本改用“信实”，与英文faithfulness相呼应，更准确地传达出雅各所颂赞的盟约恩典。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term for 'honesty' is easily read as simply telling the truth, whereas the Hebrew pairing emphasizes God's steadfast covenant loyalty and reliability. Rendering it as 'faithfulness' alongside the BSB brings out the full weight of Jacob's prayer."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "大腿窝正在摔跤的时候就扭了",
+          "modern_phrase": "大腿的关节就脱臼了",
+          "bsb_phrase": "socket of Jacob’s hip and dislocated it",
+          "original_term": "וַתֵּקַע (watteqa') — wrenched out of joint / dislocated",
+          "explanation_zh": "和合本的“扭了”在现代语境中听起来像是轻微扭伤，容易弱化这次摔跤的剧烈程度。现代译本与BSB明确译为“关节脱臼”，贴合希伯来动词的原意，也解释了为何雅各此后瘸腿。",
+          "explanation_en": "The older CUV phrasing reads like a mild twist or sprain, softening the physical severity of the encounter. Both the modern Chinese version and the BSB accurately reflect the Hebrew verb for a dislocated hip joint, clearly explaining why Jacob walked away limping."
+        }
+      ]
+    },
+    "33": {
+      "title_zh": "兄弟重逢与平安归乡",
+      "title_en": "Reunion with Esau and Safe Return",
+      "summary_zh": "雅各怀着敬畏与谨慎迎见带着四百人而来的哥哥以扫，不料以扫奔跑上前，抱住他痛哭和好。雅各坚持请以扫收下礼物，并称见到哥哥的面如同见到上帝的面，随后两人平和道别，各奔前程。雅各经疏割平安抵达迦南地的示剑，买地搭帐棚，筑坛敬拜上帝，称之为“伊利·伊罗伊·以色列”。",
+      "summary_en": "Jacob cautiously arranges his family and bows seven times as he meets Esau and four hundred men, only for Esau to run forward, embrace him, and weep in joyful reconciliation. After insisting that Esau accept his gifts, Jacob gently declines to travel together to Seir so he can move at a safe pace for his children and nursing flocks. He journeys instead to Succoth and arrives safely at Shechem in Canaan, where he buys a plot of land and builds an altar named El-Elohe-Israel.",
+      "context_zh": "雅各从巴旦·亚兰返乡途中，在经历身份更新和恳切祷告后，终于迎来与哥哥以扫阔别多年的会面。全章记录了兄弟二人在重逢时的对话、礼让与告别，以及雅各平安回到迦南地后的安顿与敬拜。",
+      "context_en": "Returning home from Paddan-aram after praying for protection and receiving a new identity, Jacob finally faces his estranged brother Esau. This chapter follows their emotional reunion, polite exchange over gifts and travel plans, and Jacob’s peaceful settlement in Canaan.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "雅各将哥哥意想不到的宽容与善待视为上帝恩典的明证，并以此恳求以扫收下礼物，宣告和解出于神的心意。",
+      "key_verse_note_en": "Jacob recognizes Esau’s unexpected warmth as a reflection of God’s own favor, turning a dreaded confrontation into a moment of grace and genuine reconciliation.",
+      "briefing_intro_zh": "欢迎来到创世记第三十三章。等待了许久的兄弟重逢终于到来，雅各紧张地排好队形，一连七次俯伏在地。然而，以扫的反应完全出乎他的意料。请听这段充满眼泪、饶恕与平安的故事。",
+      "briefing_intro_en": "Welcome to Genesis chapter thirty-three. After years apart, Jacob finally faces Esau and four hundred men, nervously bowing to the ground seven times. Yet the greeting he receives turns fear into tears of relief. Listen for how grace reshapes this long-awaited reunion and leads Jacob safely home.",
+      "briefing_takeaway_zh": "雅各曾惧怕面对的过去，在上帝的恩手中化作了拥抱与眼泪。愿我们也看见，神能在人以为绝望的关系里开出和解之路，引领我们平安前行。",
+      "briefing_takeaway_en": "What Jacob feared most became a moment of unexpected mercy, reminding him that God had been gracious all along. May we also walk slowly, faithfully, and peacefully, trusting God to heal broken relationships ahead of us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "并且你容纳了我",
+          "modern_phrase": "因为你这样善待我",
+          "bsb_phrase": "since you have received me favorably",
+          "original_term": "רָצָה (ratsah) — to accept favorably / show goodwill",
+          "explanation_zh": "和合本“并且你容纳了我”偏重被动的包容，且“并且”弱化了因果关系。现代译本的“善待”与英文“received me favorably”更精准地传达了希伯来文表达的喜悦、接纳与主动的善意。",
+          "explanation_en": "While the 1919 CUV phrase suggests passive tolerance and softens the logical link, the Hebrew verb conveys active pleasure and goodwill. Both modern renderings clearly express that Jacob sees Esau’s warm welcome as the very reason this meeting feels like seeing God."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "我要量着在我面前群畜和孩子的力量慢慢地前行",
+          "modern_phrase": "我迁就牲畜和孩子的脚步慢慢走",
+          "bsb_phrase": "I will continue on slowly, at a comfortable pace for the livestock and children",
+          "original_term": "לְרֶגֶל (leregel) — lit. according to the foot/step, i.e. pace",
+          "explanation_zh": "1919年和合本直译古式句法“量着……力量慢慢地前行”，在现代阅读中略显拗口。现代中文译本还原了希伯来文“按着脚步”的生动意象，与BSB的“舒适节奏”呼应，使雅各体贴幼小与牲畜的用意一目了然。",
+          "explanation_en": "The 1919 CUV uses an awkward, archaic phrasing about measuring strength while moving ahead. The modern Chinese restores the vivid Hebrew idiom of walking “at the footsteps of” the flocks and children, matching the BSB’s natural sense of moving at a comfortable pace."
+        }
+      ]
+    },
+    "34": {
+      "title_zh": "底娜受害与兄弟复仇",
+      "title_en": "Dinah Violated and Her Brothers’ Revenge",
+      "summary_zh": "雅各的女儿底娜外出拜访当地女子时，遭希未人首领的儿子示剑强行玷污，示剑随后求父亲哈抹为他说亲。雅各听闻后保持沉默，底娜的哥哥们却充满愤怒，假借受割礼通婚的条件欺骗哈抹父子和全城男子。趁众人伤口疼痛无力防备时，西缅和利未进城杀光所有男子并带回底娜，其余兄弟也掳掠全城，引发雅各对全家安危的深深忧虑。",
+      "summary_en": "When Jacob’s daughter Dinah goes out to visit local women, she is seized and violated by Shechem, son of Hamor the Hivite, who then asks his father to arrange a marriage. Jacob remains silent when he hears the news, while his furious sons deceive Hamor, Shechem, and the townsmen by demanding circumcision as the price for intermarriage. On the third day, while the men are still in pain, Simeon and Levi slaughter every male and rescue Dinah, and Jacob’s other sons plunder the city, leaving Jacob terrified of Canaanite retaliation.",
+      "context_zh": "本章记载雅各一家定居迦南地后的重大危机，也是圣经首次用“以色列家”称呼雅各的家族。全章以第三人称叙述，穿插哈抹父子与雅各众子的谈判，以及雅各与西缅、利未的激烈争执。",
+      "context_en": "This chapter unfolds after Jacob’s family settles in Canaan, marking the first time his household is referred to as “Israel” in Genesis. Told by the narrator, it alternates between the negotiations of Hamor and Shechem and the bitter exchange between Jacob and his sons.",
+      "key_verse_ref": "30-31",
+      "key_verse_note_zh": "雅各责备西缅和利未连累全家、招来毁灭危机，两人却反问示剑岂能将妹妹当作妓女；结尾没有给出轻松答案，凸显恐惧与失控报复的双重悲剧。",
+      "key_verse_note_en": "Jacob rebukes Simeon and Levi for putting the whole household in danger, while they answer with a stark question about their sister’s dignity. The abrupt ending highlights the painful tension between timid fear and unchecked vengeance.",
+      "briefing_intro_zh": "接下来我们读创世记第三十四章。雅各一家刚在迦南定居，就遭遇了一场令人痛心的悲剧。请留意各方在冲突中的回应：父亲的沉默、当地首领的算计，以及哥哥们如何借着割礼之约设下报复的圈套。",
+      "briefing_intro_en": "In Genesis chapter thirty-four, Jacob’s family settles in Canaan and faces a painful crisis. As you listen, notice how each person responds: Jacob’s silence, Shechem and Hamor’s bargaining, and the brothers’ decision to use the covenant sign of circumcision to carry out violent revenge.",
+      "briefing_takeaway_zh": "这一章没有完美的英雄。当不公发生时，沉默不能保护家人，而用神圣之约掩盖报复更会带来毁灭。真正的公义，需要诚实、节制与敬畏。",
+      "briefing_takeaway_en": "This chapter offers no easy heroes. Silence fails to protect the vulnerable, and twisting a sacred covenant for revenge only spreads ruin. True justice calls for integrity, restraint, and reverence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "与她行淫，玷辱她",
+          "modern_phrase": "强行玷污了她",
+          "bsb_phrase": "lay with her by force",
+          "original_term": "עָנָה (anah, Piel) — to humble, afflict, or violate by force",
+          "explanation_zh": "和合本的“行淫”在现代汉语中容易让人误解为双方自愿的不当行为；现代译本“强行玷污了她”与英文“by force”更准确地传达了希伯来文动词的强迫与凌辱意味，明确指出底娜是暴力事件的受害者。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase “行淫” can sound like consensual sexual misconduct rather than an assault. The modern Chinese rendering “强行玷污了她” and BSB’s “lay with her by force” more faithfully capture the Hebrew verb’s force and humiliation, making clear that Dinah was a victim of violence."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "两下成为一样的人民",
+          "modern_phrase": "结成一个民族",
+          "bsb_phrase": "become one people",
+          "original_term": "עַם אֶחָד (am echad) — one single people/nation",
+          "explanation_zh": "和合本的“两下”属于早期书面语，“一样的人民”也容易被误解为“相似的两个族群”；现代译本“结成一个民族”与BSB的“become one people”更清楚地表达了双方合并为同一民族的提议。",
+          "explanation_en": "The 1919 CUV phrase uses archaic wording (“两下”, meaning both parties) and “一样的人民,” which can read as “similar peoples” rather than a unified nation. Both modern Chinese (“结成一个民族”) and BSB (“become one people”) clarify the Hebrew proposal of merging into a single people."
+        }
+      ]
+    },
+    "35": {
+      "title_zh": "伯特利立约与世代交替",
+      "title_en": "Return to Bethel and Passing Generations",
+      "summary_zh": "上帝召雅各重返伯特利筑坛还愿，雅各便吩咐家人除掉外族神像并自洁。在伯特利，上帝再次向他显现，重申他改名为以色列，并赐予后裔、君王与土地的应许。本章也记录了底波拉、拉结和以撒的离世，以及便雅悯的出生和雅各十二个儿子的名录，标志着一个世代的落幕。",
+      "summary_en": "God calls Jacob back to Bethel to build an altar and fulfill his earlier vow, prompting Jacob to lead his household in removing foreign gods and purifying themselves. At Bethel, God appears to him again, confirming his new name Israel and renewing the promises of descendants, kings, and land. The chapter also records the deaths of Deborah, Rachel, and Isaac, alongside the birth of Benjamin and a summary of Jacob’s twelve sons, marking the close of one generation.",
+      "context_zh": "创世记第三十五章紧接示剑流血事件之后，为以撒家族的记述（25:19–35:29）画下句号。叙述者记录了家族的迁徙与告别，而前半章则由上帝亲自向雅各说话。",
+      "context_en": "Genesis 35 follows the massacre at Shechem and concludes the narrative of Isaac’s family (25:19–35:29). The narrator chronicles the family’s journeys and losses, while God speaks directly to Jacob in the first half of the chapter.",
+      "key_verse_ref": "10-12",
+      "key_verse_note_zh": "上帝以全能上帝的身份重申对雅各的赐福，正式确认他改名为以色列，并在土地与众多后裔的应许之外，进一步宣告他的子孙中必有君王而出。",
+      "key_verse_note_en": "Speaking as God Almighty, the Lord confirms Jacob’s new name Israel and renews the covenant promises of land and a company of nations, adding that kings will descend from him.",
+      "briefing_intro_zh": "欢迎来到创世记第三十五章。经历示剑的动荡后，上帝召雅各重返伯特利，兑现昔日许下的誓言。这一章既有信仰更新与应许重申，也有亲人离世的哀伤。让我们一同安静聆听这段承前启后的故事。",
+      "briefing_intro_en": "Welcome to Genesis chapter thirty-five. After the crisis at Shechem, God calls Jacob back to Bethel to fulfill his earlier vow. This pivotal chapter weaves together renewed worship, restated promises, and deep family grief as one generation passes into the next. Let us listen closely.",
+      "briefing_takeaway_zh": "人生有更新，也有告别。雅各除掉偶像、重返伯特利，上帝依然守约赐福。愿你在每个转折路口，也重新把心转向那位始终同在的上帝。",
+      "briefing_takeaway_en": "Life holds both renewal and sorrow. Even through loss, God stayed faithful to his covenant with Jacob. As you step into new seasons, return to Bethel in your heart and trust the God who walks with you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "藏在示剑那里的橡树底下",
+          "modern_phrase": "埋在示剑的橡树下",
+          "bsb_phrase": "buried them under the oak near Shechem",
+          "original_term": "טָמַן (taman) — to hide by burying in the ground",
+          "explanation_zh": "1919年和合本译作“藏在”，在现代汉语中容易让人误以为只是暂存收好。当代译本和BSB译为“埋在”与“buried”，更准确地传达了希伯来原词埋入土中、彻底弃绝偶像的意思。",
+          "explanation_en": "The 1919 CUV wording for hiding can sound in modern Chinese like storing items away for later. Both cmncbs and BSB translate the Hebrew verb clearly as burying, capturing Jacob’s decisive act of putting the foreign idols out of use."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "灵魂要走的时候",
+          "modern_phrase": "咽气前",
+          "bsb_phrase": "with her last breath",
+          "original_term": "בְּצֵאת נַפְשָׁהּ (betset nafshah) — as her breath/life departed (from נֶפֶשׁ, nephesh)",
+          "explanation_zh": "和合本直译为“灵魂要走的时候”，略显古奥且容易被误读为二元化的灵魂离体。现代译本的“咽气前”与BSB的“with her last breath”更贴近希伯来语“nephesh”指生命气息的本意，自然而真切地呈现拉结临终一刻。",
+          "explanation_en": "The older CUV rendering literally reads when her soul was about to leave, which sounds slightly archaic and abstract to modern readers. Rendering the Hebrew idiom around nephesh as taking her last breath in cmncbs and BSB naturally conveys the physical immediacy of Rachel’s dying moment."
+        }
+      ]
+    },
+    "36": {
+      "title_zh": "以扫后代与以东诸王",
+      "title_en": "Esau’s Descendants and Edom’s Kings",
+      "summary_zh": "本章完整记录了以扫（即以东）在迦南所娶的三位妻子和所生的儿子，以及因两家财产牲畜太多而离开雅各、迁居西珥山的经过。随后经文列出以扫在西珥山的后代与族长、当地原有居民何利人西珥的子孙，并记载在以色列人有君王之前曾在以东统治的八位君王与各地族长。",
+      "summary_en": "This chapter records Esau’s (that is, Edom’s) three wives and the sons born to him in Canaan, followed by his move to Mount Seir because his and Jacob’s possessions and livestock were too great for them to stay together. It then lists Esau’s descendants and chiefs in Mount Seir, the Horite inhabitants descended from Seir, and the eight kings who reigned in Edom before any king reigned over Israel, closing with Esau’s clan chiefs by region.",
+      "context_zh": "创世记的叙述者在此为以撒的长子以扫作一完整结语，紧接着将在第三十七章转入雅各家族（特别是约瑟）的应许之线。",
+      "context_en": "The narrator of Genesis pauses here to conclude the family account of Esau, Isaac’s older son, before turning in chapter 37 to follow the chosen line of Jacob.",
+      "key_verse_ref": "6-8",
+      "key_verse_note_zh": "以扫与雅各因家业丰厚而和平分开，迁往西珥山居住。这一幕不仅呼应了亚伯拉罕与罗得的分离，也为雅各后裔留在迦南应许之地腾出了空间。",
+      "key_verse_note_en": "Because their households and livestock were too vast to share the land, Esau moved away from Jacob to Mount Seir. Echoing Abram and Lot’s earlier separation, this transition leaves Canaan open for Jacob’s family while providing a home for Esau.",
+      "briefing_intro_zh": "欢迎来到创世记第三十六章。在展开雅各家族的故事之前，经文先交代以扫的去向。请留意他如何因家业丰厚而迁往西珥山，在那里兴旺成族，也看见神如何同样眷顾这对兄弟。",
+      "briefing_intro_en": "Welcome to Genesis chapter 36. Before the story turns to Jacob’s family, Scripture pauses to trace the line of his brother Esau. As you listen to these names, notice how Esau prospers and settles in Mount Seir, making room in Canaan for Jacob.",
+      "briefing_takeaway_zh": "虽然应许的脉络归于雅各，但以扫也在西珥山兴旺成族、立下诸王。这提醒我们，每一段看似平淡的家谱，都见证着神的信实与眷顾。",
+      "briefing_takeaway_en": "Even as the covenant line moves forward through Jacob, Esau’s family grows into clans and kingdoms in Mount Seir. Behind every list of names, God keeps his word with steady faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "寄居的地方容不下他们，所以不能同居",
+          "modern_phrase": "那地方不够他们住",
+          "bsb_phrase": "for them to dwell together; the land where they stayed could not support them",
+          "original_term": "לָשֶׁבֶת יַחְדָּו (lashevet yachdav) — to dwell or settle together",
+          "explanation_zh": "1919年和合本忠实直译了原文“住在一起”的概念，但“同居”在现代汉语中常让人联想到特定婚姻或伴侣关系。现代译本“不够他们住”搭配BSB“dwell together / could not support them”，更自然地表达出当地草场资源无法同时供养两大家族的牲畜。",
+          "explanation_en": "While the 1919 CUV faithfully reflected the Hebrew phrase for dwelling together, modern Chinese readers often associate 同居 with unmarried cohabitation. The modern rendering 那地方不够他们住, alongside the BSB wording, conveys much more clearly that the land simply could not sustain both large households at once."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "未有君王治理以先",
+          "modern_phrase": "有君王统治之前",
+          "bsb_phrase": "before any king reigned",
+          "original_term": "לִפְנֵי מְלָךְ־מֶלֶךְ (lifnei melokh-melekh) — before a king reigned",
+          "explanation_zh": "和合本使用的“未有……以先”属于早期白话夹杂文言的句式，现代读者读起来略显拗口。现代中文译本改为“有君王统治之前”，与BSB的“before any king reigned”一致，时间先后关系一目了然。",
+          "explanation_en": "The 1919 CUV uses the archaic semi-classical frame 未有……以先 (“not yet having... before”), which feels stiff to contemporary readers. Modern Chinese renders it directly as 有君王统治之前, matching the plain clarity of the BSB’s “before any king reigned.”"
+        }
+      ]
+    },
+    "37": {
+      "title_zh": "约瑟的梦与被卖",
+      "title_en": "Joseph's Dreams and Betrayal",
+      "summary_zh": "约瑟受到父亲雅各的偏爱，又接连做了两个预示自己将居首位的梦，引起哥哥们深深的嫉恨。当他奉父命前去探望哥哥们时，他们合谋害他，吕便想救他而提议先扔进干井，最后在犹大提议下把他卖给了前往埃及的商人。哥哥们用染了公山羊血的彩衣欺骗雅各，使他悲痛欲绝，而约瑟被卖到埃及法老的护卫长波提乏家中。",
+      "summary_en": "Jacob favors his seventeen-year-old son Joseph with a special robe, and Joseph's two dreams of future prominence deepen his brothers' hatred and jealousy. When Israel sends Joseph to check on his brothers, they plot to kill him, throw him into a dry pit at Reuben's urging, and ultimately sell him to traders heading to Egypt on Judah's suggestion. They deceive Jacob with Joseph's blood-stained robe, leaving him inconsolable while Joseph is sold in Egypt to Potiphar, Pharaoh's captain of the guard.",
+      "context_zh": "这一章开启了创世记最后的长篇叙事——雅各一家的故事（37至50章），焦点从雅各转向他十七岁的儿子约瑟。紧接以扫后代兴旺的记载（36章），叙述者把镜头拉回到仍寄居迦南的雅各一家，展现这个家庭内部爆发的严重裂痕。",
+      "context_en": "This chapter opens Genesis's final major narrative unit, the story of Jacob's family (chapters 37–50), shifting the spotlight onto his seventeen-year-old son Joseph. Following the record of Esau's flourishing descendants in chapter 36, the narrator brings us back to Jacob's household still residing in Canaan and exposes the deep fracture growing inside it.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "同样的梦却引发截然不同的回应：哥哥们的嫉恨很快酿成背叛的阴谋，而父亲雅各在责备之后仍将约瑟的话记在心里，暗示神的故事并未就此落空。",
+      "key_verse_note_en": "The same dreams draw two opposite responses: the brothers' jealousy quickly festers into betrayal, while Jacob, after rebuking Joseph, keeps the words in mind—hinting that this story is far from over.",
+      "briefing_intro_zh": "欢迎来到创世记第三十七章。从这里开始，镜头转向十七岁的少年约瑟。父亲的偏爱、两个引发嫉恨的梦，以及兄弟间的背叛，将把他带往埃及。让我们静下心来，一起聆听这一章。",
+      "briefing_intro_en": "Welcome to Genesis chapter thirty-seven. Here the spotlight shifts to seventeen-year-old Joseph. A father's favoritism, two unsettling dreams, and a heartbreaking betrayal among brothers will set Joseph on an unexpected road to Egypt. Settle in and listen closely as this unforgettable story begins.",
+      "briefing_takeaway_zh": "这一章停在漆黑的谷底：父亲痛哭，儿子被卖。但别忘了雅各记在心里的那些梦。人的恶意似乎占了上风，神却正悄然铺开更长远的救恩之路。",
+      "briefing_takeaway_en": "This chapter ends in deep sorrow, with a weeping father and a betrayed son carried off to Egypt. Yet remember the dreams Jacob kept in mind. Human jealousy looks final today, but the story is only just beginning.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "雅各的记略如下。",
+          "modern_phrase": "以下是有关雅各一家的记载。",
+          "bsb_phrase": "This is the account of Jacob.",
+          "original_term": "תֹּלְדֹות (toledot) — family account, history",
+          "explanation_zh": "1919年和合本的“记略”是偏古雅的书面语，现代读者容易一扫而过。新译文与BSB清楚呈现出希伯来语toledot的含义，标志着创世记最后一段家族叙事（37至50章）的正式开启。",
+          "explanation_en": "The 1919 CUV term 记略 is an archaic literary phrase meaning brief record. Modern Chinese and BSB clearly reflect the Hebrew toledot formula, signaling the start of Genesis's final major family narrative (chapters 37–50)."
+        },
+        {
+          "verse_ref": "30",
+          "verse_start": 30,
+          "cuv_phrase": "童子没有了。我往哪里去才好呢？",
+          "modern_phrase": "那少年不见了，我现在怎么办？",
+          "bsb_phrase": "The boy is gone! What am I going to do?",
+          "original_term": "וַאֲנִי אָנָה אֲנִי־בָא — lit. where am I to go? (what can I do?)",
+          "explanation_zh": "和合本照字面直译吕便的呼喊“我往哪里去才好呢？”，容易让人误以为只是问路，且“童子”在今天听来像是幼儿。新译文与BSB准确传达了这位十七岁少年失踪后，长兄吕便惊慌失措、不知如何向父亲交代的焦急心情。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as where should I go, and uses 童子 (child) for a seventeen-year-old youth. Modern Chinese and BSB capture the natural emotional weight of Reuben's panic as the eldest brother wondering what to do and how to face his father."
+        }
+      ]
+    },
+    "38": {
+      "title_zh": "犹大与她玛",
+      "title_en": "Judah and Tamar",
+      "summary_zh": "犹大离开兄弟后与迦南人通婚，他的长子珥和次子俄南因行为邪恶先后死去。他出于顾虑拒绝把小儿子示拉嫁给儿媳她玛，她玛便设法从犹大自己那里得了后嗣，并凭他的印、印带和手杖让犹大看清真相。犹大公开承认她玛比自己更有理，她玛后来生下双胞胎法勒斯和谢拉。",
+      "summary_en": "After leaving his brothers and marrying a Canaanite woman, Judah loses his two oldest sons, Er and Onan, because of their wickedness. When he withholds his youngest son Shelah from his widowed daughter-in-law Tamar, she disguises herself, conceives by Judah, and secures his seal, cord, and staff as a pledge. Confronted with the proof, Judah confesses that Tamar is more righteous than he, and she later gives birth to twins, Perez and Zerah.",
+      "context_zh": "本章插在约瑟的故事之间，由叙述者讲述犹大离开兄弟后的家庭经历。这段坦诚的记载展现了犹大家族逐渐融入迦南文化的过程，也交代了犹大走向悔悟与家族延续的转折。",
+      "context_en": "Placed as an interlude during Joseph’s story, this chapter is told by the narrator to trace what happened after Judah left his brothers. It candidly reveals how deeply Judah’s household was assimilating into Canaanite life while setting up a turning point for Judah’s character and line.",
+      "key_verse_ref": "26",
+      "key_verse_note_zh": "犹大认出自己的印、印带和手杖后，公开承认她玛比自己更有理，这是他从逃避责任走向诚实面对亏欠的关键一步。",
+      "key_verse_note_en": "Upon recognizing his seal, cord, and staff, Judah publicly acknowledges that Tamar is more righteous than he, marking his crucial shift from dodging responsibility to facing the truth.",
+      "briefing_intro_zh": "接下来我们读创世记第三十八章。这一章把镜头暂且从约瑟转向犹大。故事没有掩饰人性的软弱，却讲出一段关于责任与认错的转折，听的时候不妨留意犹大态度的变化。",
+      "briefing_intro_en": "In Genesis chapter thirty-eight, the story pauses Joseph’s journey to check in on his older brother Judah. It is an honest, unvarnished account of broken promises, family duty, and unexpected courage. As you listen, notice how Judah’s choices unfold and what finally changes his heart.",
+      "briefing_takeaway_zh": "听完这一章，最触动人心的是犹大终于肯面对自己，说出那句她玛比我更有理。愿我们也有勇气承认亏欠，把公正放在面子之前。",
+      "briefing_takeaway_en": "What lingers from this chapter is the moment Judah finally stops making excuses and owns the truth. May we have that same honesty to choose fairness and repentance over protecting our pride.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "给我一个当头",
+          "modern_phrase": "给我什么作抵押",
+          "bsb_phrase": "leave me something as a pledge",
+          "original_term": "עֵרָבוֹן (erabon) — pledge, collateral, security deposit",
+          "explanation_zh": "1919年和合本所用的“当头”在今天听起来颇为古旧，甚至容易让人误解，而现代中文译本的“抵押”和BSB的“pledge”准确传达了以贵重物品作担保的原意，让读者立刻明白她玛为何索要印、印带和手杖。",
+          "explanation_en": "The 1919 CUV term 当头 is archaic today and can easily confuse modern readers, whereas both 抵押 and pledge clearly convey the legal idea of collateral or a security deposit until payment arrives."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "伊拿印路旁的妓女在哪里？",
+          "modern_phrase": "伊拿印路旁的庙妓在哪里？",
+          "bsb_phrase": "Where is the shrine prostitute who was beside the road at Enaim?",
+          "original_term": "קְדֵשָׁה (qedeshah) — shrine/cultic prostitute (distinct from זוֹנָה, zonah in v.15/24 Hebrew context of ordinary prostitution vs. cultic service here in v.21–22 Hebrew context, used here by Hirah politely in Canaanite society).",
+          "explanation_zh": "和合本在第15节和第21节都译作“妓女”，掩盖了希伯来原文的两个不同用词。现代中文译本译作“庙妓”，BSB译作“shrine prostitute”，忠实呈现出希拉打听的是迦南宗教中的庙宇妓女，也揭示了犹大朋友圈已深受当地风俗影响。",
+          "explanation_en": "The 1919 CUV uses 妓女 in both verse 15 and verse 21, obscuring a deliberate Hebrew word shift. By rendering qedeshah as 庙妓 and shrine prostitute, the modern translations preserve the Canaanite cultic connotation and show how Hirah framed the inquiry as socially acceptable."
+        }
+      ]
+    },
+    "39": {
+      "title_zh": "试探与牢狱中的同在",
+      "title_en": "Faithful Under Temptation and in Prison",
+      "summary_zh": "约瑟被以实玛利商人卖给法老的护卫长波提乏。耶和华与他同在，使他凡事亨通，波提乏将家中一切事务都交给他管理，自己也因此蒙福。面对主人妻子的日日勾引，约瑟因敬畏上帝而严词拒绝，却遭她抓住外衣并诬陷，被波提乏下进王囚禁犯人的监牢；即便如此，耶和华仍在狱中与约瑟同在，使他得着监狱长的赏识并管理全监。",
+      "summary_en": "Joseph is sold to Potiphar, an officer of Pharaoh and captain of the guard. Because the LORD is with him and makes him prosper, Potiphar entrusts his entire household to Joseph, and God blesses everything Potiphar owns. When Potiphar's wife repeatedly tries to seduce him, Joseph refuses rather than sin against God; she grabs his cloak, falsely accuses him, and Potiphar throws him into the king's prison, yet the LORD remains with Joseph there, giving him favor with the warden and responsibility over the whole prison.",
+      "context_zh": "在创世记第38章叙述犹大的道德失败之后，叙事重新回到被兄弟出卖、带到埃及的约瑟身上。本章由叙述者讲述，并与第37章呼应：约瑟再次在忠心正直中被脱下外衣作为假证据，陷入不公的捆绑，而耶和华与他同在成为贯穿全章的主旋律。",
+      "context_en": "Returning from Judah's moral failure in chapter 38, the narrator picks back up with Joseph in Egypt. Echoing chapter 37, Joseph's clothing is once again used deceptively to condemn an innocent man, while the repeated refrain that the LORD was with Joseph anchors the entire chapter.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "与第2、3和23节相呼应，第21节揭示了约瑟即使蒙冤坐牢也绝非被遗忘：耶和华的同在并不总让人免于苦难，却持续以慈爱托住他，让他在低谷中再次赢得信任。",
+      "key_verse_note_en": "Echoing verses 2, 3, and 23, verse 21 shows that unjust imprisonment never meant abandonment: God's presence did not spare Joseph from suffering, yet it sustained him with steadfast kindness and turned a prison into another place of trusted stewardship.",
+      "briefing_intro_zh": "在上一章犹大跌倒的故事之后，镜头回到被卖到埃及的约瑟。这一章讲述他如何在波提乏家中忠心侍奉、抵挡诱惑，又因诬陷被关进大牢。请留意一个贯穿全章的短语：耶和华与他同在。",
+      "briefing_intro_en": "Following the moral failure of Judah in the previous chapter, the story returns to Joseph in Egypt. In this chapter, watch how he serves faithfully in Potiphar's house, resists relentless temptation, and lands in prison on a false charge. Listen for the repeating anchor: the Lord was with Joseph.",
+      "briefing_takeaway_zh": "哪怕再次因外衣被诬陷下狱，约瑟也没有被不公击垮。无论你此刻身处顺境还是低谷，上帝的同在依然托住你，使你在忠心中成为他人的祝福。",
+      "briefing_takeaway_en": "Even when falsely accused and thrown into prison, Joseph was never abandoned. Whether you find yourself in a place of trust or an unfair setback today, God's presence remains with you, turning faithfulness into quiet blessing.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "别的事一概不知",
+          "modern_phrase": "什么也不管",
+          "bsb_phrase": "he did not concern himself with anything",
+          "original_term": "יָדַע (yada) — literally 'to know', idiomatically 'to concern oneself with / attend to'",
+          "explanation_zh": "和合本忠实直译了希伯来动词“知道”，但在现代汉语里“一概不知”容易被误解为波提乏糊涂或被蒙蔽。现代中文与BSB准确传达出原意：他因完全信任约瑟，除了自己的饮食之外放手不管一切事务。",
+          "explanation_en": "The 1919 CUV faithfully renders the literal Hebrew verb 'know,' yet in modern Chinese 'knowing nothing' can sound as though Potiphar were clueless. Both cmncbs and BSB clarify the idiom: he trusted Joseph so completely that he simply did not concern himself with anything except his own food."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "向他施恩，使他在司狱的眼前蒙恩",
+          "modern_phrase": "恩待他，使监狱长赏识他",
+          "bsb_phrase": "extended kindness to him, granting him favor in the eyes of the prison warden",
+          "original_term": "חֶסֶד (chesed) — covenant loyalty and kindness; חֵן (chen) — favor",
+          "explanation_zh": "原文在这一句里使用了两个不同的希伯来词：上帝向约瑟倾注信实慈爱（chesed），并使他在监狱长眼中获得赏识（chen），而1919和合本都用“恩”字翻译，且“司狱”一词较为古旧。现代译文不仅用“监狱长”取代古语，也清楚区分了上帝的恩待与人的赏识。",
+          "explanation_en": "The Hebrew uses two distinct words here—God's covenant kindness (chesed) and the warden's favor (chen)—both rendered with the single character '恩' in the 1919 CUV, alongside the archaic title '司狱.' Modern Chinese and BSB clearly distinguish God's steadfast kindness from the prison warden's esteem."
+        }
+      ]
+    },
+    "40": {
+      "title_zh": "狱中解梦却遭遗忘",
+      "title_en": "Two Dreams in Prison, One Forgotten Promise",
+      "summary_zh": "法老的酒侍和膳司因得罪埃及王而被囚禁在约瑟所在的监牢里，由约瑟负责伺候。两人在同一夜各做了一个意味深长的梦，约瑟宣告解梦是上帝的事，并准确预言三天后酒侍将官复原职、膳司却会被处死。三天后的法老生日宴上，两人的梦果然一一应验，但重获自由的酒侍却把约瑟彻底遗忘了。",
+      "summary_en": "Pharaoh's cupbearer and baker offend the king and are locked up in the same prison as Joseph, who is assigned to care for them. When both men have troubling dreams on the same night, Joseph declares that interpretation belongs to God and accurately foretells that within three days the cupbearer will be restored and the baker will be executed. On Pharaoh's birthday three days later, everything happens just as Joseph said, yet the restored cupbearer forgets Joseph completely.",
+      "context_zh": "本章紧接约瑟遭诬陷下狱之后，叙述者在《创世记》约瑟生平的叙事中推进剧情，展现他在牢狱低谷中依然忠心伺候并信靠上帝。这些事件也为下一章法老做梦、约瑟最终获得高升埋下伏笔。",
+      "context_en": "Following Joseph's unjust imprisonment, the narrator of Genesis continues his story by showing Joseph serving faithfully and trusting God even in a dungeon. These two prison dreams also set the stage for Pharaoh's own dreams and Joseph's eventual rise in chapter 41.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "在漫长的囚禁中，约瑟仍坚定相信启示与解梦的主权属于上帝，这份信心不仅印证了他自己早先的梦，也让他在绝境中成为他人求助的依靠。",
+      "key_verse_note_en": "Even after being unjustly imprisoned, Joseph remains convinced that revelation and interpretation belong to God. That quiet confidence honors God rather than himself and points ahead to the fulfillment of Joseph's own dreams.",
+      "briefing_intro_zh": "被冤枉关在牢里，人很容易失去盼望。今天我们听创世记第四十章。约瑟在狱中遇到两位愁容满面的埃及臣仆，他却依然信靠上帝，说解梦是上帝的事。一起来听听这两个梦如何应验。",
+      "briefing_intro_en": "Imagine serving faithfully inside a prison for something you never did. In Genesis chapter forty, Joseph meets two troubled officials of Pharaoh who wake up from mysterious dreams on the same night. Notice Joseph's quiet faith as he points them to God, and listen for how the chapter ends.",
+      "briefing_takeaway_zh": "酒侍重获自由，却把约瑟忘了。但在看似漫长的等待里，上帝并没有忘记他。约瑟精准解梦的应验，正是上帝仍掌权、必成就应许的明证。",
+      "briefing_takeaway_en": "The cupbearer walked free and forgot all about Joseph, yet God did not forget him. When those dreams came true word for word, they proved God was still at work behind the scenes.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "酒政和膳长",
+          "modern_phrase": "酒侍和膳司",
+          "bsb_phrase": "cupbearer and baker",
+          "original_term": "מַשְׁקֶה (mashqeh) — cupbearer; אֹפֶה (opheh) — baker",
+          "explanation_zh": "1919年和合本沿用古典官名「酒政」，容易让人以为这只是远在朝堂管酒务的行政官员；现代译本「酒侍」与BSB的cupbearer更直观地传达了希伯来词的原意，指出他是亲自站在王身旁伺候饮酒、备受信任的贴身侍臣，这也与第11节把葡萄汁递到法老手中的画面紧密呼应。",
+          "explanation_en": "The 1919 CUV uses the formal administrative title 酒政 (suggesting a minister of beverages), which can obscure the intimate daily role of the Hebrew terms for one who serves drink and one who bakes. The modern rendering 酒侍 and BSB's cupbearer and baker clarify that these were trusted personal attendants right beside Pharaoh, matching the action in verse 11."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "极上的筐子",
+          "modern_phrase": "最上面的一筐",
+          "bsb_phrase": "the top basket",
+          "original_term": "הַסַּל הָעֶלְיוֹן (has-sal ha-elyon) — the uppermost basket",
+          "explanation_zh": "1919年和合本的「极上」在文言中指位置最上方，但现代读者容易误解为品质「极好、上等」。现代译本「最上面的一筐」和BSB的the top basket清晰还原了三个筐子叠在头顶、飞鸟直接啄食最顶层食物的画面。",
+          "explanation_en": "In the 1919 CUV, 极上 is classical phrasing meaning uppermost in position, though modern Chinese readers can easily misread it as supreme in quality. Both 最上面的一筐 and BSB's the top basket accurately restore the spatial image of the highest stacked basket where the birds ate Pharaoh's baked goods."
+        }
+      ]
+    },
+    "41": {
+      "title_zh": "从监牢到治理埃及",
+      "title_en": "From Dungeon to Ruler of Egypt",
+      "summary_zh": "法老连做两梦却无人能解，酒侍这才想起狱中的约瑟，法老随即召他入宫。约瑟归荣耀给上帝，指出梦境预告七年丰收与七年饥荒，并建议提前征粮储备以应对灾荒。法老认出上帝的灵与他同在，便派他治理全埃及；约瑟忠心储粮、生下两子，最终在天下大饥荒中供应埃及与各地百姓。",
+      "summary_en": "After two troubling dreams leave Egypt's magicians and wise men baffled, the chief cupbearer finally remembers Joseph, and Pharaoh summons him from the dungeon. Crediting God alone, Joseph interprets the dreams as seven years of abundance followed by seven years of severe famine, and advises storing a fifth of the harvest in advance. Recognizing God's Spirit in Joseph, Pharaoh places him over all Egypt; Joseph gathers grain beyond measure, welcomes two sons, and supplies food when famine strikes the whole world.",
+      "context_zh": "本章位于创世记约瑟故事的高潮转折点，距上一章酒侍官复原职已过了两年。叙述围绕法老的梦境展开，主要人物是埃及王法老、重新露面的酒侍，以及从囚犯跃升为全国管理者的约瑟。",
+      "context_en": "This chapter marks the dramatic turning point in Joseph's story, taking place two full years after the cupbearer was restored to his post in chapter 40. The narrative centers on Pharaoh's troubling dreams, the cupbearer's overdue confession, and Joseph's sudden rise from prisoner to ruler over Egypt.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "面对埃及最高统治者时，约瑟没有把解梦归功于自己，而是坚定地指向唯一能赐下答案的上帝，展现了他多年身陷困境却始终不变的谦卑与信心。",
+      "key_verse_note_en": "Standing before Egypt's highest ruler, Joseph refuses to claim credit for interpreting dreams and points directly to God, reflecting the humility and steady trust he preserved through years of hardship.",
+      "briefing_intro_zh": "欢迎来到创世记第四十一章。酒侍出狱后忘了约瑟，整整两年过去了。但这一章里，法老的两个怪梦即将打破沉寂。听的时候，请留意约瑟站在法老面前时，首先把功劳归给了谁。",
+      "briefing_intro_en": "Welcome to Genesis chapter 41. Two full years have passed since the cupbearer left prison and forgot all about Joseph. Suddenly, two unsettling dreams shake Pharaoh's palace and set everything in motion. As you listen, notice who Joseph points to the very moment he stands before the king.",
+      "briefing_takeaway_zh": "从幽暗的监牢到治理埃及全国，真正打动人心的不只是约瑟身份的翻转，更是他给两个儿子取名时的告白：上帝使他忘记困苦，并在受苦之地再次赐福。",
+      "briefing_takeaway_en": "Joseph rises from the dungeon to govern all Egypt, yet the deepest wonder is found in his sons' names: God healed his past hardship and made him fruitful right in the land of his affliction.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "神必将平安的话回答法老",
+          "modern_phrase": "但上帝却能给王圆满的解释",
+          "bsb_phrase": "but God will give Pharaoh a sound answer",
+          "original_term": "שָׁלוֹם (shalom) — wholeness, well-being, or a favorable answer",
+          "explanation_zh": "和合本直译希伯来词「平安」（shalom）为「平安的话」，容易让现代读者以为约瑟只是在说安慰人的话。现代中文圣经译作「圆满的解释」，搭配英文 BSB 的「a sound answer」，更清楚地传达上帝会针对法老的梦赐下准确、妥善且使人安心的答案。",
+          "explanation_en": "The 1919 CUV translates the Hebrew word shalom very literally as “words of peace,” which can sound to modern readers like mere emotional comfort. The modern Chinese “圆满的解释” and BSB's “a sound answer” more clearly convey that God will give a fitting, assuring, and accurate answer to Pharaoh's dream."
+        },
+        {
+          "verse_ref": "43",
+          "verse_start": 43,
+          "cuv_phrase": "坐他的副车，喝道的在前呼叫说",
+          "modern_phrase": "坐在自己的第二辆御车上，并有人在御车前高呼",
+          "bsb_phrase": "ride in his second chariot, with men calling out before him",
+          "original_term": "מִרְכֶּבֶת הַמִּשְׁנֶה (merkevet hamishneh) & וַיִּקְרְאוּ לְפָנָיו — the second-in-command chariot and heralds calling ahead",
+          "explanation_zh": "和合本中的「副车」和「喝道的」带有明显的传统官场色彩，今天的读者未必熟悉「喝道的」是指古代官吏出巡时在前开道喊话的差役。现代中文译本与英文 BSB 直白地译为「第二辆御车」和「有人在御车前高呼」，让法老赋予约瑟仅次于王的崇高排场一目了然。",
+          "explanation_en": "The 1919 CUV uses traditional imperial terms like “副车” (vice-chariot) and “喝道的” (outrunners who shouted to clear the road), which feel opaque to many younger Chinese readers. Both the modern Chinese rendering and BSB express the scene plainly as Pharaoh's second chariot with attendants calling out ahead, making Joseph's elevated status immediately clear."
+        }
+      ]
+    },
+    "42": {
+      "title_zh": "约瑟试探哥哥们",
+      "title_en": "Joseph Tests His Brothers",
+      "summary_zh": "迦南遭遇饥荒，雅各只留下最小的便雅悯，打发其余十个儿子下埃及买粮。负责卖粮的约瑟一眼认出哥哥们，他们却认不出他，并向他俯伏下拜，应验了约瑟从前的梦；约瑟借着指控他们是奸细、囚禁西缅并要求带便雅悯来，悄悄试探他们是否改变。哥哥们在困境中想起当年害约瑟的罪，回家发现买粮的钱袋竟被退回，雅各悲痛欲绝，拒绝交出便雅悯。",
+      "summary_en": "When famine strikes Canaan, Jacob sends ten of his sons to Egypt to buy grain while keeping Benjamin safely at home. Joseph immediately recognizes his brothers when they bow before him—echoing his earlier dreams—yet conceals his identity, accuses them of spying, keeps Simeon in custody, and demands they return with Benjamin. As the brothers begin confessing their old guilt toward Joseph, they travel home only to find their silver returned in their sacks, leaving Jacob fearful and unwilling to let Benjamin go.",
+      "context_zh": "本章开启创世记最后一大段约瑟家族的重逢故事，紧接大饥荒蔓延到迦南的背景。叙述者带我们在埃及的朝堂与迦南的家庭之间切换，展现约瑟与不知情的哥哥们再次相遇，以及父亲雅各的焦虑。",
+      "context_en": "This chapter opens the dramatic reunion arc of Joseph’s family as the widespread famine reaches Canaan. The narrator shifts between Egypt, where Joseph secretly speaks to his brothers through an interpreter, and Canaan, where an aging Jacob desperately tries to protect Benjamin.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "多年过去，哥哥们在埃及的困境中第一次直面自己的良心，承认当年冷漠对待约瑟的罪正在追上他们。",
+      "key_verse_note_en": "Years after wronging Joseph, the brothers’ conscience finally awakens under pressure as they recognize their own cruelty coming back upon them.",
+      "briefing_intro_zh": "欢迎来到创世记第四十二章。饥荒蔓延到迦南，十个哥哥去埃及买粮，却万万没想到，面前的埃及宰相正是多年前被他们伤害的弟弟约瑟。听这一章时，请留意约瑟严厉背后的眼泪，和哥哥们渐渐苏醒的良心。",
+      "briefing_intro_en": "Welcome to Genesis chapter forty-two. As famine spreads to Canaan, Joseph’s ten older brothers travel to Egypt for grain, never imagining that the powerful ruler before them is the brother they once wronged. As you listen, notice both Joseph’s careful tests and the awakening of his brothers’ conscience.",
+      "briefing_takeaway_zh": "听到哥哥们互相承认当年犯下的错，约瑟转身悄悄哭了。有时上帝借着看似严厉的处境，正是为了唤醒我们麻木的良心，也为未来的和解铺路。",
+      "briefing_takeaway_en": "When the brothers finally confessed their past guilt, Joseph quietly turned away and wept. Sometimes God uses uncomfortable pressure not merely to punish us, but to awaken our conscience and make room for future reconciliation.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "为我们籴些来",
+          "modern_phrase": "买些粮食回来吧",
+          "bsb_phrase": "buy some for us",
+          "original_term": "שָׁבַר (shabar) — to buy grain",
+          "explanation_zh": "1919年和合本准确使用了古汉语专字“籴”（音dí，买进粮食），并在第6节用对应的“粜”（音tiào，卖出粮食），但现代读者很容易生疏或混淆。现代中文圣经和BSB直接译为“买些粮食”与“卖粮”，立刻清楚还原了饥荒中购粮求生的急迫。",
+          "explanation_en": "The 1919 CUV faithfully distinguishes buying grain (籴, dí) here from selling grain (粜, tiào) in verse 6, yet both characters are archaic and easily confused today. Both cmncbs and BSB translate directly as buying grain, immediately capturing Jacob’s urgent instruction during the famine."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "在他们中间用通事传话",
+          "modern_phrase": "约瑟是通过翻译跟他们谈话",
+          "bsb_phrase": "there was an interpreter between them",
+          "original_term": "מֵלִיץ (melits) — interpreter or mediator",
+          "explanation_zh": "和合本里的“通事”是清末民初常用的旧称，专指口译人员，当代读者往往需要猜词。现代译本改用“翻译”并结合BSB的“interpreter”，一眼就能明白约瑟正是借着传译掩饰自己听懂哥哥们谈话的事实。",
+          "explanation_en": "In the 1919 CUV, “通事” (tōngshì) is an older early-twentieth-century term for an official interpreter that sounds unfamiliar to modern readers. Rendering it as “翻译” alongside BSB’s “interpreter” immediately clarifies how Joseph kept his brothers from realizing he understood their conversation."
+        }
+      ]
+    },
+    "43": {
+      "title_zh": "重返埃及与兄弟赴宴",
+      "title_en": "Returning to Egypt and Joseph's Feast",
+      "summary_zh": "饥荒持续严重，雅各一家吃完粮食，犹大亲自担保便雅悯的安全，终于劝服父亲放行。兄弟们带着礼物、双倍的钱和便雅悯重返埃及，虽然因上次归还的银钱惶恐不安，却得到管家的安抚并见到了被释放的西缅。约瑟见到同母弟弟便雅悯时激动得躲进房间哭泣，随后设宴款待众兄弟，按长幼次序安排座位，并给了便雅悯五倍的食物。",
+      "summary_en": "As the severe famine continues and their grain runs out, Judah pledges personal responsibility for Benjamin's safety and finally persuades Jacob to let him go. Returning to Egypt with gifts, double silver, and Benjamin, the brothers are terrified by the returned money but find reassurance from Joseph's steward and are reunited with Simeon. Moved to tears upon seeing his full brother Benjamin, Joseph hosts a generous feast where the brothers are seated in birth order and Benjamin receives five times the portion of the others.",
+      "context_zh": "本段承接《创世记》上一章兄弟们初次去埃及买粮的经历，记述雅各家在饥荒中的第二次埃及之行。叙述在迦南地雅各与犹大等人的对话，以及埃及约瑟府邸中兄弟们与管家、约瑟的互动之间展开。",
+      "context_en": "Following the brothers' first trip to Egypt in Genesis 42, this chapter follows their second journey during the ongoing famine. The narrative moves from conversations between Jacob and Judah in Canaan to encounters between the brothers, Joseph's steward, and Joseph himself at Joseph's house in Egypt.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "雅各在无路可走时放下自己的掌控，将西缅、便雅悯和全家人的命运交托给全能的上帝。他的祷告也在第29节约瑟为便雅悯祝福时悄然应验。",
+      "key_verse_note_en": "At the end of his rope, Jacob relinquishes control and entrusts Simeon, Benjamin, and his family to God Almighty. His prayer for mercy begins to find fulfillment in verse 29 when Joseph personally blesses Benjamin.",
+      "briefing_intro_zh": "欢迎来到《创世记》第四十三章。饥荒还在继续，雅各一家面临艰难的抉择，犹大主动站出来担起责任。当你聆听这一章时，请留意焦虑与恩典如何交织，也留意那份意想不到的款待。",
+      "briefing_intro_en": "Welcome to Genesis chapter 43. As the famine deepens, Jacob's family faces a painful decision, and Judah steps forward to take responsibility for Benjamin. As you listen today, notice how fear and grace intersect, and watch for the unexpected kindness waiting at Joseph's table.",
+      "briefing_takeaway_zh": "兄弟们带着愧疚和恐惧赴约，迎来的却是释放、平安与丰盛的筵席。愿你今天也记住，在无力掌控的时候，全能的上帝依然在暗中施恩。",
+      "briefing_takeaway_en": "The brothers walked into Joseph's house expecting slavery, yet they found release, peace, and an overflowing feast. Even when we cannot see the way ahead, God Almighty is quietly working toward grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "籴些粮来",
+          "modern_phrase": "买些粮食吧",
+          "bsb_phrase": "buy us a little more food",
+          "original_term": "שָׁבַר (shavar) — to buy grain or rations",
+          "explanation_zh": "1919年和合本忠实采用古汉语单字“籴”（音dí，意为买进粮食）来对应希伯来语中专指“买粮”的动词。对现代读者来说，“籴”字较为生僻，现代中文圣经译为“买些粮食”，与BSB译本同样直白自然，让人一眼就能读懂雅各的心意。",
+          "explanation_en": "The 1919 CUV faithfully used the classical Chinese character 籴 (dí, meaning to purchase grain) to mirror the specific Hebrew verb. Because 籴 is rare for modern readers, the 2022 Chinese translation and BSB both render it naturally as buying food or grain, making the dialogue immediately accessible."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "我情愿永远担罪",
+          "modern_phrase": "情愿一生担罪",
+          "bsb_phrase": "may I bear the guilt before you all my life",
+          "original_term": "כָּל־הַיָּמִים (kol-hayamim) — all the days (of one's life), lifelong",
+          "explanation_zh": "和合本译作“永远担罪”，容易让现代读者误解为永恒的审判。希伯来原文直译是“在所有的日子里”，因此现代中文圣经译为“一生担罪”，与BSB的“all my life”相呼应，更准确地表达犹大愿用余生向父亲承担责任的誓言。",
+          "explanation_en": "The 1919 CUV's phrase 永远 ('forever') can sound like eternal condemnation to modern ears. The Hebrew idiom literally means 'all the days,' so both the 2022 Chinese translation (一生, 'all my life') and BSB clarify that Judah is pledging lifelong accountability to his father."
+        }
+      ]
+    },
+    "44": {
+      "title_zh": "银杯考验与犹大的担当",
+      "title_en": "The Silver Cup and Judah's Plea",
+      "summary_zh": "约瑟吩咐管家把买粮的钱放回兄弟们口袋，并暗中将自己的银杯藏在最小的弟弟便雅悯袋中，以此设下最后一场考验。兄弟们刚出城不久就被追上并搜出银杯，众人撕裂衣服悲痛地返回约瑟家俯伏认罪。犹大随即近前陈情，深情述说年迈父亲对便雅悯的依恋与丧子之痛，并甘愿亲自留下代替弟弟作奴仆，好叫弟弟平安回家。",
+      "summary_en": "Joseph instructs his steward to return the brothers' money and secretly hide his silver cup in Benjamin's sack as a final test. Soon after they leave the city, the steward overtakes them, searches from oldest to youngest, and discovers the cup in Benjamin's sack, driving the brothers back to Joseph in despair. Judah then steps forward to recount his aging father's grief and devotion to Benjamin, offering himself as a slave in the boy's place so his brother may return home.",
+      "context_zh": "本章紧接兄弟们第二次赴埃及买粮并与约瑟共宴之后，此时约瑟仍未表明真实身份。叙事围绕约瑟暗中对管家发出的指令展开，并在犹大挺身而出、代表众弟兄向约瑟恳求的独白中达到高潮。",
+      "context_en": "Set during the brothers' second journey to Egypt right after their feast with the still-unrecognized Joseph, this chapter moves from Joseph's covert instructions to his steward to the dramatic turning point of Judah's speech on behalf of his brothers.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "这一节是全章情感与属灵转折的高潮。犹大宁可牺牲自己的自由替便雅悯作奴仆，只为免去父亲的悲痛，显出他彻底摆脱了从前的自私，真正承担起对家人与父亲的责任。",
+      "key_verse_note_en": "This verse marks the moral climax of the chapter. By offering to remain enslaved in Benjamin's place to spare his father's life, Judah demonstrates genuine transformation from self-interest to sacrificial loyalty toward his family.",
+      "briefing_intro_zh": "欢迎来到创世记第四十四章。兄弟们正准备带着便雅悯平安返乡，约瑟却设下最后一场考验：把自己的银杯暗藏在最小的弟弟袋中。当你听下去，请留意犹大接下来令人动容的转变。",
+      "briefing_intro_en": "Welcome to Genesis chapter forty-four. As the brothers set off for home with Benjamin safe beside them, Joseph sets one final test, hiding his own silver cup inside the youngest brother's sack. As you listen, pay close attention to Judah's extraordinary plea and how deeply he has changed.",
+      "briefing_takeaway_zh": "曾经把亲兄弟卖作奴隶的犹大，如今甘愿亲自留下为奴，只为保护弟弟、免去老父的悲伤。真正的悔改，往往就在愿意替别人担当代价的那一刻显现出来。",
+      "briefing_takeaway_en": "Judah, once ready to abandon a brother, now offers himself as a slave to spare Benjamin and protect his aging father. True repentance shines brightest when love willingly steps forward to bear another's cost.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "籴粮的银子",
+          "modern_phrase": "买粮的钱",
+          "bsb_phrase": "the silver for his grain",
+          "original_term": "שֶׁבֶר (shever) — grain bought as provisions",
+          "explanation_zh": "和合本使用的“籴”是古代表示买进粮食的生僻字，现代读者初见时不易辨认或朗读。新译本“买粮的钱”与 BSB 的表述都直接还原了希伯来文日常采购口粮的清楚含义，同时也尊重了和合本力求精准的译风。",
+          "explanation_en": "The 1919 CUV uses the rare classical character for buying grain, which most contemporary Chinese readers seldom recognize or pronounce easily. Both the modern Chinese rendering and the BSB make the straightforward sense of the Hebrew term for purchased grain immediately accessible while honoring the CUV's careful accuracy."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "我们怎能自己表白出来呢？",
+          "modern_phrase": "我们如何洗脱罪名呢？",
+          "bsb_phrase": "How can we justify ourselves?",
+          "original_term": "צָדַק (tsadaq) — to declare righteous or clear of guilt",
+          "explanation_zh": "在现代汉语里，“表白”多指抒发爱意，容易让人误解犹大当时的话语。新译本“我们如何洗脱罪名呢？”与 BSB 呼应，更清晰地传达了希伯来文动词在法庭语境下“为自己辩白、证明清白”的原意，帮助读者准确体会和合本在 1919 年本想表达的含义。",
+          "explanation_en": "In contemporary Mandarin, the verb used by the 1919 CUV primarily refers to confessing romantic affection, creating an unintended distraction for modern readers. The modern Chinese wording aligns with the BSB to capture the legal nuance of the Hebrew verb—clearing oneself of guilt or proving one's innocence—illuminating what the CUV originally intended to convey."
+        }
+      ]
+    },
+    "45": {
+      "title_zh": "约瑟与弟兄相认",
+      "title_en": "Joseph Reveals Himself to His Brothers",
+      "summary_zh": "约瑟再也忍不住情绪，支开侍从后向弟兄们揭明自己的身份，并安慰他们不要自责，因为是上帝差他先到埃及，好在饥荒中保住全家的性命。约瑟与弟兄们抱头痛哭、重归于好，法老也慷慨派车并赐下埃及最好的土地，邀请雅各全家迁居歌珊。弟兄们带着礼物和车辆回到迦南报信，雅各终于相信约瑟还活着，决定在离世前去见儿子。",
+      "summary_en": "Overwhelmed with emotion, Joseph clears the room and reveals his identity to his brothers, urging them not to blame themselves because God sent him ahead to save their lives from the famine. After tearfully reconciling with his brothers, Joseph follows Pharaoh’s generous order to send wagons, gifts, and provisions so their father and whole household can settle in the land of Goshen. When the brothers return to Canaan with the news and the wagons, Jacob’s spirit revives and he resolves to see his son Joseph before he dies.",
+      "context_zh": "本章位于创世记后半部雅各家族的故事高潮，场景在埃及的约瑟府邸、法老王宫以及迦南地之间转换。主要说话者包括向弟兄表明身份的约瑟、慷慨邀请雅各全家的法老，以及得知儿子尚在人世的父亲雅各。",
+      "context_en": "This chapter marks a dramatic climax in Genesis’s account of Jacob’s family, moving from Joseph’s residence in Egypt to Pharaoh’s court and back to Canaan. The main speakers are Joseph revealing himself to his brothers, Pharaoh extending hospitality, and Jacob reacting to the news that Joseph lives.",
+      "key_verse_ref": "7-8",
+      "key_verse_note_zh": "这两节道出约瑟故事的核心神学：尽管人的行为充满过错，上帝仍掌管历史、反转苦难，为的是保存雅各家族的后代并施行大拯救。",
+      "key_verse_note_en": "These verses express the theological heart of Joseph’s story: even through human wrongdoing, God was sovereignly working to preserve Jacob’s family and bring about a great deliverance.",
+      "briefing_intro_zh": "欢迎来到创世记第四十五章。在这一章里，约瑟再也控制不住自己的情绪，他屏退所有侍从，终于向当年卖他的弟兄们揭开了身份。请静下心来聆听，看约瑟如何以上帝的视角回应过往的伤害，迎来全家团圆。",
+      "briefing_intro_en": "Welcome to Genesis chapter forty-five. Here, Joseph can no longer hold back his emotions. He clears the room and finally reveals his identity to the brothers who sold him into Egypt. Listen closely as he points beyond their wrongdoing to see God’s saving hand at work.",
+      "briefing_takeaway_zh": "约瑟没有停留在被出卖的怨恨里，而是看见上帝早已在前面预备拯救。当我们相信上帝仍掌管全局，饶恕与和解才真正有了根基。",
+      "briefing_takeaway_en": "Joseph refuses to stay trapped in past betrayal because he trusts that God sent him ahead to preserve life. True forgiveness and reconciliation grow strongest when we rest in God’s sovereign care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "不要爱惜你们的家具",
+          "modern_phrase": "不要舍不得你们在迦南的财产",
+          "bsb_phrase": "pay no regard to your belongings",
+          "original_term": "כְּלִי (keli) — vessels, gear, or household belongings",
+          "explanation_zh": "1919年和合本按当时的汉语习惯将原文译作“家具”，现代读者很容易狭隘地理解为桌椅橱柜。结合现代中文译本的“财产”与BSB的“belongings”可见，原文泛指家中一切器物、行李与财物，法老的意思是不要舍不得搬不走的家当，因为埃及最丰美的物产都将归给他们。",
+          "explanation_en": "In 1919 Mandarin, 家具 referred broadly to household goods, whereas modern Chinese readers usually hear it narrowly as furniture. The modern Chinese wording (“property”) and BSB’s “belongings” clarify that the Hebrew covers all utensils, gear, and personal possessions—Pharaoh is urging them not to worry about leaving things behind."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "罢了！罢了！",
+          "modern_phrase": "我信了！",
+          "bsb_phrase": "Enough!",
+          "original_term": "רַב (rav) — enough, sufficient, abundant",
+          "explanation_zh": "和合本的“罢了！罢了！”在当代汉语里容易被误读为无奈放弃或敷衍的感叹。现代中文译本译作“我信了！”，与BSB的“Enough!”相互印证，准确传达了希伯来文表达的喜悦与确信——雅各不需要再多证据，已经完全相信约瑟还活着。",
+          "explanation_en": "To modern Chinese readers, CUV’s “罢了！罢了！” can sound like weary resignation (“Forget it!”). Together, the modern Chinese rendering (“I believe it!”) and BSB’s “Enough!” capture the Hebrew sense of overwhelmed conviction and relief: Jacob needs no further proof that Joseph is alive."
+        }
+      ]
+    },
+    "46": {
+      "title_zh": "雅各下埃及与重逢",
+      "title_en": "God Reassures Jacob; Reunion in Goshen",
+      "summary_zh": "雅各在别示巴向父神献祭，上帝在夜间异象中安慰他不要害怕下埃及，并应许与他同行、使他成为大族且终必带他回来。随后，雅各带着全部家眷、牲畜与财物迁往埃及，经文详细记录了共七十人的家谱名录。最后，约瑟在歌珊地与父亲相拥痛哭重逢，并教导弟兄们如何向法老禀明牧羊的职业以便定居在歌珊。",
+      "summary_en": "At Beersheba, Jacob offers sacrifices to the God of Isaac, and God reassures him in a night vision not to fear going to Egypt, promising His presence, growth into a great nation, and a future return. Jacob and his entire household then migrate to Egypt with their flocks and possessions, recorded in a genealogy totaling seventy family members. In Goshen, Joseph shares an emotional, tearful reunion with his father and coaches his brothers on how to present their work as shepherds so they can settle there.",
+      "context_zh": "本节紧接约瑟向弟兄相认并邀请全家来埃及避荒之后，叙述雅各踏出迦南地的关键转折。发言者包括夜间在异象中赐下应许的上帝、见到爱子的以色列，以及安排全家见法老的约瑟。",
+      "context_en": "Following Joseph’s revelation to his brothers and invitation to survive the famine in Egypt, this chapter marks the pivotal moment Jacob leaves Canaan. Key speakers include God reassuring Jacob in a night vision, Israel rejoicing to see Joseph alive, and Joseph preparing his family to meet Pharaoh.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节是全章的神学核心：在雅各告别应许之地、迈向未知异乡的时刻，上帝重申列祖之约，保证亲自同行并赐下长远盼望，也为整部《出埃及记》的拯救叙事埋下伏笔。",
+      "key_verse_note_en": "These verses form the theological anchor of the chapter: as Jacob leaves the promised land for an uncertain future, God reaffirms the patriarchal promise of His presence, growth, and eventual return, setting the stage for the Exodus.",
+      "briefing_intro_zh": "离开生活多年的迦南地，对年迈的雅各来说并不容易。在这一章，上帝在别示巴的异象中亲自安慰他，应许一路同行。让我们一起聆听，看七十位家人如何迁往埃及，迎来父子重逢。",
+      "briefing_intro_en": "Leaving Canaan after so many years was no small step for aging Jacob. In this chapter, God meets him in a night vision at Beersheba and promises to go with him. Listen closely as seventy family members journey to Egypt and Jacob finally reunites with Joseph.",
+      "briefing_takeaway_zh": "哪怕前路未知、要离开熟悉的家园，上帝的同在依然是最大的依靠。当年领雅各进入埃及的那位上帝，如今也同样在每段新旅程中陪伴着我们。",
+      "briefing_takeaway_en": "Even when the road ahead leads away from everything familiar, God's presence goes with you. The same God who carried Jacob safely into Egypt walks faithfully beside us through every new season.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "除了他儿妇之外",
+          "modern_phrase": "他的儿媳妇不算在内",
+          "bsb_phrase": "besides the wives of Jacob’s sons",
+          "original_term": "נְשֵׁי בְנֵי־יַעֲקֹב (neshei benei-Ya'aqov) — wives of Jacob's sons",
+          "explanation_zh": "1919年和合本沿用早期书面语“儿妇”，当代读者有时容易略感生疏。现代中文译本改用日常词汇“儿媳妇”，并与BSB直译的“雅各儿子们的妻子”相互印证，使六十六人的统计范围一目了然。",
+          "explanation_en": "The 1919 CUV uses the older literary term '儿妇' (erfu), which feels dated to modern readers. The 2022 version switches to everyday '儿媳妇' (daughters-in-law), matching BSB's explicit phrasing and making clear who is excluded from the count of sixty-six."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "伏在父亲的颈项上，哭了许久",
+          "modern_phrase": "抱住父亲哭了很久",
+          "bsb_phrase": "embraced him, and wept profusely",
+          "original_term": "וַיִּפֹּל עַל־צַוָּארָיו וַיֵּבְךְּ עַל־צַוָּארָיו עוֹד (wayyippol al-tsavvarav wayyevk) — fell on his neck and wept profusely",
+          "explanation_zh": "和合本忠实直译了希伯来文成语“伏在颈项上”，但读起来略显书面拘谨。现代中文译本译为“抱住父亲哭了很久”，配合BSB的“拥抱他并痛哭”，更生动地传达出父子失散多年后相拥而泣的深情。",
+          "explanation_en": "The 1919 CUV faithfully translates the Hebrew idiom literally as bowing upon his father's neck, which sounds somewhat stiff in modern speech. The modern Chinese and BSB renderings capture the tender reality of Joseph tightly embracing his father and weeping freely after years apart."
+        }
+      ]
+    },
+    "47": {
+      "title_zh": "歌珊安居与临终托付",
+      "title_en": "Settling in Goshen and Jacob's Final Oath",
+      "summary_zh": "法老慷慨准许雅各一家定居在埃及最好的歌珊地，雅各两次为法老祝福并自述一百三十年的寄居岁月。随着饥荒加剧，约瑟以粮换取埃及人的银子、牲畜，最后买下他们的土地与人手归给法老，并定下收成五分之一归法老的常例，唯独祭司的田地例外。以色列人在歌珊安居繁衍，雅各在埃及住了十七年，临终前要求约瑟起誓将他带出埃及，安葬在祖先的墓地。",
+      "summary_en": "Pharaoh generously grants Jacob's family the best of Egypt in the land of Goshen, and Jacob twice blesses Pharaoh while describing his 130 years of wandering as few and hard. As the severe famine continues, Joseph exchanges grain for the people's money, livestock, and eventually their land and service to Pharaoh, establishing a permanent tax of one-fifth of the harvest while sparing the priests' land. The Israelites settle and multiply in Goshen, and after seventeen years in Egypt, the dying Jacob makes Joseph swear to bury him with his ancestors outside Egypt.",
+      "context_zh": "本章位于创世记后半段约瑟生平的高潮部分，叙述雅各全家刚迁入埃及避荒。叙述者记载了约瑟与法老、埃及百姓以及父亲雅各之间的关键对话，展现了神在饥荒中对雅各家族的保守。",
+      "context_en": "This chapter falls in the closing section of Genesis as Joseph's story reaches maturity and Jacob's family arrives in Egypt to escape the famine. The narrator follows Joseph's exchanges with Pharaoh, the Egyptian people, and his aging father Jacob, highlighting God's preservation of Israel during hard times.",
+      "key_verse_ref": "29-30",
+      "key_verse_note_zh": "尽管雅各一家在埃及最好的土地上生活兴旺，他临终前仍坚持要约瑟起誓将他带回迦南祖坟安葬，显明他对神应许之地的坚定信靠。",
+      "key_verse_note_en": "Even though his family has prospered in the best part of Egypt, Jacob insists that Joseph swear to carry him back to Canaan to rest with his ancestors, showing his enduring faith in God's promise.",
+      "briefing_intro_zh": "欢迎收听创世记第四十七章。雅各一家已经来到埃及，即将面见法老。在这一章里，你会看到他们如何在歌珊安居，约瑟怎样在饥荒中治理埃及，以及雅各临终前对故土的坚定盼望。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Genesis chapter 47. Jacob's family has arrived in Egypt and now stands before Pharaoh. As you listen, notice how they settle in Goshen, how Joseph leads Egypt through the severe famine, and how Jacob holds fast to God's promise even as his life nears its end.",
+      "briefing_takeaway_zh": "这一章让我们看见，上帝在荒年中依然看顾他的子民，使他们在异乡得以安居繁衍。而雅各临终要求归葬故土，也提醒我们心向神所应许的未来。",
+      "briefing_takeaway_en": "Even during severe famine, God faithfully protected and multiplied Jacob's family in Egypt. Jacob's final wish to rest in Canaan reminds us to trust God's enduring promises beyond our present home.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "众人籴粮的银子",
+          "modern_phrase": "向他买粮的银子",
+          "bsb_phrase": "in exchange for the grain they were buying",
+          "original_term": "שָׁבַר (shavar) — to buy grain",
+          "explanation_zh": "和合本使用的“籴”字在民国时期常见，意为“买入粮食”，但现代读者往往感到陌生难懂。新译本改用“向他买粮”，与英文BSB一致，直接准确地传达出百姓向约瑟购粮的原意。",
+          "explanation_en": "The 1919 CUV uses the archaic character “籴” (dí, to buy grain), which is unfamiliar to most contemporary Chinese readers. Modern Chinese renders it plainly as buying grain from him, aligning with BSB and immediately clarifying the transaction."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "都各归各城",
+          "modern_phrase": "都成为法老的奴仆",
+          "bsb_phrase": "reduced the people to servitude",
+          "original_term": "עֲבָדִים ('abadim) vs. עָרִים ('arim) — slaves/servants vs. cities",
+          "explanation_zh": "在希伯来文抄本中，“奴仆”（'abadim）与“城镇”（'arim）的拼写非常相近，和合本按后者译为“都各归各城”，略显突兀。现代中文和BSB均结合上下文（参见第19至20节及第25节）采用“奴仆”一读，使整段饥荒交易的脉络更加清晰连贯。",
+          "explanation_en": "In Hebrew script, the words for servants/slaves ('abadim) and cities ('arim) look very similar. While the 1919 CUV follows the reading 'cities,' both cmncbs and BSB follow 'servitude/slaves,' which fits the immediate context of verses 19–20 and 25 far more naturally."
+        }
+      ]
+    },
+    "48": {
+      "title_zh": "雅各交叉双手祝福",
+      "title_en": "Jacob Crosses His Hands to Bless",
+      "summary_zh": "病重的雅各强撑着坐起来，将约瑟在埃及所生的两个儿子以法莲和玛拿西接纳为自己的儿子，并深情回顾了上帝在路斯的应许与拉结的离世。随后，雅各故意交叉双手，把象征长子尊荣的右手按在次子以法莲头上，并称颂上帝一生牧养且救赎自己脱离一切患难。尽管约瑟提出异议，雅各仍坚持将次子排在长子之前，又承诺上帝必领他们回归祖先之地，并把从亚摩利人手中夺来的那块地赐给约瑟作为额外产业。",
+      "summary_en": "Seriously ill, Jacob rallies his strength to adopt Joseph's two sons, Ephraim and Manasseh, as his own heirs while recalling God's promise at Luz and the sorrow of Rachel's death. As he blesses the boys, Jacob deliberately crosses his hands to place his right hand on the younger son Ephraim, praising the God who has shepherded him all his life and redeemed him from every harm. When Joseph objects, Jacob refuses to move his hands, affirming that Ephraim will surpass his older brother before assuring Joseph of God's return promise and granting him an extra ridge of land.",
+      "context_zh": "创世记接近尾声，故事来到雅各在埃及临终前祝福家人的时刻。本段主要由年迈、视力昏花的雅各对儿子约瑟说话，并为其两个孙子宣告承继应许的祝福。",
+      "context_en": "Near the close of Genesis, aging Jacob is in Egypt preparing to die and pass on the family promise. Throughout this chapter, nearly blind Israel speaks directly to his son Joseph and blesses Joseph's two young sons.",
+      "key_verse_ref": "15-16",
+      "key_verse_note_zh": "在祝福的中心，雅各深情见证上帝不仅是祖先敬拜的神，更是亲自牧养他一生、救他脱离一切患难的救赎主，这成为整卷创世记中对神信实最动人的告白之一。",
+      "key_verse_note_en": "At the heart of the blessing, Jacob testifies that God is not only the God of his fathers but the personal shepherd who cared for him all his life and redeemed him from all harm.",
+      "briefing_intro_zh": "在生命的最后阶段，年迈的雅各强撑着病体，准备把应许传给约瑟的两个儿子。听这一章时，请留意他如何回顾上帝一生的牧养，以及他那令人意外的祝福手势。我们一起来听创世记第四十八章。",
+      "briefing_intro_en": "Near the end of his life, aging Jacob gathers his strength to pass God's promise to Joseph's two sons. As you listen, notice how he remembers the God who shepherded him through every hardship, and watch his surprising blessing. Here is Genesis chapter forty-eight.",
+      "briefing_takeaway_zh": "曾经爱用计谋抓祝福的雅各，如今在信心中顺服上帝的心意，见证神牧养并救赎他的一生。愿我们也学会放手，信靠那位同样引领我们每一步的上帝。",
+      "briefing_takeaway_en": "The man who once grasped for blessing by scheming now bows to God's surprising plan, praising the Shepherd who redeemed him. May we trust that same faithful God to guide our every step today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "勉强在床上坐起来",
+          "modern_phrase": "强撑着从床上坐起来",
+          "bsb_phrase": "rallied his strength and sat up in bed",
+          "original_term": "וַיִּתְחַזֵּק (wayyithchazzeq) — strengthened himself",
+          "explanation_zh": "在当代汉语里，“勉强”容易让人误以为雅各心不甘情不愿地坐起来。现代译本的“强撑着”配合BSB的“rallied his strength”，更准确地还原了希伯来文动词表达他鼓起余力、郑重迎接约瑟的深情。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV word “勉强” often sounds reluctant, which can obscure Jacob's eagerness to see Joseph. Both “强撑着” and “rallied his strength” clearly convey the Hebrew verb's sense of summoning failing energy with love and resolve."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "又剪搭过左手来",
+          "modern_phrase": "两手交叉",
+          "bsb_phrase": "crossing his hands",
+          "original_term": "שִׂכֵּל (sikkel) — deliberately crossing hands",
+          "explanation_zh": "“剪搭”是百年前的书面旧词，现代读者读来常觉生涩难懂。译为“两手交叉”与“crossing his hands”，让人一眼看清雅各是有意越过长幼次序，把右手放在次子以法莲的头上。",
+          "explanation_en": "“剪搭” is an archaic expression from the 1919 CUV that puzzles many modern readers. Rendering it as “两手交叉” and “crossing his hands” makes Jacob's deliberate, countercultural gesture immediately vivid as he gives the right hand of primary blessing to the younger son."
+        }
+      ]
+    },
+    "49": {
+      "title_zh": "雅各临终祝福十二子",
+      "title_en": "Jacob Blesses His Sons and Dies",
+      "summary_zh": "年迈的雅各召集十二个儿子，以预言的方式逐一评估他们的品格与往事，并宣告各支派未来的命运与祝福。其中犹大蒙应许得着王权与万民的归顺，约瑟则领受丰盛的祝福与坚固的保护。最后，雅各叮嘱众子将他葬在麦比拉田间的洞里与祖先同卧，随后安然离世。",
+      "summary_en": "At the close of his life, Jacob gathers his twelve sons and delivers prophetic oracles evaluating their character and foretelling the future of each tribe. Judah is promised enduring royal authority and the allegiance of the nations, while Joseph receives overflowing blessings under the protection of the Mighty One of Jacob. Jacob then instructs his sons to bury him with his ancestors in the cave of Machpelah and breathes his last.",
+      "context_zh": "这是《创世记》族长时代的尾声，紧接雅各为约瑟的两个儿子祝福之后。雅各在埃及的病榻上作为上帝的代言人，面向即将形成以色列十二支派的众子发言。",
+      "context_en": "This chapter closes the patriarchal era in Genesis, immediately following Jacob's blessing of Joseph's sons. Speaking from his bed in Egypt as God's spokesman, Jacob addresses the twelve sons whose descendants will form the tribes of Israel.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "全章的祝福以犹大最为突出，此节应许王权的杖必不离犹大，直到执掌王权的那位来到，万民都必归顺他，指向日后出自犹大支派的君王与更长远的弥赛亚盼望。",
+      "key_verse_note_en": "The oracle to Judah stands at the center of the chapter, promising that the royal scepter will remain with Judah until the rightful ruler comes and wins the allegiance of the nations, anticipating future kingship in Israel and a broader messianic hope.",
+      "briefing_intro_zh": "欢迎收听创世记第四十九章。年迈的雅各把十二个儿子叫到床前，为他们未来的道路留下最后的预言与祝福。请静心聆听，看看上帝如何借着这位父亲的话，显明各支派的未来。",
+      "briefing_intro_en": "Welcome to Genesis chapter 49. At the end of his life, Jacob gathers all twelve of his sons around his bedside to speak his final prophetic words and blessings over their futures. As you listen, notice how honest he is about their past, and how boldly he points toward what lies ahead.",
+      "briefing_takeaway_zh": "雅各坦然面对儿子们的软弱，却仍凭信心把希望交给那位信实的上帝。愿我们在不完美的家庭与人生里，同样学会把未来交托在祂手中。",
+      "briefing_takeaway_en": "Jacob speaks honestly about his sons' failures, yet still rests his hope in a faithful God. May we also bring our imperfect stories to Him and trust the future He holds.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "圭必不离犹大，杖必不离他两脚之间，直等细罗来到",
+          "modern_phrase": "权杖必不离犹大，御杖必伴他左右，直到执掌王权的那位来到",
+          "bsb_phrase": "The scepter will not depart from Judah, nor the staff from between his feet, until Shiloh comes",
+          "original_term": "שֵׁבֶט (shevet) / שִׁילֹה (Shiloh) — royal scepter; traditionally understood as the rightful ruler to whom it belongs",
+          "explanation_zh": "和合本以古礼器「圭」翻译王权，并用音译「细罗」指代那位将要到来者，对现代读者较为晦涩。现代译本将「圭」译为清晰的「权杖」（与 BSB 的 scepter 一致），并将「细罗」意译为「执掌王权的那位」，准确托出了经文关于王权归属的核心信息。",
+          "explanation_en": "The 1919 CUV uses the archaic jade-tablet term 圭 for royal authority and transliterates Shiloh as 细罗, which leaves modern readers guessing its meaning. Rendering 圭 as 权杖 (matching the BSB's scepter) and unpacking Shiloh as 执掌王权的那位 clarifies the verse's promise of enduring kingship and a coming ruler."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "路中的虺",
+          "modern_phrase": "道旁的毒蛇",
+          "bsb_phrase": "a viper in the path",
+          "original_term": "שְׁפִיפֹן (shephiphon) — horned viper / venomous snake",
+          "explanation_zh": "和合本使用的「虺」是古代汉语中指毒蛇的生僻字，今天已少见使用。现代译本改用「毒蛇」，配合 BSB 的 viper，更直观地呈现出但支派如同路旁伏击的毒蛇这一生动比喻。",
+          "explanation_en": "The 1919 CUV uses the archaic character 虺 for a venomous snake, a word unfamiliar to most contemporary readers. Replacing it with 毒蛇 alongside the BSB's viper makes the vivid imagery of a hidden ambush along the road immediately clear."
+        }
+      ]
+    },
+    "50": {
+      "title_zh": "饶恕与应许的终章",
+      "title_en": "Jacob's Burial, Forgiveness, and Promise",
+      "summary_zh": "雅各离世后，约瑟吩咐医生用香料保存父亲的遗体，埃及人为他哀悼七十天；随后法老准许约瑟与随行队伍护送雅各回到迦南，将他安葬在亚伯拉罕所买的麦比拉田间洞穴里。葬礼后，哥哥们担心约瑟在父亲死后报复，便托人求他饶恕；约瑟闻言落泪，宽慰他们不要害怕，并指出上帝借着他们的恶意成就美意，保全了许多人的性命。约瑟享年一百一十岁，亲眼见到后代繁衍，临终前让以色列的子孙起誓，日后上帝领他们回迦南时，务必把他的骸骨一同带回。",
+      "summary_en": "After Jacob dies, Joseph has Egyptian physicians embalm his father's body, and Egypt mourns him for seventy days before Pharaoh grants Joseph permission to travel with a large procession and bury Jacob in the cave of Machpelah in Canaan. Following the burial, Joseph's brothers fear retaliation now that their father is gone and beg for mercy, but Joseph weeps, reassures them of his provision, and affirms that God used what they intended for evil to preserve many lives. Living to 110 and seeing generations of descendants, Joseph dies in Egypt after making the Israelites swear to carry his bones back to Canaan when God fulfills his promise.",
+      "context_zh": "本章是创世记的最后一章，紧接雅各临终离世之后，描绘约瑟与众弟兄及法老宫廷在埃及为父亲办丧、护送遗体安葬于迦南的过程，并以约瑟在埃及向族人重申归回迦南的应许作为全书收束。",
+      "context_en": "This final chapter of Genesis immediately follows Jacob's death, recording the words and actions of Joseph, Pharaoh, and Jacob's sons in Egypt and Canaan as the patriarchal era ends with an eye toward the promised land.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "这节经文总结了约瑟一生的信念，也是整卷创世记的核心视角：人的恶意并未破坏上帝的计划，上帝反而借此成就美意、保全许多人的性命。",
+      "key_verse_note_en": "This verse captures the central conviction of Joseph's story and the entire book of Genesis: human evil never derails God's plan, for God turns it toward good to preserve many lives.",
+      "briefing_intro_zh": "这是创世记的最后一章。父亲雅各刚刚离世，约瑟护送遗体回到迦南安葬，也再次面对哥哥们心中的恐惧。请留意约瑟如何回应过去的伤害，以及他在临终前，如何把盼望紧紧锚定在上帝的应许上。",
+      "briefing_intro_en": "We arrive at the final chapter of Genesis. After Jacob’s death, Joseph leads a solemn procession to bury his father in Canaan, and his brothers fear old wounds might finally resurface. Listen for how Joseph responds with grace, and where he places his hope as his own life nears its end.",
+      "briefing_takeaway_zh": "创世记停在埃及的一口棺材里，却充满归家的盼望。正如约瑟所信，人的恶意无法拦阻上帝的美意；祂必按时看顾，领祂的百姓回到应许之地。",
+      "briefing_takeaway_en": "Genesis closes with a coffin in Egypt, yet it ends full of hope. Joseph reminds us that human harm cannot defeat God’s good purpose, and God will faithfully bring his people home to what he promised.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "用香料薰他父亲",
+          "modern_phrase": "用香料保存父亲的遗体",
+          "bsb_phrase": "embalm his father Israel",
+          "original_term": "חָנַט (chanat) — to embalm or preserve a body with spices",
+          "explanation_zh": "1919年和合本沿用“用香料薰”，现代读者容易误以为是用香烟熏烤；现代译本与BSB清晰点出这是古埃及以香料防腐保存遗体的做法，忠实还原了原词含义。",
+          "explanation_en": "The 1919 CUV wording can sound to modern readers like fumigating with incense, whereas both the modern Chinese rendering and BSB clearly identify the Egyptian practice of embalming to preserve the body."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "如今求你饶恕你父亲神之仆人的过犯",
+          "modern_phrase": "我们是你父亲的上帝的仆人，求你饶恕我们的罪恶",
+          "bsb_phrase": "please forgive the transgression of the servants of the God of your father",
+          "original_term": "פֶּשַׁע עַבְדֵי אֱלֹהֵי אָבִיךָ (pesha avdei Elohei avikha) — the transgression of the servants of the God of your father",
+          "explanation_zh": "和合本将多重所属关系压缩成文言式的“你父亲神之仆人的过犯”，读起来较绕；现代译本拆成两个清晰短句，配合BSB的直白结构，让人一眼看明哥哥们是在以“共同侍奉父亲的上帝”为由恳求饶恕。",
+          "explanation_en": "The 1919 CUV packs a dense chain of possessives into a single literary phrase, while the modern Chinese splits it into two natural clauses that mirror the clarity of BSB, showing the brothers appeal to their shared devotion to Jacob's God."
+        }
+      ]
+    }
+  }
+}

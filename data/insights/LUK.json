@@ -1,0 +1,961 @@
+{
+  "version": 2,
+  "book_id": "LUK",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "路加见证耶稣是应许中的弥赛亚与全世界的救主，祂通过受苦、受死与复活，向不分族群与阶层的万民敞开上帝救恩的怀抱。",
+    "big_idea_en": "Jesus Christ is the promised Messiah and Savior of the whole world, who through his suffering, death, and resurrection extends God's welcoming salvation to people of every nation and station.",
+    "author_date_zh": "传统认为作者是保罗的同工、医生路加；成书于公元一世纪中后期（约公元60至80年代间），与《使徒行传》同为献给提阿非罗的上下卷历史著作。",
+    "author_date_en": "Traditionally attributed to Luke the physician and companion of Paul; composed in the mid-to-late first century AD (c. AD 60–80) as the first volume of a two-part work with Acts, addressed to Theophilus.",
+    "setting_zh": "公元一世纪中后期，早期教会与犹太会堂之间的张力日益加剧。越来越多的外邦人归信耶稣，而许多犹太人拒绝了福音，由此引发了一个迫切的问题：究竟谁才是上帝真正的子民？路加回应这一处境，表明耶稣正是旧约所应许的弥赛亚，祂在教会中将信靠祂的犹太人与外邦人凝聚为一个共同的群体。",
+    "setting_en": "Luke wrote amid growing tension between the early church and the synagogue in the mid-to-late first century AD. As increasing numbers of Gentiles embraced the gospel while many Jews rejected it, a pressing question arose: Who are the true people of God? Luke answers by showing that Jesus is the promised Messiah who fulfills Israel's Scriptures and gathers both Jews and Gentiles into God's family through faith.",
+    "literary_guide_zh": "本书是一部考据严谨、风格典雅的希腊罗马历史传记，与《使徒行传》构成连贯的叙事。开篇（1:1–4）以庄重的古典序言交代写作目的，随后（1:5–2:52）笔锋一转，借用旧约叙事风格与多首赞美诗展现福音深厚的犹太根基。阅读时请特别留意“上耶路撒冷之旅”（9:51–19:44）这一独特结构——路加在行进叙事中集中穿插了好撒玛利亚人、浪子回头、财主与拉撒路及撒该等经典故事；同时，不妨追踪书中贯穿始终的圣灵工作、祷告、喜乐、宴席团契与对边缘人群的关怀。",
+    "literary_guide_en": "Luke crafts a carefully researched historical biography in the finest Greco-Roman literary tradition, paired seamlessly with Acts. After a formal, polished prologue (1:1–4), his style shifts deliberately to echo the Greek Old Testament in the birth narratives and joyful songs (1:5–2:52), anchoring the gospel in its Jewish roots. As you read, watch for the distinctive travel narrative toward Jerusalem (9:51–19:44)—which frames beloved parables like the Good Samaritan and the Prodigal Son—and trace recurring motifs of the Holy Spirit, prayer, joyful table fellowship, and God's love for the marginalized.",
+    "why_modern_helps_zh": "1919年《和合本》语言凝练庄重，陪伴华语教会逾百年，具有不可替代的属灵分量；然而面对路加细腻的叙事层次、鲜活的对话与多变的文体，当代译本能增添格外的清晰度。《当代译本》（cmncbs）与《庇哩亚标准版》（BSB）清楚呈现了古典序言的典雅、开篇赞美诗（如《尊主颂》）的韵律美感，以及耶稣比喻中平实生动的口语张力，帮助现代读者既顺畅把握全书脉络，又在对照《和合本》时体会原文丰富的修辞与情感。",
+    "why_modern_helps_en": "While the beloved 1919 CUV carries timeless dignity and deep spiritual heritage, Luke's literary shifts, nuanced conversations, and poetic hymns gain fresh clarity in contemporary translation. Pairing cmncbs with the Berean Standard Bible (BSB) highlights the contrast between the formal prologue, the liturgical beauty of the birth songs, and the vivid everyday speech of Jesus' parables—helping readers follow Luke's narrative flow while deepening their appreciation alongside the CUV.",
+    "outline": [
+      {
+        "range": "1:1–4",
+        "title_zh": "序言与写作宗旨",
+        "title_en": "Prologue and Purpose"
+      },
+      {
+        "range": "1:5–2:52",
+        "title_zh": "约翰与耶稣的降生",
+        "title_en": "Births of John and Jesus"
+      },
+      {
+        "range": "3:1–4:13",
+        "title_zh": "事工预备：施洗与受试探",
+        "title_en": "Preparation for Ministry"
+      },
+      {
+        "range": "4:14–9:50",
+        "title_zh": "加利利事工与弥赛亚的宣告",
+        "title_en": "Galilean Ministry and Confession"
+      },
+      {
+        "range": "9:51–19:44",
+        "title_zh": "上耶路撒冷之旅：寻找失丧者",
+        "title_en": "Journey to Jerusalem: Seeking the Lost"
+      },
+      {
+        "range": "19:45–24:53",
+        "title_zh": "耶路撒冷的受难、复活与升天",
+        "title_en": "Passion, Resurrection, and Ascension"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "普世救恩：福音面向万族与各阶层的人",
+        "en": "Universal Salvation for People of Every Nation and Station"
+      },
+      {
+        "zh": "上帝对贫穷、失丧与边缘人群的怜悯",
+        "en": "Compassion for the Poor, Lost, and Marginalized"
+      },
+      {
+        "zh": "圣灵的引导与持续的祷告生活",
+        "en": "The Guidance of the Holy Spirit and a Life of Prayer"
+      },
+      {
+        "zh": "旧约应许的应验与上帝的国度",
+        "en": "Fulfillment of Scripture and the Kingdom of God"
+      },
+      {
+        "zh": "宽恕、喜乐与天国颠倒的价值观",
+        "en": "Forgiveness, Joy, and Kingdom Reversal"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "天使报喜与两首赞歌",
+      "title_en": "Two Miraculous Announcements and Two Songs",
+      "summary_zh": "路加在简短的历史前言中向提阿非罗说明，他查考了起初目击者的见证，好让读者确信所学的道。随后，天使加百列先后向年迈的祭司撒迦利亚和童贞女玛丽亚报喜，预告施洗约翰与耶稣的诞生。章节在玛丽亚和撒迦利亚被圣灵充满后的两首赞歌中达到高潮，颂扬上帝持守圣约、眷顾卑微者并带来如晨光般的救恩。",
+      "summary_en": "Luke opens with a formal preface assuring Theophilus that he carefully investigated eyewitness accounts to present a reliable history. The angel Gabriel then announces two miraculous births: John to aging priest Zechariah, and Jesus, the eternal King, to the virgin Mary in Nazareth. Filled with the Holy Spirit, Mary and Zechariah respond with songs celebrating God's covenant mercy, his lifting of the humble, and the rising dawn of salvation.",
+      "context_zh": "这是路加福音的开篇第一章，作者路加直接向提阿非罗致信，随后以第三人称记述施洗约翰与耶稣降生前后的历史事件。本章与下一章共同组成耶稣的降生叙事，也为全书奠定“上帝成全应许”的核心主题。",
+      "context_en": "This is the opening chapter of the Gospel of Luke, written directly to Theophilus before shifting to historical narrative. Paired with chapter 2, it introduces the parallel stories of John the Baptist and Jesus and sets up Luke's central theme of God fulfilling his ancient promises.",
+      "key_verse_ref": "38",
+      "key_verse_note_zh": "面对超乎常理的宣告，玛丽亚以谦卑的顺服回应。与撒迦利亚此前的怀疑形成鲜明对比，她代表了信靠上帝话语的门徒典范。",
+      "key_verse_note_en": "Faced with an impossible announcement, Mary responds in humble surrender. In contrast to Zechariah's earlier hesitation, she models wholehearted trust in God's word.",
+      "briefing_intro_zh": "欢迎来到路加福音第一章。路加以严谨的历史前言开篇，随后并排讲述了两位奇妙之子的预告。听这一章时，请留意撒迦利亚与玛丽亚面对不可能之事的不同回应，以及他们口中涌出的赞歌。",
+      "briefing_intro_en": "Welcome to Luke chapter one. Luke opens with a careful historical preface, then pairs two astonishing announcements—to aging Zechariah and young Mary. As you listen, notice how differently each responds to the impossible, and listen for the joyful songs of praise that break out across the chapter.",
+      "briefing_takeaway_zh": "这一章让我们看见，上帝从不忘记自己的应许。祂越过人的年老与卑微，借着谦卑信靠的人成就拯救，如同高天升起的晨光，照亮黑暗中的人。",
+      "briefing_takeaway_en": "This chapter reminds us that God never forgets his promises. Working through the humble and the unlikely, he brings salvation like the rising dawn, shining light into darkness and guiding us toward peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "照祭司的规矩掣签",
+          "modern_phrase": "按照祭司的规矩抽签",
+          "bsb_phrase": "he was chosen by lot, according to the custom of the priesthood",
+          "original_term": "ἔλαχε (elache) — chosen by lot",
+          "explanation_zh": "1919年和合本忠实使用了当时通行的“掣签”，但今天读者对这个古词较为陌生。新译本改用“抽签”，与BSB的 chosen by lot 一致，让祭司依规矩随机轮值进圣殿烧香的画面一目了然。",
+          "explanation_en": "The 1919 CUV faithfully used the traditional term '掣签' (draw lots), which sounds archaic to modern Chinese readers. Replacing it with '抽签' aligns cleanly with the BSB's 'chosen by lot,' making the priestly rotation immediately clear."
+        },
+        {
+          "verse_ref": "43",
+          "verse_start": 43,
+          "cuv_phrase": "这是从哪里得的呢？",
+          "modern_phrase": "我怎么敢当呢？",
+          "bsb_phrase": "And why am I so honored",
+          "original_term": "πόθεν μοι τοῦτο (pothen moi touto) — literally 'whence is this to me?'",
+          "explanation_zh": "和合本将希腊文习语直译为“这是从哪里得的呢？”，虽保留字面结构，但在现代汉语里略显生硬晦涩。新译本译为“我怎么敢当呢？”，与BSB的“为何我如此蒙尊荣”相呼应，更自然地传达了伊丽莎白谦卑又惊喜的敬意。",
+          "explanation_en": "The 1919 CUV renders the Greek idiom literally as 'where did this come from for me?,' which can puzzle contemporary readers. The modern Chinese 'how could I be worthy?' matches the BSB's 'why am I so honored,' capturing Elizabeth's humble awe far more naturally."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "救主降生与少年耶稣",
+      "title_en": "Jesus’ Birth, Blessing, and Boyhood",
+      "summary_zh": "在罗马帝国户口登记期间，约瑟和玛丽亚回到伯利恒，耶稣降生并被放在马槽里；天使向牧羊人报喜讯，众天军赞美上帝。随后父母按律法带耶稣到耶路撒冷献给主，公义的西缅和八十四岁的女先知亚拿先后称颂上帝，见证祂是万民的救恩。本章最后记载十二岁的耶稣随父母上耶路撒冷过逾越节，留在圣殿与教师们讨论，随后顺从父母回到拿撒勒，智慧和身量不断增长。",
+      "summary_en": "During a Roman census, Joseph and Mary travel to Bethlehem, where Jesus is born and laid in a manger while angels announce the good news to shepherds. His parents later present Him in Jerusalem according to the Law, where Simeon and the eighty-four-year-old prophetess Anna praise God and testify to His salvation. The chapter closes with twelve-year-old Jesus staying behind in the temple during Passover before returning in obedience to Nazareth, growing in wisdom and stature.",
+      "context_zh": "本章紧接施洗约翰降生的记载，是路加福音叙述耶稣降生与童年生活的唯一篇章。叙述者路加在记录历史事件的同时，也引用了天使、牧羊人、西缅、玛丽亚与少年耶稣的话语。",
+      "context_en": "Following the account of John the Baptist’s birth, Luke 2 presents Jesus’ birth and the sole glimpse of His boyhood in the Gospels. Luke narrates these events while quoting the angels, shepherds, Simeon, Mary, and the young Jesus.",
+      "key_verse_ref": "10-11",
+      "key_verse_note_zh": "天使的宣告道出了整章的核心：救主基督降生在伯利恒，这不仅是给牧羊人的安慰，更是关乎万民的大喜讯。",
+      "key_verse_note_en": "The angel’s proclamation captures the heart of the chapter: Christ the Lord is born in Bethlehem as good news of great joy for all people.",
+      "briefing_intro_zh": "欢迎来到路加福音第二章。在这一章里，罗马帝国的户口登记把约瑟和玛丽亚带到伯利恒，荣耀的救主却在安静卑微的马槽里降生。请听牧羊人、西缅、亚拿，以及十二岁在圣殿里的耶稣，如何显明上帝的救恩。",
+      "briefing_intro_en": "Welcome to Luke chapter two. A Roman census draws Joseph and Mary to Bethlehem, where the Savior of the world is born and laid in a manger. As you listen, notice how angels, shepherds, faithful elders, and twelve-year-old Jesus reveal God’s salvation in surprising humility.",
+      "briefing_takeaway_zh": "这一章最动人的，是玛丽亚把这一切事牢记在心，反复思想。无论生活多么平凡或令人困惑，愿我们也把上帝的话珍藏心里，安静等候祂。",
+      "briefing_takeaway_en": "Twice in this chapter, Mary treasures these things in her heart. Even when God’s ways feel quiet or confusing, may we carry His promises deeply and trust His faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "叫天下人民都报名上册",
+          "modern_phrase": "命罗马帝国的百姓都登记户口",
+          "bsb_phrase": "that a census should be taken of the whole empire",
+          "original_term": "ἀπογράφω (apographō) / οἰκουμένη (oikoumenē) — to register / inhabited Roman world",
+          "explanation_zh": "1919年和合本用“天下”和“报名上册”表达古老语感，现代译本与BSB明确译作“罗马帝国”和“登记户口 / census”，帮助读者准确理解这一历史背景与行政范围。",
+          "explanation_en": "While the 1919 CUV uses archaic phrasing meaning \"the whole world\" and \"enroll names in the register,\" both modern Chinese and BSB clarify that this was a Roman empire-wide census."
+        },
+        {
+          "verse_ref": "49",
+          "verse_start": 49,
+          "cuv_phrase": "岂不知我应当以我父的事为念吗？",
+          "modern_phrase": "难道你们不知道我应该在我父的家吗？",
+          "bsb_phrase": "Did you not know that I had to be in My Father’s house?",
+          "original_term": "ἐν τοῖς τοῦ πατρός μου (en tois tou patros mou) — in the house (or affairs) of my Father",
+          "explanation_zh": "希腊原文直译为“在我父的[地方/事情]里”。和合本偏重“以我父的事为念”的心志，而现代中文译本和BSB译作“在我父的家 / My Father’s house”，更直接回应父母三天来四处寻找祂所在之处的情境。",
+          "explanation_en": "The Greek phrase literally reads \"in the [things/house] of my Father.\" While the 1919 CUV emphasizes devotion to His Father’s affairs, the modern Chinese and BSB wording highlights the place, directly answering His parents’ frantic three-day search."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "预备道路与受洗见证",
+      "title_en": "Preparing the Way and Jesus’ Baptism",
+      "summary_zh": "路加用罗马与犹太的真实历史年代开篇，记载施洗约翰在约旦河畔呼唤人悔改受洗，并以分享、廉洁和知足等具体行动结出果子。约翰宣告有一位更有能力者将用圣灵和火施洗，随后他因指责希律的恶行而被关入监牢。耶稣受洗祷告时天开了，圣灵如鸽子降下，天父宣告祂是爱子；本章最后追溯耶稣的家谱直到亚当，显明祂与全人类的连结。",
+      "summary_en": "Opening with concrete Roman and Judean historical markers, Luke introduces John the Baptist calling crowds at the Jordan to repent and live out tangible generosity, honesty, and contentment. After announcing a more powerful One who will baptize with the Holy Spirit and fire, John is imprisoned for rebuking Herod. As Jesus prays after His baptism, the Holy Spirit descends like a dove and the Father declares Him His beloved Son, followed by a genealogy tracing Jesus all the way back to Adam.",
+      "context_zh": "紧接前两章的降生与童年记述，路加在此正式开启耶稣公开传道的序幕，由旁白交代历史背景，并记录施洗约翰与天父的话语。",
+      "context_en": "Following the birth and childhood narratives of chapters 1–2, Luke sets the stage for Jesus’ public ministry through historical orientation, John the Baptist’s preaching, and the Father’s voice from heaven.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "在耶稣开始传道之前，圣灵降临与天父的宣告确立了祂作为上帝爱子的身份，并赐下恩宠与确据。",
+      "key_verse_note_en": "Before Jesus begins His public work, the descent of the Spirit and the Father’s declaration affirm His identity and delight as God’s beloved Son.",
+      "briefing_intro_zh": "欢迎来到路加福音第三章。故事从耶稣的童年跨入公开传道的序幕。请留意旷野里的约翰如何呼唤人真实悔改，又怎样指向那位更伟大的基督；随后，我们也将听见天父在约旦河畔对耶稣的宣告。",
+      "briefing_intro_en": "Welcome to Luke chapter three. The story now moves into the opening of Jesus’ public ministry. Listen as John calls people in the wilderness to genuine repentance and points toward a greater One to come, leading straight to Jesus’ baptism and the Father’s voice from heaven.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的悔改会落实在日常的分享与正直里。愿你听完后也记住，耶稣带着天父的喜悦走进人群，祂的救恩向所有世人敞开。",
+      "briefing_takeaway_en": "This chapter reminds us that real repentance shows up in everyday generosity and integrity. As you finish listening, remember that Jesus steps forward with the Father’s delight, bringing God’s salvation to all humanity.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "凡有血气的",
+          "modern_phrase": "世人",
+          "bsb_phrase": "all humanity",
+          "original_term": "πᾶσα σάρξ (pasa sarx) — literally 'all flesh,' an idiom for humankind",
+          "explanation_zh": "和合本忠实直译了希腊文习语「凡有血气的」，但现代读者容易觉得生硬或抽象；现代译本「世人」与BSB的「all humanity」更直接地传递出上帝的救恩面向所有人类。",
+          "explanation_en": "While the 1919 CUV preserves the literal biblical idiom 'all flesh,' that phrasing can sound opaque or biological to modern readers; both cmncbs ('世人') and BSB ('all humanity') clearly express Luke’s message that God’s salvation is for all people."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "人都心里猜疑",
+          "modern_phrase": "大家心里都在猜想",
+          "bsb_phrase": "were all wondering in their hearts",
+          "original_term": "διαλογίζομαι (dialogizomai) — to ponder, reason, or wonder inwardly",
+          "explanation_zh": "「猜疑」在1919年和合本时代常用来表达猜测与思索，但如今容易被误解为带有敌意的怀疑；现代译本改为「猜想」，与BSB的「wondering in their hearts」一致，更准确地传达百姓充满期待的揣摩。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term '猜疑' carries a negative sense of distrust or suspicion, whereas the Greek verb describes inward pondering. cmncbs ('猜想') aligns with BSB ('wondering in their hearts') to accurately convey the crowd’s hopeful speculation."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "旷野试探与开启传道",
+      "title_en": "Wilderness Testing and Launching Ministry",
+      "summary_zh": "耶稣被圣灵充满，在旷野禁食四十天，三次引用圣经胜过魔鬼的试探。随后祂回到加利利开展教导，在家乡拿撒勒的会堂诵读以赛亚书并宣告应验，却因直言先知不被本乡欢迎而遭到众人驱逐。接着祂前往迦百农，带着权柄教导、赶逐污鬼并医治众多病人，最后清晨独处后坚持要把上帝国的福音传往其他城镇。",
+      "summary_en": "Full of the Holy Spirit, Jesus fasts forty days in the wilderness and defeats the devil’s three temptations by quoting Scripture. Returning to Galilee, he reads Isaiah in his hometown synagogue in Nazareth and declares it fulfilled, only to face outrage and rejection when he speaks of prophets serving outsiders. He then ministers in Capernaum—teaching with authority, casting out demons, and healing many—before insisting he must preach the good news of the kingdom of God to other towns as well.",
+      "context_zh": "本章紧接耶稣在约旦河的经历，标志着祂公开传道的正式展开。作者路加记录了耶稣与魔鬼、会堂众人及病患之间的互动，展现祂的使命与权柄。",
+      "context_en": "Coming immediately after Jesus’s return from the Jordan River, this chapter opens his public ministry in the Gospel of Luke. The narrator highlights Jesus’s spoken declarations and encounters with the devil, synagogue crowds, and the sick.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "耶稣在拿撒勒会堂引述以赛亚书，公开宣告自己受膏传福音、带给贫穷与受压制之人释放和恩典的使命。",
+      "key_verse_note_en": "Reading from Isaiah in Nazareth, Jesus publicly declares his anointed mission to bring good news, release, sight, and the year of the Lord’s favor.",
+      "briefing_intro_zh": "欢迎来到路加福音第四章。耶稣充满圣灵进入旷野，面对四十天的试探，随后回到家乡拿撒勒宣告祂的使命。让我们安静下来，一同聆听耶稣如何以真理和权柄开启传道旅程。",
+      "briefing_intro_en": "Welcome to Luke chapter four. Full of the Holy Spirit, Jesus faces forty days of temptation in the wilderness before returning to Galilee to begin teaching. As you listen, notice how he anchors his identity and mission in Scripture while bringing healing and freedom.",
+      "briefing_takeaway_zh": "耶稣没有用权柄迎合试探或留恋掌声，而是忠于被差遣的使命。愿祂带着恩典与权柄的话语，今天也坚固你面对生活的考验。",
+      "briefing_takeaway_en": "Jesus neither yields to temptation nor stays only where crowds admire him. He remains faithful to the mission he was sent for, bringing Scripture, healing, and good news everywhere.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "交还执事",
+          "modern_phrase": "还给负责的人",
+          "bsb_phrase": "returned it to the attendant",
+          "original_term": "ὑπηρέτης (hypēretēs) — attendant, helper",
+          "explanation_zh": "1919年和合本忠实于当时的用语译作“执事”，但在今天的语境中容易让人误联想到教会的执事职分。现代译文的“负责的人”与BSB的“attendant”更清楚地还原了原文含义，指在会堂里协助保管书卷的侍从。",
+          "explanation_en": "The 1919 CUV respectfully uses zhishi, which today often makes readers think of a church deacon. The modern Chinese rendering and the BSB’s “attendant” clarify that this Greek term refers to the synagogue assistant responsible for caring for the scrolls."
+        },
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "我们与你有什么相干？",
+          "modern_phrase": "我们和你有什么关系？",
+          "bsb_phrase": "What do You want with us",
+          "original_term": "τί ἡμῖν καὶ σοί (ti hēmin kai soi) — idiom: what have we to do with you?",
+          "explanation_zh": "和合本沿用早期书面语“有什么相干”，直译了希腊文习语，但对现代读者稍显生硬。“有什么关系”与BSB的“What do You want with us”更自然地传达出污鬼面对耶稣时的抗拒与质问。",
+          "explanation_en": "The 1919 CUV renders this Greek idiom with a somewhat archaic literary phrase. The modern Chinese wording and the BSB’s “What do You want with us” capture the demon’s defensive pushback against Jesus far more naturally for today’s readers."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "呼召门徒与赦罪权柄",
+      "title_en": "Calling Disciples and Forgiving Sins",
+      "summary_zh": "耶稣在革尼撒勒湖边行了捕获大量鱼的神迹，呼召西门·彼得、雅各和约翰撇下一切跟从祂。随后祂洁净了麻风病人，并在法利赛人和律法教师面前医治瘫子，宣告人子有赦罪的权柄。最后，祂呼召税吏利未并赴他的宴席，用医生、新郎和新皮囊的比喻阐明自己召罪人悔改的使命。",
+      "summary_en": "Along the Lake of Gennesaret, Jesus performs a miraculous catch of fish and calls Simon Peter, James, and John to leave everything and follow him. He then cleanses a man covered with leprosy and heals a paralyzed man lowered through a roof, declaring his authority to forgive sins. Finally, he calls Levi the tax collector, dines with outcasts, and uses images of a doctor, a bridegroom, and new wineskins to explain his mission to call sinners to repentance.",
+      "context_zh": "本章延续了路加福音关于耶稣加利利事工的叙述，记述了祂正式呼召第一批门徒，并首次面对宗教领袖的质疑。路加以简洁的笔触记录了耶稣的言行，展现祂在自然、疾病与罪恶上的权柄。",
+      "context_en": "This chapter continues Luke's account of Jesus' early ministry in Galilee, recording the call of his first disciples and his earliest clashes with religious leaders. Luke narrates Jesus' actions and teachings directly, highlighting his authority over nature, illness, and sin.",
+      "key_verse_ref": "31-32",
+      "key_verse_note_zh": "这两节经文点明了整章的核心：耶稣像医生一样走向需要帮助的罪人，而不是只接纳自以为义的人。",
+      "key_verse_note_en": "These verses capture the heart of the chapter: like a doctor seeking the sick, Jesus reaches out to sinners and outcasts rather than waiting for the self-righteous.",
+      "briefing_intro_zh": "欢迎来到路加福音第五章。耶稣在湖边呼召彼得等渔夫，又洁净麻风病人、医治瘫子并赦免他的罪，还赴税吏利未的宴席。让我们一起聆听，耶稣如何把新生命带给需要祂的人。",
+      "briefing_intro_en": "Welcome to Luke chapter five. Along the shore of Lake Gennesaret, Jesus calls Simon Peter and his partners to follow him. From healing a leper and forgiving a paralyzed man to dining with Levi the tax collector, listen for how Jesus brings renewal to those who need him most.",
+      "briefing_takeaway_zh": "耶稣说，健康的人不需要医生，有病的人才需要。祂不是来挑选完美的人，而是邀请承认自己有限的人，像新皮囊一样领受全新的生命。",
+      "briefing_takeaway_en": "Jesus reminds us that it is the sick who need a doctor. He does not wait for perfection, but welcomes humble hearts to receive new life like fresh wine in new wineskins.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "教法师",
+          "modern_phrase": "律法教师",
+          "bsb_phrase": "teachers of the law",
+          "original_term": "νομοδιδάσκαλος (nomodidaskalos) — teacher of the Mosaic law",
+          "explanation_zh": "和合本的“教法师”在现代汉语中容易被误解为其他宗教的僧侣或方士。现代中文译本译为“律法教师”，配合英文的“teachers of the law”，更准确地呈现他们是专研并教导摩西律法的犹太学者。",
+          "explanation_en": "While 1919 CUV's “教法师” was historically respectful, in modern Chinese it can sound like a monastic title from another tradition. Rendering it as “律法教师” (matching “teachers of the law”) clearly identifies them as Jewish scholars trained in the Law of Moses."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "说僭妄话",
+          "modern_phrase": "说话亵渎上帝",
+          "bsb_phrase": "speaks blasphemy",
+          "original_term": "βλασφημία (blasphēmia) — blasphemy; irreverence toward God",
+          "explanation_zh": "和合本使用的“僭妄”一词较为古奥，现代读者容易仅仅理解为一般的狂妄自大。现代译本译作“说话亵渎上帝”，直接点明了宗教领袖对耶稣的核心指控——认为祂擅自宣称拥有唯有上帝才有的赦罪权柄。",
+          "explanation_en": "The 1919 CUV phrase “说僭妄话” uses archaic literary wording that modern readers may read simply as arrogance. Updating it to “说话亵渎上帝” (matching “speaks blasphemy”) clarifies the grave theological charge that Jesus was claiming God's exclusive prerogative to forgive sins."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "安息日与平地教导",
+      "title_en": "Lord of the Sabbath and Kingdom Ethics",
+      "summary_zh": "本章先记载了耶稣在两个安息日里因门徒掐麦穗和治好萎缩的右手而与宗教领袖发生冲突，显明祂是安息日的主。随后，耶稣整夜祷告并拣选十二位使徒，又在平地上向大批门徒与群众宣讲：从有福与有祸的对比，到爱仇敌、怜悯饶恕、不凭偏见论断，最后以树与果子及磐石上盖房子的比喻呼召听道者切实遵行。",
+      "summary_en": "This chapter opens with two Sabbath controversies—grain-picking and healing a withered hand—where Jesus declares Himself Lord of the Sabbath. After spending the night in prayer and appointing twelve apostles, He stands on a level place to deliver foundational teaching to His disciples and a large crowd. He contrasts blessings and woes, calls His followers to love enemies, show mercy, and forgive, and concludes by urging them to produce good fruit and build on a firm foundation by obeying His words.",
+      "context_zh": "故事承接路加福音前文耶稣与宗教领袖日益加剧的张力，主要在加利利的麦田、会堂、山上和平地展开。除开篇法利赛人的质问外，本章核心是耶稣对门徒与来自犹太、耶路撒冷及沿海地区众人的直接教导。",
+      "context_en": "Set amid escalating friction with the Pharisees and teachers of the law, this chapter moves from grainfields and a synagogue to a mountain and a level place. Aside from the brief Sabbath challenge, the speaker throughout is Jesus, addressing His newly chosen apostles, disciples, and crowds from Judea, Jerusalem, and the coast of Tyre and Sidon.",
+      "key_verse_ref": "35",
+      "key_verse_note_zh": "这一节将平地教导的核心伦理凝聚在一起：门徒爱仇敌、善待人、不求回报，并非凭空自我克制，而是效法那位恩待忘恩负义者和作恶者的至高者。",
+      "key_verse_note_en": "This verse captures the heart of Jesus’ teaching here: loving enemies, doing good, and lending without expecting repayment flow directly from reflecting the character of the Most High, who is kind even to the ungrateful and wicked.",
+      "briefing_intro_zh": "欢迎来到路加福音第六章。耶稣在安息日与宗教领袖争辩，整夜祷告后选出十二位使徒，并在平地上教导门徒何为真正的福气。听读时，请留意祂对爱仇敌与怜悯人的呼召。",
+      "briefing_intro_en": "Welcome to Luke chapter six. Here, two Sabbath controversies sharpen tensions with the religious leaders before Jesus spends the night in prayer and appoints twelve apostles. Then, standing on a level place, He teaches what true blessing looks like. Listen closely for His radical call to love and mercy.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的信仰不止于嘴上称呼耶稣为主，更在于把祂的话活出来。愿我们像天父一样心存怜悯，在日常关系中稳固立基在磐石上。",
+      "briefing_takeaway_en": "This chapter reminds us that real faith goes beyond calling Jesus Lord to actually living out His words. May we reflect the Father’s mercy and build our lives firmly on the rock.",
+      "clarity_notes": [
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "有什么可酬谢的呢？",
+          "modern_phrase": "有什么功劳呢？",
+          "bsb_phrase": "what credit is that to you?",
+          "original_term": "χάρις (charis) — favor, credit, or merit",
+          "explanation_zh": "1919年和合本的“酬谢”在今天多指受惠后道谢或答谢，容易让人误解句意。新译本的“有什么功劳”与BSB的“what credit is that to you?”更准确传达了希腊文 χάρις 在此处的含义，即在上帝面前算作怎样的美德或称许。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term “酬谢” usually means thanking someone or repaying a favor, which can obscure Jesus’ point. Both cmncbs (“功劳”) and BSB (“credit”) clearly reflect the Greek χάρις here—asking what moral merit or divine favor such reciprocal love actually earns."
+        },
+        {
+          "verse_ref": "38",
+          "verse_start": 38,
+          "cuv_phrase": "用十足的升斗，连摇带按，上尖下流地倒在你们怀里",
+          "modern_phrase": "用大号升斗摇匀压实，满满地倒给你们",
+          "bsb_phrase": "A good measure, pressed down, shaken together, and running over will be poured into your lap",
+          "original_term": "ὑπερεκχυννόμενον (hyperekchynnomenon) — overflowing, running over",
+          "explanation_zh": "和合本“上尖下流”本意是谷物堆到尖顶、沿边缘溢出，但“下流”在现代汉语中已转为强烈的贬义词，容易令初读者分心。现代译文改用“满满地倒给你们”，并与BSB的“running over”相互印证，既自然顺畅，又准确呈现上帝慷慨满溢的赏赐。",
+          "explanation_en": "The 1919 CUV phrase “上尖下流” literally meant grain piled to a peak and spilling over the rim, yet “下流” carries a strongly negative sense (“vulgar”) in contemporary Chinese. Rendering it as “满满地倒给你们” alongside BSB’s “running over” preserves the vivid picture of God’s overflowing generosity without distracting modern readers."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "信心、怜悯与赦免",
+      "title_en": "Great Faith, Compassion, and Forgiveness",
+      "summary_zh": "耶稣在迦百农称赞罗马百夫长罕见的信心，医治他垂危的奴仆，随后在拿因城出于怜悯使寡妇的独子复活。面对施洗者约翰的疑问，耶稣以医治与传福音的实证回应，并在众人面前肯定约翰的使命，同时指出法利赛人和律法教师对上帝旨意的拒绝。最后，耶稣在法利赛人西门家中借两个债主的比喻，回应一位带香膏痛哭的女人，宣告她的罪得赦免、信心救了她。",
+      "summary_en": "In Capernaum, Jesus marvels at a Roman centurion's extraordinary faith and heals his dying servant, then raises a widow's only son in Nain out of compassion. When John the Baptist sends disciples to ask if He is the coming One, Jesus points to His miracles and preaching, honors John's role before the crowd, and exposes how the Pharisees and experts in the law rejected God's purpose. Finally, at Simon the Pharisee's table, Jesus tells a parable of two debtors to defend a weeping woman who anoints His feet, declaring her sins forgiven and sending her away in peace.",
+      "context_zh": "本章紧接耶稣向众人讲完道之后，记述祂进入迦百农及随后在拿因城等地的事工。作者路加以叙事串联起耶稣与百夫长、施洗者约翰的门徒以及法利赛人西门等人的对话。",
+      "context_en": "This chapter follows immediately after Jesus concludes His teaching to the crowd, tracing His ministry in Capernaum, Nain, and surrounding towns. Luke weaves together conversations between Jesus, a centurion's messengers, John the Baptist's disciples, and Simon the Pharisee.",
+      "key_verse_ref": "47",
+      "key_verse_note_zh": "这节经文凝聚了全章的核心信息：深切的爱并非换取赦免的筹码，而是蒙受丰盛赦免后自然涌流的回应。",
+      "key_verse_note_en": "This verse captures the heart of the chapter: deep love is not a payment to earn forgiveness, but the overflowing response to abundant mercy already received.",
+      "briefing_intro_zh": "欢迎收听路加福音第七章。讲完道后，耶稣来到迦百农，展开一连串动人的相遇。无论是百夫长的信心、拿因城寡妇的泪水、约翰的疑问，还是那位女人的香膏，请留意耶稣如何回应谦卑与真实的爱。",
+      "briefing_intro_en": "Welcome to Luke chapter seven. Right after teaching the crowd, Jesus enters Capernaum and steps into four unforgettable encounters. From a Roman officer's faith and a widow's grief to John's honest question and a weeping woman's perfume, listen for how Jesus welcomes humble trust and deep love.",
+      "briefing_takeaway_zh": "这一章提醒我们，耶稣从未轻看卑微的信心与真实的眼泪。愿我们像被免去重债的人一样，因深知自己蒙受赦免与怜悯，带着感恩与平安继续前行。",
+      "briefing_takeaway_en": "This chapter reminds us that Jesus never overlooks humble faith or honest tears. Like someone forgiven a debt they could never repay, may we leave each day grateful, loved, and at peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "就以神为义",
+          "modern_phrase": "都承认上帝是公义的",
+          "bsb_phrase": "acknowledged God’s justice",
+          "original_term": "δικαιόω (dikaioō) — to acknowledge or declare as righteous/just",
+          "explanation_zh": "1919年和合本沿用较古雅的简略句式“以神为义”，现代读者容易感到抽象。现代中文与BSB将希腊语动词清楚表达为承认上帝的公义，更准确地传达百姓和税吏领受约翰洗礼后顺服上帝判断的态度。",
+          "explanation_en": "The 1919 CUV uses a terse, classical idiom that can feel abstract to modern readers, almost sounding as if the people made God righteous. The modern Chinese and BSB renderings clarify the Greek verb, showing that the people and tax collectors openly recognized and affirmed God's justice."
+        },
+        {
+          "verse_ref": "41",
+          "verse_start": 41,
+          "cuv_phrase": "一个欠五十两银子，一个欠五两银子",
+          "modern_phrase": "借给一个人五百个银币，又借给另一个人五十个银币",
+          "bsb_phrase": "One owed him five hundred denarii, and the other fifty.",
+          "original_term": "δηνάριον (dēnarion) — a Roman silver coin worth roughly one day's wage",
+          "explanation_zh": "和合本为贴近当时中国读者的货币习惯，将希腊原文的罗马银币折算为“两银子”，不仅换了单位，数字也缩小了十倍。现代译本还原了五百与五十个银币（得拿利）的原貌，更能让人体会两笔债务之间悬殊的分量。",
+          "explanation_en": "To adapt the currency for early twentieth-century Chinese readers, the 1919 CUV converted Roman coins into taels of silver, changing both the unit and the numbers by a factor of ten. The modern Chinese and BSB preserve the original five hundred and fifty denarii, reflecting the historical setting and weight of the two debts."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "撒种比喻与耶稣大能",
+      "title_en": "The Sower, the Storm, and Restoring Faith",
+      "summary_zh": "耶稣与十二使徒及多位资助祂事工的妇女周游各城传扬上帝国的福音，并用撒种和灯台的比喻教导众人要以诚实良善的心听道遵行，这才是祂真正的家人。随后，祂展现出超越自然、邪灵、疾病与死亡的权柄，依次平息湖上狂风大浪、释放格拉森被群鬼附身的人、医治患血漏十二年的妇人，并使会堂主管雅鲁死去的十二岁女儿复活。",
+      "summary_en": "Jesus travels through towns and villages proclaiming the good news of God’s kingdom, accompanied by the Twelve and several women who support their ministry financially. Through the parables of the sower and the lamp, He teaches how to truly receive and obey God’s word, then demonstrates authority over nature, demons, sickness, and death by calming a storm, freeing the Gerasene man, healing a bleeding woman, and raising Jairus’s twelve-year-old daughter.",
+      "context_zh": "本段处于路加福音中耶稣加利利事工的高潮阶段，由路加叙述耶稣公开的教导与神迹，并记录祂与门徒、人群、受鬼附者以及会堂主管雅鲁等人的对话。",
+      "context_en": "We are in the heart of Jesus’ Galilean ministry in Luke’s Gospel, where Luke narrates both Jesus’ public teaching and mighty works while recording His words to the disciples, the crowds, a demon-possessed man, and Jairus.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "第15节揭示了撒种比喻的核心：真正的沃土不是一时激动地听道，而是以诚实良善的心坚定持守并忍耐，最终结出生命果实。",
+      "key_verse_note_en": "Verse 15 captures the heart of the parable of the sower: good soil represents those who do not merely hear God’s word for a moment, but cling to it with a noble and good heart and persevere to bear fruit.",
+      "briefing_intro_zh": "欢迎来到路加福音第八章。在这一章里，耶稣用撒种的比喻提醒我们怎样回应祂的话语；接着，祂平息风浪、赶出污鬼、医好患血漏的妇人并复活女孩。请静下心来，一同留心聆听。",
+      "briefing_intro_en": "Welcome to Luke chapter eight. In this chapter, Jesus tells the parable of the sower, inviting us to examine how we receive God’s word. Then we watch His power unfold as He calms a raging storm, frees a tormented man, heals a suffering woman, and raises a young girl. Listen closely.",
+      "briefing_takeaway_zh": "听完这一章，或许我们可以问自己：我的心像哪一种土壤呢？无论是风浪、恐惧还是绝望，耶稣都有超越一切的能力，祂依然对我们说，不要怕，只要信。",
+      "briefing_takeaway_en": "As you reflect on this chapter, ask yourself what kind of soil your heart is today. Through storms, fear, and grief, Jesus holds authority over every darkness and still speaks gently, do not be afraid, just believe.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "希律的家宰",
+          "modern_phrase": "希律的管家",
+          "bsb_phrase": "Herod’s household manager",
+          "original_term": "ἐπίτροπος (epitropos) — estate steward or household manager",
+          "explanation_zh": "1919年和合本使用的“家宰”是较古旧的称谓，现代读者未必立刻明白其职责。新译的“管家”与BSB的“household manager”更清晰地传达了苦撒负责管理希律王室产业与事务的重要身份，也凸显约亚娜资助耶稣团队的分量。",
+          "explanation_en": "The 1919 CUV term 家宰 (jiazai) is an archaic title that can feel distant to modern Chinese readers. The contemporary rendering 管家 and BSB’s “household manager” make Chuza’s administrative role in Herod’s estate immediately clear."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "心里明白过来",
+          "modern_phrase": "神智清醒地",
+          "bsb_phrase": "in his right mind",
+          "original_term": "σωφρονέω (sōphroneō) — to be of sound mind, restored to clarity",
+          "explanation_zh": "和合本的“心里明白过来”容易被误解为只是想通了某个道理，略显含糊。现代译本的“神智清醒地”与BSB的“in his right mind”更准确地对应希腊文原意，鲜明呈现出那位曾被群鬼折磨的人完全恢复了理智与正常状态。",
+          "explanation_en": "In 1919 CUV, 心里明白过来 can sound merely like figuring something out intellectually. Modern Chinese’s 神智清醒地 and BSB’s “in his right mind” capture the Greek verb far more clearly, highlighting the man’s complete restoration to sanity and calm."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "认出基督与舍己跟随",
+      "title_en": "Confession, Glory, and the Road Ahead",
+      "summary_zh": "耶稣差遣十二使徒宣讲上帝的国并行医治，又用五个饼和两条鱼喂饱五千男人，引得希律王十分困惑。随后彼得认出耶稣是上帝所立的基督，耶稣在登山显现荣光前后两度预告自己将要受苦被杀，并教导门徒谦卑与包容。本章最后成为全书的转折点：耶稣定意前往耶路撒冷，严正提醒想跟从祂的人必须全心投入、舍己背起十字架。",
+      "summary_en": "Jesus sends out the twelve apostles to proclaim God's kingdom and heal, then feeds five thousand men with five loaves and two fish while Herod grows perplexed about who he is. Peter confesses him as the Christ of God, and around the transfiguration Jesus twice foretells his coming suffering and teaches humility and generosity. The chapter closes at a decisive turning point as Jesus resolves to go to Jerusalem and challenges would-be followers to commit without looking back.",
+      "context_zh": "本章位于路加福音加利利事工的收尾与前往耶路撒冷旅程的起点，主要以耶稣与门徒及众人的对话和教导推进。",
+      "context_en": "This chapter closes Jesus' ministry in Galilee and launches his journey toward Jerusalem, unfolding mainly through his interactions with the disciples and the crowds.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "在彼得认出耶稣是基督、耶稣首次预言受苦与复活之后，祂随即点明跟随祂的核心态度：舍己并天天背起自己的十字架。",
+      "key_verse_note_en": "Right after Peter confesses him as the Christ and Jesus foretells his suffering and resurrection, he defines discipleship as daily self-denial and cross-bearing.",
+      "briefing_intro_zh": "欢迎来到路加福音第九章。这一章迎来重大转折：耶稣差遣门徒、喂饱五千人、登山变貌，并定意走向耶路撒冷。让我们静心聆听彼得怎样认出基督，以及耶稣如何呼召门徒舍己跟随祂。",
+      "briefing_intro_en": "Welcome to Luke chapter nine, a major turning point in the Gospel. Here Jesus sends out the twelve, feeds five thousand people, reveals his glory on the mountain, and sets his face toward Jerusalem. Listen closely as Peter confesses who Jesus is and what true discipleship costs.",
+      "briefing_takeaway_zh": "读完第九章，不妨把耶稣的呼召放在心上：跟随祂不是追求谁更伟大，而是甘愿舍己、每天背起十字架。愿你在今天的小事上，稳稳迈出跟随祂的脚步。",
+      "briefing_takeaway_en": "As we finish chapter nine, keep Jesus' invitation close: following him is not about greatness or status, but daily surrender. May you take one humble, wholehearted step after him today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "不要带拐杖和口袋",
+          "modern_phrase": "不要带手杖、背包",
+          "bsb_phrase": "no staff, no bag",
+          "original_term": "ῥάβδος / πήρα (rhabdos / pēra) — walking staff and traveler's bag",
+          "explanation_zh": "在现代汉语里，“拐杖”常让人联想到伤病者的助行杖，“口袋”也容易误解为衣服兜。现代译本译作“手杖、背包”，与英文一致，更准确地传达门徒轻装出行、完全倚靠上帝供应的意思。",
+          "explanation_en": "In modern Chinese, the 1919 CUV wording can sound like a medical crutch and a clothing pocket. Rendering these terms as a walking staff and a traveler's bag matches the Greek and BSB, making the call to travel light clearer."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "就游移不定",
+          "modern_phrase": "令他十分困惑",
+          "bsb_phrase": "he was perplexed",
+          "original_term": "διηπόρει (diēporei) — thoroughly perplexed, at a loss",
+          "explanation_zh": "和合本的“游移不定”在今天偏重指犹豫摇摆，难以决定。现代译本的“十分困惑”与英文“perplexed”更贴合原文，清楚表达希律听到各方传言后满心疑惑、百思不得其解的状态。",
+          "explanation_en": "The older CUV phrase tends to imply wavering indecisiveness in contemporary Chinese. The modern wording aligns closely with BSB's 'perplexed,' clearly capturing Herod's bewilderment over the conflicting rumors about Jesus."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "差遣门徒、慈心与静听",
+      "title_en": "Mission, Mercy, and Listening to Jesus",
+      "summary_zh": "耶稣差遣七十名（部分古卷作七十二名）门徒两个两个出去宣告上帝的国临近，并教导他们最值得欢喜的是名字记录在天上。面对律法教师的试探，耶稣借好撒玛利亚人的比喻表明，爱邻人就是主动怜悯有需要的人。最后在玛大与玛丽亚家中，耶稣肯定玛丽亚坐在祂脚前听道，是选择了那夺不走的上好之事。",
+      "summary_en": "Jesus sends out seventy-two (or seventy, in some manuscripts) followers two by two to proclaim that God's kingdom is near, reminding them to rejoice most that their names are written in heaven. When an expert in the law tests Him about who his neighbor is, Jesus tells the parable of the Good Samaritan to show that true neighborliness means active mercy. Finally, in Martha and Mary's home, Jesus affirms Mary for choosing the one essential thing—sitting at His feet to listen.",
+      "context_zh": "本章位于路加福音中耶稣走向耶路撒冷的旅程段，将第九章差遣十二使徒的使命扩展到更广的门徒群体。主要说话者是耶稣，祂分别教导受差遣的门徒、试探祂的律法教师以及接待祂的玛大。",
+      "context_en": "Set along Jesus' journey toward Jerusalem, this chapter expands the earlier mission of the Twelve in chapter 9 to a larger group of followers. Jesus is the main speaker as He instructs the disciples, answers an expert in the law, and gently speaks to Martha in her home.",
+      "key_verse_ref": "27-28",
+      "key_verse_note_zh": "这段对话点明律法的核心——全心爱上帝与爱邻如己，既引出好撒玛利亚人主动施怜悯的比喻，也呼应结尾玛丽亚专心亲近主的选择。",
+      "key_verse_note_en": "This exchange states the heart of the Law—wholehearted love for God and neighbor—framing both the Samaritan's active mercy and Mary's undivided devotion.",
+      "briefing_intro_zh": "欢迎来到路加福音第十章。今天，耶稣先差遣门徒出去宣告上帝的国临近，接着讲述好撒玛利亚人的比喻，最后来到玛大与玛丽亚的家中。请放慢脚步，留意耶稣在忙碌中对我们的提醒。",
+      "briefing_intro_en": "Welcome to Luke chapter ten. Today, Jesus sends a wider group of followers to announce that God's kingdom is near, tells the unforgettable parable of the Good Samaritan, and visits the home of Martha and Mary. Listen closely for what matters most to Him.",
+      "briefing_takeaway_zh": "这一章提醒我们，最珍贵的不是忙碌与成就，而是因名字记在天上而喜乐，以怜悯去爱身边的人，并常常留出时间安静听主说话。",
+      "briefing_takeaway_en": "This chapter reminds us that lasting joy comes from belonging to God's kingdom, not busyness or status. May we carry active mercy to our neighbors and make quiet space to sit at Jesus' feet and listen.",
+      "clarity_notes": [
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "暗暗地",
+          "modern_phrase": "单独",
+          "bsb_phrase": "privately",
+          "original_term": "κατ' ἰδίαν (kat' idian) — privately, apart",
+          "explanation_zh": "和合本译作“暗暗地”，在现代汉语里容易带有偷偷摸摸的语气；现代中文的“单独”与英文“privately”更清楚地表达耶稣只是转身私下与门徒交谈，语气温和自然。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV wording can sound slightly secretive or furtive. Both the modern Chinese rendering and the BSB clarify that Jesus simply turned aside to speak privately with His disciples."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "二钱银子",
+          "modern_phrase": "两个银币",
+          "bsb_phrase": "two denarii",
+          "original_term": "δύο δηνάρια (dyo dēnaria) — two Roman silver coins",
+          "explanation_zh": "和合本借用传统重量单位“二钱银子”方便当年读者理解，但对现代读者较为陌生；“两个银币”与英文“two denarii”更忠实地还原了当时的罗马货币背景。",
+          "explanation_en": "The 1919 CUV adapted the payment into a traditional Chinese silver weight (two mace) for its era's readers. Both the modern Chinese and BSB renderings preserve the historical reality of two Roman silver denarii."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "教导祷告与警诫虚伪",
+      "title_en": "Teaching on Prayer and Warnings Against Hypocrisy",
+      "summary_zh": "耶稣教导门徒如何祷告，赐下祷告的典范，并用半夜向朋友借饼的比喻和父亲赐物的类比，鼓励人向乐意赐圣灵的天父持续祈求。面对赶鬼引发的“靠鬼王赶鬼”指控与索要神迹的要求，耶稣宣告上帝的国已临到，称赞听道又遵行的人，并以约拿的神迹与内心的光明提醒众人。随后在法利赛人家的宴席上，耶稣严厉责备法利赛人和律法教师注重外表礼仪却忽略公义与仁爱，引起他们激烈的反对与刁难。",
+      "summary_en": "Jesus teaches his disciples how to pray, offering a model prayer and illustrating the heavenly Father's willingness to give the Holy Spirit through the parable of a friend at midnight and images of earthly fathers. After driving out a mute demon, he refutes accusations of acting by Beelzebul, praises those who hear and obey God's word, points to the sign of Jonah, and calls his listeners to guard the light within. Later, at a Pharisee's dinner table, Jesus confronts the hypocrisy of the Pharisees and experts in the law for neglecting justice and God's love while burdening others, provoking fierce opposition.",
+      "context_zh": "在路加福音的叙述中，耶稣继续向门徒、众人及宗教领袖施教并回应质疑。本章由耶稣祷告完毕后门徒的请教展开，随后转向赶鬼后的公开辩论与法利赛人家宴席上的对话。",
+      "context_en": "In the Gospel of Luke, Jesus continues teaching his disciples, speaking to growing crowds, and engaging religious leaders. This chapter opens with a disciple asking Jesus to teach them to pray after he finishes praying, then moves to public debate over a deliverance and a tense meal with Pharisees and legal experts.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "与马太福音平行经文提到“好东西”不同，路加在这里特别指出天父要将圣灵赐给祈求的人，凸显圣灵作为上帝赐给信徒最宝贵恩赐的主题。",
+      "key_verse_note_en": "While Matthew's parallel speaks of good gifts, Luke specifically highlights the Holy Spirit here, underscoring the Spirit as the Father's greatest gift to those who ask Him.",
+      "briefing_intro_zh": "欢迎来到路加福音第十一章。门徒请耶稣教导祷告，耶稣赐下祷告的典范，又用半夜借饼的比喻，鼓励我们向天父坚持祈求。随后，面对人群的质疑与宗教领袖的虚伪，耶稣提醒我们守住内心的光，听道并遵行。",
+      "briefing_intro_en": "Welcome to Luke chapter eleven. Here, the disciples ask Jesus how to pray, and he offers a model prayer along with a vivid story about a persistent friend at midnight. Then, facing critics and religious hypocrisy, Jesus calls us to guard our inner light and obey God's word.",
+      "briefing_takeaway_zh": "这一章让我们看见天父的心肠：他乐意把圣灵赐给祈求的人。愿我们不只停留在表面的规条，而是存着光明的心，听见上帝的话就真诚去行。",
+      "briefing_takeaway_en": "This chapter shows us the generous heart of our heavenly Father, who delights to give the Holy Spirit to those who ask. Today, may we move beyond outward show, live in God's light, and obey his word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "情词迫切地直求",
+          "modern_phrase": "不肯罢休，继续请求",
+          "bsb_phrase": "the man’s persistence",
+          "original_term": "ἀναίδεια (anaideia) — shameless persistence",
+          "explanation_zh": "1919年和合本译作“情词迫切地直求”，带有较浓的文言色彩；现代译本和BSB直译为“不肯罢休，继续请求”与“persistence”，更清晰地传达出希腊文词义中那种放下顾虑、坚持到底的恳求态度。",
+          "explanation_en": "The 1919 CUV phrase reflects classical literary phrasing emphasizing earnest pleading, while the modern Chinese rendering and BSB plainly capture the Greek idea of bold, unashamed persistence in asking for help."
+        },
+        {
+          "verse_ref": "45",
+          "verse_start": 45,
+          "cuv_phrase": "把我们糟蹋了",
+          "modern_phrase": "把我们也侮辱了",
+          "bsb_phrase": "You insult us as well",
+          "original_term": "ὑβρίζω (hybrizō) — to insult or dishonor",
+          "explanation_zh": "和合本用“糟蹋”表达受辱之意，但在当代汉语里这个词多指浪费或毁坏事物；现代译本与BSB译为“侮辱”和“insult”，更贴合原文指律法教师觉得耶稣的话冒犯了他们的尊严。",
+          "explanation_en": "In modern Chinese, the 1919 CUV verb usually means to waste or ruin something, which can obscure the dialogue. The modern rendering and BSB accurately express the Greek sense of feeling insulted or dishonored by Jesus' words."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "远离贪心与警醒等候",
+      "title_en": "Treasure, Trust, and Staying Watchful",
+      "summary_zh": "在成千上万的人群面前，耶稣提醒门徒提防法利赛人的伪善，不要惧怕人，而要信靠顾念连麻雀都不忘记的上帝。接着祂通过无知财主的比喻警戒贪心，教导门徒放下对吃穿的忧虑，先寻求上帝的国并在天上积攒财宝。最后，祂用等候主人归来与忠心管家的比喻劝勉众人警醒预备，并指出要懂得分辨这个世代、及时与人和解。",
+      "summary_en": "Before a crowd of thousands, Jesus warns His disciples against the hypocrisy of the Pharisees and urges them not to fear people but to trust the God who remembers even sparrows. Using the parable of the rich fool, He cautions against greed, calls His followers to release anxiety about food and clothing, and encourages them to seek God's kingdom and store treasure in heaven. He closes with parables of watchful servants and a faithful manager, reminding the crowd to discern the times and make peace while there is still opportunity.",
+      "context_zh": "耶稣在去往耶路撒冷的教导旅程中，正面对数以万计拥挤而来的人群说话。本章的话语在门徒、寻求仲裁的听众以及广大群众之间切换，语气直接而充满关怀。",
+      "context_en": "Speaking to a massive crowd pressing in around Him, Jesus addresses His disciples, a man seeking an inheritance ruling, and the wider multitude. Throughout the chapter He moves smoothly between firm warnings and tender reassurance.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "这节经文道出了整章关于贪心、忧虑与盼望的核心：我们看重并投资的东西，最终会牵引我们整个人的心。",
+      "key_verse_note_en": "This verse captures the heartbeat of the chapter's teaching on greed, anxiety, and hope: what we value and pursue inevitably shapes where our heart belongs.",
+      "briefing_intro_zh": "欢迎来到路加福音第十二章。此刻，成千上万的人正挤在耶稣周围。祂面对人群，谈到伪善、惧怕与贪心，也温柔地安慰门徒不要忧虑。请放慢心绪，听听耶稣如何带我们看清什么才是最值得珍视的财宝。",
+      "briefing_intro_en": "Welcome to Luke chapter twelve. Thousands of people are pressing in around Jesus, and He speaks candidly about hypocrisy, fear, and greed. Along the way, He gently calls His followers to release anxiety and trust the Father. Listen for how Jesus redefines what truly lasts.",
+      "briefing_takeaway_zh": "这一章轻轻提醒我们：生命不在于积累多少，而在于把心放在天父身上。愿你在今天放下焦虑，怀着警醒与盼望，安心追随祂。",
+      "briefing_takeaway_en": "This chapter invites us to hold our possessions lightly and trust the Father who cares for every detail of our lives. Wherever your treasure rests today, may your heart find peace and readiness in Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "卖二分银子",
+          "modern_phrase": "只卖两个铜钱",
+          "bsb_phrase": "sold for two pennies",
+          "original_term": "ἀσσάριον (assarion) — small Roman copper coin",
+          "explanation_zh": "1919年和合本沿用当时的银两计量单位译作“二分银子”，现代读者容易误以为是较为贵重的银币。新译作“两个铜钱”并对照英文“two pennies”，更贴近希腊文原指的微小铜币面值，也更能凸显上帝连极其微不足道的麻雀都不遗忘。",
+          "explanation_en": "The 1919 CUV uses the historical silver-weight unit “二分银子” (two fen of silver), which can sound far more valuable to modern ears than the tiny Roman coin meant by the Greek. Rendering it as “两个铜钱” alongside BSB's “two pennies” preserves how inexpensive sparrows were—highlighting how remarkably attentive God is."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "今夜必要你的灵魂",
+          "modern_phrase": "今晚就要取走你的命",
+          "bsb_phrase": "This very night your life will be required of you",
+          "original_term": "ψυχή (psychē) — life, self, soul",
+          "explanation_zh": "希腊文原词既有“灵魂”也有“生命、性命”之意。和合本此处直译为“灵魂”，语气偏抽象；结合财主打算吃喝享乐多年的语境，现代译本译为“命”并与英文“your life”呼应，更清晰地表达出“性命今晚就要结束”的震撼对比。",
+          "explanation_en": "The Greek word psychē can mean either “soul” or simply “life.” In 1919 CUV, “灵魂” can sound abstract, whereas the modern rendering “命” alongside BSB's “your life” directly captures the stark irony of a rich man losing his physical life on the very night he plans to enjoy years of ease."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "悔改、医治与窄门",
+      "title_en": "Repentance, Healing, and the Narrow Door",
+      "summary_zh": "耶稣借着彼拉多屠杀加利利人和西罗亚楼倒塌的事件教导众人，灾难并非衡量罪孽的标准，人人都当悔改，并用不结果子的无花果树比喻强调宽容的期限。祂在安息日医治弯腰十八年的妇人，又以芥菜种和面酵比喻上帝的国如何从微小走向扩展。随后耶稣劝人努力进窄门，并面对希律的威胁坚定走向耶路撒冷，为这城不肯悔改而发出深切的哀叹。",
+      "summary_en": "Addressing Pilate's killing of Galileans and the collapse of the tower of Siloam, Jesus rejects the claim that victims are worse sinners, calls everyone to repent, and tells the parable of a barren fig tree given one last year. He heals a woman crippled for eighteen years on the Sabbath, compares God's growing kingdom to a mustard seed and leaven, and urges people to strive to enter the narrow door. Warned about Herod, Jesus insists He will keep His mission until reaching Jerusalem, lamenting the city's refusal to gather under His care.",
+      "context_zh": "在本章中，耶稣继续在前往耶路撒冷的旅程上教导众人并施行医治，这是路加福音中段旅程叙事的一部分。面对灾难消息、会堂质疑与法利赛人的警告，耶稣始终保持对天国使命的清醒与坚定。",
+      "context_en": "In this chapter, Jesus continues His journey toward Jerusalem, teaching crowds and healing along the way as part of Luke's central travel narrative. Responding to tragic news, synagogue opposition, and warnings from the Pharisees, He stays resolute about His mission.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "耶稣明知先知会在耶路撒冷受害，仍以母鸡护雏的比喻倾诉祂渴望招聚这城儿女的深情，显露出严厉呼召背后温柔而哀伤的怜悯。",
+      "key_verse_note_en": "Even knowing the city will kill Him, Jesus uses the image of a hen gathering her chicks to express His longing for Jerusalem, revealing deep, grieving compassion beneath His urgent warnings.",
+      "briefing_intro_zh": "欢迎来到路加福音第十三章。在前往耶路撒冷的路上，耶稣先回应突如其来的灾难，提醒众人趁早悔改，又用无花果树、芥菜种、面酵和窄门的比喻阐明上帝国的紧迫与盼望。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Luke chapter thirteen. As Jesus journeys toward Jerusalem, He addresses sudden tragedy with a call to repent, heals a woman on the Sabbath, and teaches about God's growing kingdom and the narrow door. Let's listen closely as we walk through this chapter together.",
+      "briefing_takeaway_zh": "耶稣既有如母鸡护雏般的怜悯，也有不容忽视的悔改呼召。愿我们珍惜恩典的时光，努力结出果子，坚定地走进那扇窄门。",
+      "briefing_takeaway_en": "Jesus combines urgent calls to repent with tender compassion like a hen gathering her chicks. Today, let us cherish the grace of extra time, bear fruit, and strive to enter the narrow door.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "亚伯拉罕的后裔",
+          "modern_phrase": "亚伯拉罕的女儿",
+          "bsb_phrase": "daughter of Abraham",
+          "original_term": "θυγατέρα Ἀβραάμ (thygatera Abraam) — daughter of Abraham",
+          "explanation_zh": "1919年和合本译作较为宽泛的“后裔”，而现代译本与BSB忠实保留了希腊原文“女儿”的称呼。这一细节更能凸显这位受苦十八年的妇人在上帝圣约家庭中的个人尊严与归属。",
+          "explanation_en": "The 1919 CUV uses the broader gender-neutral term 'descendant' (后裔), whereas both the modern Chinese version and BSB preserve the exact Greek phrasing 'daughter of Abraham.' This wording highlights the personal dignity and covenant belonging of this suffering woman."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "第三天我的事就成全了",
+          "modern_phrase": "到第三天，我的任务就完成了",
+          "bsb_phrase": "on the third day I will reach My goal",
+          "original_term": "τελειοῦμαι (teleioumai) — to be brought to completion, reach one's goal",
+          "explanation_zh": "“成全”在现代汉语中常指帮助他人达成心愿，1919年和合本的表达略显生硬含糊。现代中文译本译为“我的任务就完成了”，与BSB的“reach My goal”相呼应，更清晰地传达出耶稣坚定推进使命直到终点的含义。",
+          "explanation_en": "In modern Chinese, '成全' usually means helping someone else achieve a wish, making the 1919 CUV phrase easy to misread. Rendering the verb as completing one's mission—matching BSB's 'reach My goal'—more clearly conveys Jesus' determination to carry His work through to its appointed end."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "谦卑赴宴与门徒代价",
+      "title_en": "Banquet Humility and the Cost of Discipleship",
+      "summary_zh": "安息日，耶稣在法利赛人首领家里作客，面对严密监视仍治好了一位患水肿病的人，并用救出掉井牲畜的例子反问在场的宗教领袖。接着，祂借着婚宴坐席的礼仪教导宾客谦卑自守、主人善待无法回报的弱势群体，又讲了大摆宴席的比喻，说明原先受邀者因借口错失席位，家主便广邀街头弱者来坐满屋子。最后，耶稣转身对随行的大群人阐明跟从祂的代价，用盖楼和打仗来比喻作门徒之前应当慎重衡量并撇下一切，同时提醒门徒保持盐的咸味。",
+      "summary_en": "While dining on the Sabbath at a leading Pharisee's home under close scrutiny, Jesus heals a man with dropsy and silences his critics by pointing out they would pull an ox from a pit. He then teaches the guests to take the lowest seat, urges the host to invite those who cannot repay him, and tells a parable of a great banquet where the invited guests make excuses and the poor, crippled, blind, and lame fill the house instead. Turning to the large crowds traveling with Him, Jesus explains that discipleship demands supreme loyalty, carrying one's cross, counting the cost like a builder or a king, and remaining useful like salty salt.",
+      "context_zh": "在路加福音第十四章中，前半段耶稣应邀在一位法利赛人首领家中赴安息日宴席，听众包括法利赛人、律法教师和同席宾客。后半段场景转向路上，耶稣转身对跟随祂的一大群人亲自发表教导。",
+      "context_en": "In Luke 14, Jesus first speaks as a guest at a Sabbath meal in the home of a leading Pharisee, addressing Pharisees, experts in the law, and fellow dinner guests. In the latter part of the chapter, He turns directly to the large crowds traveling with Him.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "这节经文点出整章前半段宴席教导的核心原则：上帝眼中的尊荣与世人争抢首位的逻辑恰恰相反，自高者必遭贬抑，谦卑者必得抬举。",
+      "key_verse_note_en": "This verse captures the central reversal of the chapter's banquet teachings: God's measure of honor overturns the race for status, humbling those who exalt themselves and lifting up the humble.",
+      "briefing_intro_zh": "欢迎收听路加福音第十四章。安息日这天，耶稣在法利赛人首领家里作客，周围的人都在严密监视祂。从医治患病的人、谈论宴席谦卑，到转身提醒众人跟从的代价，让我们一起静心聆听这段话语。",
+      "briefing_intro_en": "Welcome to Luke chapter fourteen. On a Sabbath day, Jesus eats at the home of a leading Pharisee while everyone watches Him closely. From healing a sick man and teaching humility at the table to warning the crowds about the cost of following Him, let's listen in together.",
+      "briefing_takeaway_zh": "听完这一章，或许可以问问自己：在生活中，我是在争抢高处，还是愿意谦卑接纳那些无法回报我的人？跟从耶稣代价不小，但祂的宴席始终向谦卑人敞开。",
+      "briefing_takeaway_en": "As you reflect on this chapter, ask yourself whether you chase places of honor or welcome those who cannot repay you. Following Jesus carries a real cost, yet His banquet remains open to the humble.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "患水臌的人",
+          "modern_phrase": "患水肿病的人",
+          "bsb_phrase": "a man with dropsy",
+          "original_term": "ὑδρωπικός (hydrōpikos) — suffering from dropsy/edema",
+          "explanation_zh": "1919年和合本沿用传统医学旧称「水臌」，如今许多读者对其含义感到陌生甚至困惑。现代中文译本作「患水肿病的人」，配合BSB的「a man with dropsy」，清楚地指出了体内积液肿胀的症状。",
+          "explanation_en": "The 1919 CUV uses the archaic traditional term for dropsy (水臌), which is unfamiliar to many contemporary readers. The modern Chinese rendering (患水肿病的人), paired with BSB's 'a man with dropsy,' clearly conveys the medical condition of abnormal fluid swelling."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "自卑的，必升为高",
+          "modern_phrase": "谦卑的人必得尊荣",
+          "bsb_phrase": "the one who humbles himself will be exalted",
+          "original_term": "ταπεινῶν (tapeinōn) — humbling oneself, acting with humility",
+          "explanation_zh": "和合本中的「自卑」在当时指自我降卑、保持谦卑，但在当代汉语里却常被误解为心理上的自卑感。现代译本改译为「谦卑的人必得尊荣」，与BSB的「the one who humbles himself will be exalted」相呼应，准确传达了主动谦卑的属灵美德。",
+          "explanation_en": "While '自卑' in the 1919 CUV meant intentionally lowering oneself in humility, in modern Chinese it almost always refers to an inferiority complex. The modern Chinese phrase '谦卑的人必得尊荣' alongside BSB's 'the one who humbles himself will be exalted' faithfully restores the intended meaning of willing humility."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "失而复得的三个比喻",
+      "title_en": "Three Parables of the Lost",
+      "summary_zh": "针对法利赛人和律法教师对他接待罪人的埋怨，耶稣连续讲了迷失的羊、失落的钱币和两个儿子三个比喻。每个比喻都描绘了寻找失落之物的迫切，以及失而复得时天上极大的欢喜。最后借着父亲温柔劝解生气的大儿子，呼召人以天父的心肠接纳悔改归家的人。",
+      "summary_en": "In response to the Pharisees and scribes grumbling that he welcomes sinners, Jesus tells three connected parables about a lost sheep, a lost coin, and a man with two sons. Each story highlights the earnest search for what is precious and the great joy in heaven when the lost are found. At the end, the father gently pleads with his angry older son, inviting him to share in his joy over the brother who returned.",
+      "context_zh": "在路加福音的这一章里，许多税吏和罪人聚拢来听耶稣讲道，引来宗教领袖的不满。耶稣直接对这些埋怨他的法利赛人和律法教师开口，用三个层层递进的比喻阐明自己的使命与上帝的心肠。",
+      "context_en": "At this point in Luke’s Gospel, tax collectors and sinners gather around to listen to Jesus, prompting complaints from the religious leaders. Jesus speaks directly to the grumbling Pharisees and scribes, using three parables to reveal God’s heart for the lost.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "父亲这句话道出了全章三个比喻共同的核心：罪人悔改归回不只是改正错误，更是如死而复活、失而复得般值得举家欢庆的恩典。",
+      "key_verse_note_en": "The father’s words capture the heart of all three parables in this chapter: a sinner’s return is not merely self-improvement, but a joyful restoration from death to life and from being lost to being found.",
+      "briefing_intro_zh": "欢迎来到路加福音第十五章。税吏和罪人围在耶稣身边听道，却引来宗教领袖的埋怨。接下来，让我们聆听耶稣讲的三个经典比喻，一起感受天父寻找失落之人的深情，以及失而复得的喜悦。",
+      "briefing_intro_en": "Welcome to Luke chapter 15. As tax collectors and sinners gather closely to listen to Jesus, the religious leaders begin to grumble. Now sit back and listen to three unforgettable parables that reveal a Father who searches for the lost and rejoices when they come home.",
+      "briefing_takeaway_zh": "听完这一章，请记得只要有一个人悔改回转，天上就会极大欢喜。无论你更像远行的小儿子，还是心生委屈的大儿子，天父都在温柔劝你回家。",
+      "briefing_takeaway_en": "As you finish listening, remember that heaven erupts in joy whenever even one lost person comes home. Whether you feel like the wandering son or the weary older brother, the Father welcomes you with open arms.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "法利赛人和文士私下议论说",
+          "modern_phrase": "法利赛人和律法教师埋怨说",
+          "bsb_phrase": "Pharisees and scribes began to grumble",
+          "original_term": "διαγογγύζω (diagongyzō) — to grumble or complain resentfully; γραμματεύς (grammateus) — scribe / teacher of the law",
+          "explanation_zh": "和合本译作「私下议论」，语气听起来像是在商量或讨论，而希腊原文带有强烈的不满与怨言。现代译本的「埋怨」和英文的 grumble 更贴切地传达了他们的敌意，同时「律法教师」也比旧称「文士」更便于当代读者理解其身份。",
+          "explanation_en": "The 1919 CUV phrase suggests quiet discussion, but the Greek verb carries the sense of resentful complaining and murmuring. The modern Chinese and BSB renderings more clearly show the religious leaders’ hostility, and translating scribes as teachers of the law helps contemporary Chinese readers grasp their role."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "把这九十九只撇在旷野",
+          "modern_phrase": "暂时把那九十九只留在草场上",
+          "bsb_phrase": "leave the ninety-nine in the pasture",
+          "original_term": "ἔρημος (erēmos) — open country / grazing land; καταλείπω (kataleipō) — to leave behind",
+          "explanation_zh": "和合本的「撇在旷野」容易让现代读者误以为牧羊人把羊群抛弃在荒凉沙漠里。其实希腊文在这里指的是适合放牧的开阔地带，现代译本译作「暂时把那九十九只留在草场上」并与 BSB 的 pasture 相呼应，既消除误解，也凸显牧人寻找迷羊的决心。",
+          "explanation_en": "The older CUV phrasing can sound as if the shepherd abandoned the flock in a barren desert. In context, the Greek term refers to open grazing land, so the modern Chinese wording and BSB’s “pasture” more clearly picture a shepherd temporarily leaving the flock in grazing ground while earnestly searching for the one lost sheep."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "钱财、忠心与永恒",
+      "title_en": "Money, Faithfulness, and Eternal Reversal",
+      "summary_zh": "耶稣借着精明管家的比喻教导门徒，要善用今世的财富并在小事上保持忠心，因为人不能同时事奉上帝和金钱。当贪财的法利赛人嗤笑时，耶稣指出上帝看透人心，律法依然有效。最后，祂讲述财主与拉撒路的比喻，警示忽略上帝话语和身边受苦之人将带来永恒的翻转。",
+      "summary_en": "Through the parable of the shrewd manager, Jesus teaches his disciples to use worldly wealth wisely and remain faithful in small things, reminding them that no one can serve both God and money. When the Pharisees who love money scoff, Jesus points out that God knows the heart and that the Law endures. He closes with the parable of the rich man and Lazarus, warning that ignoring Scripture and the suffering at one's gate leads to an eternal reversal.",
+      "context_zh": "在路加福音的这一章里，耶稣先继续向门徒进行教导，随后直接回应在一旁听见并嗤笑祂的法利赛人。整章围绕财富观、内心忠诚以及聆听摩西与众先知话语的迫切性展开。",
+      "context_en": "In this chapter of Luke, Jesus speaks first to his disciples and then responds directly to the Pharisees who overhear him and scoff. The entire chapter centers on attitudes toward wealth, undivided devotion to God, and the urgency of listening to Moses and the Prophets.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "这节经文点明了全章的核心：钱财只能是工具，不能成为人生的主人，唯有专心事奉上帝才能带来真正的自由与忠心。",
+      "key_verse_note_en": "This verse anchors the whole chapter: money is meant to be a tool rather than a master, because genuine loyalty leaves no room for divided devotion.",
+      "briefing_intro_zh": "欢迎来到路加福音第十六章。今天，耶稣用精明管家的比喻提醒门徒善用钱财、专心事奉上帝，并回应法利赛人的嗤笑，讲述了财主与拉撒路的故事。一起来聆听吧。",
+      "briefing_intro_en": "Welcome to Luke chapter sixteen. Today, Jesus tells the parable of a shrewd manager to teach his disciples about faithfulness and money, answers the scoffing Pharisees, and shares the story of the rich man and Lazarus. Listen closely to what lasts beyond this life.",
+      "briefing_takeaway_zh": "这一章提醒我们，钱财本身不是主人，而是上帝托付的工具。愿我们在小事上忠心，不被今世的奢华蒙蔽，学会用关爱与慷慨回应身边需要帮助的人。",
+      "briefing_takeaway_en": "This chapter reminds us that money is meant to be a tool, never our master. May we stay faithful in small things, listen to God's word, and notice the people right at our gate.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "不义的钱财",
+          "modern_phrase": "今世的财富",
+          "bsb_phrase": "worldly wealth",
+          "original_term": "μαμωνᾶς τῆς ἀδικίας (mamōnas tēs adikias) — wealth of unrighteousness, worldly riches",
+          "explanation_zh": "和合本忠实直译了希腊文词组，但现代读者容易误以为耶稣在鼓励人动用非法所得。现代中文译本与 BSB 将其意译为「今世的财富」和 worldly wealth，更清楚地表达这指的是暂存今生、需要善加使用的世俗资源。",
+          "explanation_en": "The 1919 CUV faithfully translates the Greek phrase literally, yet modern readers can easily mistake it for ill-gotten money. Both cmncbs and BSB clarify that it refers to ordinary, temporary resources of this present age that should be used wisely."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "事奉玛门",
+          "modern_phrase": "事奉金钱",
+          "bsb_phrase": "serve both God and money",
+          "original_term": "μαμωνᾶς (mamōnas) — money, wealth, or material possessions",
+          "explanation_zh": "和合本保留了音译词「玛门」，对不熟悉古语背景的当代读者不够直观。现代中文译本与 BSB 直接译作「金钱」和 money，让人立刻明白耶稣谈论的就是我们每天面对的财富与物质。",
+          "explanation_en": "The 1919 CUV preserves the transliteration mammon, which sounds unfamiliar to many modern readers. Rendering it plainly as money in cmncbs and BSB keeps the sharp, everyday edge of Jesus' warning intact."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "饶恕、感恩与上帝国",
+      "title_en": "Forgiveness, Gratitude, and the Kingdom",
+      "summary_zh": "耶稣教导门徒要警惕引人犯罪的事，反复饶恕悔改的弟兄，并以芥菜种般的信心和谦卑仆人的态度去服事。随后祂在前往耶路撒冷途中洁净了十个麻风病人，唯有一个撒玛利亚人回来赞美上帝并向耶稣致谢。最后，耶稣回应法利赛人关于上帝国的提问，说明上帝的国已在他们当中，并警告门徒人子显现的日子将像闪电般突然临到，如同挪亚和罗得的时代。",
+      "summary_en": "Jesus instructs his disciples to avoid causing others to stumble, to repeatedly forgive those who repent, and to serve humbly with faith even as small as a mustard seed. On his way to Jerusalem, he heals ten lepers, yet only one—a Samaritan—returns to praise God and thank Jesus. Finally, Jesus tells the Pharisees that God's kingdom is already in their midst, and warns his disciples that the day of the Son of Man will arrive suddenly like lightning, just as in the days of Noah and Lot.",
+      "context_zh": "在路加福音前往耶路撒冷的旅程中（经撒玛利亚与加利利交界处），耶稣主要向门徒、使徒和提问的法利赛人发表了一系列关于门徒生活与末世警醒的教导。",
+      "context_en": "As Jesus continues his journey toward Jerusalem along the border of Samaria and Galilee, he addresses his disciples, the apostles, and questioning Pharisees with teachings on discipleship, gratitude, and the coming kingdom.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "耶稣打破法利赛人对政治征兆的期待，指出随着祂自己与祂的作为临在，上帝的国已经真实地来到他们当中。",
+      "key_verse_note_en": "Jesus corrects the Pharisees' focus on observable signs by revealing that God's kingdom is already present among them through his own ministry and person.",
+      "briefing_intro_zh": "欢迎来到路加福音第十七章。耶稣仍在前往耶路撒冷的路上，这一章祂谈到真正的饶恕、谦卑的服事与感恩的心，也提醒我们留心上帝国的显现。让我们带着安静的心，一起聆听今天的话语。",
+      "briefing_intro_en": "Welcome to Luke chapter seventeen. As Jesus continues toward Jerusalem, he teaches his followers about forgiveness, humble service, and heartfelt gratitude, while urging them to recognize how God's kingdom breaks into the world. Let's settle in and listen carefully together.",
+      "briefing_takeaway_zh": "愿我们像那位回转的撒玛利亚人一样，在领受恩典后学会感恩。今天，不妨找一件小事去饶恕或向人道谢，活出已经在我们当中的上帝国。",
+      "briefing_takeaway_en": "Like the Samaritan who turned back to give thanks, real faith moves us to gratitude and humility. Today, practice forgiveness or express sincere thanks, trusting that God's kingdom is already among us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "他若懊悔",
+          "modern_phrase": "他若悔改",
+          "bsb_phrase": "if he repents",
+          "original_term": "μετανοέω (metanoeō) — to repent, change one's mind and direction",
+          "explanation_zh": "1919年和合本译作「懊悔」，在现代汉语中容易被理解为纯粹的情绪遗憾或自责；现代译本「悔改」与英文 repent 更准确地传达了希腊文转离罪恶、改变心志与行动方向的本义。",
+          "explanation_en": "While the 1919 CUV uses 懊悔 (which in modern Chinese often suggests mere regret or remorse), the updated rendering 悔改 alongside BSB's 'repents' more clearly captures the Greek metanoeō—a genuine turning of heart and direction."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "神的国就在你们心里",
+          "modern_phrase": "上帝的国就在你们当中",
+          "bsb_phrase": "the kingdom of God is in your midst",
+          "original_term": "ἐντὸς ὑμῶν (entos hymōn) — among you / in your midst",
+          "explanation_zh": "和合本译作「在你们心里」，强调内在属灵体验；然而耶稣此刻正在对法利赛人说话，因此现代译本「就在你们当中」与 BSB 的 in your midst 更贴合上下文，表明上帝的国已借着耶稣的临在真实地出现在众人面前。",
+          "explanation_en": "The 1919 CUV's rendering 'in your hearts' reflects an inward spiritual reading, but because Jesus is speaking directly to the Pharisees here, modern translations 'in your midst' better capture the context—pointing to the kingdom already present among them in Jesus himself."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "恒切祷告与谦卑信靠",
+      "title_en": "Persistent Prayer, Humility, and True Faith",
+      "summary_zh": "本章透过恒切祷告的寡妇、法利赛人与税吏的比喻，以及耶稣欢迎婴孩，揭示了进入上帝之国所需的坚持、谦卑与单纯信靠。接着，富有的官长因舍不得钱财而忧愁离开，耶稣指出人靠自己不可能得救，唯有在上帝凡事都能，并再次预告自己将在耶路撒冷受难与复活。最后，耶利哥路旁的瞎子凭着坚持的信心呼求并得见光明，成为谦卑信靠、跟从耶稣的生动写照。",
+      "summary_en": "Through the parables of the persistent widow and the Pharisee and tax collector, along with welcoming little children, Jesus shows that entering God's kingdom requires perseverance, humility, and childlike trust. When a wealthy ruler turns away in sorrow, Jesus explains that salvation is impossible with people yet possible with God, before foretelling his suffering, death, and resurrection in Jerusalem. The chapter closes near Jericho, where a blind beggar's persistent faith brings sight and leads him to follow Jesus while praising God.",
+      "context_zh": "本章延续耶稣前往耶路撒冷的旅程教导，紧接前一章关于将来患难与人子降临的谈论。全章主要由耶稣说话，对象从门徒、自以为义的人一直延伸到耶利哥路旁的民众。",
+      "context_en": "Luke 18 continues Jesus' journey toward Jerusalem immediately after his teaching on coming troubles in chapter 17. Jesus is the main speaker throughout, addressing his disciples, the self-righteous, and the crowds gathered along the road near Jericho.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这节经文总结了法利赛人与税吏的比喻，也贯串全章主题：上帝悦纳并称为义的，不是倚靠自身表现自高的人，而是像税吏、小孩子和路旁瞎子那样谦卑呼求怜悯的人。",
+      "key_verse_note_en": "This verse crowns the parable of the Pharisee and the tax collector and echoes throughout the chapter: God justifies and welcomes those who come in humble dependence, like the tax collector, little children, and the blind beggar, rather than those who exalt themselves.",
+      "briefing_intro_zh": "欢迎来到路加福音第十八章。在前往耶路撒冷的路上，耶稣用两个比喻，教导我们不灰心地祷告，并以谦卑来到上帝面前。听听看，小孩子、富有的官长和路旁的瞎子，各自给出了怎样的回应。",
+      "briefing_intro_en": "Welcome to Luke chapter eighteen. As Jesus travels toward Jerusalem, he tells two unforgettable parables about praying without losing heart and approaching God with humility. As you listen, notice how a rich ruler, little children, and a blind beggar each respond differently to Jesus' call.",
+      "briefing_takeaway_zh": "读完这一章，不妨想想：我们是倚靠自己的表现，还是像税吏和瞎子一样呼求上帝怜悯？愿我们带着谦卑与坚持的信心，一路跟从耶稣。",
+      "briefing_takeaway_en": "As you pause with this chapter, ask yourself whether you rely on your own record or cry out for mercy like the tax collector and the blind beggar. May we follow Jesus with humble, persistent faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "遇得见世上有信德吗？",
+          "modern_phrase": "在世上找得到有信心的人吗？",
+          "bsb_phrase": "will He find faith on earth?",
+          "original_term": "πίστις (pistis) — enduring faith, trust",
+          "explanation_zh": "1919年和合本使用的「信德」在当时强调忠信与敬虔的品格，但现代读者容易将它误解为一般的道德修养。当代译本改译为「有信心的人」，与BSB的faith一致，更清楚地表达希腊原文所指在等待与试炼中仍持续信靠上帝的信心。",
+          "explanation_en": "The 1919 CUV's phrase xinde (literally 'virtue of faithfulness') is easily heard today as a general moral trait rather than relational trust. The modern Chinese rendering and BSB clarify that the Greek term pistis refers to persevering, trusting faith in God while awaiting the Son of Man's return."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "自卑的，必升为高",
+          "modern_phrase": "谦卑的人必得尊荣",
+          "bsb_phrase": "the one who humbles himself will be exalted",
+          "original_term": "ταπεινόω (tapeinoō) — to humble oneself",
+          "explanation_zh": "和合本忠实地按字面译作「自卑」，但这一词在现代汉语中通常指心理上的自卑感或缺乏自信，容易引起误读。现代中文译本与BSB将其表达为「谦卑」与主动谦抑自己，更准确地传达了希腊原文中在上帝面前放下自夸的属灵态度。",
+          "explanation_en": "While the 1919 CUV literally rendered tapeinoo as 'self-lowering' (zibei), that term now strongly suggests low self-esteem or an inferiority complex in contemporary Chinese. The modern Chinese rendering and BSB restore the original biblical meaning of willingly choosing humility before God."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "撒该悔改与荣入圣城",
+      "title_en": "Zacchaeus, Ten Minas, and Entering Jerusalem",
+      "summary_zh": "耶稣途经耶利哥时主动到税吏长撒该家中作客，撒该悔改回转，耶稣宣告人子来正是要寻找和拯救迷失的人。随后祂讲述贵族受封为王与十个奴仆做生意的比喻，提醒众人忠心守职，不要误以为上帝的国立刻显现。最后耶稣骑驴进入耶路撒冷，在欢呼声中为城的未来哀哭，并洁净圣殿、天天在殿中教导众人。",
+      "summary_en": "Passing through Jericho, Jesus invites himself to the home of Zacchaeus, a wealthy chief tax collector whose repentance prompts Jesus to declare that the Son of Man came to seek and save the lost. Because people expected God's kingdom to appear immediately, Jesus tells a parable about a nobleman receiving kingship and entrusting money to his servants until his return. He then enters Jerusalem on a colt amid joyful praise, weeps over the city's coming destruction, drives merchants from the temple courts, and teaches there daily.",
+      "context_zh": "本章是路加福音中耶稣上耶路撒冷旅程的终点，由作者路加叙述耶稣从耶利哥进入圣城并面对民众与宗教领袖的言行。",
+      "context_en": "This chapter marks the climax of Jesus's journey to Jerusalem in Luke's Gospel, narrated by Luke as Jesus moves from Jericho into the city and addresses crowds, disciples, Pharisees, and temple merchants.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这一节常被视为整卷路加福音的主题经文，概括了耶稣向税吏、边缘人与迷失者施予拯救的使命。",
+      "key_verse_note_en": "Often seen as the theme verse of Luke's Gospel, this statement captures Jesus's mission of seeking out and restoring the lost.",
+      "briefing_intro_zh": "欢迎来到路加福音第十九章。耶稣走进耶利哥，准备完成上耶路撒冷的最后一段旅程。这一章里，祂呼召税吏长撒该，讲述忠心的比喻，又骑驴进城并为耶路撒冷哀哭。让我们带着安静的心一起聆听。",
+      "briefing_intro_en": "Welcome to Luke chapter nineteen. As Jesus passes through Jericho toward Jerusalem, he welcomes a wealthy tax collector named Zacchaeus, tells a parable about faithful stewardship, rides into the holy city to joyful praise, and weeps over it. Let us listen closely to these pivotal moments.",
+      "briefing_takeaway_zh": "今天愿我们记住耶稣寻找并拯救迷失之人的心意。无论是忠心管理所托，还是认出上帝眷顾我们的时刻，都值得我们敞开心门回应祂。",
+      "briefing_takeaway_en": "Remember that the Son of Man still seeks and saves the lost. Today, consider how to stay faithful with what God has entrusted to you and recognize his gracious visitation with a willing heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "贵胄往远方去，要得国回来",
+          "modern_phrase": "贵族要到远方去受封为王，然后返回",
+          "bsb_phrase": "A man of noble birth went to a distant country to lay claim to his kingship and then return",
+          "original_term": "εὐγενής (eugenēs) — noble birth; λαβεῖν ἑαυτῷ βασιλείαν (labein heautō basileian) — to receive kingship",
+          "explanation_zh": "1919年和合本的「贵胄」偏古奥，而「得国」容易让人误以为是去征服领土。现代译本与BSB更清晰地传达了原文含义：一位贵族到远方去接受王位册封，取得统治权后返回。",
+          "explanation_en": "The 1919 CUV term '贵胄' is archaic, and '得国' can sound like conquering a country rather than acquiring royal authority. Both cmncbs and BSB more clearly reflect the Greek idea of a nobleman traveling away to be formally confirmed as king before returning."
+        },
+        {
+          "verse_ref": "44",
+          "verse_start": 44,
+          "cuv_phrase": "因你不知道眷顾你的时候",
+          "modern_phrase": "因为你没有认出上帝眷顾你的时刻",
+          "bsb_phrase": "because you did not recognize the time of your visitation from God",
+          "original_term": "τὸν καιρὸν τῆς ἐπισκοπῆς σου (ton kairon tēs episkopēs sou) — the decisive time of God's visitation",
+          "explanation_zh": "和合本译作「不知道眷顾你的时候」，省略了施动者「上帝」，语气也较为平淡。现代译本与BSB补明这是「上帝」的眷顾，并用「没有认出」与「时刻」凸显耶路撒冷错失了上帝亲自造访的关键时机。",
+          "explanation_en": "While the respectful 1919 CUV omits the implied subject 'God' and uses a general verb for 'know,' cmncbs and BSB clarify that this refers to God's own visitation and emphasize the city's failure to recognize that decisive moment."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "圣殿里的交锋与权柄",
+      "title_en": "Wisdom and Authority in the Temple",
+      "summary_zh": "耶稣在圣殿教导时，接连面对祭司长、律法教师、长老和撒督该人的盘问与陷阱。祂借着葡萄园佃户的比喻揭示自己的身份，又以智慧回应纳税、复活以及基督与大卫的关系等难题。最后，祂公开提醒门徒提防律法教师的虚伪与贪婪。",
+      "summary_en": "While teaching in the temple courts, Jesus faces a rapid series of challenges and traps from Jerusalem's religious leaders and the Sadducees. Through the parable of the vineyard tenants and razor-sharp answers about taxes, the resurrection, and David's Lord, He exposes their resistance and reveals His true authority. He closes by warning His disciples against the pride, hypocrisy, and exploitation of the teachers of the law.",
+      "context_zh": "本章紧接耶稣洁净圣殿之后，地点仍在耶路撒冷的圣殿院内，时间已接近祂的受难周。说话的主角是耶稣，对面是轮番前来试探祂的宗教领袖与密探，周围则站着倾听的百姓和门徒。",
+      "context_en": "Set in the Jerusalem temple courts right after Jesus clears the temple, this chapter captures a tense day of public debate during His final week. Jesus speaks primarily to the crowd and His disciples while answering a succession of hostile questions from priests, elders, scribes, spies, and Sadducees.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "面对密探设下的两难陷阱，耶稣既没有鼓动反抗，也没有放弃对上帝的终极效忠，而是提醒我们分辨世俗责任与属灵归属。",
+      "key_verse_note_en": "Faced with a political trap over Roman taxes, Jesus refuses both reckless rebellion and compromise, reminding us to honor earthly obligations while giving our ultimate allegiance to God.",
+      "briefing_intro_zh": "欢迎收听路加福音第二十章。耶稣在圣殿里遭到了宗教领袖一轮又一轮的质问与设局。让我们静下心来，听祂怎样凭着属天的权柄和洞见，一一化解陷阱，并指向那位活人的上帝。",
+      "briefing_intro_en": "Welcome to Luke chapter twenty. Standing in the temple courts, Jesus faces wave after wave of tough questions and carefully laid traps from Jerusalem's leaders. Listen closely as He answers with calm authority, exposes hypocrisy, and points His listeners toward the living God.",
+      "briefing_takeaway_zh": "在这一章里，再刁钻的试探都难不住耶稣。愿我们今天也记住：把该尽的责任做好，更把整颗心归给那位赐人生命、永远活人的上帝。",
+      "briefing_takeaway_en": "No trap or clever argument can silence Jesus. As you step into today, fulfill your earthly duties faithfully, and keep your heart anchored in the God of the living.",
+      "clarity_notes": [
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "也不取人的外貌",
+          "modern_phrase": "你不徇情面",
+          "bsb_phrase": "You show no partiality",
+          "original_term": "οὐ λαμβάνεις πρόσωπον (ou lambaneis prosōpon) — show no partiality (lit. do not receive a face)",
+          "explanation_zh": "和合本忠实直译了希腊文习语，但现代读者容易误解为“不看长相”。现代译本和BSB点明了原意，即耶稣公正无私、不偏待权贵或徇私情面。",
+          "explanation_en": "The 1919 CUV preserves the literal Greek idiom, which modern readers can easily misread as ignoring physical looks. Modern translations clearly convey its true sense: Jesus is impartial and does not play favorites."
+        },
+        {
+          "verse_ref": "37",
+          "verse_start": 37,
+          "cuv_phrase": "摩西在荆棘篇上",
+          "modern_phrase": "在火中荆棘的记载中，摩西",
+          "bsb_phrase": "in the passage about the burning bush",
+          "original_term": "ἐπὶ τῆς βάτου (epi tēs batou) — in the passage about the burning bush",
+          "explanation_zh": "和合本沿用古旧的卷篇指代法，现代读者容易疑惑“篇上”是指哪部书或字面位置。现代译本清晰地说明这是指圣经中关于火焰荆棘的那段记载。",
+          "explanation_en": "The 1919 CUV uses a compressed archaic phrasing that can sound obscure to contemporary Chinese readers. Modern renderings make clear that Jesus is citing the Scripture passage about the burning bush."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "圣殿毁灭与人子降临",
+      "title_en": "The Widow, the Temple, and Readiness",
+      "summary_zh": "耶稣称赞穷寡妇将赖以为生的一切全部献上，随后预言装饰精美的圣殿将被完全拆毁。当门徒追问预兆与时间时，耶稣谈到迫害、耶路撒冷被围与宇宙异象，提醒他们在苦难中坚忍做见证。最后，祂用无花果树的比喻教导人警醒祷告，迎候人子带着能力和大荣耀降临。",
+      "summary_en": "Jesus commends a poor widow who gives all she has to live on, then foretells the complete destruction of the adorned temple. Responding to questions about when and what signs will accompany this, He warns of deception, persecution, Jerusalem's siege, and cosmic upheaval while urging endurance and testimony. He concludes with the parable of the fig tree and a call to stay alert and pray so believers may stand before the coming Son of Man.",
+      "context_zh": "紧接前面斥责宗教领袖贪婪虚伪的教导之后，耶稣仍在耶路撒冷圣殿里教导众人。本章记录了祂对穷寡妇奉献的评价，以及著名的末世讲论，地点关联圣殿与祂夜间住宿的橄榄山。",
+      "context_en": "Following His critique of the greed and hypocrisy of religious leaders, Jesus continues teaching in the Jerusalem temple during His final week. This chapter records His commendation of the poor widow and Luke's account of the Olivet Discourse as He taught by day in the temple and spent nights on the Mount of Olives.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "在预言圣殿倒塌、列国动荡和天地剧变之后，耶稣以这句话作为坚固的锚：一切可见的事物都会过去，唯有祂的话语永恒可靠。",
+      "key_verse_note_en": "Amid foretold collapses of the temple, nations, and the heavens themselves, Jesus anchors His disciples' hope in one unshakable reality: His words endure beyond the passing away of heaven and earth.",
+      "briefing_intro_zh": "欢迎来到路加福音第二十一章。从一位穷寡妇默默投下的两个小铜钱开始，耶稣的目光转向那座宏伟圣殿的未来。听下去，祂不仅描绘动荡的时代，更告诉我们如何在不安中抬头仰望、保持警醒。",
+      "briefing_intro_en": "Welcome to Luke chapter twenty-one. Beginning with a poor widow quietly placing two small copper coins in the treasury, Jesus shifts our gaze to the fate of the magnificent temple. As you listen, notice how He speaks honestly about upheaval while teaching His followers to stand firm and lift their heads.",
+      "briefing_takeaway_zh": "今天面对令人不安的变局时，别让挂虑拖累你的心。请记住耶稣的应许：天地都会消逝，但祂的话永不消逝。让我们警醒祷告，带着盼望站立在祂面前。",
+      "briefing_takeaway_en": "When life feels uncertain, don't let worries weigh down your heart. Hold fast to Jesus' promise that His words will never pass away, and stay watchful in prayer with quiet hope.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "不要预先思想怎样分诉",
+          "modern_phrase": "不要先思虑如何申辩",
+          "bsb_phrase": "not to worry beforehand how to defend yourselves",
+          "original_term": "ἀπολογέομαι (apologeomai) — to make a formal legal defense",
+          "explanation_zh": "1919年和合本的「分诉」在古代汉语里指陈情辩解，但现代读者容易觉得生涩甚至误解。现代中文译本改译为「申辩」，与BSB的\"defend yourselves\"呼应，准确传达出门徒在君王和官长面前受审时的法庭语境。",
+          "explanation_en": "The 1919 CUV phrase '分诉' (fēnsù) is an archaic literary expression that can sound obscure to modern readers. The modern Chinese rendering '申辩' (shēnbiàn) and BSB's 'defend yourselves' clearly convey the courtroom setting of giving a formal defense before rulers and governors."
+        },
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "贪食、醉酒，并今生的思虑",
+          "modern_phrase": "宴乐、醉酒和人生的挂虑",
+          "bsb_phrase": "dissipation, drunkenness, and the worries of life",
+          "original_term": "κραιπάλη (kraipalē) — carousing, indulgence, or hangover",
+          "explanation_zh": "和合本将希腊词κραιπάλη译为「贪食」，容易让人只联想到饮食过量。现代中文译本译作「宴乐」，配合BSB的\"dissipation\"，更全面地表达出沉迷纵乐、使心灵麻木的生活状态。",
+          "explanation_en": "Where the 1919 CUV renders κραιπάλη as '贪食' (gluttony or overeating), which narrows the warning to food alone, the modern Chinese '宴乐' (revelry) and BSB's 'dissipation' more fully capture the sense of indulgent carousing that dulls spiritual alertness."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "最后的晚餐与被捕",
+      "title_en": "The Last Supper, Prayer, and Arrest",
+      "summary_zh": "逾越节临近，祭司长和律法教师与加略人犹大密谋出卖耶稣。耶稣在最后的晚餐中立下新约，教导门徒谦卑服侍，并预言犹大的出卖与彼得的否认。随后祂在橄榄山恳切祷告，不久便被犹大带人捉拿，彼得三次不认主后痛哭，耶稣在天亮后被押到公会接受审问。",
+      "summary_en": "As Passover approaches, the religious leaders plot with Judas Iscariot to betray Jesus. During the Passover meal, Jesus establishes the new covenant in his body and blood, teaches his apostles that true greatness is humble service, and foretells both betrayal and Peter’s denial. After praying in anguish on the Mount of Olives, Jesus is arrested, disowned three times by Peter, mocked by guards, and questioned by the council at daybreak.",
+      "context_zh": "本章开启了路加福音中耶稣受难前最后一夜的记载，场景从预备逾越节晚餐的楼上客房转到橄榄山、大祭司府第与公会，主要记录耶稣对门徒的临别教导、祷告及受审时的回应。",
+      "context_en": "This chapter opens Luke’s narrative of Jesus’ final night before his death, moving from an upper room at Passover to the Mount of Olives, the high priest’s courtyard, and the council chamber as Jesus instructs his apostles, prays to the Father, and answers his accusers.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "耶稣藉着逾越节的饼和杯，宣告自己即将为门徒舍弃身体并流血立下新约，赋予传统节日全新的救赎意义。",
+      "key_verse_note_en": "Jesus transforms the Passover bread and cup into signs of his body given and his blood poured out to inaugurate the new covenant for his followers.",
+      "briefing_intro_zh": "欢迎来到路加福音第二十二章。逾越节临近，这里记录了耶稣受难前最深沉的一夜。听听祂如何在最后的晚餐中立下新约，在橄榄山上恳切祷告，并在背叛与否认中依然坚定前行。",
+      "briefing_intro_en": "Welcome to Luke chapter twenty-two. As Passover arrives, we step into the deepest night of Jesus’ earthly life. Listen closely as He shares a final meal, establishes a new covenant, prays earnestly on the Mount of Olives, and walks steadily through betrayal and denial.",
+      "briefing_takeaway_zh": "这一章映照出人的软弱与主的坚定。即使门徒争论、睡去，甚至否认祂，耶稣仍为彼得祷告，顺服父的旨意。愿我们在试炼中常借祷告与祂同行。",
+      "briefing_takeaway_en": "This chapter contrasts human weakness with Jesus’ steady faithfulness. Though His disciples argued, slept, and even denied Him, He prayed for Peter and surrendered to the Father’s will. May we meet our trials with the same watchful prayer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "40",
+          "verse_start": 40,
+          "cuv_phrase": "免得入了迷惑",
+          "modern_phrase": "以免陷入诱惑",
+          "bsb_phrase": "that you will not enter into temptation",
+          "original_term": "πειρασμός (peirasmos) — temptation or spiritual testing",
+          "explanation_zh": "和合本忠实保留了早年汉语对“迷惑”的用法，但今天读者容易将“迷惑”理解为头脑糊涂或困惑。现代中文译本与 BSB 译作“诱惑”（temptation），更直接地呈现希腊原文提醒门徒警醒祷告、免得在属灵试炼中跌倒的本意。",
+          "explanation_en": "The 1919 CUV faithfully reflected earlier Chinese usage of 迷惑, though modern readers often hear it as mere confusion. Rendering it as “诱惑” and “temptation” more clearly conveys the Greek term peirasmos, urging watchful prayer against spiritual testing and failure."
+        },
+        {
+          "verse_ref": "51",
+          "verse_start": 51,
+          "cuv_phrase": "到了这个地步，由他们吧！",
+          "modern_phrase": "住手！够了！",
+          "bsb_phrase": "No more of this!",
+          "original_term": "ἐᾶτε ἕως τούτου (eate heōs toutou) — stop! no more of this",
+          "explanation_zh": "和合本的“由他们吧！”语气较委婉，容易让人不确定耶稣是在对抓捕者还是对门徒说话。现代中文译本与 BSB 将这句短语译为果断的“住手！够了！”（No more of this!），更清楚地表达耶稣是在制止门徒继续动刀反击。",
+          "explanation_en": "The CUV wording “由他们吧！” leaves some ambiguity about whether Jesus is addressing the arresting crowd or his own followers. The modern Chinese and BSB renderings (“No more of this!”) clearly capture the decisive command to halt the disciples’ violent resistance."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "受审、十架与安葬",
+      "title_en": "Trial, Crucifixion, and Burial of Jesus",
+      "summary_zh": "公会把耶稣押到罗马总督彼拉多面前，改用煽动造反、禁止纳税等政治罪名指控祂。彼拉多与希律虽先后查不出祂有任何该死的罪，彼拉多最终却屈服于众人的呼喊，释放了巴拉巴，把耶稣交给他们钉上十字架。在十字架上，耶稣为逼迫祂的人求赦免，应许悔改的罪犯同在乐园里，断气时遍地黑暗、殿幔裂开，最后由义人约瑟将祂安葬在新墓穴里。",
+      "summary_en": "The council brings Jesus before Pilate with political accusations of subverting the nation, forbidding taxes to Caesar, and claiming to be a king. Though both Pilate and Herod find no basis for a death sentence, Pilate yields to the crowd's shouts, releases Barabbas, and hands Jesus over to be crucified. On the cross, Jesus prays for his executioners' forgiveness and promises Paradise to a repentant criminal before yielding his spirit amid darkness and a torn temple veil, and Joseph of Arimathea later lays his body in a new rock-cut tomb.",
+      "context_zh": "本段紧接耶稣在犹太公会受审之后，视角转向罗马总督彼拉多、分封王希律、呼喊的群众以及十字架旁的见证者。路加作为叙述者记录了耶稣从受审到受死安葬的完整经过，并穿插了耶稣对妇女、父神与同钉罪犯的临终话语。",
+      "context_en": "Following Jesus' trial before the Jewish council, Luke shifts the scene to Roman governor Pilate, Herod Antipas, the Passover crowd, and those gathered at the place called The Skull. As narrator, Luke traces the path from trial to burial while highlighting Jesus' words to the mourning women, to his Father, and to the repentant criminal.",
+      "key_verse_ref": "42-43",
+      "key_verse_note_zh": "正当众人与另一个罪犯讥笑耶稣时，这位悔改的罪犯承认自己罪有应得，并认出耶稣是即将执掌王权的君王。耶稣即时赐下「今天你要和我一起在乐园里了」的应许，生动显明了十字架上的恩典与救赎。",
+      "key_verse_note_en": "Amid mockery from rulers, soldiers, and the other criminal, this man admits his own guilt, defends Jesus' innocence, and looks to Jesus' coming kingdom. Jesus answers with an immediate promise of fellowship in Paradise, revealing the heart of grace right on the cross.",
+      "briefing_intro_zh": "欢迎收听路加福音第二十三章。在这一章里，耶稣被押到彼拉多和希律面前受审。尽管一再被判无罪，祂仍顺服走上十字架之路。请留意祂在极度痛苦中，如何用赦免与盼望回应周围的人。",
+      "briefing_intro_en": "Welcome to Luke chapter twenty-three. Here, Jesus stands before Pilate and Herod, is repeatedly declared innocent, and yet is handed over to be crucified. As you listen, notice how even in suffering and mockery, Jesus responds with calm courage, forgiveness, and a promise of paradise.",
+      "briefing_takeaway_zh": "从无罪受审到十架上赦免仇敌、应许同钉罪犯进入乐园，这一章显明了耶稣完全的义与爱。祂将灵魂交在父手中，带来真正的盼望。",
+      "briefing_takeaway_en": "Declared innocent by rulers, a criminal, and a Roman centurion alike, Jesus still chose the cross in love. Even as he breathed his last, he opened the way to forgiveness and paradise.",
+      "clarity_notes": [
+        {
+          "verse_ref": "36",
+          "verse_start": 36,
+          "cuv_phrase": "上前拿醋送给他喝",
+          "modern_phrase": "拿了些酸酒上前给祂喝",
+          "bsb_phrase": "came up to offer Him sour wine",
+          "original_term": "ὄξος (oxos) — cheap sour wine drunk by Roman soldiers",
+          "explanation_zh": "1919年和合本将士兵戏弄耶稣时递上的饮品译为「醋」，容易让现代中文读者误以为是厨房里的调味醋。现代中文译本译作「酸酒」，并与BSB的「sour wine」一致，更准确地还原了罗马兵丁日常饮用的廉价酸葡萄酒，使嘲弄的画面更贴近原貌。",
+          "explanation_en": "The 1919 CUV renders the soldiers' offering with the word for culinary vinegar, which can mislead modern readers. Both cmncbs ('酸酒') and BSB ('sour wine') capture the Greek noun oxos more accurately, referring to the cheap, sour wine commonly drunk by Roman soldiers."
+        },
+        {
+          "verse_ref": "44",
+          "verse_start": 44,
+          "cuv_phrase": "约有午正，遍地都黑暗了，直到申初",
+          "modern_phrase": "大约是正午，黑暗笼罩着整个大地，一直到下午三点",
+          "bsb_phrase": "about the sixth hour, and darkness came over all the land until the ninth hour",
+          "original_term": "ὥρα ἕκτη / ὥρα ἐνάτη (hōra hektē / enatē) — sixth and ninth hours from sunrise",
+          "explanation_zh": "1919年和合本沿用传统干支时辰「午正」与「申初」，许多现代读者未必熟悉「申初」对应的具体时间。现代中文译本直接换算为「正午」到「下午三点」，对照BSB保留原文的「sixth hour」与「ninth hour」（日出后第六至第九小时），让人一目了然这场持续三小时的黑暗。",
+          "explanation_en": "The 1919 CUV uses traditional Chinese earthly-branch timekeeping ('午正' and '申初'), which can be opaque to contemporary readers. While BSB preserves the literal Greek count ('sixth hour' to 'ninth hour' from sunrise), cmncbs converts it clearly into modern clock time—noon to three in the afternoon—making the three-hour darkness immediately understandable."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "空墓、显现与升天",
+      "title_en": "Empty Tomb, Emmaus, and Ascension",
+      "summary_zh": "周日黎明，几位妇女发现耶稣的坟墓空了，并听见天使宣告祂已复活。同一天，复活的耶稣在前往以马忤斯的路上与两位门徒同行，借着讲解圣经和掰饼让他们认出自己；随后祂向使徒和同伴显现，吃下烤鱼证明自己有骨有肉，开启他们的心窍明白圣经，赐下传遍万国的见证使命。最后，耶稣在伯大尼附近为门徒祝福后被接到天上，门徒敬拜祂，欢欢喜喜地回到耶路撒冷，常在圣殿里颂赞上帝。",
+      "summary_en": "At dawn on Sunday, women find Jesus' tomb empty and hear two radiant messengers announce that He has risen. That same day, the risen Jesus walks unrecognized with two disciples heading to Emmaus, explaining the Scriptures before revealing Himself in the breaking of bread; He then appears to the disciples in Jerusalem, eats broiled fish to show He has flesh and bones, opens their minds to understand the Scriptures, and commissions them as witnesses to all nations. Finally, He blesses them near Bethany and is carried up into heaven, leaving them to worship Him and praise God continually in the temple with great joy.",
+      "context_zh": "本章是路加福音的终章，紧接耶稣受难与安葬之后，记录了复活当日及升天的事件。叙述者路加借着天使、前往以马忤斯的门徒和复活主耶稣的亲自教导，将全书的高潮引向喜乐、敬拜与即将展开的普世宣教。",
+      "context_en": "This final chapter of Luke follows Jesus' crucifixion and burial, recounting the events of resurrection day and the ascension. Luke frames the climax through the words of the angelic messengers, the Emmaus disciples, and the risen Jesus Himself, leading into worship and the coming worldwide mission.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "天使的宣告是整章乃至整卷福音书的核心转折，呼应了耶稣在加利利早已预言的受难与第三日复活，也将门徒的视线从坟墓引向复活的主。",
+      "key_verse_note_en": "This angelic announcement is the pivotal declaration of the chapter and the entire Gospel, recalling Jesus' earlier prophecy in Galilee and turning the disciples' eyes from the grave to the living Lord.",
+      "briefing_intro_zh": "欢迎来到路加福音最后一章。在经历十字架的黑暗后，周日黎明的第一道光带来了令人震撼的消息：耶稣的坟墓空了。请留心看，复活的主如何耐心地打开门徒的心眼，带他们从疑惑走向喜乐与使命。",
+      "briefing_intro_en": "Welcome to the final chapter of Luke. After the darkness of the cross, Sunday morning dawns with stunning news: the tomb is empty. As you listen, notice how the risen Jesus gently opens His disciples' eyes and hearts, turning grief and doubt into burning joy and a worldwide mission.",
+      "briefing_takeaway_zh": "这一章提醒我们，复活并非遥远的神话，而是耶稣亲自同行的现实。愿祂也打开我们的心窍，让我们在日常生活中带着喜乐与平安，成为祂的见证人。",
+      "briefing_takeaway_en": "Luke ends where Christian hope begins: with a living Savior who still meets us on the road, opens the Scriptures to us, and sends us out with joy and peace to be His witnesses.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "离耶路撒冷约有二十五里",
+          "modern_phrase": "离耶路撒冷十一公里",
+          "bsb_phrase": "about seven miles from Jerusalem",
+          "original_term": "σταδίους ἑξήκοντα (stadious hexēkonta) — sixty stadia, about 11 km / 7 miles",
+          "explanation_zh": "1919年和合本沿用传统市里单位写作“二十五里”，现代读者容易与现代距离概念混淆。新译本换算为“十一公里”，与希腊文“六十斯塔迪翁”及BSB的“about seven miles”精准对应，让人立刻掌握这段路程的长度。",
+          "explanation_en": "The 1919 CUV uses traditional Chinese li ('twenty-five li'), which can easily confuse modern readers unfamiliar with historical distance units. Rendering it as 'eleven kilometers' matches both the Greek sixty stadia and the BSB's 'about seven miles,' making the journey immediately concrete."
+        },
+        {
+          "verse_ref": "37",
+          "verse_start": 37,
+          "cuv_phrase": "以为所看见的是魂",
+          "modern_phrase": "以为是看见了幽灵",
+          "bsb_phrase": "thinking they had seen a spirit",
+          "original_term": "πνεῦμα (pneuma) — spirit, ghost, or disembodied apparition",
+          "explanation_zh": "和合本单字译为“魂”，在现代汉语语境里略显古奥且容易引起误解。现代译本写作“幽灵”，与BSB的“a spirit”相呼应，生动传达出门徒当时以为看见无形鬼魂而惊恐的反应，也凸显耶稣随后展示手脚、进食烤鱼的用意。",
+          "explanation_en": "The single character '魂' in the 1919 CUV can sound archaic or vague to contemporary Chinese readers. Modern phrasing ('ghost/apparition') alongside the BSB's 'a spirit' clearly conveys why the disciples panicked and why Jesus immediately offered His hands, feet, and a meal as proof of His bodily resurrection."
+        }
+      ]
+    }
+  }
+}

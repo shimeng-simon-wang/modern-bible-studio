@@ -1,13 +1,21 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { fetchBooks, fetchChapter, fetchInterlinear, fetchTtsConfig } from './lib/api';
+import {
+  fetchBooks,
+  fetchChapter,
+  fetchDramaticScript,
+  fetchInterlinear,
+  fetchTtsConfig,
+} from './lib/api';
 import { ScriptureAudioEngine, type AudioSegment, type PlayerStatus } from './lib/audioPlayer';
 import type {
   AlignedVerse,
   AudioMode,
   BookListItem,
   ChapterResponse,
+  DramaticScriptResponse,
   InterlinearResponse,
   LayoutMode,
+  SleepTimerMode,
   TtsConfigResponse,
   ZhScript,
 } from './lib/types';
@@ -38,6 +46,17 @@ function readStoredScheme(): ColorSchemePref {
   return 'light dark';
 }
 
+function readStoredBool(key: string, fallback: boolean): boolean {
+  try {
+    const val = localStorage.getItem(key);
+    if (val === 'true') return true;
+    if (val === 'false') return false;
+  } catch {
+    // ignore
+  }
+  return fallback;
+}
+
 export function App() {
   const initial = useMemo(() => readInitialRoute(), []);
   const [books, setBooks] = useState<BookListItem[]>([]);
@@ -60,13 +79,16 @@ export function App() {
 
   const [interlinear, setInterlinear] = useState<InterlinearResponse | null>(null);
   const [interlinearLoading, setInterlinearLoading] = useState(false);
+  const [dramaticScript, setDramaticScript] = useState<DramaticScriptResponse | null>(null);
 
   const [ttsConfig, setTtsConfig] = useState<TtsConfigResponse | null>(null);
   const [audioMode, setAudioMode] = useState<AudioMode>('zh');
   const [ttsModel, setTtsModel] = useState('gemini-3.8-flash-lite-tts');
-  const [voice, setVoice] = useState('Sulafat');
+  const [voice, setVoice] = useState('voice_lce9ffuevaxv');
   const [bsbNarrator, setBsbNarrator] = useState('souer');
   const [playbackRate, setPlaybackRate] = useState(1.0);
+  const [autoAdvance, setAutoAdvance] = useState(() => readStoredBool('mbs-auto-advance', false));
+  const [sleepTimer, setSleepTimer] = useState<SleepTimerMode>('off');
   const [playerStatus, setPlayerStatus] = useState<PlayerStatus>({
     state: 'idle',
     segmentIndex: 0,
@@ -74,12 +96,43 @@ export function App() {
     activeSegment: null,
     cacheState: '',
     errorMessage: null,
+    prefetchedNext: false,
+    isPreviewing: false,
+    sleepTimerMode: 'off',
+    sleepRemainingSec: null,
   });
 
   const engineRef = useRef<ScriptureAudioEngine | null>(null);
   if (!engineRef.current) {
-    engineRef.current = new ScriptureAudioEngine((st) => setPlayerStatus(st));
+    engineRef.current = new ScriptureAudioEngine((st) => {
+      setPlayerStatus(st);
+      setSleepTimer(st.sleepTimerMode);
+    });
   }
+
+  const autoAdvanceRef = useRef(autoAdvance);
+  autoAdvanceRef.current = autoAdvance;
+
+  const chapterDataRef = useRef<ChapterResponse | null>(null);
+  chapterDataRef.current = chapterData;
+
+  const pendingAutoPlayModeRef = useRef<AudioMode | null>(null);
+  const audioModeRef = useRef(audioMode);
+  audioModeRef.current = audioMode;
+
+  const handleToggleAutoAdvance = useCallback((enabled: boolean) => {
+    setAutoAdvance(enabled);
+    try {
+      localStorage.setItem('mbs-auto-advance', String(enabled));
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  const handleChangeSleepTimer = useCallback((mode: SleepTimerMode) => {
+    setSleepTimer(mode);
+    engineRef.current?.setSleepTimer(mode);
+  }, []);
 
   // Sync color-scheme meta & cross-tab storage per Modern Web Guidance
   const applyColorScheme = useCallback((scheme: ColorSchemePref) => {
@@ -126,15 +179,33 @@ export function App() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
-  // Load books & TTS config on mount
+  // Load books & TTS config (including discovered Voice Design personas) on mount
   useEffect(() => {
     fetchBooks().then(setBooks).catch(() => {});
     fetchTtsConfig()
       .then((cfg) => {
         setTtsConfig(cfg);
-        if (cfg.voices.length > 0) setVoice(cfg.voices[0].id);
+        if (cfg.voices.length > 0 && !cfg.voices.some((v) => v.id === voice)) {
+          setVoice(cfg.voices[0].id);
+        }
       })
       .catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Wire Auto-Advance on natural chapter queue completion
+  useEffect(() => {
+    engineRef.current?.setCallbacks({
+      onQueueComplete: () => {
+        const next = chapterDataRef.current?.navigation.next;
+        if (autoAdvanceRef.current && next) {
+          pendingAutoPlayModeRef.current = audioModeRef.current;
+          setBookId(next.bookId);
+          setChapter(next.chapter);
+          setHighlightVerse(null);
+        }
+      },
+    });
   }, []);
 
   // Load chapter data on navigation
@@ -143,7 +214,8 @@ export function App() {
     setLoading(true);
     setError(null);
     setInterlinear(null);
-    engineRef.current?.stop();
+    setDramaticScript(null);
+    engineRef.current?.stop({ keepSleepTimer: true });
 
     const url = new URL(window.location.href);
     url.searchParams.set('book', bookId);
@@ -160,6 +232,12 @@ export function App() {
         if (cancelled) return;
         setChapterData(data);
         setLoading(false);
+        const zhName = zhScript === 'cmncbt' ? data.book.name_zh_hant : data.book.name_zh_hans;
+        document.title = `${zhName} 第${data.chapter}章 · ${data.book.name_en} ${data.chapter} | 现代读经室`;
+        engineRef.current?.setChapterInfo({
+          title: `${zhName} 第${data.chapter}章 · ${data.book.name_en} ${data.chapter}`,
+          album: `${zhName} (${data.book.name_en}) · Modern Bible Studio`,
+        });
         if (highlightVerse) {
           setTimeout(() => {
             document.getElementById(`v-${highlightVerse}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -177,7 +255,22 @@ export function App() {
     return () => {
       cancelled = true;
     };
-  }, [bookId, chapter, highlightVerse]);
+  }, [bookId, chapter, highlightVerse, zhScript]);
+
+  // Preload dramatic cast script whenever dramatic mode is active for this chapter
+  useEffect(() => {
+    if (audioMode !== 'dramatic' || !chapterData) return;
+    let cancelled = false;
+    const langParam = layout === 'en-only' ? 'en' : zhScript === 'cmncbt' ? 'zh-Hant' : 'zh';
+    fetchDramaticScript(chapterData.book.id, chapterData.chapter, langParam, zhScript)
+      .then((script) => {
+        if (!cancelled) setDramaticScript(script);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [audioMode, chapterData, layout, zhScript]);
 
   // Auto-scroll active audio verse smoothly into view
   useEffect(() => {
@@ -187,15 +280,26 @@ export function App() {
     }
   }, [playerStatus.activeSegment, playerStatus.state]);
 
+  const activeVoiceLabel = useMemo(() => {
+    const found = ttsConfig?.voices.find((v) => v.id === voice);
+    return found ? found.label.replace(/^✦\s*/, '') : voice;
+  }, [ttsConfig, voice]);
+
   useEffect(() => {
-    engineRef.current?.setOptions({ model: ttsModel, voice, playbackRate });
-  }, [ttsModel, voice, playbackRate]);
+    engineRef.current?.setOptions({
+      model: ttsModel,
+      voice,
+      voiceLabel: activeVoiceLabel,
+      playbackRate,
+    });
+  }, [ttsModel, voice, activeVoiceLabel, playbackRate]);
 
   useEffect(() => {
     return () => engineRef.current?.stop();
   }, []);
 
   const navigate = (nextBookId: string, nextChapter: number, nextVerse?: number) => {
+    pendingAutoPlayModeRef.current = null;
     setBookId(nextBookId);
     setChapter(nextChapter);
     setHighlightVerse(nextVerse ?? null);
@@ -211,7 +315,11 @@ export function App() {
   }, [bookId, chapter, interlinear, interlinearLoading]);
 
   const buildAudioSegments = useCallback(
-    (mode: AudioMode, fromVerseIndex = 0): AudioSegment[] => {
+    (
+      mode: AudioMode,
+      fromVerseIndex = 0,
+      overrideDramatic?: DramaticScriptResponse | null,
+    ): AudioSegment[] => {
       if (!chapterData) return [];
       const bookZh = zhScript === 'cmncbt' ? chapterData.book.name_zh_hant : chapterData.book.name_zh_hans;
       const langZh = zhScript === 'cmncbt' ? 'zh-Hant' : 'zh';
@@ -232,8 +340,27 @@ export function App() {
         ];
       }
 
+      if (mode === 'dramatic') {
+        const script = overrideDramatic || dramaticScript;
+        if (script && script.chunks.length > 0) {
+          const minVerse = verses[0]?.verseStart || 1;
+          return script.chunks
+            .filter((c) => c.verseEnd >= minVerse)
+            .map((c) => ({
+              id: c.id,
+              label: `🎭 ${script.lang === 'en' ? chapterData.book.name_en : bookZh} ${chapter}:${c.verseRange} (${c.speakers.length}声部)`,
+              verseStart: c.verseStart,
+              text: c.verbatimText,
+              lang: script.lang === 'en' ? 'en' : langZh,
+              turns: c.turns,
+              speakers: c.speakers,
+            }));
+        }
+      }
+
       if (mode === 'bilingual') {
         const segs: AudioSegment[] = [];
+        const enVoice = voice.startsWith('voice_') ? 'voice_gmh79klmgxws' : voice;
         for (const v of verses) {
           const zhText = zhScript === 'cmncbt' ? v.cmncbt : v.cmncbs;
           if (zhText) {
@@ -243,6 +370,7 @@ export function App() {
               verseStart: v.verseStart,
               text: zhText,
               lang: langZh,
+              voice,
             });
           }
           if (v.bsb) {
@@ -252,6 +380,7 @@ export function App() {
               verseStart: v.verseStart,
               text: v.bsb,
               lang: 'en',
+              voice: enVoice,
             });
           }
         }
@@ -310,16 +439,61 @@ export function App() {
 
       return buildGroupedVerses(mode === 'en' ? 'en' : langZh);
     },
-    [bookId, bsbNarrator, chapter, chapterData, zhScript],
+    [bookId, bsbNarrator, chapter, chapterData, dramaticScript, voice, zhScript],
   );
 
-  const playChapter = (overrideMode?: AudioMode, fromVerseIdx = 0) => {
-    const mode = overrideMode || audioMode;
-    if (overrideMode) setAudioMode(overrideMode);
-    engineRef.current?.setOptions({ model: ttsModel, voice, playbackRate });
-    const segs = buildAudioSegments(mode, fromVerseIdx);
-    engineRef.current?.playQueue(segs, 0);
-  };
+  const playChapter = useCallback(
+    async (overrideMode?: AudioMode, fromVerseIdx = 0) => {
+      const mode = overrideMode || audioMode;
+      if (overrideMode) setAudioMode(overrideMode);
+      engineRef.current?.setOptions({
+        model: ttsModel,
+        voice,
+        voiceLabel: activeVoiceLabel,
+        playbackRate,
+      });
+
+      let fetchedDramatic = dramaticScript;
+      if (mode === 'dramatic' && (!fetchedDramatic || fetchedDramatic.bookId !== bookId || fetchedDramatic.chapter !== chapter)) {
+        const langParam = layout === 'en-only' ? 'en' : zhScript === 'cmncbt' ? 'zh-Hant' : 'zh';
+        try {
+          fetchedDramatic = await fetchDramaticScript(bookId, chapter, langParam, zhScript);
+          setDramaticScript(fetchedDramatic);
+        } catch {
+          fetchedDramatic = null;
+        }
+      }
+
+      const segs = buildAudioSegments(mode, fromVerseIdx, fetchedDramatic);
+      engineRef.current?.playQueue(segs, 0);
+    },
+    [
+      activeVoiceLabel,
+      audioMode,
+      bookId,
+      buildAudioSegments,
+      chapter,
+      dramaticScript,
+      layout,
+      playbackRate,
+      ttsModel,
+      voice,
+      zhScript,
+    ],
+  );
+
+  // Trigger seamless Auto-Advance playback after next chapter loads
+  useEffect(() => {
+    if (!loading && chapterData && pendingAutoPlayModeRef.current) {
+      const nextMode = pendingAutoPlayModeRef.current;
+      pendingAutoPlayModeRef.current = null;
+      playChapter(nextMode, 0);
+    }
+  }, [loading, chapterData, playChapter]);
+
+  const handlePreviewVoice = useCallback(() => {
+    engineRef.current?.previewVoice({ voice, model: ttsModel, label: activeVoiceLabel });
+  }, [activeVoiceLabel, ttsModel, voice]);
 
   const clarityByVerse = useMemo(() => {
     const map = new Map<number, ChapterResponse['clarityNotes'][number]>();
@@ -336,6 +510,7 @@ export function App() {
     : '路得记';
   const bookTitleEn = chapterData?.book.name_en || 'Ruth';
   const availableBsbNarrators = Object.keys(chapterData?.bsbAudioLinks || {});
+  const hasCurated = Boolean(chapterData?.curatedSummary || chapterData?.book.has_curated_intro || chapterData?.book.is_pilot);
 
   return (
     <div id="top" className={zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'}>
@@ -380,9 +555,9 @@ export function App() {
                   <span className="chapter-title-en">
                     {chapterData.book.name_en} {chapterData.chapter}
                   </span>
-                  {chapterData.book.is_pilot && (
+                  {hasCurated && (
                     <span className="pilot-badge" data-testid="pilot-badge">
-                      ✦ 精读试点 · 含导读与译文亮点
+                      ✦ 双语精读 · 含导读与译文亮点
                     </span>
                   )}
                 </div>
@@ -527,6 +702,9 @@ export function App() {
         voice={voice}
         bsbNarrator={bsbNarrator}
         playbackRate={playbackRate}
+        autoAdvance={autoAdvance}
+        sleepTimer={sleepTimer}
+        dramaticScript={dramaticScript}
         ttsConfig={ttsConfig}
         availableBsbNarrators={availableBsbNarrators}
         onChangeMode={setAudioMode}
@@ -534,9 +712,12 @@ export function App() {
         onChangeVoice={setVoice}
         onChangeBsbNarrator={setBsbNarrator}
         onChangeRate={setPlaybackRate}
+        onChangeAutoAdvance={handleToggleAutoAdvance}
+        onChangeSleepTimer={handleChangeSleepTimer}
+        onPreviewVoice={handlePreviewVoice}
         onPlayChapter={() => playChapter()}
         onTogglePause={() => engineRef.current?.togglePause()}
-        onStop={() => engineRef.current?.stop()}
+        onStop={() => engineRef.current?.stop({ keepSleepTimer: true })}
         onSkip={(d) => engineRef.current?.skip(d)}
         onOpenLexicon={() => setLexiconOpen(true)}
       />

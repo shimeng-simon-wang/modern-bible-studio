@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "book_id": "JUD",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "犹大迫切呼吁信徒为那一次交付圣徒的信仰竭力争辩，揭露混入教会之假教师的傲慢与必受的审判，并将盼望扎根在能保守他们不跌倒的上帝身上。",
+    "big_idea_en": "Jude urgently calls believers to contend for the faith once entrusted to them, exposing the arrogance and certain judgment of ungodly infiltrators while anchoring their hope in the God who keeps them from stumbling.",
+    "author_date_zh": "耶稣的弟弟、雅各的兄弟犹大（1:1；参太13:55，可6:3）。他在耶稣复活后归信并外出传道（徒1:14，林前9:5）。具体成书时间与受书地点不详，一般认为写于主后45年至90年之间，与《彼得后书》时期相近。",
+    "author_date_en": "Jude, \"a brother of James\" (1:1)—almost certainly James the Lord's brother and leader of the Jerusalem church, making Jude a brother of Jesus (Matt 13:55; Mark 6:3) who came to faith after the Resurrection (Acts 1:14; 1 Cor 9:5). The exact date and destination are unknown, though it was likely written between AD 45 and 90, around the same time as 2 Peter.",
+    "setting_zh": "犹大写信给正面临假教师威胁的早期教会，这些自称属基督的人偷偷混入群体，把上帝的恩典扭曲成放纵情欲的借口（1:4）。他重点批判的并非抽象的教义错误，而是他们败坏的生活方式——藐视权柄、骄傲贪婪并挑起分裂（1:8-9、16、19）。面对种种扭曲福音的言行，犹大严正提醒信徒：背叛上帝的人必将重蹈历史上叛逆者受审判的覆辙。",
+    "setting_en": "Jude writes to an early Christian community endangered by false teachers who had slipped in unnoticed, claiming to belong to Christ while turning God's grace into a license for immorality (1:4). Rather than debating abstract doctrines, Jude focuses on their corrupt way of life—their defiance of authority, arrogance, greed, and divisive behavior (1:8-9, 16, 19). In a world filled with distorted ideas about Christianity, he insists that such rebellion faces the same judgment God brought upon rebels of the past.",
+    "literary_guide_zh": "《犹大书》虽属普通书信，篇幅仅二十五节，修辞却极为精炼，善于运用“三重排比”增强力度：开篇的三项祝福（怜悯、平安、慈爱），三组受审判的历史鉴戒（出埃及后不信的以色列人、叛逆的天使、所多玛与蛾摩拉），三个堕落人物（该隐、巴兰、可拉），以及结尾的三重劝勉（1:22-23）。核心段落（1:5-16）呈对称的A–B–A’结构，先借旧约鉴戒宣告审判，再斥责假教师的品行，最后引述犹太传统重申定罪。建议一口气通读全书，体会书信如何从严厉紧迫的警戒转向温柔务实的牧养嘱托（1:17-23），最终升华至宏伟壮丽的颂赞（1:24-25）。",
+    "literary_guide_en": "Though only twenty-five verses long, this general epistle is tightly crafted rhetoric built around memorable groups of three: three opening blessings (mercy, peace, love), three warning examples of judgment (unbelieving Israel, rebellious angels, Sodom and Gomorrah), three portraits of rebellion (Cain, Balaam, Korah), and three imperatives for discernment (1:22-23). Its central indictment (1:5-16) unfolds in a balanced A–B–A’ pattern, framing sharp descriptions of ungodly conduct between stark announcements of condemnation drawn from Scripture and Jewish tradition. Read the letter in one sitting to feel its movement from urgent warning to gentle, practical pastoral care (1:17-23) and the soaring doxology (1:24-25) at the close.",
+    "why_modern_helps_zh": "1919年《和合本》以庄重典雅的文字深得华人教会敬重，“为从前一次交付圣徒的真道竭力地争辩”等句已深入人心。不过，犹大的希腊文原文句式紧凑、语气强烈且意象密集，加上部分早期译法在今天读来略显含蓄。配合现代中文译本（cmncbs）与流畅忠实的《庇哩亚标准译本》（BSB）对照阅读，能更清晰地看清三重排比与A–B–A’的论证结构，也让假教师借恩典放纵的本质、自然界的生动比喻（如“秋天的树”“海里的狂浪”）以及结尾充满怜悯的劝勉和恩典颂赞更加鲜明易懂。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds a treasured place in Chinese church life, and its solemn phrasing for classic passages like contending for the faith and the closing doxology remains deeply moving. Because Jude's original Greek is remarkably dense, forceful, and layered with vivid imagery, reading CUV alongside the contemporary Chinese of cmncbs and the clear, faithful English of the BSB adds genuine clarity. Together, they illuminate Jude's crisp rhetorical patterns and A–B–A’ flow, sharpen his nature metaphors, and make the practical compassion of verses 20–23 and the assurance of verses 24–25 easier to grasp.",
+    "outline": [
+      {
+        "range": "1:1-2",
+        "title_zh": "开篇问安与三重祝福",
+        "title_en": "Greeting and Triple Blessing"
+      },
+      {
+        "range": "1:3-4",
+        "title_zh": "写信缘由：为信仰竭力争辩",
+        "title_en": "Purpose: Contend for the Faith"
+      },
+      {
+        "range": "1:5-16",
+        "title_zh": "假教师的罪行与必受的审判",
+        "title_en": "Portrait and Judgment of False Teachers"
+      },
+      {
+        "range": "1:17-23",
+        "title_zh": "牧养劝勉：持守真道与挽回软弱者",
+        "title_en": "Appeal to Persevere and Show Mercy"
+      },
+      {
+        "range": "1:24-25",
+        "title_zh": "终曲颂赞：保守到底的上帝",
+        "title_en": "Closing Doxology to the Keeping God"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "抵挡借恩典放纵的假教导",
+        "en": "Confronting False Teaching That Distorts Grace"
+      },
+      {
+        "zh": "上帝公义而必然的审判",
+        "en": "The Certainty of God's Righteous Judgment"
+      },
+      {
+        "zh": "为一次交付的信仰站立",
+        "en": "Standing Firm for the Faith Once Delivered"
+      },
+      {
+        "zh": "充满怜悯的挽回与上帝保守的大能",
+        "en": "Merciful Restoration and God's Keeping Power"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "为真道竭力护卫",
+      "title_en": "Contend for the Faith",
+      "summary_zh": "雅各的兄弟犹大原本想写信与信徒分享共同的救恩，却因有不敬虔的人偷偷混入教会、滥用上帝的恩典放纵情欲，转而迫切劝勉他们竭力护卫一次就完整交给圣徒的真道。他引述出埃及后不信的百姓、擅离领地的天使、所多玛与蛾摩拉，以及该隐、巴兰、可拉和以诺的预言，警示假教师必受审判。最后，他劝勉信徒在至圣真道上造就自己，怀着怜悯挽回软弱的人，并以颂赞荣耀那位能保守众人不失足的独一上帝作为全书的结尾。",
+      "summary_en": "Jude, the brother of James, originally hoped to write about the salvation believers share, yet felt compelled to urge them to contend earnestly for the faith entrusted once for all to the saints because ungodly intruders were abusing God's grace as a license for immorality. Drawing on warnings from the Exodus generation, rebellious angels, Sodom and Gomorrah, Cain, Balaam, Korah, and Enoch's prophecy, he declares that judgment awaits these deceptive leaders. He closes by urging believers to build themselves up in faith, pray in the Spirit, show discerning mercy to those in danger, and praise the only God who keeps them from stumbling.",
+      "context_zh": "这是新约中仅有的一章书信，由自称耶稣基督奴仆、雅各兄弟的犹大写给蒙召、蒙爱并被耶稣基督看顾的信徒群体。全信结构紧凑，在简短问安后直奔主题，应对潜入教会内部的假教导危机。",
+      "context_en": "This single-chapter New Testament letter is written by Jude, who introduces himself as a servant of Jesus Christ and brother of James, addressing believers who are called, loved by God the Father, and kept in Jesus Christ. Moving swiftly past his greeting, he tackles an urgent crisis of false teachers infiltrating the community.",
+      "key_verse_ref": "24-25",
+      "key_verse_note_zh": "在全书连番严厉的警告之后，犹大以一段气势恢宏的颂赞收尾，回应第1节的应许：真正的稳固不在于信徒自身无懈可击，而在于那位独一的救主能保守我们不失足，叫我们无瑕无疵、欢欢喜喜站在祂荣耀面前。",
+      "key_verse_note_en": "After a series of sobering warnings, Jude concludes with a soaring doxology that echoes verse 1: believers stand secure not by their own flawless strength, but because the only God our Savior can keep them from stumbling and present them unblemished with great joy.",
+      "briefing_intro_zh": "欢迎来到犹大书。这封简短却有力的书信，是雅各的兄弟犹大写给众信徒的紧急劝勉。原本想谈共享的救恩，他却必须提醒大家护卫真道。聆听时，留意他如何借历史警戒当下，并以温暖的颂赞带给人笃定的盼望。",
+      "briefing_intro_en": "Welcome to the letter of Jude. Though brief, it carries urgent weight. Jude, the brother of James, hoped to write about our shared salvation, yet felt compelled to urge believers to guard the faith. As you listen, notice his vivid warnings and the soaring promise at the close.",
+      "briefing_takeaway_zh": "犹大提醒我们，真理值得全力守护，但守护从来不是靠愤怒，而是常在上帝的爱中、满怀怜悯地挽回人，并仰望那位保守我们不失足的救主。",
+      "briefing_takeaway_en": "Jude reminds us that truth is worth defending, not with anger, but with mercy. Keep yourself in God's love, show compassion to the doubting, and rest in the Savior who keeps you from stumbling.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "为从前一次交付圣徒的真道竭力地争辩",
+          "modern_phrase": "竭力护卫一次就完整地交给圣徒的真道",
+          "bsb_phrase": "contend earnestly for the faith entrusted once for all to the saints",
+          "original_term": "ἐπαγωνίζεσθαι ἅπαξ παραδοθείσῃ (epagōnizesthai hapax paradotheisē) — strive earnestly for what was delivered once for all",
+          "explanation_zh": "和合本译作“争辩”，在现代汉语里容易被误解为单纯的口舌辩论；新译本般的现代中文译作“护卫”，配合BSB的“contend earnestly”，更贴近希腊文如赛场角力般全力捍卫的含义，同时“一次就完整地交给”也清晰表达了福音核心教义不容篡改的终局性。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term for contending can sound like mere verbal arguing. The modern rendering \"护卫\" (guard/defend) alongside the BSB's \"contend earnestly\" better captures the vigorous struggle implied by the Greek verb, while \"once for all\" highlights the complete, unrepeatable body of faith entrusted to believers."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "没有灵性的畜类",
+          "modern_phrase": "没有理性的牲畜",
+          "bsb_phrase": "irrational animals",
+          "original_term": "ἄλογα ζῷα (aloga zōa) — unreasoning or irrational living creatures",
+          "explanation_zh": "和合本的“没有灵性”在当代语境下常被误读为“缺乏宗教灵性”或“不机灵”；现代中文“没有理性”与BSB的“irrational”准确传达了希腊词根（无理性、纯凭本能）的原意，凸显这些假教师盲目随从本能行事的危险。",
+          "explanation_en": "To modern Chinese ears, the 1919 CUV wording can sound as though it means lacking \"spirituality\" or sensitivity. Both the modern Chinese \"没有理性\" and the BSB's \"irrational animals\" accurately reflect the Greek phrase for creatures governed by instinct rather than reason, underscoring how recklessly the intruders act."
+        }
+      ]
+    }
+  }
+}

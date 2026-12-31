@@ -1,0 +1,508 @@
+{
+  "version": 2,
+  "book_id": "DAN",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "即使地上列国更迭、神的子民身处被掳的绝境，至高者仍掌管历史，必拯救忠信于他的人，并建立永不倾覆的国度。",
+    "big_idea_en": "Even as earthly empires rise and fall and God's people languish in exile, the Most High rules over history, rescues those who remain faithful to him, and will establish a kingdom that will never be destroyed.",
+    "author_date_zh": "传统认为本书由先知但以理于主前六世纪末撰写，记录了他自被掳巴比伦至波斯居鲁士王早期（约主前605—535年）的经历与所领受的异象。现代学者对最终成书年代有不同探讨，但全书鲜明地反映了被掳时期巴比伦与波斯的宫廷背景。",
+    "author_date_en": "Traditionally attributed to the prophet Daniel in the late sixth century BC, the book spans his life in Babylon from the first deportation to the early reign of Cyrus of Persia (c. 605–535 BC). While modern scholars discuss the timing of its final compilation, the book vividly reflects the courtly backdrop of Babylon and Persia during the exile.",
+    "setting_zh": "主前605年，巴比伦王尼布甲尼撒攻打耶路撒冷，将包括王室青年在内的以色列人掳往巴比伦，随后又在597年和586年彻底摧毁圣城与圣殿，犹大亡国，神与列祖的圣约应许仿佛落空。在强大的异教帝国与同化压力下，但以理和他的同伴在巴比伦与波斯朝廷中坚守忠信，直至主前539年波斯王居鲁士攻陷巴比伦并颁布归回令，应验了耶利米七十年被掳期满的预言。",
+    "setting_en": "In 605 BC, King Nebuchadnezzar of Babylon attacked Jerusalem and deported Judean captives—including royal youths like Daniel—initiating an exile that culminated in Jerusalem's destruction in 586 BC. Stripped of nationhood and pressured to assimilate into pagan empire culture, God's people wondered if his covenant promises had failed. Daniel remained faithful through the reigns of Babylonian and Persian rulers, witnessing Cyrus conquer Babylon in 539 BC and fulfill Jeremiah's prophecy of restoration after seventy years.",
+    "literary_guide_zh": "本书兼有历史叙事与启示文学两种体裁，分为前半部宫廷故事（1–6章）与后半部异象预言（7–12章）。全书还横跨两种语言：首尾采用希伯来文，而第2章4节下半至第7章则以当时通用的亚兰文写成，面向列国宣告神的主权；这六章更构成精妙的对称结构（2与7章论四国与永世国度，3与6章记述烈火窑与狮子坑的拯救，4与5章展现骄傲君王的降卑与倾覆）。阅读后半部奇特的异兽、角与数字象征时，宜将其视为描绘属灵争战与历史终局的宏观画卷。",
+    "literary_guide_en": "Daniel blends gripping court narrative (chapters 1–6) with vivid apocalyptic visions (chapters 7–12). Uniquely bilingual, it begins and ends in Hebrew while shifting to Aramaic in 2:4b–7:28—the imperial lingua franca—forming a symmetrical chiasm: four kingdoms and God's eternal kingdom (chs. 2 and 7), fiery trials and miraculous deliverance (chs. 3 and 6), and proud kings humbled (chs. 4 and 5). Read the dramatic beasts, horns, and numbers in the second half as sweeping portraits of spiritual conflict and God's guaranteed triumph rather than isolated puzzles.",
+    "why_modern_helps_zh": "1919年和合本译笔庄严典雅，是华人教会极其珍贵的信仰遗产；不过，但以理书涵盖大量古代帝国官职、希伯来文与亚兰文交错的语境，以及结构繁复的启示异象与诗歌祈祷（如2:20–23的赞美诗和9:4–19的代祷词）。现代中文译本（cmncbs）与清晰精准的英文译本（BSB）对照阅读，能更直观地展现诗歌分段、宫廷对话的张力与预言中的时间脉络，帮助读者在尊重传统的基础上，更通透地领会全书主旨。",
+    "why_modern_helps_en": "The 1919 CUV carries timeless dignity and remains a treasured foundation for Chinese Christians. Yet Daniel's rich mix of ancient imperial titles, bilingual Hebrew–Aramaic shifts, dense apocalyptic imagery, and embedded hymns and prayers (such as 2:20–23 and 9:4–19) can be challenging in older phrasing. Pairing cmncbs with the crisp, transparent BSB clarifies the book's poetic formatting, courtly dialogue, and prophetic timelines, bringing fresh clarity alongside the beloved classic translation.",
+    "outline": [
+      {
+        "range": "1:1–21",
+        "title_zh": "被掳中的忠贞",
+        "title_en": "Faithful in Exile"
+      },
+      {
+        "range": "2:1–49",
+        "title_zh": "大像之梦与永存之国",
+        "title_en": "The Statue Dream and God's Eternal Kingdom"
+      },
+      {
+        "range": "3:1–6:28",
+        "title_zh": "帝国试炼中的拯救与管教",
+        "title_en": "Deliverance and Sovereign Humbling in Babylon"
+      },
+      {
+        "range": "7:1–9:27",
+        "title_zh": "四兽、人子与七十个七的异象",
+        "title_en": "Visions of the Beasts, the Son of Man, and the Seventy Weeks"
+      },
+      {
+        "range": "10:1–12:13",
+        "title_zh": "最后的争战与复活的盼望",
+        "title_en": "The Final Conflict and Hope of Resurrection"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "至高神掌管列国兴衰与历史进程",
+        "en": "God's Sovereignty Over Empires and History"
+      },
+      {
+        "zh": "处身异邦文化中的忠心、圣洁与见证",
+        "en": "Faithfulness, Integrity, and Witness in Exile"
+      },
+      {
+        "zh": "逼迫与绝境中的奇妙拯救",
+        "en": "Deliverance Through Suffering and Trial"
+      },
+      {
+        "zh": "永不倾覆的国度与末世复活的盼望",
+        "en": "The Eternal Kingdom and Resurrection Hope"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "巴比伦宫廷中的持守",
+      "title_en": "Faithfulness in Babylon's Court",
+      "summary_zh": "巴比伦王尼布甲尼撒围攻耶路撒冷，主将犹大王约雅敬和圣殿的部分器具交在他手中。但以理与三位犹大同伴被选入巴比伦宫廷，接受三年的语言文字训练并被另起新名，但他们立志不以王的膳食和酒玷污自己。在十天的素菜清水试验后，他们比其他青年更健康出色，上帝也赐给他们远超全国术士和巫师的智慧。",
+      "summary_en": "King Nebuchadnezzar of Babylon besieges Jerusalem, and the Lord delivers King Jehoiakim and some temple articles into his hand. Chosen for three years of royal training and given new Babylonian names, Daniel and his three Judean friends resolve not to defile themselves with the king’s food and wine. After a ten-day test on vegetables and water, they look healthier than the other trainees, and God grants them wisdom surpassing all the kingdom’s magicians and enchanters.",
+      "context_zh": "本章是但以理书的开篇，交代了上帝的子民被掳至巴比伦的历史背景，由叙述者以第三人称引入主角但以理和他的三位同伴哈拿尼雅、米沙利与亚撒利雅。",
+      "context_en": "This opening chapter sets the historical stage of Judah’s exile to Babylon, as the narrator introduces Daniel and his three friends Hananiah, Mishael, and Azariah in Nebuchadnezzar’s court.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "在被改名、重新接受教育的压力下，但以理依然内心坚定，请求不以王的膳食和酒玷污自己，为整卷书的忠心见证定下基调。",
+      "key_verse_note_en": "Despite being renamed and reshaped for Babylon’s court, Daniel resolves in his heart not to defile himself with royal food and wine, setting the tone for faithful integrity throughout the book.",
+      "briefing_intro_zh": "欢迎来到但以理书第一章。故土沦陷，四位年轻的犹大人被带进巴比伦王宫，面临改名换姓和全新的教育。听听但以理如何在饮食这件事上默默持守底线，而上帝又怎样在异邦暗中托住并高举他们。",
+      "briefing_intro_en": "Welcome to Daniel chapter one. Far from home, four young Judeans are brought into Babylon’s palace, renamed, and trained for royal service. As you listen, notice how Daniel quietly draws a line over the king’s table, and how God faithfully watches over them in exile.",
+      "briefing_takeaway_zh": "真正掌管历史的不是巴比伦王，而是上帝。哪怕身处完全陌生的环境，温柔而坚定的忠心，总能结出超越众人想象的智慧与生命力。",
+      "briefing_takeaway_en": "Babylon’s king may look unstoppable, yet the Lord holds history in his hands. Even in unfamiliar settings, quiet and humble faithfulness makes room for God to grant extraordinary wisdom and strength.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "更加俊美肥胖",
+          "modern_phrase": "更俊美健康",
+          "bsb_phrase": "healthier and better nourished",
+          "original_term": "טוֹב וּבְרִיאֵי בָּשָׂר (tov u'veri'ei basar) — good-looking and healthy/well-fed in flesh",
+          "explanation_zh": "在1919年和合本中，“肥胖”沿用了古汉语形容人营养充足、体态丰盈的意思，但现代读者容易误解为发胖。现代中文译作“更俊美健康”，配合BSB译文，更准确地传达了希伯来文所表达的健美与容光焕发。",
+          "explanation_en": "In 1919 Chinese, the phrase rendered 'fat' reflected an older idiom for being well-fed, though modern readers easily hear it as overweight. The modern Chinese wording and BSB clearly preserve the Hebrew sense of looking robust, healthy, and well-nourished."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "委办",
+          "modern_phrase": "监管",
+          "bsb_phrase": "the steward",
+          "original_term": "הַמֶּלְצַר (hammeltzar) — appointed overseer or steward",
+          "explanation_zh": "和合本使用的“委办”是清末民初的官场旧称，现代读者很难直接看出其职责。现代中文译作“监管”，并与BSB的“steward”相呼应，让读者一眼明白他就是负责照管这些青年日常饮食的管家。",
+          "explanation_en": "The 1919 CUV term 'weiban' is an outdated late-Qing bureaucratic title that obscures the official’s role for today’s readers. Both the modern Chinese rendering and BSB’s 'the steward' clearly identify him as the overseer assigned to manage the young men’s daily care and meals."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "巨像之梦与永恒之国",
+      "title_en": "The Statue Dream and the Eternal Kingdom",
+      "summary_zh": "尼布甲尼撒王在执政第二年做了扰心的梦，要求巴比伦智者同时说出梦的内容与解释，否则一律处死。但以理沉着求得宽限，与三位同伴同心祷告，在夜间异象中领受了奥秘，并向王阐明金、银、铜、铁与半铁半泥巨像所预表的列国兴衰。最终，一块非人手凿出的石头击碎巨像并化作大山，预示天上的上帝必设立永不被毁的国度，王也因此尊崇上帝并重用但以理和他的同伴。",
+      "summary_en": "In the second year of his reign, King Nebuchadnezzar has a troubling dream and demands that Babylon's wise men reveal both the dream and its meaning under threat of execution. Acting with calm discernment, Daniel obtains time, prays with his three friends, and receives the mystery in a night vision, explaining that the dazzling statue of gold, silver, bronze, iron, and clay represents successive kingdoms. A stone cut without human hands shatters the statue and becomes a great mountain—symbolizing the eternal kingdom God will establish—leading the king to honor Daniel's God and promote Daniel and his companions.",
+      "context_zh": "本章开启但以理书第二至六章在巴比伦宫廷中的叙事篇章，时间在尼布甲尼撒在位第二年，主角是但以理与他的同伴。从第4节占星家用亚兰话回答起，原文也转入当时国际通行的亚兰语。",
+      "context_en": "This chapter opens the narrative section of stories and dreams in Babylon (chapters 2–6), set in the second year of King Nebuchadnezzar's reign with Daniel and his friends at center stage. From verse 4 onward, where the astrologers answer in Aramaic, the biblical text itself shifts into Aramaic, the international court language of the era.",
+      "key_verse_ref": "44",
+      "key_verse_note_zh": "本节点出整章乃至全书的核心盼望：地上列国无论多么强盛，终将被取代；唯有天上的上帝所设立的国度永不被毁，并且永远长存。",
+      "key_verse_note_en": "This verse captures the central promise of the chapter and the book: no matter how mighty earthly empires appear, only the kingdom established by the God of heaven will never be destroyed and will endure forever.",
+      "briefing_intro_zh": "欢迎来到但以理书第二章。尼布甲尼撒王做了扰心的梦，巴比伦的智者束手无策，但以理却在祷告中领受了启示。请留意他如何回应危机，以及这场梦怎样指向永恒的国度。",
+      "briefing_intro_en": "Welcome to Daniel chapter two. A troubling dream pushes King Nebuchadnezzar into a furious crisis that none of Babylon's wisest advisers can solve. As you listen, notice how Daniel meets deadly urgency with calm prayer, and how history moves toward one unshakable kingdom.",
+      "briefing_takeaway_zh": "地上的强权再辉煌，终究像金银铜铁泥的巨像一样会过去。愿你在变动不安的日子里，因着那位掌管历史、立王废王的上帝，心里得着真正的安稳。",
+      "briefing_takeaway_en": "Even the mightiest empires fade like chaff in the wind, yet the God who reveals mysteries stays sovereign over every season. May His lasting kingdom steady your heart through uncertain times.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "梦我已经忘了",
+          "modern_phrase": "我的旨意已定",
+          "bsb_phrase": "My word is final",
+          "original_term": "מִלְּתָא מִנִּי אַזְדָּא (milləṯāh minnî ʾazḏāʾ) — the decree from me is firm/final",
+          "explanation_zh": "1919年和合本沿用早期译法，把亚兰语短语译作王忘了梦。现代学者对照亚兰语与古波斯语借词 אַזְדָּא，确认其意思是王的命令已定、不可更改，这样更能准确呈现王有意以此考验术士是否真有通神本领的紧张语境。",
+          "explanation_en": "The 1919 CUV followed an older rendering suggesting the king had forgotten his dream. Modern Aramaic scholarship, recognizing the loanword ʾazḏāʾ ('assured' or 'fixed'), shows the king is actually declaring his decree irrevocable—intentionally testing whether his advisers have genuine divine insight."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "迦勒底人",
+          "modern_phrase": "占星家",
+          "bsb_phrase": "astrologers",
+          "original_term": "כַּשְׂדָּאִין (Kaśdāʾîn) — Chaldeans / learned astrologers",
+          "explanation_zh": "和合本保留了字面的族群称呼“迦勒底人”，容易让现代读者疑惑为何一个民族会和术士并列。此时该词在巴比伦宫廷中已专门指精通星象与解兆的学者阶层，现代译本译作“占星家”更能清楚传达他们在朝中的职能。",
+          "explanation_en": "The 1919 CUV translates the Aramaic word literally as the ethnic name 'Chaldeans,' which can confuse modern readers seeing it listed beside magicians and sorcerers. By this period in Babylon, the term had come to designate a specialized class of scholarly omen-readers, so 'astrologers' clearly conveys their court role."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "火窑中的坚定信仰",
+      "title_en": "Faithfulness in the Fiery Furnace",
+      "summary_zh": "巴比伦王尼布甲尼撒在杜拉平原立了一尊高大的金像，下令各族官员听见乐声便须叩拜，违令者必被抛入烈焰熊熊的火窑。沙得拉、米煞和亚伯尼歌遭占星家控告后，仍坚定表明即便上帝不施行拯救，他们也绝不祭拜金像。三人被绑着扔进烧得比平时热七倍的火窑，却安然无恙地在火中行走，身旁还出现第四位神秘身影，最终令尼布甲尼撒王公开称颂他们的上帝，并提升三人的职位。",
+      "summary_en": "King Nebuchadnezzar erects a towering golden statue on the plain of Dura and commands every official in his empire to bow down when the music sounds or be thrown into a blazing fiery furnace. Accused by astrologers, Shadrach, Meshach, and Abednego boldly tell the king that even if God does not deliver them, they will never serve his gods or worship the statue. Thrown bound into a furnace heated seven times hotter than usual, they walk unharmed alongside a mysterious fourth figure, leading the king to praise their God and promote them in Babylon.",
+      "context_zh": "本章紧接第二章巴比伦王梦境与异象的叙述，继续记录被掳犹大人在巴比伦宫廷中所面临的信仰考验。全章以第三人称讲述，围绕尼布甲尼撒王、前来控告的占星家，以及负责巴比伦省事务的沙得拉、米煞和亚伯尼歌之间的对话展开。",
+      "context_en": "Following Nebuchadnezzar's dream and Daniel's interpretation in chapter 2, this third-person narrative traces a direct test of loyalty for the Jewish exiles serving in Babylon. The main speakers are King Nebuchadnezzar, the accusing astrologers, and the three provincial officials Shadrach, Meshach, and Abednego.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "这两节是全章的信仰核心：三人既深信所事奉的上帝有能力救他们脱离火窑与王的手，又以“即或不然”宣告无条件的忠诚——无论结果如何，绝不向偶像妥协。",
+      "key_verse_note_en": "These verses form the theological heart of the chapter: the three men express confident trust that God can rescue them, yet pledge unconditional obedience—even if He does not—refusing to bow to the king's gods or statue.",
+      "briefing_intro_zh": "欢迎来到但以理书第三章。尼布甲尼撒王立了一尊高大的金像，下令所有人听见乐声就叩拜，不从者必被扔进火窑。面对强权与死亡威胁，沙得拉、米煞和亚伯尼歌会如何回应？让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to Daniel chapter three. King Nebuchadnezzar builds a towering golden statue and orders every nation in his empire to bow down or be thrown into a blazing furnace. As the music begins to play, listen to how Shadrach, Meshach, and Abednego answer the king with quiet courage.",
+      "briefing_takeaway_zh": "他们最动人的告白是“即或不然”。真正的忠诚不是交换条件，而是在烈火中依然信靠上帝。愿这份坚定，也成为你面对压力时的力量。",
+      "briefing_takeaway_en": "Their defining words are simply, even if He does not. True faithfulness does not bargain with God for rescue, and God meets His servants right inside the fire. Carry that quiet courage into your week.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "行开光之礼",
+          "modern_phrase": "敬奉礼",
+          "bsb_phrase": "the dedication",
+          "original_term": "חֲנֻכַּת (chanukkat, Aramaic) — dedication or inauguration ceremony",
+          "explanation_zh": "和合本沿用传统汉语宗教词语“开光之礼”，在现代语境中容易让读者联想到民间或佛教为神像点眼开光的仪式；亚兰文原词仅指“献礼、启用或敬奉典礼”。新译本与BSB的“敬奉礼”和“the dedication”更贴合原文平实而准确的含义。",
+          "explanation_en": "The 1919 CUV phrase echoes traditional Chinese temple-consecration language (literally a ritual of opening a statue's eyes), whereas the Aramaic noun simply denotes a formal dedication or inauguration ceremony. Modern renderings like 敬奉礼 and 'the dedication' convey the original sense clearly without unintended cultural baggage."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "好像神子",
+          "modern_phrase": "好像神明的儿子",
+          "bsb_phrase": "like a son of the gods",
+          "original_term": "בַּר־אֱלָהִין (bar-elahin, Aramaic) — a son of the gods / a divine being",
+          "explanation_zh": "和合本译作“神子”容易让现代中文读者直接理解为新约专称“上帝的儿子”（耶稣基督）。此处亚兰文没有定冠词，且出自多神信仰的巴比伦王尼布甲尼撒口中（他后来在第28节称之为“天使/使者”）；新译本“好像神明的儿子”与BSB的“like a son of the gods”更忠实地呈现了当时说话者的视角。",
+          "explanation_en": "Rendering this phrase as 神子 (Son of God) in CUV can make it sound as though the pagan king were deliberately using a Christian title. Because the Aramaic has no definite article and is spoken by polytheistic Nebuchadnezzar—who calls the figure an angel in verse 28—'好像神明的儿子' and 'like a son of the gods' more faithfully capture his perspective."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "大树异象与王的谦卑",
+      "title_en": "The Fallen Tree and a Humbled King",
+      "summary_zh": "巴比伦王尼布甲尼撒向天下各族颁布诏书，坦诚讲述自己梦见一棵参天大树被砍倒、只留树桩的异象，并请但以理为他解梦。但以理直言这大树象征王自己，劝告他以公义和怜悯断绝罪过，否则将被贬入野地七年，直到承认至高者掌管万国。十二个月后，王因自夸巴比伦的辉煌而应验了审判；七年后他举目望天，神智与王权得以恢复，并由衷颂赞永远掌权的天上之王。",
+      "summary_en": "King Nebuchadnezzar issues an imperial proclamation recounting a terrifying dream of a massive tree cut down to a banded stump, which only Daniel could interpret. Daniel reveals that the tree represents the king himself, warning him to practice justice and mercy or else be driven into the wild for seven times until he acknowledges the Most High's rule. Twelve months later, after boasting of his own might in building Babylon, the judgment falls; yet when Nebuchadnezzar finally looks up to heaven, his sanity and throne are restored, and he publicly praises the King of heaven.",
+      "context_zh": "本章以尼布甲尼撒王亲自发给天下各邦的诏书形式写就，以第一人称记录了这位骄傲君王如何经历上帝的管教与拯救。",
+      "context_en": "This chapter takes the remarkable form of an official royal decree issued by King Nebuchadnezzar himself, speaking in the first person to every nation about how the Most High humbled and restored him.",
+      "key_verse_ref": "34",
+      "key_verse_note_zh": "尼布甲尼撒在经历七年的失常与卑微后终于举目望天，这一动作标志着他从自我中心的骄傲转向承认至高者，神智恢复与赞美也由此开始。",
+      "key_verse_note_en": "After seven years of madness and humiliation, Nebuchadnezzar finally looks up to heaven—the turning point from self-centered pride to humble recognition of the Most High, ushering in both restoration and praise.",
+      "briefing_intro_zh": "这一章非常特别，是巴比伦王尼布甲尼撒亲自写给天下人的诏书。他坦诚分享自己曾因骄傲而失去理智，又在跌入谷底后重新仰望至高者。听的时候，留意那棵大树的梦境，以及谁才是真正掌管万国的王。",
+      "briefing_intro_en": "This chapter is remarkable because it reads like a personal letter from King Nebuchadnezzar himself, addressed to every nation on earth. He openly tells the story of how pride cost him his sanity and how looking up to heaven restored him. As you listen, notice who truly rules over every kingdom.",
+      "briefing_takeaway_zh": "骄傲让人以为一切成就都出于自己，却忘了掌管命运的上帝。愿我们学像被管教后的君王，时常举目望天，在谦卑中经历真正的平安与更新。",
+      "briefing_takeaway_en": "Pride convinces us we built everything by our own strength, yet real wisdom begins when we look up and acknowledge God's rule. Humility is not the end of the story, it is where restoration truly begins.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "树丕却要留在地内",
+          "modern_phrase": "但把树桩留在地里",
+          "bsb_phrase": "But leave the stump with its roots in the ground",
+          "original_term": "עִקַּר שָׁרְשׁוֹהִי (iqqar sharshohi) — Aramaic for 'stump of its roots'",
+          "explanation_zh": "1919年和合本沿用古汉语词“树丕”，现代读者很难一眼看懂它指伐树后留下的根桩。2022年译本改作“树桩”，配合BSB直译的“连根的树桩”，清晰呈现画面，也更准确地暗示王权仍有恢复的生机。",
+          "explanation_en": "The 1919 CUV uses the rare archaic term 树丕 (tree stump), which is unfamiliar to most modern Chinese readers. The 2022 translation clarifies it as 树桩 (stump), and the BSB makes the Aramaic root imagery even clearer—signaling that hope remains for the king's restoration."
+        },
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "我的聪明复归于我",
+          "modern_phrase": "恢复了神智",
+          "bsb_phrase": "my sanity was restored to me",
+          "original_term": "מַנְדְּעִי (manda'i) — Aramaic for 'my reason, understanding, sanity'",
+          "explanation_zh": "在现代汉语中，“聪明”多指才智过人，但在1919年和合本里，它用来表达神志清醒、理性健全。现代中文译作“恢复了神智”，与BSB的“恢复理智”相呼应，准确传达尼布甲尼撒从如兽失常中清醒过来的转折。",
+          "explanation_en": "In modern Chinese, 聪明 usually means 'clever,' which can obscure the 1919 CUV's intended sense of a sound mind. Both the 2022 Chinese rendering ('restored to sanity') and the BSB faithfully capture the Aramaic term describing Nebuchadnezzar's return to rational awareness."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "墙上的字与王朝倾覆",
+      "title_en": "The Writing on the Wall",
+      "summary_zh": "伯沙撒王大摆盛宴，傲慢地命人拿来从耶路撒冷圣殿掳来的器皿饮酒，并颂赞各种偶像。突然有一只人的手在粉墙上写下神秘文字，令国王惊恐失色，满朝智者却无人能解。但以理受召入宫，严词指出国王明知先王尼布甲尼撒曾因骄傲被上帝降卑却仍不谦卑，随即解读文字宣告上帝已数算并终结了巴比伦的统治；当夜伯沙撒被杀，玛代人大流士夺取了王权。",
+      "summary_en": "King Belshazzar holds a lavish feast where he arrogantly drinks from the gold and silver vessels taken from Jerusalem's temple while praising idols. A mysterious human hand suddenly writes on the palace wall, terrifying the king and stumping all of Babylon's wise men. Summoned to interpret it, Daniel rebukes Belshazzar for failing to humble himself after Nebuchadnezzar's example and declares God's verdict that his reign is numbered, weighed deficient, and divided; that very night Belshazzar is slain and Darius the Mede receives the kingdom.",
+      "context_zh": "本章位于但以理书第一至六章宫廷叙事的尾声，时间来到主前539年10月巴比伦帝国倾覆的最后一夜，紧接尼布甲尼撒时期之后。全章以第三人称叙述，核心对话在惊惶的伯沙撒王、太后与年迈而忠心的但以理之间展开。",
+      "context_en": "This chapter concludes the palace narrative cycle of Daniel 1–6, jumping decades after Nebuchadnezzar to October 539 BC on the final night of the Babylonian empire. Told by a third-person narrator, the scene centers on exchanges between the terrified King Belshazzar, the queen, and the faithful prophet Daniel.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这一节道出全章的核心控诉：伯沙撒并非单纯无知，而是明知历史教训仍蓄意亵渎圣殿器皿、颂赞无生命的神明，却拒绝尊崇掌握他生命气息的至高上帝。",
+      "key_verse_note_en": "This verse captures the heart of the indictment: Belshazzar deliberately profanes the temple vessels and praises lifeless idols while refusing to honor the God who holds his very breath and ways.",
+      "briefing_intro_zh": "欢迎来到但以理书第五章。这一章发生在巴比伦最后的夜晚。伯沙撒王摆设盛宴，用圣殿器皿畅饮，却突然看见粉墙上有人写字。请留意但以理如何拒绝赏赐，向骄傲的君王宣读上帝的判决。",
+      "briefing_intro_en": "Welcome to Daniel chapter five, set on the final night of the Babylonian empire. As King Belshazzar feasts and drinks from the sacred vessels of Jerusalem's temple, a mysterious hand writes on the palace wall. Listen closely as Daniel refuses the king's rewards and delivers God's sobering verdict.",
+      "briefing_takeaway_zh": "世上的国度再强盛，终究有尽头。这一章提醒我们，生命的气息都在上帝手中。愿我们远离骄傲，存谦卑的心尊崇那位永恒的主。",
+      "briefing_takeaway_en": "Even the greatest earthly empires have an expiration date. Chapter five reminds us that our very breath rests in God's hands, inviting us to walk humbly and honor the King who reigns forever.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "他里头有圣神的灵",
+          "modern_phrase": "他里面有圣洁神明的灵",
+          "bsb_phrase": "has the spirit of the holy gods in him",
+          "original_term": "רוּחַ אֱלָהִין קַדִּישִׁין (Aramaic, ruach elahin qaddishin) — spirit of the holy gods",
+          "explanation_zh": "1919年和合本的“圣神”在现代中文语境中容易被误读为“圣灵”。现代译本和BSB忠实还原了亚兰文复数词意，清楚呈现这位巴比伦太后是以多神信仰的视角在形容但以理的非凡智慧。",
+          "explanation_en": "The 1919 CUV wording can sound like a title for the Holy Spirit in modern Chinese usage. Modern Chinese and BSB preserve the plural Aramaic phrasing, clarifying that the Babylonian queen is speaking from a polytheistic perspective about the extraordinary spirit within Daniel."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "你心仍不自卑",
+          "modern_phrase": "仍不谦卑",
+          "bsb_phrase": "have not humbled your heart",
+          "original_term": "שְׁפֵל (Aramaic, shephel) — to lower or humble one's heart",
+          "explanation_zh": "在1919年和合本时代，“自卑”指在神面前放低身段、主动谦卑，但现代汉语里“自卑”几乎专指缺乏自信的负面心理。现代译本改译为“仍不谦卑”，搭配BSB的“have not humbled your heart”，更准确地传达了但以理对君王傲慢态度的责备。",
+          "explanation_en": "In 1919 Chinese, the phrase meant humbling oneself, whereas today it almost exclusively denotes a psychological inferiority complex. The modern rendering and BSB clarify that Daniel is rebuking the king for refusing to humble himself before God."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "狮子坑里的忠心与拯救",
+      "title_en": "Faithfulness and Rescue from the Lions’ Den",
+      "summary_zh": "大流士王设立总督和总长治理全国，因但以理心智非凡、诚实可靠，打算委以重任。嫉妒他的同僚找不到政务上的把柄，便诱使王签署不可更改的禁令，禁止三十天内向王以外的神明或人祷告；但以理却照常每日三次面向耶路撒冷祷告，最终被扔进狮子坑。上帝差遣天使封住狮子的口，保全了无辜信靠祂的但以理，王随即将诬告者投入坑中，并传谕全国敬畏但以理那位永活长存的上帝。",
+      "summary_en": "King Darius appoints 120 satraps and three administrators over his kingdom, planning to put the extraordinary and trustworthy Daniel in charge of everything. Unable to find any fault in his work, jealous officials trick the king into signing an irrevocable thirty-day decree banning prayer to any god or person except the king, yet Daniel keeps praying three times a day toward Jerusalem and is thrown into the lions' den. God sends his angel to shut the lions' mouths and rescue his innocent servant, leading Darius to punish the false accusers and decree that every nation revere Daniel's living God.",
+      "context_zh": "本章是《但以理书》叙事部分的高潮与收束，政权已从巴比伦转为玛代和波斯统治下的大流士时期。全章以第三人称叙述，穿插了嫉妒官员的合谋、大流士王的对话与谕旨，以及但以理的回应。",
+      "context_en": "This chapter concludes the narrative section of Daniel, set after power has shifted to the reign of Darius under the law of the Medes and Persians. A third-person narrator recounts the events, quoting the conspiring officials, King Darius's words and decree, and Daniel's reply.",
+      "key_verse_ref": "26-27",
+      "key_verse_note_zh": "大流士王的谕旨道出了全章的核心：地上君王的禁令终会受限，唯有但以理的上帝永活长存，祂的国度永不灭亡，并且亲自庇护和拯救信靠祂的人。",
+      "key_verse_note_en": "King Darius's decree captures the heart of the chapter: human decrees are limited, but Daniel's God is the living God whose kingdom endures forever and who actively rescues those who trust him.",
+      "briefing_intro_zh": "欢迎来到但以理书第六章。狮子坑的故事家喻户晓，但它最动人的地方，是一位忠心仆人日复一日的坚持。听的时候，请留意但以理如何面对陷害，以及上帝如何在绝境中彰显祂永不灭亡的国度。",
+      "briefing_intro_en": "Welcome to Daniel chapter six. The lions' den is one of the best-known stories in the Bible, yet at its heart is a portrait of quiet, daily faithfulness under pressure. As you listen, notice how Daniel responds to an unjust trap, and how a worried king comes to honor the living God.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的忠诚往往是在日常的祷告与正直中练就的。人的律令终会过去，但永活的上帝始终掌权，祂也必护庇信靠祂的人。",
+      "briefing_takeaway_en": "This chapter reminds us that steady courage grows out of ordinary, faithful habits like daily prayer and integrity. Human decrees pass away, but the living God endures forever and faithfully watches over those who trust him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "寻找但以理误国的把柄，为要参他",
+          "modern_phrase": "在但以理的政务中找把柄控告他",
+          "bsb_phrase": "sought a charge against Daniel concerning the kingdom",
+          "original_term": "Aramaic עִלָּה (illah) — pretext, legal ground for accusation",
+          "explanation_zh": "1919年和合本借用了旧式官场用语「参他」（上奏弹劾）和「误国」，对今天的读者稍显隔膜。新译本与BSB更直白地还原了亚兰文原意：对手是在但以理的公务中寻找可以指控他的依据。",
+          "explanation_en": "The 1919 CUV uses older imperial-era phrasing—such as 参他 (formally impeaching an official) and 误国 (harming the state)—which can feel opaque today. Modern Chinese and BSB bring out the Aramaic meaning directly: rivals were looking for a legal charge against Daniel's administration."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "你所常事奉的神，他必救你。",
+          "modern_phrase": "愿你一直事奉的上帝拯救你！",
+          "bsb_phrase": "May your God, whom you serve continually, deliver you!",
+          "original_term": "Aramaic שֵׁיזִב (shezib) — to rescue, deliver (imperfect used as a wish in context)",
+          "explanation_zh": "和合本译作肯定的语气「他必救你」，容易让人以为大流士此刻已确信结果，与第20节他凄声询问「有没有救你」略显张力。现代中文译本与BSB将亚兰文动词译为祝愿式的「愿……拯救你」，更贴合王当夜彻夜焦虑却怀抱盼望的心境。",
+          "explanation_en": "The 1919 CUV renders the Aramaic verb as a firm promise ('he will surely deliver you'), which sits uneasily beside Darius's anxious question in verse 20. Both cmncbs and BSB translate it as an earnest wish ('May your God... deliver you!'), capturing the king's troubled hope far more accurately."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "四兽异象与人子国度",
+      "title_en": "Four Beasts and the Son of Man",
+      "summary_zh": "在巴比伦王伯沙撒元年，但以理在夜间异象中看见四股风搅动大海，四只不同的巨兽相继从海中上来，其中第四兽极其恐怖，并长出狂傲的小角逼迫圣民。随后他看见亘古长存者设立火焰宝座施行审判，毁灭那兽，并有一位像人子的驾云来到祂面前，领受永不灭亡的国度与权柄。天使向惊惶的但以理解释，四兽代表将要兴起的四个王和国度，而尽管小角一时掌权，至高者的圣民最终必承受永恒的国度。",
+      "summary_en": "In the first year of King Belshazzar of Babylon, Daniel receives a night vision of four winds churning the great sea and four distinct beasts rising out of it, culminating in a terrifying fourth beast with an arrogant little horn that wages war against the saints. He then sees the Ancient of Days convene a fiery heavenly court to judge the beasts and One like the Son of Man come with the clouds to receive an everlasting dominion. An attendant interprets the vision: the four beasts represent earthly kings and kingdoms, and though the arrogant king temporarily prevails, the saints of the Most High will ultimately inherit the eternal kingdom.",
+      "context_zh": "本章开启了但以理书的下半部分（7至12章的异象记载），叙述转为但以理的第一人称记录。按时间顺序，这个异象发生在第六章狮子坑事件之前，即巴比伦王伯沙撒元年。",
+      "context_en": "This chapter opens the second half of Daniel (chapters 7–12), which shifts from historical narratives to Daniel's own first-person accounts of his visions. Chronologically, it takes place earlier than chapter 6, during the first year of King Belshazzar of Babylon.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "全章高潮从凶猛的世上政权转向天上的荣光：这位像人子的驾着天云来到亘古长存者面前，领受各国、各邦、各语种之人的事奉，以及永不灭亡的国度。",
+      "key_verse_note_en": "The vision turns decisively from terrifying earthly empires to heavenly glory, as One like the Son of Man receives everlasting dominion, glory, and kingship over people of every nation and language.",
+      "briefing_intro_zh": "欢迎来到但以理书第七章。从这里开始，全书进入异象部分。时间回到伯沙撒王元年，但以理在梦中看见四只巨兽兴起，也看见亘古长存者施行审判，将永恒国度赐给像人子的那位。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Daniel chapter seven, where the book shifts from court stories to sweeping visions. Set back in the first year of King Belshazzar, Daniel dreams of four rising beasts, a fiery heavenly court, and One like the Son of Man receiving an everlasting kingdom. Let's listen in.",
+      "briefing_takeaway_zh": "世上的强权看似凶猛不可一世，但历史最终在亘古长存者手中。无论眼前的风雨有多大，神的圣民终将领受那永不震动、永不灭亡的国度。",
+      "briefing_takeaway_en": "Earthly empires may look fierce and unstoppable, yet the final gavel belongs to the Ancient of Days. In the end, His saints inherit a kingdom that will never pass away or be destroyed.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "问他这一切的真情",
+          "modern_phrase": "问他这些事的意思",
+          "bsb_phrase": "I asked him the true meaning of all this",
+          "original_term": "יַצִּיבָא (yatsiva, Aramaic) — certainty, truth, true meaning",
+          "explanation_zh": "和合本的“真情”在1919年汉语中指“真实情况或确切含义”，但在现代汉语里很容易被误读为“真诚的感情”。新译本与BSB明确译为“意思”和“true meaning”，更准确地传达但以理是在求问异象背后的真正解释。",
+          "explanation_en": "In 1919 Chinese, the CUV rendering “真情” meant the reliable truth or real significance, but to modern readers it more often suggests genuine affection. Rendering it as “意思” (meaning) alongside BSB's “true meaning” faithfully captures Daniel asking for the accurate interpretation of his vision."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "一载、二载、半载",
+          "modern_phrase": "三年半",
+          "bsb_phrase": "a time, and times, and half a time",
+          "original_term": "עִדָּן וְעִדָּנִין וּפְלַג עִדָּן (iddan ve-iddanin u-felag iddan, Aramaic) — a time, two times, and half a time",
+          "explanation_zh": "BSB忠实保留了亚兰文的字面习语“a time, and times, and half a time”，和合本则采用较古雅的“一载、二载、半载”。现代中文译本直接将其含义清楚地译为“三年半”，帮助读者立刻理解这段受迫害时期的长度，而无需停下来揣测“载”的古义。",
+          "explanation_en": "While BSB preserves the literal Aramaic idiom “a time, and times, and half a time” and CUV uses the archaic term “载”, the modern Chinese version plainly clarifies the duration as “三年半” (three and a half years), making the appointed limit of the oppression immediately clear."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "绵羊与山羊的异象",
+      "title_en": "The Vision of the Ram and Goat",
+      "summary_zh": "但以理在乌莱河畔看见一只双角公绵羊被来自西面的独角公山羊击倒，大角折断后长出四个角，其中又兴起一个小角，狂妄地攻击圣所并废除日常的祭。随后，圣者宣告这种践踏将持续两千三百个昼夜，直到圣所洁净。天使加百列奉命向但以理解释，这些动物象征玛代、波斯、希腊与随后兴起的四国，以及一个诡计多端、攻击万君之君却终必非因人手而灭亡的王。",
+      "summary_en": "Beside the Ulai Canal, Daniel sees a two-horned ram overthrown by a swift goat from the west, whose large horn breaks into four horns, from which a little horn rises to attack the sanctuary and halt the daily sacrifice. A holy one declares that this trampling will last 2,300 evenings and mornings before the sanctuary is restored. The angel Gabriel then interprets the symbols as Media and Persia, Greece and four subsequent kingdoms, and an insolent king who opposes the Prince of princes yet will be broken without human hands.",
+      "context_zh": "本章记述了但以理在伯沙撒王执政第三年亲自看见的异象，时间大约在第七章的异象两年之后、巴比伦于主前539年陷落前十多年。书中在此用第一人称展开，进一步说明玛代波斯与希腊列国的兴衰。",
+      "context_en": "Set in the third year of King Belshazzar—about two years after chapter 7 and over a decade before Babylon fell in 539 BC—this chapter recounts a vision Daniel saw in the first person beside the Ulai Canal in Susa. It expands the earlier vision by adding fresh detail about the kingdoms of Media-Persia and Greece.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "这一节揭示了整个异象最核心的安慰：无论那位狂妄的王多么擅长阴谋诡计、甚至公然敌挡万君之君，他的结局早已注定，终必被非人手之力彻底击垮。",
+      "key_verse_note_en": "This verse captures the central reassurance of the vision: no matter how shrewdly this arrogant king deceives and destroys—even daring to oppose the Prince of princes—his downfall is certain and will come without human hands.",
+      "briefing_intro_zh": "欢迎来到但以理书第八章。但以理在乌莱河畔看见公绵羊与公山羊争战的新异象，天使加百列随后亲自为他解释。倾听这一章时，请留意嚣张的强权终究有限，而上帝始终掌管历史的方向。",
+      "briefing_intro_en": "Welcome to Daniel chapter eight. Beside the Ulai Canal in Susa, Daniel sees a vivid vision of a ram and a goat in fierce battle, and the angel Gabriel steps in to explain it. As you listen, notice how earthly power looks overwhelming, yet God remains fully in charge.",
+      "briefing_takeaway_zh": "这一章提醒我们，无论强权多么狂妄，都有其限度。正如异象所揭示的，那位攻击万君之君的王终必被击垮，且并非出自人手。愿这份确据带给你平安。",
+      "briefing_takeaway_en": "This chapter reminds us that no arrogant power lasts forever. Even a ruler who opposes the Prince of princes will finally be broken, not by human hands. Let that quiet truth steady your heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "高及天象之君",
+          "modern_phrase": "与天军的统帅比高",
+          "bsb_phrase": "even to the Prince of the host",
+          "original_term": "שַׂר־הַצָּבָא (sar-hatsava) — Commander or Prince of the army/host",
+          "explanation_zh": "和合本沿用较古雅的“天象”，容易让现代读者只联想到天文星辰。新译本“天军的统帅”和 BSB 的 “Prince of the host” 更准确地传达了希伯来文中的军事意象，凸显上帝是率领天军的元帅。",
+          "explanation_en": "The 1919 CUV phrase meaning “astronomical phenomena” can steer modern readers toward purely celestial imagery. Both the modern Chinese “Commander of heaven’s army” and BSB’s “Prince of the host” faithfully convey the Hebrew military title for God leading the heavenly host."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "二千三百日",
+          "modern_phrase": "两千三百个昼夜",
+          "bsb_phrase": "2,300 evenings and mornings",
+          "original_term": "עֶרֶב בֹּקֶר (erev boqer) — evening and morning",
+          "explanation_zh": "和合本将原文简写为“二千三百日”，虽然易于阅读，却略去了希伯来文字面上的表达。现代译本“两千三百个昼夜”与 BSB 的 “2,300 evenings and mornings” 忠实保留了早晚献祭周期的细节，方便读者深入理解经文背景。",
+          "explanation_en": "The 1919 CUV condenses the Hebrew phrase simply to “2,300 days,” smoothing over its literal wording. Rendering it as “2,300 evenings and mornings” preserves the original Hebrew phrasing and helps readers notice its connection to the daily evening and morning sacrifices."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "认罪祷告与七十个七",
+      "title_en": "Prayer of Confession and Seventy Weeks",
+      "summary_zh": "大流士统治元年，但以理从经书中读到先知耶利米关于耶路撒冷荒凉七十年的预言，便禁食、披麻蒙灰，为自己和全族人的罪向上帝诚恳认罪。他并非倚靠自己的义行，而是单单祈求守约施慈爱的上帝因着大怜悯眷顾荒凉的圣城与圣所。祷告尚未结束，天使加百列便奉命疾飞而来，传达“七十个七”的信息，宣告上帝必终结叛逆与罪恶，带来永远的公义，尽管其间仍将经历艰难、杀害与荒凉。",
+      "summary_en": "In the first year of Darius's reign, Daniel learns from Jeremiah's writings that Jerusalem's desolation will last seventy years, and he responds with fasting, sackcloth, ashes, and a humble prayer of confession for his people. Appealing not to Israel's righteousness but solely to God's covenant faithfulness and great compassion, Daniel pleads for the restoration of the desolate sanctuary and city. While he is still praying, the angel Gabriel arrives swiftly with the prophecy of seventy weeks, unveiling God's decreed plan to end sin and bring everlasting righteousness despite coming trials and desolations.",
+      "context_zh": "本章发生在玛代人大流士被立为迦勒底国王的第一年，由但以理以第一人称记录他读经后的禁食祷告，以及此前异象中的天使加百列前来讲解的新启示。",
+      "context_en": "Set in the first year of Darius the Mede's rule over the Chaldeans, this chapter presents Daniel's first-person prayer prompted by reading Jeremiah, followed by a direct explanation from the angel Gabriel whom he had seen in an earlier vision.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "这两节揭示了但以理祷告的核心根基：他毫不掩饰民族的罪过，也不倚靠任何人的义行，只单单恳求上帝因自己的名和极大的怜悯而垂听、赦免并行动。",
+      "key_verse_note_en": "These verses reveal the heart of Daniel's prayer: without excusing Israel's sin or claiming any personal merit, he asks God to hear, forgive, and act solely out of great compassion and for the sake of His own name.",
+      "briefing_intro_zh": "大流士元年，但以理读到耶利米预言耶路撒冷荒凉七十年，便禁食披麻，为同胞认罪祈求。听这一章时，请留意他只倚靠上帝的怜悯，也听听天使加百列如何带来七十个七的盼望。",
+      "briefing_intro_en": "In the first year of Darius, Daniel reads Jeremiah's prophecy that Jerusalem's desolation will last seventy years and turns to God in fasting and heartfelt confession. As you listen, notice that Daniel appeals solely to God's mercy—and hear Gabriel's swift answer revealing seventy weeks.",
+      "briefing_takeaway_zh": "但以理刚开口祷告，上帝的答复就已发出。无论局势多艰难，祂总垂听谦卑的认罪，按祂的怜悯与公义，成就终结罪恶、带来永义的计划。",
+      "briefing_takeaway_en": "Before Daniel even finished speaking, God's answer was already on the way. In every season of waiting, God hears humble confession and works out His merciful plan to end sin and bring everlasting righteousness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "并膏至圣者",
+          "modern_phrase": "膏抹至圣所",
+          "bsb_phrase": "to anoint the Most Holy Place",
+          "original_term": "קֹדֶשׁ קָדָשִׁים (qodesh qodashim) — the Most Holy Place / Holy of Holies",
+          "explanation_zh": "1919年和合本按一种传统释义译作指人的“至圣者”，而希伯来原文这一短语在旧约中几乎总是指圣殿中最里面的“至圣所”。现代译本与BSB的译法更贴近原词通常的用法，并与本节前文“圣城”的语境相呼应。",
+          "explanation_en": "The 1919 CUV follows one traditional interpretation by rendering this as a person ('Most Holy One'), whereas in the Old Testament this Hebrew phrase almost always designates the inner sanctuary, the 'Most Holy Place.' Both the modern Chinese version and BSB reflect the phrase's standard sense and connect naturally with the 'holy city' mentioned earlier in the verse."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "那行毁坏可憎的如飞而来",
+          "modern_phrase": "在圣殿里设立带来毁灭的可憎之物",
+          "bsb_phrase": "on the wing of the temple will come the abomination that causes desolation",
+          "original_term": "כְּנַף שִׁקּוּצִים מְשֹׁמֵם (kenaph shiqqutsim meshomem) — wing/pinnacle of abominations causing desolation",
+          "explanation_zh": "原文“翅膀”（kenaph）在此既可理解作圣殿的翼楼或高处，和合本却意译为“如飞而来”，且“行毁坏可憎的”在现代汉语中颇为晦涩。现代中文与BSB将其分别明晰地译为圣殿中的位置以及“带来毁灭的可憎之物”，让读者一眼看清其指代圣殿被玷污的画面。",
+          "explanation_en": "The 1919 CUV renders the Hebrew word for 'wing' (kenaph) as 'comes flying,' and uses an opaque literary phrase for the abomination itself. Modern Chinese and BSB clarify both the architectural setting in the temple and the meaning of 'the abomination that causes desolation,' making the image of temple defilement far easier to grasp."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "底格里斯河边的异象",
+      "title_en": "A Vision by the Tigris River",
+      "summary_zh": "但以理禁食悲伤三个星期后，在底格里斯河边看见一位身穿细麻衣、威严耀眼的使者，惊吓得浑身无力、俯伏在地。使者两次抚摸并加添他力量，告诉他从第一天谦卑祷告起，上帝就已垂听并差派使者回应。使者也揭示了地上的冲突背后存在真实的属灵争战：他曾被波斯国的守护者拦阻二十一日，得天使长米迦勒相助，如今要将关乎以色列将来的真理告知但以理。",
+      "summary_en": "After three weeks of mourning and fasting, Daniel sees a radiant man dressed in linen beside the Tigris River and collapses in weakness. The heavenly messenger touches and strengthens him repeatedly, assuring Daniel that his prayer was heard from the very first day he humbled himself before God. He also unveils an unseen spiritual conflict—delayed twenty-one days by the prince of Persia until Michael came to help—before preparing to reveal what will happen to Daniel's people.",
+      "context_zh": "但以理书第十章开启了全书最后的异象（十至十二章），背景是波斯王塞鲁士执政第三年，即主前536年，被掳归回的谕令已经颁布。全章由但以理以第一人称叙述，记录他在河边与天上使者的相遇。",
+      "context_en": "Chapter 10 opens Daniel's final vision (chapters 10–12) in the third year of King Cyrus of Persia, around 536 BC, after the decree ending the exile. Daniel speaks in the first person as he describes an overwhelming encounter with a heavenly messenger.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这节经文带来莫大的安慰：上帝并非迟迟不听祷告，而是从但以理谦卑立志的第一天就已经垂听，并已差遣使者行动。",
+      "key_verse_note_en": "This verse offers deep reassurance: God did not ignore Daniel's three weeks of waiting—his prayer was heard from the very first day, and the answer was already on the way.",
+      "briefing_intro_zh": "欢迎来到但以理书第十章。这一章带我们来到波斯王塞鲁士第三年的底格里斯河边。刚刚结束三个星期悲伤禁食的但以理，将遇见一位耀眼的使者，听见一个关于祷告蒙应允与幕后属灵争战的震撼启示。",
+      "briefing_intro_en": "Welcome to Daniel chapter ten. After three weeks of mourning and fasting beside the Tigris River, Daniel encounters a radiant messenger who unveils what happens behind the scenes when we pray. As you listen, notice how gently God restores a trembling servant before revealing the future.",
+      "briefing_takeaway_zh": "但以理的经历提醒我们，即使答案看似迟延，你的祷告从第一天起就已被上帝垂听。愿这章赐给你刚强和平安，记住在看不见之处，上帝仍在掌权。",
+      "briefing_takeaway_en": "Daniel's vision reminds us that delayed answers are never ignored prayers. From the very first day you humble yourself before God, you are heard—so take heart, be strong, and rest in his peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "在你神面前刻苦己心",
+          "modern_phrase": "你在上帝面前谦卑地",
+          "bsb_phrase": "humble yourself before your God",
+          "original_term": "הִתְעַנּוֹת (hitanot) — to humble oneself, often through fasting",
+          "explanation_zh": "和合本的“刻苦己心”在百年前准确表达了禁食克己的传统用法，但现代读者容易误解为自我折磨；现代译本的“谦卑地”与BSB的“humble yourself”更清晰地传达了但以理在上帝面前谦卑寻求的心态。",
+          "explanation_en": "While the 1919 CUV phrase '刻苦己心' historically conveyed self-denial in fasting, modern readers may mistake it for painful self-punishment; both the modern Chinese rendering and the BSB clearly express the humble heart posture behind the Hebrew verb."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "波斯国的魔君",
+          "modern_phrase": "波斯国的守护者",
+          "bsb_phrase": "the prince of the kingdom of Persia",
+          "original_term": "שַׂר (sar) — prince, ruler, or spiritual authority",
+          "explanation_zh": "希伯来原文只用“sar”（首领、君王），同一词根也用来称呼米迦勒。和合本加上“魔”字以点明其敌对角色，而现代译本与BSB更贴近原文，让读者看见幕后列国属灵权势的本意。",
+          "explanation_en": "The Hebrew word sar simply means 'prince' or 'ruler,' the same root used for Michael in this very verse. While the 1919 CUV interprets the opposing spirit by adding 'demon' (魔), the modern Chinese and BSB renderings stay closer to the text's picture of spiritual rulers behind earthly nations."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "列国兴衰与圣约坚守",
+      "title_en": "Rising Kings and Faithful Resistance",
+      "summary_zh": "本章详述一连串即将发生的王朝更迭：波斯诸王之后，希腊的强王兴起却迅速分裂，南方王与北方王随即展开漫长的联盟、欺诈与交战。其中一位卑鄙而骄狂的北方王亵渎圣所、废除日常献祭，并以花言巧语笼络背约之人，但认识上帝的智者仍坚毅反抗，在试炼中被熬炼净化。全章反复强调一切都有所定的时间，最终那自高自大者必在无人相助中灭亡。",
+      "summary_en": "This chapter sweeps through a detailed succession of rulers, from Persian kings and a mighty Greek king whose empire splits into four, to a long struggle of alliances, betrayal, and warfare between the kings of the South and the North. A despicable, deceitful ruler rises to desecrate the temple fortress, abolish the daily sacrifice, and flatter covenant breakers, yet the people who know God resist and the wise are refined through suffering. Through it all, events move strictly toward an appointed time, ending with the arrogant king meeting his ruin with no one to help him.",
+      "context_zh": "紧接第十章的异象，天上的使者继续向但以理启示未来的局势，并在开头提到自己曾在玛代人大流士元年帮助、护卫天使长米迦勒。",
+      "context_en": "Continuing the revelation begun in chapter 10, the heavenly messenger speaks directly to Daniel after noting how he stood up in the first year of Darius the Mede to strengthen and protect Michael.",
+      "key_verse_ref": "32",
+      "key_verse_note_zh": "在强权与欺诈压境时，这节经文道出了本章的核心分水岭：有人受花言巧语引诱而背约，真正认识上帝的人却能奋起抵抗。",
+      "key_verse_note_en": "Amid political intrigue and intense pressure, this verse names the chapter's moral turning point: while flattery corrupts those who break the covenant, those who know their God stand firm.",
+      "briefing_intro_zh": "欢迎来到但以理书第十一章。天上的使者向但以理展开一幅跨越百年的历史画卷，从波斯、希腊一直讲到南北两王的反复交锋。听的时候，请特别留意谁才是真正掌管所定的时间的那一位。",
+      "briefing_intro_en": "Welcome to Daniel chapter eleven. Here, the heavenly messenger unfolds a sweeping timeline of empires, alliances, and betrayals, moving from Persia and Greece into the long rivalry between North and South. As you listen, watch for the quiet thread running underneath it all: history still moves on God's appointed time.",
+      "briefing_takeaway_zh": "强权再耀武扬威，也终有散场的时候；惟有真正认识上帝的人，能在动荡中站稳脚步。今天，无论你面对怎样的局势，愿你依然在所定的时间里信靠他。",
+      "briefing_takeaway_en": "Even the fiercest rulers eventually come to an end, with no one left to help them. Yet those who know their God stand firm. Rest in that quiet confidence today: your times remain securely in His hands.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "吃王膳的，必败坏他",
+          "modern_phrase": "遭亲信暗算",
+          "bsb_phrase": "Those who eat from his provisions will seek to destroy him",
+          "original_term": "אֹכְלֵי פַת־בָּגוֹ (okhlei pat-bago) — those who eat his royal fare / trusted inner circle",
+          "explanation_zh": "和合本直译的“吃王膳的”带有文言色彩，现代读者未必立刻明白这是指宫廷中的亲信与心腹。现代译本意译为“遭亲信暗算”，结合BSB的“从他供给中同食的人”，清楚点出这场失败源于内部亲近者的背叛。",
+          "explanation_en": "The 1919 CUV preserves the classical idiom literally as those eating the king's royal fare, which can feel obscure to modern readers. Rendering the sense as betrayal by close confidants alongside the BSB's clear phrasing shows immediately that the downfall comes from trusted insiders."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "设立那行毁坏可憎的",
+          "modern_phrase": "设立带来毁灭的可憎之物",
+          "bsb_phrase": "set up the abomination of desolation",
+          "original_term": "הַשִּׁקּוּץ מְשֹׁמֵם (hashiqquz meshomem) — the desolating abomination",
+          "explanation_zh": "和合本的“行毁坏可憎的”语序较古奥，容易让人误以为单指某个作恶的人。现代译本译作“带来毁灭的可憎之物”，与BSB呼应，准确传达出这是被安放在圣所中、引发亵渎与荒凉的可憎偶像或器物。",
+          "explanation_en": "In the 1919 CUV, the phrase can sound like an ambiguous reference to a person doing terrible things. By clarifying it as a detestable object that brings destruction, modern Chinese and the BSB better capture the Hebrew phrase for a sacrilege set up in the sanctuary."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "复活应许与末后安息",
+      "title_en": "Resurrection and Rest at the End",
+      "summary_zh": "但以理书最后一章宣告，在开国以来从未有过的灾难时期，天使长米迦勒必挺身守护神的子民，凡名字记在册子上的必得拯救，许多长眠地下的人必醒过来，各得永生或蒙受羞辱。接着，河岸两人中的一位提问，身穿细麻衣、站在河水之上的人向天起誓，指明这一切必在三年半及圣民受熬炼后成就，而恶人不明白，只有智者能明白。最后，但以理受嘱托将书封起来并坚持到底，他必得到安息，在末后的日子起来承受自己的产业。",
+      "summary_en": "The closing chapter of Daniel foretells an unprecedented time of distress when the great prince Michael rises to defend God's people, delivering everyone written in the book and awakening many who sleep in the dust to everlasting life or shame. Two figures standing on opposite banks of the river look on as one asks the man in linen how long until these wonders end, and he swears by Him who lives forever that it will be a time, times, and half a time, purifying the wise while the wicked refuse to understand. Although Daniel does not grasp every detail or timetable—including the 1,290 and 1,335 days—he is told to seal the words, remain faithful until the end, rest in peace, and rise to receive his inheritance.",
+      "context_zh": "本章是但以理书的最后一章，延续他在底格里斯河边领受的最终异象（第10至12章）。此前讲述列国兴衰的天使在此作出结语，随后但以理又看见河两岸的两人与河水之上身穿细麻衣的人对话。",
+      "context_en": "This is the concluding chapter of Daniel, bringing to a close the final vision Daniel received beside the Tigris River (chapters 10–12). After summarizing the coming crisis and resurrection, the heavenly messenger gives way to a solemn oath from the man in linen, witnessed by two others across the river.",
+      "key_verse_ref": "2-3",
+      "key_verse_note_zh": "这两节是整部旧约中最清晰的复活宣告之一，表明神的拯救不止于今生的患难，更指向永恒的生命与公义的荣耀。",
+      "key_verse_note_en": "These verses form one of the clearest declarations of bodily resurrection in the Old Testament, showing that God's deliverance reaches beyond earthly trials into everlasting life and glory.",
+      "briefing_intro_zh": "欢迎来到但以理书第十二章，这也是全书的尾声。前面我们走过了列国兴衰与艰难争战，而今天，神将我们的目光带向超越死亡的复活与希望。请留意神如何回应但以理的疑问，又给他怎样温暖的应许。",
+      "briefing_intro_en": "Welcome to Daniel chapter twelve, the grand finale of the book. After chapters of shifting empires and deep distress, God lifts our eyes beyond death itself to the promise of resurrection. Listen for how he answers Daniel's unanswered questions and speaks peace over his future.",
+      "briefing_takeaway_zh": "也许我们像但以理一样，看不透所有的困惑和时间表。但神没有要我们猜透一切，只温柔地呼召我们坚持到底，安歇在他里面，等候承受永恒的产业。",
+      "briefing_takeaway_en": "Like Daniel, we rarely see the full timetable of God's plans. Yet we are not asked to decode every mystery, only to walk faithfully to the end, rest in his peace, and trust that our promised inheritance awaits.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "来往奔跑，知识就必增长",
+          "modern_phrase": "四处探究，因而知识必增多",
+          "bsb_phrase": "roam to and fro, and knowledge will increase",
+          "original_term": "יְשֹׁטְטוּ (yeshoteitu, from שׁוּט) — to roam or search eagerly to and fro",
+          "explanation_zh": "和合本忠实直译作“来往奔跑”，当代读者容易误以为是形容交通发达或四处奔波。其实希伯来文动词原意包含急切地四处搜寻、查考；现代中文译文以“四处探究，因而知识必增多”呈现，再对照BSB的字面表达，更清楚说明这里指许多人努力探求这书卷的真理与奥秘。",
+          "explanation_en": "The 1919 CUV translates the verb literally as '来往奔跑' (running back and forth), which modern readers often mistake for hurried travel. The underlying Hebrew carries the sense of eagerly searching everywhere; cmncbs clarifies this causal link as investigating widely so that knowledge increases, while BSB preserves the vivid idiom 'roam to and fro.'"
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "一载、二载、半载",
+          "modern_phrase": "三年半",
+          "bsb_phrase": "a time, and times, and half a time",
+          "original_term": "לְמוֹעֵד מוֹעֲדִים וָחֵצִי (le-mo'ed mo'adim va-chetzi) — an appointed time, two times, and a half",
+          "explanation_zh": "和合本保留古雅量词“载”，读作“一载、二载、半载”，虽然贴合希伯来文的节奏，却让当代读者颇费思量。现代中文译文直接译为“三年半”，对照BSB的“a time, and times, and half a time”，既显明这里指一段受神定准、有限期的熬炼时期，也让文意一目了然。",
+          "explanation_en": "While the 1919 CUV faithfully mirrors the Hebrew cadence using the archaic literary unit '载' (year), the phrase often sounds cryptic to contemporary Chinese readers. Modern Chinese renders it directly as 'three and a half years,' which paired with BSB's literal 'a time, and times, and half a time' immediately clarifies that this trial is a finite season appointed by God."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "book_id": "JAS",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "雅各如同一位充满牧者心肠的智慧导师，提醒分散在外的信徒：真实的信心绝不止于口头宣告，而是在试炼、言语、财富与彼此相爱中活出与神一致的生命。",
+    "big_idea_en": "With the voice of a wise pastor, James reminds scattered believers that genuine faith never stops at words, but proves itself through consistent love, integrity, and endurance in everyday life.",
+    "author_date_zh": "主的弟弟雅各，耶路撒冷教会的公认领袖。写作时间约在公元44至49年（希律亚基帕迫害之后、耶路撒冷会议之前），很可能是在耶路撒冷写成，是新约中最早的书卷之一。",
+    "author_date_en": "James, the brother of Jesus and recognized leader of the Jerusalem church. Written from Jerusalem around AD 44–49 (after Herod Agrippa's persecution and before the Jerusalem Council), making it perhaps the earliest book of the New Testament.",
+    "setting_zh": "本书写给因司提反殉道后的迫害而分散各地的犹太基督徒，他们侨居于希腊罗马世界早已形成的犹太散居社群之中。这些信徒在异乡承受着经济上的欺压与因信仰基督而来的羞辱，教会内部也出现偏待富人、彼此争竞等张力。信中频繁出现的炎热太阳、咸甜泉水、无花果与橄榄、秋雨春雨等巴勒斯坦意象，呼应了作者扎根耶路撒冷的视角。",
+    "setting_en": "James writes to Jewish Christians scattered by the persecution following Stephen's stoning, living among established Jewish Diaspora communities across the Greco-Roman world. These believers faced economic exploitation and hostility for their allegiance to Christ, alongside internal tensions such as favoritism toward the wealthy and interpersonal strife. Frequent allusions to Palestine—scorching heat, salty springs, figs, olives, grapevines, and early and later rains—reflect the author's perspective from Jerusalem.",
+    "literary_guide_zh": "雅各书属于普通书信，却极具旧约智慧文学与犹太教牧讲道的色彩，也深刻呼应了耶稣在登山宝训中的教导。全书节奏明快、比喻鲜活，常以简短的命令、反问和假想对话推动论述，将日常伦理融入对“全备、使人自由之律法”的顺服。阅读时不必拘泥于保罗书信式的严密神学推演，而应留意重复出现的主题——如试炼与忍耐、智慧与谦卑、言语与行动——并在每一段劝勉中对照自己的实际生活与群体关系。",
+    "literary_guide_en": "Though grouped with the General Epistles, James reads like a lively collection of wisdom sermons rooted in Old Testament ethics and deeply echoing Jesus' Sermon on the Mount. It moves briskly through vivid metaphors, pointed commands, rhetorical questions, and imagined dialogues to apply God's liberating law to daily conduct. Rather than looking for the linear theological argument of a Pauline letter, trace recurring threads—trials and endurance, wisdom and humility, speech and action—and read each passage as a mirror for personal and communal life.",
+    "why_modern_helps_zh": "1919年和合本以典雅凝练的文字让“信心没有行为也是死的”等经文深入人心，至今仍是值得珍视的属灵遗产。将当代译本（cmncbs）与贝雷恩标准译本（BSB）并读，则能更清晰地展现雅各书原有的口语力度与修辞层次：无论是同一希腊语词在“试炼”与“试探”间的微妙转换，还是“心怀二意”“至尊的律法”以及农夫等候秋雨春雨的画面，现代汉语与准确清晰的英文对照都能帮助读者更敏锐地把握上下文的语气、比喻逻辑与牧者劝诫的迫切感。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version remains a treasured classic whose concise phrasing made verses like \"faith without works is dead\" unforgettable across generations. Pairing the Chinese Contemporary Bible (cmncbs) with the Berean Standard Bible (BSB) adds helpful clarity to James's brisk rhetorical style and vivid imagery. Reading both side by side highlights subtle Greek wordplays—such as testing versus temptation—unpacks dense concepts like \"double-mindedness\" and the \"royal law,\" and restores the warm urgency of a pastor speaking directly to real-world struggles.",
+    "outline": [
+      {
+        "range": "1:1–1:27",
+        "title_zh": "问安、试炼中的智慧与行道",
+        "title_en": "Greeting, Wisdom in Trials, and Doing the Word"
+      },
+      {
+        "range": "2:1–2:26",
+        "title_zh": "不可偏待人与因行为显明的信心",
+        "title_en": "Rejecting Favoritism and Faith Proven by Action"
+      },
+      {
+        "range": "3:1–3:18",
+        "title_zh": "勒住舌头与从上头来的智慧",
+        "title_en": "Taming the Tongue and Wisdom from Above"
+      },
+      {
+        "range": "4:1–4:17",
+        "title_zh": "谦卑顺服神，远离世俗争竞与骄傲",
+        "title_en": "Humility Before God Over Worldly Conflict and Pride"
+      },
+      {
+        "range": "5:1–5:20",
+        "title_zh": "忍耐等候、诚挚祷告与彼此挽回",
+        "title_en": "Patient Endurance, Faithful Prayer, and Restoring One Another"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "借着行为显明的成熟信心",
+        "en": "Mature Faith Demonstrated Through Action"
+      },
+      {
+        "zh": "从上头来的谦卑智慧",
+        "en": "Humble Wisdom from Above Over Worldly Pride"
+      },
+      {
+        "zh": "言语的正直与群体和睦",
+        "en": "Integrity of Speech and Peace in Community"
+      },
+      {
+        "zh": "公义怜悯与试炼中的忍耐",
+        "en": "Justice for the Vulnerable and Endurance in Trials"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "试炼中的智慧与行道",
+      "title_en": "Wisdom in Trials and Doing the Word",
+      "summary_zh": "雅各勉励信徒在各样试炼中保持喜乐与忍耐，并毫不疑惑地向上帝祈求智慧，同时以正确的眼光看待贫富与生命的短暂。他澄清诱惑并非来自上帝，而是出于人自己的私欲，而上帝是一切美善恩赐的源头。最后，雅各呼召众人快快地听、慢慢地说和动怒，除去恶习，用实际行动、勒住舌头和照顾孤儿寡妇来活出真实的虔诚。",
+      "summary_en": "James urges believers to meet diverse trials with joy and perseverance, asking a generous God for wisdom without wavering, while keeping a humble perspective on poverty and fleeting wealth. He clarifies that temptation springs from human desire rather than from God, who is the unchanging Father of every good gift. Finally, James calls his readers to be quick to listen and slow to speak or grow angry, putting aside evil to become doers of the word through controlled speech, care for the vulnerable, and moral purity.",
+      "context_zh": "这是雅各书的开篇。自称上帝和主耶稣基督奴仆的雅各，写信给散居各地的十二支派信徒，在第一章中率先立下全书关于试炼、智慧、贫富与行道的核心主题。",
+      "context_en": "This chapter opens the letter of James, who introduces himself as a servant of God and of the Lord Jesus Christ. Addressing the twelve tribes scattered abroad, he sets out the major themes that echo throughout the book: endurance in trials, wisdom, wealth, temptation, and lived obedience.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "这节经文点出全章乃至整卷书的核心：真实的信仰不是停留在头脑里听道，而是谦卑领受后付诸日常行动。",
+      "key_verse_note_en": "This verse anchors the chapter and the whole letter: genuine faith never stops at hearing the truth passively, but puts the word into concrete daily practice.",
+      "briefing_intro_zh": "欢迎来到雅各书第一章。面对试炼时，你会祈求上帝赐下智慧吗？在这封写给散居各地信徒的信里，雅各直面信心、贫富与诱惑，提醒我们信仰不能只是听道，更要付诸行动。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to James chapter one. When trials hit, how do we find joy and real wisdom? Writing to believers scattered across the world, James speaks straight to the heart about testing, temptation, and wealth, inviting us not merely to hear God's word, but to live it out. Let's listen.",
+      "briefing_takeaway_zh": "带着今天的经文继续前行吧。不妨先练习快快地听，慢慢地说，慢慢地动怒，再把听到的真道化作一次真实的关爱行动，活出不虚假的虔诚。",
+      "briefing_takeaway_en": "As you step back into your day, practice being quick to listen, slow to speak, and slow to anger. Choose one quiet act of care today so the word you heard becomes the life you live.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "忍受试探的人",
+          "modern_phrase": "在试炼中能够忍耐到底的人",
+          "bsb_phrase": "the man who perseveres under trial",
+          "original_term": "ὑπομένει πειρασμόν (hypomenei peirasmon) — steadfastly endures trial",
+          "explanation_zh": "和合本在此改用“试探”，容易让现代读者误以为仅指抵挡犯罪的诱惑。现代中文译本与BSB保持与第2节一致的“试炼/trial”，直到第13节谈及引诱犯罪时才转用“诱惑/tempted”，清晰呈现出段落论证的衔接。",
+          "explanation_en": "The 1919 CUV switches to '试探' here, which modern readers often hear only as sinful temptation. Both cmncbs and BSB keep the same 'trial' wording as verse 2, shifting to 'tempted/诱惑' at verse 13 to accurately track how James moves from enduring hardship to resisting evil desire."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "一切的污秽和盈余的邪恶",
+          "modern_phrase": "一切污秽和恶习",
+          "bsb_phrase": "all moral filth and every expression of evil",
+          "original_term": "ῥυπαρίαν καὶ περισσείαν κακίας (rhyparia kai perisseian kakias) — moral filth and overflowing evil",
+          "explanation_zh": "和合本直译的“盈余的邪恶”在当代汉语里显得生硬，因为“盈余”常指财务结余。现代译本意译为“恶习”，并配合BSB的“every expression of evil”，更直观地传达出要彻底摒弃泛滥蔓延的各种恶行之意。",
+          "explanation_en": "The literal 1919 CUV wording '盈余的邪恶' feels opaque today because '盈余' normally refers to a financial surplus. Rendering the phrase as '恶习' alongside BSB's 'every expression of evil' clearly conveys James's call to strip away every lingering, rampant form of wickedness."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "不可偏心与活的信心",
+      "title_en": "Reject Favoritism and Live Out Faith",
+      "summary_zh": "雅各提醒信徒不可因外貌或财富偏心待人，因为上帝拣选了世上的穷人，而爱邻如己才是至尊的律法。接着他指出，真正的信心绝不能停留在口头，若没有实际行动相伴，信心就是死的。他以亚伯拉罕和喇合为例，说明信心与行为并行才能显出完全。",
+      "summary_en": "James warns believers against showing favoritism toward the wealthy, reminding them that God has chosen the poor and that loving one's neighbor as oneself is the royal law. He then teaches that genuine faith cannot remain merely verbal, for faith without deeds is dead. Citing Abraham and Rahab, he shows that active obedience completes and demonstrates real faith.",
+      "context_zh": "在《雅各书》第2章中，雅各延续第1章“行道不只听道”的教导，向分散各地的信徒发出具体的生活劝勉。",
+      "context_en": "In chapter 2, James continues his call to be doers of the word, addressing fellow believers as a pastor with concrete instructions for everyday community life.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "简洁有力地概括了本章核心：真实的信仰必然结出行动的果子，光说不做毫无益处。",
+      "key_verse_note_en": "Summarizes the core message of the chapter: genuine trust in God inevitably bears fruit in concrete action rather than empty words.",
+      "briefing_intro_zh": "欢迎来到雅各书第2章。雅各向我们提出两个直击内心的问题：我们有没有凭外貌偏心待人？我们口里的信心，有没有落实在行动里？让我们敞开心扉，一起来聆听这一章。",
+      "briefing_intro_en": "Welcome to James chapter 2. Like a caring pastor, James asks two probing questions that still hit close to home today: do we measure people by outward wealth, and does our spoken faith show up in real love? Let's listen with open hearts.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以停下来想一想：今天我有没有用平等的眼光去尊重身边的人？又有哪些具体的善意，正等着我从口头变成行动呢？",
+      "briefing_takeaway_en": "As you finish listening, pause and reflect: who around you needs equal respect and practical kindness today, and how can your faith step beyond words into action?",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "进你们的会堂去",
+          "modern_phrase": "来参加你们的聚会",
+          "bsb_phrase": "comes into your meeting",
+          "original_term": "συναγωγή (synagōgē) — gathering, assembly, meeting",
+          "explanation_zh": "希腊原文直译确为“会堂”，1919年和合本忠实保留了字面意思，但现代读者容易误解为特定的宗教建筑物。现代中文圣经与BSB译为“聚会”或“meeting”，更清晰地传达了这里指代的是信徒聚集的人群。",
+          "explanation_en": "The 1919 CUV faithfully translates the Greek word literally as synagogue, yet modern readers often picture a specific religious building. Both cmncbs and the BSB clarify that James is speaking of the gathering of people itself."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "怜悯原是向审判夸胜",
+          "modern_phrase": "怜悯胜过审判",
+          "bsb_phrase": "Mercy triumphs over judgment",
+          "original_term": "κατακαυχᾶται (katakauchatai) — triumphs over, prevails against",
+          "explanation_zh": "和合本“向审判夸胜”忠实保留了希腊文“夸耀、压倒”的比喻色彩，但在当代汉语中略显古奥。现代中文圣经的“怜悯胜过审判”与BSB的“Mercy triumphs over judgment”直截了当地点明了怜悯最终得胜的含义。",
+          "explanation_en": "The 1919 CUV phrasing faithfully echoes the Greek imagery of boasting over something, yet it sounds archaic to modern ears. Both cmncbs and the BSB capture the direct sense that mercy ultimately prevails over judgment."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "舌头的力量与真智慧",
+      "title_en": "Power of the Tongue and True Wisdom",
+      "summary_zh": "雅各提醒教会成员，尤其是教师，要谨守自己的言语，因为小小的舌头如同嚼环、船舵和火星，能带来极大的影响，甚至像毁灭的火焰般难以驯服。他指出同一张嘴不应既赞美上帝又咒诅照着上帝形象被造的人，真正的智慧不在于嫉妒和自私的野心，而在于从天上而来的纯洁、和平与充满怜悯的善行。",
+      "summary_en": "James warns believers, especially those who aspire to teach, about the immense power of human speech. Like a bit in a horse's mouth, a ship's rudder, or a tiny spark, the tongue can direct or destroy an entire life, and no one can fully tame it alone. He concludes by contrasting earthly, self-seeking wisdom with wisdom from above, which is pure, peace-loving, gentle, and shown through good conduct.",
+      "context_zh": "雅各在探讨完信心与行为的关系后，转向教会群体中的人际关系与言语责任。他以弟兄姊妹的口吻劝勉信徒，特别提醒那些渴望担任教师的人，言语足以造就或伤害整个群体。",
+      "context_en": "Following his teaching on faith and works, James turns to the daily conduct and speech of church members. Speaking warmly as a brother and fellow teacher, he highlights how our words shape and reflect our relationships.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这节经文勾勒出从天上而来的真智慧的品格：首先是纯洁，接着带来和平、温良、怜悯与不存偏见的善行，与凭嫉妒和野心行事的世俗智慧形成鲜明对比。",
+      "key_verse_note_en": "This verse captures the unmistakable character of wisdom from above: first pure, then marked by peace, gentleness, mercy, and sincerity, standing in sharp contrast to selfish ambition.",
+      "briefing_intro_zh": "欢迎来到雅各书第三章。我们每天说出口的话，虽然看似微小，却像船舵和火星一样充满力量。雅各在这章里提醒我们谨慎言语，并指明什么才是从天而来的真智慧。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to James chapter three. Our words seem small, yet James compares the tongue to a rudder steering a huge ship and a tiny spark igniting a forest. Listen as he calls us to careful speech and reveals the beauty of wisdom that comes from above.",
+      "briefing_takeaway_zh": "今天我们可以问自己：我的话语是带着苦涩，还是像甜水一样滋润人？愿我们凭着从天而来的智慧，在温柔与怜悯中撒下和平的种子。",
+      "briefing_takeaway_en": "As you go through today, notice whether your words flow like fresh water or bitter water. Ask God for the gentle, pure wisdom from above, and sow seeds of peace in your conversations.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "也能把生命的轮子点起来",
+          "modern_phrase": "足以烧毁人的一生",
+          "bsb_phrase": "sets the course of his life on fire",
+          "original_term": "τροχὸς τῆς γενέσεως (trochos tēs geneseōs) — wheel or cycle of life",
+          "explanation_zh": "1919年和合本直译古希腊成语为“生命的轮子”，现代读者容易感到抽象或费解。新译与英文BSB意译出其原本的含义，清楚表明失控的言语会波及并摧毁人的整个人生历程。",
+          "explanation_en": "The 1919 CUV translates the Greek idiom literally as 'wheel of life,' which can sound abstract or opaque to modern readers. Both cmncbs and BSB bring out the intended meaning clearly: reckless speech can set the whole course of a person's life ablaze."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "苦毒的嫉妒和纷争",
+          "modern_phrase": "苦涩的嫉妒和自私的野心",
+          "bsb_phrase": "bitter jealousy and selfish ambition",
+          "original_term": "ἐριθεία (eritheia) — selfish ambition, self-seeking rivalry",
+          "explanation_zh": "和合本将此处的希腊词译为“纷争”，侧重外在的冲突；现代中英文译本译作“自私的野心”和“selfish ambition”，更准确地揭示了引发纷争的内在动机是自私争竞的心态。",
+          "explanation_en": "The 1919 CUV renders this Greek term as 'strife' (纷争), highlighting the outward conflict it produces. Modern translations like cmncbs and BSB capture the deeper inner motive behind it, namely self-seeking ambition and rivalry in the heart."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "谦卑亲近上帝",
+      "title_en": "Draw Near to God in Humility",
+      "summary_zh": "雅各指出信徒间的纷争与祷告未蒙垂听，根源在于内心交战的欲望和与世俗为友的不忠。他呼召众人顺服上帝、抵挡魔鬼，以痛悔和谦卑亲近主，并停止彼此抨击论断。最后，他提醒我们生命短暂如雾气，一切计划都当交托在主的手里，知道善而不行就是犯罪。",
+      "summary_en": "James traces conflicts and unanswered prayers to warring desires within and divided loyalty that treats friendship with the world lightly. He calls believers to submit to God, resist the devil, draw near in humility, and stop slandering or judging one another. Finally, he reminds them that life is a brief mist, urging them to entrust every plan to the Lord's will and do the good they know is right.",
+      "context_zh": "本书作者雅各继续劝勉被称为弟兄姊妹的信徒群体。紧接着上文关于属地与天上智慧的对比，本章直接剖析冲突与骄傲背后的属灵根源，并呼召众人谦卑回头。",
+      "context_en": "James continues addressing his community of brothers and sisters directly. Building on the earlier contrast between earthly and heavenly wisdom, he diagnoses the root of their conflicts, divided loyalty, and arrogant pride.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这节经文道出了本章转折的核心：上帝并非遥不可及，只要我们洗净双手、洁净心思去转向祂，祂必主动亲近我们。",
+      "key_verse_note_en": "This verse captures the heart of the chapter's call to return: God is not distant, and when we turn to Him with clean hands and purified hearts, He draws near to us.",
+      "briefing_intro_zh": "欢迎来到雅各书第四章。你是否好奇，彼此的争斗和焦虑往往从何而来？今天这段话坦诚地剖析了欲望与骄傲，也温暖地呼召我们谦卑回头。愿我们在聆听中，学会亲近赐更大恩典的主，把明天安心交托给祂。",
+      "briefing_intro_en": "Welcome to James chapter four. Have you ever wondered where everyday conflicts and restless striving really begin? This chapter speaks honestly about competing desires and pride, yet it holds out deep hope. As you listen, notice God's invitation to humble yourself, draw near, and entrust tomorrow to Him.",
+      "briefing_takeaway_zh": "我们的生命如雾气般短暂，无需在争竞与自夸中耗尽自己。今天，试着松开紧握的计划，用谦卑的心亲近上帝，并踏实去行你知道的那一件善事。",
+      "briefing_takeaway_en": "Our lives are brief like a mist, not meant for rivalry or boasting. Today, hold your plans lightly, draw near to God in humility, and do the good you already know to do.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "是恋爱至于嫉妒吗？",
+          "modern_phrase": "深愿我们完全属于祂",
+          "bsb_phrase": "yearns with envy",
+          "original_term": "πρὸς φθόνον ἐπιποθεῖ (pros phthonon epipothei) — yearns with intense jealousy",
+          "explanation_zh": "1919年和合本直译的“恋爱至于嫉妒”在现代汉语中语感晦涩，容易让人误以为只是负面的情绪。现代中文清晰地传达了圣灵渴慕我们专一归属的心意，而BSB也保留了原文中强烈盼望的张力。",
+          "explanation_en": "The 1919 CUV's literal rendering can feel awkward and opaque in contemporary Chinese, obscuring the point of the verse. Modern Chinese clearly expresses the Spirit's earnest longing for our undivided devotion, while the BSB faithfully preserves the Greek intensity of yearning with envy."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "务要在主面前自卑",
+          "modern_phrase": "你们要在主面前谦卑",
+          "bsb_phrase": "Humble yourselves before the Lord",
+          "original_term": "ταπεινώθητε (tapeinōthēte) — humble yourselves",
+          "explanation_zh": "和合本所用的“自卑”在过去意指自我放低、不自高，但在现代中文里常带有缺乏自信、看轻自己的负面含义。现代译本与BSB统一译作“谦卑”，更准确地表达了在主面前真诚顺服的姿态。",
+          "explanation_en": "In 1919 Chinese, the term 自卑 meant lowering oneself before God, but today it almost always implies an unhealthy inferiority complex. Rendering it as '谦卑' alongside the BSB's 'Humble yourselves' accurately reflects willing humility before the Lord."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "公义警戒与信心祷告",
+      "title_en": "Warning the Rich, Patience, and Prayer",
+      "summary_zh": "雅各严厉斥责压榨工人、挥霍享乐的富人，宣告他们所积攒的财物将在审判时反过来指控他们。接着，他劝勉受苦的弟兄姊妹效法农夫、众先知和约伯，以坚定的心耐心等候主来，避免互相埋怨并持守诚实的言语。最后，他教导教会在各样境遇中彼此认罪代祷、以信心祈求医治，并以以利亚为例鼓励众人，也要主动把偏离真道的人领回正路。",
+      "summary_en": "James opens with a sharp warning to wealthy oppressors who hoard riches, withhold wages from harvesters, and indulge in luxury, declaring that their wealth will testify against them in judgment. He then calls suffering believers to endure patiently until the Lord returns—looking to farmers, the prophets, and Job—while refusing to grumble and keeping their speech completely honest. He concludes by urging the church to pray in every season, confess sins and pray for one another for healing, trust the power of faithful prayer like Elijah, and lovingly bring back anyone who wanders from the truth.",
+      "context_zh": "本章是雅各书的结尾，雅各在指出世俗骄傲与贪婪之后，直接警戒剥削穷人的富豪，随即转向鼓励身处经济压迫和苦难中的信徒群体。",
+      "context_en": "In the closing chapter of his letter, James delivers a prophetic rebuke against exploitative landowners before turning directly to encourage struggling believers to persevere in community and prayer.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "雅各把个人的悔改与团体的守望连在一起，表明祷告不是孤立的宗教仪式，而是藉着彼此坦诚认罪与代祷带来真实医治与属灵力量的途径；紧接着以利亚的例子进一步印证了这一点。",
+      "key_verse_note_en": "James ties personal honesty to communal care, showing that prayer flourishes when believers confess sins and intercede for one another. Elijah's example immediately follows to remind ordinary believers how powerfully God answers earnest prayer.",
+      "briefing_intro_zh": "来到雅各书最后一章，雅各先警戒剥削工人的富人，再转向受苦的信徒。请留意他如何藉着农夫、约伯和以利亚，提醒我们在等候主来的日子里，用忍耐、诚实的言语与彼此代祷守望相助。",
+      "briefing_intro_en": "As we reach the final chapter of James, he opens with a stark warning to the oppressive rich before turning warmly to hurting believers. Listen for how farmers, Job, and Elijah illustrate life while waiting for the Lord: steady patience, honest words, and faithful prayer together.",
+      "briefing_takeaway_zh": "今天，或许你可以把一份沉重的心事交托在祷告中，或者主动关心一位正在受苦、需要扶持的朋友，用诚实与祷告陪伴彼此走回正路。",
+      "briefing_takeaway_en": "Today, consider bringing one heavy burden honestly before God in prayer, or reaching out to encourage a friend who feels weary. Even ordinary people like us can make a lasting difference through faithful prayer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "当宰杀的日子竟娇养你们的心",
+          "modern_phrase": "在被宰杀的日子里，把自己养得肥肥胖胖",
+          "bsb_phrase": "You have fattened your hearts in the day of slaughter.",
+          "original_term": "ἐθρέψατε (ethrepsate) — fattened or nourished, as livestock for slaughter",
+          "explanation_zh": "和合本“娇养你们的心”忠实保留了字面直译，但现代读者容易觉得晦涩。现代中文译本结合BSB的意象，清晰点出原文字面描绘的讽刺画面：这些富人在审判临近之际，仍像待宰的牲畜一样只顾把自己养得肥硕。",
+          "explanation_en": "While the 1919 CUV translates the idiom quite literally as pampering one's heart, that phrasing sounds abstract to modern ears. Both cmncbs and BSB illuminate the stark original image of livestock blindly fattening themselves right up to the day of slaughter."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "与我们是一样性情的人",
+          "modern_phrase": "和我们一样同是血肉之躯",
+          "bsb_phrase": "a man just like us",
+          "original_term": "ὁμοιοπαθής (homoiopathēs) — sharing the same human nature, feelings, and limitations",
+          "explanation_zh": "在现代汉语里，“性情”常被误解为“性格脾气”，让人以为是在谈论以利亚的个性。现代中文译本与BSB更准确地传达了希腊文原意：这位大能的先知并无超凡本质，他和我们一样是有软弱、有限制的普通人。",
+          "explanation_en": "In contemporary Chinese, the CUV phrase for same temperament is easily mistaken for sharing Elijah's personality. Both cmncbs and BSB clarify the Greek term, emphasizing that Elijah shared our exact human nature and limitations, making his answered prayers deeply encouraging."
+        }
+      ]
+    }
+  }
+}

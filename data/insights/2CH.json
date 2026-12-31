@@ -1,0 +1,1396 @@
+{
+  "version": 2,
+  "book_id": "2CH",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "透过重述所罗门建殿与犹大诸王的兴衰，历代志下向处境艰难的归回群体宣告：上帝对大卫的应许依然坚定，凡谦卑祷告、忠心敬拜的百姓必得着医治、坚立与盼望。",
+    "big_idea_en": "Retelling the story of Solomon's Temple and the kings of Judah, 2 Chronicles assures a struggling post-exilic community that God's promises to David remain firm and that humility, prayer, and faithful worship open the way to healing and hope.",
+    "author_date_zh": "作者未具名（犹太传统多归于文士以斯拉，学者常称为“历代志作者”），大约成书于公元前400年前后的波斯帝国时期。",
+    "author_date_en": "Anonymous (traditionally associated with Ezra the scribe and often called the Chronicler), composed around 400 BC during the Persian period.",
+    "setting_zh": "公元前605至586年巴比伦攻陷犹大，圣殿被毁、百姓被掳；约两百年后，归回耶路撒冷的犹太人虽在重建后的家园生活，却仍是波斯帝国的臣民，既没有大卫后裔作王，前途也充满未知。历代志作者并非要取代或补写《列王纪》，而是假定读者已熟悉旧有史书，特意精选并重整历史材料，帮助当代百姓重新理解自己的信仰传承、圣殿敬拜的意义，以及上帝应许的现状。",
+    "setting_en": "Babylon conquered Judah between 605 and 586 BC, destroying the Temple and exiling the people. Roughly two centuries later, the returned community lived in Jerusalem as Persian subjects, with no Davidic king and little prospect of regaining independence. Rather than replacing earlier historical books like Kings, the Chronicler assumed his readers already knew those sources and carefully reshaped the past so his contemporaries could grasp their heritage, the vitality of Temple worship, and the enduring certainty of God's promises.",
+    "literary_guide_zh": "本书是一卷神学视野鲜明的历史书，全书分为两大段落：前9章聚焦所罗门建殿与献殿（以6:1–7:22所罗门的祷告与上帝回应为神学核心），后27章专叙王国分裂后的南国犹大，直到居鲁士下旨允准百姓归回。阅读时不妨与《列王纪》对照，留意作者如何大幅详写乌西雅的兴建、约坦的治理以及希西家的圣殿改革，也留意他如何把北国以色列视为仍待恢复的骨肉同胞（如28:5–15）。同时可抓住书中直击人心的劝勉，例如约沙法王的话：“信靠你们的上帝耶和华，就必站立得稳”（20:20）。",
+    "literary_guide_en": "Read 2 Chronicles as purposeful theological history built around two clear movements: Solomon's reign and Temple dedication (chapters 1–9, anchored by the covenant vision of prayer, repentance, and healing in 6:1–7:22), and the story of Judah after the monarchy divides down to Cyrus's decree of return (chapters 10–36). Comparing it with 1–2 Kings reveals the Chronicler's distinctive focus—expanded portraits of builders and reformers such as Uzziah, Jotham, and Hezekiah, plus a compassionate view of northern Israel as kin still needing restoration (e.g., 28:5–15). Listen for programmatic speeches like Jehoshaphat's call: 'Believe in the Lord your God, and you will be able to stand firm' (20:20).",
+    "why_modern_helps_zh": "1919年《和合本》辞藻庄重典雅，在华人教会中历久弥新，诵读献殿祷文与先知宣讲时尤具感染力。不过，本书涉及大量圣殿建筑形制、礼仪器皿、利未人编排与宫廷施政细节，部分古旧词句和长句难免让现代读者感到吃力。将当代译本（cmncbs）与准确流畅的英文标准译本（BSB）对照阅读，能更清晰地呈现叙事的推进脉络、祷文与辩辞的修辞层次以及君王评价的对比张力，让读者在珍视《和合本》经典韵味的同时，更透彻地领会全书的鼓励与盼望。",
+    "why_modern_helps_en": "The 1919 CUV holds a deeply honored place among Chinese believers, bringing timeless dignity to Solomon's dedication prayer and royal decrees. Yet 2 Chronicles also weaves together Temple architecture, sacred furnishings, Levitical worship rosters, and formal speeches where older idioms and long sentences can cloud the flow. Pairing cmncbs with the clear, natural BSB illuminates the book's narrative pacing, rhetorical structure, and sharp contrasts between faithful and unfaithful kings—helping modern readers grasp both its nuance and its encouragement alongside the beloved CUV.",
+    "outline": [
+      {
+        "range": "1:1–9:31",
+        "title_zh": "所罗门建殿、献殿祷告与荣耀统治",
+        "title_en": "Solomon's Temple, Dedication Prayer, and Reign"
+      },
+      {
+        "range": "10:1–12:16",
+        "title_zh": "王国分裂与罗波安时期",
+        "title_en": "The Divided Kingdom and Rehoboam"
+      },
+      {
+        "range": "13:1–20:37",
+        "title_zh": "早期犹大诸王与约沙法的信靠",
+        "title_en": "Early Kings of Judah and Jehoshaphat's Trust"
+      },
+      {
+        "range": "21:1–28:27",
+        "title_zh": "动荡岁月、乌西雅与约坦的建树",
+        "title_en": "Turmoil and Renewal Under Uzziah and Jotham"
+      },
+      {
+        "range": "29:1–36:23",
+        "title_zh": "希西家、约西亚、被掳与归回曙光",
+        "title_en": "Hezekiah, Josiah, Exile, and the Decree of Return"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "大卫之约不落空与将来盼望：即使失去地上的君王，上帝仍信实守约，带领百姓展望未来。",
+        "en": "Certainty of God's Promises and Future Hope: Even without an earthly king on David's throne, God remains faithful to his covenant and calls his people to look ahead in hope."
+      },
+      {
+        "zh": "圣殿敬拜的核心地位：真正的复兴始于恢复合神心意的敬拜、尊崇律法与忠心的祭司利未人服事。",
+        "en": "Centrality of the Temple and True Worship: Genuine renewal flows from restoring God-centered worship, honoring the law, and faithful priestly and Levitical service."
+      },
+      {
+        "zh": "谦卑祷告与悔改带来医治：上帝管教悖逆，却乐意垂听谦卑寻求祂的呼求，赐下赦免与拯救（7:12–22）。",
+        "en": "Humility, Prayer, and Healing: God judges persistent disobedience, yet responds to humble prayer and repentance with mercy, healing, and deliverance (7:12–22)."
+      },
+      {
+        "zh": "全以色列的合一与回归呼召：作者始终关注南北两国百姓的联系，期盼分散的以色列全家重归于上帝。",
+        "en": "Unity and Restoration of All Israel: Even while focusing on Judah, the Chronicler views the northern tribes as part of Israel's heritage who belong back in covenant fellowship with God."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "所罗门求智慧与兴盛",
+      "title_en": "Solomon Asks for Wisdom and Prospers",
+      "summary_zh": "所罗门接续大卫巩固王位后，召集以色列众领袖前往基遍的会幕献上一千头燔祭。当晚，上帝向他显现并应许赐他所求；所罗门不为自己求富贵、长寿或胜过仇敌，只求治理百姓的智慧和知识，上帝便同时赐给他智慧和空前绝后的财富与尊荣。此后，所罗门返回耶路撒冷，建立战车骑兵部队，并通过王室商队使金银、香柏木和车马极为丰足。",
+      "summary_en": "After securing his throne, Solomon gathers Israel's leaders to the Tent of Meeting at Gibeon and offers a thousand burnt offerings. That night God appears to him; instead of requesting riches, long life, or victory over enemies, Solomon asks for wisdom and knowledge to govern God's people, so God grants him both wisdom and unmatched wealth and honor. Returning to Jerusalem, Solomon builds a formidable force of chariots and horses while royal merchants make silver, gold, cedar, and fine horses abundant.",
+      "context_zh": "本章开启历代志下，接续大卫在历代志上交托王位与祝福所罗门的记载。全章聚焦所罗门登基后的首次公开献祭、他在基遍与上帝的对话，以及上帝应许在他王国初期迅速应验。",
+      "context_en": "This chapter opens 2 Chronicles immediately following David's transfer of the throne and blessing of Solomon in 1 Chronicles. It centers on Solomon's first public act of worship at Gibeon, his night conversation with God, and the rapid fulfillment of God's promise in the prosperity of his reign.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "所罗门在可以任意向神祈求的时刻，选择为着治理神的子民祈求智慧与知识，这正是本章乃至上帝格外赐福他的核心原因。",
+      "key_verse_note_en": "When invited to ask for anything, Solomon prioritizes wisdom and knowledge to serve and govern God's people, forming the heart of the chapter and the reason for God's generous blessing.",
+      "briefing_intro_zh": "欢迎来到历代志下第一章。所罗门接续大卫，巩固了王位。他召集以色列众领袖前往基遍的会幕献祭，上帝就在当晚向他显现。让我们一起聆听，所罗门在面对重任时向上帝求了什么，又得到了怎样的应许。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter one. As Solomon secures his throne after David, he gathers Israel's leaders to offer sacrifices at the Tent of Meeting in Gibeon. That very night, God appears to him. Listen closely to what Solomon asks for when offered anything, and how God responds.",
+      "briefing_takeaway_zh": "所罗门没有为自己求富贵长寿，只求治理百姓的智慧，上帝便把这两样都赐给了他。愿我们面对责任时，也先向神求一颗智慧的心。",
+      "briefing_takeaway_en": "Instead of asking for wealth or long life, Solomon asked for wisdom to lead God's people well, and God generously gave him both. When facing big responsibilities, may we also begin by asking for wisdom.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "判断这众多的民",
+          "modern_phrase": "治理你这众多的子民",
+          "bsb_phrase": "govern this great people of Yours",
+          "original_term": "שָׁפַט (shaphat) — to govern or administer justice",
+          "explanation_zh": "和合本忠实直译了希伯来文动词为“判断”，但现代中文易误解为单纯的评判或审案。现代译本译为“治理”（BSB 译作 govern），更准确地传达了古代君王统筹国政、主持公道的全面职责。",
+          "explanation_en": "The 1919 CUV faithfully renders the Hebrew verb as \"judge,\" which in modern Chinese can sound narrowly like courtroom verdict-giving. Modern translations render it as \"govern,\" better capturing the broad royal duty of leading the nation and upholding justice."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "是从埃及带来的，是王的商人一群一群按着定价买来的",
+          "modern_phrase": "由王室商队从埃及和古厄按市价买来的",
+          "bsb_phrase": "imported from Egypt and Kue; the royal merchants purchased them from Kue",
+          "original_term": "מִקְוֵא (miqweh) — read as \"in droves\" or the region Kue",
+          "explanation_zh": "和合本将希伯来词 miqweh 理解为马匹“一群一群”地交易，这也是早期常见的译法。现代译本和 BSB 则依据古代近东地理认识将其识别为地名“古厄”（Kue），说明了马匹具体的进口来源与王室商队的贸易路线。",
+          "explanation_en": "The 1919 CUV follows an earlier reading of the Hebrew term miqweh as buying horses \"in droves.\" Modern Chinese and BSB recognize it as the place name Kue, clarifying both the geographic source of the horses and the royal merchants' trade route."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "筹备建殿与联手泰尔",
+      "title_en": "Preparing to Build the Temple",
+      "summary_zh": "所罗门决定为耶和华建造殿宇，他统计并征用十五万三千六百名寄居在以色列的外族人负责搬运、凿石和监工，同时致信泰尔王希兰，请求运送黎巴嫩的木材并派遣一位精通金属、雕刻与纺织的巧匠。他谦卑地承认诸天尚且容不下上帝，建殿不过是为了在祂面前敬拜与烧香，并承诺供给大量小麦、大麦、酒和油作为报酬。泰尔王希兰称颂耶和华赐给以色列一位有智慧的王，欣然答应将木料扎筏运到约帕，并派出巧匠户兰前来协助。",
+      "summary_en": "Solomon sets out to build the Temple for the LORD, organizing 153,600 foreign residents in Israel for hauling, stonecutting, and supervision while writing to King Hiram of Tyre for cedar timber and a master craftsman. Humbly acknowledging that even the highest heavens cannot contain God, Solomon explains that the Temple is a place for worship and incense, and pledges generous supplies of wheat, barley, wine, and oil in return. King Hiram praises the LORD for giving Israel a wise king and agrees to float the timber by sea to Joppa and send the gifted craftsman Huram-abi.",
+      "context_zh": "在《历代志下》开篇领受智慧之后，所罗门立刻转向他统治时期最核心的工程——筹备建造圣殿。本章由叙述者交代筹备背景，并记录了所罗门与泰尔王希兰之间的往来信函。",
+      "context_en": "Fresh from receiving wisdom at the start of 2 Chronicles, Solomon turns immediately to his central mission: preparing to build the Temple. The chapter blends brief narration with the diplomatic letters exchanged between Solomon and King Hiram of Tyre.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "所罗门提醒自己与众人，即使再宏伟的圣殿也无法容下无限的上帝；建殿的目的不是局限祂，而是在祂面前谦卑敬拜。",
+      "key_verse_note_en": "Solomon reminds himself and his readers that even the grandest Temple cannot confine the infinite God; its purpose is humble worship before Him.",
+      "briefing_intro_zh": "欢迎来到《历代志下》第二章。刚领受智慧的所罗门，立刻开始筹备建造圣殿，并写信向泰尔王希兰寻求木料和巧匠。请留意他在信里如何谦卑地说出圣殿的真正意义。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to 2 Chronicles, chapter two. Having just received wisdom from God, Solomon immediately begins preparing to build the Temple, writing to King Hiram of Tyre for timber and skilled help. As you listen, notice how humbly Solomon describes what a building can and cannot hold. Let us hear the chapter.",
+      "briefing_takeaway_zh": "诸天尚且容不下上帝，却乐意透过不同民族的合作成就祂的居所。愿我们既用心做好手上的事，也常怀谦卑，记得真正伟大的永远是上帝自己。",
+      "briefing_takeaway_en": "Even the highest heavens cannot contain God, yet He honors careful planning and welcomes partnership across nations. As you go today, bring your very best work with a humble heart, remembering who truly deserves the glory.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "天和天上的天，尚且不足他居住的",
+          "modern_phrase": "诸天尚且容不下祂",
+          "bsb_phrase": "the heavens, even the highest heavens, cannot contain Him",
+          "original_term": "כּוּל (kul) — to contain, hold, or encompass",
+          "explanation_zh": "和合本译作不足他居住的，语义偏于居住空间是否够用；现代中文译本的容不下祂与BSB的cannot contain Him更贴近希伯来语动词kul的原意，强调上帝超越整个受造宇宙。",
+          "explanation_en": "While the 1919 CUV phrasing reads like a question of sufficient living space, both cmncbs and BSB more directly convey the Hebrew verb kul—that the entire created cosmos cannot encompass or confine God."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "小麦二万歌珥，大麦二万歌珥，酒二万罢特，油二万罢特",
+          "modern_phrase": "四百四十万升小麦、四百四十万升大麦、四十四万升酒和四十四万升油",
+          "bsb_phrase": "20,000 cors of ground wheat, 20,000 cors of barley, 20,000 baths of wine, and 20,000 baths of olive oil",
+          "original_term": "כֹּר (kor) & בַּת (bat) — ancient dry and liquid volume measures",
+          "explanation_zh": "和合本音译了古希伯来语度量单位歌珥和罢特，现代读者难以直接把握数量级；现代中文译本将它们换算为升（一歌珥约220升，一罢特约22升），配合BSB保留原单位的译法，让所罗门供应规模的庞大一目了然。",
+          "explanation_en": "The 1919 CUV transliterates the ancient Hebrew measures kor and bath, which are unfamiliar to most modern readers. By converting them into liters (roughly 220 liters per kor and 22 liters per bath) alongside BSB preserving the original units, modern readers can immediately grasp the massive scale of Solomon’s payment."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "在摩利亚山建造圣殿",
+      "title_en": "Solomon Builds the Temple on Mount Moriah",
+      "summary_zh": "所罗门在他执政第四年二月初二日，在耶路撒冷摩利亚山阿珥楠的麦场正式动工兴建耶和华的殿，这是他父亲大卫指定、神曾显现之地。经文详述了殿宇、门廊、大殿和至圣所的尺寸与装饰：内部镶嵌松木板，贴上巴瓦音纯金和宝石，并雕刻棕树、链子与基路伯。最后，工匠织成绣有基路伯的幔子，又在殿前一南一北立起雅斤和波阿斯两根铜柱。",
+      "summary_en": "In the second month of his fourth year as king, Solomon begins building the Temple in Jerusalem on Mount Moriah, at the threshing floor of Ornan where the LORD appeared to David. The chapter details the dimensions and lavish adornment of the portico, main hall, and Most Holy Place, overlaid with fine gold from Parvaim, precious stones, carved palm trees, chains, and two gold-covered cherubim. Finally, Solomon has an embroidered veil woven and sets up two pillars named Jachin and Boaz in front of the Temple.",
+      "context_zh": "本段出自《历代志下》叙述部分，是全书描述所罗门王朝核心工程的开端，由史官记载圣殿从筹备转入正式动工建造的经过。",
+      "context_en": "This chapter is part of the Chronicler's narrative account of Solomon's reign, marking the pivotal transition from preparations to the actual construction of the Temple.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "与《列王纪》着重建造时间不同，《历代志下》开篇突出圣殿的地点：耶路撒冷摩利亚山阿珥楠的麦场，那是大卫指定并蒙神显现的圣地。",
+      "key_verse_note_en": "Unlike Kings, which emphasizes the timing of the construction, Chronicles spotlights the sacred location: Mount Moriah at Ornan's threshing floor, the site chosen by David where the LORD appeared to him.",
+      "briefing_intro_zh": "欢迎来到历代志下第三章。这一章记录了所罗门正式动工建造圣殿的时刻。请特别留意经文开头所强调的圣殿地点，以及从门廊到至圣所的精美设计。现在，让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter three. In this chapter, Solomon officially begins building the Temple in Jerusalem. Notice how the opening emphasizes the sacred location chosen for God's house, followed by the extraordinary gold craftsmanship leading into the Most Holy Place. Let us listen closely.",
+      "briefing_takeaway_zh": "圣殿的每一寸纯金、每一根柱子，都见证着人对上帝的敬畏与尊崇。它提醒我们，神的同在是生命中最宝贵、最值得我们用心预备的地方。",
+      "briefing_takeaway_en": "Every layer of pure gold and every pillar in this temple reflects deep reverence for God. It reminds us that God's presence is sacred and worthy of our finest preparation and devotion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "高一百二十肘",
+          "modern_phrase": "高九米",
+          "bsb_phrase": "twenty cubits high",
+          "original_term": "מֵאָה וְעֶשְׂרִים / עֶשְׂרִים (me'ah ve'esrim vs. esrim) — textual variant on height (120 vs. 20 cubits or ~9 m / 30 ft.)",
+          "explanation_zh": "和合本忠实保留了传统希伯来马所拉文本中“一百二十肘”的记载。新译与BSB则依据部分古抄本并考量圣殿整体比例，将其译作“二十肘”（约九米），让现代读者更容易理解门廊的实际高度。",
+          "explanation_en": "The 1919 CUV faithfully preserves the traditional Hebrew Masoretic reading of 120 cubits. Both cmncbs and BSB follow ancient manuscript evidence and the temple's overall proportions to render it as 20 cubits (about 9 meters), making the structure far easier for modern readers to visualize."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "一根在右边，一根在左边",
+          "modern_phrase": "一南一北",
+          "bsb_phrase": "one on the south and one on the north",
+          "original_term": "יָמִין / שְׂמֹאל (yamin / semol) — right/south and left/north",
+          "explanation_zh": "古以色列人习惯面向东方定位，“右”即南，“左”即北。和合本直译作“右边”“左边”，现代读者容易因视角不同而混淆；新译与BSB直接译出实际方位“南”与“北”，使两根柱子的位置一目了然。",
+          "explanation_en": "Because ancient Israelites oriented themselves facing east, the Hebrew words for right and left also meant south and north. The 1919 CUV translates literally, which can leave modern readers unsure which way to face, whereas cmncbs and BSB state the compass directions directly so the placement of Jachin and Boaz is unmistakable."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "圣殿的铜器与金器",
+      "title_en": "Bronze and Gold Furnishings of the Temple",
+      "summary_zh": "本章详述所罗门为圣殿外院与内殿打造的宏伟器物，包括巨型铜坛、驮在十二头铜牛上的铜海、十个洗盆、十个金灯台、十张桌子及两个院子。巧匠户兰在约旦平原用泥模铸成无数光亮的铜器，重量无法统计；所罗门又为圣殿内部置办了纯金香坛、放供饼的桌子、灯台、各种礼器与金门。",
+      "summary_en": "This chapter catalogs the magnificent furnishings made for Solomon's temple, including the massive bronze altar, the cast bronze Sea resting on twelve oxen, ten washing basins, ten gold lampstands, ten tables, and the two courtyards. The craftsman Huram casts an unmeasurable abundance of polished bronze articles in clay molds in the Jordan plain, while Solomon outfits the sanctuary interior with pure gold items—the altar, tables for the Bread of the Presence, lampstands, utensils, and gold doors.",
+      "context_zh": "本章紧接圣殿主体建筑完工之后，由《历代志》作者以叙述者口吻记录所罗门与巧匠户兰如何配齐院子与内殿的礼拜器具。",
+      "context_en": "Following the completion of the temple building itself, the Chronicler narrates how Solomon and the skilled craftsman Huram equipped the courtyards and inner sanctuary for worship.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "随着叙述从外院铜器转入内殿纯金器具，金坛与放供饼的桌子象征上帝对百姓的供应，以及在圣约筵席中与祂相交的邀请。",
+      "key_verse_note_en": "Shifting from the outer bronze furnishings to the pure gold sanctuary inside, the golden altar and Bread of the Presence tables highlight God's provision and covenant fellowship with his people.",
+      "briefing_intro_zh": "欢迎来到历代志下第四章。圣殿主体刚建成，接下来我们跟随叙述者走进院子和内殿，看看每一件宏伟的铜器和纯金器具怎样被打造出来。请留意这些器物不只是华丽装饰，更承载着洁净与同在的意义。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter four. With the temple structure in place, the Chronicler now guides us through its bronze courtyard and gleaming golden interior. As you listen to these measurements and craftsmen at work, notice how every basin, lampstand, and table prepares God's people for worship.",
+      "briefing_takeaway_zh": "这些尺寸惊人的铜海、洗盆与纯金供饼桌，都在安静地提醒我们：上帝亲手预备洁净的道路，也邀请百姓来到祂的筵席前与祂相交。",
+      "briefing_takeaway_en": "From the towering bronze Sea to the golden tables of Bread of the Presence, every vessel quietly testifies that God makes a way for cleansing and invites his people into covenant fellowship.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "野瓜的样式，每肘十瓜",
+          "modern_phrase": "牛的图案，每四十五厘米有十头牛",
+          "bsb_phrase": "figures of oxen encircled it, ten per cubit",
+          "original_term": "בְּקָרִים (beqarim) — oxen / cattle",
+          "explanation_zh": "1919年和合本此处参照《列王纪上》7:24译作“野瓜”，但《历代志下》4:3的希伯来文原文实际写的是“牛”（与第4节的铜牛呼应）。现代中文译本与BSB忠实呈现了原文细节，并将古计量单位“肘”换算为四十五厘米，使铜海的形制一目了然。",
+          "explanation_en": "The 1919 CUV harmonized this verse with 1 Kings 7:24 ('gourds'), whereas the Hebrew text of 2 Chronicles 4:3 literally reads 'oxen,' echoing the twelve oxen beneath the Sea in verse 4. Both cmncbs and BSB reflect the Chronicles text faithfully, and cmncbs also converts the ancient cubit into centimeters for immediate clarity."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "盆、铲子、肉锸子",
+          "modern_phrase": "锅、铲、肉叉",
+          "bsb_phrase": "pots, shovels, meat forks",
+          "original_term": "סִירוֹת (sirot) & מִזְלָגוֹת (mizlagot) — cooking pots and meat forks",
+          "explanation_zh": "和合本用“盆”容易与前文清洗祭物的洗盆混淆，而“肉锸子”中的“锸”更是现代少见的生僻字。现代中文译本改用“锅、铲、肉叉”，与BSB完全一致，让读者立刻明白这些是用于祭坛料理祭物的实用铜具。",
+          "explanation_en": "The 1919 CUV renders the cooking pots with the same word used for washing basins and employs the rare, archaic character 锸 for the meat forks. Modern Chinese ('pots, shovels, meat forks') aligns directly with BSB, making the practical purpose of these altar utensils immediately clear to contemporary readers."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "约柜安放与荣光降临",
+      "title_en": "The Ark and the Cloud of Glory",
+      "summary_zh": "圣殿完工后，所罗门王在七月住棚节召集以色列众人，将大卫献上的金银器具放进库房，并把约柜和会幕圣器隆重运上圣殿，安放在至圣所的基路伯翅膀下，其内只有何烈山立约时的两块石版。接着，献祭的牛羊不可胜数，所有祭司不分班次自洁，与穿细麻布衣服的歌唱利未人及一百二十位吹号祭司同声赞美耶和华。就在他们高唱上帝美善与慈爱永存时，云彩和耶和华的荣光充满圣殿，以致祭司无法站立供职。",
+      "summary_en": "After finishing the temple, King Solomon places the treasures dedicated by David into its treasuries and gathers all Israel during the seventh-month festival to bring up the ark of the covenant and the furnishings of the Tent of Meeting. Following countless sacrifices, the priests set the ark—containing only the two covenant tablets from Horeb—under the cherubim's wings in the Most Holy Place. Then all the consecrated priests, Levitical singers, and 120 trumpeters unite in one voice to praise God's goodness and enduring loving devotion, and a cloud of the LORD's glory fills the temple so intensely that the priests cannot stand to minister.",
+      "context_zh": "本章由历代志的叙述者记述，承接前面建造圣殿与制作器具的记载，并以约柜入殿和上帝荣光显现开启圣殿奉献典礼的高潮。",
+      "context_en": "Narrated by the Chronicler, this chapter concludes the account of the temple's furnishings and launches its dedication ceremony with the installation of the ark.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "全章的最高潮：当祭司与歌唱者合一地发出赞美，宣称上帝美善且慈爱永远长存时，云彩与耶和华的荣光亲自充满圣殿。",
+      "key_verse_note_en": "The climax of the chapter: unified praise proclaiming God's goodness and enduring loving devotion is immediately met by the cloud and glory of the LORD filling his house.",
+      "briefing_intro_zh": "圣殿已经竣工，这一章带我们走进最隆重的时刻。所罗门召集以色列众人，在七月住棚节把约柜迎进至圣所。请特别留意祭司和乐手如何同声赞美，以及上帝的荣光如何亲自充满整座圣殿。",
+      "briefing_intro_en": "With the temple finally complete, this chapter brings us to the moment everyone has been waiting for. Solomon gathers all Israel during the seventh-month festival to bring the ark into the Most Holy Place. Listen closely for how unified praise fills the air just as God’s glory fills his house.",
+      "briefing_takeaway_zh": "整章的高潮不在金银器具，而在同声高唱“祂是美善的，祂的慈爱永远长存！”愿我们今天也以合一的敬拜，迎接上帝的同在。",
+      "briefing_takeaway_en": "The climax is not the gold or silver, but God’s people singing together that He is good and His loving devotion endures forever. May our united praise echo that same truth today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "在七月节前",
+          "modern_phrase": "在七月住棚节的时候",
+          "bsb_phrase": "at the feast in the seventh month",
+          "original_term": "חַג (chag) — pilgrim festival (Festival of Shelters)",
+          "explanation_zh": "在现代汉语中，和合本的“节前”容易被误读为节日之前；现代译本明确指出聚集发生“在七月住棚节的时候”，与英文 BSB 的表述一致，更清楚地交代了节庆的时间与名称。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV wording can sound like 'before the feast.' Both the modern Chinese translation and BSB clarify that the assembly happened during the festival itself, with cmncbs naming the autumn Festival of Shelters."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "在内殿前可以看见，在殿外却不能看见",
+          "modern_phrase": "在至圣所前面的圣所中也看得见横杠的末端，但在圣所外面看不见",
+          "bsb_phrase": "their ends were visible from in front of the inner sanctuary, but not from outside the Holy Place",
+          "original_term": "דְּבִיר (devir) — inner sanctuary (Most Holy Place)",
+          "explanation_zh": "和合本只说“内殿前”和“殿外”，读者不容易分清究竟是指圣殿的哪个区域；现代译本和 BSB 都明确区分了至圣所与外面的圣所，使人更清楚地看见约柜横杠伸出的位置。",
+          "explanation_en": "The 1919 CUV phrasing leaves 'in front of the inner hall' and 'outside the hall' somewhat vague for modern readers. Both cmncbs and BSB clearly distinguish the inner Most Holy Place from the outer Holy Place, accurately picturing where the poles could be seen."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "所罗门献殿祷告",
+      "title_en": "Solomon's Prayer of Temple Dedication",
+      "summary_zh": "所罗门王在以色列全体会众面前称颂耶和华信守对大卫的应许，成就了建殿并安放约柜的使命。随后他跪在院中的铜台上向天伸手祷告，承认至高的诸天也容不下上帝，却祈求神从天上垂听并赦免悔改的子民。在七项具体祈求中，所罗门涵盖审判伸冤、战败、旱灾、瘟疫围困、外族人慕名而来、出征以及被掳归回等景况，最后恳求神顾念对大卫所应许的慈爱。",
+      "summary_en": "Standing before the whole assembly of Israel, King Solomon blesses the LORD for fulfilling His promises to David by establishing the dynasty and completing the temple housing the ark of the covenant. Kneeling on a bronze platform with hands lifted toward heaven, Solomon acknowledges that even the highest heavens cannot contain God, yet asks Him to hear and forgive from heaven when people pray toward the temple. Through seven specific petitions covering justice, defeat, drought, plague and siege, visiting foreigners, warfare, and exile, Solomon concludes by asking God to remember His loving devotion promised to David.",
+      "context_zh": "本篇位于《历代志下》圣殿落成的核心段落，紧接约柜安放仪式之后。说话人是所罗门王，他先转身面向以色列全体会众宣告祝福，随后面向坛前与苍天献上庄严的献殿祷告。",
+      "context_en": "This chapter sits at the heart of the temple dedication account in 2 Chronicles. King Solomon is the speaker, first addressing and blessing the gathered assembly of Israel and then kneeling to offer the formal dedicatory prayer before the altar toward heaven.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "全章的神学核心在于这座壮丽的圣殿并非要把上帝囚禁在人间。至高的诸天尚且容不下祂，但上帝却因立约的恩典，乐意昼夜看顾这殿，垂听向这里献上的祷告。",
+      "key_verse_note_en": "This verse captures the theological heart of the chapter: the magnificent temple cannot confine an infinite God whom even the highest heavens cannot contain, yet in covenant grace God chooses to watch over it and hear prayers directed there.",
+      "briefing_intro_zh": "欢迎来到历代志下第六章。圣殿落成后，所罗门先为百姓祝福，随后跪在铜台上向天祷告。他承认至高的诸天也容不下上帝，却恳求神从天上垂听百姓甚至外族人的呼求。现在，请静心聆听。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter six. Standing before the gathered nation, King Solomon blesses the people and then kneels on a bronze platform to dedicate the temple in prayer. Though no building can contain God, Solomon pleads that He will hear and forgive all who turn to Him. Let us listen.",
+      "briefing_takeaway_zh": "这段祷告提醒我们，上帝并不受限于任何建筑，却乐意垂听每一颗回心转意的心。无论你身处何境，只要全心呼求，祂必从天上垂顾。",
+      "briefing_takeaway_en": "Solomon's prayer reminds us that God cannot be confined to any building, yet He gladly hears every humble, repentant heart. Wherever you find yourself today, when you turn to Him sincerely, He listens from heaven.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "幽暗之处",
+          "modern_phrase": "密云中",
+          "bsb_phrase": "the thick cloud",
+          "original_term": "עֲרָפֶל (araphel) — thick cloud, deep darkness",
+          "explanation_zh": "和合本的“幽暗之处”在现代语境中容易让人联想到阴森或昏暗的地方；现代译本的“密云中”与 BSB 的“the thick cloud”则更准确地呼应了西奈山和圣殿中代表上帝荣耀临在的浓云。",
+          "explanation_en": "The 1919 CUV phrase for a dark or gloomy place can sound eerie to contemporary readers, whereas both the modern Chinese rendering and BSB clarify that it refers to the thick cloud veiling God's glorious presence."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "使他们得胜",
+          "modern_phrase": "为他们伸张正义",
+          "bsb_phrase": "uphold their cause",
+          "original_term": "מִשְׁפָּט (mishpat) — justice, rightful cause",
+          "explanation_zh": "和合本将其意译为军事上的“使他们得胜”，略去了原文中带有法庭与公义色彩的含义；现代译本的“为他们伸张正义”与 BSB 的“uphold their cause”忠实还原了祈求上帝维护公正与正当权益的原意。",
+          "explanation_en": "While the 1919 CUV narrows this line to winning a battle, both the modern Chinese text and BSB preserve the legal and covenant nuance of the Hebrew term, showing Solomon prays for God to vindicate His people's just cause."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "天火降临与神的应许",
+      "title_en": "Fire from Heaven and God's Promise",
+      "summary_zh": "所罗门献殿祷告完毕后，有火从天上降下烧尽祭物，耶和华的荣光充满圣殿，全以色列人俯伏敬拜并连续欢庆守节。随后，神在夜间向所罗门显现，回应他的祈祷，应许只要祂的子民谦卑祷告、寻求祂的面并离开恶道，祂必赦免医治；同时也郑重警戒，若百姓背弃神去拜别神，必从这地上被铲除，连宏伟的圣殿也会被离弃。",
+      "summary_en": "As soon as Solomon finishes praying, fire falls from heaven to consume the sacrifices, the glory of the LORD fills the temple, and all Israel bows in worship before celebrating an extended dedication festival. Afterward, the LORD appears to Solomon at night to answer his prayer, promising to forgive and heal a humble, repentant people who seek Him, while solemnly warning that turning to other gods will lead to exile and the ruin of the temple.",
+      "context_zh": "在《历代志下》第6章所罗门代表以色列百姓献上长篇献殿祷告之后，本章前半段记述了神公开的回应与百姓的盛大庆典，后半段则记录了耶和华在夜间亲自向所罗门所说的话。",
+      "context_en": "Following Solomon's long temple-dedication prayer in chapter 6, the first half of chapter 7 narrates God's visible response and Israel's joyful celebration, while the second half records the LORD's private words spoken to Solomon at night.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "神在此将圣殿的意义引向百姓的心灵回应：外在灾难的真正转机，在于被称为神名下的人愿意谦卑下来、祈祷寻求神并转离恶道。",
+      "key_verse_note_en": "Here the LORD shifts the focus from the grandeur of the building to the posture of His people, summarizing how humility, prayer, seeking God, and repentance open the way to forgiveness and healing.",
+      "briefing_intro_zh": "欢迎来到历代志下第七章。上一章所罗门刚献上感人的献殿祷告，这一章神亲自回应了。你会先听见天火降下、荣光充满圣殿的震撼场面，接着在安静的夜里，听见神对祈祷、悔改与顺服的深刻应许与提醒。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter seven. Solomon has just finished his heartfelt prayer dedicating the temple, and now God answers. First you will hear the awe-inspiring moment when fire falls and glory fills the temple, then a quiet night vision with God's enduring promise and solemn warning.",
+      "briefing_takeaway_zh": "读完这一章，可以停下来想一想：神的心意从来不只是宏伟的建筑，而是谦卑寻求祂的百姓。愿我们今天也带着悔改与感恩来到祂面前。",
+      "briefing_takeaway_en": "As you finish listening, notice that God values a humble, prayerful heart far more than even the grandest building. May we turn to Him today with quiet humility and steady devotion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "若是自卑",
+          "modern_phrase": "若谦卑下来",
+          "bsb_phrase": "humble themselves",
+          "original_term": "כָּנַע (kana) — to humble oneself, bow down in submission",
+          "explanation_zh": "1919年和合本成书时，“自卑”是指主动放下骄傲、谦卑自己；但在现代汉语中，“自卑”常被理解为缺乏自信的心理状态。现代译本与BSB将它译为“谦卑下来”和“humble themselves”，更准确地传达了在神面前真诚降卑、悔改归正的原意。",
+          "explanation_en": "In 1919 Chinese, \"自卑\" faithfully meant humbling oneself, but to modern readers it usually suggests low self-esteem or an inferiority complex. The modern rendering \"谦卑下来\" alongside BSB's \"humble themselves\" clearly restores the Hebrew sense of voluntary submission and contrition before God."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "作笑谈，被讥诮",
+          "modern_phrase": "成为笑柄、被人嘲讽",
+          "bsb_phrase": "an object of scorn and ridicule",
+          "original_term": "מָשָׁל וּשְׁנִינָה (mashal u-sheninah) — proverb/byword and sharp taunt",
+          "explanation_zh": "和合本使用的“讥诮”和“笑谈”带有较浓的文言色彩，现代读者听起来略显生疏。现代译本与BSB改为“成为笑柄、被人嘲讽”与“an object of scorn and ridicule”，更直观地展现出背约后圣殿沦为列邦警戒与嘲弄对象的沉痛画面。",
+          "explanation_en": "While dignified, the 1919 CUV terms \"笑谈\" and \"讥诮\" feel somewhat literary and dated today. Rendering them as \"成为笑柄、被人嘲讽\" and \"an object of scorn and ridicule\" brings out the sharp warning behind the Hebrew words for a byword and a mocking taunt."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "兴建城邑与有序敬拜",
+      "title_en": "Building the Kingdom and Ordering Worship",
+      "summary_zh": "在二十年的圣殿与王宫工程完成后，所罗门重修城邑、攻取哈马琐巴，并兴建储货城、坚城以及屯车养马之城，同时安排非以色列后裔服劳役、以色列人担任军政要职。他因尊重约柜所到之处的圣洁而为法老的女儿另建宫室，又照摩西的律例与大卫的定例妥善安排献祭、祭司、利未人与守门者的班次。最后，他与希兰合作派遣船队远航俄斐，运回大量黄金。",
+      "summary_en": "After twenty years of building the temple and palace, Solomon rebuilds cities, captures Hamath-zobah, and constructs fortified, storage, and chariot cities while organizing non-Israelite descendants for forced labor and Israelites for military and supervisory roles. Out of reverence for the holiness of places the ark has entered, he moves Pharaoh’s daughter to her own palace, then faithfully establishes the appointed sacrifices and David’s divisions of priests, Levites, and gatekeepers. The chapter closes with a joint maritime expedition with Hiram’s experienced sailors to Ophir, bringing back a vast shipment of gold.",
+      "context_zh": "本章由历代志的叙述者在记述完二十年建殿与建宫工程后展开，呈现所罗门王巩固国度、维护圣洁并全面落实圣殿敬拜秩序的图景。",
+      "context_en": "Following the twenty-year construction of the temple and royal palace, the Chronicler surveys how Solomon consolidates his kingdom, guards the holiness of God’s presence, and puts David’s plan for temple worship into full operation.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文为前数章的宏大工程画上圆满句号，说明从奠基到竣工，所罗门的计划与敬拜安排均顺利完成，圣殿正式落成。",
+      "key_verse_note_en": "This verse caps the entire building account, highlighting that everything Solomon planned from laying the foundation to the final completion of the LORD’s house was faithfully carried out.",
+      "briefing_intro_zh": "欢迎来到历代志下第八章。二十年的浩大工程终于完工，所罗门王一边巩固疆界、兴建城邑，一边用心安排圣殿里的日常敬拜。请留意他如何对待约柜所到之处的圣洁，以及大卫留下的敬拜秩序。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter eight. With twenty years of construction complete, Solomon secures his borders, builds fortified cities, and organizes daily worship in the temple. As you listen, notice how carefully he guards the holiness of God’s presence and honors David’s instructions.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的稳固不止在于坚城和财富，更在于持续而有序的敬拜。愿我们今天在忙碌中，也记得为上帝留出神圣的空间与忠心的回应。",
+      "briefing_takeaway_en": "This chapter reminds us that lasting strength comes not just from strong cities or gold, but from steady, faithful worship. In the midst of your daily work, make room to honor God’s presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "与耶和华献燔祭",
+          "modern_phrase": "向耶和华献燔祭",
+          "bsb_phrase": "offered burnt offerings to the LORD",
+          "original_term": "לַיהוָה (la-YHWH) — to/for the LORD",
+          "explanation_zh": "1919年和合本沿用较古的用法以「与」表示动作的对象，现代读者容易误读为「和耶和华一起献祭」。现代中文译本译作「向」，配合BSB的「to」，清晰还原了希伯来文介词指明祭物是献给上帝的原意。",
+          "explanation_en": "The 1919 CUV uses an older phrasing with “与” (which modern readers often take as “together with”). Rendering it “向” alongside the BSB’s “to” immediately clarifies the Hebrew preposition, showing that the burnt offerings are directed to the LORD."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "四百五十他连得金子",
+          "modern_phrase": "三十万两黄金",
+          "bsb_phrase": "450 talents of gold",
+          "original_term": "כִּכָּר (kikkar) — talent (ancient unit of weight/mass, approx. 34 kg each in biblical use here totaling roughly 15 metric tons).",
+          "explanation_zh": "和合本与BSB忠实保留了古代重量单位「他连得」（talents），但当代中文读者未必能立刻换算其规模。现代中文译本将其动态折算为「三十万两黄金」（约合十五吨），让人一眼就能体会从俄斐运回的财富何等庞大。",
+          "explanation_en": "Both the 1919 CUV and the BSB preserve the ancient weight unit “talent” (transliterated in CUV as 他连得). By expressing it as “三十万两黄金” (thirty myriad liang, roughly fifteen metric tons), the modern Chinese translation helps readers immediately grasp the staggering scale of the gold brought from Ophir."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "示巴女王朝见与盛世",
+      "title_en": "The Queen of Sheba and Solomon's Splendor",
+      "summary_zh": "示巴女王携重礼远道而来，用难题考验所罗门的智慧，亲眼见证他的宫殿、侍从与圣殿敬拜后惊叹不已，并称颂耶和华因爱以色列而立他秉公行义。随后本章记录了所罗门极盛的财富与影响力，包括黄金盾牌、包金象牙宝座、远洋贸易以及天下诸王年年朝贡。最后，经文总结了所罗门四十年统治的记载，他安葬在大卫城，由儿子罗波安继位。",
+      "summary_en": "The queen of Sheba arrives with lavish gifts to test Solomon with hard questions, and she is overwhelmed by his wisdom, court, and worship at the temple, praising the LORD for setting him on the throne to uphold justice and righteousness. The chapter then surveys Solomon's unmatched wealth and international influence, from hammered gold shields and his ivory-and-gold throne to Tarshish trade voyages and annual tribute from kings across the region. It concludes with the summary of his forty-year reign in Jerusalem, his burial in the City of David, and the succession of his son Rehoboam.",
+      "context_zh": "本章位于历代志下记述所罗门王朝（第1至9章）的结尾，紧接他建造圣殿、王宫与开拓海上贸易之后。全章以旁白叙述，借着外邦女王的赞叹为所罗门的荣耀作见证，并自然过渡到下一章王国分裂的时期。",
+      "context_en": "This chapter closes the Chronicler's account of Solomon's reign (chapters 1–9), following the construction of the temple, his palace, and his trade ventures. Written in third-person narrative, it highlights a foreign queen's testimony to Solomon's God-given splendor before transitioning to the next generation.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这节经文道出了整章的核心神学意义：所罗门的宝座其实是耶和华的宝座，他获赐智慧与荣华并非为了个人炫耀，而是因为上帝爱以色列人，要他秉公行义、牧养百姓。",
+      "key_verse_note_en": "This verse reveals the theological heart of the chapter: Solomon sits on the LORD's own throne, and his wisdom and splendor exist because God loves Israel and appoints him to carry out justice and righteousness.",
+      "briefing_intro_zh": "欢迎收听历代志下第九章。这是所罗门王朝最辉煌的篇章：示巴女王远道而来，用难题考验所罗门的智慧，结果被深深震撼。听听她如何从所罗门的荣耀中，看见上帝对以色列的信实与慈爱。",
+      "briefing_intro_en": "Welcome to 2 Chronicles chapter 9, the crowning moment of Solomon's reign. The queen of Sheba journeys from afar with hard questions to test his wisdom, and leaves deeply amazed. Listen closely to how she traces all this splendor back to God's love for Israel.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的智慧和昌盛不是为了炫耀自己，而是像示巴女王所称颂的，好让掌权的人秉公行义，荣耀那位爱百姓的上帝。",
+      "briefing_takeaway_en": "Solomon's dazzling reign reminds us that God's gifts are never meant just for display. True wisdom and influence are given to uphold justice and righteousness, pointing people back to God's faithful love.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "就诧异得神不守舍",
+          "modern_phrase": "感到万分惊奇",
+          "bsb_phrase": "it took her breath away",
+          "original_term": "לֹא־הָיָה עוֹד בָּהּ רוּחַ (lo-hayah od bah ruach) — literally \"there was no more breath/spirit in her\"",
+          "explanation_zh": "1919年和合本用“神不守舍”贴近希伯来语“气息离开她”的字面意象，但现代读者容易误听为惊慌失措或心神不宁。现代中文译本（“感到万分惊奇”）和BSB（“it took her breath away”）更自然地传达出女王被深深震撼、屏息惊叹的画面。",
+          "explanation_en": "The 1919 CUV idiom reflects the literal Hebrew notion of her spirit leaving her, yet in contemporary Chinese it can sound like frantic distraction rather than wonder. Both cmncbs and BSB more naturally convey the queen's breathless awe."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "高原的桑树",
+          "modern_phrase": "丘陵的桑树",
+          "bsb_phrase": "sycamore in the foothills",
+          "original_term": "שְׁפֵלָה (Shephelah) — the western lowlands or foothills of Judah",
+          "explanation_zh": "和合本将希伯来地名“示非拉”译为“高原”，在今日中文里容易被误解为高海拔平地，与实际地形不符。现代中文译本的“丘陵”与BSB的“foothills”更准确地描绘了犹大西部盛产桑树的低矮山丘地带。",
+          "explanation_en": "The 1919 CUV renders the Hebrew region Shephelah as a term modern readers usually take to mean a high plateau, which obscures the geography. Both cmncbs and BSB accurately picture the rolling foothills west of Judah where sycamore-fig trees grew abundantly."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "罗波安与王国分裂",
+      "title_en": "Rehoboam's Harsh Answer and Israel's Rebellion",
+      "summary_zh": "罗波安前往示剑准备被立为王，但刚从埃及返回的耶罗波安与以色列众人请求他减轻所罗门留下的沉重劳役。罗波安拒绝了老臣善待百姓的劝告，采纳了与他一同长大的青年臣僚的强硬建议，用更重担子与刺鞭的威吓回复民众。这事出于上帝，应验了先知亚希雅对耶罗波安的预言；北方以色列人随即反叛大卫家，用石头打死劳役总管哈多兰，罗波安逃回耶路撒冷。",
+      "summary_en": "Rehoboam travels to Shechem to be made king, where Jeroboam—newly returned from Egypt—joins all Israel in asking him to lighten the heavy burden Solomon imposed. Rejecting the elders' counsel to respond with kindness, Rehoboam follows the harsh advice of the young men who grew up with him and threatens even heavier burdens and scourging. This turn of events comes from God to fulfill Ahijah's word to Jeroboam, prompting Israel to rebel against the house of David, stone the forced-labor official Hadoram, and send Rehoboam fleeing back to Jerusalem.",
+      "context_zh": "本章记述所罗门去世后，其子罗波安在北方支派腹地的示剑寻求王位确认，是历代志下由联合王国转向分裂的关键转折点。叙事者以客观笔触呈现罗波安与民众、老臣及青年臣僚的对话，并指出这一切背后有上帝的主权作为。",
+      "context_en": "Following Solomon's death, this chapter marks the turning point in 2 Chronicles from a united monarchy to a divided kingdom as Rehoboam travels to Shechem, in the heart of the northern tribes, to be confirmed as king. The narrator records the decisive exchanges between Rehoboam, the people, the elders, and his younger counselors while highlighting God's sovereign hand behind the outcome.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "全章的核心转折点：在罗波安拒绝倾听民众、引发政治分裂的表面事件背后，叙事者揭示上帝依然掌权，使耶和华借示罗人亚希雅先知所说的话得以应验。",
+      "key_verse_note_en": "This verse reveals the theological center of the chapter: behind Rehoboam's refusal to listen and the resulting political rupture, God remains sovereign, bringing about the fulfillment of the word spoken through Ahijah the Shilonite.",
+      "briefing_intro_zh": "欢迎来到历代志下第十章。罗波安前往示剑准备即位，民众却请求他减轻所罗门留下的沉重劳役。听这一章时，留意他如何回应老臣与青年臣僚截然不同的建议，以及背后上帝的主权。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter ten. Rehoboam travels to Shechem to be confirmed as king, only to face a request to lighten his father Solomon's heavy burden. As you listen, notice how he weighs two very different pieces of advice—and how God's sovereign word stands behind it all.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的领袖源于恩待与倾听，而非骄傲与高压。当人的固执引发破裂时，我们也能信靠上帝仍掌管历史，使祂的话语终必成就。",
+      "briefing_takeaway_en": "This chapter reminds us that lasting leadership flows from kindness and wise counsel, not harsh pride. Even when human stubbornness brings division, we can trust that God remains sovereign and faithful to fulfill His word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "与他一同长大、在他面前侍立的少年人",
+          "modern_phrase": "那些和他一起长大的青年臣僚",
+          "bsb_phrase": "the young men who had grown up with him and served him",
+          "original_term": "יְלָדִים (yeladim) — young men / younger peers",
+          "explanation_zh": "和合本忠实直译了希伯来文中的年轻含义，但“少年人”在现代汉语里容易让人误以为是一群十几岁的孩子。事实上罗波安即位时已四十一岁，现代译本“青年臣僚”与英文“young men”能更准确地传达他们是与王同辈、缺乏老臣历练的宫廷顾问。",
+          "explanation_en": "The 1919 CUV wording can sound to modern Chinese readers like teenagers or boys. Since Rehoboam was already forty-one when he began to reign, the modern Chinese rendering and the BSB more clearly show that these were his adult peers serving as courtly advisors who simply lacked the elders' experience."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "掌管服苦之人的哈多兰",
+          "modern_phrase": "劳役总管哈多兰",
+          "bsb_phrase": "Hadoram, who was in charge of the forced labor",
+          "original_term": "מַס (mas) — forced labor, corvée",
+          "explanation_zh": "和合本的“掌管服苦之人”保留了早期书面语表达，读起来略显晦涩。现代译本译为“劳役总管”，与英文的“forced labor”相互印证，一眼就能明白哈多兰掌管的正是第4节中以色列人要求减轻的国家强制劳役制度。",
+          "explanation_en": "The 1919 CUV phrase uses older, somewhat indirect wording for a specific royal office. Both the modern Chinese version and the BSB make clear that Hadoram oversaw the state forced-labor system—the very burden the Israelites had just asked Rehoboam to lighten."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "止息内战与稳固犹大",
+      "title_en": "Averted Civil War and Strengthening Judah",
+      "summary_zh": "罗波安召集十八万精兵欲收复北方失地，但听从先知示玛雅转达上帝的命令而放弃内战。随后他在犹大和便雅悯修筑并配备十五座坚城以加强防御。同时，因耶罗波安废弃耶和华的祭司并设立偶像，北方的祭司、利未人和诚心寻求上帝的百姓纷纷南下耶路撒冷，使犹大国在遵行大卫和所罗门之道的三年间日渐强盛；章末则记述罗波安庞大的家室、立亚比雅为太子及妥善安置诸子的举措。",
+      "summary_en": "When Rehoboam mobilizes 180,000 warriors to reclaim the north, the prophet Shemaiah delivers the LORD’s command not to fight their brothers, and Judah obeys. Rehoboam then fortifies and provisions fifteen strategic cities across Judah and Benjamin for defense. Meanwhile, as Jeroboam rejects the LORD’s priests for pagan idols, faithful priests, Levites, and worshippers from every northern tribe migrate to Jerusalem, strengthening Judah for three years as they walk in the way of David and Solomon; the chapter closes with Rehoboam’s large family, his choice of Abijah as heir, and his wise dispersal of his other sons.",
+      "context_zh": "承接上一章王国分裂的变局，本章由历代志作者记述南国犹大王罗波安在位初年的巩固历程，其间上帝藉先知示玛雅向他及犹大、便雅悯众人发声止战。",
+      "context_en": "Immediately following the division of the kingdom in chapter 10, the Chronicler recounts the early consolidation of Judah under King Rehoboam, beginning with the prophet Shemaiah delivering the LORD’s command to halt civil war.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "国家真正的稳固并不单靠坚城与兵器；北方各支派中诚心寻求耶和华的敬拜者南下汇集，与犹大百姓一同遵行大卫和所罗门的道，使国力稳固强盛三年。",
+      "key_verse_note_en": "True security did not rest on walls and weapons alone; faithful worshippers from every tribe seeking the LORD united in Jerusalem and walked in the way of David and Solomon, strengthening Judah for three years.",
+      "briefing_intro_zh": "刚经历王国分裂，罗波安正准备率领大军讨伐北方。在这一章里，你会看到上帝如何及时止息内战，也会看到一群忠心的祭司与百姓如何为了敬拜上帝而离开家园。请静下心来，一起听历代志下第十一章。",
+      "briefing_intro_en": "Just after the kingdom splits, Rehoboam gathers an army to force the northern tribes back. In this chapter, notice how God stops a civil war with a single word, and how faithful priests and worshippers leave everything behind to seek him in Jerusalem. Let us listen to Second Chronicles chapter eleven.",
+      "briefing_takeaway_zh": "真正的坚固不仅靠城墙与兵器，更在于听从上帝的话、诚心寻求祂。今天，愿我们也为自己的心筑起忠心与顺服的保障。",
+      "briefing_takeaway_en": "Lasting strength never comes from fortified walls or weapons alone, but from listening to God and seeking him with a whole heart. May we also choose obedience over pride in our own choices today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "为鬼魔",
+          "modern_phrase": "公山羊像",
+          "bsb_phrase": "the goat demons",
+          "original_term": "שְׂעִירִים (se'irim) — hairy ones / goat-like idols or demons",
+          "explanation_zh": "和合本将希伯来词译作较笼统的“鬼魔”；现代译本译为“公山羊像”，BSB译作“the goat demons”，更精准地呈现出北方王国仿照异教仪礼、铸造公山羊形态偶像的敬拜背道实情。",
+          "explanation_en": "The 1919 CUV uses the general term 'demons' (鬼魔), whereas cmncbs specifies 'goat idols' (公山羊像) and BSB renders 'the goat demons,' more vividly capturing the specific pagan cult figures set up alongside the calf idols."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "又娶耶西儿子以利押的女儿亚比孩为妻",
+          "modern_phrase": "她母亲亚比孩是耶西的儿子以利押的女儿",
+          "bsb_phrase": "and of Abihail, the daughter of Jesse’s son Eliab",
+          "original_term": "אֲבִיהַיִל בַּת־אֱלִיאָב (Abihail, daughter of Eliab) — listed in apposition as Mahalath’s mother",
+          "explanation_zh": "和合本在此补入“又娶……为妻”，让人误以为罗波安另娶了大卫兄长以利押的女儿亚比孩；然而第19节用单数“她”接续记载生育，现代译本与BSB依希伯来原文语法厘清她是玛哈拉的母亲，解开了辈分上的疑难。",
+          "explanation_en": "The 1919 CUV supplies 'also married' as if Abihail were a second wife of Rehoboam, creating a generational puzzle since Eliab was David's older brother. Following the Hebrew apposition and the singular 'she' in verse 19, cmncbs and BSB clarify that Abihail was actually Mahalath's mother."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "示撒入侵与谦卑转机",
+      "title_en": "Shishak's Invasion and Rehoboam's Humility",
+      "summary_zh": "罗波安王位刚稳固便与以色列人一同离弃耶和华的律法，神便兴起埃及王示撒攻打犹大，并借先知示玛雅指出他们遭难的原因。罗波安与众首领谦卑认错后，神收回毁灭的愤怒，只让示撒夺去圣殿与王宫的财宝，迫使他们以铜盾牌代替金盾牌。虽然犹大仍有善事，但罗波安因不专心寻求神而最终被评定为行恶。",
+      "summary_en": "As soon as Rehoboam secures his throne, he and all Israel forsake the Law of the LORD, prompting God to allow King Shishak of Egypt to invade Judah and sending the prophet Shemaiah to explain why. When Rehoboam and the leaders humble themselves, God relents from total destruction, though Shishak strips the Temple and palace treasures so that bronze shields replace Solomon's gold ones. Even though good things remain in Judah, Rehoboam's reign is ultimately marked as evil because he does not set his heart to seek the LORD.",
+      "context_zh": "本章记录王国分裂后罗波安执政第五年遭遇的重大危机，由历代志作者叙述事件经过，并穿插先知示玛雅直接传达的耶和华话语。",
+      "context_en": "This chapter takes place in the fifth year of Rehoboam's reign, as the Chronicler recounts Judah's first major crisis after the kingdom's early consolidation, featuring direct messages from the LORD delivered through the prophet Shemaiah.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "神没有完全毁灭犹大，而是借着臣服于埃及王示撒，让百姓亲身体验事奉耶和华与服侍世上君王的本质区别。",
+      "key_verse_note_en": "Rather than destroying Judah completely, God allows temporary servitude under Egypt so His people can experience firsthand the difference between serving Him and serving earthly rulers.",
+      "briefing_intro_zh": "欢迎来到历代志下第十二章。王位刚稳固的罗波安在强盛中离弃了神的律法，随即面临埃及大军压境。请留意危机到来时，王和首领的回应如何改变了结局，以及神想让他们明白的功课。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twelve. Just as King Rehoboam feels secure and strong, he turns away from God's law, and Egypt marches toward Jerusalem. As you listen, notice how the leaders respond to warning and what God wants them to learn about whom they serve.",
+      "briefing_takeaway_zh": "金盾牌换成了铜盾牌，提醒我们离弃神总会带来损失。但只要我们愿意谦卑承认神是公义的，祂的怜悯依然为我们留出一条生路。",
+      "briefing_takeaway_en": "The bronze shields remind us that turning from God brings real loss. Yet when we humble ourselves and acknowledge that God is righteous, His mercy still makes a way forward.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "自卑",
+          "modern_phrase": "谦卑下来",
+          "bsb_phrase": "humbled themselves",
+          "original_term": "כָּנַע (kana) — to humble oneself, submit",
+          "explanation_zh": "1919年和合本中的「自卑」在当时指在神面前放下身段、谦卑顺服，但现代汉语里常带有自我贬低、缺乏自信的含义。现代译本的「谦卑下来」与BSB的「humbled themselves」更准确地传达了原文中主动降卑与悔改的意思。",
+          "explanation_en": "In 1919 Chinese, '自卑' meant humbling oneself before God, but in contemporary Chinese it usually implies low self-esteem or an inferiority complex. Both cmncbs ('谦卑下来') and BSB ('humbled themselves') capture the Hebrew verb's meaning of voluntary submission and repentance much more clearly."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "服事外邦人",
+          "modern_phrase": "服侍世上君王",
+          "bsb_phrase": "serving the kings of other lands",
+          "original_term": "מַמְלְכוֹת הָאֲרָצוֹת (mamlekhot ha-aratzot) — kingdoms of the lands",
+          "explanation_zh": "和合本将原文意译为较笼统的「外邦人」，弱化了政治统治与效忠对象的对比。现代译本与BSB忠实呈现出「世上君王」与「其他地方的君王」，清楚点出事奉真神与受制于人间政权的不同。",
+          "explanation_en": "While the 1919 CUV paraphrases this broadly as serving foreigners, the Hebrew literally refers to the 'kingdoms of the lands.' Rendering it as earthly rulers ('世上君王') and 'the kings of other lands' sharpens the intended contrast between serving God and submitting to human empires."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "亚比雅的演说与得胜",
+      "title_en": "Abijah's Speech and Victory",
+      "summary_zh": "犹大王亚比雅率领四十万精兵迎战耶罗波安的八十万大军。开战前，亚比雅站在西玛莲山上指责以色列人背弃大卫之约、赶走利未祭司并敬拜金牛犊，宣告犹大仍忠心遵守耶和华的吩咐。虽然耶罗波安在后方设下伏兵使犹大人腹背受敌，但他们呼求耶和华后反败为胜，攻取多座城邑，显明得胜在于倚靠祖先的上帝。",
+      "summary_en": "King Abijah of Judah leads 400,000 chosen men against Jeroboam's army of 800,000. Before fighting begins, Abijah stands on Mount Zemaraim to rebuke Israel for abandoning God's covenant with David, driving out the rightful priests and Levites, and worshiping golden calves, while affirming Judah's faithfulness to the Lord's worship. Even when Jeroboam ambushes Judah from behind, the people cry out to the Lord, win a decisive victory, and capture several cities, showing that they prevailed because they relied on the God of their fathers.",
+      "context_zh": "本章接续南北国分裂后的冲突，记载所罗门的孙子亚比雅在耶路撒冷执政三年间，与北国以色列王耶罗波安的一次关键战役。全章以亚比雅战前向耶罗波安和全体以色列人发表的演说为核心。",
+      "context_en": "Continuing the conflict after the kingdom divided, this chapter records a decisive battle during the three-year reign of Abijah, king of Judah in Jerusalem, against Jeroboam of Israel. It centers on Abijah's battlefield speech addressed to Jeroboam and all Israel.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "全章神学总结：犹大人之所以在兵力悬殊且遭伏击的情况下大获全胜，关键不在于军力，而在于他们倚靠祖先的上帝耶和华。",
+      "key_verse_note_en": "The theological climax of the chapter: despite being outnumbered and ambushed, Judah prevailed because they relied on the Lord, the God of their fathers.",
+      "briefing_intro_zh": "欢迎来到历代志下第十三章。南北国分裂后，犹大王亚比雅面对人数是自己两倍的以色列大军。开战前，他站在山上向对手发出一段震撼的警告。今天我们一起看看，当陷入腹背受敌的绝境时，真正的转机从何而来。",
+      "briefing_intro_en": "Welcome to 2 Chronicles chapter 13. In the ongoing conflict between Judah and Israel, King Abijah faces an army twice the size of his own. Before the battle begins, he appeals to Israel on the basis of God's covenant. Listen for what turns the tide when Judah is suddenly surrounded.",
+      "briefing_takeaway_zh": "这场战役提醒我们，决定胜负的从来不是人数或计谋，而是是否忠心倚靠上帝。当你感到腹背受敌时，不妨像犹大人一样先呼求祂的同在。",
+      "briefing_takeaway_en": "This chapter reminds us that victory never rests on numbers or clever tactics alone, but on relying wholeheartedly on the Lord. When you feel surrounded on every side, turn first to God in prayer and trust His faithfulness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "曾立盐约",
+          "modern_phrase": "曾经立下永世之约",
+          "bsb_phrase": "by a covenant of salt",
+          "original_term": "בְּרִית מֶלַח (berit melach) — covenant of salt, meaning a permanent, enduring covenant",
+          "explanation_zh": "和合本直译了希伯来成语“盐约”，现代中文读者未必立刻明白盐作为防腐剂所象征的“永不败坏”。现代译本意译为“永世之约”，与BSB保留字面译法互相参照，既准确又清楚地传达了这个应许的恒久性。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as a 'salt covenant,' which can puzzle modern readers unfamiliar with salt as a preservative symbolizing permanence. The modern Chinese phrasing 'everlasting covenant' clarifies the enduring force of the promise, while the BSB preserves the original metaphor."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "因你们必不能亨通",
+          "modern_phrase": "因为你们绝不会得胜",
+          "bsb_phrase": "for you will not succeed",
+          "original_term": "צָלַח (tsalach) — to succeed, prevail, or prosper",
+          "explanation_zh": "和合本常用的“亨通”在现代汉语中容易让人联想到顺遂发财，弱化了战场警告的语气。现代中文译本结合上下文译为“绝不会得胜”，与BSB的“will not succeed”一致，更直接地呈现亚比雅的警告。",
+          "explanation_en": "The older CUV word '亨通' often sounds like general prosperity in contemporary Chinese, softening the urgency of this military warning. Rendering it as 'will never win victory' alongside the BSB's 'will not succeed' captures the immediate stakes of Abijah's challenge more clearly."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "亚撒改革与信靠得胜",
+      "title_en": "Asa's Reforms and Victory Through Trust",
+      "summary_zh": "亚撒继承王位后行耶和华看为正的事，清除犹大的外族祭坛、丘坛、神柱、亚舍拉神像和香坛，带领百姓寻求上帝，使国家享受十年太平并趁机修筑坚城。后来古实王谢拉率领百万大军和三百辆战车来犯，亚撒在战前承认己方弱小，单单呼求依靠上帝。耶和华亲自击败古实人，犹大军队追击至基拉耳，掳获大量财物后返回耶路撒冷。",
+      "summary_en": "After succeeding Abijah, King Asa does what is right in the LORD's eyes by removing foreign altars, high places, sacred pillars, Asherah poles, and incense altars, leading Judah to seek God and enjoy ten years of peace used to fortify cities. When Zerah the Cushite attacks with a million soldiers and three hundred chariots, Asa cries out to God, confessing Judah's weakness and relying completely on the LORD. God strikes down the invading army, and Judah pursues them to Gerar, returning to Jerusalem with abundant plunder.",
+      "context_zh": "本章位于《历代志下》叙述犹大列王时期的早段，由历代志作者记载亚比雅去世后其子亚撒在主前910至869年作王初期的改革与战事。",
+      "context_en": "Set in the Chronicler's account of Judah's early kings, this chapter records the opening reforms and first major battle of Asa's reign (910–869 BC) after the death of his father Abijah.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "面对悬殊的军力，亚撒的祷告抓住了全章的核心：真正的胜负在于是否依靠上帝，而非自身强弱。",
+      "key_verse_note_en": "Facing overwhelming odds, Asa's prayer captures the heart of the chapter: victory belongs to God alone, not to human strength or numbers.",
+      "briefing_intro_zh": "欢迎来到历代志下第十四章。亚撒登基后带领犹大除掉偶像、寻求上帝，换来十年太平。然而不久，百万大军压境。今天听这一章时，请留意亚撒如何在和平中备战，又如何在绝境中祷告。",
+      "briefing_intro_en": "Welcome to 2 Chronicles chapter fourteen. As king, Asa leads Judah to turn away from idols and seek the Lord, bringing ten years of peace. Yet soon an enormous army marches against them. As you listen, notice how Asa prepares in peacetime and prays in crisis.",
+      "briefing_takeaway_zh": "真正的力量不在于兵力多寡，而在于我们是否依靠上帝。愿你面对超过自己能力的挑战时，也能像亚撒一样呼求说：我们依靠你。",
+      "briefing_takeaway_en": "True strength never depends on the size of our resources, but on the God we rely on. When a challenge feels overwhelming, may you echo Asa's simple prayer of trust today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "砍下木偶",
+          "modern_phrase": "砍倒亚舍拉神像",
+          "bsb_phrase": "chopped down the Asherah poles",
+          "original_term": "אֲשֵׁרִים (asherim) — sacred wooden poles linked to the Canaanite goddess Asherah",
+          "explanation_zh": "1919年和合本译作“木偶”，在现代中文里容易让人误解为普通的木制玩偶。现代中文译本与BSB直接译出“亚舍拉神像”，更准确地揭示了这是迦南女神亚舍拉相关的宗教崇拜物。",
+          "explanation_en": "The 1919 CUV translates this term as 'wooden puppets/idols' (木偶), which today easily sounds like ordinary wooden figures. Both the modern Chinese version and BSB name Asherah specifically, clarifying the pagan cultic symbol Asa destroyed."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "日像",
+          "modern_phrase": "香坛",
+          "bsb_phrase": "incense altars",
+          "original_term": "חַמָּנִים (chammanim) — incense altars or braziers",
+          "explanation_zh": "早期译者曾把希伯来文词根与“太阳”相连，因此和合本忠实于当时学界看法译为“日像”。后来的考古与语言学研究确认该词指献祭用的“香坛”，现代译本与BSB让读者看得更清楚。",
+          "explanation_en": "Earlier translators associated the Hebrew word with the sun, so the 1919 CUV faithfully rendered it 'sun images' (日像) based on the scholarship of its day. Later archaeological and linguistic evidence confirmed it refers to incense altars, making the modern rendering clearer."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "全心寻求与立约复兴",
+      "title_en": "Covenant Renewal and Seeking the Lord",
+      "summary_zh": "先知亚撒利雅向亚撒王和百姓宣告，只要他们顺从并寻求耶和华，上帝就必与他们同在并赏赐他们。亚撒因此鼓起勇气推进全面改革，清除偶像、重修祭坛，并与犹大、便雅悯及投奔而来的北方支派众人立约，全心全意寻求上帝。他还废除了祖母玛迦的太后之位并烧毁亚舍拉神像，上帝赐给他们四境平安，直到亚撒执政第三十五年都没有战争。",
+      "summary_en": "The prophet Azariah urges King Asa and the people to stay faithful, promising that God will be found by those who seek Him and will reward their obedience. Encouraged, Asa removes idols across his territory, restores the altar of the LORD, and leads Judah, Benjamin, and settlers from the northern tribes into a joyful covenant to seek God wholeheartedly. He even deposes his grandmother Maacah over an Asherah pole, and God grants the kingdom peace with no war until Asa’s thirty-fifth year.",
+      "context_zh": "本章紧接亚撒王得胜古实人之后，由先知亚撒利雅向亚撒和犹大、便雅悯众人发言。在历代志的叙事中，这段呼吁不仅指向亚撒的时代，也勉励被掳归回后的百姓全心归向上帝。",
+      "context_en": "Following Asa’s victory over the Cushites, the prophet Azariah—otherwise unknown in Scripture—steps forward to address King Asa and the people of Judah and Benjamin. For the Chronicler’s post-exilic audience, his call to seek the LORD served as an enduring message of hope and renewal.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这是全章的核心应许：上帝与人的关系取决于人是否主动寻求并顺从祂，这句话也点燃了亚撒王的全面改革与立约复兴。",
+      "key_verse_note_en": "This verse states the chapter’s core promise—that God draws near to those who seek Him—and sparks Asa’s sweeping reforms and covenant renewal.",
+      "briefing_intro_zh": "欢迎来到历代志下第十五章。先知亚撒利雅前来迎接亚撒王，带来了一句振奋人心的应许：你们若寻求耶和华，祂必让你们寻见。接下来，让我们听听这句话如何带来一场全心立约的复兴。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter fifteen. As King Asa returns in victory, the prophet Azariah meets him with a simple, powerful promise: if you seek the Lord, He will be found by you. Listen to how those words spark a bold, joyful season of reform and covenant renewal.",
+      "briefing_takeaway_zh": "全心寻求上帝，从来不是沉重的负担，而是喜乐与平安的源头。愿我们今天也像亚撒和百姓一样，刚强壮胆，专一归向祂。",
+      "briefing_takeaway_en": "Seeking God wholeheartedly is never a burden—it is the path to genuine joy and lasting peace. Like Asa and the people of Judah, may we take courage and turn to Him with undivided hearts today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "不信真神",
+          "modern_phrase": "没有真神",
+          "bsb_phrase": "without the true God",
+          "original_term": "לְלֹא אֱלֹהֵי אֱמֶת (lelo elohe emet) — without the true God",
+          "explanation_zh": "1919年和合本译作“不信真神”，侧重描述百姓主观上的不信；现代译本和BSB直译希伯来原文“没有真神”，更清楚地刻画了当时以色列人失去上帝同在、教导与律法指引的属灵荒凉。",
+          "explanation_en": "The 1919 CUV renders this as “did not believe in the true God,” emphasizing subjective unbelief. Modern translations and the BSB follow the Hebrew literally as “without the true God,” capturing the spiritual void of lacking God’s presence, instruction, and law."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "亚撒的心一生诚实",
+          "modern_phrase": "一生忠于耶和华",
+          "bsb_phrase": "Asa’s heart was fully devoted all his days",
+          "original_term": "שָׁלֵם (shalem) — whole, complete, fully devoted",
+          "explanation_zh": "“诚实”在现代汉语中通常指诚恳不说谎，而希伯来原词的意思是“完全、专一”。现代译本的“忠于耶和华”与BSB的“fully devoted”更准确地传达了亚撒虽有不足，却一生全心专一归向上帝。",
+          "explanation_en": "In modern Chinese, “诚实” usually means being honest or truthful, which narrows the original Hebrew term. The modern Chinese and BSB renderings (“loyal to the LORD” and “fully devoted”) clearly reflect Asa’s wholehearted, undivided commitment despite remaining flaws."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "亚撒晚年失信与结局",
+      "title_en": "Asa Relies on Aram, Not God",
+      "summary_zh": "面对以色列王巴沙的封锁，亚撒没有倚靠耶和华，反而取出圣殿和王宫的金银送给亚兰王便·哈达，请他出兵解围。先见哈拿尼责备亚撒只顾倚靠外邦，并宣告此后必有战祸，亚撒却发怒将他囚禁，还压迫了一些民众。晚年亚撒患上严重的脚病仍不寻求上帝，最终在执政第四十一年去世，获民众隆重安葬。",
+      "summary_en": "When Baasha king of Israel blockades Judah, Asa takes silver and gold from the Temple and royal palace to persuade Ben-hadad of Aram to attack Israel rather than trusting the LORD. Hanani the seer rebukes Asa for his misplaced reliance and announces future wars, yet Asa angrily imprisons the seer and oppresses some of the people. Even when afflicted with a severe foot disease in his later years, Asa seeks only physicians and not God, dying in his forty-first year with an honored burial.",
+      "context_zh": "历代志下第十六章聚焦于犹大王亚撒执政的后期，与他早年倚靠上帝胜过古实和利比亚军队的经历形成鲜明对比。本章借着先见哈拿尼的责备，点出不再专心倚靠上帝所带来的后果。",
+      "context_en": "2 Chronicles 16 records the closing years of King Asa's reign in Judah, standing in sharp contrast to his earlier victory over the Cushites and Libyans through trusting God. Through the rebuke of Hanani the seer, the Chronicler highlights the consequences of turning away from wholehearted reliance on the LORD.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "本节道出全章的神学核心：耶和华并非被动旁观，而是主动在全地寻找并扶助那些全心归向祂的人。",
+      "key_verse_note_en": "This verse captures the theological heart of the chapter: the LORD is not distant, but actively watches over all the earth to strengthen those whose hearts are fully devoted to Him.",
+      "briefing_intro_zh": "欢迎来到历代志下第十六章。曾倚靠上帝大获全胜的亚撒王，晚年面对北方威胁时，会做出怎样的选择？让我们留意他在政治算计与信心之间的摇摆，以及先见哈拿尼那句关于全心归向上帝的提醒。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter sixteen. Earlier in his reign, King Asa trusted God and won great victories. Now, facing a blockade from Israel, where will he turn? Listen closely to the choice he makes, and to a seer's unforgettable reminder about God's watchful eyes.",
+      "briefing_takeaway_zh": "亚撒的故事提醒我们，过去的得胜无法取代当下的信靠。无论危机看似多紧迫，耶和华依然在寻找并扶助那些全心归向祂的人。",
+      "briefing_takeaway_en": "Asa's closing years remind us that past faithfulness cannot replace today's trust. No matter how urgent the crisis feels, the Lord still looks for hearts fully devoted to Him, ready to show His strength.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "向他心存诚实的人",
+          "modern_phrase": "全心归向祂的人",
+          "bsb_phrase": "whose hearts are fully devoted to Him",
+          "original_term": "לֵב שָׁלֵם (lev shalem) — whole, undivided heart",
+          "explanation_zh": "和合本的“诚实”在现代汉语里容易被理解为“不说谎”，但希伯来原文强调的是完整、专一、毫无保留的忠心。现代译本与BSB的表达更准确地传达出上帝所寻找的是全心全意归向祂的人。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrasing often sounds like merely being honest or truthful. The Hebrew concept points instead to wholeness and undivided loyalty, which both the modern Chinese rendering and the BSB capture with much greater clarity."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "又为他烧了许多的物件",
+          "modern_phrase": "又点了一堆大火向他致哀",
+          "bsb_phrase": "then they made a great fire in his honor",
+          "original_term": "שְׂרֵפָה גְּדוֹלָה (serefah gedolah) — a great burning / ceremonial fire",
+          "explanation_zh": "和合本“烧了许多的物件”容易让人误以为只是焚烧陪葬物品，语义略显模糊。结合希伯来原文的“燃起大火”，现代译本与BSB清楚呈现出民众点燃隆重篝火向去世的君王致敬致哀的葬礼习俗。",
+          "explanation_en": "The 1919 CUV phrase suggesting they burned many objects can sound vague to modern readers, as if possessions were being destroyed. Reflecting the Hebrew idea of a great burning, both the modern Chinese and BSB clearly portray the ceremonial fire lit to honor and mourn the king."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "约沙法寻神与强国",
+      "title_en": "Jehoshaphat's Faithful and Strong Reign",
+      "summary_zh": "亚撒的儿子约沙法继位后，先在犹大各坚城和已征服的以法莲城邑布防，防备北国以色列。他效法大卫起初的道路，专心寻求上帝、铲除丘坛和亚舍拉神像，并在执政第三年差遣官员、利未人和祭司带着律法书走遍各城教导百姓。耶和华使列国惧怕，外邦前来进贡，约沙法也修建堡垒与储货城，在耶路撒冷拥有庞大的精兵。",
+      "summary_en": "After succeeding Asa, Jehoshaphat secures Judah's fortified cities and captured towns in Ephraim against Israel. Because he walks in the earlier ways of David, removes high places and Asherah poles, and dispatches officials, Levites, and priests in his third year to teach the Book of the Law throughout Judah, the LORD establishes his kingdom. Surrounding nations dread the LORD and send tribute, while Jehoshaphat builds fortresses, store cities, and maintains a vast army in Jerusalem.",
+      "context_zh": "历代志下至此转入犹大王约沙法执政的记载。全章由叙述者娓娓道来，对比了犹大专心寻求耶和华与北国以色列偏离正道的不同光景。",
+      "context_en": "Second Chronicles now turns from King Asa to his son Jehoshaphat's reign over Judah. The Chronicler narrates the chapter, contrasting Judah's devotion to the LORD with northern Israel's idolatry.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节揭示了全章的核心：约沙法国家稳固的真正原因，在于他专心寻求父神、遵行诫命，不随从巴力崇拜。",
+      "key_verse_note_en": "These verses state the heart of the chapter: Judah flourishes because Jehoshaphat seeks the God of his father and follows His commandments rather than Baal worship.",
+      "briefing_intro_zh": "亚撒王之后，儿子约沙法继位治理犹大国。这一章里，你会看到他先做好边防，接着专心寻求上帝，还派人走遍各城教导律法。让我们一起听听，约沙法是如何在强盛与尊荣中保守忠心的。",
+      "briefing_intro_en": "After Asa, his son Jehoshaphat steps onto the throne of Judah. In this chapter, we watch him fortify the borders, remove idols, and send teachers across every town with the Book of the Law. Listen closely for what truly secures his growing strength and peace.",
+      "briefing_takeaway_zh": "财富与强盛常常容易让人骄傲，但约沙法却选择把上帝的律法带进百姓的生活。愿我们也在忙碌与顺境里，记得把根基稳稳扎在真理中。",
+      "briefing_takeaway_en": "Success and riches can easily feed pride, yet Jehoshaphat used his growing influence to anchor Judah in God's Word. May we also remember that lasting peace and strength grow from faithfully seeking the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "邱坛和木偶",
+          "modern_phrase": "丘坛和亚舍拉神像",
+          "bsb_phrase": "high places and Asherah poles",
+          "original_term": "בָּמוֹת וַאֲשֵׁרִים (bamot va-asherim) — cultic high places and sacred Asherah poles",
+          "explanation_zh": "和合本译作“木偶”，今天容易被理解为普通的木制人偶或泛指偶像；现代译本与BSB更清晰地指出这是与迦南女神亚舍拉有关的崇拜木柱，同时也把旧字“邱坛”更新为“丘坛”，让历史背景一目了然。",
+          "explanation_en": "The 1919 CUV term roughly meaning 'wooden puppets/idols' is vague for modern readers. Both cmncbs and BSB specify Asherah poles, clarifying the exact Canaanite cultic symbols Jehoshaphat removed from Judah."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "他为耶和华牺牲自己",
+          "modern_phrase": "自愿事奉耶和华的",
+          "bsb_phrase": "the volunteer for the LORD",
+          "original_term": "הַמִּתְנַדֵּב לַיהוָה (hammitnaddev la-YHWH) — one who willingly volunteers for the LORD",
+          "explanation_zh": "和合本“他为耶和华牺牲自己”在现代汉语里容易让人误以为亚玛斯雅为神殉道。现代译本与BSB忠实还原了希伯来文自愿奉献、乐意投身服侍的含义，准确展现了这位统帅甘心乐意的心志。",
+          "explanation_en": "The 1919 CUV phrasing sounds like martyrdom ('sacrificed himself for the LORD') in contemporary Chinese. Both cmncbs and BSB faithfully capture the Hebrew participle's meaning of willingly volunteering oneself in service to the LORD."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "米该雅预言与亚哈阵亡",
+      "title_en": "Micaiah's Prophecy and Ahab's Death",
+      "summary_zh": "约沙法与以色列王亚哈结成姻亲，并受邀联手攻打基列的拉末。尽管四百名宫廷先知都迎合亚哈、预言大获全胜，真先知米该雅却忠实传达耶和华的审判，宣告亚哈将死于战场，因而被下入监牢。最终在战场上，上帝拯救了穿着王袍的约沙法，而改装上阵的亚哈却被一支随手射出的箭击中，日落时身亡。",
+      "summary_en": "Jehoshaphat allies with King Ahab of Israel by marriage and agrees to join him in attacking Ramoth-gilead. While four hundred court prophets flatter Ahab with promises of victory, the true prophet Micaiah faithfully declares the LORD's decree of judgment and is thrown into prison for it. On the battlefield, God rescues Jehoshaphat in his royal robes, while a disguised Ahab is fatally struck by an arrow shot at random and dies at sunset.",
+      "context_zh": "本章位于《历代志下》记载犹大王约沙法治国的时期，讲述他强盛尊荣之后，因联姻而与北国以色列王亚哈结盟。全章由叙述者串联，聚焦于两位君王、宫廷先知、真先知米该雅之间的对话，以及随后在基列的拉末展开的战役。",
+      "context_en": "This chapter falls within the account of King Jehoshaphat's reign in Judah, after he has gained great wealth and honor and enters a marriage alliance with King Ahab of Israel. Told by the narrator, it moves from tense dialogue among the two kings, court prophets, and Micaiah to the battle at Ramoth-gilead.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "米该雅面对众口一词的宫廷压力与使者的劝说，仍坚守真先知的立场，表明自己只传递上帝的话语。",
+      "key_verse_note_en": "Amid overwhelming pressure from four hundred court prophets and the messenger's urging to conform, Micaiah pledges to speak only what God tells him.",
+      "briefing_intro_zh": "欢迎来到历代志下第十八章。犹大王约沙法与以色列王亚哈结亲，受邀联手攻打基列的拉末。面对四百名异口同声报喜的先知，让我们一起看看米该雅如何忠于神的话语，以及人的伪装为何挡不住神的旨意。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter eighteen. King Jehoshaphat enters a marriage alliance with King Ahab of Israel and agrees to march with him to battle. Surrounded by four hundred voices promising easy victory, listen for Micaiah's courage to speak the truth and watch how God's sovereignty overrides every human disguise.",
+      "briefing_takeaway_zh": "多数人的赞同并不等于真理，伪装也躲不过上帝的审判。愿我们效法米该雅，即使面对压力，依然选择忠于上帝真实的话语。",
+      "briefing_takeaway_en": "Popular agreement does not equal truth, and no disguise can hide from God's sovereign justice. Like Micaiah, may we find quiet courage to hold fast to what God truly says, even when standing alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "邑宰亚们",
+          "modern_phrase": "亚们总督",
+          "bsb_phrase": "Amon the governor of the city",
+          "original_term": "שַׂר הָעִיר (sar ha-ir) — governor or commander of the city",
+          "explanation_zh": "和合本沿用古汉语官职「邑宰」，现代读者往往需要借助注释才能理解其含义。新译文「亚们总督」与英文 BSB 一致，直接传达希伯来语原意，指掌管城邑的行政与军政长官。",
+          "explanation_en": "The 1919 CUV uses the archaic imperial Chinese title for a local magistrate, which can obscure the role for contemporary readers. Both the modern Chinese rendering and BSB clearly convey the Hebrew title for the city's governor or commander."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "神又感动他们离开他",
+          "modern_phrase": "使敌人离开他",
+          "bsb_phrase": "God drew them away from him",
+          "original_term": "וַיְסִיתֵם (wayyesithem, root סוּת) — to divert, draw away, or steer",
+          "explanation_zh": "和合本的「感动」忠实反映了神在幕后的介入，但在现代汉语中「感动」常偏指情感上的触动。新译文「使敌人离开他」配合 BSB 的表达，更清楚地展现出神以主权扭转战车长行动、救出约沙法的效果。",
+          "explanation_en": "While the 1919 CUV faithfully affirms God's unseen intervention, the Chinese word it uses often implies emotional inspiration in modern usage. The modern Chinese wording and BSB more plainly capture the Hebrew verb's sense of actively diverting or drawing the enemy commanders away."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "先知责备与司法改革",
+      "title_en": "Jehu's Rebuke and Judicial Reform",
+      "summary_zh": "约沙法王平安返回耶路撒冷后，先见之子耶户责备他帮助恶人、惹动耶和华的怒气，但也肯定他铲除亚舍拉神像、立志寻求上帝的善行。随后，约沙法出巡民间，引导百姓归向上帝，并在犹大各坚城设立审判官，吩咐他们敬畏耶和华、秉公无私地断案。他还在耶路撒冷委任利未人、祭司和以色列族长审理诉讼，并分别由大祭司亚玛利雅和族长西巴第雅监督属上帝的事与属王的事。",
+      "summary_en": "After King Jehoshaphat returns safely to Jerusalem, Jehu son of Hanani rebukes him for helping the wicked and arousing the LORD's wrath, while still affirming his removal of the Asherah poles and his heart set on seeking God. Jehoshaphat then travels among the people from Beersheba to the hill country of Ephraim to turn them back to the LORD, and appoints judges in Judah's fortified cities to render justice impartially in the fear of the LORD. Finally, he establishes a central court in Jerusalem made up of Levites, priests, and family heads, overseen by Amariah in matters of the LORD and Zebadiah in matters of the king.",
+      "context_zh": "本章接续约沙法与邪恶的亚哈结盟后平安返京的经历，开篇由先见哈拿尼的儿子耶户出面责备国王。随后镜头转向约沙法面向全国各城审判官与耶路撒冷中央法庭成员的训导与委任。",
+      "context_en": "This chapter follows King Jehoshaphat's safe return to Jerusalem after his alliance with the wicked king Ahab, opening with a direct confrontation from Jehu son of Hanani the seer. The focus then shifts to Jehoshaphat's charges as he reforms the nation's judiciary and commissions both local judges and the central court in Jerusalem.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "这两节揭示了公义审判的属灵根基：审判官并非为人断案，乃是代表毫无不义、不偏待人、不受贿赂的耶和华执行公义。",
+      "key_verse_note_en": "These verses lay the spiritual foundation for justice: judges do not act for human approval, but on behalf of the LORD, who knows no injustice, partiality, or bribery.",
+      "briefing_intro_zh": "欢迎收听历代志下第十九章。约沙法王平安回到耶路撒冷，迎来的却是先知严厉的责备。紧接着，他亲自出巡全国，推动了一场关乎敬畏与公义的改革。让我们一起来听听这一章。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter nineteen. King Jehoshaphat returns safely to Jerusalem, only to be met with a sharp rebuke from a prophet. What follows is a remarkable renewal of worship and justice across the nation. Let's listen closely together.",
+      "briefing_takeaway_zh": "愿我们在日常的每个选择与判断中，都像这一章提醒的那样，怀着敬畏耶和华的心，忠诚正直地行事，相信上帝必与良善的人同在。",
+      "briefing_takeaway_en": "May we carry out our daily choices and responsibilities faithfully, wholeheartedly, and in the fear of the Lord, acting resolutely and trusting that he stands with the upright.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "从国中除掉木偶",
+          "modern_phrase": "铲除境内的亚舍拉神像",
+          "bsb_phrase": "removed the Asherah poles from the land",
+          "original_term": "אֲשֵׁרוֹת (asheroth) — Asherah poles / sacred images",
+          "explanation_zh": "1919年和合本沿用较泛指的“木偶”一词，现代读者容易误解为普通的木雕玩偶。现代译本与BSB明确译出“亚舍拉神像”或“亚舍拉柱”，更清楚地表明这是与迦南女神亚舍拉有关的异教祭祀物件。",
+          "explanation_en": "The 1919 CUV uses the generic term 'wooden idols' (literally 'wooden figures/puppets'), which can obscure the historical context for modern readers. Rendering it as 'Asherah images' (cmncbs) and 'Asherah poles' (BSB) clarifies that these were cultic objects devoted to the Canaanite goddess Asherah."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "就回耶路撒冷去了",
+          "modern_phrase": "他们就住在耶路撒冷",
+          "bsb_phrase": "And they lived in Jerusalem",
+          "original_term": "וישבו (wayyashuvu / wayyeshevu) — they returned / they lived",
+          "explanation_zh": "未加元音的希伯来文辅音 וישבו 既可读作“他们回去”，也可读作“他们居住”。和合本译作“就回耶路撒冷去了”，省略了主语，容易让读者误以为是指约沙法自己返京；而现代译本与BSB明确点出“他们”住在耶路撒冷，清楚表明受委任的祭司与利未人常驻京城审理案件。",
+          "explanation_en": "The unpointed Hebrew consonants וישבו can be read as either 'they returned' or 'they lived/dwelt.' The 1919 CUV omits the pronoun and sounds as if Jehoshaphat himself returned to Jerusalem, whereas cmncbs and BSB clearly identify the plural subject—the newly appointed judges—who took up residence in Jerusalem."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "约沙法以赞美迎敌",
+      "title_en": "Victory Through Praise Under Jehoshaphat",
+      "summary_zh": "面对摩押、亚扪与米乌尼联军压境，犹大王约沙法在恐惧中召集百姓禁食祷告，坦承无力抵挡并单单仰望上帝。先知雅哈悉宣告胜败在于上帝，于是约沙法派歌乐手穿上圣洁礼服走在军前赞美耶和华，敌军便在混乱中自相残杀，犹大不战而胜、满载而归。章节最后总结约沙法效法父亲亚撒、国泰民安的二十五年统治，同时也坦诚记下他未拆丘坛以及后来与恶王亚哈谢联盟造船而受挫的遗憾。",
+      "summary_en": "When a vast coalition of Moabites, Ammonites, and Meunites threatens Judah, King Jehoshaphat responds to his fear by calling a national fast and praying openly that Judah is powerless and looks only to the LORD. Through the Levite Jahaziel, God promises that the battle belongs to Him, and as appointed singers march ahead of the army praising the LORD, the invaders destroy one another without Judah having to fight. The chapter closes with a summary of Jehoshaphat's largely faithful twenty-five-year reign of peace, while honestly noting that the high places remained and that his later alliance with wicked King Ahaziah ended with wrecked ships.",
+      "context_zh": "本章是《历代志下》记述犹大王约沙法统治核心段落（第17至20章）的高潮与收束，紧接在他推行司法改革之后。经文由叙述者串联起约沙法的公开祷告（第6至12节）、利未人雅哈悉传达的神谕（第15至17节）以及先知以利以谢的警告（第37节）。",
+      "context_en": "This chapter concludes the core section on King Jehoshaphat's reign in 2 Chronicles (chapters 17–20), moving immediately from his judicial reforms to a major military crisis. The narrator weaves together Jehoshaphat's public prayer (verses 6–12), Jahaziel's prophetic oracle (verses 15–17), and Eliezer's final rebuke (verse 37).",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "利未人雅哈悉以这句话直接回应约沙法“无力抵挡”的祷告，点明整场危机的核心转折：犹大的安全不取决于兵力多寡，而在于上帝自己的作为与同在。",
+      "key_verse_note_en": "Spoken by Jahaziel in direct answer to Jehoshaphat's admission of powerlessness, this promise anchors the entire chapter: Judah's security depends not on military strength, but on God's own action and presence.",
+      "briefing_intro_zh": "欢迎来到历代志下第二十章。大军压境时，约沙法王没有急着备战，而是先带百姓禁食祷告。请留意看，这支把歌乐手排在最前面的队伍，如何迎来意想不到的得胜与平安。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty. Facing a terrifying invasion, King Jehoshaphat does not rush into battle; instead, he calls Judah together to pray. As you listen, notice how a choir leads the army forward, turning fear into worship and showing what happens when people trust God first.",
+      "briefing_takeaway_zh": "面对未知与软弱时，像约沙法一样坦诚说“我们只有仰望你”，本身就是信心的开始。同时，他晚年联盟的教训也提醒我们，顺服是一辈子的功课。",
+      "briefing_takeaway_en": "When you feel outmatched, praying honestly like Jehoshaphat, we do not know what to do, but our eyes are upon You, is real faith. Yet his later alliance reminds us that relying on God is a lifelong habit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "从海外亚兰那边",
+          "modern_phrase": "从死海对岸的以东",
+          "bsb_phrase": "from Edom, from beyond the Sea",
+          "original_term": "אֱדוֹם (Edom) vs. אֲרָם (Aram) — Dead Sea geography",
+          "explanation_zh": "1919年和合本依传统希伯来抄本作“亚兰”（东北方向），且“海外”在现代汉语里容易误以为是大海之外。新译本与BSB依据上下文（第10、22至23节提到的西珥山即以东）以及敌军从东南方隐·基底进攻的地理路线，将地名厘清为“以东”，并明确指出“死海对岸”。",
+          "explanation_en": "The 1919 CUV follows the manuscript reading Aram (to the northeast) and renders the phrase vaguely as from beyond the sea. Recognizing the very similar Hebrew spellings of Edom and Aram, both modern translations align with the geographic route through En-gedi and the mention of Mount Seir later in the chapter (vv. 10, 22–23), clearly locating the threat in Edom across the Dead Sea."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "与以色列王亚哈谢交好；亚哈谢行恶太甚",
+          "modern_phrase": "与作恶多端的以色列王亚哈谢联盟",
+          "bsb_phrase": "made an alliance with Ahaziah king of Israel, who acted wickedly",
+          "original_term": "חָבַר (chabar) — to unite / form an alliance",
+          "explanation_zh": "“交好”在现代汉语中听起来像一般的友好往来，但希伯来原文动词指正式结盟或合伙绑定。现代中文译本与BSB译为“联盟”和“made an alliance”，更准确地揭示了约沙法受到先知责备的原因是与恶王缔结实质性的政治与商业同盟（见第36至37节）。",
+          "explanation_en": "While the 1919 CUV term for friendly relations can sound casual to modern ears, the Hebrew verb specifically refers to joining in a formal partnership. Rendering it as an alliance in both modern versions clarifies why the prophet rebukes Jehoshaphat so sharply over his joint shipbuilding venture with a wicked king (vv. 36–37)."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "约兰背道与上帝守约",
+      "title_en": "Jehoram's Rebellion and God's Covenant",
+      "summary_zh": "约沙法去世后，长子约兰继位，他残忍杀害所有兄弟与部分首领以稳固王位，又娶亚哈的女儿为妻，在犹大筑丘坛引诱百姓背弃上帝。面对他的罪行，以东和立拿先后叛变，先知以利亚也来信宣告审判；随后非利士人和阿拉伯人侵入犹大掳走王室财物与家眷，仅留下幼子约哈斯。约兰最终在无法医治的肠病中痛苦离世，无人致哀，也未获准葬入王陵，但上帝仍因大卫之约存留了王室血脉。",
+      "summary_en": "After Jehoshaphat dies, his eldest son Jehoram murders all his brothers and several Israelite leaders to secure his throne, marries a daughter of Ahab, and builds high places that draw Judah away from God. In consequence, Edom and Libnah revolt, the prophet Elijah sends a letter announcing judgment, and Philistines and Arabs raid the palace, carrying off Jehoram's wealth, wives, and sons except the youngest, Jehoahaz. Jehoram dies unmourned from an incurable bowel disease and is excluded from the royal tombs, yet God preserves David's line because of His covenant promise.",
+      "context_zh": "本章延续《历代志下》对犹大诸王的记载，讲述敬虔的约沙法王离世后，大卫王朝首次迎来一位完全被否定的君王。全章以史官的叙述为主体，中间穿插了先知以利亚写给约兰的一封严厉警告信。",
+      "context_en": "Continuing the chronicle of Judah's kings in 2 Chronicles, this chapter shifts from the faithful reign of Jehoshaphat to the first king of David's line to receive an entirely negative evaluation. The narrator frames the reign while quoting a direct letter of judgment from the prophet Elijah.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "尽管约兰的残暴与背道使王室濒临灭绝，但第七节揭示了整章的神学核心：大卫家得以延续，并非因为君王的配得，而是出于耶和华对自己所立之约的信实。",
+      "key_verse_note_en": "Even as Jehoram's violence and rebellion threaten to end the dynasty, verse 7 reveals the chapter's theological anchor: the house of David endures not because its kings are worthy, but because the LORD faithfully honors His covenant promise.",
+      "briefing_intro_zh": "欢迎收听历代志下第二十一章。约沙法王离世后，儿子约兰继位，却残害兄弟，并引诱犹大拜偶像。请留意第七节：在王室最黑暗的时刻，上帝依然信守与大卫所立的约。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty-one. After godly Jehoshaphat dies, his son Jehoram takes the throne and leads Judah down a dark path of violence and idolatry. As you listen to Elijah's stark warning and Judah's losses, notice verse seven, where God remains faithful to His covenant with David.",
+      "briefing_takeaway_zh": "约兰的悲剧提醒我们，离弃信仰、追逐权力终会失去真正的平安与尊严。但上帝并未废弃祂的应许，历史的方向依然牢牢掌握在祂信实的手中。",
+      "briefing_takeaway_en": "Jehoram's tragic reign reminds us that chasing power while forsaking God ultimately brings ruin and regret. Yet even in humanity's worst failures, God's covenant faithfulness keeps hope alive for the future.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "奋勇自强",
+          "modern_phrase": "巩固了王位",
+          "bsb_phrase": "strengthened himself",
+          "original_term": "וַיִּתְחַזָּק (vayyitchazzaq) — consolidated power / asserted himself",
+          "explanation_zh": "在现代汉语里，“奋勇自强”带有积极褒义，容易让人误解约兰是在发奋图强。结合现代中文译本与 BSB 可知，原词在此指他强化自己的政治控制，随后竟以屠杀亲兄弟来稳固王位。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase suggests admirable courage and self-improvement. The modern Chinese rendering and BSB faithfully clarify that the Hebrew verb here describes Jehoram tightening his ruthless grip on political power before executing his brothers."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "没有为他烧什么物件",
+          "modern_phrase": "没有像对待他祖先那样向他焚火致哀",
+          "bsb_phrase": "did not make a fire in his honor",
+          "original_term": "שְׂרֵפָה (serephah) — ceremonial fire / burning of spices",
+          "explanation_zh": "和合本的“烧什么物件”显得较为笼统，容易让当代读者困惑百姓究竟拒绝烧什么。现代中文译本与 BSB 直接点出这是犹大王室传统的焚火致哀礼（参历代志下16:14），突显约兰死后极度失民心的耻辱结局。",
+          "explanation_en": "The 1919 CUV wording sounds vague to contemporary readers, leaving unclear what items were withheld. Both the modern Chinese version and BSB clarify that this refers to the customary royal fire lit in honor of a deceased king (see 2 Chr 16:14), underscoring Jehoram's disgraceful end."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "恶谋致亡与幼主获救",
+      "title_en": "Ahaziah's Downfall and Joash's Rescue",
+      "summary_zh": "亚哈谢在母亲亚她利雅与亚哈家的唆使下作恶，结果在探望以色列王约兰时遇上奉耶和华之命执行审判的耶户，与犹大众首领及侄儿一同遇害。见儿子已死，亚她利雅动手除掉整个犹大王室并篡位当政。就在王位险些断绝之际，约示巴冒死救出幼子约阿施，将他藏在上帝的殿里六年。",
+      "summary_en": "Under the wicked counsel of his mother Athaliah and the house of Ahab, King Ahaziah of Judah walks into ruin when his visit to Joram puts him in the path of Jehu, whom God anointed to destroy Ahab’s house. After Ahaziah, Judah’s rulers, and his nephews are killed, Athaliah moves to annihilate the entire royal line and rules the land. In the midst of the slaughter, Ahaziah’s sister Jehoshabeath rescues the infant Joash and hides him in the house of God for six years.",
+      "context_zh": "本章紧接犹大王约兰病逝之后，继续由《历代志》的叙述者记录大卫王朝最黑暗的危机之一。王室与以色列暗利及亚哈家的联姻，将审判与篡位直接带进了耶路撒冷。",
+      "context_en": "Following the death of Judah’s King Jehoram in the previous chapter, the narrator of Chronicles recounts one of the darkest crises facing David’s line. Through royal intermarriage with Israel’s house of Ahab and Omri, divine judgment and a brutal takeover now spill directly into Jerusalem.",
+      "key_verse_ref": "11-12",
+      "key_verse_note_zh": "当亚她利雅企图除灭犹大王室时，祭司耶何耶大的妻子约示巴救出约阿施，将他藏在上帝的殿里六年，暗中守住了大卫的王室血脉。",
+      "key_verse_note_en": "As Athaliah tries to erase Judah’s royal line, Jehoshabeath—wife of Jehoiada the priest—hides Joash inside the house of God for six years, quietly preserving David’s lineage.",
+      "briefing_intro_zh": "欢迎来到《历代志下》第二十二章。本章讲述犹大王室最危险的时刻。年轻的亚哈谢听信恶谋，一步步走向上帝命定的审判。但在杀戮与篡位的黑夜里，上帝仍借着一位勇敢的女人，在圣殿里悄然护住了希望的火种。",
+      "briefing_intro_en": "Welcome to 2 Chronicles chapter 22. This brief chapter brings Judah’s royal line to the brink of extinction. Led by wicked counsel, young King Ahaziah walks straight into God’s judgment. Yet even as violence sweeps the palace, quiet courage inside the house of God keeps hope alive.",
+      "briefing_takeaway_zh": "这一章提醒我们，听从谁的劝告，往往决定生命的走向。哪怕恶势力看似掌控全局，上帝仍在暗处借着忠心的人守住祂的应许。",
+      "briefing_takeaway_en": "Whose voice we trust deeply shapes where our lives lead. And even when wickedness seems to hold the throne, God is still quietly preserving hope through faithful people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "年四十二岁",
+          "modern_phrase": "二十二岁",
+          "bsb_phrase": "twenty-two years old",
+          "original_term": "עֶשְׂרִים וּשְׁתַּיִם (esrim ushtayim) — 22, vs. אַרְבָּעִים וּשְׁתַּיִם — 42 (MT variant)",
+          "explanation_zh": "1919年和合本直译希伯来语马所拉抄本的“四十二岁”，但这与《列王纪下》8:26及部分古译本的记载不符，也容易令读者困惑。现代译本与BSB皆采用古抄本中“二十二岁”的读法，与全书年代顺序更为协调。",
+          "explanation_en": "The 1919 CUV faithfully follows the Hebrew Masoretic Text reading of “forty-two,” a likely early scribal variant that puzzles readers alongside parallel chronology. Both cmncbs and BSB adopt the well-attested reading of “twenty-two” matching 2 Kings 8:26, restoring chronological clarity."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "约沙法的儿子",
+          "modern_phrase": "约沙法的孙子",
+          "bsb_phrase": "the grandson of Jehoshaphat",
+          "original_term": "בֶּן (ben) — son or male descendant",
+          "explanation_zh": "希伯来语“ben”泛指儿子或男性后裔；和合本按字面直译为“约沙法的儿子”，但第1节刚交代亚哈谢是约兰的儿子，容易让人混淆。现代译本与BSB明确译为“孙子”，准确呈现出三代之间的血缘关系。",
+          "explanation_en": "The Hebrew term ben can refer to either a son or a male descendant; the 1919 CUV translates it literally as “son of Jehoshaphat,” which can confuse readers right after verse 1 identifies Jehoram as his father. Both cmncbs and BSB clarify the actual relationship by rendering it “grandson.”"
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "拥立新王与重整圣殿",
+      "title_en": "Crowning the King and Restoring Worship",
+      "summary_zh": "在第七年，祭司耶何耶大联合百夫长、利未人和各族长立约，在严密戒备中为大卫子孙的王子加冕膏立，履行耶和华的应许。亚她利雅发现政变后被带出圣殿，在王宫马门入口被处死。随后，耶何耶大带领君民立约作耶和华的子民，拆毁巴力庙，并按大卫的吩咐与摩西律法恢复圣殿的敬拜与守卫。",
+      "summary_en": "In the seventh year, the priest Jehoiada unites military commanders, Levites, and clan leaders in a covenant to protect and crown the king’s son, fulfilling God’s promise to David’s line. When Athaliah hears the celebration and cries treason, she is escorted out of the temple and executed at the entrance of the palace’s Horse Gate. Jehoiada then leads the king and people in a covenant to be the LORD’s people, tears down the temple of Baal, and restores temple worship and guard duties according to David’s instructions and the Law of Moses.",
+      "context_zh": "在《历代志下》记载亚她利雅统治的第七年，叙述者将目光转向祭司耶何耶大如何暗中集结军政与宗教力量。本章中，耶何耶大多次发出关键指示与宣告，推动犹大重回大卫王系与耶和华的圣约之下。",
+      "context_en": "Set in the seventh year under Athaliah’s rule in 2 Chronicles, the narrator focuses on the decisive action of Jehoiada the priest. Through Jehoiada’s commands and declarations, the chapter traces how David’s dynasty and temple order are restored.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这场更替不仅是王位的转移，更是一次信仰的更新——王与百姓再次立约，重新确认自己是属耶和华的子民。",
+      "key_verse_note_en": "This turning point is more than a transfer of the throne; it renews the nation’s identity as the king and people pledge again to belong to the LORD.",
+      "briefing_intro_zh": "欢迎收听历代志下第二十三章。在第七年，祭司耶何耶大决定挺身而出，联合百夫长、利未人和各族长，在圣殿严密布防，要让大卫的后裔重新登基。请听这章关于信实守约与重建敬拜的记载。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty-three. In the seventh year, the priest Jehoiada takes decisive action. Gathering military commanders, Levites, and clan leaders, he sets a careful guard around the temple so David’s heir can take the throne. Listen for how covenant faithfulness restores both the kingdom and true worship.",
+      "briefing_takeaway_zh": "王位归正只是开始，真正让全城安定的，是君王与百姓再次立约归向耶和华。今天，我们也可以在生活中重新确认自己属于上帝。",
+      "briefing_takeaway_en": "Changing the throne was only the beginning. What truly brought peace to the city was a renewed covenant to belong to the LORD. In our own lives, genuine renewal always begins with returning to God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "将律法书交给他",
+          "modern_phrase": "把约书交给他",
+          "bsb_phrase": "presented him with the Testimony",
+          "original_term": "הָעֵדוּת (ha'edut) — the Testimony / covenant decree",
+          "explanation_zh": "1919年和合本将原文意为“见证”或“约书”的词译作“律法书”，侧重其律法内容。现代中文译本译为“约书”，呼应BSB的“Testimony”，更清楚地突出了这卷文献作为上帝圣约凭证、并与本章多次立约相呼应的含义。",
+          "explanation_en": "The 1919 CUV renders this term as \"book of the law,\" emphasizing its legal content. Modern Chinese \"covenant book\" and BSB’s \"Testimony\" stay closer to the Hebrew idea of a covenant witness document, echoing the covenant theme running through this chapter."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "众兵就闪开，让她去",
+          "modern_phrase": "他们抓住她",
+          "bsb_phrase": "they seized Athaliah",
+          "original_term": "וַיָּשִׂימוּ לָהּ יָדַיִם (wayyasimu lah yadayim) — laid hands on / seized her",
+          "explanation_zh": "希伯来原文直译是“向她伸手”或“把手放在她身上”。较早期的和合本将其理解为“让开道路放她离开”，而现代中文译本与BSB则采用更符合上下文与现代语义的译法，清楚表明卫兵是逮捕了亚她利雅，将她带离圣殿区域。",
+          "explanation_en": "The Hebrew idiom literally says \"they laid hands on her.\" Whereas the 1919 CUV follows an older reading suggesting the guards stepped aside to let her pass, both the modern Chinese rendering and BSB clearly convey the action of seizing Athaliah to escort her out of the temple grounds."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "重修圣殿与晚年背离",
+      "title_en": "Temple Repair and Joash’s Downfall",
+      "summary_zh": "约阿施七岁登基，在大祭司耶何耶大辅佐下忠心行正事，设立奉献箱号召百姓欢喜捐输，顺利重修遭破坏的圣殿并补造器皿。然而耶何耶大以一百三十岁高龄离世并受王陵厚葬后，约阿施听信犹大首领的怂恿，转而离弃耶和华并下令在圣殿院内用石头打死进谏的先知撒迦利亚。上帝借人数不多的亚兰军重创犹大，约阿施重伤后遭臣仆谋害报仇，未能葬入王陵。",
+      "summary_en": "Crowned at age seven, Joash does what is right while Jehoiada the priest lives, establishing a collection chest so the people can joyfully fund the full repair of the LORD’s temple and its furnishings. After Jehoiada dies at 130 and receives a royal burial, however, Joash listens to Judah’s officials, abandons God for idols, and orders the stoning of Jehoiada’s son Zechariah inside the temple courtyard. In judgment, a small Aramean force defeats Judah’s large army, leaving Joash severely wounded until his own servants assassinate him on his bed to avenge Zechariah, and he is buried outside the tombs of the kings.",
+      "context_zh": "本章延续历代志下对犹大列王的记述，叙述者回顾约阿施长达四十年的统治，其中穿插了约阿施、先知撒迦利亚等人的对话与宣告。",
+      "context_en": "This chapter continues 2 Chronicles’ account of the kings of Judah, as the Chronicler traces Joash’s forty-year reign through narrative and key speeches by Joash and the prophet Zechariah.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "撒迦利亚在圣灵感动下的宣告点出全章的属灵核心：以色列与王的兴衰并非偶然，而是直接系于是否遵行上帝的诫命；离弃祂，就必失去祂的同在。",
+      "key_verse_note_en": "Zechariah’s Spirit-empowered warning states the theological hinge of the entire chapter: prosperity and disaster are not accidental, for forsaking the LORD results in forfeiting His protection and presence.",
+      "briefing_intro_zh": "欢迎收听历代志下第二十四章。约阿施七岁登基，在忠心的祭司耶何耶大辅佐下，他带头重修圣殿，百姓欢喜奉献。请你留意这章后半段的转折：当那位属灵导师离世后，王的心和国家的命运会发生什么变化？",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty-four. Joash begins his reign at age seven under the faithful guidance of Jehoiada the priest, and leads a joyful effort to restore the temple. As you listen, notice the sobering turning point after Jehoiada dies, and what happens to a heart built on borrowed conviction.",
+      "briefing_takeaway_zh": "这一章提醒我们，美好的开始固然宝贵，但信仰不能只靠别人支撑。愿我们在自己生命里扎根于上帝，铭记恩惠，持续听从祂的提醒，忠心到底。",
+      "briefing_takeaway_en": "This chapter reminds us that a strong start matters, yet lasting faithfulness cannot rely on someone else’s guidance alone. May we stay grounded in God personally, remember kindness with gratitude, and keep listening to His voice.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "不想念撒迦利亚的父亲耶何耶大向自己所施的恩",
+          "modern_phrase": "不但不顾念撒迦利亚的父亲耶何耶大对他的恩惠",
+          "bsb_phrase": "failed to remember the kindness that Zechariah’s father Jehoiada had extended to him",
+          "original_term": "לֹא זָכַר ... חֶסֶד (lo zakar ... chesed) — did not remember covenant kindness / loyal favor",
+          "explanation_zh": "1919年和合本用“不想念”表达原文的“不记念、不顾念”，但在现代汉语里，“想念”容易被误解为单纯的情感思念。新译文“不但不顾念……恩惠”与BSB的“failed to remember the kindness”更准确地传达出约阿施刻意忘恩负义的严肃分量。",
+          "explanation_en": "In 1919 CUV, the phrase “不想念” faithfully meant “did not call to mind or regard,” yet in contemporary Chinese it usually suggests sentimental longing rather than moral obligation. The modern rendering “不但不顾念……恩惠” and BSB’s “failed to remember the kindness” clearly capture Joash’s deliberate betrayal of Jehoiada’s loyal grace."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "他患重病",
+          "modern_phrase": "约阿施受了重伤",
+          "bsb_phrase": "they left Joash severely wounded",
+          "original_term": "מַחֲלֻיִים רַבִּים (machaluyim rabbim) — severe afflictions, illnesses, or battle wounds",
+          "explanation_zh": "原文词义较广，既可指严重的疾病，也可指严重的创伤；1919年和合本按字面译作“患重病”，容易让人以为是突发疾病。结合亚兰人刚刚入侵退兵的战乱语境，现代译本“受了重伤”与BSB的“severely wounded”更贴切地说明约阿施是在战事中遭受重创。",
+          "explanation_en": "The underlying Hebrew phrase is broad enough to cover severe illness or grave physical affliction, which the 1919 CUV renders literally as “severe illness.” In the immediate context of the Aramean invasion and withdrawal, both cmncbs (“受了重伤”) and BSB (“severely wounded”) help modern readers see that Joash was left critically injured from the battle."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "半心之王亚玛谢",
+      "title_en": "Amaziah: Halfhearted Faith and Pride",
+      "summary_zh": "亚玛谢起初遵行摩西律法，也听从上帝的仆人遣散雇来的以色列军队，因而击败以东。然而得胜后，他竟拜起战败国的神像，并拒不听从先知警告。最终骄傲自大的他挑起与以色列的战争，惨败被俘，耶路撒冷城墙也被拆毁，晚年更在叛乱中丧命。",
+      "summary_en": "Amaziah began his reign obeying the Law of Moses and heeding a man of God to dismiss hired Israelite troops, leading to victory over Edom. After his triumph, however, he turned to worship the defeated Edomites' gods and silenced the prophet who rebuked him. Blinded by pride, he provoked a war with Israel that ended in crushing defeat, broken walls, plundered temple treasures, and later assassination in a conspiracy.",
+      "context_zh": "本章位于《历代志下》犹大列王纪事的中段，记载约阿施之子亚玛谢作王二十九年的起伏。叙述者以第三人称回顾他的执政历程，并记录了上帝的仆人、先知以及以色列王约阿施对他的警告。",
+      "context_en": "This chapter continues the Chronicler's account of the kings of Judah, tracing the twenty-nine-year reign of Amaziah, son of Joash. The narrator recounts his rise and fall alongside warnings spoken by a man of God, a prophet, and King Jehoash of Israel.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "这句评价概括了亚玛谢一生的转折：做对的事若缺乏全心全意的委身，一旦得胜便容易转向偶像与骄傲。",
+      "key_verse_note_en": "This single verdict frames Amaziah's entire reign: outward obedience without wholehearted devotion left him vulnerable to idolatry and pride once success arrived.",
+      "briefing_intro_zh": "欢迎来到历代志下第二十五章。这一章的主角是犹大王亚玛谢。他起初懂得按律法行事，也曾放手信靠上帝。但经文开篇就点出隐患：他没有全心去做。请留意听，这种保留如何一步步改变他的结局。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty-five. Today we meet King Amaziah of Judah, a ruler who starts out respecting God's Law and even trusting Him with a costly decision. Yet right from verse two, we hear a quiet warning: his heart is not fully in it. Let's listen to where that leads.",
+      "briefing_takeaway_zh": "亚玛谢的故事提醒我们，信仰的考验常在成功之后。打完胜仗、放下戒备时，愿我们仍保持一颗谦卑、全心归向上帝的心，乐意听进祂的提醒。",
+      "briefing_takeaway_en": "Amaziah reminds us that our faith is often tested most sharply after a victory. When things go well, may we stay humble, keep listening to God's voice, and give Him our whole heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "只是心不专诚",
+          "modern_phrase": "只是没有全心去做",
+          "bsb_phrase": "but not wholeheartedly",
+          "original_term": "רַק לֹא בְּלֵבָב שָׁלֵם (raq lo belevav shalem) — not with a whole or undivided heart",
+          "explanation_zh": "和合本译作“只是心不专诚”，措辞偏重书面文言；现代译本“只是没有全心去做”与BSB的“not wholeheartedly”更直接贴近希伯来原文“心不完整、有所保留”的含义，清楚交代亚玛谢并非完全作恶，而是缺乏全心全意的委身。",
+          "explanation_en": "The 1919 CUV's literary phrase \"心不专诚\" sounds somewhat archaic today, while the modern Chinese \"没有全心去做\" and the BSB's \"not wholeheartedly\" more transparently convey the Hebrew idiom of an undivided heart—showing Amaziah's flaw was partial devotion rather than outright rebellion."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "为何找打呢？",
+          "modern_phrase": "你要自取灭亡吗？",
+          "bsb_phrase": "Why be struck down?",
+          "original_term": "לָמָּה יַכּוּךָ (lammah yakkukha) — why should they strike you down?",
+          "explanation_zh": "和合本的“为何找打呢？”直译自原文动词“击打”，但在今天的汉语语境里容易听起来像轻微的责罚。现代译本“你要自取灭亡吗？”结合BSB的“Why be struck down?”，更准确地还原了君王以性命相威胁的严厉语气。",
+          "explanation_en": "While the 1919 CUV literally renders the Hebrew verb \"strike\" as \"为何找打呢？\" (which sounds like a mild scolding in contemporary Mandarin), both the modern Chinese \"你要自取灭亡吗？\" and the BSB's \"Why be struck down?\" preserve the lethal gravity of the king's threat against the prophet."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "乌西雅的兴盛与骄傲",
+      "title_en": "Uzziah's Rise, Pride, and Downfall",
+      "summary_zh": "十六岁继位的乌西雅在撒迦利亚的教导下寻求上帝，在军事、城防、农耕与防御器械上都取得极大成就，国势极其强盛。然而强盛之后，他却心高气傲，越权进入圣殿烧香，遭到祭司亚撒利雅等人劝阻后仍旧发怒。上帝因此降灾使他额上患了麻风病，他被隔离至死，由儿子约坦代为治国。",
+      "summary_en": "Crowned at sixteen, Uzziah sought God under Zechariah's instruction and achieved remarkable success in warfare, fortifications, agriculture, and defense, making Judah exceedingly powerful. Yet his strength bred arrogance, leading him to enter the temple to burn incense—a role reserved strictly for priests. When he raged against the priests who confronted him, the LORD struck him with leprosy, forcing him into isolation until his death while his son Jotham governed in his place.",
+      "context_zh": "本书由历代志作者记载犹大诸王的兴衰，本章聚焦亚玛谢的儿子乌西雅（列王纪中称为亚撒利雅）在位五十二年的历程。全章以叙述者视角展开，记载他从蒙福强盛到因越权骄傲而受罚的剧烈转折。",
+      "context_en": "Continuing the Chronicler's account of Judah's kings, this chapter traces the fifty-two-year reign of Amaziah's son Uzziah (called Azariah in Kings). Told by the narrator, it highlights the dramatic arc from God-given prosperity to judgment triggered by royal pride.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这节经文是全章命运转折的核心。前面十五节反复强调上帝帮助他，但乌西雅却将恩典视为骄傲的资本，越界干犯上帝，最终亲手毁掉了自己的荣耀。",
+      "key_verse_note_en": "This verse marks the sharp turning point of Uzziah's story. After fifteen verses repeating that God helped him prosper, his pride led him to cross a sacred boundary and forfeit the very honor God had given him.",
+      "briefing_intro_zh": "欢迎收听历代志下第二十六章。乌西雅十六岁登基，执政五十二年，曾在上帝的帮助下让犹大极其强盛。听一听这位君王如何在成功巅峰走向骄傲，又如何面对祭司勇敢的劝阻。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty-six. Crowned at sixteen, King Uzziah ruled for fifty-two years and saw Judah flourish remarkably under God's help. Listen for the moment his greatest strength turns into pride, and notice the courage of the priests who step forward to confront him.",
+      "briefing_takeaway_zh": "乌西雅的一生清醒地提醒我们：真正的强盛并非源于自己，而是来自持续寻求上帝。无论身处何种高峰，保持谦卑与敬畏，才能长久守住祝福。",
+      "briefing_takeaway_en": "Uzziah's story leaves us with a gentle yet sobering reminder: lasting strength never comes from ourselves, but from continually seeking and revering God. Even at life's highest peaks, humility keeps our hearts safe.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "通晓神默示",
+          "modern_phrase": "撒迦利亚教导他敬畏上帝",
+          "bsb_phrase": "who instructed him in the fear of God",
+          "original_term": "יִרְאַת הָאֱלֹהִים (yirat haElohim) — fear/reverence of God",
+          "explanation_zh": "和合本依据部分希伯来古抄本译作“通晓神默示”，用词较文雅且指代略显模糊。当代译本与BSB采纳主流抄本与古译本读法，清晰表明撒迦利亚的角色是教导乌西雅“敬畏上帝”，更能准确呈现君王早期受教而蒙福的原因。",
+          "explanation_en": "The 1919 CUV follows a Hebrew textual variant rendered 'understanding God's visions,' which sounds formal and leaves unclear who had that gift. Modern translations and the BSB adopt the widely attested reading showing Zechariah actively instructing Uzziah in the fear of God, clarifying the spiritual foundation of his early success."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "以致行事邪僻",
+          "modern_phrase": "以致走向灭亡",
+          "bsb_phrase": "led to his own destruction",
+          "original_term": "לְהַשְׁחִית (lehashchit) — to corrupt / bring to ruin",
+          "explanation_zh": "和合本的“行事邪僻”侧重表达行为败坏，但如今听来偏于书面且稍显笼统。当代译本与BSB将原文的含义翻译得更直接有力，点明他的骄傲不仅带来悖逆，更直接导致自身的败落与毁灭。",
+          "explanation_en": "While the 1919 CUV's 'acted perversely' captures moral corruption, the phrasing feels archaic and somewhat vague today. Modern Chinese and the BSB bring out the sharper sense of the Hebrew verb, showing directly that Uzziah's arrogance drove him toward his own ruin and downfall."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "约坦坚守正道而强盛",
+      "title_en": "Jotham Follows God and Grows Strong",
+      "summary_zh": "约坦二十五岁登基，在耶路撒冷执政十六年。他事事效法父亲乌西雅，做耶和华视为正的事，只是没有进耶和华的殿，然而民众仍继续败坏。他修建圣殿上门、城墙和防御设施，又击败亚扪人并连年接受巨额进贡；经文总结说，约坦日渐强盛，是因为他坚守上帝耶和华的道。",
+      "summary_en": "Jotham became king at twenty-five and reigned in Jerusalem for sixteen years, doing what was right like his father Uzziah without entering the temple of the LORD, though the people still behaved corruptly. He carried out extensive building projects—including the Upper Gate of the temple, the wall at Ophel, cities, fortresses, and towers—and defeated the Ammonites, collecting heavy tribute for three years. The chronicler sums up his success directly: Jotham grew powerful because he ordered his ways before the LORD his God.",
+      "context_zh": "本章由《历代志》作者以叙事视角记载约坦在耶路撒冷的十六年执政。他曾与父亲乌西雅共治十一年，继位后延续了乌西雅的重建工程与对外影响，其子亚哈斯后来接续他作王。",
+      "context_en": "Narrated by the author of Chronicles, this chapter records the sixteen-year reign of Jotham in Jerusalem following his father Uzziah. After an eleven-year co-regency with Uzziah, Jotham continued his father's building projects and regional dominance before his son Ahaz succeeded him.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这一节是全章的属灵总结，点明了约坦国力日渐强盛的根本原因在于他专心坚守上帝耶和华的道。",
+      "key_verse_note_en": "This verse serves as the chapter's spiritual summary, pointing directly to Jotham's steadfast commitment before the LORD his God as the true source of his growing strength.",
+      "briefing_intro_zh": "欢迎收听历代志下第二十七章。这一章很短，只有九节经文，却为我们描绘了一位稳健的君王约坦。他效法父亲乌西雅，在耶路撒冷执政十六年。听的时候，请留意他做了什么，也留意经文如何总结他强盛的原因。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty-seven. In just nine brief verses, we meet King Jotham, who reigned in Jerusalem for sixteen years following his father Uzziah. As you listen, notice both what Jotham built and achieved, and the quiet reason the text gives for his growing strength.",
+      "briefing_takeaway_zh": "约坦的生平虽记载简短，却留下清晰的提醒：真正的稳固与强盛，不单靠城墙、营寨和战绩，更源于我们在上帝面前踏实坚守他的道。",
+      "briefing_takeaway_en": "Jotham's story is brief, yet its reminder is lasting. True strength comes not just from strong walls, towers, or victories, but from faithfully ordering our ways before the Lord our God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "百姓还行邪僻的事",
+          "modern_phrase": "民众仍继续败坏",
+          "bsb_phrase": "the people still behaved corruptly",
+          "original_term": "שָׁחַת (shachat) — to act corruptly or ruinously",
+          "explanation_zh": "1919年和合本用的“邪僻”在现代汉语中已较书面和生疏；现代中文圣经译作“仍继续败坏”，配合BSB的“still behaved corruptly”，更清晰自然地传达了百姓在约坦行正道时依然持续腐败的行为。",
+          "explanation_en": "The 1919 CUV term '邪僻' sounds quite archaic to modern Chinese readers. The updated phrasing '仍继续败坏' aligns cleanly with BSB's 'still behaved corruptly,' clearly capturing the people's ongoing moral corruption despite Jotham's faithfulness."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "银一百他连得，小麦一万歌珥，大麦一万歌珥",
+          "modern_phrase": "六万八千两银子、小麦和大麦各二百二十万升",
+          "bsb_phrase": "a hundred talents of silver, ten thousand cors of wheat, and ten thousand cors of barley",
+          "original_term": "כִּכָּר (kikkar) & כֹּר (kor) — ancient Hebrew weight and dry-volume units",
+          "explanation_zh": "和合本沿用音译单位“他连得”和“歌珥”，现代读者难以直观感受到贡品的数量；现代中文译本将其换算为熟悉的“两”和“升”，让人立刻明白这笔进贡规模何等庞大，而BSB则准确保留了圣经原有的度量名称。",
+          "explanation_en": "While the 1919 CUV transliterates the ancient units as '他连得' and '歌珥'—leaving most readers unsure of the quantities—the modern Chinese version converts them into familiar measures so the enormous scale of the tribute is immediately clear, alongside BSB's faithful rendering of the original biblical units."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "亚哈斯背道与北国怜悯",
+      "title_en": "Ahaz's Unfaithfulness and Israel's Mercy",
+      "summary_zh": "亚哈斯王效法恶行、离弃耶和华，甚至焚烧儿女献祭，导致犹大先后遭到亚兰、以色列、以东和非利士的攻击。正当北国军队掳走二十万妇孺时，先知俄德与四位以法莲族长挺身而出，善待俘虏并送他们平安回家。然而亚哈斯在患难中不但没有悔改，反而向亚述求援却反受压迫，最终更封锁圣殿门、祭拜大马士革的神明，成为犹大属灵的最低谷。",
+      "summary_en": "King Ahaz abandons the LORD for blatant idolatry, even sacrificing his sons in the fire, and Judah suffers devastating attacks from Aram, Israel, Edom, and the Philistines. When the northern army drags 200,000 women and children into Samaria as captives, the prophet Oded and four Ephraimite leaders intervene, caring for the prisoners and returning them home safely. Yet in his distress Ahaz refuses to repent: he bribes Assyria only to be afflicted, sacrifices to the gods of Damascus, shatters the temple articles, and shuts the doors of the LORD's house.",
+      "context_zh": "本章由历代志作者记载，接续约坦之后的犹大南国历史，叙述亚哈斯在公元前731至715年间单独执政的败落。第9至13节记录了北国先知俄德与以法莲族长对胜利军兵的劝诫。",
+      "context_en": "Written by the Chronicler, this chapter follows Judah's southern kingdom after Jotham, narrating the reign of Ahaz (731–715 BC). Verses 9–13 preserve the speeches of the northern prophet Oded and four Ephraimite leaders confronting the returning Israelite army.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "这节经文一针见血地概括了亚哈斯一生的悲剧：痛苦与失败本应催人回转归向上帝，他却反而硬着心肠，越发悖逆。",
+      "key_verse_note_en": "This verse captures the tragic core of Ahaz's reign: distress and defeat are meant to call a heart back to God, yet Ahaz grows even more unfaithful.",
+      "briefing_intro_zh": "欢迎收听历代志下第二十八章。这一章记录了亚哈斯王背离上帝、国家陷入危机的黑暗时期。不过，在战火中，北国却意外展现出令人动容的怜悯。请带着敬畏之心，留意人们在患难中如何回应上帝。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter twenty-eight. This chapter unfolds one of Judah’s darkest seasons, as King Ahaz turns away from the Lord and chases foreign help. Yet right in the middle of defeat, a surprising act of mercy breaks through from the north. Listen closely to how hearts respond to crisis.",
+      "briefing_takeaway_zh": "患难就像一面镜子，照出我们真正倚靠的是谁。亚哈斯在困境中越发关闭圣殿的门，而我们却可以选择敞开心门，转向那位充满怜悯的上帝。",
+      "briefing_takeaway_en": "Hard times reveal where our true trust lies. In distress, Ahaz shut the doors of God’s house, yet mercy still found a way. May every trial turn our hearts back to the Lord instead of away from him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "高原和犹大南方的城邑",
+          "modern_phrase": "犹大丘陵和南地的城镇",
+          "bsb_phrase": "the cities of the foothills and the Negev of Judah",
+          "original_term": "הַשְּׁפֵלָה וְהַנֶּגֶב (ha-Shephelah we-ha-Negev) — the foothills/lowlands and the dry south",
+          "explanation_zh": "和合本忠实传达了非利士人入侵的区域，但将希伯来文地名“示斐拉”译作“高原”，容易让现代读者误以为是高耸的山地；现代中文与BSB分别译为“丘陵”和“foothills”，更准确地标出了犹大西部与南部接壤的缓冲地带。",
+          "explanation_en": "While CUV faithfully conveys the Philistine raid, rendering the geographic region Shephelah as “plateau/highland” (高原) can mislead modern readers. Both cmncbs (“foothills”) and BSB (“the foothills and the Negev of Judah”) clarify the actual low-lying buffer zone bordering Philistia and the dry south."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "所以耶和华使犹大卑微",
+          "modern_phrase": "耶和华使犹大衰微",
+          "bsb_phrase": "the LORD humbled Judah",
+          "original_term": "הִכְנִיעַ (hikhnia) — to bring low, subdue, humble",
+          "explanation_zh": "在现代汉语中，“卑微”常带有谦卑或身份低下的联想；现代中文改译为“衰微”，配合BSB的“humbled”，更清楚地表达出上帝因亚哈斯的悖逆而使犹大国势低落、受挫屈服的原意。",
+          "explanation_en": "In contemporary Chinese, 卑微 often evokes a humble demeanor or lowly social status. Rendering the verb as 衰微 (“brought low / declined”), alongside BSB’s “humbled,” more clearly expresses how God subdued and weakened Judah because of Ahaz’s rebellion."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "洁净圣殿与恢复敬拜",
+      "title_en": "Cleansing the Temple and Restoring Worship",
+      "summary_zh": "希西迦登基元年正月即重开并修缮耶和华殿的门，召集祭司和利未人，坦承祖先不忠带来的灾祸，呼吁他们先洁净自己再洁净圣殿。众人用了十六天彻底清除殿内污秽、重整废弃的器皿，随后王与众官员献上赎罪祭与燔祭，恢复大卫和先知所定的乐歌敬拜。百姓也被邀请欢然献上感恩祭与甘心祭，因利未人积极自洁协助，圣殿事奉迅速恢复，君民皆大欢喜。",
+      "summary_en": "In the first month of his reign, King Hezekiah reopens and repairs the temple doors, calling the priests and Levites to consecrate themselves and cleanse the sanctuary after their ancestors' unfaithfulness. After sixteen days of thorough purification and restoring discarded vessels, Hezekiah leads the officials in offering sin and burnt sacrifices accompanied by the music prescribed by David and the prophets. The people then respond with generous thank offerings and voluntary sacrifices, and with diligent help from the Levites, temple worship is swiftly restored to great joy.",
+      "context_zh": "在《历代志下》后半部，经历了不忠的亚哈斯王统治后，新王希西迦登基并立刻开启宗教改革。本章记录了他向祭司与利未人发表的动员演说，以及随后历时十六天的洁殿与重献仪式。",
+      "context_en": "In the latter half of 2 Chronicles, following the unfaithful reign of King Ahaz, the newly enthroned Hezekiah launches immediate religious reform. The chapter centers on Hezekiah's opening charge to the priests and Levites and the sixteen-day purification and rededication that follow.",
+      "key_verse_ref": "10-11",
+      "key_verse_note_zh": "这两节道出希西迦改革的核心：他决心与上帝立约以转离烈怒，并温柔却坚定地提醒利未人不要懈怠，因为他们蒙拣选在圣所事奉祂。",
+      "key_verse_note_en": "These verses capture the heart of Hezekiah's reform: his resolve to renew covenant faithfulness with the LORD to turn away wrath, paired with an earnest, fatherly call for the Levites not to neglect the ministry God entrusted to them.",
+      "briefing_intro_zh": "欢迎来到《历代志下》第二十九章。在经历了一段远离上帝、圣殿关闭的沉重时期后，二十五岁的希西迦一登基，便立刻推开圣殿大门。请留心听他如何唤醒祭司与利未人，用十六天洁净圣所，再次唱起赞美的诗歌。",
+      "briefing_intro_en": "Welcome to Second Chronicles, chapter twenty-nine. After a dark season when the temple doors were shut and the lamps extinguished, twenty-five-year-old King Hezekiah immediately opens the doors and calls for renewal. Listen as the priests and Levites cleanse the sanctuary and lead the nation back into joyful worship.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的复兴始于推开尘封的门、诚实面对过错并先洁净自己。当我们甘心回应时，上帝往往能迅速成就更新，让喜乐再次充满群体。",
+      "briefing_takeaway_en": "This chapter reminds us that renewal begins when we honestly confess what has been neglected, open closed doors, and consecrate ourselves anew. When hearts turn willingly back to God, joyful worship is restored surprisingly fast.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "我们列祖犯了罪",
+          "modern_phrase": "我们的祖先行事不忠",
+          "bsb_phrase": "our fathers were unfaithful",
+          "original_term": "מָעַל (ma'al) — unfaithfulness / covenant betrayal",
+          "explanation_zh": "1919年和合本以较泛指的“犯了罪”翻译，现代中文与英文译本则更精准地传达了原文中背弃盟约、行事不忠的含义，与第19节亚哈斯的“不忠”前后呼应。",
+          "explanation_en": "The 1919 CUV uses a general phrase meaning \"sinned,\" whereas the modern Chinese and BSB renderings more accurately convey the Hebrew term for covenant betrayal and unfaithfulness, echoing the same word used for King Ahaz in verse 19."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "将其中的人抛来抛去，令人惊骇、嗤笑",
+          "modern_phrase": "使他们的遭遇令人恐惧、震惊、嗤笑",
+          "bsb_phrase": "made them an object of terror, horror, and scorn",
+          "original_term": "זַעֲוָה (za'avah) — object of terror / horror",
+          "explanation_zh": "和合本“抛来抛去”带有较古旧的字面联想，现代读者容易困惑；现代中英文译本则清楚呈现了三个并列词的本意——因遭灾而成为令人恐惧、震惊与嗤笑的对象。",
+          "explanation_en": "The 1919 CUV phrase \"tossing them to and fro\" reflects an older rendering that can puzzle modern readers, while the modern Chinese and BSB translations clearly capture the three parallel Hebrew nouns describing an object of terror, horror, and scorn."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "谦卑归向与逾越节盛会",
+      "title_en": "A Joyful Passover for All Israel",
+      "summary_zh": "希西家决定在二月补守逾越节，并派人通告犹大和以色列全境，呼召各地余民谦卑归向耶和华。尽管北方不少地区嘲笑使者，仍有一些人谦卑响应，与同心顺服的犹大人一同来到耶路撒冷除去异教祭坛、守节敬拜。面对许多尚未按礼洁净的百姓，希西家恳切代求，上帝垂听并赦免医治了他们，全城沉浸在所罗门时代以来未曾有过的喜乐盛会中。",
+      "summary_en": "Hezekiah decides to celebrate the Passover in the second month and sends couriers across both Judah and the surviving tribes of Israel, urging them to return humbly to the LORD. Though many in the north mock the invitation, some respond in humility and join a unified Judah in Jerusalem to remove pagan altars and worship. When numerous worshippers partake without ceremonial purification, Hezekiah intercedes for them, God hears and heals them, and the nation celebrates with a joy unmatched since Solomon's reign.",
+      "context_zh": "历代志下第二十九章记载希西家洁净圣殿之后，本章由作者叙述希西家如何进一步带领全民恢复敬拜与合一，甚至向已被亚述重创的北方以色列余民发出邀请。",
+      "context_en": "Following the purification of the Temple in chapter 29, the Chronicler narrates how King Hezekiah extends spiritual renewal to the entire nation, even reaching out to the surviving remnant of the northern kingdom of Israel.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "这段祷告是全章的神学核心：在严格律例之外，上帝更看重人诚心寻求祂的心意，并以恩典赦免那些真心归向祂的人。",
+      "key_verse_note_en": "This prayer captures the theological heart of the chapter: God values sincere devotion above rigid outward perfection and extends grace to all who genuinely seek Him.",
+      "briefing_intro_zh": "欢迎来到历代志下第三十章。圣殿重新洁净后，希西家写信邀请南北两国一同来耶路撒冷守逾越节。虽然有人嘲笑，也有人礼仪上还没预备好，但这一章让我们看见上帝如何看重一颗诚心归向祂的心。一起来聆听。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter thirty. With the temple cleansed, King Hezekiah invites both Judah and the surviving tribes of Israel to celebrate the Passover together. Even amid mockery and imperfect preparation, this chapter reveals a God who welcomes humble, sincere hearts. Let us listen together.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝看重的不仅是外在仪式是否完美无缺，更是我们诚心寻求祂的态度。当我们谦卑归向祂，祂满有恩典，必乐意垂听并赐下喜乐。",
+      "briefing_takeaway_en": "This chapter reminds us that God looks beyond flawless outward ritual to a heart sincerely seeking Him. When we return in humility, His mercy opens the way to restoration and deep joy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "自洁的祭司尚不敷用",
+          "modern_phrase": "洁净自己的祭司不够多",
+          "bsb_phrase": "not enough priests had consecrated themselves",
+          "original_term": "לְמַדַּי (lemadday) — enough, sufficiently",
+          "explanation_zh": "1919年和合本沿用文言表达“尚不敷用”，意指数量不足，现代读者容易感到生疏。当代译本和BSB直白译为“不够多”和“not enough”，清楚说明当时祭司准备不及、逾越节必须延后一月的客观原因。",
+          "explanation_en": "The 1919 CUV uses the archaic literary phrase “尚不敷用” (not yet sufficient), which can feel opaque to modern readers. Both cmncbs and BSB render it plainly as “not enough,” immediately clarifying why the Passover had to be delayed by a month."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "向耶和华—他们列祖的神认罪",
+          "modern_phrase": "称谢他们祖先的上帝耶和华",
+          "bsb_phrase": "giving thanks to the LORD, the God of their fathers",
+          "original_term": "יָדָה (yadah, Hithpael) — to acknowledge, confess, or give thanks",
+          "explanation_zh": "希伯来文动词 yadah 的反身词干既可指“认罪”，也可指“承认并称谢上帝”。和合本译作“认罪”在喜庆宴乐与献平安祭的语境中显得突兀，而当代译本与BSB的“称谢”与“giving thanks”更贴合当时全民感恩欢庆的本意。",
+          "explanation_en": "The Hithpael form of the Hebrew verb yadah can mean either confessing sin or acknowledging God in grateful praise. In the midst of joyful feasting and peace offerings, the 1919 CUV rendering “认罪” (confessing sin) feels abrupt, while cmncbs and BSB capture the fitting sense of thankful praise."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "清除偶像与踊跃奉献",
+      "title_en": "Reforms, Abundant Tithes, and Faithful Worship",
+      "summary_zh": "圣殿洁净的庆典结束后，在场的以色列人前往犹大、便雅悯、以法莲和玛拿西各地，彻底拆毁神柱、亚舍拉神像、丘坛和祭坛。希西迦重新分派祭司和利未人的班次，率先从自己产业中拨出祭物，百姓也踊跃献上初熟之物和十一奉献，供物从三月堆积到七月，丰盛有余。于是希西迦下令预备库房，指派忠心的利未人总管并公平分发给所有登记在家谱上的祭司、利未人及其家人；他凡事尽心寻求上帝，行事顺利。",
+      "summary_en": "After the Temple celebrations conclude, the Israelites go throughout Judah, Benjamin, Ephraim, and Manasseh to destroy all sacred pillars, Asherah poles, high places, and altars. Hezekiah reestablishes the divisions of priests and Levites, contributes from his own possessions for the regular sacrifices, and calls on the people to support them; the response is so generous that heaps of tithes and firstfruits pile up from the third month to the seventh. Hezekiah then orders storerooms prepared and appoints faithful Levites to distribute portions equitably to every registered priest, Levite, and household, prospering because he seeks God with all his heart.",
+      "context_zh": "本章紧接圣殿洁净与隆重庆祝逾越节之后，由史官以第三人称记述希西迦王推动的进一步改革。内容从百姓在全国各地清除偶像，延续到重建圣殿日常事奉与奉献管理制度。",
+      "context_en": "Following the purification and rededication of the Temple, the narrator describes the next stage of King Hezekiah's reforms. The chapter moves from the nationwide removal of pagan worship sites to the faithful administration of offerings supporting the Temple staff.",
+      "key_verse_ref": "20-21",
+      "key_verse_note_zh": "这两节总结了希西迦一生事奉的核心：无论治理圣殿事务还是遵行律法诫命，他都以良善、正直和忠心回应上帝，尽心寻求祂。",
+      "key_verse_note_en": "These closing verses summarize Hezekiah's wholehearted leadership: in both Temple service and obedience to God's law, he acted with goodness, uprightness, and faithfulness to seek his God.",
+      "briefing_intro_zh": "欢迎来到历代志下第三十一章。圣殿庆典刚落幕，以色列人就走向各地拆毁偶像，重新建立敬拜的秩序。聆听时，请留意希西迦如何以身作则，以及百姓的慷慨奉献怎样带来丰盛的盈余。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter thirty-one. Fresh from purifying the Temple, the people go throughout the land to tear down idols and restore faithful worship. As you listen, notice how King Hezekiah leads by example, and how the people's overwhelming generosity fills the storerooms with abundance.",
+      "briefing_takeaway_zh": "真正的更新，会落实在日常的行动中。无论是清除偶像、乐意奉献，还是忠心管理圣殿的供应，像希西迦那样尽心寻求上帝，本身就是蒙福的生命见证。",
+      "briefing_takeaway_en": "True renewal shows up in faithful everyday action. Whether removing idols, giving generously, or managing resources with integrity, seeking God with our whole heart brings lasting fruit and honors Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "打碎柱像，砍断木偶",
+          "modern_phrase": "砸碎神柱，砍倒亚舍拉神像",
+          "bsb_phrase": "broke up the sacred pillars, chopped down the Asherah poles",
+          "original_term": "מַצֵּבוֹת / אֲשֵׁרִים (matsevot / asherim) — sacred pillars / Asherah poles",
+          "explanation_zh": "和合本忠实传达了拆除偶像的行动，但早年译词「木偶」容易让人误以为是一般玩偶。现代译本与BSB直接点明「神柱」和「亚舍拉神像」，更准确地还原了当时以色列人所清除的迦南宗教崇拜物。",
+          "explanation_en": "While the 1919 CUV faithfully captures the destruction of idols, its generic term for wooden figures can sound like ordinary puppets to modern readers. The modern Chinese and BSB renderings clarify the specific Canaanite cultic objects—sacred stone pillars and Asherah poles."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "三岁以外的男丁",
+          "modern_phrase": "三岁及三岁以上",
+          "bsb_phrase": "three years of age or older",
+          "original_term": "מִבֶּן שָׁלוֹשׁ שָׁנִים וּלְמַעְלָה (miben shalosh shanim u-lema'lah) — from three years old and upward",
+          "explanation_zh": "民国时期的「以外」在年龄语境中相当于「以上」，但现代读者往往会误解为「不包括三岁」。现代译本与BSB译为「三岁及三岁以上」（第17节的「二十岁以外」同理），清晰准确地表达了希伯来原文的包含范围。",
+          "explanation_en": "In early twentieth-century Chinese, the phrasing used in the CUV meant upward from age three, yet modern readers easily misread it as excluding three-year-olds. Both the modern Chinese and BSB renderings clearly convey the inclusive Hebrew idiom, three years old and upward (the same applies to verse 17)."
+        }
+      ]
+    },
+    "32": {
+      "title_zh": "强敌压境与谦卑蒙恩",
+      "title_en": "Deliverance from Assyria and Hezekiah's Humbling",
+      "summary_zh": "亚述王西拿基立趁希西迦完成忠心改革后挥军入侵犹大，并派人用言语和书信毁谤上帝、威吓耶路撒冷。希西迦一方面截断水源、加固城防，另一方面勉励百姓倚靠上帝，并与先知以赛亚一同祷告；上帝便差遣天使击溃亚述军营，使西拿基立羞愧回国并死于亲生儿子刀下。此后希西迦病危蒙医治，虽一度心里骄傲，但随即与居民一同谦卑下来，在富足尊荣中善终，传位给儿子玛拿西。",
+      "summary_en": "After Hezekiah's faithful reforms, King Sennacherib of Assyria invades Judah and sends envoys and letters mocking the LORD to terrify Jerusalem. Hezekiah stops up outside springs, fortifies the city, rallies the people to trust in God, and cries out in prayer with the prophet Isaiah, prompting the LORD to send an angel who destroys the Assyrian fighting force and sends Sennacherib home in disgrace to his death. Later Hezekiah is healed from mortal illness, briefly grows proud, and then humbles himself with the people of Jerusalem, finishing his reign in great wealth and honor before his son Manasseh succeeds him.",
+      "context_zh": "本章紧接希西迦洁净圣殿、恢复敬拜的忠心作为，由历代志作者以叙述者的角度记录他统治期间最严峻的军事危机与晚年评价。经文也穿插了希西迦的励志宣告、西拿基立的傲慢威胁，并提到希西迦与先知以赛亚同心向天呼求。",
+      "context_en": "Set immediately after Hezekiah's faithful temple and worship reforms, the Chronicler narrates the defining military crisis of his reign and evaluates his later years. The narrator weaves together Hezekiah's rallying speech, Sennacherib's taunts, and the joint prayer of the king and the prophet Isaiah.",
+      "key_verse_ref": "7-8",
+      "key_verse_note_zh": "这两节是整章的信心核心：在亚述大军压境前，希西迦直面现实却不陷入绝望，明确对比了“血肉之躯”与“我们的上帝耶和华”，为全城在围困中保持镇定立下根基。",
+      "key_verse_note_en": "These verses form the theological anchor of the chapter: facing overwhelming Assyrian might, Hezekiah contrasts frail human strength—the arm of flesh—with the living LORD who fights for His people.",
+      "briefing_intro_zh": "你好，欢迎来到历代志下第三十二章。前面希西迦刚完成敬拜更新，危机却突然降临：亚述大军兵临城下，强敌的嘲讽震耳欲聋。听听这位君王如何一边务实防备，一边用信心稳定人心，又如何在后来的骄傲中学会谦卑。",
+      "briefing_intro_en": "Welcome to Second Chronicles, chapter thirty-two. Right after Hezekiah's faithful reforms, Assyria invades Judah and mocks Jerusalem's God. Listen for how the king combines practical defense with courageous faith, and notice how even a great leader has to confront pride and return to humility.",
+      "briefing_takeaway_zh": "这一章最打动人的，不只是城墙或神迹，而是危机时转向祈祷、得胜后仍肯谦卑的心。无论面对怎样的强敌，真正的安全永远在乎上帝的同在。",
+      "briefing_takeaway_en": "This chapter reminds us that real security never rests in human strength alone. In crisis, Hezekiah and Isaiah cried out to God—and in success, humility kept the king anchored in grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "就一同自卑",
+          "modern_phrase": "就谦卑下来",
+          "bsb_phrase": "humbled the pride of his heart",
+          "original_term": "כָּנַע (kana) — to humble oneself, bow low",
+          "explanation_zh": "1919年和合本中的“自卑”按当时用法意为“自我谦卑、俯伏认错”，但现代汉语中“自卑”多指缺乏自信的心理状态，容易让读者误解。新译表达“就谦卑下来”与BSB的渲染更准确地传达了希西迦与百姓放下骄傲、归向上帝的悔改态度。",
+          "explanation_en": "In 1919 Chinese, 自卑 meant to lower or humble oneself, whereas in modern Chinese it almost always denotes low self-esteem or an inferiority complex. The modern rendering 就谦卑下来 alongside BSB's phrase clearly captures the original Hebrew sense of voluntarily laying down pride before God."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "他的善行",
+          "modern_phrase": "忠信的作为",
+          "bsb_phrase": "his deeds of loving devotion",
+          "original_term": "חֶסֶד (chesed) — covenant loyalty, faithful devotion",
+          "explanation_zh": "和合本译作“他的善行”，容易让人只想到一般的道德好事。原文使用的是充满立约情感的核心词 chesed，现代中文译为“忠信的作为”，配合BSB的“充满挚爱的忠诚之举”，更贴切地展现了希西迦对上帝立约忠贞不渝的一生。",
+          "explanation_en": "While CUV's phrase translates the word as generic good deeds, the underlying Hebrew noun chesed expresses steadfast covenant loyalty and devotion. Both cmncbs and BSB recover that richer relational weight, highlighting Hezekiah's faithful allegiance to the LORD."
+        }
+      ]
+    },
+    "33": {
+      "title_zh": "悔改的玛拿西与亚们",
+      "title_en": "Manasseh Repents and Amon Rejects God",
+      "summary_zh": "犹大王玛拿西在位五十五年，起初效法外族大行恶事，甚至在圣殿内设立偶像和祭坛，并把儿子烧死献祭。被亚述军官用钩子和铜链押往巴比伦后，他在困苦中谦卑祈求上帝，蒙耶和华垂听并复辟，随后拆毁偶像、重修祭坛。然而他的儿子亚们继位后重蹈恶道，却拒绝像父亲那样谦卑，两年后被臣仆谋杀，民众立他的儿子约西亚继位。",
+      "summary_en": "During his fifty-five-year reign in Judah, King Manasseh commits severe idolatry, sets up pagan altars and a carved image inside the temple, and sacrifices his sons in the fire. Captured by Assyrian commanders and taken in shackles to Babylon, he humbles himself in distress and prays to the LORD, who restores him to Jerusalem where he clears out the idols and restores the altar. His son Amon repeats his father's evil but refuses to humble himself; after two years, Amon's servants assassinate him, and the people make his son Josiah king.",
+      "context_zh": "本章紧接忠信的希西家王统治结束之后，进入犹大王国后期的历史叙述。历代志作者在此记录玛拿西及其子亚们的统治，借着父亲悔改与儿子硬心的鲜明对比，呼应了所罗门在圣殿献殿祷告中关于谦卑悔改的应许。",
+      "context_en": "This chapter follows the faithful reign of Hezekiah as the Chronicler moves into the later years of the kingdom of Judah. By narrating the reigns of Manasseh and his son Amon, the Chronicler contrasts genuine humility and restoration with stubborn rebellion, echoing the call to humble repentance from Solomon's temple dedication prayer.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这两节记载了本章也是全书最震撼的转折：尽管玛拿西曾行极大的恶，但当他在困苦中极其谦卑地祷告时，上帝竟然垂听并使他复辟。这直接回应了《历代志下》7:14中关于上帝百姓若自卑祷告就蒙垂听的应许，也预表了犹大日后从被掳中归回的盼望。",
+      "key_verse_note_en": "These verses mark the dramatic turning point of the chapter: despite Manasseh's extreme wickedness, God hears his prayer and restores him when he earnestly humbles himself in distress. This fulfills the principle of Solomon's prayer in 2 Chronicles 7:14 and foreshadows the nation's future pattern of exile, repentance, and return.",
+      "briefing_intro_zh": "欢迎收听《历代志下》第三十三章。玛拿西起初行了许多恶事，甚至把偶像搬进圣殿。但在被俘的困苦中，故事迎来惊人转折。请留意上帝如何回应一颗真正谦卑的心，也看看他的儿子亚们后来作出了怎样的选择。",
+      "briefing_intro_en": "Welcome to 2 Chronicles, chapter 33. After his faithful father Hezekiah, King Manasseh commits terrible evil and even places idols inside the temple. Yet in captivity and distress, a surprising turn unfolds. Listen closely for how God responds to humility, and how Manasseh's son Amon chooses a different path.",
+      "briefing_takeaway_zh": "这一章提醒我们，再深的坠落也不是终点。玛拿西在困苦中谦卑祷告，蒙了上帝怜悯；亚们却拒绝回头。今天，让我们在软弱时选择谦卑转向神。",
+      "briefing_takeaway_en": "This chapter reminds us that no fall is beyond God's mercy. Manasseh humbled himself in distress and was restored, while Amon refused to turn back. Today, may we choose a humble heart before the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "极其自卑",
+          "modern_phrase": "极其谦卑",
+          "bsb_phrase": "earnestly humbled himself",
+          "original_term": "כָּנַע (kana) — to humble oneself, bow low",
+          "explanation_zh": "1919年和合本沿用古义，用“自卑”表示降卑自己，但在现代汉语里，“自卑”常被误解为心理上的“缺乏自信”或“自我否定”。现代中文译本译为“极其谦卑”，配合BSB的“earnestly humbled himself”，更准确地传达了玛拿西在神面前诚恳认罪、彻底低头的敬虔态度。",
+          "explanation_en": "While the 1919 CUV uses “自卑” in its older sense of lowering oneself, in contemporary Chinese it usually means having an inferiority complex. The modern rendering “极其谦卑” alongside BSB's “earnestly humbled himself” accurately captures the Hebrew verb kana—willingly bowing low before God in genuine repentance."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "使他的儿女经火",
+          "modern_phrase": "把自己的儿子烧死，献作祭物",
+          "bsb_phrase": "sacrificed his sons in the fire",
+          "original_term": "הֶעֱבִיר בָּאֵשׁ (he'evir ba'esh) — to pass through the fire (child sacrifice)",
+          "explanation_zh": "和合本直译了希伯来文习惯用法“经火”，对现代读者来说容易显得含糊，甚至误以为只是一种象征性仪式。现代中文译本和BSB直接点明这是将儿子烧死献祭的残酷异教行径，同时更精准地还原了原文“儿子”这一阳性复数名词。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as “passed his children through the fire,” which can sound vague or merely symbolic to modern readers. Both cmncbs and BSB clarify that it refers to literal child sacrifice and preserve the specific Hebrew term for “sons” rather than the general “children.”"
+        }
+      ]
+    },
+    "34": {
+      "title_zh": "约西亚改革与立约",
+      "title_en": "Josiah's Reforms and Covenant Renewal",
+      "summary_zh": "约西亚八岁登基后专心效法大卫，从执政第八年起寻求神，并在第十二年起清除犹大、耶路撒冷及以色列各境的偶像与祭坛。到了第十八年，他在整修圣殿期间得知祭司希勒迦发现了摩西所传的律法书，听后便撕裂衣服，差人去向女先知户勒妲求问。户勒妲宣告灾难必照书上的咒诅临到这地，但因约西亚谦卑哭泣，他必平安入土而不会亲眼看见灾祸；随后约西亚召聚百姓宣读约书，与神重新立约，引领全境事奉耶和华。",
+      "summary_en": "Becoming king at eight years old, Josiah faithfully followed the ways of David, beginning to seek God in his eighth year and cleansing Judah, Jerusalem, and regions of Israel of idolatry starting in his twelfth year. In his eighteenth year, while funding temple repairs, the priest Hilkiah discovered the Book of the Law given by Moses; when it was read to Josiah, he tore his clothes and sent envoys to inquire of the LORD through Huldah the prophetess. Huldah confirmed that the covenant curses would fall on the nation, yet promised that because Josiah humbled himself and wept, he would be gathered to his grave in peace before the calamity arrived; Josiah then gathered the people, read the Book of the Covenant, and led them in renewing their commitment to serve the LORD.",
+      "context_zh": "本章处于《历代志下》记载犹大王国后期诸王的段落中，由历代志作者叙述约西亚在位期间的宗教改革。全章穿插了沙番、女先知户勒妲传达的耶和华神谕，以及约西亚在圣殿前向百姓公开宣读约书并立约的庄严时刻。",
+      "context_en": "This chapter falls in the closing section of 2 Chronicles covering the late kings of Judah, narrated by the Chronicler to highlight Josiah's sweeping reforms. Alongside the historical narrative, it records the official reports of Shaphan, the oracle of the LORD spoken through the prophetess Huldah, and Josiah's public covenant renewal before the entire nation.",
+      "key_verse_ref": "31",
+      "key_verse_note_zh": "约西亚并没有止步于拆除偶像或听见警告，而是亲自站在耶和华面前立约，承诺全心全意遵从诫命、法度和律例，并带动全体百姓一同回应约书的要求，成为他改革中最具决定性的一刻。",
+      "key_verse_note_en": "Josiah did not stop at removing idols or grieving over judgment; he stood before the LORD to commit wholeheartedly to God's commandments, decrees, and statutes and called the people to join him, marking covenant renewal as the centerpiece of his reform.",
+      "briefing_intro_zh": "欢迎来到历代志下第三十四章。约西亚八岁登基，年轻时便寻求神并洁净偶像。修缮圣殿时，祭司发现了律法书，一场深刻的悔改与立约就此展开。让我们带着敬畏的心一起聆听。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter thirty-four. Becoming king at just eight years old, Josiah seeks God early and clears away idolatry across the land. As the temple is repaired, the Book of the Law is discovered, sparking humble repentance and a renewed covenant. Let's listen together.",
+      "briefing_takeaway_zh": "约西亚听到律法书便撕裂衣服、谦卑哭泣，神也垂听了他的祷告。愿我们在面对神话语的提醒时，同样保持柔软、谦卑并乐意顺从的心。",
+      "briefing_takeaway_en": "When Josiah heard God's word, he humbled himself, tore his clothes, and wept, and the LORD heard him. May we respond to Scripture with that same tender, humble, and obedient heart today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "高高的日像",
+          "modern_phrase": "高高的香坛",
+          "bsb_phrase": "incense altars",
+          "original_term": "חַמָּנִים (chammanim) — incense altars",
+          "explanation_zh": "1919年和合本按早期字源推测将希伯来词译为“日像”。随着后续希伯来语研究与考古发现，现代译本如当代中文译本和BSB更准确地将其译为“香坛”与“incense altars”，清楚呈现这是置于巴力祭坛上方烧香用的器物。",
+          "explanation_en": "The 1919 CUV followed an older etymological guess by rendering the Hebrew term as \"sun images\" (日像). Subsequent linguistic and archaeological evidence confirmed that the word refers to incense altars or braziers, so both the 2022 cmncbs and BSB make the physical object and its ritual role much clearer."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "犹大王所毁坏的殿",
+          "modern_phrase": "犹大诸王失修的建筑",
+          "bsb_phrase": "the buildings that the kings of Judah had allowed to deteriorate",
+          "original_term": "שָׁחַת (shachath, Hiphil) — to let fall into ruin",
+          "explanation_zh": "和合本译作“犹大王所毁坏的殿”，容易让人误以为是某一位犹大王亲手拆毁了圣殿。现代译本和BSB保留了原文“诸王”的复数含义，并用“失修的建筑”与“allowed to deteriorate”更清晰地传达先前的众王长期疏于维护、任凭殿宇败坏的情况。",
+          "explanation_en": "The CUV wording can sound as though a single king of Judah actively demolished the temple. Modern renderings in cmncbs and BSB accurately preserve the plural \"kings of Judah\" and clarify that the Hebrew verb here describes letting the temple buildings fall into decay through neglect."
+        }
+      ]
+    },
+    "35": {
+      "title_zh": "逾越节与约西亚之死",
+      "title_en": "Passover Splendor and Josiah's Death",
+      "summary_zh": "约西亚在执政第十八年恢复了空前隆重的逾越节，祭司、利未人、歌唱者和守门者各按班次侍立，王与众官员也慷慨献上大批祭牲，使这次庆典成为自撒母耳先知以来最盛大的一次。后来，埃及王尼哥北上攻打迦基米施，约西亚不顾尼哥转达的警告，乔装出战并在米吉多平原重伤阵亡。全犹大和耶路撒冷深切哀悼这位忠心守法的君王，耶利米也为他作哀歌纪念。",
+      "summary_en": "In the eighteenth year of his reign, Josiah leads a magnificent Passover in Jerusalem, organizing priests, Levites, singers, and gatekeepers in their proper divisions while providing generous offerings alongside his officials. Later, when Pharaoh Neco of Egypt marches to fight at Carchemish, Josiah ignores Neco's warning to stop opposing God, enters battle in disguise on the Plain of Megiddo, and is fatally wounded. All Judah and Jerusalem mourn deeply for the faithful king, and Jeremiah composes laments in his honor.",
+      "context_zh": "本章处于《历代志下》接近尾声的部分，紧接约西亚办完圣殿事务之后，由叙述者记载他执政第十八年的逾越节庆典，以及他最终在米吉多平原阵亡的经过。",
+      "context_en": "Near the close of 2 Chronicles, after Josiah has put the temple in order, the narrator recounts the grand Passover of Josiah's eighteenth year and then records the king's sudden death on the Plain of Megiddo.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "这节经文总结了约西亚所推动的宗教复兴之巅峰：这场逾越节不仅规模空前，而且由君王、祭司、利未人与全体民众同心按规矩完成，自撒母耳先知以来前所未有。",
+      "key_verse_note_en": "This verse highlights the peak of Josiah's reforms: a Passover unmatched since the prophet Samuel, marked by unified, orderly participation from the king, priests, Levites, and people alike.",
+      "briefing_intro_zh": "欢迎来到历代志下第三十五章。约西亚王在耶路撒冷主持了一场自撒母耳以来最盛大的逾越节，众人齐心照规矩献祭。然而，本章的后半段却急转直下，记录了这位忠心君王的骤然陨落。让我们一起聆听这段交织着敬拜与哀歌的历史。",
+      "briefing_intro_en": "Welcome to Second Chronicles chapter thirty-five. In this chapter, King Josiah leads the greatest Passover Israel has seen since the prophet Samuel, full of order, generosity, and joyful worship. Yet the story ends in sudden tragedy on the Plain of Megiddo. Let's listen closely to this moving chapter.",
+      "briefing_takeaway_zh": "约西亚曾带领百姓忠心敬拜，却在一次关键抉择中没有停下来聆听警告。愿我们常存敬畏与谦卑，在人生每个路口都留心分辨上帝的声音。",
+      "briefing_takeaway_en": "Josiah led wholehearted worship, yet in one fateful moment he failed to heed a timely warning. Even after seasons of faithfulness, let us stay humble and attentive to God's voice at every crossroad.",
+      "clarity_notes": [
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "我与你何干？",
+          "modern_phrase": "我与你没有恩怨。",
+          "bsb_phrase": "What is the issue between you and me",
+          "original_term": "מַה־לִּי וָלָךְ (mah-li walakh) — lit. what is to me and to you",
+          "explanation_zh": "和合本的「我与你何干」贴近希伯来语惯用语的直译，但在现代汉语中略显文言。现代译本和BSB分别将其意译为「没有恩怨」与「What is the issue between you and me」，让人一眼就能听出尼哥是在表明双方并无过节，试图避免冲突。",
+          "explanation_en": "The 1919 CUV preserves the literary phrasing corresponding to the literal Hebrew idiom. The modern Chinese and BSB renderings clarify Neco's diplomatic intent, showing immediately that he claims no quarrel with Josiah."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "遵着耶和华律法上所记而行的善事",
+          "modern_phrase": "怎样忠心地遵行耶和华的律法",
+          "bsb_phrase": "his deeds of loving devotion according to what is written in the Law of the LORD",
+          "original_term": "חֲסָדָיו (chasadayw, from חֶסֶד chesed) — covenant loyalty, faithful devotion",
+          "explanation_zh": "和合本把原文表达盟约忠诚的词译作较宽泛的「善事」，在今天容易被理解为普通的做好事。现代中文与BSB分别译为「忠心地遵行」和「deeds of loving devotion」，更准确地传达出约西亚对耶和华盟约的忠诚与敬爱。",
+          "explanation_en": "The 1919 CUV renders this term broadly as 'good deeds,' which can sound like ordinary kindness to modern readers. By translating it as 'faithfully following' and 'deeds of loving devotion,' the modern versions more clearly capture Josiah's covenant loyalty to God."
+        }
+      ]
+    },
+    "36": {
+      "title_zh": "亡国被掳与归回曙光",
+      "title_en": "Exile in Babylon and Cyrus's Decree",
+      "summary_zh": "本章记录犹大最后四位君王约哈斯、约雅敬、约雅斤与西底迦的短暂或悖逆统治，以及埃及王尼哥和巴比伦王尼布甲尼撒的接连干预。尽管上帝因怜爱子民不断差遣使者劝告，但君王、祭司长和百姓一再嘲弄先知并玷污圣殿，最终导致圣殿被焚、耶路撒冷被毁、百姓被掳至巴比伦七十年。然而全书以波斯王塞鲁士下诏收尾，上帝感动他允许百姓返回耶路撒冷重建圣殿，应验了借耶利米所说的话。",
+      "summary_en": "This chapter recounts the reigns of Judah's last four kings—Jehoahaz, Jehoiakim, Jehoiachin, and Zedekiah—amid intervention by Egypt's King Neco and Babylon's King Nebuchadnezzar. Although the LORD repeatedly sent messengers out of compassion, the leaders and people mocked His prophets and defiled the temple, leading to the destruction of Jerusalem, the burning of God's house, and a seventy-year exile in Babylon. Yet the book ends with hope as the LORD stirs Cyrus king of Persia to issue a decree inviting His people to return and rebuild the temple, fulfilling Jeremiah's word.",
+      "context_zh": "这是《历代志下》也是整卷历代志的终章，由叙述者快速回顾约西亚之后的亡国历程，并在结尾直接引用波斯王塞鲁士的诏令。",
+      "context_en": "This is the closing chapter of 2 Chronicles and the entire work of Chronicles, narrated as a rapid account of Judah's fall after Josiah and culminating in the quoted proclamation of Cyrus king of Persia.",
+      "key_verse_ref": "22-23",
+      "key_verse_note_zh": "全书在最沉重的被掳悲剧之后，以上帝感动塞鲁士下诏告终，凸显上帝掌管列国、信实履行借耶利米所赐的应许，并将结局引向回归与重建。",
+      "key_verse_note_en": "Closing immediately after the tragedy of exile, these verses highlight God's sovereignty over earthly rulers and His faithfulness to Jeremiah's word, turning the final page toward return and rebuilding.",
+      "briefing_intro_zh": "欢迎收听历代志下第三十六章，这是全书的终章。约西亚去世后，犹大最后四位君王接连失职，国家走向被掳。但就在最黑暗的时刻，上帝仍在历史中掌权，并为百姓点亮归回的希望。",
+      "briefing_intro_en": "Welcome to the final chapter of Second Chronicles. After Josiah's death, Judah's last four kings lead the nation into rebellion, loss, and exile in Babylon. Yet even in the darkest moment, listen for how God remains faithful to His word and opens a door for return.",
+      "briefing_takeaway_zh": "这一章提醒我们，人虽屡屡拒绝劝告，上帝却始终怜爱并守信。即使经历管教与等待，塞鲁士的诏令证明，结局从不是毁灭，而是重建与盼望。",
+      "briefing_takeaway_en": "This closing chapter reminds us that judgment never has the final word with God. Even after repeated rebellion and seventy years of exile, He keeps His promises, moves earthly rulers, and calls His people home to rebuild.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "强项硬心",
+          "modern_phrase": "顽固不化",
+          "bsb_phrase": "stiffened his neck and hardened his heart",
+          "original_term": "וַיֶּקֶשׁ אֶת־עָרְפּוֹ וַיְאַמֵּץ אֶת־לְבָבוֹ — lit. stiffened his neck and hardened his heart",
+          "explanation_zh": "和合本“强项硬心”直译希伯来语“硬着颈项和心”，忠实于原文意象，但“强项”在现代汉语中常被理解为“擅长的长处”。现代中文译本译为“顽固不化”，配合BSB的直译，让读者一眼看明西底迦拒绝悔改的固执态度。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the Hebrew imagery with the literary expression 'stiff neck, hard heart,' yet in modern Chinese the term used for 'stiff-necked' commonly means 'strong suit' or 'area of strength.' Rendering it as 'stubborn and unyielding' in cmncbs, alongside the clear imagery in BSB, immediately conveys Zedekiah's obstinate refusal to repent."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "从早起来差遣使者",
+          "modern_phrase": "不断派使者",
+          "bsb_phrase": "Again and again the LORD, the God of their fathers, sent word to His people through His messengers",
+          "original_term": "הַשְׁכֵּם וְשָׁלוֹחַ (hashkem ve-shaloach) — Hebrew idiom: rising early and sending, meaning persistently and repeatedly",
+          "explanation_zh": "希伯来语“从早起来差遣”是一个惯用语，表达一再、殷勤且不辞辛劳地做事。和合本直译其字面结构，现代读者可能会误解为时间上的“大清早”；现代中文译本“不断派使者”和BSB的“Again and again”直接点明了上帝长久而耐心的劝告。",
+          "explanation_en": "The Hebrew expression translated literally by the 1919 CUV as 'rising early and sending' is an idiom denoting earnest, persistent action rather than a literal time of day. Both cmncbs and BSB convey this idiomatic meaning clearly, highlighting God's repeated and patient warnings."
+        }
+      ]
+    }
+  }
+}

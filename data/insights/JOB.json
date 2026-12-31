@@ -1,0 +1,1623 @@
+{
+  "version": 2,
+  "book_id": "JOB",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "《约伯记》藉着一位完全正直却无辜受苦的义人，打破了非黑即白的报应观念，邀请人在深渊般的痛苦与未知中，学会敬畏并信靠主权超然的上帝。",
+    "big_idea_en": "Through the story of a blameless man who suffers without cause, Job dismantles simplistic formulas of retribution and invites us to trust the sovereign wisdom of God amid deep mystery and pain.",
+    "author_date_zh": "作者不详。书中事件发生在以色列建国之前的族长时代（约公元前二千年左右）；至于这卷精致的希伯来诗歌何时成书与定稿，学界看法不一，多倾向于从摩西时期直至被掳时期之间。",
+    "author_date_en": "Anonymous. The events are set in the patriarchal era before Israel became a nation (roughly early second millennium BC), while scholars date the polished literary composition anywhere from the Mosaic era to the exilic period.",
+    "setting_zh": "故事以乌斯地为背景，带有鲜明的早期族长时代印记：约伯的财富以牲畜和仆婢衡量，他亲自担任家庭的祭司献祭（此时摩西律法尚未颁布）。示巴人与迦勒底人在书中仍是游牧劫掠者，而非后来王国末期的政治强权；亲友赠与他的货币“克西他”也是族长时代的通货，而约伯的高寿更与创世记中的族长们遥相呼应。阅读《约伯记》，仿佛回到人类历史之初，看凡人如何在苦难中初次挣扎着认识上帝与世界。",
+    "setting_en": "Set in the land of Uz, the narrative bears unmistakable hallmarks of the early patriarchal age: wealth is measured in livestock and servants, and Job serves as priest for his household prior to the Mosaic law. The Sabeans and Chaldeans appear as nomadic raiders rather than the major empires of the late monarchy, the currency used (the kesitah) belongs to the patriarchal era, and Job's lifespan echoes the longevity of Abraham, Isaac, and Jacob. Reading Job returns us to the dawn of history, as mortals wrestle to know God and make sense of a fractured world.",
+    "literary_guide_zh": "《约伯记》采用精巧的“散文框架包裹诗歌主体”结构：开篇（1–2章）与结尾（42:7–17）为叙述性散文，中间（3:1–42:6）则是宏大而炽烈的希伯来诗歌辩论。阅读时需留意两个关键视角：其一，读者拥有天上朝廷的“全知视角”，知道约伯受苦源于撒但的控告与上帝的许可，而约伯和三位朋友对此毫不知情，这制造了贯穿全书的戏剧张力；其二，切勿将朋友们的神学言论直接等同于上帝的真理——他们虽说得头头是道，却在结局受到上帝责备（42:7）。请随着对话的起伏感受约伯的真实挣扎，直到上帝在旋风中亲自发言，将焦灼的追问升华为敬畏的凝视。",
+    "literary_guide_en": "Job is masterfully structured as a prose frame surrounding an expansive poetic core: narrative prologue (chs. 1–2) and epilogue (42:7–17) enclose intense Hebrew poetic dialogues (3:1–42:6). Two reading tips are essential: first, pay attention to dramatic irony—you know about the heavenly courtroom debate behind Job's suffering, while Job and his friends do not; second, do not quote the friends' speeches as God's endorsed truth, since God ultimately rebukes their flawed theology (42:7). Walk patiently through the tension of the debates and Job's raw lament until the Lord speaks from the whirlwind and shifts the entire perspective.",
+    "why_modern_helps_zh": "百年经典的《和合本》（1919）以凝练庄重的文辞塑造了一代代华语信徒对“我知道我的救赎主活着”等经文的深情记忆，至今仍是无可替代的属灵瑰宝。然而，《约伯记》拥有旧约中最晦涩、词汇最罕见也最富修辞张力的希伯来诗歌，朋友之间唇枪舌剑的讽刺、反诘与隐喻往往令人费解。将《当代译本》（cmncbs）与《比林标准译本》（BSB）并置对照，能在尊重和合本传统的同时，以更贴近现代语感的诗行布局、清晰的逻辑衔接和生动的自然意象，帮助读者准确把握每一轮辩论的锋芒，以及上帝在旋风中那磅礴而令人屏息的发问。",
+    "why_modern_helps_en": "The classic 1919 Chinese Union Version (CUV) holds an irreplaceable place in Chinese Christian heritage, immortalizing beloved lines with dignity and solemn beauty. Yet Job contains some of the most archaic vocabulary, elliptical grammar, and dense poetic imagery in the entire Hebrew Bible, making the rapid-fire irony and subtle theological pivots of the debates challenging to follow. Pairing cmncbs with the Berean Standard Bible (BSB) alongside the CUV clarifies poetic parallelism, sharpens the rhetoric of each speaker, and renders the vivid natural imagery of God's whirlwind speeches with remarkable clarity and immediacy.",
+    "outline": [
+      {
+        "range": "1:1–2:13",
+        "title_zh": "散文序幕：天庭对话与约伯受试炼",
+        "title_en": "Prose Prologue: The Heavenly Court and Job's Trials"
+      },
+      {
+        "range": "3:1–27:23",
+        "title_zh": "约伯的哀叹与三轮辩论",
+        "title_en": "Job's Lament and Three Rounds of Debate"
+      },
+      {
+        "range": "28:1–28",
+        "title_zh": "插曲：寻索真智慧的诗歌",
+        "title_en": "Interlude: A Hymn to Divine Wisdom"
+      },
+      {
+        "range": "29:1–37:24",
+        "title_zh": "约伯的最后申辩与以利户的发言",
+        "title_en": "Job's Final Defense and Elihu's Speeches"
+      },
+      {
+        "range": "38:1–42:6",
+        "title_zh": "上帝从旋风中发问与约伯谦卑回应",
+        "title_en": "The Lord's Speeches and Job's Humble Response"
+      },
+      {
+        "range": "42:7–17",
+        "title_zh": "散文尾声：平反与双倍复兴",
+        "title_en": "Prose Epilogue: Vindication and Restoration"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "上帝的主权与超越人智的智慧",
+        "en": "The Sovereignty and Transcendent Wisdom of God"
+      },
+      {
+        "zh": "义人受苦与机械报应观的局限",
+        "en": "Innocent Suffering and the Limits of Retribution Theology"
+      },
+      {
+        "zh": "向神倾吐的真诚哀歌与纯粹信心",
+        "en": "Honest Lament and Disinterested Faith"
+      },
+      {
+        "zh": "人类认知的有限与谦卑的敬拜",
+        "en": "Human Finitude and Humble Worship"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "失去一切仍敬拜上帝",
+      "title_en": "Tested Faith and Worship in Loss",
+      "summary_zh": "约伯是乌斯一位极富有的义人，他纯全正直、敬畏上帝，甚至常为儿女可能犯下的过失献祭求洁净。在天庭的聚集里，撒旦质疑约伯的敬畏只是因为上帝赐福保护，耶和华遂准许撒旦夺走他的一切，却不可伤害他本人。四个报信人接连传来噩耗，约伯一日之间痛失全部家产与十个儿女，他虽撕裂外袍悲伤哀悼，却依然俯伏敬拜并称颂耶和华，没有犯罪或埋怨上帝。",
+      "summary_en": "Job is a wealthy, blameless man from Uz who fears God and faithfully offers sacrifices for his children out of reverence. In a heavenly gathering, Satan challenges whether Job fears God only for His protection and blessing, and the LORD permits Satan to strike everything Job owns without harming Job himself. Four messengers arrive back to back announcing the loss of his livestock, servants, and all ten children, yet Job tears his robe in grief, falls down to worship, and refuses to sin or charge God with wrongdoing.",
+      "context_zh": "这是约伯记的开篇序幕，由叙述者带领我们往返于地上乌斯的家园与天上的朝会之间，揭示约伯毫不知情的属灵背景。",
+      "context_en": "This chapter opens the book of Job with a narrator shifting between Job's household in Uz and the heavenly court, revealing the unseen backdrop to Job's suffering.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "在丧子失产的剧痛中，约伯仍承认一切生命与拥有都出于耶和华，并在空手之中献上真诚的称颂。",
+      "key_verse_note_en": "Amid devastating loss, Job acknowledges that all he had came from the LORD and chooses to bless His name even with empty hands.",
+      "briefing_intro_zh": "欢迎来到约伯记第一章。在这里，我们将看到一位被誉为纯全正直的义人，如何在一场他毫不知情的天庭对话后，接连失去家产与所有儿女。请留意他在剧痛中依然坚持的回应，一起进入这段震撼人心的经文。",
+      "briefing_intro_en": "Welcome to Job chapter one. Here we meet a blameless man who fears God, yet loses his wealth and children in a single day after a heavenly challenge he never sees. Listen closely to his breathtaking response when tragedy strikes.",
+      "briefing_takeaway_zh": "约伯在赤身面对失丧时仍称颂耶和华，显明真正的敬畏并不建立在顺利之上。愿这段经文陪伴你，在艰难中仍能坦然信靠上帝。",
+      "briefing_takeaway_en": "Even in devastating loss, Job chooses worship over blame, showing that genuine faith is not merely a bargain for blessings. May this passage steady your heart when life turns unexpectedly hard.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "心中弃掉神",
+          "modern_phrase": "心中亵渎了上帝",
+          "bsb_phrase": "cursed God in their hearts",
+          "original_term": "בָּרַךְ (barak) — literally 'bless,' used as a euphemism for 'curse'",
+          "explanation_zh": "希伯来原文在此处委婉地使用了“祝福”一词来避免直接写出咒诅上帝。1919年和合本译作“弃掉”略显含蓄，而现代译本与BSB直接译出“亵渎”和“cursed”，更清晰地传达了约伯担忧儿女犯下严重罪行的心情，也说明了他为何清早便为他们献燔祭。",
+          "explanation_en": "The Hebrew verb literally means 'to bless' and serves as a reverent euphemism for cursing God. While the 1919 CUV softens it to 'reject or cast off,' cmncbs and BSB convey the gravity of blasphemy and cursing, making clear why Job rose early to offer burnt offerings."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "也不以神为愚妄",
+          "modern_phrase": "也没有埋怨上帝",
+          "bsb_phrase": "or charge God with wrongdoing",
+          "original_term": "תִּפְלָה (tiphlah) — impropriety, unseemliness, or wrongdoing",
+          "explanation_zh": "和合本的“愚妄”带有古雅书面语色彩，现代读者容易误以为仅指“愚蠢”。结合现代中文译本的“埋怨”与BSB的“charge God with wrongdoing”，更能看清原文表达的是约伯在巨大灾难后，没有归咎上帝行了不当或不义的事。",
+          "explanation_en": "The 1919 CUV wording sounds archaic and can narrow the sense to calling God foolish. Together, cmncbs and BSB show that the Hebrew phrase refers to blaming God or accusing Him of moral impropriety."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "苦难加深与沉默陪伴",
+      "title_en": "Bodily Affliction and Seven Days of Silence",
+      "summary_zh": "天上的朝见再次重演，撒旦获准进一步伤害约伯的身体，但必须留他一命。约伯全身长满毒疮，坐在炉灰中用瓦片刮身；面对妻子劝他亵渎上帝求死的痛苦言辞，他依然拒绝在言语上犯罪。随后，他的三位朋友从各自的家乡赶来，看到约伯惨不忍睹的景况，放声大哭，陪他默默在地上坐了七天七夜。",
+      "summary_en": "The heavenly assembly scene repeats, and Satan is permitted to strike Job's health while sparing his life. Covered in terrible boils from head to foot, Job sits in ashes scraping himself with broken pottery, yet refuses to sin with his lips even when his wife urges him to curse God and die. Hearing of his adversity, his three friends travel from their homes, weep aloud at his unrecognizable condition, and sit silently on the ground with him for seven days and seven nights.",
+      "context_zh": "本章紧接第一章的灾祸与天庭对话，再次由天上的场景拉开序幕，耶和华与撒旦的对话引出对约伯更深一层的考验；后半段转入地上，呈现约伯与妻子及三位朋友以利法、比勒达和琐法的互动。",
+      "context_en": "Following the losses and heavenly dialogue of chapter 1, this chapter opens with a repeated scene before the LORD where Satan pushes for a harsher test. The narrative then returns to earth, focusing on Job's exchange with his wife and the arrival of his three friends—Eliphaz, Bildad, and Zophar.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "约伯拒绝只向神索取福分而排斥灾殃，在极致的身心痛苦中守住敬畏，印证了耶和华对他人格纯正的评价。",
+      "key_verse_note_en": "Job refuses to accept only good from God while rejecting adversity, holding firm to his reverence in extreme suffering and vindicating the LORD's testimony about his integrity.",
+      "briefing_intro_zh": "欢迎来到约伯记第二章。在失去家产和儿女后，这一章里撒旦再次控告约伯，连他的身体健康也被夺去。请听他在剧痛中如何回应妻子的话，也留意三位朋友如何来到他身边，用沉默陪伴他度过最漫长的七天七夜。",
+      "briefing_intro_en": "Welcome to Job chapter two. After the devastation of chapter one, the heavenly challenge repeats, and this time Job loses his health to painful boils. As you listen, notice how Job answers his grieving wife, and watch his three friends arrive to sit beside him in quiet sorrow.",
+      "briefing_takeaway_zh": "真正的信心不是只在顺境中领受祝福，也包括在剧痛中依然守住对上帝的敬畏。而陪伴受苦的人，有时不需要急着解释，沉默地坐在一起就已经很有力量。",
+      "briefing_takeaway_en": "True faith accepts both blessing and adversity from God without turning bitter. And when someone we love is in deep pain, simply sitting quietly beside them speaks louder than rushing to explain why.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "你弃掉神，死了吧！",
+          "modern_phrase": "不如亵渎上帝，死掉算了！",
+          "bsb_phrase": "Curse God and die!",
+          "original_term": "בָּרַךְ (barak) — literally bless, used as a euphemism for curse or blaspheme",
+          "explanation_zh": "1919年和合本为了避讳，将原文用来委婉表达诅咒上帝的动词译作较温和的弃掉。现代中文译本与BSB分别译为亵渎和curse，更准确地传达了撒旦此前在第5节的挑衅以及妻子在绝望中说出的尖锐话语。",
+          "explanation_en": "The 1919 CUV softens this phrase to abandon God, muting the severity of the Hebrew euphemism. Modern Chinese and the BSB render it directly as blaspheme and curse, clearly showing how Job's wife unwittingly echoes Satan's exact prediction from verse 5."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "各人就从本处约会同来",
+          "modern_phrase": "便各自从家乡动身，相约一起来",
+          "bsb_phrase": "each of them came from his home, and they met together",
+          "original_term": "יָעַד (ya'ad) — to appoint a meeting or assemble by agreement",
+          "explanation_zh": "和合本的本处在现代汉语中较为古雅，而约会如今常被理解为男女恋爱见面，容易让当代读者产生误会。现代中文译本的各自从家乡动身，相约一起来与BSB的译法贴合原文含义，清晰交代三位朋友是特意约定同行探望。",
+          "explanation_en": "In 1919 Chinese, the word yuehui simply meant scheduling a meeting, but in modern Chinese it typically refers to a romantic date. The updated Chinese wording and the BSB remove that confusion and faithfully show that Job's friends intentionally arranged to gather from their own homes to comfort him."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "咒诅生辰，渴求安息",
+      "title_en": "Job Curses His Birth and Laments",
+      "summary_zh": "约伯终于打破沉默，没有咒诅上帝，却以强烈的诗意语言咒诅自己出生的那日和怀胎的那夜，盼望它们被彻底的黑暗吞没。接着，他接连发出“为何”的追问，感叹自己没有在出生时就离世，幻想在坟墓里与君王、囚犯和奴仆一同享有安宁。最后，他哀叹前路渺茫、仿佛被上帝围困，只能以叹息为食，在深沉的恐惧与患难中毫无安息。",
+      "summary_en": "Job finally breaks his silence, not by cursing God, but by cursing the day of his birth and the night of his conception, wishing darkness would swallow them completely. He then turns to raw lament, repeatedly asking why he did not die at birth and imagining the grave as a quiet resting place where kings, captives, and slaves are all at peace. In the closing lines, he mourns that his way feels hidden and hedged in by God, leaving him with sighs, groans, realized dread, and no rest.",
+      "context_zh": "本章开启了《约伯记》从叙事进入诗歌对话的转折，说话者是身处深重苦难中的约伯。他在极度痛苦中倾吐哀歌，并未因此背弃信仰，也没有像他在前两章守住的底线那样咒诅上帝。",
+      "context_en": "This chapter marks the opening of the poetic section of Job, where Job himself speaks out of deep grief. His outburst is a raw lament over his existence, yet he still does not curse God.",
+      "key_verse_ref": "25-26",
+      "key_verse_note_zh": "这两节道出约伯内心最深的崩塌：他所害怕和恐惧的灾祸真实临到，使他彻底失去安宁、平静与安息，只剩下患难。",
+      "key_verse_note_en": "These closing lines capture the depth of Job's turmoil: the very things he feared and dreaded have overtaken him, stripping away all ease, quiet, and rest.",
+      "briefing_intro_zh": "约伯在极深的痛苦中终于打破沉默，开口说话。他没有咒诅上帝，而是咒诅自己出生的那一天，倾诉内心的绝望。聆听这一章时，试着感受他的坦诚，留意他反复发出“为何”的呼喊。",
+      "briefing_intro_en": "After crushing loss, Job finally breaks his silence. He does not curse God here, yet he pours out raw grief by cursing the day he was born. As you listen, notice how honest biblical lament can be, and hear the repeated cry of why echoing through his words.",
+      "briefing_takeaway_zh": "约伯让我们看见，真实的信仰不必掩饰痛苦。在最黑暗的时刻，上帝依然容许我们将叹息、疑惑与眼泪，坦诚地带到祂面前。",
+      "briefing_takeaway_en": "Job reminds us that honest faith never has to pretend everything is fine. In our darkest seasons, God still welcomes raw sorrow, weary sighs, and unanswered questions poured out before him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "能惹动鳄鱼的",
+          "modern_phrase": "能惹动海怪的人",
+          "bsb_phrase": "those prepared to rouse Leviathan",
+          "original_term": "לִוְיָתָן (liwyatan) — Leviathan, a formidable chaos sea monster",
+          "explanation_zh": "1919年和合本将希伯来词译为“鳄鱼”，容易让现代读者以为只是普通爬行动物。现代中文译本的“海怪”与BSB的“Leviathan”更贴近古代近东文学中象征混沌力量的巨兽意象，凸显约伯咒诅生辰时的强烈夸张语气。",
+          "explanation_en": "The 1919 CUV renders this Hebrew term as crocodile, which can sound like an ordinary reptile to modern readers. Both the modern Chinese phrasing and BSB's Leviathan preserve the ancient imagery of a fearsome sea creature associated with chaos, highlighting the poetic intensity of Job's curse."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "为自己重造荒邱",
+          "modern_phrase": "为自己建造的宫殿已荒废",
+          "bsb_phrase": "who built for themselves cities now in ruins",
+          "original_term": "חָרָבוֹת (charavot) — ruins, desolate places",
+          "explanation_zh": "和合本直译“为自己重造荒邱”语义晦涩，听起来像是君王刻意去建造废墟。现代译本与BSB将讽刺意味清晰表达出来：他们当年为自己建造的辉煌宫殿与城市，如今都已沦为荒废的遗迹，反衬出死亡面前万物归于平寂。",
+          "explanation_en": "The literal 1919 CUV wording sounds obscure, almost as if kings set out to build desolate mounds. Modern Chinese and BSB clarify the poignant irony: these rulers built grand palaces and cities for themselves that now lie in ruins, underscoring how death levels earthly greatness."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "以利法论因果与异象",
+      "title_en": "Eliphaz Speaks of Retribution and a Vision",
+      "summary_zh": "提幔人以利法率先发言，先称赞约伯过去常安慰、坚固软弱的人，随后指出他自己一遇苦难就灰心惊慌。以利法援引“种什么收什么”的因果报应观，质问世上哪有无辜者灭亡，并借猛狮断牙、无食而死作比喻。最后，他讲述夜间在异象中听见低语，宣称在上帝面前凡人岂算公义纯洁，连天使都被找出过错，更何况脆弱如蛾虫的世人。",
+      "summary_en": "Eliphaz the Temanite opens by recalling how Job once strengthened others, yet notes that trouble has now left Job weary and dismayed. He appeals to strict retribution—asking where the innocent have ever perished and arguing that those who plow iniquity reap the same, like fierce lions whose teeth are broken and who perish for lack of prey. Finally, he recounts a terrifying nighttime vision in which a spirit whispered that no mortal can be righteous or pure before God, who charges even his angels with error, let alone fragile humans crushed like a moth.",
+      "context_zh": "本章开启了约伯三位朋友与他之间三轮对话的第一轮。在约伯倾诉痛苦之后，提幔人以利法率先开口劝诫约伯，发言方式带着先知般的紧迫感。",
+      "context_en": "This chapter launches the first of three rounds of speeches by Job's three comforters, following Job's anguished lament. Eliphaz the Temanite speaks first, adopting the urgent tone of a prophetic revelation.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "以利法在这节提出整篇发言的核心假设：无辜者不会灭亡，正直人不会遭殃。他将苦难简单归因于个人罪行，这一论点正是整卷书对话张力的焦点。",
+      "key_verse_note_en": "Eliphaz states the core premise driving his entire argument: that the innocent never perish and the upright are never destroyed. By tying suffering directly to personal wrongdoing, this verse frames the central tension of the dialogues ahead.",
+      "briefing_intro_zh": "欢迎来到约伯记第四章。在约伯倾诉深切的痛苦后，提幔人以利法率先打破沉默，开始第一轮辩论。他先肯定约伯过去曾安慰许多人，接着提出一套看似工整的因果观念。请静心聆听，留意他话语中的劝慰与张力。",
+      "briefing_intro_en": "Welcome to Job chapter four. After Job pours out his deep anguish, Eliphaz the Temanite is the first friend to break the silence, beginning three rounds of dialogue. As you listen, notice how gently he begins, yet how sharply his theology clashes with Job's suffering.",
+      "briefing_takeaway_zh": "听完这一章，也许我们会反思：面对受苦的人，急着用“善有善报”去解释，往往难以真正安慰人心。愿我们在别人的痛苦面前，先存谦卑与倾听的心。",
+      "briefing_takeaway_en": "Eliphaz assumes that suffering always signals hidden wrong, yet life is rarely that simple. When someone we love is hurting, offering humble presence often heals far more than neat explanations.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "你就昏迷",
+          "modern_phrase": "你便灰心丧胆",
+          "bsb_phrase": "and you are weary",
+          "original_term": "לָאָה (la'ah) — to grow weary, overwhelmed, or disheartened",
+          "explanation_zh": "和合本的“昏迷”在现代汉语里容易让人误解为生理上的晕厥，但原文字意是疲惫、心灰意冷。现代译本与BSB更准确地传达出约伯在重重苦难下的精神耗竭。",
+          "explanation_en": "The 1919 CUV wording literally suggests fainting unconscious, which can sound overly physical to modern Chinese readers. Both cmncbs and BSB capture the Hebrew verb's true force of emotional exhaustion and discouragement."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "被蠹虫所毁坏",
+          "modern_phrase": "脆弱如蛾虫",
+          "bsb_phrase": "who can be crushed like a moth",
+          "original_term": "עָשׁ (ash) — moth (literally 'crushed before a moth,' conveying extreme fragility)",
+          "explanation_zh": "和合本用较古旧的“蠹虫”来形容被蛀蚀毁坏，现代读者容易想到书虫或朽烂。现代译本与BSB用“脆弱如蛾虫”和“crushed like a moth”，更清楚地凸显人类生命如飞蛾般脆弱易碎的比喻。",
+          "explanation_en": "The 1919 CUV uses the archaic term 'dùchóng' (woodworm/bookworm), which suggests slow decay to modern readers. Rendering the phrase as 'fragile as a moth' (cmncbs) and 'crushed like a moth' (BSB) clarifies the vivid Hebrew image of mortal frailty."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "苦难中的管教与盼望",
+      "title_en": "Eliphaz on Trouble, Discipline, and Healing",
+      "summary_zh": "以利法继续劝导约伯，指出人若心怀愤恨只会自取灭亡，因为人生本就必遇患难，正如火花必向上飞。他劝约伯转向那位行奇事、提拔卑微、挫败恶人计谋的上帝，而不是向圣者求助。最后，他称被上帝责备的人有福，并承诺若接受管教，上帝必医治伤痛，赐下全面庇护、家庭平安与长寿。",
+      "summary_en": "Eliphaz continues urging Job to abandon resentment, observing that trouble is built into human life as surely as sparks fly upward. Rather than calling on angelic holy ones, he advises Job to appeal to God, who performs unsearchable wonders, lifts the lowly, and thwarts the schemes of the crafty. He concludes that God's discipline brings blessing, promising that the one who accepts correction will be healed, rescued from complete calamity, and granted peace, abundant descendants, and a long life.",
+      "context_zh": "本章延续以利法在第四章开始的第一轮发言，回应约伯在第三章的悲鸣。以利法用诗体颂赞上帝的创造与公义，也以传统的祝福框架劝约伯接受管教。",
+      "context_en": "Continuing his first speech from chapter 4, Eliphaz responds to Job's lament in chapter 3. Here he offers a hymn praising God as wonder-working Creator and righteous Judge, urging Job to accept divine discipline.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "这两节道出本章的核心论点：上帝的管教并非纯粹摧毁，而是带着医治与包扎的手；这一真理在圣经他处也被肯定，只是以利法在此处将它套用在受苦的约伯身上。",
+      "key_verse_note_en": "This couplet captures the heart of Eliphaz's message: God's correction is meant to heal, not destroy. Scripture affirms that truth elsewhere, though Eliphaz assumes Job is being disciplined for hidden sin.",
+      "briefing_intro_zh": "欢迎来到约伯记第五章。以利法劝痛苦中的约伯放下怨恨，直接转向那位行奇事、护卫卑微者的上帝。听的时候，请留意他怎样谈论管教与医治，也体会这些好听的道理落在约伯耳中会有多复杂。",
+      "briefing_intro_en": "Welcome to Job chapter five. Eliphaz urges a grieving Job to let go of resentment and bring his case directly to God, the wonder-working Judge who lifts up the lowly. As you listen, notice how Eliphaz pairs God's discipline with healing—and consider how those familiar truths might land on Job's ears.",
+      "briefing_takeaway_zh": "这段话最动人的，是上帝打伤的手也会温柔包扎。不过约伯提醒我们，安慰受苦的人，光有正确的神学远远不够，更需要谦卑倾听与同在。",
+      "briefing_takeaway_en": "Eliphaz gives us a memorable promise: the God who wounds also binds up and heals. Yet Job's story gently reminds us that comforting someone in deep pain takes more than tidy answers—it takes humble listening.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "他的财宝有网罗张口吞灭了",
+          "modern_phrase": "干渴的人吞尽他的财富",
+          "bsb_phrase": "and the thirsty pant after his wealth",
+          "original_term": "צַמִּים / צְמֵאִים (tsammim / tseme'im) — snares vs. the thirsty",
+          "explanation_zh": "和合本按传统希伯来元音将该词译为张口吞灭的“网罗”，意象较为跳脱。现代译本与BSB参考古译本及上半句“饥饿的人”的平行结构，将其译为“干渴的人”，使诗句对仗更工整也更易懂。",
+          "explanation_en": "The 1919 CUV follows the traditional pointing of the Hebrew word as a gaping “snare,” which can feel abrupt to modern readers. Modern translations and the BSB align it with “the hungry” in the previous line, rendering it “the thirsty,” which makes the poetic parallelism immediately clear."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "因为他打破，又缠裹",
+          "modern_phrase": "因为祂打伤，祂也包扎",
+          "bsb_phrase": "For He wounds, but He also binds",
+          "original_term": "כָּאַב (ka'ab) / חָבַשׁ (chabash) — to wound and bind up",
+          "explanation_zh": "和合本的“打破”在现代汉语里容易让人联想到打碎器物，“缠裹”也偏古雅。现代译本改为“打伤”与“包扎”，贴合BSB的表述，准确还原了希伯来文治伤裹绷带的图像。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV wording “打破” suggests shattering an object rather than injuring a person, and “缠裹” feels dated. Rendering the pair as “打伤” and “包扎,” matching the BSB's “wounds” and “binds,” restores the vivid medical imagery of God healing what He disciplines."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "苦难沉重与朋友失信",
+      "title_en": "Unbearable Grief and Faithless Friends",
+      "summary_zh": "约伯回应以利法的指责，坦言自己的苦难比海沙还重，甚至宁愿上帝早日结束他的生命，但仍以没有违背圣者之言为慰藉。随后他责备朋友如干涸的季节河般不可信赖，在自己最绝望时没有给予恩待，反而空谈指责。最后他请朋友明确指出自己错在何处，并坚持自己诚实无过。",
+      "summary_en": "Job answers Eliphaz by saying his grief outweighs the sand of the seas, explaining his rash words and wishing God would end his life while still finding comfort in not denying the Holy One. He rebukes his friends as faithless like dry seasonal streams, failing to show loyal kindness in his despair. Finally, he challenges them to point out any real error and insists on his integrity.",
+      "context_zh": "约伯记第六章是约伯针对以利法第一轮发言（第四至五章）的回应开篇，这段反驳一直延续到第七章。说话人是身陷剧痛、刚听完朋友劝诫的约伯。",
+      "context_en": "Job 6 opens Job's first reply to Eliphaz's speech in chapters 4 and 5, a response that continues through chapter 7. Job himself is speaking from the depths of his suffering directly to his friends.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "本节道出全章的核心诉求：人在绝望崩溃时，最需要朋友以信实慈爱相待，而不是冷眼评判。",
+      "key_verse_note_en": "This verse captures the chapter's heart: a friend in despair deserves steadfast kindness, not cold judgment when raw pain spills over.",
+      "briefing_intro_zh": "听完以利法的长篇劝说，约伯终于开口回应。他形容自己的苦难比海沙还重，宁愿上帝早日结束他的痛苦。随后他转向朋友，道出人在绝望时最需要的不是说教，而是不离不弃的恩待。一起来听约伯记第六章。",
+      "briefing_intro_en": "After hearing Eliphaz's calm theological lecture, Job finally speaks back. He says his grief is heavier than the sand of the sea, then turns to his friends with a piercing plea: when someone is drowning in despair, they need loyal kindness, not judgment. Let's listen to Job chapter six.",
+      "briefing_takeaway_zh": "约伯没有隐藏自己的软弱，也不愿用空话敷衍痛苦。这章提醒我们，陪伴绝望中的人，先放下急于评判的冲动，像可靠的水源一样带给他们温暖与恩待。",
+      "briefing_takeaway_en": "Job refuses to pretend his pain is small or to settle for empty answers. This chapter reminds us that when a friend is hurting deeply, our first calling is steady, faithful kindness, not hurried judgment.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "那将要灰心、离弃全能者、不敬畏神的人，他的朋友当以慈爱待他",
+          "modern_phrase": "即使绝望者抛弃对上帝的敬畏，也应该得到朋友的恩待",
+          "bsb_phrase": "A despairing man should have the kindness of his friend, even if he forsakes the fear of the Almighty",
+          "original_term": "חֶסֶד (chesed) — covenant loyalty and faithful kindness",
+          "explanation_zh": "和合本虽忠实传达了“慈爱”一词，但连续修饰的语序较易让人以为这只是对软弱者的泛泛劝勉；现代译本用“即使……也……”把让步语气点明，清晰呈现约伯强调即便人在绝望中失言，朋友仍当守住信实恩待的盟约情分。",
+          "explanation_en": "While the 1919 CUV faithfully renders chesed as compassion, its stacked phrasing blurs the conditional contrast; cmncbs and BSB bring out the concessive force clearly, showing that loyal friendship holds firm even when despair shakes a sufferer's reverence."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "好像溪水，又像溪水流干的河道",
+          "modern_phrase": "如同季节河，又像干涸的河床",
+          "bsb_phrase": "as wadis, as seasonal streams",
+          "original_term": "נַחַל (nachal) — seasonal desert wadi or torrent",
+          "explanation_zh": "和合本的“溪水”在现代中文语境里常让人联想到长流不息的小溪，而现代译本的“季节河”与英文“wadis”准确还原了近东旱涝悬殊的河床意象，让后文商队找水扑空、绝望而死的画面更加鲜活。",
+          "explanation_en": "The 1919 CUV phrase for stream can sound like a steady brook to modern readers; cmncbs and BSB preserve the Near Eastern reality of a seasonal wadi that swells with snowmelt and vanishes in summer heat, sharpening the caravan tragedy that follows."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "苦旅哀叹与质问上帝",
+      "title_en": "Fleeting Days and a Cry to God",
+      "summary_zh": "约伯将人生比作雇工的劳役和转瞬即逝的梭子，倾诉自己长夜难眠、浑身溃烂的绝望。随后他直接呼求上帝，哀叹人下阴间不再回来，又质问神为何将他当作需要严密防范的海怪，并用噩梦吓唬他。章末他追问上帝为何时刻考验人、以他为箭靶，为何不在他归于尘土前赦免他的过犯。",
+      "summary_en": "Job compares human life to forced labor and a weaver’s swift shuttle, describing his sleepless nights, festering wounds, and fading hope. Turning directly to God, he laments that no one returns from Sheol, asks whether he is a sea monster that must be kept under guard, and says terrifying dreams ruin his rest. He closes by asking why God watches and tests him every moment, targets him, and does not pardon his transgression before he lies down in the dust.",
+      "context_zh": "本章延续约伯在第六章中对朋友以利法的回应，但他的话锋从辩驳友人转向直接向上帝倾诉。身处巨大病痛与丧失中的约伯，在这里发出了整卷书中第一次明确提到阴间的哀叹。",
+      "context_en": "This chapter continues Job’s reply to Eliphaz from chapter 6, shifting from addressing his friends to crying out directly to God. Overwhelmed by relentless suffering, Job voices his raw complaint and includes the book’s first explicit mention of Sheol.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "约伯借着“人算什么”的反问，痛陈自己觉得上帝的关注不像怜悯，反而成了无休止的监视与考验，展现了受苦者最赤裸的困惑。",
+      "key_verse_note_en": "With the stark question, 'What is man,' Job feels God’s attention not as comforting care but as relentless scrutiny and testing—capturing the raw bewilderment of deep suffering.",
+      "briefing_intro_zh": "欢迎来到约伯记第七章。回应朋友之后，约伯把目光直接转向上帝。在漫长失眠的苦痛中，他不再沉默，而是坦诚倾吐心里的绝望与质问。聆听时，请感受他把真实痛苦带到神面前的勇气。",
+      "briefing_intro_en": "Welcome to Job chapter seven. After answering his friends, Job turns his eyes directly toward God. Trapped in sleepless nights and relentless pain, he refuses to stay silent and pours out his anguish and hard questions. As you listen, notice his honesty in bringing raw sorrow straight to God.",
+      "briefing_takeaway_zh": "约伯的祷告并不完美，甚至带着抱怨和困惑，但他没有逃离上帝。他把最深的痛直接告诉神，这提醒我们：真实的信心容得下坦诚的眼泪与呼喊。",
+      "briefing_takeaway_en": "Job's prayer is not polished. It overflows with grief, exhaustion, and tough questions, yet he refuses to walk away from God. Bringing our deepest pain straight to him shows that honest faith has room for lament.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "岂是大鱼",
+          "modern_phrase": "岂是海怪",
+          "bsb_phrase": "the monster of the deep",
+          "original_term": "תַּנִּין (tannin) — sea monster or dragon of the deep",
+          "explanation_zh": "和合本将古希伯来语“tannin”译作“大鱼”，现代读者容易只联想到普通海洋生物。现代中文译本译作“海怪”，与BSB相呼应，更准确地还原了古代文化中令人戒备的深海巨兽意象，凸显约伯觉得自己仿佛被神当成危险威胁来严密防范。",
+          "explanation_en": "The 1919 CUV renders Hebrew tannin as 'big fish' (大鱼), which can sound like an ordinary sea creature. Both cmncbs ('sea monster') and BSB ('the monster of the deep') capture the ancient imagery of a dangerous creature of chaos, showing why Job feels unfairly guarded like a threat."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "解释我的苦情",
+          "modern_phrase": "解除我的哀愁",
+          "bsb_phrase": "ease my complaint",
+          "original_term": "נָשָׂא (nasa) — to lift, bear, or take away",
+          "explanation_zh": "1919年和合本里的“解释”用的是早期白话含义，指“排解、消除”，但今天很容易被误读成“说明原因”。现代中文译本改为“解除我的哀愁”，呼应BSB的“ease my complaint”，清楚表达约伯只是盼望床榻能缓解他的痛苦。",
+          "explanation_en": "In 1919 CUV, 解释 carried an older sense of 'dissolving or relieving,' which modern readers easily misread as 'explaining.' Both cmncbs ('relieve my sorrow') and BSB ('ease my complaint') clarify the Hebrew verb: Job simply hoped his bed would lift away his pain."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "比勒达论公义与古训",
+      "title_en": "Bildad Appeals to Tradition and Justice",
+      "summary_zh": "书亚人比勒达回应约伯，斥责他的话犹如狂风，并坚持上帝绝不歪曲正义，甚至推断约伯的儿女丧命是因得罪了上帝。他援引先辈的传统智慧，用无水枯萎的芦苇、脆弱的蛛网和被连根拔起的植物作比喻，说明忘记上帝的人无法长久。最后他应许约伯，只要纯洁正直地寻求上帝，上帝必恢复他的家园与欢笑。",
+      "summary_en": "Bildad the Shuhite answers Job, dismissing his words as a blustering wind and insisting that God never perverts justice, even claiming Job's children died because of their sin. Appealing to the wisdom of past generations, he uses images of waterless reeds, a fragile spider's web, and an uprooted plant to warn that those who forget God cannot endure. He concludes by promising that if Job is pure and earnestly seeks God, God will restore his estate and fill his mouth with laughter.",
+      "context_zh": "本书正处于约伯与朋友辩论的第一轮对话中。听完约伯的哀叹后，第二位朋友书亚人比勒达开口回应，语气仿照约伯先前的发问，坚持认为苦难源自上帝公义的报应。",
+      "context_en": "We are in the first round of dialogues between Job and his friends. Following Job's lament, Bildad the Shuhite responds as the second counselor, echoing Job's tone while insisting that suffering is God's just retribution.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "这节经文概括了比勒达的核心神学：上帝绝不抛弃纯全的人，也不扶持恶人。这一原则本身反映出他对上帝公义的信靠，但他却机械地将其套用在约伯当前的苦难上。",
+      "key_verse_note_en": "This verse captures Bildad's core theology: God does not reject the blameless or strengthen evildoers. While the principle affirms God's justice, Bildad applies it rigidly to diagnose Job's suffering.",
+      "briefing_intro_zh": "欢迎来到约伯记第八章。面对约伯的哀诉，朋友比勒达开口了。他坚信上帝绝不歪曲公义，便援引古人的智慧，用枯萎的芦苇与蛛网来劝戒约伯回转。听的时候，请留意他话语中的真理与冷硬之处。",
+      "briefing_intro_en": "Welcome to Job chapter eight. Next to answer Job is his friend Bildad the Shuhite. Convinced that God never twists justice, Bildad appeals to ancient wisdom and vivid images of reeds and spiderwebs, urging Job to seek God. As you listen, notice both his truth and his harshness.",
+      "briefing_takeaway_zh": "比勒达说得没错，上帝绝不偏离公义，也不丢弃纯全的人。但他却冷漠地用苦难断定罪责。愿我们既有对上帝的敬畏，也在别人痛苦时多一份温柔与同理心。",
+      "briefing_takeaway_en": "Bildad speaks truth when he says God defends justice and never rejects the blameless. Yet applying that rule rigidly hurts a grieving friend. May we hold fast to God's goodness while meeting suffering with gentle compassion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "不虔敬人的指望要灭没",
+          "modern_phrase": "不信上帝的人，盼望终必破灭",
+          "bsb_phrase": "so the hope of the godless will perish",
+          "original_term": "חָנֵף (khanep) — godless, profane, secretly wicked",
+          "explanation_zh": "1919和合本使用“不虔敬人”“指望”“灭没”等偏文言的词，语气稍显古旧。cmncbs与BSB将其表达为“不信上帝的人”与“盼望终必破灭”，更清晰地传达出希伯来语中那种无视上帝、终必落空的含义。",
+          "explanation_en": "The 1919 CUV relies on somewhat dated phrasing for 'godless,' 'hope,' and 'perish.' Both cmncbs and BSB convey the Hebrew term more directly, highlighting that those who live without regard for God will see their hope collapse."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "他要倚靠房屋，房屋却站立不住",
+          "modern_phrase": "他倚靠它，它却支撑不住",
+          "bsb_phrase": "He leans on his web, but it gives way",
+          "original_term": "בֵּיתוֹ (beito) — literally 'his house,' pointing back to the spider's web",
+          "explanation_zh": "希伯来文直译确是“他的房屋”，但实际上承接第14节“蜘蛛网”的比喻。和合本保留直译容易让人联想到砖瓦建筑；cmncbs以“它”回指蛛网，BSB更直接译出“his web”，让这一脆弱倚靠的意象一目了然。",
+          "explanation_en": "The Hebrew literally reads 'his house,' carrying forward the spider's web metaphor from verse 14. While the CUV preserves the literal word 'house,' cmncbs and BSB clarify that it refers to the fragile web itself, sharpening the picture of misplaced security."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "谁能与上帝对簿公堂",
+      "title_en": "Longing for a Mediator Before God",
+      "summary_zh": "约伯感叹上帝拥有震撼宇宙的威严与无上智慧，凡人根本无法与祂在法庭上争辩。尽管自认无辜，约伯在剧痛中却深感被压碎、无处申诉，甚至悲愤地认为无论善恶都一同面对毁灭。在诉说日子飞逝与绝望之际，他渴望能有一位仲裁者站在人与上帝之间断定是非，并求上帝拿开刑杖，好让自己不再因恐惧而缄默。",
+      "summary_en": "Job acknowledges God's overwhelming cosmic power and wisdom, concluding that no mortal can contend with Him in court. Although he maintains his innocence, his crushing suffering leaves him feeling unheard, helpless, and despairing that both the blameless and the wicked meet destruction. As his days race by like papyrus boats, he cries out for a mediator to stand between himself and God and longs for God to lift His rod so he can speak without terror.",
+      "context_zh": "本章位于约伯记第一轮对话中，约伯正在回应朋友比勒达的发言。他借用丰富的法庭诉讼意象，倾吐自己在全能上帝面前的渺小与困惑。",
+      "context_en": "Set in the first cycle of debates in Job, this chapter records Job's response to Bildad. Using vivid courtroom imagery throughout, Job wrestles with standing before an all-powerful and seemingly unapproachable God.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "全章最动人的呼求：面对人神之间难以逾越的鸿沟，约伯道出渴望有一位能为双方调解的仲裁者。",
+      "key_verse_note_en": "The emotional climax of the chapter: overwhelmed by the vast distance between a mortal and the Almighty, Job longs for a mediator who can bridge both sides.",
+      "briefing_intro_zh": "欢迎来到约伯记第九章。面对朋友比勒达的劝诫，约伯在这一章仰望那位震撼群山、掌控星辰的全能上帝，也像置身法庭般倾吐无处申诉的苦闷。听的时候，请留意他在结尾道出的深沉渴望。",
+      "briefing_intro_en": "Welcome to Job chapter nine. Responding to Bildad, Job looks up at a God who moves mountains and commands the stars. Yet he feels trapped like a defendant with no voice in court. As you listen, notice the deeply human longing he voices near the very end.",
+      "briefing_takeaway_zh": "约伯深知上帝伟大，也真实体会到人神之间的鸿沟。当他渴望一位仲裁者来调解双方时，这份诚实的呼求，正说出人内心最深的需要。",
+      "briefing_takeaway_en": "Job never doubts God's greatness; that is exactly why the gap feels so overwhelming. His honest cry for a mediator who can bridge God and humanity names one of the deepest longings of the human heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "扶助拉哈伯的，屈身在他以下",
+          "modern_phrase": "海怪的帮手必屈膝在祂脚前",
+          "bsb_phrase": "the helpers of Rahab cower beneath Him",
+          "original_term": "רָהַב (Rahab) — mythical sea monster symbolizing chaos",
+          "explanation_zh": "1919年和合本音译了专有名词“拉哈伯”，现代读者很容易一头雾水或与耶利哥的喇合混淆。现代中文译本结合语境将其意译为“海怪”，并与“屈膝在祂脚前”呼应，生动呈现出连象征混乱的邪恶势力也要在上帝怒气下臣服。",
+          "explanation_en": "While the 1919 CUV transliterates the name Rahab without explanation—leaving modern readers unsure what it refers to—the modern Chinese rendering captures its meaning as a mythical sea monster of chaos, reinforcing the BSB picture of demonic chaotic forces cowering beneath God's power."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "没有听讼的人可以向我们两造按手",
+          "modern_phrase": "没有仲裁者，无人为我们断定是非",
+          "bsb_phrase": "a mediator between us, to lay his hand upon us both",
+          "original_term": "מוֹכִיחַ (mochiach) — arbiter, mediator, umpire in a dispute",
+          "explanation_zh": "和合本的“听讼的人”与“两造”属于较古奥的民国司法用语，现代读者不易迅速领会其法庭画面。现代中文译本用“仲裁者”与“断定是非”清晰点明原意，对照 BSB 保留的“将手放在我们双方身上”的意象，更突出约伯渴望有人能公平调解人神争讼的迫切心声。",
+          "explanation_en": "The 1919 CUV relies on archaic early-twentieth-century legal terms ('one who hears lawsuits' and 'both litigants'). Modern Chinese makes the courtroom role immediately clear as an 'arbiter' who judges right and wrong, complementing the BSB's vivid image of a mediator laying a hand on both parties."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "为何造我却又毁灭我",
+      "title_en": "Why Destroy What You Created?",
+      "summary_zh": "约伯向神倾诉内心的苦水，质问上帝为何明明知道他无辜，却仍像严厉的法官一般指控并追逼他。他回忆自己如泥土被塑形、在母腹中被皮肉与筋骨编织，也曾蒙神赐予生命与慈爱，却难以理解为何如今遭此毁灭般的苦难。看着自己年日所剩无几，约伯宁愿从未出生，只求在进入黑暗混乱的死亡之地前能获得片刻安息。",
+      "summary_en": "Job pours out his bitter complaint directly to God, asking why the Almighty prosecutes and pursues him despite knowing his innocence. He recalls how tenderly God shaped him like clay, wove him together in the womb with skin, bones, and sinews, and granted him life and loving devotion, struggling to reconcile that care with his present suffering. Seeing his days running out, Job wishes he had never been born and begs for a brief moment of relief before descending into the dark, disordered land of the dead.",
+      "context_zh": "约伯在第9至10章回应朋友比勒达的劝告；在感叹凡人无法与至高者对簿公堂之后，他在本章直接转向神倾诉自己的哀怨与困惑。",
+      "context_en": "Chapters 9 and 10 form Job's response to his friend Bildad; after realizing he cannot win a courtroom trial against the Almighty, Job turns directly to God here to voice his grief and questions.",
+      "key_verse_ref": "8-9",
+      "key_verse_note_zh": "约伯以陶匠亲手塑泥的意象呼求神记念他的造物之恩，道出整章最核心的张力：创造他并赐予生命的双手，为何如今却似乎要毁灭他？",
+      "key_verse_note_en": "Using the potter-and-clay image of God's craftsmanship, Job voices the central tension of the chapter: how can the very hands that carefully formed him now seem intent on destroying him?",
+      "briefing_intro_zh": "在约伯记第十章，苦闷的约伯不再对朋友辩解，而是直接转向神倾诉。他用陶匠捏泥、母腹成形等动人比喻，质问为何亲手造他的主却像严厉的法官一样追逼他。一起来听他坦诚而沉痛的祷告。",
+      "briefing_intro_en": "In Job chapter 10, exhausted by his friends' arguments, Job turns directly to God. Using tender images of clay and life woven in the womb, he struggles to reconcile his Creator's care with his intense suffering. Listen closely to the raw honesty of his complaint.",
+      "briefing_takeaway_zh": "约伯虽然绝望到宁愿从未出生，却仍把最深的困惑直接带到神面前。这份不加掩饰的诚实，提醒我们在痛苦中也依然可以向造我们的主呼求。",
+      "briefing_takeaway_en": "Even when Job feels trapped in darkness and wishes he had never been born, he brings every hard question straight to God. His raw honesty reminds us that suffering need not silence our prayers.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "你为何与我争辩？",
+          "modern_phrase": "你为何指控我？",
+          "bsb_phrase": "why You prosecute me.",
+          "original_term": "רִיב (riv) — to contend legally, bring a lawsuit or prosecute",
+          "explanation_zh": "和合本译作“争辩”，在现代汉语里容易被理解为一般性的口头辩论；现代译本和BSB还原了希伯来文在法庭语境中的控告之意，紧扣前文“不要定我的罪”，更鲜明地呈现出约伯把神当作起诉者的沉重感受。",
+          "explanation_en": "The 1919 CUV phrasing sounds like an ordinary verbal debate in modern Chinese, softening the courtroom tone. Both cmncbs and BSB accurately capture the legal nuance of Hebrew riv, linking directly back to Job's plea not to be condemned."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "制造我如抟泥一般",
+          "modern_phrase": "你用泥土造我",
+          "bsb_phrase": "You molded me like clay.",
+          "original_term": "כַּחֹמֶר (ka-chomer) — like potter's clay",
+          "explanation_zh": "和合本沿用古汉语词汇“抟泥”（“抟”读tuán，意为用手捏聚），当代读者往往难以一眼读懂；现代译本和BSB直接表达出如陶匠揉捏泥土造器的画面，让约伯恳求神记念创造之情的话语更加亲切易懂。",
+          "explanation_en": "The 1919 CUV uses the archaic term 抟泥 (hand-rolling clay), which is unfamiliar to many contemporary readers. Both cmncbs and BSB express the potter's clay imagery plainly and vividly, highlighting Job's appeal to his Creator's care."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "琐法严责约伯当悔改",
+      "title_en": "Zophar Rebukes Job and Calls for Repentance",
+      "summary_zh": "约伯的第三位朋友琐法严厉反驳约伯的自辩，认为约伯受苦必是因罪恶，甚至断言上帝没有追究他全部的罪愆。他强调上帝的智慧高于天、深于阴间，非人所能测透，并提出三项回转的条件：把心安正、向祂伸手、除去不义。琐法应许约伯若肯悔改便能重获安稳与光明，否则恶人只会走向绝望。",
+      "summary_en": "Zophar, the third of Job's friends, sharply dismisses Job's defense of innocence, assuming his suffering stems from hidden sin and claiming God is punishing him less than he deserves. He declares that God's wisdom surpasses the heavens and Sheol, beyond human reach, and lays out three conditions for restoration: directing the heart, lifting up the hands, and putting away iniquity. If Job complies, Zophar promises security and renewed brightness, while warning that the wicked face only despair.",
+      "context_zh": "本章位于《约伯记》第一轮对话中，在约伯反驳比勒达并向上帝呼喊之后，三位朋友中最严厉的拿玛人琐法首次发言。他只从罪与报应的角度看待约伯的苦难，斥责约伯的申辩是徒劳的狂言。",
+      "context_en": "Set in the first cycle of dialogues after Job's response to Bildad, this chapter introduces the first speech of Zophar the Naamathite, the harshest of Job's three friends. Framing Job's calamity strictly as retribution for sin, he dismisses Job's plea of innocence as arrogant babbling.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "琐法说出了一句深刻而真实的真理：全能者的深奥与极限远非人类所能测透。虽然这句话本身充满敬畏，但琐法却用它来压制约伯，武断地推断约伯一定隐藏了罪恶。",
+      "key_verse_note_en": "Zophar voices a profound truth: the depths and limits of the Almighty lie utterly beyond human discovery. Yet he wields this reverent truth harshly, misapplying it to assume Job must be hiding unconfessed guilt.",
+      "briefing_intro_zh": "约伯刚刚向朋友倾诉完心中的苦楚，第三位朋友琐法便忍不住开口了。与前两位相比，琐法的语气更为严厉，他不仅质疑约伯的清白，更试图用上帝的深奥智慧来压服他。让我们一起聆听约伯记第十一章。",
+      "briefing_intro_en": "After Job pours out his pain to his friends, the third friend, Zophar, finally steps in. More severe than the others, he assumes Job is hiding sin and challenges him with the unfathomable depth of God's wisdom. Let's listen together to Job chapter eleven.",
+      "briefing_takeaway_zh": "琐法说得没错，上帝的智慧确实比天高、比海深。但面对他人的苦难，真正的智慧不是急着定罪，而是多一份谦卑与倾听。",
+      "briefing_takeaway_en": "Zophar is right that God's wisdom is higher than the heavens and deeper than the sea. Yet when walking beside someone in deep pain, true wisdom calls for humility and compassion, not quick judgment.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "人的罪孽，他虽不留意，还是无所不见。",
+          "modern_phrase": "看见罪恶，岂会不理？",
+          "bsb_phrase": "If He sees iniquity, does He not take note?",
+          "original_term": "וְלֹא יִתְבּוֹנָן (lo yitbonan) — rhetorical question: will He not take note?",
+          "explanation_zh": "希伯来原文在这里是一个有力的反问句，强调上帝看见罪恶绝不会置之不理。和合本将其译成转折语气，略显晦涩并容易让人误解，而现代中文译本与BSB忠实地还原了原有的反问力度。",
+          "explanation_en": "In Hebrew this clause is a pointed rhetorical question asserting that God certainly notices and responds to evil. The 1919 CUV frames it as a slightly confusing concession, whereas both cmncbs and BSB clearly capture the direct rhetorical force of the original."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "空虚的人却毫无知识；人生在世好像野驴的驹子。",
+          "modern_phrase": "愚蠢人若能变得聪明，野驴驹也可生成人样。",
+          "bsb_phrase": "a witless man can no more become wise than the colt of a wild donkey can be born a man!",
+          "original_term": "וְעַיִר פֶּרֶא אָדָם יִוָּלֵד (ayir pere adam yiwwaled) — proverb of impossibility",
+          "explanation_zh": "这句原文是一则带有讽刺意味的谚语，意思是愚蠢人想变聪明，就像野驴驹想生成人一样不可能。和合本按字面直译成陈述句，使语义变成“人生来像野驴驹”；现代中文译本与BSB准确地传达了这种对比不可能性的修辞。",
+          "explanation_en": "This verse uses a biting Hebrew proverb of impossibility: a foolish person gaining wisdom is as impossible as a wild donkey's colt being born human. The 1919 CUV reads like a flat statement comparing human birth to a donkey's colt, while cmncbs and BSB vividly restore the sarcastic comparison."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "回应嘲讽与上帝主权",
+      "title_en": "Job's Reply and God's Sovereignty",
+      "summary_zh": "约伯以尖锐的反讽回应朋友们自以为智慧的指责，坦言自己虽求告上帝并蒙应允，却成了朋友的笑柄，而强盗与冒犯上帝的人反而安稳。他随即指出飞禽走兽、大地与海鱼都知道一切出于耶和华的手，并进一步颂赞上帝拥有至高的智慧和权能，能拆毁重建、掌控旱涝，也能翻转谋士、君王、祭司与列国的命运。",
+      "summary_en": "Job answers his friends' claim to wisdom with sharp irony, lamenting that he has become a laughingstock despite calling on God while robbers and those who provoke God live in safety. He then points to the animals, birds, earth, and fish as witnesses that everything comes from the hand of the LORD, and declares God's unmatched wisdom and sovereignty over nature, counselors, kings, priests, elders, and entire nations.",
+      "context_zh": "本篇是约伯迄今最长的发言（12:1–14:22）的开端，他在此不仅回应琐法，更总括性地反驳三位朋友第一轮的全部论调。",
+      "context_en": "This chapter opens Job's longest speech so far (12:1–14:22), replying not only to Zophar but to the entire first round of his friends' speeches.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "全章在这里由辩论转向颂赞：智慧和权能真正属于上帝，而非仅靠年岁或人的自我吹嘘。",
+      "key_verse_note_en": "This verse pivots the chapter from dispute to proclamation: true wisdom and strength belong to God alone, not to human self-assurance.",
+      "briefing_intro_zh": "这一章开始，约伯起身回应朋友们第一轮的说教。他语气带着几分讽刺，却很快把视线从人与人的争辩拉向高处，指向万物见证的上帝。听的时候，请留意他如何诉说上帝的智慧与主权。",
+      "briefing_intro_en": "In this chapter, Job pushes back against his friends' first round of advice with sharp irony. Yet he quickly lifts his eyes above their debate, reminding them that even creation knows everything rests in God's hand. As you listen, notice how Job describes God's unmatched wisdom and sovereign power.",
+      "briefing_takeaway_zh": "约伯的处境虽然破碎，他却依然看见万有和掌权者都在上帝手中。当你困惑时，也可以把目光重新转向祂那超越一切的智慧。",
+      "briefing_takeaway_en": "Even in deep pain, Job sees that every life, leader, and nation remains under God's sovereign hand. When human answers fall short, we can still anchor our trust in God's wisdom and power.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "你们真是子民哪",
+          "modern_phrase": "你们真是重要人物",
+          "bsb_phrase": "you are the people",
+          "original_term": "עָם (am) — people, used ironically for the only people who matter",
+          "explanation_zh": "1919年和合本将希伯来词直译为“子民”，在现代汉语里容易让人联想到“百姓”或“臣民”，反而淡化了反讽意味。新译文“重要人物”与英文 BSB 一起，更清晰地传达了约伯嘲讽朋友们自视为天下唯一有智慧之人的语气。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as subjects or citizens, which can obscure Job's sharp sarcasm in modern Chinese. Both cmncbs and BSB bring out the biting irony of Job addressing his friends as if they alone were the people who truly mattered."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "神多将财物送到他们手中",
+          "modern_phrase": "手捧神像的人",
+          "bsb_phrase": "those who carry their god in their hands",
+          "original_term": "אֱלוֹהַּ בְּיָדוֹ (eloah beyado) — bringing a god in his hand",
+          "explanation_zh": "这句希伯来文直译是“把神带在手中”，学界常理解为手捧偶像，或以自身力量为神。和合本为了行文通顺，意译成上帝把财物送到他们手中；现代中译本和 BSB 更贴近原文意象，让我们更清楚看见恶人竟如此傲慢却依然安稳的反差。",
+          "explanation_en": "This difficult Hebrew phrase literally speaks of one who brings a god in his hand, often understood as carrying an idol or trusting in one's own strength. While the 1919 CUV paraphrases it as God delivering wealth into their hands, cmncbs and BSB preserve the striking image of self-styled god-bearers living securely."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "直面全能者为己申辩",
+      "title_en": "Rebuking Friends and Pleading Before God",
+      "summary_zh": "约伯斥责朋友们是无用的医生，指责他们偏袒上帝、用谎言替神辩护，并劝他们闭口不言。随后，他表明即便冒着生命危险，也要亲自到全能者面前陈述案情、为自己申辩。最后，他直接向上帝祈求，愿神挪开重手、不再惊吓他，并追问自己究竟犯了什么罪，为何被当作仇敌对待。",
+      "summary_en": "Job rebukes his friends as worthless physicians who speak lies and show partiality in an effort to defend God, urging them to stay silent. He declares that even at the risk of his life, he is prepared to argue his case directly before the Almighty. Turning to God, Job asks Him to withdraw His hand and stop terrifying him, questioning what sins he has committed and why he is treated like an enemy.",
+      "context_zh": "本章延续约伯对朋友们的回应，他先严厉反驳了这群安慰者的说教。从第二十节起，约伯的话语从斥责朋友转向直接面对上帝发出申诉。",
+      "context_en": "In this chapter, Job continues replying to his friends, forcefully rejecting the arguments of his comforters. Beginning in verse 20, he shifts from addressing them to speaking directly to God.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "面对可能丧命的绝望处境，约伯仍坚持亲自到上帝面前申辩；这句呼声既饱含痛苦中的坦诚，也显出他拒绝虚伪、直面神的心志（英文BSB译本按希伯来文另一读法译为“我仍要仰望他”）。",
+      "key_verse_note_en": "Even while facing death and despair, Job resolves to defend his ways directly before God—a raw declaration of honest faith that refuses pious clichés (with BSB reflecting the alternate Hebrew reading, 'I will hope in Him').",
+      "briefing_intro_zh": "欢迎来到约伯记第十三章。约伯指出，用谎言替上帝辩护并不会得神喜悦。在这一章里，他不仅让朋友们安静，更鼓起勇气直接向上帝申诉。聆听时，请留意他话语中那份坦诚的勇气与深切的脆弱。",
+      "briefing_intro_en": "Welcome to Job chapter thirteen. Tired of religious clichés, Job reminds his friends that God never needs anyone to defend Him with lies. Listen closely as Job tells them to stay silent and turns directly to God, bringing both fierce honesty and deep vulnerability.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝并不需要我们用假装的虔诚去维护祂。在痛苦和困惑中，像约伯一样带着真实与脆弱直接来到神面前，才是通向救赎的开始。",
+      "briefing_takeaway_en": "This chapter reminds us that God does not need our polished pretenses to defend Him. Bringing our raw honesty and unanswered questions directly into His presence is where true grace begins.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "把我的肉挂在牙上",
+          "modern_phrase": "已经豁出性命",
+          "bsb_phrase": "put myself at risk",
+          "original_term": "בְשָׂרִי בְשִׁנָּי (besari beshinnay) — literally 'my flesh in my teeth,' an idiom for extreme risk",
+          "explanation_zh": "和合本直译希伯来语“把肉叼在牙上”，字面虽忠实却令人费解；现代中文“已经豁出性命”与BSB的“put myself at risk”直接点出这句古谚语的含义，即甘冒极大的生命危险。",
+          "explanation_en": "CUV renders the Hebrew idiom literally as placing one's flesh in one's teeth, which sounds opaque today; both modern Chinese and BSB's 'put myself at risk' clearly capture its meaning of staking one's life in extreme danger."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "把我的脚上了木狗",
+          "modern_phrase": "给我上了脚镣",
+          "bsb_phrase": "put my feet in the stocks",
+          "original_term": "סַד (sad) — wooden stocks or fetters",
+          "explanation_zh": "和合本的“木狗”是早年指代古代木制刑具的旧称，当代读者容易从字面产生误解；现代中文“脚镣”与BSB的“stocks”准确传达出希伯来文锁住双脚、限制行动的含义。",
+          "explanation_en": "The 1919 CUV uses an archaic term for a wooden restraint ('木狗') that can confuse modern readers; 'fetters' (脚镣) and BSB's 'stocks' faithfully convey the Hebrew image of an instrument confining someone's feet."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "短暂人生与微弱盼望",
+      "title_en": "Brief Life and a Fragile Hope",
+      "summary_zh": "约伯感叹人生短暂、充满患难，如花凋谢、如影消逝，并质问神为何仍要察看并审判如此脆弱的人。他拿人对比被砍后遇水还能重新发芽的树木，悲叹人死后便不再复醒；然而他仍短暂地恳求神把自己藏在阴间，直等神息怒、眷顾并赦免他的过犯。最后他又回到残酷的现实，哀叹神如同山水侵蚀磐石般粉碎人的指望，使人在孤单的痛苦中离世。",
+      "summary_en": "Job laments how brief and troubled human life is, passing like a fading flower or fleeting shadow, and asks why God would put such a fragile creature on trial. He contrasts mortals with a cut-down tree that can sprout again at the scent of water, arguing that humans die and do not rise again—yet for a fleeting moment he wishes God would hide him in Sheol until God's anger passes, call him back, and forgive his sin. Returning to harsh reality, Job closes by describing how God erodes human hope like water wearing away stone, leaving mortals to pass away in pain and unaware of their children's fate.",
+      "context_zh": "在本章中，约伯继续直接向神倾诉，在极度痛苦中沉思人生的脆弱与死亡的终局。",
+      "context_en": "Job continues speaking directly to God, reflecting in deep anguish on human frailty and the finality of death.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "全章最动人的转折问题：在对比树木与人生之后，约伯发出了关于死后复生的叩问，并立志在劳苦的岁月中等待得释放的日子。",
+      "key_verse_note_en": "This verse captures the heart of the chapter, as Job voices humanity's deepest question about life after death and resolves to wait through his hard service until his renewal comes.",
+      "briefing_intro_zh": "这一章里，约伯直面人生最脆弱也最真实的时刻。他感叹人如花草转眼凋谢，不像被砍下的树还能重新发芽。在深沉的痛苦中，他却向神说出一段微弱却动人的盼望。让我们一起静心聆听约伯的心声。",
+      "briefing_intro_en": "In this chapter, Job faces life's fragility with total honesty. He compares human life to a fading flower and wonders why a cut-down tree can sprout again while people cannot. Yet right inside his grief, he dares to voice a tender hope. Let's listen closely to his prayer.",
+      "briefing_takeaway_zh": "约伯没有用漂亮的答案掩饰痛苦，而是把疑问与盼望都摊在神面前。愿你在软弱的日子里，也敢诚实地向神呼求，等候那位惦念他所造之物的神。",
+      "briefing_takeaway_en": "Job does not hide his sorrow behind easy answers. He brings both his grief and his fragile longing straight to God. May you also feel free to bring honest questions to the Creator who remembers His handiwork.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "你手所做的，你必羡慕",
+          "modern_phrase": "你必惦念你亲手所造之物",
+          "bsb_phrase": "You will desire the work of Your hands",
+          "original_term": "כָּסַף (kasaph) — to long for, yearn after",
+          "explanation_zh": "和合本的“羡慕”在早年汉语中可指深切思慕，但在现代汉语里容易被理解为“嫉妒或仰慕别人”。现代中文译本的“惦念”与BSB的“desire”更准确地传达出神对自己受造物的深情思念与眷顾。",
+          "explanation_en": "In 1919 Chinese, the term used in CUV carried a classical sense of deep longing, whereas today it usually means envying someone else. Both the modern Chinese wording and BSB clearly capture the tender yearning expressed by the Hebrew verb."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "但如今你数点我的脚步，岂不窥察我的罪过吗？",
+          "modern_phrase": "那时你必数算我的脚步，但不会追究我的罪恶。",
+          "bsb_phrase": "For then You would count my steps, but would not keep track of my sin.",
+          "original_term": "שָׁמַר (shamar) — to watch over, keep track of",
+          "explanation_zh": "和合本将这节译作对眼前处境的反问抱怨，使语气显得突然转折；现代中文译本与BSB则将其连贯在第13至15节的期盼中，准确呈现原文的否定句意：约伯盼望那时神虽数算他的脚步看顾他，却不再紧盯追究他的罪过。",
+          "explanation_en": "CUV turns this line into a present-tense rhetorical complaint, which shifts the tone abruptly. The modern Chinese rendering and BSB keep it connected to Job's wistful hope in verses 13–15, reflecting the straightforward negative sense that God would care for his steps without keeping track of his sin."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "以利法严词再责约伯",
+      "title_en": "Eliphaz's Harsh Rebuke and Warning",
+      "summary_zh": "以利法开启第二轮辩论，语气比先前更加严厉。他指责约伯口出空谈、摒弃对上帝的敬畏，并搬出前辈与祖训来质问约伯是否独揽智慧。随后，他详细描绘恶人终生受折磨、家产尽失、遭灾被毁的凄凉结局，暗指约伯的遭遇正是恶人受报的写照。",
+      "summary_en": "Eliphaz opens the second round of speeches with a noticeably harsher tone than before. He accuses Job of speaking empty words, undermining reverence for God, and dismissing the wisdom of older generations. He then appeals to ancestral tradition to portray the wicked as tormented, ruined, and doomed, subtly implying that Job's own disasters reflect the fate of the godless.",
+      "context_zh": "本书自第十五章进入朋友们第二轮发言（十五至二十一章），焦点转向反复渲染恶人的结局。说话的是提幔人以利法，他回应约伯第十二至十四章的申诉，试图压制约伯的辩白。",
+      "context_en": "Chapter 15 launches the second round of speeches by Job's friends (chapters 15–21), which focuses heavily on the miserable fate of the wicked. Eliphaz the Temanite speaks first, responding sharply to Job's earlier defenses.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "以利法重申全书反复出现的命题：世人在圣洁的上帝面前本无纯洁可言。这句神学陈述本身有其道理，但他却用它来打压正在苦难中呼求公义的约伯。",
+      "key_verse_note_en": "Eliphaz repeats a recurring claim in Job that no mortal can be pure before a holy God. While the statement holds general truth, he uses it to silence a suffering friend seeking justice.",
+      "briefing_intro_zh": "欢迎来到约伯记第十五章。从这里开始，朋友们进入第二轮发言。以利法不再像先前那样委婉，而是严厉指责约伯口出狂言，并借古训描绘恶人的凄凉下场。听的时候，留意他怎样把真话用错了地方。",
+      "briefing_intro_en": "Welcome to Job chapter fifteen. Here the friends begin their second round of speeches, and Eliphaz drops his earlier gentleness. He accuses Job of reckless pride and appeals to ancient wisdom to picture the ruin of the wicked. As you listen, notice how true words can still be misapplied.",
+      "briefing_takeaway_zh": "以利法说的未必全是错的，但他用冷硬的教条影射约伯的苦难。真正的安慰需要倾听与怜悯，而不是居高临下地给人定罪。",
+      "briefing_takeaway_en": "Not everything Eliphaz says is false, yet he turns doctrine into a weapon aimed at a suffering friend. Real comfort calls for humble listening and compassion, not a verdict from above.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "在神面前阻止敬虔的心",
+          "modern_phrase": "拒绝向祂默祷",
+          "bsb_phrase": "hinder meditation before Him",
+          "original_term": "שִׂיחָה (sichah) — quiet meditation or prayerful reflection",
+          "explanation_zh": "1919年和合本将其意译为较抽象的「敬虔的心」，现代中译本的「默祷」与BSB的「meditation」更贴近希伯来原文 שִׂיחָה 的具体画面，即在上帝面前安静沉思与祷告的属灵操练。",
+          "explanation_en": "The 1919 CUV renders this as the more general phrase 'pious heart,' whereas the modern Chinese 'silent prayer' and BSB 'meditation' better capture the concrete sense of שִׂיחָה as quiet, reflective devotion before God."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "一生之日劬劳痛苦",
+          "modern_phrase": "一生受折磨",
+          "bsb_phrase": "writhes in pain all his days",
+          "original_term": "מִתְחוֹלֵל (mitcholel) — writhing in torment or anguish (from חוּל)",
+          "explanation_zh": "和合本使用的「劬劳」是较古雅的书面语，今天读者容易只联想到辛苦劳作；现代中译本的「受折磨」配合BSB的「writhes in pain」，更鲜明地传达出原文如产难般剧烈扭动、坐立难安的煎熬。",
+          "explanation_en": "The 1919 CUV uses the archaic term 劬劳 (extreme toil/travail), which modern readers may mistake for mere hard labor. The modern Chinese rendering and BSB 'writhes in pain' vividly convey the Hebrew image of constant, agonizing torment."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "痛苦呼求与天上辩护",
+      "title_en": "Miserable Comforters and a Heavenly Witness",
+      "summary_zh": "约伯斥责朋友们空洞的安慰只会加重他的愁烦，并表示如果易地而处，自己会用鼓励与劝慰减轻他们的痛苦。随后，他毫不掩饰地倾诉自己的绝望，感觉自己被上帝击打、撕裂并当作箭靶，连尊严也被埋在尘土中，但他仍坚持自己未行残暴之事。在生命的尽头感中，约伯呼求大地不要掩盖他的血，并坚定地宣告他的见证人与辩护者在高天之上。",
+      "summary_en": "Job rebukes his friends as miserable comforters whose endless words only add to his grief, insisting that he would encourage and console them if their roles were reversed. He then pours out raw anguish, feeling crushed and targeted by God like a warrior's prey and stripped of all dignity, yet maintains that his hands are free of violence and his prayer is pure. Nearing the end of his years, Job begs the earth not to cover his blood and boldly declares that his witness and advocate stand in heaven.",
+      "context_zh": "在约伯记的辩论中，面对朋友们连番的话语，本章由约伯本人开口回应。在持续的身体痛苦与孤立之中，他直接向朋友们和上帝吐露内心最真实的声音。",
+      "context_en": "In the midst of the book's ongoing dialogue, Job himself speaks here in direct reply to his friends. Exhausted and isolated in his suffering, he addresses both his companions and God with unfiltered honesty.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "在感觉遭神击打、受朋友讥笑的最低谷中，约伯仍凭信心宣告天上有为他作证的见证人与辩护者，成为整章黑暗哀歌中最闪亮的转折。",
+      "key_verse_note_en": "At the lowest point of feeling mocked by friends and struck down by God, Job rises in defiant faith to declare that his witness and advocate are in heaven, anchoring the chapter's darkest lament in hope.",
+      "briefing_intro_zh": "欢迎来到约伯记第十六章。面对朋友不停的空谈和让人愁烦的安慰，精疲力竭的约伯再也忍不住心中的痛苦。在这一章里，他毫不掩饰地向神倾诉自己的破碎与委屈，却也在最深的黑暗中，抬头望见了一线希望。",
+      "briefing_intro_en": "Welcome to Job chapter sixteen. Exhausted by his friends' endless words and miserable comfort, Job refuses to hide his pain any longer. As you listen, notice how honestly he pours out his grief to God, yet still lifts his eyes toward a heavenly witness.",
+      "briefing_takeaway_zh": "约伯让我们看见，真实的信心从不掩饰伤痛。即使身边无人理解，你依然可以向神倾诉眼泪，因为天上有一位了解你全部委屈的辩护者。",
+      "briefing_takeaway_en": "Job reminds us that honest faith never has to disguise grief. Even when those around you offer little comfort, you can pour out your tears to God, trusting that an advocate on high knows your story.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "使亲友远离我",
+          "modern_phrase": "家破人亡",
+          "bsb_phrase": "You have devastated all my family",
+          "original_term": "עֲדָתִי (ʿadati) — extended household or company",
+          "explanation_zh": "和合本将此句译为“使亲友远离我”，语气偏向人际疏离；现代中文译本译作“家破人亡”，与BSB译本“You have devastated all my family”一致，更直接地呈现了原文字面所指——约伯整个大家庭和仆从尽遭毁坏的惨痛处境。",
+          "explanation_en": "The 1919 CUV softens this line to friends and relatives drawing away, suggesting social distance. Both the modern Chinese rendering and the BSB capture the starker weight of the Hebrew term for Job's entire household and company being laid waste."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "把我的角放在尘土中",
+          "modern_phrase": "把我的荣耀埋在尘土中",
+          "bsb_phrase": "I have buried my horn in the dust",
+          "original_term": "קֶרֶן (qeren) — horn, symbol of dignity and power",
+          "explanation_zh": "在古代圣经意象中，“角”象征尊严、荣耀与力量。和合本保留了字面直译“把我的角放在尘土中”，现代读者容易费解；现代中文译本意译为“把我的荣耀埋在尘土中”，结合BSB保留的“buried my horn”意象，清晰传达了约伯尊严尽失的深切屈辱。",
+          "explanation_en": "In ancient biblical imagery, a horn represented dignity, honor, and strength. While the 1919 CUV literally renders placing a horn in the dust—an opaque image for many modern readers—the modern Chinese makes the meaning clear as honor, complementing the BSB's vivid phrase 'buried my horn.'"
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "求神作保，希望何在",
+      "title_en": "Job's Despair and Plea for a Guarantor",
+      "summary_zh": "身心俱疲、濒临死亡的约伯哀叹自己沦为笑柄，周围只有嘲讽与挑衅，但他仍呼求上帝亲自作他的保人。他直斥朋友们心智蒙蔽、毫无智慧，无法给出真正的安慰。最后，面对似乎近在咫尺的阴间与腐朽，他沉痛地追问自己的希望是否还有着落。",
+      "summary_en": "Exhausted and feeling near death, Job laments that he has become a mocked byword, yet he appeals to God alone to serve as his guarantor. He dismisses his friends as blinded and lacking wisdom, unable to offer any real counsel. Turning to the bleak imagery of Sheol as his home and decay as his family, he ends with agonizing questions about whether any hope remains.",
+      "context_zh": "本章延续约伯在第十六章开始的回应，他继续向朋友们倾诉自己的苦情，并把最终的申诉直接带到上帝面前。",
+      "context_en": "This chapter continues Job's speech begun in chapter 16, as he answers his friends' accusations and turns his desperate appeal directly to God.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "在无人愿意伸出援手、朋友们反而指责他的处境中，约伯仍求上帝亲自为自己提供凭据并作保人，体现了他对上帝公义担保的迫切依赖。",
+      "key_verse_note_en": "Isolated by mocking companions, Job begs God himself to stand as his guarantor and pledge, capturing his urgent longing for God to vouch for his integrity.",
+      "briefing_intro_zh": "欢迎来到约伯记第十七章。约伯依然在回应朋友的指责，他身心破碎，感觉坟墓就在眼前。但他没有向冷漠的朋友求情，而是转向唯一能为他作保的上帝。请带着同理心，一起聆听这段坦诚而沉重的祷告。",
+      "briefing_intro_en": "Welcome to Job chapter seventeen. Still answering his friends, Job feels his strength fading and the grave drawing near. Yet with nowhere else to turn, he asks God himself to stand as his guarantor. Listen closely to the raw honesty of his lament and his longing for hope.",
+      "briefing_takeaway_zh": "约伯没有用空话掩盖痛苦，而是把绝望带到上帝面前。当你也感到无人理解、前路黑暗时，依然可以诚实地向他倾诉，求他成为你唯一的保障。",
+      "briefing_takeaway_en": "Job refuses to hide his pain behind empty optimism. Instead, he brings his deepest despair straight to God. When hope feels out of reach, you can pray with the same honesty, asking God to be your guarantor.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "谁肯与我击掌呢？",
+          "modern_phrase": "谁肯做我的保人？",
+          "bsb_phrase": "Who else will be my guarantor?",
+          "original_term": "תָּקַע (taqa) — literally 'to strike hands' as a pledge of surety",
+          "explanation_zh": "和合本忠实直译了古希伯来语“击掌立约”的动作，但现代中文读者容易将“击掌”误解为庆祝或赞同。现代译本与BSB直接点出这一习俗背后的法律含义，即出面作保、承担担保责任。",
+          "explanation_en": "The 1919 CUV faithfully translates the ancient Hebrew gesture of 'striking hands' to seal a pledge, which modern Chinese readers can easily mistake for a celebratory high-five. Modern Chinese and the BSB make the legal meaning immediately clear: acting as a guarantor."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "这指望必下到阴间的门闩那里了。",
+          "modern_phrase": "我的希望会跟我下到阴间，与我同归尘土吗？",
+          "bsb_phrase": "Will it go down to the gates of Sheol?",
+          "original_term": "בַּדֵּי שְׁאֹל (badde sheol) — literally 'the bars of Sheol'",
+          "explanation_zh": "和合本保留了“阴间的门闩”这一意象（指无法逃脱的亡者之门），并将整节译为肯定陈述。现代译本与BSB承接第十五节的语气，将本节译为沉痛的反问句，使约伯绝望中仍在发问的心境更加清晰。",
+          "explanation_en": "The 1919 CUV preserves the striking literal image of 'the bars of Sheol' (the locked realm of the dead) and renders the verse as a flat statement. Both modern Chinese and the BSB read it as a haunting rhetorical question continuing verse 15, capturing Job's raw struggle more clearly."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "比勒达再论恶人结局",
+      "title_en": "Bildad Describes the Fate of the Wicked",
+      "summary_zh": "面对约伯的愤怒与辩白，比勒达不满自己和朋友被轻视，反驳约伯不该以为世界会因他一人改变。随后，他用灯火熄灭、陷阱重重、疾病吞噬、硫磺焚烧和绝后无名等意象，极力描绘恶人的悲惨结局。最后他总结说，这就是不认识上帝之人的下场，暗指约伯正自食恶果。",
+      "summary_en": "Offended that Job seems to dismiss his friends as dull, Bildad rebukes Job for reacting as though the world should bend around his anger. He then unfolds a vivid catalog of images—an extinguished lamp, hidden traps, devouring disease, burning sulfur, and a forgotten, childless house—to describe the ruin of the wicked. Bildad concludes that this is the fate of all who do not know God, thinly implying that Job is reaping what he deserves.",
+      "context_zh": "在《约伯记》的辩论中，本书进入朋友与约伯的第二轮交锋。本章由书亚人比勒达再次发言，延续他此前坚持的赏善罚恶观念，直接回应约伯的指责。",
+      "context_en": "In the second cycle of dialogues in the book of Job, Bildad the Shuhite speaks again. Responding to Job's anguish and frustration, he reinforces the strict view that suffering proves wickedness.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "比勒达用这一句为整段可怕的描绘收尾，表面上是在谈论不认识上帝之人，实际上却把矛头暗暗指向失去儿女与家产的约伯，显出机械的报应观念多么冰冷。",
+      "key_verse_note_en": "Bildad closes his speech by summing up every terror as the fate of those who do not know God. Though phrased generally, his words thinly accuse Job of earning his own losses.",
+      "briefing_intro_zh": "欢迎收听约伯记第十八章。刚才约伯倾诉了自己的痛苦，现在他的朋友比勒达再次开口。他既生气又急躁，用一连串惊人的意象描绘恶人的结局。听的时候，留意他怎样把这些话影射到约伯身上。",
+      "briefing_intro_en": "Welcome to Job chapter eighteen. After Job poured out his anguish, his friend Bildad speaks a second time. Frustrated and blunt, he paints a stark picture of how the wicked end up. As you listen, notice how these chilling images echo Job's own losses and subtly accuse him.",
+      "briefing_takeaway_zh": "比勒达把苦难简单等同于恶人的报应，却没看见约伯的苦衷。面对受苦的人，愿我们少一点急促的论断，多一份耐心的倾听与陪伴。",
+      "briefing_takeaway_en": "Bildad reduces suffering to a neat formula of punishment, missing the truth of Job's pain. When someone we love is hurting, may we pause before judging and offer patient, compassionate presence instead.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "在你眼中看作污秽呢？",
+          "modern_phrase": "把我们视为蠢货？",
+          "bsb_phrase": "as stupid in your sight?",
+          "original_term": "טָמַם (tamam) — dull or stupid (as opposed to טָמֵא, unclean)",
+          "explanation_zh": "和合本依据“污秽”的字根译作“看作污秽”，略显突兀；现代译本结合上句“牲畜”的平行修辞，采纳“迟钝、愚蠢”的词义，让比勒达被激怒的语气一目了然。",
+          "explanation_en": "The 1919 CUV follows the root for ritual uncleanness (“filthy”), which feels jarring beside “cattle.” Modern translations recognize the parallel word meaning “dull” or “stupid,” capturing Bildad's offense more naturally."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "以后来的要惊奇他的日子",
+          "modern_phrase": "他的下场令西方的人震惊",
+          "bsb_phrase": "Those in the west are appalled at his fate",
+          "original_term": "אַחֲרֹנִים (acharonim) — those behind / westerners; יוֹמוֹ (yomo) — his day / fate",
+          "explanation_zh": "希伯来语原词既有“后人、前人”的时间含义，也可指面向东方时“西边与东边”的方位。现代译本并译作“他的下场”，比和合本“以后来的要惊奇他的日子”更清晰地呈现恶人遗臭四方的震慑感。",
+          "explanation_en": "The Hebrew terms for “those behind” and “those before” can denote either time (later and earlier generations) or geography (west and east, facing the sunrise). Rendering “his day” as “his fate” makes the poetic image of widespread horror far clearer than the literal 1919 CUV."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "孤立中的救赎盼望",
+      "title_en": "A Redeemer Amid Total Isolation",
+      "summary_zh": "约伯反驳朋友的反复指责，痛陈自己仿佛被上帝当作仇敌围攻，又遭亲人、挚友、仆人乃至孩童完全抛弃和鄙视。在极度绝望与孤独之中，他渴望自己的冤屈被永久镌刻留存，并宣告自己确信救赎主依然活着，自己终将亲眼见到上帝。最后，他严厉警告朋友们不要再逼迫他，免得自招刀剑与审判。",
+      "summary_en": "Job pushes back against his friends' repeated accusations, describing how he feels besieged by God and utterly abandoned by relatives, close friends, servants, and even children. Out of this crushing isolation, he longs for his words to be permanently engraved on stone and suddenly confesses his certainty that his Redeemer lives and that he will see God for himself. He closes by warning his friends that persisting in persecuting him invites judgment by the sword.",
+      "context_zh": "本章处于约伯与三位朋友的第二轮辩论中，是约伯在比勒达第二次发言指责他（第十八章）之后作出的回应。",
+      "context_en": "This chapter sits in the second cycle of dialogues between Job and his friends, as Job responds to Bildad's accusation in chapter 18.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "“救赎主”（希伯来文 go'el）原指古代法律中为亲人伸冤或赎回产业的至亲；约伯在众叛亲离的绝境中，坚信有一位活着的救赎主最终必为他挺身而出。",
+      "key_verse_note_en": "The Hebrew word for Redeemer (go'el) comes from legal contexts of a kinsman who avenges wrongful harm or redeems lost property; completely abandoned, Job clings to the living One who will stand up for him.",
+      "briefing_intro_zh": "欢迎收听约伯记第十九章。在这一章里，约伯面对朋友的轮番指责，倾诉了自己被上帝击打、被亲友抛弃的深沉孤独。但在绝望的最谷底，他却发出了一声震撼人心的信心宣告。让我们安静下来，一同聆听。",
+      "briefing_intro_en": "Welcome to Job chapter nineteen. Feeling crushed by his friends' accusations and abandoned by everyone he loves, Job pours out his deepest grief here. Yet right in the middle of that darkness, he makes one of the most unforgettable declarations of hope in the entire Bible. Let's listen.",
+      "briefing_takeaway_zh": "当全世界似乎都转离我们时，约伯记十九章提醒我们：希望并没有完全熄灭。因为我们的救赎主依然活着，最终我们必将亲眼看见祂，得到公道与安慰。",
+      "briefing_takeaway_en": "Even when everyone seems to turn away, Job nineteen reminds us that despair does not get the final word. Our Redeemer lives, and one day we will see God for ourselves.",
+      "clarity_notes": [
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "我只剩牙皮逃脱了。",
+          "modern_phrase": "我离死亡仅一线之隔。",
+          "bsb_phrase": "I have escaped by the skin of my teeth.",
+          "original_term": "בְּעוֹר שִׁנָּי (be'or shinnai) — literally 'by the skin of my teeth'",
+          "explanation_zh": "1919年和合本按希伯来文直译为“牙皮”，现代中文读者很容易感到费解。现代中文译本将这一惯用语的意思清晰地表达出来，指约伯九死一生、仅一线之隔，与英语著名习语“by the skin of my teeth”的含义相通。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as 'tooth-skin,' which puzzles modern Chinese readers. The modern Chinese rendering clarifies the idiom's meaning of barely surviving death, matching the familiar English expression retained by the BSB."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "我的心肠在我里面消灭了！",
+          "modern_phrase": "我心中充满渴望！",
+          "bsb_phrase": "How my heart yearns within me!",
+          "original_term": "כָּלוּ כִלְיֹתַי בְּחֵקִי (kalu kilyotai becheqi) — literally 'my innermost being/kidneys pine away within me'",
+          "explanation_zh": "希伯来文用“肾脏/内心耗尽”来形容极度迫切的思念与期盼。和合本直译为“心肠在我里面消灭了”，在现代语境中容易被误解为彻底绝望或器官衰竭；现代译本和BSB则准确传达出约伯渴望亲眼见上帝的深切热忱。",
+          "explanation_en": "Hebrew poetry uses the phrase 'my innermost being is spent' to express intense longing. The 1919 CUV's literal rendering sounds to modern readers like total collapse or despair, whereas both cmncbs and BSB faithfully convey Job's fierce yearning to see God."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "琐法再论恶人结局",
+      "title_en": "Zophar on the Brief Triumph of the Wicked",
+      "summary_zh": "琐法感到被约伯的话冒犯，急切地反驳，坚称从古至今恶人得势绝不会长久，即便高傲入云也终如梦境和粪便般消散。他用酸败的食物和毒蛇的毒液作比喻，说明恶人欺压穷人、贪得无厌所得的财富最终会反噬自身。最后，他描绘上帝的烈怒、利箭、天火与天地作证将齐降恶人身上，彻底夺去他的一切。",
+      "summary_en": "Feeling insulted and agitated, Zophar replies urgently to insist that since antiquity the triumph of the wicked has been brief and their joy momentary, vanishing like dung or a fleeting dream. He pictures evil tasting sweet in the mouth before souring into cobra venom, forcing the greedy oppressor to vomit up ill-gotten wealth and lose all comfort. The speech closes with images of God’s fury raining down—bronze arrows, unfanned fire, a flood sweeping away the estate, and heaven and earth testifying against the wicked.",
+      "context_zh": "在约伯记的辩论中，拿玛人琐法感到自己受到了侮辱性的斥责，于是急切地接过话头再次发言，用更严厉的语言重申传统报应观。",
+      "context_en": "Amid the ongoing debate in Job, Zophar the Naamathite speaks up again after feeling stung by what he calls an insulting rebuke, sharply restating his rigid view of divine retribution.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这句经文道出了整篇演讲的核心论点：恶人短暂的得意终究难逃覆灭，只是琐法用它来影射受苦中的约伯，显得冷酷而偏执。",
+      "key_verse_note_en": "This verse states the thesis of Zophar’s entire speech—the wicked only flourish briefly—a traditional truth he misapplies harshly to suffering Job.",
+      "briefing_intro_zh": "欢迎来到约伯记第二十章。琐法觉得约伯的话冒犯了自己，急切地开口反驳。他搬出古老的观念，断言恶人得势绝不会长久。听的时候，留意他如何用变质的食物和毒蛇，来描绘作恶的代价。",
+      "briefing_intro_en": "Welcome to Job chapter twenty. Feeling insulted by Job’s words, Zophar jumps back in with an urgent rebuttal. He appeals to ancient wisdom to argue that the wicked never prosper for long. As you listen, notice his vivid metaphors of souring food and cobra venom.",
+      "briefing_takeaway_zh": "琐法关于罪恶会反噬自身的描写确实发人深省，但他把这套规则生硬地套在约伯身上，却伤了真正受苦的人。真智慧不仅需要原则，更需要体恤与谦卑。",
+      "briefing_takeaway_en": "Zophar rightly pictures how evil eventually turns poisonous within. Yet applying that rule rigidly to Job only deepens a sufferer’s pain. True wisdom pairs moral truth with humility and compassion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "他的尊荣虽达到天上",
+          "modern_phrase": "虽然他傲气冲天",
+          "bsb_phrase": "Though his arrogance reaches the heavens",
+          "original_term": "שִׂיא (si') — loftiness, height, towering arrogance",
+          "explanation_zh": "和合本的“尊荣”在现代汉语里常带有正面的荣耀意味，容易让人误解经文是在称赞恶人。现代译本与 BSB 依据语境译为“傲气冲天”和“arrogance”，更清晰地传达了恶人不可一世的狂妄，以及下文瞬间崩塌的反差。",
+          "explanation_en": "The 1919 CUV rendering “尊荣” (honor/glory) sounds positive to modern Chinese readers, which can blur Zophar’s point. Both cmncbs (“傲气冲天”) and BSB (“arrogance”) capture the original term’s sense of towering pride that is about to collapse."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "他必吸饮虺蛇的毒气",
+          "modern_phrase": "他吸吮蛇的毒液",
+          "bsb_phrase": "He will suck the poison of cobras",
+          "original_term": "רֹאשׁ־פְּתָנִים (rosh-petanim) — poison/venom of cobras",
+          "explanation_zh": "和合本使用的“虺蛇”是较为生僻的古字，“毒气”也容易让现代读者联想到弥漫的毒雾而非液态蛇毒。现代译本和 BSB 译作“蛇的毒液”与“poison of cobras”，直白有力地呼应前文“口中品味邪恶”的意象，表明作恶最终会毒害自己。",
+          "explanation_en": "The 1919 CUV uses the archaic viper term “虺蛇” and “毒气,” which today sounds like toxic gas rather than venom. Rendering it as “蛇的毒液” and “poison of cobras” vividly completes the swallowing metaphor from verses 12–14, showing how evil becomes lethal venom within."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "为何恶人依然亨通",
+      "title_en": "Why Do the Wicked Prosper?",
+      "summary_zh": "面对朋友们不断重复“恶人必遭报应”的说教，约伯请他们先安静倾听，然后坦率指出一个无法回避的现实：许多公然拒绝上帝的人反而长寿强盛、儿孙满堂、生活富足，甚至安然下到阴间。约伯逐一反驳朋友们的论点，指出连过路旅客都知道恶人常在灾祸中得以逃脱，并批评他们用脱离现实的空话来安慰自己。",
+      "summary_en": "Responding to his friends’ repeated claims that the wicked always suffer swift ruin, Job asks them first to listen and then confronts an undeniable reality: many who openly reject God live long, powerful lives with thriving families and die in peace. He dismantles their neat arguments—even travelers along the road testify that the wicked often escape calamity—and dismisses his friends’ hollow explanations as falsehoods.",
+      "context_zh": "约伯在回应朋友们的指责与说教（如先前以利法、比勒达、琐法所主张的恶人必灭亡、儿女受牵连等论调），直接向在场的几位朋友发出辩驳。",
+      "context_en": "Job is speaking directly to his friends in reply to their earlier speeches asserting that the wicked are inevitably crushed and their children ruined (compare Eliphaz in 5:4, Bildad in 18:5-6, 19, and Zophar in 20:10).",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这一句道出了整章的核心追问：若善恶总有现世报应，为何恶人反而得以长寿、势力强盛？约伯勇敢地说出了现实与教条之间的落差。",
+      "key_verse_note_en": "This verse states the chapter’s central tension: if life always follows a strict formula of reward and punishment, why do the wicked grow old and powerful? Job refuses to smooth over the gap between dogma and reality.",
+      "briefing_intro_zh": "欢迎来到约伯记第二十一章。面对朋友们“恶人必遭报”的说教，约伯请他们先安静听完，然后诚实地说出现实中的困惑：为什么许多远离上帝的人反而长寿安康、安然离世呢？让我们一起倾听他的回应。",
+      "briefing_intro_en": "Welcome to Job chapter twenty-one. Responding to his friends’ insistence that the wicked always collapse, Job simply asks them to listen. Then he voices a hard question we still face today: why do so many who reject God enjoy health, family, and a peaceful death?",
+      "briefing_takeaway_zh": "听完这一章，也许我们也觉得心里一沉。但请留意，约伯并没有羡慕恶人，他依然决不苟同他们的道路。诚实面对世界的复杂与不公，本身就是一种敬虔。",
+      "briefing_takeaway_en": "Job refuses easy answers that distort real life. Yet even while protesting injustice, he declares he stays far from the wicked’s counsel. Honest faith looks reality straight in the eye without surrendering to cynicism.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "不在乎自己；恶人所谋定的离我好远",
+          "modern_phrase": "不在他们手中；因此，我决不苟同他们的谋划",
+          "bsb_phrase": "not in their own hands, so I stay far from the counsel of the wicked",
+          "original_term": "לֹא בְיָדָם (lo beyadam) — not in their hand / control",
+          "explanation_zh": "1919年和合本的“不在乎”在当时指“不由……掌握”，但现代汉语极易误读为“漠不关心”。现代译本与BSB忠实传达了希伯来文“不在他们手中”的原意，并清楚点明约伯拒绝认同恶人的生活方式。",
+          "explanation_en": "In 1919 Chinese, the phrasing “不在乎” meant “not depending on,” yet modern readers almost always hear it as “not caring about.” The modern Chinese and BSB faithfully restore the Hebrew idiom “not in their hand” and clarify that Job distances himself from the counsel of the wicked."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "他的奶桶充满，他的骨髓滋润",
+          "modern_phrase": "他营养充足，骨骼健壮",
+          "bsb_phrase": "His body is well nourished, and his bones are rich with marrow",
+          "original_term": "עֲטִינָיו (atinav) — an obscure term debated as “milk pails” or “body/loins/vessels”",
+          "explanation_zh": "希伯来文此处的罕见名词传统上常直译为“奶桶”，导致和合本的画面与下半句形容体魄强健的“骨髓滋润”不太连贯。现代译本结合上下文的平行结构，将其意译为“营养充足”与身体健壮，更容易理解原意。",
+          "explanation_en": "The rare Hebrew noun here was traditionally rendered literally as “milk pails” in the 1919 CUV, which reads abruptly beside “marrow of his bones.” Modern translations read it in parallel with physical vitality—portraying a well-nourished body and strong bones—making Job’s portrait immediately clear."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "以利法的指控与劝归",
+      "title_en": "Eliphaz's Accusations and Call to Repent",
+      "summary_zh": "以利法开启第三轮对话，直接指控约伯之所以受苦，是因为犯下了压榨穷人、虐待孤儿寡妇的种种罪恶。他指责约伯像恶人一样以为上帝远在高天、看不见人的行为，随后却又劝约伯顺从并归向全能者，放弃对财富的倚靠，承诺如此便能重得恢复与福乐。本章展现了朋友如何出于僵化的报应观，既冤枉了无辜的约伯，也说出一些本身看似美好的劝勉。",
+      "summary_en": "Opening the third round of speeches, Eliphaz directly accuses Job of great wickedness, charging him with exploiting the poor and mistreating widows and orphans. He alleges that Job shares the wicked's view that God is too distant to see or judge human behavior. Finally, Eliphaz urges Job to reconcile with the Almighty and put away misplaced trust in gold, promising restoration, joy, answered prayer, and even the chance to intercede for others.",
+      "context_zh": "约伯记进入第三轮辩论（第22至26章），由提幔人以利法率先发言。这一次，朋友们不再只是旁敲侧击，而是直接将约伯归入恶人之中，并公开指控他的罪行。",
+      "context_en": "Chapter 22 opens the third and final round of speeches between Job and his friends (chapters 22–26), with Eliphaz the Temanite speaking first. Rather than speaking only in general terms, Job's friends now explicitly accuse him of belonging among the wicked and sharing their fate.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "这是以利法转入劝勉的核心经文：归向并顺从上帝确实是通向和好与平安的道路，但令人唏嘘的是，他是在错误定罪约伯的前提下发出这一呼吁的。",
+      "key_verse_note_en": "This verse marks Eliphaz's pivot from accusation to appeal. While reconciling with God and finding peace with Him is a true principle, Eliphaz misapplies it here by falsely assuming Job is a hidden sinner.",
+      "briefing_intro_zh": "欢迎来到约伯记第二十二章。对话进入第三轮，以利法率先开口。这次他不再兜圈子，先列出严厉指控，又劝约伯归向上帝。听的时候，请留意他的话哪些听起来很对，又哪里深深误解了约伯。",
+      "briefing_intro_en": "Welcome to Job chapter twenty-two. As the third round of speeches begins, Eliphaz stops hinting and speaks directly. He accuses Job of severe wrongdoing, yet closes with a passionate call to return to God. As you listen, notice where his advice sounds wise, and where it deeply misjudges Job.",
+      "briefing_takeaway_zh": "以利法把话说得很绝对：受苦就必定有罪。但事实并非如此。愿我们在别人身处低谷时，少一份急躁的论断，多一份真实的倾听与温柔的陪伴。",
+      "briefing_takeaway_en": "Eliphaz assumed suffering always proves hidden guilt, and even turned true words about God into a misdirected accusation. When others walk through pain, may we resist quick judgment and choose compassionate presence instead.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "强取弟兄的物为当头",
+          "modern_phrase": "强取弟兄的物品作抵押",
+          "bsb_phrase": "demanded security from your brothers",
+          "original_term": "חָבַל (chabal) — to take a pledge or collateral",
+          "explanation_zh": "1919年和合本中的“当头”是较早期的口语用法，现代读者容易感到陌生；现代译本译为“作抵押”，与英文的“demanded security”相呼应，更清晰地传达出旧约律法所禁止的无理扣押穷人抵押物（如外衣）的行为。",
+          "explanation_en": "The 1919 CUV uses the dated term 当头 (dāngtou) for a pledge or pawned item, which can sound obscure today. Modern Chinese renders it clearly as 作抵押 (taking as collateral), matching BSB's 'demanded security' and highlighting the oppressive practice forbidden by Israel's law."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "你要认识神，就得平安",
+          "modern_phrase": "你要顺从上帝，与祂和好",
+          "bsb_phrase": "Reconcile now and be at peace with Him",
+          "original_term": "סָכַן (sakan) & שָׁלָם (shalam) — to yield/reconcile & be at peace",
+          "explanation_zh": "1919年和合本将动词译为“认识”，容易让人误以为只是头脑上结识或了解上帝。现代中文译本译为“顺从上帝，与祂和好”，并与BSB的“Reconcile now and be at peace”呼应，更准确地表达了希伯来原文中放下抵触、主动归顺并修复关系的含义。",
+          "explanation_en": "The 1919 CUV reads 认识神 ('know God'), which can sound like mere intellectual acquaintance. Both Modern Chinese ('submit to God and reconcile with Him') and BSB ('Reconcile now and be at peace with Him') capture the Hebrew verbs' fuller sense of yielding in harmony and restoring peace."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "切望申辩与试炼如金",
+      "title_en": "Longing to Find God and Stand Tested",
+      "summary_zh": "约伯痛陈自己的苦楚，渴望找到上帝的居所，好在祂面前陈明案情并获得公正的听审。尽管他向东西南北四处寻索都看不见上帝，他仍笃信上帝知道自己所行的每一步，且坚信经过试炼后自己必如纯金般清白。面对独行其事、无人能阻挡的上帝，约伯虽心生惊恐不安，却宣告自己绝不会因身处黑暗而保持沉默。",
+      "summary_en": "Job voices his bitter complaint and longs to find God's dwelling place so he can plead his case and receive a fair hearing. Though he searches east, west, north, and south without seeing Him, Job remains confident that God knows the path he has taken and believes that after testing he will emerge like pure gold. Terrified by God's unchangeable decrees, Job nevertheless declares that he will not be silenced by the thick darkness surrounding him.",
+      "context_zh": "在《约伯记》的辩论中，约伯再次开口回应，将目光从朋友的指责转向了上帝。他渴望当面向上帝陈明案情并洗清冤屈，同时在重重黑暗中直面内心的敬畏与惊恐。",
+      "context_en": "Speaking again in the dialogue of Job, Job turns past his friends' accusations to focus on his longing to meet God directly. He yearns to lay out his case before the Almighty while wrestling with fear in the midst of deep darkness.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "即使四方都寻不见上帝，约伯仍笃信上帝知道自己所行的路；他并非盼望靠惩罚来洗净罪污，而是深信上帝若查验他，必证明他如纯金般无辜。",
+      "key_verse_note_en": "Even when God seems nowhere to be found, Job trusts that God knows the path he has walked; he looks for an examination that will vindicate him as pure gold.",
+      "briefing_intro_zh": "欢迎来到《约伯记》第二十三章。约伯渴望找到上帝的居所，当面陈明自己的案情。请静心聆听，看他如何在四处寻不见上帝的黑暗里，依然坚守信念、怀抱希望，并带着敬畏继续发声。",
+      "briefing_intro_en": "Welcome to Job chapter twenty-three. Here, Job longs to locate God's seat and lay out his case directly before Him. As you listen, notice how he searches in every direction for a God he cannot see, holding together both bold hope and trembling awe in the dark.",
+      "briefing_takeaway_zh": "听完这一章，也许你也能体会约伯在黑暗中的张力：上帝似乎隐藏不现，却依然知道你所行的每一步。愿这份信念陪伴你，不被眼前的幽暗压垮或逼到沉默。",
+      "briefing_takeaway_en": "Job shows us that honest faith can feel both unseen and terrified, yet refuse to go silent. Even when God feels hidden, He still knows the path you walk, and the darkness does not get the final word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "如今我的哀告还算为悖逆",
+          "modern_phrase": "我的哀诉至今充满苦楚",
+          "bsb_phrase": "Even today my complaint is bitter.",
+          "original_term": "מְרִי (meri) — bitter (or rebellious/defiant, from related roots marar / marah).",
+          "explanation_zh": "和合本从“悖逆”一义来译这个词，听起来像是约伯承认自己的哀告被视为反叛。现代译本与英文标准译本结合上下文的痛苦与呻吟，将其译为“充满苦楚”或“bitter”，更贴合约伯此时坚称自己无辜、倾诉深切苦情的心境。",
+          "explanation_en": "The 1919 CUV follows the reading 'rebellion' here, making Job sound as if his complaint is judged defiant. Modern Chinese and BSB read the Hebrew word in line with Job's groaning as 'bitter,' which fits the context of his intense pain and earnest desire for a fair hearing."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "我的恐惧不是因为黑暗",
+          "modern_phrase": "我不会因为置身黑暗，被幽暗笼罩而缄默不言",
+          "bsb_phrase": "Yet I am not silenced by the darkness",
+          "original_term": "צָמַת (tsamat) — to silence, cut off, or put an end to.",
+          "explanation_zh": "和合本在此补出了“我的恐惧不是因为”，容易让人以为约伯只是在解释惊惶的缘由。现代译本和英文标准译本直译出希伯来文动词“被截断、陷入沉默”的含义，清晰地展现出本章充满力量的收尾：纵然被黑暗笼罩，约伯仍绝不缄默。",
+          "explanation_en": "The 1919 CUV supplies 'my fear is not because of,' which softens the line into an explanation of Job's terror. Modern Chinese and BSB faithfully reflect the Hebrew verb for being cut off or silenced, capturing Job's bold closing resolve not to be silenced by the darkness."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "恶人横行与公义之问",
+      "title_en": "Oppression, Darkness, and Delayed Justice",
+      "summary_zh": "约伯质问全能者为何不定下审判的日期，接着列举恶人如何挪移界石、强夺孤儿寡妇的生计，以及凶手、奸夫与盗贼如何在黑夜中作恶。即使城中垂死与受伤之人不断呼救，上帝似乎仍未立即追究。章末指出恶人纵然一时得势，但在上帝的大能与注视下终将如泡沫消散、如麦穗被割，约伯并反问有谁能否认他的实情。",
+      "summary_en": "Job asks why the Almighty does not reserve times for judgment, then catalogs how the wicked exploit the poor, fatherless, and widows, and how murderers, adulterers, and thieves act under the cover of darkness. Though the dying and wounded groan from the city, God seems to leave wrongs unaddressed. Yet the chapter closes by describing how the mighty remain under God's watchful eyes and are soon swept away like foam or cut off like heads of grain, before Job challenges anyone to prove his words false.",
+      "context_zh": "本章接续约伯记第二十三章，仍是约伯在第三轮辩论中的回应。在渴望寻找上帝却不得见之后，他将目光转向世间显而易见的苦难与不公。",
+      "context_en": "Continuing his speech from chapter 23 in the third cycle of dialogues, Job responds to his friends. After longing to find God and bring his case, he turns to examine the stark realities of injustice in the world.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "这一开篇之问定下了整章的核心张力：并非否认上帝有审判之日，而是困惑为何认识祂的人总要苦等，却迟迟不见公义显明。",
+      "key_verse_note_en": "This opening question sets the tension for the entire chapter: Job does not deny that God will judge, yet wrestles deeply with why those who know Him seem left waiting without seeing His days.",
+      "briefing_intro_zh": "欢迎来到约伯记第二十四章。面对不公的世界，约伯发出了许多人心底的疑问：全能者为何不定下审判的日期？接下来，他描绘了弱者受压迫的惨状与暗夜里的罪行。让我们带着诚实的心，聆听这一章。",
+      "briefing_intro_en": "Welcome to Job chapter 24. Here, Job voices a question many of us carry quietly: why does the Almighty not set clear times for judgment? As you listen, notice how honestly he names the suffering of the poor and the crimes hidden in darkness.",
+      "briefing_takeaway_zh": "听完这一章，我们或许没有得到简单的答案，但看到上帝珍视这份诚实。恶人纵然一时得势，仍逃不过祂的眼睛。愿我们在等待中不失盼望。",
+      "briefing_takeaway_en": "This chapter offers no easy slogans, only honest space for hard questions. Even when the mighty feel secure, nothing escapes God's watchful eyes. Take heart as you wait for His timing.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "使人赤身无衣，到处流行",
+          "modern_phrase": "使他们赤身露体地流浪",
+          "bsb_phrase": "Without clothing, they wander about naked.",
+          "original_term": "הָלַךְ (halakh) — to walk, roam, wander about",
+          "explanation_zh": "1919年和合本中的「流行」在当时意为四处游走，但现代读者容易误解为「盛行」或「传染」。cmncbs 的「流浪」与 BSB 的 wander about 贴合希伯来动词原意，精准再现穷人赤身漂泊的处境。",
+          "explanation_en": "In 1919 Chinese, liuxing (流行) meant roaming about, yet today it usually means popular or epidemic. Modern renderings like 'wander about' and 流浪 reflect the Hebrew verb halakh much more clearly, capturing the plight of the destitute."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "保全有势力的人",
+          "modern_phrase": "掳走权贵",
+          "bsb_phrase": "drags away the mighty",
+          "original_term": "מָשַׁךְ (mashakh) — to drag away, seize, or draw out",
+          "explanation_zh": "希伯来动词 mashakh 在不同语境下可指「延长保全」或「拖走带离」。和合本译作「保全」使后半句的转折显得费解；cmncbs 与 BSB 皆取「掳走、拖走」之意，更自然地衔接到权贵再强大也难保性命的审判语气。",
+          "explanation_en": "The Hebrew verb mashakh can mean either 'prolong' or 'drag away,' which is why the 1919 CUV chose 'preserve' (保全), making the verse's turn hard to follow. Both cmncbs and BSB translate it as 'drag away' (掳走), clarifying the transition toward God's judgment on the powerful."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "威严上帝与渺小世人",
+      "title_en": "God's Majesty and Human Lowliness",
+      "summary_zh": "比勒达以极简短的言辞赞美上帝至高的统治权柄与威严，指出祂在高天缔造和平，天军无数，光辉普照万物。随后他反问世人怎能在上帝面前算为义人或保持纯洁。在他看来，连月亮和星辰在上帝眼中都不够明亮皎洁，更何况如同蛆虫般渺小的世人呢？",
+      "summary_en": "In this brief speech, Bildad extols God's supreme dominion and awe-inspiring majesty, noting that He establishes harmony in heaven, commands countless troops, and shines His light on all. He then asks how any mortal can be just or pure before such a God. If even the moon and stars lack brightness and purity in God's sight, humans—compared to maggots and worms—fall far shorter.",
+      "context_zh": "约伯记第二十五章是书亚人比勒达在全书辩论中的最后一次发言，篇幅仅六节，他把焦点完全放在上帝的至高威严与人类的卑微上。",
+      "context_en": "Job 25 records the brief, six-verse final reply of Bildad the Shuhite in the dialogues, shifting attention entirely to God's supreme majesty and human lowliness.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这一节道出了比勒达讲话的核心论点：在绝对圣洁与威严的上帝面前，凡是世人、凡是妇人所生的，都难以算为义人或保持纯洁无瑕。",
+      "key_verse_note_en": "This verse captures the core of Bildad's argument: before an utterly majestic and holy God, no mortal born of woman can claim to be just or pure.",
+      "briefing_intro_zh": "欢迎来到约伯记第二十五章。这一章只有六节，是比勒达的简短回应。面对约伯的申辩，他不再长篇大论，而是抬头望向高天，用宇宙的尺度来对比上帝的威严与世人的渺小。让我们一起倾听。",
+      "briefing_intro_en": "Welcome to Job chapter 25. This is a remarkably brief chapter of just six verses, recording a short reply from Bildad the Shuhite. Instead of a long argument, Bildad looks up to the heavens to contrast God's supreme majesty with human frailty. Let's listen closely.",
+      "briefing_takeaway_zh": "比勒达确实道出了上帝的威严无比。然而面对至高的神，我们不必绝望于自己的渺小，反而可以在敬畏中更加仰望祂的怜悯与回应。",
+      "briefing_takeaway_en": "Bildad speaks truly about God's towering majesty, yet before such greatness we need not despair over our smallness. True awe draws us closer to seek God's mercy and voice.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "在神面前，人怎能称义？",
+          "modern_phrase": "世人怎能在上帝面前算为义人？",
+          "bsb_phrase": "How then can a man be just before God?",
+          "original_term": "צָדַק (tsadaq) — to be just, righteous, or in the right",
+          "explanation_zh": "1919年和合本译作“称义”，现代读者容易先入为主地联想到新约的神学术语。当代译本的“算为义人”结合BSB的“be just”，更贴切地传达了原文中在上帝面前站得住脚、被视为公义无过失的语境含义。",
+          "explanation_en": "While the 1919 CUV's “称义” is faithful, modern readers often associate it strictly with a later New Testament doctrine. The contemporary phrasing “算为义人” alongside the BSB's “be just” more naturally conveys the courtroom sense of standing righteous and in the right before God."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "星宿也不清洁",
+          "modern_phrase": "星辰也算不上皎洁",
+          "bsb_phrase": "the stars are not pure",
+          "original_term": "זָכַךְ (zakak) — to be bright, clear, or pure",
+          "explanation_zh": "和合本的“星宿”用词略显古雅，而“不清洁”容易让人联想到礼仪上的污秽。当代译本改用“星辰”并译为“算不上皎洁”，既忠实于希伯来词兼有明亮与纯净的双重意涵，也更清晰地凸显出与上帝荣光相比之下的相对落差。",
+          "explanation_en": "The 1919 CUV uses the literary term “星宿” and “不清洁”, which can sound like ritual impurity. The modern rendering “星辰也算不上皎洁” together with the BSB's “the stars are not pure” captures the Hebrew verb's blend of brilliance and purity, clarifying the comparative contrast with God's dazzling holiness."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "讽刺空谈，颂赞神威",
+      "title_en": "Sharp Irony and God's Limitless Power",
+      "summary_zh": "面对毫无帮助的指责，约伯先以犀利的反话回应，质问是谁的灵借着朋友发言。紧接着，他展开一幅壮阔的宇宙画卷，颂赞神掌管阴间、北极、大地、密云、地平线、大海以及海怪。最后他谦卑感叹，这一切不过是神作为的一斑和点滴微音，无人能完全领悟祂的雷霆大能。",
+      "summary_en": "Responding to unhelpful advice, Job opens with sharp irony, asking whose spirit prompted such words. He then paints a sweeping portrait of God's sovereignty over Sheol, the northern sky, the earth, rain-heavy clouds, the horizon, the sea, and Rahab. He concludes humbly that all these wonders are only the fringes and faint whisper of God's ways, beyond human comprehension.",
+      "context_zh": "这是约伯回应比勒达的一章，比勒达否认人得以伸冤的可能性，正好刺痛了约伯最敏感的伤口。在反击朋友空洞的说教后，约伯亲自唱出一段超越眼界的神威颂歌。",
+      "context_en": "Here Job answers Bildad, whose denial that acquittal was possible struck Job's deepest nerve. After challenging his friends' unhelpful counsel, Job offers his own sweeping hymn to God's cosmic power.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "全章以宏大的宇宙异象铺陈神的大能，却在最后收束于谦卑的敬畏：人所能看见的奇观，仅仅是神作为的边缘与微声。",
+      "key_verse_note_en": "After surveying wonders across the underworld, skies, and sea, this verse anchors the entire chapter in humility: everything we perceive is only the faint edge and whisper of God's power.",
+      "briefing_intro_zh": "欢迎收听约伯记第二十六章。面对朋友毫无帮助的指责，痛苦中的约伯先用带刺的反话回应，紧接着却抬起头，描绘出神掌管阴间、星空和大海的浩瀚景象。让我们一起倾听，这位受苦者眼中的神是何等超越想象。",
+      "briefing_intro_en": "Welcome to Job chapter twenty-six. Still stinging from his friends' unhelpful words, Job opens with sharp irony, then lifts his gaze to a breathtaking picture of God ruling the deep, the skies, and the storm. Listen as wonder reshapes the conversation.",
+      "briefing_takeaway_zh": "听完这一章，也许最震撼人心的不是约伯的反击，而是最后那句叹息：我们所见的神的作为，不过是点滴微音。愿这份敬畏，今天也安稳你的心。",
+      "briefing_takeaway_en": "As you sit with this chapter, linger on Job's closing humility. Even the wonders of sea and sky are only a faint whisper of God's power. Carry that awe with you today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "他借知识打伤拉哈伯",
+          "modern_phrase": "祂运用智慧击碎海怪",
+          "bsb_phrase": "by His understanding He shattered Rahab",
+          "original_term": "רַהַב (Rahab) — mythical sea monster; מָחַץ (machats) — to shatter or crush",
+          "explanation_zh": "1919年和合本忠实音译了希伯来专名拉哈伯，但现代读者未必立刻明白其意；现代中文圣经将其意译为海怪，更直观地显出神胜过象征混沌的海域巨兽。同时，原文动词意为粉碎击溃，比打伤更能传递出神彻底的得胜。",
+          "explanation_en": "The 1919 CUV faithfully transliterates the Hebrew name Rahab, which can obscure the imagery for readers unfamiliar with ancient Near Eastern sea monsters. Modern Chinese clarifies this as a sea monster, while both cmncbs and BSB convey the full force of the Hebrew verb machats—not merely wounding, but shattering it."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "借他的灵使天有妆饰",
+          "modern_phrase": "祂吹的气使天空晴朗",
+          "bsb_phrase": "By His breath the skies were cleared",
+          "original_term": "רוּחַ (ruach) — breath, wind, or Spirit; שִׁפְרָה (shiphrah) — fairness or clear skies",
+          "explanation_zh": "和合本将希伯来词ruach译作灵，又把shiphrah译为略显古奥的妆饰，读起来像是在装饰夜空。现代中文与BSB结合第12节的风暴语境，将其表达为神吹的气使天空晴朗，清晰呈现风雨过后天清气朗的画面。",
+          "explanation_en": "The 1919 CUV renders ruach as Spirit and translates shiphrah with the older expression adorning the sky, which can sound abstract to modern ears. Following the storm imagery of verse 12, both cmncbs and BSB show God's breath or wind sweeping the clouds away to make the skies bright and clear."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "起誓守正与恶人归宿",
+      "title_en": "Oath of Integrity and the Wicked's Fate",
+      "summary_zh": "约伯凭永活的上帝起誓，宣告只要一息尚存，就绝不说谎或承认朋友的指控正确，至死都要坚守自己的公义与无辜。随后他转而论述上帝的能力与作为，指出不敬虔的恶人即便儿女众多、财富堆积如山，最终仍难逃丧失与毁灭，犹如暴风中的草棚瞬间无影无踪。",
+      "summary_en": "Job swears a solemn oath by the living God that as long as he breathes, he will never speak deceit or concede that his friends are right, clinging to his integrity until death. He then points to God's power and ways, portraying how the godless and ruthless lose their children, wealth, and fragile security, swept away suddenly by terror, tempest, and east wind.",
+      "context_zh": "在本书的辩论循环尾声，约伯继续发言，不再逐一反驳三位朋友，而是重新回到起初申诉无辜的立场。至于第9至23节描述恶人结局的段落，部分学者认为语气转变明显，可能原本属于琐法的发言，但现行经文仍记在约伯名下。",
+      "context_en": "Toward the close of the dialogue cycle, Job continues speaking rather than directly answering his three friends, returning to his opening defense of innocence. Some interpreters note that the description of the wicked's fate in verses 9-23 resembles a separate speech and ascribe it to Zophar, though the text presents Job as continuing.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节是全章的情感与信念核心。面对朋友要求他认罪的压力，约伯以起誓的庄严语气坚守无辜与公义，表明他绝不为了讨好他人而违背良心。",
+      "key_verse_note_en": "These verses anchor the chapter's conviction. Under pressure from his friends to confess guilt he does not bear, Job solemnly vows to maintain his integrity and keep a clear conscience as long as he lives.",
+      "briefing_intro_zh": "欢迎收听约伯记第二十七章。在与朋友反复辩论后，约伯继续发言。他先凭上帝起誓，坚称自己问心无愧，随后描绘恶人终究难逃的结局。请静下心来，一起聆听他坚定的告白。",
+      "briefing_intro_en": "Welcome to Job chapter twenty-seven. Continuing his discourse after the rounds of debate with his friends, Job takes a solemn oath before God, insisting he will cling to his integrity until death. He then paints a stark portrait of the fleeting fate of the wicked. Listen closely.",
+      "briefing_takeaway_zh": "听完这一章，约伯的坚定令人动容。即使痛苦难解、无人理解，他仍守住诚实与良心。愿我们面对低谷时，也能在真理中站稳脚步，不轻易妥协。",
+      "briefing_takeaway_en": "What stands out here is Job's quiet courage. Even when misunderstood and hurting, he refuses to abandon honesty or pretend he is guilty. May we likewise hold fast to integrity when life feels unfair.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "我至死必不以自己为不正",
+          "modern_phrase": "我至死坚信自己无辜",
+          "bsb_phrase": "I will maintain my integrity until I die.",
+          "original_term": "תֻּמָּה (tummah) — integrity, blamelessness",
+          "explanation_zh": "和合本采用文言式双重否定「必不以自己为不正」，语气虽重但表达较绕。现代中文译本与BSB直接译为正向宣告，更清晰地传达了约伯在道德上持守完整无辜的坚定态度。",
+          "explanation_en": "The 1919 CUV uses an archaic classical double negative ('will not consider myself unrighteous'), which sounds somewhat indirect to modern ears. Both cmncbs and BSB render the idea positively, capturing Job's resolute commitment to moral integrity and innocence."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "神要向他射箭，并不留情",
+          "modern_phrase": "狂风毫不留情地击打他",
+          "bsb_phrase": "It hurls itself against him without mercy",
+          "original_term": "שָׁלַךְ (shalakh) — to hurl or cast (implied subject: the east wind of v. 21)",
+          "explanation_zh": "希伯来原文在本节并未写出「神」或「射箭」，主语承接第21节的东风。和合本为了行文明确而补入了神射箭的意象，而现代中文译本与BSB紧扣狂风的比喻，使第20至23节的意象连贯一致。",
+          "explanation_en": "The Hebrew text here does not explicitly mention 'God' or 'arrows'; its verb ('hurl') carries over the east wind as its subject from verse 21. While the 1919 CUV supplied God shooting arrows as an interpretive gloss, cmncbs and BSB preserve the storm imagery, keeping verses 20-23 vivid and unified."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "智慧何处可寻",
+      "title_en": "Where Can Wisdom Be Found?",
+      "summary_zh": "本章赞叹人类深入幽暗地底挖掘金银、铜铁和宝石的非凡本领，随即指出世人再怎么聪明，也无法在深渊、海洋或死亡之地寻见智慧，更无法用世上最珍贵的财宝买到她。唯有上帝在创世时亲眼看见、评估并坚立了智慧。全章最终宣告：对世人而言，真正的智慧就是敬畏主，聪明就是远离恶。",
+      "summary_en": "This chapter marvels at human ingenuity in tunneling deep underground for silver, gold, iron, copper, and gems, then pivots to show that wisdom cannot be found in the land of the living, the ocean depths, or the realm of death, nor bought with the finest wealth. Only God knows the path to wisdom, having seen, appraised, and established it when ordering creation. The poem concludes that for humanity, true wisdom is the fear of the Lord and understanding is turning away from evil.",
+      "context_zh": "本章是一首独立成篇的智慧诗，经文并未指明说话者是谁。它可能是前面发言的延续，也常被视为《约伯记》作者插入的一段诗意间奏，在辩论与上帝稍后的回应之间强调人类智慧的有限。",
+      "context_en": "This chapter is a self-contained wisdom poem with no speaker explicitly named. It may continue the preceding speech, though many scholars read it as the author's poetic interlude pausing the debate to highlight the limits of human wisdom before God speaks later in the book.",
+      "key_verse_ref": "28",
+      "key_verse_note_zh": "全诗的高潮将抽象的探寻落回到日常的信仰与品格：这里也是《约伯记》中唯一称上帝为“主”（希伯来文 ’adonay）之处，将敬畏神与远离恶定义为人类所能得到的真智慧。",
+      "key_verse_note_en": "The climax turns the cosmic search into practical devotion and character. Notably, this is the only place in Job that uses the Hebrew title ’adonay (“Lord”), framing reverence for God and turning from evil as the wisdom meant for humanity.",
+      "briefing_intro_zh": "这一章像一首沉静的诗歌插曲，暂时停下了激烈的辩论。作者先赞叹人类深入地底挖掘矿宝的本领，接着却抛出一个深刻的问题：真正的智慧在哪里？请带着这个追问，一起聆听。",
+      "briefing_intro_en": "Chapter twenty-eight pauses the heated debate for a breathtaking poem. First, it marvels at how cleverly humans dig deep underground for hidden gold, silver, and gems. Then comes the haunting question: where can true wisdom be found? Listen closely as the poem leads us to God's answer.",
+      "briefing_takeaway_zh": "人类能挖开高山找到珍宝，却靠自己买不到也找不到智慧。今天的经文提醒我们：真正的智慧不在于看透所有奥秘，而在于敬畏主、远离恶。",
+      "briefing_takeaway_en": "Humans can tunnel through mountains for treasure, yet cannot mine or buy wisdom. Today's chapter reminds us that real wisdom begins not with figuring everything out, but with revering the Lord and turning away from evil.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "也不能平白银为它的价值",
+          "modern_phrase": "银子换不来她",
+          "bsb_phrase": "nor can its price be weighed out in silver.",
+          "original_term": "שָׁקַל (shaqal) — to weigh out on a balance scale",
+          "explanation_zh": "1919年和合本中的“平”是古义，指用天平称量白银，现代读者容易误解为“便宜”或读不懂其意。现代译本直白地表达出无法用银子交换，BSB则精准保留了古代“称银付价”的画面。",
+          "explanation_en": "The 1919 CUV uses the archaic verb “平” to mean weighing silver on a scale, which can puzzle modern Chinese readers. The cmncbs makes the core meaning immediately clear (“cannot be exchanged for silver”), while the BSB faithfully preserves the ancient imagery of weighing out silver as payment."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "黄金和玻璃不足与比较",
+          "modern_phrase": "黄金和水晶无法与她相比",
+          "bsb_phrase": "Neither gold nor crystal can compare to it,",
+          "original_term": "זְכוּכִית (zekukith) — crystal or rare, prized fine glass",
+          "explanation_zh": "古代透明精致的玻璃或水晶极其稀罕，价值堪比黄金；但“玻璃”在现代汉语里是日常廉价品，容易削弱经文的对比力度。改译为“水晶”和“crystal”，能更准确地传达它作为古代顶级珍宝的分量。",
+          "explanation_en": "In the ancient world, fine transparent glass or crystal was an extraordinarily rare luxury comparable to gold. Because the modern word “玻璃” sounds like ordinary, inexpensive glass to contemporary readers, “水晶” and “crystal” better convey why it stands beside gold as a priceless treasure."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "追忆往日蒙福岁月",
+      "title_en": "Longing for Former Days of Blessing",
+      "summary_zh": "约伯开始了他横跨三章的陈词，首先深情追忆昔日被上帝看顾、家庭美满、物质丰足的日子。他回忆自己在城门口和广场上深受老少与王侯权贵敬重，因为自己长期拯救穷人、孤儿、寡妇与陌生人，以公义为外袍和头巾。约伯曾以为自己必能安然享尽长寿、如同根系伸到水边的树木常新不败，并曾像君王与安慰者一样引导和抚慰众人。",
+      "summary_en": "Job opens his final three-chapter speech by longing for his former days of divine protection, family joy, and abundance. He recalls how everyone from youths to princes honored him at the city gate because he clothed himself in righteousness and defended the poor, fatherless, widows, and strangers. He once assumed he would enjoy a long, peaceful life like a tree rooted beside water, guiding others like a king and comforting those who mourned.",
+      "context_zh": "这是约伯记第29至31章整段总结陈词的开篇，由约伯亲自发言。他在此追忆往日的尊荣与幸福，为第30章讲述如今的屈辱失落和第31章的清白誓言做铺垫。",
+      "context_en": "Job himself speaks here, opening a concluding monologue spanning chapters 29 to 31. His recollection of past happiness, honor, and wealth sets up the sharp contrast with his current humiliation in chapter 30 and his oaths of innocence in chapter 31.",
+      "key_verse_ref": "2-3",
+      "key_verse_note_zh": "约伯渴望的首先是上帝的“看顾”与“灯火”指引；这里希伯来文用词表达的是温柔的守护，与他此前感到被上帝严密监视的痛苦形成对照。",
+      "key_verse_note_en": "Above all, Job longs for God’s watchful care and guiding light; the Hebrew verb for watching over (shamar) emphasizes kindly protection here, contrasting with Job’s earlier feeling of oppressive surveillance.",
+      "briefing_intro_zh": "欢迎来到约伯记第二十九章。从这里开始，约伯展开了横跨三章的陈词。他先回望从前蒙上帝看顾、家庭美满、受人敬重的日子，也回忆自己如何保护弱小、行出公义。请放慢脚步，静心聆听这份真挚的追忆。",
+      "briefing_intro_en": "Welcome to Job chapter 29. Here Job opens his final three-chapter speech by looking back with longing to the days when God watched over him and his home flourished. Listen as he remembers the respect he held and the justice he showed to the vulnerable.",
+      "briefing_takeaway_zh": "听完这一章，你会发现约伯最怀念的，不只是昔日的尊荣，更是上帝如灯般的同在，以及他行在弱者身上的公义。愿我们蒙福时，也成为安慰伤心人的人。",
+      "briefing_takeaway_en": "What Job misses most here is not just comfort or honor, but God’s guiding light and the chance to defend the vulnerable. When life flourishes, may we use our strength to comfort those who mourn.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "打破不义之人的牙床",
+          "modern_phrase": "打落恶人的毒牙",
+          "bsb_phrase": "shattered the fangs of the unjust",
+          "original_term": "מְתַלְּעוֹת (metalleoth) — fangs or predator’s jaw-teeth",
+          "explanation_zh": "1919年和合本译作“牙床”，在现代汉语里容易被理解为牙龈，削弱了原文把恶人比作猛兽的画面感。现代译本与BSB明确译为“毒牙”和“fangs”，更清晰地展现约伯果断制止压迫、拯救弱者的力量。",
+          "explanation_en": "The 1919 CUV wording “牙床” is easily read by modern speakers as gums, softening the vivid predator imagery. Both cmncbs and BSB translate the Hebrew directly as “毒牙” and “fangs,” clearly portraying Job breaking the power of ruthless oppressors."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "他们不敢自信，我就向他们含笑",
+          "modern_phrase": "我的微笑令他们受宠若惊",
+          "bsb_phrase": "If I smiled at them, they did not believe it",
+          "original_term": "לֹא יַאֲמִינוּ (lo ya'aminu) — they could scarcely believe it",
+          "explanation_zh": "和合本“他们不敢自信”在现代汉语中容易被误解为“缺乏自信”，且语序略显晦涩。现代译本与BSB清晰地还原了原意：约伯的地位如此尊崇，当他向众人微笑时，人们几乎难以置信、受宠若惊。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrase “不敢自信” can sound like lacking self-confidence and obscures the clause relationship. Both cmncbs and BSB make it clear that when someone as honored as Job smiled on them, the people could scarcely believe their good fortune."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "从尊荣到羞辱的哀歌",
+      "title_en": "Mocked, Afflicted, and Crying to Silence",
+      "summary_zh": "与上一章的尊荣形成强烈反差，约伯哀叹如今连被社会边缘化的年轻人也肆意嘲笑他、朝他吐唾沫，使他陷入如遭围攻般的恐惧与羞辱。他随后直接向上帝呼求，倾诉自己骨头刺痛、仿佛被上帝揪住衣领扔进淤泥，而呼救却得不到回应。尽管他曾为受苦者哭泣，如今盼望幸福却迎来灾祸，只能奏起哀乐表达深沉的绝望。",
+      "summary_en": "In sharp contrast to his former honor in chapter 29, Job laments that even young outcasts now mock him, spit in his face, and assail him like besiegers while his dignity vanishes like the wind. Turning directly to God, he describes relentless pain, feeling seized by the collar and thrown into the mud, yet crying out to silence. Though he once wept for the needy, Job sees good turn to evil and light to darkness, leaving his harp and flute tuned only to mourning.",
+      "context_zh": "本卷书正处于约伯最后的独白段落（第二十九至三十一章）中，发言者是约伯本人。紧接上一章对往日声望的追忆，他将目光转向眼前所承受的极致羞辱、身体剧痛与上帝的沉默。",
+      "context_en": "This chapter sits in the middle of Job’s final extended monologue (chapters 29–31), with Job speaking alone. Immediately after recalling his past respect in chapter 29, he pivots sharply to his present humiliation, physical torment, and sense of divine silence.",
+      "key_verse_ref": "26",
+      "key_verse_note_zh": "这一节浓缩了整章的巨大反转：约伯曾以仁慈待人，却在毫无预警间从光明跌入黑暗。它也道出了人在苦难中最难承受的落差——并非单纯的疼痛，而是期待与现实之间令人心碎的撕裂。",
+      "key_verse_note_en": "This verse distills the stark reversal running through the entire chapter: after a life of compassion, Job finds every hope inverted. It captures the deepest ache of suffering—not pain alone, but the shattering gap between longing for light and meeting darkness.",
+      "briefing_intro_zh": "刚刚在第二十九章，约伯还沉浸在对往日尊荣的温暖回忆里；这一章一开场，画面却骤然跌入谷底。听听他怎样坦诚地道出被人羞辱、身体剧痛，以及向上帝呼求却仿佛石沉大海的真实心声。",
+      "briefing_intro_en": "Just moments ago in chapter twenty-nine, Job was recalling the warmth and respect of his former life. Now the contrast hits hard. As you listen, notice how honestly he pours out his humiliation, his physical agony, and the ache of crying out to a seemingly silent God.",
+      "briefing_takeaway_zh": "约伯并没有掩饰自己的软弱与心碎，而是把最刺痛的困惑直接带到上帝面前。愿这段沉重的哀歌提醒我们，真实的信心，从来允许诚实的眼泪。",
+      "briefing_takeaway_en": "Job refuses to mask his anguish, bringing his rawest grief straight before God. Let this stark lament remind you that honest faith always leaves room for real tears, even when answers have not yet arrived.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "松开他们的绳索苦待我，在我面前脱去辔头",
+          "modern_phrase": "因为上帝苦待我，使我毫无力量，他们才在我面前肆无忌惮",
+          "bsb_phrase": "Because God has unstrung my bow and afflicted me, they have cast off restraint in my presence",
+          "original_term": "יֶתֶר (yether) / רֶסֶן (resen) — bowstring / bridle (restraint)",
+          "explanation_zh": "和合本直译了“绳索”和马具术语“辔头”，且省略了主语“上帝”，现代读者较难理解这句话的因果关系。cmncbs与BSB补明施动者是上帝，并将“脱去辔头”的比喻自然地阐明为“肆无忌惮”，清楚呈现出约伯为何认为嘲笑者敢如此嚣张。",
+          "explanation_en": "The 1919 CUV translates the cord and bridle imagery very literally while omitting God as the subject, obscuring the logic of the verse. Both cmncbs and BSB make God explicit as the one who weakened Job and unpack the bridle idiom as acting without restraint, showing clearly why his mockers became so bold."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "因神的大力，我的外衣污秽不堪，又如里衣的领子将我缠住",
+          "modern_phrase": "上帝猛力抓住我的衣服，紧紧地揪住我的衣领",
+          "bsb_phrase": "With great force He grasps my garment; He seizes me by the collar of my tunic.",
+          "original_term": "אָזַר (azar) / כֻּתֹּנֶת (kuttoneth) — to bind tightly / tunic collar",
+          "explanation_zh": "此节希伯来原文相当难解，和合本将动词译为衣服“污秽不堪”，又把后半句译成领子自己“将我缠住”，读来画面零散。cmncbs与BSB结合上下文（参19节“把我扔进淤泥”）将其阐明为上帝猛力揪住约伯的衣领，使这一连串沉重意象立刻鲜明连贯。",
+          "explanation_en": "The Hebrew here is notoriously difficult; the 1919 CUV renders the garment as filthy and makes the collar itself seem to bind Job, blurring the action. Reading with the context of being thrown into the mud in verse 19, cmncbs and BSB clarify that Job pictures God forcefully seizing him by the collar, unifying the stark image."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "约伯的清白誓言",
+      "title_en": "Job's Final Oath of Innocence",
+      "summary_zh": "约伯以一连串自我起誓的陈述总结他的全部辩护，逐项申明自己没有犯下贪色、欺诈、苛待仆婢、忽视孤儿寡妇、依赖财富或暗拜日月等罪行。他也否认自己因仇敌遭祸而欢喜、拒绝款待客旅、像亚当一样遮掩过犯或压榨田地与原主。最后，他郑重画押，请求全能者亲自回应并审阅控诉状，以此结束全章发言。",
+      "summary_en": "Job closes his defense with a solemn series of self-imprecatory oaths, declaring his innocence regarding lust, deceit, mistreatment of servants, neglect of the poor, trust in wealth, and secret idolatry toward the sun and moon. He also denies gloating over enemies, neglecting travelers, hiding his transgressions like Adam, or abusing his land and its tenants. Placing his signature on his plea, he boldly asks the Almighty to answer him, bringing his words to a close.",
+      "context_zh": "本章位于约伯记全书辩论部分的尾声，说话者是约伯本人。他在这里作出最后的公开陈述，直接面向全能者立誓申诉。",
+      "context_en": "This chapter closes the main speeches of the book of Job, with Job himself speaking. He presents a formal final defense and directs his signed oath straight to the Almighty.",
+      "key_verse_ref": "35",
+      "key_verse_note_zh": "这是约伯整篇申诉的高潮：他以画押的方式为自己的清白作保，坦然要求全能者亲自听审并回应他的呼求。",
+      "key_verse_note_en": "This marks the climax of Job's defense: he metaphorically signs his oath to stand behind his innocence and boldly asks the Almighty to hear and answer him.",
+      "briefing_intro_zh": "这一章是约伯最后的陈述。他站在上帝面前，逐项立下清白誓言，从眼目欲望、善待弱者，到财富、偶像与诚实，一一摊开检视。听的时候，请特别留意他结尾处那份签字画押的沉重呼求。",
+      "briefing_intro_en": "In this chapter, Job delivers his final defense before God. One by one, he swears his innocence regarding lust, deceit, injustice, wealth, idolatry, and hidden sin. As you listen, notice how his solemn oath builds toward a bold, signed plea asking the Almighty to answer him.",
+      "briefing_takeaway_zh": "约伯的祷告提醒我们，真正的信仰不仅在于守住底线，更在于在暗处依然诚实敬畏。当你觉得无处申诉时，也可以像他一样坦诚来到上帝面前。",
+      "briefing_takeaway_en": "Job's oath reminds us that true integrity reaches from our secret thoughts to how we treat the vulnerable. When you feel misunderstood, you can bring your honest plea straight to God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "我的膀臂从羊矢骨折断",
+          "modern_phrase": "我的手臂从手肘折断",
+          "bsb_phrase": "be torn from its socket",
+          "original_term": "קָנֶה (qaneh) — lit. reed/stalk; upper arm bone or elbow socket",
+          "explanation_zh": "1919年和合本沿用了古典医学词汇“缺盆骨”和“羊矢骨”，现代读者往往难以直接理解其所指部位。新译表达为“肩胛”与“手肘”，结合英文BSB的“从关节窝撕裂”，能让人立刻看懂约伯自我起誓时那种极其沉重的画面。",
+          "explanation_en": "The 1919 CUV uses archaic anatomical terms such as \"缺盆骨\" and \"羊矢骨\" that are unfamiliar to most contemporary readers. Modern Chinese \"手肘\" paired with BSB's \"be torn from its socket\" immediately conveys the vivid force of Job's self-curse."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "口便亲手",
+          "modern_phrase": "向它们吻手示敬",
+          "bsb_phrase": "my hand threw a kiss from my mouth",
+          "original_term": "וַתִּשַּׁק יָדִי לְפִי (wattishaq yadi lefi) — hand kissed mouth, a gesture of idolatrous homage",
+          "explanation_zh": "和合本直译为“口便亲手”，字面极其简短，现代读者容易困惑这是什么举动。现代中文译为“向它们吻手示敬”，配合BSB的飞吻动作描写，清楚呈现了古代近东向日月天体致敬的偶像崇拜礼节。",
+          "explanation_en": "The terse 1919 CUV rendering \"口便亲手\" can puzzle modern readers who are unsure what the gesture means. The modern Chinese wording \"向它们吻手示敬\" alongside BSB's \"my hand threw a kiss from my mouth\" clearly reveals the ancient Near Eastern act of idolatrous homage toward the sun and moon."
+        }
+      ]
+    },
+    "32": {
+      "title_zh": "年轻的以利户发声",
+      "title_en": "Young Elihu Breaks His Silence",
+      "summary_zh": "三位朋友再也无法驳倒约伯，于是陷入沉默。一直因年幼而耐心旁听的以利户终于按捺不住，他对约伯自以为义和朋友们的无力反驳都深感恼火。他宣告智慧并非年长者的专利，而是来自全能者的气息，并誓言不偏不倚地说出心里积压已久的话。",
+      "summary_en": "After Job’s three friends fall silent, unable to refute him, a young bystander named Elihu finally steps forward. Burning with anger both at Job for justifying himself rather than God and at the friends for condemning Job without answering his arguments, Elihu declares that true understanding comes from the breath of the Almighty rather than age alone. Bursting with words like a new wineskin, he promises to speak impartially and without flattery.",
+      "context_zh": "约伯与三位朋友的三轮辩论已经彻底陷入僵局。本章开启了一个全新段落，由此前从未露面的年轻人以利户接过话语，展开他对这场争论的评判。",
+      "context_en": "Following three rounds of speeches between Job and his three friends, the conversation has reached an impasse. This chapter opens a new section introducing Elihu, a previously unmentioned young man who begins his address to both the friends and Job.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这节经文道出了以利户敢于打破长幼有序传统、挺身发言的信念基础：真正的悟性并非单靠阅历积累，而是源自上帝赐给人生命里的灵与气息。",
+      "key_verse_note_en": "This verse anchors Elihu’s bold decision to break with custom and speak after his elders: genuine understanding comes not merely from age, but from the spirit and breath of the Almighty within a person.",
+      "briefing_intro_zh": "欢迎来到约伯记第三十二章。三轮辩论后，约伯的朋友哑口无言。这时，一直旁听的年轻人以利户终于站出来。他既恼火约伯，也失望于长辈们，让我们听听他如何打破沉默，谈论智慧真正的来源。",
+      "briefing_intro_en": "Welcome to Job chapter 32. After three exhausting rounds of debate, Job’s friends finally fall silent. Suddenly, a young observer named Elihu steps forward, frustrated with both Job and his elders. Listen closely as he explains why true wisdom comes from God, not just age.",
+      "briefing_takeaway_zh": "以利户提醒我们，智慧不止来自资历，更来自上帝的赐予。而在情绪涌动、急于表达时，我们更需要谨记：真正有分量的言语，始于不偏不倚的诚实。",
+      "briefing_takeaway_en": "Elihu reminds us that genuine insight comes from God rather than status or age alone. And when strong feelings compel us to speak, integrity without flattery matters most. Let us keep listening as he presents his case.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "尊贵的不都有智慧；寿高的不都能明白公平",
+          "modern_phrase": "长者不一定有智慧，年老不一定明白是非",
+          "bsb_phrase": "It is not only the old who are wise, or the elderly who understand justice",
+          "original_term": "רַבִּים (rabbim) — great / many in years",
+          "explanation_zh": "原文的 rabbim 既可指地位“尊贵”，也可指岁数“年长”。和合本沿用古典译法作“尊贵的”与“寿高的”；现代中文译本与 BSB 则依据上下句的同义平行结构，译为“长者”和“年老”，更清晰地贴合以利户关于年龄与智慧的辩论。",
+          "explanation_en": "The Hebrew term rabbim can mean either ‘great’ in rank or ‘many’ in years. While the 1919 CUV followed an older tradition with ‘the noble,’ both cmncbs and BSB translate it in parallel with the next line as ‘the old,’ keeping the focus squarely on Elihu’s contrast between age and wisdom."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "我的胸怀如盛酒之囊没有出气之缝",
+          "modern_phrase": "我里面像盛满了酒，却没有出口",
+          "bsb_phrase": "my belly is like unvented wine",
+          "original_term": "בִּטְנִי כְּיַיִן לֹא־יִפָּתֵחַ (bitni keyayin lo-yippateach) — my belly like unvented wine",
+          "explanation_zh": "和合本使用“盛酒之囊没有出气之缝”这类偏文言的措辞。现代中文译本改为“像盛满了酒，却没有出口”，呼应 BSB 的 unvented wine，更直观地传递出发酵新酒无处宣泄、急欲迸发的紧迫感。",
+          "explanation_en": "The 1919 CUV uses classical literary phrasing (‘my chest is like a wineskin with no air vent’). Both cmncbs and BSB render the Hebrew metaphor more directly, vividly capturing the mounting pressure of fermenting wine with no release."
+        }
+      ]
+    },
+    "33": {
+      "title_zh": "以利户论上帝的唤醒",
+      "title_en": "Elihu on How God Speaks to Humanity",
+      "summary_zh": "以利户直接呼唤约伯倾听，表示自己与约伯同为上帝用泥土所造，无意施加威严或压力。他反驳约伯自称无辜且抱怨上帝沉默的说法，指出上帝其实常借着梦境异象和病痛管教来提醒世人、使其远离骄傲与深坑。他还描述若有一位中保为悔改者代求并备妥赎金，上帝便会怜悯饶恕，使人重获青春活力与光明。",
+      "summary_en": "Elihu calls directly on Job to listen, reassuring him that both are fellow creatures formed from clay and that he brings no terror or heavy pressure. He challenges Job's claim of being blameless and unheard, arguing that God repeatedly speaks through dreams, night visions, and painful discipline to turn people back from pride and the Pit. He concludes that if an angelic mediator intercedes and a ransom is found, God graciously spares the penitent person and restores them to joy and light.",
+      "context_zh": "在约伯与三位老友的辩论结束后，年轻的以利户开始直接向约伯发言。这一章是他的首篇讲论，回应约伯先前自认清白以及抱怨上帝不理会他的话。",
+      "context_en": "After Job's exchanges with his three older friends conclude, the younger speaker Elihu addresses Job directly. This chapter records his opening response to Job's claims of innocence and complaints that God remains silent.",
+      "key_verse_ref": "23-24",
+      "key_verse_note_zh": "以利户描绘在人濒临死亡时，若有一位中保代为出面并带来赎金，上帝就施怜悯使人免下坟墓；这呼应了约伯对中保的渴望，也指向最终在基督里实现的救赎。",
+      "key_verse_note_en": "Elihu envisions a mediator who stands for a dying person with a ransom that spares them from the Pit—echoing Job's longing for an arbiter and pointing forward to the redemption found in Christ.",
+      "briefing_intro_zh": "欢迎来到约伯记第三十三章。年轻的以利户开始直接对约伯说话，强调自己同样是泥土造的。他反驳说上帝并非沉默，而是借着梦境与管教来唤醒人。听听他如何描绘那位带来赎金的中保。",
+      "briefing_intro_en": "Welcome to Job chapter thirty-three. Younger Elihu now speaks directly to Job, reassuring him that both are simply made from clay. He argues that God is not silent, but speaks through dreams and discipline to rescue people. Listen closely as he pictures a mediator who brings a ransom.",
+      "briefing_takeaway_zh": "愿这一章提醒我们，上帝从来没有对人沉默。即使在黑夜的警醒或身体的软弱中，祂仍乐意施行怜悯与救赎，领我们重新得见生命的光明。",
+      "briefing_takeaway_en": "Let this chapter remind us that God is never truly silent. Even through warning dreams or painful seasons, He stands ready to show mercy, redeem our lives, and bring us back into the light.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "上了木狗",
+          "modern_phrase": "戴上脚镣",
+          "bsb_phrase": "feet in the stocks",
+          "original_term": "סַד (sad) — wooden stocks or fetters used to restrain a prisoner's feet",
+          "explanation_zh": "和合本使用的木狗是古代刑具脚镣的旧称，现代读者容易望文生义、产生误解。现代译本的戴上脚镣与英文 feet in the stocks 忠实且直观地还原了约伯感觉自己双脚受拘禁的画面。",
+          "explanation_en": "The 1919 CUV term 'wooden dog' is an obsolete name for wooden leg restraints that confuses modern readers. The modern Chinese rendering 'shackles' and BSB 'feet in the stocks' directly convey Job's complaint of being restrained like a prisoner."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "这竟与我无益",
+          "modern_phrase": "祂却没有按我的罪报应我",
+          "bsb_phrase": "yet I did not get what I deserved",
+          "original_term": "לֹא־שָׁוָה לִי (lo-shavah li) — it was not repaid or requited equally to me",
+          "explanation_zh": "和合本的这竟与我无益容易让人以为悔改者只在计较得失，掩盖了上帝恩待的重点。现代译本与 BSB 更准确地表达了希伯来文按等量报应的含义，凸显上帝没有照人所犯的罪惩罚他。",
+          "explanation_en": "The 1919 CUV phrasing 'this brought me no benefit' can sound as though the singer is merely regretting a bad bargain. Both modern translations capture the Hebrew nuance of equal requital, highlighting God's mercy in not punishing the penitent person as their sin deserved."
+        }
+      ]
+    },
+    "34": {
+      "title_zh": "以利户论上帝的公义",
+      "title_en": "Elihu Defends God’s Justice",
+      "summary_zh": "以利户继续发言，呼唤智慧人一同明辨是非，并指责约伯声称自己清白无辜、上帝却不公道。他强调全能的上帝绝不会作恶或偏袒权贵，而是监察世人每一步、按各人所行的施行审判。最后，他劝诫众人应当在管教中谦卑顺服，并批评约伯的言辞缺乏智慧、近乎悖逆。",
+      "summary_en": "Elihu continues his speech, calling on wise listeners to discern what is right while accusing Job of claiming innocence and questioning God’s fairness. He insists that the Almighty never does wrong or shows partiality, because He sustains all life, sees every step, and holds even rulers accountable while hearing the cry of the poor. In closing, Elihu urges humble acceptance of discipline and argues that Job’s words lack wisdom and multiply rebellion.",
+      "context_zh": "这是约伯记后半段中以利户的继续发言，接续在约伯与三位朋友的辩论之后。他此时呼唤在场的智慧人，一同评判约伯的言辞并捍卫上帝的公义。",
+      "context_en": "Elihu continues his speeches in the latter part of Job, speaking after Job and his older friends have debated his suffering. Here he calls on wise listeners to evaluate Job’s claims and defend God’s justice.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "全章的核心论点：上帝的公义与全能绝不相悖，祂绝不会行恶或颠倒是非。",
+      "key_verse_note_en": "The thesis of Elihu’s entire speech: God’s power and justice are inseparable, and He cannot act wrongly or pervert justice.",
+      "briefing_intro_zh": "欢迎来到约伯记第三十四章。以利户接着上一章的话，邀请在场的智者像品尝食物一样细辨话语。听听他如何反驳约伯的质疑，极力强调上帝绝不会作恶，并留意他话语中哪些地方值得我们深思。",
+      "briefing_intro_en": "Welcome to Job chapter 34. Elihu picks up right where he left off, inviting wise listeners to test words the way the mouth tastes food. As you listen, notice how strongly he defends God’s fairness and impartiality, even as he speaks harshly toward Job.",
+      "briefing_takeaway_zh": "以利户正确地道出上帝绝不偏待人、也垂听困苦者的呼求；但他也误解了约伯的痛苦。信仰提醒我们，坚持真理时，同样需要带着怜悯与耐心。",
+      "briefing_takeaway_en": "Elihu is right that God shows no partiality and hears the cry of the poor, yet he still misreads Job’s pain. True wisdom holds firm to God’s justice while listening with humility and compassion.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "他若专心为己",
+          "modern_phrase": "上帝若决定",
+          "bsb_phrase": "If He were to set His heart to it",
+          "original_term": "שִׂים לֵב (sim lev) — to set one’s heart/mind, decide",
+          "explanation_zh": "1919年和合本直译为“专心为己”，在现代汉语中容易让人误解为上帝自私自利。现代中文译本与BSB将这句希伯来惯用语译为“决定”或“下定决心”，更准确地表达上帝作为造物主拥有掌管生命的主权。",
+          "explanation_en": "The 1919 CUV phrasing literally sounds like “devoting Himself selfishly to Himself,” which can mislead modern readers. Both cmncbs and BSB reflect the Hebrew idiom for deciding or setting one’s mind to act, clarifying that God simply holds sovereign authority over all life."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "他使人安静，谁能扰乱呢？",
+          "modern_phrase": "但祂若保持缄默，谁能定祂有罪？",
+          "bsb_phrase": "But when He remains silent, who can condemn Him?",
+          "original_term": "שָׁקַט (shaqat) / רָשַׁע (rasha) — remain silent / condemn",
+          "explanation_zh": "和合本按早期古译传统译为上帝“使人安静”，与上下文探讨上帝为何看似不介入的论点不太衔接。现代中文译本与BSB依希伯来原文动词译为“保持缄默”与“定祂有罪”，清晰呼应以利户全章为上帝沉默辩护的脉络。",
+          "explanation_en": "Following an older interpretive tradition, the 1919 CUV translates this as God giving people quietness so no one can disturb them. Both cmncbs and BSB render the Hebrew verbs more directly as remaining silent and condemning Him, fitting Elihu’s exact argument about God’s apparent silence."
+        }
+      ]
+    },
+    "35": {
+      "title_zh": "以利户论高天与呼求",
+      "title_en": "Elihu on God Above and Empty Cries",
+      "summary_zh": "以利户反驳约伯在苦难中自以为义、质疑行善有何益处的说法，叫约伯抬头仰望高天。他认为上帝超越万有，人的罪恶或公义只影响世人，并不损益上帝；他又指出受压迫的人虽然呼求，却往往不真心寻找赐人夜间欢唱的创造主，最后指责约伯尽说虚妄无知的话。",
+      "summary_en": "Elihu pushes back against Job's claim to be righteous and his question about whether avoiding sin brings any benefit, pointing him up to the distant heavens. He argues that human wickedness and righteousness affect fellow humans rather than God, observes that oppressed people cry for relief without truly seeking the Maker who gives songs in the night, and concludes by dismissing Job's words as empty and ignorant.",
+      "context_zh": "在约伯记后半段的辩论中，年轻的以利户接着上一章的发言，继续直接回应约伯以及在场的三位朋友。",
+      "context_en": "In this section of the book, the younger speaker Elihu continues his ongoing speech, directly addressing both Job and the three friends present with him.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "在责备声中，这节经文显出动人的亮光：创造我们的上帝不仅高居天上，更能让人在最深的黑夜里唱出盼望之歌。",
+      "key_verse_note_en": "Amid a sharp rebuke, this verse shines with warmth: God our Maker is not merely distant above the clouds, but the One who gives songs of hope in the darkest night.",
+      "briefing_intro_zh": "欢迎来到约伯记第三十五章。年轻的以利户继续发言，他请约伯抬头仰望穹苍，思考人的善恶如何影响上帝，并提醒受压迫的人在呼求中不要忘记寻找创造主。让我们一起聆听这一章。",
+      "briefing_intro_en": "Welcome to Job chapter thirty-five. The young speaker Elihu continues his reply, urging Job to look up to the high heavens and reconsider whether human sin or righteousness touches God. Listen closely as he also describes oppressed people who cry for relief yet rarely ask for their Maker.",
+      "briefing_takeaway_zh": "虽然以利户低估了罪对上帝的冒犯，但他说的那句话仍发人深省：在黑夜的压力里，别只顾呼救，更要寻找那位赐人夜间欢唱的上帝。",
+      "briefing_takeaway_en": "Even though Elihu misses how deeply sin wrongs God, his image lingers with us: in life's darkest nights, do not settle for empty cries, seek the Maker who still gives songs in the night.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "因受能者的辖制便求救",
+          "modern_phrase": "因强权者的压制而求救",
+          "bsb_phrase": "they plead for relief from the arm of the mighty",
+          "original_term": "זְרוֹעַ רַבִּים (zeroa rabbim) — the arm of the mighty",
+          "explanation_zh": "1919年和合本译作“能者的辖制”，在今天中文里“能者”偏中性甚至带褒义，“辖制”也略显书面化。现代译本的“强权者的压制”与BSB的“权势者的膀臂”更准确地传达出希伯来文描绘强权欺压弱者的语气。",
+          "explanation_en": "The 1919 CUV phrase \"control of the capable ones\" sounds somewhat formal and neutral to modern ears. Both the modern Chinese \"oppression of the powerful\" and BSB's \"arm of the mighty\" more vividly capture the Hebrew idiom for harsh, coercive power."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "因恶人的骄傲呼求，却无人答应",
+          "modern_phrase": "因恶人的嚣张而呼求，上帝却不回答",
+          "bsb_phrase": "they cry out, but He does not answer, because of the pride of evil men",
+          "original_term": "וְלֹא יַעֲנֶה (welo ya'aneh) — yet He does not answer",
+          "explanation_zh": "和合本译作“却无人答应”，容易让人误以为只是四周无人理睬。原文动词为单数主语“祂”，现代中文直接点明“上帝却不回答”，与BSB一致，也更清楚地承接第13节“上帝必不垂听虚妄的呼求”。",
+          "explanation_en": "The 1919 CUV wording \"yet no one answers\" blurs who is staying silent. Because the Hebrew verb is singular (\"He does not answer\"), the modern Chinese \"yet God does not answer\" and BSB's \"but He does not answer\" clearly show it is God withholding a reply, leading smoothly into verse 13."
+        }
+      ]
+    },
+    "36": {
+      "title_zh": "苦难管教与神的大能",
+      "title_en": "Discipline in Suffering and God's Majesty",
+      "summary_zh": "以利户继续向约伯陈词，声称自己要替上帝申辩，证明创造主的公义。他指出上帝虽有大能却不藐视人，常借苦难提醒并管教人离开罪恶，同时警告约伯不要因愤怒或不满而偏离正道。最后，他把目光转向云层、雨水、闪电与雷声，赞叹上帝无法测度的伟大与作为。",
+      "summary_en": "Elihu continues his address to Job, claiming to speak truthfully on God's behalf to defend his Maker's justice. He argues that God is mighty yet despises no one, often using affliction to open people's ears to correction, and warns Job not to let resentment turn him toward iniquity. He then lifts Job's gaze to clouds, rain, lightning, and thunder to celebrate God's unsearchable greatness.",
+      "context_zh": "在约伯记的辩论接近尾声时，年轻的以利户仍在向约伯发表演讲，试图回应约伯的申诉并阐述他对苦难与神公义的理解。本章后半段对风暴与雷电的描绘，也渐渐为接下来的高潮铺陈了气氛。",
+      "context_en": "Near the close of the book's human debates, the younger speaker Elihu continues his address to Job, seeking to explain suffering and defend God's justice. His vivid description of the gathering storm in the second half of the chapter builds toward God's own voice later in the book.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "此节概括了以利户本段论证的核心：苦难在神手中不只是惩罚，也可能成为拯救与唤醒人心的途径。",
+      "key_verse_note_en": "This verse sums up Elihu's central claim in this section: in God's hands, affliction is not merely punishment, but a means to rescue people and awaken their ears.",
+      "briefing_intro_zh": "欢迎来到约伯记第三十六章。以利户继续向约伯陈明自己的观点，试图解释苦难背后的管教与意义。请听他如何谈到上帝在患难中开启人的耳朵，并在后半段赞叹雷雨与闪电所彰显的神的伟大。",
+      "briefing_intro_en": "Welcome to Job chapter thirty-six. As Elihu continues speaking to Job, he argues that God does not abandon the righteous in trouble, but uses affliction to instruct and rescue them. Listen as he also turns toward the gathering storm, praising God's unsearchable greatness in rain, lightning, and thunder.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝的智慧与伟大远远超出人的理解。在困境中，我们或许无法看清全部答案，但仍可以静心倾听，仰望那位赐下雨水与恩典的创造主。",
+      "briefing_takeaway_en": "This chapter reminds us that God's greatness is far beyond our grasp. Even when suffering feels baffling, we can stay humble and listen, trusting the Creator who both brings the storm and gives abundant rain.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "与污秽人一样丧命",
+          "modern_phrase": "与庙中的男妓一同夭亡",
+          "bsb_phrase": "among the male shrine prostitutes",
+          "original_term": "קְדֵשִׁים (qedeshim) — male shrine prostitutes",
+          "explanation_zh": "1919年和合本采取较为含蓄的译法，将此词笼统译作“污秽人”；现代中文与BSB则忠实呈现原词在古代近东异教神庙祭仪中的具体所指，使经文对不敬虔者结局的警示更加鲜明。",
+          "explanation_en": "The 1919 CUV respectfully veiled this term with the general phrase “defiled people.” Modern Chinese and the BSB reflect its concrete ancient Near Eastern meaning, sharpening the contrast of how the godless meet an untimely end."
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "他以电光遮手，命闪电击中敌人",
+          "modern_phrase": "祂手握闪电，令它射向目标",
+          "bsb_phrase": "He fills His hands with lightning and commands it to strike its mark",
+          "original_term": "כִּסָּה אוֹר / מַפְגִּיעַ (kissah or / mafgia) — grasping lightning / striking the mark",
+          "explanation_zh": "和合本直译“以电光遮手”，现代读者容易误解为上帝用手遮挡电光；结合BSB与现代中文可见，原文描绘的是上帝像握住武器般手握闪电，并精准差遣它击中指定目标，画面更具力量感。",
+          "explanation_en": "The CUV renders the idiom very literally as “covers his hands with light,” which can sound opaque or confusing today. Both cmncbs and the BSB clarify the vivid storm imagery of God grasping lightning in his hands and directing it to hit its intended mark."
+        }
+      ]
+    },
+    "37": {
+      "title_zh": "驻足沉思上帝的作为",
+      "title_en": "Stand Still and Consider God's Wonders",
+      "summary_zh": "以利户在雷声、闪电、冰雪与暴风之中，向约伯描绘上帝无可测度的威严与作为。他呼吁约伯驻足沉思自然界的奥秘，承认人类因愚昧有限，根本无法与全能者辩论或仰视祂耀眼的光辉。最后他宣告，这位无法测度的上帝充满公义与正直，绝不恃强凌弱，因此人应当存心敬畏，而非自以为聪明。",
+      "summary_en": "Pointing to thunder, lightning, snow, rain, and shifting winds, Elihu portrays God's majestic power over creation as far beyond human grasp. He urges Job to stand still and consider these wonders, confessing that human darkness leaves us unable to argue our case or stare into God's dazzling glory. He concludes that the Almighty is both transcendent and just, never oppressing the weak, and calls people to respond with humble fear rather than pride in their own wisdom.",
+      "context_zh": "这是约伯记中以利户向约伯发表的最后一段讲话的结尾，紧接着上帝就将在下一章亲自发言。他继续借着眼前的风暴与四季气象，回应约伯对上帝公义的质疑。",
+      "context_en": "This chapter concludes Elihu's final speech to Job, coming right before God Himself speaks in the next chapter. Continuing his argument, Elihu uses the language of storm and sky to address Job's questions about God's rule.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这一节精炼地总结了全章的张力：全能者虽然超越人的测度、大有能力，但祂无比正直公义、不恃强凌弱，将敬畏与安息交织在一起。",
+      "key_verse_note_en": "This verse holds together the chapter's central tension: though the Almighty is beyond our reach and exalted in power, His justice and great righteousness ensure He does not oppress.",
+      "briefing_intro_zh": "欢迎来到约伯记第三十七章。这是以利户在风暴来临前的最后一番讲话，他邀请约伯放下争辩，仰望雷电、冰雪与穹苍，静听上帝的威严之声。现在，请放慢脚步，带着敬畏之心，一起来听这一章。",
+      "briefing_intro_en": "Welcome to Job chapter 37. In the closing moments of his speech, Elihu invites Job to pause and listen to the thunder, rain, and wind as reminders of God's awesome majesty and justice. Take a quiet breath, and let us listen together.",
+      "briefing_takeaway_zh": "全能者固然超越我们的测度，却始终公义正直、不恃强凌弱。愿我们像经文说的那样，停下忙碌的脚步，以敬畏与安息的心，静观祂的作为。",
+      "briefing_takeaway_en": "The Almighty is beyond our full understanding, yet He is rich in justice and does not oppress. May we stand still today, setting aside our own pride, to rest in quiet awe of Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "他封住各人的手",
+          "modern_phrase": "使人们停下工作",
+          "bsb_phrase": "He seals up the hand of every man",
+          "original_term": "חָתַם (chatam) — to seal, shut off, or bring to a halt",
+          "explanation_zh": "1919年和合本直译了希伯来文动词，现代读者初读容易困惑“封住手”是什么意思。BSB保留了这一生动的修辞意象，而2022现代中文版则直接点明其含义——大雪与暴雨让农事停摆，使人有机会停下来思想上帝的作为。",
+          "explanation_en": "The 1919 CUV translates the Hebrew verb literally as 'seals up each person's hand,' which can sound cryptic to modern readers. While BSB preserves that vivid Hebrew image, the modern Chinese rendering clarifies its plain sense: heavy rain and snow halt everyday labor so people pause to notice God's work."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "人不得见穹苍的光亮",
+          "modern_phrase": "无人能仰视太阳的强光",
+          "bsb_phrase": "no one can gaze at the sun",
+          "original_term": "אוֹר בָּהִיר (or bahir) — bright, dazzling light",
+          "explanation_zh": "和合本将本节译为乌云遮蔽而看不见天空的光亮，语意较为平淡。现代中文版与BSB更清晰地传达了原文中“耀眼强光”的张力——风吹散云层后，阳光刺眼到无人能够直视，正好引出下一节上帝“可怕的威严”。",
+          "explanation_en": "The 1919 CUV renders this line as clouds merely blocking out the sky's light until the wind clears it away. Both the modern Chinese version and BSB clarify the Hebrew focus on dazzling brightness: once the wind sweeps the clouds aside, the sun is too blinding to stare into, setting up God's awesome majesty in verse 22."
+        }
+      ]
+    },
+    "38": {
+      "title_zh": "旋风中的宏大提问",
+      "title_en": "The Lord Answers from the Whirlwind",
+      "summary_zh": "耶和华从旋风中回答约伯，指出约伯凭有限的认知质疑神的旨意。上帝接连发出宏大的提问，展示自己如何奠立大地根基、约束大海、掌管晨光、雪雹、雷电与星辰的规律，并且亲自喂养洞中的狮子和哀鸣的幼鸦。这整章以恢弘的创造图景提醒约伯，宇宙万物都在造物主的超越大能与细微看顾之中。",
+      "summary_en": "The Lord answers Job out of the whirlwind, challenging him for obscuring God's counsel with words without knowledge. Through a sweeping series of questions, God points to His mastery over the earth's foundations, the sea's boundaries, dawn and darkness, snow and lightning, constellations, and even the feeding of lions and young ravens. The chapter lifts Job's gaze from his own limited perspective to the transcendent power and attentive care of the Creator.",
+      "context_zh": "本章开启了约伯记最后的大段落：在漫长的辩论与自辩之后，耶和华亲自从旋风中开口，向约伯发出第一轮回应。",
+      "context_en": "This chapter opens the book's concluding section as the Lord finally steps in to speak directly to Job out of the whirlwind after the long debates.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这句著名的反问为整章定下基调，温柔而有力地显出人类视野的有限与造物主的永恒主权。",
+      "key_verse_note_en": "This iconic opening question sets the tone for the entire speech, humbly reminding humanity of its finite reach before the eternal Creator.",
+      "briefing_intro_zh": "欢迎收听约伯记第三十八章。经历了漫长的苦难辩论后，上帝终于从旋风中开口回应约伯。请静下心来，跟随一连串宏大的提问，一同凝望造物主如何托住大地、海洋、星辰与万千生灵。",
+      "briefing_intro_en": "Welcome to Job chapter thirty-eight. After long debates about suffering, God finally speaks to Job out of the whirlwind. Take a quiet breath and listen as a breathtaking series of questions invites us to behold the Creator who governs earth, sea, stars, and living creatures.",
+      "briefing_takeaway_zh": "上帝没有逐一解释苦难的细节，而是带领约伯看见自己何等宏大、又何等细致地看顾万物。当我们感到迷茫时，愿这份敬畏带来安息。",
+      "briefing_takeaway_en": "God does not answer every question about suffering directly, yet He reveals a majesty that holds the cosmos and feeds the young ravens. When life feels overwhelming, may that vision bring quiet trust.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "我问你，你可以指示我。",
+          "modern_phrase": "我来提问，你来回答。",
+          "bsb_phrase": "I will question you, and you shall inform Me.",
+          "original_term": "הוֹדִיעֵנִי (hodieni, from יָדַע yada) — make me know, inform me",
+          "explanation_zh": "1919年和合本中的「指示」在当时意为「告知、回答」，但现代读者容易误解为「发出命令」。新译本「你来回答」与BSB的「you shall inform Me」更准确传达了希伯来文动词的本义。",
+          "explanation_en": "In 1919 Chinese, the term rendered here means to tell or inform, though modern readers often mistake it for giving orders. Both the modern Chinese wording and BSB clearly convey the Hebrew imperative meaning 'make me know' or 'answer me.'"
+        },
+        {
+          "verse_ref": "32",
+          "verse_start": 32,
+          "cuv_phrase": "按时领出十二宫",
+          "modern_phrase": "按季节领出星座",
+          "bsb_phrase": "bring forth the constellations in their seasons",
+          "original_term": "מַזָּרוֹת (mazzaroth) — seasonal constellations or star groups",
+          "explanation_zh": "和合本译作「十二宫」，在现代语境中容易让人联想到占星或黄道十二宫的玄学色彩。新译本「星座」与BSB的「constellations」更自然地还原了希伯来文指称按季节运行的星群这一天文意象。",
+          "explanation_en": "The older 1919 rendering 'twelve palaces' can sound obscure or astrological to modern ears. Both the modern Chinese version and BSB clarify that the Hebrew term simply refers to constellations appearing in their appointed seasons."
+        }
+      ]
+    },
+    "39": {
+      "title_zh": "旷野百兽与创造主",
+      "title_en": "Wild Creatures Beyond Human Control",
+      "summary_zh": "上帝继续向约伯发问，接连描绘野山羊、母鹿、野驴、野牛、鸵鸟、战马、鹰隼与秃鹰等野生飞禽走兽。这些受造物各自拥有独特的天性、自由与力量，人类既无法掌控它们，也难以完全理解它们的习性。透过这一连串生动提问，经文显明上帝的智慧与照管远超人的认知范围。",
+      "summary_en": "God continues questioning Job by pointing to wild creatures: mountain goats, deer, the wild donkey, the wild ox, the ostrich, the war horse, the hawk, and the eagle. Each thrives in freedom, instinct, or strength far beyond human control or comprehension. Together, these vivid portraits reveal a Maker whose wisdom and care dwarf human perspective.",
+      "context_zh": "本章延续上帝在旋风中对约伯的首次回应（始于第38章）。在巡视宇宙根基与天象之后，说话者上帝将目光转向地上不被人类驯服的野生动物与飞禽。",
+      "context_en": "This chapter continues God's first speech to Job from the whirlwind, begun in chapter 38. After surveying the foundations of the cosmos, God turns to untamed animals and birds beyond human rule.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "上帝在此亲自宣告，是祂放开野驴的缰绳、赐它旷野为家，凸显造物主对荒野自由生命的直接照管。",
+      "key_verse_note_en": "Here God directly claims credit for releasing the wild donkey and making the wilderness its home, highlighting His active care for untamed life.",
+      "briefing_intro_zh": "欢迎来到约伯记第三十九章。在这一章里，上帝继续温柔而有力地回应约伯，带我们走进人类无法驯服的荒野世界。请留意那些野驴、鸵鸟、战马与高飞的鹰，看看造物主如何以远超我们想象的智慧照管它们。",
+      "briefing_intro_en": "Welcome to Job chapter thirty-nine. Here, God continues answering Job by leading him out into the untamed wilderness. As you listen to these portraits of wild donkeys, ostriches, war horses, and soaring eagles, notice how deeply God delights in and cares for creatures far beyond human control.",
+      "briefing_takeaway_zh": "这个世界并不只围着人的筹算运转。今天当你感到力不从心时，不妨安心信赖那位连野驴和雄鹰都悉心托住的上帝。",
+      "briefing_takeaway_en": "The world does not revolve around human management alone. When life feels beyond your grip today, you can rest in the Maker who faithfully sustains even the wildest creatures in the hills and sky.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "岂是显慈爱的翎毛和羽毛吗？",
+          "modern_phrase": "它岂有白鹳的翎羽？",
+          "bsb_phrase": "feathers of the stork.",
+          "original_term": "חֲסִידָה (chasidah) — stork (related to chesed, loyal kindness)",
+          "explanation_zh": "1919年和合本按词根含义直译为“显慈爱”，容易让现代读者疑惑羽毛为何与慈爱有关。现代中文圣经与BSB都直接译出该希伯来词所指的鸟类“白鹳”，清晰对比鸵鸟与白鹳的翅膀。",
+          "explanation_en": "The 1919 CUV translates the Hebrew root literally as 'showing lovingkindness,' leaving modern readers puzzled over how feathers display mercy. Both cmncbs and BSB render the noun as the bird it names, the stork, clarifying the contrast with the ostrich's wings."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "角每发声，它说呵哈",
+          "modern_phrase": "听到角声，它就发出长嘶",
+          "bsb_phrase": "At the blast of the horn, he snorts with fervor.",
+          "original_term": "הֶאָח (he'ach) — exclamation of triumph or eager excitement ('Aha!')",
+          "explanation_zh": "和合本按字面音义译作“它说呵哈”，虽保留了原文感叹词的色彩，但容易让现代读者觉得像是战马开口说话。现代中文圣经与BSB用“发出长嘶”与“snorts with fervor”自然呈现战马闻声亢奋的嘶鸣。",
+          "explanation_en": "The 1919 CUV renders the Hebrew interjection literally as 'it says Aha,' which preserves the cry of triumph but can sound odd to modern ears, as if the horse were speaking words. Both cmncbs and BSB naturally convey the eager snort and neigh of a horse excited for battle."
+        }
+      ]
+    },
+    "40": {
+      "title_zh": "约伯掩口与巨兽河马",
+      "title_en": "Job’s Silence and the Mighty Behemoth",
+      "summary_zh": "耶和华结束第一轮发言后，约伯谦卑承认自己卑微渺小，用手掩口不再争辩。随后，耶和华再次从旋风中向约伯发出挑战，质问他是否有能力像上帝一样施行公义、制伏骄傲的恶人。最后，上帝指出连人类都无法驯服的巨兽河马，彰显惟有创造主掌管万有。",
+      "summary_en": "After the LORD concludes His first speech, Job humbly admits his insignificance and places his hand over his mouth, refusing to argue further. The LORD then speaks again from the whirlwind, challenging whether Job has the power and glory to enact justice and humble the proud. Finally, God points to the mighty Behemoth, an untamable grass-eating creature, showing that only the Creator rules over all.",
+      "context_zh": "本章承接第三十八至三十九章上帝从旋风中的第一次回应，包含约伯简短而谦卑的答复，以及耶和华围绕公义与创造主权展开的第二轮讲话。",
+      "context_en": "Following God’s first speech from the whirlwind in chapters 38 and 39, this chapter records Job’s brief, humble reply and introduces the LORD’s second speech focusing on divine justice and sovereign power.",
+      "key_verse_ref": "4-5",
+      "key_verse_note_zh": "约伯并未在这里承认自己犯了罪，而是诚实地面对自己在创造主面前的渺小；他曾盼望别人捂口，如今却亲自掩口静默，不再向上帝强辩。",
+      "key_verse_note_en": "Job is not confessing moral guilt here, but honestly admitting his smallness before the Creator; having once told his comforters to cover their mouths, he now silences himself before God.",
+      "briefing_intro_zh": "欢迎来到约伯记第四十章。听完上帝对自然界的提问后，曾经极力申辩的约伯终于安静下来，掩口承认自己的渺小。紧接着，上帝再次从旋风中发出挑战，并带领我们凝视令人敬畏的巨兽河马。",
+      "briefing_intro_en": "Welcome to Job chapter forty. After God’s sweeping tour of creation, Job covers his mouth and admits how small he really is. Yet God speaks again from the whirlwind, challenging Job’s claims of justice and pointing to the untamable strength of Behemoth.",
+      "briefing_takeaway_zh": "约伯没有在这里认罪，却诚实地承认了自己的渺小。面对连人类都无法驯服的河马，上帝提醒我们：唯有那位创造并掌管一切的主，才真正配得执掌公义。",
+      "briefing_takeaway_en": "Job does not confess hidden sin here, yet he honestly admits how small he is. Through the untamable Behemoth, God reminds us that only the Creator has the power to rule with true justice.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "我是卑贱的",
+          "modern_phrase": "我这样卑微",
+          "bsb_phrase": "I am insignificant",
+          "original_term": "קַלֹּתִי (qalloti, from qalal) — to be light, small, insignificant",
+          "explanation_zh": "1919年和合本的“卑贱”在现代汉语中容易让人联想到道德低劣或身份下贱，而约伯并非在认罪。现代译本“我这样卑微”与BSB的“I am insignificant”更贴切地传达了他面对创造主时对自身渺小与分量轻微的清醒认知。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term carries a derogatory nuance of baseness or moral inferiority, even though Job is not confessing sin here. Both the modern Chinese rendering and BSB’s “I am insignificant” more faithfully reflect the Hebrew sense of being small and weightless before the Creator."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "废弃我所拟定的",
+          "modern_phrase": "推翻我的公义",
+          "bsb_phrase": "annul My justice",
+          "original_term": "מִשְׁפָּט (mishpat) — justice, judgment, right governance",
+          "explanation_zh": "和合本将希伯来词“mishpat”译为“我所拟定的”，淡化了全书贯穿的法庭与公义主题。现代译本“推翻我的公义”与BSB的“annul My justice”直截了当地点出核心冲突：约伯是在借质疑上帝的公正治理来证明自己有理。",
+          "explanation_en": "The 1919 CUV translates the Hebrew mishpat vaguely as “what I have drafted/planned,” obscuring the courtroom theme running throughout Job. The modern Chinese wording and BSB’s “annul My justice” clearly restore the legal force of God’s question about overturning His righteous judgment."
+        }
+      ]
+    },
+    "41": {
+      "title_zh": "海怪与造物主的主权",
+      "title_en": "Leviathan and the Creator’s Sovereignty",
+      "summary_zh": "神借一系列反问向约伯表明，无人能捕捉、驯服或买卖凶猛的海怪，更无人敢激怒它。随后经文以震撼的笔触描绘这只鳞甲密封、口吐火焰、搅动深渊、无所畏惧的巨兽。整章的高潮在于第十至十一节的宣告：既然连这受造物都无人敢惹，就更没有人能在万物的主宰面前站立得住，或叫神向他偿还什么。",
+      "summary_en": "Through a cascade of rhetorical questions, God shows Job that no human can hook, tame, bargain with, or even dare to rouse Leviathan. The chapter then paints an awe-inspiring portrait of a fearsome creature with sealed armor, fire-breathing jaws, and power to churn the deep without fear. Its theological center sits in verses 10 and 11: if no one can withstand this creature, no one can stand before the Creator who owns everything under heaven and owes nothing to anyone.",
+      "context_zh": "本章位于《约伯记》末尾神向约伯的回答之中，说话者仍是神自己。继上一章描绘安详稳重的河马之后，神转向这只充满威胁的海怪，继续引导约伯谦卑认识造物主的至高主权。",
+      "context_en": "This chapter continues God’s speech to Job near the close of the book. Moving from the peaceful Behemoth of chapter 40, the Lord now points to the menacing Leviathan to humble Job before the Creator’s absolute authority.",
+      "key_verse_ref": "10-11",
+      "key_verse_note_zh": "这两节揭示了全章真正的重点：神描绘海怪并非为了讲解动物学，而是借由从受造物到造物主的推论，显明天下万物皆属于神，无人能要求神偿还什么。",
+      "key_verse_note_en": "These two verses supply the theological hinge of the entire chapter: the portrait of Leviathan argues from the greater creature to the infinitely greater Creator, reminding Job that everything under heaven belongs to God and no one puts Him in their debt.",
+      "briefing_intro_zh": "欢迎来到《约伯记》第四十一章。神接着上一章的对话，向约伯描绘了令人敬畏的海怪。聆听时，请特别留意第十和第十一节。如果连这只巨兽都无人敢惹，那么创造它的神，又该是何等至高无上呢？",
+      "briefing_intro_en": "Welcome to Job chapter 41. Continuing His speech to Job, God turns from the peaceful Behemoth to the terrifying, untamable Leviathan. As you listen to this vivid portrait of scales, fire, and churning seas, pay close attention to verses 10 and 11, where God reveals the real point of it all.",
+      "briefing_takeaway_zh": "连高傲百兽之王也无法被人驯服，何况创造万物的神呢？放下想替神作主的执念，学会在他面前安心敬畏，才是真正的平安。",
+      "briefing_takeaway_en": "If no human strength can tame Leviathan, who can put God in their debt? Letting go of control before the One who owns everything under heaven brings humble awe and deep rest.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "鳄鱼",
+          "modern_phrase": "海怪",
+          "bsb_phrase": "Leviathan",
+          "original_term": "לִוְיָתָן (liwyāṯān) — Leviathan, unruly sea monster",
+          "explanation_zh": "1919年和合本为了便于理解，将希伯来文音译所指的利维坦译作“鳄鱼”，但这容易让人只联想到现实中的爬行动物。现代中文译本译作“海怪”、BSB保留专名“Leviathan”，更能呼应本章喷火、翻腾深渊的宇宙级混沌意象。",
+          "explanation_en": "The 1919 CUV thoughtfully tried to make the term familiar by rendering it “crocodile,” yet that narrows a mythic sea monster into a single ordinary reptile. Both the modern Chinese “sea monster” and the BSB’s “Leviathan” preserve the awesome cosmic imagery of fire-breathing jaws and churning depths that runs through the entire chapter."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "在它面前的都恐吓蹦跳",
+          "modern_phrase": "恐惧在它前面开路",
+          "bsb_phrase": "dismay leaps before him",
+          "original_term": "דְּאָבָה תָּדוּץ (dǝʾābâ tādûṣ) — dismay/terror leaps forward",
+          "explanation_zh": "和合本的“恐吓蹦跳”用词较生硬，容易读成面对它的人被吓得乱跳。其实原文是将“恐惧”拟人化，现代中文译本“恐惧在它前面开路”与BSB“dismay leaps before him”生动还原了惊惧宛如前导一般伴随海怪而来的诗歌画面。",
+          "explanation_en": "The 1919 CUV wording sounds somewhat awkward and obscures who is acting, as if onlookers were merely hopping in fright. The Hebrew personifies terror itself as a leaping herald, which both the modern Chinese (“fear clears the way ahead of it”) and the BSB (“dismay leaps before him”) bring vividly back to life."
+        }
+      ]
+    },
+    "42": {
+      "title_zh": "约伯的忏悔与恢复",
+      "title_en": "Job's Repentance and Full Restoration",
+      "summary_zh": "约伯谦卑回应耶和华，承认自己先前言论无知，并表示从前只是风闻有神，如今亲眼看见神，因此在尘土和炉灰中忏悔。随后，耶和华责备以利法等三位朋友议论神不如约伯有理，吩咐他们献上燔祭，由约伯为他们祷告。约伯代祷后，耶和华恢复他以前的昌盛，加倍赐给他家产，又赐给他七个儿子和三个女儿，使他得见四代子孙，寿终正寝。",
+      "summary_en": "Job responds humbly to the LORD, acknowledging he spoke of things he did not understand and declaring that though he had only heard of God before, now his eyes have seen Him, leading him to repent in dust and ashes. The LORD then rebukes Eliphaz and his two friends for not speaking accurately about Him as Job did, directing them to offer burnt offerings while Job prays for them. After Job intercedes, the LORD restores his prosperity and doubles his former possessions, grants him seven sons and three daughters, and lets him live 140 more years to see four generations before dying old and full of years.",
+      "context_zh": "这是《约伯记》的最后一章，紧接耶和华向约伯发言之后。前半段由约伯开口回应神，后半段则由叙述者记录神对三位朋友的评断以及约伯晚年的恢复。",
+      "context_en": "This final chapter of Job follows immediately after the LORD finishes speaking to Job. First Job replies humbly to God, and then the narrator records the LORD's verdict on the three friends and the closing restoration of Job's life.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这节经文道出整卷书最深刻的转折：约伯不再只是凭耳闻谈论神，而是在真实遇见神之后，进入更深的敬畏与谦卑。",
+      "key_verse_note_en": "This verse marks the turning point of the entire book: Job moves beyond secondhand knowledge of God to a direct, humbling encounter with Him.",
+      "briefing_intro_zh": "欢迎来到约伯记最后一章，第四十二章。在听完神对他的回应后，约伯终于开口说话。请特别留意他如何从争辩转向谦卑的忏悔，也看看神怎样公正地评断那三位朋友，并为约伯的人生开启意想不到的恢复。",
+      "briefing_intro_en": "Welcome to Job chapter 42, the final chapter of the book. After listening to God's reply, Job finally speaks again. Listen closely as he moves from debate to humble repentance, and notice how God renders a surprising verdict on Job's friends before bringing about restoration.",
+      "briefing_takeaway_zh": "读完这一章，最触动人心的是约伯从风闻到亲眼看见神的转变。神也悦纳他为朋友的代祷，恢复了他的人生。愿我们今天也以诚实谦卑的心亲近神。",
+      "briefing_takeaway_en": "What lingers here is Job's shift from hearing about God to seeing Him. God honors his humble prayer for his friends and restores his prosperity. May we bring that same honesty before God today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "因为你们议论我不如我的仆人约伯说的是。",
+          "modern_phrase": "因为你们对我的议论不如我仆人约伯说的有理。",
+          "bsb_phrase": "For you have not spoken about Me accurately, as My servant Job has.",
+          "original_term": "נְכוֹנָה (nekonah) — right, reliable, accurate",
+          "explanation_zh": "和合本结尾的“说的是”偏向精简的旧白话，现代读者有时容易读得不够透彻。现代中文译本译作“说的有理”，与 BSB 的“accurately”相互呼应，更清楚地表达神是在肯定约伯对神的谈论比朋友更合乎真实。",
+          "explanation_en": "The 1919 CUV ending “说的是” uses terse classical-style wording that can feel understated to modern readers. Rendering it as “说的有理” alongside BSB's “accurately” clarifies that God is affirming Job's honest, truthful words about Him over the friends' flawed claims."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "耶和华就使约伯从苦境转回",
+          "modern_phrase": "耶和华恢复了他以前的昌盛",
+          "bsb_phrase": "the LORD restored his prosperity",
+          "original_term": "שׁוּב שְׁבוּת (shuv shevut) — restore fortunes / reverse adversity",
+          "explanation_zh": "和合本保留了希伯来文习惯语的意象，译作“从苦境转回”，情感十分生动；现代中文译本和 BSB 则直接呈现这个成语的核心含义，让人一眼看出神不仅解除困境，更实际地恢复了他昔日的昌盛与产业。",
+          "explanation_en": "The 1919 CUV captures the evocative flavor of the Hebrew idiom as turning Job back from distress. Modern versions like cmncbs and BSB bring out the idiom's core meaning directly, showing clearly that God restored Job's former prosperity and fortunes."
+        }
+      ]
+    }
+  }
+}

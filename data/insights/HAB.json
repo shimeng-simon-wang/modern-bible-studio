@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "book_id": "HAB",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "当恶人横行、上帝仿佛沉默时，哈巴谷书带领我们从困惑与哀告出发，在主权、圣洁而公义的上帝面前，学会凭信心安然喜乐地等候祂的公义临到。",
+    "big_idea_en": "When evil thrives and God seems silent, Habakkuk moves us from honest lament and hard questions to steadfast trust and joy in the sovereign, holy, and just God who will surely set the world right.",
+    "author_date_zh": "先知哈巴谷（名字传统上意为“拥抱”，也有学者认为源于某种植物名）；成书约在主前608—598年之间，即巴比伦兴起、犹大覆亡前夕。书中并未详述他的生平，但第三章带有圣殿乐理标记的祷告诗显示，他可能与圣殿的祭司或利未诗班有所关联。",
+    "author_date_en": "The prophet Habakkuk (whose name is traditionally linked to \"embrace,\" though some connect it to a plant name), writing around 608–598 BC on the eve of Babylon's rise and Judah's fall. Scripture tells us little about his personal life, though the liturgical and musical notations in chapter 3 suggest he may have been connected with the temple singers or priesthood.",
+    "setting_zh": "哈巴谷生活在主前七世纪末犹大王国风雨飘摇的最后岁月，彼时强盛一时的亚述帝国日渐衰微（尼尼微于主前612年陷落），新兴的新巴比伦帝国（迦勒底人）正在崛起并即将威胁耶路撒冷。在犹大国内，自恶王玛拿西以来积弊深重的偶像崇拜与社会不公，并未因约西亚王的改革而彻底扭转，社会依旧充满强暴、欺压与律法废弛。正是在这种内忧外患、国家存亡岌岌可危的时刻，先知向天发出了对历史与公义的深切叩问。",
+    "setting_en": "Habakkuk ministered during the precarious final decades of Judah in the late seventh century BC, as the once-dominant Assyrian Empire weakened (with Nineveh falling in 612 BC) and the Neo-Babylonian Empire (the Chaldeans) surged to power. Within Judah itself, decades of idolatry and social injustice stretching back to King Manasseh persisted despite King Josiah's reforms, leaving society plagued by violence, oppression, and failing law. Caught between internal corruption and a looming foreign threat, the prophet voiced raw questions about history and divine justice.",
+    "literary_guide_zh": "哈巴谷书在小先知书中独树一帜：它不是先知代替上帝向百姓宣讲，而是先知代替百姓向上帝发出诚实的质疑，展开一场张力十足的对话。全书由三部分巧妙衔接：先知两次激烈的哀告与上帝的回应（1:1—2:5）、针对傲慢压迫者的五重“有祸了”嘲讽式挽歌（2:6—20），以及一首带有“流离歌”和“细拉”等乐理标记的恢宏祷告诗（3章）。阅读时不妨放慢节奏，体会文体如何从困惑质问逐渐转向敬畏与静默，留意上帝呼召先知“观看”与“等待”的伏笔，并将第三章当作一首可吟唱的敬拜诗歌来感受其震撼的画面。",
+    "literary_guide_en": "Habakkuk stands out among the Minor Prophets: rather than delivering God's message to the people, the prophet voices the people's honest struggles to God in a gripping dialogue. The book unfolds in three artful movements: two rounds of tense lament and divine response (1:1–2:5), a fivefold taunt-song of \"woes\" against arrogant oppressors (2:6–20), and a majestic concluding psalm marked with temple musical notations such as \"shigionoth\" and \"selah\" (ch. 3). Read it attentively to trace how the tone shifts from agitated questioning to reverent stillness, notice how God's calls to watch and wait pivot perplexity into praise, and savor chapter 3 as a lyric meant to be sung.",
+    "why_modern_helps_zh": "1919年和合本庄严典雅，百年来滋养了无数信徒，也让“义人必因信得生”等经文深入人心。然而哈巴谷书蕴含密集的希伯来诗歌、辛辣的反讽语气，以及第三章古奥的神显现意象，较偏古典的译法有时会让读者不容易分清对话中说话者的切换与情绪转折。将当代译本（cmncbs）与英文BSB对照阅读，既能借由清晰自然的现代汉语和精准流畅的英文还原先知与上帝之间坦诚直白的问答，也能更鲜明地呈现五重灾歌的讽刺张力与第三章的诗行节奏，与和合本相互印证、相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds an honored place for its dignified rhythm and has etched phrases like \"the righteous shall live by faith\" deep into believers' hearts. Because Habakkuk is packed with compressed Hebrew poetry, biting irony, and archaic theophanic imagery in chapter 3, more classical phrasing can sometimes blur who is speaking or dampen the emotional turns of the dialogue. Reading cmncbs alongside the BSB warmly complements the CUV, pairing natural modern Chinese clarity with crisp, faithful English precision so the candid give-and-take between prophet and God, the stinging force of the woe oracles, and the soaring lines of chapter 3 shine clearly.",
+    "outline": [
+      {
+        "range": "1:1–11",
+        "title_zh": "第一次呼求与回应：犹大的强暴与巴比伦的兴起",
+        "title_en": "First Complaint and Reply: Violence in Judah and Babylon's Rise"
+      },
+      {
+        "range": "1:12–2:5",
+        "title_zh": "第二次呼求与回应：为何借恶人审判，义人必因信得生",
+        "title_en": "Second Complaint and Reply: Judging Through Babylon and Living by Faith"
+      },
+      {
+        "range": "2:6–20",
+        "title_zh": "针对骄傲压迫者的五重灾歌与静默的呼召",
+        "title_en": "Five Woes Against the Proud and a Call to Reverent Silence"
+      },
+      {
+        "range": "3:1–15",
+        "title_zh": "哈巴谷的祷告诗：上帝大能显现施行拯救",
+        "title_en": "Habakkuk's Prayer: A Vision of God's Mighty Deliverance"
+      },
+      {
+        "range": "3:16–19",
+        "title_zh": "终曲：从战兢恐惧转为信心中的喜乐",
+        "title_en": "Conclusion: From Trembling to Defiant Joy in God"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "诚实的哀告与上帝回应的奥秘",
+        "en": "Honest Lament and the Mystery of God's Timing"
+      },
+      {
+        "zh": "上帝超越列国的主权与公义",
+        "en": "God's Sovereignty and Justice Over the Nations"
+      },
+      {
+        "zh": "义人必因信而活",
+        "en": "The Righteous Shall Live by Faithfulness"
+      },
+      {
+        "zh": "从困惑走向敬拜：超越环境的喜乐",
+        "en": "From Perplexity to Worship: Joy Beyond Circumstances"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "先知呼求与惊人回应",
+      "title_en": "The Prophet's Cry and God's Startling Reply",
+      "summary_zh": "哈巴谷先知看到周围充斥着暴力、冲突和不公，律法失效，正义被扭曲，于是坦率地向耶和华呼求，质问上帝为何看似坐视不理。上帝给出令人震惊的回答：祂将兴起凶残暴虐、奉自己力量为神明的迦勒底人来席卷列国、执行审判。这个回答反而让哈巴谷更加困惑，他一方面坚信上帝是从亘古永存、极为清洁的圣者，一方面再次追问上帝为何容忍奸恶的迦勒底人如捕鱼般无情吞灭列国。",
+      "summary_en": "Surrounded by violence, conflict, and paralyzed justice, the prophet Habakkuk cries out to the LORD, asking why He seems silent in the face of wrongdoing. God gives a startling answer: He is raising up the ruthless Chaldeans, a fierce nation that treats its own strength as its god, to sweep across the earth and seize nations. Stunned by this plan, Habakkuk affirms that God is the everlasting, pure Rock who appointed them for judgment, yet pleads to know how God can watch the wicked ruthlessly catch and devour nations like fish in a net.",
+      "context_zh": "这是《哈巴谷书》的开篇，以标题说明这是哈巴谷先知所得的启示，随后展开先知与耶和华的直接对话。第2至4节和第12至17节是哈巴谷的呼求与追问，第5至11节是耶和华亲自作出的回应。",
+      "context_en": "This opening chapter of Habakkuk introduces the prophet's burden or vision and unfolds as a candid dialogue between Habakkuk and the LORD. Habakkuk speaks in verses 2–4 and 12–17, while the LORD responds directly in verses 5–11.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "这一节道出了整章最深沉的信仰张力：哈巴谷坚信上帝本性极为清洁、绝不容忍罪恶，却难以理解祂为何对奸恶之人吞灭比他们公义的人默然不语。",
+      "key_verse_note_en": "This verse captures the central theological tension of the chapter: Habakkuk holds firmly to God's pure hatred of evil while honestly struggling to understand why He remains silent when the wicked devour those more righteous than themselves.",
+      "briefing_intro_zh": "欢迎来到《哈巴谷书》第一章。你是否也曾面对不公，忍不住问上帝在哪里？先知哈巴谷带着这样的痛切呼求走进这一章，而上帝的回应却震撼人心，引出更深的追问。让我们一起聆听这段诚实的对话。",
+      "briefing_intro_en": "Welcome to Habakkuk chapter one. Have you ever looked at injustice around you and wondered why God seems silent? Here, the prophet Habakkuk brings that exact honest cry before the Lord, and God answers in a startling way that raises an even deeper question. Let's listen together.",
+      "briefing_takeaway_zh": "哈巴谷提醒我们，信心并不需要隐藏疑惑。面对难解的现实，我们可以像先知一样，一边信靠从亘古永存、圣洁公义的上帝，一边坦诚向祂倾诉。",
+      "briefing_takeaway_en": "Habakkuk reminds us that real faith does not hide its hardest questions. Even when life feels confusing, we can anchor ourselves in the everlasting, holy God and still bring our honest grief directly to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "律法放松",
+          "modern_phrase": "律法失效",
+          "bsb_phrase": "the law is paralyzed",
+          "original_term": "תָּפוּג תּוֹרָה (tafug torah, from פּוּג / pug) — the law grows numb or paralyzed",
+          "explanation_zh": "在现代汉语里，“放松”容易让人听成态度宽容或松懈，显得语气太轻。现代译本的“失效”和英文的 paralyzed 更准确地传达了希伯来原文的意思，指律法彻底失去力量、陷入瘫痪。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrasing can sound like the law is merely relaxed or lenient. Both the modern Chinese rendering and the BSB capture the sharper force of the Hebrew verb, showing that the law has grown numb and completely lost its power to uphold justice."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "嗤笑一切保障",
+          "modern_phrase": "对一切坚城嗤之以鼻",
+          "bsb_phrase": "laugh at every fortress",
+          "original_term": "מִבְצָר (mibtsar) — fortified city or stronghold",
+          "explanation_zh": "和合本中的“保障”在古代汉语里指堡垒或要塞，但现代读者很容易误解为抽象的“保护”或“制度保证”。现代译本改为“坚城”，配合英文的 fortress，让迦勒底人嘲弄坚固城防的画面一目了然。",
+          "explanation_en": "While the 1919 CUV used a term that historically meant a stronghold, contemporary Chinese readers usually hear it as an abstract guarantee or safeguard. The modern Chinese and BSB renderings restore the concrete military image of a heavily fortified city that the Chaldeans mock."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "等候启示与五祸宣判",
+      "title_en": "Faithful Waiting and Five Woes",
+      "summary_zh": "哈巴谷登上望楼等候神的回应，耶和华吩咐他将关乎结局的启示清楚刻在板上：虽然看似缓慢，终必实现，而义人必靠信心而活。随后，神借着五首“有祸了”的讽刺之歌，审判强暴者的贪婪掠夺、不义之财、流血建城、灌醉羞辱他人与敬拜无生命的偶像。最后，全章在认识神荣耀的知识将充满大地、世人当在祂圣殿前肃静的宣告中收束。",
+      "summary_en": "Habakkuk stands at his guard post to await God’s answer, and the LORD commands him to inscribe the vision plainly on tablets: it will surely come at its appointed time, and the righteous will live by faith. God then pronounces five “woe” taunts condemning the oppressor’s plundering, unjust gain, bloodshed, shaming of neighbors, and trust in lifeless idols. The chapter culminates with the promise that the knowledge of the LORD’s glory will fill the earth, calling all people to silence before Him in His holy temple.",
+      "context_zh": "承接第一章哈巴谷对神为何容许强暴邦国横行的第二次发问（1:12–2:1），先知站在望楼上等候答复；除第一节外，本章均为耶和华亲自宣告的回应。",
+      "context_en": "Following Habakkuk’s second complaint at the close of chapter 1 (1:12–2:1), the prophet takes his station on the ramparts to wait for God’s reply. Apart from verse 1, the LORD Himself is speaking throughout this chapter.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这节经文以简短却有力的对比点出全章核心：骄傲之人心里不正直，而义人必靠信心而活。希伯来文 emunah 兼有信靠与忠信之意，支撑着神的子民在等候中坚守正道。",
+      "key_verse_note_en": "This concise contrast forms the theological heart of the chapter: unlike the crooked heart of the proud, the righteous live by faith. The Hebrew word emunah carries both trust and faithfulness, sustaining God’s people as they wait.",
+      "briefing_intro_zh": "欢迎收听哈巴谷书第二章。上一章先知带着困惑再次向神发问，这一章他登上望楼，安静等待答复。请留意神如何回应他的焦虑，在看似迟延的公义中，向我们宣告恶人的结局，也赐下坚固人心的应许。",
+      "briefing_intro_en": "Welcome to Habakkuk chapter two. After bringing his honest complaints before God, the prophet stations himself on the ramparts to wait for an answer. Listen closely as the LORD responds, reassuring him that justice is right on schedule while pronouncing five solemn warnings against pride, violence, and idols.",
+      "briefing_takeaway_zh": "神并没有立刻解释所有为什么，却清楚保证：邪恶终必自食其果，义人必靠信心而活。愿今天你在等候中，也在祂的圣殿前得享安稳与肃静。",
+      "briefing_takeaway_en": "God does not answer every question of why, yet He promises that evil will fall and the righteous will live by faith. As you wait on Him today, rest quietly before His holy temple.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "迦勒底人自高自大，心不正直",
+          "modern_phrase": "看那骄傲之人，他们心术不正",
+          "bsb_phrase": "Look at the proud one; his soul is not upright",
+          "original_term": "עֻפְּלָה (ʿuppǝlâ) — the puffed-up, proud one",
+          "explanation_zh": "1919年和合本为了帮读者衔接上下文，在这里及第5至6节补译了“迦勒底人”作为主语；现代译本与BSB忠实呈现希伯来原文的泛指说法“骄傲之人”，使这段警戒不仅指向当时的巴比伦，也涵盖一切自高自大、心术不正的压迫者。",
+          "explanation_en": "To help readers follow the historical context, the 1919 CUV supplies 'Chaldeans' here and in verses 5–6. Both cmncbs and BSB preserve the broader Hebrew phrasing ('the proud one'), making the timeless contrast between arrogant oppression and faithful living unmistakably clear."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "咬伤你的岂不忽然起来",
+          "modern_phrase": "你们的债主必突然行动",
+          "bsb_phrase": "Will not your creditors suddenly arise",
+          "original_term": "נֹשְׁכֶיךָ (nōšǝḵêḵā) — biters / interest-charging creditors",
+          "explanation_zh": "希伯来原文的动词既可指“咬”，也可引申为“收取高利贷”。和合本保留了字面意思“咬伤你的”，现代读者容易误以为是字面上的身体攻击；现代译本与BSB直接译出其金融隐喻“债主”，鲜明呼应第6节靠剥削囤积财富的讽刺。",
+          "explanation_en": "The Hebrew root behind this term means both 'to bite' and 'to charge interest.' The 1919 CUV keeps the literal wording ('those who bite you'), which can obscure the financial irony; cmncbs and BSB clarify it directly as 'creditors,' echoing the taunt about exploitative wealth in verse 6."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "敬畏祷告与喜乐信靠",
+      "title_en": "Prayer of Awe and Rejoicing Faith",
+      "summary_zh": "哈巴谷以一首诗篇般的祷告作结，在敬畏中回顾上帝昔日从南方显现、震撼山海、拯救子民与受膏君王的荣耀作为，恳求祂在发怒时仍以怜悯为念。面对即将临到的灾祸，先知虽胆战心惊，仍立定心志静候灾难临到入侵者的日子。最后他宣告，即使一切农牧收成尽数断绝，仍要因拯救他的耶和华欢欣喜乐，并以主为稳行高处的力量。",
+      "summary_en": "Habakkuk concludes with a psalm-like prayer that recalls God's glorious coming, His power over creation, and His deliverance of His people and His anointed, pleading for mercy even in wrath. Though trembling at what he hears, the prophet resolves to wait patiently for the day of distress to fall upon the invaders. In the closing verses, he vows to exult in the Lord even if every harvest and flock fails, trusting God as the strength that keeps his feet steady.",
+      "context_zh": "这是哈巴谷书的最后一章，以一首配合弦乐吟唱的祷告诗回应前文耶和华坐镇圣殿的庄严宣告。先知哈巴谷亲自开口，将先前对公义与苦难的困惑转化为敬畏的赞美与坚定的信靠。",
+      "context_en": "This final chapter closes the book of Habakkuk with a psalm-like prayer accompanied by stringed instruments, answering the Lord's solemn enthronement in His holy temple at the end of chapter 2. Habakkuk himself speaks, turning his earlier struggle into reverent praise and steadfast trust.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "在一切生活倚靠完全归零的假设下，哈巴谷依然选择因拯救他的上帝而喜乐，展现出超越环境的纯粹信心。",
+      "key_verse_note_en": "Even when picturing the total loss of every earthly provision, Habakkuk chooses to rejoice in the God of his salvation, expressing faith anchored in who God is rather than in circumstances.",
+      "briefing_intro_zh": "欢迎收听哈巴谷书第三章，这是整卷书最后、也最动人的一首祷告诗。面对即将临到的管教与动荡，先知没有再质问，而是回想上帝昔日的荣耀与拯救。让我们一起听他如何从颤抖走向安稳的喜乐。",
+      "briefing_intro_en": "Welcome to Habakkuk chapter three, the moving prayer that brings this prophetic book to a close. Standing in awe before God, Habakkuk recalls His past glory and power to save. Listen as the prophet moves from trembling fear to quiet patience and unshakable joy.",
+      "briefing_takeaway_zh": "哈巴谷并没有忽略眼前的匮乏，却选择在耶和华里欢欣。愿今天无论环境如何，你也能在主里得着稳行高处的力量与喜乐。",
+      "briefing_takeaway_en": "Habakkuk does not pretend the loss is painless, yet he chooses to rejoice in the God of his salvation. May the Lord be your strength today, giving you steady footing even on the hardest ground.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "露出他的脚，直到颈项",
+          "modern_phrase": "从头到脚彻底毁灭他",
+          "bsb_phrase": "and stripped him from head to toe",
+          "original_term": "עָרוֹת יְסוֹד עַד־צַוָּאר (arot yesod ad-tzavvar) — laying bare from foundation to neck",
+          "explanation_zh": "和合本照希伯来文直译为露出他的脚直到颈项，中文读者容易感到费解。现代译本将这句描绘彻底倾覆与羞辱的希伯来惯用语意译出来，清楚呈现恶人首领必遭完全毁灭的画面。",
+          "explanation_en": "The 1919 CUV translates the Hebrew image very literally, which reads awkwardly in Chinese. The modern renderings capture the underlying idiom of total exposure and demolition, making the complete downfall of the wicked leader unmistakably clear."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "灾难之日临到，犯境之民上来",
+          "modern_phrase": "灾难临到入侵者的日子",
+          "bsb_phrase": "the day of distress to come upon the people who invade us",
+          "original_term": "לְיוֹם צָרָה לַעֲלוֹת לְעַם יְגוּדֶנּוּ (leyom tzarah la'alot le'am yegudennu) — for the day of distress to rise against the invading people",
+          "explanation_zh": "和合本的分句容易让人误以为先知是在等待灾难来临、同时敌军上来攻击。现代中文译本与BSB忠实还原希伯来文介词关系，明确指出哈巴谷静候的，正是上帝将灾难降在入侵者身上的那一天。",
+          "explanation_en": "The punctuation and phrasing of the 1919 CUV can sound as though Habakkuk is waiting for invaders to attack. Both cmncbs and BSB clarify the Hebrew syntax, showing that he is patiently awaiting the day when distress overtakes the invading nation."
+        }
+      ]
+    }
+  }
+}

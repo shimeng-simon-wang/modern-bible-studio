@@ -1,0 +1,207 @@
+{
+  "version": 2,
+  "book_id": "JON",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "约拿书借着一位逃跑先知与一座悔改之城的戏剧性对比，显明掌管万有的上帝不仅审判罪恶，更渴望向一切真心悔改的人——甚至是我们最难接纳的仇敌——倾注怜悯。",
+    "big_idea_en": "Through the dramatic contrast between a runaway prophet and a repentant city, Jonah reveals that the sovereign Creator who judges wickedness eagerly pours out mercy on all who repent—even those we would least expect or welcome.",
+    "author_date_zh": "书卷未具名，内容记述主前8世纪中叶（约主前755年）北国以色列先知约拿的经历。传统上多将其与约拿本人联系，但也有不少学者认为现今的叙事文本在稍后时期成书，以促使神的子民反思自身的使命与上帝的怜悯。",
+    "author_date_en": "The book is anonymous and centers on the prophet Jonah of northern Israel around the mid-eighth century BC (c. 755 BC). Tradition often links the book to Jonah himself, while many scholars note that its polished final literary form may have been composed somewhat later to challenge God's people regarding their calling and His mercy.",
+    "setting_zh": "约拿在北国以色列王耶罗波安二世（主前793–753年）执政期间担任先知（参王下14:25）；当时以色列疆土扩张、民族主义高涨，灵性却深陷黑暗。亚述帝国的尼尼微虽曾威震近东，但此时正因领导力衰退与边境动荡而陷入短暂低潮，约拿正是在这一时期前往宣告审判与悔改的呼唤。然而这场悔改未能长久扎根：数十年后亚述再度崛起，于主前722年灭亡北国以色列，而尼尼微最终也在主前612年应验先知那鸿的预言，倾覆于巴比伦人之手。",
+    "setting_en": "Jonah prophesied in the northern kingdom of Israel during the reign of Jeroboam II (793–753 BC; see 2 Kings 14:25), an era of rising borders, intense nationalism, and deep spiritual decline. Assyria's great city of Nineveh was temporarily weakened by leadership struggles and frontier resistance, creating the window around 755 BC in which Jonah delivered his warning. That repentance did not endure, however: Assyria reasserted its power, destroyed Samaria in 722 BC, and finally fell to Babylon in 612 BC just as the prophet Nahum later foretold.",
+    "literary_guide_zh": "在小先知书中，约拿书独树一帜：它并非神谕合集，而是一篇结构精巧的散文叙事，中间嵌有一首第2章的感恩诗篇。全书工整地分为两幕（1–2章与3–4章），两幕都以耶和华差遣约拿起头，接着展开出人意料的转折。阅读时请留意作者精湛的反讽与对比：外邦水手和尼尼微全城迅速敬畏悔改，上帝自己的先知却一再逃避、赌气；也请留心反复出现的关键词（如“大”“下去”“怜悯”）。全书结尾没有给出约拿的回答，而是停在上帝温柔却直击人心的反问上——仿佛把镜子转向每位读者。",
+    "literary_guide_en": "Jonah stands out among the Minor Prophets because it is not a collection of prophetic oracles, but a tightly crafted prose narrative surrounding a poetic psalm of thanksgiving in chapter 2. The story unfolds in two symmetrical acts (chapters 1–2 and 3–4), each launched by the Lord's commission to Jonah. As you read, watch for sharp irony and vivid reversals—pagan sailors and the entire city of Nineveh quickly tremble and repent, while God's own prophet flees and sulks—along with deliberate echoes like 'great' and 'went down.' Rather than wrapping up Jonah's story, the book closes with God's searching question, gently turning the mirror toward the reader.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅，陪伴了一代代华人信徒熟记“大鱼”“耶和华发大风”以及第2章深沉动人的祷告，至今仍令人肃然起敬。然而约拿书同时充满明快的叙事节奏、细腻的反讽笔触和情绪饱满的对话。将现代中文译本（cmncbs）与清晰忠实的英文标准译本（BSB）对照阅读，能更直观地看出第2章诗体与前后散文体裁的切换，把握第4章约拿愤懑抱怨与上帝耐心开导之间的语气落差，也能更顺畅地追踪全书反复呼应的关键词，使这部短小却锋利的先知书焕发出鲜活的当代力量。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) brings enduring dignity and beloved cadence to Jonah's story, especially in the solemn phrasing of chapter 2's prayer. Because Jonah relies heavily on crisp dialogue, ironic humor, and brisk narrative turns, reading cmncbs alongside the Berean Standard Bible (BSB) adds helpful clarity without replacing CUV's heritage. Modern phrasing sets the poetry of chapter 2 visibly apart from the surrounding prose, sharpens the emotional tension between Jonah's blunt complaint and God's patient reply in chapter 4, and makes repeated thematic words easier to follow across the whole book.",
+    "outline": [
+      {
+        "range": "1:1–17",
+        "title_zh": "逃离差遣与海上风暴",
+        "title_en": "Fleeing the Call and the Storm at Sea"
+      },
+      {
+        "range": "2:1–10",
+        "title_zh": "鱼腹中的感恩祷告",
+        "title_en": "A Prayer of Thanksgiving from the Great Fish"
+      },
+      {
+        "range": "3:1–10",
+        "title_zh": "再次差遣与尼尼微悔改",
+        "title_en": "A Second Commission and Nineveh's Repentance"
+      },
+      {
+        "range": "4:1–11",
+        "title_zh": "先知的怒气与上帝的怜悯",
+        "title_en": "The Prophet's Anger and God's Compassion"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "上帝超越国界的怜悯与恩典",
+        "en": "God's Mercy Beyond National Borders"
+      },
+      {
+        "zh": "造物主对受造界的绝对主权",
+        "en": "The Creator's Sovereignty Over All Creation"
+      },
+      {
+        "zh": "真实的悔改与神回心转意",
+        "en": "Genuine Repentance and God's Relenting Compassion"
+      },
+      {
+        "zh": "反思狭隘之心与先知的使命",
+        "en": "Confronting Narrow-Heartedness and the Prophetic Call"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "逃避呼召与海上风暴",
+      "title_en": "Jonah Flees and the Storm Rises",
+      "summary_zh": "耶和华呼召约拿前往尼尼微大城警告当地居民，约拿却起身下到约帕港，搭船逃往他施。耶和华在海面掀起狂风巨浪，水手们抽签查出祸端在约拿，便在尽力划船无效、呼求耶和华赦免后，按约拿所说将他抛入海中。海浪立刻平静，众人极其敬畏耶和华，而神也安排了一条大鱼吞下约拿，使他在鱼腹中度过三日三夜。",
+      "summary_en": "The Lord commands Jonah to go to Nineveh and preach against its wickedness, but Jonah flees to Joppa and boards a ship bound for Tarshish. God hurls a violent storm onto the sea; after casting lots to identify Jonah and rowing desperately in vain, the sailors cry out to the Lord for mercy and throw Jonah overboard. The raging sea immediately calms, the terrified sailors worship the Lord, and God appoints a great fish to swallow Jonah for three days and three nights.",
+      "context_zh": "本章是约拿书的开篇，叙述北国以色列先知约拿最初抗拒神的差遣、企图逃离神面前的经历。全章以第三人称叙述，穿插耶和华对约拿的呼召，以及约拿与水手们的对话。",
+      "context_en": "This opening chapter introduces Jonah son of Amittai, a prophet to northern Israel who initially rejects God's commission to warn Nineveh. The narrative unfolds in the third person, featuring the Lord's call and the tense exchanges between Jonah and the ship's crew.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "约拿正是在逃往海上的途中，向水手们宣告耶和华是创造海洋和陆地的天上上帝。这句告白既道出全书的核心神学，也显明他自己逃跑的行为何等矛盾。",
+      "key_verse_note_en": "Even while fleeing God across the water, Jonah confesses that the Lord is the God of the heavens who made both the sea and the dry land. This declaration captures the book's central theme of God's sovereignty while highlighting the irony of Jonah's attempt to escape.",
+      "briefing_intro_zh": "欢迎来到约拿书第一章。耶和华呼召先知约拿前往尼尼微大城，他却转身搭船逃往相反的他施。在这一章里，请留意风暴中的水手与约拿形成了怎样的对比。让我们一起聆听吧。",
+      "briefing_intro_en": "Welcome to Jonah chapter one. When the Lord commands His prophet Jonah to preach against Nineveh, Jonah runs the other way and boards a ship for Tarshish. As you listen, notice the striking contrast between the sleeping prophet and the terrified sailors. Let us hear the story.",
+      "briefing_takeaway_zh": "我们无法逃避创造海洋和陆地的耶和华。哪怕约拿一再躲避，神仍借着风暴唤醒水手的心，并安排大鱼接住了这个叛逆的先知。",
+      "briefing_takeaway_en": "We cannot run from the Lord who made the sea and dry land. Even as Jonah flees, God uses the storm to turn the sailors' hearts and appoints a great fish to hold His wayward prophet.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "甚至船几乎破坏",
+          "modern_phrase": "几乎把船打成碎片",
+          "bsb_phrase": "in danger of breaking apart",
+          "original_term": "חָשַׁב לְהִשָּׁבֵר (chashav lehishaver) — literally threatened to be broken apart",
+          "explanation_zh": "1919年和合本中的「破坏」在现代汉语里多指人为损坏，读起来容易减弱画面感。现代译本与BSB更贴近希伯来语原意，鲜活地展现出巨浪几乎将船体击碎的危急时刻。",
+          "explanation_en": "The 1919 CUV term '破坏' sounds mild and abstract in modern Chinese, often implying vandalism rather than physical wrecking. Both cmncbs and BSB convey the vivid Hebrew imagery of a ship about to be shattered by violent waves."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "竭力荡桨，要把船拢岸",
+          "modern_phrase": "拚命划船，希望把船划向岸边",
+          "bsb_phrase": "rowed hard to get back to dry land",
+          "original_term": "חָתַר (chatar) — to dig in or row hard",
+          "explanation_zh": "和合本「荡桨」「拢岸」属于较古雅的书面表达，当代读者未必一眼看懂。现代译本与BSB用平实的口语重现了希伯来词「用力挖掘」般的划船动作，凸显出水手们拼死不想牺牲约拿的挣扎。",
+          "explanation_en": "The literary CUV phrasing '荡桨' and '拢岸' feels archaic to contemporary readers. The modern renderings clearly capture the forceful Hebrew verb behind rowing hard toward dry land, highlighting the sailors' desperate reluctance to throw Jonah overboard."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "鱼腹中的感恩祷告",
+      "title_en": "Jonah's Prayer from Inside the Fish",
+      "summary_zh": "约拿在鱼腹中向耶和华献上一段如同诗篇般的祷告，回顾自己沉入深海、仿佛置身阴间深处时的呼求与上帝的应允。他将那些信奉虚无神明的人与自己立誓以感谢的声音献祭并还愿作对比，宣告救恩来自耶和华。最后，耶和华命令那条鱼，鱼便把约拿吐到了陆地上。",
+      "summary_en": "From inside the fish, Jonah lifts up a psalm-like prayer to the LORD, recalling how he cried out from the depths of the sea and how God answered and raised his life from the pit. Contrasting those who cling to worthless idols with his own vow of thanksgiving, he declares that salvation is from the LORD. In the end, the LORD commands the fish, and it vomits Jonah onto dry land.",
+      "context_zh": "紧接第一章逃往他施、被抛入海中的经历，本章记录约拿在鱼腹中的祈祷与获救过程。除首尾两节叙述外，全章都是约拿本人向耶和华发出的诗体呼求与赞美。",
+      "context_en": "Following his flight and being cast into the sea in chapter 1, this chapter recounts Jonah's prayer and deliverance from inside the fish. Aside from the brief narrative frame at the beginning and end, the entire chapter is spoken by Jonah to the LORD.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节是全篇祷告乃至整卷约拿书的核心宣告：救恩完全源自耶和华的主动施恩，促使约拿以感恩献祭和还愿作为回应。",
+      "key_verse_note_en": "This verse serves as the climax of Jonah's prayer and a central theme of the book: salvation comes entirely from the LORD, moving Jonah to respond with thankful sacrifice and fulfilled vows.",
+      "briefing_intro_zh": "欢迎来到约拿书第二章。被抛进深海的约拿，最终落进了一条鱼的腹中。在黑暗和绝望的深处，他停下逃跑的脚步，开口向耶和华呼求。请静心聆听这段从深渊发出的祷告。",
+      "briefing_intro_en": "Welcome to Jonah chapter two. After being cast into the deep sea, Jonah finds himself alive inside the fish. In that dark and desperate place, his running finally stops and turns into prayer. Listen closely to this song of deliverance rising from the depths.",
+      "briefing_takeaway_zh": "约拿原本以为自己被赶离了上帝面前，却在最深的海底发现上帝依然垂听他的祷告。无论我们跌得多深，只要回转呼求，救恩依然来自耶和华。",
+      "briefing_takeaway_en": "Jonah feared he had been banished from God's sight, yet in the deepest sea he found that God still hears. No matter how far we sink, when we turn and call out, salvation is from the LORD.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "地的门将我永远关住",
+          "modern_phrase": "大地的门闩把我永远关住",
+          "bsb_phrase": "the earth beneath me barred me in forever",
+          "original_term": "בְּרִיחַ (beriach) — bar, bolt",
+          "explanation_zh": "和合本译作“地的门”，语义略显平淡；现代译本（“门闩”）和BSB（“barred me in”）更准确地还原了希伯来原词指“横闩、门栓”的意象，生动描绘出约拿深感自己被牢牢锁在阴间监牢中的绝望。",
+          "explanation_en": "Where the 1919 CUV simply reads 'gate of the earth,' both cmncbs ('bolts/bars of the earth') and BSB ('barred me in') capture the Hebrew term for heavy locking bars, vividly conveying Jonah's sense of being sealed forever inside the prison of the underworld."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "我心在我里面发昏的时候",
+          "modern_phrase": "我的生命渐渐消逝的时候",
+          "bsb_phrase": "As my life was fading away",
+          "original_term": "נֶפֶשׁ (nephesh) + עָטַף (atap) — life/soul ebbing or fainting away",
+          "explanation_zh": "和合本直译为“我心在我里面发昏”，在现代汉语中容易被误解为单纯的心神恍惚或头晕。其实这里指约拿的生命力在濒死边缘渐渐衰微，现代译本与BSB的表达更贴近原意，也突出了他回转想起耶和华的紧迫感。",
+          "explanation_en": "The 1919 CUV renders this idiom literally as 'when my heart fainted within me,' which can sound like mere dizziness or emotional distress today. Modern translations like cmncbs and BSB make it clear that Jonah's very life was ebbing away on the brink of death, sharpening the urgency of his turning to the LORD."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "尼尼微悔改蒙怜悯",
+      "title_en": "Nineveh Repents and Finds Mercy",
+      "summary_zh": "耶和华再次命令约拿前往尼尼微大城宣告信息，这一次约拿顺服动身，进城走了一天后宣告再过四十天城就要毁灭。令人意想不到的是，从平民到君王，全城都信服上帝，宣告禁食、披上麻衣，并在王的通告下恳切呼求、离开恶道。上帝看见他们真正悔改，便心生怜悯，撤回了原本要降下的灾祸。",
+      "summary_en": "The LORD speaks to Jonah a second time, and Jonah obeys by entering the great city of Nineveh to announce that it will be overturned in forty days. Remarkably, everyone from the greatest to the least believes God, declares a fast, wears sackcloth, and heeds the king's decree to call out earnestly and turn from evil and violence. When God sees their genuine change of actions, He relents from the disaster He had threatened.",
+      "context_zh": "本书在此进入第二部分，再次以上帝呼召约拿开头。叙述者记载耶和华第二次向约拿说话，而这一次约拿顺服前往尼尼微大城。",
+      "context_en": "This chapter opens the second part of the book, echoing God's initial call to Jonah. The narrator recounts the LORD speaking to Jonah a second time, and this time Jonah obeys and goes to Nineveh.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这节经文揭示了全章乃至整卷书的核心张力：上帝并非渴望毁灭仇敌，而是在人真正回转离开恶道时，乐意收回怒气、施予怜悯。",
+      "key_verse_note_en": "This verse captures the heartbeat of the chapter and the book: God responds to genuine turning from evil with compassion, choosing to relent rather than destroy.",
+      "briefing_intro_zh": "欢迎收听约拿书第三章。上帝的话第二次临到约拿，差遣他前往尼尼微大城宣告信息。这一次他顺服动身，口中只有一句简短的警告，却在整座城里掀起了意想不到的回应。请静下心来，一起聆听这一章。",
+      "briefing_intro_en": "Welcome to Jonah chapter three. God's word comes to Jonah a second time, sending him to proclaim a message to the great city of Nineveh. This time Jonah goes, delivering a brief warning with an astonishing response. Let's listen to what happens next.",
+      "briefing_takeaway_zh": "约拿的宣告简短直白，尼尼微却从君王到百姓都披麻禁食、离开恶道。这一章提醒我们，当人真心回转，上帝看见他们的行动，便乐意收回怒气，施予怜悯。",
+      "briefing_takeaway_en": "Jonah's warning is brief, yet Nineveh responds with fasting, sackcloth, and a real turn from evil and violence. When people humbly repent, God sees their actions and chooses to relent with mercy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "尼尼微必倾覆了",
+          "modern_phrase": "尼尼微就要毁灭了",
+          "bsb_phrase": "Nineveh will be overturned",
+          "original_term": "הָפַךְ (haphak) — to overturn, overthrow, or turn upside down",
+          "explanation_zh": "和合本用书面语「倾覆」翻译，在现代中文里略显生硬。现代中文译本译为「毁灭」，直接传达了尼尼微面临覆亡的紧迫警告；BSB 的 'overturned' 则同时保留了希伯来原文的画面感，让人看到这座城即将面临彻底的翻转与倾覆。",
+          "explanation_en": "The 1919 CUV uses the formal, literary word 「倾覆」, which can feel distant to modern Chinese readers. The modern Chinese rendering 「毁灭」 clearly conveys the urgency of impending destruction, while the BSB's 'overturned' faithfully preserves the Hebrew verb's vivid sense of being overthrown or turned completely upside down."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "他就后悔",
+          "modern_phrase": "就心生怜悯",
+          "bsb_phrase": "He relented",
+          "original_term": "נָחַם (nacham) — to relent, feel compassion, or reconsider threatened judgment",
+          "explanation_zh": "和合本的「后悔」在今天容易让人误以为上帝承认自己犯了错或判断失误。现代中文译本的「心生怜悯」与 BSB 的 'He relented' 相呼应，更准确地表达了上帝看见人回转后，出于慈悲主动收回原本宣告的灾祸。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term 「后悔」 often sounds like admitting a mistake or poor foresight. Both the modern Chinese 「心生怜悯」 and the BSB's 'He relented' more clearly express the Hebrew idea that God is moved with compassion and withdraws a threatened judgment when people turn from evil."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "蓖麻与上帝的怜悯",
+      "title_en": "The Plant and God's Compassion",
+      "summary_zh": "上帝不忍心降灾给尼尼微，约拿却因此十分恼怒，承认自己当初逃往他施正是因为知道上帝充满恩典与怜悯，甚至气得求死。他出城在东边搭棚观望，上帝便安排一棵蓖麻为他遮荫，次日又派虫咬死蓖麻并刮起燥热东风，约拿再次绝望求死。上帝借着他对一夜生长的蓖麻尚且爱惜，反问自己岂能不爱惜尼尼微城中十二万多连左右手都分不清的人以及许多牲畜。",
+      "summary_en": "When God relents from bringing disaster on Nineveh, Jonah becomes deeply angry, admitting he originally fled toward Tarshish because he knew God is gracious and compassionate, and he asks to die. He camps east of the city to watch what will happen, so God appoints a vine for shade, then a worm to wither it and a scorching east wind that leaves Jonah faint and wishing for death again. God turns Jonah’s attachment to the overnight plant into a final question: should God not care even more for Nineveh’s more than 120,000 helpless people and many cattle?",
+      "context_zh": "这是约拿书的最后一章，紧接尼尼微悔改后上帝改变心意、收回灾祸的转折，记录了先知约拿与耶和华之间直白而发人深省的对话。",
+      "context_en": "In the closing chapter of Jonah, right after God spares Nineveh, the story shifts to a blunt and searching dialogue between the angry prophet Jonah and the LORD.",
+      "key_verse_ref": "10-11",
+      "key_verse_note_zh": "全书在这一句反问中戛然而止，揭示上帝宁愿怜悯拯救也不愿毁灭的心意，并将思考留给每位读者。",
+      "key_verse_note_en": "The book ends abruptly on this rhetorical question, highlighting God’s eagerness to show compassion rather than destroy and leaving readers to reflect on their own response.",
+      "briefing_intro_zh": "上帝收回了对尼尼微的灾祸后，约拿书迎来意外结局。约拿非但没有欢喜，反而向神恼怒求死。上帝没有严厉斥责，而是借一棵蓖麻给他上了一课。请留意神最后留下的问题。",
+      "briefing_intro_en": "Jonah closes with an unexpected turn. After God relents from disaster, Jonah is not relieved—he is furious enough to wish for death. Instead of simply scolding him, God teaches him with a vine, a worm, and a scorching wind. Listen closely for the book's haunting final question.",
+      "briefing_takeaway_zh": "约拿书停在上帝未完的提问上，没有写约拿的回答。神宁愿施怜悯，也不愿毁灭。这个问题今天也留给我们：蒙受恩典的人，是否愿意像神一样爱惜他人？",
+      "briefing_takeaway_en": "The book ends abruptly on God’s question, leaving Jonah’s answer unspoken. God would rather show compassion than destroy. That same question lingers for us today: having received God’s mercy, will we share His care for others?",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "并且后悔不降所说的灾",
+          "modern_phrase": "不忍心降灾",
+          "bsb_phrase": "One who relents from sending disaster",
+          "original_term": "נִחָם (nacham) — to relent, grieve over, or turn back from disaster",
+          "explanation_zh": "1919年和合本按古义译作「后悔」，现代读者容易误解为上帝犯了错而懊悔；2022现代中文版「不忍心降灾」与BSB的“relents”更准确地传达了希伯来文nacham在怜悯中收回灾祸的本意。",
+          "explanation_en": "The 1919 CUV uses “后悔” (regret), which can sound to modern Chinese readers as if God made a mistake; both the 2022 modern Chinese rendering (“cannot bear to send disaster”) and BSB’s “relents” more clearly convey the Hebrew nacham—God’s compassionate turning away from calamity."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "使其发生高过约拿，影儿遮盖他的头，救他脱离苦楚",
+          "modern_phrase": "迅速地长起来，为约拿遮荫，使他的头免受日晒",
+          "bsb_phrase": "it grew up to provide shade over Jonah’s head to ease his discomfort",
+          "original_term": "רָעָה (ra'ah) — distress, trouble, or discomfort",
+          "explanation_zh": "和合本里的「发生」在现代汉语中通常指事情出现，而非植物生长，「苦楚」也偏书面古奥。现代中文版与BSB用「长起来」和「免受日晒／ease his discomfort」直观还原了蓖麻遮荫解困的画面。",
+          "explanation_en": "In modern Chinese, CUV’s “发生” usually means “to occur” rather than “to grow/sprout,” and “苦楚” sounds overly archaic and severe. The modern Chinese text and BSB clearly capture the sense of the plant growing up to relieve Jonah’s heat and discomfort (Hebrew ra'ah)."
+        }
+      ]
+    }
+  }
+}

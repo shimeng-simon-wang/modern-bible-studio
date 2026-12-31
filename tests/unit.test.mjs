@@ -12,7 +12,38 @@ import {
   upsertPronunciationEntry,
 } from '../server/pronunciation.mjs';
 import { alignChapterVerses } from '../server/db.mjs';
-import { buildWavHeader, computeAudioCacheKey } from '../server/tts.mjs';
+import {
+  VOICE_PRESETS,
+  buildTtsInteractionRequest,
+  buildWavHeader,
+  computeAudioCacheKey,
+  mergeVoiceLists,
+} from '../server/tts.mjs';
+import {
+  buildChapterDramaticScript,
+  inferSpeakerRole,
+  splitVerseQuoteSpans,
+} from '../server/dramatic.mjs';
+import {
+  buildGcsObjectName,
+  fetchFromGcsCache,
+  getGcsCacheConfig,
+  uploadToGcsCache,
+} from '../server/gcs-cache.mjs';
+import {
+  loadAllInsights,
+  loadBookInsights,
+  saveBookInsights,
+} from '../scripts/insights-loader.mjs';
+import {
+  buildChapterPrewarmChunks,
+  parsePrewarmArgs,
+} from '../scripts/prewarm-audio.mjs';
+import {
+  ScriptureAudioEngine,
+  buildMediaSessionMetadata,
+  formatSleepRemaining,
+} from '../src/lib/audioPlayer.ts';
 
 test('USFM parser cleans inline tags, extracts footnotes, and preserves merged verses', () => {
   const sample = `
@@ -120,6 +151,23 @@ test('Pronunciation lexicon replaces TTS-only homophones without modifying displ
   }
 });
 
+test('Expanded Biblical Mandarin lexicon preserves verified core & OT/NT polyphone rules', () => {
+  const sample = '拿俄米和俄备得在迦南，祭司长与长老差遣差役，长子朝见上帝、撒种、弹琴并省察己心，耶稣被钉十字架。';
+  const { spokenText, appliedRules } = applyPronunciationLexicon(sample, 'zh');
+  assert.ok(spokenText.includes('拿鹅米'));
+  assert.ok(spokenText.includes('鹅备得'));
+  assert.ok(spokenText.includes('加南'));
+  assert.ok(spokenText.includes('祭司掌'));
+  assert.ok(spokenText.includes('掌老'));
+  assert.ok(spokenText.includes('掌子'));
+  assert.ok(spokenText.includes('潮见'));
+  assert.ok(spokenText.includes('撒肿'));
+  assert.ok(spokenText.includes('谈琴'));
+  assert.ok(spokenText.includes('醒察'));
+  assert.ok(spokenText.includes('定十字架'));
+  assert.ok(appliedRules.length >= 10);
+});
+
 test('Verse alignment merges corresponding BSB & CUV verses alongside merged cmncbs ranges', () => {
   const rows = [
     { translation: 'cmncbs', verse_start: 1, verse_end: 2, verse_label: '1-2', text: '合并一二节。', heading: '标题', paragraph_break: 1, is_poetry: 0, footnotes_json: null },
@@ -138,14 +186,265 @@ test('Verse alignment merges corresponding BSB & CUV verses alongside merged cmn
   assert.equal(aligned[0].cmncbt, '合併一二節。');
 });
 
-test('WAV header builder and deterministic TTS cache key', () => {
+test('WAV header builder, deterministic cache keys, Voice Design presets, and multi-speaker request builder', () => {
   const hdr = buildWavHeader(48000, 24000, 1, 16);
   assert.equal(hdr.length, 44);
   assert.equal(hdr.toString('ascii', 0, 4), 'RIFF');
   assert.equal(hdr.toString('ascii', 8, 12), 'WAVE');
   assert.equal(hdr.readUInt32LE(40), 48000);
 
+  assert.ok(VOICE_PRESETS.some((v) => v.id === 'voice_lce9ffuevaxv'), 'Flagship Voice Design narrator must be configured');
+  assert.ok(VOICE_PRESETS.some((v) => v.id === 'Sulafat'), 'Prebuilt Sulafat voice must remain available');
+
+  const merged = mergeVoiceLists(
+    [{ id: 'voice_lce9ffuevaxv', label: 'A' }],
+    [{ id: 'voice_lce9ffuevaxv', label: 'Dup' }, { id: 'voice_extra', label: 'B' }],
+  );
+  assert.equal(merged.length, 2);
+
   const k1 = computeAudioCacheKey({ model: 'm', voice: 'Sulafat', style: 'calm', spokenText: '拿鹅米' });
   const k2 = computeAudioCacheKey({ model: 'm', voice: 'Sulafat', style: 'calm', spokenText: '拿俄米' });
   assert.notEqual(k1, k2);
+
+  const singleReq = buildTtsInteractionRequest({
+    model: 'gemini-3.8-flash-lite-tts',
+    voice: 'voice_lce9ffuevaxv',
+    style: 'warm narration',
+    spokenText: '平安。',
+    stream: true,
+  });
+  assert.ok(Array.isArray(singleReq.generation_config.speech_config));
+  assert.equal(singleReq.generation_config.speech_config[0].voice, 'voice_lce9ffuevaxv');
+  assert.equal(singleReq.response_format.mime_type, 'audio/l16');
+
+  const turns = [
+    { speaker: 'Narrator', text: '波阿斯对路得说：', style: 'calm' },
+    { speaker: 'Boaz', text: '“女儿啊，听我说。”', style: 'noble' },
+  ];
+  const speakers = [
+    { speaker: 'Narrator', voice: 'voice_lce9ffuevaxv' },
+    { speaker: 'Boaz', voice: 'voice_ec7iun0e8cyo' },
+  ];
+  const multiReq = buildTtsInteractionRequest({
+    model: 'gemini-3.8-flash-tts',
+    turns,
+    speakers,
+    stream: false,
+    serviceTier: 'flex',
+  });
+  assert.deepEqual(multiReq.generation_config.speech_config, { speakers });
+  assert.equal(multiReq.input[0].content.length, 2);
+  assert.equal(multiReq.input[0].content[0].annotations[0].speaker, 'Narrator');
+  assert.equal(multiReq.input[0].content[1].annotations[0].speaker, 'Boaz');
+  assert.equal(multiReq.service_tier, 'flex');
+
+  const km1 = computeAudioCacheKey({ model: 'gemini-3.8-flash-tts', speakers, turns });
+  const km2 = computeAudioCacheKey({ model: 'gemini-3.8-flash-tts', speakers, turns });
+  assert.equal(km1, km2);
+  assert.notEqual(km1, k1);
 });
+
+test('Dramatic script builder preserves 100% verbatim Scripture text and maps multi-voice roles cleanly', () => {
+  const sampleVerses = [
+    {
+      verseStart: 8,
+      verseEnd: 8,
+      verseLabel: '8',
+      cmncbs: '拿俄米对两个儿媳说：“你们各自回娘家去吧！”',
+      bsb: 'Then Naomi said to her two daughters-in-law, "Go back, each of you, to your mother\'s home."',
+    },
+    {
+      verseStart: 16,
+      verseEnd: 16,
+      verseLabel: '16',
+      cmncbs: '路得说：“不要逼我撇你而去，你去哪里，我就去哪里。”',
+      bsb: 'But Ruth replied, "Do not urge me to leave you or to turn from following you."',
+    },
+  ];
+
+  const { spans } = splitVerseQuoteSpans(sampleVerses[0].cmncbs);
+  assert.equal(spans.map((s) => s.text).join(''), sampleVerses[0].cmncbs);
+  assert.equal(inferSpeakerRole('拿俄米对两个儿媳说：', { bookId: 'RUT', lang: 'zh' }), 'Naomi');
+  assert.equal(inferSpeakerRole('耶稣回答说：', { bookId: 'JHN', lang: 'zh' }), 'Jesus');
+
+  const script = buildChapterDramaticScript({
+    bookId: 'RUT',
+    chapter: 1,
+    verses: sampleVerses,
+    lang: 'zh',
+  });
+  assert.equal(script.hasDialogue, true);
+  assert.ok(script.cast.length >= 3, 'Expected Narrator + Naomi + FemaleSpeaker cast');
+  assert.ok(script.cast.some((c) => c.voice === 'voice_lce9ffuevaxv'));
+  assert.ok(script.cast.some((c) => c.voice === 'voice_c3xnhygcxzz1'));
+
+  // Verify zero dropped/altered words across all turns
+  const reconstructed = script.chunks
+    .flatMap((c) => c.turns.map((t) => t.text))
+    .join('')
+    .replace(/\s+/g, '');
+  const expected = sampleVerses
+    .map((v) => v.cmncbs)
+    .join('')
+    .replace(/\s+/g, '');
+  assert.equal(reconstructed, expected);
+});
+
+test('Per-book insights loader persists, sorts chapters, and overlays cleanly over legacy JSON', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mbs-insights-'));
+  const legacyFile = path.join(tmpDir, 'legacy.json');
+  const insightsDir = path.join(tmpDir, 'insights');
+  try {
+    fs.writeFileSync(
+      legacyFile,
+      JSON.stringify({
+        books: { RUT: { big_idea_zh: 'legacy-ruth' }, GEN: { big_idea_zh: 'legacy-gen' } },
+        chapters: { 'RUT:1': { title_zh: 'legacy-ruth-1' } },
+      }),
+    );
+
+    saveBookInsights(
+      'GEN',
+      {
+        model: 'gemini-helium',
+        intro: { big_idea_zh: 'fresh-gen' },
+        chapters: { '2': { title_zh: 'ch2' }, '1': { title_zh: 'ch1' } },
+      },
+      insightsDir,
+    );
+
+    const loadedGen = loadBookInsights('GEN', insightsDir);
+    assert.deepEqual(Object.keys(loadedGen.chapters), ['1', '2']);
+    assert.equal(loadedGen.intro.big_idea_zh, 'fresh-gen');
+
+    const all = loadAllInsights({ insightsDir, legacyPath: legacyFile });
+    assert.equal(all.books.GEN.big_idea_zh, 'fresh-gen');
+    assert.equal(all.books.RUT.big_idea_zh, 'legacy-ruth');
+    assert.equal(all.chapters['GEN:1'].title_zh, 'ch1');
+    assert.equal(all.chapters['RUT:1'].title_zh, 'legacy-ruth-1');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('Optional GCS cache helpers stay disabled without bucket and write-through cleanly when configured', async () => {
+  assert.equal(getGcsCacheConfig({}).enabled, false);
+  const env = {
+    AUDIO_CACHE_GCS_BUCKET: 'test-bible-audio-bucket',
+    AUDIO_CACHE_GCS_PREFIX: 'tts-v1/',
+    AUDIO_CACHE_GCS_TOKEN: 'fake-test-token',
+  };
+  assert.equal(getGcsCacheConfig(env).enabled, true);
+  assert.equal(buildGcsObjectName('abc123', 'mp3', env), 'tts-v1/abc123.mp3');
+
+  const tmpCache = fs.mkdtempSync(path.join(os.tmpdir(), 'mbs-gcs-'));
+  try {
+    const fakeMp3 = Buffer.alloc(512, 0x49);
+    let uploadedUrl = '';
+    const mockFetch = async (url, init = {}) => {
+      if (init.method === 'POST') {
+        uploadedUrl = url;
+        return { ok: true, status: 200 };
+      }
+      return {
+        ok: true,
+        status: 200,
+        arrayBuffer: async () => fakeMp3.buffer.slice(fakeMp3.byteOffset, fakeMp3.byteOffset + fakeMp3.byteLength),
+      };
+    };
+
+    const hit = await fetchFromGcsCache('abc123', tmpCache, { env, fetchImpl: mockFetch });
+    assert.ok(hit);
+    assert.equal(hit.source, 'gcs');
+    assert.equal(hit.mimeType, 'audio/mpeg');
+    assert.ok(fs.existsSync(hit.filePath));
+
+    const uploaded = await uploadToGcsCache('abc123', hit.filePath, 'audio/mpeg', { env, fetchImpl: mockFetch });
+    assert.equal(uploaded, true);
+    assert.ok(uploadedUrl.includes('test-bible-audio-bucket'));
+  } finally {
+    fs.rmSync(tmpCache, { recursive: true, force: true });
+  }
+});
+
+test('Prewarm CLI argument parser and chunk builder match server TTS cache keys exactly', () => {
+  const opts = parsePrewarmArgs([
+    '--books=RUT,ROM',
+    '--chapters=PSA:23',
+    '--mode=zh,briefing',
+    '--model=gemini-3.8-flash-lite-tts',
+    '--voice=voice_lce9ffuevaxv',
+    '--tier=flex',
+  ]);
+  assert.deepEqual(opts.targets, ['RUT', 'ROM', 'PSA:23']);
+  assert.deepEqual(opts.modes, ['zh', 'briefing']);
+  assert.equal(opts.tier, 'flex');
+
+  const mockChapter = {
+    book: { id: 'RUT', name_zh_hans: '路得记' },
+    chapter: 1,
+    curatedSummary: {
+      title_zh: '患难见真情',
+      briefing_intro_zh: '这一章讲述拿俄米与路得的故事。',
+      briefing_takeaway_zh: '愿我们持守忠贞之爱。',
+    },
+    verses: [
+      { verseStart: 1, verseEnd: 1, verseLabel: '1', cmncbs: '拿俄米住在摩押。', bsb: 'Naomi lived in Moab.' },
+      { verseStart: 2, verseEnd: 2, verseLabel: '2', cmncbs: '城里的长老聚集。', bsb: 'The elders gathered.' },
+    ],
+  };
+
+  const chunks = buildChapterPrewarmChunks(mockChapter, {
+    modes: ['zh', 'briefing'],
+    model: 'gemini-3.8-flash-lite-tts',
+    voice: 'voice_lce9ffuevaxv',
+  });
+  // 1 grouped verse chunk + intro + outro (deduped across zh & briefing!)
+  assert.equal(chunks.length, 3);
+  const verseChunk = chunks.find((c) => c.label.includes('RUT 1:1-2'));
+  assert.ok(verseChunk);
+  assert.ok(verseChunk.spokenText.includes('拿鹅米'), 'Pronunciation lexicon must be applied identically');
+  assert.ok(verseChunk.spokenText.includes('掌老'), 'Polyphone fix must be applied identically');
+
+  const preset = VOICE_PRESETS.find((v) => v.id === 'voice_lce9ffuevaxv');
+  const serverKey = computeAudioCacheKey({
+    model: 'gemini-3.8-flash-lite-tts',
+    voice: 'voice_lce9ffuevaxv',
+    style: preset.defaultStyle,
+    spokenText: verseChunk.spokenText,
+  });
+  assert.equal(verseChunk.cacheKey, serverKey, 'Prewarm cache key MUST match server/tts.mjs key byte-for-byte');
+});
+
+test('Media Session metadata builder and Sleep Timer state transitions work cleanly', () => {
+  assert.equal(formatSleepRemaining(null), '');
+  assert.equal(formatSleepRemaining(0), '');
+  assert.equal(formatSleepRemaining(65), '1:05');
+  assert.equal(formatSleepRemaining(900), '15:00');
+
+  const meta = buildMediaSessionMetadata(
+    { id: 's1', label: '路得记 1:16-17', text: '', lang: 'zh' },
+    { title: '路得记 第1章 · Ruth 1', album: '路得记 (Ruth) · Modern Bible Studio' },
+    '诗意叙事女声',
+  );
+  assert.equal(meta.title, '路得记 1:16-17');
+  assert.ok(meta.artist.includes('诗意叙事女声'));
+  assert.equal(meta.album, '路得记 (Ruth) · Modern Bible Studio');
+  assert.equal(meta.artwork[0].src, '/icon.svg');
+
+  const emitted = [];
+  const engine = new ScriptureAudioEngine((st) => emitted.push(st));
+  engine.setSleepTimer('15m');
+  const latest15 = emitted[emitted.length - 1];
+  assert.equal(latest15.sleepTimerMode, '15m');
+  assert.ok(latest15.sleepRemainingSec >= 898 && latest15.sleepRemainingSec <= 900);
+
+  engine.setSleepTimer('chapter');
+  assert.equal(emitted[emitted.length - 1].sleepTimerMode, 'chapter');
+  assert.equal(emitted[emitted.length - 1].sleepRemainingSec, null);
+
+  engine.setSleepTimer('off');
+  assert.equal(emitted[emitted.length - 1].sleepTimerMode, 'off');
+  engine.stop();
+});
+

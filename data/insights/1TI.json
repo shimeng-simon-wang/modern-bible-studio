@@ -1,0 +1,290 @@
+{
+  "version": 2,
+  "book_id": "1TI",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "使徒保罗嘱托年轻同工提摩太站稳立场、纠正以弗所教会的错谬教导，并在祈祷、领袖与人际关系上重建秩序，好让教会在真道与敬虔中成为稳固的神家。",
+    "big_idea_en": "Paul commissions his trusted delegate Timothy to confront false teaching, establish faithful leadership, and restore godly conduct so the church in Ephesus thrives as the household of God.",
+    "author_date_zh": "早期希腊语教父与教会传统一致确认使徒保罗为作者；写作时间约在公元62至65年，即保罗首次在罗马被软禁（公元60至62年）获释之后。虽然近现代部分学者因文风与用词差异对作者身份提出疑问，但这些差异完全可以由保罗晚年牧会处境的不同、书信对象的特殊需要，或代笔秘书的不同来合理解释。",
+    "author_date_en": "The Apostle Paul, writing around AD 62–65 after his release from his first Roman house arrest (AD 60–62). Although some modern scholars question Pauline authorship due to shifts in style and vocabulary, early Greek-speaking church fathers unanimously affirmed it, and those differences naturally fit a later phase of ministry, specific local crises, or the use of a different scribe (amanuensis).",
+    "setting_zh": "保罗曾在第三次宣教旅程中于以弗所事奉三年（约公元53至56年），后来在米利都与当地长老告别时，便已预警教会内部将出现引人偏离真道的假教师（徒20:29–31）。几年后，这一隐忧果然浮现：一些以律法教师自居的人散布虚妄言论，搅扰信徒家庭，甚至把敬虔当作谋利的工具。在罗马获释后，保罗将整顿以弗所教会的重任托付给亲信同工提摩太，并写下此信作为牧养与护教的指南。",
+    "setting_en": "Paul had invested three formative years in Ephesus (around AD 53–56) and later warned the city’s elders at Miletus that disruptive teachers would arise from within their own ranks (Acts 20:29–31). That warning soon became reality: self-styled teachers of the law were unsettling households, distorting community relationships, and treating godliness as a path to financial gain. Following his release from Roman imprisonment, Paul left his trusted coworker Timothy in Ephesus to address these crises and wrote this letter to guide him.",
+    "literary_guide_zh": "这是一封写给特定同工、同时旨在坚固全教会的书信（常与《提摩太后书》《提多书》合称“教牧书信”）。全书结构首尾呼应：开篇与结尾直面假教师的威胁（1:3–20；6:2b–21），中间环绕“神家中的行事准则”展开，涵盖祷告、领袖资格、提摩太的榜样以及对长幼、寡妇、长老和主仆的关顾。阅读时不妨以3:14–16为全书的钥匙，看清所有规范背后的福音根基；同时留意反复出现的“这话是可信的”这一稳重句式，以及穿插其中的赞美诗与信仰告白（如1:17、3:16、6:15–16），体会保罗如何在纠正错谬时始终将人引向对基督的敬拜。",
+    "literary_guide_en": "1 Timothy is an apostolic pastoral letter addressed personally to Timothy yet crafted to strengthen the whole congregation. Its structure forms a thoughtful frame: warnings about false teachers open and close the letter (1:3–20; 6:2b–21), surrounding practical guidance on prayer, leadership, and community relationships. Read 3:14–16 as the interpretive anchor that ties every instruction to God’s household and the gospel, and watch for Paul’s recurring refrain (“This is a trustworthy saying”) alongside embedded hymns and confessions (such as 1:17, 3:16, and 6:15–16) that root church order in worship.",
+    "why_modern_helps_zh": "1919年《和合本》以庄重凝练的文字，深深塑造了华人教会对“敬虔”“真道”“美好的仗”等词的记忆，至今仍值得敬重与对照。不过，《提摩太前书》包含不少紧凑的希腊文长句、对假教师微妙的辨析，以及密集的领袖品格与群体伦理清单；将《当代译本》（cmncbs）与《Berean Standard Bible》（BSB）并读时，其中的逻辑层次与语气转折便格外清晰。现代译本更贴切地区分了教会的具体职分、寡妇与家庭成员的处境，也更直观地呈现了保罗对比贪婪与知足的修辞张力，以及嵌入书信中的诗歌段落，帮助读者兼顾保罗严正的关切与他如父如师的温暖嘱咐。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) holds a deeply honored place for its dignified, memorable phrasing of core expressions like godliness, sound teaching, and the good fight of faith. Yet 1 Timothy weaves together long Greek sentences, subtle contrasts with false teachers, densely packed qualification lists, and lyrical confessions of faith. Pairing Biblica’s Open Chinese Contemporary Bible (cmncbs) with the Berean Standard Bible (BSB) clarifies those sentence structures, sharpens distinctions in household and leadership roles, and brings out the poetic cadence of quoted hymns like 3:16—letting readers hear both Paul’s firm pastoral urgency and his fatherly warmth alongside the familiar CUV.",
+    "outline": [
+      {
+        "range": "1:1–20",
+        "title_zh": "问安与制止异端的嘱托",
+        "title_en": "Greeting and the Charge to Confront False Teachers"
+      },
+      {
+        "range": "2:1–3:13",
+        "title_zh": "神家中的祷告、秩序与领袖准则",
+        "title_en": "Prayer, Order, and Leadership in God’s Household"
+      },
+      {
+        "range": "3:14–4:16",
+        "title_zh": "教会的使命与提摩太的职分",
+        "title_en": "The Church’s Calling and Timothy’s Ministry"
+      },
+      {
+        "range": "5:1–6:2a",
+        "title_zh": "关顾群体与彼此尊重的规范",
+        "title_en": "Relating Wisely to Every Group in the Community"
+      },
+      {
+        "range": "6:2b–21",
+        "title_zh": "警戒贪财与最后的忠告",
+        "title_en": "Warnings Against Greed and Final Charges"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "纯正教义与警戒异端",
+        "en": "Sound Doctrine and Guarding Against False Teaching"
+      },
+      {
+        "zh": "神家中的秩序与忠心领袖",
+        "en": "Order and Faithful Leadership in God’s Household"
+      },
+      {
+        "zh": "敬虔生活与跨世代的彼此关顾",
+        "en": "Godly Conduct and Mutual Care Across Generations"
+      },
+      {
+        "zh": "知足的心与正确看待财富",
+        "en": "Contentment and the Right View of Wealth"
+      },
+      {
+        "zh": "基督作为独一中保与福音的荣耀",
+        "en": "Christ as the One Mediator and the Glory of the Gospel"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "坚守正道与蒙恩见证",
+      "title_en": "Sound Teaching and Amazing Mercy",
+      "summary_zh": "保罗首先提醒提摩太禁止以弗所教会中偏离正道的教导与无谓争论，指出命令的真正目的是出于清洁之心与无伪信心的爱，并阐明律法与福音的合宜关系。接着，他深情回顾自己曾亵渎和迫害信徒，却因基督耶稣丰盛的怜悯与忍耐而蒙恩得救、受托事奉。最后，他勉励提摩太持守信心和无愧的良心，打那美好的仗。",
+      "summary_en": "Paul opens by instructing Timothy to silence false teachings, myths, and endless genealogies in Ephesus, stressing that the goal of instruction is love flowing from a pure heart, a clear conscience, and a sincere faith, while clarifying the proper use of the law alongside the gospel. He then testifies that although he was once a blasphemer, persecutor, and violent man, Christ Jesus showed him immense mercy and patience as the worst of sinners. Finally, he charges Timothy to hold fast to faith and a good conscience to fight the good fight, warning against those like Hymenaeus and Alexander who abandoned conscience.",
+      "context_zh": "这是提摩太前书的开篇，保罗在前往马其顿后，致信留在以弗所牧养教会的属灵儿子提摩太，嘱咐他如何应对教会内的偏差教导。",
+      "context_en": "This opening chapter of 1 Timothy is written by Paul to Timothy, his true child in the faith left in Ephesus as Paul departed for Macedonia, instructing him to confront false teaching in the church.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "这句千真万确、完全可信的话，道出了本章的核心：基督耶稣降世是为要拯救罪人。保罗以自己这个“罪魁”的经历，印证了主耶稣无限的怜悯与忍耐。",
+      "key_verse_note_en": "This trustworthy saying states the heart of the chapter: Christ Jesus came into the world to save sinners. Paul points to his own rescue as the worst of sinners to prove Christ’s patience and mercy.",
+      "briefing_intro_zh": "欢迎来到提摩太前书第一章。保罗致信留在以弗所的提摩太，嘱咐他抵挡虚空的争论、持守出于真爱的教导，也深情回顾自己蒙主怜悯的经历。让我们静下心来，一同聆听这段充满恩典与力量的开篇。",
+      "briefing_intro_en": "Welcome to 1 Timothy chapter one. In this opening letter to Timothy in Ephesus, Paul urges him to silence divisive speculation and focus on love from a sincere faith, then shares his own story of receiving mercy from Christ. Let us listen with open hearts.",
+      "briefing_takeaway_zh": "听完这一章，也许最打动人心的是保罗的谦卑与感恩。无论过去如何，基督耶稣降世正是为了拯救罪人，愿这份恩典成为你持守信心与无愧良心的力量。",
+      "briefing_takeaway_en": "As we finish this chapter, remember Paul’s humble testimony: Christ Jesus came into the world to save sinners. May that overflowing grace and patience strengthen you to hold firmly to faith and a clear conscience.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "并不发明神在信上所立的章程",
+          "modern_phrase": "无法帮助人凭信心认识上帝的计划",
+          "bsb_phrase": "rather than the stewardship of God’s work, which is by faith",
+          "original_term": "οἰκονομία (oikonomia) — stewardship, administration, or God's plan",
+          "explanation_zh": "1919年和合本中的“发明”在当时指“阐明、显明”，“章程”指“管理与计划”，今天读者容易误以为是现代汉语里的“创造”和“规章”。现代译本与BSB将希腊文 οἰκονομία 清晰地译为“上帝的计划”或“God’s work”，更忠实地传达了保罗看重凭信心领受上帝救恩安排的意思。",
+          "explanation_en": "In the 1919 CUV, the archaic phrasing “发明…章程” sounds to modern Chinese readers like inventing rules rather than grasping a divine plan. Rendering Greek οἰκονομία as “上帝的计划” (God’s plan) and “the stewardship of God’s work” respectfully clarifies that Paul is contrasting futile debates with faithful participation in God’s work."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "这话是可信的，是十分可佩服的",
+          "modern_phrase": "这句话千真万确、完全可信",
+          "bsb_phrase": "This is a trustworthy saying, worthy of full acceptance",
+          "original_term": "πάσης ἀποδοχῆς ἄξιος (pasēs apodochēs axios) — worthy of full acceptance",
+          "explanation_zh": "和合本“佩服”在早期白话里有“心悦诚服地接受”之意，但现代汉语里常指仰慕某个人，用来形容一句话略显生硬。现代译本的“完全可信”配合BSB的“worthy of full acceptance”，清楚传达出希腊原文“值得完全接纳”的饱满含义。",
+          "explanation_en": "The 1919 CUV renders this saying as “十分可佩服的,” which in early twentieth-century Chinese meant warmly accepted, though today “佩服” usually means admiring a person. Both the modern Chinese translation (“完全可信”) and BSB (“worthy of full acceptance”) accurately capture the Greek idea of fully welcoming a reliable truth."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "代求与教会崇拜秩序",
+      "title_en": "Prayers for All and Order in Worship",
+      "summary_zh": "保罗首先劝勉教会为所有人，特别是君王和掌权者祷告，好让信徒在和平与端正中生活，这也契合上帝愿世人都得救的心意。他引用简洁的信仰宣告，重申只有一位上帝，以及在人与上帝之间唯一的中保基督耶稣。随后，保罗就男女在聚会中的祷告、穿着、善行及学习与教导秩序提出教导，并以创世次序、夏娃受骗及在信心与爱中持守圣洁自律作结。",
+      "summary_en": "Paul begins by urging the church to pray for everyone, especially kings and those in authority, so believers can live peaceful and dignified lives in step with God's desire for all to be saved. He reinforces this with a concise confession that there is one God and one mediator, Christ Jesus, who gave himself as a ransom for all. He then gives instructions for men and women in worship—addressing prayer without anger, modest dress and good deeds, quiet learning, and leadership—closing with remarks grounded in creation order, Eve's deception, and enduring in faith, love, and holiness.",
+      "context_zh": "本章承接提摩太前书关于抵挡假教师的嘱咐，是保罗向提摩太阐述“上帝的家”中当如何行事的开始，重点转向教会的祷告与男女的敬拜行为。",
+      "context_en": "Writing to Timothy, Paul moves from addressing false teachers to correcting conduct within God's household, beginning here with prayer and the behavior of men and women in worship.",
+      "key_verse_ref": "5-6",
+      "key_verse_note_zh": "这两节如同早期教会的简短信仰宣告，将“为世人代求”稳固地建立在一神信仰与基督唯一中保的救赎工作之上，回应了假教师可能削弱福音普世性的问题。",
+      "key_verse_note_en": "These two verses function like a compact early creed, grounding the call to pray for everyone in the one God and the singular mediation of Christ Jesus, who gave himself as a ransom for all.",
+      "briefing_intro_zh": "欢迎来到提摩太前书第二章。保罗在本章谈到教会的祷告与敬拜秩序。他劝勉我们为所有人，特别是掌权者祷告，因为上帝愿世人都得救，接着说明男女在聚会中当有的端正态度。请安静心神，一同聆听。",
+      "briefing_intro_en": "Welcome to First Timothy chapter two. Here Paul turns to the church's worship and public witness. He begins by urging prayer for everyone, including rulers, because God desires all people to be saved, then addresses conduct and order in worship. Let's listen with open hearts.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝只有一位，中保也只有一位，就是为所有人舍命的基督耶稣。愿我们在祷告、虔诚与善行中，活出这份向世人敞开的救恩。",
+      "briefing_takeaway_en": "This chapter reminds us that there is one God and one mediator, Christ Jesus, who gave himself for all. May we reflect that open-hearted gospel through prayer, peace, godliness, and good deeds.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "廉耻、自守，以正派衣裳为妆饰",
+          "modern_phrase": "衣着得体，朴素端庄",
+          "bsb_phrase": "respectable apparel, with modesty, and with self-control",
+          "original_term": "αἰδώς (aidōs) & σωφροσύνη (sōphrosynē) — modesty and self-control",
+          "explanation_zh": "1919年和合本的“廉耻”在当代汉语中容易让人联想到严厉的羞辱感，而希腊原文指的是合宜的谦逊、敬重与节制。新译本的“衣着得体，朴素端庄”与BSB的译法更准确地传达了原文温和而正向的品格要求。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term '廉耻' can carry a harsh sense of shame rather than gracious restraint. The modern Chinese wording '衣着得体，朴素端庄' and the BSB more clearly reflect the Greek emphasis on respectable attire, modesty, and self-control."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "沉静学道，一味地顺服",
+          "modern_phrase": "安安静静地学习，完全顺服",
+          "bsb_phrase": "learn in quietness and full submissiveness",
+          "original_term": "ἐν πάσῃ ὑποταγῇ (en pasē hypotagē) — in full submissiveness",
+          "explanation_zh": "现代汉语里的“一味地”通常带有“盲目、不知变通”的贬义，容易让读者误解和合本的原意。希腊原文表达的是“在完全的顺服中”，新译本改译为“完全顺服”，配合“安安静静地学习”，与BSB一致，消除了词义演变带来的误解。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV phrase '一味地' usually implies blind or mindless compliance. The modern Chinese '完全顺服' and BSB's 'full submissiveness' faithfully reflect the Greek phrase without that unintended negative connotation."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "教会领袖与信仰奥秘",
+      "title_en": "Church Leaders and the Mystery of Faith",
+      "summary_zh": "保罗详列教会监督与执事（以及相关女性）的资格，核心几乎全在品格、自我节制、好名声与家庭管理，而非单纯的办事能力。最后保罗说明写信的心意，提醒提摩太教会是永活上帝的家与真理的柱石，并以一段赞美基督荣耀的信仰颂歌收尾。",
+      "summary_en": "Paul outlines the qualifications for church overseers and deacons, as well as the women alongside that ministry, emphasizing character, self-control, reputation, and household stewardship over mere function. He then explains that he is writing so Timothy knows how to conduct life in God's household—the pillar and foundation of the truth—and closes with a sweeping confession celebrating Christ.",
+      "context_zh": "这是保罗写给留守以弗所的提摩太之信，第三章由教会聚会秩序转向牧养领袖的遴选。这些公开宣读的品格标准既为指引教会的按立，也对照出当地异端教师的不称职。",
+      "context_en": "In this letter from Paul to Timothy in Ephesus, chapter 3 turns from gathered worship to appointing church leaders. Reading these character standards aloud both guided the community and exposed the unfitness of local false teachers.",
+      "key_verse_ref": "15-16",
+      "key_verse_note_zh": "这两节揭示了前面一切领袖标准的终极根基：教会是永活上帝的家与真理的柱石，而整个信仰的核心正是以肉身显现、被接到荣耀里的基督。",
+      "key_verse_note_en": "These verses anchor every leadership requirement in the chapter: the church is the living God's household and the pillar of truth, centered on Christ revealed in the flesh and taken up in glory.",
+      "briefing_intro_zh": "欢迎来到提摩太前书第三章。保罗在这一章谈到教会监督和执事的品格标准，提醒我们领袖的关键在于生命而非头衔。听完这些条件，也请特别留意结尾那段震撼人心的信仰赞歌，看看这一切最终指向谁。",
+      "briefing_intro_en": "Welcome to First Timothy chapter three. Here Paul lays out the character standards for overseers and deacons, showing that faithful leadership begins with integrity at home and in the community. As you listen, pay close attention to the soaring hymn at the end that reveals why all of this matters.",
+      "briefing_takeaway_zh": "教会的根基不是规章，而是那位以肉身显现、如今在荣耀中的基督。愿我们无论站在什么岗位，都在神家里以端庄忠心的生命见证这份真理。",
+      "briefing_takeaway_en": "The church stands not on status or rules, but on Christ himself, revealed in the flesh and taken up in glory. Wherever you serve, let a quiet, faithful life reflect the living God whose household we are.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "得到美好的地步",
+          "modern_phrase": "能得到好声誉",
+          "bsb_phrase": "acquire for themselves a high standing",
+          "original_term": "βαθμὸν καλὸν (bathmon kalon) — literally 'a good step' or 'honorable standing'",
+          "explanation_zh": "和合本保留了希腊文“台阶”的直译，但在现代汉语里“地步”多含负面意味，容易让人误解。现代译本和 BSB 分别译为“好声誉”与“high standing”，更准确地传达了忠心服事者赢得群体尊敬的意思。",
+          "explanation_en": "The 1919 CUV translates the Greek literally as a 'good step/position' (地步), a phrase that often carries a negative nuance in contemporary Chinese. Both the modern Chinese version and the BSB clearly convey the positive meaning of earning a respected reputation through faithful service."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "被圣灵称义",
+          "modern_phrase": "被圣灵证明为义",
+          "bsb_phrase": "was vindicated by the Spirit",
+          "original_term": "ἐδικαιώθη ἐν πνεύματι (edikaiōthē en pneumati) — vindicated or proven righteous by the Spirit",
+          "explanation_zh": "和合本将此处译为“称义”，与罪人因信称义的用语相同，容易引起神学上的困惑。现代译本“证明为义”与 BSB 的“vindicated”准确表达了基督本身毫无瑕疵，祂的公义与身份由圣灵亲自印证。",
+          "explanation_en": "In the 1919 CUV, 称义 is the same term used for sinful humans being 'justified' by faith, which can sound puzzling when applied to Christ. Both the modern Chinese rendering ('proven righteous') and the BSB ('vindicated') clarify that the Spirit affirmed and publicly proved Christ's righteousness."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "操练敬虔与忠心牧养",
+      "title_en": "Training in Godliness and Faithful Ministry",
+      "summary_zh": "保罗提醒提摩太，日后会有假冒伪善的人传播迷惑人的学说，禁止结婚和某些食物，但他强调上帝所造的一切都是美好的，应当怀着感恩的心借着真理与祷告领受。他劝勉提摩太弃绝荒诞传说，像锻炼身体一样更专心地操练敬虔，因为敬虔带有今生和永世的应许。最后，保罗嘱咐年轻的提摩太不要让人小看他，要在言行与爱心里作榜样，专心宣读圣经、勉励与教导，并持续善用众长老按手所赐的恩赐。",
+      "summary_en": "Paul warns Timothy that deceitful hypocrites with seared consciences will forbid marriage and certain foods, reminding him that every creation of God is good when received with thanksgiving, the word of God, and prayer. He urges Timothy to reject silly myths and train himself for godliness, which holds value for both this life and the life to come. Finally, Paul charges the young leader not to let anyone despise his youth, but to set an example in speech and conduct, devote himself to Scripture and teaching, and faithfully guard both his life and the gift entrusted to him.",
+      "context_zh": "保罗在写给年轻同工提摩太的信中，承接前一章末尾健全的教导，直接向他剖析并回应教会面临的错误教训。",
+      "context_en": "Continuing his letter to his young delegate Timothy, the apostle Paul contrasts the sound teaching affirmed at the end of chapter 3 with false teachings now threatening the church.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "与假教师虚伪的生活形成鲜明对比，真正的真理教导者必须先让福音塑造自己的言语、行为、爱心、信心与纯洁，成为信徒看得见的榜样。",
+      "key_verse_note_en": "In sharp contrast to the hypocritical false teachers, worthy teachers of the gospel must let its truth shape their speech, conduct, love, faith, and purity as a visible example to believers.",
+      "briefing_intro_zh": "欢迎来到提摩太前书第四章。承接前一章健全的教导，保罗现在直面教会中的假教导，揭露那些禁止结婚和禁戒食物的错谬。听的时候，请留意他怎样勉励年轻的提摩太，用感恩、敬虔与忠心的榜样回应挑战。",
+      "briefing_intro_en": "Welcome to First Timothy chapter four. After lifting up sound teaching in the previous chapter, Paul now warns against deceptive teachers who forbid marriage and certain foods. As you listen, notice how he calls young Timothy to answer error with grateful godliness, Scripture, and a steady example.",
+      "briefing_takeaway_zh": "真正的信仰不在于人为的禁令，而在于感恩领受上帝的美善，并在生活中操练敬虔。今天，也让我们留心言行，作看得见的榜样。",
+      "briefing_takeaway_en": "Lasting faith is never built on harsh rules, but on receiving God's good gifts with gratitude and training ourselves in godliness. Today, pay close attention to your life, letting grace speak through your example.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "是十分可佩服的",
+          "modern_phrase": "值得完全接受",
+          "bsb_phrase": "worthy of full acceptance",
+          "original_term": "πάσης ἀποδοχῆς ἄξιος (pasēs apodochēs axios) — worthy of full welcome and acceptance",
+          "explanation_zh": "在现代汉语里，“佩服”通常指对某人的钦佩或赞叹，容易让人误解为一种客气的肯定。和合本沿用了早年的词义，而希腊文原意是“完全接纳、欢迎”；现代译本与 BSB 译为“值得完全接受”，更清楚地表达这句关于敬虔的话应当被全心信纳并实践。",
+          "explanation_en": "To modern Chinese readers, the 1919 CUV phrase '可佩服的' sounds like polite admiration rather than personal commitment. The underlying Greek phrase literally means 'worthy of full welcome and acceptance,' which cmncbs and BSB express clearly as a truth to be wholeheartedly embraced."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "谨慎自己和自己的教训",
+          "modern_phrase": "注意自己的言行和教导",
+          "bsb_phrase": "Pay close attention to your life and to your teaching.",
+          "original_term": "σεαυτῷ καὶ τῇ διδασκαλίᾳ (seautō kai tē didaskalia) — to yourself and to the teaching",
+          "explanation_zh": "今天的中文里，“教训”常带有斥责或惨痛经验的负面含义，而希腊文原词指的是正面的“教导、教义”。同时，“注意自己的言行”比“谨慎自己”更直观地点出保罗要求提摩太把生活见证与真理教导紧密结合。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV word '教训' commonly implies a scolding or harsh lesson, whereas the Greek term refers to positive instruction and doctrine. Rendering the verse as 'your life and teaching' clearly captures Paul's call to unite personal conduct with faithful instruction."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "关怀寡妇与敬重长老",
+      "title_en": "Caring for Widows and Honoring Elders",
+      "summary_zh": "保罗教导提摩太在教会中要像对待家人一样尊重不同年龄的男女信徒。他详细制定了照顾寡妇的原则：有亲属的先由家人奉养，教会则集中帮助真正无依无靠且敬虔的寡妇，并劝导年轻寡妇再嫁以免偏离正道。最后，保罗论述如何敬养、保护并公正管教长老，嘱咐提摩太谨慎行按手礼，并关心他的胃疾。",
+      "summary_en": "Paul instructs Timothy to treat church members of every age and gender as family. He sets clear guidelines for widows: families must care for their own first so the church can support those truly alone and devoted to God, while younger widows are advised to remarry and avoid idleness or harm. Finally, Paul addresses honoring, compensating, and fairly disciplining elders, urges caution in laying on hands, and offers personal advice for Timothy's stomach ailments.",
+      "context_zh": "在提摩太前书后半段，保罗继续教导驻守以弗所的提摩太如何在神家里行事得宜。本章转向教会内部的日常伦理，依次谈及老少信徒、寡妇和长老。",
+      "context_en": "Continuing his guidance to Timothy in Ephesus on proper conduct in God's household, Paul shifts from church leadership qualifications to everyday community relationships. Here, he speaks directly about caring for different age groups, widows, and elders.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "真正的信仰不只是口头信念，而是体现在照顾家人等日常责任中的整体生活方式。",
+      "key_verse_note_en": "Genuine faith is not merely intellectual belief, but a whole way of life expressed through concrete responsibility toward one's own family.",
+      "briefing_intro_zh": "欢迎来到提摩太前书第五章。保罗像经验丰富的牧者，手把手教导提摩太如何像家人一样对待教会里的老少成员，如何合理照顾寡妇，又怎样敬养和公正监督长老。让我们安静心来，一起聆听。",
+      "briefing_intro_en": "Welcome to 1 Timothy chapter 5. Here, Paul writes like a seasoned pastor, guiding Timothy on how to treat everyone in the church like family. From caring wisely for widows to honoring and holding elders accountable, this chapter is filled with practical grace. Let's listen together.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的信仰体现在日常的爱与责任里。无论是照顾家人、关怀孤弱，还是尊重并督责属灵领袖，神都看重这份真实而公正的爱。",
+      "briefing_takeaway_en": "This chapter reminds us that real faith shows up in everyday love and responsibility. Whether caring for family, supporting the vulnerable, or honoring and safeguarding church leaders, God values integrity and practical care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "当以为配受加倍的敬奉",
+          "modern_phrase": "理当得到加倍的敬养",
+          "bsb_phrase": "are worthy of double honor",
+          "original_term": "διπλῆς τιμῆς (diplēs timēs) — double honor (respect and financial support)",
+          "explanation_zh": "1919年和合本译作“敬奉”虽然庄重，但在现代汉语中容易被仅理解为精神上的尊敬或宗教上的敬拜；现代中文译本改为“敬养”，准确传达了希腊原文同时包含尊重与物质供养的双重含义，与下一节引用的“工人得工价”完美呼应。",
+          "explanation_en": "The 1919 CUV rendering \"敬奉\" respectfully conveys reverence, yet in modern Chinese it can sound solely like spiritual veneration. The contemporary phrasing \"敬养\" (respect and material support) mirrors the Greek concept of double honor, aligning naturally with the financial provision illustrated in verse 18."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "胃口不清",
+          "modern_phrase": "你的胃不好",
+          "bsb_phrase": "because of your stomach",
+          "original_term": "στόμαχος (stomachos) — stomach",
+          "explanation_zh": "1919年和合本沿用早期白话表达“胃口不清”，现代读者容易误解为食欲不振或挑食；现代中文译本与BSB直白译作“你的胃不好”，清晰还原了保罗是针对提摩太具体的肠胃健康问题给出饮食建议。",
+          "explanation_en": "The 1919 CUV phrase \"胃口不清\" uses early modern idiom that today often sounds like a mere lack of appetite. Both cmncbs and BSB translate directly to the stomach itself, clearly showing Paul is offering practical advice for Timothy's physical stomach trouble."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "真财富与最后的嘱咐",
+      "title_en": "Contentment, True Wealth, and Final Charge",
+      "summary_zh": "保罗在信的最后先教导信徒仆人要尊重主人，随后指出假教师争论字句、把敬虔当作谋财手段，强调敬虔加上知足才是真正的财富，贪财只会带来网罗与痛苦。接着，他庄重嘱咐提摩太远避贪婪、追求公义敬虔、为真道打美好的仗，并颂赞独一不朽、至高尊荣的上帝。最后，他劝诫今世富足的人不要倚靠靠不住的钱财，而要慷慨行善，并叮嘱提摩太保守所托付的真道，远离似是而非的假学问。",
+      "summary_en": "In the closing chapter of his letter, Paul instructs servants to honor their masters before exposing false teachers who stir up verbal disputes and treat godliness as a way to profit, teaching instead that godliness with contentment is true gain. He then solemnly charges Timothy to flee greed, pursue godly virtues, fight the good fight of faith, and hold fast until Christ appears, bursting into praise for the immortal King of kings. Finally, Paul urges the wealthy to trust God rather than uncertain riches by practicing generous good works, and calls Timothy to guard what was entrusted to him against empty chatter and falsely named knowledge.",
+      "context_zh": "这是保罗写给在以弗所牧会的年轻同工提摩太的最后一章书信，将全书对教会秩序与真理的教导推向高潮。保罗再次回到开头关于抵制假教师的嘱咐，在庄重的劝勉、赞美颂词与祝福中结束全信。",
+      "context_en": "This is the final chapter of Paul’s letter to his younger coworker Timothy, bringing his pastoral instructions on church life and sound doctrine to a close. Returning to the opening theme of confronting false teachers, Paul concludes with a solemn charge, a majestic doxology, and a blessing of grace.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这节经文直接回应了假教师“把敬虔当作生财之道”的错谬，指出真正的丰足不在于物质累积，而在于带着知足的心敬畏上帝。",
+      "key_verse_note_en": "Directly answering false teachers who treat godliness as a way to make money, this verse defines true wealth not as material accumulation, but as reverence for God paired with contentment.",
+      "briefing_intro_zh": "欢迎来到提摩太前书第六章。这是保罗这封信的最后一章，他要带我们重新认识什么是真正的财富。比起把信仰当作生财之道的追逐，敬虔加上知足才更有分量。请安静下来，一起听保罗庄重又充满力量的嘱咐。",
+      "briefing_intro_en": "Welcome to First Timothy chapter six. As Paul wraps up his letter, he asks us to take an honest look at what true wealth really is. Alongside warnings about greed and empty disputes, you will hear a moving charge to pursue godliness and hold onto real life. Let’s listen.",
+      "briefing_takeaway_zh": "听完这一章，也许可以问问自己：我把盼望放在靠不住的钱财上，还是放在厚赐万物的上帝身上？愿我们带着知足与慷慨，持守真正的生命。",
+      "briefing_takeaway_en": "As you reflect on this chapter, ask yourself where your hope truly rests. Uncertain wealth fades, but God richly provides. May we live with quiet contentment and generous hands, holding fast to what is truly life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "敬虔加上知足的心便是大利了",
+          "modern_phrase": "敬虔和知足才是真财富",
+          "bsb_phrase": "godliness with contentment is great gain",
+          "original_term": "πορισμός (porismos) — gain, profit, or source of wealth",
+          "explanation_zh": "和合本译作“大利”，忠实保留了与上节“得利”的呼应，但在今天容易让人联想到商业上的巨额利润。现代译本改为“真财富”，让读者更清楚地领会保罗所说的是属灵上真正的丰足。",
+          "explanation_en": "While CUV’s “大利” accurately mirrors the wordplay on “gain” from verse 5 (retained in BSB), in contemporary Chinese it can sound like a commercial windfall. The modern rendering “true wealth” makes the spiritual contrast with the false teachers’ greed immediately clear."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "叫万物生活的神",
+          "modern_phrase": "赐万物生命的上帝",
+          "bsb_phrase": "God, who gives life to all things",
+          "original_term": "ζωογονέω (zōogoneō) — to give life, preserve alive",
+          "explanation_zh": "在1919年的汉语里，“生活”常指“存活、有生命”；但今天“生活”多指日常起居，“叫万物生活”容易被误读为照顾万物的日子。结合现代译本与BSB的“赐万物生命”，能更准确地传达上帝作为生命源头的威严。",
+          "explanation_en": "In 1919 Chinese, “生活” meant “to live or have life,” whereas today it almost always refers to everyday lifestyle, making CUV’s wording easy to misread. Both cmncbs and BSB clearly convey the Greek sense of God as the sovereign giver and sustainer of all life."
+        }
+      ]
+    }
+  }
+}

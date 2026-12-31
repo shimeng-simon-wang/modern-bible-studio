@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "book_id": "2TH",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "面对加剧的逼迫与关于“主的日子已经来到”的错谬教导，保罗坚固帖撒罗尼迦信徒站立得稳，并勉励他们带着清醒的盼望安心做工。",
+    "big_idea_en": "Amid intensifying persecution and false claims that the day of the Lord has already arrived, Paul anchors the Thessalonian believers in sober hope so they can stand firm and keep working faithfully.",
+    "author_date_zh": "使徒保罗与同工西拉、提摩太联名致信，保罗并在书末亲笔签名以确认真伪（帖后1:1；3:17）；传统上认为写于前书之后不久，约公元50至51年保罗在哥林多传道期间。",
+    "author_date_en": "Written by the apostle Paul alongside church co-founders Silas and Timothy, and authenticated by Paul’s own handwritten closing greeting (1:1; 3:17); traditionally dated shortly after 1 Thessalonians, around AD 50–51 during Paul’s ministry in Corinth.",
+    "setting_zh": "帖撒罗尼迦教会自归信之初便承受敌意与患难，在保罗写下前书后，当地的逼迫进一步加剧。更令教会动荡的是，一种假教导声称“主的日子已经来到”，导致部分信徒心生恐慌，甚至停止工作、游手好闲。保罗获悉这些消息后迅速回信，以纠正末世观的偏差，重塑他们在苦难中的视角与日常秩序。",
+    "setting_en": "Having faced hostility since their conversion, the young church in Thessalonica endured even harsher persecution after Paul’s first letter. Compounding their distress, a false teaching claimed that the day of the Lord had already begun, unsettling believers and prompting some to stop working altogether. Paul wrote promptly upon receiving this news to correct their misunderstanding and restore perspective, resilience, and order to the community.",
+    "literary_guide_zh": "这是一封结构紧凑的保罗书信，三章依次推进：患难中的安慰与感恩（第1章）、末世教导的辨正（第2章）、以及日常生活的规劝（第3章）。阅读时可留意保罗反复使用的“我们”，这体现了西拉与提摩太共同的参与和见证，也可留意每一主段落几乎都以简短恳切的祷告收束（1:11–12；2:16–17；3:5；3:16）。第2章提及“大罪人”与“那拦阻的”，言辞带有启示文学的凝练色彩；请避免将其当成猎奇的末世时间表来读，而要顺着保罗的牧养心意，看他如何将坚定的盼望落实为行善不丧志、视犯错弟兄为家人而非仇敌的团契生活。",
+    "literary_guide_en": "Read 2 Thessalonians as a tightly structured Pauline pastoral letter that moves seamlessly from comfort and thanksgiving (chapter 1), to theological correction with apocalyptic overtones (chapter 2), to practical community discipline (chapter 3). Notice Paul’s frequent plural pronouns (“we”), reflecting the shared witness and input of Silas and Timothy, as well as the heartfelt prayers that punctuate each section (1:11–12; 2:16–17; 3:5; 3:16). Approach the compressed imagery of chapter 2—such as the “man of lawlessness” and the restraining force—with humility, reading it not as a speculative timetable but in light of Paul’s urgent pastoral aim: steadying anxious believers to persevere in doing good and to correct wayward brothers and sisters rather than treat them as enemies.",
+    "why_modern_helps_zh": "1919年和合本译笔典雅庄重，陪伴了无数中文信徒走过患难岁月，在第1章的赞美与第2章的祈祷中尤为动人。然而，保罗在第1章使用了极长的希腊文复合句，第2章的末世措辞精练而紧迫，第3章则细微区分了“不守规矩、游手好闲”与真正有需要的人，古雅的表达有时会让当代读者忽略句间的逻辑层次。将当代译本（cmncbs）与清晰准确的英文标准译本（BSB）并读，能够更清楚地呈现句子结构、时态对比与关键神学术语，帮助我们在尊重和合本传统的同时，更深领会保罗在苦难中兼顾真理与温情的牧养逻辑。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) carries a cherished, dignified cadence that has steadied generations of Chinese believers through hardship. Yet because 2 Thessalonians weaves long, tightly braided Greek sentences in chapter 1, compressed apocalyptic phrasing in chapter 2, and nuanced ethical terms in chapter 3 (distinguishing disorderly idleness from genuine need), older phrasing can occasionally obscure the flow of Paul’s argument. Pairing Biblica’s Chinese Contemporary Bible (cmncbs) with the clear, transparent rendering of the Berean Standard Bible (BSB) brings sentence structure, verb tenses, and rhetorical shifts into sharp focus alongside the respected CUV.",
+    "outline": [
+      {
+        "range": "1:1–12",
+        "title_zh": "问安、感恩与患难中的公义祈祷",
+        "title_en": "Greeting, Thanksgiving, and Prayer for Justice in Suffering"
+      },
+      {
+        "range": "2:1–12",
+        "title_zh": "驳斥假教导：主的日子来临前的征兆",
+        "title_en": "Correcting False Teaching: Events Before the Day of the Lord"
+      },
+      {
+        "range": "2:13–17",
+        "title_zh": "蒙拣选的确据：站立得稳与安慰之祷",
+        "title_en": "Chosen for Salvation: Stand Firm and Be Comforted"
+      },
+      {
+        "range": "3:1–5",
+        "title_zh": "彼此代祷与倚靠信实的主",
+        "title_en": "Mutual Prayer and Confidence in the Faithful Lord"
+      },
+      {
+        "range": "3:6–18",
+        "title_zh": "劝戒游手好闲与保罗亲笔问安",
+        "title_en": "Addressing Idleness and Paul’s Handwritten Farewell"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "患难中的坚忍与上帝公义的审判",
+        "en": "Perseverance in Suffering and God’s Righteous Judgment"
+      },
+      {
+        "zh": "主的日子与清醒的末世辨别",
+        "en": "The Day of the Lord and Sober End-Times Discernment"
+      },
+      {
+        "zh": "蒙恩站立得稳与同心代祷",
+        "en": "Standing Firm in Grace Through Faithful Prayer"
+      },
+      {
+        "zh": "带着盼望勤勉做工与温和的团契管教",
+        "en": "Diligent Work in Hope and Gentle Community Discipline"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "患难坚忍与公义审判",
+      "title_en": "Perseverance in Suffering and Righteous Judgment",
+      "summary_zh": "保罗、西拉和提摩太向帖撒罗尼迦教会问安，并为他们在日益加剧的迫害中仍不断增长的信心、爱心与坚忍感谢上帝。他们指出，这份坚忍证明上帝的公义审判必将临到：当主耶稣显现时，受苦的信徒将得安慰与荣耀，不听从福音的迫害者将受永远刑罚。最后，保罗祈求上帝看他们配得呼召，用大能成全他们美好的心愿和信心的工作。",
+      "summary_en": "Paul, Silvanus, and Timothy greet the Thessalonian church and thank God for their growing faith, increasing love, and endurance amid intensifying persecution. They explain that this perseverance points to God’s righteous judgment, when the Lord Jesus will appear to bring relief and glory to believers while punishing those who reject the gospel with eternal destruction. The chapter concludes with a prayer that God will count them worthy of His calling and powerfully fulfill every good desire and work of faith.",
+      "context_zh": "这是《帖撒罗尼迦后书》的开篇问候与感恩部分，由保罗联同西拉和提摩太写给正在经历更大迫害的帖撒罗尼迦教会。",
+      "context_en": "This opening chapter of Second Thessalonians features Paul, alongside Silvanus and Timothy, addressing a church facing intensified persecution since their first letter.",
+      "key_verse_ref": "11-12",
+      "key_verse_note_zh": "保罗以一段核心祷告收尾，把信徒的呼召、美好心愿和信心行动都指向同一个终极目的：靠着恩典，让主耶稣的名和信徒彼此得着荣耀。",
+      "key_verse_note_en": "Paul closes with a unifying prayer tying calling, good desires, and works of faith to their ultimate goal: mutual glorification in Christ, sustained entirely by God’s grace.",
+      "briefing_intro_zh": "欢迎来到帖撒罗尼迦后书第一章。此时的教会正面对加剧的迫害，保罗却首先为他们增长的信心和爱心感恩，提醒他们上帝必施行公义审判、亲自安慰受苦之人，最后以一段充满盼望的祷告收尾。",
+      "briefing_intro_en": "Welcome to Second Thessalonians chapter one. As persecution intensifies for this young church, Paul begins by thanking God for their growing faith and love. He assures them that God’s righteous judgment will bring relief to the suffering when Jesus returns, and closes with a prayer for their calling.",
+      "briefing_takeaway_zh": "今天读完这一章，也许你正处在不容易的环境里。请记得，上帝看见你的坚忍，也愿借着祂的恩典和大能，成全你每一个凭信心迈出的美好心愿。",
+      "briefing_takeaway_en": "As you finish this chapter, take heart even if endurance feels costly. God sees your faithfulness, and by His grace and power, He longs to fulfill every good desire and act of faith you offer today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "显为希奇",
+          "modern_phrase": "惊叹不已",
+          "bsb_phrase": "regarded with wonder",
+          "original_term": "θαυμασθῆναι (thaumasthēnai) — to be marveled at with awe and wonder",
+          "explanation_zh": "1919年和合本用「希奇」表达当时敬畏惊叹的意思，但在现代汉语里「希奇」常带有奇怪、少见的意味。现代译本的「惊叹不已」与BSB的 regarded with wonder 更清楚地传达出信徒迎接主再来时的敬畏与赞叹。",
+          "explanation_en": "In 1919 Chinese, 显为希奇 meant to be marveled at, though today 希奇 often sounds strange or odd. Both the modern Chinese rendering 惊叹不已 and the BSB’s regarded with wonder clearly preserve the Greek sense of joyful awe at Christ’s return."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "所羡慕的良善和一切因信心所做的工夫",
+          "modern_phrase": "美好的心愿和凭信心所做的工作",
+          "bsb_phrase": "every good desire and work of faith",
+          "original_term": "εὐδοκίαν ἀγαθωσύνης / ἔργον πίστεως — good resolve toward goodness / work springing from faith",
+          "explanation_zh": "和合本中的「羡慕」在现代汉语多指嫉妒或向往别人，「工夫」也常被理解为时间或武术，容易产生隔阂。现代译本改译为「美好的心愿」和「工作」，并与BSB一致，让人一眼就明白保罗祈求的是善意的立志与实际的信心行动。",
+          "explanation_en": "Modern readers easily misunderstand the older Chinese words 羡慕 (now meaning envy or admiration) and 工夫 (now meaning time or skill). Rendering them as 美好的心愿 and 工作, matching the BSB’s every good desire and work of faith, restores the clear sense of godly resolve put into faithful action."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "主日未到与坚守真道",
+      "title_en": "Signs Before the Day and Standing Firm",
+      "summary_zh": "帖撒罗尼迦信徒因假消息误以为“主的日子”已经到来而陷入惊慌。保罗澄清说，那日子来临前必先有离经叛道的事和那不法之徒显现，但主耶稣再来时必用口中的气和荣光毁灭他，并审判一切拒绝真理、相信谎言的人。最后，保罗为蒙上帝拣选和呼召的信徒献上感谢，劝勉他们坚守所领受的教导，并祈愿主安慰和坚固他们的心。",
+      "summary_en": "Rumors and a forged letter had shaken the Thessalonian believers into thinking the Day of the Lord had already arrived. Paul clarifies that a great rebellion and the revealing of the man of lawlessness must come first, though the Lord Jesus will decisively destroy him at His coming and judge all who refused the truth. Paul then gives thanks that God chose and called these believers to share in Christ's glory, urging them to stand firm in the teaching they received and praying for lasting comfort and strength.",
+      "context_zh": "这是《帖撒罗尼迦后书》的第二章，也是全书最核心的教导段落。保罗在此代表宣教团队发言，直接回应教会中关于主耶稣再来时间的误传与恐慌。",
+      "context_en": "This is the second chapter and theological centerpiece of 2 Thessalonians. Speaking on behalf of his ministry team, Paul directly addresses false claims and fear circulating in the church about the timing of the Lord's return.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "在驳斥关于末世的谣言并感谢上帝的拣选后，保罗发出本章最核心的牧养劝勉：不要被混乱的传闻摇动，而要坚定不移地持守使徒们口头和书信上所传递的纯正教导。",
+      "key_verse_note_en": "After addressing end-times rumors and thanking God for His choosing grace, Paul delivers the chapter's central pastoral charge: remain unshaken and hold tightly to the sound teaching passed down both in speech and in writing.",
+      "briefing_intro_zh": "欢迎收听帖撒罗尼迦后书第二章。那时教会里有人误传主的日子已经到了，大家心里又急又慌。听这一章时，请留意保罗怎样一步步澄清真相，又怎样用上帝的拣选和永恒的盼望，帮助信徒重新站稳脚步。",
+      "briefing_intro_en": "Welcome to 2 Thessalonians chapter two. Rumors had rattled this young church into thinking the Day of the Lord had already begun. As you listen, notice how Paul calmly clarifies what must happen first, then anchors weary hearts in God's choosing love and lasting hope.",
+      "briefing_takeaway_zh": "听完这一章，不必为各种传闻感到焦虑。主耶稣必定得胜，上帝也借着福音呼召了我们。今天就在祂的安慰里，稳稳持守真理吧。",
+      "briefing_takeaway_en": "You do not have to live shaken by alarming rumors. Christ holds final victory, and God has already called you into His glory. Today, let His eternal comfort steady your heart in every good word and deed.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "不要轻易动心",
+          "modern_phrase": "不要轻易动摇",
+          "bsb_phrase": "not to be easily disconcerted",
+          "original_term": "σαλευθῆναι ἀπὸ τοῦ νοός (saleuthēnai apo tou noos) — shaken from composure or mind",
+          "explanation_zh": "1919年和合本用“动心”表达心神不安，这在当时十分传神，但今天读者容易将其误解为“受诱惑”或“产生倾慕”。现代中文译本译为“动摇”，与BSB的“disconcerted”一致，更清楚地传达了原文中“心智被摇动、失去镇定”的意思。",
+          "explanation_en": "In 1919 Chinese, '动心' meant becoming unsettled, though modern readers often hear it as being tempted or romantically moved. The modern rendering '动摇' (shaken), like BSB's 'disconcerted,' more clearly captures the Greek image of losing one's composure and stability of mind."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "照撒但的运动",
+          "modern_phrase": "按照撒旦的伎俩",
+          "bsb_phrase": "accompanied by the working of Satan",
+          "original_term": "ἐνέργεια (energeia) — active working or operation",
+          "explanation_zh": "和合本中的“运动”在民国时期指“运作、活动”，但现代读者容易联想到体育锻炼或社会活动。现代中文译本改为“伎俩”，配合BSB的“working”，更准确地表明这不法之徒是靠撒但暗中的运作与骗术行事。",
+          "explanation_en": "When the CUV was translated in 1919, '运动' meant active operation, whereas today it almost always refers to physical exercise or a public campaign. Both cmncbs ('伎俩') and BSB ('working') clarify the Greek term energeia, pointing to Satan's active power and deceptive operation."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "代祷、勤劳与平安",
+      "title_en": "Prayer, Honest Work, and Peace",
+      "summary_zh": "保罗先请帖撒罗尼迦信徒为福音迅速传开及自己脱离恶人祷告，并安慰他们主是信实的，必保护他们脱离那恶者。接着，他严正吩咐教会远离那些游手好闲、不肯工作却专管闲事的信徒，提醒大家效法他昼夜辛勤工作的榜样，劝诫这些人安分守己、自食其力，同时仍要像对待弟兄姊妹一样劝诫他们。最后，保罗祝愿平安之主随时随地赐他们平安，并亲笔问候、送上恩典的祝福。",
+      "summary_en": "Paul asks the Thessalonians to pray that the gospel will spread rapidly and that he will be delivered from evil people, assuring them that the faithful Lord will strengthen and guard them from the evil one. He then instructs the church to keep away from undisciplined believers who refuse to work and act as busybodies, urging everyone to follow his own hardworking example and quietly earn their own living, while still admonishing offenders as family rather than enemies. He concludes with a blessing from the Lord of peace and a greeting written in his own hand.",
+      "context_zh": "这是《帖撒罗尼迦后书》的最后一章，由保罗在信件尾声向帖撒罗尼迦教会发出最后的代祷请求、实际劝诫与祝福。在前面处理完有关主再来的误解之后，他转而解决教会内部纪律与日常工作的具体问题。",
+      "context_en": "This is the closing chapter of 2 Thessalonians, where Paul writes his final prayer request, practical instructions, and benediction to the church in Thessalonica. Having addressed earlier concerns in the letter, he turns to the concrete issue of daily work and community discipline.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "在提出严厉的教会纪律要求之后，保罗随即把众人的目光引向“平安之主”。唯有主亲自在各种处境中赐下的平安与同在，才能让信徒在坚持真理和彼此劝诫时仍然满怀温和与安稳。",
+      "key_verse_note_en": "Right after giving firm instructions about church discipline, Paul lifts everyone’s eyes to the Lord of peace. Only the peace and presence the Lord Himself gives in every situation can keep a community steady and gracious while practicing accountability.",
+      "briefing_intro_zh": "来到帖撒罗尼迦后书的最后一章，保罗先请大家为福音的传开代祷，随后谈到教会里不肯做工的难处。请静下心来听，看他怎样在坚持纪律的同时，依然怀着弟兄姊妹的爱与平安的祝福。",
+      "briefing_intro_en": "In this closing chapter of Second Thessalonians, Paul asks the church to pray for the gospel’s spread before addressing a practical problem: members refusing to work. As you listen, notice how he pairs firm community discipline with steady, brotherly love and a blessing of peace.",
+      "briefing_takeaway_zh": "信仰从不是逃避现实，而是在主信实的保护中安分做工、行善不灰心。愿平安之主今天也随时随地亲自赐你平安，坚固你的脚步。",
+      "briefing_takeaway_en": "Faith doesn’t excuse idleness; it frees us to work quietly, do good without growing weary, and correct one another as family. May the Lord of peace Himself give you peace today, at all times and in every way.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "叫你们爱神，并学基督的忍耐",
+          "modern_phrase": "领悟上帝的爱和基督的坚忍",
+          "bsb_phrase": "into God’s love and Christ’s perseverance",
+          "original_term": "τὴν ἀγάπην τοῦ θεοῦ καὶ ... τὴν ὑπομονὴν τοῦ Χριστοῦ (agapē / hypomonē) — God’s love and Christ’s steadfast endurance",
+          "explanation_zh": "和合本将其意译为信徒要去爱神并学习基督，语气偏重人的努力；现代中文译本与 BSB 更贴近希腊文原意，表达的是主引导我们的心进入并领悟上帝自己的爱，以及基督亲身展现的坚忍，使信徒的忍耐建立在主的爱之上。",
+          "explanation_en": "The 1919 CUV leans toward an imperative tone telling believers to love God and learn Christ’s patience. Both cmncbs and BSB reflect the Greek phrasing more directly—being led into God’s own love and Christ’s steadfast endurance—anchoring Christian perseverance in what God and Christ first provide."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "不按规矩而行，什么工都不做",
+          "modern_phrase": "游手好闲，无所事事",
+          "bsb_phrase": "leading undisciplined lives, accomplishing nothing",
+          "original_term": "ἀτάκτως (ataktōs) — disorderly, undisciplined, or shirking one’s proper duty",
+          "explanation_zh": "和合本的“不按规矩而行”对现代读者而言略显笼统，容易被理解为触犯抽象的章程；现代译本用“游手好闲，无所事事”配合 BSB 的“leading undisciplined lives, accomplishing nothing”，清楚指出这里批评的是逃避本分、不肯工作的懒散生活。",
+          "explanation_en": "The older CUV phrase reads vaguely to modern ears, as if these members merely broke abstract rules. By rendering the Greek term as living idly and accomplishing nothing, cmncbs and BSB make Paul’s actual concern crystal clear: believers shirking their daily duty to work."
+        }
+      ]
+    }
+  }
+}

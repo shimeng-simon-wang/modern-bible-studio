@@ -1,0 +1,1331 @@
+{
+  "version": 2,
+  "book_id": "DEU",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "在应许之地的门槛上，摩西向新一代以色列人重申上帝的约，呼召他们全心去爱、忠心顺服，好在应许之地得着生命与祝福。",
+    "big_idea_en": "On the threshold of the Promised Land, Moses renews God’s covenant with a new generation, calling them to wholehearted love and obedience that lead to life.",
+    "author_date_zh": "犹太教与基督教的传统及新旧约圣经本身，都将本书归于摩西名下，成书于他离世前不久（约公元前1406年），末章关于他去世的记载则由后人补录；部分现代学者则主张本书是在约西亚王宗教改革时期才汇编成书。",
+    "author_date_en": "Long-standing Jewish and Christian tradition—echoed by both the Old and New Testaments—attributes Deuteronomy to Moses shortly before his death (ca. 1406 BC), with the final chapter recording his passing appended later; some critical scholars, however, date its compilation to a later period such as King Josiah’s reforms.",
+    "setting_zh": "出埃及四十年后，新一代以色列人在摩押平原安营，与耶利哥城仅隔一道约旦河。摩西深知自己无法亲自带领百姓进入迦南，年轻的约书亚即将接棒面对强敌。在过河之前，他召集各支派，将三十八年前在西奈山所立之约重述并扩充，为他们在应许之地定居立下根基。",
+    "setting_en": "Forty years after leaving Egypt, a new generation of Israelites camped on the plains of Moab, just across the Jordan River from Jericho. Moses knew he would not enter Canaan and that the untested Joshua would soon lead them against powerful nations. Before crossing over, Moses gathered the tribes to restate and expand the Sinai covenant for settled life in the land.",
+    "literary_guide_zh": "申命记以摩西临终讲章的形式写成，结构上巧妙呼应了古代近东的宗主条约（如赫人条约）：包括序言、历史回顾、盟约条款、祝福与咒诅、约书存放以及见证人。这一格式提醒读者，上帝的律法并非冷漠的规条，而是建立在祂先前施恩拯救的基础之上。阅读时不妨放慢节奏，体会口头宣讲般殷切牧养的语气——留意反复出现的“纪念”、“听啊”和“爱”，并细读第32章作为永久见证的摩西之歌。",
+    "literary_guide_en": "Deuteronomy is framed as Moses’ farewell sermons shaped after an ancient Near Eastern suzerainty treaty (similar to Hittite covenants): preamble, historical prologue, stipulations, blessings and curses, and covenant deposit with witnesses. This treaty pattern highlights that God’s law rests on his prior grace rather than cold legalism. As you read, listen for the urgent, pastoral cadence of spoken preaching—repeated calls to “remember,” “listen,” and “love”—and notice how the song in chapter 32 crowns the book as a lasting witness.",
+    "why_modern_helps_zh": "1919年和合本以庄重典雅的文字滋养了几代华人信徒，但在申命记这样气势恢宏的讲论与层层嵌套的律例中，百年旧译的句式有时难免显得紧凑难解。将当代译本（cmncbs）与庇哩亚标准译本（BSB）对照阅读，能更清晰地展现摩西论证的脉络，辨明“律例、典章、诫命”等盟约用语的细微差别，也让摩西之歌与祝福诗的韵律更加通透。这并非取代和合本，而是借现代语境让古老盟约的声音更加亲切明了。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version has shaped generations with its dignified cadence, yet Deuteronomy’s sweeping sermons and nested legal clauses can feel dense in century-old phrasing. Reading the Chinese Contemporary Bible (cmncbs) alongside the Berean Standard Bible (BSB) clarifies the logical flow of Moses’ rhetoric, distinguishes nuanced covenant terms such as statutes, decrees, and commands, and lets the poetic beauty of the Song and Blessing of Moses shine cleanly. Together, they enrich rather than replace the beloved CUV.",
+    "outline": [
+      {
+        "range": "1:1–4:49",
+        "title_zh": "第一篇讲章：盟约序言与历史回顾",
+        "title_en": "First Address: Preamble and Historical Prologue"
+      },
+      {
+        "range": "5:1–11:32",
+        "title_zh": "第二篇讲章：盟约的核心诫命",
+        "title_en": "Second Address: The Heart of the Covenant"
+      },
+      {
+        "range": "12:1–26:15",
+        "title_zh": "应许之地的盟约细则",
+        "title_en": "Covenant Stipulations for Life in the Land"
+      },
+      {
+        "range": "26:16–30:20",
+        "title_zh": "祝福、咒诅与重新立约的抉择",
+        "title_en": "Blessings, Curses, and Covenant Renewal"
+      },
+      {
+        "range": "31:1–32:52",
+        "title_zh": "交接、存约与见证之歌",
+        "title_en": "Transition, Covenant Deposit, and Song of Witness"
+      },
+      {
+        "range": "33:1–34:12",
+        "title_zh": "摩西的祝福与离世",
+        "title_en": "Moses’ Final Blessing and Death"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "独一真神与全心之爱",
+        "en": "One God and Wholehearted Love"
+      },
+      {
+        "zh": "扎根于救赎恩典的盟约",
+        "en": "Covenant Rooted in Redeeming Grace"
+      },
+      {
+        "zh": "生命与死亡、顺服与悖逆的抉择",
+        "en": "The Choice Between Life and Death"
+      },
+      {
+        "zh": "应许之地社群的公义与怜悯",
+        "en": "Justice and Compassion in Community Life"
+      },
+      {
+        "zh": "跨越世代的纪念与信仰传承",
+        "en": "Remembering and Passing Faith to the Next Generation"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "回顾旷野与不信的教训",
+      "title_en": "Remembering the Journey and Rebellion at Kadesh",
+      "summary_zh": "摩西在约旦河东向新一代以色列人回顾从何烈山到加低斯·巴尼亚的旅程，说明当初他如何设立公正的官长协助治理。然而到了应许之地边缘，百姓因探子的报告心生恐惧，埋怨并违抗上帝，结果除迦勒外，那一代人都无缘进入，摩西也因他们的缘故不得进去，百姓擅自进攻反遭击败，只能在加低斯长久滞留。",
+      "summary_en": "Speaking east of the Jordan to a new generation, Moses recounts Israel's journey from Horeb to Kadesh-barnea and the appointment of fair tribal leaders to share the burden of governance. Yet at the border of the promised land, the people panicked at the spies' report, grumbled, and refused to trust God, leading to judgment against that generation—except Caleb—and against Moses on their account, followed by a presumptuous and defeated attack that left them stranded in Kadesh.",
+      "context_zh": "本章为申命记开篇，时间是出埃及第四十年十一月一日，以色列人击败亚摩利王西宏和巴珊王噩之后。摩西在约旦河东的摩押地向以色列会众讲解律法，以历史回顾开启他的临别讲论。",
+      "context_en": "Deuteronomy opens on the first day of the eleventh month in the fortieth year after Egypt, following the defeats of Kings Sihon and Og. East of the Jordan in Moab, Moses addresses the assembled Israelites to explain the law, beginning with a sobering review of their recent history.",
+      "key_verse_ref": "31",
+      "key_verse_note_zh": "在百姓最恐惧和不信的时刻，摩西用“父亲抱儿子”的画面提醒他们，上帝从未撇下他们独自面对旷野，而是亲自怀抱他们一路前行。",
+      "key_verse_note_en": "Right at the height of Israel's fear and unbelief, Moses invokes the tender picture of a father carrying his son, reminding them that God had personally carried them through every step of the wilderness.",
+      "briefing_intro_zh": "欢迎来到申命记第一章。离开埃及四十年后，摩西站在约旦河东，向新一代以色列人回顾过往。从何烈山到加低斯只需十一天，他们却因不信滞留旷野。聆听时，请留意上帝如何像父亲一样一路怀抱他们。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter one. Forty years after leaving Egypt, Moses stands east of the Jordan to recount Israel's past to a new generation. An eleven-day journey turned into a long delay because of unbelief. As you listen, notice how faithfully God carried them like a father.",
+      "briefing_takeaway_zh": "从十一天路程到旷野长久滞留，这提醒发人深省。真正的阻碍从不是高大的敌人，而是忘记上帝过去的信实。愿我们今天信靠那位怀抱我们的天父。",
+      "briefing_takeaway_en": "How sobering that an eleven-day journey turned into a long stay in Kadesh. Their real barrier was not towering walls, but forgetting God's faithfulness. Today, trust the Father who still carries you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "不可看人的外貌",
+          "modern_phrase": "不可偏私",
+          "bsb_phrase": "Show no partiality in judging",
+          "original_term": "תַּכִּירוּ פָנִים (takkiru panim) — literally 'recognize faces,' an idiom for showing favoritism",
+          "explanation_zh": "和合本“不可看人的外貌”忠实直译了希伯来文惯用语，但现代读者容易误解为评判长相。现代译本译为“不可偏私”，精准传达了原文要求审判官不徇情面、一视同仁的本意。",
+          "explanation_en": "The 1919 CUV literally mirrors the Hebrew idiom 'look at someone's face,' which today can sound like judging physical appearance. Modern renderings clarify that Moses is commanding judges to show no partiality or favoritism."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "我们的弟兄使我们的心消化",
+          "modern_phrase": "我们弟兄的报告让我们胆战心惊",
+          "bsb_phrase": "Our brothers have made our hearts melt",
+          "original_term": "הֵמַסּוּ אֶת־לְבָבֵנוּ (hemassu et-levavenu) — literally 'melted our heart,' meaning to demoralize or strike with terror",
+          "explanation_zh": "和合本直译的“心消化”在当代中文里很容易联想到生理消化，显得生硬难懂。现代译本将其意译为“让我们胆战心惊”，并补出“的报告”，让百姓被吓破胆的情绪一目了然。",
+          "explanation_en": "The 1919 CUV translates the Hebrew metaphor 'melted our heart' with a phrase that now primarily suggests biological digestion in modern Chinese. The contemporary rendering captures both the cause (the brothers' report) and the emotional force of paralyzing terror."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "尊重邻邦与战胜西宏",
+      "title_en": "Respecting Neighbors and Defeating King Sihon",
+      "summary_zh": "摩西继续回顾以色列人在旷野的行程：他们在西珥山区绕行多年后，奉命转向北方，但耶和华严令不可侵犯以东、摩押和亚扪人的土地，因为祂也把那些地方赐给了以扫和罗得的后代。从离开加低斯·巴尼亚到穿过撒烈溪历时三十八年，那一代违命的战士全部去世后，以色列人继续前行并跨过亚嫩谷。面对拒绝和平借道的亚摩利王西宏，耶和华将他和他的全境交在以色列人手中，开启了进入应许之地前的首场重大胜利。",
+      "summary_en": "Moses continues recounting Israel’s wilderness journey, explaining that after wandering around Mount Seir, the LORD ordered them north while strictly forbidding any attack on Edom, Moab, or Ammon, lands He had already given to the descendants of Esau and Lot. Thirty-eight years after leaving Kadesh-barnea, once the earlier generation of fighting men had perished, Israel crossed the Brook of Zered and eventually the Arnon Valley. When the Amorite king Sihon of Heshbon refused their offer of peaceful passage, the LORD delivered him and his entire territory into Israel’s hands as their first major victory.",
+      "context_zh": "本章承接申命记第一章的开篇回顾，仍是摩西在约旦河东岸向新一代以色列人发表的讲话，讲述从加低斯·巴尼亚之后三十八年的旷野行程。",
+      "context_en": "Continuing Moses’ opening speech in Deuteronomy, this chapter picks up after Israel’s earlier setback at Kadesh-barnea and tracks the nation’s long journey north toward the Jordan River.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "在漫长的绕行与等待中，这节经文点出以色列人真正能走过来的原因：耶和华四十年持续的赐福、看顾与同在，使他们一无所缺。",
+      "key_verse_note_en": "Amid decades of detour and loss, this verse highlights the anchor of Israel’s story: the LORD’s faithful blessing, watchful care, and constant presence kept them from lacking anything for forty years.",
+      "briefing_intro_zh": "欢迎来到申命记第二章。在旷野漫长的绕行之后，摩西继续带领新一代人回看这段旅程。这一章不仅让我们看到上帝对列国疆界的主权安排，也迎来三十八年等待后的新转折。让我们静心聆听，看上帝如何在一路上信实看顾他们。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter two. After Israel’s long detour in the wilderness, Moses continues walking the new generation through their past. Watch how God honors the borders He gave to other nations—and marks the turning point after thirty-eight years of waiting. Let’s listen to this story of God’s steady care.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝不仅是全地的主，亲自安排列国的疆界，更在漫长的等待中从未停止看顾。就算生命有过绕行，愿你也能安心信靠祂信实的同在。",
+      "briefing_takeaway_en": "As we close, hold on to this reassuring truth: God rules over every nation’s borders, and even through decades of detour, His care never stopped. Wherever you feel stuck waiting, trust His faithful presence with you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "你走这大旷野，他都知道了。",
+          "modern_phrase": "看顾着你们走过这辽阔的旷野",
+          "bsb_phrase": "He has watched over your journey through this vast wilderness.",
+          "original_term": "יָדַע (yada) — to know intimately, watch over with care",
+          "explanation_zh": "1919年和合本直译的“他都知道了”在现代汉语里容易被读成“他知情了”或“他发现了”。现代译本和BSB还原了希伯来文yada在此处的关怀含义，表达上帝始终亲自看顾、引导他们走过旷野。",
+          "explanation_en": "The 1919 CUV’s literal wording (“he knew it”) can sound in modern Chinese like God merely became aware of their journey. Both cmncbs and BSB capture the deeper sense of the Hebrew verb yada here—God actively watching over and caring for them through the wilderness."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "发颤伤恸",
+          "modern_phrase": "吓得发抖",
+          "bsb_phrase": "tremble in anguish",
+          "original_term": "רָגַז וְחִיל (ragaz vechil) — shudder and writhe in dread",
+          "explanation_zh": "和合本的“伤恸”是偏古旧的书面语，现代读者常误以为是指悲伤哀痛。结合现代译本的“吓得发抖”与BSB的“tremble in anguish”，更能准确传达原文描绘列国听闻消息后极度惊骇、战栗不安的画面。",
+          "explanation_en": "The 1919 CUV term “伤恸” is archaic literary Chinese that modern readers often mistake for sorrow or grief. Together, cmncbs (“tremble with fright”) and BSB (“tremble in anguish”) make clear the Hebrew imagery of nations shuddering and writhing in sheer dread."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "战胜巴珊与远眺美地",
+      "title_en": "Victory in Bashan and Moses' Plea",
+      "summary_zh": "摩西继续回顾以色列人在约旦河东战胜巴珊王噩、攻占六十座坚固城邑的经历，并把这片土地分给吕便、迦得和玛拿西半个支派，同时嘱咐他们的战士须先随同胞过河争战。接着，摩西勉励约书亚不要惧怕，因为耶和华必亲自为他们争战。最后，摩西恳求神准许自己过河观看美地，神虽拒绝，却准他登上毗斯迦山远眺，并命他委任和坚固约书亚。",
+      "summary_en": "Moses recounts Israel's victory over Og king of Bashan and the capture of sixty fortified cities east of the Jordan, which he assigns to Reuben, Gad, and the half-tribe of Manasseh on the condition that their warriors fight ahead of their brothers. He urges Joshua not to fear because the Lord Himself will fight for Israel. Finally, Moses pleads to cross into the good land, and though God refuses, He lets Moses view it from Mount Pisgah and directs him to commission and strengthen Joshua.",
+      "context_zh": "本章延续申命记开篇摩西在约旦河东（伯·毗珥对面的谷中）对以色列会众的回顾。继前一章击败亚摩利王西宏之后，摩西继续讲述征服巴珊、分配土地以及自己无缘过河的经过。",
+      "context_en": "This chapter continues Moses' opening address to Israel while camped in the valley opposite Beth-peor east of the Jordan. Following the defeat of King Sihon in chapter 2, Moses recounts the conquest of Bashan, the allocation of land, and the transition of leadership toward Joshua.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "摩西用这句应许勉励即将接班的约书亚：过往的得胜并非倚靠人的兵力，而是因为耶和华亲自为以色列人争战。",
+      "key_verse_note_en": "Moses anchors Joshua's courage in God's past faithfulness: future victories depend not on human strength, but on the Lord Himself fighting for His people.",
+      "briefing_intro_zh": "欢迎来到申命记第三章。摩西继续带领百姓回顾神怎样帮助他们战胜强大的巴珊王噩，并把约旦河东的土地分给两个半支派。而在这一章的最后，我们也将听到摩西一段非常动人、却被神婉拒的祷告。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter three. Moses reminds Israel how God gave them victory over powerful King Og of Bashan and settled the eastern tribes across the Jordan. Then the chapter turns deeply personal, as Moses pleads to enter the promised land and receives God's firm but gracious reply.",
+      "briefing_takeaway_zh": "虽然摩西不能亲自过河，但他顺服神的安排，转而委任并鼓励约书亚。愿我们也在人生的边界处，信靠神为我们预备的下一步。",
+      "briefing_takeaway_en": "Even though Moses could not cross the Jordan himself, he trusted God's verdict and poured his strength into encouraging Joshua. May we honor God faithfully as we prepare the way for those who follow.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "长九肘，宽四肘，都是以人肘为度",
+          "modern_phrase": "长四米，宽一米八",
+          "bsb_phrase": "nine cubits long and four cubits wide",
+          "original_term": "אַמָּה (ammah) — standard cubit measurement",
+          "explanation_zh": "和合本忠实保留了古代长度单位“肘”及“以人肘为度”的说法，但当代读者往往难以直观想象尺寸；现代译本直接换算为米，让巴珊王噩铁床的巨大体量一目了然，而BSB也清楚呈现了对应的九肘与四肘。",
+          "explanation_en": "The 1919 CUV faithfully keeps the ancient unit of cubits, which requires mental conversion for modern readers. The modern Chinese rendering translates this directly into meters while BSB preserves the exact ancient figures, together helping readers grasp the remarkable scale of Og's bed."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "嘱咐约书亚，勉励他，使他胆壮",
+          "modern_phrase": "委任约书亚，勉励他，支持他",
+          "bsb_phrase": "commission Joshua, encourage him, and strengthen him",
+          "original_term": "צָוָה (tsavah) — command, appoint, or commission",
+          "explanation_zh": "和合本的“嘱咐”在现代汉语中容易被理解成普通的叮咛，而“使他胆壮”也略显文言。现代译本的“委任”与BSB的“commission”更清晰地还原了希伯来文正式授权、交接领袖职责的庄重含义。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV's “嘱咐” can sound like casual advice rather than formal authorization, and “使他胆壮” sounds somewhat archaic. By pairing “委任” and “支持他” with BSB's “commission” and “strengthen him,” the modern versions capture the solemn transfer of leadership clearly."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "谨守圣约与独一真神",
+      "title_en": "Obey the Covenant of the One God",
+      "summary_zh": "摩西劝勉以色列人切实遵行上帝传授的律例和典章，不可做任何增减，并提醒他们在何烈山只听见上帝从火中发声却未见任何形象，因此绝不可制造任何偶像。他警告百姓若在迦南地败坏自己必遭驱散，但也应许这位充满怜悯的上帝必在他们全心全意寻求时被寻见。章末，摩西在约旦河东划出三座避难城，并正式引出他所颁布的律法。",
+      "summary_en": "Moses urges Israel to carefully obey God's statutes and ordinances without adding to or subtracting from them, reminding them that at Horeb they heard God's voice from the fire but saw no form, so they must never make idols. He warns that turning corrupt will lead to exile among the nations, yet promises that the merciful Lord will be found when they seek Him wholeheartedly. The chapter concludes as Moses designates three cities of refuge east of the Jordan and introduces the law he sets before Israel.",
+      "context_zh": "申命记第四章中，摩西在约旦河东、伯·毗珥对面的山谷中向即将渡河进入迦南地的以色列人发表长篇劝勉，呼召他们谨守上帝的律例与典章。",
+      "context_en": "In Deuteronomy 4, Moses addresses the Israelites gathered in the valley east of the Jordan opposite Beth-peor, urging them to obey God's statutes and laws as they prepare to cross into the promised land.",
+      "key_verse_ref": "39",
+      "key_verse_note_zh": "这节经文凝聚了摩西整篇呼召的核心：以色列在何烈山听见声音却未见形象，又亲历上帝救他们出埃及，正是要铭记耶和华是天上地下独一的真神。",
+      "key_verse_note_en": "This verse captures the heart of Moses' appeal: Israel's encounter at Horeb and deliverance from Egypt reveal that the LORD alone is God in heaven above and on the earth below, with no other.",
+      "briefing_intro_zh": "欢迎来到申命记第四章。摩西站在约旦河东，像一位临别的牧者，叮嘱即将进入应许之地的以色列人：记住何烈山的声音，远离一切偶像，牢记唯有耶和华是真神。请静下心来，一起聆听本章的教导。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter four. Speaking east of the Jordan River, Moses urges Israel as they prepare to enter the land to remember God's voice at Horeb, reject every idol, and keep his laws faithfully. Listen closely as he reminds them of the Lord's mercy and unmatched greatness.",
+      "briefing_takeaway_zh": "听完这一章，愿我们也铭记摩西的提醒：哪怕人会软弱、走远，只要我们全心全意寻求上帝，这位充满怜悯的独一真神，总不会抛弃我们，祂必让我们寻见。",
+      "briefing_takeaway_en": "As you finish this chapter, hold onto this promise: even when people stumble or wander far, the Lord is a merciful God. Whenever we seek him with all our heart, he will be found.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "是忌邪的神",
+          "modern_phrase": "是痛恨不贞的上帝",
+          "bsb_phrase": "a jealous God",
+          "original_term": "אֵל קַנָּא (El Qanna) — a jealous God; passionate covenant exclusivity",
+          "explanation_zh": "1919年和合本译作“忌邪的神”，在今天容易让人误解为“避讳邪祟”。现代译本和BSB还原了希伯来文表达盟约排他之爱的本意，说明上帝像忠贞的配偶一样不容许子民背约去拜偶像。",
+          "explanation_en": "The 1919 CUV wording \"忌邪的神\" can sound to modern Chinese readers like avoiding evil spirits or bad omens. Both cmncbs (\"痛恨不贞的上帝\") and BSB (\"a jealous God\") clarify the Hebrew covenant sense of passionate, exclusive devotion that rejects idolatry."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "尽心尽性寻求他",
+          "modern_phrase": "全心全意地寻求祂",
+          "bsb_phrase": "seek Him with all your heart and with all your soul",
+          "original_term": "בְּכָל־לְבָבְךָ וּבְכָל־נַפְשֶׁךָ (bekhol-levavkha uv’khol-nafshekha) — with all your heart and with all your soul",
+          "explanation_zh": "和合本的“尽心尽性”沿用了古汉语里的“性”字（指生命与灵魂），现代读者容易将其误读为“性格”或“本性”。现代译本译为“全心全意地寻求祂”，结合BSB的“with all your heart and with all your soul”，更清楚地表达出以整个生命全情回转向神。",
+          "explanation_en": "In the 1919 CUV, the classical character \"性\" in \"尽心尽性\" meant one's soul or life, which modern readers easily misread as personality or nature. Modern Chinese (\"全心全意地寻求祂\") paired with BSB's \"with all your heart and with all your soul\" clearly conveys seeking God with one's whole inner being."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "何烈山的十诫之约",
+      "title_en": "The Ten Commandments Renewed at Horeb",
+      "summary_zh": "摩西召聚全以色列人，强调何烈山之约不仅属于祖先，更是与今天活着的每一代人所立的。他重申了十诫，将守安息日与上帝拯救以色列脱离埃及奴役紧密相连。随后，他回顾百姓因惧怕烈火而请摩西居中传话，上帝对此表示赞许，并期盼他们常存敬畏之心、遵行祂的吩咐而蒙福。",
+      "summary_en": "Moses gathers all Israel to emphasize that the covenant at Horeb was not merely for their ancestors, but for everyone standing alive that day. He restates the Ten Commandments, uniquely rooting Sabbath rest in God’s deliverance of Israel from slavery in Egypt. He then recalls how the people trembled at the blazing fire and asked Moses to mediate, and how God affirmed their request while longing for them to fear Him and obey forever.",
+      "context_zh": "本章开启了申命记中律法与约言的核心部分，摩西正向全体以色列人宣讲上帝在何烈山所立之约。",
+      "context_en": "This chapter opens the heart of Deuteronomy’s covenant stipulations as Moses addresses all Israel regarding the pact made at Horeb.",
+      "key_verse_ref": "29",
+      "key_verse_note_zh": "在颁布十诫之后，上帝道出律法背后最深的期盼：祂渴望的不是冰冷的服从，而是一颗常常敬畏祂、甘心遵行诫命的心，好使百姓和子孙世世代代蒙福。",
+      "key_verse_note_en": "Following the Ten Commandments, God reveals the heart behind the law: not cold compliance, but a lasting heart of reverence and obedience so His people and their children may prosper forever.",
+      "briefing_intro_zh": "欢迎来到申命记第五章。今天摩西召聚全体以色列人，重新宣讲何烈山的十诫。他特别提醒大家，这约不是遥远的历史，而是上帝与今天活着的我们所立的。让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter five. Today Moses gathers all Israel to restate the Ten Commandments from Horeb. He reminds them this covenant is not merely past history for their ancestors, but a living bond with everyone listening today. Listen closely for God’s heart beneath every command.",
+      "briefing_takeaway_zh": "听完这一章，最触动人心的是上帝的期盼：祂颁布十诫，不仅要求外在的顺服，更渴望我们存敬畏的心爱祂、遵行祂，好让世世代代同享安息与祝福。",
+      "briefing_takeaway_en": "After hearing this chapter, God’s longing stands out most clearly: He gave the Ten Commandments not for rigid rule-keeping, but hoping for hearts that revere Him and prosper in His ways forever.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "忌邪的神",
+          "modern_phrase": "痛恨不贞",
+          "bsb_phrase": "a jealous God",
+          "original_term": "אֵל קַנָּא (ʾēl qannāʾ) — jealous/zealous God demanding exclusive devotion",
+          "explanation_zh": "和合本保留了经典的“忌邪的神”，但现代读者容易误解为避开邪灵或迷信禁忌。现代译本的“痛恨不贞”与英文的“a jealous God”更清晰地传达出希伯来原文的比喻：上帝如同一位忠贞的配偶，绝不容许立约子民对祂三心二意。",
+          "explanation_en": "While the 1919 CUV preserves the classic phrase “忌邪的神,” modern Chinese readers can misread it as avoiding evil spirits or superstition. The cmncbs wording “痛恨不贞” alongside BSB’s “a jealous God” restores the Hebrew covenant-loyalty metaphor of a faithful spouse who fiercely refuses infidelity."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "不可妄称耶和华—你神的名",
+          "modern_phrase": "不可妄用你上帝耶和华的名",
+          "bsb_phrase": "You shall not take the name of the LORD your God in vain",
+          "original_term": "לֹא תִשָּׂא ... לַשָּׁוְא (loʾ tissāʾ ... lashāwʾ) — do not lift up/carry the name for emptiness or falsehood",
+          "explanation_zh": "和合本的“妄称”容易让人以为只是口头上随便提及神的名字。现代译本改为“妄用”，与英文的“take ... in vain”相呼应，更准确地表达了不可轻率、虚假或操纵性地借助上帝之名的原意。",
+          "explanation_en": "The 1919 CUV rendering “妄称” can sound limited to casually speaking God’s name aloud. Changing the verb to “妄用” (“misuse”), alongside BSB’s “take ... in vain,” better captures the Hebrew warning against invoking God’s name falsely, thoughtlessly, or manipulatively."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "全心爱独一的上帝",
+      "title_en": "Love the One True God Wholeheartedly",
+      "summary_zh": "摩西教导以色列人进入应许之地后要遵行上帝的诫命、律例和典章，并宣告信仰核心：耶和华是独一的，百姓要全心全意全力爱祂，将祂的话融入日常并代代相传。他提醒百姓在享福富足时切勿忘记拯救他们的上帝，不可随从别神或像在玛撒那样试探祂。未来当子孙询问律法的意义时，父母要讲述出埃及的拯救故事，说明谨遵诫命是为百姓终生的益处。",
+      "summary_en": "Moses teaches Israel how to obey the LORD's commandments, statutes, and ordinances once they enter the promised land, proclaiming the core confession that the LORD is one and must be loved with heart, soul, and strength. He urges them to keep God's words woven into daily life and pass them diligently to their children, warning them not to forget their rescuer amid prosperity, follow other gods, or test Him as at Massah. When future generations ask what these laws mean, parents are to recount God's mighty deliverance from Egypt and explain that obedience brings enduring good and righteousness.",
+      "context_zh": "申命记第六章中，摩西在以色列人准备进入并占领应许之地之际，继续向百姓发表讲论。本章承接上帝的立约诫命，着重说明百姓如何在日常生活中践行并向后代传递这份信仰。",
+      "context_en": "In Deuteronomy chapter 6, Moses continues addressing Israel as they stand ready to enter and possess the promised land. Following the covenant stipulations, he explains how God's commands are to be lived out faithfully and passed on to future generations.",
+      "key_verse_ref": "4-5",
+      "key_verse_note_zh": "这两节被称为《示玛》（希伯来文 shema‘，意为“听”），是以色列信仰的核心宣告：耶和华是独一的上帝，百姓当以全部的心思、意志、生命与力量去爱祂。新约中耶稣也曾称此为最大的诫命。",
+      "key_verse_note_en": "Known as the Shema (Hebrew shema‘, meaning 'listen' or 'hear'), these verses form the core confession of Israel's faith: the LORD alone is God, calling for love with one's entire intellect, will, life, and strength. Jesus later identified this command as the greatest of all.",
+      "briefing_intro_zh": "今天我们一起读申命记第六章。在进入应许之地前，摩西向以色列人宣告信仰的核心：耶和华是独一的，要全心全意全力爱祂。他也提醒百姓把神的话牢记在心，融进日常，并在富足时不忘救他们出埃及的上帝。",
+      "briefing_intro_en": "Today we read Deuteronomy chapter six. As Israel prepares to enter the promised land, Moses shares the heart of their faith: the LORD is one, and they must love Him wholeheartedly. Listen for how God's words shape daily family life and guard against forgetting Him in times of abundance.",
+      "briefing_takeaway_zh": "读完这一章，不妨想想今天的生活。我们常在顺境中忙碌而忘记上帝。愿我们不只把祂的话放在心里，也在日常交谈与行动中，全心回应祂的拯救与爱。",
+      "briefing_takeaway_en": "As you finish listening, pause and reflect on your daily rhythms. It is easy to forget God when life is comfortable. May His rescue move us to love Him deeply and pass His story along.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "耶和华—我们神是独一的主",
+          "modern_phrase": "耶和华是我们的上帝，耶和华是独一的",
+          "bsb_phrase": "The LORD our God, the LORD is One",
+          "original_term": "יְהוָה אֶחָד (YHWH echad) — the LORD is one / alone",
+          "explanation_zh": "和合本将原文两次出现的神圣立约之名“耶和华”合并为一句“独一的主”，意境庄严；而现代译本与BSB忠实保留了重复句式与“独一的”直译，更清晰呈现这句核心宣告中上帝的唯一性与专一主权。",
+          "explanation_en": "While the 1919 CUV condenses the twofold repetition of the covenant name into a single stately clause ('the sole Lord'), the modern Chinese and BSB preserve both occurrences of 'LORD' and the literal 'One,' making this foundational confession of God's uniqueness and exclusivity much clearer."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "忌邪的神",
+          "modern_phrase": "祂痛恨不贞",
+          "bsb_phrase": "a jealous God",
+          "original_term": "אֵל קַנָּא (el qanna) — jealous / zealous God requiring exclusive loyalty",
+          "explanation_zh": "和合本的“忌邪”带有古典用语色彩，现代读者容易误解为避讳邪祟；现代译本“祂痛恨不贞”结合BSB的“a jealous God”，更准确传达出立约关系中上帝要求百姓专一忠诚、不容背叛的深刻含意。",
+          "explanation_en": "The classical CUV phrase '忌邪' can easily sound to modern ears like merely avoiding evil spirits or superstition. The modern Chinese rendering 'He abhors unfaithfulness' alongside BSB's 'a jealous God' more clearly conveys the covenantal devotion God demands, like a faithful spouse refusing betrayal."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "蒙爱拣选与分别为圣",
+      "title_en": "Chosen in Love, Set Apart",
+      "summary_zh": "摩西吩咐以色列人进入应许之地后，必须彻底清除当地七个民族的偶像崇拜，不可与他们立约或通婚，免得偏离耶和华。他明确指出，上帝拣选以色列并非因为他们人口众多，而是出于祂起誓持守的爱与信实。只要百姓牢记祂在埃及的拯救大能并谨守诫命，上帝必赐下丰盛祝福，逐渐赶走强敌，并护卫他们远离贪恋偶像金银的网罗。",
+      "summary_en": "Moses instructs Israel that upon entering the promised land, they must completely remove the idolatrous practices of its seven nations and avoid treaties or intermarriage that would pull them away from the LORD. He reminds them that God chose Israel not for their size, but out of His steadfast love and faithfulness to His oath. If they obey and remember His mighty deliverance from Egypt, God will bless them abundantly, drive out their enemies little by little, and guard them against the snare of coveting silver and gold from idols.",
+      "context_zh": "申命记记录了摩西在以色列人进入应许之地前所作的临别训诫。在本章中，摩西继续向新一代百姓阐明与上帝立约的核心要求，说明他们为何必须与迦南的宗教习俗彻底分别。",
+      "context_en": "Deuteronomy records Moses' farewell addresses to Israel just before they enter the promised land. In this chapter, Moses continues spelling out the covenant commands to the new generation, explaining why they must remain completely distinct from Canaanite religious practices.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节总结了整章的根基：耶和华不仅是掌管历史的大能上帝，更是向爱祂、守诫命之人守约施慈爱直到千代的信实之主。",
+      "key_verse_note_en": "This verse anchors the whole chapter: the LORD is not only sovereign over history, but the faithful God who keeps His covenant of loving devotion for a thousand generations.",
+      "briefing_intro_zh": "欢迎来到申命记第七章。摩西站在应许之地门前，语重心长地提醒以色列人：你们被拣选，不是因为强大，而是因为上帝的爱。接下来，一起听祂如何呼召百姓远离偶像，活出信实的圣洁。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter seven. Standing on the edge of the promised land, Moses reminds Israel of a humbling truth: God chose them not because they were strong, but because He loved them. Listen now to His call to stay devoted, fearless, and free from idols.",
+      "briefing_takeaway_zh": "上帝的拣选从不看我们的力量，而是出于祂守约的慈爱。面对生活的挑战，愿我们记得祂信实的拯救，全心专一地归向祂。",
+      "briefing_takeaway_en": "God's choice has never rested on human strength, but on His faithful covenant love. As you face daily pressures, remember how He has delivered you before, and keep your heart wholly devoted to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "打碎他们的柱像，砍下他们的木偶",
+          "modern_phrase": "打碎他们的神柱，砍下他们的亚舍拉神像",
+          "bsb_phrase": "smash their sacred pillars, cut down their Asherah poles",
+          "original_term": "מַצֵּבָה (matstsevah) & אֲשֵׁרָה (asherah) — sacred stone pillars and wooden poles of the goddess Asherah",
+          "explanation_zh": "和合本将当地的宗教器物译为“柱像”和“木偶”，当代读者容易误将“木偶”理解为玩偶。现代译本与BSB直接译出“神柱”和“亚舍拉神像”，更准确地呈现出迦南敬拜巴力与生育女神亚舍拉的具体背景。",
+          "explanation_en": "The 1919 CUV renders these pagan cult objects with older terms that can sound like a generic pillar and a puppet to modern readers. The modern Chinese text and BSB clarify them as sacred stone pillars and Asherah poles tied specifically to Canaanite fertility worship."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "特作自己的子民",
+          "modern_phrase": "做祂宝贵的子民",
+          "bsb_phrase": "a people for His prized possession",
+          "original_term": "סְגֻלָּה (segullah) — treasured or prized possession",
+          "explanation_zh": "和合本“特作自己的子民”准确表达了专属关系，但略显含蓄。现代译本“宝贵的子民”与BSB“prized possession”更生动地传译出希伯来原文中珍爱、视若珍宝的情感分量。",
+          "explanation_en": "While the 1919 CUV faithfully conveys special belonging, its phrasing feels somewhat understated today. Both the modern Chinese wording and the BSB capture the warmth and high value embedded in the Hebrew term segullah—God's treasured possession."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "铭记旷野与富足警诫",
+      "title_en": "Remember God in Wilderness and Plenty",
+      "summary_zh": "摩西呼吁以色列人铭记神在四十年旷野中的引领、磨炼与奇妙供应，教导他们人活着不是单靠食物，而是靠耶和华口中的每一句话。进入流水丰沛、出产与矿藏富饶的佳美之地后，百姓必须心存感恩，谨防因丰衣足食而骄傲，误以为财富全凭自己双手得来。本章最后严肃警诫，若忘记耶和华去敬拜别神，必像神在他们面前消灭的列国一样灭亡。",
+      "summary_en": "Moses calls Israel to remember how the LORD led, humbled, and miraculously sustained them for forty years in the wilderness to teach them that life depends on every word from God rather than bread alone. As they prepare to enter a fertile land rich with water, crops, and minerals, he urges them to bless God and guard against pride, never claiming their own hands created their wealth. He concludes with a solemn warning that forgetting the LORD to follow other gods will lead to destruction, just like the nations God destroyed before them.",
+      "context_zh": "在《申命记》这一段讲论中，摩西向准备进入应许之地的以色列人回顾旷野历史，重申遵行耶和华诫命的恩典与责任。",
+      "context_en": "In this part of Deuteronomy, Moses addresses Israel before they enter the promised land, looking back on the wilderness years to remind them why faithful obedience to the LORD matters.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "神赐下祖辈从未见过的吗哪，是为了教导百姓彻底依靠祂的话语胜过依赖食物；耶稣在旷野面对试探时曾引用这节经文（马太福音4:4；路加福音4:4）。",
+      "key_verse_note_en": "God provided manna they had never known to teach complete dependence on His word above physical food, a verse Jesus later quoted when resisting Satan in the wilderness (Matthew 4:4; Luke 4:4).",
+      "briefing_intro_zh": "接下来我们要读申命记第八章。摩西带领以色列人回顾四十年的旷野岁月，提醒他们神如何在磨炼中供应一切，也真诚地叮嘱他们：将来住进丰饶的美地后，千万别在富足中骄傲，忘记赐福的耶和华。",
+      "briefing_intro_en": "As we turn to Deuteronomy chapter eight, Moses looks back over forty years in the wilderness. He reminds Israel how God humbled and cared for them, and gently warns them not to grow proud or forget the Lord once they settle into the abundant land ahead.",
+      "briefing_takeaway_zh": "无论身处匮乏的旷野，还是富足的佳美之地，人活着都不是单靠食物或自己的本事。愿我们常存感恩，记住一切力量与供应都来自上帝。",
+      "briefing_takeaway_en": "Whether we feel tested in a dry wilderness or blessed with abundance, life does not depend on bread or our own strength alone. Let us stay grateful, remembering that every good gift comes from God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "火蛇、蝎子",
+          "modern_phrase": "毒蛇和蝎子",
+          "bsb_phrase": "venomous snakes and scorpions",
+          "original_term": "נָחָשׁ שָׂרָף (nachash saraph) — burning/venomous serpent",
+          "explanation_zh": "和合本直译作“火蛇”，容易让现代读者误以为是神话中喷火的蛇；现代中文译本与BSB译为“毒蛇”和“venomous snakes”，更准确地传达出原词描绘致命蛇毒如火灼烧的含义。",
+          "explanation_en": "While the 1919 CUV literally says \"fiery snakes,\" modern readers can easily misread that as mythical fire-breathing creatures. Rendering it \"venomous snakes\" in cmncbs and BSB clearly conveys the Hebrew image of desert serpents whose bite caused a burning sensation."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "这货财是我力量、我能力得来的",
+          "modern_phrase": "凭自己的双手和能力致富的",
+          "bsb_phrase": "The power and strength of my hands have made this wealth for me.",
+          "original_term": "חַיִל (chayil) — wealth, strength, resources",
+          "explanation_zh": "和合本中的“货财”属于较早期的书面用词，且句式偏直译；现代中文译本用“致富的”并补出“双手”，与BSB呼应，让这句提醒人在富足时警惕自夸的话更加自然易懂。",
+          "explanation_en": "The 1919 CUV uses the archaic term \"货财\" (goods and wealth) and a stiff literal phrasing. Both cmncbs and BSB naturally express the pride of crediting one's own hands and strength for wealth, sharpening Moses' warning against self-reliance."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "非因己义与摩西代求",
+      "title_en": "Not Because of Righteousness: Moses Intercedes",
+      "summary_zh": "摩西提醒即将过约旦河的以色列人，上帝会像烈火一样走在他们前面征服亚衲人等强敌，但他们得着应许之地并非因为自己公义正直，而是因为当地民族邪恶，以及上帝要信守向亚伯拉罕、以撒和雅各所起的誓。接着，他直白回顾以色列人从何烈山铸造金牛犊，到他备拉、玛撒、基博罗·哈他瓦及加低斯·巴尼亚一路以来的顽固背叛。他特别重述自己曾两次四十昼夜俯伏禁食，为百姓和亚伦恳切代求，呼求上帝纪念列祖的约和祂自己的名声，赦免并保存祂用大能救赎的产业。",
+      "summary_en": "As Israel prepares to cross the Jordan, Moses assures them that God will go ahead like a consuming fire to subdue stronger nations like the Anakim, yet warns them not to credit their own righteousness for the victory. Instead, God acts because of the nations' wickedness and to fulfill His sworn oath to Abraham, Isaac, and Jacob. Moses then confronts Israel with their history of rebellion—from the molten calf at Horeb to Taberah, Massah, Kibroth-hattaavah, and Kadesh-barnea—and recounts how he fasted and interceded for forty days and nights to spare both the people and Aaron.",
+      "context_zh": "本章处于摩西在约旦河东所作的第二篇讲论中，摩西直接对新一代以色列会众说话。他刚刚警戒百姓不可在富足后忘恩自傲，这里进一步戳破他们凭自身义行得地的幻想。",
+      "context_en": "Set within Moses' second major speech east of the Jordan, this chapter directly addresses the new generation of Israel before they enter Canaan. Following his warning against pride in prosperity, Moses dismantles any claim that they earned the land through moral merit.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这一节道破全章的核心神学信息：赐予应许之地并非以色列人靠行为赚取的奖赏，而是基于公义的审判与上帝对列祖不可动摇的守约信实。",
+      "key_verse_note_en": "This verse captures the theological heart of the chapter: inheriting the land is not a reward Israel earned by virtue, but an act grounded in divine justice and God's unbreakable oath to the patriarchs.",
+      "briefing_intro_zh": "准备好了吗？我们即将走进申命记第九章。以色列人正站在约旦河边，摩西却没有吹捧他们的勇敢，而是用一段扎心的往事提醒他们：能进入应许之地，绝不是靠自己多义，而是靠上帝的恩典与信实。",
+      "briefing_intro_en": "As Israel stands at the edge of the Jordan, Moses steps forward to shatter any illusion of self-righteousness. In Deuteronomy chapter nine, he reminds them of their stubborn past in the wilderness, pointing their hearts away from pride and back to God's covenant mercy.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以放下凭功劳得恩宠的念头。真正托住我们的，从来不是自己的完美，而是上帝守约的信实，和像摩西那样为我们代求的怜悯。",
+      "briefing_takeaway_en": "As you reflect on this chapter, let go of the need to earn God's favor. What carries us into His promises is never our own perfection, but His unshakable faithfulness and interceding mercy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "硬着颈项的百姓",
+          "modern_phrase": "顽固不化的人",
+          "bsb_phrase": "a stiff-necked people",
+          "original_term": "קְשֵׁה־עֹרֶף (qesheh-oreph) — stiff-necked, stubborn",
+          "explanation_zh": "和合本忠实直译了希伯来文「硬着颈项」，这原本形容牲口抗拒套轭的画面；现代译本用「顽固不化」直接点出其核心含义，让今天的读者一眼就能理解以色列人一贯桀骜不驯的态度。",
+          "explanation_en": "The 1919 CUV literally preserves the Hebrew idiom 'stiff-necked,' drawn from the image of a draft animal refusing the yoke. While vivid, modern Chinese 'stubborn and incorrigible' communicates the moral sense immediately to contemporary readers alongside the BSB's literal wording."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "不要想念这百姓的顽梗",
+          "modern_phrase": "不要计较这个民族的顽固",
+          "bsb_phrase": "Overlook the stubbornness of this people",
+          "original_term": "אַל־תֵּפֶן אֶל־קְשִׁי (al-tephen el-qeshi) — do not turn toward / regard their stubbornness",
+          "explanation_zh": "在现代汉语里，「不要想念」容易被误读为「不要挂念或思念」，与摩西求神宽恕、莫追究罪过的本意相去甚远。当代译本译为「不要计较这个民族的顽固」，与BSB的Overlook相互印证，准确传达了希伯来文「别去盯住、莫加追究」的祈求语气。",
+          "explanation_en": "In modern Chinese, 'bu yao xiangnian' normally means 'do not miss/long for,' which obscures Moses' plea in the 1919 CUV. Both the 2022 modern Chinese 'do not hold this nation's stubbornness against them' and BSB's 'Overlook' clearly convey the Hebrew verb for turning one's attention away from an offense."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "重立石版与全心敬爱",
+      "title_en": "New Tablets and What God Asks",
+      "summary_zh": "摩西回忆上帝如何在第一次石版摔碎后，重新在两块石版上刻下十条诫命，并吩咐他用皂荚木做柜子安放石版；他也提到亚伦去世以及上帝分别利未支派抬约柜、以耶和华为产业。随后，摩西再次在山上为百姓代求四十昼夜，并奉命带领他们启程去占领应许之地。本章高潮在于摩西向以色列人发问耶和华有何要求，呼召他们敬畏、爱慕并全心事奉上帝，洗心革面、不再顽固，效法这位不徇情面的大君王去关爱孤儿寡妇和寄居者。",
+      "summary_en": "Moses recounts how, after the first tablets were broken, the LORD rewrote the Ten Commandments on two new stone tablets to be placed inside an acacia-wood ark, and recalls Aaron's death along with the setting apart of the Levites to carry the ark and have the LORD as their inheritance. After interceding again for the people for forty days and nights, Moses is told to lead Israel forward to possess the promised land. The chapter culminates in Moses asking what God requires of Israel: to fear, love, and wholeheartedly serve Him, to renew their stubborn hearts, and to mirror this impartial God by loving the foreigner and caring for the vulnerable.",
+      "context_zh": "摩西在申命记中向以色列人发表回顾与劝勉的演说，本章紧接他回忆百姓悖逆及前两块石版摔碎的经过。摩西继续以第一人称叙述上帝恢复约版并分别利未人，进而呼召百姓全心归向这位伟大而公义的主。",
+      "context_en": "Speaking in the first person during his address to Israel in Deuteronomy, Moses continues right after recalling the people's earlier rebellion and the shattering of the first tablets. Here he recounts God's restoration of the covenant tablets and the setting apart of Levi before calling Israel to wholehearted devotion.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这两节是全章乃至整卷申命记的核心摘要：上帝并不是提出冷冰冰的苛刻条文，而是呼召百姓在敬畏中以爱回应祂，并明确指出赐下诫命和律例归根结底是为了他们自己的益处。",
+      "key_verse_note_en": "These verses stand at the heart of the chapter and echo throughout Deuteronomy: God is not making arbitrary demands, but inviting Israel into reverent love and wholehearted service, assuring them that His commands are given for their own good.",
+      "briefing_intro_zh": "欢迎收听申命记第十章。石版虽然摔碎过，上帝却亲手重刻十诫，延续祂的应许。听这一章时，请留意摩西最后那个直击人心的问题：上帝对我们究竟有何要求？现在，让我们安静聆听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter ten. Even after the first stone tablets were shattered, God chose to rewrite His Ten Commandments and restore the covenant. As you listen, pay close attention to Moses' unforgettable question near the end: what does the Lord really ask of you?",
+      "briefing_takeaway_zh": "拥有天地的至高上帝，却拣选了我们，也深深顾念孤儿寡妇和寄居者。今天，愿我们放掉心里的顽固，以敬畏和感恩去爱主，也善待身边需要关怀的人。",
+      "briefing_takeaway_en": "The God who owns heaven and earth still chooses to love His people and defend the vulnerable. Today, consider letting go of stubbornness and reflecting His generous care toward someone who feels like an outsider.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "将心里的污秽除掉，不可再硬着颈项",
+          "modern_phrase": "洗心革面，不可再顽固不化",
+          "bsb_phrase": "Circumcise your hearts, therefore, and stiffen your necks no more",
+          "original_term": "עָרְלַת לְבַבְכֶם (orlat levavkhem) — literally \"foreskin of your heart\"",
+          "explanation_zh": "和合本以“将心里的污秽除掉”意译希伯来语关于内心割礼的比喻，并保留了古雅的“硬着颈项”；现代译本“洗心革面，不可再顽固不化”更清晰地道出行动含义，而 BSB 忠实保留了与上帝立约的“给心行割礼”这一鲜明意象。",
+          "explanation_en": "The 1919 CUV paraphrases the covenant image as removing filth from the heart and keeps the archaic idiom of stiffening the neck. Together, cmncbs clarifies the practical call to change one's heart and stop being stubborn, while BSB preserves the literal Hebrew figure of circumcising the heart."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "不以貌取人",
+          "modern_phrase": "不徇情面",
+          "bsb_phrase": "showing no partiality",
+          "original_term": "לֹא יִשָּׂא פָנִים (lo yissa panim) — literally \"does not lift up faces,\" meaning impartial",
+          "explanation_zh": "和合本的“不以貌取人”在现代汉语里常被误解为不凭外貌长相判断人，其实原文是法庭用语，指上帝不偏袒权贵、不给人特权。现代译本“不徇情面”与 BSB 的 showing no partiality 准确还原了这份公义，也与紧接的“不受贿赂”前后呼应。",
+          "explanation_en": "In modern Chinese, the 1919 CUV idiom is often heard as not judging by physical appearance. Paired with accepting no bribe, however, the Hebrew is a judicial phrase meaning God shows no favoritism toward the powerful, which cmncbs and BSB express accurately as showing no partiality."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "祝福与咒诅的抉择",
+      "title_en": "Blessing, Curse, and the Promised Land",
+      "summary_zh": "摩西呼唤亲眼见过上帝在埃及和旷野大能作为的以色列人，全心爱主并谨守祂的诫命。他将依靠人工灌溉的埃及与仰望天降时雨、蒙上帝全年看顾的应许之地作对比，说明顺服必带来丰收与安居，而离弃上帝则会招致旱灾与灭亡。全章劝勉百姓将神的话铭记于心、代代相传，并在进入迦南后于基利心山和以巴路山宣告祝福与咒诅。",
+      "summary_en": "Moses calls the Israelites who personally witnessed God's mighty deeds in Egypt and the wilderness to love the LORD and obey His commands. He contrasts Egypt's labor-intensive irrigation with the Promised Land—a land watered by rain and cared for by God all year—showing that faithfulness brings harvest and security while idolatry shuts the heavens. Moses urges them to keep these words in their hearts and teach their children daily, ending with the choice of blessing and curse to be proclaimed on Mount Gerizim and Mount Ebal.",
+      "context_zh": "本段处于申命记开篇立约劝勉（第5至11章）的尾声。摩西站在约旦河东岸，面向即将过河进入迦南地的以色列民发表临别训诲。",
+      "context_en": "This chapter closes Moses' opening section of covenant exhortations (chapters 5–11) in Deuteronomy. Standing east of the Jordan, Moses addresses Israel just before they cross into Canaan.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "这节经文揭示了应许之地的核心特征：以色列人的生存不再依赖埃及式的人力汲水，而是完全托付给从岁首到年终持续看顾他们的上帝。这份日常的眷顾，正是他们安心顺服并持守圣约的根基。",
+      "key_verse_note_en": "This verse reveals the spiritual heart of the Promised Land: Israel's survival no longer depends on Egypt-style human irrigation, but on a God whose attentive care spans the entire year. That steady presence is the foundation for joyful obedience.",
+      "briefing_intro_zh": "跨过约旦河前，摩西深情劝勉以色列人爱主守约。他对比埃及与迦南，提醒百姓应许之地由上帝亲自降下时雨、全年看顾。最后，摩西将祝福与咒诅摆在他们面前。让我们安静心，聆听申命记第十一章。",
+      "briefing_intro_en": "Before Israel crosses the Jordan, Moses urges them to love God and remember all He has done. He contrasts Egypt's hard labor with a promised land watched over by God all year long, then sets blessing and curse before them. Let's listen closely to Deuteronomy chapter eleven.",
+      "briefing_takeaway_zh": "上帝的眼目从岁首到年终时常看顾祂的百姓。愿我们把祂的话语铭记在心、融入日常，在今天的每个选择里，信靠并领受祂的祝福。",
+      "briefing_takeaway_en": "God does not leave His people on their own; His eyes stay on them all year long. Keep His words close in everyday life, and choose to walk in His blessing today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "用脚浇灌，像浇灌菜园一样",
+          "modern_phrase": "要像浇菜园一样辛勤灌溉",
+          "bsb_phrase": "irrigated on foot, like a vegetable garden",
+          "original_term": "וְהִשְׁקִיתָ בְרַגְלֶךָ (ve-hishqita be-raglekha) — watering with one's foot",
+          "explanation_zh": "1919年和合本直译希伯来语习语“用脚浇灌”，现代读者容易感到费解。该词描绘的是在平坦的埃及农田中用脚疏通沟渠或踏动提水器具引水，现代译本将其意译为“辛勤灌溉”，更清晰地传达出人力耕作的艰辛与迦南地蒙天雨滋润的对比。",
+          "explanation_en": "While both the 1919 CUV and BSB preserve the literal Hebrew idiom 'watered with your foot,' modern readers may find it puzzling. Referring to laborious foot-operated irrigation or trenching in flat Egyptian fields, the modern Chinese rendering 'laboriously irrigate' clearly captures the contrast between exhausting self-reliance and God-given rain."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "从旷野和黎巴嫩，并幼发拉底大河，直到西海",
+          "modern_phrase": "南到旷野，北到黎巴嫩，东到幼发拉底大河，西到地中海",
+          "bsb_phrase": "from the wilderness to Lebanon, and from the Euphrates River to the Western Sea",
+          "original_term": "הַיָּם הָאַחֲרוֹן (ha-yam ha-acharon) — the hinder/western sea (Mediterranean)",
+          "explanation_zh": "和合本中的古称“西海”在当代中文里容易让人误解或难以定位，且各处边界缺少方位提示。现代译本补充了南、北、东、西四个方向，并将“西海”明确译为“地中海”，让应许之地的疆界一目了然。",
+          "explanation_en": "The archaic CUV term 'Western Sea' can confuse modern readers without historical geography, and the verse omits explicit compass directions. The modern Chinese translation supplies south, north, east, and west and identifies the sea as the Mediterranean, making the promised borders immediately clear."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "神所选定的敬拜之地",
+      "title_en": "Worshiping at the Chosen Place",
+      "summary_zh": "摩西吩咐以色列人进入迦南后，必须彻底清除迦南人的敬拜场所与偶像，只在耶和华从各支派中选定的唯一地方献祭敬拜，并与家人、仆婢和利未人一同在神面前欢喜快乐。同时，律法允许百姓在各自城里宰杀牲畜作日常肉食，无论洁净与否都可享用，但严禁吃血，因为血代表生命。最后，摩西再次警戒百姓不可效法迦南人令人憎恶的祭祀习俗，也不可对神的吩咐随意增添或删减。",
+      "summary_en": "Moses commands Israel to destroy all Canaanite worship sites and idols once they enter the land, and to bring all sacrifices to the single place the LORD will choose so families, servants, and Levites can rejoice together before him. Ordinary meat may be slaughtered and eaten locally in any town by both the clean and unclean, yet eating blood is strictly forbidden because the blood is the life. The chapter closes with a firm warning not to imitate the nations' detestable practices or to add to or subtract from God's commands.",
+      "context_zh": "在申命记第五至十一章重申圣约原则后，第十二章正式开启日常生活的具体律法应用部分（12:1—26:15）。说话者仍是摩西，他向尚未渡过约旦河的以色列百姓讲解进入迦南后的敬拜秩序。",
+      "context_en": "Following the covenant principles laid out in Deuteronomy 5–11, chapter 12 opens the section applying those principles to everyday life (12:1–26:15). Moses is speaking to Israel before they cross the Jordan, instructing them on how to worship once they settle in the land.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这一节确立了申命记中集中敬拜的核心原则：神主动在众支派中选定立祂名的居所，使敬拜脱离各行其是的散漫与异教习俗，成为全体百姓合一、欢喜的聚会。",
+      "key_verse_note_en": "This verse anchors the chapter's call to centralized worship: God himself chooses where to establish a dwelling for his Name, moving Israel away from scattered, self-directed worship toward unified, joyful devotion.",
+      "briefing_intro_zh": "欢迎来到申命记第十二章。从这里开始，摩西从立约的原则转向日常生活的实践，教导百姓进迦南后怎样敬拜神。听的时候，不妨留意神如何划清敬拜的界线，又邀请全家一同欢喜快乐。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twelve. Here Moses shifts from covenant principles to everyday life, teaching Israel how to worship once they enter the promised land. As you listen, notice how God sets clear boundaries against pagan practices while inviting the whole household to rejoice together before him.",
+      "briefing_takeaway_zh": "愿你记得，神看重我们专一、合祂心意的敬拜，而不是随心所欲的宗教习惯。同时祂的心意也始终满有恩典，邀你带着感恩与身边的人共享祂的赐福。",
+      "briefing_takeaway_en": "Take heart from this chapter: God cares about how we worship him, calling us away from imitating harmful ways, yet always inviting us to rejoice gratefully with others in the blessings he provides.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "用火焚烧他们的木偶",
+          "modern_phrase": "焚烧他们的亚舍拉神像",
+          "bsb_phrase": "burn up their Asherah poles",
+          "original_term": "אֲשֵׁרִים (asherim) — Asherah poles",
+          "explanation_zh": "1919和合本忠实于当时的用语译作「木偶」，但对现代读者来说容易误解为普通的木制玩具。现代中文译本与BSB明确指出这里指的是献给迦南女神亚舍拉的木柱神像，让历史与宗教背景一目了然。",
+          "explanation_en": "The 1919 CUV uses 木偶 (literally wooden puppet), which can sound confusing to contemporary Chinese readers. Modern translations like cmncbs and BSB clarify that the Hebrew refers specifically to sacred wooden objects dedicated to the Canaanite goddess Asherah."
+        },
+        {
+          "verse_ref": "30",
+          "verse_start": 30,
+          "cuv_phrase": "也不可访问他们的神",
+          "modern_phrase": "不可打听他们神明的事",
+          "bsb_phrase": "Do not inquire about their gods",
+          "original_term": "דָּרַשׁ (darash) — to seek, inquire about, consult",
+          "explanation_zh": "在现代汉语里，「访问」通常指拜访或采访，容易让1919和合本的表达显得费解。结合cmncbs的「打听他们神明的事」与BSB的「inquire about their gods」，就能准确明白经文是在禁止出于好奇去探询和仿效异教的敬拜方式。",
+          "explanation_en": "In modern Chinese, 访问 usually means to visit or interview, which obscures the 1919 CUV phrasing here. Together, cmncbs and BSB faithfully convey the Hebrew verb darash, clarifying that Israel must not curiously investigate or consult Canaanite religious practices."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "严防引诱改拜别神",
+      "title_en": "Guarding Against Enticement to False Gods",
+      "summary_zh": "本章通过三个递进的情境——显神迹的假先知或解梦人、暗中引诱的至亲挚友、以及引诱整座城偏离正路的恶人——重申以色列必须全心全意只敬拜耶和华。无论是谁，只要企图带领百姓背叛曾救赎他们出埃及的上帝，经文都要求彻底查明并严厉清除邪恶，不可怜惜或包庇。惟有遵守诫命、远离当毁灭之物，上帝才会止息怒气，继续向他们施恩怜悯，使他们如应许般人丁兴旺。",
+      "summary_en": "Through three escalating scenarios—a sign-performing prophet or dreamer, a secretly enticing family member or close friend, and wicked men leading an entire city astray—Moses warns Israel to remain exclusively loyal to the LORD. Regardless of miracles, intimacy, or numbers, anyone who tries to draw the people away from the God who rescued them from Egypt must be thoroughly investigated if rumored and decisively removed, with no pity or compromise. When Israel refuses to keep anything devoted to destruction and obeys His commands, the LORD will turn from His anger, show mercy and compassion, and multiply them as He promised their ancestors.",
+      "context_zh": "在《申命记》中，摩西正面向即将居住在耶和华所赐之地的以色列人宣讲诫命。本章承接他对专一敬拜的要求，直接回应如果群体内部有人鼓动百姓改拜其他神明该如何应对。",
+      "context_en": "In Deuteronomy, Moses is addressing Israel as he sets out the commandments they must obey in the cities the LORD is giving them to inhabit. This chapter focuses on protecting exclusive loyalty to God when enticement to worship other gods arises from within the community itself.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "即使面对惊人的神迹奇事，核心考验始终在于是否全心全意爱上帝，并用跟从、敬畏、遵守、听从、事奉和倚靠来回应祂。",
+      "key_verse_note_en": "Even in the face of impressive signs and wonders, the real test is whether God's people love Him with all their heart and soul—expressed through following, fearing, obeying, listening to, serving, and holding fast to Him.",
+      "briefing_intro_zh": "欢迎来到《申命记》第十三章。今天摩西面对一个沉重却现实的问题：如果显神迹的先知、身边的至亲，甚至整座城的人劝我们改拜别神，该怎么办？听的时候，请留意那句反复出现的核心：全心全意爱耶和华。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter thirteen. Here, Moses addresses a sobering question: what should God's people do if a wonder-working prophet, a beloved family member, or even a whole city urges them to worship other gods? As you listen, notice the heart of the test: loving the LORD completely.",
+      "briefing_takeaway_zh": "这一章的语气严厉，却显明上帝何等看重专一的忠贞。神迹、亲情或众人的声音，都不能取代对祂的爱。愿我们常常省察自己的心，单单跟从并倚靠耶和华。",
+      "briefing_takeaway_en": "The penalties here are severe, reflecting how seriously God treats exclusive loyalty to Him. Neither impressive signs, close affection, nor the crowd can replace wholehearted love for the LORD. Today, let us hold fast to Him above everything else.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12-13",
+          "verse_start": 12,
+          "cuv_phrase": "有些匪类从你们中间的一座城出来勾引本城的居民",
+          "modern_phrase": "有恶人引诱城中的居民偏离正路",
+          "bsb_phrase": "wicked men have arisen from among you and have led the people of their city astray",
+          "original_term": "בְּנֵי־בְלִיַּעַל (bene beliyya'al) — literally 'sons of Belial' (worthlessness), describing deceptive scoundrels",
+          "explanation_zh": "1919年和合本使用的“匪类”带有较浓的旧式口吻，现代读者容易只联想到强盗或流寇。现代译本和BSB译为“恶人”并补充“引诱……偏离正路”，更准确地传达出希伯来原文“彼列之子”借欺骗误导他人的含义。",
+          "explanation_en": "The 1919 CUV term '匪类' carries an archaic tone that modern readers may narrow down to bandits or outlaws. Rendering it as '恶人' (wicked men) who lead people astray, as both cmncbs and BSB do, more clearly conveys the Hebrew idiom 'sons of Belial'—deceptive scoundrels who corrupt others."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "用火将城和其内所夺的财物都在耶和华—你神面前烧尽",
+          "modern_phrase": "放火焚烧那城和城中的财物，作为燔祭献给你们的上帝耶和华",
+          "bsb_phrase": "completely burn the city and all its plunder as a whole burnt offering to the LORD your God",
+          "original_term": "כָּלִיל (kalil) — a whole burnt offering wholly consumed for God",
+          "explanation_zh": "和合本“在耶和华—你神面前烧尽”虽然忠实表达了彻底焚毁的意思，却隐去了原本的祭祀用语。现代译本与BSB明确译出“作为燔祭献给”上帝，帮助读者明白这不仅是销毁战利品，更象征将整座背叛之城完全交托、献给耶和华。",
+          "explanation_en": "While the 1919 CUV faithfully conveys total destruction with '烧尽' (burned completely before God), it leaves out the explicit sacrificial metaphor. Both cmncbs and BSB capture the Hebrew term kalil with '燔祭' and 'whole burnt offering,' showing that burning the plunder is not mere waste but an act of giving the entire rebellious city wholly over to the LORD."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "圣民的饮食与奉献",
+      "title_en": "Holy Living, Diet, and Tithes",
+      "summary_zh": "申命记第十四章首先提醒以色列人是上帝的儿女和祂拣选的圣民，因此不可效法异教为死人割伤自己或剃光前额。接着列出洁净与不洁净的走兽、水族、飞鸟和昆虫等饮食条例，并禁止吃自死动物或用母山羊的奶煮羊羔。最后规定每年在敬拜场所欢喜享用收成的十分之一，以及每逢第三年末把十分之一存放在城里，供应没有土地的利未人、寄居者和孤儿寡妇。",
+      "summary_en": "Deuteronomy 14 reminds the Israelites that they are children of the LORD and a holy people chosen as His prized possession, forbidding pagan mourning rites like cutting themselves or shaving their foreheads for the dead. It then outlines clean and unclean land animals, water creatures, birds, and winged insects, prohibiting carcasses and cooking a young goat in its mother's milk. Finally, it establishes an annual tithe eaten joyfully at the chosen place of worship to foster reverence for God, and a third-year tithe stored locally to feed the Levite, foreigner, fatherless, and widow.",
+      "context_zh": "在申命记的律法教导中，摩西继续向以色列人阐明如何在日常生活中活出与上帝立约的身份。本章把主题延伸到哀悼礼仪、饮食区分与什一奉献上。",
+      "context_en": "Continuing his address in Deuteronomy, Moses spells out how Israel's covenant identity should shape everyday life. Here he turns to mourning practices, dietary distinctions, and the practice of tithing.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "“圣民”和“宝贵的产业”点出全章的根基：饮食规范与照顾弱势群体，都源于以色列被上帝拣选并分别出来的身份。",
+      "key_verse_note_en": "Being set apart as God's holy people and prized possession anchors the entire chapter, grounding both dietary boundaries and generosity toward the vulnerable.",
+      "briefing_intro_zh": "欢迎来到申命记第十四章。这一章把信仰带进了餐桌与账本：先说明以色列是上帝宝贵的圣民，再讲到饮食条例和欢喜的什一奉献。聆听时，请留意上帝如何用这些日常规范，提醒他们敬畏祂、也照顾身边有需要的人。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter fourteen. Here, faith meets everyday life at the table and in the storehouse. Because Israel is God's prized possession, Moses sets out food laws and joyful tithes that teach reverence for the Lord and practical care for neighbors in need.",
+      "briefing_takeaway_zh": "这一章让我们看见，圣洁不只是守规矩，更是带着感恩欢聚、慷慨照顾邻舍。愿我们在日常的吃喝与奉献中，活出属上帝儿女的样式。",
+      "briefing_takeaway_en": "This chapter shows that holiness is more than avoiding what is unclean; it includes joyful gratitude and generous sharing. May our everyday habits and giving honor God and care for those in need.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "特作自己的子民",
+          "modern_phrase": "作祂宝贵的产业",
+          "bsb_phrase": "for His prized possession",
+          "original_term": "סְגֻלָּה (segullah) — treasured or prized possession",
+          "explanation_zh": "1919年和合本把希伯来词 segullah 意译为“特作自己的子民”，准确表达了归属关系，却略微淡化了原词的珍贵感。现代中文译本与 BSB 分别译作“宝贵的产业”和 prized possession，更贴切地传达出上帝视以色列如珍宝般呵护的心意。",
+          "explanation_en": "The 1919 CUV accurately reflects belonging with '特作自己的子民' (specifically as His own people), yet softens the warmth of the Hebrew segullah. Both cmncbs and BSB recover the vivid image of a cherished, prized possession treasured by God."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "沙番—因为是倒嚼不分蹄",
+          "modern_phrase": "石獾，因为它们虽反刍但蹄子不分瓣",
+          "bsb_phrase": "the rock badger. Although they chew the cud, they do not have a divided hoof",
+          "original_term": "שָׁפָן (shaphan) — rock badger / hyrax; מַעֲלַת גֵּרָה (ma'alat gerah) — chewing the cud",
+          "explanation_zh": "1919年和合本将希伯来词 shaphan 直接音译为“沙番”，并使用较古旧的“倒嚼”，当代读者往往难以辨认是什么动物或生理特征。现代中文译本改译为“石獾”和“反刍”，并与 BSB 的 rock badger 和 chew the cud 相呼应，使律法条文一目了然。",
+          "explanation_en": "The 1919 CUV transliterated the Hebrew shaphan directly as '沙番' and used the older term '倒嚼' (chew the cud), which can obscure meaning for modern readers. The modern Chinese wording ('石獾' and '反刍') aligns with BSB ('rock badger' and 'chew the cud'), making both the animal and the dietary criterion immediately clear."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "免债、释放与献头生",
+      "title_en": "Canceling Debts, Freeing Servants, and Firstborn",
+      "summary_zh": "摩西颁布了每七年一次的债务豁免条例，命令以色列人不可因豁免年将近而硬着心肠，乃要慷慨借贷并帮助穷乏的同胞。接着规定希伯来男女奴仆服侍六年后的第七年须得自由，主人要厚赠羊群、五谷和酒，若仆人因爱主人而自愿留下则刺耳为终身仆人。最后，以色列人要把牛羊中头生且无残疾的公畜分别归给耶和华，每年在祂选定的地方同家人享用，唯独不可吃血。",
+      "summary_en": "Moses establishes the seventh-year cancellation of debts, commanding Israel not to harden their hearts when the year of release nears but to lend and give generously to the poor. He then directs that Hebrew men and women sold into service must be freed in the seventh year and supplied liberally from the flock, threshing floor, and winepress, unless a servant loves the household and chooses lifelong service through ear piercing. Finally, every unblemished firstborn male from herds and flocks is set apart to be eaten yearly before the LORD, with blood poured on the ground like water.",
+      "context_zh": "本章属于申命记中摩西在以色列人进入应许之地前重申圣约律法的讲话。紧接着先前关于宗教生活的吩咐，这里聚焦于如何在社群中以怜悯与慷慨对待负债者、穷人、仆人与头生牲畜。",
+      "context_en": "This chapter is part of Moses’ address renewing covenant laws for Israel as they prepare to enter the promised land. It details how God’s people are to practice mercy and generosity toward debtors, the poor, Hebrew servants, and firstborn livestock.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "本节揭示了全章怜悯律法的神学根基：以色列人必须善待弱势者和释放仆人，因为他们自己也曾蒙耶和华从埃及的奴役中救赎出来。",
+      "key_verse_note_en": "This verse anchors the chapter’s entire ethic of release and generosity: Israel must care for the vulnerable and free servants because the LORD redeemed them from slavery in Egypt.",
+      "briefing_intro_zh": "欢迎来到申命记第十五章。这一章展现了充满怜悯的律法：每七年免除债务、善待穷人、释放并资助希伯来仆人，并将头生的牲畜献给上帝。让我们带着感恩的心，一起聆听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter 15. Here, God shapes a compassionate community through laws that protect the vulnerable: canceling debts every seventh year, giving generously to the poor, freeing Hebrew servants with liberal provision, and setting apart firstborn livestock to the LORD. Let’s listen together.",
+      "briefing_takeaway_zh": "愿第十五章提醒我们：上帝先在埃及救赎了祂的百姓，才呼召他们以慷慨对待他人。今天面对身边有需要的人，你也可以从一份无怨无悔的善意开始。",
+      "briefing_takeaway_en": "Let this chapter remind us that God redeemed His people from Egypt first, then called them to mirror that grace. Today, consider offering generous help to someone in need without a grudging heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "忍着心、揝着手不帮补",
+          "modern_phrase": "硬着心肠拒施援手",
+          "bsb_phrase": "harden your heart or shut your hand",
+          "original_term": "אָמֵץ (amets) & קָפַץ (qafats) — hardening the heart, shutting the hand",
+          "explanation_zh": "1919年和合本中的“揝”（zuǎn，紧握）是现代汉语极少使用的生僻字，读者不易直接理解“忍着心、揝着手不帮补”的含义。现代译本译为“硬着心肠拒施援手”，与BSB的直译“harden your heart or shut your hand”相呼应，生动且准确地传达了希伯来文拒绝伸出援手的态度。",
+          "explanation_en": "The 1919 CUV uses the archaic character “揝” (clenching/gripping), which is unfamiliar to most modern Chinese readers. The modern Chinese rendering “硬着心肠拒施援手” aligns closely with BSB’s “harden your heart or shut your hand,” clearly conveying the Hebrew image of refusing compassionate help."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "恶眼看你穷乏的弟兄",
+          "modern_phrase": "对贫穷同胞冷眼相待",
+          "bsb_phrase": "look upon your poor brother begrudgingly",
+          "original_term": "וְרָעָה עֵינְךָ (vera'ah eynekha) — having an evil, i.e., stingy or begrudging eye",
+          "explanation_zh": "和合本直译希伯来语成语“恶眼看”，现代读者容易误解为带着敌意或仇恨瞪视他人。现代译本的“冷眼相待”与BSB的“look upon your poor brother begrudgingly”清楚地还原了原意：因担心借出去的钱无法收回而变得吝啬、不情愿帮助。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as “恶眼看” (look with an evil eye), which modern readers may mistake for hostile glaring. The contemporary Chinese “冷眼相待” and BSB’s “look upon your poor brother begrudgingly” capture the true biblical sense of stinginess and reluctant indifference."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "三大节期与公正审判",
+      "title_en": "Three Annual Festivals and Righteous Justice",
+      "summary_zh": "摩西规定以色列人每年在耶和华选定的地方守三大节期：逾越节与无酵节、七七收获节和住棚节，借此纪念出埃及的拯救并为收成感恩。过节时要与儿女、仆婢、利未人、寄居者和孤儿寡妇一同欢庆，并按所赐的福分献上礼物。随后他吩咐各城按支派委任审判官与官员，远离贿赂和偏私、追求公正，并禁止在祭坛旁竖立亚舍拉木神像与神柱。",
+      "summary_en": "Moses outlines Israel’s three annual pilgrimage festivals at the place the LORD chooses—Passover with Unleavened Bread, the Feast of Weeks, and the Feast of Tabernacles—to remember deliverance from Egypt and celebrate the harvests. Everyone in the community, including servants, Levites, foreigners, the fatherless, and widows, is invited to rejoice together and bring gifts according to God’s blessing. The chapter then directs each town to appoint judges and officials who reject bribes and pursue justice, and it forbids setting up Asherah poles or sacred pillars beside the altar.",
+      "context_zh": "在申命记关于律例与敬拜秩序的教导中，摩西继续向即将进入应许之地的以色列人颁布吩咐。本章把集中敬拜的节期传统与地方公正的治理责任紧密相连。",
+      "context_en": "Continuing his covenant laws in Deuteronomy, Moses instructs Israel on worship and community life before they enter the promised land. This chapter links centralized festival worship directly with fair local leadership.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "敬拜上帝与日常公正密不可分；坚定追求公义，才能长久存活并承受所赐之地。",
+      "key_verse_note_en": "Worship of God cannot be separated from fairness in daily life; pursuing justice wholeheartedly is tied to living and remaining in the land God gives.",
+      "briefing_intro_zh": "欢迎来到申命记第十六章。今天，摩西教导百姓如何安排一年的节奏：在三大节期中放下忙碌，与家人和弱势者一起欢庆感恩；同时，他呼吁各城官员远离贿赂、秉公行义，守住纯净的敬拜。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter sixteen. Here, Moses shapes Israel’s yearly rhythm around three joyful festivals celebrating deliverance from Egypt and the harvests, always making room for the vulnerable. Then he turns straight to leadership, calling every town to appoint fair judges, reject bribes, and keep worship pure.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的敬拜既包含纪念恩典的欢庆，也离不开照顾弱势者与坚持公平。愿我们带着感恩生活，在日常决定中追求公正。",
+      "briefing_takeaway_en": "This chapter shows that true worship holds joyful gratitude and everyday fairness together. Remembering God’s mercy leads us to welcome others generously and pursue justice in the choices right in front of us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "不可屈枉正直；不可看人的外貌。",
+          "modern_phrase": "不可徇私枉法、偏心待人",
+          "bsb_phrase": "Do not deny justice or show partiality.",
+          "original_term": "לֹא תַכִּיר פָּנִים (lo takkir panim) — do not recognize faces (show partiality)",
+          "explanation_zh": "和合本直译希伯来成语“看人的外貌”，容易让现代读者误以为是指评判长相。现代译本“偏心待人”与英文“show partiality”更清楚地表达出审判官不可偏袒任何一方的原意。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as 'look at a person’s outer appearance,' which can sound to modern readers like judging looks. The modern renderings '偏心待人' and 'show partiality' clearly convey the original warning against favoritism in court."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "不可在坛旁栽什么树木作为木偶",
+          "modern_phrase": "你们不可竖立亚舍拉木神像",
+          "bsb_phrase": "Do not set up any wooden Asherah pole",
+          "original_term": "אֲשֵׁרָה (ʾăšērāh) — wooden cult pole associated with Asherah",
+          "explanation_zh": "和合本的“木偶”在当代中文里常让人联想到提线木偶，未能指出具体的异教器物名称。现代译本直接音译“亚舍拉”并搭配“木神像 / wooden Asherah pole”，帮助读者更准确理解这里禁止的是与迦南宗教相关的崇拜物。",
+          "explanation_en": "The 1919 CUV term '木偶' reads like 'puppet' in contemporary Chinese and leaves the cultic object unnamed. Modern versions identify the Asherah pole directly, clarifying that the ban targets a specific Canaanite religious symbol rather than ordinary trees or carved figures."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "公正审判与君王守则",
+      "title_en": "Just Courts and Laws for Kings",
+      "summary_zh": "摩西禁止把有缺陷的牛羊献给耶和华，并确立了处理拜偶像罪行的严格司法程序，包括彻底调查和两三个证人的作证要求。对于地方难以决断的重大案件，百姓须带到耶和华选定之处的利未祭司和审判官那里，并绝对遵从判决。本章最后预言以色列人将来会想立王，并规定君王必须由耶和华拣选、不可过度扩张军力与财富，更要亲手抄录律法书并一生诵读。",
+      "summary_en": "Moses forbids sacrificing defective animals to the Lord and establishes careful legal procedures for investigating idolatry, requiring thorough inquiry and at least two or three witnesses. Difficult cases involving bloodshed, lawsuits, or assaults must be brought to the Levitical priests and presiding judge at the place the Lord chooses, whose verdict is binding. Finally, Moses provides laws for a future Israelite king, limiting his horses, wives, and wealth while commanding him to copy God's instruction and read it daily so his heart stays humble.",
+      "context_zh": "本书记录了摩西在以色列人进入应许之地前的劝勉与律法重申。在申命记第17章中，摩西继续向全体会众颁布关乎纯洁敬拜、司法公正及未来君王制度的诫命。",
+      "context_en": "Deuteronomy records Moses' covenant speeches to Israel before they enter the promised land. Here in chapter 17, Moses continues instructing the assembly on pure worship, trustworthy justice, and future royal leadership.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "这一段揭示了合神心意的领导力核心：君王的权威不在于马匹、财富或排场，而在于把上帝的律法书留在身边，一生敬畏诵读并谨守遵行。",
+      "key_verse_note_en": "These verses capture the heart of godly leadership: a king's authority does not rest on military strength, wealth, or pride, but on personally keeping and reading God's instruction every day of his life.",
+      "briefing_intro_zh": "欢迎来到申命记第十七章。这一章里，摩西谈到献祭的纯粹、法庭的公正，以及未来君王的权限。不论普通百姓还是高居王位的人，都要受上帝律法的约束。现在，让我们带着敬畏之心一起来听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter seventeen. Here Moses addresses pure worship, fair courts, and the limits of royal power. From verifying accusations with witnesses to calling a future king to read God's law daily, everyone stands accountable to the Lord. Let's listen together.",
+      "briefing_takeaway_zh": "最动人的提醒，是真正的权力源于谦卑。连君王都要把律法带在身边，一生诵读。今天，无论身处何职，愿我们也让上帝的话语掌管内心。",
+      "briefing_takeaway_en": "What stands out most is that true authority rests on humility. Even Israel's king had to keep God's word close and read it daily. Wherever we lead or serve today, may Scripture shape our hearts.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "是主不曾吩咐的",
+          "modern_phrase": "不遵守祂的禁令",
+          "bsb_phrase": "which I have forbidden",
+          "original_term": "אֲשֶׁר לֹא־צִוִּיתִי (asher lo-tziviti) — literally 'which I did not command,' an idiom for 'which I forbade'",
+          "explanation_zh": "1919年和合本按希伯来语字面译作“是主不曾吩咐的”，现代读者容易误以为这只是上帝尚未提及的事。现代中文译本与BSB直接点出该惯用语的真实含义，即上帝明确禁止之事，更清晰传达了拜偶像的严重性。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as 'which the Lord had not commanded,' which in modern Chinese can sound merely unmentioned rather than outlawed. Both cmncbs and BSB convey the idiom's true force—something God explicitly forbade—making the seriousness of idolatry unmistakable."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "就要细细地探听",
+          "modern_phrase": "必须彻底调查",
+          "bsb_phrase": "you must investigate it thoroughly",
+          "original_term": "וְדָרַשְׁתָּ הֵיטֵב (vedarashta hetev) — to inquire diligently and thoroughly",
+          "explanation_zh": "“细细地探听”在现代汉语里略带私下打听消息的色彩，弱化了经文本有的严肃感。现代中文译本的“必须彻底调查”与BSB呼应，准确展现出这要求正式、审慎且严谨的司法查证。",
+          "explanation_en": "In contemporary Chinese, the older CUV wording '细细地探听' can sound like informal eavesdropping or private snooping. The modern rendering '必须彻底调查' aligns with the BSB to show that this command requires a formal, rigorous, and fair judicial investigation."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "利未人的产业与先知",
+      "title_en": "Levites’ Inheritance and the Promised Prophet",
+      "summary_zh": "摩西规定利未祭司及全支派不可拥有土地，因为耶和华亲自作他们的产业，并由百姓所献的祭物和初熟土产供养他们。接着，摩西严禁以色列人效法当地民族焚烧子女、占卜、巫术和求问亡灵等可憎行径，要求他们在耶和华面前纯全无过。最后，摩西应许上帝必在以色列人中间兴起一位像他一样的先知，并交代如何借着预言是否应验来分辨真假先知。",
+      "summary_en": "Moses instructs that the Levitical priests and the entire tribe of Levi will hold no land inheritance because the LORD Himself is their inheritance, sustained instead by portions of sacrifices and firstfruits. He then strictly forbids imitating the local nations' detestable practices—such as child sacrifice, divination, sorcery, and consulting the dead—calling Israel to remain blameless before God. Finally, Moses promises that the LORD will raise up a prophet like him from among their brothers, and gives clear standards for accountability and testing whether a prophetic message truly comes from the LORD.",
+      "context_zh": "在《申命记》中，摩西继续向即将进入应许之地的以色列百姓发言。本章接续关于国家治理的吩咐，专门确立祭司利未人的供养制度与真假先知的辨别标准。",
+      "context_en": "In Deuteronomy, Moses continues addressing the Israelites as they prepare to enter the land the LORD promised them. In this chapter, he speaks directly to the people about the support of the Levitical priests and the rise of true prophets.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "摩西宣告上帝将从以色列人中间兴起一位像他一样的先知，呼应了百姓在何烈山面对上帝荣光时的请求。这节经文确立了上帝亲自借着真先知向百姓传达话语的应许，并要求百姓专心听从。",
+      "key_verse_note_en": "Echoing Israel's request at Horeb, Moses declares that the LORD will raise up a prophet like him from among their brothers. This verse anchors God's promise to continue speaking directly to His people and calls for attentive obedience.",
+      "briefing_intro_zh": "欢迎收听申命记第十八章。摩西在这里谈到以色列的祭司和先知：利未人没有土地，却以上帝为产业；百姓不可效法当地的占卜和巫术，而要听从上帝未来兴起、像摩西一样的先知。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter eighteen. Here Moses outlines God’s design for Israel’s priests and prophets. The Levites receive no land because the Lord Himself is their inheritance. Rather than imitating local occult practices, Israel is called to listen to a future prophet like Moses.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝亲自供养忠心事奉祂的人，也不让我们在黑暗和迷信中摸索。真正值得依靠和听从的，始终是那位守信、亲自向我们说话的上帝。",
+      "briefing_takeaway_en": "This chapter reminds us that God personally provides for those who serve Him and keeps His people from chasing empty shadows. Instead of superstition, we can trust and listen to the living voice of God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "使儿女经火",
+          "modern_phrase": "焚烧自己的子女作祭物",
+          "bsb_phrase": "sacrifices his son or daughter in the fire",
+          "original_term": "מַעֲבִיר בְּנוֹ־וּבִתּוֹ בָּאֵשׁ (ma'avir beno-uvitto ba'esh) — passing children through fire (child sacrifice)",
+          "explanation_zh": "1919年和合本直译希伯来语“使儿女经火”，现代读者容易误以为只是一种象征性的穿火仪式。现代中文译本译作“焚烧自己的子女作祭物”，配合BSB关于在火中献祭的表述，清楚揭示这指的是当地民族以活人献祭的可憎恶行。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'make children pass through fire,' which can sound vague or purely symbolic to modern readers. The modern Chinese rendering and BSB clarify that this strictly forbids the literal horror of child sacrifice."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "作完全人",
+          "modern_phrase": "纯全无过",
+          "bsb_phrase": "be blameless",
+          "original_term": "תָּמִים (tamim) — whole, undivided, blameless",
+          "explanation_zh": "和合本的“作完全人”在当代汉语里容易被理解为道德上绝无瑕疵的完美主义。现代中文译本的“纯全无过”和BSB的“be blameless”更贴近希伯来词tamim的本意，强调对耶和华专一、完整而不掺杂迷信的忠诚。",
+          "explanation_en": "In modern Chinese, the CUV's 'be a complete person' can give the impression of flawless moral perfection. Both the modern Chinese 'pure and blameless' and the BSB's 'be blameless' more clearly reflect the Hebrew tamim, emphasizing wholehearted, undivided devotion to the LORD free from pagan compromise."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "避难城与公正审判",
+      "title_en": "Cities of Refuge and Just Testimony",
+      "summary_zh": "摩西为以色列人进入应许之地后制定保护无辜、维护公义的法律。误杀他人者可逃往交通便利的避难城保命，以免在审理前被报血仇者杀害，但蓄意谋杀者绝不能借此逃脱制裁。同时，摩西禁止挪动邻居先人所立的界石，并规定定罪必须凭两三个证人，作伪证者要承受他企图加给别人的惩罚，以清除社区中的罪恶。",
+      "summary_en": "Moses establishes practical laws to protect the innocent and uphold justice once Israel settles in the promised land. Anyone who kills a neighbor accidentally may flee along prepared roads to a city of refuge to escape the avenger of blood, while premeditated murderers must be handed over for execution. He also forbids moving ancestral boundary markers, requires two or three witnesses to establish any charge, and commands that false witnesses receive the exact punishment they intended for the accused.",
+      "context_zh": "本章属于申命记中摩西向以色列人阐释的律法条例部分，摩西继续教导百姓在进入上帝赐予的产业之地后，当如何建立合神心意的社会秩序。",
+      "context_en": "As part of his instructions on life in the promised land in Deuteronomy, Moses speaks to Israel about how to govern everyday disputes and criminal cases with fairness and moral clarity.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "“不可凭一个证人就定人的罪，必须有两三个证人作证才能定案。”这条原则防止单方诬告毁掉无辜者，成为圣经中公正审判的核心标准，后来也在新约中被引用。",
+      "key_verse_note_en": "A matter must be established by the testimony of two or three witnesses. This safeguard prevents a lone accusation from ruining an innocent life and becomes a lasting biblical standard for fair judgment, later echoed in the New Testament.",
+      "briefing_intro_zh": "欢迎来到申命记第十九章。面对误杀事故或恶意诬告，一个公平的社会该如何处理？摩西在这里设立了避难城，也定下严格的作证原则。请留意这些律法如何既保护无辜者，又坚决维护公义。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter nineteen. How should a just community handle a tragic accident or a malicious false accusation? Here Moses sets up cities of refuge alongside clear rules for witnesses and boundaries. As you listen, notice how carefully these laws protect the innocent while holding wrongdoers accountable.",
+      "briefing_takeaway_zh": "公义不只是惩罚罪恶，也在于区分意外与故意，不让无辜者受牵连。愿我们今天在判断事情时，也能多一份查证、多一份公允与谨慎。",
+      "briefing_takeaway_en": "True justice distinguishes accident from malice and refuses to condemn on a single word. As you go through your day, may you weigh what you hear with patience, honesty, and fairness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "心中火热",
+          "modern_phrase": "怒火中烧",
+          "bsb_phrase": "in a rage",
+          "original_term": "יֵחַם לְבָבוֹ (yecham levavo) — his heart grows hot (with anger)",
+          "explanation_zh": "1919年和合本按字面译作“心中火热”，在现代汉语中容易被误解为热心或激动。现代译本译为“怒火中烧”，对照BSB的‘in a rage’，更准确地传达了希伯来文表达怒火攻心、失控追杀的原意。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as '心中火热' (a heart glowing hot), which today can sound like enthusiasm or zeal. Both cmncbs ('怒火中烧') and BSB ('in a rage') clarify that the phrase describes burning anger driving hasty retaliation."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "凶恶的见证人",
+          "modern_phrase": "作伪证诬陷别人",
+          "bsb_phrase": "a false witness testifies against someone",
+          "original_term": "עֵד־חָמָס (ed-chamas) — a witness of violence/wrongdoing (malicious false witness)",
+          "explanation_zh": "1919年和合本贴近字面译作“凶恶的见证人”，容易让现代读者联想到举止粗暴的人。现代译本译作“作伪证诬陷别人”，与BSB相呼应，直接点明了法庭上恶意作假证陷害他人的含义。",
+          "explanation_en": "The 1919 CUV mirrors the literal Hebrew idiom with '凶恶的见证人' (a violent or wicked witness), which can obscure the courtroom context. Both cmncbs and BSB make the legal meaning immediately clear: someone offering malicious false testimony to accuse another person."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "争战条例与围城原则",
+      "title_en": "Laws for Warfare and Sieges",
+      "summary_zh": "本章列出以色列人面对战争时的条例。祭司要鼓励军队不要畏惧强敌，因为耶和华会与他们同在并亲自争战；官长则允许尚未奉献新房、尚未享用新葡萄园、尚未迎娶未婚妻，以及心生胆怯的人回家。接着律法区分了遥远城邑与附近迦南各族城邑的处理方式，并禁止在长期围城时砍伐结果子的树木。",
+      "summary_en": "This chapter sets out Israel's laws for conducting warfare. Priests are to encourage the troops not to fear stronger armies because the LORD goes with them to fight for them, while officers excuse men who have an undedicated house, an unenjoyed vineyard, a betrothed bride, or faint hearts. It then distinguishes between distant cities offered peace terms and nearby Canaanite cities placed under complete destruction, and forbids cutting down fruit-bearing trees during a prolonged siege.",
+      "context_zh": "在申命记中，摩西继续向即将进入应许之地的以色列人宣告律法。本章承接百姓将面对争战的处境，由摩西亲自吩咐战前动员、攻城规范与生态节制的原则。",
+      "context_en": "In Deuteronomy, Moses continues proclaiming covenant laws to Israel before they enter the promised land. Here he speaks directly to the people about how to conduct themselves when they go out to battle.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "全章的属灵根基：胜败并不取决于兵力或战车的多寡，而在于上帝耶和华亲自与以色列同去并为他们争战。",
+      "key_verse_note_en": "This verse anchors the entire chapter: victory rests not on military numbers or chariots, but on the LORD personally going with Israel to fight on their behalf.",
+      "briefing_intro_zh": "欢迎来到申命记第二十章。在即将面对争战时，上帝先要以色列人放下恐惧，记住祂会亲自与他们同行。这一章也讲到豁免兵役的体恤、远近城邑的不同处理，以及连树木都要爱惜的节制。让我们静心来聆听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty. Before Israel steps into battle, God reminds them not to fear superior armies because he goes with them. Listen for the compassionate exemptions from service, the distinct rules for distant and nearby cities, and even the restraint shown toward fruit trees during a siege.",
+      "briefing_takeaway_zh": "这一章让我们看见，得胜不在于兵力强弱，而在于上帝是否同在。愿我们在面对艰巨挑战时，既记起祂的同在，也在行事中守住忠心与节制。",
+      "briefing_takeaway_en": "This chapter reminds us that victory rests not on superior numbers or strength, but on God's presence. As we face daunting challenges, may we remember he goes with us and act with faithfulness and restraint.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "恐怕他弟兄的心消化",
+          "modern_phrase": "免得影响他人士气",
+          "bsb_phrase": "so that the hearts of his brothers will not melt like his own",
+          "original_term": "מָסַס (masas) — to melt, dissolve, lose courage",
+          "explanation_zh": "和合本直译希伯来文比喻“心消化”，但在现代汉语中“消化”常让人联想到肠胃消化。现代译本清晰表达出其军心涣散、动摇士气的本意，BSB也保留了“融化”的生动意象。",
+          "explanation_en": "The 1919 CUV translates the Hebrew metaphor literally as the heart 'digesting/dissolving' (消化), which sounds like digestion to modern Chinese readers. The modern Chinese rendering clearly conveys the impact on troop morale, while the BSB retains the vivid imagery of hearts melting."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "田间的树木岂是人，叫你糟蹋吗？",
+          "modern_phrase": "田间的树木岂是人，让你们围攻吗？",
+          "bsb_phrase": "Are the trees of the field human, that you should besiege them?",
+          "original_term": "מָצוֹר (matzor) — siege, encirclement",
+          "explanation_zh": "和合本将此句意译为“叫你糟蹋吗”，略去了原文尖锐的反讽意味。现代中文译本与BSB忠实还原了“围攻”这一动词，精准传达出经文的意思：树木并非需要被围困打击的人类敌人。",
+          "explanation_en": "The 1919 CUV paraphrases the ending as 'for you to ruin/mistreat' (糟蹋), softening the sharp rhetorical irony of the original Hebrew. Both the modern Chinese version and the BSB restore the verb 'besiege,' making the point unmistakably clear: trees are not human enemies to be placed under siege."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "除罪、家庭与洁净",
+      "title_en": "Guilt, Family Justice, and the Land",
+      "summary_zh": "本章阐述了几项维护社区公义与圣洁的律法。首先规定了面对无名凶手命案时，附近城邑的长老需借着打断小母牛颈项与洗手的仪式，代百姓祈求赦免、除去流无辜血的罪责。接着规范了迎娶战俘女子、保障不受宠妻子所生长子的双份继承权、处置顽梗悖逆的儿子，以及处决犯人后须当日埋葬以防玷污土地。",
+      "summary_en": "This chapter sets out several laws aimed at preserving justice, accountability, and purity in the community. It opens with a solemn ritual for unsolved murders, where the elders of the nearest town wash their hands over a heifer to remove the guilt of innocent blood. It then regulates the humane treatment of a captive wife, protects the double-portion inheritance of an unloved wife's firstborn son, addresses a persistently rebellious son, and requires same-day burial for executed criminals so the land is not defiled.",
+      "context_zh": "本章属于摩西在约旦河东向新一代以色列人重申律法的演说，紧接在战争条例之后，进一步处理杀人罪责、家庭伦理与社区秩序等具体民生律法。",
+      "context_en": "Moses continues his address to Israel before they enter the promised land, following instructions on warfare with practical laws governing unsolved bloodshed, family relationships, and community purity.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "即便面对犯了死罪、被处决后挂在木头上的罪人，律法仍要求当天埋葬，不可任由尸体暴露过夜，彰显了以色列人对上帝所赐土地之圣洁的敬畏。",
+      "key_verse_note_en": "Even when someone is executed for a capital crime and displayed on a tree, the law requires burial the very same day, underscoring the community's responsibility to honor God's holiness and keep the promised land undefiled.",
+      "briefing_intro_zh": "欢迎来到申命记第二十一章。这一章记录了几项关乎公义与尊严的律法，从无头命案的赎罪仪式，到保护战俘女子和长子的权益，再到处置罪人尸体的规定。让我们一起安静聆听吧。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-one. Here Moses turns to practical laws that protect justice, dignity, and purity inside everyday community life. Listen as Scripture addresses unsolved bloodshed, the protection of a captive wife and firstborn son, family accountability, and honoring the land even in death.",
+      "briefing_takeaway_zh": "这一章提醒我们，公义不仅关乎惩恶，也关乎保护弱者与承担责任。愿我们在日常决定中，也能常怀对生命的尊重，以及对上帝圣洁的敬畏。",
+      "briefing_takeaway_en": "This chapter reminds us that biblical justice is never cold. It shields the vulnerable, demands communal responsibility, and guards the sacredness of life. May our daily choices reflect that same reverence and care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "因为你玷污了她",
+          "modern_phrase": "因为他已经羞辱了她",
+          "bsb_phrase": "since you have dishonored her",
+          "original_term": "עָנָה (anah) — to humble, humiliate, or dishonor",
+          "explanation_zh": "和合本译作“玷污”，在当代汉语中容易被狭隘地理解为礼仪上的不洁或身体冒犯。现代译本的“羞辱”更准确地传达出希伯来原文的意思：先迎娶战俘女子为妻、随后又休弃她，是对她人格尊严的贬损。",
+          "explanation_en": "The 1919 CUV uses “玷污” (defile/stain), which today can sound narrowly focused on ritual impurity or physical violation. Modern Chinese “羞辱” (humiliate) and BSB “dishonored” more clearly capture the Hebrew sense of lowering her standing and dignity by taking her as a wife and then sending her away."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "将产业多加一分给他",
+          "modern_phrase": "分给他双份产业",
+          "bsb_phrase": "giving him a double portion of all that he has",
+          "original_term": "פִּי שְׁנַיִם (pi shenayim) — a double portion",
+          "explanation_zh": "和合本沿用古汉语字形译作“多加一分”，现代读者有时难以确定是指多出一份还是按双倍计算。现代译本直接译为“双份产业”，与英文“double portion”一致，清楚表明长子应得其他兄弟每人两倍的份额。",
+          "explanation_en": "The 1919 CUV wording “多加一分” (using the older character 分 rather than 份) can leave modern readers unsure how large the extra share is. Rendering it as “双份产业” alongside BSB “double portion” cleanly reflects the Hebrew legal formula assigning the firstborn twice the share of each other son."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "邻舍责任与婚姻圣洁",
+      "title_en": "Neighborly Care, Order, and Marital Fidelity",
+      "summary_zh": "本章继续阐明以色列人日常生活中应当遵守的圣约律例，先教导百姓主动关爱邻舍、照料走失或跌倒的牲畜，并顾念母鸟、建造房顶围栏以保障安全。接着规定了维持界线与秩序的条例，包括男女服饰之别、不可混种混耕混织，以及在外袍四角缀上穗子以作提醒。后半章则重点规范婚姻与性伦理，严惩诽谤妻子、通奸与强暴，保护无辜受害者并除掉群体中的罪恶。",
+      "summary_en": "This chapter continues Israel's covenant laws for daily life, beginning with active care for neighbors through returning lost property, helping fallen animals, sparing mother birds, and installing rooftop railings for safety. It then outlines laws of distinction and order—covering gender-appropriate clothing, separating seeds, animals, and fabrics, and wearing tassels on cloak corners as a reminder. The chapter concludes with regulations protecting marriage and sexual integrity, punishing false accusations, adultery, and assault while defending innocent victims and purging evil from the community.",
+      "context_zh": "这是摩西在申命记中向即将进入应许之地的以色列人宣讲的圣约律法的一部分，延续了前章关于社会公义与家庭秩序的教导。摩西在这里将神的圣洁要求具体落实到邻里互助、生活安全、日常分别与婚姻边界等实际事务中。",
+      "context_en": "Moses is delivering this section of covenant laws to Israel before they enter the promised land, continuing the teachings on community justice and family life from the previous chapter. Here he applies God's call to holiness to everyday neighborly responsibility, safety, distinctions, and marital boundaries.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "本节确立了贯穿全章的群体责任精神：面对他人的困境与损失，神的子民绝不能冷漠旁观，而要主动伸出援手。",
+      "key_verse_note_en": "This verse sets the tone of covenant responsibility, teaching that God's people must never turn a blind eye to a neighbor's loss or hardship, but step in actively to help.",
+      "briefing_intro_zh": "欢迎来到申命记第二十二章。今天，摩西把信仰带进最日常的街巷与家庭。从走迷的牛羊、路边的鸟巢、房顶的围栏，到生活中的分别与婚姻的忠贞，神关心每一个细节。让我们留心聆听这章关于责任与圣洁的教导。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-two. Today, Moses brings faith straight into everyday streets and homes. From straying livestock, birds' nests, and rooftop safety railings to daily distinctions and faithful marriages, God cares deeply about how we live together. Listen closely for how these laws reflect responsibility, compassion, and holiness.",
+      "briefing_takeaway_zh": "听完这一章，愿那句不可视而不见留在我们心里。真正的信仰不只在信念里，也体现在主动关心邻舍、尊重生活秩序，并用心守护婚姻与无辜者之中。",
+      "briefing_takeaway_en": "As you finish this chapter, hold onto that simple call not to ignore a neighbor in need. Faithfulness to God shows up in everyday care, healthy boundaries, and protecting both marriage and the vulnerable.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "信口说她，将丑名加在她身上",
+          "modern_phrase": "诽谤她",
+          "bsb_phrase": "accuses her of shameful conduct and gives her a bad name",
+          "original_term": "עֲלִילֹת דְּבָרִים (alilot devarim) — bringing baseless or shameful charges",
+          "explanation_zh": "和合本忠实于古典表达，但“信口说她”在现代汉语里容易被误解为随口乱说。现代中文译本译为“诽谤她”，结合BSB的表述，清楚指出丈夫是在蓄意捏造毁人名节的不实指控。",
+          "explanation_en": "The 1919 CUV faithfully preserves an older phrasing, yet “信口说她” can sound to modern readers like merely speaking carelessly. Both the modern Chinese rendering and the BSB make clear that the husband is bringing deliberate, slanderous accusations meant to ruin his wife's reputation."
+        },
+        {
+          "verse_ref": "30",
+          "verse_start": 30,
+          "cuv_phrase": "不可掀开他父亲的衣襟",
+          "modern_phrase": "因为这是对他父亲的羞辱",
+          "bsb_phrase": "so that he will not dishonor his father’s marriage bed",
+          "original_term": "כְּנַף אָבִיו (kenaf aviv) — the edge of his father's garment, an idiom for marital rights",
+          "explanation_zh": "和合本逐字保留了希伯来文成语“掀开父亲的衣襟”，当代读者往往难以直接领会其含义。现代中文译本与BSB直接点出这一习语的实质，说明此举侵犯并羞辱了父亲的婚姻与尊严。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as uncovering a father's garment edge, which can be opaque to modern readers. The modern Chinese and BSB renderings faithfully unpack the idiom, showing that the prohibition protects a father's marital privacy and honor."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "圣洁会众与仁爱律例",
+      "title_en": "A Holy Assembly and Compassionate Laws",
+      "summary_zh": "本章首先规定谁能加入耶和华的会众：生殖器官受损者、私生子以及曾敌对以色列的亚扪人和摩押人受到限制，但以东人和埃及人的第三代子孙可以加入；经文也追述上帝因爱以色列而把巴兰的咒诅变为祝福。接着说明出兵征战时军营必须远离恶事并保持洁净圣洁，因为上帝亲自在营中巡视并保护百姓。最后列出一系列群体律例，包括保护逃亡奴隶、严禁庙妓与献上其收入、不可向同胞收利息、许愿必须还愿，以及允许人在邻居园田里适量现吃却不可带走或用镰刀收割。",
+      "summary_en": "This chapter begins with regulations for entering the assembly of the LORD, excluding emasculated men, those of illegitimate birth, and the hostile Ammonites and Moabites, while allowing third-generation Edomites and Egyptians, and recalling how God turned Balaam's curse into a blessing out of love. It then instructs Israel to keep their military camp free from wickedness and ritual uncleanness because God walks throughout the camp to protect them and deliver their enemies. Finally, it gives practical community laws covering refuge for runaway slaves, banning shrine prostitutes and their wages, forbidding interest on loans to fellow Israelites, keeping vows promptly, and permitting neighbors to eat grapes or pluck grain by hand without harvesting them.",
+      "context_zh": "本章位于申命记的律法教导部分，摩西继续向即将进入应许之地占领产业的以色列百姓颁布耶和华的诫命。",
+      "context_en": "This chapter falls within the law section of Deuteronomy, where Moses continues instructing Israel on how to live before entering and possessing the land God is giving them.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "本节道出了全章对洁净与圣洁的深层理由：上帝并非遥不可及，祂常在百姓的营中巡视、保护他们，因此生活各个层面都需要保持圣洁。",
+      "key_verse_note_en": "This verse captures the heart behind the chapter's standards of purity: God is actively present in the camp to protect His people, calling them to honor Him in every aspect of daily life.",
+      "briefing_intro_zh": "欢迎来到申命记第二十三章。摩西继续教导即将进入应许之地的以色列人，怎样在群体中活出圣洁。从谁能加入会众、军营保持洁净，到保护逃奴、免息借贷和兑现诺言，让我们留心体会上帝同在所带来的改变。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-three. As Israel prepares to enter the promised land, Moses lays out practical guidelines for living as God's holy community. From who may enter the assembly and keeping the camp clean, to protecting runaway slaves and keeping vows, notice how God's presence shapes everyday life.",
+      "briefing_takeaway_zh": "这一章看似琐碎，核心却很温暖：因为上帝走在百姓中间，圣洁既关乎敬虔，也关乎怜悯逃奴、诚实守信和善待邻舍。愿我们在日常小事中敬重祂。",
+      "briefing_takeaway_en": "Though these rules cover varied details, their heart is simple: because God walks among His people, holiness touches everything from worship to mercy for the vulnerable, honest vows, and kindness to neighbors.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "外肾受伤的，或被阉割的",
+          "modern_phrase": "睪丸受损或被阉割的",
+          "bsb_phrase": "crushed or severed genitals",
+          "original_term": "פְּצוּעַ־דַּכָּא וּכְרוּת שָׁפְכָה (petsua-dakka u-cherut shafkhah) — crushed testicles or severed male organ",
+          "explanation_zh": "1919年和合本按旧时委婉语译作“外肾”，现代读者容易不明所指。现代中文译本译为“睪丸受损或被阉割的”，与BSB的“crushed or severed genitals”相呼应，准确传达了原文指涉的部位与含义。",
+          "explanation_en": "The 1919 CUV uses the archaic Chinese euphemism for genitals (“outer kidneys”), which many modern readers find unclear. Both cmncbs and BSB render the Hebrew terms plainly, faithfully preserving the literal meaning of the regulation."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "以色列的女子中不可有妓女；以色列的男子中不可有娈童",
+          "modern_phrase": "任何以色列人，不论男女，都不可做庙妓",
+          "bsb_phrase": "No daughter or son of Israel is to be a shrine prostitute",
+          "original_term": "קְדֵשָׁה / קָדֵשׁ (qedeshah / qadesh) — female or male cultic shrine prostitute",
+          "explanation_zh": "1919年和合本译作一般的“妓女”和较古旧的“娈童”，容易遮蔽这一禁令所针对的宗教背景。现代中文译本的“庙妓”与BSB的“shrine prostitute”清楚点明这指迦南神庙中的宗教卖淫活动。",
+          "explanation_en": "By using the general word for prostitute and an archaic term for a male prostitute, the 1919 CUV can obscure the cultic context of this ban. Both cmncbs (“temple prostitute”) and BSB (“shrine prostitute”) clearly reflect the Hebrew terms tied to pagan religious rituals."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "维护尊严与眷顾弱者",
+      "title_en": "Protecting Dignity and the Vulnerable",
+      "summary_zh": "本章涵盖了一系列保障家庭与社会公平的律法，包括离婚与再婚的限制、新婚免役一年、禁止扣押磨石作抵押、严惩拐卖同胞以及谨遵祭司对皮肤病的指示。此外，摩西规定借贷要尊重穷人尊严、日落前付清雇工工钱、各人自负罪责，并要求在收割时留下余物给孤儿、寡妇和寄居者，因为以色列人也曾是埃及的奴隶。",
+      "summary_en": "This chapter presents laws safeguarding family stability and social fairness, including limits on divorce and remarriage, a one-year exemption for newlyweds, bans on taking millstones as collateral or kidnapping fellow Israelites, and instructions on infectious skin diseases. It also protects the dignity of debtors and poor day laborers, establishes individual responsibility for sin, and commands leaving harvest leftovers for foreigners, orphans, and widows because Israel was once enslaved in Egypt.",
+      "context_zh": "在《申命记》的律法教导中，摩西继续向即将进入应许之地的以色列人颁布诫命。本章聚焦于人际伦理与社会公义，强调群体应如何善待弱势成员。",
+      "context_en": "In Deuteronomy, Moses continues delivering covenant laws to Israel before they enter the promised land. This chapter focuses on community ethics and social justice, especially how to care for the vulnerable.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "这两节揭示了本章众多律法的属灵根基：以色列人之所以要公正善待寄居者、孤儿和寡妇，是因为耶和华曾把他们从埃及的奴役中救赎出来。",
+      "key_verse_note_en": "These verses reveal the spiritual foundation of the chapter: Israel must treat foreigners, orphans, and widows justly because the LORD redeemed them from slavery in Egypt.",
+      "briefing_intro_zh": "欢迎收听申命记第二十四章。在这里，摩西把神的律法延伸到婚姻、借贷、雇工和收割这些日常细节里。听的时候，请留意神如何一步步教导以色列人保护弱者、尊重人的尊严，并且记念自己曾经蒙受的拯救。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-four. Here Moses applies God’s covenant laws to everyday life, from marriage and lending to daily wages and harvest. As you listen, notice how every rule protects human dignity and calls Israel to remember the mercy God showed them.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的公义体现在最细微的日常里。愿我们常记念神给我们的救赎，并以同样的温柔与尊重，善待身边每一个脆弱的人。",
+      "briefing_takeaway_en": "This chapter reminds us that true justice shows up in ordinary moments. Because God rescued us, we are invited to treat every vulnerable neighbor with dignity, fairness, and generous care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24:1",
+          "verse_start": 1,
+          "cuv_phrase": "见她有什么不合理的事",
+          "modern_phrase": "发觉妻子行为不检",
+          "bsb_phrase": "finds some indecency in her",
+          "original_term": "עֶרְוַת דָּבָר (erwat dabar) — a matter of indecency or impropriety",
+          "explanation_zh": "和合本译作“不合理的事”在现代汉语中显得过于宽泛，容易让人误解为普通的意见不合；现代中文译本的“行为不检”与 BSB 的“some indecency”更准确地反映了希伯来语指涉的不当或有失体统的行为。",
+          "explanation_en": "The 1919 CUV wording can sound too vague to modern Chinese readers, as if referring to any minor disagreement. Both the modern Chinese rendering and the BSB better convey the Hebrew sense of sexual impurity or serious impropriety."
+        },
+        {
+          "verse_ref": "24:6",
+          "verse_start": 6,
+          "cuv_phrase": "作当头，因为这是拿人的命作当头",
+          "modern_phrase": "作抵押品，因为这等于拿他们的生命作抵押",
+          "bsb_phrase": "as security for a debt, because that would be taking one’s livelihood as security",
+          "original_term": "חָבַל (chabal) — to take a pledge; נֶפֶשׁ (nephesh) — life, livelihood",
+          "explanation_zh": "和合本中的“当头”是较古老的用语，现代读者容易混淆其含义；现代中文译本改译为“抵押品”，而 BSB 更进一步将希伯来语的“生命”意译为“livelihood”（生计），清楚说明扣押磨石会剥夺对方的谋生之道。",
+          "explanation_en": "The older CUV term for collateral sounds archaic to contemporary readers. The modern Chinese wording clarifies it as a pledge, while the BSB explains the Hebrew term for life as livelihood, showing why seizing a millstone endangered someone’s very survival."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "公正、责任与铭记",
+      "title_en": "Justice, Duty, and Remembering Amalek",
+      "summary_zh": "本章阐述了一系列维系社会公正与尊严的律例：法庭须判明是非并限制鞭打不超过四十下，也不可笼住踩谷耕牛的嘴；同时规定了为亡兄留后的家族责任与拒尽责任的脱鞋礼，以及打斗中严重伤人的惩处。最后，经文要求买卖必须使用准确公正的砝码和量器，并嘱咐以色列人日后在应许之地得享安宁时，切记亚玛力人在出埃及路上袭击掉队者的恶行并抹去其记忆。",
+      "summary_en": "This chapter sets out laws that safeguard justice and dignity in community life: courts must decide disputes fairly and cap flogging at forty lashes, working oxen must not be muzzled, brothers must fulfill family duty to a childless widow (or face public disgrace in the sandal ceremony), and grievous assault in a fight brings strict punishment. It concludes by requiring honest weights and measures because dishonesty is detestable to God, and by commanding Israel to remember the Amalekites' attack on weary stragglers after Egypt and blot out their memory once God gives rest in the land.",
+      "context_zh": "在《申命记》这一段中，摩西继续向即将进入应许之地的以色列人颁布律例，将对上帝的敬畏落实在司法、家庭、日常交易与民族记忆之中。",
+      "context_en": "Continuing his address to Israel before they enter the promised land, Moses applies covenant faithfulness to everyday justice, family obligation, honest commerce, and national memory.",
+      "key_verse_ref": "15-16",
+      "key_verse_note_zh": "这两节将日常买卖中的诚实与以色列人在应许之地得享长寿直接相连，显明上帝憎恶一切欺诈，看重人在细微处展现的正直。",
+      "key_verse_note_en": "These verses link honest everyday trade directly to lasting life in the promised land, showing that the LORD detests deceit and cares deeply about integrity in ordinary dealings.",
+      "briefing_intro_zh": "欢迎来到申命记第二十五章。这一章涵盖公平刑罚、善待耕牛、家族责任、诚实经商，以及铭记亚玛力人的教训。请一边聆听，一边留意上帝如何看重人的尊严与日常生活的正直。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-five. In this chapter, Moses lays out practical laws covering fair punishment, caring for working oxen, family duty to widows, honest weights and measures, and remembering Amalek. As you listen, notice how deeply God cares about human dignity and everyday integrity.",
+      "briefing_takeaway_zh": "这一章提醒我们，公平不是冷冰冰的条文，而是保护尊严与维系诚信的责任。愿我们今天待人处事都诚实公正，活出敬畏上帝的生命。",
+      "briefing_takeaway_en": "This chapter reminds us that fairness is not cold rule-keeping, but a way of protecting dignity and honoring God in daily life. May we treat others with honesty, restraint, and reverence for the Lord today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "轻贱",
+          "modern_phrase": "公开羞辱",
+          "bsb_phrase": "degraded in your sight",
+          "original_term": "וְנִקְלָה (weniklah, from qalah) — to be treated with contempt or degraded",
+          "explanation_zh": "1919年和合本所用的‘轻贱’在现代汉语中已不常见。现代中文译本译作‘公开羞辱’，并与BSB的英文表达相呼应，更直观地传递出希伯来原文强调的含义：即使受罚者有罪，也不应在众人面前遭到人格贬低。",
+          "explanation_en": "The 1919 CUV term 轻贱 feels archaic to modern Chinese readers. The cmncbs rendering 公开羞辱, echoed by the BSB phrase 'degraded in your sight,' makes the Hebrew verb clearer: even a guilty person must not be stripped of dignity before the community."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "两样的升斗",
+          "modern_phrase": "两种量器",
+          "bsb_phrase": "two differing measures",
+          "original_term": "אֵיפָה וְאֵיפָה (ephah we-ephah) — literally 'ephah and ephah', dry volume measures",
+          "explanation_zh": "和合本用中国古代粮具‘升斗’来转译希伯来语的伊法量器，对当今读者来说容易显得陌生。现代译本改用‘量器’，与BSB的英文译法一致，让人一眼就明白经文严禁商家备有一大一小两套器具来欺诈顾客。",
+          "explanation_en": "The 1919 CUV borrows the classical Chinese grain containers 升斗 to represent the Hebrew ephah, which can feel unfamiliar today. Both cmncbs (两种量器) and BSB ('two differing measures') clearly convey that merchants must not keep mismatched measuring containers to cheat customers."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "初熟土产与立约宣告",
+      "title_en": "Firstfruits, Tithes, and Covenant Renewal",
+      "summary_zh": "摩西吩咐以色列人进入应许之地后，要献上初熟的土产，并在祭坛前公开复述祖先漂泊、在埃及受苦及神施大能拯救的历史，以感恩和欢喜敬拜神。他接着规定每第三年要拿出十分之一的出产照顾利未人、寄居者和孤儿寡妇，并在神面前宣告已遵行诫命、祈求赐福。全章最后以双向的立约宣告作结：百姓承诺全心全意遵行神的道，耶和华也宣告以色列是祂宝贵的产业和圣洁的子民。",
+      "summary_en": "Moses instructs Israel that once they settle in the promised land, they must bring their firstfruits to God's chosen dwelling and publicly recount how He rescued them from Egyptian oppression, celebrating His goodness with worship and joy. He also commands a third-year tithe to provide for Levites, resident foreigners, orphans, and widows, accompanied by a solemn declaration of obedience and a prayer for blessing. The chapter closes with a mutual covenant declaration in which Israel pledges wholehearted obedience and the LORD affirms them as His treasured possession and holy people.",
+      "context_zh": "本章位于申命记第12至26章律法细则阐述的尾声，由摩西向准备进入应许之地的以色列人宣讲，并以重申彼此立约的关系收束这一段教导。",
+      "context_en": "This chapter concludes Moses' detailed application of the covenant laws in Deuteronomy 12–26, speaking directly to Israel as they prepare to enter the land and sealing these instructions with a mutual covenant pledge.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "这两节是整章的高峰，清楚呈现出立约双方的承诺：百姓宣告耶和华是他们的神并愿意顺服，耶和华也宣告百姓是祂宝贵的产业。",
+      "key_verse_note_en": "These verses form the climax of the chapter, capturing the mutual covenant commitment: Israel proclaims the LORD as their God in obedience, and He proclaims them His treasured possession.",
+      "briefing_intro_zh": "欢迎来到申命记第二十六章。摩西在这里总结律法的教导，嘱咐百姓进驻应许之地后，带着感恩献上初熟土产与第三年的十一奉献，并向他们宣告那份彼此承诺的立约关系。请静心聆听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-six. As Moses wraps up his teaching on the law, he calls Israel to celebrate God's deliverance through firstfruits offerings, generous tithes for the vulnerable, and a renewed covenant commitment. Listen carefully to how memory and gratitude shape their worship.",
+      "briefing_takeaway_zh": "数算神过去的拯救，会自然结出感恩奉献与照顾弱小的行动。今天，你也可以停下来记住祂的恩典，并以顺服回应那份珍贵的关系。",
+      "briefing_takeaway_en": "Remembering how God has rescued you naturally overflows into gratitude and generosity toward others. Today, take a moment to thank Him for His faithfulness and respond to the honor of belonging to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "将亡的亚兰人",
+          "modern_phrase": "漂泊的亚兰人",
+          "bsb_phrase": "wandering Aramean",
+          "original_term": "אֹבֵד ('ōbēd) — wandering, straying, or perishing",
+          "explanation_zh": "1919年和合本将希伯来文分词直译为「将亡的」，容易让读者误以为祖先当时垂危将死；现代中文译本译为「漂泊的」，与BSB的“wandering”一致，更贴切地描绘了先祖居无定所的游牧处境，与神后来赐下安居之地形成鲜明对比。",
+          "explanation_en": "The 1919 CUV rendered the Hebrew participle literally as “about to perish,” which can sound as though Jacob were near death when going to Egypt. Modern translations like cmncbs and BSB reflect the nuance of “wandering,” highlighting Israel's seminomadic, landless past in vivid contrast to the settled home God gave them."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "也认你为他的子民",
+          "modern_phrase": "宣布你们是祂的子民，是祂宝贵的产业",
+          "bsb_phrase": "His people and treasured possession",
+          "original_term": "סְגֻלָּה (segullah) — treasured or prized possession",
+          "explanation_zh": "1919年和合本在这一节将原文短语简化为「也认你为他的子民」，省略了关键的「宝贵产业」之意；现代中文译本与BSB忠实地保留了这一表达，让读者清楚看见神不仅悦纳以色列作祂的子民，更视他们为极为珍爱的产业。",
+          "explanation_en": "The 1919 CUV condensed this covenant phrase to simply “His people,” omitting the Hebrew word segullah. Both cmncbs and BSB preserve “treasured possession,” restoring the full warmth of God's promise that Israel is not just His nation, but His deeply prized possession."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "立石筑坛与十二咒诅",
+      "title_en": "Stone Altar and the Twelve Curses",
+      "summary_zh": "摩西和以色列众长老吩咐百姓，渡过约旦河后要在以巴路山上立起涂了石灰的大石，把律法清楚地写在上面，并要用未凿过的石头筑坛献上燔祭和平安祭，在耶和华面前欢喜快乐。接着，摩西和利未祭司宣告以色列当天已成为耶和华的子民，必须听从祂的命令。最后，十二支派分立在基利心山和以巴路山上，由利未人高声宣读十二项咒诅，全体百姓齐声回应“阿们”，表达对盟约条款的郑重认同。",
+      "summary_en": "Moses and the elders instruct Israel that after crossing the Jordan they must set up large plaster-coated stones on Mount Ebal, clearly inscribe the words of the law on them, and build an altar of uncut stones to offer burnt and peace offerings with rejoicing before the LORD. Moses and the Levitical priests then remind Israel that they have become the people of the LORD this day and must obey his commands. Finally, the tribes divide between Mount Gerizim and Mount Ebal as the Levites proclaim twelve curses—covering idolatry, injustice, violence, and sexual sin—and all the people answer together, Amen.",
+      "context_zh": "在本书即将过渡到祝福与咒诅的盟约重申部分之际，摩西联合以色列众长老与利未祭司向全体百姓发出嘱咐，为进入应许之地后的立约仪式作准备。",
+      "context_en": "As Deuteronomy moves into the formal covenant renewal of blessings and curses, Moses joins the elders of Israel and the Levitical priests in addressing the whole assembly about the ceremony awaiting them across the Jordan.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "虽然以色列人早已经是上帝的子民，但在每次重申盟约时，这份关系都被更新为崭新的起点；先确认归属，再呼召顺服，正是本章立约仪式的核心。",
+      "key_verse_note_en": "Although Israel already belonged to God, renewing the covenant made them his people in a fresh way, anchoring obedience in belonging before the twelve curses are even proclaimed.",
+      "briefing_intro_zh": "欢迎来到申命记第二十七章。以色列人即将在渡过约旦河后，在以巴路山和基利心山举行庄严的立约仪式。请留意他们为何要在未凿的石坛前欢聚，又为何齐声用“阿们”回应十二项咒诅，一起静心聆听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-seven. On the edge of the promised land, Moses and the leaders prepare Israel for a solemn ceremony between Mount Gerizim and Mount Ebal. As you listen, notice the joy of the peace offerings alongside the twelve curses, each answered with a united Amen.",
+      "briefing_takeaway_zh": "这一章提醒我们，顺服始于身份的更新。上帝先接纳以色列成为祂的子民，再呼召他们活出公正与圣洁。愿我们今天也以敬畏和感恩的心回应祂。",
+      "briefing_takeaway_en": "This chapter reminds us that obedience flows from belonging. God calls Israel his own people before asking them to walk in justice and faithfulness. May we answer his call today with a willing heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "墁上石灰",
+          "modern_phrase": "涂上石灰",
+          "bsb_phrase": "coat them with plaster",
+          "original_term": "שִׂיד (sid) / שׂוּד (sud) — to coat with lime plaster or whitewash",
+          "explanation_zh": "和合本忠实地保留了传统译法，但“墁”字如今相当生僻，容易让人停顿；现代译本与 BSB 直接译为“涂上石灰”，让读者立刻明白是用石灰抹平石面，以便把律法清晰地写上去。",
+          "explanation_en": "While the 1919 CUV faithfully preserves an older craft term, the rare character 墁 is unfamiliar to many modern readers. Rendering it as 涂上石灰 alongside coat them with plaster immediately clarifies how the stones were prepared for inscription."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "因为掀开他父亲的衣襟",
+          "modern_phrase": "因为他羞辱了父亲",
+          "bsb_phrase": "for he has violated his father’s marriage bed",
+          "original_term": "גִּלָּה כְּנַף אָבִיו (gillah kenaf aviv) — literally uncovered the edge of his father's garment, a Hebrew idiom for violating a father's marriage rights",
+          "explanation_zh": "和合本照希伯来文直译“掀开衣襟”，忠于原文形式，但现代读者往往难以直接理解这句习语的含义。现代译本点明其羞辱父亲的实质，BSB 也揭示出这是指侵犯父亲的婚姻关系，使罪责更加清楚。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as uncovering a father's garment edge, which preserves the original wording but can obscure the meaning for modern readers. The modern Chinese wording brings out the resulting shame, while the BSB clearly conveys the violation of the father's marriage bed."
+        }
+      ]
+    },
+    "28": {
+      "title_zh": "圣约的祝福与咒诅",
+      "title_en": "Blessings for Obedience, Curses for Disobedience",
+      "summary_zh": "摩西在以色列人进入所赐土地前，宣读了圣约的福与祸。若他们全心顺服耶和华的诫命，无论在城里乡间、家业人口还是抵御外敌上，都必蒙受丰盛的祝福并作首不作尾；但若背离诫命、事奉别神，则必招致干旱、瘟疫、战败、围困乃至被掳分散到万邦的咒诅，甚至沦落到如回到埃及般的绝境。",
+      "summary_en": "Before Israel enters the land promised to them, Moses sets out the covenant blessings and curses. If the people wholeheartedly obey the LORD and keep His commandments, they will prosper in city and country, defeat their enemies, and rise as the head of the nations. If they disobey and refuse to serve Him with joy, they will face drought, disease, defeat, brutal siege, exile among foreign nations, and even a symbolic return to Egypt.",
+      "context_zh": "本章位于申命记末尾的立约劝勉部分，摩西正面向即将进入上帝所赐土地的以色列人发言，郑重阐明谨守律法所带来的后果。",
+      "context_en": "Near the conclusion of Moses' covenant speech in Deuteronomy, Moses addresses the Israelites who are about to enter the land the LORD is giving them, spelling out the consequences of faithfulness and rebellion.",
+      "key_verse_ref": "1-2",
+      "key_verse_note_zh": "这两节为全章定下基调：蒙福的前提是全心顺服耶和华的话，而一旦如此行，福气并非遥不可及，而是会主动临到并追随他们。",
+      "key_verse_note_en": "These opening verses frame the entire chapter: wholehearted obedience to God's voice unlocks blessings that actively come upon and overtake His people.",
+      "briefing_intro_zh": "欢迎收听申命记第二十八章。摩西把两条道路清楚摆在以色列人面前：全心顺服，福气就必追随他们；若背离诫命，咒诅就会临到。聆听这一章时，请留意整章鲜明的对比，以及顺服背后的圣约之爱。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-eight. Here Moses lays out two clear paths for Israel: wholehearted obedience brings blessings that pursue them everywhere, while turning away invites severe curses. As you listen, notice the stark contrast between the two outcomes and how seriously God takes this covenant.",
+      "briefing_takeaway_zh": "这一章的警告虽然沉重，却揭示了一个关键真理：我们蒙福时是否甘心乐意地事奉上帝，决定了我们是走在祝福之中，还是逐步滑向失落。",
+      "briefing_takeaway_en": "Though these warnings are sobering, verse forty-seven points to the heart of it all: God desires people who serve Him with joy and gladness in their abundance, not out of empty duty.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "抟面盆",
+          "modern_phrase": "揉面盆",
+          "bsb_phrase": "kneading bowl",
+          "original_term": "מִשְׁאֶרֶת (mish'eret) — kneading trough or bowl",
+          "explanation_zh": "和合本使用的“抟”字如今较为生僻，读者容易卡壳；现代译本译为“揉面盆”，与英文 BSB 一致，直接呈现出日常做饼面食的器具，让人一眼明白祝福落实在家庭的一日三餐之中。",
+          "explanation_en": "The 1919 CUV uses the rare archaic character 抟 in 抟面盆, which can trip up modern readers. Rendering it as 揉面盆 alongside the BSB's kneading bowl immediately pictures the everyday bread-making basin, showing that God's blessing reaches ordinary household provision."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "癫狂、眼瞎、心惊",
+          "modern_phrase": "发疯、瞎眼、心智错乱",
+          "bsb_phrase": "madness, blindness, and confusion of mind",
+          "original_term": "תִּמְהוֹן לֵבָב (timhon levav) — bewilderment or confusion of mind",
+          "explanation_zh": "和合本的“心惊”容易被理解为单纯的害怕或受惊吓；现代译本“心智错乱”与英文 BSB 更贴合希伯来原文的含义，说明这是一种思维迷失、失去判断力的状态，紧接着下节大白天摸索的画面便更易理解。",
+          "explanation_en": "The 1919 CUV phrase 心惊 can sound like mere fright or being startled. By using 心智错乱 alongside the BSB's confusion of mind, the modern renderings faithfully convey cognitive bewilderment and disorientation, naturally introducing the next verse's image of groping at noon."
+        }
+      ]
+    },
+    "29": {
+      "title_zh": "摩押地重新立约",
+      "title_en": "Covenant Renewal in Moab",
+      "summary_zh": "摩西在摩押地召集全体以色列人，回顾神在埃及所行的神迹、旷野四十年的供给以及战胜西宏和噩的经历，并呼吁他们与神重新立约。这誓约涵盖在场所有人及未来的子孙，严厉警告不可暗中偏离神去拜偶像、心存侥幸，否则必招致如所多玛、蛾摩拉般的灾祸与流放。最后，摩西提醒百姓：奥秘的事属于神，神已显明的事则属于他们和子孙，为要叫人谨遵律法。",
+      "summary_en": "In the land of Moab, Moses gathers all Israel to recount God's wonders in Egypt, forty years of wilderness provision, and victories over Sihon and Og, summoning the nation to renew its covenant with the Lord. This oath binds everyone present—from leaders to foreigners—as well as future generations, with a sober warning against hidden idolatry and complacent stubbornness, which would lead to devastation like Sodom and Gomorrah and exile from the land. Moses concludes that hidden things belong to God, while revealed things belong to Israel and their children to obey.",
+      "context_zh": "本书记录摩西在约旦河东的摩押地向以色列人发表的临别演说。在重申律法与立约的祝福咒诅之后，摩西于本章正式主持摩押之约的更新，这约是在何烈山之约以外额外设立的。",
+      "context_en": "Deuteronomy presents Moses' farewell address in the land of Moab, east of the Jordan River. Here he calls Israel to enter a renewed covenant oath made in Moab in addition to the covenant established earlier at Horeb.",
+      "key_verse_ref": "29",
+      "key_verse_note_zh": "本节为全章的严肃警告与立约呼召立下谦卑而清晰的边界：人无须窥探神未启示的奥秘，却有责任忠心遵行神已经显明的律法。",
+      "key_verse_note_en": "This closing verse sets a humble, practical boundary for the entire covenant renewal: Israel need not pry into God's hidden counsels, but is entrusted with obeying everything He has clearly revealed.",
+      "briefing_intro_zh": "欢迎来到申命记第二十九章。在摩押平原，摩西召集全体以色列人，不只是回顾神四十年的恩典，更是邀请他们和未来的子孙再次立约。听这一章时，留意它如何呼召我们远离偶像，忠心遵守神已经显明的律法。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter twenty-nine. On the plains of Moab, Moses gathers all Israel to recall forty years of faithful provision and to renew their covenant with God, even for generations yet unborn. As you listen, notice how seriously the chapter takes loyalty to the Lord.",
+      "briefing_takeaway_zh": "这一章把我们带到谦卑的边界：有些奥秘属于神，但祂已经清楚显明的心意，是为了让我们和子孙能安心遵行。今天，愿你凭着这份清晰与恩典向前走。",
+      "briefing_takeaway_en": "This chapter calls us to humble clarity. Some mysteries belong solely to God, but everything He has revealed is a gift for us and the next generation to walk in faithfully today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "行事心里顽梗",
+          "modern_phrase": "一意孤行",
+          "bsb_phrase": "walk in the stubbornness of my own heart",
+          "original_term": "שְׁרִרוּת לֵב (sherirut lev) — stubbornness or willful hardening of the heart",
+          "explanation_zh": "和合本的「行事心里顽梗」保留了古雅的书面语结构，现代读者稍感生硬。现代译本用「一意孤行」配合英文的 walk in the stubbornness of my own heart，更生动传达出人明知神已起誓警告，却仍执意按己意行路的悖逆心态。",
+          "explanation_en": "While the 1919 CUV phrase is faithful to the Hebrew idiom, its literary phrasing feels compressed in everyday Chinese. Both the modern Chinese wording and BSB clearly capture the willful determination to follow one's own stubborn course despite hearing God's covenant warning."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "惟有明显的事",
+          "modern_phrase": "只有显明的事",
+          "bsb_phrase": "but the things revealed",
+          "original_term": "הַנִּגְלֹת (ha-niglot) — the things revealed or disclosed",
+          "explanation_zh": "在现代汉语里，「明显」容易被误解为「显而易见、不需要教导」的意思。改译为「显明」与英文 revealed 呼应，更准确地表达这些真理并非人凭聪明看穿，而是神主动启示并托付给百姓的。",
+          "explanation_en": "In contemporary Chinese, the CUV term can sound like things that are merely obvious on their own. The modern Chinese rendering and BSB faithfully highlight the Hebrew passive participle, showing that these truths are actively revealed by God rather than self-evident to human observation."
+        }
+      ]
+    },
+    "30": {
+      "title_zh": "归向神并选择生命",
+      "title_en": "Return to God and Choose Life",
+      "summary_zh": "摩西预言，即便祝福与咒诅都应验、百姓被驱逐到各国，只要他们全心全意归向耶和华并听从祂的话，神必怜悯他们，招聚他们回到祖先的土地，亲自洁净他们的心并再次赐福。接着，摩西强调这诫命并非远在天上或海外，而是近在口里和心中，人人可以遵行。最后，他叫天地作证，把生死祸福摆在百姓面前，恳劝他们选择生命，爱耶和华、听从并倚靠祂。",
+      "summary_en": "Moses foretells that even after blessings and curses scatter Israel among the nations, wholehearted repentance will meet God's compassion, bringing restoration to their ancestors' land, renewed hearts, and abundant blessing. He emphasizes that this commandment is neither hidden in heaven nor beyond the sea, but very near—in their mouth and heart to obey. Calling heaven and earth as witnesses, Moses sets life and death before the people and urges them to choose life by loving, obeying, and holding fast to the LORD.",
+      "context_zh": "位于申命记末段，摩西在百姓过约旦河进入应许之地前发表庄重的圣约训勉。在陈明祝福与咒诅之后，他转向未来悔改归回的盼望，并向众人发出最终的忠心呼召。",
+      "context_en": "Near the close of Deuteronomy, Moses addresses the Israelites before they cross the Jordan to possess the promised land. Following the covenant blessings and curses, he turns to the promise of future restoration and issues his final call to covenant loyalty.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "这两节凝聚了整章的核心呼吁：生命与长久居住在应许之地的根基，在于回应神的圣约，选择爱祂、听从祂并专心倚靠祂，因为祂本身就是百姓的生命。",
+      "key_verse_note_en": "These closing verses gather the chapter's urgent appeal: lasting life in the promised land flows from choosing to love, obey, and hold fast to the LORD, who Himself is Israel's life.",
+      "briefing_intro_zh": "欢迎来到申命记第三十章。陈明祝福与咒诅之后，摩西展现出充满盼望的回转之路。他提醒百姓，上帝的诫命并不遥远，今天摆在面前的，是关乎生死的选择。让我们安静心灵，一起聆听。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter thirty. After setting out blessings and curses, Moses holds open a door of hope and restoration. He reminds Israel that God's word is not distant or out of reach, and calls them to a defining decision. Take a quiet breath, and listen closely.",
+      "briefing_takeaway_zh": "这一章最温暖的提醒是，即便漂泊至天涯，全心归回仍蒙怜悯。上帝亲自洁净人心，让我们爱祂。愿你今天也选择生命，听从并倚靠祂。",
+      "briefing_takeaway_en": "Even at the farthest horizon, wholehearted return meets God's compassion. He promises to renew the heart so His people can truly love Him. Today, choose life by loving, obeying, and holding fast to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "将你心里和你后裔心里的污秽除掉",
+          "modern_phrase": "洁净你们和你们子孙的心",
+          "bsb_phrase": "circumcise your hearts and the hearts of your descendants",
+          "original_term": "וּמָל אֶת־לְבָבְךָ (umol et-levavekha) — circumcise your heart",
+          "explanation_zh": "和合本译作“污秽除掉”，虽道出了除净的意义，却淡化了原文的圣约意象。BSB 直译“circumcise your hearts”忠实保留了“割礼”的比喻，新译本则以“洁净你们和你们子孙的心”清晰表达出神主动更新内心的恩典。",
+          "explanation_en": "The 1919 CUV paraphrases this as removing filth, which hints at purification but obscures the covenant image in the Hebrew. BSB preserves the literal metaphor 'circumcise your hearts,' while cmncbs offers the natural contemporary sense of cleansing the heart so readers grasp God's transforming work inside and out."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "呼天唤地向你作见证",
+          "modern_phrase": "叫天地为你们作证",
+          "bsb_phrase": "call heaven and earth as witnesses against you",
+          "original_term": "הַעִידֹתִי בָכֶם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ (ha'idoti bakhem) — summon heaven and earth as covenant witnesses",
+          "explanation_zh": "“呼天唤地”在现代汉语里容易让人联想到悲痛呼号，而原文其实是庄严的法庭与圣约用语。现代译文“叫天地为你们作证”配合 BSB 的“call heaven and earth as witnesses against you”，准确传达出摩西传召天地作法定证人的肃穆气氛。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV idiom evokes frantic crying out in distress, whereas the Hebrew verb is solemn legal-covenant language. Modern Chinese 'call heaven and earth to testify' alongside BSB's 'call heaven and earth as witnesses against you' restores the formal courtroom gravity of Moses' covenant summons."
+        }
+      ]
+    },
+    "31": {
+      "title_zh": "交接使命与见证之歌",
+      "title_en": "Commissioning Joshua and a Song of Witness",
+      "summary_zh": "摩西在一百二十岁时向全体以色列人告别，当众鼓励约书亚刚强勇敢，继承带领百姓进入应许之地的使命。他写好律法并交给利未祭司和长老，吩咐每逢第七年的住棚节要当众向男女老幼及外族人宣读。随后耶和华在会幕的云柱中显现，正式委派约书亚，并预言百姓日后必会背约，因此命令摩西写下一首世代传唱的诗歌，与律法书一同作为见证。",
+      "summary_en": "At one hundred and twenty years old, Moses prepares Israel for his passing and publicly charges Joshua to be strong and courageous as he leads the nation into the promised land. Moses writes down the law, entrusts it to the Levitical priests and elders, and orders it read aloud to every man, woman, child, and foreigner every seventh year during the Feast of Tabernacles. The LORD then appears in a pillar of cloud at the Tent of Meeting to commission Joshua, foretelling Israel's future unfaithfulness and directing Moses to write a song that will endure alongside the Book of the Law as a witness against them.",
+      "context_zh": "申命记接近尾声，以色列人即将渡过约旦河。本章前半段由摩西向全会众和约书亚发表临别嘱托，后半段则由耶和华亲自在会幕云柱中显现发言。",
+      "context_en": "Near the close of Deuteronomy, Israel stands on the verge of crossing the Jordan River. Moses speaks to the whole assembly and to Joshua, before the LORD Himself speaks from a pillar of cloud at the Tent of Meeting.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "摩西把这句安慰赐给即将面对未知战场的以色列人：他们不必依靠自己的力量或领袖的长寿，因为耶和华亲自同行，绝不撇下或离弃祂的子民。",
+      "key_verse_note_en": "As Israel faces an uncertain future without Moses, this verse anchors their courage not in human strength, but in the covenant promise that God Himself walks with them and will never leave or forsake them.",
+      "briefing_intro_zh": "欢迎来到申命记第三十一章。摩西即将离世，在约旦河边把重任交给约书亚，并嘱咐每七年宣读律法。同时，上帝也亲口提醒百姓未来的软弱，赐下一首见证之歌。请静心聆听这充满嘱托与应许的一章。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter thirty-one. Standing at the end of his life, Moses publicly passes leadership to Joshua and ensures the law will be read aloud every seven years. Listen closely as God also commissions Joshua and gives a song to bear witness for generations to come.",
+      "briefing_takeaway_zh": "领袖会离开，人心也容易摇摆，但上帝的同在永不改变。面对未知的前路，愿我们都记住这句安慰：祂必与我们同行，绝不撇下或离弃我们。",
+      "briefing_takeaway_en": "Human leaders pass on and human hearts easily wander, yet God remains faithful. Take heart in the steady promise spoken over Israel and Joshua: the Lord goes with you, and He will never leave or forsake you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "豁免年的定期住棚节",
+          "modern_phrase": "免除债务的第七年的住棚节",
+          "bsb_phrase": "in the year of remission of debt, during the Feast of Tabernacles",
+          "original_term": "שְׁנַת הַשְּׁמִטָּה (shenat hashemittah) — year of release or debt remission",
+          "explanation_zh": "1919年和合本用“豁免年”略显简略，现代读者未必立刻明白究竟豁免什么；现代中文译本与BSB明确译出这是“免除债务”的年份，让这一制度在住棚节聚集的背景中更加清晰。",
+          "explanation_en": "The 1919 CUV's concise phrase \"豁免年\" leaves modern readers wondering what is being released. Both the modern Chinese rendering and the BSB make explicit that this appointed seventh year is for the remission of debt, clarifying the joyful covenant context of the Feast of Tabernacles."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "吃得饱足，身体肥胖",
+          "modern_phrase": "吃饱喝足",
+          "bsb_phrase": "eat their fill and prosper",
+          "original_term": "וְשָׂבַע וְדָשֵׁן (vesava vedashen) — satisfied and flourishing in abundance",
+          "explanation_zh": "和合本按希伯来文字面译成“身体肥胖”，在当代语境里容易被误解为单纯的体型变化；现代中文译作“吃饱喝足”，搭配BSB的“prosper（富足兴旺）”，准确传达了丰衣足食却容易忘本的警示。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as \"grow fat in body,\" which can sound oddly focused on physical weight to modern ears. Reading the modern Chinese alongside BSB's \"eat their fill and prosper\" clearly captures the intended warning about spiritual complacency in times of abundance."
+        }
+      ]
+    },
+    "32": {
+      "title_zh": "摩西之歌与最后嘱托",
+      "title_en": "The Song of Moses and Mount Nebo",
+      "summary_zh": "摩西向天地呼唤作证，借一首诗歌对比上帝如磐石般的信实、如老鹰般的看顾，以及以色列在富足后的背叛与拜偶像之罪。诗歌宣告公义的审判，也应许在子民力量衰竭时上帝必主持公道、施予怜悯，并呼吁列邦一同欢呼。最后，摩西与约书亚把这首歌诵读给会众听，叮嘱他们谨守律法，上帝则吩咐摩西登上尼波山遥望迦南，准备在那里归到祖先。",
+      "summary_en": "Moses summons heaven and earth as witnesses in a song contrasting God's perfection as the faithful Rock and protective eagle with Israel's rebellion after growing prosperous. While announcing fierce judgment for idolatry, the song also promises that the LORD will vindicate and show compassion on His people when their strength is gone, calling the nations to rejoice. Afterward, Moses and Joshua recite the song and urge Israel to take the law to heart as their life, before God commands Moses to climb Mount Nebo to view Canaan and die there.",
+      "context_zh": "本书已接近尾声，摩西在约旦河东的摩押平原发表最后的告别与叮咛。本章主体是摩西亲口吟诵的诗歌，随后是上帝对他离世前的最后吩咐。",
+      "context_en": "Near the close of Deuteronomy, Moses stands in Moab east of the Jordan delivering his farewell words to Israel. This chapter features the Song of Moses, followed by his final exhortation and the LORD's instructions for his death on Mount Nebo.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "“磐石”是全诗反复出现的核心意象，将上帝坚定、完美、公义与信实的品格，与后文以色列所投靠的虚无假神形成鲜明对照。",
+      "key_verse_note_en": "The metaphor of the Rock anchors the entire song, contrasting God's steadfastness, perfection, and faithfulness with the worthless idols Israel later chases.",
+      "briefing_intro_zh": "今天我们一起聆听申命记第三十二章，也就是著名的摩西之歌。摩西呼唤天地作证，唱出上帝如磐石般的信实与如老鹰般的看顾，也坦诚面对人的悖逆与忘恩。歌声最后指向公义与怜悯，让我们静心倾听。",
+      "briefing_intro_en": "Today we listen to Deuteronomy thirty-two, the great Song of Moses. Calling heaven and earth as witnesses, Moses contrasts God as the faithful Rock and tender eagle with Israel's forgetfulness, leading to judgment and mercy. Listen closely as his life nears its close.",
+      "briefing_takeaway_zh": "这首诗提醒我们，上帝不只是严厉的审判者，更是信实的磐石，在人无助时仍施怜悯。愿祂的话语不是空话，而是滋养我们每日的生命。",
+      "briefing_takeaway_en": "This song reminds us that God is both a righteous judge and a faithful Rock who shows compassion when strength runs out. Take his words to heart today. They are not idle words, but your life.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "照以色列人的数目",
+          "modern_phrase": "依照天使的数目",
+          "bsb_phrase": "according to the number of the sons of God",
+          "original_term": "בְּנֵי אֱלֹהִים (bene elohim) — sons of God / heavenly beings",
+          "explanation_zh": "1919和合本依循传统马所拉抄本译作“以色列人的数目”，但在文意上常令读者困惑为何万民疆界要照以色列定规。现代中文译本与BSB参考了更古老的死海古卷与七十士译本读法，清晰呈现出至高者按天庭众子（天使）治理万邦的古代宇宙观，并与第9节以色列单单归耶和华形成呼应。",
+          "explanation_en": "The 1919 CUV follows the traditional Masoretic reading (\"sons of Israel\"), which leaves many readers puzzled about why all nations' borders were set by Israel's count. Modern translations like cmncbs and BSB draw on older manuscript evidence from the Dead Sea Scrolls and Septuagint, illuminating the contrast between the nations and Israel as the LORD's own special portion in verse 9."
+        },
+        {
+          "verse_ref": "36",
+          "verse_start": 36,
+          "cuv_phrase": "为他的仆人后悔",
+          "modern_phrase": "怜悯祂的仆人",
+          "bsb_phrase": "have compassion on His servants",
+          "original_term": "נָחַם (nacham, Hithpael) — to relent, show compassion",
+          "explanation_zh": "在现代汉语里，“后悔”容易让人误以为上帝做错了决定而懊悔；1919和合本这里沿用古义指“回心转意、心生怜恤”。现代译本改为“怜悯祂的仆人”（配合前句将隐晦的“困住的、自由的”明译为“奴隶和自由人”），更准确地表达了希伯来原词在子民走投无路时上帝动了慈心的含义。",
+          "explanation_en": "In contemporary Chinese, \"后悔\" suggests regretting a mistake, which can obscure the character of God when reading the 1919 CUV. Both cmncbs and BSB capture the true sense of the Hebrew verb nacham here as active compassion and mercy toward His helpless servants, while also clarifying the older idiom about those remaining."
+        }
+      ]
+    },
+    "33": {
+      "title_zh": "摩西临终祝福各支派",
+      "title_en": "Moses Blesses the Tribes of Israel",
+      "summary_zh": "上帝的仆人摩西在临终前，以诗歌颂赞耶和华从西奈、西珥和巴兰显现的威严，并宣告祂在耶书仑做王。随后，他逐一为吕便、犹大、利未、便雅悯、约瑟、西布伦、以萨迦、迦得、但、拿弗他利和亚设等支派祝福，求上帝赐下存活、公义、庇护、丰饶与力量。全章以庄严的赞歌收尾，宣告亘古的上帝是以色列的庇护与拯救，祂永恒的臂膀必托住自己的子民。",
+      "summary_en": "Before his death, Moses the man of God opens his final blessing by praising the LORD who shone forth from Sinai, Seir, and Paran to reign as King in Jeshurun. He then pronounces blessings over Reuben, Judah, Levi, Benjamin, Joseph, Zebulun, Issachar, Gad, Dan, Naphtali, and Asher, speaking of survival, faithfulness, protection, abundance, and strength. The chapter closes with a triumphant hymn proclaiming that Israel rests untroubled because the eternal God is their dwelling place and everlasting support.",
+      "context_zh": "本章位于申命记尾声，记载上帝的仆人摩西在离世前对以色列众支派说的最后一番祝福。正如雅各当年在临终前为十二个儿子祝福一样，摩西此刻代表整个民族，为这些已经成长为各支派的后裔求恩。",
+      "context_en": "Near the close of Deuteronomy, Moses the man of God speaks directly to the assembled tribes of Israel right before his death. Just as Jacob blessed his twelve sons at the end of his life, Moses now pronounces a final blessing over those same sons, grown into the tribes of Israel.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "全章的核心安慰在于：以色列的安稳并非源自自身兵力或财富，而是倚靠亘古上帝的庇护与祂永恒臂膀的托住。",
+      "key_verse_note_en": "This verse captures the heart of the entire chapter: Israel’s true security rests not in its own might or wealth, but in the eternal God who shelters and upholds His people.",
+      "briefing_intro_zh": "欢迎来到申命记第三十三章。在离世前，上帝的仆人摩西为以色列各支派献上临终祝福。请留意他如何颂赞耶和华的荣耀，逐一为各支派求恩，最后把全民族交托在上帝永恒的臂膀中。",
+      "briefing_intro_en": "Welcome to Deuteronomy chapter thirty-three. Just before his death, Moses the man of God speaks a final blessing over the tribes of Israel. As you listen, notice how he moves from praising the LORD’s majesty to blessing each tribe, ending with deep assurance in God’s everlasting arms.",
+      "briefing_takeaway_zh": "摩西最后的祝福让我们看见，以色列真正的安全感并不在于自己的强大，而在于独一无二、拯救他们的上帝。愿我们今天也安息在祂永恒的臂膀里。",
+      "briefing_takeaway_en": "Moses’ final blessing reminds us that Israel’s true security never came from human strength, but from the unmatched God who saves and shields His people. May you rest securely in His everlasting arms today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "那与弟兄迥别之人",
+          "modern_phrase": "弟兄中的王者",
+          "bsb_phrase": "the prince of his brothers",
+          "original_term": "נְזִיר אֶחָיו (nezir echav) — consecrated one or prince among his brothers",
+          "explanation_zh": "1919年和合本直译作“迥别之人”，忠实保留了希伯来文“分别出来”的字根，但现代读者容易误解为性格孤立或与众不同。现代译本译为“弟兄中的王者”，与BSB一致，清楚传达出约瑟在兄弟中受尊荣、蒙膏立的领袖地位。",
+          "explanation_en": "The 1919 CUV faithfully reflects the root meaning of separation, yet in modern Chinese “迥别之人” can sound merely unusual or aloof. Both cmncbs and BSB illuminate the honorific force of the Hebrew phrase, showing Joseph as the distinguished leader or prince crowned among his brothers."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "设立律法者的分",
+          "modern_phrase": "留给首领的那份",
+          "bsb_phrase": "a ruler’s portion",
+          "original_term": "חֶלְקַת מְחֹקֵק (chelqat mechoqeq) — commander’s or ruler’s allotted portion",
+          "explanation_zh": "和合本译作“设立律法者的分”，用语偏于书面且略显抽象，让人一时难以明白这指的究竟是谁的产业。现代译本改为“留给首领的那份”，呼应BSB的“a ruler’s portion”，简洁明了地说明迦得获得了如统帅或首领般最上好的土地份额。",
+          "explanation_en": "The 1919 CUV’s wording (“the portion of the lawgiver”) follows a valid literal sense of mechoqeq but reads somewhat stiffly and abstractly today. The modern rendering and BSB make the imagery immediately clear: Gad received an allotted share worthy of a commander or ruler."
+        }
+      ]
+    },
+    "34": {
+      "title_zh": "摩西离世与约书亚继任",
+      "title_en": "Moses Views the Land and Dies",
+      "summary_zh": "摩西登上摩押平原上的尼波山顶，耶和华将向亚伯拉罕、以撒、雅各起誓赐予他们子孙的整片土地指给他看，但告诉他不能进入。一百二十岁的摩西精力依然充沛，死在摩押并由耶和华亲自安葬，以色列人为他哀哭了三十天。曾被摩西按手的约书亚充满了智慧之灵，得到百姓听从，而经文最后颂赞摩西是再无人能比的先知，曾面对面蒙耶和华认识，并在埃及和以色列众人面前行神迹奇事与大而可畏的事。",
+      "summary_en": "Moses climbs Mount Nebo from the plains of Moab, where the LORD shows him the entire land sworn to the descendants of Abraham, Isaac, and Jacob, while telling him he will not cross into it. At one hundred and twenty years old, with eyes undimmed and vitality intact, Moses dies in Moab, is buried by the LORD in an unknown valley grave, and is mourned by Israel for thirty days. Joshua son of Nun, filled with the spirit of wisdom after Moses laid hands on him, receives the people's obedience, and the chapter closes by honoring Moses as an unmatched prophet whom the LORD knew face to face and sent to perform mighty wonders.",
+      "context_zh": "这是申命记的最后一章，叙述者以第三人称记录了摩西临终前与耶和华的最后对话、安息与丧礼，并交代约书亚继任领袖的历史转折。",
+      "context_en": "This is the closing chapter of Deuteronomy, written from a third-person narrator's perspective to record the LORD's final words to Moses, Moses' death and burial, and the transition of leadership to Joshua.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这节经文为摩西的一生立下崇高墓志铭：他之所以在以色列先知中独一无二，根本原因不是仅在神迹，而在于他与耶和华面对面相识的亲密关系。",
+      "key_verse_note_en": "This verse serves as Moses' defining epitaph, grounding his unmatched legacy as a prophet not merely in the signs he performed, but in the intimate bond of being known by the LORD face to face.",
+      "briefing_intro_zh": "欢迎来到申命记最后一章。现在，让我们随摩西登上尼波山顶，与他一同远眺耶和华应许的整片土地。聆听时，请体会这位忠心仆人平静谢幕的庄严，以及约书亚接棒前行的新起点。",
+      "briefing_intro_en": "Welcome to the closing chapter of Deuteronomy. Climb Mount Nebo beside Moses as the LORD spreads the entire promised land before his eyes. As you listen, notice both the quiet dignity of a faithful servant's farewell and the steady handover of leadership to Joshua for the journey ahead.",
+      "briefing_takeaway_zh": "摩西虽未亲身进入应许之地，却在耶和华的亲自安葬中平静安息。愿我们记念神的信实，即使个人使命有终点，神的应许仍借着下一代继续前行。",
+      "briefing_takeaway_en": "Moses never crossed into the promised land, yet he finished faithfully and was buried by the LORD himself. Remember that even when one servant's task ends, God's promises carry forward through the next generation.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "犹大全地直到西海",
+          "modern_phrase": "远至地中海的犹大全境",
+          "bsb_phrase": "as far as the Western Sea",
+          "original_term": "הַיָּם הָאַחֲרוֹן (hayyam ha'acharon) — the western sea (Mediterranean Sea), literally the sea behind",
+          "explanation_zh": "和合本直译古希伯来语的方位名称为「西海」，当代读者有时不易立刻对应实际地理；现代中文译本结合BSB与注释所指，直接标明为「地中海」，让人一眼看清应许之地的西界范围。",
+          "explanation_en": "CUV renders the Hebrew directional name literally as 西海 ('West Sea'), which can sound vague to modern Chinese readers; translating it directly as 地中海 ('Mediterranean Sea') clarifies the exact western boundary described in the Hebrew and BSB."
+        },
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "精神没有衰败",
+          "modern_phrase": "精力没有衰败",
+          "bsb_phrase": "his vitality had not diminished",
+          "original_term": "לֵחוֹ (lecho) — moisture, freshness, physical vigor and vitality",
+          "explanation_zh": "在现代汉语中，和合本的「精神」容易被理解为情绪或心智状态；而希伯来原文描绘的是身体充沛的生命力与活力，现代中文译本改作「精力」，与BSB的 vitality 相互呼应，更贴合摩西高龄仍体魄强健的画面。",
+          "explanation_en": "In contemporary Chinese, CUV's 精神 often suggests mental state or mood rather than bodily vigor. Using 精力—alongside BSB's 'vitality'—better reflects the Hebrew term's sense of physical freshness and undiminished strength at age 120."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "version": 2,
+  "book_id": "1CO",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "保罗用基督的十字架与复活照亮一间年轻教会日常的混乱，教导信徒在崇尚名利与放纵的城市中活出合一、圣洁、爱与盼望。",
+    "big_idea_en": "Paul brings the cross and resurrection of Christ to bear on a messy young church, showing believers how to live with unity, holiness, love, and hope in a culture obsessed with status and indulgence.",
+    "author_date_zh": "使徒保罗，约公元53–56年写于以弗所。",
+    "author_date_en": "The Apostle Paul, written from Ephesus around AD 53–56.",
+    "setting_zh": "哥林多扼守连接希腊本土与伯罗奔尼撒半岛的狭窄地峡，往来商船与旅人川流不息，虽繁荣多元，却也因港口风气而以道德败坏著称。保罗于第二次宣教旅程（约公元50–52年）在此停留十八个月，建立了一间跨越族裔与阶层的年轻教会。然而，城市中追逐阶层、智慧与放纵的文化渐渐渗入教会，引发纷争与混乱，促使保罗从以弗所提笔回应。",
+    "setting_en": "Positioned on the narrow isthmus linking mainland Greece to the Peloponnesus, Corinth thrived as a bustling Roman colony and port city notorious for vice and status-seeking. Paul spent eighteen months there during his second missionary journey (around AD 50–52), planting a vibrant, multiethnic church. Soon, the surrounding culture’s rivalries, pride, and moral compromises spilled into the congregation, prompting Paul to write this corrective letter from Ephesus.",
+    "literary_guide_zh": "这是一封典型的教牧书信，前半部分（第1–6章）回应保罗听闻的教会问题，后半部分（第7–16章）借着“论到……”逐一解答信徒来信中的疑问。阅读时不妨留意保罗的论证节奏：他从不就事论事地颁布条规，而是不断把纷争、诉讼、饮食、恩赐等日常难题拉回到福音本身——十字架的智慧、肢体的合一、超越一切的爱与身体的复活。特别要将著名的“爱的颂歌”（第13章）放回第12–14章讨论属灵恩赐的脉络中来读，才能体会它锋利而温柔的劝勉。",
+    "literary_guide_en": "As a pastoral epistle, 1 Corinthians follows a clear two-part rhythm: in chapters 1–6 Paul addresses troubling reports he has heard, and in chapters 7–16 he responds to the church’s own questions, often signaled by “Now about.” Rather than handing down bare rules, Paul continually anchors everyday dilemmas—factions, lawsuits, food, and spiritual gifts—in the core of the gospel: the cross, the body of Christ, love, and the resurrection. Read chapter 13 inside the flow of chapters 12–14 to appreciate how that famous hymn to love directly reshapes a competitive church.",
+    "why_modern_helps_zh": "1919年和合本庄重隽永，尤其是第13章“爱的颂歌”早已成为华人教会珍贵的语言记忆。但保罗在本书中大量运用口号引用、反讽与层层推进的长句辩论，和合本偶尔略显浓缩或古奥。搭配当代译本（cmncbs）与庇里亚标准译本（BSB）对读，能更清晰地分辨哪句话是哥林多人的口号、哪句话是保罗的回应，也更容易看懂第7章婚姻问答、第12–14章属灵恩赐与第15章复活论证的逻辑脉络。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) carries timeless dignity and shaped generations of beloved phrasing, especially in the hymn to love in chapter 13. Yet Paul’s letter is packed with quoted Corinthian slogans, sharp irony, rhetorical questions, and dense Greek arguments that can feel compressed in century-old prose. Reading cmncbs alongside the Berean Standard Bible (BSB) brings those quotations and transitions into sharper focus, clarifying the logical flow of complex chapters like 7, 12–14, and 15 without losing reverence for the classic text.",
+    "outline": [
+      {
+        "range": "1:1–4:21",
+        "title_zh": "问安与十字架的智慧：医治教会纷争",
+        "title_en": "Greeting and the Wisdom of the Cross: Healing Divisions"
+      },
+      {
+        "range": "5:1–6:20",
+        "title_zh": "教会圣洁与身体的尊严",
+        "title_en": "Holiness in the Church and Honoring the Body"
+      },
+      {
+        "range": "7:1–11:1",
+        "title_zh": "婚姻、自由与造就他人",
+        "title_en": "Marriage, Freedom, and Building Others Up"
+      },
+      {
+        "range": "11:2–14:40",
+        "title_zh": "敬拜秩序、属灵恩赐与爱",
+        "title_en": "Orderly Worship, Spiritual Gifts, and Love"
+      },
+      {
+        "range": "15:1–16:24",
+        "title_zh": "基督复活的确据与最后劝勉",
+        "title_en": "The Certainty of the Resurrection and Final Exhortations"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "十字架颠覆世俗的智慧与名利观",
+        "en": "The cross overturns worldly wisdom and status-seeking"
+      },
+      {
+        "zh": "教会在基督里同为一个身体",
+        "en": "The church as one unified body in Christ"
+      },
+      {
+        "zh": "爱是一切自由与恩赐的最高准则",
+        "en": "Love as the governing standard for freedom and gifts"
+      },
+      {
+        "zh": "身体的复活为当下的忠心注入永恒盼望",
+        "en": "Bodily resurrection anchoring present faithfulness in future hope"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "十字架的智慧与合一",
+      "title_en": "Unity and Wisdom of the Cross",
+      "summary_zh": "保罗和所提尼以温暖的问安与感恩开篇，肯定哥林多教会在基督里的丰盛恩赐与上帝的信实。随后保罗直面革来家的人传来的消息，严正劝勉教会不可因推崇保罗、亚波罗、矶法等领袖而结党纷争。他阐明十字架之道在世人眼中虽显愚拙，却是上帝的大能与智慧，因此无人能凭世俗标准自夸，唯有单单夸耀主。",
+      "summary_en": "Paul and Sosthenes open with a warm greeting and thanksgiving, affirming God's faithfulness and the abundant spiritual gifts in the Corinthian church. Responding to news from Chloe's household about quarrels, Paul urges the believers to end their factions centered on leaders like Paul, Apollos, and Cephas. He shows that the message of the cross, though foolish to the world, is the power and wisdom of God, leaving no room for human boasting except in the Lord.",
+      "context_zh": "这是保罗与同工所提尼写给哥林多教会的书信开篇，延续古希腊书信的问安格式并赋予基督信仰的深意。全章面向一群充满属灵恩赐、却深陷派系争执的信徒发言。",
+      "context_en": "This opening chapter of Paul's letter, co-signed with his brother Sosthenes, expands the customary ancient Greek letter greeting with Christian meaning. Paul addresses a gifted church in Corinth that is struggling with bitter divisions.",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "这一节点明了全章的转折与核心：衡量福音的标准不是世俗的聪明或神迹，而是十字架所显明、拯救相信之人的上帝大能。",
+      "key_verse_note_en": "This verse anchors the chapter's central paradox: the gospel is not measured by worldly cleverness or signs, but by the saving power of God revealed through the cross.",
+      "briefing_intro_zh": "欢迎收听哥林多前书第一章。保罗和所提尼写信给充满恩赐、却陷入纷争的哥林多教会。请留意他如何以感恩开场，随后把大家的目光从人的派系与聪明，引向十字架的大能和基督里的合一。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter one. Paul and Sosthenes write to a gifted church in Corinth that has fallen into painful divisions. As you listen, notice how Paul begins with genuine gratitude, then redirects their focus from rival leaders and human status to the unifying power of the cross.",
+      "briefing_takeaway_zh": "这章提醒我们，教会不需要依靠世俗的名望或华丽口才。当我们放下自夸、停止分党，单单以钉十字架的基督为夸耀，才能真正活出合一。",
+      "briefing_takeaway_en": "True strength in God's family never comes from status, eloquence, or taking sides. When we lay down our pride and boast only in Christ crucified, the cross restores our unity and peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "一同得分",
+          "modern_phrase": "相交",
+          "bsb_phrase": "fellowship",
+          "original_term": "κοινωνία (koinōnia) — fellowship, partnership, sharing",
+          "explanation_zh": "1919年和合本直译的“一同得分”在现代汉语中容易显得生硬，甚至让人误解为分享某种分数或份量。现代译本译作“相交”，对应BSB的fellowship，更清晰地传达了希腊文κοινωνία所表达的、与基督建立亲密团契与生命相通的关系。",
+          "explanation_en": "The 1919 CUV's literal wording 一同得分 (sharing a portion together) can feel opaque to contemporary Chinese readers. Both the modern Chinese rendering 相交 and BSB's 'fellowship' clearly convey the relational communion and partnership behind the Greek κοινωνία."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "按着肉体",
+          "modern_phrase": "按人的标准来衡量",
+          "bsb_phrase": "by human standards",
+          "original_term": "κατὰ σάρκα (kata sarka) — according to the flesh, by human or worldly standards",
+          "explanation_zh": "1919年和合本直译的“按着肉体”常被现代读者局限地理解为身体层面或罪性。现代译本译作“按人的标准来衡量”，与BSB的by human standards相呼应，准确点出保罗这里指的是世俗对智慧、权势和出身的评价标准。",
+          "explanation_en": "The 1919 CUV's literal phrase 按着肉体 ('according to the flesh') can sound to modern readers as if it refers strictly to the physical body or sinful desires. The modern Chinese rendering and BSB's 'by human standards' accurately capture Paul's point about worldly measures of wisdom, power, and social status."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "圣灵启示的真智慧",
+      "title_en": "God's Wisdom Revealed by the Spirit",
+      "summary_zh": "保罗回忆自己当初在哥林多虽软弱战兢，却不靠雄辩之词，只靠圣灵的能力单单传讲耶稣基督和祂被钉十字架的事，好使信徒的信仰建立在上帝的能力上。他指出上帝所讲的是万世以前预定、隐藏在奥秘中的真智慧，是世上将要衰亡的掌权者无法明白的。唯有上帝借着圣灵将这智慧启示给我们，因为只有属灵的人才能领会并参透上帝的心意，明白基督的心意。",
+      "summary_en": "Paul recalls coming to Corinth in weakness and trembling, refusing to rely on persuasive human eloquence so that the Corinthians' faith would rest on God's power through the Spirit as he preached Christ crucified. He explains that believers speak God's hidden wisdom, destined before time began for our glory, which the rulers of this age failed to understand. God has revealed this wisdom through his Spirit, enabling spiritually discerning believers to grasp what God has freely given and to possess the mind of Christ.",
+      "context_zh": "保罗在给哥林多教会的书信中，延续第一章对十字架与世俗智慧的对比，向弟兄姊妹阐述自己当初在当地传道的方式，以及上帝真智慧的来源。",
+      "context_en": "Writing to the church in Corinth, the apostle Paul continues his contrast between the cross and worldly wisdom, recalling how he first preached among them and explaining the source of true wisdom.",
+      "key_verse_ref": "4-5",
+      "key_verse_note_zh": "这两节道出保罗讲道的核心原则：福音的果效不取决于演讲技巧或人类智慧，而是由圣灵的能力作明证，使人的信心稳固在上帝的大能之上。",
+      "key_verse_note_en": "These verses capture the core principle of Paul's ministry: effective preaching relies not on persuasive human rhetoric, but on the Spirit's power, anchoring faith firmly in God himself.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第二章。保罗回忆自己当初在哥林多传道时，并没有靠华丽的辩才，而是单单传讲被钉十字架的基督。接下来一起听听，圣灵如何把上帝深奥的智慧启示给我们。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter two. Here Paul recalls arriving in Corinth not with polished speeches or human philosophy, but relying on the Spirit's power to proclaim Christ crucified. As you listen, notice how God reveals a hidden wisdom that the world's rulers could never grasp.",
+      "briefing_takeaway_zh": "我们的信心，从来不是建立在人的聪明或口才上，而是扎根在上帝的大能中。愿圣灵今天也开启我们的心，叫我们更深领会基督的心意。",
+      "briefing_takeaway_en": "Our faith does not rest on human cleverness or impressive words, but on God's power. Today, may the Spirit open your eyes to freely receive and understand the mind of Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "智慧委婉的言语",
+          "modern_phrase": "充满智慧的雄辩之词",
+          "bsb_phrase": "persuasive words of wisdom",
+          "original_term": "πειθοῖς σοφίας λόγοις (peithois sophias logois) — persuasive words of wisdom",
+          "explanation_zh": "和合本忠实传达了原意，但“委婉”在现代汉语中常被理解为“含蓄、转弯抹角”。新译文“雄辩之词”结合BSB，更贴近希腊文“具说服力的智慧言辞”这一含义，表明保罗并非依靠修辞技巧打动听众。",
+          "explanation_en": "While CUV was accurate in 1919, '委婉' today usually means tactful or roundabout. The modern rendering '雄辩之词' and BSB's 'persuasive words of wisdom' clarify the Greek sense of rhetoric crafted to persuade rather than relying on the Spirit's power."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "完全的人",
+          "modern_phrase": "成熟的人",
+          "bsb_phrase": "the mature",
+          "original_term": "τέλειος (teleios) — mature, fully grown",
+          "explanation_zh": "和合本的“完全的人”在现代语境中容易让人误以为是指“毫无瑕疵的完美之人”。新译文“成熟的人”与BSB一致，更准确地反映出希腊文原词所指的“灵命长进、成熟的信徒”。",
+          "explanation_en": "CUV's '完全的人' can sound to modern ears like sinless or flawless people. Both the modern Chinese '成熟的人' and BSB's 'the mature' faithfully capture the Greek word teleios, referring to believers who have grown into spiritual maturity."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "同工建造上帝的殿",
+      "title_en": "Fellow Workers and God’s Temple",
+      "summary_zh": "保罗指出哥林多信徒因嫉妒、纷争和拉帮结派，仍像属肉体的婴孩一样不成熟。他用耕种与建造的比喻阐明，自己和亚波罗不过是上帝的仆人与同工，唯有上帝使生命成长，唯有耶稣基督是根基，而各人的工程终将受火试验。最后他提醒教会本身就是上帝的圣殿，劝勉众人摒弃属世智慧与对人的夸耀，因为万有属他们，他们属基督，基督属上帝。",
+      "summary_en": "Paul confronts the Corinthians for acting like spiritual infants marked by jealousy, quarreling, and partisan loyalty to human leaders. Using images of farming and construction, he explains that he and Apollos are merely God’s servants and fellow workers, God alone brings growth, Jesus Christ is the only foundation, and every builder’s work will be tested by fire. He concludes by declaring that the church is God’s holy temple and urging believers to reject worldly wisdom and boasting in men, since all things belong to them, they belong to Christ, and Christ belongs to God.",
+      "context_zh": "在哥林多前书第二章对比了属世智慧与属灵智慧之后，保罗在本章重新回到哥林多教会分党结派的问题上（参1:10-12）。他直接向哥林多信徒发言，纠正他们对保罗与亚波罗等领袖的错误依附。",
+      "context_en": "After contrasting human and spiritual wisdom in chapter 2, Paul returns in chapter 3 to the divisions plaguing the Corinthian church (see 1:10-12). Speaking directly to the believers there, he addresses their misplaced devotion to teachers like himself and Apollos.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这一节把全章的建造比喻推向高峰：教会不是某位领袖的私产，而是圣灵内住的上帝圣殿，因此任何制造分裂、破坏合一的行为都极其严肃。",
+      "key_verse_note_en": "This verse brings the building metaphor to its climax: the church does not belong to any human leader, for it is God’s own temple indwelt by His Spirit, making division a serious offense.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第三章。保罗回应教会的分党纷争，用耕种和建造的比喻提醒大家：领袖不过是仆人，唯有上帝使生命成长。也请留意他如何称教会是上帝的殿。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter three. Paul returns to the divisions in Corinth, using the images of farming and building to remind everyone that leaders are simply servants and only God gives growth. As you listen, notice how he calls the church God’s temple.",
+      "briefing_takeaway_zh": "愿你带着这句提醒离开：唯有耶稣基督是根基，我们都是上帝的同工。放下比较与夸耀，用心建造，因为你们就是上帝同在的圣殿。",
+      "briefing_takeaway_en": "Carry this gentle reminder with you today: Jesus Christ is the only lasting foundation, and leaders are fellow workers, not rivals. Lay down comparison and build carefully, trusting that God Himself dwells in His church.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "无非是执事",
+          "modern_phrase": "我们不过是上帝的仆人",
+          "bsb_phrase": "They are servants",
+          "original_term": "διάκονοι (diakonoi) — servants, ministers",
+          "explanation_zh": "1919年和合本译作“执事”，在当时的中文里忠实对应希腊原文，但今天容易让人联想到教会的特定行政职分。现代译本与BSB改译为“上帝的仆人”和“servants”，更清晰地传达了保罗在此强调自己和亚波罗只是顺服差遣的服事者。",
+          "explanation_en": "The 1919 CUV term “执事” accurately reflected the Greek in its day, though modern readers often hear it as a formal church office (“deacon”). Both cmncbs and BSB clarify that the Greek simply means humble servants carrying out God’s work."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "好像一个聪明的工头",
+          "modern_phrase": "好像一位有智慧的建筑师",
+          "bsb_phrase": "as an expert builder",
+          "original_term": "σοφὸς ἀρχιτέκτων (sophos architektōn) — skilled master builder, architect",
+          "explanation_zh": "在现代汉语语境中，“聪明”偏向机灵，“工头”偏向现场带队的包工头。现代译本结合BSB的“expert builder”将其译为“有智慧的建筑师”，更贴切地还原了希腊原文中精通规划、奠定根基的资深建造大师这一含义。",
+          "explanation_en": "In contemporary Chinese, “聪明的工头” can sound like a clever labor foreman rather than a master designer. Modern Chinese and BSB bring out the fuller sense of the Greek phrase: a wise, skilled master builder who carefully lays the church’s foundation."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "忠心管家与属灵父亲",
+      "title_en": "Faithful Stewards and a Father's Heart",
+      "summary_zh": "保罗表明自己和亚波罗只是基督的仆人与忠心的管家，真正有权评判他们的只有主。他以反讽口吻对比了哥林多信徒的自满骄傲与使徒的卑微受苦，提醒他们所拥有的一切都是领受的。最后，保罗像亲爱的父亲一样发出温柔却坚定的劝诫，指出上帝的国不在于空谈，而在于权能。",
+      "summary_en": "Paul defines himself and Apollos as mere servants of Christ and stewards accountable to the Lord alone, who will expose every hidden motive when he returns. Using pointed irony, he contrasts the Corinthians' arrogant self-satisfaction with the apostles' daily suffering and reminds them that everything they have is a gift. Closing with the warmth and firmness of a father, he promises to visit and declares that God's kingdom is a matter of power, not empty talk.",
+      "context_zh": "在哥林多前书开头关于教会分党结派的劝勉中，保罗结束了对属世智慧的讨论，转而阐述使徒职分的真正本质。整章都是保罗以属灵父亲的口吻直接对哥林多教会发出的教导与劝诫。",
+      "context_en": "Continuing his opening address on divisions in the Corinthian church, Paul shifts from contrasting human and divine wisdom to clarifying the true role of apostolic leaders. Throughout the chapter, he speaks directly to the congregation as their spiritual father.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这节反问直击骄傲的根源：既然我们的恩赐、智慧与地位全都是从上帝白白领受的，唯一合宜的态度就是谦卑感恩，而不是彼此攀比或自夸。",
+      "key_verse_note_en": "Paul's sharp questions cut straight to the root of pride: when every gift, insight, and advantage is received from God, the only fitting response is humble gratitude rather than boasting.",
+      "briefing_intro_zh": "欢迎收听哥林多前书第四章。面对教会里的攀比与骄傲，保罗提醒我们：领袖不过是基督的仆人，唯一配评判人心的，是那位将要再来的主。请静心聆听他如何用真诚的反讽，和父亲般的慈爱来劝诫教会。",
+      "briefing_intro_en": "Welcome to First Corinthians, chapter four. When believers start ranking leaders and growing proud, Paul brings everyone back to reality: leaders are simply stewards accountable to the Lord who sees every heart. Listen now as he blends sharp irony with the warmth of a loving father.",
+      "briefing_takeaway_zh": "愿这一章提醒我们：生命中一切美善都是白白领受的礼物。放下对人的过度评价与自夸，在安静忠心中活出上帝之国的真实权能。",
+      "briefing_takeaway_en": "May this chapter keep us grounded in gratitude: everything we have is a gift received from God. Let us lay aside boasting and comparison, choosing quiet faithfulness where God's true power shines.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "基督的执事",
+          "modern_phrase": "基督的仆人",
+          "bsb_phrase": "servants of Christ",
+          "original_term": "ὑπηρέτης (hypēretēs) — subordinate servant or attendant",
+          "explanation_zh": "1919年和合本所用的“执事”在现代教会语境中容易被理解为一种正式职衔或管理职位。现代译本译为“仆人”，与BSB的“servants of Christ”呼应，更清晰地传达出希腊原词谦卑顺服、听命行事的本质。",
+          "explanation_en": "In contemporary Chinese church life, the 1919 CUV term '执事' strongly suggests an official deacon title. The modern rendering '仆人', matching BSB's 'servants of Christ,' restores the humble nuance of the Greek word for a subordinate attendant."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "拿这些事转比自己和亚波罗",
+          "modern_phrase": "我以自己和亚波罗作例子",
+          "bsb_phrase": "applied these things to myself and Apollos",
+          "original_term": "μετασχηματίζω (metaschēmatizō) — to apply figuratively as an illustration",
+          "explanation_zh": "1919年和合本的“转比”属于较古老的书面表达，现代读者未必一眼明白保罗在做什么。现代译本改为“作例子”，并结合BSB的“applied these things”，清楚表明保罗是把前面关于分党的话运用到自己和亚波罗身上，好作教会的榜样。",
+          "explanation_en": "The 1919 CUV verb '转比' is an archaic literary expression that can obscure Paul's rhetorical move for modern readers. Rendering it as '作例子' alongside BSB's 'applied these things' clearly shows that Paul is using himself and Apollos as an illustrative example for the church."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "清除旧酵与教会管教",
+      "title_en": "Purging the Old Leaven and Church Discipline",
+      "summary_zh": "保罗责备哥林多教会竟骄傲地容忍一桩连异教徒都不会做的乱伦事件，指示他们奉主的名将这人赶出教会，好使他的灵魂在主再来的日子可以得救。他借用逾越节除酵的比喻，提醒教会一点罪恶会像面酵一样扩散到全团，并呼吁他们以纯洁真诚度日，因为基督作为逾越节的羔羊已经被献为祭。最后，保罗澄清他先前书信的意思：不是要信徒与世上的罪人断绝来往，而是不要与自称信徒却持续活在明显罪恶中的人交往，因为上帝自会审判教会以外的人，教会却应当审判内部。",
+      "summary_en": "Paul confronts the Corinthian church for arrogantly tolerating a case of incest intolerable even among pagans, instructing them to remove the offender so his spirit may be saved on the Day of the Lord. Using the Passover image of yeast, he warns that unchecked sin spreads through the whole batch of dough and urges them to live with sincerity and truth since Christ their Passover lamb has been sacrificed. Finally, Paul clarifies an earlier letter: believers are not to cut off all sinners in the world, but to stop associating with self-proclaimed believers who persist in blatant sin, leaving outsiders to God's judgment while exercising accountability inside the church.",
+      "context_zh": "在哥林多前书第五章，保罗转向处理教会里一桩紧急的道德危机。他以使徒的权柄向哥林多信徒发言，回应他们当中出现却无人管教的严重丑闻。",
+      "context_en": "In chapter five of First Corinthians, Paul turns to confront an urgent moral crisis inside the church. Speaking with apostolic authority, he addresses the believers in Corinth about a blatant sin going unchecked in their fellowship.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "保罗将基督比作逾越节的羔羊，提醒教会除掉罪恶并不是为了凭行为获得身份，而是因为基督的献祭已经使他们成为新的无酵面团。",
+      "key_verse_note_en": "By calling Christ our Passover lamb, Paul grounds church purity in grace: believers clear out the old leaven of sin because Christ has already made them a new unleavened batch.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第五章。面对教会里一桩令人震惊的丑闻，保罗没有选择回避，而是以坚定又充满挽回心意的方式谈到管教与洁净。现在，请留意他如何用逾越节除酵的画面，帮助我们理解爱与圣洁如何同行。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter five. Facing a shocking scandal inside the church, Paul refuses to look away, addressing discipline and purity with both firmness and a desire for restoration. As you listen, notice how his Passover image of yeast reveals why genuine love must take holiness seriously.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的包容不是对罪沉默，而是在恩典中彼此守望、互相负责。因为基督已经为我们献上，我们今天也可以选择以纯洁与真诚来生活。",
+      "briefing_takeaway_en": "This chapter reminds us that real grace never turns a blind eye to destructive sin, but calls God's people into honest accountability. Because Christ has been sacrificed for us, we can walk in sincerity and truth today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "有人收了他的继母",
+          "modern_phrase": "竟有人与继母乱伦",
+          "bsb_phrase": "A man has his father’s wife",
+          "original_term": "γυναῖκά τινα τοῦ πατρὸς ἔχειν (gynaika tina tou patros echein) — having one's father's wife",
+          "explanation_zh": "和合本按旧时委婉说法译作“收了”，现代读者未必一眼看出其严重性。现代中文译本直接点明“乱伦”，并与BSB保留的直译相互印证，帮助读者明白保罗为何指出这是连异教徒都无法容忍的越界行为。",
+          "explanation_en": "The 1919 CUV uses the archaic Chinese euphemism “收了” (taking in), which can sound milder to modern ears than the actual offense. The modern Chinese rendering names it clearly as incest, and paired with BSB's literal wording, it shows why Paul calls this a violation intolerable even among pagans."
+        },
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "并不哀痛，把行这事的人从你们中间赶出去。",
+          "modern_phrase": "难道你们不该痛心，把做这事的人从你们当中赶出去吗？",
+          "bsb_phrase": "Shouldn’t you rather have been stricken with grief and have removed from your fellowship the man who did this?",
+          "original_term": "οὐχὶ μᾶλλον ἐπενθήσατε (ouchi mallon epenthēsate) — should you not rather have mourned",
+          "explanation_zh": "和合本将这一句处理为平铺直叙的句号，初读容易把前半句对现状的责备与后半句的期待混在一起。现代中文译本与BSB还原了希腊原文强烈的反问语气，清楚传达教会面对这样的罪本应痛心并采取行动。",
+          "explanation_en": "Because the 1919 CUV renders this verse as a flat statement ending in a period, modern readers can miss the sharp rebuke and blur what the church failed to do with what it ought to do. Both the modern Chinese translation and BSB restore the original rhetorical question, highlighting that the church should have grieved and removed the offender."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "平息纷争与荣耀身体",
+      "title_en": "Lawsuits Among Believers and Honoring Your Body",
+      "summary_zh": "保罗首先责备哥林多信徒把彼此的纠纷告到不信之人的法庭，提醒他们圣徒将来要审判世界与天使，理应由教会内部有智慧的人处理；他呼吁大家宁可吃亏，也不要彼此亏负，并强调那些已经被洗净、得以圣洁、被称为义的人不应再活在不义之中。随后，他回应“凡事我都可以做”等论调，指出身体不是为淫乱，而是为了主，且将来上帝要使我们复活。最后，他郑重提醒信徒远离淫乱，因为他们的身体是圣灵的殿，是上帝用重价买来的，应当用来荣耀上帝。",
+      "summary_en": "Paul first rebukes the Corinthian believers for taking their disputes to secular courts before unbelievers, reminding them that saints will judge the world and angels and should settle everyday matters within the church. He urges them to accept being wronged rather than cheating fellow believers, noting that they have been washed, sanctified, and justified away from their former unrighteous lives. He then addresses slogans about total freedom, teaching that our bodies belong to the Lord, will be raised by God, and are a temple of the Holy Spirit bought at a price, so believers must flee sexual immorality and glorify God with their bodies.",
+      "context_zh": "保罗正在写信纠正哥林多教会中的各类伦理与群体生活问题。在这一章，他聚焦于信徒之间如何在不信的世界面前处理诉讼纠纷，以及如何看待身体的价值与圣洁。",
+      "context_en": "Paul is writing to correct moral and relational breakdowns inside the Corinthian church. In this chapter, he focuses on how believers handle lawsuits in front of unbelievers and how they understand the value and holiness of the body.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "这两节经文点出整章关于圣洁的核心根基：信徒的身体是圣灵的殿，是上帝用重价买来的，因此我们不再属于自己，而要用身体荣耀祂。",
+      "key_verse_note_en": "These verses anchor the chapter's call to holiness: believers' bodies are a temple of the Holy Spirit bought at a price, meaning we are not our own and are called to glorify God with our bodies.",
+      "briefing_intro_zh": "欢迎收听哥林多前书第六章。保罗在这一章探讨两个非常现实的问题：信徒闹矛盾该去法庭吗？我们的身体又该怎样使用？聆听时，请留意他如何一次次提醒大家：我们已经被洗净、称义，身体更是圣灵的殿。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter six. Here Paul addresses two very practical questions: how believers should handle disputes, and how we should treat our bodies. As you listen, notice how he keeps grounding daily choices in who we are in Christ: washed, sanctified, and indwelt by the Holy Spirit.",
+      "briefing_takeaway_zh": "愿这一章提醒你：真正的自由不是随心所欲，而是不被辖制。你已是上帝用重价买来的，今天就在待人处事和爱惜身体上荣耀祂吧。",
+      "briefing_takeaway_en": "True freedom is not doing whatever we want, but refusing to be mastered by anything harmful. Today, remember that you were bought at a price, so honor God in how you treat others and your body.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "这已经是你们的大错了",
+          "modern_phrase": "已经是很大的失败",
+          "bsb_phrase": "you are thoroughly defeated already",
+          "original_term": "ἥττημα (hēttēma) — defeat, loss",
+          "explanation_zh": "和合本的“大错”容易让人只想到道德上的过失，而现代中文和 BSB 更贴近希腊原词“失败、亏损”的含义。这凸显了保罗的痛心：信徒一旦对簿公堂，无论官司输赢，在彼此相爱与见证上其实都已经输了。",
+          "explanation_en": "While the 1919 CUV rendering points to a serious mistake, both the modern Chinese version and the BSB capture the literal Greek sense of defeat or loss. This highlights Paul's point that the moment believers sue one another, they have already lost spiritually regardless of the verdict."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "凡事我都可行，但不都有益处。",
+          "modern_phrase": "“凡事我都可以做”，但并非事事都有益处",
+          "bsb_phrase": "“Everything is permissible for me,” but not everything is beneficial.",
+          "original_term": "πάντα μοι ἔξεστιν (panta moi exestin) — all things are permissible for me",
+          "explanation_zh": "和合本没有加引号，初读可能误以为保罗在无条件肯定“凡事都可行”。现代译本和 BSB 加上引号，清楚表明这很可能是在引用哥林多人的口号，再由保罗用“有益处”和“不受辖制”来加以界定和修正。",
+          "explanation_en": "Without quotation marks, the 1919 CUV can sound like Paul's own unrestricted motto. Adding quotation marks in both the modern Chinese version and the BSB makes clear that he is quoting a popular Corinthian slogan and then correcting it with the standards of benefit and self-control."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "婚姻、独身与呼召",
+      "title_en": "Marriage, Singleness, and God’s Calling",
+      "summary_zh": "保罗开始逐一回应哥林多教会在信中所提的问题，首先谈论婚姻与独身。他肯定夫妻彼此的本分，也教导信徒面对离婚、与不信配偶同住以及各种社会身份时，都要照上帝的呼召与安排忠心生活。鉴于时势艰难、时日不多，他虽鼓励人独身以专心事奉主，却也明确指出结婚本身并不是犯罪，二者皆是上帝的恩赐。",
+      "summary_en": "Paul begins answering the Corinthians' written questions, starting with marriage and singleness. He affirms mutual marital responsibility and teaches believers navigating divorce, mixed marriages, and varied social statuses to live faithfully within the calling God assigned them. Because of the present crisis and the short time remaining, he commends singleness for undivided devotion to the Lord, while making clear that marriage is no sin and that each state is a gift from God.",
+      "context_zh": "从本章起，保罗转入回应哥林多教会在来信中所提出的具体问题（贯穿第七至十六章）。他以牧者和使徒的身份，结合主的命令与个人牧养判断，指导信徒在现实处境中如何活出圣洁与平安。",
+      "context_en": "Starting here, Paul turns to address specific questions the Corinthian church raised in a letter to him (continuing through chapter 16). Speaking as an apostle and pastor, he distinguishes between the Lord’s direct commands and his own trustworthy judgment to guide believers in everyday faithfulness.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "无论是已婚还是独身、受割礼还是未受割礼、奴隶还是自由人，这一原则贯穿全章：关键不在于强行改变外在身份，而是在上帝所呼召和安排的处境中忠心生活。",
+      "key_verse_note_en": "Whether married or single, circumcised or uncircumcised, enslaved or free, this principle anchors the whole chapter: what matters most is living faithfully in the life and calling God has assigned.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第七章。保罗从这里开始回应教会来信中的问题，首先谈论婚姻与独身。他既坚守原则，也体恤人性，还坦诚区分主的命令与个人意见。请留意他如何引导信徒在各自的处境里回应呼召。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter seven. Here Paul begins answering the church's written questions, starting with marriage and singleness. Notice his pastoral warmth as he balances conviction with compassion and distinguishes the Lord's commands from his own advice. Listen for how God's calling reframes every stage of life.",
+      "briefing_takeaway_zh": "最让人安心的是，保罗说这些话不是为了束缚我们，而是盼望我们专心跟随主。无论你此刻是独身还是已婚，你所在的处境，就是忠心回应呼召的地方。",
+      "briefing_takeaway_en": "It is reassuring to hear Paul insist he is not trying to restrict us, only to nurture undivided devotion. Whether single or married, the place you stand today is where God calls you to live faithfully.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "合宜之分",
+          "modern_phrase": "尽自己的本分，过正常的夫妻生活",
+          "bsb_phrase": "fulfill his marital duty",
+          "original_term": "ὀφειλή (opheilē) — obligation, marital duty",
+          "explanation_zh": "和合本沿用较古的异文与含蓄用语，译为「合宜之分」，现代读者容易误以为只是一般的礼貌体贴。现代译本与BSB依据更早的希腊文抄本及词义，直接点明这是夫妻间相互的责任与正常的性生活本分。",
+          "explanation_en": "The 1919 CUV uses the restrained, older phrasing '合宜之分' (proper portion), reflecting an older textual reading that can sound like mere courtesy. Modern translations follow the earlier Greek term opheilē to make clear Paul is speaking specifically of mutual conjugal obligation within marriage."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "不是要牢笼你们",
+          "modern_phrase": "不是要束缚你们",
+          "bsb_phrase": "not to restrict you",
+          "original_term": "βρόχος (brochos) — noose, snare, or leash",
+          "explanation_zh": "和合本的「牢笼」在现代汉语中常被误读为名词「监牢」，其实它是文言动词，指用绳索圈套套住、限制自由。现代中文译本与BSB改译为「束缚」和「restrict」，更贴切地传达保罗不愿给信徒施加绳索般捆绑的牧者心肠。",
+          "explanation_en": "In modern Chinese, CUV's '牢笼' is easily misread as a prison cell rather than its classical verb sense of snaring or trapping. Rendering the Greek metaphor brochos (a noose or leash) as '束缚' and 'not to restrict you' clearly captures Paul’s pastoral assurance that his advice is meant to free believers for wholehearted devotion, not bind them."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "知识、自由与爱心",
+      "title_en": "Knowledge, Freedom, and Love",
+      "summary_zh": "保罗回应了哥林多教会关于吃祭过偶像食物的疑问。他承认偶像算不得什么，万物只本于独一的上帝和主耶稣基督，但指出并非所有信徒都有同样的认识。因此，基督徒不应凭借知识和自由去炫耀，而要顾念弟兄姊妹脆弱的良心，宁可放弃自己的权利，也不叫人在信仰上跌倒。",
+      "summary_en": "Paul addresses the Corinthian church's question about eating food sacrificed to idols. Although idols are nothing and there is only one God the Father and one Lord Jesus Christ, not every believer shares that understanding. Paul therefore urges Christians to govern their knowledge and freedom with love, refusing to wound a fellow believer's weak conscience or cause anyone to stumble.",
+      "context_zh": "从本章直到第十一章开头，保罗开始集中解答哥林多信徒面临的一个日常难题：活在充满异教庙宇的罗马帝国城市中，基督徒是否可以吃祭过偶像的肉。",
+      "context_en": "From here through the start of chapter 11, Paul speaks directly to a pressing question for Christians living in a Greco-Roman city filled with pagan temples: whether believers are free to eat food offered to idols.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "全章的核心原则在于此：正确的神学认识若脱离爱心，只会滋生骄傲；唯有爱心才能真正建造教会。",
+      "key_verse_note_en": "This verse sets the governing principle for the entire chapter: right theology without love breeds arrogance, whereas love genuinely builds up the community.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第八章。保罗回应了教会一个很现实的困惑：基督徒可以吃祭过偶像的食物吗？听的时候，留意他怎样把讨论从谁懂得更多，轻轻引向更重要的功课：用爱心造就人。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter eight. Here, Paul responds to a practical question facing the Corinthian church: can Christians eat food sacrificed to idols? As you listen, notice how gently he shifts the focus from who knows more to what matters most: building others up in love.",
+      "briefing_takeaway_zh": "知识固然宝贵，但基督更看重弟兄姊妹脆弱的良心。当我们愿意为别人放下一点自由，多留一份体贴，就是在爱的行动中真正尊重了基督。",
+      "briefing_takeaway_en": "May this chapter remind us that true wisdom holds freedom lightly. Whenever we choose gentle care for another person's conscience over asserting our own rights, we honor Christ Himself.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "万物都本于他；我们也归于他",
+          "modern_phrase": "祂是万物的源头，是我们的归宿",
+          "bsb_phrase": "from whom all things came and for whom we exist",
+          "original_term": "ἐξ οὗ ... εἰς αὐτόν (ex hou ... eis auton) — from whom ... unto/for whom",
+          "explanation_zh": "和合本以精炼的文言介词“本于”“归于”表达，准确但对当代读者略显抽象；新译表述为“万物的源头”和“我们的归宿”，并配合英文“万物由祂而来、我们为祂而存在”，把上帝既是创造起点又是生命终极目标的意思说得十分通透。",
+          "explanation_en": "The 1919 CUV's classical prepositions are accurate but terse and abstract for contemporary readers. Both the modern Chinese and BSB clearly spell out God's dual role as the origin of all creation and the ultimate purpose for which we live."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "食物不能叫神看中我们",
+          "modern_phrase": "食物并不能使我们讨上帝喜悦",
+          "bsb_phrase": "food does not bring us closer to God",
+          "original_term": "παραστήσει (parastēsei) — commend or present us before God",
+          "explanation_zh": "和合本的“看中”在现代汉语里容易让人联想到挑拣或偏爱；新译“讨上帝喜悦”与英文“让我们更亲近上帝”更自然地还原了希腊文“使我们在上帝面前蒙悦纳”的关系含义，说明食物本身无损也无益于我们与上帝的关系。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV's wording can sound like human favoritism or picking someone out. The modern Chinese and BSB naturally convey the Greek sense of being commended before God, clarifying that food itself neither improves nor damages our standing with Him."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "为福音放下权利",
+      "title_en": "Surrendering Rights for the Gospel",
+      "summary_zh": "保罗回应质疑他使徒身份的人，借着生活比喻、摩西律法、圣殿制度和主的吩咐，证明传福音的人本有权获得生活的供应。然而他甘愿放弃这些权利，免得妨碍基督的福音，并为了赢得不同背景的人而成为众人的奴仆。最后，他以赛跑与拳击为喻，勉励信徒事事自制，专心奔跑以赢得永不朽坏的桂冠。",
+      "summary_en": "Responding to those questioning his apostleship, Paul uses everyday analogies, the Law of Moses, temple service, and the Lord's command to show that gospel workers have the right to material support. Yet he willingly gives up those rights so as not to hinder the gospel, becoming a slave to all people in order to win as many as possible. He closes with an athletic metaphor, urging believers to train with strict discipline for an imperishable crown.",
+      "context_zh": "保罗延续第八章关于“为他人放下个人自由”的论述，在致哥林多教会的这封信中亲自以身作则，回应当地人对他的责难与质疑。",
+      "context_en": "Continuing his argument from chapter 8 about laying aside personal freedom for others, Paul writes to the Corinthian church using his own life as an example while answering critics who scrutinize his apostleship.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "保罗在此将整章主题凝练为一个深刻的属灵悖论：他拥有不受任何人支配的自由，却甘愿以仆人的姿态服事众人，只为赢得更多的人归向福音。",
+      "key_verse_note_en": "This verse distills the paradox of the whole chapter: though Paul is entirely free from obligation to anyone, he willingly lives as everyone's servant to win as many people as possible for the gospel.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第九章。这一章里，保罗以自己为例，回应那些质疑他使徒身份的人。他坦诚列举自己本该享有的权利，却说明自己为何甘愿放下。聆听时，请留意他如何将自由转化为服事他人的力量。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter nine. Here, Paul answers those who question his apostleship by pointing to his own life as an example. He clearly lays out the rights he deserves, yet chooses to set them aside. As you listen, notice how true freedom willingly serves others.",
+      "briefing_takeaway_zh": "保罗告诉我们，真正的自由不是抓紧应得的权利，而是为了福音甘愿放下自己。愿我们今天也带着自律与爱心，专心奔跑，与人分享福音的祝福。",
+      "briefing_takeaway_en": "Paul reminds us that genuine freedom is not about clinging to our rights, but about laying them down for the gospel. May we run today with discipline and love, sharing its blessings with those around us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "盘问我的人就是这样分诉",
+          "modern_phrase": "责难我的人，我的答复是这样",
+          "bsb_phrase": "my defense to those who scrutinize me",
+          "original_term": "ἀπολογία (apologia) — formal legal defense; ἀνακρίνω (anakrinō) — to examine or scrutinize",
+          "explanation_zh": "和合本保留了早期白话的古雅用词“盘问”和“分诉”，现代读者未必一眼看出其法庭辩护的语境；现代中文译本与 BSB 译出“责难／答复”和“scrutinize／defense”，准确传达了保罗回应质疑时所作的正式申辩。",
+          "explanation_en": "The 1919 CUV uses older wording that can obscure the legal tone of Paul's opening statement. Both cmncbs and BSB make it clear that Paul is offering a formal defense to critics who are examining his credentials."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "自己反被弃绝了",
+          "modern_phrase": "自己却被淘汰了",
+          "bsb_phrase": "I myself will not be disqualified",
+          "original_term": "ἀδόκιμος (adokimos) — disqualified, failing the test",
+          "explanation_zh": "和合本的“弃绝”语气沉重，容易让现代读者误以为是指失去救恩或被上帝抛弃；现代中文译本的“被淘汰了”与 BSB 的“disqualified”紧扣上文赛跑与拳击的比喻，准确还原了运动员因不符合规则而失去获奖资格的原意。",
+          "explanation_en": "The 1919 CUV's heavy wording ('rejected/cast away') can sound to modern ears like losing salvation altogether. Both cmncbs and BSB preserve the athletic metaphor begun in verse 24, showing a competitor being disqualified from receiving the prize."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "远离偶像与荣耀上帝",
+      "title_en": "Lessons from Israel and Glorifying God",
+      "summary_zh": "保罗以以色列祖先在旷野蒙恩却因拜偶像、淫乱、试探主和发怨言而倒毙的历史警戒信徒，同时应许上帝是信实的，必为受诱惑的人开出路。接着他指出基督徒既同领基督的圣餐，就绝不能再与拜偶像祭鬼魔的事有份。最后他给出处理饮食自由的原则：不求自己的好处，顾念他人良心，无论做什么都要为上帝的荣耀而行。",
+      "summary_en": "Paul draws on Israel's wilderness history to warn believers that experiencing God's blessings does not excuse idolatry, immorality, testing the Lord, or complaining, while reassuring them that God is faithful to provide a way out of temptation. Because Christians share together in the Lord's cup and bread, they must flee idolatry and have no part in sacrifices offered to demons. Paul concludes with practical guidelines for everyday freedom: seek the good of others, respect weaker consciences, and do everything for the glory of God.",
+      "context_zh": "在哥林多前书第10章，使徒保罗紧接第9章为他人放弃权利的榜样，回到第8章关于吃祭偶像食物的讨论。他向哥林多教会发出严肃警告，说明真正的自由应当受爱与敬拜专一性的约束。",
+      "context_en": "In 1 Corinthians 10, the apostle Paul follows his personal example of giving up rights in chapter 9 by returning to the question of meat sacrificed to idols from chapter 8. Speaking to the Corinthian church, he warns that true spiritual freedom is bounded by exclusive devotion to Christ and love for others.",
+      "key_verse_ref": "31",
+      "key_verse_note_zh": "保罗用这句话总结整段关于饮食与自由的教导：基督徒的日常选择并非只问可不可行，而是以荣耀上帝和造就他人为最高准则。",
+      "key_verse_note_en": "Paul sums up his entire teaching on food and Christian liberty here: our everyday choices are guided not merely by what is permissible, but by what honors God and builds up others.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第十章。这一章里，保罗先带我们回顾以色列人在旷野的历史，提醒我们不要轻看上帝的恩典，又温柔地应许上帝必为受诱惑的人开出路。听的时候，留意他怎样把圣餐、自由和爱别人连在一起。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter ten. Here, Paul looks back at Israel's journey in the wilderness as a loving warning not to take God's grace for granted, while promising that God is faithful in temptation. As you listen, notice how he connects communion, freedom, and love for others.",
+      "briefing_takeaway_zh": "自由最美的样子，不是凡事只顾自己，而是带着感恩的心去爱身边的人。愿你今天无论是吃喝还是日常小事，都能为荣耀上帝而做。",
+      "briefing_takeaway_en": "True freedom looks less like insisting on your own rights and more like caring for the people around you. Today, whether you are eating, working, or resting, let everything be done for the glory of God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "起来玩耍",
+          "modern_phrase": "起来狂欢",
+          "bsb_phrase": "got up to indulge in revelry",
+          "original_term": "παίζειν (paizein) — pagan revelry or wild carousing",
+          "explanation_zh": "和合本沿用早期译法写作“玩耍”，容易让现代读者误以为只是轻松娱乐。现代译本“狂欢”与BSB的译法更准确地传达了希腊词在拜偶像庆典语境下纵情狂欢、放纵私欲的强烈含义。",
+          "explanation_en": "The 1919 CUV wording sounds like harmless play to modern Chinese ears. Modern Chinese and the BSB better capture the Greek term's meaning in this idolatrous context: wild, unrestrained revelry following pagan feasting."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "无非是人所能受的",
+          "modern_phrase": "无非是人们常见的",
+          "bsb_phrase": "except what is common to man",
+          "original_term": "ἀνθρώπινος (anthrōpinos) — human, common to all people",
+          "explanation_zh": "和合本“人所能受的”听起来像“人能承受得了的”，容易与后半句“过于所能受的”意思重叠。现代译本和BSB还原了希腊文原意，说明我们遇到的诱惑是人类普遍共有的经历，使人感到安慰而非孤立。",
+          "explanation_en": "The 1919 CUV phrase sounds like what a person can endure, overlapping with the next clause. The modern Chinese and BSB clarify the Greek adjective's actual point: the temptations we face are ordinary human experiences shared by others, not uniquely isolating trials."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "敬拜秩序与主的晚餐",
+      "title_en": "Order in Worship and the Lord's Supper",
+      "summary_zh": "保罗先赞许哥林多信徒坚守所传的教导，接着围绕公共祷告和讲道时的蒙头礼仪，说明基督、男人、女人与上帝的关系，以及男女在主里彼此依存。随后他严厉指出教会在聚会吃主的晚餐时制造分裂、轻慢贫穷弟兄姊妹的问题，重申主耶稣设立圣餐的教导，并劝勉信徒要先自我省察、彼此等候。",
+      "summary_en": "Paul first commends the Corinthians for holding fast to the teachings he passed on, then addresses head coverings during public prayer and prophesying by explaining spiritual headship and the mutual interdependence of men and women in the Lord. He next rebukes divisions and the humiliation of the poor during their gatherings for the Lord's Supper, recounts Jesus' words establishing communion, and urges believers to examine themselves and wait for one another.",
+      "context_zh": "在致哥林多教会的这封书信中，保罗从本章开始集中指导信徒公共敬拜的秩序。全章由保罗以使徒身份发言，并在阐述圣餐意义时直接引述了主耶稣被出卖那一夜的话。",
+      "context_en": "In this letter to the church in Corinth, Paul turns here to address order and conduct in their public worship gatherings. Paul speaks throughout with apostolic authority, quoting Jesus' own words from the night He was betrayed to anchor the meaning of the Lord's Supper.",
+      "key_verse_ref": "26",
+      "key_verse_note_zh": "这一节简洁有力地揭示了圣餐的核心意义：每一次吃这饼、喝这杯，不只是例行仪式，而是在共同宣告主的死，并怀着盼望等候祂再来。",
+      "key_verse_note_en": "This verse distills the core meaning of the Lord's Supper: every time believers share the bread and cup, they proclaim Christ's death together while looking ahead in hope to His return.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第十一章。保罗把目光转向教会的敬拜聚会，先谈到祷告和讲道时的蒙头礼仪与男女彼此依存，接着纠正他们在圣餐中制造分裂、轻慢穷人的做法，重申主的晚餐的意义。让我们安静聆听。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter eleven. Paul turns his attention to how the church gathers for worship. He addresses head coverings and the interdependence of men and women in prayer, then corrects the divisions shaming the poor at the Lord's Supper, reminding us what communion truly proclaims. Let's listen.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的敬拜不只是外在的礼仪，更在于心存敬畏、彼此等候。愿我们在记念主的晚餐时，省察自己，也真心珍视每一位弟兄姊妹。",
+      "briefing_takeaway_en": "True worship is more than outward custom; it calls us to examine ourselves and wait for one another in love. As we remember the Lord's Supper, let's honor Christ by cherishing every brother and sister at his table.",
+      "clarity_notes": [
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "有经验的人",
+          "modern_phrase": "经得起考验的",
+          "bsb_phrase": "approved",
+          "original_term": "δόκιμος (dokimos) — tested and approved, proven genuine",
+          "explanation_zh": "1919年和合本的“有经验的人”在现代汉语中容易被理解为阅历丰富或办事老练。现代中文译本译作“经得起考验的”，呼应BSB的“approved”，更准确地传达了原文中经过检验而显明真实可信的意思。",
+          "explanation_en": "The 1919 CUV wording literally reads \"experienced people,\" which today sounds like skill or tenure. Modern Chinese \"经得起考验的\" and BSB \"approved\" better capture the Greek sense of believers who are tested and proven genuine."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "就是吃喝自己的罪了",
+          "modern_phrase": "就是自招审判",
+          "bsb_phrase": "eats and drinks judgment on himself",
+          "original_term": "κρίμα (krima) — judgment or judicial verdict",
+          "explanation_zh": "和合本“吃喝自己的罪了”表达比较晦涩，容易让人误以为只是抽象地犯了罪。现代中文译本的“就是自招审判”与BSB的“eats and drinks judgment on himself”清晰指出原文谈的是招致主的审判与管教，也与第32节“主审判我们，是对我们的管教”前后呼应。",
+          "explanation_en": "The older CUV phrasing \"吃喝自己的罪了\" is somewhat opaque and can read simply as \"sin.\" Both the modern Chinese \"就是自招审判\" and BSB \"eats and drinks judgment on himself\" clearly convey that Paul means incurring God's corrective judgment, connecting smoothly with verse 32."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "圣灵恩赐与基督身体",
+      "title_en": "Many Gifts, One Body of Christ",
+      "summary_zh": "保罗在本章谈到圣灵的恩赐，指出虽然恩赐、事奉和工作各有不同，却都源于同一位圣灵、同一位主和同一位上帝，目的是使众人得益处。随后，他用人体的比喻说明基督身体的合一与多元：正如许多不同的肢体共同组成一个身体，每个成员都不可或缺，理应彼此相顾、同苦同乐。最后，他列举上帝在教会中设立的不同职分与恩赐，提醒信徒并非人人拥有相同的恩赐，并引出下一章奇妙无比的道路。",
+      "summary_en": "Paul addresses spiritual gifts, teaching that while gifts, ministries, and ways of working differ, they all come from the same Spirit, Lord, and God for the common good. Using the human body as a metaphor, he shows that Christ’s body consists of many diverse parts where every member is indispensable and called to share one another’s suffering and joy. He concludes by noting that not everyone holds the same role or gift in the church, pointing ahead to the most excellent way.",
+      "context_zh": "这是使徒保罗写给哥林多教会的书信，从本章开始，他正式回应教会中关于属灵恩赐的混淆与偏重，教导信徒如何正确看待并运用圣灵所赐的恩赐。",
+      "context_en": "In this letter to the Corinthian church, the apostle Paul now turns to spiritual gifts to correct misunderstandings and guide believers in how the Holy Spirit works among them.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这两节经文点出本章的核心比喻：无论背景和身份如何，所有信徒都领受了同一位圣灵的洗礼，归入基督的一个身体，既彼此不同又密不可分。",
+      "key_verse_note_en": "These verses anchor the chapter's central metaphor: regardless of background or status, all believers are baptized in one Spirit into the single body of Christ, diverse yet inseparable.",
+      "briefing_intro_zh": "欢迎收听哥林多前书第十二章。保罗在本章谈到圣灵的恩赐，提醒我们恩赐并不是为了比较，而是为了造就众人。聆听时，请留意他如何用人体的比喻，描绘出教会既多元又合一的彼此相顾。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter twelve. Here Paul turns to spiritual gifts, reminding us that every gift comes from the same Spirit for the good of all. As you listen, notice his vivid picture of the human body and what it says about needing one another.",
+      "briefing_takeaway_zh": "读完这一章，也许我们可以问问自己：上帝给了我哪些独有的恩赐和岗位？愿我们不自卑也不自傲，在基督的身体里彼此扶持，同苦同乐。",
+      "briefing_takeaway_en": "As you reflect on this chapter, consider the unique gifts and place God has given you. Whether your role feels prominent or hidden, every member matters deeply in Christ's body.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "是叫人得益处",
+          "modern_phrase": "为要使众人得益处",
+          "bsb_phrase": "for the common good",
+          "original_term": "πρὸς τὸ συμφέρον (pros to sympheron) — for the common good",
+          "explanation_zh": "1919年和合本译作“是叫人得益处”，今天读来容易让人误以为只是让某个个人受益。现代译本译为“为要使众人得益处”，呼应BSB的“common good”，更清晰地传达出恩赐是为了教会整体共同益处的原意。",
+          "explanation_en": "The 1919 CUV wording can sound vague today, as if spiritual gifts merely benefit an individual. Both the modern Chinese rendering and the BSB capture the Greek sense that gifts are given for the shared benefit of the whole community."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "是为奴的，是自主的",
+          "modern_phrase": "是奴隶或自由人",
+          "bsb_phrase": "slave or free",
+          "original_term": "δοῦλοι ... ἐλεύθεροι (douloi ... eleutheroi) — enslaved or free",
+          "explanation_zh": "和合本沿用早期书面语“为奴的”与“自主的”，现代读者看到“自主”很容易联想到独立做主。现代译本直译为“是奴隶或自由人”，与BSB一致，准确还原了当时社会中身份悬殊的两类人在基督里归为一体的含义。",
+          "explanation_en": "The 1919 CUV uses archaic phrasing where a modern reader can easily mistake the word for free person as meaning self-directed or autonomous. Rendering the Greek contrast as \"slave or free\" matches the BSB and clarifies the social divide bridged in Christ."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "爱永不止息",
+      "title_en": "The Greatest Gift Is Love",
+      "summary_zh": "保罗指出，无论是说方言、先知讲道、渊博的知识，还是倾家荡产的舍己，如果没有爱，都毫无价值。接着他用具体而贴近生活的品格描绘出真正的爱：恒久忍耐、有恩慈、不自私、不记恨、喜爱真理并凡事包容。最后他对比暂时性的恩赐与永恒的事物，强调如今我们认识有限，唯有信、望、爱常存，其中最伟大的是爱。",
+      "summary_en": "Paul teaches that even extraordinary gifts—speaking in tongues, prophecy, deep knowledge, faith that moves mountains, or radical sacrifice—gain nothing without love. He paints a practical portrait of love as patient, kind, unselfish, slow to anger, committed to truth, and enduring in every circumstance. Finally, he contrasts temporary spiritual gifts with what endures, reminding readers that though our present knowledge is partial, faith, hope, and love remain, and love is the greatest of these.",
+      "context_zh": "在哥林多前书第十二章与第十四章关于属灵恩赐的教导之间，保罗特意停下来向哥林多教会写下这段关于爱的论述，提醒他们一切恩赐都必须由爱来引导。",
+      "context_en": "In the middle of his letter to the Corinthian church, Paul pauses his teaching on spiritual gifts (chapters 12 and 14) to emphasize that love is far greater than any gift and must motivate them all.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "全章在此推向高潮：在属灵恩赐终会过去的背景下，信、望、爱永远常存，而爱是其中最核心、最伟大的力量。",
+      "key_verse_note_en": "The chapter reaches its climax here: while spiritual gifts eventually cease, faith, hope, and love endure, with love standing above all as the greatest.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第十三章。保罗在这里暂停讨论属灵恩赐，带我们思想圣经中最美的一段关于爱的教导。无论恩赐多么耀眼，离开爱都毫无价值。让我们安静心神，一起聆听这永不止息的爱。",
+      "briefing_intro_en": "Welcome to First Corinthians chapter thirteen. Paul pauses his teaching on spiritual gifts to share one of the clearest pictures of love in Scripture. Even the most impressive abilities mean nothing without love. Take a quiet breath and listen for what truly lasts.",
+      "briefing_takeaway_zh": "回到日常的对话和选择中，不妨轻轻问自己：今天的言行是否带着忍耐、恩慈与不自私？在信、望、爱之中，最伟大也最长存的，就是爱。",
+      "briefing_takeaway_en": "As you step back into daily life, ask yourself one gentle question: do my words and actions show patient, unselfish love? Gifts pass away, but faith, hope, and love remain, and love is greatest.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "不做害羞的事",
+          "modern_phrase": "不鲁莽无礼",
+          "bsb_phrase": "It is not rude",
+          "original_term": "ἀσχημονέω (aschēmoneō) — to behave unseemly, rudely, or disgracefully",
+          "explanation_zh": "在1919年和合本的时代，“害羞”指的是“可羞耻的、失礼的举止”，但现代读者很容易误解为“不好意思”。现代中文和英文译本将其译为“不鲁莽无礼”与“It is not rude”，更准确地传达了希腊原意中爱懂得尊重他人、不粗鲁失礼的含义。",
+          "explanation_en": "In 1919 Chinese, \"害羞的事\" meant shameful or unseemly conduct, but modern readers easily misread it as acting shy. Both the modern Chinese and BSB renderings clarify that the Greek verb refers to behaving rudely, disrespectfully, or disgracefully toward others."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "既成了人，就把孩子的事丢弃了",
+          "modern_phrase": "长大后，我就把一切幼稚的事丢弃了",
+          "bsb_phrase": "When I became a man, I set aside childish ways",
+          "original_term": "γέγονα ἀνήρ (gegona anēr) — having become a mature adult",
+          "explanation_zh": "和合本的“既成了人”在今天听起来略显生硬，容易让人产生字面上的困惑。现代译本用“长大后”和“一切幼稚的事”，清晰展现出保罗是以从孩童走向成年人的成长来比喻属灵生命迈向成熟、放下不成熟的做法。",
+          "explanation_en": "The archaic CUV phrasing \"既成了人\" can sound awkwardly literal to contemporary ears, almost like becoming a human rather than growing up. Modern renderings clearly convey Paul's metaphor of reaching adulthood and intentionally leaving behind immature, childish ways."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "造就教会与聚会次序",
+      "title_en": "Prophecy, Tongues, and Orderly Worship",
+      "summary_zh": "保罗将上一章关于爱的教导带入教会敬拜，比较说方言与先知讲道，指出恩赐的价值在于能否让人听懂并造就他人。他通过乐器和语言的比喻说明清晰传达的重要性，劝勉信徒祈求能翻译方言，并在聚会中兼顾灵与悟性。最后，他为聚会定下具体规范：说方言与讲道都需轮流有序、彼此分辨，并要求妇女保持安静与顺服，一切都要按规矩、有次序地进行，因为上帝是赐人安宁的上帝。",
+      "summary_en": "Paul applies his teaching on love to public worship by contrasting speaking in tongues with prophecy, showing that spiritual gifts are valued by how clearly they build up the church. Using illustrations of musical instruments and human languages, he urges believers to seek interpretation, pray and sing with both spirit and mind, and remember how intelligible prophecy convicts and welcomes outsiders. He concludes with practical guidelines for orderly gatherings—limiting turns, weighing prophecies, instructing women to keep silent, and grounding his directives as the Lord's command—because God is a God of peace, not disorder.",
+      "context_zh": "在哥林多前书第十三章强调爱为至上之后，使徒保罗在本章回到属灵恩赐的议题，继续向哥林多教会阐述如何在公共聚会中实践爱。",
+      "context_en": "Following his emphasis on the supremacy of love in chapter 13, the apostle Paul returns to spiritual gifts and addresses the Corinthian church on how to practice love in their gathered worship.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "本节点出整章的核心原则：追求属灵恩赐并非为了彰显个人，而是为了造就整个教会。",
+      "key_verse_note_en": "This verse captures the central principle of the entire chapter: spiritual gifts are to be pursued not for personal display, but to build up the whole church.",
+      "briefing_intro_zh": "谈完爱是最高尚的道路，保罗在哥林多前书第十四章把爱落实到教会聚会中。他对比说方言与先知讲道，强调恩赐的目的不是展示自己，而是造就他人。让我们一起听听他如何教导清晰而有次序的敬拜。",
+      "briefing_intro_en": "After highlighting the supremacy of love in chapter thirteen, Paul brings that love into the practical reality of church worship in First Corinthians fourteen. Comparing tongues with prophecy, he teaches that spiritual gifts are meant to be understood and to build up everyone present. Listen for his call to clear, loving order.",
+      "briefing_takeaway_zh": "这一章温柔地提醒我们：真正属灵的成熟不只是拥有恩赐，更是用他人听得懂的方式去爱和造就彼此，让聚会充满安宁与次序。",
+      "briefing_takeaway_en": "This chapter offers a gentle measure for our worship: true spiritual maturity seeks clarity, peace, and order, using every gift not to impress others, but to strengthen and encourage the whole community.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "有声无气的物",
+          "modern_phrase": "没有生命的",
+          "bsb_phrase": "lifeless instruments",
+          "original_term": "ἄψυχα (apsycha) — lifeless / inanimate things",
+          "explanation_zh": "和合本“有声无气的物”是忠实的早期表达，但紧接着提到需要吹气的箫，现代读者容易误解为“没有空气”；现代译本与BSB明确译出希腊原词“没有生命”的意思，使保罗的比喻一目了然。",
+          "explanation_en": "The 1919 CUV phrasing literally suggests 'objects with sound but no breath,' which can confuse modern readers right next to the mention of a flute. Both modern Chinese and BSB clearly capture the Greek term apsycha as lifeless or inanimate instruments."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "化外之人",
+          "modern_phrase": "彼此语言不通的人",
+          "bsb_phrase": "a foreigner",
+          "original_term": "βάρβαρος (barbaros) — foreigner / unintelligible speaker",
+          "explanation_zh": "和合本采用古典成语“化外之人”，在今天容易让人联想到带有贬义的“未开化者”；现代译本与BSB准确还原该词在语境中的本意，即因语言不同而无法互相理解的人。",
+          "explanation_en": "The 1919 CUV uses the literary idiom 'uncivilized outsider,' which carries a harsher tone today than Paul intended. Modern Chinese and BSB clarify that the Greek term barbaros simply describes foreigners whose speech is unintelligible to one another."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "复活的真理与胜利",
+      "title_en": "The Truth and Victory of Resurrection",
+      "summary_zh": "保罗重申福音的核心：基督照圣经的记载为我们的罪死了，被埋葬，并在第三天复活，且向众目击者显现。他严密论证了复活的必然性——若无死人复活，所传与所信便都虚空；但基督既已率先复活，死亡终将被毁灭。最后，他以种子为喻阐明复活的身体必成为不朽坏的属灵形体，勉励信徒坚定不移地竭力做主工，因为这辛勤付出绝不会白费。",
+      "summary_en": "Paul reaffirms the heart of the gospel: Christ died for our sins, was buried, rose on the third day according to the Scriptures, and appeared to numerous eyewitnesses. He argues that without the resurrection, both preaching and faith are futile, yet because Christ has indeed been raised as the firstfruits, death itself will ultimately be destroyed. Finally, using the analogy of a seed, he explains the imperishable glory of the resurrection body and urges believers to remain steadfast, knowing their labor in the Lord is not in vain.",
+      "context_zh": "在哥林多前书接近尾声时，保罗专门针对教会中有人否定死人复活的疑问写下这章关键教导。他以使徒们共同传讲的福音为根基，回应怀疑者并阐释复活身体的奥秘。",
+      "context_en": "Nearing the close of 1 Corinthians, Paul writes this pivotal chapter to address doubts raised by some in the church who denied the resurrection of the dead. Grounding his argument in the shared apostolic gospel, he corrects their skepticism and explains the mystery of the resurrection body.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "这节经文是全章的转折点：在剖析了“若没有复活”的虚空与可怜之后，保罗坚定宣告基督已经从死里复活，成为所有属祂之人将来复活的可靠保证。",
+      "key_verse_note_en": "This verse is the turning point of the entire chapter: after exposing the futility if the dead are not raised, Paul triumphantly affirms Christ's resurrection as the firstfruits guaranteeing the future resurrection of all who belong to Him.",
+      "briefing_intro_zh": "欢迎来到哥林多前书第十五章。面对教会中对复活的怀疑，保罗带我们回到福音的核心，清晰阐明基督复活的事实，以及它带给我们身体改变与胜过死亡的终极盼望。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to 1 Corinthians chapter 15. Addressing doubts within the church about life after death, Paul brings us back to the heart of the gospel. Listen closely as he anchors our hope in the historical reality of Christ's resurrection and reveals the glorious future awaiting believers.",
+      "briefing_takeaway_zh": "因为基督已经胜过死亡，我们在主里的每一份坚持、每一次爱与劳苦，都不会白费。愿这份复活的盼望，让你今天更加坚定从容。",
+      "briefing_takeaway_en": "Because Christ has conquered death, nothing done in love and faithfulness for Him is ever wasted. May this resurrection hope keep you steadfast, immovable, and full of purpose in your daily work today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "滥交是败坏善行",
+          "modern_phrase": "坏朋友会败坏好品德",
+          "bsb_phrase": "Bad company corrupts good character.",
+          "original_term": "ὁμιλίαι κακαί (homiliai kakai) — bad associations / company; ἤθη χρηστά (ēthē chrēsta) — good character / morals",
+          "explanation_zh": "1919年和合本中的“滥交”在当时指随意结交损友，但在现代汉语中极易被误解为指涉两性关系。新译文与BSB准确还原了希腊文原意，指不良的交往圈子会腐蚀美好的品格。",
+          "explanation_en": "In 1919 Chinese, the term 滥交 meant indiscriminately keeping bad company, yet modern readers easily misread it as referring solely to sexual promiscuity. The modern Chinese and BSB renderings faithfully capture the Greek sense that corrupt associations erode good moral character."
+        },
+        {
+          "verse_ref": "45",
+          "verse_start": 45,
+          "cuv_phrase": "有灵的活人",
+          "modern_phrase": "有生命的人",
+          "bsb_phrase": "a living being",
+          "original_term": "ψυχὴν ζῶσαν (psychēn zōsan) — living soul or being (echoing Hebrew נֶפֶשׁ חַיָּה, nephesh chayyah)",
+          "explanation_zh": "和合本在同一节里将亚当的天然生命译为“灵”，又将基督译为“叫人活的灵”，容易模糊保罗在“属血气”与“属灵”之间建立的鲜明对比。新译文与BSB清楚区分了希腊文的两个不同概念，更贴合经文脉络。",
+          "explanation_en": "The 1919 CUV uses the same character 灵 for both Adam's natural life (ψυχή) and the life-giving Spirit (πνεῦμα), which can obscure Paul's deliberate contrast between the natural and the spiritual. The modern Chinese and BSB renderings distinguish these two terms clearly, illuminating Paul's argument."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "临别叮嘱与问安",
+      "title_en": "Final Plans, Love, and Greetings",
+      "summary_zh": "保罗首先指导信徒每周日按收入留出捐款，以帮助耶路撒冷的圣徒，并交代自己经由马其顿前往哥林多的行程以及提摩太、亚波罗的动向。接着他劝勉教会警醒坚定、勇敢刚强，无论做什么都要有爱心，也要顺服并敬重像司提法纳一家那样专心服侍的同工。最后保罗转达亚细亚众教会及亚居拉、百基拉夫妇的问候，亲笔祝福，以对主来临的盼望与在基督里的爱结束全书。",
+      "summary_en": "Paul opens with practical directions for weekly giving toward the collection for the saints in Jerusalem, then outlines his travel plans from Ephesus through Macedonia along with updates on Timothy and Apollos. He urges the Corinthians to stay alert, stand firm, be courageous, do everything in love, and honor dedicated servants like Stephanas and his household. The letter closes with greetings from the churches in Asia and Aquila and Prisca, Paul's handwritten sign-off, an earnest cry for the Lord to come, and a benediction of grace and love.",
+      "context_zh": "这是保罗从以弗所写给哥林多教会的最后一章，书信在此从神学与教导转向实际安排、临别劝勉与问安。",
+      "context_en": "In the closing chapter of this letter written from Ephesus, Paul turns from teaching to practical plans, final encouragement, and warm greetings to the Corinthian church.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "这两节把整封信的劝勉浓缩为一句话：外在站立得稳、勇敢刚强，内在凡事都凭爱心而行。",
+      "key_verse_note_en": "These two verses distill the whole letter's call to the church: stand firm with courage while letting love shape every single action.",
+      "briefing_intro_zh": "欢迎来到哥林多前书最后一章。经过前面许多深刻的教导与提醒，保罗现在像一位惦记家人的牧者，一边细心安排捐款和探访，一边温柔又坚定地叮嘱大家：站稳脚步，凡事都要有爱心。",
+      "briefing_intro_en": "Welcome to the final chapter of First Corinthians. After tackling tough questions, Paul now speaks like a caring pastor, mapping out practical giving and travel plans while calling the church to stay alert, stand strong, and let love guide everything they do.",
+      "briefing_takeaway_zh": "听完这一章，保罗的临别嘱咐依然格外贴心。愿我们在信仰上警醒坚定、敬重忠心服侍的人，也在日常的每件小事里，带着爱心迎候主的再来。",
+      "briefing_takeaway_en": "As the letter closes, Paul leaves us with a timeless rhythm for daily life. Stay firm in faith, honor faithful servants, carry out every task in love, and look forward to the Lord's return.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "要作大丈夫，要刚强",
+          "modern_phrase": "做勇敢刚强的人",
+          "bsb_phrase": "Be men of courage. Be strong.",
+          "original_term": "ἀνδρίζεσθε (andrizesthe) — to show courage, act bravely",
+          "explanation_zh": "和合本的“要作大丈夫”在百年前表达勇敢刚毅，如今读来略显古旧或狭义。现代中文译本与BSB更清晰地传达出希腊文鼓励信徒勇敢迎难、刚强站稳的本意。",
+          "explanation_en": "The 1919 CUV phrase echoes a traditional Chinese idiom for manly valor that can feel dated or narrow today. Modern Chinese and the BSB bring out the Greek verb's core encouragement to be courageous and strong."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "主必要来！",
+          "modern_phrase": "主啊，我愿你来！",
+          "bsb_phrase": "Come, O Lord!",
+          "original_term": "Μαράνα θά (Maranatha, Aramaic) — Our Lord, come!",
+          "explanation_zh": "此句源自亚兰文短语，既可读作宣告，也可读作祈求。和合本译为陈述句“主必要来！”，而现代中文译本与BSB依更常见的祈祷语气译作呼求主来临，更贴近保罗在书信结尾的渴慕。",
+          "explanation_en": "This closing phrase comes from an Aramaic expression that can be read as either a statement or a prayer. Where the 1919 CUV renders it as a declaration, modern Chinese and the BSB follow the widely accepted prayer reading, highlighting Paul's longing for the Lord to come."
+        }
+      ]
+    }
+  }
+}

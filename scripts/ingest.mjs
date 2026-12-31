@@ -20,6 +20,7 @@ import { DatabaseSync } from 'node:sqlite';
 import AdmZip from 'adm-zip';
 import { parseUsfmBook } from './usfm-parser.mjs';
 import { tokenizeForIndex } from './cjk-tokenizer.mjs';
+import { loadAllInsights } from './insights-loader.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -27,6 +28,7 @@ const RAW_DIR = path.join(ROOT, 'data', 'raw');
 const DB_PATH = process.env.BIBLE_DB_PATH || path.join(ROOT, 'data', 'bible.db');
 
 export const PILOT_BOOKS = new Set(['RUT', 'LUK', 'JHN', 'ROM', 'PSA']);
+export const FEATURED_BOOKS = new Set(['RUT', 'LUK', 'JHN', 'ROM', 'PSA', 'GEN', 'MAT', 'PRO']);
 
 const CANON_GENRES = {
   GEN: ['Law', '摩西五经'], EXO: ['Law', '摩西五经'], LEV: ['Law', '摩西五经'], NUM: ['Law', '摩西五经'], DEU: ['Law', '摩西五经'],
@@ -179,6 +181,7 @@ function buildSchema(db) {
       short_zh_hant TEXT NOT NULL,
       chapter_count INTEGER NOT NULL,
       is_pilot INTEGER NOT NULL DEFAULT 0,
+      is_featured INTEGER NOT NULL DEFAULT 0,
       tyndale_intro TEXT,
       tyndale_summary TEXT,
       curated_intro_json TEXT
@@ -302,10 +305,10 @@ export function runIngest({ onlyPilot = false } = {}) {
   const tyndaleBooks = new Map(tyndaleRaw.books.map((b) => [b.id, b]));
   const tskBooks = new Map(tskRaw.books.map((b) => [b.id, b]));
 
-  const insightsPath = path.join(ROOT, 'data', 'pilot_insights.json');
-  const pilotInsights = fs.existsSync(insightsPath)
-    ? JSON.parse(fs.readFileSync(insightsPath, 'utf8'))
-    : { books: {}, chapters: {} };
+  const curatedInsights = loadAllInsights();
+  console.log(
+    `[2b/6] Loaded curated insights: ${Object.keys(curatedInsights.books).length} books, ${Object.keys(curatedInsights.chapters).length} chapters (${curatedInsights.bookFiles.length} per-book JSON files).`,
+  );
 
   const embeddingsPath = path.join(ROOT, 'data', 'pilot_embeddings.json');
   const embeddingsData = fs.existsSync(embeddingsPath)
@@ -322,8 +325,8 @@ export function runIngest({ onlyPilot = false } = {}) {
     INSERT INTO books (
       id, book_order, testament, genre_en, genre_zh,
       name_en, name_zh_hans, name_zh_hant, short_zh_hans, short_zh_hant,
-      chapter_count, is_pilot, tyndale_intro, tyndale_summary, curated_intro_json
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      chapter_count, is_pilot, is_featured, tyndale_intro, tyndale_summary, curated_intro_json
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `);
 
   const insertChapter = db.prepare(`
@@ -386,7 +389,7 @@ export function runIngest({ onlyPilot = false } = {}) {
     const testament = bsbBook.order <= 39 ? 'OT' : 'NT';
     const bsbChapters = parseBsbBook(bsbBook);
 
-    const curatedBookIntro = pilotInsights.books?.[bookId] || null;
+    const curatedBookIntro = curatedInsights.books?.[bookId] || null;
     insertBook.run(
       bookId,
       bsbBook.order,
@@ -399,7 +402,8 @@ export function runIngest({ onlyPilot = false } = {}) {
       cmncbsBook?.shortTitle || cmncbsBook?.title || bookId,
       cmncbtBook?.shortTitle || cmncbtBook?.title || bookId,
       bsbChapters.length,
-      PILOT_BOOKS.has(bookId) ? 1 : 0,
+      curatedBookIntro || PILOT_BOOKS.has(bookId) ? 1 : 0,
+      FEATURED_BOOKS.has(bookId) ? 1 : 0,
       tyndaleBook?.introduction || null,
       tyndaleBook?.introductionSummary || null,
       curatedBookIntro ? JSON.stringify(curatedBookIntro) : null,
@@ -416,7 +420,7 @@ export function runIngest({ onlyPilot = false } = {}) {
       const cmncbtCh = cmncbtByCh.get(chNum);
       const cuvCh = cuvByCh.get(chNum);
       const chKey = `${bookId}:${chNum}`;
-      const curatedCh = pilotInsights.chapters?.[chKey] || null;
+      const curatedCh = curatedInsights.chapters?.[chKey] || null;
 
       insertChapter.run(
         bookId,

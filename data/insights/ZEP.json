@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "book_id": "ZEP",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "可畏的“耶和华的日子”必将审判犹大与列国的骄傲和罪恶，但这审判并非终局，而是神洁净谦卑余民、并因爱欢欣复兴他们的起点。",
+    "big_idea_en": "The terrifying Day of the Lord will judge the pride and injustice of both Judah and the nations, yet judgment is never God's final word—it clears the way for Him to purify a humble remnant and rejoice over them in love.",
+    "author_date_zh": "先知西番雅（希西家王的四世孙，1:1），于犹大王约西亚统治早期（约主前640至622年，圣殿重新发现律法书之前）说预言，或为约西亚的宗教改革预备了人心。",
+    "author_date_en": "The prophet Zephaniah, great-great-grandson of King Hezekiah (1:1), prophesied early in the reign of King Josiah of Judah (c. 640–622 BC), before the rediscovery of the Book of the Law, likely helping prepare hearts for Josiah's reforms.",
+    "setting_zh": "西番雅生于近东局势剧变之秋，亚述王亚述巴尼拔的军事霸权渐近尾声。犹大经历了玛拿西与亚们两代深陷偶像崇拜的黑暗时期；主前640年左右，亚们被刺杀，年仅八岁的约西亚登基。在约西亚第十八年重修圣殿、寻得律法书并展开复兴之前，犹大社会充斥着属灵冷漠、社会不公与贪婪奢靡，亟需先知敲响醒世警钟。",
+    "setting_en": "Zephaniah ministered during a volatile turning point in the ancient Near East as Assyrian king Ashurbanipal's dominance neared its close. Following the deeply idolatrous reigns of Manasseh and Amon, King Amon was assassinated around 640 BC and replaced by his eight-year-old son, Josiah. Before Josiah's sweeping reforms following the rediscovery of the Law in his eighteenth year, Judah was marked by religious indifference, syncretism, social injustice, and economic greed.",
+    "literary_guide_zh": "《西番雅书》属小先知书，以紧凑有力的希伯来先知诗体写成，全书仅三章却气势磅礴。结构呈清晰的推进：开篇以宛如逆转创世记的宇宙性审判震撼人心（1:2–3），随即打破犹大人以为立约即可免受审判的幻想；第二章转向呼吁悔改与四周列国的判词；第三章则在严厉斥责耶路撒冷后急转直下，化作圣经中最温柔壮丽的拯救颂歌（3:14–20）。阅读时不妨留意“那日”这一核心意象的层层递进，以及神的话语从雷霆之怒转向轻声欢歌的戏剧张力。",
+    "literary_guide_en": "One of the Minor Prophets, Zephaniah packs sweeping covenant drama into just three chapters of intense Hebrew prophetic poetry. Its structure moves purposefully from cosmic and local judgment (ch. 1), to a plea for humility and oracles against surrounding nations (ch. 2), and finally from Jerusalem's indictment into one of Scripture's most tender songs of restoration (ch. 3). Read slowly to catch the startling reversal of creation imagery in 1:2–3, the irony that Judah's covenant privilege cannot shield them from the Day of the Lord, and the dramatic tonal shift from storm-cloud wrath to a God who rejoices over His people with singing (3:17).",
+    "why_modern_helps_zh": "1919年《和合本》文字庄重凝练，其对3:17“默然爱你”与“因你喜乐而欢呼”的经典译法早已深深铭刻在华人信徒心中。然而，先知书充满密集的希伯来诗歌意象、反讽双关与骤然切换的说话者视角，读者有时容易在古雅的文句中迷失脉络。《当代译本》（cmncbs）以流畅清晰的现代汉语呈现情感起伏与段落衔接，并列对照《比利亚标准译本》（BSB）贴近希伯来语序与诗行的精准译文，能帮助读者准确分辨神亲自发声与先知评论的转换，更深刻地体会烈怒背景之下神温柔拯救的层次。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) remains deeply cherished for its stately cadence and memorable phrasing—not least in Zephaniah 3:17. Yet Hebrew prophetic poetry like Zephaniah relies on compressed imagery, sharp irony, subtle wordplay, and abrupt shifts in speaker that can feel dense in classic diction. Pairing the natural, contemporary Chinese of Biblica's Open Chinese Contemporary Bible (cmncbs) with the clear, Hebraic precision and poetic formatting of the Berean Standard Bible (BSB) clarifies who is speaking, keeps the structural flow vivid, and lets both the storm of judgment and the tenderness of grace resonate afresh.",
+    "outline": [
+      {
+        "range": "1:1–18",
+        "title_zh": "全地与犹大的审判之日",
+        "title_en": "The Day of Judgment on Earth and Judah"
+      },
+      {
+        "range": "2:1–3",
+        "title_zh": "趁烈怒未临谦卑寻求神",
+        "title_en": "A Call to Humility Before the Wrath"
+      },
+      {
+        "range": "2:4–15",
+        "title_zh": "四周列国所受的公义判词",
+        "title_en": "Oracles Against the Surrounding Nations"
+      },
+      {
+        "range": "3:1–8",
+        "title_zh": "耶路撒冷的罪孽与普世审判",
+        "title_en": "Jerusalem's Corruption and Global Reckoning"
+      },
+      {
+        "range": "3:9–20",
+        "title_zh": "列邦归正、余民复兴与神欢呼",
+        "title_en": "Purified Nations, Restored Remnant, and God's Joy"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "耶和华的日子：神在历史与终末施行公义干预的决定性时刻",
+        "en": "The Day of the Lord: God's decisive intervention in judgment and salvation"
+      },
+      {
+        "zh": "无偏私的公义：立约的身份不能豁免犹大与列国当负的道德责任",
+        "en": "Impartial Justice: Covenant privilege never excuses pride, idolatry, or oppression"
+      },
+      {
+        "zh": "谦卑的余民：唯独存谦卑之心寻求耶和华的人得蒙隐蔽与保全",
+        "en": "The Humble Remnant: Those who seek the Lord in humility find shelter and renewal"
+      },
+      {
+        "zh": "洁净与欢欣：审判是为了除净污秽，最终引向神因爱歌唱的复兴",
+        "en": "Purifying Grace and Joy: Judgment clears the way for a restored people over whom God rejoices"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "耶和华的大日临近",
+      "title_en": "The Day of the LORD Is Near",
+      "summary_zh": "耶和华宣告祂将毁灭全地的人类与受造物，并将审判聚焦在犹大和耶路撒冷，清除巴力崇拜、星象祭拜及一切离弃祂的人。祂如同提着灯巡察全城的主宰，必惩罚那些暴虐欺诈的权贵以及自以为神不降福也不降祸、安于罪中的人。随着耶和华那充满烈怒、黑暗与号角声的大日子迫近，世人的金银财宝都无法拯救他们。",
+      "summary_en": "The LORD declares a sweeping judgment across all creation before turning His focus on Judah and Jerusalem to wipe out Baal worship, star worship, and half-hearted devotion. Searching the city with lamps, He vows to punish violent leaders, deceptive officials, and complacent people who assume God does neither good nor bad. As the dark, thunderous Day of the LORD rapidly approaches, neither silver nor gold will be able to rescue anyone.",
+      "context_zh": "这是《西番雅书》的开篇，记载了犹大王约西亚执政期间（公元前622年宗教改革前），耶和华借着先知西番雅传出的第一段信息。经文以耶和华的第一人称直接宣告为主，夹杂着先知的呼喊与提醒。",
+      "context_en": "This opening chapter introduces the prophecies of Zephaniah, delivered during the reign of King Josiah of Judah prior to his reforms of 622 BC. Speaking mostly in the first person through the prophet, the LORD opens the book with a sweeping announcement of judgment on the earth and Jerusalem.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这节经文以急促的重复语调点明全章的核心主题：耶和华的审判不是遥远的传说，而是迫近且无法阻挡的现实，连勇士也要为此哀号。",
+      "key_verse_note_en": "With urgent repetition, this verse captures the heartbeat of the chapter: the Day of the LORD is not a distant threat but an imminent reality so overwhelming that even mighty warriors cry out.",
+      "briefing_intro_zh": "欢迎来到西番雅书第一章。犹大王约西亚时期，先知西番雅敲响警钟：神不仅审判全地，也要提灯巡察耶路撒冷，揭露拜偶像与冷漠自满的心。请静心聆听这段关于“耶和华的日子”的宣告，让神的话唤醒我们。",
+      "briefing_intro_en": "Welcome to Zephaniah chapter one. During the reign of King Josiah, the prophet announces the coming Day of the LORD, warning that God will judge both the whole earth and Jerusalem's idols and complacency. Listen closely as this urgent call invites us out of spiritual numbness.",
+      "briefing_takeaway_zh": "这章话语严厉，却满含提醒：金银和安逸都无法救人，唯有停止麻木与妥协、真诚寻求神，才能在祂的日子站立得住。愿我们今天保持警醒，专心信靠祂。",
+      "briefing_takeaway_en": "Though solemn, this chapter is a mercy that shakes us awake. Neither wealth nor comfort can rescue us on the Day of the LORD. Today, let us turn from complacency and seek God with honest hearts.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "基玛林的名和祭司",
+          "modern_phrase": "拜偶像之祭司的名号",
+          "bsb_phrase": "the names of the idolatrous and pagan priests",
+          "original_term": "כְּמָרִים (kemarim) — pagan or idolatrous priests",
+          "explanation_zh": "1919年和合本直接将希伯来词音译为“基玛林”，现代读者通常难以理解其含义；新译本与BSB直接译出其本意，清楚点明这是指事奉假神、拜偶像的祭司。",
+          "explanation_en": "The 1919 CUV simply transliterates the Hebrew term as 基玛林, which obscures the meaning for contemporary readers. Both cmncbs and BSB translate it plainly, making clear that God is removing pagan priests devoted to idol worship."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "如酒在渣滓上澄清的",
+          "modern_phrase": "安于罪中的人",
+          "bsb_phrase": "the men settled in complacency",
+          "original_term": "הַקֹּפְאִים עַל־שִׁמְרֵיהֶם (ha-qof'im al-shimreihem) — thickening on their dregs",
+          "explanation_zh": "和合本保留了古代酿酒的直译意象，指酒久置不动而在渣滓上变稠沉淀；现代译本直接点出这个比喻所指的属灵状态，即那些以为神不赏不罚、在冷漠与罪恶中安逸沉沦的人。",
+          "explanation_en": "The 1919 CUV preserves the literal winemaking idiom of wine thickening undisturbed on its dregs, which can puzzle modern readers. Both cmncbs and BSB bring out the intended metaphor clearly: people grown stubbornly complacent in sin because they assume God will not act."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "寻求谦卑与列国审判",
+      "title_en": "Call to Humility and Judgment on Nations",
+      "summary_zh": "先知西番雅趁耶和华发怒的日子尚未来临，急切呼召百姓聚集悔改，并勉励谦卑人寻求公义与谦卑，以期得到庇护。随后，他按西、东、南、北四个方向宣告上帝对列国的审判，包括非利士、摩押、亚扪、古实和自以为天下无双的亚述与尼尼微。在这些审判中，上帝也应许眷顾犹大的余民，并使天下万民在本地敬拜祂。",
+      "summary_en": "Before the day of the LORD’s anger arrives, Zephaniah urgently calls the nation to gather and urges the humble to seek righteousness and humility in hopes of being sheltered. He then pronounces judgment on the surrounding nations from every direction: the Philistines in the west, Moab and Ammon in the east, Cush in the south, and proud Assyria and Nineveh in the north. Amid these warnings, God promises to care for the remnant of Judah, weaken the gods of the earth, and receive worship from nations everywhere.",
+      "context_zh": "紧接着第一章关于审判日的震撼警告，先知西番雅在本章转向呼召百姓及时悔改，随后将视野扩展到犹大四周的列国。本章前半段由先知发出劝告，后半段则穿插上帝亲自宣告的审判誓言。",
+      "context_en": "Following the vivid warning of judgment in chapter 1, the prophet Zephaniah now calls the nation to repent before turning his attention to the foreign nations surrounding Judah. Zephaniah speaks directly throughout the chapter, weaving in the LORD’s own solemn declarations of judgment and promise.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "在审判临近的紧迫时刻，本章核心劝告不是空洞的恐慌，而是呼召谦卑人主动寻求耶和华、追求公义与谦卑，并提醒人上帝的庇护永远建立在顺服与倚靠之上。",
+      "key_verse_note_en": "In the urgency of approaching judgment, this verse anchors the chapter’s message: true refuge is found not in panic or pride, but in humbly seeking the LORD and pursuing righteousness.",
+      "briefing_intro_zh": "听西番雅书第二章前，先稍微放慢脚步。上一章刚描绘过审判日，先知趁机会未逝，呼召谦卑人寻求上帝，随后目光转向四周列国。请静心聆听其中的警告与应许。",
+      "briefing_intro_en": "Before we listen to Zephaniah chapter two, take a quiet breath. After chapter one’s sobering warning, the prophet urges the nation to turn back while there is still time, then looks outward to the surrounding nations. Listen closely for both God’s justice and his promise of shelter.",
+      "briefing_takeaway_zh": "读完这一章，骄傲与繁华终究站立不住，唯独谦卑寻求上帝的人能得庇护。愿我们今天也带着谦卑与公义，踏实走在祂面前。",
+      "briefing_takeaway_en": "Pride and earthly security eventually fall away, yet the LORD remembers and shelters the humble who seek him. May we walk into today with quiet humility, pursuing what is right before God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "或者在耶和华发怒的日子可以隐藏起来",
+          "modern_phrase": "也许在耶和华发怒的日子，你们可以得到庇护",
+          "bsb_phrase": "Perhaps you will be sheltered",
+          "original_term": "אוּלַי / סָתַר (ulai / sathar) — perhaps; to be sheltered or hidden",
+          "explanation_zh": "1919年和合本中的「或者」在古白话里是「也许」的意思，现代读者容易误读为表示选择的连词；现代译法「也许」更准确传达了希伯来文谦卑盼望的语气。此外，「得到庇护」比「隐藏起来」更能清晰呈现上帝主动遮蔽、保护谦卑人的原意。",
+          "explanation_en": "The 1919 CUV uses archaic wording ('或者') that modern Chinese readers often mistake for 'or,' whereas modern '也许' clearly conveys the Hebrew nuance of humble hope ('perhaps'). Likewise, '得到庇护' ('be sheltered') captures God’s active protection more clearly than '隐藏起来' ('hide away')."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "因他必叫世上的诸神瘦弱",
+          "modern_phrase": "因为祂要削弱世上的神明",
+          "bsb_phrase": "when He starves all the gods of the earth",
+          "original_term": "רָזָה (razah) — to make lean, starve, or waste away",
+          "explanation_zh": "和合本直译希伯来文动词为「叫世上的诸神瘦弱」，现代读者初次阅读容易觉得抽象费解。现代中文译本译为「削弱世上的神明」，既忠实于本意，又与BSB保留的生动隐喻「使地上的诸神挨饿」相互印证，说明假神将失去供奉与权势。",
+          "explanation_en": "The 1919 CUV translates the Hebrew verb literally as making the earth’s gods 'lean/emaciated,' which can feel puzzling to modern Chinese readers. The modern Chinese wording 'weaken' clarifies the meaning, while the BSB preserves the vivid underlying image of starving false gods of their offerings and power."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "审判后的洁净与欢歌",
+      "title_en": "Purification, Joy, and the Saving King",
+      "summary_zh": "本章先严厉责备耶路撒冷的首领、审判官、先知和祭司败坏失职，并对比上帝每天早晨不变的公义；尽管列国已被除灭以为警戒，这城仍拒绝管教。随后上帝应许洁净万民的口、除掉狂傲之徒，让谦卑信靠的余民归回并安然居住。全章在喜乐的欢呼中落幕：大能的拯救者耶和华亲自住在百姓中间，除掉羞辱，用爱安慰并因他们欢然歌唱。",
+      "summary_en": "The chapter opens with a stark indictment of Jerusalem's oppressive rulers, reckless prophets, and corrupt priests, contrasting their shamelessness with the LORD's unfailing morning justice. God then calls his people to wait for his righteous courtroom judgment, promising to purify the lips of the nations and leave a humble, truthful remnant living in peace. The book ends in celebration as the LORD, Israel's mighty saving King, removes punishment, gathers the scattered, turns shame into honor, and rejoices over his people with singing.",
+      "context_zh": "这是西番雅书的最后一章，先知西番雅传达耶和华的话语，在宣布公义审判的同时，把全书引向复兴与盼望的高潮。",
+      "context_en": "This is the final chapter of Zephaniah, where the prophet relays the LORD's climactic message, moving from judgment on Jerusalem to a sweeping promise of restoration and joy.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "这一节是全书最温暖的高潮，描绘了大能的拯救者不仅是公义的审判官，更是亲自住在百姓中间、用爱安慰他们并为他们欢然歌唱的神。",
+      "key_verse_note_en": "This verse forms the emotional climax of the book, revealing the mighty Savior not merely as a righteous judge, but as a present God who comforts his people with love and delights over them in song.",
+      "briefing_intro_zh": "欢迎来到西番雅书的最后一章。在这段话里，先知先严厉地指出耶路撒冷的背叛与失责，接着画面陡然一转，上帝应许要洁净万民，亲自住在谦卑的余民中间。请静下心，聆听这份从审判走向欢歌的应许。",
+      "briefing_intro_en": "Welcome to the final chapter of Zephaniah. The prophet begins with a sober indictment of Jerusalem's leaders, yet the tone suddenly shifts to breathtaking hope. God promises to purify the nations, keep a humble remnant, and dwell among his people as a saving king. Listen closely for the turn from judgment to song.",
+      "briefing_takeaway_zh": "听完这章，请记住那个温柔的画面：大能的拯救者就在你中间。祂不仅除掉你的羞愧，更因你欢喜歌唱，用祂的爱深深安慰你。愿这份平安伴你前行。",
+      "briefing_takeaway_en": "As this book closes, hold onto its tender final picture. The mighty Savior is right among you. He removes your shame, rejoices over you with singing, and gently quiets your heart with his love.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "兴起掳掠的日子",
+          "modern_phrase": "起来指控的日子",
+          "bsb_phrase": "I rise to testify",
+          "original_term": "עֵד (ed) / לְעַד (le'ad) — witness, testimony",
+          "explanation_zh": "和合本采用“掳掠”的古译法，读起来像是上帝突然发动突袭。现代中文译本与 BSB 根据希伯来文法庭语境及古代译本证据，译为“起来指控”或“站出来作证”，更准确地呈现出上帝如原告与法官般主持公义审判的画面。",
+          "explanation_en": "The 1919 CUV follows an older reading meaning plunder, which can sound like a sudden raid. Modern renderings like cmncbs and BSB reflect the courtroom context of the Hebrew term for witness or testimony, portraying God rising to present his righteous case before passing judgment."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "默然爱你",
+          "modern_phrase": "用祂的爱安慰你",
+          "bsb_phrase": "He will quiet you with His love",
+          "original_term": "יַחֲרִישׁ בְּאַהֲבָתוֹ (yacharish be'ahavato) — to quiet or reassure with love",
+          "explanation_zh": "和合本的“默然爱你”虽然优美，却容易让人误解为上帝沉默不语、保持距离。其实希伯来文在这里表达的是主动抚平焦虑，现代中文译本“用祂的爱安慰你”与 BSB 的平复抚慰之义，更清晰地呼应了上一节“不要害怕”的应许。",
+          "explanation_en": "While the 1919 CUV rendering silently loving you sounds poetic, it can obscure the active comfort of the verse. The Hebrew verb carries the sense of calming or soothing, so cmncbs and BSB clearly echo the preceding command not to fear by depicting God actively quieting and reassuring his people with his love."
+        }
+      ]
+    }
+  }
+}

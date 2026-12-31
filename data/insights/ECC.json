@@ -1,0 +1,517 @@
+{
+  "version": 2,
+  "book_id": "ECC",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "人生在日光之下转瞬即逝、难以捉摸，唯有敬畏造物主并谨守他的诫命，人才能在有限的岁月中得着稳固的意义与真诚的喜乐。",
+    "big_idea_en": "Under the sun, life is fleeting and elusive like vapor, yet fearing our Creator and keeping his commands anchors us in lasting purpose and grateful joy.",
+    "author_date_zh": "传统上归于大卫之子、在耶路撒冷作王的所罗门（约主前10世纪中后期）。书中主讲者被称为“传道者”（希伯来文 Qoheleth，意为“招聚会众的人”），全书由一位敬重这位智者的编者加上简短序言（1:1）与结语（12:9–14）编辑而成；对于最终成书年代，敬虔的学者在所罗门时期亲撰与后世基于所罗门智慧传统的编纂之间有所讨论。",
+    "author_date_en": "Traditionally associated with Solomon, son of David and king in Jerusalem (mid-to-late 10th century BC). The main speaker is called 'the Teacher' (Hebrew Qoheleth, meaning 'one who gathers an assembly'), and his discourses are framed by a brief prologue (1:1) and epilogue (12:9–14) from an editor who honors him. Reverent scholars discuss whether the final written edition dates directly to Solomon's reign or reflects a later compilation grounded in Solomonic wisdom.",
+    "setting_zh": "大卫建立王朝之后，以色列进入了和平繁荣的黄金时代。所罗门大兴土木、建造圣殿，拓展国际贸易、外交与农业，并积极接触周边民族的文学与文化表达，将智慧传统融入与耶和华的关系之中。尽管他晚年有为人熟知的失败，但他以神赐的智慧留下了宝贵的治世与人生反思。",
+    "setting_en": "Following David's establishment of the kingdom, Israel entered a golden era of peace and prosperity under Solomon. He expanded international trade, diplomacy, agriculture, and major building projects including the Temple, engaging neighboring cultures and weaving wisdom expression into Israel's walk with the Lord. Despite his well-known failures, he left enduring reflections on living wisely under God.",
+    "literary_guide_zh": "传道书与约伯记、箴言同属智慧文学，以编者的序跋为框架，包裹着“传道者”关于时间、劳碌、智慧、享乐与不公的深度讲论。阅读时需留意全书的核心隐喻 hebel（常指“转瞬即逝的烟雾”或“难以捉摸”，而非纯粹的绝望虚无），以及“日光之下”这一受限的尘世视角。切忌把其中某一句悲叹孤立成绝对教义，而要跟随传道者诚实发问、层层推进的思辨，直到 12:13–14 的总归。",
+    "literary_guide_en": "Alongside Job and Proverbs, Ecclesiastes belongs to Israel's wisdom literature, placing the Teacher's candid discourses on time, labor, wisdom, pleasure, and injustice inside an editorial frame. Pay attention to the recurring Hebrew word hebel (literally 'vapor' or 'mist'—fleeting and hard to grasp, not merely nihilism) and the earthbound phrase 'under the sun.' Read the book as a coherent argument rather than isolating bleak lines as standalone doctrines, tracing the Teacher's honest inquiry all the way to the epilogue's conclusion in 12:13–14.",
+    "why_modern_helps_zh": "1919 年《和合本》一句“虚空的虚空”深沉典雅，早已融入中文信徒的生命记忆，值得深深敬重；但在现代语境中，“虚空”有时容易被误读为彻底的消极或出世的空无。将 Biblica 当代译本（cmncbs）与 BSB 并读，能在致敬《和合本》的同时更清晰地呈现希伯来文 hebel 那种短暂而难以抓握的意象，梳理传道者层层推进的修辞转折，并在“日光之下”的感叹与敬畏神的结论之间勾勒出更鲜明的诗歌节奏与结构层次。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) coined deeply cherished phrasing such as '虚空的虚空,' yet in contemporary Mandarin the term can sometimes sound like abstract emptiness or despair. Pairing Biblica's Chinese Contemporary Bible (cmncbs) with the Berean Standard Bible (BSB) adds clarity while honoring CUV—illuminating the elusive, fleeting nature of Hebrew hebel, sharpening the rhetorical transitions between observation and conviction, and laying out the book's poetic rhythm and structural turns with crisp readability.",
+    "outline": [
+      {
+        "range": "1:1–11",
+        "title_zh": "序言：世事如烟，循环不止",
+        "title_en": "Prologue: Fleeting Vapor and Endless Cycles"
+      },
+      {
+        "range": "1:12–2:26",
+        "title_zh": "探寻意义：智慧、享乐与劳碌的限度",
+        "title_en": "Searching for Meaning: Limits of Wisdom, Pleasure, and Toil"
+      },
+      {
+        "range": "3:1–5:20",
+        "title_zh": "天下万物皆有时：神的主权与知足的喜乐",
+        "title_en": "A Time for Everything: God's Sovereignty and Contented Joy"
+      },
+      {
+        "range": "6:1–8:17",
+        "title_zh": "人生的悖论：财富、不义与有限的智慧",
+        "title_en": "Paradoxes of Life: Wealth, Injustice, and Finite Wisdom"
+      },
+      {
+        "range": "9:1–12:8",
+        "title_zh": "面向终局：趁着年幼纪念造物主",
+        "title_en": "Living Toward the End: Remember Your Creator in Your Youth"
+      },
+      {
+        "range": "12:9–14",
+        "title_zh": "结语：敬畏神，谨守他的诫命",
+        "title_en": "Epilogue: Fear God and Keep His Commandments"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "烟雾般短暂的人生（Hebel）",
+        "en": "Life as Fleeting Vapor (Hebel)"
+      },
+      {
+        "zh": "“日光之下”的局限与困惑",
+        "en": "Limitations and Paradoxes 'Under the Sun'"
+      },
+      {
+        "zh": "敬畏造物主与神的主权",
+        "en": "Reverence for the Creator and God's Sovereignty"
+      },
+      {
+        "zh": "以感恩之心享受神所赐的日常",
+        "en": "Receiving Daily Joy as a Gift from God"
+      },
+      {
+        "zh": "最终的公义审判与智慧生活",
+        "en": "Ultimate Judgment and Faithful Living"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "日光之下皆虚空",
+      "title_en": "Nothing New Under the Sun",
+      "summary_zh": "传道者以一句沉重的感叹开篇：一切都是虚空。他观察世代更替以及太阳、风与江河周而复始的循环，指出日光之下并无新事，人一切的劳碌与感官也难以真正满足。随后，他亲身用智慧去探索天下万事，却发现无论是人的苦工，还是智慧与知识的累积，都像捕风一样徒劳，反而增添愁烦与痛苦。",
+      "summary_en": "The Teacher opens with a stark declaration that everything is futile. Observing passing generations and the endless cycles of the sun, wind, and rivers, he argues that there is nothing new under the sun and that human striving never brings lasting satisfaction. Turning to his own royal investigation, he discovers that human labor is a burdensome task and that even pursuing wisdom and knowledge feels like chasing the wind, bringing greater sorrow and grief.",
+      "context_zh": "本章是传道书的序幕。说话者是在耶路撒冷作王、被称为大卫之子的“传道者”（希伯来文 Qoheleth，通常指所罗门），他从地面有限的视角展开全书对人生意义的探索。",
+      "context_en": "This chapter opens the book of Ecclesiastes. The speaker is the Teacher (Hebrew Qoheleth), identified as the son of David and king in Jerusalem (traditionally Solomon), who begins his book-long inquiry into life from an earthbound perspective.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "“虚空”背后是希伯来词 hebel，原意为气息或蒸气，用来形容人生短暂、难以捉摸且令人无从抓紧的空虚感，确立了全书的核心母题。",
+      "key_verse_note_en": "Behind the word futile is the Hebrew term hebel, literally breath or vapor, capturing how fleeting, elusive, and ungraspable life feels apart from God's perspective.",
+      "briefing_intro_zh": "欢迎来到传道书第一章。一位曾在耶路撒冷作王的智者开启了他的沉思。他看着太阳升落、江河入海，坦率地感叹，日光之下一切都在循环重复。让我们安静心来，一起聆听他诚实而发人深省的开场白。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter one. Here, the Teacher, a king in Jerusalem, opens with an honest look at life under the sun. As generations pass, winds swirl, and rivers flow without filling the sea, he asks what truly lasts. Let us listen to his candid opening reflection.",
+      "briefing_takeaway_zh": "这一章没有急着给出廉价的安慰，而是承认人生的重复与局限，连智慧也会带来愁烦。带着这份诚实的清醒，我们才能更深地渴慕超越日光之上的意义。",
+      "briefing_takeaway_en": "This chapter refuses easy slogans. It honestly names the repetition, weariness, and even sorrow that come with human wisdom, preparing our hearts to look beyond life under the sun for lasting meaning.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "乃知神叫世人所经练的是极重的劳苦",
+          "modern_phrase": "发现上帝给世人的是极重的苦工",
+          "bsb_phrase": "What a miserable task God has laid upon the sons of men to occupy them!",
+          "original_term": "עִנְיַן רָע (inyan ra) — a grievous task or burdensome occupation",
+          "explanation_zh": "和合本的“乃知”带有文言色彩，“所经练的是极重的劳苦”也容易让人误以为只是温和的磨练。新译文与 BSB 更直白地传达了原文那种沉重、令人煎熬的苦差之感，忠实呈现了传道者毫不粉饰的现实感。",
+          "explanation_en": "While the 1919 CUV uses classical phrasing (乃知) and a somewhat softened expression about training through toil, the modern Chinese and BSB preserve the blunt weight of the Hebrew phrase, highlighting a miserable, burdensome task given to humanity."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "胜过我以前在耶路撒冷的众人",
+          "modern_phrase": "远超过以前统治耶路撒冷的人",
+          "bsb_phrase": "beyond all those before me who were over Jerusalem",
+          "original_term": "עַל־יְרוּשָׁלַיִם (al-Yerushalayim) — over Jerusalem (implying rulership over the city).",
+          "explanation_zh": "和合本译作“在耶路撒冷的众人”，容易让现代读者以为是指城里所有普通百姓。新译文与 BSB 精准还原了原文介词“在……之上”所表达的统治关系，表明传道者是在与先前治理耶路撒冷的君王比较智慧。",
+          "explanation_en": "The 1919 CUV phrase meaning all the people in Jerusalem can sound like ordinary residents. Both the modern Chinese and BSB accurately capture the Hebrew preposition indicating authority over Jerusalem, clarifying that the Teacher is comparing his wisdom with prior rulers of the city."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "享乐与劳碌中的喜乐",
+      "title_en": "Pleasure, Achievement, and God's Gift",
+      "summary_zh": "传道者以自己的财富与权势展开了一场人生实验，先后测试享乐、饮酒、大兴土木、积聚财宝以及智慧与愚昧的对比，却发现日光之下的一切成就都如捕风，因为智者与愚人都难逃死亡，辛劳所得也必留给不知贤愚的后人。就在绝望之处，他在结尾迎来转折：对人而言，吃喝并享受劳碌之乐乃是出自上帝的手；离了上帝，人无法真正得享喜乐。",
+      "summary_en": "The Teacher conducts a sweeping experiment with his vast wealth and power—testing pleasure, wine, grand building projects, treasure, and the comparison of wisdom with folly—only to conclude that every achievement under the sun is like chasing the wind. Because both the wise and the foolish share the same fate of death and must leave their work to an unknown successor, he despairs until a sudden turn at the end: enjoying food, drink, and hard work is a gift from the hand of God, apart from whom no one can truly find joy.",
+      "context_zh": "在传道书前半部分的探索中，这位在耶路撒冷超越前人的君王（传统上视为传道者）以第一人称现身说法，把自己在感官享乐、丰功伟业与智慧思辨中的经历一一摊开。",
+      "context_en": "Continuing his opening inquiry in Ecclesiastes, the Teacher—speaking as a king in Jerusalem who surpassed all before him—offers a candid, first-person account of his quest for lasting meaning.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "在历数享乐、财富与智慧皆属虚空之后，第24节给出全章最温暖的转折：真正的满足不在疯狂抓取成果，而在把吃喝与享受日常劳碌看作上帝亲手赐下的礼物。",
+      "key_verse_note_en": "After declaring pleasure, wealth, and even wisdom futile, verse 24 provides the chapter's turning point: lasting joy is found not in hoarding results, but in receiving ordinary meals and daily work as gifts from God's hand.",
+      "briefing_intro_zh": "欢迎来到传道书第二章。这一次，传道者像做一场大胆的人生实验，用美酒、建筑、园囿、财富与智慧去测试生命的意义。当你聆听这一章时，不妨留意他在看尽虚空之后，在结尾把目光转向了谁。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter two. Here, the Teacher runs a bold life experiment, testing wine, grand building projects, immense wealth, and wisdom against the ache of mortality. As you listen, notice where his despair finally gives way to a quiet, surprising gift at the end.",
+      "briefing_takeaway_zh": "传道者并没有否定努力与享受本身，而是提醒我们，若离了上帝，一切成就终将令人失落。愿你今天在日常饮食与劳碌中，学会把它当作上帝所赐的礼物。",
+      "briefing_takeaway_en": "The Teacher does not reject good work or simple pleasure, only the illusion that they can satisfy apart from God. Today, receive your daily meal and honest labor as quiet gifts from his hand.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "这就是我从劳碌中所得的分",
+          "modern_phrase": "这是我劳碌所得的回报",
+          "bsb_phrase": "this was the reward for all my labor",
+          "original_term": "חֵלֶק (cheleq) — portion, share, allotted reward",
+          "explanation_zh": "1919年和合本沿用古旧字义“分”（同现代的“份”），现代读者容易误读为“分数”或感到生硬。新译文“回报”与BSB的“reward”更准确地传达出希伯来文 cheleq 所指“应得的份与酬劳”。",
+          "explanation_en": "The 1919 CUV uses the archaic noun 分 (meaning an allotted share or portion, not the modern sense of 'points/score'), which can feel obscure to contemporary readers. Both the modern Chinese '回报' and BSB's 'reward' bring out the clear force of Hebrew cheleq—the rightful share returned from one's labor."
+        },
+        {
+          "verse_ref": "25",
+          "verse_start": 25,
+          "cuv_phrase": "论到吃用、享福，谁能胜过我呢",
+          "modern_phrase": "离了上帝，谁还能吃喝享受呢",
+          "bsb_phrase": "apart from Him, who can eat and who can find enjoyment",
+          "original_term": "חוּץ מִמֶּנּוּ (chuts mimmenu) — apart from Him (vs. MT מִמֶּנִּי, apart from me)",
+          "explanation_zh": "和合本依马所拉文本（“离了我”）意译为“谁能胜过我呢”，读起来像传道者在自夸享乐无人能及。而现代中文与BSB均采纳七十士译本、叙利亚文及部分希伯来手抄本的读法（“离了祂”），紧承第24节“出自上帝的手”，凸显一切喜乐皆源于上帝。",
+          "explanation_en": "The 1919 CUV follows the Masoretic reading ('apart from me') and paraphrases it as 'who can surpass me?', which sounds like a boast about pleasure. By contrast, cmncbs and BSB adopt the reading supported by the Septuagint, Syriac, and several Hebrew manuscripts ('apart from Him'), linking directly back to verse 24's claim that joy comes from God's hand."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "万物有时与敬畏上帝",
+      "title_en": "A Time for Everything Under God",
+      "summary_zh": "传道者以著名的诗歌宣告天下万物都有定期，生老病死与悲欢离合皆在时间之中。面对人类无法测透全局的局限、公义之地的邪恶以及人兽同归尘土的现实，他提醒世人上帝必按时审判，祂的作为存到永远。因此在不确定的岁月里，敬畏上帝并安心享受自己劳苦的成果，正是上帝赐给世人的恩赐。",
+      "summary_en": "The Teacher opens with a celebrated poem declaring that every season of life—birth and death, weeping and laughing, war and peace—has its appointed time under heaven. Confronting human limits, wickedness in places of justice, and the shared mortality of humans and animals, he affirms that God's work endures forever and that God will judge both the righteous and the wicked. Rather than despair, he commends reverence for God and grateful enjoyment of one's daily work as His gift.",
+      "context_zh": "传道者延续对自然循环与人生劳碌的观察，在本章以一首关于“定期与定时”的诗歌展开深思。全章保持第一人称的口吻，记录他面对世事无常、人间不公与生命有限时的内心独白。",
+      "context_en": "Continuing his earlier observations on the cycles of nature and human toil, the Teacher opens this chapter with a poem about appointed times and seasons. Speaking in the first person, he shares his reflections on life's uncertainties, injustice, and mortality under the sun.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "本节是全章的神学核心：上帝不仅使万事各按其时变得美好，还在人心深处种下了对永恒的意识，既唤起我们对无限者的敬畏，也让我们承认自己无法测透全局的局限。",
+      "key_verse_note_en": "This verse anchors the chapter's theology: God makes everything fitting in its time and places an awareness of eternity within us, inspiring awe for the infinite while reminding us that we cannot fathom His whole plan.",
+      "briefing_intro_zh": "欢迎收听传道书第三章。天下万物都有定期，凡事都有定时。今天传道者带我们穿过人生的悲欢与不公，去思想一个温柔的问题：当我们看不透全局时，怎样安心活在当下，领受上帝的恩赐？让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter three. You may already know its timeless poem about a season for every purpose under heaven. Today, the Teacher invites us to walk through life's joys, sorrows, and injustices, and ask how we can rest in God's timing when we cannot see the whole picture. Let's listen together.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以卸下掌控一切的重担。不必急着看透从始至终的答案，今天能安心吃饭、认真工作、享受眼前的成果，本身就是上帝给你的礼物。",
+      "briefing_takeaway_en": "As this chapter settles in, consider setting down the need to control every outcome. God holds the seasons in His hands, and enjoying your daily meal and honest work today is already His gift to you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "又将永生安置在世人心里",
+          "modern_phrase": "又把永恒的意识放在人心里",
+          "bsb_phrase": "He has also set eternity in the hearts of men",
+          "original_term": "עוֹלָם (olam) — eternity, the infinite, or enduring time",
+          "explanation_zh": "1919年和合本译作“永生”，容易让现代读者直接联想到新约中得救后的永恒生命。现代中文译本译为“永恒的意识”，与BSB一致，更准确传达了希伯来文olam的本意——指人天生拥有对无限与永恒的感知，既唤起敬畏，也凸显人无法测透上帝从始至终作为的局限。",
+          "explanation_en": "The 1919 CUV uses “永生” (eternal life), which modern readers often associate strictly with New Testament salvation after death. Reflecting the Hebrew term olam, both cmncbs and BSB clarify that God plants an innate awareness of eternity and the infinite in human hearts, inspiring awe while reminding us of our finite understanding."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "人的灵是往上升，兽的魂是下入地",
+          "modern_phrase": "人的气息会向上升，兽的气息会降到地下",
+          "bsb_phrase": "the spirit of man rises upward and the spirit of the animal descends into the earth",
+          "original_term": "רוּחַ (ruach) — breath, wind, or spirit",
+          "explanation_zh": "1919年和合本将前后分别译为“灵”和“魂”，容易让人误以为原文用了两个不同的词来区分人与兽。现代中文译本统一译为“气息”，BSB统一译为“spirit”，忠实保留了希伯来文两次使用同一个词ruach的对照，突出在死亡面前人与兽同样脆弱、令世人难以凭肉眼分辨。",
+          "explanation_en": "The 1919 CUV renders the two nouns differently as “灵” (spirit) and “魂” (soul), implying a lexical contrast that does not appear in the Hebrew. Both cmncbs and BSB faithfully preserve the identical Hebrew word ruach in both clauses, underscoring how frail and alike humans and animals appear when facing death."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "欺压、劳碌与同行",
+      "title_en": "Oppression, Toil, and the Value of Companionship",
+      "summary_zh": "传道者观察日光之下的种种不公，感叹受欺压者无人安慰，甚至认为未曾出生者更为幸运。他接着指出许多劳碌源自争强好胜，并描绘了一个孤单积财却不知为谁而活的人，提醒人拥有不多而心里安宁胜过盲目追逐。最后，他强调同伴相助的宝贵价值，并以年轻新王的民心难久为例，说明世俗声望同样转瞬即逝。",
+      "summary_en": "The Teacher observes rampant oppression with no one to comfort the suffering, remarking that those never born seem spared from witnessing such evil. He notes that much human labor springs from envy and describes a solitary man who endlessly hoards wealth with no one to share it, commending quiet contentment over restless striving. He then highlights the practical strength of companionship before closing with a young king whose initial popularity fades, reminding us how fleeting public acclaim is.",
+      "context_zh": "在《传道书》的前半段，传道者持续以第一人称观察“日光之下”的人生。本章把目光投向社会层面，审视权势欺压、争强好胜的劳碌、孤独与同行，以及君王更替中的虚空。",
+      "context_en": "In the first half of Ecclesiastes, the Teacher continues his first-person observations of life under the sun. In this chapter he turns to social realities, examining oppression, competitive toil, loneliness versus companionship, and the fleeting popularity of rulers.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "在充满欺压、竞争与孤独的图景中，这两节道出本书最温暖务实的洞察：人生并非为独自承受而设计，彼此扶持的同伴能带来真实的力量与安慰。",
+      "key_verse_note_en": "Amid the chapter's stark scenes of oppression, rivalry, and solitary toil, these verses offer a warm and practical anchor: life is stronger when shared, and faithful companionship lifts us when we fall.",
+      "briefing_intro_zh": "在这一章里，传道者走出内心沉思，把目光投向日光之下的社会现实。他看见欺压与孤单，也点破争强好胜的劳碌；但话锋一转，他温柔地提醒我们，有人同行是多么宝贵。",
+      "briefing_intro_en": "In this chapter, the Teacher turns his attention to the harsh realities of society under the sun. He observes oppression, rivalry, and deep loneliness, yet offers a warm and practical contrast: life is never meant to be carried alone, and faithful companionship truly matters.",
+      "briefing_takeaway_zh": "今天，或许我们不必拼命抓紧两把虚空的成就，而是在拥有不多时仍享心里安宁，也愿意向身旁的人伸出手，成为彼此的支撑。",
+      "briefing_takeaway_en": "Today, instead of chasing two handfuls of empty achievement, may you treasure quiet contentment with what you have and reach out to walk alongside someone who might otherwise stand alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "就被邻舍嫉妒",
+          "modern_phrase": "原是出于争强好胜",
+          "bsb_phrase": "spring from a man’s envy of his neighbor",
+          "original_term": "קִנְאַת־אִישׁ מֵרֵעֵהוּ (qin'at-ish mere'ehu) — envy/rivalry toward one's neighbor",
+          "explanation_zh": "1919年和合本将这句译为被动语态“就被邻舍嫉妒”，容易让人误以为辛勤成就只是招来他人眼红。现代中文译本与BSB更贴合希伯来原文的句意，清楚点出许多劳碌与成就本身正是出于人内心的争强好胜与嫉妒心理。",
+          "explanation_en": "The 1919 CUV uses a passive phrasing that makes it sound as though a worker merely attracts a neighbor's envy after succeeding. Both cmncbs and BSB reflect the Hebrew more clearly, showing that envy and rivalry toward others are actually the driving motivation behind much labor and success."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "吃自己的肉",
+          "modern_phrase": "最后只能饿死",
+          "bsb_phrase": "consumes his own flesh",
+          "original_term": "אֹכֵל אֶת־בְּשָׂרוֹ (okel et-besaro) — eating one's own flesh (idiom for self-ruin/starvation)",
+          "explanation_zh": "和合本忠实直译了希伯来文习惯用语“吃自己的肉”，但对当代读者来说字面颇为晦涩。现代中文译本结合上下文直接传达出这个比喻的实际含义，说明愚人若只顾闲懒不肯努力，最终只会让自己陷入饿死的困境。",
+          "explanation_en": "The 1919 CUV faithfully translates the Hebrew idiom literally as eating one's own flesh, mirroring BSB, which can feel obscure to modern readers. cmncbs respectfully unpacks the metaphor, making clear that the fool's refusal to work leads directly to starvation and self-ruin."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "敬畏上帝与知足喜乐",
+      "title_en": "Reverent Worship and Contentment",
+      "summary_zh": "传道者先教导人带着敬畏的心进入上帝的殿，提醒信徒多听少说、谨守誓言，免得因轻率言语显出愚昧。接着他直面制度中的不公与贪婪，指出积攒钱财无法让人满足，反而令人焦虑失眠、空手而去。最后，他指出真正美善的人生在于在上帝所赐的短暂岁月中吃喝享乐，欢喜接受自己劳苦得来的成果，视这一切为上帝的恩赐。",
+      "summary_en": "The Teacher begins by urging reverent restraint when entering God's house, calling worshipers to listen closely, speak sparingly, and faithfully keep their vows. He then exposes both bureaucratic oppression and the futility of hoarding wealth, noting that riches never satisfy, often disrupt rest, and cannot be carried out of this life. In contrast, he concludes that a good life comes from enjoying simple food, drink, and the fruit of one's labor as gifts from God.",
+      "context_zh": "在传道书中段，这位被称为传道者的智者继续观察日光之下的人生实况。他从对社会与人心的审视转向实际的敬拜态度、金钱观与生活智慧。",
+      "context_en": "Midway through Ecclesiastes, the Teacher continues his candid observations of life under the sun. Here he moves directly into practical counsel on how to approach God in worship and how to view wealth with humility and gratitude.",
+      "key_verse_ref": "18-19",
+      "key_verse_note_zh": "在剖析完贪婪与囤积的空虚之后，这两节经文给出温暖的解答：能够享用财富、在劳碌中找到喜乐，本身就是上帝的恩赐。",
+      "key_verse_note_en": "After exposing the emptiness of greed and hoarding, these verses offer the chapter's positive turn: the very capacity to enjoy one's work and resources is a gift from God.",
+      "briefing_intro_zh": "欢迎来到传道书第五章。传道者在本章带我们思考两个日常主题：如何敬畏上帝，以及如何看待财富。他提醒我们进殿多听少说、信守誓言，也揭示贪爱钱财的虚空。让我们静心聆听今天的经文。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter five. Here the Teacher turns our attention to two everyday arenas: approaching God in worship and relating to money. He urges us to listen more, keep our vows, and see the emptiness of chasing wealth. Let's listen closely with a quiet heart.",
+      "briefing_takeaway_zh": "这一章把我们带回安稳的节奏：敬畏上帝，胜过空洞的言辞；知足感恩，胜过无止境的囤积。愿你今天享受手中劳苦的成果，也享受上帝赐下的喜乐。",
+      "briefing_takeaway_en": "This chapter brings us back to a steady rhythm: reverent silence outweighs empty words, and gratitude outweighs endless hoarding. Today, receive your work and simple joys as a gift from God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "富足人的丰满却不容他睡觉",
+          "modern_phrase": "富人的家财却害得他不能成眠",
+          "bsb_phrase": "the abundance of the rich man permits him no sleep",
+          "original_term": "שָׂבָע (sava) — abundance, surplus, satiety",
+          "explanation_zh": "1919年和合本用“丰满”表达物质充裕，但这个词在现代汉语中常用来形容体型，容易造成阅读隔阂。现代译文“家财”与BSB的“abundance”都清晰传达了希伯来原意，指过度的财富反让人焦虑失眠。",
+          "explanation_en": "In the 1919 CUV, '丰满' carries an older meaning of material fullness, though modern Chinese readers usually associate it with body shape. Both cmncbs ('家财') and BSB ('abundance') clarify that it is surplus wealth itself that keeps the rich person awake."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "多有烦恼，又有病患呕气",
+          "modern_phrase": "饱受烦恼、病痛和愤怒的困扰",
+          "bsb_phrase": "with much sorrow, sickness, and anger",
+          "original_term": "קֶצֶף (qetseph) — anger, wrath, vexation",
+          "explanation_zh": "1919年和合本中的“呕气”是较古老的表达，指生闷气或怨恨，对今天的读者不够直观。现代译文“愤怒”与BSB的“anger”直接呈现了希伯来原文的情绪张力，让人清楚看到执着积财者的苦闷心境。",
+          "explanation_en": "The 1919 CUV uses the dated phrase '呕气' (nursing resentment or sulking), which can sound opaque to contemporary readers. Both cmncbs ('愤怒') and BSB ('anger') capture the direct force of the Hebrew term, vividly portraying the frustration of a life consumed by hoarding."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "无法享用的富足",
+      "title_en": "Wealth Without Joy and Contentment",
+      "summary_zh": "传道者哀叹日光之下一种极大的悲哀：有人蒙上帝赐予财富、产业、尊荣、众多子孙与长寿，却无法在其中享福满足，死后甚至不得安葬，还不如未曾见过天日的流产胎儿享安息。人一生为口腹劳碌却永不知足，因此满足于眼前所有的，胜过心中无止境的贪想。章末指出一切早已命定，人无法与比自己更强的较量，多余的争辩只会徒增虚空，引出人当如何在短暂如影的一生中寻求益处。",
+      "summary_en": "The Teacher laments a grievous tragedy under the sun: a person may receive riches, wealth, honor, many children, and long life from God, yet never enjoy them or even receive a proper burial, leaving a stillborn child better off with more rest. Because human labor never satisfies our appetite, contentment with what is right before our eyes is far better than restless longing. The chapter closes by reminding us that everything is already named and fixed, human beings cannot contend with one stronger than themselves, and multiplying empty words brings no profit during our brief, shadow-like days.",
+      "context_zh": "本作由传道者讲述；本章延续了第四章和第五章关于无喜乐财富的悲剧主题（参4:7-8；5:13-17），并在第10节开启了直至7:22的段落，引导读者正视上帝的主权与人的有限。",
+      "context_en": "Spoken by the Teacher, this chapter echoes his earlier reflections on joyless prosperity in 4:7-8 and 5:13-17, and at verse 10 introduces a broader section running through 7:22 on God's sovereign rule and human limitation.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节用简练的对比点出全章的核心出路：与其放任欲望永无止境地游走和奢求，不如学会知足并珍惜眼前已经拥有的。",
+      "key_verse_note_en": "This concise proverb captures the heart of the chapter's answer to restless labor: finding contentment in what is actually before you is far better than chasing endless cravings.",
+      "briefing_intro_zh": "欢迎来到传道书第六章。拥有财富、长寿和尊荣，却无法从中享受快乐，会是怎样的悲哀？传道者在这一章直面这种空虚，也邀请我们放下无止境的奢望与争辩。请静心聆听。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter six. Have you ever noticed that having everything does not guarantee enjoying it? Here, the Teacher reflects on the quiet tragedy of prosperity without contentment, and reminds us of our limits before God. As you listen, notice what truly brings rest to a restless heart.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的福气在于满足并享用眼前所赐的，而非永无止境地贪想。愿你在短暂的日光之下，学会感恩与安息。",
+      "briefing_takeaway_en": "This chapter reminds us that lasting joy comes not from endlessly chasing more, but from receiving and enjoying what is already before our eyes. Today, rest within your limits and treasure God's simple gifts.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "眼睛所看的比心里妄想的倒好",
+          "modern_phrase": "满足于眼前所有的，胜过心中贪想的",
+          "bsb_phrase": "Better what the eye can see than the wandering of desire",
+          "original_term": "הֲלָךְ־נָפֶשׁ (halakh-nephesh) — wandering of the soul or restless desire",
+          "explanation_zh": "1919年和合本直译为“眼睛所看的”，且用较文言的“倒好”与易被误解为胡思乱想的“妄想”；新译本与BSB更清晰地传达出希伯来原文“欲望四处游走”的含义，即对比“对眼前已有的知足”与“内心永不满足的贪求”。",
+          "explanation_en": "The 1919 CUV translates the idiom quite literally and uses archaic phrasing that can make “wandering of desire” sound like mere daydreaming. Both the modern Chinese version and BSB clarify the Hebrew image of a restless appetite, contrasting contentment with what you already have against endless craving."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "加增虚浮的事既多",
+          "modern_phrase": "其实话越多，越虚空",
+          "bsb_phrase": "For the more words, the more futility",
+          "original_term": "דְּבָרִים (devarim) — words (or matters/things)",
+          "explanation_zh": "希伯来词 devarim 既可指“事”，也可指“话语”。和合本译为“加增虚浮的事既多”，句式较为古奥；新译本与BSB均译作“话语”，更贴合第10节“人无法与比他更强的较量”的语境，点明多言争辩只会徒增虚空。",
+          "explanation_en": "The Hebrew noun devarim can mean either “things” or “words.” While the 1919 CUV chose “things” with somewhat archaic grammar, the modern Chinese version and BSB render it as “words,” sharpening the link to verse 10 and showing that multiplying arguments against God only increases futility."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "真正的智慧与平衡",
+      "title_en": "Sober Wisdom and Reverent Balance",
+      "summary_zh": "传道者借着一系列发人深省的箴言，指出沉思人生结局、接受智者责备与保持忍耐，比追求短暂欢笑和虚荣更造就心灵。面对顺境与逆境并存、义人与恶人的结局并不总是如人所料的现实，他劝勉人避免极端，以敬畏上帝的心持守平衡。最后他承认万事之理深不可测，世上并无从未犯罪的义人，并点明上帝造人本是正直，只是人寻出了各种诡计。",
+      "summary_en": "Through a series of sobering proverbs, the Teacher shows that reflecting on mortality, welcoming wise correction, and practicing patience shape the heart better than chasing fleeting laughter. Seeing that God appoints both prosperity and adversity and that life's outcomes do not always match moral effort, he urges readers to avoid extremes and fear God. He concludes that ultimate wisdom lies beyond human grasp, no one on earth does good without ever sinning, and although God made humanity upright, people seek out many schemes.",
+      "context_zh": "传道书进入后半部分，传道者在探讨劳碌、财富与日光之下的虚空之后，转而以更集中的箴言体裁教导人如何在无常的世事中活出智慧。",
+      "context_en": "Entering the second half of Ecclesiastes, the Teacher shifts from earlier reflections on toil and futility to a focused set of proverbs on living wisely in an unpredictable world.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这节经文道出全章的核心态度：无论顺境或逆境都在上帝的安排之中，人无法预知未来，却能借着喜乐与沉思安然信靠他。",
+      "key_verse_note_en": "This verse captures the chapter's heart: both prosperity and adversity come from God's hand, inviting humble joy and thoughtful trust when the future remains hidden.",
+      "briefing_intro_zh": "欢迎来到传道书第七章。在这一章里，传道者用一连串发人深省的箴言，带我们思考真正的智慧。为什么哀伤有时比欢笑更有益？面对顺境与逆境，我们又该如何平衡心态？让我们静下心来，一起聆听。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter seven. Here, the Teacher offers a series of surprising proverbs that challenge our everyday assumptions about wisdom. Why is sorrow sometimes better than laughter, and how do we walk wisely between extremes in life? Let us listen closely and reflect together.",
+      "briefing_takeaway_zh": "这一章提醒我们，真正的智慧不是躲避生命的难处或盲目追求完美，而是在敬畏上帝中诚实面对自己的有限，稳健地走好每一步。",
+      "briefing_takeaway_en": "This chapter reminds us that real wisdom is not about avoiding hardship or chasing perfection. It means humbly accepting our limits, revering God in both good times and hard times, and walking faithfully each day.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "终必使心喜乐",
+          "modern_phrase": "哀伤磨炼心灵",
+          "bsb_phrase": "is good for the heart",
+          "original_term": "יִיטַב לֵב (yitab lev) — the heart is made better or refined",
+          "explanation_zh": "1919年和合本的“终必使心喜乐”容易让人以为忧愁最终会变成快乐。其实希伯来文动词原意是“变得更好、得着益处”，现代中文译本的“磨炼心灵”与BSB的“is good for the heart”更准确地表达了哀伤和沉思能够塑造品格。",
+          "explanation_en": "The 1919 CUV wording can sound as though sorrow inevitably turns into happiness. The underlying Hebrew phrase simply means the heart is made better or improved, which both cmncbs and BSB reflect clearly by highlighting the refining value of sober reflection."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "必从这两样出来",
+          "modern_phrase": "必避免两个极端",
+          "bsb_phrase": "will follow both warnings",
+          "original_term": "יֵצֵא אֶת־כֻּלָּם (yetse et-kullam) — comes through or avoids both extremes",
+          "explanation_zh": "和合本直译希伯来文动词为“必从这两样出来”，在现代中文里较为晦涩难懂。这句习语是指人兼顾两项教导、安然避开危害；现代中文译本与BSB的译法让敬畏上帝者应当远离极端、持守平衡的意思豁然开朗。",
+          "explanation_en": "CUV renders the Hebrew verb literally as coming out from these two things, which reads awkwardly in contemporary Chinese. The idiom points to emerging safely by heeding both cautions, making the modern cmncbs and BSB renderings much easier to grasp."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "权柄与不公中的智慧",
+      "title_en": "Wisdom, Injustice, and God’s Hidden Ways",
+      "summary_zh": "传道者首先教导人如何在拥有至高权柄的君王面前凭智慧谨慎行事，并提醒人类无法预知未来，也无力掌控生死。接着他直面世上令人困惑的不公——恶人受赞颂、刑罚迟延、义人与恶人的遭遇仿佛颠倒，却仍坚定相信敬畏上帝的人终必亨通。最后，他劝人珍惜上帝所赐的日常吃喝与喜乐，并承认哪怕昼夜追寻，人也无法彻底参透上帝的作为。",
+      "summary_en": "The Teacher begins by showing how wisdom helps a person navigate life under a powerful king while acknowledging that no one can foresee the future or control life and death. Turning to injustice—where the wicked seem honored, punishment is delayed, and outcomes appear inverted—he still affirms that it will go well with those who fear God. He concludes by commending simple joy in daily labor and recognizing that even sleepless searching cannot fully comprehend God’s works under the sun.",
+      "context_zh": "在《传道书》中，传道者继续以冷静观察者的口吻审视“日光之下”的现实人生。本章他将目光转向王权、死亡与社会不公，探讨人在有限且充满困惑的世界里该如何安身立命。",
+      "context_en": "In Ecclesiastes, the Teacher continues observing life “under the sun” with sober honesty. In this chapter, he turns to royal authority, mortality, and societal injustice, asking how to live wisely in a limited and perplexing world.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "这是《传道书》反复出现的核心劝勉：即便现实充满苦难与劳碌，上帝仍把日常吃喝与工作中的喜乐赐给人。这里所说的享乐并非放纵追逐刺激，而是知足地享受当下。",
+      "key_verse_note_en": "This refrain echoes throughout Ecclesiastes: despite hard labor and unfairness, God grants enjoyment in everyday eating, drinking, and work. Rather than reckless pleasure-seeking, it invites quiet gratitude for daily life.",
+      "briefing_intro_zh": "欢迎来到传道书第八章。面对权柄的压力、无法掌控的生死，以及现实里的不公，传道者没有回避困惑。让我们一起听听，在看不透的世界里，他如何劝我们存敬畏之心、凭智慧生活，并珍惜眼前的喜乐。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter eight. Facing powerful rulers, the certainty of death, and painful injustice, the Teacher refuses to hide from life’s hardest questions. As you listen, notice how he invites us to respond with wisdom, fear of God, and gratitude for simple daily joy.",
+      "briefing_takeaway_zh": "我们无法参透日光之下的一切，也不必强求立刻看懂所有答案。今天，愿你放下过度的焦虑，心存敬畏，安心享受上帝在日常劳碌中赐给你的那份吃喝与快乐。",
+      "briefing_takeaway_en": "We cannot unravel every mystery under the sun or demand immediate answers. Today, let go of anxious striving, walk in reverence before God, and gratefully enjoy the simple gifts within your daily work.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "使他脸上的暴气改变",
+          "modern_phrase": "使冷酷的面孔柔和",
+          "bsb_phrase": "the sternness of his face is changed",
+          "original_term": "עֹז פָּנָיו (oz panav) — sternness or hardness of face",
+          "explanation_zh": "和合本的“暴气”在现代汉语里容易让人误解为突发暴怒，而原文形容的是脸上僵硬、严峻或冷酷的神态。新译的“使冷酷的面孔柔和”与英文的“sternness”更贴切地传达出智慧能化解焦虑与挫败带来的紧绷感。",
+          "explanation_en": "In 1919 Chinese, “暴气” (lit. violent/fierce air) can sound like sudden rage, whereas the Hebrew phrase refers to a hardened, stern countenance. Both the modern Chinese rendering and the BSB make clear that wisdom softens harshness brought on by frustration and stress."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "义人所遭遇的，反照恶人所行的",
+          "modern_phrase": "义人遭受了恶人当受的报应",
+          "bsb_phrase": "righteous men who get what the actions of the wicked deserve",
+          "original_term": "כְּמַעֲשֵׂה (kema'aseh) — according to the deeds or deserved outcome",
+          "explanation_zh": "和合本沿用较古朴的句式，“反照”本意是“反过来按照”，但现代读者容易误读为“反射、映照”。现代译本直接说出“遭受了恶人当受的报应”，与英文一致，一眼就能读懂那种善恶报应错位的无奈。",
+          "explanation_en": "The older Chinese wording “反照” uses classical phrasing meaning “inversely according to,” which contemporary readers can easily misread as “reflecting.” Modern Chinese and the BSB translate the Hebrew plainly, immediately capturing the frustration of inverted justice."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "珍惜当下与智慧的价值",
+      "title_en": "Joyful Living and Quiet Wisdom",
+      "summary_zh": "传道者指出，义人与恶人都无法逃脱同样的结局——死亡，但只要还活着就仍有希望。因此，他鼓励人们怀着感恩享受上帝所赐的饮食、婚姻与日常劳碌，并趁着有生之年尽力去做手边能做的事。最后，他借着穷智者救城却被遗忘的故事提醒我们：世事难料，智慧虽胜过武力与兵器，却常遭轻视，甚至会被一个罪人破坏。",
+      "summary_en": "The Teacher reflects that death comes alike to the righteous and the wicked, yet while we are alive there is still hope. Because life is fleeting and outcomes are shaped by time and chance, he urges us to enjoy God's gifts—food, gladness, love, and purposeful work—with all our might. He closes with a story of a poor wise man who saved a besieged city only to be forgotten, showing that while wisdom outweighs military strength, it is often ignored and easily undone by a single sinner.",
+      "context_zh": "本章是传道书后半段关于人生有限与世事难料的深入思考，由传道者以第一人称发声。承接前章对善恶报应延迟的困惑，他进一步直面死亡这一共同归宿，并提出如何活在当下的具体劝勉。",
+      "context_en": "In this chapter, the Teacher speaks in the first person as he continues wrestling with life's limits and unpredictability. Building on chapter 8's struggle with delayed justice, he confronts death as the shared fate of all and offers practical counsel for living well today.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "直面生命的有限并非令人消沉，反而催促我们在当下全情投入、认真对待每一件手边的工作。",
+      "key_verse_note_en": "Facing life's limits is not meant to breed despair, but to awaken wholehearted engagement with the work right in front of us.",
+      "briefing_intro_zh": "欢迎来到传道书第九章。面对人人终有一死、世事难以预料的现实，传道者没有停在叹息里，反而邀请我们趁着活着，去喜乐地吃喝、相爱，并全心投入当下的生活。让我们一起来聆听。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter nine. Facing the honest reality that life is unpredictable and death comes to everyone, the Teacher does not end in despair. Instead, he invites us to embrace today with joy, love, and wholehearted purpose while we still have breath. Let us listen closely.",
+      "briefing_takeaway_zh": "今天不妨停下来，为手里的一顿饭、身边所爱的人，和还能全力去做的事说一声感谢。生命虽有限，却正因如此，此刻才格外珍贵。",
+      "briefing_takeaway_en": "Today, pause and give thanks for a simple meal, the people you love, and the work before your hands. Life may be brief and unpredictable, yet that is precisely what makes this moment worth living fully.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "所临到众人的是在乎当时的机会",
+          "modern_phrase": "因为时机和境遇左右众人",
+          "bsb_phrase": "For time and chance happen to all",
+          "original_term": "עֵת וָפֶגַע (et va-phega) — time and chance / unforeseen occurrence",
+          "explanation_zh": "和合本中的「机会」忠实于旧译语境，但在现代中文里容易被误解为积极的「好运」或「机遇」。现代译本改译为「时机和境遇」以及 BSB 的「time and chance」，更准确地传达了原文指不可预测的时机与突发变故。",
+          "explanation_en": "While the 1919 CUV term '机会' reflects older usage, modern Chinese readers often hear it as a positive 'opportunity.' The modern rendering '时机和境遇' alongside BSB's 'time and chance' more clearly captures the Hebrew sense of unpredictable timing and unforeseen circumstance."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "宁可在安静之中听智慧人的言语，不听掌管愚昧人的喊声",
+          "modern_phrase": "听智者的细语，胜过听官长在愚人中的喊叫",
+          "bsb_phrase": "The calm words of the wise are heeded over the shouts of a ruler among fools",
+          "original_term": "בְּנַחַת (be-nachat) — in quietness / calmly",
+          "explanation_zh": "和合本的「在安静之中听」容易让现代读者以为是指听众处于安静的环境里，句尾「掌管愚昧人的喊声」也略显晦涩。现代译本的「智者的细语」与 BSB 的「calm words of the wise」更清楚地还原了原文的对比——安静温和的智慧之言，胜过官长在愚人当中的喧哗呐喊。",
+          "explanation_en": "The 1919 CUV phrasing '在安静之中听' can sound as though the listener is sitting in a quiet room, and '掌管愚昧人的喊声' is slightly compressed in modern Chinese. Both cmncbs ('智者的细语') and BSB ('calm words of the wise') clarify that the contrast lies in the calm, measured speech of the wise versus the loud shouting of a ruler among fools."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "愚昧的代价与智慧",
+      "title_en": "Folly, Practical Wisdom, and Wise Leadership",
+      "summary_zh": "本章对比了智慧与愚昧在日常工作、言语和治理中的截然不同后果：一点愚昧足以毁掉智慧与尊荣，而在权位错置、工作暗藏风险、人言可畏的现实里，人更需要清醒审慎。传道者以磨利斧头、谨防言语和节制自律等生活比喻，指出真正的智慧能带来稳妥与成功。无论是面对掌权者的怒气，还是衡量一国之君的品格，平心静气、有分寸的智慧都远胜愚昧与狂妄。",
+      "summary_en": "This chapter contrasts the outcomes of wisdom and folly in everyday work, speech, and leadership, showing that even a little folly can ruin wisdom and honor. Through vivid images—such as inverted authority, hazardous labor, a dull axe, and reckless talk—the Teacher emphasizes the value of calm restraint, preparation, and practical skill. Whether responding to an angry ruler or assessing the character of a nation's leaders, measured wisdom proves far better than folly and excess.",
+      "context_zh": "这是《传道书》后半段的智慧箴言单元，由传道者继续以一系列简短观察对比智慧与愚昧。本章聚焦现实中的职场处事、公共言语以及掌权者的品格。",
+      "context_en": "In the latter part of Ecclesiastes, the Teacher gathers a series of concise proverbs observing life under the sun. Here, he turns to practical conduct—especially in workplaces, public speech, and positions of authority.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "用磨利钝斧这一日常比喻点明全章的核心：蛮干只会徒耗力气，提前预备与运用智慧才能真正助人成功。",
+      "key_verse_note_en": "Using the everyday image of sharpening a dull axe, this verse captures the chapter's heart: brute force wastes strength, whereas preparation and practical skill bring success.",
+      "briefing_intro_zh": "欢迎来到传道书第十章。这一章像一本接地气的职场与处世笔记，传道者用死苍蝇、钝斧头和飞鸟传信等鲜活比喻，提醒我们在现实生活中留意一点点愚昧的破坏力。让我们静下心来，一起听听其中的智慧。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter ten. Reading like a practical field guide to work, speech, and leadership, the Teacher uses vivid images—dead flies, a dull axe, and birds carrying rumors—to show how costly a little folly can be. Let's listen closely for what true wisdom looks like.",
+      "briefing_takeaway_zh": "听完这一章，也许我们可以暂停片刻：今天手边有没有那把需要磨利的斧头？愿我们在言语上多一分温柔节制，用智慧代替蛮干，稳稳走好每一步。",
+      "briefing_takeaway_en": "As you reflect on this chapter, ask yourself whether there is a dull axe in your life that needs sharpening today. With calm restraint, careful words, and thoughtful preparation, wisdom guards us from costly missteps.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "智慧人的心居右",
+          "modern_phrase": "智者的心引导他走正路",
+          "bsb_phrase": "A wise man’s heart inclines to the right",
+          "original_term": "יָמִין (yamin) — right side, signifying skill and the right path",
+          "explanation_zh": "和合本直译为“居右”，现代读者容易感到抽象难解。在希伯来文化中，“右边”象征正确、稳妥与灵巧；现代译本意译为“引导他走正路”，更清晰地传达出智慧指引方向的本意。",
+          "explanation_en": "The 1919 CUV renders the idiom literally as 'dwells on the right,' which can puzzle modern Chinese readers. In Hebrew thought, the right side signifies skill and the proper path, so the modern Chinese rendering clearly unpacks the directional metaphor that BSB keeps as 'inclines to the right.'"
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "但得智慧指教，便有益处",
+          "modern_phrase": "但智慧能助人成功",
+          "bsb_phrase": "but skill produces success",
+          "original_term": "חָכְמָה (chokhmah) — practical wisdom and skill",
+          "explanation_zh": "和合本译作“得智慧指教，便有益处”，语气偏泛且略带文言色彩。结合上下文磨利斧头的比喻，现代中英文译本都更精准地呈现了希伯来文关于智慧与技巧能促成实际成功的含义。",
+          "explanation_en": "The 1919 CUV's phrasing sounds somewhat general and dated. Both the modern Chinese rendering and BSB ('skill produces success') better capture the practical Hebrew sense of chokhmah tied to the sharpening-an-axe metaphor."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "勇敢前行，珍惜青春",
+      "title_en": "Wise Action and the Joy of Youth",
+      "summary_zh": "传道者劝勉人在充满不确定性的世界里，不要因等待完美时机而犹豫不前，而要像聪明的投资者和勤劳的农夫一样分散风险、早晚撒种，将结果交托给那位作为测不透的上帝。随后，他赞美阳光与生命的美好，提醒人尤其在年轻时要放下烦恼、欢畅度日，同时铭记青春转瞬即逝，且上帝必审判人所行的一切。",
+      "summary_en": "The Teacher urges wise action despite life's uncertainties, encouraging listeners to invest broadly and sow diligently morning and evening rather than waiting for perfect weather, trusting God whose work remains mysterious. He then celebrates the sweetness of light and life, calling young people to rejoice and cast off sorrow while remembering both the brevity of youth and God's coming judgment.",
+      "context_zh": "本章位于传道书接近尾声处，说话者仍是传道者。在反复剖析生活中的虚空与无常后，他在此给出关于如何在不确定中积极行动、享受当下与敬畏上帝的实际智慧。",
+      "context_en": "Placed near the close of Ecclesiastes, the Teacher continues speaking as the book moves toward its conclusion. Having explored life's unpredictability, he offers practical wisdom on acting courageously, enjoying the present, and remaining accountable to God.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这一节将本章乃至全书的两个核心呼召结合在一起：在上帝所赐的青春岁月里尽情喜乐，同时带着敬畏切记上帝必照人所行的一切审判人。",
+      "key_verse_note_en": "This verse holds together two defining themes of the chapter and the book: freely enjoying the gift of youth while living responsibly in light of God's coming judgment.",
+      "briefing_intro_zh": "欢迎来到传道书第十一章。面对充满未知的世界，我们很容易因为担心风险而犹豫不前。在这一章里，传道者用撒种、投资和青春的画面，提醒我们勇敢行动，同时在上帝所赐的每一天里欢喜度日。",
+      "briefing_intro_en": "Welcome to Ecclesiastes chapter eleven. When the future feels unpredictable, it is easy to hesitate out of fear. In this chapter, the Teacher uses vivid images of investing, sowing seed, and youth to urge wise action, trust in God, and genuine joy today.",
+      "briefing_takeaway_zh": "我们无法掌控明天的风雨，却能决定今天是否忠心撒种。愿你在这一天放下多余的忧虑，珍惜眼前的阳光与生命，在上帝面前带着智慧和喜乐前行。",
+      "briefing_takeaway_en": "We cannot control every cloud or predict tomorrow, yet we can sow faithfully today. Lay aside needless worry, enjoy the gift of light, and walk with wisdom and joy before God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "分给七人，或分给八人",
+          "modern_phrase": "把你的投资分成七份，甚至八份",
+          "bsb_phrase": "Divide your portion among seven, or even eight",
+          "original_term": "חֵלֶק (cheleq) — portion, share",
+          "explanation_zh": "希伯来原文只说将一份份产业“分给七，甚至八”，并未限定对象必须是人。1919和合本译作“七人”“八人”容易让人仅理解为施舍周济，而现代译本与BSB更清晰地传达出分散资源与投资以应对未知灾难的智慧。",
+          "explanation_en": "The Hebrew text speaks of dividing a portion among seven or even eight without explicitly limiting the recipients to people. While 1919 CUV makes it sound strictly like charity, modern Chinese and BSB bring out the broader wisdom of diversifying resources against unforeseen disaster."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "从肉体克去邪恶",
+          "modern_phrase": "肉体的痛苦",
+          "bsb_phrase": "cast off pain from your body",
+          "original_term": "רָעָה (ra'ah) — harm, trouble, pain, or evil",
+          "explanation_zh": "希伯来词 ra'ah 既可指道德上的“邪恶”，也可指身体或处境上的“痛苦与灾祸”。和合本译作“邪恶”易让人误以为单纯劝人戒除罪行，现代译本与BSB结合前半句“愁烦”的平行结构，更准确地表达出除去身心痛苦、珍惜青春的原意。",
+          "explanation_en": "The Hebrew word ra'ah can denote moral evil or physical harm, pain, and trouble. Whereas 1919 CUV's rendering of evil sounds purely like a warning against sin, modern Chinese and BSB preserve the parallelism with sorrow, clarifying the call to cast off bodily pain and distress."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "趁年轻记念创造主",
+      "title_en": "Remember Your Creator in Youth",
+      "summary_zh": "本章是《传道书》的结尾，先以一首富有画面感的诗歌描绘衰老与死亡的来临，劝勉人在年轻时就记念创造主。第八节再次以“虚空的虚空”总结传道者全书的感叹。最后编者补充结语，肯定传道者的智慧教导，并指出全书的中心结论：敬畏上帝、遵守祂的诫命，因为上帝必审问人一切善恶与隐秘的事。",
+      "summary_en": "The closing chapter of Ecclesiastes opens with a vivid poem picturing old age and death, urging readers to remember their Creator in youth. After repeating the book's refrain that everything is futile, an editor adds a final epilogue commending the Teacher's wisdom and warning against endless, wearying study. The book concludes with its enduring summary: fear God and keep His commandments, for He will judge every deed, including what is hidden.",
+      "context_zh": "本章是《传道书》的最后一章，延续前章对年轻人的劝勉（12:1-7），并在第8节收束传道者整篇讲论，随后由编者在第9至14节作出总结与忠告。",
+      "context_en": "This is the final chapter of Ecclesiastes, continuing the exhortation to the young (12:1-7) and closing the Teacher's discourse at verse 8. Verses 9-14 form the editor's concluding epilogue reflecting on the Teacher's work.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "这两节为全书画下句号，把传道者关于人生短暂与虚空的探索，归结为敬畏上帝、谨守诫命，以及在终极审问面前活出真实的责任。",
+      "key_verse_note_en": "These closing verses anchor the entire book, turning the Teacher's reflections on brevity and futility toward reverent obedience and accountability before God's judgment.",
+      "briefing_intro_zh": "欢迎来到传道书最后一章。传道者用生动的诗歌，劝我们在年轻时就记念创造主，趁岁月未老前把握人生。随后全书以真诚的结语收尾，指出生命的根本。请静心聆听。",
+      "briefing_intro_en": "Welcome to the final chapter of Ecclesiastes. In a vivid poem on aging, the Teacher urges us to remember our Creator while we are still young. Then the book closes with a clear, grounding conclusion about what truly matters in life. Take a quiet moment and listen.",
+      "briefing_takeaway_zh": "人生虽短暂易逝，却并非毫无方向。愿我们记住今天的结语：敬畏上帝，遵守祂的诫命，因为这才是人真正的本分，也能在每个阶段带来平安。",
+      "briefing_takeaway_en": "Life passes quickly, yet it is not without direction. Carry this closing truth with you today: reverence God and follow His ways, knowing that every deed matters before the One who sees it all.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "推磨的稀少就止息",
+          "modern_phrase": "牙齿稀少，无法咀嚼",
+          "bsb_phrase": "when those grinding cease because they are few",
+          "original_term": "טֹחֲנוֹת (tochanoth) — women grinding grain, metaphor for teeth",
+          "explanation_zh": "1919年和合本直译希伯来语“推磨的”，保留了古老比喻但容易让现代读者费解；BSB同样保留了研磨的意象，而新译本（cmncbs）直接揭示出这句诗是在描写年老时牙齿脱落、难以咀嚼的生理变化。",
+          "explanation_en": "The 1919 CUV and the BSB preserve the literal Hebrew image of grinders, which can sound obscure to modern ears. Modern Chinese (cmncbs) clarifies the poetic metaphor directly by explaining that it describes aging teeth too few to chew."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "会中之师的言语",
+          "modern_phrase": "他们收集的箴言",
+          "bsb_phrase": "the anthologies of the masters",
+          "original_term": "בַּעֲלֵי אֲסֻפּוֹת (ba'alei asuppoth) — masters of collections / collected sayings",
+          "explanation_zh": "1919年和合本将希伯来词组按“聚会”的意思译为“会中之师”，表达较古奥；BSB与新译本（cmncbs）依据词义指明这里说的是智者汇编而成的箴言选集，与上下文“收集和编写箴言”的语境更贴合。",
+          "explanation_en": "The 1919 CUV rendered the rare Hebrew phrase as 'teachers in the assembly,' which sounds archaic and less connected to the previous verses. Both the BSB and cmncbs clarify that it refers to curated collections of wise sayings assembled by masters."
+        }
+      ]
+    }
+  }
+}

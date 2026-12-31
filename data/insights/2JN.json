@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "book_id": "2JN",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "真实的基督徒之爱与真理密不可分：信徒应当在基督的教导中彼此相爱，同时坚定拒绝为否认耶稣道成肉身的假教师背书。",
+    "big_idea_en": "True Christian love is inseparable from truth: believers must love one another in Christ's teaching while refusing to endorse false teachers who deny he came in the flesh.",
+    "author_date_zh": "传统认为作者是使徒约翰，他在信中自称“长老”（第1节）；也有部分学者提出可能是另一位同名的早期教会领袖。本信大致成书于主后85至95年，很可能紧随《约翰一书》之后写于以弗所。",
+    "author_date_en": "Traditionally attributed to the apostle John, who identifies himself as 'the elder' (v. 1), though some scholars propose another early Christian leader named John. It was likely written from Ephesus in the late first century (c. AD 85–95), shortly after 1 John.",
+    "setting_zh": "收信人被称为“蒙拣选的夫人和她的儿女”，虽也有可能指一位名叫基利亚（Kyria）的信徒和她的家人，但更可能是对小亚细亚某一地方教会及其会友的形象称呼（参《彼得前书》5:13）。当时，受早期幻影说（Docetism）影响的假教师在各地巡回活动，否认耶稣基督曾带着真实的肉身来到世上，甚至导致部分会友分裂出去。约翰写信稳固这间教会，劝勉他们持守使徒所传的真道，避免在接待与资助上与谬误有份。",
+    "setting_en": "Addressed to 'the chosen lady and her children'—likely a figurative reference to a local church in Asia Minor and its members (compare 1 Peter 5:13), though possibly a devout woman named Kyria and her household. Traveling false teachers influenced by early Docetism were spreading across the region, denying that Jesus Christ came in a real, physical human body, and some members had already broken away. John writes to steady this congregation so they hold firm to the apostolic message and avoid aiding deceivers.",
+    "literary_guide_zh": "《约翰二书》全卷仅十三节，是新约中最短的书卷，在古代刚好可以写在一张蒲草纸上。它遵循经典的古代书信结构（问安、正文、道别），将《约翰一书》的神学原则具体应用到“是否接待巡回教师”的牧养处境中。建议一口气通读全书，留意“真理”“爱”“命令”“遵行”与“教导”等反复出现的核心词；同时结合古代接待制度来理解第10至11节的严厉警告——它禁止的是为传播异端者提供正式背书与支持，好让基督徒的爱始终扎根于真理之中。",
+    "literary_guide_en": "At just thirteen verses, 2 John is the shortest book in the New Testament and would have fit easily on a single sheet of papyrus. It follows the classic ancient letter form—greeting, body, and brief farewell—to apply the broader principles of 1 John to a concrete pastoral dilemma concerning hospitality for traveling teachers. Read it in one sitting and trace its tightly woven keywords: truth, love, command, walking/living, and teaching. Notice especially how the strict warning in verses 10–11 addresses ancient hospitality and official endorsement of heresy rather than forbidding ordinary human kindness, keeping Christian love anchored in faithfulness to Christ.",
+    "why_modern_helps_zh": "和合本（1919）以庄重凝练的文字陪伴了几代华人信徒读过这封短笺，其经典表达令人倍感亲切。同时，对读当代中文译本（cmncbs）与英语标准译本（BSB），能更清晰地显出信中几处关键的修辞与文化含义：例如第9节论到假教师“越过”或偏离基督的教导时，现代译法更能呼应当时自诩“更进步”的异端思潮；第10至11节关于接待与问安的表述，在现代译文中更能准确呈现“欢迎并正式支持其事工”的古代背景，避免被误读为日常寒暄。此外，流畅的现代段落与句式也让“真理”“爱”与“命令”之间环环相扣的逻辑一目了然。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) preserves the quiet solemnity and warmth of John's short letter in phrasing cherished by generations. Reading it alongside the Chinese Contemporary Bible (cmncbs) and the Berean Standard Bible (BSB) brings fresh clarity to several rhetorical and cultural nuances. In verse 9, modern phrasing illuminates John's sharp irony toward teachers claiming to go beyond or advance past the apostolic teaching of Christ. In verses 10–11, clearer rendering of welcoming and greeting a deceiver helps modern readers hear the issue of ancient hospitality and formal endorsement rather than casual politeness. Clean modern paragraphing also makes the logical chain binding truth, love, and obedience easy to follow at a glance.",
+    "outline": [
+      {
+        "range": "1:1–3",
+        "title_zh": "在真理与爱中的问候",
+        "title_en": "Greeting in Truth and Love"
+      },
+      {
+        "range": "1:4–6",
+        "title_zh": "遵行真理、彼此相爱",
+        "title_en": "Walk in Truth and Love One Another"
+      },
+      {
+        "range": "1:7–11",
+        "title_zh": "提防迷惑人的假教师，持守基督的教导",
+        "title_en": "Guard Against Deceivers and Hold to Christ's Teaching"
+      },
+      {
+        "range": "1:12–13",
+        "title_zh": "期盼面谈与最后问安",
+        "title_en": "Hopeful Visit and Final Greetings"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "真理与爱并行不悖",
+        "en": "Truth and Love Held Together"
+      },
+      {
+        "zh": "在神的命令中行事为人",
+        "en": "Walking in God's Commandments"
+      },
+      {
+        "zh": "道成肉身的真实性",
+        "en": "The Reality of the Incarnation"
+      },
+      {
+        "zh": "属灵分辨与有原则的接待",
+        "en": "Discernment and Wise Hospitality"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "在真理与爱中持守",
+      "title_en": "Walking in Truth and Love",
+      "summary_zh": "长老写信给蒙拣选的女士和她的儿女，为他们遵行真理感到欣慰，并劝勉他们彼此相爱、遵行上帝的命令。面对否认耶稣基督降世为人的骗子和敌基督者，他警告信徒谨慎持守基督的教导，不要接待或问候传讲错谬教导的人，免得同流合污。最后，他盼望能亲自前来当面畅谈，使喜乐满溢。",
+      "summary_en": "The elder writes to the chosen lady and her children, rejoicing that some walk in the truth and urging them to love one another by obeying God's commandments. Warning against deceivers and antichrists who deny that Jesus Christ came in the flesh, he calls believers to remain in Christ's teaching and refuse hospitality or greetings to false teachers. He closes by expressing his hope to visit soon and speak face to face so that their joy may be complete.",
+      "context_zh": "这是约翰二书的唯一一章，由自称长老的作者写给蒙拣选的女士和她的儿女，一般认为这指某间地方教会及其中信徒。信中强调在真理与爱中生活，同时提防假教师的迷惑。",
+      "context_en": "This is the only chapter of 2 John, written by the author who calls himself the elder to the chosen lady and her children, likely a local church and its believers. The letter emphasizes living in truth and love while guarding against false teachers.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这节经文把爱与顺服紧密相连：基督徒的爱不是空洞的情感，而是照着从起初就听到的命令，在日常生活中活出真理与顺服。",
+      "key_verse_note_en": "This verse anchors Christian love in obedience: true love is not merely a feeling, but actively walking according to the commandments received from the beginning.",
+      "briefing_intro_zh": "欢迎聆听约翰二书。这是一封简短却有力的书信。长老劝勉信徒在真理里彼此相爱，也提醒大家提防否认基督降世为人的骗子。在爱与真理之间，我们该如何拿捏分寸？让我们静心聆听。",
+      "briefing_intro_en": "Welcome to Second John, a brief but urgent letter from the elder to a chosen church community. He rejoices to see believers walking in the truth and calls them to love one another, while warning sharply against deceivers who distort who Christ is. Let's listen in.",
+      "briefing_takeaway_zh": "真理与爱从不冲突。真正的爱不对错谬妥协，真正的真理也总带来顺服与温暖。愿我们在日常生活中既彼此相爱，又坚定持守基督的教导。",
+      "briefing_takeaway_en": "Truth and love are never rivals. Real love refuses to compromise with falsehood, and real truth always leads to obedience. May we love one another deeply while remaining firmly anchored in the teaching of Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "我诚心所爱的",
+          "modern_phrase": "我本着真理所爱的",
+          "bsb_phrase": "whom I love in the truth",
+          "original_term": "ἐν ἀληθείᾳ (en alētheia) — in the truth",
+          "explanation_zh": "和合本将此处译为诚心，虽然表达了真挚的情感，却淡化了原文在真理里的含义。现代译本和BSB直译为真理，更清楚地呼应了第1至4节反复出现的主题词，说明基督徒之间的爱建立在共同持守基督的真理之上。",
+          "explanation_en": "The 1919 CUV translates this phrase as 'sincerely,' which is warm yet obscures the repeated key word 'truth' running through verses 1 to 4. Both cmncbs and BSB preserve 'in the truth,' clarifying that this love is anchored in shared faithfulness to the truth about Christ."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "越过基督的教训不常守着的",
+          "modern_phrase": "偏离基督教导的人",
+          "bsb_phrase": "runs ahead without remaining in the teaching of Christ",
+          "original_term": "προάγω (proagō) — go ahead / beyond; διδαχή (didachē) — teaching",
+          "explanation_zh": "在现代汉语中，和合本的教训容易让人误解为责备或惨痛的经验，而越过不常守着也显得有些拗口。现代译本的偏离基督教导既准确传达了教导的本意，也与BSB描绘的跑得太超前而不留在教导里相互映照。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term '教训' often carries the sense of a scolding or harsh lesson rather than instruction. Modern phrasing ('teaching' / '教导') clarifies the meaning, while BSB preserves the vivid image of running ahead and straying from what Christ taught."
+        }
+      ]
+    }
+  }
+}

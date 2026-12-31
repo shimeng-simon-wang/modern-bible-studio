@@ -1,0 +1,586 @@
+{
+  "version": 2,
+  "book_id": "ZEC",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "在圣殿尚待重建的灰暗岁月里，上帝借着异象与应许坚固祂归回的子民，呼召他们以真实的悔改和公义回应祂永不改变的爱，并仰望那位终必降临、统管万国的弥赛亚君王。",
+    "big_idea_en": "Amid the discouragement of a half-built Temple, God strengthens his returning people with visions and promises, calling them to genuine repentance and justice while pointing ahead to the coming Messianic King who will reign over all the earth.",
+    "author_date_zh": "撒迦利亚（比利家的儿子，易多的孙子），兼具祭司与先知双重身份（参拉5:1；6:14；尼12:1、4、16）。书卷本身未明言执笔人，但一般认为由先知本人记录其信息。前半部记有日期的谕言宣讲于公元前520至518年波斯王大流士一世执政初期，与哈该同期；后半部未标日期的默示（9至14章）一般认为成于公元前515年圣殿落成后的晚年事奉时期。",
+    "author_date_en": "Zechariah, son of Berekiah and grandson of Iddo, served as both priest and prophet in Jerusalem (see Ezra 5:1; 6:14; Neh 12:1, 4, 16). Though the book is silent about its writer, Zechariah likely recorded his own sermons and visions. The dated prophecies in chapters 1–8 span 520–518 BC during the reign of Persian king Darius I, alongside Haggai, while the undated oracles of chapters 9–14 likely come from the later years of his ministry after the Temple was completed in 515 BC.",
+    "setting_zh": "公元前538年波斯王古列下诏准许被掳的犹太人归回耶路撒冷后，百姓虽奠定了新圣殿的根基，却因邻邦阻挠、经济困顿与属灵麻木而停工近二十年。公元前520年底，上帝兴起哈该催促百姓复工建殿，又差遣撒迦利亚呼吁他们在心灵上彻底回转，在彼此相待的事上行公义、施怜悯。圣殿最终于公元前515年3月完工，但先知的目光并未止步于眼前，而是望向公义和平的弥赛亚国度与万国归主的那一日。",
+    "setting_en": "After Persian king Cyrus issued his 538 BC decree allowing Jewish exiles to return to Jerusalem, the first returnees laid the Temple foundation but soon abandoned the work for nearly two decades amid neighboring opposition, economic hardship, and spiritual apathy. In late 520 BC, God raised up Haggai to reignite the physical rebuilding and Zechariah to complement it by calling the people to deep spiritual renewal and covenant justice. Though the Temple was completed in March 515 BC, Zechariah looked far beyond stone and timber toward the messianic age when the Lord would dwell in Jerusalem and nations would seek him there.",
+    "literary_guide_zh": "撒迦利亚书融合了劝勉性的先知讲论、象征丰富的夜间异象与雄浑的末世诗歌，结构清晰地分为两大板块。前半部（1至8章）以呼召悔改开篇，接着展开八个彼此呼应的夜间异象（1:7至6:15），借着骑马者、金灯台、飞行的书卷与量绳等意象传达上帝同在、洁净与重建的应许，再以关于禁食与公义的教导收束（7至8章）。后半部（9至14章）由两段“默示”组成，体裁转为气势恢宏的诗歌与启示文学，描绘那位谦和骑驴进城的君王、被刺伤的牧者，以及耶和华最终战胜列国、作王统管全地的日子。阅读时宜先把握每段异象的核心信息，不必过度拘泥于细枝末节，同时可留意新约作者如何频频引用本书来阐明基督的受难与荣耀。",
+    "literary_guide_en": "Zechariah weaves together exhortatory preaching, vivid apocalyptic night visions, and soaring eschatological poetry across two distinct halves. Part one (chapters 1–8) opens with a call to repentance, unfolds eight symmetrical night visions (1:7–6:15)—featuring horsemen, a golden lampstand, a flying scroll, and a measuring line—to assure Judah of God’s presence, cleansing, and rebuilding plan, and concludes with answers about fasting and true justice (chapters 7–8). Part two (chapters 9–14) comprises two sweeping oracles that shift toward poetic and apocalyptic imagery, depicting a humble king riding on a donkey, a pierced shepherd, and the final day when the Lord triumphs over the nations and reigns over all the earth. Read the night visions for their central theological message rather than decoding every minor detail, and notice how frequently the New Testament echoes Zechariah to interpret the mission and passion of Christ.",
+    "why_modern_helps_zh": "一九一九年《和合本》以典雅庄重的笔触陪伴了华人教会逾一个世纪，在撒迦利亚书中尤其留下了诸多脍炙人口的弥赛亚应许经文。不过，本书充满了层层叠叠的异象意象、频繁的说话者转换、希伯来语谐音与复杂的诗歌平行结构，早期的句式有时会让当代读者在理清脉络时稍感吃力。将自然流畅的《当代译本》（cmncbs）与贴近原文的《庇哩亚标准译本》（BSB）并读，能够更清晰地分辨每个异象中的对话层次，凸显先知斥责虚伪宗教仪式的修辞力度，并呈现末世诗歌的节奏与盼望，与我们珍视的《和合本》相映成趣、相得益彰。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has served Chinese-speaking believers with dignity and beauty for over a century, giving classic phrasing to many of Zechariah’s beloved messianic promises. Yet the book’s dense night visions, rapid shifts in speaker, subtle Hebrew wordplay, and layered poetic parallelism can challenge modern readers navigating older phrasing. Reading the contemporary, idiomatic Chinese Contemporary Bible (cmncbs) alongside the crisp, faithful Berean Standard Bible (BSB) clarifies who is speaking in each vision, sharpens the prophetic rhetoric against empty ritual, and brings the rhythm and hope of the final oracles to life—enriching rather than replacing the cherished CUV.",
+    "outline": [
+      {
+        "range": "1:1–6",
+        "title_zh": "呼召悔改回转",
+        "title_en": "A Call to Repent and Return"
+      },
+      {
+        "range": "1:7–6:15",
+        "title_zh": "八个夜间异象与加冕记号",
+        "title_en": "Eight Night Visions and the Crowning Sign"
+      },
+      {
+        "range": "7:1–8:23",
+        "title_zh": "真诚的敬拜、公义与复兴应许",
+        "title_en": "True Worship, Justice, and Promises of Restoration"
+      },
+      {
+        "range": "9:1–11:17",
+        "title_zh": "第一个默示：谦和的君王与牧者",
+        "title_en": "First Oracle: The Humble King and the Shepherd"
+      },
+      {
+        "range": "12:1–14:21",
+        "title_zh": "第二个默示：终末的洁净与耶和华作王",
+        "title_en": "Second Oracle: Final Cleansing and the Lord as King"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "真实的悔改与属灵更新",
+        "en": "Genuine Repentance and Spiritual Renewal"
+      },
+      {
+        "zh": "圣殿重建与上帝永不离弃的同在",
+        "en": "Temple Restoration and God’s Abiding Presence"
+      },
+      {
+        "zh": "圣约公义与怜悯弱势群体",
+        "en": "Covenant Justice and Mercy for the Vulnerable"
+      },
+      {
+        "zh": "谦卑受苦却荣耀统管的弥赛亚君王",
+        "en": "The Humble, Pierced, and Reigning Messiah"
+      },
+      {
+        "zh": "万国归向耶和华与终末和平",
+        "en": "The Nations Seeking the Lord and Final Peace"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "呼召悔改与重建异象",
+      "title_en": "Call to Return and Visions of Hope",
+      "summary_zh": "大流士执政第二年，上帝借着先知撒迦利亚呼召百姓归向祂，不要重蹈祖先忽略先知警戒的覆辙。三个月后，撒迦利亚在夜间领受两个异象：巡视全地的骑士引出耶和华怜悯耶路撒冷、应许重建圣殿与恢复繁荣的安慰；随后出现的四个角与四个工匠，则宣告曾经驱散犹大的列国终将受制与败落。",
+      "summary_en": "In the second year of King Darius, God speaks through Zechariah to call the people back to Himself, warning them not to ignore His word as their ancestors did. Three months later, Zechariah receives two night visions: riders patrolling the earth lead to God's comforting promise to show mercy to Jerusalem and rebuild His house, while four horns and four craftsmen symbolize the defeat of the nations that scattered Judah.",
+      "context_zh": "本章是《撒迦利亚书》的开篇，背景在波斯帝国早期大流士执政第二年。耶和华透过先知撒迦利亚向百姓传达信息，并在夜间借着一位与先知对话的天使揭示异象的含义。",
+      "context_en": "This opening chapter of Zechariah is set in the second year of King Darius during the early Persian Empire. The LORD speaks through the prophet Zechariah and reveals night visions explained by an angel speaking with him.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "全书的核心呼召在此奠定：悔改不是沉重的定罪，而是转身归向那位主动等候、乐意重新回到子民身边的万军之耶和华。",
+      "key_verse_note_en": "This verse sets the tone for the entire book: repentance is not mere guilt, but a turning back to the LORD of Hosts, who eagerly promises to return to His people.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第一章。在漫长的等待中，百姓或许以为上帝已经发怒远离。今天，上帝先温柔呼召他们归向自己，再用两个夜间异象宣告祂仍眷顾耶路撒冷。请静下心，一起聆听。",
+      "briefing_intro_en": "Welcome to Zechariah chapter one. After seventy years of God's anger, the people may wonder if mercy will ever come. Here, the LORD opens with a tender call to return to Him, followed by two night visions promising that Jerusalem is not forgotten. Listen closely.",
+      "briefing_takeaway_zh": "就算世界看起来风平浪静、令人灰心，上帝的目光仍旧巡视全地。只要你愿意转身归向祂，祂必带着仁慈与安慰回到你身边。",
+      "briefing_takeaway_en": "Even when the world seems quietly indifferent, God is still watching over the earth. Whenever we turn back to Him, He meets us with kindness, comfort, and renewed mercy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "在遍地走来走去的",
+          "modern_phrase": "巡视大地的",
+          "bsb_phrase": "to patrol the earth",
+          "original_term": "לְהִתְהַלֵּךְ (lehithallek) — to go about on official patrol",
+          "explanation_zh": "1919年和合本按希伯来文字面译为“走来走去”，忠实古朴，但现代读者容易觉得漫无目的。cmncbs译为“巡视大地”，与BSB的“patrol”相呼应，清晰呈现出他们奉命察看全地的使者身份。",
+          "explanation_en": "The 1919 CUV faithfully follows the literal Hebrew verb, though in modern Chinese it can sound aimless. Both cmncbs ('patrol the earth') and BSB clarify that these riders are royal scouts sent on an official inspection mission."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "我为耶路撒冷为锡安，心里极其火热",
+          "modern_phrase": "我笃爱耶路撒冷和锡安",
+          "bsb_phrase": "I am very jealous for Jerusalem and Zion",
+          "original_term": "קִנְאָה (qin'ah) — fierce, loyal covenant love",
+          "explanation_zh": "希伯来文表达的是强烈而专一的盟约之爱；和合本“心里极其火热”颇具画面感，但对今天的读者来说含义略显笼统。cmncbs用“笃爱”点出上帝深厚专一的爱，结合BSB保留的“jealous”（热切守护），让这份感情更加立体清楚。",
+          "explanation_en": "The Hebrew conveys intense, fiercely protective covenant devotion. While the 1919 CUV rendering ('extremely fervent in heart') is vivid, it feels vague in contemporary Chinese; cmncbs ('deeply love') paired with BSB ('very jealous') clearly shows God's steadfast love for His people."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "火墙环绕与归回锡安",
+      "title_en": "Wall of Fire and Call to Return",
+      "summary_zh": "先知在异象中看见有人拿准绳丈量耶路撒冷，天使却宣告这座城将来必如无墙的村庄般人畜繁盛，因为耶和华要亲自作环绕全城的火墙与城中的荣耀。接着，耶和华呼唤分散在北方的被掳之民逃离巴比伦、回归锡安，并应许惩罚掳掠他们的列国，因为伤害百姓就是触碰祂眼中的瞳仁。最后，祂呼吁锡安高声欢唱、世人肃静敬畏，宣告祂必再次拣选耶路撒冷、亲自住在子民中间，吸引万国归向祂。",
+      "summary_en": "In a vision, Zechariah sees a man measuring Jerusalem, yet an angel announces that the city will overflow without walls because the LORD Himself will be a wall of fire around it and the glory within it. God then urges His scattered exiles to flee Babylon and return to Zion, promising to judge the nations that plundered them because harming His people is like touching the apple of His eye. The chapter closes with a call to joyful song and reverent silence as the LORD prepares to dwell in Jerusalem, draw many nations to Himself, and reclaim Judah as His own.",
+      "context_zh": "撒迦利亚书第二章记述了先知的第三个异象，镜头从前两个异象的宇宙与列国聚焦到耶路撒冷这座城。全章以先知的第一人称叙述展开，借着天使的对话传达万军之耶和华对被掳归回之民的应许。",
+      "context_en": "Zechariah chapter 2 records the prophet’s third vision, narrowing the lens from the cosmos and the nations directly to the city of Jerusalem. Narrated in the first person by Zechariah, it relays conversations among angels and promises spoken by the LORD of Hosts to His exiled people.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "这节经文道出了整座耶路撒冷真正的保障：在人看来没有城墙是危险的，但耶和华亲自成为环绕的火墙与内在的荣耀，超越一切人手筑起的防御。",
+      "key_verse_note_en": "This verse reveals Jerusalem’s true security: though a wall-less city looks vulnerable, the LORD Himself promises to be both its fiery shield outside and its radiant glory within.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第二章。一座没有城墙的城市要靠什么守卫呢？在这个异象里，神亲自给出了震撼的答案，也向流散在外的百姓发出呼唤。让我们放松心情，一起聆听。",
+      "briefing_intro_en": "Welcome to Zechariah chapter two. Imagine a city overflowing with life yet completely without walls—how could it ever stay safe? In this vision, God gives a breathtaking answer and calls His scattered people home. Take a quiet moment and listen to His promise.",
+      "briefing_takeaway_zh": "听完这一章，愿你记住神坚定的守护。祂看顾百姓如同眼中的瞳仁，亲自成为环绕我们的火墙。你不必独自防备风暴，安心在祂的同在里歇息吧。",
+      "briefing_takeaway_en": "As this chapter settles in, remember how fiercely God guards His people. You are as precious as the apple of His eye, surrounded by His presence. Rest in His protection today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "四围的火城",
+          "modern_phrase": "一堵火墙环绕",
+          "bsb_phrase": "a wall of fire around it",
+          "original_term": "חֹמַת אֵשׁ (chomat esh) — wall of fire",
+          "explanation_zh": "1919年和合本将希伯来文「火墙」译作「火城」，在现代语境中容易让人误以为整座城市是一座着火的城。现代中文译本与BSB忠实还原为「火墙环绕」，恰好呼应第4节「没有城墙」的描述，清楚展现耶和华要亲自替代砖石城墙、保护子民的画面。",
+          "explanation_en": "The 1919 CUV rendered the Hebrew phrase meaning wall of fire as 火城 (fiery city), which can obscure the defensive metaphor for modern readers. Both cmncbs and BSB restore wall of fire, directly answering verse 4’s picture of a city without walls and highlighting God Himself as Jerusalem’s protective barrier."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "作他圣地的分",
+          "modern_phrase": "作祂圣地的产业",
+          "bsb_phrase": "as His portion in the Holy Land",
+          "original_term": "חֵלֶק (cheleq) — allotted portion, inheritance",
+          "explanation_zh": "和合本沿用古典单字「分」（读作fèn）表示份额或归属，当代读者很容易感到晦涩或产生误解。现代中文译本改译为「产业」，配合BSB的“His portion”，精准传达了圣经中神将子民视为自己珍贵产业的立约关系。",
+          "explanation_en": "The 1919 CUV uses the archaic single-character noun 分 (fèn, share) to translate the covenant idea of inheritance, which feels opaque to many contemporary Chinese readers. Modern Chinese’s 产业 (inheritance/possession), alongside BSB’s “His portion,” immediately conveys Judah’s treasured standing as belonging to the LORD."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "除罪洁净的大祭司",
+      "title_en": "Joshua Cleansed in the Heavenly Court",
+      "summary_zh": "先知看见天上法庭的异象：大祭司约书亚身穿污秽的衣服站在耶和华的天使面前，撒旦站在他的右边控诉他。耶和华亲自斥责撒旦，天使吩咐人为约书亚脱去污秽衣服、穿上华美的衣服，先知又请求给他戴上洁净的礼冠，象征神已除掉他的罪孽。接着，耶和华的天使告诫约书亚谨守神的道，并应许将兴起仆人大卫的苗裔，在一天之内除掉这地的罪，使人们安享和平。",
+      "summary_en": "In a heavenly courtroom vision, Joshua the high priest stands in filthy garments before the angel of the LORD while Satan stands at his right hand to accuse him. The LORD rebukes Satan, the angel orders Joshua's filthy clothes removed and replaced with splendid robes to signify the removal of his iniquity, and the prophet asks that a clean turban be placed on his head. The angel then charges Joshua to walk in God's ways and promises the coming of God's servant, the Branch, who marks a day when the land's iniquity is removed and neighbors sit in peace under vine and fig tree.",
+      "context_zh": "撒迦利亚在本章记录了一个天上法庭的异象，聚焦于从巴比伦归回犹大、参与重建耶路撒冷圣殿的大祭司约书亚。由先知叙述所见，呈现控诉者撒旦、耶和华的使者与耶和华之间的对话和宣判。",
+      "context_en": "This chapter records Zechariah's vision of a heavenly courtroom, focusing on Joshua the high priest, who returned from exile in Babylon and partnered in rebuilding the Jerusalem Temple. The prophet narrates the exchange among Satan the accuser, the angel of the LORD, and the LORD Himself.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "脱去污秽衣服、穿上华美衣服，生动地宣告了神亲自除掉约书亚的罪孽，恢复他侍奉的地位。",
+      "key_verse_note_en": "Replacing filthy garments with splendid robes vividly enacts God's removal of Joshua's iniquity and the restoration of his priestly standing.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第三章。这一章带我们进入天上的法庭，大祭司约书亚身穿污秽的衣服站在天使面前，控告者就在一旁指责他。听的时候，请留意神如何亲自为他辩护，并除掉他的罪，使他重新洁净。",
+      "briefing_intro_en": "Welcome to Zechariah chapter three. This vision opens onto a heavenly courtroom, where Joshua the high priest stands in filthy clothes as Satan accuses him. As you listen, notice how the Lord rebukes the accuser, removes Joshua's guilt, and clothes him anew with promise.",
+      "briefing_takeaway_zh": "即使面对控诉和过去的污秽，神并没有丢弃属祂的人。祂像从火中抽出柴火一样拯救我们，亲自除掉罪孽，赐下洁净与和平的盼望。",
+      "briefing_takeaway_en": "Even when accusations weigh heavy, the Lord does not abandon His people. Like a firebrand snatched from the flames, He rescues, cleanses, and promises a day when guilt is gone and peace returns.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "与他作对",
+          "modern_phrase": "控诉他",
+          "bsb_phrase": "to accuse him",
+          "original_term": "לְשִׂטְנוֹ (lesitno) — to accuse or act as legal adversary",
+          "explanation_zh": "和合本的“与他作对”虽忠实于字面上的敌对含义，但现代译本“控诉他”和 BSB 的 “to accuse him” 更清楚地传达出天上法庭的诉讼场景，点出撒旦在右首担任原告或控方律师的角色。",
+          "explanation_en": "While the 1919 CUV phrasing conveys general opposition, the modern Chinese rendering and BSB clarify the courtroom setting where Satan acts as the legal accuser pressing charges against Joshua."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "洁净的冠冕",
+          "modern_phrase": "洁净的礼冠",
+          "bsb_phrase": "a clean turban",
+          "original_term": "צָנִיף (tsaniph) — ceremonial turban, priestly headdress",
+          "explanation_zh": "在现代汉语里，“冠冕”容易让人联想到君王的王冠；改译为“礼冠”并对照 BSB 的 “a clean turban”，能更准确地指明这是大祭司在圣殿供职时佩戴的洁净头巾礼帽。",
+          "explanation_en": "In contemporary Chinese, the older term for crown easily brings to mind royal headgear, whereas the modern rendering and BSB accurately identify the ceremonial turban worn by the high priest."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "金灯台与神的灵",
+      "title_en": "The Gold Lampstand and God's Spirit",
+      "summary_zh": "天使唤醒撒迦利亚，向他展示纯金灯台与两棵橄榄树的异象。神借此向所罗巴伯宣告，重建圣殿不靠权势或才能，乃靠神的灵，再大的阻碍也将化为平地，所罗巴伯必亲手完工。最后天使解释，两棵橄榄树象征侍立在天下之主旁边的两位受膏者。",
+      "summary_en": "An angel wakes Zechariah to show him a vision of a solid gold lampstand flanked by two olive trees. Through this vision, the LORD tells Zerubbabel that the Temple will be rebuilt not by might or power, but by God's Spirit, turning every obstacle into a plain until the work is finished. The angel then identifies the two olive trees as the two anointed ones standing beside the Lord of all the earth.",
+      "context_zh": "本章是撒迦利亚在同一夜里所见系列异象中的第五个异象。与先知说话的天使再次唤醒他，传达万军之耶和华给被掳归回后的耶路撒冷民事领袖所罗巴伯的应许。",
+      "context_en": "This chapter records the fifth in Zechariah's single-night series of visions (1:7–6:8). The angel speaking with the prophet wakes him again to deliver the LORD's message to Zerubbabel, the civic leader in Jerusalem after the return from exile.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这节经文道出整章的核心：神的工作不靠人的权势或才能，乃是借着神的灵成就。",
+      "key_verse_note_en": "This verse captures the heart of the chapter: God's work succeeds not through human might or power, but through the empowering presence of his Spirit.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第四章。天使再次唤醒先知，向他展示纯金灯台与橄榄树的异象。今天我们将听到一句安慰人心的应许：真正的重建不靠权势或才能，乃靠神的灵。让我们一同聆听这一章。",
+      "briefing_intro_en": "Welcome to Zechariah chapter four. Woken again by the angel, the prophet sees a glowing gold lampstand fed by two olive trees. Listen for God's steady promise to Zerubbabel: lasting work is accomplished not by human might or power, but by his Spirit. Let's read together.",
+      "briefing_takeaway_zh": "当眼前的困难像大山一样高，或起点看似微不足道时，请记住神看着你手中的小事而欢喜。愿你今天放心地倚靠他的灵继续前行。",
+      "briefing_takeaway_en": "When obstacles look like mountains or progress feels small, remember that God rejoices over faithful beginnings. Trust that his Spirit supplies the oil you need to keep going today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "搬出一块石头，安在殿顶上",
+          "modern_phrase": "搬出那块封殿顶的石头",
+          "bsb_phrase": "bring forth the capstone",
+          "original_term": "הָאֶבֶן הָרֹאשָׁה (ha'even haroshah) — the capstone or headstone",
+          "explanation_zh": "和合本译作“搬出一块石头，安在殿顶上”，读起来容易以为只是普通砌石；现代中文译本改译为“搬出那块封殿顶的石头”，对应 BSB 的“capstone”，清晰传达出这是标志着圣殿圆满完工的最后一块顶石。",
+          "explanation_en": "The 1919 CUV phrasing can sound like placing an ordinary stone on top of the Temple, while the modern Chinese rendering and BSB's \"capstone\" clarify that this is the final, crowning stone celebrating the completion of the building."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "手拿线铊",
+          "modern_phrase": "手中拿着线锤",
+          "bsb_phrase": "the plumb line in the hand",
+          "original_term": "הָאֶבֶן הַבְּדִיל (ha'even habbedil) — tin weight / plumb line",
+          "explanation_zh": "和合本使用的“线铊”在现代汉语中较为生僻；现代中文译本改译为“线锤”，对应 BSB 的“plumb line”，让读者立刻明白这是用来校准墙体垂直的建筑铅锤，印证重建工程正在稳步推进。",
+          "explanation_en": "The 1919 CUV uses the archaic term '线铊' for a mason's weight, which is unfamiliar to many modern readers; rendering it as '线锤' alongside BSB's 'plumb line' immediately clarifies the construction tool used to check that a wall is vertical as rebuilding moves forward."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "飞卷与量器的异象",
+      "title_en": "The Flying Scroll and the Basket",
+      "summary_zh": "先知撒迦利亚在本章领受了两个震撼人心的异象：首先是一本巨大的飞行书卷，宣告神要向偷盗和奉祂之名起假誓的人施行审判，彻底毁灭他们的家业。随后，天使又让他看见一个封着铅盖的量器，里面关押着象征罪恶的女子；两个长着鹳鸟般翅膀的女子将这量器抬往示拿，为它建造房屋并安置在底座上，表明神亲自将罪恶从祂的百姓中间清除出去。",
+      "summary_en": "Zechariah receives two striking visions of judgment and cleansing. First, a massive flying scroll goes out over the whole land as a curse, destroying the houses of thieves and those who swear falsely by God's name. Next, a woman representing Wickedness is sealed inside a measuring basket under a heavy lead cover and carried by two winged women like storks to Shinar, where a house and pedestal await her, symbolizing the removal of evil from God's people.",
+      "context_zh": "本书记录先知撒迦利亚在被掳归回后向犹大百姓传递的夜间异象。本章是他在同一夜所见的第六和第七个异象，由撒迦利亚与负责解释的天使对话呈现。",
+      "context_en": "Set in postexilic Judah, this chapter presents the sixth and seventh of eight night visions given to Zechariah in a single night, unfolded through dialogue between the prophet and his interpreting angel.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节揭示了飞行书卷的核心意义：它如执行律法誓约的使者临到全地，严厉追讨偷盗和奉神之名起假誓的罪，提醒归回的百姓神圣约的要求依然有效。",
+      "key_verse_note_en": "These verses reveal the core meaning of the flying scroll: it acts like a covenant-enforcing curse across the land, holding thieves and perjurers accountable and reminding postexilic Judah that God's covenant standards remain in force.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第五章。这里记录了先知在夜间看到的第六和第七个异象：飞行的书卷和被铅盖封住的量器。它们传达了清晰的信息：神既审判偷盗与假誓，也亲自清除罪恶。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to Zechariah chapter five. Here the prophet sees his sixth and seventh night visions: a giant flying scroll and a sealed measuring basket. Together, they show that God holds his people accountable to his covenant while personally removing evil from the land. Let's listen closely.",
+      "briefing_takeaway_zh": "这两个异象提醒我们，神看重诚实与圣洁，但祂的心意不只是审判，更是洁净。祂亲自挪去罪恶，让百姓能够重新在祂面前安然居住。",
+      "briefing_takeaway_en": "These visions remind us that God takes honesty and holiness seriously, yet his goal is cleansing rather than despair. He personally removes wickedness so his people can live cleanly in his presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "这是恶人在遍地的形状",
+          "modern_phrase": "里面盛着天下人的罪",
+          "bsb_phrase": "This is their iniquity in all the land",
+          "original_term": "עֵינָם (einam, eye/appearance) / עֲוֹנָם (avonam, iniquity) — textual tradition for appearance vs. guilt",
+          "explanation_zh": "和合本依马所拉文本字面译为“形状”，读来容易令人费解；现代中文译本与 BSB 参照古译本（如七十士译本）所反映的“罪孽”一词，使量器代表全地罪恶的异象含义一目了然。",
+          "explanation_en": "CUV follows the Masoretic reading meaning \"eye/appearance,\" yielding a phrasing that can feel obscure to modern readers. Both cmncbs and BSB reflect the ancient textual tradition (such as the Septuagint) reading \"iniquity,\" making the vision's point immediately clear: the basket represents the guilt of the whole land."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "安置在自己的地方",
+          "modern_phrase": "安置在底座上",
+          "bsb_phrase": "set there on its pedestal",
+          "original_term": "מְכוֹנָה (mekhonah) — base, stand, pedestal",
+          "explanation_zh": "和合本译作“自己的地方”较为笼统；现代中文译本与 BSB 准确译出原文“底座”的含义，生动勾勒出邪恶被移出圣地、像偶像般被放置在专属基座上的画面。",
+          "explanation_en": "CUV's \"in its own place\" is quite general, softening the concrete architectural image in the Hebrew. Both cmncbs and BSB faithfully render the term as \"pedestal\" or \"base,\" vividly capturing the picture of wickedness being relocated to its own shrine-like stand in Shinar."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "四车巡地与苗裔加冕",
+      "title_en": "Four Chariots and the Crowned Branch",
+      "summary_zh": "撒迦利亚看见第八个也是最后一个异象：四辆由雄壮马匹拉着的战车从两座铜山之间出发，巡察全地，前往北方的使上帝的心得到安慰。随后，先知奉命收集从巴比伦归来的黑玳、多比雅和耶大雅奉献的金银制作冠冕，戴在大祭司约书亚头上，以此预表那位将要兴起、建造圣殿并带来王权与祭司和谐共存的“大卫苗裔”。章节最后指出，这冠冕要留在圣殿作为纪念，远方的人也会来建造圣殿，只要百姓全心听从上帝的话。",
+      "summary_en": "Zechariah sees four chariots pulled by strong horses emerging from between two bronze mountains to patrol the earth, with those sent north bringing rest to God's Spirit. The Lord then directs Zechariah to collect silver and gold from returning exiles to make a crown for Joshua the high priest, pointing ahead to the Branch who will build the temple, rule in splendor, and establish peaceful harmony between royal and priestly roles. The crown remains in the temple as a memorial, and even those far away will come to help build the temple if the people diligently obey the Lord.",
+      "context_zh": "本章记录撒迦利亚在被掳归回的犹大群体中所见的第八个、也是最后一个夜间异象，先知与解释异象的天使对话，随后直接领受耶和华的晓谕。紧接着的加冕行动，将先知的异象转化为关于弥赛亚与圣殿重建的公开宣告。",
+      "context_en": "This chapter concludes Zechariah's cycle of eight night visions given to postexilic Judah, moving from the prophet's conversation with the interpreting angel to a direct word from the Lord. The symbolic coronation that follows turns the closing vision into a public message of hope about the temple and the coming Messiah.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "这两节揭示了加冕礼的核心意义：它指向那位将要兴起、建造耶和华之殿的“大卫苗裔”，并应许王权与祭司职分将在和平与威荣中协调合一。",
+      "key_verse_note_en": "These verses reveal the heart of the symbolic coronation: it points forward to the Branch who will build the Lord's temple, rule in splendor, and bring peaceful harmony between kingly and priestly roles.",
+      "briefing_intro_zh": "欢迎收听撒迦利亚书第六章。这是先知夜间异象的最后一幕，四辆马车从铜山间出发，宣告上帝掌管列国。随后，先知奉命为大祭司约书亚加冕，指向那位建造圣殿的大卫苗裔。让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Zechariah chapter six. In this final night vision, four powerful chariots ride out from between bronze mountains, showing that God reigns over all the earth. Then Zechariah crowns the high priest Joshua, pointing ahead to the coming Branch who will build the Lord's temple. Let's listen together.",
+      "briefing_takeaway_zh": "这一章提醒我们，列国都在上帝掌管之中。那位大卫苗裔既建造圣殿，也带来和平。愿我们全心听从上帝的话，安心交托今天。",
+      "briefing_takeaway_en": "This chapter reminds us that God rules over every nation and keeps every promise. The coming Branch unites true kingship and priesthood in peace. May we listen closely and obey his voice faithfully today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "天的四风",
+          "modern_phrase": "四灵",
+          "bsb_phrase": "four spirits of heaven",
+          "original_term": "רוּחוֹת הַשָּׁמַיִם (ruchot hashshamayim) — spirits or winds of heaven",
+          "explanation_zh": "和合本忠实保留了希伯来词的“风”义，译作“天的四风”，但容易让人只想到自然界的风向。现代译本与BSB将其译为“四灵”与“four spirits of heaven”，更清晰地传达他们是侍立在上帝面前、奉差巡察全地的属灵使者。",
+          "explanation_en": "While the 1919 CUV faithfully preserves the meteorological sense of the Hebrew word as 'four winds of heaven,' modern readers can easily miss the personal agency involved. Rendering it '四灵' and 'four spirits of heaven' clarifies that these are heavenly messengers standing before God and sent out on his mission."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "使两职之间筹定和平",
+          "modern_phrase": "两者和谐共存",
+          "bsb_phrase": "peaceful counsel between the two",
+          "original_term": "עֲצַת שָׁלוֹם (atzat shalom) — counsel of peace",
+          "explanation_zh": "和合本的“筹定和平”带着较古雅的书面语色彩，读者不易一眼把握其中关于王权与祭司关系的意思。现代译本的“两者和谐共存”与BSB的“peaceful counsel between the two”用平实清晰的表达，说明君王与祭司这两个职分将在和平与共识中彼此契合。",
+          "explanation_en": "The 1919 CUV phrasing '使两职之间筹定和平' uses older formal diction that can feel opaque to contemporary readers. Both '两者和谐共存' and 'peaceful counsel between the two' bring out the Hebrew phrase more plainly, highlighting harmonious cooperation between the kingly and priestly offices."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "真正的敬拜与公义",
+      "title_en": "Fasting, Motives, and True Justice",
+      "summary_zh": "伯特利人差遣使者来到耶路撒冷的圣殿，询问是否还要延续多年来在五月举行的哀伤禁食。耶和华没有直接回答礼仪存废，反而质问民众和祭司过去七十年的禁食究竟是为了祂还是为了自己。随后，神重申祂借从前的先知所赐的教导：要秉公行义、彼此以慈爱和怜悯相待、不欺压弱势者，并回顾祖先因顽梗不听而导致土地荒凉、百姓被驱散的历史。",
+      "summary_en": "Delegates from Bethel travel to the temple to ask whether they should continue the traditional fifth-month fast. Instead of answering the ritual question directly, the LORD confronts the people and priests about whether seventy years of fasting and eating were really for Him or for themselves. He then recalls what He told their ancestors through earlier prophets—to administer true justice, show loving devotion and compassion, and protect the vulnerable—warning against the stubborn refusal that led to exile and a desolate land.",
+      "context_zh": "本章开启撒迦利亚书第七至八章的宣讲段落，时间是大流士王执政第四年九月四日，距前面一至六章的异象将近两年。面对伯特利人关于禁食礼仪的实际提问，先知撒迦利亚传达万军之耶和华的回应。",
+      "context_en": "Chapter 7 opens a pair of sermons in Zechariah 7–8, delivered on the fourth day of the ninth month of King Darius's fourth year, nearly two years after the visions of chapters 1–6. Responding to a delegation from Bethel asking about fasting traditions, Zechariah delivers the word of the LORD of Hosts.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "这两节揭示神最看重的并非外在的禁食礼仪，而是以公义、慈爱和怜悯对待彼此，并保护社会中最脆弱的群体。",
+      "key_verse_note_en": "These verses reveal what God values far more than outward fasting rituals: honest justice, covenant mercy, and active protection for the most vulnerable.",
+      "briefing_intro_zh": "欢迎收听撒迦利亚书第七章。在这一章里，有一群来自伯特利的人来到圣殿，问了一个非常实际的问题：我们还用继续以前的禁食传统吗？神的回答却直击人心，邀请我们重新检视敬拜背后的真正动机。",
+      "briefing_intro_en": "Welcome to Zechariah chapter seven. A delegation from Bethel arrives at the temple with a very practical question: should they keep observing a long-standing fast? Before answering the rule itself, the LORD gently turns the mirror toward their hearts and asks who their worship is truly for.",
+      "briefing_takeaway_zh": "这一章提醒我们，神关心的不只是宗教习惯，更是我们的内心。真正的敬拜，会自然流露为日常生活中的公义、慈爱，以及对弱者的关怀。",
+      "briefing_takeaway_en": "This chapter reminds us that God cares far more about our hearts than about empty routines. Genuine worship always shows up in how we treat one another, especially through justice, mercy, and care for the vulnerable.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "岂是丝毫向我禁食吗？",
+          "modern_phrase": "难道真的是为了我吗？",
+          "bsb_phrase": "was it really for Me that you fasted?",
+          "original_term": "הֲצוֹם צַמְתֻּנִי אָנִי (hatsom tsamtuni ani) — did you fast for Me, even Me?",
+          "explanation_zh": "和合本保留了早期白话文较为生硬的字面句式，现代读者听起来容易卡顿。现代中文译本与BSB更自然地传达出希伯来文重复代词的质问语气，直指百姓禁食的真实动机。",
+          "explanation_en": "The 1919 CUV preserves an older, stiffly literal phrasing ('in the slightest toward me'). Both the modern Chinese translation and the BSB capture the direct rhetorical punch of the Hebrew, highlighting God's searching question about their motives."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "要按至理判断",
+          "modern_phrase": "要秉公行义",
+          "bsb_phrase": "Administer true justice.",
+          "original_term": "מִשְׁפַּט אֱמֶת (mishpat emet) — true, honest justice",
+          "explanation_zh": "和合本的“至理”在当代汉语中偏向抽象哲理，容易冲淡经文原本的司法与社会伦理含义。现代中文译本与BSB将其明确表达为“秉公行义”与“施行真正的公正”，更清晰地还原神对社会公义的具体要求。",
+          "explanation_en": "The 1919 CUV's 'supreme principle' (至理) sounds abstract and philosophical to modern Chinese ears. The modern Chinese and BSB renderings restore the concrete legal and social meaning of the Hebrew, making God's call to honest, equitable justice unmistakable."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "锡安复兴与万国寻求",
+      "title_en": "Zion Restored and Fasts Turned to Joy",
+      "summary_zh": "万军之耶和华以炽热的爱宣告他要回到锡安，重聚散居的子民，使耶路撒冷再次充满安居的老人与玩耍的孩童。他勉励重建圣殿的百姓不要惧怕，从前因悖逆招致灾难，如今却要从咒诅转为祝福，但他们必须凭信实与公义待人，不可谋害邻舍或起假誓。最后，上帝宣布过去四个哀悼的禁食日都将变为欢庆的节期，将来必有列国和强国来到耶路撒冷寻求他。",
+      "summary_en": "The LORD of Hosts passionately declares that he will return to Zion, gather his scattered people from east and west, and restore peaceful family life to Jerusalem with elderly residents and playing children filling its streets. Encouraging the temple builders to be strong and unafraid, he contrasts past scarcity and judgment with coming prosperity and blessing, while calling the community to speak truth, administer fair justice, and reject deceit. Finally, he promises that the four mournful fasts will become joyful feasts, and that many nations will come to Jerusalem to seek the LORD because God is with his people.",
+      "context_zh": "本章紧接第七章关于禁食与圣约伦理的讨论，记录了先知撒迦利亚向被掳归回、重建圣殿的犹大百姓所传达的两篇信息。整体语气从先前的责备与审判，鲜明地转向鼓励、安慰与复兴的应许。",
+      "context_en": "Following chapter 7's questions about fasting and covenant ethics, this chapter records two messages from the LORD of Hosts spoken through Zechariah to the postexilic community rebuilding the temple. The tone shifts decisively from admonition and judgment to exhortation and promised restoration.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "此节直接回应第七章关于禁食的提问，宣告哀悼必变为欢庆的节期，并将上帝的拯救与“喜爱真理与和平”的圣约生活紧密相连。",
+      "key_verse_note_en": "This verse directly answers the fasting question from chapter 7, turning mourning into joyful feasts while linking God's restoration with the ethical call to love truth and peace.",
+      "briefing_intro_zh": "撒迦利亚书第八章，语气从提醒与审判，转向应许与复兴。万军之耶和华亲口宣告，他要回到锡安，使老人和孩童再次安居耶路撒冷的街头，也将过去的禁食变成欢庆的节期。听的时候，留意他如何翻转绝望。",
+      "briefing_intro_en": "In Zechariah chapter eight, the tone shifts from correction and judgment to warmth and restoration. The LORD of Hosts promises to return to Jerusalem, filling its streets with peace, turning seasons of fasting into joyful feasts, and drawing nations to seek him. Listen for how God reverses despair.",
+      "briefing_takeaway_zh": "或许有些处境在我们眼中难以改变，但在上帝看来毫不稀奇。愿我们带着这份盼望，在日常中说真话、秉公义、喜爱和平，让生命见证上帝确实与我们同在。",
+      "briefing_takeaway_en": "What looks impossible to us is never impossible for God. Encouraged by his promise to dwell among us, let us love truth and peace today, living so that others see God is with us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "并不后悔",
+          "modern_phrase": "毫不留情地",
+          "bsb_phrase": "I did not relent",
+          "original_term": "וְלֹא נִחָמְתִּי (welo nichamti) — did not relent or turn back from a decree",
+          "explanation_zh": "和合本忠实于古典用语，但现代读者容易将“后悔”误解为上帝为自己做错事而懊悔。现代中文译本与BSB更准确地传达了希伯来文原意，指上帝既已定意管教，便坚定执行、没有收回成命。",
+          "explanation_en": "While the 1919 CUV wording was standard for its era, modern Chinese readers can misread 后悔 as feeling guilt over a mistake. Both cmncbs and BSB clarify the Hebrew sense that God carried out his resolved judgment without pulling back or relenting."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "按至理判断",
+          "modern_phrase": "秉公断案",
+          "bsb_phrase": "render true and sound judgments",
+          "original_term": "אֱמֶת וּמִשְׁפַּט שָׁלוֹם (emet u-mishpat shalom) — truth and justice that brings peace",
+          "explanation_zh": "和合本的“按至理判断”文言色彩较重，略显抽象。现代中文译本的“秉公断案”结合BSB的译法，清晰呈现出古代城门口公共法庭中公正、合宜且带来和平的审判要求。",
+          "explanation_en": "The 1919 CUV phrase 按至理判断 sounds archaic and abstract to contemporary ears. Rendering it as 秉公断案 alongside BSB's phrasing vividly captures the concrete duty of fair, trustworthy civic justice at the city gate."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "谦卑之王带来和平",
+      "title_en": "The Humble King Brings Peace",
+      "summary_zh": "撒迦利亚书第九章宣告耶和华将审判以色列周围的列国，包括亚兰、腓尼基与非利士诸城，但仍留存余民归属犹大，并亲自在圣殿四围安营看顾子民。随后，经文呼召锡安喜乐迎接那位公义、得胜却谦卑骑驴而来的君王，祂必除灭战争器械，向列国宣告和平并统治地极。最后，上帝因立约之血释放“有盼望的被掳者”，应许加倍补偿并保护祂的羊群，使他们在祂的土地上如王冠上的宝石般闪耀。",
+      "summary_en": "Zechariah 9 opens with an oracle of judgment against Israel’s surrounding rivals—Aram, Tyre and Sidon, and the Philistine cities—yet promises a remnant will join Judah while God personally camps around His house to protect His people. The chapter then summons Zion to rejoice as its righteous, victorious, and humble King arrives riding on a donkey, dismantling weapons of war and proclaiming peace to the ends of the earth. Finally, because of His blood covenant, God frees the “prisoners of hope” with a promise of double restoration and shields His flock so they sparkle like jewels in a crown.",
+      "context_zh": "本章开启撒迦利亚书的第二大部分（9–14章），以带有神圣权威的“启示”宣告列国审判与以色列得救的异象。全章虽未提及先知本人，却以耶和华直接的口吻向百姓说话。",
+      "context_en": "This chapter opens the second major part of Zechariah (chapters 9–14), a distinct apocalyptic section pairing threats of judgment against rival nations with promises of deliverance for Israel. Though Zechariah is not named here, the oracle comes directly in God’s voice.",
+      "key_verse_ref": "9-10",
+      "key_verse_note_zh": "这两节勾勒出整章的核心应许：那位公义、得胜却谦卑骑驴而来的君王，不再倚靠战车战马，而是向列国宣告和平，统治四海直到地极。",
+      "key_verse_note_en": "These verses form the heart of the chapter: the righteous, victorious King arrives humbly on a donkey, replacing chariots and war bows with a message of peace that reaches from sea to sea.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第九章。从这里开始，先知书进入新的篇章。面对周围强邻，上帝亲自发声，应许必看顾自己的子民。聆听时，请留意第9节那位谦卑而来的君王，祂将带来怎样的和平。",
+      "briefing_intro_en": "Welcome to Zechariah chapter 9, where the book shifts into a vivid new section of God’s direct promises and warnings. Amid rival neighbors, God assures His people that He is watching over them. As you listen, notice the surprising picture of the humble King in verse 9.",
+      "briefing_takeaway_zh": "真正的和平不靠战车与弓箭，而是来自公义又谦卑的君王。愿你今天也成为有盼望的人，信靠上帝的信实之约，安息在祂的守护中。",
+      "briefing_takeaway_en": "Lasting peace does not come from chariots or bows, but from the righteous, humble King. Today, hold on as a prisoner of hope, trusting the God whose covenant sets His people free and keeps them shining.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "私生子必住在亚实突",
+          "modern_phrase": "混杂的种族必占领亚实突",
+          "bsb_phrase": "A mixed race will occupy Ashdod",
+          "original_term": "מַמְזֵר (mamzer) — mixed or foreign populace",
+          "explanation_zh": "1919年和合本按字面译作“私生子”，容易让现代读者以为仅指个人出身；新译本与BSB结合上下文将其阐明为外族或混杂族群进驻亚实突，清晰显出非利士人失去民族独立与骄傲的审判含义。",
+          "explanation_en": "The 1919 CUV translates the term literally as ‘illegitimate child,’ which can sound narrowly personal to modern readers. Rendering it as a ‘mixed race’ (cmncbs and BSB) clarifies the geopolitical judgment: Ashdod loses its Philistine identity and national pride."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "他是公义的，并且施行拯救，谦谦和和地骑着驴",
+          "modern_phrase": "祂是公义、得胜的王，谦卑地骑着驴",
+          "bsb_phrase": "righteous and victorious, humble and riding on a donkey",
+          "original_term": "נוֹשָׁע וְעָנִי (nosha ve-ani) — delivered/victorious and humble",
+          "explanation_zh": "和合本以“施行拯救”表达主动意涵，现代译本（cmncbs与BSB）则更贴近希伯来文被动分词“蒙拯救、得胜”的本义；同时，“谦卑”比略显口语化的“谦谦和和”更庄重地凸显这位君王放下武力、温柔执政的气度。",
+          "explanation_en": "While the 1919 CUV renders the participle actively as ‘bringing salvation,’ cmncbs and BSB reflect the Hebrew passive/stative sense of a king who is vindicated and ‘victorious.’ Likewise, ‘humble’ captures the regal lowliness of this peaceful ruler more clearly than the archaic colloquial phrasing."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "真牧人的招聚与复兴",
+      "title_en": "The True Shepherd Restores His Flock",
+      "summary_zh": "本章劝告百姓向赐雨水的耶和华求福，远离只说虚言的神像与占卜者，因为他们使百姓像无牧的羊一样困苦流离。随后耶和华宣告必惩罚失职的首领，亲自眷顾并坚固犹大家和约瑟家，如同吹哨招聚散落在列国的羊群归回。在祂的怜悯与救赎中，百姓必历经旷野与江海的阻隔重新安居，靠祂刚强并奉祂的名行事。",
+      "summary_en": "This chapter urges the people to ask the LORD for rain instead of turning to deceitful idols and diviners whose empty comfort leaves them like oppressed, shepherdless sheep. The LORD then announces He will punish false leaders and personally attend to His flock, strengthening Judah and rescuing Joseph and Ephraim out of compassion. He promises to whistle them home from distant lands, overcome the barriers of Egypt and Assyria, and empower them to walk in His name.",
+      "context_zh": "撒迦利亚书第十章开启了论及牧人与羊群的新段落，上承第九章锡安君王的应许，也为第十一章好牧人与恶牧人的比喻做铺垫。第1至2节由先知呼吁百姓单单求问耶和华，第3至12节则是耶和华亲自以第一人称发声，宣告管教假牧人并复兴以色列南北两家。",
+      "context_en": "Zechariah chapter 10 opens a unit centered on shepherds and God's flock, linking the royal promises of chapter 9 to the shepherd allegory in chapter 11. After an opening appeal to seek rain from the LORD rather than idols (vv. 1-2), the LORD Himself speaks (vv. 3-12) to rebuke unfaithful leaders and promise full restoration for both Judah and Ephraim.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "全章的转折与核心在于上帝主动的怜悯：祂不仅拯救并带百姓归回，更宣告他们必像从未被抛弃一样，彰显彻底的接纳与应允。",
+      "key_verse_note_en": "This verse captures the heart of the chapter: driven by compassion, God not only saves and restores His people, but makes them as though He had never rejected them, affirming His readiness to answer their prayers.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第十章。上帝责备误导百姓的假牧人，随后亲自应许要像好牧人一样，招聚并复兴散落的羊群。请带着敞开的心聆听，留意祂如何凭怜悯把软弱的子民变刚强。",
+      "briefing_intro_en": "Welcome to Zechariah chapter ten. Here God confronts deceitful idols and false leaders who leave His people wandering like helpless sheep. Then He promises to step in Himself, calling His scattered flock home and filling them with renewed strength. Listen closely for His steady compassion.",
+      "briefing_takeaway_zh": "虚假的依靠只带来空话，唯有耶和华凭怜悯亲自招聚并坚固祂的子民。愿我们今天放下虚空追寻，安心靠着这位真牧人刚强前行。",
+      "briefing_takeaway_en": "False idols and false leaders only offer empty comfort, yet the Lord gathers, answers, and strengthens His people out of compassion. Today, turn away from hollow promises and walk confidently in His name.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "我必惩罚公山羊",
+          "modern_phrase": "我必惩罚这些首领",
+          "bsb_phrase": "I will punish the leaders",
+          "original_term": "עַתּוּדִים (attudim) — male goats, used figuratively for leaders or princes",
+          "explanation_zh": "古代牧群常由公山羊带队，因此希伯来文用「公山羊」比喻统治者与首领。和合本保留了字面意象，容易让现代读者误以为上帝要惩罚动物；现代中文译本与 BSB 直接点出喻义「这些首领」，让审判对象的含义一目了然。",
+          "explanation_en": "Because male goats typically led goat herds, Hebrew used this term figuratively for princes and leaders. While the 1919 CUV preserved the literal animal image, modern versions like cmncbs and BSB convey the intended sense directly so readers immediately grasp that God is holding human leaders accountable."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "我要发嘶声，聚集他们",
+          "modern_phrase": "我必吹哨聚集他们",
+          "bsb_phrase": "I will whistle for them to gather",
+          "original_term": "שָׁרַק (sharaq) — to whistle or pipe as a summoning signal",
+          "explanation_zh": "希伯来动词描绘牧人吹哨或吹笛召集羊群的动作。和合本的「发嘶声」在现代汉语里略显陌生，甚至容易带有敌意的联想；现代中文译本译作「吹哨」，与 BSB 相呼应，生动传神地展现出牧人招聚分散子民回家的呼唤。",
+          "explanation_en": "The Hebrew verb describes whistling or piping as a clear summoning signal, fitting the shepherd imagery of this chapter. In contemporary Chinese, the 1919 CUV phrase sounding like a hiss feels archaic or even ominous, whereas cmncbs and BSB vividly picture a shepherd whistling to call His scattered flock safely home."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "牧人被拒与双杖折断",
+      "title_en": "The Rejected Shepherd and Two Broken Staffs",
+      "summary_zh": "本章以黎巴嫩、巴珊和牧人哀号开篇，预示傲慢之地将受毁坏。随后，耶和华命撒迦利亚以象征性行动牧养待宰的困苦羊群，他拿着分别名叫“恩惠”与“联合”的两根杖，却因厌烦百姓并遭憎恶而先后折断双杖，百姓更只给他三十块银子作工钱，被耶和华讽刺为自己在他们眼中的价值并丢给圣殿中的窑户。最后，先知被吩咐扮演不顾羊群死活、反倒吞吃肥羊的愚昧牧人，并宣告丢弃羊群的无用牧人必遭审判。",
+      "summary_en": "The chapter opens with a call for Lebanon, Bashan, and the shepherds to wail over coming destruction. The LORD then commands Zechariah to act out shepherding a flock marked for slaughter using two staffs called Favor and Union; rejected by the flock, he breaks Favor, receives a mere thirty pieces of silver tossed to the potter in the house of the LORD, and breaks Union. Finally, Zechariah is told to take up the gear of a foolish shepherd, portraying a worthless leader who devours the sheep and will face judgment.",
+      "context_zh": "本章结束撒迦利亚书第九至十一章的第一组神谕，紧接上章神应许拯救并复兴以色列的讯息。先知撒迦利亚在其中以第一人称转述耶和华的话语，并用象征性的牧人行动揭示领袖失职与百姓背约的悲剧。",
+      "context_en": "This chapter concludes Zechariah’s first oracle (chapters 9–11), following the promise of Israel’s restoration in chapter 10. Speaking in the first person, the prophet Zechariah relays the LORD’s words and enacts a symbolic drama of good and worthless shepherds.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "百姓只愿拿出三十块银子作为牧人的工钱，耶和华讽刺地说这就是他在他们眼中的价值，并命先知将银子丢给圣殿中的窑户，深刻显明神被子民轻看与拒绝的悲痛。",
+      "key_verse_note_en": "The people pay the shepherd only thirty pieces of silver, which the LORD ironically calls the magnificent price at which they valued him before commanding it be thrown to the potter in the house of the LORD, vividly portraying Israel’s rejection of God’s care.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第十一章。在上一章复兴的应许之后，这一章转入沉重的警告。先知要用象征行动扮演牧人。聆听时，请留意两根被折断的杖，以及那笔被丢给窑户的三十块银子。",
+      "briefing_intro_en": "Welcome to Zechariah chapter eleven. After the promises of restoration in chapter ten, the tone turns sobering as the prophet acts out a parable of good and evil shepherds. As you listen, notice the two staffs named Favor and Union, and the heartbreaking price paid for the shepherd’s work.",
+      "briefing_takeaway_zh": "听完这一章，我们看见失职牧人如何伤害羊群，也看见百姓如何轻看神的价值。愿我们珍惜神的看顾，守住他所赐的恩惠与联合。",
+      "briefing_takeaway_en": "As we finish this chapter, we feel the grief of a flock abandoned by selfish leaders and a faithful shepherd rejected by his own people. May we treasure God’s favor and never take his care lightly.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "一根我称为「荣美」，一根我称为「联索」",
+          "modern_phrase": "一根叫“恩惠”，一根叫“联合”",
+          "bsb_phrase": "calling one Favor and the other Union",
+          "original_term": "נֹעַם (noam) — favor / pleasantness; חֹבְלִים (choblim) — union / cords",
+          "explanation_zh": "1919年和合本忠实保留了较古雅的译名「荣美」与「联索」，但现代读者容易将「荣美」仅理解为外在华美，也较难一眼看出「联索」的含义。现代译本与BSB译为“恩惠”与“联合”，直接照亮了第10节废约与第14节手足关系破裂的象征意义。",
+          "explanation_en": "While the 1919 CUV faithfully preserves classical terms, “荣美” (glory/beauty) can sound merely aesthetic today, and “联索” (binding cord) is archaic. The modern Chinese and BSB renderings (“恩惠” / “Favor” and “联合” / “Union”) immediately clarify the symbolism of the broken staffs in verses 10 and 14."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "要把众人所估定美好的价值丢给窑户。",
+          "modern_phrase": "把这一大笔钱丢给窑户吧，这就是我在他们眼中的价值！",
+          "bsb_phrase": "“Throw it to the potter”— this magnificent price at which they valued me.",
+          "original_term": "אֶדֶר הַיְקָר (eder hayeqar) — magnificent / lordly price (ironic)",
+          "explanation_zh": "1919年和合本按字面译出「美好的价值」，语气较为平缓，读者容易错过其中强烈的反讽，也不易看出这笔工钱代表神自己的身价。现代译本与BSB将这句讽刺语气鲜明地表达出来，并直接点出“我”在他们眼中的价值，让神被轻视的痛心跃然纸上。",
+          "explanation_en": "The 1919 CUV renders this clause literally as “the fine price valued by the crowd,” which softens the sharp irony and obscures the personal pronoun. Both the modern Chinese and BSB clearly convey the biting sarcasm and explicitly show that this measly wage reflects how little the people valued the LORD himself."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "守护耶路撒冷与哀哭",
+      "title_en": "Jerusalem Protected and the Pierced One",
+      "summary_zh": "上帝宣告必保护耶路撒冷和犹大，使围攻的列国像喝下令人昏醉的酒杯、搬动沉重的石头般自取灭亡。在争战中，祂先拯救犹大的帐篷，让最软弱的居民也刚强如大卫。随后，耶和华将施恩和祷告的灵浇灌百姓，使境内各家族为他们所刺的那位深深哀哭，如同丧掉独子和长子一般。",
+      "summary_en": "The LORD declares that He will defend Jerusalem and Judah, making the attacking nations stagger like drunkards and injure themselves like men trying to heave away a heavy stone. He will save the tents of Judah first and strengthen even the weakest residents of Jerusalem to be like David. Then God will pour out a spirit of grace and prayer, leading every clan in the land to look on the One they pierced and mourn bitterly as for an only child.",
+      "context_zh": "本章开启撒迦利亚书第二段启示，耶和华亲自发声，借着反复出现的“到那天”将目光引向未来的审判与赐福之日。在列国围攻耶路撒冷的图景中，这段信息激励当年看似弱小无助的犹大百姓继续忠心。",
+      "context_en": "This chapter opens Zechariah’s second oracle, in which the LORD Himself speaks and repeatedly points forward to “that day” of future judgment and blessing. Amid scenes of nations gathering against Jerusalem, the message encourages the seemingly insignificant and helpless Judeans of Zechariah’s day to remain faithful.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "在宣告军事上的拯救之后，全章的高潮转向属灵的苏醒：神亲自赐下施恩和祷告的灵，引导百姓仰望那位被刺的，并发出如丧独子般的深切哀悔。",
+      "key_verse_note_en": "After promising military deliverance, the chapter turns to spiritual awakening: God Himself pours out a spirit of grace and prayer, moving the people to look on the One they pierced and mourn deeply as for an only child.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第十二章。铺展穹苍的耶和华亲自发声，宣告祂必在列国围攻中守护耶路撒冷。请留意经文如何从外在的拯救转向内心的苏醒，看看神怎样赐下祷告的灵，引导百姓深深哀哭。",
+      "briefing_intro_en": "Welcome to Zechariah chapter twelve. Here, the LORD who stretches out the heavens promises to shield Jerusalem when the nations gather against her. Listen as the chapter shifts from outward rescue to a tender work of the heart, when God pours out a spirit of grace and prayer.",
+      "briefing_takeaway_zh": "真正的得胜不只在于抵挡外敌，更在于心被恩典软化。愿你今天也仰望这位施恩的主，在祂面前献上真诚的祷告与回应。",
+      "briefing_takeaway_en": "God’s deepest victory is never only about defeating enemies outside; it is about softening hearts inside. Today, let us welcome that same spirit of grace and prayer, looking to the Lord with honest, humble sorrow.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "论以色列的默示",
+          "modern_phrase": "关于以色列的启示",
+          "bsb_phrase": "the burden of the word of the LORD concerning Israel",
+          "original_term": "מַשָּׂא (massa) — burden, weighty prophetic oracle",
+          "explanation_zh": "1919年和合本沿用较古雅的“默示”，现代读者容易误以为是“沉默的暗示”；当代译本改作“启示”，配合BSB的“burden of the word”（带着分量的神之言语），更清楚传达出神庄严宣讲的先知信息。",
+          "explanation_en": "In modern Chinese, the 1919 CUV term “默示” can sound like a silent hint or unspoken clue rather than a solemn divine announcement. The contemporary rendering “启示,” alongside BSB’s “the burden of the word,” respectfully clarifies that Hebrew massa denotes a weighty prophetic oracle spoken by the LORD."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "就是他们所扎的",
+          "modern_phrase": "就是他们所刺的那位",
+          "bsb_phrase": "the One they have pierced",
+          "original_term": "דָּקַר (daqar) — to pierce, thrust through",
+          "explanation_zh": "和合本的“扎”在今天多指轻微的刺痛或戳一下，分量略显偏轻；现代译本用“刺”，与BSB的“pierced”呼应，更贴切地表达了希伯来动词的创伤意味，并补出“那位”，使所指的对象更加清晰明确。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV verb “扎” often suggests a minor prick or poke, softening the severity of the Hebrew verb daqar. Translating it as “刺” and adding “那位” mirrors BSB’s “the One they have pierced,” bringing the personal object and deep wound into sharp focus."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "洁净泉源与炼净余民",
+      "title_en": "A Cleansing Fountain and a Refined Remnant",
+      "summary_zh": "万军之耶和华宣告，那日必为大卫家和耶路撒冷的居民开出泉源，洗净罪恶与污秽，并铲除偶像的名号、假先知和污秽的灵，以致假先知再不敢行骗。随后，神命令刀剑醒来击打祂的牧人与同伴，使羊群四散；全地三分之二的人将遭毁灭，其余三分之一必经烈火熬炼，重新成为呼求主名并与神立约的子民。",
+      "summary_en": "The LORD of Hosts promises a day when a fountain will open for the house of David and Jerusalem’s residents to wash away sin and impurity, erasing idol names and driving out false prophets and the spirit of impurity. He then summons the sword against His Shepherd and Companion, scattering the sheep and leaving a third of the land to pass through refining fire like silver and gold until they call on His name as His restored covenant people.",
+      "context_zh": "本章位于撒迦利亚书第二篇默示（第12至14章）之中，接续前一章百姓为罪哀恸的场景。万军之耶和华继续透过先知宣告关乎洁净、牧人受击打与余民得炼净的话语。",
+      "context_en": "This chapter stands inside Zechariah’s second oracle (chapters 12–14), immediately following the people’s mourning over sin in chapter 12. The LORD of Hosts continues speaking through the prophet about cleansing, a struck shepherd, and a refined remnant.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "经过熬炼的余民不再依靠偶像或虚谎的预言，而是单单呼求主名；神以“这是我的子民”回应他们，恢复最亲密的立约关系。",
+      "key_verse_note_en": "Passing through the fire strips away impurity so that the surviving remnant calls on the LORD alone, renewing the covenant bond: ‘They are My people’ and ‘The LORD is our God.’",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书第十三章。这一章紧接上一章的哀恸，宣告神必为百姓开出洁净罪污的泉源，除尽偶像与假先知，并通过击打牧人与烈火熬炼，重申立约的应许。让我们带着敬畏的心一起聆听。",
+      "briefing_intro_en": "Welcome to Zechariah chapter thirteen. Following the grief and repentance of the previous chapter, God opens a fountain to wash away sin, removes idols and false prophets, and reveals a refining fire that strikes the shepherd yet restores His people. Let us listen closely.",
+      "briefing_takeaway_zh": "熬炼的过程往往伴随着失去与疼痛，但神的心意从未改变。就像炼金子一样，祂洁净我们，只为让我们再次彼此相认：我们是祂的子民，祂是我们的上帝。",
+      "briefing_takeaway_en": "Refining can feel costly and disorienting, yet God’s purpose is never destruction alone. Like silver and gold passed through the fire, He purifies His people so that they may call on Him and truly belong to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "穿毛衣",
+          "modern_phrase": "穿着毛皮衣",
+          "bsb_phrase": "put on a hairy cloak",
+          "original_term": "אַדֶּרֶת שֵׂעָר (adderet sear) — hairy cloak or rough mantle",
+          "explanation_zh": "1919年和合本所写的“毛衣”在当时指兽毛制成的粗糙外袍，但在现代汉语中极易被误解为针织羊毛衫。现代译本与BSB明确译出“毛皮衣”或“毛发外袍”，准确还原了先知穿着的象征性粗糙外衣。",
+          "explanation_en": "The 1919 CUV phrase literally means a 'hair garment,' but in contemporary Chinese it is almost always read as a knitted wool sweater. Rendering it as a 'hairy cloak' in both modern Chinese and English restores the sense of the rough prophetic mantle worn to project spiritual authority."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "你两臂中间是什么伤呢？",
+          "modern_phrase": "你胸口上的伤是怎么回事？",
+          "bsb_phrase": "What are these wounds on your chest?",
+          "original_term": "בֵּין יָדֶיךָ (bein yadeikha) — literally 'between your hands,' idiom for the chest",
+          "explanation_zh": "希伯来原文直译为“你两手之间”，这是一个指代“胸口”的惯用语。和合本直译为“两臂中间”，在现代读者读来略显生硬晦涩；现代译本与BSB直接译为“胸口上的伤”，更清晰地传达出经文所指的部位。",
+          "explanation_en": "The Hebrew idiom literally reads 'between your hands,' referring to the chest area. The 1919 CUV follows the literal phrasing, which can sound awkward or puzzling to modern readers, whereas the modern Chinese and BSB renderings convey the idiom naturally as 'wounds on your chest.'"
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "耶和华作全地的王",
+      "title_en": "The Lord Reigns Over All",
+      "summary_zh": "撒迦利亚书的最后一章描绘了耶和华的日子：万国聚集攻打耶路撒冷，城一度失守，但耶和华亲自降临在橄榄山上争战，劈开山谷拯救余民。祂更新白昼与活水，惩罚敌对的列国，并建立普世的王权。最终，万国幸存者年年来敬拜守住棚节，连马铃和日常的锅碗都归耶和华为圣。",
+      "summary_en": "The closing chapter of Zechariah pictures the coming day of the Lord, when all nations gather against Jerusalem and capture part of the city before the Lord himself steps onto the Mount of Olives to fight and split a valley for escape. He reshapes light and sends living water flowing from Jerusalem while striking hostile armies with plague. In the end, survivors from the nations come yearly to worship and keep the Feast of Tabernacles, and even everyday bells and cooking pots are set apart as holy to the Lord.",
+      "context_zh": "这是撒迦利亚书的最后一章，也是先知关于“耶和华的日子”的终篇异象，其中交替出现先知的预言与耶和华亲口的宣告。在经历审判与争战之后，全书以神作普世之王、圣洁充满万物的盼望收尾。",
+      "context_en": "This is the final chapter of Zechariah, closing the book with a climactic vision of the day of the Lord that alternates between prophetic narration and the Lord's first-person speech. After scenes of siege and judgment, the book ends with God reigning as King over all the earth and holiness filling ordinary life.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "整章从惊心动魄的争战推向最高潮：耶和华不再只是以色列的守护者，而是成为普世独一的君王，唯有祂和祂的名受尊崇。",
+      "key_verse_note_en": "This verse forms the climax of the entire chapter, moving past battle and upheaval to proclaim the Lord as sole King over the whole earth, with his name alone honored.",
+      "briefing_intro_zh": "欢迎来到撒迦利亚书的最后一章。在这里，先知描绘了耶和华的日子：万国聚集攻打耶路撒冷，神却亲自降临拯救祂的子民，并使全地归祂作王。听听这幅充满震慑与盼望的终局画卷。",
+      "briefing_intro_en": "Welcome to the final chapter of Zechariah. Here the prophet unveils the coming day of the Lord, when nations march against Jerusalem, yet God himself intervenes to rescue his people and reign over all the earth. Listen for both solemn judgment and deep, lasting hope.",
+      "briefing_takeaway_zh": "本章让我们看见，世界的动荡终将过去，耶和华必作普世独一的王。就连日常的马铃和锅碗都归祂为圣，愿我们的平凡生活也成为敬拜。",
+      "briefing_takeaway_en": "This chapter reminds us that earthly turmoil never has the final word. The Lord will reign alone, and even ordinary bells and cooking pots become holy to him, inviting our everyday lives into worship.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "必没有光，三光必退缩",
+          "modern_phrase": "将没有光、严寒和冰霜",
+          "bsb_phrase": "no light, no cold or frost",
+          "original_term": "יְקָרוֹת וְקִפָּאוֹן (yeqarot we-qipaon) — bright/precious ones or cold, and frost/congealing",
+          "explanation_zh": "希伯来原文在这里用词古奥，传统解释曾把“尊贵之物”理解为日月星辰，和合本遂意译为较具古典色彩的“三光必退缩”。现代译本与BSB则依古抄本和较贴近语境的读法译作“没有光、严寒和冰霜”，更直观地呈现末日天气秩序被更新的景象。",
+          "explanation_en": "The underlying Hebrew phrasing here is famously terse and difficult; older tradition read the term as glorious celestial bodies withdrawing, which the 1919 CUV rendered with the archaic Chinese idiom for sun, moon, and stars receding. Both cmncbs and BSB reflect the widely accepted textual reading of cold and frost disappearing, making the picture of transformed cosmic weather far clearer."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "要变为亚拉巴",
+          "modern_phrase": "都要变为平原",
+          "bsb_phrase": "will be turned into a plain",
+          "original_term": "כָּעֲרָבָה (ka'aravah) — like the Arabah (flat plain or steppe)",
+          "explanation_zh": "和合本保留了希伯来地名音译“亚拉巴”，但现代读者不容易立刻理解其地形含义。现代译本与BSB直接译出其指代平坦低地的意思，让人一眼看清周围山地夷为平原、耶路撒冷独独高耸矗立的强烈对比。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew geographic term as Arabah without explaining it, which can obscure the imagery for modern readers. Both cmncbs and BSB translate its meaning directly as a plain, sharpening the visual contrast of surrounding hills flattened so Jerusalem rises high in her place."
+        }
+      ]
+    }
+  }
+}

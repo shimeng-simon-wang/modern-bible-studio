@@ -1,0 +1,545 @@
+{
+  "version": 2,
+  "book_id": "2CO",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "神的大能总在人的软弱中显得完全，而基督那使人与神和好的福音光芒，正借着真诚舍己的牧养与受苦得以彰显。",
+    "big_idea_en": "God’s power shines brightest in human weakness, revealing the gospel of reconciliation through authentic, sacrificial ministry.",
+    "author_date_zh": "使徒保罗（与提摩太联名问安），约写于公元55至56年。当时保罗身处马其顿，正进行第三次宣教旅程，盼望在再次造访哥林多前解开心结。",
+    "author_date_en": "The apostle Paul (with Timothy joining in the greeting), written around AD 55–56 from Macedonia during his third missionary journey, ahead of his planned return visit to Corinth.",
+    "setting_zh": "哥林多在公元前44年由凯撒重建，凭借双港贸易、发达商业及闻名地中海的陶艺灯具制造（参4:7），迅速成为罗马亚该亚省繁华的多元都会；这里同时充斥着对修辞与地位的追逐，以及围绕爱神阿芙罗狄蒂神庙展开的异教崇拜。保罗在第二次宣教旅程中建立了这间充满活力却也张力重重的教会，但后来一些自命不凡的对手渗入其中，质疑保罗的使徒权柄，并轻看他屡遭患难的经历。面对自己亲手领归基督的群羊所产生的误解与撕裂，保罗怀着深切伤痛却满有盼望的牧者之心，写下了这封极为坦诚的书信。",
+    "setting_en": "Refounded by Julius Caesar in 44 BC, Corinth thrived as a wealthy, cosmopolitan hub of Achaia shaped by two busy harbors, artisan industries famous for terra-cotta lamps (cf. 4:7), a fascination with rhetoric and status, and widespread pagan worship including the cult of Aphrodite. Paul planted a diverse and spirited church there on his second missionary journey, only to watch rival teachers later infiltrate the congregation, challenge his apostolic authority, and disparage his frequent suffering. Heartbroken yet hopeful, Paul wrote this deeply personal letter to win back the Corinthians’ affection and clarify the true shape of gospel service.",
+    "literary_guide_zh": "这是保罗所有书信中最具个人情感、也最坦露心扉的一封牧养书信，行文在温柔的安慰、恳切的劝勉与犀利的反讽、“愚妄的夸口”之间激荡转换。全书结构清晰，呈三大乐章推进：一至七章阐明苦难中的职分与和好福音，八至九章劝勉慷慨捐助耶路撒冷贫苦信徒，十至十三章则以刚柔并济的辩护挽回受蛊惑的会众。阅读时不妨留意书信中层层递进的鲜明对比——如瓦器与宝贝、字句的石版与赐生命的圣灵、人的软弱与基督的大能——并体会保罗如何在自卫中将众人的目光重新引向基督。",
+    "literary_guide_en": "This is Paul’s most emotionally transparent letter, swinging naturally from tender consolation and heartfelt pleading to razor-sharp irony and reluctant boasting. Its structure unfolds in three major movements: explaining genuine gospel ministry and reconciliation (chs. 1–7), appealing for generous giving to the believers in Jerusalem (chs. 8–9), and offering a bold defense against rival teachers (chs. 10–13). As you read, watch for Paul’s striking contrasts—clay jars versus priceless treasure, faded stone versus the life-giving Spirit, human frailty versus divine strength—and notice how every sudden turn serves a single pastoral aim: winning his readers back to Christ.",
+    "why_modern_helps_zh": "1919年和合本庄重典雅，留下了许多深入人心的经典金句（如“瓦器里的宝贝”、“我的恩典够你用的”），历经百年依然饱含属灵分量。然而，《哥林多后书》充满了保罗紧凑蜿蜒的长句、突如其来的论证转折，以及第十至十二章中极具张力的反讽语气。将当代译本（cmncbs）与清晰流畅的BSB英文译本配合和合本同读，能更直观地厘清保罗细密的逻辑脉络，精准捕捉他字里行间从伤痛、焦急到反讽与慈爱的语气切换，让这封满溢牧者温情的书信读来格外鲜活明澈。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) carries a timeless dignity and has blessed generations with unforgettable phrases like “treasure in jars of clay” and “my grace is sufficient for you.” Yet 2 Corinthians is famously dense with winding Greek sentences, sudden rhetorical pivots, and biting sarcasm—especially in chapters 10–12. Pairing the contemporary Chinese Bible (cmncbs) and the crisp, faithful Berean Standard Bible (BSB) alongside the CUV untangles Paul’s intricate reasoning and brings his shifting emotions—from aching grief and fierce irony to overflowing affection—vividly into focus.",
+    "outline": [
+      {
+        "range": "1:1–2:13",
+        "title_zh": "苦难中的安慰与牧者的真情",
+        "title_en": "Comfort in Affliction and Pastoral Sincerity"
+      },
+      {
+        "range": "2:14–7:16",
+        "title_zh": "新约职分的荣光与和好福音",
+        "title_en": "The Glory of New Covenant Ministry and Reconciliation"
+      },
+      {
+        "range": "8:1–9:15",
+        "title_zh": "慷慨捐输的恩典与喜乐",
+        "title_en": "The Grace of Generous Giving"
+      },
+      {
+        "range": "10:1–12:13",
+        "title_zh": "回应质疑与在软弱中夸口",
+        "title_en": "Responding to Critics and Boasting in Weakness"
+      },
+      {
+        "range": "12:14–13:14",
+        "title_zh": "临行前的劝勉、自省与祝福",
+        "title_en": "Final Appeals, Self-Examination, and Benediction"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "软弱中的大能：神的能力在人的有限与破碎中更显完全",
+        "en": "Power in Weakness: God’s strength perfected in human frailty and brokenness"
+      },
+      {
+        "zh": "和好的职分：神借着基督使人与自己和好，并托付教会传递这福音",
+        "en": "Ministry of Reconciliation: God restoring humanity to himself through Christ and entrusting that message to the church"
+      },
+      {
+        "zh": "新约的荣光：圣灵所赐的生命与改变胜过旧约字句的律法",
+        "en": "Glory of the New Covenant: The transforming, life-giving Spirit surpassing the written code"
+      },
+      {
+        "zh": "慷慨的恩典：效法基督的舍己贫穷，以喜乐之心彼此供应",
+        "en": "Graceful Generosity: Cheerful mutual care shaped by Christ’s self-giving humility"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "患难中的安慰与信实",
+      "title_en": "Comfort in Suffering and God's Faithfulness",
+      "summary_zh": "保罗与提摩太问候哥林多及亚该亚的信徒，首先赞美上帝是仁慈的父和赐一切安慰的上帝，祂在患难中安慰人，也让人能去安慰他人。保罗坦诚分享在亚细亚九死一生的苦难，见证上帝使死人复活的大能并感谢众人的代祷。随后他回应行程改变所引发的误解，强调自己凭圣洁与诚实行事，而上帝的一切应许在基督里只有确实的“是”，并赐圣灵住在信徒心中作担保。",
+      "summary_en": "Paul and Timothy greet the believers in Corinth and Achaia by praising God as the Father of compassion and all comfort, who comforts His people so they can comfort others. Paul candidly recounts a deadly hardship in Asia, testifying to the God who raises the dead and thanking the church for praying. He then addresses his changed travel plans, affirming his integrity and declaring that all God's promises are always Yes in Christ, sealed by the Spirit as a pledge in our hearts.",
+      "context_zh": "这是哥林多后书的开篇，保罗与提摩太一同写信给哥林多的上帝的教会以及亚该亚境内所有的圣徒。信件以传统问安开始，保罗随即回应自己遭遇的苦难，并说明行程变动与他在哥林多人中间的真诚。",
+      "context_en": "This is the opening chapter of 2 Corinthians, written by Paul and Timothy to the church of God in Corinth and all the saints throughout Achaia. After a warm apostolic greeting, Paul reflects on his severe affliction and addresses questions about his changed travel plans and sincerity.",
+      "key_verse_ref": "3-4",
+      "key_verse_note_zh": "这两节揭示了苦难中的转化：上帝并不是抽离的旁观者，而是仁慈的父，祂亲自安慰我们，使我们能以亲身领受的安慰去陪伴同样在患难中的人。",
+      "key_verse_note_en": "These verses reveal how God transforms hardship: as a compassionate Father, He comforts us personally so that we can pass that same comfort on to others in trouble.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第一章。在这里，保罗和提摩太问候哥林多教会，首先赞美上帝在患难中赐下一切安慰，接着坦诚分享自己在亚细亚九死一生的经历，并解释行程改变背后的真诚与上帝的信实。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter one. Writing with Timothy, Paul greets the church in Corinth by praising God as the Father of compassion and all comfort. He shares openly about a deadly hardship in Asia, then explains his changed travel plans with integrity, rooted in God's unwavering yes in Christ.",
+      "briefing_takeaway_zh": "读完这一章，请记得：你走过的每一段苦难，都不会白白浪费。上帝先安慰你，也让你成为别人的安慰；在基督里，祂的每一个应许都是确实的。",
+      "briefing_takeaway_en": "As you pause with this chapter, remember that God does not waste your hardship. He comforts you so you can comfort others, and every single promise He has made stands firm as yes in Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "从情欲起的",
+          "modern_phrase": "意气用事",
+          "bsb_phrase": "by human standards",
+          "original_term": "κατὰ σάρκα (kata sarka) — according to the flesh or merely human standards",
+          "explanation_zh": "1919年和合本按字面直译希腊文“肉体”，但在现代中文里“情欲”很容易让人误以为是指色欲或邪情。现代译本的“意气用事”与BSB的“by human standards”更清楚地还原了保罗的意思：他并非凭一时冲动或世俗标准反复改变行程。",
+          "explanation_en": "The 1919 CUV faithfully translated the Greek phrase literally, yet the word 情欲 often sounds like sensual lust to modern Chinese readers. Rendering it as 意气用事 and by human standards clarifies Paul's actual point: he was not making fickle plans based on whim or worldly standards."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "作凭据",
+          "modern_phrase": "作担保",
+          "bsb_phrase": "as a pledge of what is to come",
+          "original_term": "ἀρραβών (arrabōn) — deposit, down payment, legal guarantee",
+          "explanation_zh": "和合本的“作凭据”表达了确实可信的意思，但略显笼统，容易只理解为“证据”。现代译本的“作担保”与BSB的“as a pledge of what is to come”更准确地呈现希腊文商业与法律用语的含义：圣灵是上帝赐下的定金与保证，确证将来完整基业的兑现。",
+          "explanation_en": "While the 1919 CUV phrase 作凭据 conveys proof, it misses the richer commercial and legal weight of the Greek term arrabōn. Saying 作担保 and as a pledge of what is to come clearly shows that the indwelling Spirit is God's down payment guaranteeing the full inheritance yet to come."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "饶恕与基督的凯旋",
+      "title_en": "Forgiveness and Triumph in Christ",
+      "summary_zh": "保罗解释自己决定不再带着忧伤探望哥林多教会，他先前流泪写信其实是出于深厚的爱。如今那个令人忧伤的人已受到众人的谴责，保罗劝他们饶恕、安慰并重新肯定对他的爱，免得撒旦乘虚而入。随后保罗提到自己在特罗亚因没找到提多而心里不安、转往马其顿，并由此赞美上帝在基督里率领他们凯旋前行，借着诚实的讲道散发基督的香气。",
+      "summary_en": "Paul explains why he chose not to make another painful visit to Corinth, revealing that his earlier tearful letter was written out of deep love. Because the majority's rebuke of the offender is enough, Paul urges the church to forgive, comfort, and reaffirm their love for him so Satan will not outwit them. After recounting how he left an open door in Troas because he could not find Titus, Paul breaks into praise for God leading His servants in Christ's triumphal procession as a sincere, life-giving aroma.",
+      "context_zh": "哥林多后书由使徒保罗写给哥林多教会。紧接第一章解释更改行程的缘由，本章继续回应那次痛苦的访问与严厉的信件，并在第14节暂离寻找提多的叙事，转而阐明使徒职分的本质。",
+      "context_en": "The apostle Paul is writing to the church in Corinth. Following his explanation of his changed travel plans in chapter 1, he addresses his earlier painful visit and tearful letter before pausing his story about Titus at verse 14 to reflect on the nature of apostolic ministry.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这一节将传福音的使徒比作走在罗马凯旋行列中的跟随者，指出荣耀与得胜属于上帝，祂借着我们把认识基督的香气带到各处。",
+      "key_verse_note_en": "This verse pictures the apostles as participants in a Roman general's victory parade, showing that the triumph belongs to God, who spreads the fragrance of knowing Christ through them everywhere.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第二章。保罗在这里倾诉自己流泪写信背后的深爱，劝勉教会饶恕并安慰那位受谴责的人，随后又将我们带入一幅震撼的画面：上帝正率领我们走在基督凯旋的行列中。一起来聆听吧。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter two. Paul opens his heart about his tearful letter, urging the church to forgive and comfort the man who caused grief. Then, while searching anxiously for Titus, he bursts into praise for God leading us in Christ's triumphal procession. Let's listen.",
+      "briefing_takeaway_zh": "这章提醒我们，真正的属灵力量从不靠冷酷定罪或兜售真理，而是在诚实与饶恕中，跟着基督凯旋前行，把祂的生命香气带给身边的人。",
+      "briefing_takeaway_en": "This chapter reminds us that real ministry never trades in harshness or profit. In sincerity and generous forgiveness, we walk in Christ's triumph, carrying His life-giving fragrance into every room we enter.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "常率领我们在基督里夸胜",
+          "modern_phrase": "常常在基督里率领我们走在凯旋的行列中",
+          "bsb_phrase": "always leads us triumphantly as captives in Christ",
+          "original_term": "θριαμβεύοντι (thriambeuō) — lead in a triumphal procession",
+          "explanation_zh": "和合本的「夸胜」容易被现代读者误解为夸耀胜利，语义偏抽象。现代中文译本与BSB忠实还原了希腊语描绘的罗马凯旋游行意象：上帝如同得胜的统帅，率领甘心降服的信徒行进在凯旋行列中。",
+          "explanation_en": "While the 1919 CUV phrasing sounds abstract and can read like boasting in victory, both cmncbs and BSB recover the vivid Roman victory-parade imagery behind the Greek verb: God leads willing believers in Christ's triumphal procession."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "为利混乱神的道",
+          "modern_phrase": "为了牟利而出卖上帝的道",
+          "bsb_phrase": "peddle the word of God for profit",
+          "original_term": "καπηλεύοντες (kapēleuō) — peddle or hawk wares for profit",
+          "explanation_zh": "和合本的「混乱」表达了扭曲真理的意思，却减弱了原文生动的商业比喻。现代译本的「为了牟利而出卖」与BSB的「peddle for profit」准确传达了将上帝之道当作商品兜售牟利的含义。",
+          "explanation_en": "The 1919 CUV rendering captures distortion, yet softens the sharp marketplace metaphor of the Greek verb. Both cmncbs and BSB vividly restore the original sense of hawking or peddling God's word like merchandise for financial gain."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "新约与圣灵的荣光",
+      "title_en": "The Glory of the New Covenant",
+      "summary_zh": "保罗指出自己不需要人的推荐信，因为哥林多信徒被改变的生命本身就是基督写在心版上的信。随后他对比旧约与新约：刻在石版上的律法虽曾带着会消逝的荣光，却定人罪并带来死亡；圣灵所立的新约则赐下义与永存的荣光。在基督里帕子被除去，凡归向主的人都能在圣灵里得享自由，敞着脸反映主的荣光并渐渐变成主的样式。",
+      "summary_en": "Paul explains that he needs no letters of recommendation because the transformed lives of the Corinthians are themselves a letter from Christ written on human hearts. He contrasts the old covenant engraved on stone, whose fading glory condemned and brought death, with the new covenant of the Spirit, which brings righteousness and enduring glory. When anyone turns to the Lord in Christ, the veil is removed, bringing freedom in the Spirit and steady transformation into the Lord's glorious image.",
+      "context_zh": "保罗在《哥林多后书》中向哥林多教会说明自己使徒职分的真实性。本章他借着回应“推荐信”的话题，引出旧约律法与新约圣灵事工的鲜明对比。",
+      "context_en": "Speaking to the Corinthian church in 2 Corinthians, Paul continues defending the authenticity of his ministry. Using the idea of recommendation letters as a springboard, he contrasts the old covenant of written law with the new covenant ministry of the Spirit.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "这两节是全章的高峰：主的灵所在之处就有自由，信徒不再蒙着帕子，而是像镜子一样反映主的荣光，渐渐被改变得更像主。",
+      "key_verse_note_en": "These closing verses form the chapter's climax: the Spirit of the Lord brings freedom, lifting the veil so believers reflect the Lord's glory and are gradually transformed into his likeness.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第三章。保罗没有靠推荐信证明自己，而是说哥林多信徒的生命本身就是基督的信。接下来请听他如何对比刻在石版上的旧约，和圣灵写在心上的新约。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter three. Instead of carrying letters of recommendation, Paul points to the Corinthians themselves as a living letter from Christ. As you listen, notice how he contrasts the old covenant carved on stone with the new covenant written on human hearts by the Spirit.",
+      "briefing_takeaway_zh": "愿这一章提醒我们，真正的改变不是靠外在的条文，而是靠圣灵赐下的自由。只要心归向主，帕子就被除去，我们就能反映祂的荣光，渐渐变得更像祂。",
+      "briefing_takeaway_en": "As you step back into your day, remember that lasting change comes not from written rules, but from the freedom of the Spirit. Turning to the Lord removes the veil, transforming us to reflect His glory.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "不是凭着字句，乃是凭着精意",
+          "modern_phrase": "不是用律法条文立的，而是圣灵的工作",
+          "bsb_phrase": "not of the letter but of the Spirit",
+          "original_term": "γράμμα / πνεῦμα (gramma / pneuma) — written letter / Spirit",
+          "explanation_zh": "1919年和合本用“精意”一词，容易被现代读者误解为律法背后的“精神”或“深意”；现代译本与BSB明确译为“圣灵”与“律法条文”的对比，更准确地传达保罗强调新约是由上帝的灵赐下生命，而非靠外在条文。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term '精意' can sound like the abstract 'spirit or deeper meaning' of a text. The modern Chinese rendering and the BSB make clear that Paul is contrasting the written letter of the law with the active Spirit of God who gives life."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "敞着脸得以看见主的荣光，好像从镜子里返照",
+          "modern_phrase": "脸上不再蒙着帕子的人，可以像镜子一样反映主的荣光",
+          "bsb_phrase": "with unveiled faces all reflect the glory of the Lord",
+          "original_term": "ἀνακεκαλυμμένῳ προσώπῳ / κατοπτριζόμενοι — unveiled face / beholding or reflecting as in a mirror",
+          "explanation_zh": "和合本的“敞着脸”在现代汉语中较略显含混，难以立刻呼应前文摩西的“帕子”。现代译本将其明确为“脸上不再蒙着帕子”，并清楚表达信徒如同镜子般反映主的荣光，使整章的意象前后贯通。",
+          "explanation_en": "The 1919 CUV phrase '敞着脸' (open/uncovered face) can obscure the direct link back to Moses' veil earlier in the chapter. Both the modern Chinese version and the BSB explicitly restore 'unveiled faces' and clearly picture believers reflecting the Lord's glory like a mirror."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "瓦器里的荣耀宝贝",
+      "title_en": "Treasure in Jars of Clay",
+      "summary_zh": "保罗宣告自己坦诚宣讲基督是主的福音，即使面对不信者的心眼被蒙蔽与重重苦难，也决不气馁。他将脆弱的信使比作盛装宝贝的瓦器，显明莫大的能力源自上帝而非自己。因盼望将来的复活与永恒荣耀，他的身体虽日渐衰残，内在生命却日日更新。",
+      "summary_en": "Paul declares that he proclaims Jesus Christ as Lord with honesty and without losing heart, even though unbelievers are blinded and hardship presses in. Comparing fragile messengers to jars of clay carrying a great treasure, he shows that the surpassing power belongs to God alone. Looking ahead to resurrection and eternal glory, his outer self wastes away while his inner self is renewed day by day.",
+      "context_zh": "在《哥林多后书》中，保罗向哥林多教会阐明自己传福音的新职分，与某些诡诈行事的传道人形成对比。本章由保罗继续发言，解释上帝的荣耀如何透过他软弱受苦的身体彰显出来。",
+      "context_en": "In 2 Corinthians, Paul explains his gospel ministry to the Corinthian church, contrasting his integrity with other deceptive preachers. Speaking directly, he now shows how God’s glory and power shine through his own weakness and suffering.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "这节经文道出全章的核心张力：福音信息无比珍贵，却盛放在易碎的瓦器里，好让人清楚看见那莫大的能力出自上帝而非我们自己。",
+      "key_verse_note_en": "This verse captures the central contrast of the chapter: the gospel is a priceless treasure placed in fragile human vessels so everyone sees the surpassing power comes from God, not from us.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第四章。当你感到压力重重、身心疲惫时，保罗的话格外温暖。他把我们比作盛着宝贝的瓦器，让人看见那莫大的能力其实属于上帝，而不是我们自己。让我们带着盼望，一起聆听这一章。",
+      "briefing_intro_en": "Welcome to Second Corinthians, chapter four. If you ever feel fragile or pressed on every side, Paul’s words bring deep encouragement. Comparing himself to an ordinary jar of clay holding a priceless treasure, he reminds us that lasting strength comes from God alone. Let’s listen in.",
+      "briefing_takeaway_zh": "生命中的软弱与苦难，并不会熄灭福音的光芒。愿我们像保罗一样不气馁，在短暂的艰难里经历内在生命的日日更新，定睛于那看不见的永恒荣耀。",
+      "briefing_takeaway_en": "Our weakness never cancels out the light of the gospel. Like Paul, we can refuse to lose heart, trusting God to renew us daily as we look toward unseen, eternal glory.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "不谬讲神的道理",
+          "modern_phrase": "不曲解上帝的道",
+          "bsb_phrase": "nor do we distort the word of God",
+          "original_term": "δολόω (doloō) — to adulterate, falsify, or distort deceitfully",
+          "explanation_zh": "1919年和合本用“谬讲”一词表达错误地宣讲，带有较浓的文言色彩。现代译本的“曲解”与BSB的“distort”更贴近希腊文原意，指蓄意篡改或掺假上帝的道，生动展现保罗传道的坦诚。",
+          "explanation_en": "The 1919 CUV uses the literary expression 谬讲 (speak erroneously), which feels archaic to modern readers. Rendering it as “曲解” (cmncbs) and “distort” (BSB) more clearly conveys the Greek image of deceitfully adulterating or twisting God’s word, sharpening the contrast with Paul’s honesty."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "心里作难，却不至失望",
+          "modern_phrase": "心里困惑，却不绝望",
+          "bsb_phrase": "perplexed, but not in despair",
+          "original_term": "ἀπορέω / ἐξαπορέω (aporeō / exaporeō) — perplexed, yet not utterly without hope",
+          "explanation_zh": "和合本里的“失望”在现代汉语中通常只指轻微的落空，语气明显偏弱。新译本改用“困惑”与“绝望”，对应BSB的“perplexed”与“in despair”，精准还原希腊文由浅入深的对照：虽一时不知所措，却不至陷入彻底无望的境地。",
+          "explanation_en": "In modern Chinese, the 1919 CUV word 失望 usually sounds like mild disappointment, far softer than the Greek contrast Paul wrote. By saying 困惑 (“perplexed”) and 绝望 (“in despair”), cmncbs and BSB faithfully capture the sharp intensification from being at a loss to being utterly without hope."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "天上居所与和好使命",
+      "title_en": "Heavenly Dwelling and Ministry of Reconciliation",
+      "summary_zh": "保罗将今生脆弱的身体比作地上的帐篷，提醒信徒上帝已预备天上永恒的居所，并赐下圣灵作担保，因此应当凭信心生活、凡事立志讨主喜悦。随后他阐明基督的爱如何激励门徒不再以世人的眼光看人，因为凡在基督里的人都是新造的人。最后保罗宣告上帝已借着基督使世人与自己和好，并托付信徒作基督的大使，传扬这和好之道。",
+      "summary_en": "Paul compares our fragile earthly body to a tent and assures believers that God has prepared an eternal heavenly home, giving the Spirit as a pledge so we can walk by faith and aim to please the Lord. He explains that Christ's love compels us to stop judging others by worldly standards, since anyone in Christ is a new creation. Finally, Paul declares that God reconciled the world to himself through Christ and entrusted believers to serve as ambassadors urging others to be reconciled to God.",
+      "context_zh": "哥林多后书是保罗写给哥林多教会的书信。在本章中，保罗承接上文对复活与永恒盼望的宣告，在面对身体的软弱与外界质疑时，进一步阐明他事奉的动力与核心信息，即借着基督与上帝和好。",
+      "context_en": "In this letter to the church in Corinth, the apostle Paul writes openly about the fragility of his ministry and the hope of resurrection. Here in chapter 5, he explains how the promise of an eternal dwelling shapes daily faithfulness and defines his mission as reconciling people to God through Christ.",
+      "key_verse_ref": "17",
+      "key_verse_note_zh": "全章的转折与核心：凡在基督里的人都已彻底更新，不再受旧生命与世俗标准束缚，这也成为信徒投身和好职分的根基。",
+      "key_verse_note_en": "The turning point of the chapter: anyone united with Christ receives a completely new life, freeing believers from old worldly standards and grounding the ministry of reconciliation.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第五章。保罗以帐篷比喻脆弱的身体，带我们仰望天上永恒的居所。他鼓励我们凭信心生活，提醒我们在基督里成为新造的人，领受和好的使命。一起来聆听吧。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter five. Paul moves from the fragility of our earthly bodies to the sure hope of an eternal home in heaven. Then he unveils the heart of the gospel: in Christ we are a new creation, called to be ambassadors of reconciliation. Let's listen in.",
+      "briefing_takeaway_zh": "今天，无论身体多么疲惫，请记住你正迈向永恒的居所。愿基督的爱激励我们，以全新的眼光看自己和他人，在生活中活出和好的见证。",
+      "briefing_takeaway_en": "Even when life feels fragile, your future is anchored in Christ. Let his love compel you today to see others through new eyes and carry his message of reconciliation wherever you go.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "培植我们的就是神，他又赐给我们圣灵作凭据",
+          "modern_phrase": "预备了我们，并赐给我们圣灵作担保",
+          "bsb_phrase": "prepared us for this very purpose and has given us the Spirit as a pledge",
+          "original_term": "κατεργάζομαι (katergazomai) / ἀρραβών (arrabōn) — prepare; down payment, guarantee",
+          "explanation_zh": "和合本的“培植”在现代汉语中容易让人联想到栽培植物，而“凭据”也偏重一般证明；希腊文原意分别是上帝亲自“预备、造就”我们，并赐圣灵如定金般作未来的“担保”。现代译本与BSB的表达更准确地传达出这份确定的盼望。",
+          "explanation_en": "In modern Chinese, CUV's wording can sound like cultivating plants and handing over a simple receipt. The underlying Greek verb and commercial term convey that God actively prepared us for this eternal life and gave the Spirit as a binding guarantee or down payment, which cmncbs and BSB make much clearer."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "不凭着外貌认人了",
+          "modern_phrase": "不再以世人的眼光看人了",
+          "bsb_phrase": "regard no one according to the flesh",
+          "original_term": "κατὰ σάρκα (kata sarka) — according to the flesh / worldly standards",
+          "explanation_zh": "和合本译作“凭着外貌”，今日读者容易狭义理解为单看长相外表。实际上希腊文指的是“照着肉体”，即凭世俗的地位、成就或属血气的标准来评断人；现代译本“以世人的眼光”与BSB的直译相互印证，完整还原了保罗的本意。",
+          "explanation_en": "CUV's phrase literally points to outward appearance, which modern readers may narrow to physical looks. Paul's Greek idiom 'according to the flesh' refers broadly to judging people by worldly status or human standards; cmncbs captures this intent clearly alongside BSB's faithful literal rendering."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "患难见证与敞开心怀",
+      "title_en": "Servants in Hardship and Open Hearts",
+      "summary_zh": "保罗引用旧约呼唤哥林多信徒把握拯救的时机，不要辜负上帝的恩典，并以自己在患难、误解与喜乐富足的反差中坚忍事奉的经历，证明自己是上帝真诚的仆人。他继而敞开心扉，像父亲般恳请信徒也向他敞开心怀。最后，他劝诫信徒不要与非信徒同负一轭，要洁净分别，活出永活上帝之殿与祂儿女的身份。",
+      "summary_en": "Quoting Isaiah, Paul urges the Corinthians not to receive God's grace in vain, pointing to the present moment as the day of salvation. He proves his genuine service through a striking list of hardships, godly virtues, and spiritual paradoxes, then pleads like a father for the Corinthians to open their hearts in return. Finally, he warns against mismatched alliances with unbelievers, reminding believers that they are the temple of the living God and His beloved children.",
+      "context_zh": "本章承接保罗在书信中对使徒职分的辩护，他与提摩太一同向关系紧张的哥林多教会发出恳切的劝勉。",
+      "context_en": "In this section of his letter to a strained church in Corinth, Paul speaks alongside Timothy to defend their ministry and appeal for reconciliation.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "这节经文以三组强烈反差揭示了福音的属灵真相：在人看来是忧愁、贫穷、一无所有，但在基督里却拥有喜乐、丰盛与一切。",
+      "key_verse_note_en": "Through three sharp paradoxes, Paul captures the spiritual reality of life in Christ: outward sorrow, poverty, and lack cannot erase inward joy, generosity, and fullness in God.",
+      "briefing_intro_zh": "欢迎收听哥林多后书第六章。在这一章里，保罗坦诚分享自己如何在逼迫与误解中依然忠心事奉，也温柔地呼唤哥林多信徒敞开心怀，远离不洁，活出永活上帝圣殿的身份。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter six. Here Paul opens up about the real hardships he endured to serve faithfully, showing that true spiritual wealth shines deepest in weakness. He then invites the Corinthians to open their hearts in return and live as the temple of the living God.",
+      "briefing_takeaway_zh": "愿这一章提醒我们：真正的丰盛不在于外在拥有多少，而在于上帝与我们同在。今天，试着向神和身边的人敞开心扉，活出祂儿女的圣洁与喜乐。",
+      "briefing_takeaway_en": "May this chapter remind you that true abundance is found in God's presence, not earthly comfort. Today, open your heart to Him and others, and walk joyfully as His beloved child.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "勤劳、警醒、不食",
+          "modern_phrase": "辛劳、无眠或饥饿",
+          "bsb_phrase": "in labor, sleepless nights, and hunger",
+          "original_term": "ἀγρυπνίαις (agrypniais) — sleeplessness; νηστείαις (nēsteiais) — going without food",
+          "explanation_zh": "和合本译为‘警醒、不食’，在现代汉语中容易被误解为属灵上的儆醒守望或自愿禁食。现代译本与BSB将上下文还原为劳苦与困境中的失眠和挨饿，更贴近保罗列举宣教艰辛的原意。",
+          "explanation_en": "The 1919 CUV phrasing can sound like spiritual watchfulness and voluntary fasting to modern readers. Both cmncbs and BSB clarify that in this list of ministry hardships, the Greek terms point to sleepless nights and going without food."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "原不在乎我们，是在乎自己的心肠狭窄",
+          "modern_phrase": "毫无保留，只是你们自己心胸狭窄",
+          "bsb_phrase": "It is not our affection, but yours, that is restrained",
+          "original_term": "σπλάγχνα (splanchna) — inward parts, figuratively deep affection and compassion",
+          "explanation_zh": "和合本中的‘在乎’在民国时期意为‘取决于、在于’，但现代读者容易误读为‘关心’；‘心肠’则是希腊文内在情感词的直译。现代译本与BSB清楚地表达出保罗的心意：受阻的并不是使徒的爱，而是哥林多信徒封闭了自己的心。",
+          "explanation_en": "In 1919 Chinese, the phrase translated 'depends on' now sounds like 'cares about,' and 'inward parts' is a literal rendering of the Greek idiom for deep affection. Together, cmncbs and BSB make Paul's meaning unmistakable: the restriction lies not in his love for them, but in their own closed hearts."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "忧伤后的悔改与喜乐",
+      "title_en": "Godly Sorrow, Repentance, and Restored Joy",
+      "summary_zh": "保罗呼召哥林多信徒洁净身心、敞开心怀接纳他的团队，并分享自己在马其顿面临重重患难时，因提多带来的好消息而大受激励。他解释自己先前那封严厉的信虽然一时叫他们忧伤，却引发了合乎上帝心意的悔改与积极回应，使人得着救恩而不致后悔。看到教会对提多的顺服与热情接待，保罗倍感安慰，对他们也充满了完全的信任与喜乐。",
+      "summary_en": "Paul urges the Corinthians to purify themselves and open their hearts to his team, recounting how deeply encouraged he was when Titus arrived in Macedonia with good news about the church. He explains that although his earlier letter caused temporary pain, it sparked godly sorrow leading to genuine repentance, earnestness, and restoration rather than destructive regret. Seeing how they welcomed Titus and cleared themselves leaves Paul rejoicing with complete confidence in them.",
+      "context_zh": "保罗在承接前文关于圣洁与上帝应许的劝勉（6:14–7:1）后，继续向哥林多教会敞开心扉。当时他刚在马其顿的患难中与提多会合，听闻教会对他先前那封严厉信件的真诚回应后，满怀安慰地写下这段话。",
+      "context_en": "Continuing from the promises of God's presence and the call to holiness at the end of chapter 6, Paul speaks warmly and openly to the Corinthian church. He writes after reuniting with Titus in Macedonia, where he finally received encouraging news of how the church responded to his earlier severe letter.",
+      "key_verse_ref": "10",
+      "key_verse_note_zh": "本节鲜明对比了两种截然不同的忧伤：合乎上帝心意的忧伤引导人悔改、得着救恩且永不后悔，而世俗的忧伤只会把人带向死亡，道出了整章关于严厉劝诫与真诚和好的核心。",
+      "key_verse_note_en": "This verse contrasts two kinds of sorrow: godly sorrow that leads to repentance, salvation, and lasting peace without regret, versus worldly sorrow that brings only death. It captures the spiritual heart of Paul's reflection on painful correction and restoration.",
+      "briefing_intro_zh": "你是否曾经因为一句刺耳的提醒而感到难过，事后却庆幸自己听进去了？在哥林多后书第七章，保罗敞开心扉，谈到一封曾让人心痛的信，如何在上帝的心意中带来真诚的悔改与重逢的喜乐。让我们一起静心聆听。",
+      "briefing_intro_en": "Have you ever received a hard truth that hurt at first, yet ended up healing something deep inside? In Second Corinthians chapter seven, Paul opens his heart about a painful letter that God used to bring genuine repentance and renewed joy. Let's listen closely together.",
+      "briefing_takeaway_zh": "愿我们都能分辨两种忧伤：不必沉溺于绝望的自责，而是在上帝的慈爱里勇敢悔改，让每一次真诚的回转都成为生命更新与喜乐的起点。",
+      "briefing_takeaway_en": "Today, remember the difference between despair and repentance. Godly sorrow never leaves you crushed in shame; it gently turns your heart back toward grace, opening the door to renewal, peace, and lasting joy.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "没有后悔的懊悔来，以致得救",
+          "modern_phrase": "带来悔改，使人得到救恩，永不后悔",
+          "bsb_phrase": "repentance that leads to salvation without regret",
+          "original_term": "μετάνοια (metanoia) — repentance; ἀμεταμέλητος (ametamelētos) — without regret",
+          "explanation_zh": "和合本沿用同一词“懊悔”来翻译悔改，导致“没有后悔的懊悔”在现代汉语中略显绕口且容易混淆。现代中文译本与BSB清晰区分了“悔改”（带来救恩的回转）与“后悔”（惋惜），准确传达了希腊原文的层次。",
+          "explanation_en": "Because the 1919 CUV uses the same word (懊悔) for repentance as for regret, the phrase reads awkwardly like regret without regret to modern ears. Both cmncbs and BSB clearly distinguish genuine repentance leading to salvation from mere regret, faithfully reflecting the two distinct Greek terms."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "自诉、自恨",
+          "modern_phrase": "认真辩白、对罪愤慨",
+          "bsb_phrase": "eagerness to clear yourselves, what indignation",
+          "original_term": "ἀπολογία (apologia) — defense to clear oneself; ἀγανάκτησις (aganaktēsis) — indignation",
+          "explanation_zh": "在现代汉语里，和合本的“自诉”容易被误听为暗自倾诉，“自恨”也常被误解为不健康的自我厌恶。现代中文译本与BSB将其还原为“认真辩白、对罪愤慨”，忠实呈现出教会积极澄清事实、痛恨罪恶的属灵态度。",
+          "explanation_en": "In contemporary Chinese, the archaic 1919 CUV terms 自诉 and 自恨 can sound like muttering to oneself or unhealthy self-loathing. Rendering them as earnest defense to clear oneself and indignation against sin aligns directly with the Greek words and captures the church's healthy, proactive repentance."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "甘心乐捐的恩典",
+      "title_en": "The Grace of Generous Giving",
+      "summary_zh": "保罗以马其顿各教会为榜样，说明他们虽在患难与极度贫穷中，却因先把自己献给主而满有喜乐并慷慨乐捐。他劝勉哥林多信徒按着自己的能力、甘心乐意地完成一年前开始的募捐，并效法主耶稣为我们的缘故变得贫穷的恩典，使信徒之间得以均平。最后，保罗交代将派热诚关怀他们的提多与两位受各教会信任的弟兄同行送款，以确保经手捐款光明磊落。",
+      "summary_en": "Paul holds up the churches of Macedonia as an example of joyful, overflowing generosity even amid severe affliction and deep poverty, noting that they first gave themselves to the Lord. He urges the Corinthians to finish the collection they began a year earlier—not under command, but willingly and according to their means—inspired by Christ who became poor to make them rich, so that there may be equality. Finally, Paul introduces Titus and two trusted brothers appointed to deliver the gift, ensuring complete integrity before both the Lord and people.",
+      "context_zh": "从第八章到第九章，保罗正身处马其顿，转向谈论为耶路撒冷贫困圣徒筹集捐款的事宜，并准备请提多带着这封信回到哥林多推进募捐。",
+      "context_en": "From chapter 8 through chapter 9, Paul, writing from Macedonia, turns to the relief collection for the impoverished believers in Jerusalem, preparing to send Titus back to Corinth with this letter to complete it.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "慷慨乐捐的根基不是压力或攀比，而是基督舍己的恩典：祂本来富足，却为我们成了贫穷，叫我们借着祂成为富足。",
+      "key_verse_note_en": "Generous giving is rooted not in pressure or comparison, but in Christ's self-giving grace: though rich, He became poor for our sake so that we might become rich through Him.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第八章。保罗谈起帮助圣徒的爱心募捐。他没有发号施令，而是分享马其顿教会在患难中依然慷慨的见证，并带我们仰望主耶稣的恩典。让我们一起敞开心来聆听。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter eight. Here, Paul encourages the Corinthians to finish the relief gift they began a year earlier for believers in need. Rather than issuing a command, he shares Macedonia's joyful generosity and points straight to the grace of Jesus. Listen with an open heart.",
+      "briefing_takeaway_zh": "真正的慷慨不在于数额多少，而在于回应耶稣先给我们的恩典。愿我们在力所能及之处甘心分享，先把自己献给主，也在诚实正直中彼此帮补。",
+      "briefing_takeaway_en": "True generosity is never forced; it flows from knowing Jesus became poor to make us rich. Give willingly according to what you have, handle every gift with integrity, and trust God to supply balance.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "乐捐的厚恩",
+          "modern_phrase": "十分慷慨乐捐",
+          "bsb_phrase": "rich generosity",
+          "original_term": "πλοῦτος τῆς ἁπλότητος (ploutos tēs haplotētos) — richness of generosity",
+          "explanation_zh": "和合本译作“厚恩”，现代读者容易误以为只是领受了丰厚恩典；现代中文译本与BSB更清晰地传达了希腊文原意，指马其顿信徒在极穷中依然涌流出丰盛而单纯的慷慨。",
+          "explanation_en": "In the 1919 CUV, this phrase can sound to modern readers like grace passively received; cmncbs and BSB clarify the Greek phrase as the abundant, wholehearted generosity overflowing from the Macedonians despite their deep poverty."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "别人轻省，你们受累",
+          "modern_phrase": "别人脱离困境，要你们陷入困境",
+          "bsb_phrase": "others may be relieved while you are burdened",
+          "original_term": "ἄνεσις / θλῖψις (anesis / thlipsis) — relief / hardship",
+          "explanation_zh": "和合本的“轻省”在当代口语中已较少使用；现代中文译本与BSB直白地呈现了“脱离困境”与“陷入困境”的对比，让人一眼明白保罗追求的是彼此帮补的均平。",
+          "explanation_en": "The 1919 CUV uses the older word 轻省 (light/relieved), which is uncommon in everyday Chinese today; cmncbs and BSB clearly capture the contrast between easing others' hardship and putting you into hardship, highlighting Paul's aim of mutual balance."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "甘心乐意的奉献",
+      "title_en": "The Joy of Cheerful Giving",
+      "summary_zh": "保罗提醒哥林多信徒，他已派弟兄先行前往，确保他们早先承诺为圣徒预备的捐款妥善就绪，免得双方在马其顿人面前羞愧。他借播种与收割的比喻，教导大家要按心里所决定的甘心乐意地奉献，并保证赐下种子与粮食的上帝必丰盛供应，使他们能行各样善事。最终，这份慷慨不仅补足圣徒的缺乏，更促成对上帝的感恩、荣耀与彼此代祷，一切都指向神无以言表的恩赐。",
+      "summary_en": "Paul explains that he is sending brothers ahead to Corinth so the believers' promised gift for the saints will be ready before any Macedonians arrive, keeping everyone from shame and ensuring the gift is given freely. Using the image of sowing and reaping, he urges each person to give cheerfully without regret or compulsion, trusting God to supply every need and multiply their harvest of righteousness. In the end, their generosity meets practical needs, proves their obedience to the gospel, sparks thanksgiving and prayer among Jewish believers, and points to God's indescribable gift.",
+      "context_zh": "保罗在哥林多后书中向哥林多教会（亚该亚）说话，延续前面安排同工（8:16-24）的工作，推进为耶路撒冷有需要的圣徒筹集捐款的事宜。",
+      "context_en": "Paul is addressing the church in Corinth (in Achaia), continuing his instructions regarding the delegates sent ahead (8:16-24) to gather the collection for the believers in Jerusalem.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "保罗把奉献的重点从金额转向心志：上帝喜爱的不是出于压力或勉强的付出，而是发自内心的甘心乐意。",
+      "key_verse_note_en": "Paul places the focus on the giver's spirit rather than the amount: God delights not in pressured or reluctant giving, but in a cheerful heart.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第九章。保罗继续谈论为耶路撒冷圣徒筹集的捐款，提醒哥林多信徒提前预备好承诺的奉献。今天听的时候，不妨留意保罗怎样把施舍描绘成一场带来丰收与感恩的喜乐行动。",
+      "briefing_intro_en": "Welcome to 2 Corinthians chapter 9. Paul continues encouraging the believers in Corinth about the collection for needy saints, sending brothers ahead so their promised gift is ready. As you listen, notice how he turns generosity from a duty into a joyful harvest of thanksgiving to God.",
+      "briefing_takeaway_zh": "今天带着这份提醒前行：上帝喜悦的不是勉强的付出，而是甘心乐意的分享。愿我们因祂无以言表的恩赐，也成为让周围人献上感恩的管道。",
+      "briefing_takeaway_en": "Carry this encouragement with you today: God does not ask for reluctant gifts, but cheerful hearts. Because of his indescribable gift to us, our generosity can overflow into someone else’s gratitude and prayer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "随本心所酌定的",
+          "modern_phrase": "心里想捐多少就捐多少",
+          "bsb_phrase": "what he has decided in his heart to give",
+          "original_term": "προῄρηται τῇ καρδίᾳ (proērētai tē kardia) — to purpose or decide beforehand in one's heart",
+          "explanation_zh": "1919年和合本的「酌定」带有文言色彩，现代读者听起来略显正式生硬；新译词「心里想捐多少就捐多少」与BSB译文更自然清晰地表达出保罗强调自主、真诚决定的原意。",
+          "explanation_en": "The 1919 CUV phrase '随本心所酌定的' uses formal, literary diction ('酌定') that feels somewhat distant today. Both the modern Chinese rendering and the BSB make clear that Paul is talking about a thoughtful, personal decision made freely in the heart."
+        },
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "说不尽的恩赐",
+          "modern_phrase": "祂的恩赐真是无以言表",
+          "bsb_phrase": "His indescribable gift",
+          "original_term": "ἀνεκδιήγητος (anekdiēgētos) — indescribable, beyond words to recount",
+          "explanation_zh": "和合本忠实传达了赞叹，但「说不尽」在现代汉语中容易被听成数量多到讲不完；「无以言表」和BSB的「indescribable」更贴合希腊原文的质性含义，即这份恩赐如此奇妙，远超人类语言所能形容。",
+          "explanation_en": "While the 1919 CUV captures Paul's awe, '说不尽' can sound to modern ears like a quantity too vast to finish listing. The modern Chinese phrase '无以言表' and the BSB's 'indescribable' more accurately reflect the Greek word's focus on a gift so wonderful that human words cannot capture it."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "属灵争战与正当夸口",
+      "title_en": "Spiritual Warfare and Boasting in the Lord",
+      "summary_zh": "保罗在这一章转入对自己使徒职分的辩护，劝勉哥林多人不要误解他面对面时的温和，并说明自己所进行的属灵争战不靠血气，而是依靠从上帝而来的能力，击破阻碍人认识上帝的谬论与骄傲。面对有人批评他信件严厉、本人却软弱无能，保罗重申主赐下权柄是为了造就而非毁坏，并提醒他们他将在行动上与信中所言一致。最后，保罗拒绝与自我推荐的人比较，只在上帝所指派的范围内服事，强调真正蒙悦纳的是主所称许的人。",
+      "summary_en": "In this chapter, Paul turns to defending his apostolic ministry, urging the Corinthians not to misread his gentleness in person and explaining that his warfare relies not on worldly methods but on divine power to demolish arguments and pride raised against the knowledge of God. Answering critics who call his letters forceful while dismissing his presence and speech as weak, he reaffirms that the Lord gave him authority to build up rather than tear down, promising that his actions in person will match his letters. Unlike rivals who measure themselves by their own standards and boast in others' labors, Paul remains within the field God assigned him and reminds the church that true approval comes from the Lord alone.",
+      "context_zh": "从第十章开始直到第十三章，保罗的语气由前九章的和好喜乐转为坚定而带有辩护意味。在这里，保罗亲自向哥林多教会说话，回应那些质疑他使徒身份与权柄的反对者。",
+      "context_en": "From chapter 10 through chapter 13, Paul shifts from the joyful tone of reconciliation in chapters 1 to 9 to a firmer, defensive stance. Speaking directly to the Corinthian church, he answers critics who question his apostolic standing and authority.",
+      "key_verse_ref": "4-5",
+      "key_verse_note_zh": "这两节揭示了保罗应对冲突的核心原则：他面对的争战并非人际间的权谋对抗，而是靠着上帝的大能拆除阻碍人认识上帝的思想高墙，把人的心思意念带回基督的顺服之中。",
+      "key_verse_note_en": "These verses capture the heart of Paul's approach to conflict: his battle is not waged with human maneuvering, but with God's power to tear down proud arguments that block people from knowing God and to bring every thought into obedience to Christ.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第十章。从这里开始，保罗的语气变得坚定而坦诚，因为他需要回应一些人对他人格和权柄的质疑。听的时候，留意他如何解释自己争战的方式，以及真正值得夸耀的到底是什么。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter ten. Starting here, Paul shifts to a firmer tone as he answers critics who question his authority and dismiss his presence in person. As you listen, notice what weapons he actually relies on, and whose approval truly counts.",
+      "briefing_takeaway_zh": "真正有分量的服事，不靠外表声势，也不靠自我吹嘘。愿我们在面对误解与争战时，倚靠从上帝而来的能力，单单寻求主的称许。",
+      "briefing_takeaway_en": "Lasting influence never comes from outward show or self-promotion. When facing criticism or pressure, may we rely on God's power to renew our minds, and seek the Lord's approval alone.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "你们是看眼前的吗？",
+          "modern_phrase": "你们只会看事情的表面。",
+          "bsb_phrase": "You are looking at outward appearances.",
+          "original_term": "τὰ κατὰ πρόσωπον (ta kata prosōpon) — things judged by the face or outward appearance",
+          "explanation_zh": "1919年和合本直译的“看眼前的”在现代汉语里容易被误解为“目光短浅、只顾当下”；现代译本与BSB更准确地还原了希腊原文的惯用语，指出哥林多人是单凭外在表象来评断保罗。",
+          "explanation_en": "The 1919 CUV wording can sound to modern Chinese readers like 'being short-sighted about the present moment.' Modern Chinese and the BSB capture the Greek idiom more accurately: Paul is confronting the Corinthians for judging strictly by outward appearances."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "照神所量给我们的界限搆到你们那里",
+          "modern_phrase": "在上帝为我们定下的范围之内夸口，你们也包括在这范围之内",
+          "bsb_phrase": "within the field of influence that God has assigned to us — a field that reaches even to you",
+          "original_term": "κανών (kanōn) — measuring rod or assigned sphere of ministry",
+          "explanation_zh": "和合本使用的“搆”是如今已很少见的异体字（意为“够到、达到”），读起来略显生涩；现代译本与BSB用“范围”和“field of influence”清晰呈现了上帝为使徒划定服事疆界的比喻。",
+          "explanation_en": "The 1919 CUV uses the archaic character '搆' (an obsolete variant for 'reaching to'), which can pause modern readers. The modern Chinese and BSB clearly convey Paul's metaphor of a God-assigned sphere of ministry that extends to Corinth."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "宁可夸耀自己的软弱",
+      "title_en": "Boasting in Weakness Over False Apostles",
+      "summary_zh": "保罗担心哥林多信徒像夏娃被蛇欺骗一样，被传扬“另一位耶稣”和“另一种福音”的假使徒引离对基督纯真专一的爱。他解释自己甘愿免费传福音，是为了断绝这些投机分子的借口，并指明他们如同装作光明天使的撒旦爪牙。最后，保罗以反讽的口吻像“傻瓜”般列举自己的犹太血统、为福音承受的种种苦难、为众教会的牵挂以及在大马士革缒筐逃生的经历，宣告自己宁可夸耀软弱。",
+      "summary_en": "Paul fears the Corinthians are being lured away from pure devotion to Christ by deceitful rivals preaching another Jesus and a different gospel, just as the serpent deceived Eve. He defends refusing financial support in Corinth to undercut these false apostles, warning that even Satan masquerades as an angel of light. Speaking reluctantly as a fool, Paul matches their boastful claims by recounting his heritage, relentless hardships, daily concern for the churches, and humiliating escape from Damascus, resolving to boast only in his weakness.",
+      "context_zh": "在哥林多后书后半段，保罗正正面回应哥林多教会中自命不凡的对手，为自己的使徒身份与所传的福音辩护。整章都是保罗充满感情、时而带着反讽的亲自陈述。",
+      "context_en": "In the closing section of 2 Corinthians, Paul confronts rival teachers in Corinth who are undermining his ministry and leading believers astray. Speaking directly and at times ironically, he defends his apostolic calling and the true gospel.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "在列举了一连串惊心动魄的逼迫与苦难之后，保罗点出了全章的核心反转：真正的使徒标记不在于世人眼中的风光与强势，而在于为基督承受的软弱。",
+      "key_verse_note_en": "After cataloging extraordinary hardships and perils, Paul states the chapter's defining paradox: true apostolic credibility rests not in worldly power or polish, but in weakness endured for Christ.",
+      "briefing_intro_zh": "欢迎来到哥林多后书第十一章。面对自诩高明却引偏教会的假使徒，保罗像“傻瓜”般细数自己的经历与苦难。聆听时，请留意他如何翻转世人的夸耀，指向真正的使徒标记。",
+      "briefing_intro_en": "Welcome to Second Corinthians chapter eleven. Confronting boastful rivals who are leading the church astray, Paul reluctantly speaks like a fool to defend the true gospel. As you listen, notice how he flips worldly status upside down by boasting in his hardships and weakness.",
+      "briefing_takeaway_zh": "保罗不炫耀光环，而是夸耀鞭打、危险与对教会的牵挂。真正的属灵力量，往往就显明在我们愿意为爱承受的软弱里。",
+      "briefing_takeaway_en": "Instead of boasting in polish or power, Paul points to scars, shipwrecks, and daily care for the churches. True spiritual authority is found not in self-promotion, but in faithful, costly love.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "我为你们起的愤恨，原是神那样的愤恨。",
+          "modern_phrase": "我以上帝痛恨不贞的爱爱你们。",
+          "bsb_phrase": "I am jealous for you with a godly jealousy.",
+          "original_term": "θεοῦ ζήλῳ (theou zēlō) — godly jealousy / ardent protective love",
+          "explanation_zh": "在现代汉语里，和合本的“愤恨”容易让人误解为怨恨或恼怒，而希腊文表达的是上帝对立约之民那份炽热、排他、不容不贞的守护之爱。现代译本和BSB结合下文“许配给一位丈夫——基督”的婚约比喻，更准确地传达了保罗焦急又深沉的牧者之情。",
+          "explanation_en": "In modern Chinese, the 1919 CUV word 愤恨 sounds like bitter resentment or anger, obscuring the Greek concept of zealous, protective covenant love. Paired with the marriage metaphor that follows, cmncbs and BSB clearly express Paul’s ardent, godly jealousy for the church’s exclusive devotion to Christ."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "那些最大的使徒",
+          "modern_phrase": "那些“超级使徒”",
+          "bsb_phrase": "those “super-apostles.”",
+          "original_term": "τῶν ὑπερλίαν ἀποστόλων (tōn hyperlian apostolōn) — ironic “super-apostles”",
+          "explanation_zh": "和合本译作“最大的使徒”，容易让读者误以为保罗是在和彼得、雅各、约翰等原初使徒较劲。希腊文带有强烈的反讽语气，现代译本和BSB加上引号译为“超级使徒”，清晰点出保罗讽刺的是哥林多那些自吹自擂的假使徒。",
+          "explanation_en": "The 1919 CUV phrasing 最大的使徒 can sound as if Paul is rivaling respected leaders like Peter or John. Both cmncbs and BSB preserve the Greek term’s sharp irony with quotation marks, making it clear Paul is mocking the boastful false apostles in Corinth."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "软弱中的全备能力",
+      "title_en": "Sufficient Grace and Power in Weakness",
+      "summary_zh": "保罗勉强提到自己十四年前被提到第三层天、领受极大启示的经历，却强调神借着他身上的一根刺防止他自高，并宣告恩典足够、能力在软弱上显得全备。接着他回应哥林多人的误解，说明自己虽未索取供养，却以忍耐和神迹印证使徒身份，又差派提多同行，行事坦荡。最后他表达作为属灵父母的忧虑，盼望第三次探访时不再看到纷争和未悔改的罪。",
+      "summary_en": "Paul reluctantly recounts a vision from fourteen years earlier of being caught up to the third heaven, yet explains that a thorn in his flesh kept him humble so that Christ’s power could be perfected in his weakness. He then defends his selfless ministry against the “super-apostles” and accusations of trickery, pointing to the signs performed among them and the shared integrity of Titus. Finally, he voices a fatherly fear that his third visit might uncover ongoing quarreling, disorder, and unrepented sin.",
+      "context_zh": "这是使徒保罗写给哥林多教会的书信。他在前文被逼无奈之下转为“自夸”自己的软弱，本章继续回应指控他缺乏属灵经历的对手，并准备第三次亲赴哥林多。",
+      "context_en": "The apostle Paul is writing to the church in Corinth, answering accusers who claimed he lacked impressive spiritual experiences. Continuing his reluctant boast in weakness from chapter 11, he shares a secret revelation and prepares for his third visit.",
+      "key_verse_ref": "9",
+      "key_verse_note_zh": "这节经文是全章甚至整封书信的神学核心：面对三次祈求仍未挪去的“刺”，主没有撤除困境，而是应许恩典足够。人的软弱不是事奉的障碍，反倒成为基督能力彰显与荫庇的器皿。",
+      "key_verse_note_en": "This verse is the theological heart of the chapter. After Paul pleaded three times for the thorn to be removed, the Lord answered not by ending the affliction, but by promising sufficient grace—turning human weakness into the very place where Christ’s power rests.",
+      "briefing_intro_zh": "你好，欢迎来到哥林多后书第十二章。保罗平时并不爱炫耀自己的经历，但这一次他被逼着提起十四年前那段震撼的异象。听听看，上帝没有拿走他身上的刺，却给了他一句改变一生的回答。",
+      "briefing_intro_en": "Welcome to Second Corinthians, chapter twelve. Paul rarely speaks about his mystical experiences, yet here he reluctantly shares a vision from fourteen years earlier. As you listen, notice what matters most to him: not towering revelations, but the surprising answer God gave when his suffering did not go away.",
+      "briefing_takeaway_zh": "如果你此刻也有一根祷告许久仍未挪去的刺，愿主的话托住你。祂的恩典足够你用，就在我们感到软弱的地方，基督的能力正显出全备。",
+      "briefing_takeaway_en": "If you are carrying a thorn you have prayed repeatedly to lose, let the Lord’s promise steady your heart today. His grace is enough, and right where you feel weakest, Christ’s power is ready to rest on you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "在那些最大的使徒以下",
+          "modern_phrase": "比不上那些“超级使徒”",
+          "bsb_phrase": "inferior to those “super-apostles,”",
+          "original_term": "ὑπερλίαν ἀπόστολοι (hyperlian apostoloi) — ironically, “super-apostles”",
+          "explanation_zh": "和合本直译作“最大的使徒”且不加引号，现代读者容易误以为保罗在和彼得、约翰等十二使徒比较；同时“在……以下”也偏向文言。现代译本加上引号并译为“超级使徒”，清晰传达出保罗对哥林多自吹自擂对手的反讽语气。",
+          "explanation_en": "The 1919 CUV renders this literally as “the greatest apostles” without quotation marks, which can mislead readers into thinking Paul means Peter or John, while using somewhat formal phrasing. Modern translations like cmncbs and BSB add quotation marks and render it “super-apostles,” clearly preserving Paul’s ironic jab at his boastful rivals."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "用心计牢笼你们",
+          "modern_phrase": "用诡计骗你们",
+          "bsb_phrase": "caught you by trickery",
+          "original_term": "δόλος (dolos) — deceit, trickery, cunning bait",
+          "explanation_zh": "和合本用词“牢笼”源于早期白话，指设圈套束缚人，但如今读者常只想到名词“鸟笼”，语意不够直观。现代译本译为“用诡计骗你们”，与BSB的“以诡计诱捕”相呼应，准确点出对手指控保罗暗中算计的含义。",
+          "explanation_en": "In 1919 CUV, “牢笼” (laolong) is an archaic verb meaning “to ensnare,” though modern readers usually associate it only with the noun “cage.” Both cmncbs and BSB (“caught you by trickery”) communicate the Greek sense of deceitful entrapment much more clearly."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "临行警告与最终祝福",
+      "title_en": "Final Warning and Closing Blessing",
+      "summary_zh": "保罗宣布自己将第三次探访哥林多教会，明确警告那些仍未悔改的人，并指出基督在他们当中并非软弱而是充满能力。面对信徒要求他证明自己权威的质疑，保罗反过来劝勉他们自我省察，确认耶稣基督确实住在他们里面，并表明他动用权柄的目的始终是为了造就人而非毁坏人。书信最后，保罗呼吁弟兄姊妹喜乐、追求完善、同心和睦，并以主耶稣基督的恩典、上帝的慈爱和圣灵的感动作为永恒的祝福。",
+      "summary_en": "Paul announces his third visit to Corinth, warning those who sinned earlier that he will not spare anyone because Christ is powerful among them, not weak. Answering their demand for proof of his apostolic authority, Paul urges them to examine themselves to confirm Christ lives in them, clarifying that his authority is meant to build them up rather than tear them down. He closes with a call to rejoice, aim for harmony, and live in peace, followed by his beloved threefold blessing of grace, love, and fellowship.",
+      "context_zh": "这里是《哥林多后书》的最后一章，使徒保罗正结束他写给哥林多教会的这封书信。他在动身进行第三次探访前，亲自向教会发出最后的劝戒、盼望与问候。",
+      "context_en": "This is the closing chapter of 2 Corinthians, where the apostle Paul brings his letter to the Corinthian church to an end. Writing from afar before his third visit, he delivers his final warnings, pastoral prayers, and greetings.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "这句著名的三一祝福总结了整卷书信的心意：尽管保罗与教会之间曾有张力与严厉劝戒，他最终仍将众弟兄姊妹托付在主耶稣的恩典、上帝的慈爱与圣灵的同在之中。",
+      "key_verse_note_en": "This well-known threefold blessing anchors the letter's conclusion. Even after sharp warnings and painful tension, Paul entrusts the entire Corinthian congregation to the grace of Jesus Christ, the love of God, and the fellowship of the Holy Spirit.",
+      "briefing_intro_zh": "欢迎来到哥林多后书最后一章。保罗准备第三次探访教会，面对质疑他权威的声音，他发出严厉警告，也把检验的重心转回信徒自己身上。让我们带着省察与盼望，一起聆听他满怀牧者心肠的临别嘱咐。",
+      "briefing_intro_en": "Welcome to the final chapter of Second Corinthians. Preparing for his third visit, Paul warns those questioning his authority, yet gently turns the test back onto the believers themselves. Listen for his pastor's heart as he closes with firm truth, a call to self-examination, and lasting peace.",
+      "briefing_takeaway_zh": "不妨停下来问自己：基督是否真实地活在我里面？愿保罗最后的祝福也托住你：愿主的恩典、上帝的慈爱、圣灵的感动常与你同在。",
+      "briefing_takeaway_en": "Take a quiet moment to examine your own heart and remember Christ lives in you. May Paul's closing blessing rest on you today: the grace of Jesus, the love of God, and the fellowship of the Spirit.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "若不是可弃绝的",
+          "modern_phrase": "除非你们经不起考验",
+          "bsb_phrase": "unless you fail the test",
+          "original_term": "ἀδόκιμος (adokimos) — failing the test, unapproved",
+          "explanation_zh": "1919年和合本将“ἀδόκιμος”译为“可弃绝的”，语气显得格外严厉且略显生硬。现代中文译本结合上下文关于省察与考验的比喻，译作“经不起考验”，与英文BSB一致，更准确地传达出保罗在第3至7节中一贯的检验语意。",
+          "explanation_en": "The 1919 CUV renders 'ἀδόκιμος' as '可弃绝的' (worthy of rejection), which sounds harsher and disconnects from the preceding idea of testing. Both modern Chinese ('经不起考验') and BSB ('unless you fail the test') preserve the consistent testing metaphor running through verses 3 to 7."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "要作完全人",
+          "modern_phrase": "追求完善",
+          "bsb_phrase": "Aim for perfect harmony",
+          "original_term": "καταρτίζεσθε (katartizesthe) — be mended, restored, or made complete",
+          "explanation_zh": "和合本的“要作完全人”容易让读者误以为保罗要求信徒立刻达到道德无瑕的境界。现代中文译本的“追求完善”与BSB的“Aim for perfect harmony”更忠实地体现了希腊文原意，指不断修补关系、走向成熟与完整的持续过程。",
+          "explanation_en": "The 1919 CUV phrasing '要作完全人' (be a perfect person) can read like a demand for instant, flawless perfection. Modern Chinese ('追求完善') and BSB ('Aim for perfect harmony') better reflect the Greek verb's sense of ongoing restoration, mending, and growing toward wholeness together."
+        }
+      ]
+    }
+  }
+}

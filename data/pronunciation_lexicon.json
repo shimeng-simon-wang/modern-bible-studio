@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "description": "TTS-only phonetic overrides applied strictly before audio synthesis. Displayed Scripture text is NEVER modified.",
   "entries": [
     {
@@ -7,7 +7,7 @@
       "source": "拿俄米",
       "spoken": "拿鹅米",
       "lang": "zh",
-      "notes": "Prevents Mandarin TTS from misreading 俄 (é) in Naomi's name as 4th-tone è."
+      "notes": "Prevents Mandarin TTS from misreading 俄 (é) in Naomi's name as 4th-tone è (Ruth, 27x)."
     },
     {
       "id": "naomi-zh-hant",
@@ -24,6 +24,27 @@
       "notes": "Ensures smooth 2nd-tone reading for Orpah in Ruth 1."
     },
     {
+      "id": "orpa-zh-hant",
+      "source": "俄珥巴",
+      "spoken": "鵝珥巴",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Orpah."
+    },
+    {
+      "id": "obed-zh",
+      "source": "俄备得",
+      "spoken": "鹅备得",
+      "lang": "zh",
+      "notes": "Ensures 2nd-tone é in Obed (Ruth 4, Matthew 1, Luke 3)."
+    },
+    {
+      "id": "obed-zh-hant",
+      "source": "俄備得",
+      "spoken": "鵝備得",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Obed."
+    },
+    {
       "id": "chilion-zh",
       "source": "基连",
       "spoken": "基连",
@@ -35,7 +56,84 @@
       "source": "迦百农",
       "spoken": "加百农",
       "lang": "zh",
-      "notes": "Prevents occasional jiā/gā drift on rare character 迦 in Capernaum."
+      "notes": "Prevents jiā/gā drift on rare character 迦 in Capernaum (Gospels, 16x)."
+    },
+    {
+      "id": "capernaum-zh-hant",
+      "source": "迦百農",
+      "spoken": "加百農",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Capernaum."
+    },
+    {
+      "id": "cana-zh",
+      "source": "迦拿",
+      "spoken": "加拿",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Cana of Galilee (John 2, 4, 21)."
+    },
+    {
+      "id": "canaan-zh",
+      "source": "迦南",
+      "spoken": "加南",
+      "lang": "zh",
+      "notes": "Prevents occasional gā drift on 迦 in Canaan (Genesis & OT, 163x)."
+    },
+    {
+      "id": "carmel-zh",
+      "source": "迦密山",
+      "spoken": "家密山",
+      "lang": "zh",
+      "notes": "Keeps Mount Carmel clear without jiā/gā drift (10x)."
+    },
+    {
+      "id": "zechariah-zh",
+      "source": "撒迦利亚",
+      "spoken": "撒加利亚",
+      "lang": "zh",
+      "notes": "Prevents 迦 misreading in Zechariah (Luke 1, Matthew 23, 44x)."
+    },
+    {
+      "id": "zechariah-zh-hant",
+      "source": "撒迦利亞",
+      "spoken": "撒加利亞",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Zechariah."
+    },
+    {
+      "id": "sadducees-zh",
+      "source": "撒都该",
+      "spoken": "萨都该",
+      "lang": "zh",
+      "notes": "Keeps Sadducees at 1st/4th-tone sā rather than 3rd-tone sǎ (Gospels, 13x)."
+    },
+    {
+      "id": "zacchaeus-zh",
+      "source": "撒该",
+      "spoken": "萨该",
+      "lang": "zh",
+      "notes": "Keeps Zacchaeus clear in Luke 19 without 3rd-tone sǎ drift."
+    },
+    {
+      "id": "magdalene-zh",
+      "source": "抹大拉",
+      "spoken": "末大拉",
+      "lang": "zh",
+      "notes": "Disambiguates 抹 (mò) from mǒ in Mary Magdalene (Gospels, 12x)."
+    },
+    {
+      "id": "peniel-zh",
+      "source": "毗努伊勒",
+      "spoken": "皮努伊勒",
+      "lang": "zh",
+      "notes": "Clarifies rare character 毗 (pí) in Peniel (Genesis 32, 7x)."
+    },
+    {
+      "id": "gennesaret-zh",
+      "source": "革尼撒勒",
+      "spoken": "格尼撒勒",
+      "lang": "zh",
+      "notes": "Clarifies 2nd-tone gé in Gennesaret (Luke 5, Matthew 14)."
     },
     {
       "id": "galilee-zh",
@@ -49,7 +147,14 @@
       "source": "阿们",
       "spoken": "啊们",
       "lang": "zh",
-      "notes": "Keeps Amen natural rather than ā-men/ē-men drift in classical CUV quotes."
+      "notes": "Keeps Amen natural rather than ā/ē drift in prayers and CUV quotes (50x)."
+    },
+    {
+      "id": "amen-zh-hant",
+      "source": "阿們",
+      "spoken": "啊們",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Amen."
     },
     {
       "id": "amen-modern-zh",
@@ -59,18 +164,263 @@
       "notes": "Keeps 阿门 natural in cmncbs prayers and blessings."
     },
     {
+      "id": "abba-zh",
+      "source": "阿爸",
+      "spoken": "啊爸",
+      "lang": "zh",
+      "notes": "Prevents ē-bà drift in Abba Father (Romans 8:15, Galatians 4:6)."
+    },
+    {
       "id": "sow-seed-zh",
       "source": "撒种",
       "spoken": "撒肿",
       "lang": "zh",
-      "notes": "Disambiguates 种 (zhǒng, noun: seed) from zhòng (verb) in Parable of the Sower (Luke 8)."
+      "notes": "Disambiguates 种 (zhǒng, noun: seed) from zhòng (verb) in Parable of the Sower (Luke 8, 28x)."
+    },
+    {
+      "id": "sow-seed-zh-hant",
+      "source": "撒種",
+      "spoken": "撒腫",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 撒種."
     },
     {
       "id": "elders-zh",
       "source": "长老",
       "spoken": "掌老",
       "lang": "zh",
-      "notes": "Disambiguates polyphone 长 (zhǎng, elder) from cháng in Gospel and Ruth narratives."
+      "notes": "Disambiguates polyphone 长 (zhǎng, elder) from cháng (171x across OT/NT)."
+    },
+    {
+      "id": "elders-zh-hant",
+      "source": "長老",
+      "spoken": "掌老",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 長老."
+    },
+    {
+      "id": "firstborn-zh",
+      "source": "长子",
+      "spoken": "掌子",
+      "lang": "zh",
+      "notes": "Disambiguates polyphone 长 (zhǎng, firstborn) from cháng (106x across Genesis/Luke/Romans)."
+    },
+    {
+      "id": "firstborn-zh-hant",
+      "source": "長子",
+      "spoken": "掌子",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 長子."
+    },
+    {
+      "id": "chief-priest-zh",
+      "source": "祭司长",
+      "spoken": "祭司掌",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, chief) from cháng in Gospels (75x)."
+    },
+    {
+      "id": "chief-priest-zh-hant",
+      "source": "祭司長",
+      "spoken": "祭司掌",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 祭司長."
+    },
+    {
+      "id": "centurion-zh",
+      "source": "百夫长",
+      "spoken": "百夫掌",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, commander) in centurion narratives (53x)."
+    },
+    {
+      "id": "centurion-zh-hant",
+      "source": "百夫長",
+      "spoken": "百夫掌",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 百夫長."
+    },
+    {
+      "id": "patriarch-zh",
+      "source": "族长",
+      "spoken": "族掌",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, clan leader/patriarch) in OT & Acts (104x)."
+    },
+    {
+      "id": "patriarch-zh-hant",
+      "source": "族長",
+      "spoken": "族掌",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 族長."
+    },
+    {
+      "id": "audience-court-zh",
+      "source": "朝见",
+      "spoken": "潮见",
+      "lang": "zh",
+      "notes": "Disambiguates polyphone 朝 (cháo, appear before God) from zhāo in Psalms & OT (27x)."
+    },
+    {
+      "id": "audience-court-zh-hant",
+      "source": "朝見",
+      "spoken": "潮見",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 朝見."
+    },
+    {
+      "id": "homage-zh",
+      "source": "朝拜",
+      "spoken": "潮拜",
+      "lang": "zh",
+      "notes": "Disambiguates polyphone 朝 (cháo, worship/pay homage) in Matthew 2."
+    },
+    {
+      "id": "send-out-zh",
+      "source": "差遣",
+      "spoken": "拆遣",
+      "lang": "zh",
+      "notes": "Disambiguates polyphone 差 (chāi, commission/send) from chà/chā (118x)."
+    },
+    {
+      "id": "officers-zh",
+      "source": "差役",
+      "spoken": "拆役",
+      "lang": "zh",
+      "notes": "Disambiguates polyphone 差 (chāi, temple/court officers) in Gospels (14x)."
+    },
+    {
+      "id": "crucify-zh",
+      "source": "钉十字架",
+      "spoken": "定十字架",
+      "lang": "zh",
+      "notes": "Disambiguates verb 钉 (dìng, nail/crucify) from noun dīng in Gospels & Romans (17x)."
+    },
+    {
+      "id": "crucify-zh-hant",
+      "source": "釘十字架",
+      "spoken": "定十字架",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 釘十字架."
+    },
+    {
+      "id": "filled-brim-zh",
+      "source": "盛满",
+      "spoken": "成满",
+      "lang": "zh",
+      "notes": "Disambiguates 盛 (chéng, hold/fill) from shèng in John 2 & Psalms (50x)."
+    },
+    {
+      "id": "filled-brim-zh-hant",
+      "source": "盛滿",
+      "spoken": "成滿",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 盛滿."
+    },
+    {
+      "id": "examine-zh",
+      "source": "省察",
+      "spoken": "醒察",
+      "lang": "zh",
+      "notes": "Disambiguates 省 (xǐng, examine/reflect) from shěng in Psalm 139 & Epistles (7x)."
+    },
+    {
+      "id": "number-days-zh",
+      "source": "数算",
+      "spoken": "暑算",
+      "lang": "zh",
+      "notes": "Disambiguates verb 数 (shǔ, count/number) from noun shù in Psalm 90 & Genesis (8x)."
+    },
+    {
+      "id": "number-days-zh-hant",
+      "source": "數算",
+      "spoken": "暑算",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 數算."
+    },
+    {
+      "id": "worthy-match-zh",
+      "source": "相称",
+      "spoken": "相衬",
+      "lang": "zh",
+      "notes": "Disambiguates 称 (chèn, worthy/matching) from chēng in Matthew 3 & Luke 3 (7x)."
+    },
+    {
+      "id": "wail-zh",
+      "source": "哀号",
+      "spoken": "哀嚎",
+      "lang": "zh",
+      "notes": "Disambiguates 号 (háo, wail/lament) from hào in Prophets & Psalms (43x)."
+    },
+    {
+      "id": "play-harp-zh",
+      "source": "弹琴",
+      "spoken": "谈琴",
+      "lang": "zh",
+      "notes": "Disambiguates 弹 (tán, pluck/play strings) from dàn in Psalms (31x)."
+    },
+    {
+      "id": "play-harp-zh-hant",
+      "source": "彈琴",
+      "spoken": "談琴",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 彈琴."
+    },
+    {
+      "id": "play-music-zh",
+      "source": "奏乐",
+      "spoken": "奏月",
+      "lang": "zh",
+      "notes": "Disambiguates 乐 (yuè, music) from lè in Luke 15 & Psalms (7x)."
+    },
+    {
+      "id": "instruments-zh",
+      "source": "乐器",
+      "spoken": "月器",
+      "lang": "zh",
+      "notes": "Disambiguates 乐 (yuè, musical instruments) from lè (16x)."
+    },
+    {
+      "id": "submit-zh",
+      "source": "降服",
+      "spoken": "祥服",
+      "lang": "zh",
+      "notes": "Disambiguates 降 (xiáng, submit/subdue) from jiàng (16x)."
+    },
+    {
+      "id": "carry-cross-zh",
+      "source": "背起",
+      "spoken": "悲起",
+      "lang": "zh",
+      "notes": "Disambiguates verb 背 (bēi, carry on one's back) from bèi in Gospel discipleship sayings (5x)."
+    },
+    {
+      "id": "fulfill-vow-zh",
+      "source": "还愿",
+      "spoken": "环愿",
+      "lang": "zh",
+      "notes": "Disambiguates 还 (huán, pay/fulfill a vow) from hái in Psalms & OT (16x)."
+    },
+    {
+      "id": "heavy-burden-zh",
+      "source": "重担",
+      "spoken": "众担",
+      "lang": "zh",
+      "notes": "Disambiguates 重 (zhòng, heavy) from chóng in Matthew 11 & Psalms (26x)."
+    },
+    {
+      "id": "heavy-burden-zh-hant",
+      "source": "重擔",
+      "spoken": "眾擔",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 重擔."
+    },
+    {
+      "id": "detest-zh",
+      "source": "憎恶",
+      "spoken": "憎误",
+      "lang": "zh",
+      "notes": "Disambiguates 恶 (wù, detest/abhor) from è in Psalms & Romans (71x)."
     },
     {
       "id": "righteous-reckoned-zh",
@@ -80,11 +430,11 @@
       "notes": "Baseline verification entry for Romans 4."
     },
     {
-      "id": "audience-court-zh",
-      "source": "朝见",
-      "spoken": "潮见",
+      "id": "selah-zh",
+      "source": "细拉",
+      "spoken": "细拉",
       "lang": "zh",
-      "notes": "Disambiguates polyphone 朝 (cháo, appear before God) from zhāo in Psalms."
+      "notes": "Baseline verification entry for Selah in Psalms (72x)."
     }
   ]
 }

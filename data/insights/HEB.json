@@ -1,0 +1,545 @@
+{
+  "version": 2,
+  "book_id": "HEB",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "基督是远超一切的圣子与永恒的大祭司，成全了神历代的应许，呼召疲惫摇动的信徒坚定仰望祂、持守信心到底。",
+    "big_idea_en": "Jesus Christ is the supreme Son and eternal High Priest who fulfills every promise of God, calling weary believers to fix their eyes on Him and persevere in faith.",
+    "author_date_zh": "作者不详（书信本身未署名，早期教会曾推测保罗、巴拿巴、路加、亚波罗等人，教父俄利根坦言“唯有神知道是谁写的”）；一般认为成书于公元60年代初至中期，即公元70年耶路撒冷圣殿被毁之前，因书中仍以现在时态提及献祭制度。",
+    "author_date_en": "Author unknown (the letter is anonymous; early Christians proposed Paul, Barnabas, Luke, or Apollos, though Origen famously remarked that “who wrote it, God alone knows”). Likely written in the early to mid-AD 60s, before the destruction of the Jerusalem temple in AD 70, since the sacrificial system is described in the present tense.",
+    "setting_zh": "第一世纪地中海世界的基督徒面临严峻的社会压力：希腊罗马社会常误解他们为“无神论者”，传统犹太社群亦有人排斥视耶稣为弥赛亚的信徒，许多人因此失去生计、亲友与社会地位。希伯来书的受众很可能是公元60年代初位于罗马的一群家庭教会信徒，他们早年曾勇敢承受苦难（10:32–34），但如今部分人灵性渐趋迟钝（5:11–14），甚至萌生退缩离弃基督的念头。",
+    "setting_en": "First-century Christians across the Mediterranean faced fierce social pressure: Greco-Roman society often dismissed them as “atheists” for refusing pagan gods, while many within traditional Judaism rejected Jesus as Messiah, costing believers jobs, families, and standing. The original audience was likely a network of house churches in Rome in the early AD 60s; though they had once endured persecution courageously (10:32–34), some had grown spiritually sluggish (5:11–14) and were tempted to drift away from Christ.",
+    "literary_guide_zh": "本书体裁虽归入书信，却宛如一篇气势磅礴的第一世纪讲道，作者自称为“劝勉的话”（13:22）。阅读时可留意其鲜明的节奏：深入的神学论述（阐明基督超越天使、摩西与利未祭司体系）与诚挚的牧养劝勉警告交错推进。多留心作者对旧约经文（如诗篇、耶利米书31章及麦基洗德的典故）的精妙引用，并顺着“更美”、“一次永远”等关键词，一路读到第十一章的信心伟人榜与第十二章“仰望耶稣、奔跑天路”的高潮。",
+    "literary_guide_en": "Though placed among the epistles, Hebrews reads like a finely crafted first-century sermon—what the author calls a “word of exhortation” (13:22). Read it with an ear for its deliberate rhythm, alternating between lofty theological exposition (showing Christ’s superiority over angels, Moses, and the Levitical priesthood) and urgent pastoral warnings and encouragement. Watch for how skillfully the author weaves Old Testament texts—the Psalms, Jeremiah 31, and the figure of Melchizedek—around key words like “better” and “once for all,” building toward the great roll call of faith (chapter 11) and running the race with eyes fixed on Jesus (12:1–2).",
+    "why_modern_helps_zh": "1919年和合本译文庄重典雅，留下了许多深入人心的经典金句（如“信就是所望之事的实底”）。不过，希伯来书拥有新约中最为繁复、精致的希腊语长句与修辞转折，对古代献祭与圣约逻辑的讨论亦颇为密集。将当代译本（cmncbs）与清晰精准的BSB并读，能帮助读者顺畅理清层层递进的论证脉络，把“影子与实体”、“旧约与新约”以及严厉警告经文的原意看得更加透彻，在敬重经典的同时焕发新的亮光。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version carries enduring dignity and beloved phrasing that has shaped generations of believers. Yet Hebrews features some of the most intricate, elevated Greek sentences and rhetorical transitions in the New Testament, packed with dense covenantal and sacrificial reasoning. Reading cmncbs alongside the crisp, transparent BSB unpacks those complex arguments—clarifying contrasts like shadow and reality, old and new covenants, and the exact flow of the warning passages—bringing fresh clarity while honoring the classic text.",
+    "outline": [
+      {
+        "range": "1:1–2:18",
+        "title_zh": "至高的圣子：超越天使",
+        "title_en": "The Supreme Son: Greater Than Angels"
+      },
+      {
+        "range": "3:1–4:13",
+        "title_zh": "忠心坚忍与神的安息",
+        "title_en": "Faithful Endurance and God’s Rest"
+      },
+      {
+        "range": "4:14–10:18",
+        "title_zh": "永恒的大祭司与更美之约",
+        "title_en": "The Eternal High Priest and the Better Covenant"
+      },
+      {
+        "range": "10:19–12:29",
+        "title_zh": "凭信坚守，奔跑天路",
+        "title_en": "Holding Fast in Faith and Running the Race"
+      },
+      {
+        "range": "13:1–25",
+        "title_zh": "活出爱心与结语劝勉",
+        "title_en": "Living Out Love and Final Exhortations"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "基督作为圣子与大祭司的至高地位",
+        "en": "The Supremacy of Christ as Son and High Priest"
+      },
+      {
+        "zh": "新约成全旧约的献祭与应许",
+        "en": "The New Covenant Fulfilling the Old"
+      },
+      {
+        "zh": "在患难与动摇中凭信坚忍",
+        "en": "Perseverance in Faith Amid Hardship"
+      },
+      {
+        "zh": "藉着基督坦然来到神面前",
+        "en": "Drawing Near to God with Confidence Through Christ"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "圣子远超越天使",
+      "title_en": "The Son Far Superior to Angels",
+      "summary_zh": "在古代，上帝借着先知多次多方向祖先说话；如今，祂借着自己的儿子向我们启示。作者宣告圣子是上帝荣耀的光辉与本体的真像，用能力维系万物，洗净世人的罪后坐在至高上帝的右边。随后，经文引述多处旧约话语，证明圣子是承受万有、永不改变的创造主与君王，而天使只是奉差遣为将要承受救恩的人服务的灵。",
+      "summary_en": "In the past, God spoke to our ancestors through the prophets, but in these last days He has spoken through His Son. The author declares that the Son is the radiance of God’s glory and the exact representation of His nature, sustaining all things, purifying sins, and sitting at God’s right hand. Quoting several Old Testament passages, the chapter shows that the Son is far superior to angels—an eternal King and Creator—while angels are ministering spirits sent to serve those who will inherit salvation.",
+      "context_zh": "这是《希伯来书》的开篇，作者以庄重而优美的讲道式开场白，直接向读者宣告上帝启示的新纪元已经展开。全文尚未提及具体背景，便先将目光高高举起，聚焦在上帝儿子的至高身份与荣耀上。",
+      "context_en": "This opening chapter of Hebrews begins like a grand, eloquent sermon, announcing that a decisive new era of God’s revelation has arrived. Without naming the author or audience, it immediately lifts our eyes to the supreme identity and glory of God’s Son.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "这一节浓缩了整卷书对圣子的核心宣告：祂既是上帝荣耀与本体的完全显现，又是用话语维系万物的宇宙之主，更借着洗净世人的罪坐上了天上至高的宝座。",
+      "key_verse_note_en": "This verse distills the chapter’s core claim about the Son: He fully reveals God’s glory and nature, sustains all creation by His powerful word, and after purifying sins takes His seat at God’s right hand.",
+      "briefing_intro_zh": "欢迎来到希伯来书第一章。作者用一段庄重而优美的开场白，带我们看清上帝怎样借着自己的儿子向我们说话。聆听时，请留意经文如何对比圣子与天使，展现出基督远超万有的荣耀与永恒权柄。",
+      "briefing_intro_en": "Welcome to Hebrews chapter one. The author opens this sermon-like letter by declaring that God now speaks decisively through His Son. As you listen, notice how the Scripture passages compare the Son with angels, revealing His supreme glory, eternal throne, and role as Creator.",
+      "briefing_takeaway_zh": "愿这一章带给你深深的安全感：那位用话语维系宇宙、永不改变的上帝之子，已经洗净了世人的罪，连天使也奉差遣来服侍将要承受救恩的你。",
+      "briefing_takeaway_en": "Rest in this assurance today: the unchanging Son who upholds all things has provided purification for sins, and even the angels are sent to serve those who will inherit salvation.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "晓谕列祖",
+          "modern_phrase": "向我们的祖先说话",
+          "bsb_phrase": "spoke to our fathers",
+          "original_term": "λαλέω τοῖς πατράσιν (laleō tois patrasin) — speaking to the fathers/ancestors",
+          "explanation_zh": "和合本的“晓谕”在当时带有庄严宣告的意味，但现代读者容易觉得像生硬的帝王谕令；希腊原文其实是很日常的“说话”一词。现代译本与BSB改译为“向我们的祖先说话”，更亲切地呈现出上帝主动与人沟通的关系。",
+          "explanation_en": "The 1919 CUV phrase echoes a formal imperial edict, which can sound distant to modern readers, even though the Greek simply uses the everyday verb for speaking. Both cmncbs and BSB restore this warm, personal sense of God directly addressing our ancestors."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "服役的灵",
+          "modern_phrase": "服侍的灵",
+          "bsb_phrase": "ministering spirits",
+          "original_term": "λειτουργικὰ πνεύματα (leitourgika pneumata) — ministering spirits",
+          "explanation_zh": "在现代汉语里，“服役”多指军队服兵役或强制劳役，容易偏离原文的属灵含义。现代译本的“服侍的灵”与BSB的“ministering spirits”更准确地传达了希腊文“献身事奉与协助”的崇高职分。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV term commonly evokes military conscription or forced labor rather than spiritual service. Rendering it as “服侍的灵” alongside BSB’s “ministering spirits” faithfully captures the Greek idea of dedicated, priestly-style service."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "持守救恩与受苦的救主",
+      "title_en": "Do Not Drift: Jesus Shares Our Humanity",
+      "summary_zh": "本章先提醒读者要更加重视所听见的救恩，不要随流漂去，因为这救恩由主亲口宣讲并得着上帝的见证。随后作者阐明，上帝并没有把未来世界交给天使掌管，而是让耶稣暂时比天使低微，借着受苦与死亡带领许多儿女进入荣耀。耶稣亲自成为血肉之躯，摧毁魔鬼掌管的死亡权势，成为仁慈忠信的大祭司，能体恤并帮助受试探的人。",
+      "summary_en": "The chapter opens with a warning to pay close attention to the salvation announced by the Lord and affirmed by God, lest readers drift away. It then explains that God subjected the coming world not to angels but to humanity, fulfilled in Jesus, who was made a little lower than the angels and crowned with glory after tasting death for everyone. Sharing fully in flesh and blood to destroy the devil's power over death, Jesus became a merciful and faithful high priest able to help those who are tempted.",
+      "context_zh": "希伯来书的作者并未署名，本章紧接第一章对耶稣远超天使的论述，转而向信徒发出劝勉并解释道成肉身的意义。作者在此以沉稳牧者的口吻直接对“我们”说话，并引用旧约诗篇与先知的话来印证基督的降卑与得荣。",
+      "context_en": "Written by an unnamed author, Hebrews 2 follows chapter 1's argument that the Son is superior to angels by offering a pastoral warning and explaining why the Son became human. Speaking directly to the community as \"we,\" the author weaves together Old Testament quotations to show how Christ's suffering fulfills God's plan.",
+      "key_verse_ref": "17-18",
+      "key_verse_note_zh": "这两节揭示了基督道成肉身的深层目的：祂在每一方面都与弟兄姊妹相同，因此能作为仁慈忠信的大祭司献上赎罪祭，并因亲历受试探的痛苦而随时帮助我们。",
+      "key_verse_note_en": "These verses capture the heart of the incarnation: Jesus became like us in every way to serve as a merciful, faithful high priest who makes atonement and helps us when we are tempted.",
+      "briefing_intro_zh": "欢迎来到希伯来书第二章。作者刚讲完耶稣远超天使，现在先提醒我们切勿随流漂去。接着，他揭示了温暖的真相：荣耀的耶稣亲自成为血肉之躯，与我们同受苦难，成为体恤我们的救主。",
+      "briefing_intro_en": "Welcome to Hebrews chapter 2. After showing that Jesus is greater than the angels, the author pauses with a gentle warning not to drift away from His salvation. Then listen closely as we see Jesus step into our humanity, share our suffering, and become our compassionate helper.",
+      "briefing_takeaway_zh": "听完这一章，愿你记着：你不是独自面对试探和恐惧的。耶稣亲身尝过苦难与死亡的滋味，所以祂完全明白你的挣扎，也随时准备伸手帮助你。",
+      "briefing_takeaway_en": "As you finish this chapter, remember you never face fear or temptation alone. Jesus tasted suffering and death Himself, so He truly understands your struggles and stands ready to help you right where you are.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "都是出于一",
+          "modern_phrase": "都出自同一位父亲",
+          "bsb_phrase": "are of the same family",
+          "original_term": "ἐξ ἑνός (ex henos) — from one (Father or source/family unit) ",
+          "explanation_zh": "和合本直译的“出于一”虽然忠实于希腊文结构，但对现代读者来说略显晦涩。现代译本补充出上下文所指的“同一位父亲”，BSB也意译为同一个家庭，让耶稣为何称信徒为弟兄姊妹一目了然。",
+          "explanation_en": "The 1919 CUV translates the Greek literally as \"from one,\" which feels terse and cryptic to modern readers. Rendering it as \"from the same Father\" in cmncbs and \"of the same family\" in BSB respectfully clarifies why Jesus is unashamed to call believers His brothers and sisters."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "败坏那掌死权的，就是魔鬼",
+          "modern_phrase": "摧毁掌握死亡权势的魔鬼",
+          "bsb_phrase": "destroy him who holds the power of death, that is, the devil",
+          "original_term": "καταργέω (katargeō) — to render powerless, nullify, or destroy",
+          "explanation_zh": "在现代汉语里，“败坏”多指道德上的腐化变质，容易让读者误解这节经文的意思。现代中文译本改用“摧毁”，与BSB的“destroy”相呼应，准确传达出希腊文“使之失效、瓦解权势”的原意。",
+          "explanation_en": "In contemporary Chinese, the 1919 CUV word \"败坏\" usually carries the sense of moral corruption rather than defeat. Modern Chinese \"摧毁\" and BSB \"destroy\" faithfully illuminate the Greek verb, showing that Christ's death renders the devil's power over death ineffective."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "忠心之子与今日警诫",
+      "title_en": "Faithful Son and Today's Warning",
+      "summary_zh": "作者邀请信徒仔细思想耶稣，指出祂虽像摩西一样向上帝尽忠，却配得更大的荣耀：摩西是上帝家中的仆人，基督却是治理全家的儿子。随后，作者引用圣经中旷野世代的典故，劝勉信徒趁着还有今日彼此劝勉、谨防被罪迷惑而心里顽固。那些从埃及出来的人最终未能进入上帝的安息，正是因为不顺从和不信。",
+      "summary_en": "The author urges believers to focus on Jesus, showing that while both Moses and Jesus were faithful to God, Christ deserves far greater honor as the builder and Son over God's house rather than a servant within it. Quoting Scripture about the wilderness generation, the chapter warns readers not to harden their hearts today and to encourage one another daily against sin's deceitfulness. Ultimately, those who left Egypt could not enter God's rest because of their disobedience and unbelief.",
+      "context_zh": "这是《希伯来书》的作者对同蒙天召的信徒群体的直接劝勉，将耶稣与第一世纪犹太传统中极受敬重的摩西作比较，帮助信徒在考验中继续聚焦于基督。",
+      "context_en": "The author of Hebrews directly addresses fellow believers who share in the heavenly calling, comparing Jesus to Moses—one of the most revered figures in Jewish history—to anchor the community's perseverance.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这节经文一方面总结了基督作为儿子超越摩西仆人身份的核心对比，另一方面引出全章的劝勉主题：唯有持定信念与盼望，我们才是上帝的家。",
+      "key_verse_note_en": "This verse encapsulates the contrast between Moses the servant and Christ the Son while introducing the chapter's urgent theme: perseverance in confidence and hope identifies us as God's house.",
+      "briefing_intro_zh": "欢迎来到《希伯来书》第三章。作者邀请我们仔细思想耶稣，并把祂与备受敬重的摩西相比。接下来聆听时，请留意耶稣如何以儿子的身份治理上帝的家，也听一听那句关于今日不可硬着心的警诫。",
+      "briefing_intro_en": "Welcome to Hebrews chapter three. Here, the author invites us to fix our focus on Jesus, comparing His faithfulness with that of the greatly honored Moses. As you listen, notice why Christ is worthy of greater glory, and pay attention to the urgent call to respond to God's voice today.",
+      "briefing_takeaway_zh": "这段经文提醒我们，不要把信心停留在过去，而是趁着还有今日，彼此劝勉、坚持到底。愿我们今天听见上帝的声音时，怀着柔软信靠的心。",
+      "briefing_takeaway_en": "Hebrews three reminds us that faithfulness is lived out together, one day at a time. While it is still today, let us encourage one another, keep our hearts soft, and hold firmly to Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "我们所认为使者、为大祭司的耶稣",
+          "modern_phrase": "那位我们公认为特使和大祭司的耶稣",
+          "bsb_phrase": "Jesus, the apostle and high priest whom we confess.",
+          "original_term": "ἀπόστολος / ὁμολογία (apostolos / homologia) — sent envoy; shared confession",
+          "explanation_zh": "和合本的“所认为”在现代汉语中容易被读成主观意见或个人看法，而希腊原文表达的是群体公开宣认的信仰。现代译本的“公认为特使”与BSB的“apostle...whom we confess”更准确地传达了奉差遣者与共同宣认的含义。",
+          "explanation_en": "In modern Chinese, CUV's phrase for 'consider/regard' can sound like personal opinion, whereas the Greek noun refers to a shared, public confession of faith. Both the modern Chinese ('publicly confessed as special envoy') and BSB ('the apostle ... whom we confess') convey both Christ's commissioned role and the community's confession more clearly."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "心里常常迷糊，竟不晓得我的作为",
+          "modern_phrase": "心向歧途，不认识我的道路",
+          "bsb_phrase": "Their hearts are always going astray, and they have not known My ways.",
+          "original_term": "πλανάω / ὁδοί (planaō / hodoi) — go astray; ways or paths",
+          "explanation_zh": "和合本的“迷糊”在今日语境中偏重头脑糊涂或健忘，而“作为”也减弱了与前句的对照。现代译本的“心向歧途”与“道路”配合BSB的译文，忠实还原了旷野世代偏离上帝正路的意象。",
+          "explanation_en": "Today, CUV's term for 'confused/muddy' sounds like mere absent-mindedness, and 'works' obscures the directional metaphor. The modern Chinese ('hearts turned to wrong paths... not knowing my roads') and BSB ('hearts are always going astray... not known My ways') faithfully preserve the image of wandering off God's path."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "进入安息与施恩宝座",
+      "title_en": "God’s Rest and the Throne of Grace",
+      "summary_zh": "本章呼吁信徒凭信心抓住上帝仍然存留的安息应许，不要像昔日在旷野中不信从的以色列人那样错失福分，因为“今日”的邀请依然有效。接着经文提醒我们，上帝的话语有生命且锋利无比，能辨明人的思想动机，万物在祂眼前都无法隐藏，我们必须向祂交账。最后，经文引向已经升上高天、能体恤我们软弱的大祭司耶稣，鼓励我们坦然无惧地来到施恩的宝座前领受怜悯与帮助。",
+      "summary_en": "This chapter urges believers to enter God’s still-standing promise of rest by faith, warning against the disobedience that kept Israel out in the wilderness because the invitation of “Today” remains open. It then reminds readers that God’s word is living, active, and sharper than a double-edged sword, exposing everything before the One to whom everyone must give account. Finally, it points to Jesus, our empathetic great high priest who faced every temptation without sin, inviting us to approach the throne of grace with confidence.",
+      "context_zh": "希伯来书作者在前一章引用诗篇95篇回顾旷野世代的失败后，在此继续劝勉信徒不要心存顽固。本章将旧约的安息日与约书亚的历史串联起来，并正式引出全书的核心主题——大祭司耶稣。",
+      "context_en": "Building on Psalm 95 from chapter 3, the author of Hebrews continues urging believers not to harden their hearts like the wilderness generation. This chapter links creation’s Sabbath and Joshua’s history with the book’s central theme: Jesus as our great high priest.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "因为耶稣曾历经试探却没有犯罪，这节经文彻底改变了我们朝见上帝的姿态：不是带着畏惧退缩，而是坦然无惧地来到施恩宝座前，得着怜悯与随时的帮助。",
+      "key_verse_note_en": "Because Jesus experienced every temptation without sinning, this verse transforms how we approach God: not shrinking back in dread, but stepping confidently to His throne of grace for mercy and timely help.",
+      "briefing_intro_zh": "欢迎来到希伯来书第四章。你是否觉得即使停下来休息，内心依然疲惫？本章告诉我们，上帝应许的安息今天依然有效。请留意两个画面：一面是鉴察人心的利剑，另一面是为软弱者敞开的施恩宝座。",
+      "briefing_intro_en": "Welcome to Hebrews chapter four. Even when we stop working, our souls can still feel restless. Here the author reminds us that God’s promise of rest is still open today. As you listen, notice two vivid pictures: God’s searching word, and a throne of grace always ready for you.",
+      "briefing_takeaway_zh": "上帝看得见我们最深的软弱，却没有因此远离我们。既然耶稣已经体恤你的一切难处，今天就坦然来到祂的施恩宝座前，支取此刻最需要的怜悯与力量。",
+      "briefing_takeaway_en": "God sees our deepest thoughts and every weakness, yet He invites us near rather than away. Because Jesus understands your struggles, come boldly to His throne of grace today for mercy and timely help.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "是活泼的，是有功效的，比一切两刃的剑更快",
+          "modern_phrase": "有生命、有功效，锋利无比，胜过一切两刃的利剑",
+          "bsb_phrase": "is living and active. Sharper than any double-edged sword",
+          "original_term": "ζῶν (zōn) — living; τομώτερος (tomōteros) — sharper",
+          "explanation_zh": "在1919年和合本中，“活泼”和“快”在百年前表达的是“有生气”与“锋利”，但在当代汉语里很容易被误读为“开朗”与“速度快”。新译本和BSB将之译为“有生命”与“锋利无比”，更精准地传达出上帝话语充满生命力且锐利鉴察人心的原意。",
+          "explanation_en": "In 1919 Chinese, “活泼” and “快” carried the senses of “alive” and “sharp,” yet modern readers often hear them as “cheerful” and “fast.” The modern Chinese and BSB renderings clarify the Greek wording, showing that God’s word is alive, active, and sharper than a blade."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "与我们有关系的主",
+          "modern_phrase": "我们必须向祂交账",
+          "bsb_phrase": "to whom we must give account",
+          "original_term": "λόγος (logos) — reckoning or account (πρὸς ὃν ἡμῖν ὁ λόγος )",
+          "explanation_zh": "这里的希腊词 logos 在原文语境中指“算账”或“交待”，直译是我们必须向祂交账。和合本柔和地译为“与我们有关系的主”，虽道出了神人相连的一面，但新译本与BSB的“向祂交账”更能准确呈现本节关于神明察秋毫与人须负责的庄严语气。",
+          "explanation_en": "The Greek idiom uses logos in its sense of rendering an account. While the 1919 CUV thoughtfully emphasizes relationship (“the Lord with whom we have a relation”), the modern Chinese and BSB translations clearly capture the solemn accountability that anchors this verse."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "大祭司与属灵成长",
+      "title_en": "The Called High Priest and Maturity",
+      "summary_zh": "作者首先说明大祭司的两个条件：出自人间以体谅人的软弱，并且必须像亚伦一样蒙上帝呼召；随后引用诗篇2:7与110:4，指出基督照麦基洗德的模式被上帝立为大祭司，并因在苦难中敬虔顺服而成为永恒救恩的源头。章末作者转为坦率的劝勉，责备读者停留于“只能吃奶”的婴孩阶段，鼓励他们操练心思以分辨善恶，迈向成熟。",
+      "summary_en": "The author first outlines the role of every high priest: appointed from among humanity to sympathize with weakness and called by God like Aaron rather than self-appointed. Quoting Psalms 2:7 and 110:4, he shows that Christ was designated high priest in the order of Melchizedek and became the source of eternal salvation by learning obedience through suffering. He then turns to exhort his readers, urging them to move beyond spiritual infancy and milk toward the solid food of trained moral discernment.",
+      "context_zh": "本书信前文已高举上帝的儿子并阐述祂作为人性共情之大祭司的身份。本章中，希伯来书作者继续论证基督的祭司职分远超旧约体制，随即在展开麦基洗德的论述前，先提醒会众留意自己的属灵接受力。",
+      "context_en": "Having presented the exalted Son who became fully human to serve as a sympathetic high priest, the author of Hebrews now explains how Christ was divinely appointed to that office. Just before unpacking the Melchizedek theme, he pauses to confront the readers about their slowness to listen and grow.",
+      "key_verse_ref": "8-9",
+      "key_verse_note_zh": "这两节是本章的神学核心：尊贵的儿子借着真实受苦学习顺服，从而达到纯全，成为所有顺服祂的人永恒救恩的源头。",
+      "key_verse_note_en": "These verses form the theological heart of the chapter: the Son’s real suffering and learned obedience brought him to perfection as the source of eternal salvation for all who obey him.",
+      "briefing_intro_zh": "欢迎收听希伯来书第五章。这一章先介绍大祭司该如何蒙上帝呼召并体谅软弱的人，再把目光转向基督，看祂如何在苦难中学了顺服。接着，作者也坦率提醒我们不要停留在吃奶的阶段，要走向成熟。",
+      "briefing_intro_en": "Welcome to Hebrews chapter five. Here the author shows that every high priest must be called by God and able to empathize with human weakness, then points to Christ, who learned obedience through suffering. The chapter closes with an honest call to grow beyond spiritual infancy into maturity.",
+      "briefing_takeaway_zh": "基督借着苦难学习顺服，成为我们永恒救恩的源头。愿我们不止步于基本道理，而是在日常操练中分辨善恶，一天比一天更加成熟。",
+      "briefing_takeaway_en": "Christ’s obedience through suffering opens the way to eternal salvation for all who follow Him. May we keep growing beyond the basics, training our hearts to discern good from evil.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "神圣言小学的开端",
+          "modern_phrase": "上帝话语的基本道理",
+          "bsb_phrase": "the basic principles of God’s word",
+          "original_term": "στοιχεῖα τῆς ἀρχῆς (stoicheia tēs archēs) — elementary rudiments or basic principles",
+          "explanation_zh": "和合本沿用传统书面语“小学”，在1919年指入门的基础学问，但现代读者容易误解为今天的“小学生学校”。现代中文译本译作“上帝话语的基本道理”，与BSB及希腊原文“最初的基本要素”精准对应，更直观易懂。",
+          "explanation_en": "The 1919 CUV uses the classical term “小学” for foundational studies, which modern Chinese readers easily misread as “elementary school.” Both cmncbs and BSB clarify that the Greek refers to the basic, introductory principles of God’s word."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "心窍习练得通达，就能分辨好歹了",
+          "modern_phrase": "心思历经锻炼，能够分辨善恶",
+          "bsb_phrase": "have trained their senses to distinguish good from evil",
+          "original_term": "αἰσθητήρια γεγυμνασμένα … καλοῦ τε καὶ κακοῦ (aisthētēria gegymnasmena … kalou te kai kakou) — senses trained to discern good and evil",
+          "explanation_zh": "和合本的“心窍”较为古雅，而“好歹”在当代口语中常指“无论如何”或“意外”，削弱了道德判断的含义。现代译本“心思历经锻炼，能够分辨善恶”结合BSB的表达，清楚呈现出原文“如同运动员反复训练感知能力以辨别善恶”的意象。",
+          "explanation_en": "The CUV wording “心窍” is archaic and “好歹” often carries conversational meanings like “somehow” or “mishap” today, obscuring the moral contrast. Both cmncbs and BSB clearly reflect the Greek image of faculties disciplined through practice to distinguish good from evil."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "迈向成熟与灵魂的锚",
+      "title_en": "Maturity and an Anchor for the Soul",
+      "summary_zh": "作者劝勉信徒不要停留在信仰的初级道理上，而要努力迈向成熟，并严厉警告背弃真道的危险。然而他随即表达对读者的信任，肯定他们服侍圣徒的爱心，鼓励大家凭信心和忍耐效法亚伯拉罕。最后，本章以上帝绝不说谎的应许和誓言作为坚固保障，指出我们的盼望如同灵魂的锚，直通耶稣作为大祭司已经进入的至圣所。",
+      "summary_en": "The author urges believers to move beyond elementary teachings toward maturity, giving a solemn warning about the danger of falling away. Yet he quickly expresses confidence in his readers, affirming their faithful service to the saints and encouraging them to imitate Abraham's faith and patience. The chapter concludes with God's unchangeable promise and oath, portraying our hope as a firm anchor for the soul fastened behind the curtain where Jesus has entered as our eternal high priest.",
+      "context_zh": "这是《希伯来书》中劝勉信徒走出属灵稚嫩的段落，作者接续前文对读者听不进深奥道理的提醒，在严厉警告后重新引出关于麦基洗德等次大祭司的核心论述。",
+      "context_en": "Following an earlier concern about the readers' spiritual immaturity, the author of Hebrews pauses to urge growth and deliver a sobering warning. He then reassures them with God's oath to Abraham before returning to his central teaching on Jesus as high priest in the order of Melchizedek.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "耶稣作为先行者进入至圣所，使我们的盼望如同稳固的锚，在动荡中紧紧系于上帝信实的应许。",
+      "key_verse_note_en": "Jesus enters the inner sanctuary as our forerunner, securing our hope like an unshakable anchor fastened to God's faithful promise.",
+      "briefing_intro_zh": "今天我们读希伯来书第六章。作者先劝大家离开初级道理迈向成熟，也发出背弃真道的严肃警告；但紧接着，他温柔地肯定信徒的爱心，并把我们的盼望比作灵魂的锚。一起听听这章如何把警告化为安稳的确据。",
+      "briefing_intro_en": "Today we read Hebrews chapter six. The writer urges believers to grow toward maturity and offers a sobering warning against falling away. Yet he quickly reassures them of God's faithfulness, describing our hope as a firm anchor for the soul. Let's listen in.",
+      "briefing_takeaway_zh": "真正的盼望不是空想，而是稳稳抛在至圣所里的锚。无论今天经历什么风浪，耶稣已经先行一步，替我们进入上帝同在之处，你的脚步可以安稳前行。",
+      "briefing_takeaway_en": "True hope is not wishful thinking; it is an anchor fastened securely behind the curtain. Whatever storms surround you today, Jesus has already gone ahead as your high priest, and God's promise holds firm.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "竭力进到完全的地步",
+          "modern_phrase": "努力迈向成熟",
+          "bsb_phrase": "go on to maturity",
+          "original_term": "τελειότης (teleiotēs) — maturity, full growth",
+          "explanation_zh": "和合本的“完全”在古语中涵义宽广，但现代读者容易误解为无罪的道德完美。现代中文与BSB译作“成熟”，更准确地传达希腊原文指属灵成长与老练的本意，与前文鼓励信徒走出幼稚阶段的语境一致。",
+          "explanation_en": "While the 1919 CUV wording can sound to modern ears like sinless moral perfection, the Greek noun teleiotēs refers to full growth and maturity. Modern Chinese and BSB clarify that the author is calling believers out of spiritual infancy into seasoned understanding."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "近乎得救",
+          "modern_phrase": "有得救的表现",
+          "bsb_phrase": "things that accompany salvation",
+          "original_term": "ἐχόμενα σωτηρίας (echomena sōtērias) — things accompanying or belonging to salvation",
+          "explanation_zh": "和合本的“近乎得救”在现代汉语里容易被误读为“差一点就得救、尚未得救”。现代中文和BSB清楚表达出原文的意思：作者深信他们的生命中有伴随救恩而来的真实果子与表现。",
+          "explanation_en": "To contemporary Chinese readers, the older CUV phrase can sound like 'almost saved' rather than truly saved. Modern Chinese and BSB faithfully reflect the Greek idiom describing the tangible fruit and evidence that accompany genuine salvation."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "麦基洗德与永远的祭司",
+      "title_en": "Jesus, Priest Forever Like Melchizedek",
+      "summary_zh": "本章借着亚伯拉罕向麦基洗德纳十分之一并领受祝福的记载，论证麦基洗德的祭司职分高于利未祭司制度。作者继而指出，属于犹大支派的耶稣并不是凭血统或旧条例成为祭司，而是照着不能朽坏之生命的大能与上帝绝不反悔的誓言，成为更美之约的保证人。祂一次献上自己完成赎罪，如今永远活着为来到上帝面前的人祈求，带来了完全的拯救。",
+      "summary_en": "Drawing on Abraham's tithe to and blessing from Melchizedek, this chapter shows that Melchizedek's priesthood stands above the Levitical order. The author then argues that Jesus, descended from Judah rather than Levi, became a priest not by ancestral regulation but by the power of an indestructible life and God's unchangeable oath, guaranteeing a better covenant. Having offered himself once for all, he lives forever to intercede and save completely all who draw near to God through him.",
+      "context_zh": "《希伯来书》的作者在此展开前文第五章提到的主题，进一步论证耶稣为何是照着麦基洗德模式设立的大祭司。",
+      "context_en": "The author of Hebrews expands on the theme introduced in chapter 5, explaining in detail how Jesus serves as a high priest in the order of Melchizedek.",
+      "key_verse_ref": "25",
+      "key_verse_note_zh": "这一节是全章论证的高峰，揭示耶稣永恒祭司职分对信徒的意义：祂不止一次献上赎罪祭，更长远活着替我们祈求，带来完全到底的拯救。",
+      "key_verse_note_en": "This verse crowns the chapter's argument, showing what Jesus' eternal priesthood means for believers: because he lives forever to intercede, he saves completely those who approach God through him.",
+      "briefing_intro_zh": "欢迎来到希伯来书第七章。作者在这一章把目光带回旧约里神秘的祭司麦基洗德，让我们看到他如何预表耶稣那份更美、永不更改的祭司职分。读的时候，请留意那份超越血统与死亡、带着誓言的盼望。",
+      "briefing_intro_en": "Welcome to Hebrews chapter seven. Here the author draws our attention back to Melchizedek, the mysterious king and priest who met Abraham, to show why Jesus holds a far greater and permanent priesthood. As you listen, notice how a better hope enters through God's unbreakable oath.",
+      "briefing_takeaway_zh": "旧的祭司制度因软弱与死亡终将过去，但耶稣一次献上自己，如今永远活着为我们祈求。愿你今天放心靠着祂来到上帝面前，领受这份完全的拯救。",
+      "briefing_takeaway_en": "Human priests came and went because of weakness and death, yet Jesus offered himself once for all and always lives to intercede for us. Rest in his unfailing grace as you draw near to God today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "并不是照属肉体的条例，乃是照无穷之生命的大能",
+          "modern_phrase": "不是照律法要求的血统关系，而是照不能朽坏之生命的大能",
+          "bsb_phrase": "not by a law of succession, but by the power of an indestructible life",
+          "original_term": "ἐντολῆς σαρκίνης / ζωῆς ἀκαταλύτου — law of bodily descent / indestructible life",
+          "explanation_zh": "和合本“属肉体的条例”沿用直译，现代读者容易误解为带有道德贬义的“肉体私欲”；现代中文译本与 BSB 点明这里指的其实是利未制度对肉身血统继承的规定。同时，“不能朽坏之生命”比“无穷之生命”更贴切地传达出希腊文“无法被死亡摧毁”的含义。",
+          "explanation_en": "The 1919 CUV phrasing literally says \"fleshly regulation,\" which modern readers can mistake for something morally sinful, whereas the Greek refers to a legal rule based on physical ancestry and succession. Likewise, \"indestructible life\" captures the Greek akatalytos—a life death cannot dissolve—more vividly than simply \"endless life.\""
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "更美之约的中保",
+          "modern_phrase": "更美之约的保证人",
+          "bsb_phrase": "the guarantee of a better covenant",
+          "original_term": "ἔγγυος (engyos) — guarantor, legal surety",
+          "explanation_zh": "和合本在此处与后文都译作“中保”，淡化了原文用词的差别；实际上本节的希腊词 ἔγγυος（全本新约仅见此处）侧重法律上以自身作抵押的“担保人”。现代译本译为“保证人”或“guarantee”，更准确地呼应了前文上帝起誓保证的语境。",
+          "explanation_en": "While the 1919 CUV uses \"mediator\" here just as it does for a different Greek word (mesitēs) later in Hebrews, the Greek term engyos appears only in this verse and denotes a legal guarantor who personally underwrites an obligation. Modern renderings like \"guarantee\" better preserve that connection to God's binding oath in the preceding verses."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "更美之约的大祭司",
+      "title_en": "High Priest of a Better Covenant",
+      "summary_zh": "作者点出全书论证的核心：我们拥有一位坐在天上至高上帝宝座右边的大祭司，祂在主亲手建立的真圣幕里供职，而地上的祭司事奉只是天上之事的仿效和反映。耶稣领受了更超越的职任，担任根据更美应许所立之约的中保。上帝曾宣告要另立新约，把律法放在人脑中、写在心上，使子民都认识祂并罪得赦免；随着新约的宣告，第一个约渐渐陈旧过时，很快就会消失。",
+      "summary_en": "The author states the main point: we have a high priest seated at the right hand of the throne of the Majesty in heaven, serving in the true tabernacle set up by the Lord, while earthly priestly service is only a copy and shadow of heavenly realities. Jesus has received a much more excellent ministry as mediator of a better covenant founded on better promises. God declared a new covenant that puts his laws in people's minds and hearts, brings knowledge of him from least to greatest, and forgives sins—making the first covenant obsolete and soon to disappear.",
+      "context_zh": "本章开启了希伯来书论述耶稣更美献祭的新段落，承接前文关于耶稣成为超越大祭司的论述。作者在此直接面向读者阐明要点，并引述上帝宣告新约应许的话语。",
+      "context_en": "This chapter opens a major section on Jesus' superior offering, building directly on the earlier discussion of his appointment as a superior high priest. The author of Hebrews addresses believers directly and quotes the Lord's promise of a new covenant.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这一节精炼地概括了全章的核心：耶稣领受了超越地上祭司的职任，凭更美的应许成为更美之约的中保。",
+      "key_verse_note_en": "This verse captures the chapter's heart: Jesus has received a much more excellent ministry, mediating a better covenant founded on better promises.",
+      "briefing_intro_zh": "欢迎来到希伯来书第八章。前面我们已经认识了耶稣这位超越的大祭司，现在作者把要点娓娓道来：祂在天上的真圣幕里供职，并带来一个写在人心里的更美新约。让我们一起安静聆听。",
+      "briefing_intro_en": "Welcome to Hebrews chapter eight. Building on Jesus' appointment as a superior High Priest, the author now brings us to the heart of the message: Jesus serves in heaven's true tabernacle and mediates a better covenant written on our hearts. Let's listen in.",
+      "briefing_takeaway_zh": "新约的珍贵，在于上帝亲自把律法写在我们心里，赦免我们的过犯，忘掉我们的罪恶。愿你今天安心活在这份与祂相近的关系里。",
+      "briefing_takeaway_en": "What makes the new covenant so hopeful is that God places his law inside our hearts, promises we will truly know him, and chooses to remember our sins no more. Rest in that forgiveness today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "作执事",
+          "modern_phrase": "供职",
+          "bsb_phrase": "ministers",
+          "original_term": "λειτουργός (leitourgos) — sacred minister / priestly servant",
+          "explanation_zh": "1919年和合本使用“作执事”一词，在现代教会语境中容易让人联想到负责事务的平信徒执事，难以凸显耶稣作为大祭司在天上圣所事奉的尊贵职任。现代译本的“供职”与BSB的“ministers”更清晰地传达了原词在圣所执行神圣职务的含义。",
+          "explanation_en": "The 1919 CUV term 作执事 (“act as a deacon/attendant”) can sound like a local church deacon in modern Chinese, subtly muting the dignity of priestly service. Modern Chinese 供职 and BSB “ministers” better express the Greek concept of performing sacred, official ministry in the heavenly sanctuary."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "那渐旧渐衰的，就必快归无有了",
+          "modern_phrase": "那渐渐陈旧过时的很快就会消失",
+          "bsb_phrase": "what is obsolete and aging will soon disappear",
+          "original_term": "παλαιούμενον καὶ γηράσκον (palaioumenon kai gēraskon) — becoming obsolete and growing old",
+          "explanation_zh": "和合本“渐旧渐衰”“快归无有”带有浓厚的文言色彩，对现代读者略显生涩。新译文与BSB直接译出“渐渐陈旧过时”和“很快就会消失”，更平实准确地呈现了前约被新约取代的趋势。",
+          "explanation_en": "The 1919 CUV wording relies on compact literary idioms (渐旧渐衰 and 快归无有) that feel archaic to contemporary readers. Both cmncbs and BSB render the Greek participles plainly as “obsolete and aging” and “soon disappear,” making the passing of the first covenant unmistakably clear."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "真圣幕与永恒救赎",
+      "title_en": "Christ's Better Sanctuary and Final Sacrifice",
+      "summary_zh": "本章将第一个约的地上圣幕与反复献祭，和基督所进入的天上真圣幕与一次献祭作鲜明对比。旧约的礼仪只能洁净外在身体，无法彻底洗净人的良心；基督却借着自己的血一次进入至圣所，作为新约的中保，以受死使遗嘱生效并带来永恒的基业。祂在世代末期一次献上自己除掉了罪，将来还要再次显现，拯救那些热切等候祂的人。",
+      "summary_en": "This chapter contrasts the earthly tabernacle and repeated sacrifices of the first covenant with the heavenly sanctuary and single sacrifice of Christ. While old covenant rituals could only purify the body outwardly and never cleanse the conscience, Christ entered the true Most Holy Place once for all by his own blood, mediating a new covenant whose eternal inheritance takes effect through his death. Having appeared once at the end of the ages to do away with sin, he will return a second time to bring salvation to those who eagerly await him.",
+      "context_zh": "希伯来书的作者继续向读者阐明新约优于旧约，在第九章中具体回顾旧约圣幕的敬拜规条，藉此凸显基督作为大祭司所献之祭的超越性。",
+      "context_en": "The author of Hebrews continues explaining how the new covenant surpasses the old, reviewing the worship regulations of the earthly tabernacle to highlight the supremacy of Christ's priestly sacrifice.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "全章的核心转折点：与年年带着牛羊之血进入圣幕的大祭司相比，基督凭着自己的血只一次进入至圣所，就完成了永远的救赎。",
+      "key_verse_note_en": "The pivotal verse of the chapter: unlike high priests who entered yearly with animal blood, Christ entered once for all by his own blood, securing eternal redemption.",
+      "briefing_intro_zh": "欢迎来到希伯来书第九章。作者先带我们走进地上的圣幕，回顾古时祭司如何年复一年献祭，随后把目光转向天上，让我们看见基督如何凭自己的血，一次成就永远的救赎，洗净我们的良心。",
+      "briefing_intro_en": "Welcome to Hebrews chapter nine. Here the author steps inside the earthly tabernacle to recall how priests offered sacrifices year after year. Then the scene lifts to heaven itself, showing how Christ entered once for all by his own blood to purify our consciences and secure eternal redemption.",
+      "briefing_takeaway_zh": "外在的礼仪无法真正洁净内心，但基督一次献上自己，已经除去了罪。愿你今天带着被洗净的良心，安心事奉永活的上帝，热切等候祂再来拯救我们。",
+      "briefing_takeaway_en": "External rituals could never cleanse the conscience, yet Christ offered Himself once to do away with sin. Today, rest in His finished work, serve the living God, and eagerly await His return to bring salvation.",
+      "clarity_notes": [
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "属肉体的条例，命定到振兴的时候为止",
+          "modern_phrase": "外在规条，等新秩序的时代一到，便不再有效了",
+          "bsb_phrase": "external regulations imposed until the time of reform",
+          "original_term": "δικαιώματα σαρκὸς μέχρι καιροῦ διορθώσεως (dikaiōmata sarkos mechri kairou diorthōseōs) — regulations of the flesh until a time of reform",
+          "explanation_zh": "和合本忠实直译了希腊文，但“属肉体”在现代汉语中容易被误解为邪恶的情欲，“振兴的时候”也显得含糊。现代译本和BSB将其阐明为针对身体的“外在规条”，以及随着基督到来而建立的“新秩序的时代”。",
+          "explanation_en": "While the 1919 CUV translates the Greek literally, modern Chinese readers can misread 属肉体 as sinful rather than bodily, and 振兴的时候 sounds vague. Both cmncbs and BSB clarify that these were temporary external regulations pointing toward the new order inaugurated by Christ."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "洗净你们的心，除去你们的死行",
+          "modern_phrase": "洗净我们的良心，使我们脱离导致灭亡的行为",
+          "bsb_phrase": "purify our consciences from works of death",
+          "original_term": "συνείδησιν... ἀπὸ νεκρῶν ἔργων (syneidēsin... apo nekrōn ergōn) — conscience... from dead works",
+          "explanation_zh": "原文用的是明确指道德意识的“良心”，而非泛指的“心”，而“死行”在当代口语中也较为晦涩。现代中文译本结合BSB，清楚表达出基督的血能彻底洁净我们的良心，使我们摆脱毫无生命力、导向灭亡的行为。",
+          "explanation_en": "The Greek specifically names the moral conscience rather than the heart in general, and the CUV idiom 死行 is opaque to contemporary readers. Together, cmncbs and BSB make plain that Christ's blood cleanses the conscience itself and frees believers from works that lead to death."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "一次献祭与凭信坚忍",
+      "title_en": "One Final Sacrifice and Persevering Faith",
+      "summary_zh": "本章指出旧约律法的献祭只是将来美事的投影，无法彻底除去人的罪；唯有基督照着上帝的旨意一次献上自己的身体，就永远成全了赎罪，正如圣灵所见证的新约应许。基于此，作者呼召信徒借着耶稣开辟的又新又活的路坦然亲近上帝，坚守盼望，不可停止聚会，要彼此激发爱心与善行。最后，作者严正警戒得知真理后故意犯罪的危险，并鼓励读者回想昔日在苦难中的忠心，不要畏缩退后，而要凭信心坚忍到底，得着上帝的应许。",
+      "summary_en": "This chapter explains that the old law's repeated sacrifices were only a shadow unable to remove sin; instead, Christ obeyed God's will by offering His body once for all, fulfilling the Holy Spirit's witness to the new covenant. On this foundation, the author urges believers to draw near to God through the new and living way Jesus opened, hold firmly to hope, keep meeting together, and spur one another on to love and good deeds. He then issues a sober warning against deliberately sinning after knowing the truth, before calling readers to remember their past endurance in suffering and persevere in faith to receive what God has promised.",
+      "context_zh": "希伯来书的作者在这里将前几章关于基督祭司职分超越旧约制度的论证推向高潮，并在第十九节转入实践性的劝勉与警戒。本章面对的是曾在逼迫中站立得稳、如今面临疲乏与退缩试探的信徒群体。",
+      "context_en": "The author of Hebrews brings his extended argument on Christ's superior priesthood to its climax here, pivoting at verse 19 from theology to practical exhortation and warning. He addresses believers who once endured harsh persecution and now need encouragement not to shrink back from their faith.",
+      "key_verse_ref": "19-20",
+      "key_verse_note_zh": "这两节是全书的重要转折，把前面关于基督一次献祭的真理转化为邀请：借着耶稣的血和身体，我们可以坦然穿过幔子进入至圣所，亲近上帝。",
+      "key_verse_note_en": "These verses mark a pivotal hinge in Hebrews, turning Christ's once-for-all sacrifice into an open invitation to enter the Most Holy Place with confidence through His blood and body.",
+      "briefing_intro_zh": "欢迎来到希伯来书第十章。这一章把前面关于基督超越旧约献祭的论述推向高潮：耶稣一次献上自己，永远成全了救恩。听的时候，请感受那份亲近上帝的自由，也留意作者对坚持到底的恳切提醒。",
+      "briefing_intro_en": "Welcome to Hebrews chapter ten. Here the author brings the argument about Christ's superior priesthood to its climax: Jesus offered himself once for all, opening a new and living way to God. As you listen, notice both the freedom to draw near and the earnest call to persevere in faith.",
+      "briefing_takeaway_zh": "记住这一章的中心：基督一次献祭，已经永远除罪。今天，愿你怀着坦然的信心亲近上帝，彼此鼓励，凭信心坚忍到底。",
+      "briefing_takeaway_en": "Hold onto the heart of this chapter: because Christ's single sacrifice has made you clean, you can draw near with confidence. Encourage those around you, and keep walking forward in steady faith.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "我们心中天良的亏欠已经洒去",
+          "modern_phrase": "祂洁净了我们被罪困扰的良心",
+          "bsb_phrase": "having our hearts sprinkled to cleanse us from a guilty conscience",
+          "original_term": "ῥεραντισμένοι ... συνειδήσεως πονηρᾶς (rherantismenoi ... syneidēseōs ponēras) — hearts sprinkled clean from an evil/guilty conscience",
+          "explanation_zh": "和合本忠实保留了“洒”的字面意象，但“天良的亏欠已经洒去”对现代读者略显古奥难懂。现代中文译本与BSB清楚地把希腊文中的旧约洁净礼意象衔接起来，表明基督的血真正洁净了人被罪困扰的良心。",
+          "explanation_en": "While the 1919 CUV faithfully preserves the literal verb 'sprinkled,' the archaic phrase '天良的亏欠已经洒去' can obscure the point for modern readers. Together, cmncbs and BSB clarify that this Old Testament sprinkling imagery means Christ cleanses us from a guilty conscience."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "将那使他成圣之约的血当作平常，又亵慢施恩的圣灵",
+          "modern_phrase": "轻看那使人圣洁的立约之血，又藐视赐人恩典的圣灵",
+          "bsb_phrase": "profaned the blood of the covenant that sanctified him, and insulted the Spirit of grace",
+          "original_term": "κοινόν (koinon) & ἐνυβρίσας (enybrisas) — treated as common/profane, and outraged/insulted",
+          "explanation_zh": "和合本的“当作平常”在今天容易听起来只是语气平淡的“不在意”，而“亵慢”也偏书面古奥。现代中文译本的“轻看……藐视”与BSB的“profaned ... insulted”更准确地传达出希腊文那种把神圣之物视为凡俗污秽、公然侮辱恩典的严重分量。",
+          "explanation_en": "The 1919 CUV rendering '当作平常' (treat as ordinary) can sound mildly indifferent today, and '亵慢' is somewhat archaic. Both cmncbs and BSB better capture the gravity of the Greek terms, showing deliberate contempt that treats Christ's sacred covenant blood as profane and insults the Spirit of grace."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "信心的定义与见证",
+      "title_en": "The Definition and Witnesses of Faith",
+      "summary_zh": "希伯来书第十一章先阐明信心的本质是对所盼望之事有把握、对未看见之事很确定，并指出我们凭信心相信宇宙是借上帝的话造成的。随后作者以“因为信心”贯穿全章，依次列举亚伯、以诺、挪亚、亚伯拉罕与撒拉、以撒、雅各、约瑟、摩西、以色列百姓、喇合以及众士师、君王和先知，见证他们如何在顺服、等待与苦难中信靠上帝。最后指出，这些古人虽然离世前尚未得着全部应许，但上帝预备了更美的事，使他们与我们一同得着完全。",
+      "summary_en": "Hebrews 11 opens by defining faith as assurance of what we hope for and certainty of what we do not see, illustrating it with the conviction that God formed the universe by His command. Using the recurring refrain \"by faith,\" the author then recounts a sweeping line of witnesses—from Abel, Enoch, Noah, Abraham and Sarah, Isaac, Jacob, Joseph, Moses, Israel at the Red Sea and Jericho, and Rahab, to judges, kings, prophets, and unnamed sufferers. The chapter closes by noting that though they did not receive what was promised in their lifetime, God planned something better so that they would be made perfect together with us.",
+      "context_zh": "在希伯来书中，作者接续前文对信心的呼召，鼓励处于现实艰难中的读者坚定信靠上帝。本章由这位作者以一整篇历代信心见证的论述，证明凭信而活才是真正讨上帝喜悦的道路。",
+      "context_en": "Following the earlier call to live by faith, the author of Hebrews writes to encourage readers facing hardship to keep trusting God and waiting for His promises. Throughout this chapter, the author marshals a long catalog of biblical examples to show that living by faith is the only real way to live for God.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "这一节为整章奠定了根基：信心并非盲目乐观，而是建立在上帝的信实之上，对祂所应许却尚未亲眼看见的事怀抱确定的把握。",
+      "key_verse_note_en": "This opening verse establishes the foundation for the entire chapter: faith is not blind optimism, but grounded confidence in God’s promises even when their fulfillment cannot yet be seen.",
+      "briefing_intro_zh": "欢迎来到希伯来书第十一章。作者先清楚地定义什么是信心，接着带领我们走过一长串旧约人物的真实故事，看他们如何在等待和考验中信靠上帝。听的时候，不妨留意反复出现的短语：因为信心。",
+      "briefing_intro_en": "Welcome to Hebrews chapter eleven. Here, the author defines what faith really is, then walks us through a gallery of ordinary people who trusted God across generations of waiting and hardship. As you listen, notice the steady refrain that anchors every story: by faith.",
+      "briefing_takeaway_zh": "这些古人直到离世都没有亲眼看见全部应许实现，却仍怀着信心向前望。愿他们的脚步提醒我们，上帝比眼前的处境更可靠，祂总不忘记自己的应许。",
+      "briefing_takeaway_en": "Most of these witnesses died before seeing the full promise fulfilled, yet they still welcomed it from afar. May their perseverance remind us that faith rests on a faithful God who keeps every word He has spoken.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "所望之事的实底",
+          "modern_phrase": "对盼望的事有把握",
+          "bsb_phrase": "the assurance of what we hope for",
+          "original_term": "ὑπόστασις (hypostasis) — confident assurance, underlying reality",
+          "explanation_zh": "1919年和合本译作“实底”，忠实于希腊文“根基、实质”的古义，但在当代汉语中颇为晦涩。现代中文译本“有把握”与BSB的“assurance”更清晰地传达出希腊词在当时所表达的坚定确信与托付。",
+          "explanation_en": "The 1919 CUV uses the archaic term \"实底\" (literally \"solid foundation/substance\"), which is obscure to most modern Chinese readers. The modern Chinese rendering \"对盼望的事有把握\" alongside the BSB’s \"the assurance of what we hope for\" clearly conveys the confident conviction carried by the Greek term."
+        },
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "得了美好的证据",
+          "modern_phrase": "得到了赞许",
+          "bsb_phrase": "were commended",
+          "original_term": "ἐμαρτυρήθησαν (emartyrēthēsan, from μαρτυρέω) — received favorable testimony, were commended",
+          "explanation_zh": "在现代中文里，和合本的“证据”容易被误读为论证用的客观材料。现代中文译本“得到了赞许”与BSB的“were commended”准确还原了希腊文被动语态的本义，指圣经和上帝为古人的信心作了美好的肯定与见证（第39节同样如此）。",
+          "explanation_en": "In contemporary Chinese, the CUV’s \"证据\" sounds like courtroom proof or factual evidence, which can obscure the meaning of the sentence. The modern rendering \"得到了赞许\" and the BSB’s \"were commended\" faithfully capture the Greek verb’s sense of receiving favorable testimony and approval from God (a phrase echoed in verse 39)."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "坚忍奔跑与天上锡安",
+      "title_en": "Running with Endurance to Mount Zion",
+      "summary_zh": "本章劝勉信徒以众多信心见证人为激励，放下重担与罪的缠累，定睛仰望为信心创始成终的耶稣，并以坚忍的心迎接上帝如父亲般的管教。随后作者提醒众人追求和睦与圣洁，警惕像以扫那样轻看属灵祝福，以免在群体中滋生苦毒。最后，书信将令人畏惧的西奈山与充满恩典的天上锡安山作对比，呼召信徒怀着感恩与敬畏事奉那位赐下不能震动之国的上帝。",
+      "summary_en": "This chapter urges believers to throw off every encumbrance and sin, running with endurance by fixing their eyes on Jesus and receiving hardship as a loving Father's discipline. It then calls the community to pursue peace and holiness while guarding against bitterness and Esau's disregard for sacred blessings. Finally, it contrasts the terrifying scene at Mount Sinai with the gracious gathering at Mount Zion, calling God's people to serve him with gratitude and reverence as recipients of an unshakable kingdom.",
+      "context_zh": "承接上一章对历代信心见证人的回顾，希伯来书的作者在此将焦点转回正在面对逼迫与疲惫的初代信徒。作者以牧者般既鼓励又警戒的口吻，勉励他们在困境中坚守对基督的信仰。",
+      "context_en": "Following the previous chapter's roll call of faithful witnesses from the past, the author of Hebrews turns directly to weary believers facing hostility and fatigue. With a pastor's blend of encouragement and warning, the letter calls them to persevere in Christ.",
+      "key_verse_ref": "1-2",
+      "key_verse_note_zh": "奔跑信心长跑的秘诀，不是单靠自己的毅力，而是放下缠累，始终定睛在已经走完十架之路、如今坐在上帝宝座右边的耶稣身上。",
+      "key_verse_note_en": "Endurance in the race of faith comes not from sheer willpower alone, but from casting aside entanglements and keeping our eyes fixed on Jesus, who endured the cross for the joy ahead and now sits at God's right hand.",
+      "briefing_intro_zh": "欢迎来到希伯来书第十二章。刚回顾完历代信心见证人，作者现在转身对我们说话：即使面对疲惫与管教，我们也不是独自奔跑。请静下心来，一起聆听这章关于坚忍、恩典与敬畏的劝勉。",
+      "briefing_intro_en": "Welcome to Hebrews chapter twelve. After looking back at the faithful witnesses of the past, the author turns directly to us. Even when we grow tired or face hard seasons, we do not run alone. Let us listen together to this moving call to fix our eyes on Jesus.",
+      "briefing_takeaway_zh": "愿今天的经文提醒你：你所领受的不是摇摇欲坠的规条，而是永不动摇的国度。无论眼前的路有多累，抬头仰望耶稣，带着感恩与敬畏继续前行吧。",
+      "briefing_takeaway_en": "May this chapter remind you that you have received an unshakable kingdom, not a fragile set of rules. Whenever the road feels heavy, look up to Jesus and keep going with gratitude and awe.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "贪恋世俗",
+          "modern_phrase": "不敬虔",
+          "bsb_phrase": "godless",
+          "original_term": "βέβηλος (bebēlos) — profane, irreverent, treating sacred things as ordinary",
+          "explanation_zh": "和合本的“贪恋世俗”在现代汉语中容易被窄化为单纯的物质贪欲，但希腊原文指的是一种轻慢神圣事物的态度。现代译本的“不敬虔”与英文 godless 更贴切地传达了以扫轻视上帝应许与长子名分的本质。",
+          "explanation_en": "The 1919 CUV phrase suggests worldly materialism, which narrows the meaning for modern readers. The Greek term actually describes a profane disregard for sacred things, so the modern renderings 不敬虔 and godless more clearly capture how lightly Esau treated his birthright."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "名录在天上诸长子之会所共聚的总会",
+          "modern_phrase": "名字记录在天上的众长子的教会",
+          "bsb_phrase": "the congregation of the firstborn, enrolled in heaven",
+          "original_term": "ἐκκλησία πρωτοτόκων (ekklēsia prōtotokōn) — assembly of the firstborn; πανήγυρις (panēgyris) — festive gathering",
+          "explanation_zh": "和合本这句文白夹杂的长句把两个“会”字叠在一起，今天读起来相当拗口。现代中文和英文译本将“欢聚”的画面归回天使一边，把信徒清晰地译为“名字记录在天上的众长子的教会”，层次与意义一目了然。",
+          "explanation_en": "The 1919 CUV packs two terms for gathering into a dense classical clause that is difficult to parse aloud today. By placing the joyful festive gathering with the angels and rendering this phrase simply as the congregation of the firstborn, enrolled in heaven, the modern translations make the heavenly scene immediately clear."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "活出相爱与赞美的祭",
+      "title_en": "Living in Love, Praise, and Faithfulness",
+      "summary_zh": "希伯来书最后一章将全书的信仰真理落实到日常生活：劝勉信徒彼此相爱、款待客旅、顾念受苦者、尊重婚姻，并以知足的心抵挡贪财。作者呼吁大家铭记忠心的带领者，在五花八门的错误教导中紧靠昨日今日永远不变的耶稣基督，走出营外忍受凌辱，常常献上颂赞与行善之祭。最后，书信以满有平安与权能的祝福、代祷请求、提摩太获释的消息及问安圆满收束。",
+      "summary_en": "The closing chapter of Hebrews turns the letter's deep theology into practical life: brotherly love, hospitality, compassion for prisoners and the mistreated, honored marriage, and contentment free from the love of money. The author urges believers to remember faithful leaders, remain anchored in the unchanging Jesus Christ rather than strange teachings, go outside the camp to bear his disgrace, and continually offer sacrifices of praise and generosity. The letter concludes with a rich benediction, a request for prayer, news of Timothy's release, and warm final greetings.",
+      "context_zh": "本章是希伯来书的结尾部分。在阐明耶稣基督至高大祭司的职分后，作者转向具体的教会伦理劝勉、敬拜与最后的祝福问安。",
+      "context_en": "This is the concluding chapter of the letter to the Hebrews. Having finished laying out Christ's supreme priesthood, the author shifts to practical community ethics, true worship, and final greetings.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "面对五花八门的错误教导与地上动荡的处境，这节经文指明了信徒站立得稳的根基：耶稣基督的本性与应许历久弥新，永不改变。",
+      "key_verse_note_en": "Amid shifting teachings and earthly instability, this concise declaration anchors the believer's endurance in the unchanging character of Jesus Christ.",
+      "briefing_intro_zh": "欢迎来到希伯来书最后一章。作者在这里把深邃的真理带回日常生活，谈论相爱、款待、知足，也呼召我们跟随永不改变的基督走出营外。请静心聆听这份温暖而坚定的劝勉与祝福。",
+      "briefing_intro_en": "Welcome to the final chapter of Hebrews. Here, the author brings deep theology straight into everyday life, speaking of love, hospitality, contentment, and following our unchanging Christ outside the camp. Settle in and listen closely to this warm and steady closing word of encouragement and blessing.",
+      "briefing_takeaway_zh": "地上没有永恒的城，但耶稣基督永不改变。今天就带着这份平安，用一句真诚的赞美和一次实际的善行，去回应那位永不离弃你的上帝吧。",
+      "briefing_takeaway_en": "We have no lasting city here, yet Jesus Christ never changes. Carry that peace with you today, and answer the God who never leaves you with honest praise and simple acts of kindness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "记念遭苦害的人，想到自己也在肉身之内",
+          "modern_phrase": "感同身受地顾念那些被恶待的人",
+          "bsb_phrase": "those who are mistreated as if you were suffering with them",
+          "original_term": "ἐν σώματι (en sōmati) — in the body, sharing human vulnerability",
+          "explanation_zh": "和合本直译希腊文原文“在肉身之内”，虽然忠实，但现代读者容易一时摸不着头绪。新译本与BSB直接点出其中设身处地、与受苦者感同身受的关怀之意。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the literal Greek phrase 'in the body,' yet modern readers can miss its emotional force. Both cmncbs and BSB illuminate the intended sense of active empathy, feeling the pain of those who are mistreated."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "行善和捐输的事",
+          "modern_phrase": "行善和帮补别人",
+          "bsb_phrase": "do good and to share with others",
+          "original_term": "εὐποιΐα καὶ κοινωνία (eupoiia kai koinōnia) — doing good and generous sharing",
+          "explanation_zh": "和合本使用的“捐输”在百年前是常见的慈善与奉献用语，如今听起来却略显生硬正式。现代译文“帮补别人”与BSB的“share with others”更贴切地传达了原文中团契分享与彼此扶助的温暖。",
+          "explanation_en": "The 1919 CUV term '捐输' accurately reflected formal charitable giving in its era, though it sounds somewhat archaic and transactional today. The modern rendering '帮补别人' alongside BSB's 'share with others' better captures the warm, communal spirit of koinonia."
+        }
+      ]
+    }
+  }
+}

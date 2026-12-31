@@ -1,0 +1,281 @@
+{
+  "version": 2,
+  "book_id": "GAL",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "加拉太书宣告了一个令人振奋的福音真理：人与神建立关系唯独靠信靠耶稣基督，而非遵守律法的行为；这份白白的恩典赐下真正的自由，使我们靠着圣灵去爱与服事。",
+    "big_idea_en": "Galatians declares that a right relationship with God comes solely through faith in Jesus Christ rather than works of the law, setting believers truly free to live by the Spirit in love and service.",
+    "author_date_zh": "使徒保罗写于主后48至49年左右（多数学者倾向于南加拉太说，即耶路撒冷会议之前，亦有学者主张写于主后50年代初）。",
+    "author_date_en": "The apostle Paul, written around AD 48–49 (on the widely held South Galatian view, shortly before the Jerusalem Council; some scholars date it to the early AD 50s).",
+    "setting_zh": "保罗在首次宣教旅程中，曾在加拉太省南部的彼西底安提阿、以哥念、路司得和特庇建立教会，许多外邦人因信归主。不久后，一些被称为“犹太化派”的教师进入这些教会，质疑保罗的使徒权威，并声称外邦信徒必须接受割礼、遵守摩西律法才能真正得救。就在耶路撒冷会议前夕的激烈争论中，保罗怀着深切的焦虑与热忱写下此信，全力捍卫“唯独因信称义”的纯正福音。",
+    "setting_en": "During his first missionary journey, Paul founded churches in southern Galatia—Pisidian Antioch, Iconium, Lystra, and Derbe—where many Gentiles came to faith. Soon after, teachers often called Judaizers arrived, questioning Paul's apostolic authority and insisting that Gentile believers had to be circumcised and observe the Mosaic law to be fully accepted by God. Amid the growing controversy preceding the Jerusalem Council, Paul wrote urgently to defend the pure gospel of faith alone.",
+    "literary_guide_zh": "这是一封情感炽热、论证严密的保罗书信，也是他唯一一封在问候后省去感恩祷告、直接切入责备的书信。全书呈现清晰的三段式结构：前两章为自传式辩护，阐明福音直接源自基督启示；三至四章从旧约应许与信徒经历展开神学论证；五至六章则转向实践，论述如何在圣灵中活出自由。阅读时请特别留意“因为”“所以”“既然”等逻辑连接词，并留心保罗如何既抵制律法主义，也反对放纵情欲的假自由。",
+    "literary_guide_en": "Galatians is an urgent, tightly argued Pauline letter—uniquely omitting Paul's customary opening thanksgiving to confront the crisis head-on. It unfolds in three crisp movements: an autobiographical defense of his calling and gospel (chapters 1–2), a theological argument rooted in Scripture and experience (chapters 3–4), and a practical vision of Spirit-led freedom (chapters 5–6). Read it in one sitting if possible, tracking logical connectors like 'because,' 'therefore,' and 'so then,' and notice how Paul guards against both legalism and selfish license.",
+    "why_modern_helps_zh": "1919年和合本滋养了一代又一代华人信徒，其中“因信称义”“圣灵的果子”等经典译文至今仍令人深感亲切。不过，加拉太书的希腊原文节奏紧凑、语气急切，嵌套着大量复杂的辩论句式。将当代译本（cmncbs）与标准英文译本（BSB）对照阅读，能更清晰地呈现“肉体／罪性”“律法的行为”“称义”等核心概念的现代含义，并让保罗环环相扣的修辞与逻辑脉络一目了然，帮助我们在尊重经典的基础上读得更深、更透彻。",
+    "why_modern_helps_en": "The beloved 1919 Chinese Union Version (CUV) has nourished generations of Chinese believers with enduring phrases such as 'justified by faith' and 'the fruit of the Spirit.' Because Paul's Greek in Galatians moves at a passionate pace with dense clauses and sharp rhetorical pivots, reading cmncbs alongside BSB brings fresh clarity to key contrasts—like 'flesh' versus 'Spirit' and 'works of the law' versus 'faith'—making the structure and warmth of Paul's argument easier to follow right beside the classic CUV.",
+    "outline": [
+      {
+        "range": "1:1–10",
+        "title_zh": "问候与严厉责备",
+        "title_en": "Greeting and Urgent Rebuke"
+      },
+      {
+        "range": "1:11–2:21",
+        "title_zh": "保罗的使徒身分与福音的真理",
+        "title_en": "Paul's Apostolic Calling and the Truth of the Gospel"
+      },
+      {
+        "range": "3:1–4:31",
+        "title_zh": "因信称义，而非靠律法",
+        "title_en": "Justification by Faith, Not Works of the Law"
+      },
+      {
+        "range": "5:1–6:18",
+        "title_zh": "圣灵里的自由与最后的劝勉",
+        "title_en": "Freedom in the Spirit and Final Appeal"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "唯独因信称义",
+        "en": "Justification by Faith Alone"
+      },
+      {
+        "zh": "基督里的真正自由",
+        "en": "True Freedom in Christ"
+      },
+      {
+        "zh": "靠圣灵行事与结出果子",
+        "en": "Walking by the Spirit and Bearing Fruit"
+      },
+      {
+        "zh": "犹太人与外邦人在基督里合一",
+        "en": "One Family in Christ Without Distinction"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "唯一的福音与启示",
+      "title_en": "One Gospel Revealed by Christ",
+      "summary_zh": "保罗在开篇即强调他的使徒职分直接源自耶稣基督与父上帝，并严厉责备加拉太各教会竟如此迅速地背离基督的恩典，去追随所谓的“别的福音”。他直言即使是他自己或天使若传讲与原先相悖的信息也该受咒诅，并表明自己只求赢得上帝的赞同。随后，保罗回顾自己曾残酷迫害教会的过往以及上帝的恩召，证明他所传的福音并非从人领受或学来，而是由耶稣基督亲自启示的。",
+      "summary_en": "Paul opens by asserting that his apostleship comes directly from Jesus Christ and God the Father, then sharply confronts the Galatian churches for so quickly deserting the grace of Christ for a distorted gospel. Insisting that he seeks God's approval rather than human praise, he places a curse on anyone—even himself or an angel—who preaches a contrary message. To prove his gospel is not of human origin, Paul recounts his former zeal in persecuting the church, his gracious calling, and his limited early contact with the Jerusalem apostles.",
+      "context_zh": "这是保罗写给加拉太各教会书信的第一章，与他在一起的弟兄们也一同联名致意。面对有人质疑他的使徒身份并扰乱教会，保罗一开篇省去了惯常的感恩与赞美，直接为自己所传的福音辩护。",
+      "context_en": "This is the opening chapter of Paul's letter to the churches of Galatia, joined by the brothers with him. Because opponents had questioned his integrity and authority as an apostle, Paul skips his usual thanksgiving and immediately defends the divine origin of his calling and gospel.",
+      "key_verse_ref": "11-12",
+      "key_verse_note_zh": "这两节是整章的核心论点：保罗宣告他所传的福音并非出于人的意思，也不靠人的传承，而是由耶稣基督亲自启示的。",
+      "key_verse_note_en": "These verses state the chapter's central claim: the gospel Paul preached was not devised by humans or learned from them, but came by direct revelation from Jesus Christ.",
+      "briefing_intro_zh": "欢迎来到加拉太书第一章。保罗一开篇跳过惯常的感恩问候，直面加拉太教会很快偏离福音的危机，并说明他所传的福音直接来自基督的启示。让我们一起静心聆听。",
+      "briefing_intro_en": "Welcome to Galatians chapter one. Instead of his usual thanksgiving, Paul opens with urgency as the Galatian churches quickly turn from the grace of Christ. Listen closely as he insists there is only one gospel, revealed to him directly by Jesus Christ himself.",
+      "briefing_takeaway_zh": "保罗曾是迫害教会的狂热分子，却被上帝的恩典改变。真正的好消息不是人的发明，也不需要靠讨好人维持，而是白白赐下的救恩。",
+      "briefing_takeaway_en": "Paul moved from fiercely persecuting the church to glorifying God through grace. The true gospel is not a human message meant to win applause, but Christ rescuing us according to God's will.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1:6",
+          "verse_start": 6,
+          "cuv_phrase": "希奇你们这么快离开",
+          "modern_phrase": "惊讶，你们竟然那么快就背弃了",
+          "bsb_phrase": "amazed how quickly you are deserting",
+          "original_term": "μετατίθεσθε (metatitheste) — deserting / transferring allegiance",
+          "explanation_zh": "和合本中的“希奇”在现代汉语里略显古旧，“离开”也稍显平缓；而现代中文译本的“惊讶”与“背弃了”配合BSB的“deserting”，更准确地传达了希腊原文中像军人叛离阵营、改变效忠对象般的严重性与紧迫感。",
+          "explanation_en": "While 1919 CUV uses the dated word “希奇” and the softer verb “离开” (“leaving”), both cmncbs (“惊讶……背弃了”) and BSB (“amazed ... deserting”) capture the sharper force of the Greek verb metatitheste, which pictures a defection or shift of allegiance."
+        },
+        {
+          "verse_ref": "1:14",
+          "verse_start": 14,
+          "cuv_phrase": "为我祖宗的遗传更加热心",
+          "modern_phrase": "狂热地维护祖先的传统",
+          "bsb_phrase": "extremely zealous for the traditions of my fathers",
+          "original_term": "ζηλωτὴς ... παραδόσεων (zēlōtēs ... paradoseōn) — intensely zealous for handed-down traditions",
+          "explanation_zh": "在1919年和合本中，“遗传”指代代相传的教导与规矩，但在今天容易被误解为生物学上的基因遗传。现代中文译本译作“传统”，并与BSB一同突出“狂热”（extremely zealous），让保罗当年维护犹太教传统的激烈态度一目了然。",
+          "explanation_en": "In 1919 CUV, “遗传” meant ancestral traditions, though in contemporary Chinese it almost exclusively means biological heredity. Rendering it “传统” (“traditions”) alongside “狂热地” (“extremely zealous”) makes Paul's intense devotion to inherited Jewish practices unmistakably clear."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "捍卫福音与因信称义",
+      "title_en": "Defending the Truth of the Gospel",
+      "summary_zh": "保罗回顾了十四年后与巴拿巴和提多同上耶路撒冷的经历，说明雅各、矶法和约翰认可他向外族人传的福音，并未强迫外族信徒受割礼。随后，他讲述自己在安提阿当面纠正彼得因怕受割礼派批评而与外族信徒分开的做法。最后，保罗清楚宣告，人被称为义人不是靠遵行律法，而是靠信耶稣基督，并见证如今活着的不再是自己，而是基督活在他里面。",
+      "summary_en": "Paul recounts returning to Jerusalem fourteen years later with Barnabas and Titus, where James, Cephas, and John recognized his gospel to the Gentiles without requiring circumcision. He then describes confronting Peter in Antioch for separating himself from Gentile believers out of fear of criticism from the circumcision group. Paul concludes by declaring that no one is justified by works of the law, but through faith in Christ, testifying that Christ now lives in him.",
+      "context_zh": "本书是使徒保罗写给加拉太众教会的书信，此时他正在捍卫自己的使徒身份与纯正福音，反驳那些要求外族信徒守割礼和律法的教导。",
+      "context_en": "Writing to the churches in Galatia, the apostle Paul continues defending his apostleship and the pure gospel against teachings that required Gentile believers to follow circumcision and the law.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "这节经文将整章“因信称义”的教义转化为深沉的个人见证，点明基督徒的新生命是根植于基督的爱与舍己。",
+      "key_verse_note_en": "This verse turns the chapter's doctrine of justification by faith into a deeply personal confession, grounding the believer's new life in Christ's love and self-sacrifice.",
+      "briefing_intro_zh": "欢迎收听加拉太书第二章。这一章里，保罗讲述了他如何与耶路撒冷的领袖达成共识，又在安提阿当众纠正彼得的妥协。请细听他如何阐明，人与上帝和好靠的是信，而不是律法。",
+      "briefing_intro_en": "Welcome to Galatians chapter two. Here Paul recounts meeting the leaders in Jerusalem and confronting Peter in Antioch to guard the truth of the gospel. As you listen, notice how he insists that we are made right with God by faith in Christ, not by the law.",
+      "briefing_takeaway_zh": "听完这一章，请记住保罗最后的话：如今活着的不再是我们自己，而是基督活在我们里面。愿我们每天都靠着那位爱我们、为我们舍命的耶稣而活。",
+      "briefing_takeaway_en": "As you close this chapter, hold onto Paul's words: it is no longer we who live, but Christ who lives in us. May today be shaped by the Son of God who loved you and gave Himself for you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "却是背地里对那有名望之人说的",
+          "modern_phrase": "我私下拜会了那些有名望的教会领袖",
+          "bsb_phrase": "But I spoke privately to those recognized as leaders",
+          "original_term": "κατ᾽ ἰδίαν (kat' idian) — privately, in private",
+          "explanation_zh": "在1919年和合本中，“背地里”意为非公开的会谈，但现代汉语里这个词常带有“背后算计”的负面含义。现代译本改用“私下”，配合BSB的 privately，更准确地传达保罗与教会领袖坦诚沟通的态度。",
+          "explanation_en": "In 1919 Chinese, the phrase translated 'privately' literally reads like 'behind someone's back,' which carries a sneaky connotation today. The modern rendering and BSB's 'privately' faithfully reflect the Greek sense of a respectful, non-public consultation with the leaders."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "因为凡有血气的，没有一人因行律法称义",
+          "modern_phrase": "因为无人能够靠遵行律法被称为义人",
+          "bsb_phrase": "because by works of the law no one will be justified",
+          "original_term": "πᾶσα σάρξ (pasa sarx) — all flesh, meaning every human being",
+          "explanation_zh": "和合本直译古希腊语中的闪族惯用语为“凡有血气的”，现代读者容易误解为“有脾气或有魄力的人”。现代中文译本与BSB直接译出其原意“无人”和“no one”，让“无人能靠律法称义”的论证一目了然。",
+          "explanation_en": "The 1919 CUV renders the Greek idiom literally as 'all with blood and breath,' which can confuse modern readers who hear Chinese 'blood and spirit' as temper or vigor. Both cmncbs and BSB translate the idiom directly as 'no one,' making Paul's universal point unmistakably clear."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "凭信心承受应许",
+      "title_en": "Heirs of the Promise by Faith",
+      "summary_zh": "保罗质问加拉太信徒，他们起初领受圣灵和经历神迹，究竟是靠遵行律法还是靠相信所听见的福音。随后他援引亚伯拉罕的例子和旧约经文，说明律法无法让人称义，反倒使不完全遵行的人落在咒诅之下，而基督替我们承受咒诅，使亚伯拉罕的福气和圣灵借着信心临到外族人。最后保罗指出，四百三十年后颁布的律法不能废除上帝先前立下的应许，律法只是临时监护人，引我们归向基督，使所有信徒在祂里面合而为一，成为上帝的儿女和产业继承人。",
+      "summary_en": "Paul confronts the Galatians with a direct question: did they receive the Spirit and witness miracles by obeying the law, or by believing the gospel they heard? Pointing to Abraham and the Scriptures, he explains that the law brings a curse on those who fail to keep all of it, while Christ became a curse for us to redeem us so Abraham's blessing and the promised Spirit come to the Gentiles by faith. He then clarifies that the law given 430 years later cannot revoke God's earlier promise; it served as a temporary guardian until Christ arrived, so that all who believe are clothed with Christ, united as one, and made God's children and heirs.",
+      "context_zh": "保罗在加拉太书中展开核心辩护（第三章至第五章），针对加拉太教会受人蛊惑、试图借遵行摩西律法来讨上帝喜悦的做法，重申人只能靠信基督而与上帝建立正当关系。",
+      "context_en": "At the start of his central theological defense (3:1-5:12), the apostle Paul writes to the Galatian churches to refute teachers urging Gentiles to keep the law of Moses, insisting that right standing with God comes through faith in Christ alone.",
+      "key_verse_ref": "13-14",
+      "key_verse_note_zh": "这两节是全章救赎论证的核心：基督亲身替我们承受了律法的咒诅，使原本赐给亚伯拉罕的福气与所应许的圣灵，都能借着信耶稣基督白白临到包括外族人在内的所有人。",
+      "key_verse_note_en": "These two verses capture the theological heart of the chapter: Christ absorbed the curse of the law in our place so that the blessing promised to Abraham and the gift of the Spirit flow freely to all people, including Gentiles, through faith in him.",
+      "briefing_intro_zh": "欢迎来到加拉太书第三章。保罗继续向受迷惑的加拉太信徒发问：我们领受圣灵，究竟是靠遵行律法，还是靠相信福音？请带着这个问题聆听，看保罗如何从亚伯拉罕的信心一路讲到我们在基督里的新身份。",
+      "briefing_intro_en": "Welcome to Galatians chapter three. Paul asks the struggling churches a sharp question: did you receive the Spirit by obeying the law, or by believing the gospel? Listen as he traces God's promise from Abraham to Christ, showing how faith makes us all one family.",
+      "briefing_takeaway_zh": "读完这一章，可以记住：我们不是靠努力守规矩来换取上帝的接纳，而是凭着信，在基督里白白领受应许，成为彼此合一的上帝儿女。",
+      "briefing_takeaway_en": "Take this with you today: God's promise never depended on flawless law-keeping. By faith in Christ, you are redeemed from the curse, welcomed as God's child, and united with every believer as an heir.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "训蒙的师傅",
+          "modern_phrase": "监护人",
+          "bsb_phrase": "our guardian",
+          "original_term": "παιδαγωγός (paidagōgos) — household guardian/custodian overseeing a minor",
+          "explanation_zh": "1919年和合本的“训蒙的师傅”容易让现代读者误以为是启蒙教师或工匠师傅。新译文“监护人”与英文“our guardian”更贴合古罗马家庭中负责管教、看护并护送未成年孩子直到成年的制度角色，清晰呈现出律法是临时看管、引人归向基督的。",
+          "explanation_en": "The 1919 CUV's archaic phrase for an elementary teacher can mislead modern readers into picturing a school instructor. Rendering it as guardian accurately reflects the ancient household custodian who supervised and escorted a child until maturity, clarifying the law's temporary role in leading people to Christ."
+        },
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "把众人都圈在罪里",
+          "modern_phrase": "万物都困在罪的权势下",
+          "bsb_phrase": "all things confined by sin",
+          "original_term": "τὰ πάντα ... συνέκλεισεν (ta panta ... synekleisen) — all things confined/locked up",
+          "explanation_zh": "和合本用“圈”字表达围困，在现代汉语里略显古朴；同时原文的宾语比“众人”更宽广。现代译本“万物都困在罪的权势下”与BSB的“all things confined by sin”更直白地传达出一切受造界都被囚禁在罪的掌控之中，唯独靠信耶稣基督才能得着应许。",
+          "explanation_en": "While the 1919 CUV idiom implies enclosing people, the modern Chinese rendering and BSB capture both the force of being locked under sin's power and the broader scope of the Greek neuter plural meaning all things, highlighting why the promise can only be received through faith."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "从奴仆成为上帝儿女",
+      "title_en": "From Slaves to God's Adopted Children",
+      "summary_zh": "保罗首先以年幼继承人受监护为例，说明上帝在时候一到就差遣自己的儿子降生，将我们从律法的约束中救赎出来，并赐下儿子的灵，使我们成为不再作奴仆的儿女和产业继承人。随后他担忧加拉太信徒重新拘守日子、月份、节期和年份，便满怀深情地回忆当初因病传道时受到的热情接待，恳切盼望基督的生命在他们里面成形。最后，他借着亚伯拉罕两个儿子的寓意，对比西奈山的约与天上自由的耶路撒冷，提醒信徒如同以撒一样，是凭着上帝应许而生的自由儿女。",
+      "summary_en": "Paul opens with the picture of a young heir under guardians to show how, when the time had fully come, God sent His Son to redeem those under the law and adopt us as His children and heirs through the Spirit. Deeply concerned that the Galatians are turning back to special days, months, seasons, and years, he makes a tender personal appeal—recalling how warmly they welcomed him during his illness and longing for Christ to be formed in them. He concludes with the allegory of Abraham's two sons, contrasting the covenant from Mount Sinai with the Jerusalem above to remind believers that, like Isaac, they are free children of promise.",
+      "context_zh": "在加拉太书前文论证信心与律法的关系之后，使徒保罗继续向加拉太各教会发言，以更贴近人心的家庭比喻和个人情感，挽留那些正受律法主义者影响、险些放弃福音自由的信徒。",
+      "context_en": "Continuing his argument about faith and the law from the earlier chapters of Galatians, the apostle Paul speaks directly to the Galatian churches using family imagery and deeply personal appeals to call them back to gospel freedom.",
+      "key_verse_ref": "6-7",
+      "key_verse_note_zh": "这两节是全章的神学核心：上帝不仅在地位上使我们成为儿女，更差遣祂儿子的灵进入我们心里，让我们亲切地呼求阿爸父，确信自己不再是奴仆，而是靠着上帝承受产业的人。",
+      "key_verse_note_en": "These verses anchor the chapter's heart: God not only grants us the status of children, He sends the Spirit of His Son into our hearts to cry Abba, Father, assuring us we are no longer slaves but heirs through God.",
+      "briefing_intro_zh": "欢迎来到加拉太书第四章。保罗先用继承人长大的比喻，说明基督如何让我们脱离奴仆的身份，成为上帝的儿女。接着他满怀深情地劝勉信徒，不要再回到过去的规条里。让我们带着感恩的心一起聆听。",
+      "briefing_intro_en": "Welcome to Galatians chapter four. Paul begins with an illustration of a young heir coming of age, showing how Christ frees us from slavery and welcomes us as God's own children. Then he makes a deeply personal appeal, urging believers never to return to bondage. Let's listen together.",
+      "briefing_takeaway_zh": "这一章最温暖的提醒，就是你不再是战战兢兢的奴仆，而是可以呼求阿爸父的儿女。愿你今天安息在基督所赐的自由与应许里。",
+      "briefing_takeaway_en": "Here is the heart of this chapter: you are no longer a slave living under heavy rules, but a beloved child who can call God Father. Rest today in the freedom Christ has won for you.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "受管于世俗小学之下",
+          "modern_phrase": "受世界基本规条的辖制",
+          "bsb_phrase": "enslaved under the basic principles of the world",
+          "original_term": "στοιχεῖα τοῦ κόσμου (stoicheia tou kosmou) — basic elements or principles of the world",
+          "explanation_zh": "和合本中的「小学」在清末民初指初等学问或启蒙规范，但现代读者极易将其误解为今天的学校教育。现代中文译本与BSB将其明确译为「基本规条」和「basic principles」，更忠实且清晰地传达出希腊原意，即在基督以前辖制世人的基本律法与属世规则。",
+          "explanation_en": "In 1919 Chinese, 小学 referred to elementary instruction or rudimentary rules, but today it almost always means elementary school, which can easily confuse modern readers. Both cmncbs and BSB clarify the Greek phrase as basic principles or rules of the world, making Paul's warning against spiritual bondage immediately clear."
+        },
+        {
+          "verse_ref": "19",
+          "verse_start": 19,
+          "cuv_phrase": "我小子啊，我为你们再受生产之苦",
+          "modern_phrase": "孩子们，为了你们，我像一位母亲再次经历生产的剧痛",
+          "bsb_phrase": "My children, for whom I am again in the pains of childbirth",
+          "original_term": "τεκνία μου (teknia mou) — my dear little children",
+          "explanation_zh": "和合本的「我小子啊」源自早期白话对孩童的称呼，但在现代汉语听起来容易显得生硬甚至带有责备意味。现代译本改用温柔的「孩子们」，并点出「像一位母亲」的比喻，与BSB一样生动还原了保罗对加拉太信徒如父母般深切、柔和的关爱。",
+          "explanation_en": "While CUV's 我小子啊 once functioned as an affectionate address in early twentieth-century Chinese, in modern usage it can sound blunt or dismissive. Rendering it as 孩子们 (My children) and spelling out the motherly image restores Paul's tender, pastoral devotion to the Galatians."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "靠圣灵活出真自由",
+      "title_en": "Freedom in Christ and the Spirit",
+      "summary_zh": "保罗郑重警告加拉太信徒，若企图靠受割礼和遵行全部律法来称义，就会与基督隔绝、离开恩典。在基督里真正重要的是借着爱表现出来的信心，而基督赐下的自由绝不是放纵本性私欲的借口，而是要彼此用爱心服侍。本章最后鲜明对比了顺从本性的行为与圣灵所结的果子，呼召属基督的人凡事顺从圣灵的引导。",
+      "summary_en": "Paul warns the Galatians that seeking justification through circumcision and the whole law cuts them off from Christ and grace, because what truly matters is faith expressing itself through love. He clarifies that freedom in Christ is not an opportunity for the flesh or mutual conflict, but a call to serve one another in love. Finally, he contrasts the obvious acts of the flesh with the fruit of the Spirit, urging those who belong to Christ to walk in step with the Spirit.",
+      "context_zh": "保罗继续向加拉太的信徒发言，严厉驳斥那些搅扰教会、主张必须行割礼并守全律法的人。在本章中，他总结自己的核心呼吁：在基督的自由里站稳脚跟，并靠圣灵度日。",
+      "context_en": "Paul speaks directly to the churches in Galatia, confronting agitators who urge believers to accept circumcision and obey the entire law. Here he crystallizes his appeal, calling them to stand firm in Christ's freedom and live by the Spirit.",
+      "key_verse_ref": "1",
+      "key_verse_note_zh": "这一节概括了保罗致加拉太信徒的核心信息：基督已经使人得自由，信徒不应再回到奴仆的轭下，而要站稳在恩典之中。",
+      "key_verse_note_en": "This verse distills Paul's message to the Galatians: Christ has truly freed believers, so they must stand firm rather than return to a yoke of slavery.",
+      "briefing_intro_zh": "欢迎来到加拉太书第五章。面对要求信徒行割礼的压力，保罗郑重提醒大家，基督已经释放了我们，好让我们得自由。聆听时，请留意他如何界定真正的自由：不是放纵本性，而是顺从圣灵，借着爱彼此服侍。",
+      "briefing_intro_en": "Welcome to Galatians chapter five. Responding to pressures to require circumcision and the whole law, Paul urges believers to stand firm in the freedom Christ has given them. As you listen, notice how true freedom works: not indulging the flesh, but walking by the Spirit and serving one another in love.",
+      "briefing_takeaway_zh": "基督赐的自由不是放纵私欲或彼此争斗，而是让我们靠圣灵生活，借着爱服侍人。愿我们今天顺从圣灵的引导，结出仁爱、喜乐、和平与温柔的果子。",
+      "briefing_takeaway_en": "True freedom in Christ is never a license for selfishness or conflict. Since we live by the Spirit, let us walk in step with him today, showing love, joy, peace, patience, and gentleness to those around us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "那十字架讨厌的地方",
+          "modern_phrase": "十字架冒犯人的地方",
+          "bsb_phrase": "the offense of the cross",
+          "original_term": "σκάνδαλον (skandalon) — stumbling block, offense",
+          "explanation_zh": "1919年和合本用“讨厌”来译，当时带有令人反感、难以接受的含义，但现代读者容易误解为普通的烦人。现代中文译本与BSB的表达更准确地传达了希腊语原词的意思，即十字架的信息会挑战人的自义与骄傲，使人感到冒犯。",
+          "explanation_en": "In 1919 Mandarin, 'taoyan' carried the sense of being objectionable, though modern readers usually take it to mean merely annoying. Both the modern Chinese text and the BSB capture the Greek term skandalon more clearly: the message of the cross genuinely offends human pride and self-reliance."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "把自己割绝了",
+          "modern_phrase": "把自己阉了",
+          "bsb_phrase": "emasculate themselves",
+          "original_term": "ἀποκόπτω (apokoptō) — to cut off, castrate",
+          "explanation_zh": "和合本出于委婉而译作“割绝了”，今天的读者容易误以为只是自我断绝关系。现代中文译本和BSB忠实再现了保罗强烈的反讽语气——针对那些坚持行割礼的人，他直言恨不得他们干脆更进一步把自己阉了。",
+          "explanation_en": "The 1919 CUV softens this phrase to a vague 'cut themselves off,' which can sound like mere social separation. The modern Chinese and BSB preserve Paul's sharp rhetorical irony against those insisting on circumcision, expressing a blunt wish that they would go all the way."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "担当重担与夸耀十架",
+      "title_en": "Bearing Burdens and Boasting in the Cross",
+      "summary_zh": "保罗教导信徒以温柔挽回犯罪的肢体，彼此分担重担并负起各自责任，提醒大家按圣灵撒种、持续行善不灰心。随后他亲笔写下结语，揭露强迫受割礼者只是为了做表面工夫并躲避迫害，重申自己唯独夸耀基督的十字架，因为真正重要的是成为新造的人。",
+      "summary_en": "Paul instructs believers to restore fallen members gently, carry one another's burdens while taking personal responsibility, and keep sowing to the Spirit and doing good without giving up. Closing in his own hand, he exposes those pressing for circumcision as seeking outward approval to avoid persecution, declaring that he boasts only in Christ's cross because what truly counts is a new creation.",
+      "context_zh": "这是加拉太书的最后一章。保罗在上一章谈完顺从圣灵而活后，在此将其落实到教会日常相处中，并亲自执笔为全书作结。",
+      "context_en": "This is the closing chapter of Paul's letter to the churches in Galatia. Building on his call to live by the Spirit, he applies it to everyday community life and concludes with a personal handwritten summary and blessing.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "这两节道出整封书信的高潮：外在的割礼规条无关紧要，唯独借着基督十字架带来的新生命才是核心。",
+      "key_verse_note_en": "These verses capture the climax of the entire letter: outward rules like circumcision mean nothing compared with the new life brought through the cross of Christ.",
+      "briefing_intro_zh": "欢迎来到加拉太书最后一章。保罗刚谈完顺从圣灵而活，现在把真理落到日常相处中：温柔挽回彼此、分担重担、行善不灰心。最后他还会亲笔写下全书核心的告白。让我们一起来听。",
+      "briefing_intro_en": "Welcome to the final chapter of Galatians. After teaching about life in the Spirit, Paul turns to everyday community: restoring the fallen gently, carrying each other's burdens, and never growing weary in doing good. Then he picks up the pen himself for a powerful closing declaration. Let's listen.",
+      "briefing_takeaway_zh": "今天的提醒很朴实却深刻：真正的属灵不是靠外在规条夸耀，而是温柔扶持他人、持守行善。愿你记住，最重要的是借着十字架成为新造的人。",
+      "briefing_takeaway_en": "Here is a grounding takeaway from Paul's closing words. True spiritual maturity never boasts in outward rules; it shows up in gentle restoration, steady kindness, and a life remade by the cross of Christ.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "人若无有，自己还以为有",
+          "modern_phrase": "一个一无是处的人如果自以为了不起",
+          "bsb_phrase": "thinks he is something when he is nothing",
+          "original_term": "δοκεῖ τις εἶναί τι μηδὲν ὤν — thinking oneself to be something when nothing",
+          "explanation_zh": "和合本的“无有”和“以为有”沿用了简洁的文言表达，现代读者容易疑惑究竟指“有没有”什么；现代中文圣经与BSB直接点明保罗批评的是自视过高、自以为了不起的骄傲心态。",
+          "explanation_en": "The 1919 CUV phrasing is terse and literary, leaving modern readers wondering what one lacks or thinks one has. Both cmncbs and BSB clearly convey Paul's warning against self-important pride when a person actually amounts to nothing on their own."
+        },
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "凡希图外貌体面的人",
+          "modern_phrase": "那些想做表面工夫的人",
+          "bsb_phrase": "Those who want to make a good impression outwardly",
+          "original_term": "εὐπροσωπῆσαι ἐν σαρκί (euprosōpēsai en sarki) — putting on a good face outwardly",
+          "explanation_zh": "“希图外貌体面”带有较早期的书面色彩，现代中文圣经的“做表面工夫”与BSB的表达更贴近希腊原文“在肉体上讨好看相”的生动比喻，让人一眼看出这些人为保名声和免受迫害的动机。",
+          "explanation_en": "The 1919 CUV phrase sounds somewhat archaic and formal to today's ears. Rendering it as making a good outward impression or doing things just for show more vividly captures the Greek idiom of putting on a good face in the flesh."
+        }
+      ]
+    }
+  }
+}

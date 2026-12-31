@@ -1,5 +1,11 @@
-import type { PlayerStatus } from '../lib/audioPlayer';
-import type { AudioMode, TtsConfigResponse } from '../lib/types';
+import { useId } from 'react';
+import { formatSleepRemaining, type PlayerStatus } from '../lib/audioPlayer';
+import type {
+  AudioMode,
+  DramaticScriptResponse,
+  SleepTimerMode,
+  TtsConfigResponse,
+} from '../lib/types';
 
 interface AudioStudioBarProps {
   status: PlayerStatus;
@@ -8,6 +14,9 @@ interface AudioStudioBarProps {
   voice: string;
   bsbNarrator: string;
   playbackRate: number;
+  autoAdvance: boolean;
+  sleepTimer: SleepTimerMode;
+  dramaticScript: DramaticScriptResponse | null;
   ttsConfig: TtsConfigResponse | null;
   availableBsbNarrators: string[];
   onChangeMode: (mode: AudioMode) => void;
@@ -15,6 +24,9 @@ interface AudioStudioBarProps {
   onChangeVoice: (voice: string) => void;
   onChangeBsbNarrator: (narrator: string) => void;
   onChangeRate: (rate: number) => void;
+  onChangeAutoAdvance: (enabled: boolean) => void;
+  onChangeSleepTimer: (mode: SleepTimerMode) => void;
+  onPreviewVoice: () => void;
   onPlayChapter: () => void;
   onTogglePause: () => void;
   onStop: () => void;
@@ -35,6 +47,9 @@ export function AudioStudioBar({
   voice,
   bsbNarrator,
   playbackRate,
+  autoAdvance,
+  sleepTimer,
+  dramaticScript,
   ttsConfig,
   availableBsbNarrators,
   onChangeMode,
@@ -42,13 +57,43 @@ export function AudioStudioBar({
   onChangeVoice,
   onChangeBsbNarrator,
   onChangeRate,
+  onChangeAutoAdvance,
+  onChangeSleepTimer,
+  onPreviewVoice,
   onPlayChapter,
   onTogglePause,
   onStop,
   onSkip,
   onOpenLexicon,
 }: AudioStudioBarProps) {
+  const autoAdvanceId = useId();
   const isActive = status.state === 'playing' || status.state === 'loading' || status.state === 'paused';
+
+  const allVoices = ttsConfig?.voices || [
+    {
+      id: 'voice_lce9ffuevaxv',
+      label: '✦ 诗意叙事女声 · Voice Design (Mandarin Epic Narrator)',
+      langHint: 'zh',
+      source: 'voice-design' as const,
+      defaultStyle: 'warm, reverent Mandarin narration',
+    },
+    {
+      id: 'Sulafat',
+      label: 'Sulafat · Warm Devotional (Prebuilt)',
+      langHint: 'bilingual',
+      source: 'prebuilt' as const,
+      defaultStyle: 'warm devotional narration',
+    },
+  ];
+  const customVoices = allVoices.filter((v) => v.source === 'voice-design' || v.id.startsWith('voice_'));
+  const prebuiltVoices = allVoices.filter((v) => v.source !== 'voice-design' && !v.id.startsWith('voice_'));
+
+  const sleepCountdown =
+    sleepTimer === 'chapter'
+      ? '本章后停'
+      : status.sleepRemainingSec != null
+        ? formatSleepRemaining(status.sleepRemainingSec)
+        : '';
 
   return (
     <aside className="audio-bar" aria-label="Audio Scripture player" data-testid="audio-studio-bar">
@@ -82,6 +127,7 @@ export function AudioStudioBar({
           data-testid="audio-mode-select"
         >
           <option value="zh">现代中文朗读 (cmncbs/t)</option>
+          <option value="dramatic">🎭 多声部戏剧朗读 (Dramatized Cast)</option>
           <option value="bilingual">中英交替朗读 (ZH ↔ BSB)</option>
           <option value="briefing">本章导读 + 经文 (Briefing)</option>
           <option value="en">现代英文朗读 (BSB AI)</option>
@@ -105,19 +151,44 @@ export function AudioStudioBar({
           </select>
         ) : (
           <>
-            <select
-              className="audio-select"
-              value={voice}
-              onChange={(e) => onChangeVoice(e.target.value)}
-              aria-label="Voice selection"
-              data-testid="audio-voice-select"
-            >
-              {(ttsConfig?.voices || [{ id: 'Sulafat', label: 'Sulafat · Warm Devotional' }]).map((v) => (
-                <option key={v.id} value={v.id}>
-                  {v.label}
-                </option>
-              ))}
-            </select>
+            {audioMode !== 'dramatic' && (
+              <>
+                <select
+                  className="audio-select"
+                  value={voice}
+                  onChange={(e) => onChangeVoice(e.target.value)}
+                  aria-label="Voice selection"
+                  data-testid="audio-voice-select"
+                >
+                  {customVoices.length > 0 && (
+                    <optgroup label="✦ Voice Design 定制声线">
+                      {customVoices.map((v) => (
+                        <option key={v.id} value={v.id}>
+                          {v.label}
+                        </option>
+                      ))}
+                    </optgroup>
+                  )}
+                  <optgroup label="Prebuilt 精选声线">
+                    {prebuiltVoices.map((v) => (
+                      <option key={v.id} value={v.id}>
+                        {v.label}
+                      </option>
+                    ))}
+                  </optgroup>
+                </select>
+
+                <button
+                  type="button"
+                  className={`micro-btn ${status.isPreviewing ? 'is-open' : ''}`}
+                  onClick={onPreviewVoice}
+                  aria-label="Preview selected voice"
+                  data-testid="voice-preview-btn"
+                >
+                  {status.isPreviewing ? '🔊 试听中…' : '🔊 试听音色'}
+                </button>
+              </>
+            )}
 
             <select
               className="audio-select"
@@ -142,33 +213,68 @@ export function AudioStudioBar({
 
         <select
           className="audio-select"
-          style={{ maxWidth: '5.5rem' }}
+          style={{ maxWidth: '5.2rem' }}
           value={playbackRate}
           onChange={(e) => onChangeRate(Number(e.target.value))}
           aria-label="Playback speed"
+          data-testid="playback-rate-select"
         >
           <option value={0.85}>0.85×</option>
           <option value={1}>1.0×</option>
           <option value={1.15}>1.15×</option>
           <option value={1.3}>1.3×</option>
         </select>
+
+        <select
+          className="audio-select"
+          style={{ maxWidth: '7.5rem' }}
+          value={sleepTimer}
+          onChange={(e) => onChangeSleepTimer(e.target.value as SleepTimerMode)}
+          aria-label="Sleep timer"
+          data-testid="sleep-timer-select"
+        >
+          <option value="off">⏱ 定时：关</option>
+          <option value="15m">⏱ 15 分钟</option>
+          <option value="30m">⏱ 30 分钟</option>
+          <option value="chapter">⏱ 本章结束</option>
+        </select>
+
+        <label htmlFor={autoAdvanceId} className="audio-switch-label">
+          <input
+            id={autoAdvanceId}
+            type="checkbox"
+            checked={autoAdvance}
+            onChange={(e) => onChangeAutoAdvance(e.target.checked)}
+            {...({ switch: '' } as Record<string, string>)}
+            data-testid="auto-advance-toggle"
+          />
+          <span>连播下章</span>
+        </label>
       </div>
 
       <div className="audio-status">
         <span className={`status-dot ${status.state}`} aria-hidden="true" />
-        <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '22rem' }}>
+        <span className="audio-status-text">
           {status.state === 'error'
             ? status.errorMessage
             : status.activeSegment
               ? `${status.activeSegment.label} (${status.segmentIndex + 1}/${status.totalSegments})${status.cacheState ? ` · ${status.cacheState}` : ''}`
-              : '就绪 · 点击朗读或任意经节的 ▶ 按钮'}
+              : audioMode === 'dramatic' && dramaticScript
+                ? `🎭 戏剧配音就绪 · ${dramaticScript.cast.length} 声部 (${dramaticScript.cast.map((c) => c.labelZh).join(' / ')})`
+                : '就绪 · 点击朗读或任意经节的 ▶ 按钮'}
         </span>
+
+        {sleepCountdown && (
+          <span className="bridge-tag" data-testid="sleep-timer-badge" aria-live="off">
+            ⏱ {sleepCountdown}
+          </span>
+        )}
 
         <button
           type="button"
           className="micro-btn"
           onClick={onOpenLexicon}
-          title="Flag or add Mandarin Biblical TTS pronunciation overrides"
+          aria-label="Open Mandarin Biblical TTS pronunciation lexicon"
           data-testid="audio-lexicon-btn"
         >
           正音词典

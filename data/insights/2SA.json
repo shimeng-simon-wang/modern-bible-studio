@@ -1,0 +1,952 @@
+{
+  "version": 2,
+  "book_id": "2SA",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "纵使大卫这位受膏君王犯下重罪并引发家国动荡，上帝仍借着永不废止的约守望、管教并复兴他的王位，使以色列在统一与安宁中仰望永恒的君王。",
+    "big_idea_en": "Even when God's anointed king David falls into grievous sin and plunges his house and nation into turmoil, God faithfully disciplines, forgives, and upholds his eternal covenant to establish Israel in peace and point toward an everlasting King.",
+    "author_date_zh": "作者匿名，传统认为由拿单与迦得等先知及王室史官收集整理（参代上29:29）。本书记录约主前1010至970年大卫作王期间的历史，成书时间通常追溯至王国分裂前后（约主前10至9世纪）。",
+    "author_date_en": "Anonymous; traditionally compiled from prophetic records and court annals associated with Nathan and Gad (cf. 1 Chronicles 29:29). It covers David's reign (ca. 1010–970 BC) and was likely edited shortly after the kingdom divided (ca. 10th–9th century BC).",
+    "setting_zh": "扫罗战死后，以色列十二支派仍深陷地方本位与内战阴影，外部也长期面临非利士人等强敌侵扰。大卫先在希伯仑作犹大王七年半，随后统一南北各支派，定都耶路撒冷并迎回约柜，使这座城同时成为政治与属灵中心。在他的治理下，以色列首次形成稳固的国家认同，边境迎来久违的安宁，为所罗门时代的盛世奠定基础。",
+    "setting_en": "Following Saul's death, the twelve tribes remained fractured by tribal loyalties and civil war, while external foes like the Philistines pressed heavily on Israel's borders. David first ruled Judah from Hebron for seven and a half years before uniting the northern tribes, capturing Jerusalem, and bringing the Ark there to establish both a political and spiritual capital. Under his leadership, Israel matured into a unified nation with secure borders, laying the groundwork for Solomon's golden age.",
+    "literary_guide_zh": "本书属历史叙事文学，原本与撒母耳记上合为一卷，笔法克制而坦诚，毫不粉饰以色列最伟大君王的软弱。第11章是全书的戏剧转折：前半部（1–10章）展现大卫在上帝赐福下稳步兴旺并与神立约，后半部（11–20章）则刻画罪所带来的家变与政治危机。阅读时不妨留意穿插其中的诗歌（如第1章的挽歌、第22章的感恩诗与第23章的遗言），并观察结尾四章（21–24章）的对称结构，它们共同提醒读者：真正王权的根基在于上帝的怜悯而非人的完美。",
+    "literary_guide_en": "Originally one scroll with 1 Samuel, this historical narrative is remarkably candid, refusing to sanitize Israel's greatest king. Chapter 11 forms the dramatic pivot: chapters 1–10 trace David's rise, blessing, and landmark covenant, while chapters 11–20 unfold the bitter domestic and political fallout of his sin. Pay close attention to the embedded poetry—the lament over Saul and Jonathan (ch. 1), the thanksgiving psalm (ch. 22), and David's last words (ch. 23)—and note how chapters 21–24 form a symmetrical epilogue showing that true kingship rests on God's mercy rather than human perfection.",
+    "why_modern_helps_zh": "1919年和合本以庄重典雅的译文滋养了一代代华语信徒，但在撒母耳记下紧张的宫廷对话、古代军事政治术语以及希伯来诗歌的排比之中，部分旧式表达容易使现代读者放慢脚步。将当代译本（cmncbs）与Berean标准圣经（BSB）对照阅读，能更清晰地展现叙事节奏、对话里的讽刺与情感张力，并借由现代排版凸显第1章与第22–23章等诗歌段落的文学层次；同时，这两本译本在几处希伯来文本存疑的经节上参考了可靠的古抄本成果，帮助读者更连贯地把握公义与恩典的交织。",
+    "why_modern_helps_en": "The 1919 Chinese Union Version (CUV) has faithfully nourished generations of readers with its dignified prose, yet its archaic idioms, court terminology, and dense Hebrew poetic lines can sometimes slow down modern comprehension in 2 Samuel's fast-moving drama. Reading the Chinese Contemporary Bible (cmncbs) alongside the Berean Standard Bible (BSB) clarifies narrative pacing, rhetorical irony, and emotional nuance in royal dialogues while visually highlighting the poetic structure of key laments and psalms in chapters 1, 22, and 23. These modern translations also draw on well-established textual scholarship where ancient Hebrew manuscripts diverge, bringing the interplay of justice and grace into sharper focus.",
+    "outline": [
+      {
+        "range": "1–4",
+        "title_zh": "大卫在希伯仑作犹大王",
+        "title_en": "David's Reign over Judah at Hebron"
+      },
+      {
+        "range": "5–10",
+        "title_zh": "统一全国、迎回约柜与立约",
+        "title_en": "United Kingdom, the Ark, and the Covenant"
+      },
+      {
+        "range": "11–12",
+        "title_zh": "大卫犯罪、先知责备与悔改",
+        "title_en": "David's Sin, Confrontation, and Repentance"
+      },
+      {
+        "range": "13–20",
+        "title_zh": "家庭破裂与叛乱动荡",
+        "title_en": "Family Crisis and Political Rebellions"
+      },
+      {
+        "range": "21–24",
+        "title_zh": "尾声：回顾、颂歌与怜悯",
+        "title_en": "Epilogue: Retrospect, Psalms, and Mercy"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "永不废止的大卫之约：上帝应许大卫的家室与王位必永远坚立，为弥赛亚的盼望奠基（第7章）。",
+        "en": "The Eternal Davidic Covenant: God promises to establish David's house and throne forever, laying the foundation for messianic hope (ch. 7)."
+      },
+      {
+        "zh": "罪的后果与赦免的恩典：纵然是合神心意的王，隐瞒罪恶也会带来家破国乱；然而真诚悔改必蒙怜悯与重建（11–12章）。",
+        "en": "The Cost of Sin and Grace of Forgiveness: Even a king after God's heart faces severe fallout from hidden sin, yet genuine repentance meets mercy and restoration (chs. 11–12)."
+      },
+      {
+        "zh": "顺服与公义的王权：真正的治理拒绝残酷权谋，而是以信实与慈爱对待他人，正如大卫恩待米非波设（第9章）。",
+        "en": "Kingship Grounded in Obedience and Justice: True rule rejects ruthless ambition in favor of covenant faithfulness and mercy, as seen in David's kindness to Mephibosheth (ch. 9)."
+      },
+      {
+        "zh": "国家统一与以神为中心的敬拜：迎回约柜至耶路撒冷表明，政治稳固的长久根基在于上帝同在的属灵中心（5–6章）。",
+        "en": "National Unity and God-Centered Worship: Bringing the Ark to Jerusalem reveals that lasting political stability rests on a spiritual center marked by God's presence (chs. 5–6)."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "大卫闻丧作挽歌",
+      "title_en": "David Mourns Saul and Jonathan",
+      "summary_zh": "扫罗与约拿单在基利波山阵亡后，一名亚玛力青年来到洗革拉，自称亲手结束了重伤扫罗的性命，并将王冠和臂镯带给大卫。大卫没有因王位竞争者离世而窃喜，反而撕裂衣服、禁食哀哭，并下令处死这名自称杀害耶和华受膏者的人。随后，大卫作了一首被称为「弓歌」的挽歌，悼念扫罗与挚友约拿单，并吩咐人教导犹大人传唱。",
+      "summary_en": "After Saul and Jonathan fall on Mount Gilboa, a young Amalekite arrives in Ziklag claiming he killed the wounded king and hands David Saul's crown and armband. Instead of rejoicing over a fallen rival, David tears his clothes, fasts in grief, and orders the messenger executed for claiming to strike down the Lord's anointed. David then composes the Song of the Bow, a moving lament honoring Saul and grieving his close friend Jonathan, and commands that it be taught to the people of Judah.",
+      "context_zh": "本章开启《撒母耳记下》，紧接扫罗在基利波山战死之后。全章围绕刚战胜亚玛力人返回洗革拉的大卫展开，记录了他与报信人的对话以及亲自献上的哀歌。",
+      "context_en": "This opening chapter of 2 Samuel follows directly after Saul's death on Mount Gilboa. It centers on David in Ziklag after his victory over the Amalekites, recording his exchange with the messenger and his lament over Saul and Jonathan.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "这一句道出了整首「弓歌」的核心情感：即使扫罗已死，大卫仍尊他为以色列的荣耀，并在副歌中反复哀叹勇士的陨落。",
+      "key_verse_note_en": "This opening line sets the tone for the entire Song of the Bow: even in death, David honors Israel's fallen king and introduces the recurring refrain lamenting the loss of the mighty.",
+      "briefing_intro_zh": "今天我们来到《撒母耳记下》第一章。扫罗和约拿单阵亡后，一名亚玛力青年带着王冠来到大卫面前。听这一章时，请留意大卫如何回应这则消息，又如何用一首挽歌悼念昔日的君王与挚友。",
+      "briefing_intro_en": "Today we open Second Samuel, chapter one. After the deaths of Saul and Jonathan, an Amalekite arrives in David's camp carrying the king's crown and armband. As you listen, notice both David's fierce reverence for God's anointed and the tender lament he composes for a fallen king and dear friend.",
+      "briefing_takeaway_zh": "报信人以为能凭扫罗之死讨赏，大卫却以敬畏与哀伤面对。愿我们在人生转折之际，也能守住对神的敬重与对他人的厚道。",
+      "briefing_takeaway_en": "Rather than celebrating the death of Israel's king, David answered with justice, grief, and honor. May we meet painful endings with that same reverence for God and generosity of heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "亚玛力客人的儿子",
+          "modern_phrase": "寄居在以色列的亚玛力人",
+          "bsb_phrase": "the son of a foreigner",
+          "original_term": "גֵּר (ger) — resident alien or sojourner",
+          "explanation_zh": "1919年和合本中的「客人」在当时的汉语里指旅居的外乡人，但现代读者容易误解为来作客的「宾客」。现代译本与BSB更清晰地传达了希伯来文「ger」的本义，即长期寄居在以色列境内的外族居民。",
+          "explanation_en": "In 1919 Chinese, the term rendered here sounds to modern ears like a visiting 'guest.' The modern Chinese version and BSB clarify the Hebrew concept of ger—a resident alien living among the Israelites rather than a casual visitor."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "你向我发的爱情奇妙非常，过于妇女的爱情",
+          "modern_phrase": "你对我情深义重，你对我的爱胜过女人的恋情",
+          "bsb_phrase": "your love to me was extraordinary, surpassing the love of women",
+          "original_term": "אַהֲבָה (ahavah) — deep, devoted affection or covenant love",
+          "explanation_zh": "在今天的中文语境里，「爱情」几乎专指男女恋情，容易让读者误解和合本的原意。现代译本区分开「情深义重」与「女人的恋情」，更准确地还原了希伯来文「ahavah」在这里表达的忠诚深厚、超越男女之情的兄弟盟约之爱。",
+          "explanation_en": "In contemporary Chinese, the word CUV uses here almost exclusively means romantic love, which can mislead modern readers. The modern Chinese wording distinguishes Jonathan's steadfast covenant affection from romantic attachment, faithfully reflecting the broad Hebrew term ahavah."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "犹大立王与基遍激战",
+      "title_en": "David Crowned in Hebron, Civil War Begins",
+      "summary_zh": "大卫先求问上帝，随后带家人和部下前往希伯仑，被犹大支派膏立为王，并派人向安葬扫罗的基列·雅比人表达敬意。与此同时，扫罗的元帅押尼珥拥立伊施·波设在玛哈念统治其余支派，国家陷入分裂。两军在基遍池旁爆发一场从十二对十二较量演变成的惨烈内战，亚撒黑追击押尼珥身亡，直到日落时分约押才吹号收兵。",
+      "summary_en": "After seeking the Lord's direction, David moves with his family and followers to Hebron, where the men of Judah anoint him king, and he honors the men of Jabesh-gilead for burying Saul. Meanwhile, Saul's commander Abner installs Ish-bosheth at Mahanaim over the northern tribes, dividing the nation. The rival forces clash at the pool of Gibeon when a deadly twelve-on-twelve contest erupts into battle, claiming the life of Joab's brother Asahel before Joab finally sounds the horn to stop the pursuit at sunset.",
+      "context_zh": "紧接扫罗战死之后，撒母耳记下的叙述从哀悼转向权力更替与国家分裂。本章记录了大卫正式在犹大作王，同时展现以色列内部忠于扫罗家族的势力与大卫阵营之间的首次武装冲突。",
+      "context_en": "Immediately following Saul's death, 2 Samuel shifts from mourning to the struggle over the throne. The narrator records David's anointing over Judah alongside the first armed clash between forces loyal to Saul's house and those following David.",
+      "key_verse_ref": "26",
+      "key_verse_note_zh": "押尼珥在山头呼喊停止无休止的厮杀，点出同胞内战终究只会带来苦果，揭示了本章冲突背后最令人痛心的张力。",
+      "key_verse_note_en": "Calling from the hilltop to end the relentless bloodshed, Abner names the tragedy at the heart of the chapter: civil war among brothers only ends in bitterness.",
+      "briefing_intro_zh": "扫罗去世后，大卫没有急着争位，而是先求问上帝，才回到希伯仑。然而，当两个政权并立，一场令人痛心的同胞冲突也随即爆发。听这一章时，请留意大卫的克制，与战场上的冲动形成怎样的对比。",
+      "briefing_intro_en": "After Saul's death, David does not rush to seize power. He asks the Lord where to go and settles in Hebron. Yet as rival kingdoms emerge, a painful conflict between brothers breaks out. Listen for the contrast between David's patience and the tragic cost of pride on the battlefield.",
+      "briefing_takeaway_zh": "这场本可避免的流血提醒我们，一时好胜往往带来长久苦果。面对分歧时，愿我们先停下来求问上帝，而不是让冲动把本该同行的弟兄变成对手。",
+      "briefing_takeaway_en": "This avoidable bloodshed reminds us that impulsive pride often ends in lasting bitterness. When conflict rises, may we pause to seek the Lord first rather than turning fellow brothers into enemies.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "在我们面前戏耍吧",
+          "modern_phrase": "在我们面前较量一下吧",
+          "bsb_phrase": "compete before us",
+          "original_term": "שָׂחַק (sachaq) — to play, sport, or engage in a combat contest",
+          "explanation_zh": "和合本直译为「戏耍」，现代读者容易误以为只是轻松嬉闹。新译本的「较量一下」与英文 BSB 的 compete 更贴合这里的军事语境——押尼珥提议的其实是决定胜负的真刀真枪搏斗。",
+          "explanation_en": "The 1919 CUV translates the verb literally as 'sport/play around,' which can sound lighthearted to modern readers. Both cmncbs ('measure strength in a contest') and BSB ('compete before us') clarify the military context: Abner is proposing a deadly combat duel."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "用枪刺入他的肚腹",
+          "modern_phrase": "用枪柄刺入他的肚腹",
+          "bsb_phrase": "thrust the butt of his spear into his stomach",
+          "original_term": "אַחֲרֵי הַחֲנִית (acharei hachanit) — the rear or butt end of the spear",
+          "explanation_zh": "和合本省译了「后段」，容易让人以为押尼珥转身用枪尖刺杀了亚撒黑。新译本补出「枪柄」与 BSB 的 the butt of his spear 呼应，更清楚地呈现他原本只想反手阻拦追兵，却因亚撒黑冲势过猛而造成致命伤害。",
+          "explanation_en": "The 1919 CUV says only 'thrust his spear,' which can make it sound like Abner turned and impaled Asahel with the blade. By rendering 'butt of his spear,' cmncbs and BSB accurately reflect the Hebrew phrase, highlighting that Abner jabbed backward to fend Asahel off—yet Asahel's relentless momentum proved fatal."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "押尼珥归顺与遇害",
+      "title_en": "Abner Defects and Is Murdered",
+      "summary_zh": "在扫罗家与大卫家的长期争战中，大卫在希伯仑生了六个儿子，势力日渐强盛。扫罗军队的权臣押尼珥因被伊施·波设责备与扫罗妃嫔通奸而愤然倒戈，接回大卫之妻米甲，并说服以色列长老和便雅悯人归顺大卫。然而大卫送押尼珥平安离去后，约押却背着大卫把他骗回希伯仑杀害，为兄弟亚撒黑报仇；大卫公开举哀、禁食并声明清白，赢得了全以色列的信任，也把对恶行的报应交托给耶和华。",
+      "summary_en": "During the prolonged war between the houses of Saul and David, David grows stronger in Hebron, where six sons are born to him. After Ish-bosheth accuses Abner of sleeping with Saul's concubine Rizpah, Abner furiously defects, returns Michal to David, and persuades Israel's elders and the Benjamites to support David's rule. After David sends Abner away in peace, Joab secretly summons him back to Hebron and murders him to avenge his brother Asahel, prompting David to mourn publicly, fast, declare his innocence, win the trust of all Israel, and entrust repayment to the LORD.",
+      "context_zh": "本章紧接基遍冲突之后，描写大卫在希伯仑作犹大王期间的内战局势。叙述聚焦于扫罗家的实权将领押尼珥、王位继承人伊施·波设、大卫与元帅约押之间的权力博弈与公开哀悼。",
+      "context_en": "Following the battle at Gibeon, this chapter traces the civil war while David reigns over Judah from Hebron. The narrative moves among Abner, Ish-bosheth, David, and Joab, shifting from tense political negotiations to Joab's ambush and David's public lament.",
+      "key_verse_ref": "38-39",
+      "key_verse_note_zh": "大卫公开承认押尼珥是以色列损失的一位伟大将领，也坦承自己虽已受膏为王，面对洗鲁雅的两个儿子仍感到势单力薄，于是把最终的公义报应交给耶和华。",
+      "key_verse_note_en": "David openly honors Abner as a fallen prince of Israel and candidly admits his own weakness against the fierce sons of Zeruiah, choosing to entrust ultimate justice to the LORD.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第三章。在长期的内战中，扫罗家渐渐衰弱，大卫的势力不断增强。这一章里，政治结盟、权力争端与个人复仇交织在一起，让我们一起看看大卫如何在动荡中守住公义与信任。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter three. As the long civil war drags on, Saul’s house weakens while David grows stronger. In this chapter, political alliances, power struggles, and personal vengeance collide. Listen closely to how David navigates the tragedy of Abner’s death and pursues justice.",
+      "briefing_takeaway_zh": "读完这一章，我们看见大卫没有掩盖真相，而是公开为押尼珥哀悼，把报应交给耶和华。面对难以制衡的部下，坦荡与克制为他赢得了全以色列的信任。",
+      "briefing_takeaway_en": "As we finish this chapter, notice how David openly mourns Abner and leaves final repayment to the Lord. Even when he feels weak beside fierce commanders, transparent integrity wins the trust of all Israel.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "我岂是犹大的狗头呢？",
+          "modern_phrase": "难道我是犹大的走狗吗？",
+          "bsb_phrase": "Am I the head of a dog that belongs to Judah?",
+          "original_term": "רֹאשׁ כֶּלֶב (rosh kelev) — dog's head (idiom for a despised lackey or traitor to one's own side",
+          "explanation_zh": "和合本直译希伯来语“狗头”并保留文言反问“岂是”，现代读者容易不明其意。新译文译作“犹大的走狗”，精准传达了押尼珥怒斥对方把自己当成背主投敌之人的修辞语气，同时可对照BSB保留的直译意象理解原文。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as dog's head with the archaic rhetorical marker, which can sound cryptic to modern readers. The modern Chinese wording captures Abner's furious sense of insult—being treated like a despised lackey of Judah—while the BSB preserves the literal Hebrew imagery for comparison."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "患漏症的，长大麻风的，架拐而行的",
+          "modern_phrase": "长疮的、患皮肤病的、拄拐杖的",
+          "bsb_phrase": "having a discharge or skin disease, or one who leans on a staff",
+          "original_term": "זָב וּמְצֹרָע (zav u-metzora) — bodily discharge and skin disease; מַחֲזִיק בַּפֶּלֶךְ (machazik bappelekh) — leaning on a staff or crutch",
+          "explanation_zh": "和合本的“漏症”“大麻风”和“架拐”属于较早期的宗教与医学用语，其中“大麻风”常与现代医学的麻风病混淆。现代译本与BSB改用“长疮的、患皮肤病的、拄拐杖的”，更准确贴近古希伯来文所指的体液溢漏、令礼仪不洁的皮肤病与身体残障。",
+          "explanation_en": "The 1919 CUV uses archaic medical and ritual terms, and leprosy is often confused today with modern Hansen's disease. Both the modern Chinese text and the BSB render these terms more clearly as bodily discharge, skin disease, and leaning on a staff, reflecting the broader biblical Hebrew categories accurately."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "刺杀与大卫的公义审判",
+      "title_en": "Ish-bosheth Murdered and Avenged by David",
+      "summary_zh": "押尼珥死后，扫罗的儿子伊施·波设与全以色列陷入恐慌；插叙提到约拿单的儿子米非波设双腿瘸了，凸显扫罗家已无力延续王权。两名比录人将领利甲和巴拿趁伊施·波设午睡将他刺杀并割下首级，带到希伯仑向大卫邀功，声称是耶和华为他复仇。大卫却以昔日在洗革拉处死报信者为先例，斥责二人杀害无辜，下令处决他们并将伊施·波设的头颅葬入押尼珥的坟墓。",
+      "summary_en": "After Abner's death, Ish-bosheth and all Israel fall into dismay, and a brief note recalls that Jonathan's son Mephibosheth is lame in both feet, showing how fragile Saul's surviving line has become. Two raiding commanders, Rechab and Baanah, enter Ish-bosheth's house during his midday nap, stab and behead him, and bring his head to David at Hebron, claiming the LORD has avenged him. Recalling how he executed the messenger at Ziklag who reported Saul's death, David condemns the assassins for murdering an innocent man in his own home, has them executed and publicly shamed, and buries Ish-bosheth's head in Abner's tomb.",
+      "context_zh": "本章紧接撒母耳记下第三章押尼珥在希伯仑遇害之后，大卫已在希伯仑作犹大王，北方以色列仍在扫罗之子伊施·波设名下摇摇欲坠。叙述者先交代扫罗家后裔的困境，随后记述两名将领与大卫之间的正面交锋。",
+      "context_en": "Following Abner's assassination in Hebron in chapter three, David reigns over Judah while Ish-bosheth holds a fragile throne over northern Israel. After a narrator's aside about Saul's remaining heir, the scene centers on a stark confrontation between two opportunistic assassins and David.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "大卫拒绝把政敌的遇害当作喜讯或天意，反而称伊施·波设为无辜的义人，表明自己宁可秉公伸冤，也绝不接受沾染鲜血的王位捷径。",
+      "key_verse_note_en": "David refuses to treat a rival's murder as divine favor, calling Ish-bosheth a righteous man and making clear that he will demand justice rather than profit from bloodstained treachery.",
+      "briefing_intro_zh": "欢迎收听撒母耳记下第四章。押尼珥死后，北方政局摇摇欲坠，两名将领竟趁着午睡谋害伊施·波设，想借此向大卫邀功。请留意听大卫如何回应这场阴谋，看他凭着怎样的信念拒绝以不义换取王位。",
+      "briefing_intro_en": "Welcome to Second Samuel, chapter four. After Abner's death shakes Israel, two raiding commanders murder Ish-bosheth during his afternoon nap and rush his head to David, expecting a reward. As you listen, notice how David refuses to build his throne on treachery, insisting on justice before the living Lord.",
+      "briefing_takeaway_zh": "真正的权柄不需要靠阴谋铺路。大卫借着严惩凶手、厚葬敌王，向天下宣告：他宁可等候神的时间，也绝不纵容任何不义的捷径。",
+      "briefing_takeaway_en": "David shows that lasting leadership never rests on betrayal. By executing the assassins and burying Ish-bosheth with honor, he leaves justice and timing to the living God, refusing every shortcut built on blood.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "手就发软",
+          "modern_phrase": "吓得手脚发软",
+          "bsb_phrase": "he lost courage",
+          "original_term": "רָפָה יָד (raphah yad) — for the hands to go limp; losing heart or courage",
+          "explanation_zh": "1919年和合本按希伯来文直译为「手就发软」，现代读者容易只想到生理上的无力感。新普及译本与BSB将这句成语的心理冲击与丧失斗志的意思清楚地表达了出来。",
+          "explanation_en": "The 1919 CUV translates the Hebrew idiom literally as weak hands, which can sound purely physical to modern readers. Together, the modern Chinese rendering and BSB clarify that it describes sudden panic and a complete collapse of courage."
+        },
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "两个军长",
+          "modern_phrase": "两个带兵的将领",
+          "bsb_phrase": "leaders of raiding parties",
+          "original_term": "שָׂרֵי גְדוּדִים (sarei gedudim) — commanders of raiding bands",
+          "explanation_zh": "和合本译作「军长」，在现代汉语中容易让人误解为正规大军的高级将领。BSB精准呈现了希伯来文「突击/劫掠小队首领」的含义，现代中文译本也更自然，有助理解这两个人为何行事狠辣、见利忘义。",
+          "explanation_en": "The older CUV title sounds like a modern regular-army corps commander. BSB accurately brings out the Hebrew sense of leaders over raiding bands, while the modern Chinese smooths the phrasing, helping readers grasp these men's opportunistic and ruthless character."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "统一作王与定都锡安",
+      "title_en": "United King, New Capital, Decisive Victories",
+      "summary_zh": "以色列各支派与长老齐聚希伯仑，与大卫立约并膏立他作全以色列的王，开启他四十年的统治。大卫随后攻取锡安堡垒定为大卫城，获泰尔王希兰相助建造宫殿、建立家室，并深刻体会耶和华兴旺他的国是为了以色列子民。面对非利士人两次在利乏音谷大举进犯，大卫都先求问耶和华，顺服神的策略而大获全胜。",
+      "summary_en": "All the tribes and elders of Israel gather at Hebron to make a covenant with David and anoint him king over the entire nation, beginning his forty-year reign. He captures the fortress of Zion to establish the City of David, receives cedar and craftsmen from Hiram of Tyre for a palace, expands his family, and recognizes that the LORD exalted his kingdom for Israel's sake. When the Philistines twice spread out in the Valley of Rephaim, David inquires of the LORD each time and wins decisive victories by following God's strategy.",
+      "context_zh": "在押尼珥和伊施波设被杀、多年内战告一段落之后，北方支派的长老来到希伯仑归顺大卫。本章由叙述者记录大卫统合全国、迁都耶路撒冷及迎战非利士人的关键转折。",
+      "context_en": "Following the murders of Abner and Ishbosheth and years of civil war, the elders of Israel's northern tribes come to Hebron to accept David as king. The narrator traces David's transition into a united reign, a new capital in Jerusalem, and renewed conflict with the Philistines.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "大卫没有把王位与兴旺归功于自己的战功或手腕，而是清醒地认识到，是耶和华立他作王，且是为了神子民以色列的益处。",
+      "key_verse_note_en": "Rather than crediting his own military skill or politics, David recognizes that the LORD established his kingship specifically for the good of God's people Israel.",
+      "briefing_intro_zh": "经过多年等待，大卫终于迎来统一全国的时刻。这一章记录了他定都耶路撒冷、建造宫殿，又两次迎战非利士人的经历。听的时候，请留意大卫在成功与危机中，如何一次次把焦点放在耶和华的带领上。",
+      "briefing_intro_en": "After years of division and waiting, David finally steps into his calling as king over all Israel. This chapter follows his coronation at Hebron, the capture of Jerusalem, and two battles against the Philistines. As you listen, notice how David keeps turning to the Lord in both success and danger.",
+      "briefing_takeaway_zh": "即使已经作王、也赢得过一场胜仗，当敌人卷土重来，大卫依然没有倚靠旧经验，而是再次求问神。愿我们在每个新的挑战里，也先等候并顺服神的指引。",
+      "briefing_takeaway_en": "Even after winning once, David does not assume the next battle should look the same. He asks the Lord again and obeys fresh instructions. Remember to seek God's guidance today, not just rely on past success.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "你若不赶出瞎子、瘸子，必不能进这地方",
+          "modern_phrase": "你攻不进来，就连我们这里瞎眼的和瘸腿的都可以把你赶走。",
+          "bsb_phrase": "You will never get in here. Even the blind and lame can repel you.",
+          "original_term": "כִּי אִם־הֱסִירְךָ (ki im-hesirkha) — taunt that even the weak could turn David back",
+          "explanation_zh": "1919年和合本按旧译直译句式，读起来像是大卫必须先赶走残疾人才能进城，容易令人困惑。现代译本与BSB忠实呈现耶布斯人的讽刺语气：他们自恃堡垒坚固，夸张地说哪怕瞎眼和瘸腿的人也能把大卫击退。",
+          "explanation_en": "The 1919 CUV follows an older literal reading that can make it sound as though David had to expel disabled residents before entering. Both the modern Chinese version and the BSB capture the Jebusites' mocking boast that their stronghold was so impregnable even the blind and lame could drive him away."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "在那里有瞎子、瘸子，他不能进屋去。",
+          "modern_phrase": "瞎眼的和瘸腿的不得进殿！",
+          "bsb_phrase": "The blind and the lame will never enter the palace.",
+          "original_term": "הַבָּיִת (ha-bayit) — \"the house\" (royal palace or temple)",
+          "explanation_zh": "和合本在此使用指代模糊的“他”与日常字眼“屋”，令这句俗语的含义显得晦涩。现代译本与BSB将希伯来文“那座房子”按语境明确译为“殿”或“宫殿”，也清楚点出受到限制的对象。",
+          "explanation_en": "The 1919 CUV renders this proverb literally with an ambiguous pronoun ('he') and the everyday word 'house,' leaving readers unsure who is barred from where. The modern Chinese and BSB clarify that the Hebrew 'ha-bayit' refers here to the royal palace or temple, making the saying's meaning immediately clear."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "约柜迎进大卫城",
+      "title_en": "The Ark Enters the City of David",
+      "summary_zh": "大卫率领三万精兵迎回上帝的约柜，起初却因用新车载运而非人抬，在拉车的牛失蹄、乌撒伸手扶柜时发生悲剧，大卫惧怕而将约柜暂存俄别·以东家三个月。听闻上帝赐福俄别·以东全家后，大卫改为由人抬柜，每走六步就献祭，并穿着细麻布以弗得尽情跳舞迎入大卫城。面对米甲的轻视与嘲讽，大卫表明自己是在耶和华面前谦卑欢庆；米甲终生没有生育。",
+      "summary_en": "David gathers thirty thousand chosen men to bring the ark of God to the City of David, but transporting it on a cart ends in tragedy when the oxen stumble and Uzzah touches it, prompting a fearful David to leave the ark at Obed-edom's house for three months. After learning that the LORD has blessed Obed-edom's household, David joyfully brings the ark in properly carried by men, sacrificing every six paces and dancing in a linen ephod. When Saul's daughter Michal despises and mocks his unrestrained worship, David declares he will gladly humble himself before the LORD who chose him, and Michal remains childless to her death.",
+      "context_zh": "本章紧接撒母耳记下叙述大卫稳固新都之后，由旁白记载他如何迎回自扫罗时期几乎被搁置的约柜，并穿插了他与乌撒事件相关的回应，以及与米甲的对话。",
+      "context_en": "Following the earlier chapters in 2 Samuel, the narrator recounts how David brings back the ark—virtually absent throughout Saul's reign—framing Israel's new capital under the LORD's kingship, featuring David's reactions and his exchange with Michal.",
+      "key_verse_ref": "21",
+      "key_verse_note_zh": "大卫回应米甲的指责时道出了敬拜的核心：真正的荣耀不在于维护王室的体面，而在于在拣选并托付自己的耶和华面前全心欢庆与顺服。",
+      "key_verse_note_en": "David's reply to Michal captures the heart of worship: true dignity lies not in protecting royal image, but in rejoicing humbly before the LORD who chose and appointed him.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第六章。大卫迫不及待想把象征上帝同在的约柜迎进大卫城，却在半途遭遇突如其来的震慑。从敬畏到欢庆，让我们一起聆听这一章的故事。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter six. David is eager to bring the ark of God into the City of David, honoring the Lord as Israel's true king. Yet celebration quickly gives way to awe and warning. Listen closely to how God's holiness and joy come together in this chapter.",
+      "briefing_takeaway_zh": "约柜进城的曲折提醒我们，上帝的同在既是无比的祝福，也需要怀着敬畏与顺服来迎接。在欢呼与赞美中，愿我们始终保有谦卑的心。",
+      "briefing_takeaway_en": "The journey of the ark reminds us that God's presence brings both deep joy and sacred awe. As we draw near to worship him, may we do so with reverence, obedience, and humble hearts.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "因这错误击杀他",
+          "modern_phrase": "因他的不敬而击杀了他",
+          "bsb_phrase": "struck him down on the spot for his irreverence",
+          "original_term": "עַל־הַשַּׁל (al-hashal) — irreverence, rash presumption",
+          "explanation_zh": "1919年和合本译为「因这错误」，语气较像无心之失；现代中文标准译本与BSB的译法更清晰地揭示出，这里触犯的是上帝的神圣与当受的敬畏。",
+          "explanation_en": "The 1919 CUV phrasing reads like a simple mistake, whereas cmncbs and BSB more clearly convey that this act was treated as a serious violation of God's holiness and reverence."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "献牛与肥羊为祭",
+          "modern_phrase": "献上公牛和肥犊为祭",
+          "bsb_phrase": "sacrificed an ox and a fattened calf",
+          "original_term": "מְרִיא (meri) — fattened calf, fatling",
+          "explanation_zh": "和合本将此处的祭牲译为「肥羊」，但希伯来原词指专门肥育的小牛或肥牲；现代中文与BSB准确呈现为「肥犊」，更贴合原文与隆重的献祭礼仪。",
+          "explanation_en": "While the 1919 CUV translates the second offering as a fattened sheep, the Hebrew term refers to a fattened young bovine; cmncbs and BSB accurately render it as a fattened calf."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "大卫之约与感恩祷告",
+      "title_en": "God's Eternal Promise and David's Prayer",
+      "summary_zh": "大卫住进香柏木王宫后，想为上帝建造殿宇。耶和华却借先知拿单回话，表明自己从未要求建造圣殿，反倒应许要为大卫建立永恒的王朝、稳固的国度与王位。大卫随即来到耶和华面前，怀着谦卑与赞美献上祷告，祈求上帝成就他信实的应许。",
+      "summary_en": "After settling into his cedar palace, David proposes building a temple for God. Through the prophet Nathan, the LORD declines and turns the promise around, vowing instead to build David an enduring dynasty whose descendant will build the temple and rule forever. Humbled and amazed, David sits before the LORD to praise Him for His uniqueness and pray boldly for the fulfillment of this covenant promise.",
+      "context_zh": "在以色列历史的关键转折点，大卫已安定在王宫中，而上帝的约柜仍放在帐幕里（参第2节）。本章由先知拿单传达耶和华给大卫的应许，随后是大卫亲自向上帝献上的祷告。",
+      "context_en": "Having settled into his royal palace during a season of peace, David speaks with the prophet Nathan about the ark of God resting in a tent. The chapter alternates between the LORD's covenant declaration through Nathan and David's personal prayer of response.",
+      "key_verse_ref": "16",
+      "key_verse_note_zh": "这一节是整章应许的核心：大卫原本想为上帝建殿，上帝却反过来应许大卫的家室、国度与王位必永远稳固。",
+      "key_verse_note_en": "This verse anchors the covenant promise: instead of merely receiving a temple from David, God guarantees that David's dynasty, kingdom, and throne will endure forever.",
+      "briefing_intro_zh": "欢迎收听撒母耳记下第七章。大卫住进香柏木王宫，享有四围太平，便想为上帝建造殿宇。但那一夜，上帝却借先知拿单给了他一个远超想象的反转。一起来听这段永恒的应许与祷告。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter seven. Finally settled in his cedar palace with peace from his enemies, David wants to build a temple for God. But that very night, the LORD turns the proposal upside down with a breathtaking promise. Listen closely to God's covenant and David's prayer.",
+      "briefing_takeaway_zh": "大卫原想为上帝建殿，上帝却先为大卫立起永恒的王朝。真正的祷告，不是催促上帝接受我们的计划，而是谦卑领受他的应许，并凭信心祈求成就。",
+      "briefing_takeaway_en": "David wanted to build a house for God, yet God chose to build an eternal house for David. Bold prayer begins by humbly receiving what God has promised and trusting His faithful word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "使他安靖，不被四围的仇敌扰乱",
+          "modern_phrase": "使他安享太平，不受四围的仇敌侵扰",
+          "bsb_phrase": "given him rest from all his enemies around him",
+          "original_term": "נוּחַ (nuach) — rest, security from enemies",
+          "explanation_zh": "和合本用「安靖」准确传达了平静之意，但该词在现代汉语中较文言、不常使用。现代译本的「安享太平」搭配BSB的「given him rest」，更鲜明地呈现出上帝赐下远离战事的安息。",
+          "explanation_en": "While the 1919 CUV term '安靖' was dignified in its day, it feels archaic to contemporary Chinese readers. Modern Chinese ('安享太平') alongside BSB ('given him rest') more vividly conveys the God-given peace and security from surrounding warfare."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "必为你建立家室",
+          "modern_phrase": "我必为你建立王朝",
+          "bsb_phrase": "He Himself will establish a house for you",
+          "original_term": "בַּיִת (bayit) — house, household, royal dynasty",
+          "explanation_zh": "和合本直译为「建立家室」，在今日语境中容易被误解为成家立业。现代中文译本结合上下文将其明晰为「建立王朝」，同时呼应了BSB保留希伯来语「房屋／家室」双关的「establish a house for you」，让大卫之约的王权含义一目了然。",
+          "explanation_en": "In modern Chinese, CUV's '建立家室' often sounds like getting married or starting an ordinary household. The contemporary rendering '建立王朝' clarifies the covenant's royal scope, while BSB ('He Himself will establish a house for you') underscores both God's personal initiative and the Hebrew wordplay on 'house.'"
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "四方得胜与秉公治国",
+      "title_en": "David's Victories and Just Reign",
+      "summary_zh": "本章概览了大卫接连击败非利士人、摩押人、琐巴王哈大底谢、亚兰人以及以东人，使王国疆界不断扩展并收取贡物；经文两次强调“耶和华使他无往而不胜”。大卫也将哈马王所送的金银铜器以及征服列国所得的金银奉献给耶和华，随后在全以色列秉公行义，任命约押、约沙法、撒督、亚希米勒、西莱雅和比拿雅等核心官长来治理朝政。",
+      "summary_en": "This chapter summarizes David's sweeping military victories over the Philistines, Moabites, Hadadezer of Zobah, Arameans, and Edomites, twice emphasizing that the Lord gave him victory wherever he went. David dedicates the tribute of King Toi of Hamath and the silver and gold taken from subdued nations to the Lord, then reigns over all Israel with justice and righteousness through an organized cabinet of military, administrative, and priestly officials.",
+      "context_zh": "紧接第七章神应许赐给大卫大名与永固国度之后，本章由叙事者以历史综述的笔法，展示神的应许如何在大卫的征战与治理中逐步实现。",
+      "context_en": "Immediately after God's covenant promise in chapter 7 to make David's name great, the narrator shifts to a concise historical summary showing how that promise unfolds through David's expansion and administration of the kingdom.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "这两节恰如本章的两根支柱：一是以“耶和华使他无往而不胜”点明胜仗的真正源头，二是以“对百姓秉公行义”勾勒大卫行使王权的核心品格。",
+      "key_verse_note_en": "These twin verses capture the heartbeat of the chapter: the Lord himself secures David's victories, and David responds by ruling all his people with justice and righteousness.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第八章。神刚刚应许要让大卫得享大名，这一章就用明快的笔触带我们看到应许如何一步步实现。请特别留意那句反复出现的宣告，以及大卫得胜之后怎样治理百姓。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter eight. Right after God promised to make David's name great, this chapter shows that promise taking shape. Listen for the repeated refrain about who truly secures every victory, and notice how David turns from winning battles to establishing a just and orderly kingdom.",
+      "briefing_takeaway_zh": "这一章最动人的地方，是大卫把所得的金银器皿奉献给耶和华。真正的成就不是夸耀自己，而是记住谁使你得胜，并秉公行义地善待身边的人。",
+      "briefing_takeaway_en": "What stands out most is how David responds to triumph. He dedicates the captured silver, gold, and bronze to the Lord. Lasting success remembers who gives the victory and turns strength into justice for others.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "往大河去，要夺回他的国权",
+          "modern_phrase": "要恢复他在幼发拉底河一带的势力",
+          "bsb_phrase": "to restore his dominion along the Euphrates River",
+          "original_term": "הַנָּהָר (ha-nahar) — the River (Euphrates); לְהָשִׁיב יָדוֹ (le-hashiv yado) — to restore his hand/power",
+          "explanation_zh": "希伯来原文只说“那条河”和“收回他的手”，和合本忠实保留了字面说法“大河”和略显古雅的“国权”。现代中文译本和BSB结合圣经惯例与平行经文（代上18:3），直接点明是“幼发拉底河”，并用“势力”或“统治权”表达，让地理范围和政治意图一目了然。",
+          "explanation_en": "The 1919 CUV faithfully mirrors the Hebrew literally as 'the Great River' and uses the formal term 'royal power.' Drawing on biblical usage and the parallel in 1 Chronicles 18:3, both cmncbs and BSB explicitly identify the Euphrates River and unpack the idiom 'restore his hand' as restoring power or dominion, making the geography and ambition immediately clear."
+        },
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "大卫的众子都作领袖",
+          "modern_phrase": "大卫的众子都做祭司",
+          "bsb_phrase": "David’s sons were priestly leaders",
+          "original_term": "כֹּהֲנִים (kohanim) — priests",
+          "explanation_zh": "原文使用的是通常指“祭司”的词，因大卫的儿子属犹大支派而非利未支派，和合本按历代志上18:17的平行意涵译为“领袖”，语气较为含蓄。现代中文译本直译为“祭司”以保留原文原貌，而BSB译作“祭司性的领袖”，既忠实于字面又兼顾王室顾问的职分，帮助读者理解两者之间的联系。",
+          "explanation_en": "The Hebrew uses kohanim, the standard word for 'priests.' Because David's sons were from Judah rather than Levi, the 1919 CUV rendered this as 'leaders' in harmony with the parallel in 1 Chronicles 18:17. Modern cmncbs preserves the literal wording 'priests,' while BSB bridges both nuances as 'priestly leaders,' helping readers see both the exact Hebrew term and the royal advisory role it likely describes."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "大卫恩待米非波设",
+      "title_en": "David Shows Kindness to Mephibosheth",
+      "summary_zh": "大卫为了信守与已故挚友约拿单的约定，主动打听扫罗家是否还有幸存的后人，想要以上帝的慈爱待他。通过扫罗家的仆人洗巴，大卫找到了双脚残疾、住在罗·底巴的约拿单之子米非波设，不仅打消他的恐惧、归还扫罗所有的田产，还吩咐洗巴一家为他耕种。从此，米非波设住在耶路撒冷，像王子一样常与大卫同席吃饭。",
+      "summary_en": "Wanting to honor his covenant loyalty to Jonathan, King David asks if anyone remains from Saul’s house to whom he can show God’s kindness. Through Saul’s servant Ziba, David finds Jonathan’s son Mephibosheth, who is lame in both feet and living in Lo-debar, restores all of Saul’s land to him, and assigns Ziba’s household to farm it for him. From then on, Mephibosheth lives in Jerusalem and always eats at David’s table like one of the king’s own sons.",
+      "context_zh": "本章位于撒母耳记下大卫对外征战连连得胜的记述之间（8章与10章），展现出他作为君王顾念个人的仁慈之心。全章以大卫王与洗巴、米非波设的对话为主，呼应了他当年与约拿单立下的友谊之约。",
+      "context_en": "This chapter sits between accounts of David’s military victories (chapters 8 and 10), highlighting his compassion for individuals alongside his success as king. King David drives the conversation with Ziba and Mephibosheth, echoing the covenant of friendship he once made with Jonathan.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "大卫亲口安慰惊恐的米非波设，不仅归还扫罗全部田产，更邀请他常与王同席吃饭，生动体现了约中信实的慈爱（chesed）。",
+      "key_verse_note_en": "David reassures a fearful Mephibosheth, restores all of Saul’s land, and invites him to eat always at the royal table, capturing the heart of covenant kindness (chesed).",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第九章。在连番征战得胜后，大卫停下脚步，想起了他与约拿单立过的盟约。他主动寻找扫罗家幸存的后人，要用慈爱来善待对方。现在，让我们一起来听这一段充满恩典与信实的故事。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter nine. Right in the middle of his military victories, David pauses to remember his covenant promise to his dear friend Jonathan. He searches for anyone left from Saul’s family so he can show them God’s kindness. Let’s listen to this moving chapter.",
+      "briefing_takeaway_zh": "米非波设带着恐惧而来，却因大卫的信实被接纳，像王子一样常与王同席。真正的慈爱，从不只停留在口头上，而是给人尊严、归属与安心。",
+      "briefing_takeaway_en": "Mephibosheth arrived afraid and feeling worthless, yet David welcomed him to eat at the king’s table like a son. True covenant kindness does more than spare a life; it restores dignity, belonging, and a home.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "是瘸腿的",
+          "modern_phrase": "是双脚残疾的",
+          "bsb_phrase": "who is lame in both feet",
+          "original_term": "נְכֵה רַגְלָיִם (nekheh raglayim) — stricken or lame in both feet",
+          "explanation_zh": "和合本在此处译为「是瘸腿的」，语感稍显陈旧，也省略了原文双数「双脚」的细节（直到第13节才补出）。现代译本与BSB更准确地传达出他双脚不便的实情，用词也更平和尊重。",
+          "explanation_en": "The 1919 CUV uses wording that sounds somewhat dated and omits the dual nuance 'both feet' until verse 13. Both cmncbs and BSB more accurately and respectfully convey that Mephibosheth was lame in both feet."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "你主人的儿子",
+          "modern_phrase": "你主人的孙子米非波设",
+          "bsb_phrase": "your master’s grandson",
+          "original_term": "בֵּן (ben) — son, grandson, or descendant",
+          "explanation_zh": "希伯来文「ben」既可指儿子，也可泛指孙子或后代。和合本直译为「你主人的儿子」，容易让现代读者误以为米非波设是扫罗的亲生儿子；现代译本和BSB据上下文意译为「孙子」，现代译本并补出名字，使人物关系一目了然。",
+          "explanation_en": "The Hebrew word ben can mean son, grandson, or descendant. The 1919 CUV translates it literally as 'your master’s son,' which can confuse readers since Mephibosheth is Saul’s grandson (v. 6); cmncbs and BSB clarify the relationship as 'grandson,' with cmncbs also naming Mephibosheth for clarity."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "使臣受辱与两战克敌",
+      "title_en": "Insulted Envoys and Victory on Two Fronts",
+      "summary_zh": "亚扪王拿辖去世后，大卫出于恩情派臣仆去安慰继位的新王哈嫩，却被亚扪官长误解为刺探军情而惨遭羞辱。大卫体恤受辱的使臣，随后亚扪人招募亚兰雇佣兵开战，约押与亚比筛协同作战击退敌军。亚兰人再度集结反扑时，大卫亲自率军渡过约旦河在希兰将其击溃，迫使哈大底谢属下的诸王归服，亚兰人从此不敢再援助亚扪人。",
+      "summary_en": "When King Nahash of Ammon dies, David sends envoys to express kindness to his son Hanun, but Ammonite officials suspect espionage and publicly humiliate the messengers. After David compassionately shelters the men in Jericho, Ammon hires Aramean mercenaries, forcing Joab and Abishai to fight on two fronts until both armies retreat. When the Arameans regroup under Hadadezer and Shobach, David personally crosses the Jordan to defeat them at Helam, prompting the vassal kings to make peace and ending Aramean support for Ammon.",
+      "context_zh": "继第九章大卫向米非波设施恩之后，撒母耳记下第十章重新回到他的军事征战，叙述者交代大卫同样想向亚扪施展忠信与恩待，却因外交误解引发战火。本章中先后有大卫、亚扪官长以及率军的约押发言。",
+      "context_en": "Following the interlude of chapter 9, 2 Samuel chapter 10 returns to David's military campaigns, showing his desire to extend covenant loyalty to Ammon just as he did within Israel. The chapter features dialogue from David, the suspicious Ammonite princes, and Joab rallying his brother before battle.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "在腹背受敌的危急局面中，约押把竭尽全力的勇气与完全交托给上帝主权的信心结合在一起。",
+      "key_verse_note_en": "Facing battle lines before and behind him, Joab pairs resolute courage in defending God's people and cities with humble surrender to the LORD's will.",
+      "briefing_intro_zh": "撒母耳记下第十章，大卫本想延续恩慈，派人安慰丧父的亚扪新王哈嫩，却被误解为间谍而遭羞辱。误会迅速演变成两面夹击的战争。听这一章时，请留意约押在绝境中说出的那句交托之言。",
+      "briefing_intro_en": "In 2 Samuel chapter 10, David reaches out in kindness to comfort a grieving new king, only to have his envoys humiliated and his gesture misread as espionage. As the dispute escalates into a war on two fronts, listen for Joab's courageous prayer of trust before battle.",
+      "briefing_takeaway_zh": "即使善意被误解、局势腹背受敌，我们仍可像约押一样，尽心尽力承担责任，并把结果平静地交托给耶和华，愿祂成全自己的美意。",
+      "briefing_takeaway_en": "Even when kindness is misjudged and pressure closes in from both sides, we can act with courage, support one another faithfully, and entrust the final outcome to the LORD's good will.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "作大丈夫",
+          "modern_phrase": "奋勇作战",
+          "bsb_phrase": "fight bravely",
+          "original_term": "חָזַק (chazaq) — show oneself strong and courageous in battle",
+          "explanation_zh": "和合本的「作大丈夫」忠实反映了早期古译本的文学表达，但在现代汉语中略显古旧且容易带有性别色彩。现代译本的「奋勇作战」与BSB的「fight bravely」更直截了当地传递出希伯来文在战场语境下的鼓励：坚强刚毅、勇敢迎敌。",
+          "explanation_en": "The 1919 CUV phrase echoes older literary idioms meaning 'play the man,' which can sound archaic to contemporary readers. Both the modern Chinese '奋勇作战' and BSB 'fight bravely' capture the direct military encouragement of the Hebrew verb more clearly."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "大河那边",
+          "modern_phrase": "幼发拉底河那边",
+          "bsb_phrase": "beyond the Euphrates",
+          "original_term": "הַנָּהָר (han-nahar) — the River, the conventional biblical designation for the Euphrates",
+          "explanation_zh": "希伯来原文只写「那条大河」，对当时的以色列听众而言不言自明是指幼发拉底河，但今天读者读和合本的「大河」容易不清楚具体指哪条河流。现代译本与BSB直接点出「幼发拉底河」，让哈大底谢跨区调兵的地理规模一目了然。",
+          "explanation_en": "In Hebrew, 'the River' was the standard shorthand for the Euphrates, which 1919 CUV renders literally as '大河.' By naming the Euphrates explicitly, modern Chinese and BSB immediately clarify the geographic reach of Hadadezer's reinforcement effort."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "大卫陷罪害死乌利亚",
+      "title_en": "David's Sin Against Bathsheba and Uriah",
+      "summary_zh": "春天战事再起时，大卫留在耶路撒冷，看见并召来赫人乌利亚的妻子拔示巴同寝，致她怀孕。大卫两次召回乌利亚试图掩盖罪行，但乌利亚忠心守纪律不肯回家；大卫遂写信命约押将他置于最险恶的前线，借敌手杀害了他。拔示巴丧期过后，大卫娶她为妻并生下一子，然而大卫的所作所为令耶和华十分不悦。",
+      "summary_en": "When spring warfare resumed, David remained in Jerusalem, saw Bathsheba, the wife of Uriah the Hittite, summoned her to sleep with him, and learned she had conceived. After two failed attempts to get the fiercely loyal Uriah to go home and cover up the pregnancy, David sent a letter by Uriah's own hand ordering Joab to abandon him at the fiercest part of the battle, leading to his death. Once Bathsheba's mourning ended, David took her as his wife and she bore him a son, but what David had done was evil in the sight of the LORD.",
+      "context_zh": "本章位于撒母耳记下中段，记述大卫王朝在攻打亚扪人取得军事胜利之际骤然转入重大道德危机。叙述者客观而克制地呈现在耶路撒冷王宫与拉巴战场之间发生的一连串决定与对话。",
+      "context_en": "At the midpoint of 2 Samuel, right during Israel's military successes against the Ammonites, the narrative abruptly shifts to a grave moral failure in David's reign. The narrator recounts the events objectively across both the Jerusalem palace and the siege lines at Rabbah, recording conversations between David, Uriah, Joab, and his messenger.",
+      "key_verse_ref": "27",
+      "key_verse_note_zh": "整章几乎不动声色地记录了权力的滥用与精心策划的谋杀，直到最后一句才亮明神公义的眼光：在人面前被遮盖的罪，在耶和华眼中绝无隐藏。",
+      "key_verse_note_en": "After recounting David's abuse of power and calculated murder with restrained detachment, the final sentence delivers God's unambiguous verdict: what is concealed before people is exposed as evil before the LORD.",
+      "briefing_intro_zh": "欢迎收听撒母耳记下第十一章。在以色列军队前线激战的时候，留在耶路撒冷的大卫却陷入了他一生中最深重的失败。读这一章时，请留意忠诚的乌利亚如何反衬出大卫一步步坠入掩盖与谋杀的泥潭。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter eleven. While Israel's army fights at the front, David remains in Jerusalem and falls into the darkest failure of his reign. As you listen, notice how Uriah's fierce loyalty highlights David's tragic spiral into deception, cover-up, and murder.",
+      "briefing_takeaway_zh": "这一章提醒我们，最隐秘的罪往往始于一念放纵，又因不肯认错而越陷越深。但愿我们在顺境中也保持警醒，坦诚活在神面前。",
+      "briefing_takeaway_en": "This chapter reminds us how quickly secret compromise grows when we refuse to confess and try to cover it up. May we stay watchful in times of comfort and walk honestly before the LORD.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "在王宫的平顶上游行",
+          "modern_phrase": "在王宫顶上散步",
+          "bsb_phrase": "strolled around on the roof of the palace",
+          "original_term": "הִתְהַלֵּךְ (hithallekh, from הָלַךְ) — to walk back and forth, stroll",
+          "explanation_zh": "1919年和合本使用的“游行”在当时有闲庭信步之意，但现代汉语中常被误解为列队示威。现代译本改译为“散步”，与BSB的“strolled around”相呼应，准确传达了希伯来文在平顶上来回漫步的原意。",
+          "explanation_en": "In 1919 Chinese, the term 游行 meant walking leisurely, though in modern Chinese it commonly denotes a protest march or parade. Rendering it as 散步 alongside BSB's 'strolled around' clearly reflects the Hebrew verb for pacing or strolling back and forth on a flat rooftop."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "我敢在王面前起誓",
+          "modern_phrase": "我以王的性命起誓",
+          "bsb_phrase": "As surely as you live, and as your soul lives",
+          "original_term": "חַיֶּךָ וְחֵי נַפְשֶׁךָ (chayekha vechei nafshekha) — by your life and the life of your soul",
+          "explanation_zh": "和合本将此处较为委婉地意译为“我敢在王面前起誓”，淡化了原文郑重的誓言格式。现代译本与BSB更贴近希伯来语“指着你的生命和你的灵魂起誓”的强烈语气，更加鲜明地突显了乌利亚对大卫的赤胆忠心。",
+          "explanation_en": "The 1919 CUV softens this declaration to swearing 'before the king,' which obscures the gravity of the ancient Hebrew oath formula. Both the modern Chinese version and BSB preserve the solemn pledge invoked upon David's own life, throwing Uriah's fierce loyalty into even sharper contrast with David's betrayal."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "拿单责备与大卫悔改",
+      "title_en": "Nathan Confronts David and Grace Follows",
+      "summary_zh": "耶和华差遣先知拿单借着富人夺去穷人唯一羊羔的比喻，直指大卫的罪行并宣告家中必起刀剑与灾祸的审判。大卫诚心认罪并蒙神赦免，免于一死，但拔示巴所生的第一个孩子最终夭折；之后拔示巴再生所罗门，蒙耶和华赐名耶底底亚。本章最后记录大卫与约押攻陷亚扪京城拉巴，夺得王冠并得胜凯旋。",
+      "summary_en": "The LORD sends the prophet Nathan with a parable about a rich man stealing a poor man's only lamb, exposing David's sin and pronouncing household judgment through the sword and public adversity. David confesses and receives immediate forgiveness so he will not die, though the first child born to Bathsheba falls ill and dies; Bathsheba later bears Solomon, whom the LORD loves and names Jedidiah. The chapter closes with Joab and David capturing Rabbah of the Ammonites, taking the royal crown, and returning victorious to Jerusalem.",
+      "context_zh": "本章紧接第11章大卫犯下奸淫并借刀杀害乌利亚的罪行之后，在全书的叙事中标志着大卫王朝由盛转衰的转折点。故事主要围绕先知拿单奉耶和华之命与大卫王的对话展开，最后回到前线将领约押向大卫汇报攻打拉巴的战况。",
+      "context_en": "Coming directly after chapter 11's adultery and orchestrated murder of Uriah, this chapter marks a pivotal turning point in David's reign. Most of the passage features the prophet Nathan speaking for the LORD to King David, before shifting to Joab's military report from the siege of Rabbah.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "大卫没有为自己辩解，只简短坦承“我得罪了耶和华”，立刻听见神赦免的宣告；这一节展现了真诚悔改与神既有赦免又有管教的公义。",
+      "key_verse_note_en": "Rather than offering excuses, David simply confesses his sin against the LORD and immediately hears God's assurance of forgiveness, capturing both the mercy of grace and the reality of moral accountability.",
+      "briefing_intro_zh": "上一章大卫犯下了难以掩饰的罪，这一章，神并没有放弃他，而是差遣先知拿单来找他。听听拿单如何用一个动人的比喻打开大卫的心门，也感受一下，当一个人诚心认罪时，神的管教与恩典如何同时临到。",
+      "briefing_intro_en": "After David's devastating failure in the last chapter, God does not simply walk away. Instead, He sends the prophet Nathan with a quiet, piercing story. As you listen, notice how honest confrontation opens the door to forgiveness, even while real consequences remain.",
+      "briefing_takeaway_zh": "大卫的跌倒很痛，但他的诚实悔改让我们看见希望。神既公义又满有怜悯，所罗门另一个名字“耶底底亚”，正提醒我们祂的爱始终没有离开。",
+      "briefing_takeaway_en": "David's story shows that repentance doesn't erase every painful consequence, yet it immediately restores us to grace. The naming of Solomon as Jedidiah reminds us that God's steadfast love gets the final word.",
+      "clarity_notes": [
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "取其水城",
+          "modern_phrase": "已经占领了城的水源",
+          "bsb_phrase": "captured the water supply of the city",
+          "original_term": "עִיר הַמָּיִם (ir hammayim) — fortified water supply",
+          "explanation_zh": "1919年和合本直译希伯来语“水城”，现代读者容易误以为是另一座叫作水城的城市。新译本和BSB点明这其实是指保护拉巴城命脉的供水设施，让约押要求大卫速来攻陷全城的战术背景一目了然。",
+          "explanation_en": "The 1919 CUV translates the Hebrew phrase literally as 'water city,' which can sound like a separate town to modern readers. Both cmncbs and BSB clarify that it refers to Rabbah's fortified water supply, making Joab's strategic call for David to finish the siege immediately clear."
+        },
+        {
+          "verse_ref": "31",
+          "verse_start": 31,
+          "cuv_phrase": "放在锯下，或铁耙下，或铁斧下，或叫他经过砖窑",
+          "modern_phrase": "让他们从事锯木、耕田、砍树的工作，还让他们制作砖",
+          "bsb_phrase": "put them to work with saws, iron picks, and axes, and he made them work at the brick kilns",
+          "original_term": "בְּ (b-) + מַלְבֵּן (malben) — instrumental 'with' at the brickworks",
+          "explanation_zh": "和合本忠实于当时的旧译传统，把希伯来语介词译成“放在……下”和“经过”，容易让人误以为大卫是在用这些器具酷刑处决战俘。现代译本如新译本与BSB将介词译为工具用法，还原出大卫其实是罚战败居民使用这些工具做苦工。",
+          "explanation_en": "Following older translation traditions, the 1919 CUV renders the Hebrew prepositions as placing captives 'under' tools and passing them through a kiln, sounding like brutal torture. Modern renderings like cmncbs and BSB accurately capture the instrumental sense of the Hebrew, showing that David put the captured citizens to forced labor using those tools and at the brickworks."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "她玛受辱与押沙龙复仇",
+      "title_en": "Amnon's Crime and Absalom's Revenge",
+      "summary_zh": "大卫的儿子暗嫩迷恋同父异母的妹妹她玛，听从狡猾的朋友约拿达的计谋装病诱她前来，并强行玷污了她，随后又冷酷地将她赶出。她玛的胞兄押沙龙把她接回家中，心中暗暗痛恨暗嫩；大卫王听见这事虽然非常生气，却未见记载他作出处置。两年后，押沙龙借剪羊毛聚会设伏杀了暗嫩，逃往基述居住三年，直到大卫王心情逐渐平复，开始想念押沙龙。",
+      "summary_en": "David's son Amnon becomes obsessed with his half-sister Tamar, follows a scheme devised by his shrewd friend Jonadab to lure her to his bedroom by feigning illness, violates her, and then cruelly throws her out. Absalom shelters his devastated sister and silently nurses his hatred for Amnon; King David is furious upon hearing what happened, though no intervention is recorded. Two years later, Absalom has Amnon murdered at a sheepshearing feast and flees to Geshur for three years, until David is consoled over Amnon's death and begins to long for Absalom.",
+      "context_zh": "本章是《撒母耳记下》记述大卫王室家庭悲剧的开端，由叙述者以克制的笔调记录王子们之间的冲突与报复。故事围绕暗嫩、她玛、押沙龙、大卫王及王室亲属约拿达的对话与行动展开。",
+      "context_en": "This chapter opens the account of devastating turmoil within David's royal household in 2 Samuel, told by the narrator in a sober, restrained tone. The events unfold through the words and actions of David's children Amnon, Tamar, and Absalom, alongside David's shrewd nephew Jonadab.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "在充满私欲、算计与沉默的宫廷里，她玛是唯一清晰说出以色列道德底线的人。她呼求制止恶事，却无人倾听，揭示了这场悲剧的根源。",
+      "key_verse_note_en": "Amid a court marked by lust, manipulation, and silence, Tamar is the only voice speaking with moral clarity about Israel's standards. Her ignored plea exposes the ethical breakdown at the heart of the tragedy.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第十三章。今天这一章记载了大卫王室一段沉重而令人痛心的往事。聆听时，请留意她玛清醒而勇敢的声音，也看看沉默、放纵与积怨如何一步步撕裂一个家庭。让我们一起安静地听。",
+      "briefing_intro_en": "Welcome to Second Samuel, chapter thirteen. Today's reading is a sober and painful chapter from inside David's own household. As you listen, pay attention to Tamar's clear moral voice, and notice how silence, unchecked desire, and quiet resentment begin to tear a family apart.",
+      "briefing_takeaway_zh": "这一章令人心碎，却诚实映照出沉默与积怨的代价。愿我们在面对不义时，不轻易掩盖或推诿，而是像她玛那样辨明是非，也记念每一个受伤的人。",
+      "briefing_takeaway_en": "This is a heartbreaking chapter, yet it honestly shows the cost of silence and buried resentment. When harm happens, refusing to act leaves deeper wounds. May we listen with courage to those who suffer.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "不要做这丑事",
+          "modern_phrase": "不要做这种恶事",
+          "bsb_phrase": "Do not do this disgraceful thing",
+          "original_term": "נְבָלָה (nebalah) — moral outrage, deplorable violation",
+          "explanation_zh": "1919年和合本译作“丑事”，在当代中文里容易被误解为仅仅令人难堪的私事。现代译本的“恶事”与英文的 disgraceful thing 更准确地传达了希伯来文 nebalah 所指的严重道德暴行与罪责。",
+          "explanation_en": "While the 1919 CUV's '丑事' can sound to modern readers like an embarrassing scandal, '恶事' in modern Chinese and 'disgraceful thing' in BSB more clearly reflect the Hebrew term nebalah, which denotes a grave moral outrage and sexual crime."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "就玷辱她，与她同寝",
+          "modern_phrase": "就把她强奸了",
+          "bsb_phrase": "he violated her and lay with her",
+          "original_term": "וַיְעַנֶּהָ (wayye'anneha, from עָנָה / 'anah) — to overpower, afflict, or sexually violate",
+          "explanation_zh": "和合本沿用较含蓄的古典表达“玷辱她，与她同寝”，容易淡化事件本身的暴力性质。现代中文直译为“强奸了”，配合英文 violated，更诚实地呈现了暗嫩仗着力量强迫她玛的残酷事实。",
+          "explanation_en": "The 1919 CUV uses more guarded, traditional wording ('玷辱她，与她同寝') that can soften the brutality of the act. Modern Chinese renders the forced assault directly as '强奸了,' aligning with BSB's 'violated her' to faithfully preserve the gravity of the Hebrew verb."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "押沙龙获准回城",
+      "title_en": "Absalom Returns to Jerusalem",
+      "summary_zh": "约押看出大卫王思念流亡在基述的押沙龙，便请来提哥亚的聪明妇人假扮寡妇陈情，借比喻劝王接回被流放的儿子。大卫识破这是约押的主意后，答应将押沙龙接回耶路撒冷，却两年不见他的面。押沙龙为此烧毁约押的麦田以迫使他居中传话，最终大卫召见并亲吻了押沙龙。",
+      "summary_en": "Seeing that King David longs for his banished son Absalom, Joab enlists a wise woman from Tekoa to tell a staged parable urging the king to bring Absalom home. David recognizes Joab's hand and allows Absalom to return from Geshur to Jerusalem, yet refuses to see his face for two full years. Frustrated, Absalom burns Joab's barley field to force a meeting, leading David to finally summon and kiss him.",
+      "context_zh": "本章延续《撒母耳记下》关于大卫王室内部矛盾的记载，聚焦押沙龙流亡基述期间父子间的疏离与试探。故事主要由约押策划，经提哥亚妇人之口与大卫对话，并记录押沙龙与约押、大卫之间的交锋。",
+      "context_en": "Continuing 2 Samuel's account of tension within David's royal household, this chapter focuses on the king's estrangement from Absalom during his exile in Geshur. The narrative moves through dialogue between David and a wise woman sent by Joab, followed by Absalom's tense exchange with Joab.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "提哥亚妇人借上帝的怜悯劝说大卫：人都难免一死，但上帝设法使流亡的人得以回转，这成为推动大卫召回押沙龙的关键论据。",
+      "key_verse_note_en": "The wise woman appeals to God's mercy—though life is fragile like spilled water, God devises ways to bring back the banished—forming the turning point that persuades David to recall Absalom.",
+      "briefing_intro_zh": "大卫王想念被流放的儿子押沙龙，却迟迟没有迈出和解的一步。在这一章里，约押请来一位聪明的妇人，用动人的比喻扣动王的心弦。请带着平静的心来听，看看父子之间如何重新相见，却又充满微妙的张力。",
+      "briefing_intro_en": "King David longs for his banished son Absalom, yet keeps him at a distance. In this chapter, Joab sends a wise woman from Tekoa with a careful parable to soften the king's heart. Listen closely as pride, longing, and reconciliation collide inside Jerusalem.",
+      "briefing_takeaway_zh": "大卫与押沙龙虽以一个亲吻重逢，但两年的冷落和烧田施压提醒我们：真正的和解需要坦诚面对问题，而非仅凭策略与勉强的妥协。",
+      "briefing_takeaway_en": "David and Absalom reunite with a kiss, yet two years of silence and a burned barley field remind us that lasting reconciliation requires honest engagement rather than clever maneuvering or half-hearted compromise.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "乃设法使逃亡的人不致成为赶出、回不来的",
+          "modern_phrase": "而是要设法使流亡的人重新回来",
+          "bsb_phrase": "but He devises ways that the banished one may not be cast out from Him",
+          "original_term": "נִדָּח (niddach) — banished one / outcast",
+          "explanation_zh": "和合本使用文言虚词「乃」，且「不致成为赶出、回不来的」句式较绕口；现代译本用「而是要设法使流亡的人重新回来」更顺畅清晰，BSB 也忠实保留了希伯来文不被放逐于上帝之外的含义。",
+          "explanation_en": "The 1919 CUV uses the literary conjunction 乃 and a dense, awkward clause; the modern Chinese rendering expresses the same idea smoothly and clearly, while BSB preserves the Hebrew nuance of not remaining cast out from God."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "按王的平称一称，重二百舍客勒",
+          "modern_phrase": "按王的重量标准约重两公斤",
+          "bsb_phrase": "two hundred shekels, according to the royal standard",
+          "original_term": "בְּאֶבֶן הַמֶּלֶךְ (be'even hammelekh) — by the royal standard weight",
+          "explanation_zh": "和合本中的「平」指古代天平，「舍客勒」也是古度量单位，现代读者不易直觉换算；现代译本直接换算为「约重两公斤」，BSB 也说明了这是王室标准下的二百舍客勒，让人立刻体会押沙龙头发之浓密沉重。",
+          "explanation_en": "The 1919 CUV relies on archaic phrasing for a balance scale (平) and an ancient weight unit (舍客勒); modern Chinese converts this directly to about two kilograms, while BSB clarifies the royal weight standard, immediately conveying how remarkably heavy Absalom's hair was."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "押沙龙叛变与大卫逃亡",
+      "title_en": "Absalom's Conspiracy and David's Flight",
+      "summary_zh": "押沙龙在城门口收买民心，四年后借还愿之名在希伯仑发动叛变，并拉拢了大卫的谋士亚希多弗。面对突如其来的政变，大卫为免全城遭殃，含泪带着忠心的臣仆和迦特人以太撤离耶路撒冷。撤退途中，他谦卑地将约柜送回城中交托上帝，同时安排祭司与好友户筛潜回京城，在暗中破坏亚希多弗的计谋。",
+      "summary_en": "Absalom wins the hearts of Israel at the city gate, then launches a rebellion in Hebron under the pretext of fulfilling a vow and recruits David's counselor Ahithophel. To spare Jerusalem from bloodshed, David flees the city weeping, accompanied by loyal servants including the foreign commander Ittai the Gittite. Along the way, David humbly sends the ark back in submission to God's will while deploying the priests and his friend Hushai to thwart Ahithophel's counsel from within.",
+      "context_zh": "本章属于《撒母耳记下》关于大卫王宫廷动荡的核心叙事，紧接押沙龙获准返回耶路撒冷之后。叙述者记录了押沙龙蓄谋政变的经过，以及大卫在仓促撤离中与以太、祭司撒督和户筛的对话。",
+      "context_en": "This chapter stands at the turning point of the family and political turmoil in 2 Samuel, following Absalom's return to Jerusalem. The narrator traces Absalom's calculated coup alongside David's conversations with Ittai, Zadok, and Hushai during his hasty departure.",
+      "key_verse_ref": "25-26",
+      "key_verse_note_zh": "在逃亡的至暗时刻，大卫拒绝把约柜当作护身符，而是谦卑地将王位和前途完全交托在耶和华的主权与心意之下。",
+      "key_verse_note_en": "In his darkest hour of exile, David refuses to treat the ark as a lucky charm, humbly surrendering his crown and future entirely to the LORD's sovereign will.",
+      "briefing_intro_zh": "欢迎收听《撒母耳记下》第十五章。押沙龙巧妙收买民心，终于在希伯仑发动叛乱。面对亲人反目与突如其来的逃亡，大卫如何回应？请听他在泪水中展现的谦卑，与患难中难得的忠诚。",
+      "briefing_intro_en": "Welcome to Second Samuel, chapter fifteen. Today, Absalom turns careful charm into an open rebellion, forcing David to flee Jerusalem on foot. As the king leaves behind his throne, listen closely for the quiet loyalty of unexpected friends and David's humble surrender to God's will.",
+      "briefing_takeaway_zh": "大卫失去了一切，却没有把上帝当成筹码。当我们身处动荡与委屈之中，愿我们也能带着一颗顺服又智慧的心，把结局安静交给上帝。",
+      "briefing_takeaway_en": "David lost his palace, yet refused to treat God as a tool. In seasons of upheaval, may we find the same courage to act wisely while entrusting the outcome to God.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "满了四十年",
+          "modern_phrase": "过了四年",
+          "bsb_phrase": "After four years had passed",
+          "original_term": "אַרְבָּעִים שָׁנָה (arba'im shanah) vs. אַרְבַּע שָׁנִים (arba' shanim) — forty years vs. four years",
+          "explanation_zh": "1919年和合本按希伯来抄本直译为「满了四十年」，但这与大卫在位总年限及本章的时间线明显冲突。现代译本采纳古希腊文七十士译本与叙利亚文译本所保存的「四年」，与押沙龙返京后谋反的历史脉络更加吻合。",
+          "explanation_en": "The 1919 CUV follows the Hebrew Masoretic reading 'forty years,' which creates a severe chronological clash with David's reign and the chapter's timeline. Modern translations adopt 'four years,' preserved in ancient Greek and Syriac manuscripts, making the sequence of Absalom's plot clear and coherent."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "到伯·墨哈，就住下了",
+          "modern_phrase": "走到最后的那座房子时，停了下来",
+          "bsb_phrase": "He stopped at the last house",
+          "original_term": "בֵּית הַמֶּרְחָק (beith ha-merchaq) — literally 'house of distance' / 'the last house'",
+          "explanation_zh": "1919年和合本将希伯来文词组音译为地名「伯·墨哈」，容易让读者感到陌生费解。现代译本直接译出其字面含义「最后的那座房子」，生动呈现出大卫在城郊边界停下脚步、检阅忠心随从撤离的画面。",
+          "explanation_en": "The 1919 CUV transliterates this Hebrew phrase as a mysterious place name, leaving readers unsure what it signifies. Modern translations render its meaning directly as 'the last house,' vividly picturing David pausing at the edge of Jerusalem to review his loyal followers as they exit."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "逃亡中的辱骂与权谋",
+      "title_en": "Curses on the Road, Counsel in Jerusalem",
+      "summary_zh": "大卫翻越山顶逃亡时，洗巴带着物资迎接他，并称米非波设留在耶路撒冷妄想夺回王位，大卫便把米非波设的产业全判给了洗巴。随后在巴户琳，扫罗族的示每沿途咒骂并向大卫扔石头，大卫却制止亚比筛动手，选择忍耐并仰望耶和华的怜悯。与此同时，押沙龙与亚希多弗进入耶路撒冷，大卫的朋友户筛假意投诚，而亚希多弗则劝押沙龙公然与父亲的妃嫔同寝，使父子彻底决裂。",
+      "summary_en": "As David flees past the summit, Ziba brings him supplies and claims Mephibosheth stayed in Jerusalem hoping to reclaim Saul's kingdom, prompting David to hand over all of Mephibosheth's property to Ziba. At Bahurim, Shimei of Saul's family curses David and hurls stones, yet David restrains Abishai and trusts the Lord to see his affliction. Meanwhile, Absalom enters Jerusalem with Ahithophel, where David's friend Hushai poses as a loyal counselor and Ahithophel urges Absalom to publicly sleep with David's concubines to make the break irreversible.",
+      "context_zh": "本章紧接第十五章押沙龙发动叛变、大卫被迫离开耶路撒冷的事件，镜头在大卫逃往旷野的队伍与进驻京城的押沙龙阵营之间切换。",
+      "context_en": "Following Absalom's rebellion and David's departure from Jerusalem in chapter 15, this chapter alternates between David's weary company fleeing toward the wilderness and Absalom's faction seizing the capital.",
+      "key_verse_ref": "12",
+      "key_verse_note_zh": "在最屈辱、无力自辩的时刻，大卫拒绝以暴制暴，将伸冤与赐福的盼望完全交托给看见他困苦的耶和华。",
+      "key_verse_note_en": "At a moment of deep humiliation, David refuses retaliation and places his hope in the Lord who sees his affliction and can turn curses into blessing.",
+      "briefing_intro_zh": "大卫正逃离叛乱的儿子押沙龙。一路上，他既遇上洗巴的献礼，也忍受示每的咒骂；另一边，押沙龙已进入耶路撒冷。让我们静心聆听本章，看看大卫在屈辱中如何仰望上帝的怜悯。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter sixteen. As David flees his rebellious son Absalom, the road tests his heart with sudden gifts and bitter curses. Meanwhile, back in Jerusalem, political loyalty and ruthless ambition collide. Listen closely for how David entrusts his wounded honor to God.",
+      "briefing_takeaway_zh": "即使面对诬陷与咒骂，大卫没有急着以牙还牙，而是选择等候上帝的怜悯。在受委屈的时刻，愿我们也学会把公义交给神。",
+      "briefing_takeaway_en": "When falsely accused and cursed, David chose restraint over retaliation, trusting that God saw his affliction. When unfair words come your way today, remember you can leave justice in the Lord's hands.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "又拿石头砍他，拿土扬他",
+          "modern_phrase": "向他们扔石头，撒灰尘",
+          "bsb_phrase": "threw stones, and flung dust at David",
+          "original_term": "סָקַל (saqal) — to pelt with stones; עָפָר (afar) — dust",
+          "explanation_zh": "和合本沿用早期方言习惯，将远距离投掷石块译作「拿石头砍他」，现代读者容易误以为是持石近身劈砍。现代译本与BSB明确译为「扔石头，撒灰尘」，更准确地还原了示每站在对面山坡上羞辱大卫的画面。",
+          "explanation_en": "The 1919 CUV uses an older phrasing that literally sounds like hacking David with stones, which can obscure the distance between them. Modern Chinese and BSB clearly show Shimei pelting stones and flinging dust from the opposite ridge."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "这是你恩待朋友吗？",
+          "modern_phrase": "这就是你对朋友的忠诚吗？",
+          "bsb_phrase": "Is this the loyalty you show your friend?",
+          "original_term": "חֶסֶד (chesed) — covenant loyalty, steadfast faithfulness",
+          "explanation_zh": "和合本译作「恩待」，容易让人理解为一般的友善或施恩，却弱化了这里的政治张力。现代译本与BSB译作「忠诚」和「loyalty」，更精准地传达了押沙龙试探户筛是否背叛大卫盟约情谊的锋利质问。",
+          "explanation_en": "While the 1919 CUV renders this term as showing kindness, modern Chinese and BSB highlight the underlying covenant loyalty of chesed. That sharpens the irony of Absalom interrogating Hushai's apparent betrayal of David."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "户筛献策与大卫渡河",
+      "title_en": "Hushai's Counsel and David's Escape",
+      "summary_zh": "亚希多弗建议连夜精选一万二千人突袭大卫，但户筛巧妙地说服押沙龙改为征召全以色列人亲自出征，藉此为大卫争取了时间；经文指出，这是耶和华定意破坏亚希多弗的计谋，要降祸给押沙龙。户筛随后通过祭司撒督、亚比亚他以及冒死躲在井里的约拿单和亚希玛斯向大卫报信，使大卫众人得以在黎明前渡过约旦河抵达玛哈念。亚希多弗见计谋落空便回乡自缢，而大卫在旷野得到了朔比、玛吉和巴西莱慷慨送来的被褥与粮草补给。",
+      "summary_en": "Ahithophel urges a swift night strike against David with twelve thousand men, but Hushai persuades Absalom to mobilize all Israel instead—a delay the narrator explains was the LORD's doing to bring disaster on Absalom. Working through the priests Zadok and Abiathar and their sons Jonathan and Ahimaaz, who narrowly escape capture by hiding in a well at Bahurim, Hushai gets word to David so he and his followers cross the Jordan before daybreak. Seeing his advice rejected, Ahithophel returns home and hangs himself, while David arrives at Mahanaim and receives generous provisions from Shobi, Machir, and Barzillai.",
+      "context_zh": "在押沙龙叛乱进入耶路撒冷、大卫被迫逃离之后，本章聚焦于叛军宫廷内亚希多弗与大卫内应户筛两派谋士的正面交锋。随着镜头在耶路撒冷的密谋与约旦河畔的逃亡间切换，旁白揭示了耶和华在幕后扭转局势。",
+      "context_en": "Following Absalom's takeover of Jerusalem and David's forced flight, this chapter centers on a high-stakes debate between Ahithophel and David's secret ally Hushai inside the rebel court. As the narrative shifts between intrigue in Jerusalem and David's desperate escape across the Jordan, the narrator reveals the LORD quietly directing the outcome.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "全章高潮背后的神学钥匙：从军事上看亚希多弗的计谋更致命，但决定历史走向的不是人的聪明，而是耶和华的主权与旨意。",
+      "key_verse_note_en": "This verse offers the theological key to the entire chapter: militarily, Ahithophel's plan was superior, yet human strategy yields to the sovereign purpose of the LORD.",
+      "briefing_intro_zh": "押沙龙刚刚占领耶路撒冷，大卫正在旷野逃亡。这一章像一场惊心动魄的谍战，两个谋士各献一计，决定着王位的归属。听的时候，请留意那只在幕后掌管局势、悄悄改写结局的手。",
+      "briefing_intro_en": "With Absalom occupying Jerusalem and David fleeing into the wilderness, this chapter reads like a high-stakes thriller. Two rival counselors present conflicting battle plans that will decide the fate of the throne. As you listen, watch for the quiet hand of God working behind the scenes.",
+      "briefing_takeaway_zh": "再精明的算计也胜不过神的旨意。即便身处最暗的旷野，神仍借着忠心的伙伴和及时的供应，稳稳托住大卫。愿这份信靠今天也陪伴你。",
+      "briefing_takeaway_en": "Even the sharpest human strategy cannot override God's purpose. In the wilderness, David receives timely warnings and generous shelter through loyal friends. May you trust that same steady care in your own uncertain moments today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "趁他疲乏手软",
+          "modern_phrase": "趁他疲惫无力的时候",
+          "bsb_phrase": "while he is weak and weary",
+          "original_term": "וּרְפֵה יָדַיִם (urĕpēh yādayim) — slack/limp of hands, exhausted and helpless",
+          "explanation_zh": "和合本直译希伯来成语作「手软」，在现代汉语中容易被误解为「心慈手软、不忍下手」；新译本译作「疲惫无力」，与 BSB 一致，更准确地传达出大卫此刻精疲力竭、无力反击的军事处境。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'soft-handed,' which modern Chinese readers can easily misread as being lenient or hesitant to strike. Modern Chinese ('exhausted and powerless') and the BSB accurately capture the sense of physical depletion and vulnerability."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "他的心也必消化",
+          "modern_phrase": "也会胆战心惊",
+          "bsb_phrase": "will melt with fear",
+          "original_term": "הִמֵּס יִמָּס (himmēs yimmās, from מָסַס māsas) — to utterly melt or dissolve in terror",
+          "explanation_zh": "在现代汉语里「消化」几乎专指食物的消化，容易让读者感到困惑；户筛的意思其实是「心里溶化、勇气溃散」，现代中文译作「胆战心惊」，而 BSB 保留了原文「融化」的生动手感并补明是因恐惧所致。",
+          "explanation_en": "In contemporary Chinese, the CUV word for 'melt' (消化) almost exclusively means digesting food, obscuring the vivid Hebrew metaphor of courage dissolving. The modern Chinese wording ('terrified') makes the meaning instantly clear, while the BSB keeps the vivid original image ('melt with fear')."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "树林决战与大卫哀哭",
+      "title_en": "Absalom's Death and David's Grief",
+      "summary_zh": "大卫将军队分为三队出战，并吩咐众将领对年轻的押沙龙手下留情。叛军在以法莲的树林里惨败，押沙龙逃跑时头发被橡树枝缠住，遭约押违命刺杀并被埋在乱石坑中。当两名报信人先后赶回报告胜利与死讯时，大卫在城门楼上为儿子痛哭不止。",
+      "summary_en": "David divides his army into three divisions and commands his leaders to treat young Absalom gently. When Absalom's forces are routed in the forest of Ephraim, Absalom is caught in an oak tree, killed by Joab and his armor-bearers in defiance of the king's order, and buried beneath a heap of stones. As two runners deliver news of victory and Absalom's death, David climbs to the chamber over the gate and weeps bitterly for his son.",
+      "context_zh": "撒母耳记下记述大卫王面临儿子押沙龙叛变的危机，本章来到两军在以法莲树林交战的决定性时刻。叙事围绕大卫、众将领约押等人，以及两名报信者向大卫呈报战况的对话展开。",
+      "context_en": "Second Samuel recounts the crisis of Absalom's rebellion against King David, and this chapter brings the decisive battle in the forest of Ephraim. The narrative moves through exchanges between David, his commanders led by Joab, and the two messengers who carry word of the outcome back to the king.",
+      "key_verse_ref": "33",
+      "key_verse_note_zh": "这一节道出全章最深的情感张力：大卫虽赢得军事胜利，却为叛逆儿子押沙龙的死痛彻心扉，宁愿以自己的性命换取儿子存活。",
+      "key_verse_note_en": "This climactic cry captures the heartache at the center of the chapter: though David has won the battle, he is devastated by the loss of his rebellious son and wishes he had died in Absalom's place.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第十八章。大卫留守城中，反复嘱咐将领对年轻的押沙龙手下留情。接下来的决战既决定王位归属，也考验人性与忠心。让我们静心聆听这场胜利背后一位父亲的心碎。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter eighteen. As David stays behind in the city, his final order to his commanders is to treat young Absalom gently. Listen closely to how this decisive battle unfolds in the forest, and feel the painful tension between military victory and a father's grieving heart.",
+      "briefing_takeaway_zh": "大卫的哭声提醒我们，公义的得胜并不抹去罪所带来的创伤。在生活的冲突与撕裂里，愿我们既敬畏上主的公义，也怀着温柔的怜悯，守住珍贵的关系。",
+      "briefing_takeaway_en": "David's weeping reminds us that even rightful victory cannot erase the heartbreak caused by rebellion. Amid conflict, may we value both justice and mercy, holding onto the people God places in our care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "我不能与你留连。",
+          "modern_phrase": "我不跟你浪费时间。",
+          "bsb_phrase": "I am not going to wait like this with you!",
+          "original_term": "יָחַל (yachal) — to wait or tarry",
+          "explanation_zh": "1919年和合本译作“留连”，带有文言色彩，现代读者容易误解为依依不舍。现代中文译本与BSB更清晰地传达了约押焦躁不耐、急于行动的语气。",
+          "explanation_en": "The 1919 CUV uses the literary term “留连” (linger or tarry), which modern Chinese readers can easily mistake for reluctance to part. The modern Chinese rendering and BSB clearly capture Joab's impatience and refusal to wait around any longer."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "坐在城瓮里",
+          "modern_phrase": "坐在内城门和外城门中间",
+          "bsb_phrase": "sitting between the two gates",
+          "original_term": "בֵּין־שְׁנֵי הַשְּׁעָרִים (bein-shnei hashe'arim) — between the two gates",
+          "explanation_zh": "1919年和合本的“城瓮”取自古代城防建筑“瓮城”之称，对当代读者颇为生僻。现代中文译本与BSB直译希伯来原文“两道城门之间”，让大卫等候消息的场景一目了然。",
+          "explanation_en": "The 1919 CUV uses the archaic architectural term “城瓮” (referring to a fortified gatehouse enclosure), which is unfamiliar to most contemporary readers. Both the modern Chinese text and BSB translate the Hebrew literally as “between the two gates,” immediately clarifying where David waited for news."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "重返王位与宽恕",
+      "title_en": "Return, Mercy, and Rising Tension",
+      "summary_zh": "押沙龙阵亡后，大卫因极度哀痛使胜利化为悲愁，直到约押严词劝告，他才重新振作坐在城门口安抚军队。随后大卫借助犹大人的支持重返约旦河，在归途中赦免了曾咒骂他的示每，听取了米非波设的辩白，并厚待年迈的恩人巴西莱。然而在吉甲，以色列各支派因觉得被犹大人冷落而爆发激烈争执，为王国留下了隐患。",
+      "summary_en": "After Absalom's death, David's overwhelming grief turns the army's victory into mourning until Joab sharply confronts him and urges him to appear before the troops. Securing Judah's backing, David crosses back over the Jordan, pardons Shimei who once cursed him, hears Mephibosheth's defense, and honors elderly Barzillai for his loyalty. Yet the chapter closes with a fierce dispute between the tribes of Israel and Judah over who took the lead in restoring the king.",
+      "context_zh": "本章紧接押沙龙叛乱被平定之后，身处约旦河东玛哈念的大卫正准备返回耶路撒冷。叙事聚焦于约押、大卫、示每、米非波设、巴西莱以及以色列与犹大各支派之间的对话与互动。",
+      "context_en": "Following the defeat of Absalom's rebellion, David is still east of the Jordan at Mahanaim preparing to return to Jerusalem. The chapter unfolds through encounters and speeches involving Joab, David, Shimei, Mephibosheth, Barzillai, and the rival tribes of Israel and Judah.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "大卫在重登王位之日拒绝亚比筛处死示每的建议，以宽恕代替报复，彰显了他珍惜复归时刻、寻求全国和解的君王胸襟。",
+      "key_verse_note_en": "Refusing Abishai's call to execute Shimei, David chooses mercy over retaliation on the day of his restoration, signaling his desire for reconciliation as Israel's king.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第十九章。押沙龙的死本是平叛的胜利，却让大卫陷入深沉的哀痛。今天，我们将跟随他走出悲伤，看他在重返王位的路上，如何面对宽恕、感恩，以及悄然浮现的裂痕。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter nineteen. Though Absalom's rebellion has ended, David is paralyzed by grief over his son. Listen as Joab jolts the king back to duty, and watch how David responds to enemies, loyal friends, and rising tribal tension on his road back home.",
+      "briefing_takeaway_zh": "大卫在复归之日选择宽恕仇敌、铭记恩情，显出了难得的度量。但结尾的争吵也提醒我们，和解需要耐心，裂痕若不妥善修补，仍会带来新的考验。",
+      "briefing_takeaway_en": "On his return, David chooses mercy over revenge and honors quiet loyalty. Yet the fierce argument at the Jordan reminds us that even after victory, lasting unity takes humility and care.",
+      "clarity_notes": [
+        {
+          "verse_ref": "22",
+          "verse_start": 22,
+          "cuv_phrase": "我与你们有何关涉，使你们今日与我反对呢？",
+          "modern_phrase": "不要管我的事。你今天是在跟我作对。",
+          "bsb_phrase": "what have I to do with you, that you should be my adversaries today?",
+          "original_term": "מַה־לִּי וְלָכֶם (mah-li ve-lakhem) & לְשָׂטָן (le-satan) — idiom of distancing and acting as an adversary",
+          "explanation_zh": "和合本忠实直译了希伯来文习惯语，但“有何关涉”和“与我反对”在现代汉语中显得生硬古奥。新译本与BSB直接点明大卫是在制止亚比筛插手，并指出这种强硬做法如同“作对”的敌手，语义一目了然。",
+          "explanation_en": "The 1919 CUV preserves the literal wording of the Hebrew idiom, which sounds formal and somewhat distant in modern Chinese. Both cmncbs and BSB bring out David's direct pushback against unwanted interference and the nuance of le-satan as acting like an adversary."
+        },
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "都算为死人",
+          "modern_phrase": "都是该死的",
+          "bsb_phrase": "deserves death",
+          "original_term": "אַנְשֵׁי־מָוֶת (anshei-mavet) — literally 'men of death', meaning deserving execution",
+          "explanation_zh": "和合本直译为“都算为死人”，容易让现代读者误以为是指“已经去世的人”。现代中文和BSB清楚译出希伯来文习语的真实含义，即按当时律法与王权惯例本该被处死，更能凸显米非波设对大卫恩典的感激。",
+          "explanation_en": "The 1919 CUV renders this idiom literally as 'counted as dead people', which can confuse contemporary readers into thinking they had already died. The modern Chinese and BSB renderings clarify the legal sense of being condemned or deserving death, heightening the contrast with David's mercy."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "示巴叛乱与智妇救城",
+      "title_en": "Sheba’s Rebellion and a Wise Woman",
+      "summary_zh": "便雅悯人示巴吹响号角发动叛乱，煽动以色列各支派离开大卫，唯独犹大人继续效忠于王。追击途中，约押诡诈杀害了逾期未至的新任统帅亚玛撒并重掌兵权，随后围攻示巴躲藏的伯·玛迦的亚比拉城。一位聪明的妇人挺身与约押谈判，劝说城中百姓交出示巴的首级，使全城免于毁灭，章末再次列出大卫朝廷的核心官员名单。",
+      "summary_en": "Sheba son of Bichri, a Benjamite, blows the ram’s horn to spark a new revolt that pulls the northern tribes away from David, while Judah stays loyal. During the pursuit, Joab treacherously murders the delayed commander Amasa to reclaim leadership of the army and lays siege to Abel-beth-maacah, where Sheba has fled. A wise woman negotiates with Joab and persuades the townspeople to throw Sheba’s head over the wall, sparing the city before a closing list records David’s top officials.",
+      "context_zh": "本章紧接押沙龙叛乱平息后大卫返京的行程，以色列与犹大之间的政治裂痕尚未弥合。叙述者借着示巴的叛乱与约押的杀戮，描绘大卫重返耶路撒冷后如何在动荡中重建秩序。",
+      "context_en": "Set right after Absalom’s defeat and David’s return journey across the Jordan, this chapter unfolds amid unresolved tension between northern Israel and Judah. The narrator shows how David re-establishes order in Jerusalem through another crisis and a ruthless struggle for command.",
+      "key_verse_ref": "19",
+      "key_verse_note_zh": "这位聪明的妇人以城中居民“热爱和平、忠心耿耿”为由，提醒约押不要毁灭属耶和华的产业，展现了用冷静智慧化解杀戮的勇气。",
+      "key_verse_note_en": "Appealing to the city’s peaceable and faithful character, the wise woman warns Joab not to swallow up the LORD’s inheritance, using calm wisdom to avert destruction.",
+      "briefing_intro_zh": "大卫刚平定押沙龙的叛乱，新的危机又在示巴的号角声中爆发了。这一章既有残酷的权谋倾轧，也有一位在围城中用智慧救下全城的妇人。让我们一起来听撒母耳记下第二十章。",
+      "briefing_intro_en": "Hardly has Absalom’s rebellion ended when a fresh revolt erupts at the blast of Sheba’s horn. In this chapter, ruthless political betrayal unfolds alongside the quiet courage of a wise woman who saves an entire city. Let’s listen together to Second Samuel chapter twenty.",
+      "briefing_takeaway_zh": "暴力和权谋或许能夺回一时的掌控，却常常留下更多伤痕；反而是那位不留姓名的妇人，以冷静的沟通与智慧止住了杀戮，守住了和平与百姓的性命。",
+      "briefing_takeaway_en": "Ruthless ambition may seize temporary control, yet it leaves deeper wounds behind. Instead, an unnamed wise woman halts bloodshed through calm counsel, reminding us that faithful wisdom protects life and preserves peace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "18",
+          "verse_start": 18,
+          "cuv_phrase": "当先在亚比拉求问，然后事就定妥",
+          "modern_phrase": "有事到亚比拉去请教，问题都会解决",
+          "bsb_phrase": "‘Seek counsel at Abel,’ and that is how disputes were settled.",
+          "original_term": "שָׁאוֹל יִשְׁאָלוּ... וְכֵן הֵתַמּוּ (sha’ol yish’alu... we-khen hetammu) — surely inquire... and thus conclude/settle",
+          "explanation_zh": "和合本的“求问……事就定妥”用词偏古雅且略显隐晦，容易让人误解为求问神谕。现代中文圣经与BSB清晰点出这是一句民间谚语，称赞亚比拉城素以贤明排难解纷闻名。",
+          "explanation_en": "The 1919 CUV phrasing is concise and somewhat archaic, making the proverb sound slightly cryptic. Both cmncbs and BSB clarify that it was a well-known saying praising Abel’s reputation for wise counsel that settled disputes."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "作大卫的宰相",
+          "modern_phrase": "做大卫的祭司",
+          "bsb_phrase": "was David’s priest",
+          "original_term": "כֹּהֵן (kohen) — priest",
+          "explanation_zh": "和合本结合上下文将此处的职衔意译为“宰相”，以避免与祭司体系混淆。现代中文圣经与BSB则忠实保留希伯来原文“祭司”一词，使读者直接看到以拉在王身边承担的特殊宗教或顾问角色。",
+          "explanation_en": "While the 1919 CUV rendered Ira’s title interpretively as chief minister to avoid confusion with the Levitical priesthood, cmncbs and BSB faithfully preserve the Hebrew word kohen (priest), letting readers see his distinct royal advisory or priestly role."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "平息饥荒与击杀巨人",
+      "title_en": "Ending the Famine and Slaying Giants",
+      "summary_zh": "大卫执政期间连续三年饥荒，耶和华启示这是因扫罗家违背誓言杀害基遍人的血债。大卫依约保护约拿单之子米非波设，却将扫罗七个子孙交给基遍人处死，又因利斯巴护尸守丧的忠贞之举深受感动，运回扫罗和约拿单的骸骨安葬，并收殓七人骸骨，此后上帝垂听国民的祷告。随后非利士人多次来犯，亚比筛救下疲惫的大卫，部下劝他不再亲自出征，他和众勇士最终击杀了四个迦特巨人的后裔。",
+      "summary_en": "During David’s reign, a three-year famine strikes Israel because Saul violated Israel’s oath by killing the Gibeonites. Honoring his covenant with Jonathan to spare Mephibosheth, David surrenders seven of Saul’s other descendants to the Gibeonites, and after Rizpah faithfully guards the bodies until the rains come, he gathers their bones and buries Saul and Jonathan in Kish’s tomb, whereupon God answers prayers for the land. Later, in repeated battles with the Philistines, Abishai rescues an exhausted David—prompting his men to keep him from future combat—and David’s warriors kill four descendants of Rapha.",
+      "context_zh": "撒母耳记下第二十一至二十四章是全书的尾声部分，并非按严格时间顺序编排，而是以对称的文学结构总结全书核心主题。本章由叙述者以第三人称记录，先交代扫罗违约导致的饥荒与处置，再转入大卫众勇士抗击非利士巨人的战绩。",
+      "context_en": "Chapters 21–24 form the concluding coda of 2 Samuel, arranged thematically rather than chronologically to highlight the book’s major themes. Written in third-person narrative, this chapter opens the coda by pairing Saul’s broken oath and the resulting famine with accounts of David’s warriors defeating Philistine giants.",
+      "key_verse_ref": "14",
+      "key_verse_note_zh": "在痛苦的赎罪与利斯巴忠贞守尸之后，大卫以尊荣安葬扫罗与约拿单，上帝终于垂听百姓为国家献上的祷告，显现公义与怜悯并存。",
+      "key_verse_note_en": "Following costly atonement and Rizpah’s faithful vigil, David honors Saul and Jonathan with a proper burial, and God answers the people’s prayers for the land—showing both justice and mercy.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第二十一章，本书由此进入尾声。这一章讲述大卫如何化解因扫罗违约而起的三年饥荒，也记录部下怎样保护大卫、击杀非利士巨人。让我们安静下来，一同聆听。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter twenty-one, where the closing section of the book begins. In this chapter, David confronts a three-year famine rooted in Saul’s broken oath, and loyal warriors step forward to protect David from Philistine giants. Take a quiet moment, and let us listen together.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝看重立下的誓言，也顾念苦难中默默忠贞的人。愿我们守信行义，倚靠那位垂听祷告、保守百姓的上帝。",
+      "briefing_takeaway_en": "This chapter reminds us that God takes our promises seriously and notices quiet faithfulness even in deep grief. May we walk with integrity today, trusting the God who hears our prayers and protects his people.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "伟人的一个儿子以实·比诺",
+          "modern_phrase": "一个名叫以实·比诺的巨人",
+          "bsb_phrase": "Ishbi-benob, a descendant of Rapha",
+          "original_term": "הָרָפָה (ha-Raphah) — Rapha, associated with the Rephaim giant clan",
+          "explanation_zh": "1919年和合本中的“伟人”当时指身材魁梧的人，但在现代汉语中很容易被误解为德高望重的大人物。现代中文译本直译为“巨人”，而BSB音译希伯来语专名“Rapha”（利乏音巨人族群），让读者同时明白他的身量与出身。",
+          "explanation_en": "In 1919 CUV, “伟人” meant a person of enormous stature, but in modern Chinese it almost always means an illustrious or noble leader. cmncbs clarifies this immediately as “巨人” (giant), while BSB renders the underlying Hebrew name “Rapha” (linked to the Rephaim giants), illuminating both his size and lineage."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "使你们为耶和华的产业祝福呢",
+          "modern_phrase": "你们才愿意祝福耶和华的子民呢",
+          "bsb_phrase": "so that you may bless the inheritance of the LORD",
+          "original_term": "נַחֲלַת יְהוָה (nachalat YHWH) — the LORD’s heritage or inheritance",
+          "explanation_zh": "和合本与BSB都保留了希伯来文传统的圣约比喻“产业/inheritance”，但现代中文读者容易把“产业”理解为房产或商业资产。现代中文译本将其清楚地表达为“子民”，点明大卫是为耶和华所拣选的以色列百姓求祝福。",
+          "explanation_en": "Both CUV and BSB preserve the traditional covenant metaphor “the inheritance of the LORD,” yet “产业” sounds to contemporary Chinese readers like property or financial assets. cmncbs respectfully unpacks this idiom as “子民” (people), clarifying that David is asking the Gibeonites to bless God’s covenant nation."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "大卫的凯歌与颂赞",
+      "title_en": "David's Song of Deliverance and Praise",
+      "summary_zh": "大卫在耶和华救他脱离扫罗与一切仇敌后，献上这首宏伟的感恩诗（与诗篇十八篇对应）。他以雷霆闪电的宏大意象描绘神从天降临、在绝境中搭救自己，并颂赞神的公义与信实。最后，他欢呼神赐下得胜与能力，并应许向大卫和他的后裔施慈爱直到永远。",
+      "summary_en": "After the Lord rescues him from Saul and all his enemies, David sings this sweeping hymn of thanksgiving (paralleled in Psalm 18). Using vivid imagery of storms and lightning, he describes God descending from heaven to pull him out of mortal danger and celebrates God's righteousness and faithfulness. He concludes by praising the living God who grants victory and pledges enduring loving devotion to David and his descendants forever.",
+      "context_zh": "本章位于撒母耳记下接近尾声处，是大卫向耶和华吟唱的诗歌。它与书卷开篇哈拿的祷告（撒上2:1-10）首尾呼应，也呼应摩西在申命记结尾的颂歌，共同将神高举为拯救百姓的磐石。",
+      "context_en": "Positioned near the close of 2 Samuel, this chapter records a song voiced by David to the Lord. It forms literary bookends with Hannah's prayer at the start of Samuel (1 Sam 2:1-10) and echoes Moses' closing hymn in Deuteronomy, portraying God as the saving Rock.",
+      "key_verse_ref": "2-3",
+      "key_verse_note_zh": "大卫连用磐石、堡垒、盾牌、坚垒与避难所等意象，将全诗的核心奠定在神可靠的保护上，也呼应了他曾躲藏于磐石与山寨逃避扫罗的真实经历。",
+      "key_verse_note_en": "David stacks vivid metaphors—rock, fortress, shield, stronghold, and refuge—anchoring the entire hymn in God's dependable protection and recalling the literal rocks and strongholds where he hid from Saul.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第二十二章。大卫在这首感恩之诗中，回顾神如何从仇敌与扫罗手中搭救自己。它与书卷开篇哈拿的祷告前后呼应。现在，让我们一起聆听大卫对磐石之神的深情颂赞。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter twenty-two. Here, David lifts a sweeping song of praise, remembering how God rescued him from Saul and every enemy. Echoing Hannah's prayer at the book's opening, this hymn celebrates God as a steady rock. Take a breath, and listen along.",
+      "briefing_takeaway_zh": "愿大卫的歌声也成为你今天的安慰。无论身处何种风浪，神依然是我们可以投靠的磐石与避难所，祂的道路完美，祂的慈爱直到永远。",
+      "briefing_takeaway_en": "As you step into your day, carry David's confidence with you. Even when life feels like deep waters, the Lord remains your rock, your shield, and your steady refuge.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "匪类的急流使我惊惧",
+          "modern_phrase": "毁灭的狂流淹没我",
+          "bsb_phrase": "the torrents of chaos overwhelmed me",
+          "original_term": "בְּלִיַּעַל (beliya'al) — ruin, destruction, or chaos",
+          "explanation_zh": "和合本的“匪类的急流”在现代汉语中容易让人误解为盗匪，显得较难捉摸。新译本的“毁灭的狂流”与BSB的“chaos”更准确传达希伯来语原意，呈现出如同死亡波涛般吞噬生命的毁灭力量。",
+          "explanation_en": "The 1919 CUV phrase literally sounds like 'torrents of bandits,' which can puzzle modern Chinese readers. The modern rendering 'torrents of destruction' alongside BSB's 'torrents of chaos' faithfully captures the Hebrew term beliya'al, conveying an overwhelming, ruinous force like floodwaters of death."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "乖僻的人，你以弯曲待他",
+          "modern_phrase": "乖谬的人，你以计谋待他",
+          "bsb_phrase": "to the crooked You show Yourself shrewd",
+          "original_term": "תִּתַּפָּל (tittappal) — to show oneself shrewd or astute",
+          "explanation_zh": "和合本的“以弯曲待他”直译了希伯来文动词，但现代读者可能会误以为神在道德上也变得歪曲不诚实。现代译本“以计谋待他”及BSB的“shrewd”更清楚地表达神以智慧与筹算挫败乖谬之人。",
+          "explanation_en": "The 1919 CUV mirrors the Hebrew literally as 'deal crookedly with him,' which could mistakenly suggest moral compromise in God. The modern phrasing 'deal with him by shrewd strategy' and BSB's 'show Yourself shrewd' clarify that God astutely outwits and thwarts the perverse."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "大卫的遗言与勇士",
+      "title_en": "David's Last Words and Mighty Men",
+      "summary_zh": "本章先记述大卫作为以色列君王的最后箴言：他指出敬畏上帝、以公义治理人民的君王如同晨光般带来生机，并笃信自己的家立基于上帝永远稳妥的约，而恶人则像荆棘一样终被焚毁。随后经文列出大卫精锐勇士的事迹与名录，包括冒死冲过非利士人营地打水的三勇士，以及名列三十七人末位的赫人乌利亚。",
+      "summary_en": "This chapter opens with David's final public oracle as king, declaring that a ruler who governs justly in the fear of God brings life like morning light, anchored in God's everlasting covenant, while the worthless are swept away like thorns for the fire. It then records the honor roll of David's elite warriors, highlighting feats such as the three men who risked their lives to draw water from Bethlehem—which David poured out to the Lord—and concluding with thirty-seven warriors in all, including Uriah the Hittite.",
+      "context_zh": "本段位于撒母耳记下收尾部分，紧接大卫回顾早年蒙拯救的颂歌。这里由大卫亲自宣讲他作王晚期的最后公开遗言，随后由编者记述长期效忠于他的勇士名单。",
+      "context_en": "Set near the close of 2 Samuel immediately after David's song of deliverance in chapter 22, this chapter presents David's final public reflection as king, followed by the chronicler's record of the loyal warriors who fought beside him.",
+      "key_verse_ref": "5",
+      "key_verse_note_zh": "大卫将整个王室的盼望建立在上帝稳妥可靠的永恒之约上，呼应先知拿单此前对他后裔的应许，也将公义治理与上帝信实的拯救紧密相连。",
+      "key_verse_note_en": "David anchors his house's future not in human strength but in God's secure everlasting covenant—echoing Nathan's earlier promise in 2 Samuel 7—and trusts God to bring about full salvation.",
+      "briefing_intro_zh": "欢迎来到撒母耳记下第二十三章。今天我们将聆听大卫作为君王的最后遗言，以及追随他南征北战的勇士名录。请留意他如何描绘敬畏上帝的公义治理、坚稳永恒的圣约，以及那份冒死相随的忠诚。",
+      "briefing_intro_en": "Welcome to Second Samuel chapter twenty-three. Today we hear David's final public oracle as king, followed by the honor roll of his mighty warriors. As you listen, notice how David describes righteous leadership, God's unshakable everlasting covenant, and the deep loyalty of those who risked their lives beside him.",
+      "briefing_takeaway_zh": "大卫提醒我们，敬畏上帝的治理像晨光一样带来生机，而盼望植根于神信实的约。他将井水浇奠在主前，也显出真正珍视他人的牺牲。",
+      "briefing_takeaway_en": "David reminds us that God-fearing leadership brings life like morning sunlight, anchored in an everlasting covenant. By pouring out the Bethlehem water to the Lord, he also honors every costly sacrifice with humble reverence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "我家在神面前并非如此",
+          "modern_phrase": "我的家在上帝面前不正是如此吗？",
+          "bsb_phrase": "Is not my house right with God?",
+          "original_term": "כִּי־לֹא־כֵן בֵּיתִי עִם־אֵל (ki-lo-chen) — rhetorical question: is not my house so?",
+          "explanation_zh": "1919年和合本按直译语气处理为否定陈述，现代读者容易误以为大卫是在否认前文的祝福。现代译本与BSB忠实还原了希伯来文反问句的肯定语气，清晰表达大卫确信自己的家立基于上帝永恒稳妥的约。",
+          "explanation_en": "The 1919 CUV renders this Hebrew clause as a flat negative statement, which can puzzle modern readers by sounding like a denial of the blessing in verses 3–4. Both cmncbs and BSB bring out the Hebrew rhetorical question more clearly, highlighting David's confident affirmation that his house rests securely in God's everlasting covenant."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "摩押人亚利伊勒的两个儿子",
+          "modern_phrase": "摩押的两个勇猛战士",
+          "bsb_phrase": "two champions of Moab",
+          "original_term": "אֲרִאֵל (ari'el) — lion-like warrior or champion",
+          "explanation_zh": "和合本审慎地将希伯来词音译为人名「亚利伊勒」，但该词在此常指像狮子般勇猛的战士。现代译本与BSB直接译出其含义，让读者立刻明白比拿雅击倒的是摩押两位顶尖勇士。",
+          "explanation_en": "The 1919 CUV cautiously transliterates the Hebrew word as a proper name ('Ariel'), leaving modern readers unsure who this figure is. Modern translations like cmncbs and BSB translate its poetic sense—lion-like heroes or champions—making Benaiah's feat immediately clear."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "人口统计与筑坛止疫",
+      "title_en": "David's Census and the Altar of Mercy",
+      "summary_zh": "耶和华向以色列人发怒后，大卫不顾约押和众将领的劝阻，执意派人从但到别示巴统计全国的兵力。统计结束后，大卫内心自责并向耶和华认罪；先知迦得转达三样灾祸让他选择，大卫宁愿落在有极大怜悯的耶和华手中，却有一场瘟疫夺去了七万人的性命。当天使伸手要毁灭耶路撒冷时，耶和华心生怜悯叫他住手；大卫随后出钱买下耶布斯人亚劳拿的麦场和牛，筑坛献祭，瘟疫便在以色列止住了。",
+      "summary_en": "When the LORD's anger burns against Israel, David overrides the objections of Joab and his army commanders to conduct a census of fighting men from Dan to Beersheba. Stricken in conscience afterward, David confesses his sin; given three choices of judgment through the prophet Gad—famine, fleeing enemies, or plague—he chooses to fall into the hand of the LORD for His great mercy, and a plague claims seventy thousand lives. As the angel reaches out to destroy Jerusalem, the LORD relents, and David insists on buying Araunah's threshing floor and oxen to build an altar and offer sacrifices, halting the plague.",
+      "context_zh": "这是《撒母耳记下》的最后一章，记载了大卫在位期间的一次重大危机与属灵转折。故事围绕耶和华、大卫、军队元帅约押、先见迦得先知，以及耶布斯人亚劳拿展开。",
+      "context_en": "This is the closing chapter of 2 Samuel, recording a grave national crisis and spiritual turning point during David's reign. The narrative moves between the LORD, King David, his commander Joab, the prophet and seer Gad, and Araunah the Jebusite.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "面对亚劳拿愿意无偿赠送麦场、牛和柴木的善意，大卫坚持要亲自出钱购买。这节经文道出了真诚敬拜的核心：献给上帝的祭物，不应是没有付出代价的礼物。",
+      "key_verse_note_en": "When Araunah generously offers his threshing floor, oxen, and wood for free, David insists on paying full price. This verse captures the heart of genuine worship: offering to God what truly carries personal cost and devotion.",
+      "briefing_intro_zh": "欢迎收听《撒母耳记下》最后一章。大卫执意统计全国人口，却引来全地的灾祸。但请留意，在严肃的管教之中，大卫如何谦卑认罪，而耶和华又怎样在关键时刻怜悯并止住了瘟疫。",
+      "briefing_intro_en": "Welcome to the final chapter of Second Samuel. It begins with a troubled decision by David to count his fighting men, bringing swift and painful judgment across the land. As you listen, notice how David's humble repentance meets God's deep mercy right at the edge of Jerusalem.",
+      "briefing_takeaway_zh": "听完这一章，最打动人的是大卫的话：他宁愿落在怜悯的耶和华手中，也不肯把白得之物献给上帝。真实的敬拜，从来都带着真诚的代价。",
+      "briefing_takeaway_en": "As this book closes, David's choice lingers with us: he trusted God's great mercy even in discipline, and refused to offer what cost him nothing. True worship always comes from a willing, sacrificial heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "就激动大卫",
+          "modern_phrase": "祂促使大卫来对付他们",
+          "bsb_phrase": "He stirred up David against them",
+          "original_term": "סוּת (suth) — to incite or stir up against",
+          "explanation_zh": "在1919年和合本的时代，“激动”有“促使、唆使”的意思，但现代中文里它多指情绪兴奋，容易造成误解，而且旧译省去了“对付他们”这层含义。现代中文译本与BSB更忠实地传达了希伯来动词的语气，让读者看清这一事件与上帝向以色列人发怒之间的关联。",
+          "explanation_en": "In 1919 Chinese, 激动 could mean to prompt or incite, though today it usually means to make someone emotionally excited, and the older wording omits the phrase 'against them.' The modern Chinese rendering and BSB reflect the Hebrew verb more faithfully and clarify how this verse connects directly to God's anger against Israel."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "耶和华后悔",
+          "modern_phrase": "耶和华心生怜悯",
+          "bsb_phrase": "the LORD relented from the calamity",
+          "original_term": "נָחַם (nacham) — to relent, be moved with compassion",
+          "explanation_zh": "和合本沿用古汉语直译“后悔”，容易让现代读者误以为上帝承认自己犯了错或改变本意。事实上，这里的希伯来词表达的是在审判面前产生怜恤、收回灾祸；现代中文译本与BSB准确地展现了上帝慈悲不愿毁灭的心肠。",
+          "explanation_en": "The 1919 CUV wording 後悔 literally reads like 'regretted,' which can mislead modern readers into thinking God admitted a mistake. In this context, the Hebrew verb conveys being moved with compassion and turning back from judgment, which both cmncbs and BSB express much more clearly."
+        }
+      ]
+    }
+  }
+}

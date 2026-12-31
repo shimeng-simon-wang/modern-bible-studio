@@ -1,0 +1,397 @@
+{
+  "version": 2,
+  "book_id": "AMO",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "上帝如狮吼般的声音震醒了沉醉于虚假敬拜与奢靡享乐的以色列：真正的敬拜必然结出社会公义的果子，让公平如大水滚滚，使公义如江河滔滔。",
+    "big_idea_en": "God’s roar awakens a nation drunk on hollow worship and luxury: true devotion to the Lord must overflow into social justice and righteousness.",
+    "author_date_zh": "提哥亚（南国犹大）的牧人兼农夫阿摩司并非职业先知（7:14），却因听见耶和华如狮子般的吼声（1:2；3:8），顺服呼召前往北国伯特利宣告审判。本书宣讲与成书于主前753年以前不久（北国耶罗波安二世与南国乌西雅执政期间）。",
+    "author_date_en": "Amos, a shepherd and tender of sycamore-fig trees from Tekoa in Judah, was no professional prophet (7:14), yet the roar of the Lord (1:2; 3:8) compelled him to journey north to Bethel to pronounce judgment. His ministry and book date to shortly before 753 BC, during the reigns of Jeroboam II in Israel and Uzziah in Judah.",
+    "setting_zh": "主前931年王国分裂后，北国以色列在但和伯特利设立金牛犊坛，并将对耶和华的敬拜与迦南当地的巴力崇拜混杂在一起，逐渐背离上帝的启示。主前801年亚述攻取大马士革后因内忧暂退，埃及也日渐衰落，这一权力真空使南北两国经济繁荣、疆土扩张。然而增长的财富只巩固了权贵阶层的势力，欺压贫弱与司法败坏愈演愈烈，盛大的宗教礼仪背后掩藏着深重的社会不公。",
+    "setting_en": "After the kingdom split in 931 BC, northern Israel established golden-calf shrines at Dan and Bethel and blended Yahweh worship with local Baal religion, drifting away from God’s revelation. Following Assyria’s temporary withdrawal after capturing Damascus around 801 BC and Egypt’s decline, a power vacuum brought prosperity and territorial gains to both kingdoms. Yet greater wealth only enriched the already powerful, deepening oppression of the powerless beneath a veneer of flourishing temple rituals.",
+    "literary_guide_zh": "阿摩司书将凌厉的先知诗歌与精炼的异象叙事交织在一起，修辞极富感染力。1:3–2:16以八篇层层递进的起诉书开篇，先指责七个邻国的战争罪行与宗教悖逆赢得听众共鸣，最后猛然转向以色列，构成精妙的修辞转折；3:1–5:17由三篇尖锐的讲论支撑（控诉滥用特权、斥责享乐权贵、唱响亡国哀歌），并在其间插入“预备迎见你的上帝”（4:12）等震撼宣告与颂赞造物主的诗句；5:18–6:14连发“有祸了”的警诫，撕下虚假虔诚的面具；7—9章借五组递进的异象及先知与祭司亚玛谢的冲突推向审判高潮，末了以大卫帐幕重建的应许收束全书。阅读时不妨留意“喧嚣的祭仪”与“失落的公义”之间鲜明的对比。",
+    "literary_guide_en": "Amos weaves razor-sharp prophetic poetry together with crisp vision narratives in a compelling rhetorical design. After a brief introduction (1:1–2), chapters 1:3–2:16 deliver eight indictments—charging seven surrounding nations first to win the crowd’s agreement before suddenly springing the trap on Israel itself. Chapters 3:1–5:17 are framed by three piercing messages (abusing chosen privilege, condemning self-indulgent elites, and singing a funeral dirge over the nation), punctuated by dramatic calls such as “Prepare to meet your God” (4:12) and cosmic hymns; chapters 5:18–6:14 follow with biting woe oracles against hollow religiosity. Finally, chapters 7–9 escalate through five visions of judgment (interrupted by Amos’s confrontation with Amaziah at Bethel) before closing with a luminous promise of restoration; as you read, watch how fiercely Amos contrasts booming worship music with broken justice.",
+    "why_modern_helps_zh": "1919年《和合本》以庄重凝练的笔法铸就了“唯愿公平如大水滚滚，使公义如江河滔滔”等传世金句，历来深受华人信徒敬重与喜爱。由于阿摩司书充满紧凑的希伯来诗歌对仗、辛辣反讽以及独特的法庭起诉格式，对照阅读《当代译本》（cmncbs）清晰自然的现代汉语与《庇利安标准译本》（BSB）精准利落的英文，能帮助读者更敏锐地把握先知由远及近的修辞布局、各段叠句的节奏变化，以及“耶和华的狮子吼叫”般的紧迫语气，让这卷古老先知书的信息在今日更加鲜活透亮。",
+    "why_modern_helps_en": "The respected 1919 Chinese Union Version (CUV) captured enduring cadences in Amos—most memorably its call for justice to roll on like mighty waters—that continue to inspire believers today. Because the book leans heavily on tight Hebrew parallelism, stinging irony, and courtroom formulas, reading the fluent modern Chinese of cmncbs alongside the crisp precision of the BSB adds fresh clarity to the prophet’s rhetorical trap, shifting voices, and repeated refrains—helping modern readers hear the urgency of Amos’s message as vividly as his first audience did.",
+    "outline": [
+      {
+        "range": "1:1–2:16",
+        "title_zh": "引子与八篇审判起诉书（列国与以色列）",
+        "title_en": "Introduction and Eight Indictments (The Nations and Israel)"
+      },
+      {
+        "range": "3:1–5:17",
+        "title_zh": "三篇控诉讲论、亡国哀歌与公义之呼召",
+        "title_en": "Three Prophetic Messages, Funeral Dirge, and Call to Justice"
+      },
+      {
+        "range": "5:18–6:14",
+        "title_zh": "针对虚假安全感与奢靡生活的“有祸”警告",
+        "title_en": "Woe Oracles Against False Security and Luxury"
+      },
+      {
+        "range": "7:1–9:10",
+        "title_zh": "五大审判异象与伯特利的冲突",
+        "title_en": "Five Visions of Judgment and the Clash at Bethel"
+      },
+      {
+        "range": "9:11–15",
+        "title_zh": "大卫倒塌帐幕重建的应许",
+        "title_en": "Promise of Restoration for David’s Fallen Tent"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "真正的敬拜必然结出社会公义与怜悯",
+        "en": "Right worship yields right social ethics and justice"
+      },
+      {
+        "zh": "蒙拣选的特权伴随着更重的盟约责任",
+        "en": "Covenant privilege brings greater moral accountability"
+      },
+      {
+        "zh": "耶和华是主宰列国历史与宇宙万物的上帝",
+        "en": "God is sovereign over all nations and creation"
+      },
+      {
+        "zh": "严厉审判中仍存恩典与复兴的盼望",
+        "en": "Judgment is paired with a future promise of restoration"
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "神从锡安向列国怒吼",
+      "title_en": "The Lord Roars Against the Nations",
+      "summary_zh": "提哥亚牧人阿摩司宣告神从锡安发出怒吼，将要降灾惩罚以色列周围的五个邻国或城邦：大马士革、迦萨、泰尔、以东和亚扪。神一一指出他们的残暴罪行，包括酷刑蹂躏、将人卖作奴隶、背弃弟兄盟约、无情追杀兄弟以及剖开孕妇肚腹。对于这些三番四次犯罪的邦国，神庄严宣称必不收回审判，必降火烧毁他们的城堡，使掌权者灭亡或被掳。",
+      "summary_en": "Amos, a shepherd from Tekoa, opens his message by declaring that the Lord roars from Zion before pronouncing judgment on five neighboring peoples: Damascus, Gaza, Tyre, Edom, and the Ammonites. Each oracle condemns specific acts of brutality, including violent oppression, slave trading, broken brotherhood covenants, merciless hostility, and attacks on pregnant women. Repeatedly declaring that He will not revoke His judgment, God announces fire upon their citadels and ruin or exile for their rulers.",
+      "context_zh": "本书卷首交代时间在犹大王乌西雅和以色列王耶罗波安二世执政期间、大地震前两年，说话者是并非宫廷先知的牧人阿摩司。阿摩司先从以色列最明显的周边敌人开始宣读神对列国的审判，为后续将信息转向以色列本身作铺垫。",
+      "context_en": "The book opens two years before the earthquake during the reigns of King Uzziah of Judah and King Jeroboam II of Israel, introducing Amos, a shepherd rather than a court prophet. He begins his prophecy by announcing God's judgments on Israel's surrounding enemies, preparing to engage his audience before eventually confronting Israel itself.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "全书以耶和华从锡安发出怒吼揭开序幕，就连水源充沛的迦密山顶也要枯黄，预告即将临到的审判既庄严又震撼。",
+      "key_verse_note_en": "The prophecy opens with the Lord roaring from Zion so fiercely that even the well-watered summit of Mount Carmel withers, signaling the gravity of His coming judgment.",
+      "briefing_intro_zh": "欢迎来到阿摩司书第一章。阿摩司并非宫廷先知，而是提哥亚的牧人。在大地震前两年，他领受异象，向以色列四周的列国宣告神的审判。让我们静下心来，一同聆听神从锡安发声。",
+      "briefing_intro_en": "Welcome to Amos chapter one. Amos was not a court prophet, but a shepherd from Tekoa who received a vision two years before the earthquake. In this opening chapter, the Lord roars from Zion, pronouncing firm judgment on the surrounding nations. Let us listen together.",
+      "briefing_takeaway_zh": "这一章让我们看见，神垂顾受苦者，也审察列国如何待人。无论残暴掠夺、贩卖人口还是背弃盟约，祂绝不收回自己的审判。",
+      "briefing_takeaway_en": "This chapter reminds us that God sees how every nation treats human beings. Whether through brutal warfare, slave trading, or broken covenants, cruelty never escapes His notice, and His judgment stands firm.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "得默示论以色列",
+          "modern_phrase": "看到了关于以色列的异象",
+          "bsb_phrase": "what he saw concerning Israel",
+          "original_term": "חָזָה (chazah) — to see in a prophetic vision",
+          "explanation_zh": "和合本将先知领受信息译为较文雅抽象的「得默示」，容易让人忽略原文动词的视觉含义。现代译本与BSB直译为「看到……异象」，忠实呈现了阿摩司如亲眼得见般领受神的启示。",
+          "explanation_en": "While the 1919 CUV uses the literary phrase 'received divine revelation,' it softens the visual action of the Hebrew verb chazah. Both cmncbs and BSB preserve that Amos literally 'saw' a prophetic vision concerning Israel."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "我必不免去她的刑罚",
+          "modern_phrase": "我必不收回对他们的惩罚",
+          "bsb_phrase": "I will not revoke My judgment",
+          "original_term": "לֹא אֲשִׁיבֶנּוּ (lo ashivenu) — I will not turn it back or revoke it",
+          "explanation_zh": "和合本的「不免去」表达了神不会豁免刑罚，但语义相对平缓。现代译本的「不收回」与BSB的「will not revoke」更贴近希伯来原文「不把它转回」的表达，凸显神的审判决定已经拍板、绝不更改。",
+          "explanation_en": "The 1919 CUV phrasing conveys that God will not spare the nation from punishment, yet it slightly softens the courtroom force of the Hebrew idiom. Both cmncbs and BSB capture the literal sense of not turning back an already finalized decree of judgment."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "审判摩押犹大与以色列",
+      "title_en": "Judgment on Moab, Judah, and Israel",
+      "summary_zh": "本章延续对列国的审判宣告：摩押因将以东王的骸骨焚烧成灰而遭审判，犹大因厌弃耶和华的训诲并随从祖先的偶像走入歧途而难逃烈火。随后，审判的矛头直指北国以色列，揭露他们欺压穷人、行淫亵渎圣名、在祭坛与殿中剥削不义的罪行。尽管上帝曾替他们灭绝亚摩利人、领他们出埃及并兴起先知与拿细耳人，他们却违逆恩典、压制先知，因此必遭无可逃脱的严厉审判。",
+      "summary_en": "This chapter continues the oracles of judgment: Moab faces fire for burning the bones of Edom’s king to lime, and Judah is condemned for rejecting the LORD’s Law and following ancestral lies and idols. The indictment then focuses squarely on Israel, exposing their oppression of the poor, sexual immorality that profanes God’s name, and unjust practices beside the altars and in God’s house. Although God destroyed the Amorites, led Israel out of Egypt, and raised up prophets and Nazirites, the people silenced His messengers and corrupted His servants, making inescapable judgment certain.",
+      "context_zh": "本章紧接阿摩司书第一章对周边外邦国家的控诉，先知继续以“耶和华说”传达上帝的话语，将审判的范围逐步收紧到摩押、南国犹大，最终正面质问北国以色列。",
+      "context_en": "Continuing the series of oracles begun in Amos chapter 1, the prophet speaks in the voice of the LORD as judgment narrows from surrounding nations to Moab, then Judah, and finally confronts the northern kingdom of Israel directly.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "这一节是全篇宣告的转折点：审判的焦点从列国与犹大正式落在以色列身上，上帝直指他们为了区区银子和一双鞋便出卖义人与穷人，将物欲置于人的尊严之上。",
+      "key_verse_note_en": "This verse marks the dramatic turning point where judgment finally lands on Israel itself, condemning them for valuing silver and a pair of sandals above righteous and needy human lives.",
+      "briefing_intro_zh": "欢迎来到阿摩司书第二章。审判的声音从周边列国收紧，经过摩押与犹大，最后直指以色列。请静下心来聆听，看上帝如何追讨忘恩与不公，也思考恩典赋予我们的责任。",
+      "briefing_intro_en": "Welcome to Amos chapter two. After pronouncing judgment on surrounding nations, the prophetic circle tightens around Moab, Judah, and finally Israel itself. Listen closely as God recalls the mercy they have received and confronts the injustice done to the vulnerable, inviting us to reflect on faithfulness and responsibility.",
+      "briefing_takeaway_zh": "这一章提醒我们，蒙受越多的恩典与真理，越需要活出公义和怜悯。愿我们不轻看上帝的提醒，也不忽视身边卑微人的需要，忠心回应祂的带领。",
+      "briefing_takeaway_en": "This chapter reminds us that greater privilege brings greater accountability. May we never silence God’s voice or overlook the vulnerable, but respond to His mercy with humble obedience and genuine justice.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "他们见穷人头上所蒙的灰也都垂涎",
+          "modern_phrase": "他们践踏穷人如同践踏地上的尘土",
+          "bsb_phrase": "They trample on the heads of the poor as on the dust of the earth",
+          "original_term": "שָׁאַף (sha’aph) — to trample down or pant after",
+          "explanation_zh": "希伯来动词 sha’aph 可指“喘息渴求”，也可指“践踏压碎”。1919年和合本按前义译为“他们见穷人头上所蒙的灰也都垂涎”，对现代读者颇为晦涩；现代中文译本与 BSB 选用“践踏如同尘土”的意象，更生动准确地揭示了欺压穷人的残酷。",
+          "explanation_en": "The Hebrew verb sha’aph can mean either panting after and coveting or trampling down. While the 1919 CUV follows the former sense and produces a puzzling image of coveting dust on the poor’s heads, both cmncbs and BSB convey trampling into the dust, vividly clarifying the ruthless oppression condemned here."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "喝受罚之人的酒",
+          "modern_phrase": "喝剥削来的酒",
+          "bsb_phrase": "drink wine obtained through fines",
+          "original_term": "עָנוּשׁ (anush) — fined or penalized",
+          "explanation_zh": "希伯来文此处指通过罚金或强索得来的财物。和合本直译为“喝受罚之人的酒”，容易让人疑惑受罚者究竟犯了何罪；BSB 明确点出是靠罚款得来的酒，现代中文译本则直指“剥削来的酒”，让这种以敬拜为掩护的不公一目了然。",
+          "explanation_en": "The Hebrew term points to goods extracted through fines or monetary penalties. The 1919 CUV translates this literally as wine of punished people, leaving unclear why they were punished; BSB specifies that the wine was obtained through fines, while cmncbs makes the systemic exploitation unmistakable."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "蒙拣选的责任与警示",
+      "title_en": "Chosen, Accountable, and Warned",
+      "summary_zh": "上帝借着阿摩司向以色列人发出严厉的责备，指出他们虽在万族中独蒙拣选并被领出埃及，却不能因此逃避罪恶的审判。先知接着用一连串生活与自然中的因果比喻，说明上帝在采取行动之前，必先将计划显明给众先知，因此他无法保持沉默。最后，连亚实突和埃及也被召来见证撒玛利亚的暴虐与混乱，预告敌人将围攻抢掠，伯特利的祭坛和豪华的象牙宫殿都必被毁坏。",
+      "summary_en": "Through Amos, the LORD confronts Israel with a sobering truth: being uniquely chosen and rescued from Egypt brings higher accountability, not exemption from judgment. A series of vivid cause-and-effect questions explains Amos's prophetic calling, showing that God reveals His plan to His prophets before acting, leaving the prophet unable to stay silent. Finally, even Ashdod and Egypt are summoned to witness Samaria's unrest and oppression, as God announces coming invasion, a pitifully small remnant, and the destruction of Bethel's altars and Israel's luxury homes.",
+      "context_zh": "阿摩司书第三章开启了从3:1到5:17面向以色列的三篇先知信息，先知阿摩司在这里传达耶和华的话，直接纠正以色列人对选民身份的错误认知。",
+      "context_en": "Amos 3 opens a section of three prophetic messages (3:1–5:17) delivered by Amos against Israel, correcting their mistaken assumption that being God's chosen people shielded them from judgment.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "本节点明了全章的核心逻辑：上帝与以色列之间独特的拣选与亲密关系，并不会让他们逃避罪责，反而使他们要为自己一切的罪孽承担更高的责任。",
+      "key_verse_note_en": "This verse anchors the entire chapter: Israel's unique, intimate relationship with God does not shield them from consequences but holds them accountable for all their sins.",
+      "briefing_intro_zh": "欢迎来到阿摩司书第三章。这一章开启了耶和华对以色列的三篇警告之一。很多人以为蒙拣选就能免受责罚，但先知用一连串生动的比喻提醒我们，特别的关系反而意味更重的责任。请带着敞开的心来听。",
+      "briefing_intro_en": "Welcome to Amos chapter three. Here begins a series of three messages against Israel, challenging a false sense of security. God reminds his people that being chosen brings greater accountability, not immunity. Listen for the vivid images of lions, snares, and warning horns as the prophet speaks.",
+      "briefing_takeaway_zh": "听完这一章，不妨静下来想想：上帝给我们的恩典，是否也呼召我们活出更真诚的正直？愿我们常存敬畏，不把被拣选当作理所当然。",
+      "briefing_takeaway_en": "As you reflect on this chapter, pause to consider how God's closeness shapes your daily choices. Privilege in God's household never excuses injustice; instead, it invites humble obedience, honesty, and a responsive heart.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "若不同心",
+          "modern_phrase": "若非相约",
+          "bsb_phrase": "without agreeing where to go",
+          "original_term": "יָעַד (ya'ad) — to meet by appointment, agree upon a rendezvous",
+          "explanation_zh": "和合本译作「若不同心」，在现代语境中常被理解为情感上的合拍或意见一致；而2022现代译本的「若非相约」与BSB译文更贴近希伯来原文，表达两个人必须事先约定目的地才会结伴同行，精准呈现了先知与上帝计划同行的因果逻辑。",
+          "explanation_en": "While the 1919 CUV's phrase suggests general emotional agreement, modern Chinese and BSB reflect the Hebrew sense of two travelers setting a deliberate appointment together, sharpening Amos's point that his prophetic message walks in intentional step with God's plan."
+        },
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "若没有机槛",
+          "modern_phrase": "若非设下诱饵",
+          "bsb_phrase": "where no bait has been set",
+          "original_term": "מוֹקֵשׁ (moqesh) — bait, lure, or snare trigger",
+          "explanation_zh": "和合本使用的「机槛」是较为古雅的词汇，现代读者往往不易一眼明白；2022现代译本译为「若非设下诱饵」，配合BSB的英译，清晰地还原了捕鸟时以诱饵触发机关的画面，使这一审判比喻更加直观。",
+          "explanation_en": "The 1919 CUV uses the archaic term '机槛' for a trap mechanism, which is opaque to many contemporary readers. Both cmncbs and BSB clarify the image as bait set inside a snare, making the cause-and-effect warning about Israel's sin immediately clear."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "虚伪献祭与迎见上帝",
+      "title_en": "Hollow Worship and Meeting God",
+      "summary_zh": "先知阿摩司先严厉斥责撒玛利亚山上的权贵妇女，指明她们为满足享乐而压榨贫寒人，终将被掳走。接着，他以反讽揭露以色列人在伯特利和吉甲热衷虚伪的宗教仪式，并回顾上帝接连降下饥荒、干旱、灾病与战祸，他们却始终拒绝悔改。全章以庄严警告收尾：既然屡次管教仍不回头，以色列必须预备好迎见那位创造万有的万军之上帝耶和华。",
+      "summary_en": "Amos confronts the wealthy women of Samaria for crushing the poor to fuel their luxury, swearing they will be led away into exile. He then uses biting sarcasm to expose Israel's empty rituals at Bethel and Gilgal, recounting five waves of discipline—famine, drought, blight, plague, and military ruin—that all ended with the refrain, 'yet you did not return to Me.' The chapter closes with a sobering summons to prepare to meet the LORD, the God of Hosts, who forms the mountains and rules over creation.",
+      "context_zh": "阿摩司书第四章延续先知对北国以色列首都撒玛利亚的宣判，借着上帝第一人称的起誓与反问，层层揭示社会压迫与表面敬虔并存的属灵危机。",
+      "context_en": "Amos chapter 4 continues the prophet's indictment of northern Israel and its capital, Samaria, moving from a condemnation of elite luxury to God's own first-person lament over a stubborn people.",
+      "key_verse_ref": "12-13",
+      "key_verse_note_zh": "在连续五次指出“尽管如此，你们仍不归向我”之后，第12节发出“准备迎见你们的上帝吧”的严肃召唤，而第13节立刻描绘这位创造并掌管万有的真神，凸显人无法逃避向祂交账。",
+      "key_verse_note_en": "After five unanswered warnings that Israel did not return to God, verse 12 summons the nation to prepare to meet Him, while verse 13 unveils the Creator and sovereign LORD of Hosts before whom they must stand.",
+      "briefing_intro_zh": "欢迎收听阿摩司书第四章。这一章从权贵的奢华与虚伪的献祭谈起，转入上帝一次次心痛的呼唤。聆听时，请特别留意那句反复响起的话：尽管如此，你们仍不归向我。",
+      "briefing_intro_en": "Welcome to Amos chapter 4. In this chapter, God speaks through His prophet with both stern justice and quiet heartbreak, exposing hollow religion and listing repeated wake-up calls Israel ignored. As you listen, notice the haunting refrain: yet you did not return to Me.",
+      "briefing_takeaway_zh": "上帝容许震动临到，从来不是为了丢弃，而是呼唤人回头归向祂。愿我们今天在安静中省察自己，及时回应祂的提醒。",
+      "briefing_takeaway_en": "God's hard warnings are meant to wake us up before we drift too far. Today, let's examine our own hearts honestly, trade hollow routines for genuine obedience, and quickly return to Him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "对家主说：拿酒来，我们喝吧！",
+          "modern_phrase": "又叫丈夫拿酒来畅饮。",
+          "bsb_phrase": "who say to your husbands,",
+          "original_term": "לַאֲדֹנֵיהֶם (la'adoneihem) — to their masters/husbands",
+          "explanation_zh": "1919年和合本按字面译作“家主”，现代读者容易误以为只是奴仆对主人说话。cmncbs与BSB直接点明是指“丈夫”，让人立刻明白阿摩司是在斥责上流社会的妻子们怂恿丈夫压榨穷人来供自己享乐。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as 'masters of the house,' which can obscure the family setting for modern readers. Rendering it as 'husbands' in cmncbs and BSB makes clear that Amos is addressing Samaria's elite wives who pressured their husbands to fund their luxury."
+        },
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "我使你们在一切城中牙齿干净",
+          "modern_phrase": "我在各城降下饥荒",
+          "bsb_phrase": "I afflicted all your cities with cleanness of teeth",
+          "original_term": "נִקְיוֹן שִׁנַּיִם (niqyon shinnayim) — cleanness of teeth (idiom for famine)",
+          "explanation_zh": "和合本与BSB保留了希伯来文“牙齿干净”的生动成语，意思是无粮可嚼、因此牙齿洁净，但初读时容易让人摸不着头脑。cmncbs直接意译为“降下饥荒”，帮助读者一眼看清上下文的警示。",
+          "explanation_en": "Both the 1919 CUV and BSB preserve the vivid Hebrew idiom 'cleanness of teeth'—having nothing to eat so one's teeth stay clean—which can puzzle modern listeners at first hearing. The modern Chinese rendering clarifies the metaphor directly as 'famine,' making the warning immediately plain."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "哀歌与公义的呼唤",
+      "title_en": "Lament, Seeking God, and Justice",
+      "summary_zh": "阿摩司先为以色列唱起跌倒的哀歌，宣告战争惨败的审判，同时呼吁百姓离弃伯特利、吉甲和别示巴的虚妄朝圣，真心寻求耶和华、弃恶从善，才能存活。本章揭露他们践踏穷人、受贿冤枉义人，并打破他们对“耶和华的日子”的幻想——那日将是毫无光明的黑暗。最后，神严厉拒绝失去公义的节期、祭物与诗歌，呼求公正与公义如永不止息的江河涌流，并宣告必将他们流放到大马士革以外。",
+      "summary_en": "Amos opens with a funeral lament for fallen Israel and warns of devastating military defeat, while urging the nation to forsake corrupt shrines at Bethel, Gilgal, and Beersheba and truly seek the Lord to live. He condemns their oppression of the poor, bribery, and crooked courts, and shatters their false hope in the Day of the Lord, declaring it will be darkness rather than light. Finally, God rejects empty festivals, sacrifices, and songs, calls for enduring justice and righteousness like an ever-flowing stream, and pronounces exile beyond Damascus.",
+      "context_zh": "在列举了对以色列北国的指控之后（见第3至4章），先知阿摩司在第五章转入宣判与呼吁，交替以自己的哀歌和主耶和华的亲自发言向以色列家宣告审判。",
+      "context_en": "Having laid out Israel's charges in chapters 3 and 4, the prophet Amos now shifts to judgment and urgent appeal, alternating between his own lament and direct words from the Lord God to the northern kingdom.",
+      "key_verse_ref": "24",
+      "key_verse_note_zh": "这一节道出了整章的核心：神不要浮于表面的宗教仪式，而是渴望看见真正善待弱者、绵绵不绝的公正与公义在日常生活中真实流淌。",
+      "key_verse_note_en": "This verse captures the heartbeat of the chapter: God does not desire hollow religious performance, but genuine, unwavering justice and righteousness flowing constantly into daily life.",
+      "briefing_intro_zh": "欢迎来到阿摩司书第五章。接下来，先知会先为看似强盛的以色列唱起一首哀歌，再发出最后一声深情呼吁：不要再靠宗教仪式寻找安全感，要真正寻求神，弃恶从善。听的时候，也请留意神看重的究竟是什么。",
+      "briefing_intro_en": "Welcome to Amos chapter five. The prophet opens with a sobering funeral song for Israel, yet woven through the warning is a tender plea: leave behind hollow shrines and truly seek the Lord to live. As you listen, notice what God longs for far more than religious noise.",
+      "briefing_takeaway_zh": "读完这一章，也许我们可以安静自问：在我的信仰里，是否只剩下忙碌的仪式？愿神在我们生命中，开启一道公正与公义绵绵不绝的溪流。",
+      "briefing_takeaway_en": "As this chapter settles in, consider where your faith may have drifted into routine instead of real love for others. May God stir in us a justice and righteousness that never runs dry.",
+      "clarity_notes": [
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "使公义如江河滔滔",
+          "modern_phrase": "公义如溪流绵绵不绝",
+          "bsb_phrase": "righteousness like an ever-flowing stream",
+          "original_term": "נַחַל אֵיתָן (nachal eitan) — perennial, ever-flowing stream",
+          "explanation_zh": "和合本“如江河滔滔”描绘了水势浩大，却未能凸显希伯来文“常流不断”的含义；现代中文圣经与BSB准确译为“溪流绵绵不绝”与“ever-flowing stream”，在旱季溪水易涸的古以色列背景中，生动表明神渴望的是持之以恒、永不枯竭的公义。",
+          "explanation_en": "While the 1919 CUV emphasizes surging volume, it misses the crucial Hebrew qualifier signifying permanence. Both modern translations highlight an ever-flowing stream that never dries up in summer drought, vividly capturing God's call for steady, enduring righteousness."
+        },
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "摩洛的帐幕和偶像的龛，并你们的神星",
+          "modern_phrase": "就是你们的王撒固和星神迦温",
+          "bsb_phrase": "Sakkuth your king and Kaiwan your star god",
+          "original_term": "סִכּוּת מַלְכְּכֶם וְכִיּוּן (Sikkuth malkekem we-Kiyyun) — the astral deities Sakkuth and Kaiwan",
+          "explanation_zh": "和合本沿用早期古译本的断读，将此处译成“摩洛的帐幕和偶像的龛”，让现代读者颇感晦涩；现代中文圣经与BSB依据希伯来语原文及古代近东背景，清晰音译出这两尊星辰神像的名字“撒固”和“迦温”，直接点明以色列崇拜外来星神的罪。",
+          "explanation_en": "The 1919 CUV follows an older reading that renders these terms as generic cultic objects, obscuring the specific deities condemned here. Modern Chinese and BSB faithfully reflect the Hebrew names Sakkuth and Kaiwan, clarifying Israel's devotion to astral idols."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "安逸中的审判警告",
+      "title_en": "Woe to the Complacent Leaders",
+      "summary_zh": "先知阿摩司警告锡安和撒玛利亚山安逸自满、漠视约瑟家衰亡的权贵，指出他们沉溺享乐、吹嘘军功并扭曲公正。虽然他们自以为灾难尚远，但上帝憎恶雅各的骄傲，起誓必兴起敌国欺压以色列全境，使他们首先被掳，大小房屋尽成废墟。",
+      "summary_en": "Amos pronounces woe on the complacent leaders of Zion and Mount Samaria who indulge in luxury while ignoring the ruin of Joseph. Though they dismiss coming disaster, boast in their own strength, and twist justice into poison, the LORD swears he abhors their pride and will deliver up their cities. They will go into exile first, and a rising nation will oppress Israel across its borders.",
+      "context_zh": "先知阿摩司继续传达即将临到的审判信息，本章将矛头直指南北两国安逸无忧的统治阶层。他的控诉随后转向万军之上帝耶和华亲自起誓宣告的判决。",
+      "context_en": "The prophet Amos continues delivering warnings of coming judgment, turning here to address the smug leaders of both Zion and Mount Samaria. His indictment moves into solemn declarations spoken by the LORD, the God of Hosts, himself.",
+      "key_verse_ref": "6",
+      "key_verse_note_zh": "权贵们受到严厉责备，不仅因为奢华度日，更因为在宴乐纵酒之际，对本族（约瑟家）的衰亡彻底麻木。",
+      "key_verse_note_en": "The leaders are condemned not merely for wealth, but for callous indifference—numbing themselves with luxury while refusing to grieve the ruin of Joseph.",
+      "briefing_intro_zh": "欢迎来到阿摩司书第六章。这一章像一记温柔却清醒的敲门声，先知阿摩司带我们走进当时最繁华的宫廷宴席。在美酒、乐声和象牙床背后，听听上帝最在意的问题：当人们安逸无忧时，心是否还看得见他人的苦难。",
+      "briefing_intro_en": "Welcome to Amos chapter six. Here, the prophet steps inside the banquet halls of Zion and Samaria, where powerful leaders lounge on ivory beds, convinced trouble is far away. As you listen, notice what troubles God most about their comfort, and how easily prosperity can quiet our compassion.",
+      "briefing_takeaway_zh": "听完这一章，最让人深思的不是富足本身，而是舒适带来的麻木。愿我们在安稳的日子里，依然保持柔软的心，关心身边人的需要，也守住公义与谦卑。",
+      "briefing_takeaway_en": "What lingers from Amos six is not simply a warning against wealth, but against comfort that turns numb. Even in peaceful seasons, may our hearts stay awake to suffering, rooted in justice, and free from quiet pride.",
+      "clarity_notes": [
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "喜爱虚浮的事",
+          "modern_phrase": "炫耀自己征服了罗底巴",
+          "bsb_phrase": "rejoice in Lo-debar",
+          "original_term": "לֹא דְבָר (Lo-debar) — literally 'nothing' (paired with קַרְנַיִם Karnaim, 'two horns')",
+          "explanation_zh": "1919年和合本将希伯来文地名按字面意译为“虚浮的事”，下半句又把“加宁”译作“角”，虽保留了词义双关，却容易让人忽略历史背景。现代译本还原了“罗底巴”与“加宁”两个真实地名，让读者看见权贵炫耀武功的事实，也更能体会先知嘲讽他们为“无物之地”和“双角”沾沾自喜的辛辣反讽。",
+          "explanation_en": "The 1919 CUV translated the Hebrew place names literally as 'empty things' (and later 'horn' for Karnaim), preserving the wordplay at the expense of geography. Modern translations restore the actual towns of Lo-debar and Karnaim, showing that Amos is mocking the leaders' military boasting while keeping the sharp pun behind their names."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "我憎恶雅各的荣华",
+          "modern_phrase": "我憎恶雅各的骄傲",
+          "bsb_phrase": "I abhor Jacob’s pride",
+          "original_term": "גְּאוֹן יַעֲקֹב (gəʾôn Yaʿăqōb) — pride / arrogance (can also mean majesty)",
+          "explanation_zh": "和合本译作“荣华”，侧重这个希伯来词偏中性的“荣耀、华美”之义，但接在“憎恶”之后容易让现代读者略感费解。现代译本译为“骄傲”，并在下半句将“宫殿”明译为防御意味更强的“城堡”，更清楚地揭示上帝厌弃的是权贵倚仗实力而生的自负。",
+          "explanation_en": "The 1919 CUV renders this term as 'splendor,' reflecting a neutral sense of the Hebrew noun that can sound puzzling right after the verb 'abhor.' Modern versions translate it as 'pride'—and pair it with 'citadels' rather than merely 'palaces'—clarifying that God rejects the leaders' arrogant reliance on their fortified strength."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "异象与伯特利的对峙",
+      "title_en": "Three Visions and Opposition at Bethel",
+      "summary_zh": "阿摩司看见蝗灾与大火两个异象，他两度为弱小的以色列祈求，耶和华都心生怜悯而免除灾祸。到了第三个准绳异象，主宣告不再饶恕，丘坛与耶罗波安王朝必遭审判。随后，伯特利的祭司亚玛谢向王控告并驱逐阿摩司，阿摩司却声明自己本是蒙召的牧人，坚定传达神对祭司及其家族和以色列必被掳的审判。",
+      "summary_en": "Amos witnesses visions of locusts and fire, and twice pleads for weak Israel; both times the LORD relents from sending disaster. In the third vision of a plumb line, however, the Lord declares He will no longer spare the nation and will judge its sanctuaries and the house of Jeroboam. When Amaziah, the priest of Bethel, accuses Amos of conspiracy and orders him back to Judah, Amos affirms his divine call from tending flocks and pronounces judgment on Amaziah and coming exile for Israel.",
+      "context_zh": "本章开启阿摩司书后半段的一系列异象（第七章至九章十节），由先知阿摩司以第一人称叙述。这也是全书中少有的历史叙事片段，记录了他在北国伯特利面临的公开冲突。",
+      "context_en": "Chapter 7 opens a series of five visions near the end of Amos (7:1-9:10), narrated in the first person by the prophet. It also contains the book's brief narrative episode, recording Amos's direct confrontation with religious authority at Bethel.",
+      "key_verse_ref": "14-15",
+      "key_verse_note_zh": "面对权贵的驱逐，阿摩司坦承自己没有先知头衔或背景，只是一个牧人兼看护桑树的人；他传讲信息完全出于上帝的选召与差遣。",
+      "key_verse_note_en": "Ordered away by a powerful priest, Amos disclaims any professional prophetic title or lineage—his boldness rests purely on the LORD calling him away from the flock to speak.",
+      "briefing_intro_zh": "欢迎来到阿摩司书第七章。这一章呈现三个震撼的异象：蝗灾、大火和准绳。前两次，阿摩司代求，上帝心生怜悯；但第三次，审判已定。随后祭司亚玛谢出面驱逐，一起听阿摩司如何坚定回应。",
+      "briefing_intro_en": "Welcome to Amos chapter seven. Here, the prophet describes three vivid visions: locusts, fire, and a plumb line. Twice Amos pleads for mercy and the Lord relents, yet the third signals accountability. Then the priest Amaziah tries to silence him. Listen to how Amos answers.",
+      "briefing_takeaway_zh": "阿摩司提醒我们，真正的先知不是靠头衔或收入，而是听从上帝的呼召。即使面对权势压力，依然忠心传讲真理，上帝也在怜悯与公义中掌管历史。",
+      "briefing_takeaway_en": "Amos reminds us that true service does not rest on status or income, but on faithfully answering God's call. Even under powerful opposition, he speaks the truth, trusting the Lord who balances mercy with justice.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "为王割菜之后，菜又发生",
+          "modern_phrase": "王室的作物已经收割，第二季作物刚开始发苗",
+          "bsb_phrase": "just after the king’s harvest, as the late spring crop was coming up",
+          "original_term": "גִּזֵּי הַמֶּלֶךְ (gizzei hammelekh) / לֶקֶשׁ (leqesh) — the king's mowing / late spring crop",
+          "explanation_zh": "和合本的「割菜」与「发生」字面较古奥，容易让人误以为只是在给王割普通蔬菜。现代译本和 BSB 清楚交代了农业背景：头季作物作为赋税归王室，灾祸发生时恰好是百姓赖以为生的第二季作物刚发芽，凸显了蝗灾的致命威胁。",
+          "explanation_en": "The 1919 CUV wording sounds as if someone were merely cutting vegetables for the king and watching them sprout again. The modern Chinese and BSB renderings clarify the agricultural setting: the first harvest went to the king as tax, so locusts striking the late spring crop threatened the people's own livelihood with starvation."
+        },
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "耶和华就后悔说",
+          "modern_phrase": "耶和华心生怜悯",
+          "bsb_phrase": "the LORD relented from this plan",
+          "original_term": "נָחַם (nacham) — to relent, be moved with compassion",
+          "explanation_zh": "现代汉语里的「后悔」通常带有「做错事后感到懊恼」的含义，容易引发神学误解。原文字根表达的是怜悯与改变计划的决定，因此现代译本译为「心生怜悯」，BSB 译为「relented」，更贴切地传达出上帝回应先知代求而暂缓审判的恩典。",
+          "explanation_en": "In contemporary Chinese, the CUV term for 'repent/regret' often implies remorse over making a mistake, which can create theological confusion. The Hebrew verb conveys compassion and turning from an intended course of judgment, making 'moved with compassion' and 'relented' much clearer representations of God responding to Amos's intercession."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "夏果异象与话语饥荒",
+      "title_en": "Summer Fruit and a Famine of Words",
+      "summary_zh": "主耶和华向阿摩司展示一篮夏天的果子，宣告以色列子民的结局已到，宫殿里的欢歌将变成哀号。先知随后斥责欺压穷人、在交易中作弊的贪婪商人，宣告大地必震动、白昼化为黑暗、节期变为丧礼。最终，神降下比缺粮缺水更可怕的饥荒，就是人们四处寻找却听不到耶和华的话，依赖偶像起誓者终将跌倒。",
+      "summary_en": "The Lord GOD shows Amos a basket of summer fruit to announce that the end has come for Israel, turning songs into wailing. He condemns greedy merchants who exploit the poor and cheat with dishonest weights, declaring that the earth will quake, daylight will turn to darkness, and feasts will turn to mourning. Finally, God foretells a famine not of bread or water, but of hearing His words, as those swearing by false gods fall never to rise again.",
+      "context_zh": "阿摩司书第八章承接第七章的异象系列，在阿摩司与祭司亚玛谢的对话冲突之后恢复对北国以色列的审判宣告。全章由阿摩司转述耶和华所赐的异象与神谕。",
+      "context_en": "Chapter 8 resumes the sequence of visions begun in chapter 7, following Amos's interruption by the priest Amaziah. Throughout the chapter, the prophet Amos relays a vision and direct oracles spoken by the Lord GOD against Israel.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "这节经文道出整章最沉重的审判：当以色列人长久抗拒先知后，神最严厉的回应并非缺乏物质，而是收回自己的话语，使人陷入听不到真道的属灵干渴。",
+      "key_verse_note_en": "This verse captures the chapter's most sobering judgment: after long silencing God's prophets, Israel faces a deeper deprivation than physical hunger—the silence of God's withdrawn word.",
+      "briefing_intro_zh": "欢迎来到阿摩司书第八章。先知看见一篮夏天的果子，象征以色列受审判的时刻已到。听读时，请留意商人如何在生意里欺压穷人，以及神预告的一场更可怕的饥荒。现在，让我们静心聆听这一章。",
+      "briefing_intro_en": "Welcome to Amos chapter eight. After confronting the priest Amaziah, the prophet sees a basket of ripe summer fruit, signaling that Israel's end has arrived. As you listen, notice how merchants exploit the poor and watch for the haunting famine God promises at the end. Let's listen together.",
+      "briefing_takeaway_zh": "真正的富裕不只是粮仓满溢，更在于随时能听见神的话。愿我们珍视今天仍能敞开心灵聆听真理的机会，并在日常往来中守住公义与诚实。",
+      "briefing_takeaway_en": "Amos reminds us that life's deepest hunger cannot be satisfied by dishonest gain, but only by God's word. May we treasure His voice while it can be heard, and practice quiet honesty with everyone around us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "收银用大戥子",
+          "modern_phrase": "用加重的砝码收银子",
+          "bsb_phrase": "increase the shekel",
+          "original_term": "שֶׁקֶל (sheqel) — shekel weight unit",
+          "explanation_zh": "1919年和合本使用的“大戥子”是指称量金银的传统小秤，现代读者往往感到陌生。当代译本改作“加重的砝码”，与BSB的“increase the shekel”呼应，清楚显明商人故意加重银砝码、在收款时克扣欺骗的诡计。",
+          "explanation_en": "The 1919 CUV term 大戥子 refers to a traditional handheld steelyard scale for weighing silver, which is unfamiliar to many modern readers. Both cmncbs (“加重的砝码”) and BSB (“increase the shekel”) clarify the original Hebrew sense: merchants tampered with the standard shekel weight to demand more silver than was fair."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "乃因不听耶和华的话",
+          "modern_phrase": "而是因为听不到耶和华的话",
+          "bsb_phrase": "a famine of hearing the words of the LORD",
+          "original_term": "רָעָב ... לִשְׁמֹעַ אֵת דִּבְרֵי יְהוָה — a famine of hearing the words of the LORD",
+          "explanation_zh": "和合本“乃因不听”在现代汉语里容易被误读为百姓故意“不服从”神；其实原意是神收回祂的启示。当代译本译作“听不到耶和华的话”，配合BSB的“a famine of hearing”，准确传达出无处寻求神话语的属灵饥荒。",
+          "explanation_en": "In modern Chinese, the 1919 CUV phrase 不听 can sound like active disobedience (“refusing to listen”). Both cmncbs (“听不到”, unable to hear) and BSB (“a famine of hearing”) faithfully capture the chilling judgment in the Hebrew text: God withdraws His prophetic word so that people can no longer find it."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "审判后的筛滤与复兴",
+      "title_en": "Inescapable Judgment and Promised Restoration",
+      "summary_zh": "先知阿摩司看见主站在祭坛旁宣告无法逃避的审判：无论是逃往阴间、高天、迦密山顶、海底还是被掳之地，有罪的以色列国都无法躲避上帝。在赞美万军之耶和华宇宙主权的颂歌之后，上帝宣告祂要像筛谷物一样在万国中筛滤以色列家，除灭心存侥幸的罪人，却不彻底毁灭雅各家。全章最后以充满盼望的复兴应许收尾，宣告大卫倒塌的棚子必被重建，被掳的百姓将返乡享有丰盛，永远扎根在自己的土地上。",
+      "summary_en": "Amos sees the Lord standing beside the altar to announce inescapable judgment: neither Sheol, heaven, Mount Carmel, the bottom of the sea, nor foreign captivity can shield the sinful kingdom from Him. After a hymn praising the universal sovereignty of the Lord God of Hosts, God declares that He will sift Israel among the nations like grain, destroying arrogant sinners without utterly wiping out the house of Jacob. The book closes with a radiant promise of restoration, as God vows to rebuild David's fallen tent, bring His people back to overflowing abundance, and firmly plant them in their own land forever.",
+      "context_zh": "这是阿摩司书的最后一章，记录了先知的最终异象与全书结语。上帝借着阿摩司向以色列百姓说话，从宣判不可逃避的审判转向应许确定的复兴。",
+      "context_en": "This is the final chapter of Amos, recording the prophet's concluding vision and the closing word of the book. Through Amos, the Lord speaks directly to Israel, moving from a stark decree of inescapable judgment to a sure promise of future restoration.",
+      "key_verse_ref": "15",
+      "key_verse_note_zh": "全书在严厉的审判宣告后以此句收尾，展现上帝管教的终极目的并非毁灭，而是让祂的子民牢牢扎根、不再被铲除的信实应许。",
+      "key_verse_note_en": "Ending the book after solemn decrees of judgment, this verse reveals that God's discipline is not His final word. His enduring promise is to plant His people securely in their own land forever.",
+      "briefing_intro_zh": "欢迎来到阿摩司书最后一章。在这一章里，先知看见主亲自站在祭坛旁，宣告没有任何地方能躲避公义的审判。请静心聆听，看看上帝在震动与筛滤之后，如何为全书留下充满盼望的结语。",
+      "briefing_intro_en": "Welcome to the final chapter of Amos. Here the prophet sees the Lord standing beside the altar, declaring that no place on earth can hide Israel from His justice. Listen closely to how God moves from shaking and sifting His people to a hopeful closing promise.",
+      "briefing_takeaway_zh": "上帝的眼目无所不在，骄傲与侥幸终究无处藏身。但祂的审判并非终点，而是筛去渣滓后的重建与扎根，带给回归的百姓永恒的安稳。",
+      "briefing_takeaway_en": "Nothing is hidden from God's sight, so pride and false security cannot protect us. Yet His judgment is never the end of the story. After the sifting comes rebuilding, abundance, and lasting security.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "连一粒也不落在地上",
+          "modern_phrase": "一粒石子也不会落在地上",
+          "bsb_phrase": "not a pebble will reach the ground",
+          "original_term": "צְרוֹר (tseror) — pebble or small stone",
+          "explanation_zh": "和合本省去了“一粒”后面的名词，容易让人误以为指的是谷粒。新译文与 BSB 准确译出了希伯来文 tseror（石子）的含义，生动呈现上帝筛滤时连一粒混杂的石子都不会放过。",
+          "explanation_en": "The 1919 CUV leaves out the noun after 'not a single one,' which can lead readers to picture kernels of grain. Both cmncbs and BSB clearly capture the Hebrew term tseror ('pebble'), sharpening the image of God sifting out every piece of unwanted debris."
+        },
+        {
+          "verse_ref": "13",
+          "verse_start": 13,
+          "cuv_phrase": "小山都必流奶",
+          "modern_phrase": "在丘岭间流淌",
+          "bsb_phrase": "with which all the hills will flow",
+          "original_term": "מוּג (mug) — to melt, soften, or flow",
+          "explanation_zh": "和合本在此添加了原文没有的“奶”字，可能受圣经其他处丰盛意象的影响。新译文与 BSB 贴合希伯来文动词 mug（融化、流淌），准确表达前一句提到的甜酒满溢群山、顺着丘陵奔流的画面。",
+          "explanation_en": "The 1919 CUV adds 'milk' here, likely echoing other biblical imagery of abundance. Both cmncbs and BSB follow the Hebrew verb mug ('melt' or 'flow'), depicting the sweet wine from the preceding line overflowing down every hill."
+        }
+      ]
+    }
+  }
+}

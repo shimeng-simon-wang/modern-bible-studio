@@ -1,0 +1,1068 @@
+{
+  "version": 2,
+  "book_id": "LEV",
+  "model": "gemini-helium",
+  "intro": {
+    "big_idea_zh": "圣洁的神以恩典赐下敬拜与生活的准则，使被救赎的子民能亲近祂、反映祂的圣洁，并在群体中学会爱神爱人。",
+    "big_idea_en": "A holy God graciously provides the way through worship and daily conduct for a redeemed people to draw near to His presence, reflect His holiness, and love Him and one another.",
+    "author_date_zh": "犹太传统与早期基督教会均认定摩西为本书作者，成书于出埃及后的旷野时期（约主前1446–1406年）；摩西曾在埃及王室接受良好教育（参徒7:20–22），完全具备撰写复杂礼仪与律法的能力。尽管部分现代学者主张本书成书于被掳巴比伦时期（主前586–539年），但这一观点难以解释为何以会堂和拉比为核心的被掳群体，会如此详尽地聚焦于圣幕与祭司制度。",
+    "author_date_en": "Both Jewish tradition and the early Christian church identify Moses as the author, writing during Israel's wilderness period after the Exodus (around 1446–1406 BC); raised in the Egyptian royal court (Acts 7:20–22), he was fully equipped to record intricate laws and rituals. Although some modern scholars date Leviticus to the Babylonian exile (586–539 BC), that view struggles to explain why an exilic community increasingly centered on synagogues and rabbis would devote such attention to the Tabernacle and priesthood.",
+    "setting_zh": "《利未记》紧接《出埃及记》的救赎叙事，场景停留在西奈山脚下。此时以色列人尚未踏上旷野漂流或进入迦南应许之地，神已与他们立约，宣告他们是自己的产业、祭司的国度和圣洁的子民（出19:5–6），并已赐下十诫，完成了会幕的建造与奉献（出35–40章）。就在荣耀临在的会幕前，神向摩西启示自己的圣洁本性，教导百姓如何合宜地敬拜并活出圣洁。",
+    "setting_en": "Leviticus continues the redemption story begun in Exodus, taking place at the foot of Mount Sinai before Israel wanders in the wilderness or enters Canaan. God has already established His covenant—calling Israel His treasured possession, kingdom of priests, and holy nation (Exod 19:5–6)—given the Ten Commandments, and dedicated the newly completed Tabernacle (Exod 35–40). From that sacred tent, God speaks to Moses about His holy character, providing instructions for worship and conduct worthy of His covenant people.",
+    "literary_guide_zh": "本书属于摩西五经中的律法书，以严谨的礼仪条例和道德训诫为主体，其间穿插少量关键叙事（第8–10章、24章），全书结构环绕第16章“赎罪日”形成对称中心。前半部教导百姓如何借着献祭、祭司与洁净礼仪亲近神，后半部教导他们在日常伦理、节期与社会公义中回应神的呼召——“你们要圣洁，因为我是圣洁的”（11:44–45；参彼前1:15–16）。阅读时不必将古老细则视为枯燥清单，而应留意每项仪式背后对神圣洁的敬畏、对罪恶的严肃以及爱邻如己（19:18）的实践，并在新约亮光中思想基督如何作为我们的大祭司与终极祭物成全这些律例。",
+    "literary_guide_en": "Part of the Pentateuch's covenant law, Leviticus weaves precise ritual regulations and ethical instructions around a few pivotal narratives (chapters 8–10 and 24), pivoting symmetrically on the Day of Atonement in chapter 16. The first half teaches Israel how to approach a holy God through sacrifice, priesthood, and purity, while the second half shows how to live out that holiness in daily ethics, festivals, and social justice—“be holy, because I am holy” (11:44–45; cf. 1 Pet 1:15–16). Rather than reading ancient rules as a dry checklist, ask what each ordinance reveals about God's purity, human need for grace, and love for neighbor (19:18), viewing the whole book in light of Christ our great High Priest and ultimate sacrifice.",
+    "why_modern_helps_zh": "1919年《和合本》文字典雅庄重，陪伴几代华人信徒扎根圣经；然而《利未记》涵盖大量古代祭祀部位、皮肤疾患、霉斑洁净与法律细分术语，历经百年词义变迁，容易让现代读者感到隔阂。将当代译本（cmncbs）与英文BSB对照阅读，能更清晰准确地呈现各类献祭的区别（如赎罪祭与赎愆祭）、礼仪洁净的界定，以及“我是耶和华”等反复出现的修辞节奏，帮助读者在敬重《和合本》经典底蕴的同时，顺畅把握全书的严谨逻辑与神学温度。",
+    "why_modern_helps_en": "The 1919 CUV carries timeless dignity and has faithfully anchored generations of Chinese believers, yet Leviticus is dense with specialized terms for sacrificial cuts, skin conditions, household mildew, and legal distinctions whose older phrasing can obscure the flow of thought. Reading the Chinese Contemporary Bible (cmncbs) alongside the Berean Standard Bible (BSB) brings fresh precision to those categories—clarifying the offerings, defining ceremonial impurity, and echoing rhythmic refrains such as “I am the LORD”—so readers can honor the CUV's legacy while clearly grasping the book's structure and warmth.",
+    "outline": [
+      {
+        "range": "1–7",
+        "title_zh": "祭祀条例：借献祭亲近神",
+        "title_en": "Offerings and Sacrifices: Drawing Near to God"
+      },
+      {
+        "range": "8–10",
+        "title_zh": "祭司就职：圣洁的中保与敬畏",
+        "title_en": "The Priesthood: Mediators of Holiness"
+      },
+      {
+        "range": "11–15",
+        "title_zh": "洁净礼仪：日常中的圣俗分别",
+        "title_en": "Purity Laws: Holiness in Daily Life"
+      },
+      {
+        "range": "16",
+        "title_zh": "赎罪日：重归和好的中心",
+        "title_en": "The Day of Atonement: Heart of Reconciliation"
+      },
+      {
+        "range": "17–25",
+        "title_zh": "圣洁法典：群体伦理与神圣节期",
+        "title_en": "The Holiness Code: Community Ethics and Sacred Time"
+      },
+      {
+        "range": "26–27",
+        "title_zh": "盟约的祝福、警戒与许愿奉献",
+        "title_en": "Covenant Blessings, Warnings, and Vows"
+      }
+    ],
+    "themes": [
+      {
+        "zh": "神的圣洁与临在：圣洁的神渴望住在百姓中间，并在看得见的礼仪中启示祂的荣耀本性。",
+        "en": "God's Holiness and Presence: A holy God desires to dwell among His people and reveals His character through tangible worship."
+      },
+      {
+        "zh": "祭司、献祭与赎罪：有罪之人无法凭己力朝见神，须借着中保与代赎的祭物才能恢复和好，预表基督的救赎。",
+        "en": "Priesthood, Sacrifice, and Atonement: Sinful people cannot approach God on their own terms, requiring mediation and substitutionary sacrifice fulfilled in Christ."
+      },
+      {
+        "zh": "分别为圣的日常：圣洁不仅关乎圣幕内的仪式，更渗透进饮食、健康、家庭与社区的每一个层面。",
+        "en": "Set-Apart Daily Life: Holiness extends beyond Tabernacle ritual into food, health, family life, and everyday conduct."
+      },
+      {
+        "zh": "爱神爱人的立约伦理：真认识神并爱神的人，必然在公义、怜悯与善待邻舍和寄居者（19:18, 33–34）中活出信仰。",
+        "en": "Covenant Love for God and Neighbor: Truly knowing and loving God bears fruit in justice, mercy, and active love for neighbors and foreigners alike (19:18, 33–34)."
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "title_zh": "献燔祭的条例",
+      "title_en": "Instructions for the Burnt Offering",
+      "summary_zh": "利未记开篇记载耶和华在会幕里呼唤摩西，向以色列人颁布献燔祭的条例。本章依序说明了献牛、献绵羊或山羊，以及献斑鸠或雏鸽三种燔祭的完整步骤，包括挑选无残疾的公牲、按手赎罪、宰杀洒血以及将祭物全烧在祭坛上。无论祭物大小，凡按规矩全然焚烧的燔祭，都是蒙耶和华悦纳的馨香火祭。",
+      "summary_en": "Leviticus opens with the LORD calling to Moses from the Tent of Meeting to give instructions for the burnt offering. The chapter outlines the exact procedures for three kinds of offerings: a bull from the herd, a sheep or goat from the flock, or a turtledove or young pigeon. In each case, the offering is fully burned on the altar as a pleasing aroma, providing atonement and acceptance before the LORD.",
+      "context_zh": "利未记承接出埃及记会幕落成之后的叙事，开启了有关献祭制度与祭司职分的教导。在这里，耶和华亲自在会幕里对摩西说话，交代以色列人应当怎样借着献祭来到他面前敬拜。",
+      "context_en": "Leviticus picks up after the Tabernacle is completed in Exodus, opening a major section that institutes Israel's sacrificial worship and priesthood. Speaking from the Tent of Meeting, the LORD instructs Moses on how the people are to present offerings before him.",
+      "key_verse_ref": "4",
+      "key_verse_note_zh": "这节经文点明了燔祭的核心意义：献祭者亲手按在祭牲头上，表明这祭物代表他自己，借此蒙神悦纳并得着赎罪。",
+      "key_verse_note_en": "This verse highlights the theological heart of the burnt offering: by laying a hand on the animal's head, the worshipper identifies with the sacrifice so it may be accepted to make atonement on their behalf.",
+      "briefing_intro_zh": "欢迎来到利未记第一章。会幕建成之后，耶和华在会幕里呼唤摩西，开始教导以色列人如何献祭。这一章详细说明燔祭的做法，无论献上公牛、绵羊山羊，还是斑鸠雏鸽，都是为了蒙神悦纳。",
+      "briefing_intro_en": "Welcome to Leviticus chapter one. Right after the Tent of Meeting is built, the Lord calls to Moses to begin giving instructions for sacrificial worship. This opening chapter focuses on the burnt offering, detailing how to present cattle, sheep or goats, or birds before the Lord.",
+      "briefing_takeaway_zh": "从公牛到斑鸠雏鸽，神接纳不同人按能力献上的祭物，看重的是那份完全摆上、蒙他悦纳的心意。带着这份体会，愿你今天也安心亲近神。",
+      "briefing_takeaway_en": "Whether someone brought a bull, a sheep or goat, or a bird, the entire burnt offering was given over to God as a pleasing aroma. God welcomes wholehearted devotion in whatever we bring to him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "你晓谕以色列人说",
+          "modern_phrase": "你把以下条例告诉以色列人",
+          "bsb_phrase": "Speak to the Israelites and tell them",
+          "original_term": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם (dabber ... v'amarta) — speak and say to them",
+          "explanation_zh": "和合本使用的“晓谕”带有古代官府或君王下诏的文言色彩，现代读者听来略显疏离。现代译本和BSB都更直接地传达了希伯来文的意思，清楚交代神请摩西把接下来的献祭条例告诉以色列人。",
+          "explanation_en": "The 1919 CUV term xiaoyu (晓谕) sounds like a formal imperial decree in classical Chinese, which can feel distant to modern readers. Both the modern Chinese version and the BSB render the Hebrew phrase straightforwardly as telling or speaking the following instructions to the Israelites."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "把肉块和头并脂油摆在坛上火的柴上",
+          "modern_phrase": "将肉块、头和脂肪都摆在祭坛燃烧的木柴上",
+          "bsb_phrase": "arrange the pieces, including the head and the fat, atop the burning wood on the altar",
+          "original_term": "עַל־הָעֵצִים אֲשֶׁר עַל־הָאֵשׁ אֲשֶׁר עַל־הַמִּזְבֵּחַ (al-ha'etsim asher al-ha'esh) — on the wood that is on the fire",
+          "explanation_zh": "和合本沿用“和……并”的旧式连词以及“坛上火的柴上”这种直译句式，读起来较为拗口，“脂油”也偏书面。现代译本与BSB改用“脂肪”和“燃烧的木柴”，让祭坛上摆放祭物的画面更加自然清楚。",
+          "explanation_en": "The 1919 CUV mixes older conjunctions and a stiffly compressed phrase (literally, on the altar's fire's wood) alongside the dated term zhiyou (脂油). The modern Chinese wording and the BSB smooth out the syntax and use natural vocabulary, making the picture of the fat and pieces placed atop the burning wood immediately clear."
+        }
+      ]
+    },
+    "2": {
+      "title_zh": "素祭与立约之盐",
+      "title_en": "The Grain Offering and Covenant Salt",
+      "summary_zh": "本章规定了向耶和华献素祭的方式，包括浇油加乳香的细面粉，以及用炉子、平底锅或煎锅制作的无酵祭物。祭司取出一部分作为象征连同所有乳香在坛上焚烧，其余作为至圣之物归亚伦及其子孙。献作火祭的素祭不可含酵或蜜，但所有祭物都要加上立约之盐，初熟的新麦穗也可烘好压碎后加上油和乳香献上。",
+      "summary_en": "This chapter sets out the instructions for grain offerings presented to the LORD, whether raw fine flour with olive oil and frankincense or unleavened bread prepared in an oven, on a griddle, or in a pan. The priest burns a memorial portion with all the frankincense on the altar as a pleasing aroma, while the remainder belongs to Aaron and his sons as a most holy offering. No grain offering burned on the altar may contain leaven or honey, every offering must be seasoned with the salt of the covenant, and firstfruits of new grain may also be brought roasted, crushed, and topped with oil and frankincense.",
+      "context_zh": "紧接第一章的燔祭条例，耶和华继续颁布献祭规矩，转向借着谷物表达感恩的素祭，并由亚伦子孙担任祭司执行献祭。",
+      "context_en": "Continuing the sacrificial instructions that began with the burnt offering in chapter 1, the LORD here outlines the regulations for the grain offering, presented through Aaron’s sons the priests.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "在所有素祭中加入“立约的盐”，提醒以色列人，这份日常的谷物礼物不仅表达感恩，也标记着他们与上帝之间持久、忠信的盟约关系。",
+      "key_verse_note_en": "Seasoning every grain offering with the salt of the covenant reminded Israel that these everyday gifts of grain expressed not just gratitude, but an enduring, faithful bond with God.",
+      "briefing_intro_zh": "欢迎来到利未记第二章。上一章谈到燔祭，这一章转向日常生活里的感恩礼物，也就是素祭。细面、橄榄油、乳香和盐，这些熟悉的食材被带到坛前，象征把一切归给上帝。让我们安静下来，一起聆听。",
+      "briefing_intro_en": "Welcome to Leviticus chapter two. After the burnt offering, God now introduces the grain offering, a gift drawn from daily food like fine flour, olive oil, and frankincense. Listen for how these ordinary staples, always seasoned with salt, become an act of gratitude and covenant loyalty before the Lord.",
+      "briefing_takeaway_zh": "素祭告诉我们，献给上帝的未必总是轰轰烈烈的牺牲。一份日常的细面、一撮立约的盐，带着诚实与感恩交在神手中，就是他悦纳的馨香之祭。",
+      "briefing_takeaway_en": "The grain offering reminds us that worship also lives in the ordinary. Even everyday gifts like flour and salt, offered with gratitude and covenant faithfulness, rise as a pleasing aroma to the Lord.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "铁鏊上做的物为素祭",
+          "modern_phrase": "用平底锅烤的素祭",
+          "bsb_phrase": "a grain offering prepared on a griddle",
+          "original_term": "מַחֲבַת (machabath) — flat baking plate or griddle",
+          "explanation_zh": "和合本保留了“铁鏊”这个较古旧的器物名称，许多现代读者难以一眼联想其用途。现代译本改用“平底锅”，与 BSB 的 griddle 相互印证，清楚呈现出将调油面团放在平底铁器上烘烤的日常做法。",
+          "explanation_en": "The 1919 CUV uses the archaic term for an iron griddle (“铁鏊”), which is unfamiliar to many modern readers. Both cmncbs and BSB clarify this as a flat griddle used for preparing unleavened dough mixed with oil."
+        },
+        {
+          "verse_ref": "14",
+          "verse_start": 14,
+          "cuv_phrase": "烘了的禾穗子，就是轧了的新穗子",
+          "modern_phrase": "烘好后压碎的新麦穗",
+          "bsb_phrase": "crushed heads of new grain roasted on the fire",
+          "original_term": "אָבִיב קָלוּי בָּאֵשׁ גֶּרֶשׂ כַּרְמֶל (aviv qalui ba'esh geres karmel) — fire-roasted, coarsely crushed fresh ears of grain",
+          "explanation_zh": "和合本使用“禾穗子”和“轧了的”这类较古老的表达，读来略显拗口。现代译本译作“烘好后压碎的新麦穗”，配合 BSB 的具体描绘，让初熟谷物经火烘烤再压碎的预备过程一目了然。",
+          "explanation_en": "The 1919 CUV uses older agricultural wording (“禾穗子” and “轧了的”) that can feel stiff to contemporary readers. Reading cmncbs alongside BSB vividly clarifies the preparation: fresh heads of new grain roasted on the fire and then crushed."
+        }
+      ]
+    },
+    "3": {
+      "title_zh": "献平安祭的条例",
+      "title_en": "Regulations for the Peace Offering",
+      "summary_zh": "本章规定了用牛、绵羊或山羊献平安祭的礼仪。无论公母，祭牲都必须毫无残疾；献祭者按手在祭牲头上并在会幕前宰杀，祭司把血洒在祭坛四周，再将包裹内脏和肾脏的脂肪、肝叶，以及羊的整条肥尾巴放在祭坛上焚烧，作为蒙耶和华悦纳的馨香火祭。最后经文重申一切脂肪都属于耶和华，以色列人无论住在哪里，都永远不可吃脂肪和血。",
+      "summary_en": "This chapter sets out instructions for presenting a peace offering from cattle, sheep, or goats. Worshipers must bring a male or female animal without blemish, lay a hand on its head, and slaughter it at the Tent of Meeting while Aaron’s sons splatter its blood on all sides of the altar. The richest fat portions, the kidneys, the lobe of the liver, and a lamb’s entire fat tail are burned as a pleasing aroma, concluding with a permanent rule that all fat belongs to the LORD and neither fat nor blood may be eaten.",
+      "context_zh": "本章位于利未记开篇的献祭律例中，紧随经文提及的燔祭条例，阐述名为平安祭（希伯来语 shelem，与象征和谐完整的 shalom 同源）的敬拜方式。这些命令是以第二人称复数颁布给以色列全体的永久律例。",
+      "context_en": "Placed among the opening sacrificial laws of Leviticus and paired directly with the burnt offering mentioned in verse 5, this chapter outlines the peace offering (Hebrew shelem, related to shalom, signifying wholeness and harmonious fellowship). The closing statute addresses the Israelites directly as a lasting command across all their generations.",
+      "key_verse_ref": "16-17",
+      "key_verse_note_zh": "这两节总结了整章的核心原则：祭坛上焚烧的所有脂肪都归耶和华所有，不可吃脂肪与血的定例无论身处何处都要世世代代谨守。",
+      "key_verse_note_en": "These closing verses anchor the whole chapter: every portion of fat burned on the altar belongs exclusively to the LORD, and abstaining from fat and blood stands as a permanent statute wherever God’s people live.",
+      "briefing_intro_zh": "欢迎收听利未记第三章。本章讲述平安祭的条例。平安一词与和谐完整同源，象征与神同享团契。无论献牛、羊还是山羊，都要把最肥美的部分献上给神。请安静聆听。",
+      "briefing_intro_en": "Welcome to Leviticus chapter three. Here we hear instructions for the peace offering, whose Hebrew name echoes shalom, meaning wholeness and harmonious fellowship. Whether bringing cattle, a lamb, or a goat, worshipers honor God by offering the richest parts on the altar. Let us listen together.",
+      "briefing_takeaway_zh": "平安祭烧在燔祭上，提醒我们与神的团契建立在赎罪之后。所有脂肪都归给神，无论住在哪里，我们都当敬重并归荣耀于他。",
+      "briefing_takeaway_en": "Burning the peace offering atop the burnt offering reminds us that joyful fellowship with God follows atonement. Setting aside the fat and blood invites us to honor what belongs to God, wherever we live.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "肝上的网子",
+          "modern_phrase": "肝叶",
+          "bsb_phrase": "the lobe of the liver",
+          "original_term": "יֹתֶרֶת עַל־הַכָּבֵד (yoteret al-hakaved) — lobe of the liver",
+          "explanation_zh": "1919年和合本按当时译法将这一解剖部位译为“肝上的网子”，现代读者容易误解为某种网膜。2022年现代中文译本与BSB均译为“肝叶”，准确传达了希伯来语原文所指的肝脏部位，使献祭步骤更清晰易懂。",
+          "explanation_en": "The 1919 CUV rendered this anatomical term as a 'net on the liver' (肝上的网子), which can puzzle modern readers. Both the 2022 Chinese translation (肝叶) and the BSB accurately render it as the lobe of the liver, making the sacrificial instruction immediately clear."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "在你们一切的住处，脂油和血都不可吃",
+          "modern_phrase": "你们无论住在哪里，都不可吃脂肪和血",
+          "bsb_phrase": "wherever you live: You must not eat any fat or any blood",
+          "original_term": "בְּכֹל מוֹשְׁבֹתֵיכֶם (bekol moshvoteichem) & חֵלֶב (chelev) — wherever you live; fat",
+          "explanation_zh": "1919年和合本使用较古朴的“在你们一切的住处”和现今少用的“脂油”，语气偏书面。现代中文译本改为“无论住在哪里”和“脂肪”，与BSB的清晰表达一致，直接阐明这项永久律例普遍适用且涵盖所有脂肪。",
+          "explanation_en": "The 1919 CUV uses slightly formal phrasing ('in all your dwellings') and the dated term 脂油 for fat. Modern Chinese ('wherever you live' and 脂肪) and the BSB translate the Hebrew naturally, making clear that this permanent rule applies everywhere and covers all fat."
+        }
+      ]
+    },
+    "4": {
+      "title_zh": "无心之过的赎罪祭",
+      "title_en": "Offerings for Unintentional Sins",
+      "summary_zh": "耶和华向摩西颁布赎罪祭的条例，专门处理人无意中触犯上帝诫命的情况。本章按责任大小列出四类献祭规定：大祭司和以色列全体会众须献公牛犊，血要带进会幕内并把其余部分搬到营外焚烧；首领须献公山羊，平民则可献母山羊或母绵羊，血抹在院内燔祭坛的四角上。无论是谁，一旦察觉所犯的罪并照章献祭，祭司就为他赎罪，他必蒙赦免。",
+      "summary_en": "The LORD gives Moses regulations for the sin offering to address unintentional violations of God’s commandments. The chapter sets out graded offerings reflecting responsibility: the anointed priest and the entire congregation must each bring a young bull whose blood is brought inside the Tent of Meeting and whose remainder is burned outside the camp, whereas a leader brings a male goat and a common person brings a female goat or lamb with blood applied to the altar of burnt offering. Once a sin is recognized and brought as prescribed, the priest makes atonement and forgiveness is granted.",
+      "context_zh": "本章位于利未记前段关于献祭条例的教导中，由耶和华亲自向摩西说话，吩咐他把赎罪祭的条例传达给以色列人。",
+      "context_en": "This chapter stands in the opening section of Leviticus detailing Israel’s sacrificial laws, where the LORD speaks directly to Moses with instructions to pass on to the Israelites.",
+      "key_verse_ref": "20",
+      "key_verse_note_zh": "这句话在本章反复出现（见第20、26、31、35节），点明赎罪祭的核心目的：不是冷冰冰的仪式，而是上帝为蒙赦免所设立的途径。",
+      "key_verse_note_en": "This refrain echoes through the chapter (vv. 20, 26, 31, 35), showing the heart of the sin offering: atonement is not mere ritual, but God’s appointed path to forgiveness.",
+      "briefing_intro_zh": "欢迎来到利未记第四章。在这一章里，耶和华向摩西颁布了赎罪祭的条例，专门用来处理无意中触犯诫命的罪。请留意从大祭司、全会众到首领和平民，祭物有什么不同。让我们一起来听。",
+      "briefing_intro_en": "Welcome to Leviticus chapter four. Here, the Lord gives Moses instructions for the sin offering, covering sins committed unintentionally. As you listen, notice how the required offering changes for the anointed priest, the whole congregation, a leader, and a common person. Let us listen together.",
+      "briefing_takeaway_zh": "这一章提醒我们：责任越大，代价越重；而无论谁无意犯了罪，只要察觉并寻求赎罪，就必蒙赦免。愿你今天安然领受这份怜悯。",
+      "briefing_takeaway_en": "Notice how greater responsibility calls for a greater offering, yet forgiveness is held out to everyone alike. Whenever an unintentional sin comes to light, God provides a clear way for atonement and restoration.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "使百姓陷在罪里",
+          "modern_phrase": "祸及众民",
+          "bsb_phrase": "bringing guilt on the people",
+          "original_term": "לְאַשְׁמַת הָעָם (le'ashmat ha'am) — bringing guilt upon the people",
+          "explanation_zh": "1919年和合本直译作“使百姓陷在罪里”，现代读者容易误以为祭司诱使百姓一起去犯罪。现代中文译本译作“祸及众民”，结合BSB的“bringing guilt on the people”，更准确地传达出原文的意思：因大祭司代表全体以色列人，他的罪会使整个群体共同承担罪责。",
+          "explanation_en": "While the 1919 CUV wording can sound to modern ears as though the priest actively led others to commit sin, the modern Chinese rendering and the BSB clarify the Hebrew idea of corporate culpability: because the high priest represents the nation, his sin brings shared guilt upon the people."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "两个腰子和腰子上的脂油，就是靠腰两旁的脂油，与肝上的网子",
+          "modern_phrase": "两个肾脏和肾脏上靠近腰部的脂肪以及肝叶",
+          "bsb_phrase": "both kidneys with the fat on them near the loins, and the lobe of the liver",
+          "original_term": "כְּלָיֹת / יֹתֶרֶת (kelayot / yoteret) — kidneys and the lobe of the liver",
+          "explanation_zh": "1919年和合本使用“腰子”“脂油”“肝上的网子”等早年较书面或通俗的解剖词汇，今天的读者容易摸不着头脑。现代中文译本与BSB对照使用“肾脏”“脂肪”“肝叶”，忠实而清晰地还原了祭牲中被取出焚烧的具体部位。",
+          "explanation_en": "The 1919 CUV preserves older terms for anatomical parts that sound dated or obscure to contemporary Chinese readers, such as literally rendering the liver lobe as a net on the liver. The modern Chinese wording and BSB clearly identify the kidneys, surrounding fat, and lobe of the liver."
+        }
+      ]
+    },
+    "5": {
+      "title_zh": "认罪、赦免与赔偿",
+      "title_en": "Confession, Graded Offerings, and Restitution",
+      "summary_zh": "本章先列举四种需要认罪并献赎罪祭的具体情形，包括拒绝当庭作证、接触不洁净之物以及草率起誓。随后神按各人的经济能力设立分级条例，让献不起羊或飞鸟的穷人也能献细面粉获得同样的赦免。第十四节起转入赎过祭的条例，规定无意中冒犯圣物者除了献上公绵羊或等值银子外，还须赔偿损失并加赔五分之一。",
+      "summary_en": "This chapter begins with four specific offenses requiring confession and a sin offering, including withholding testimony, contacting uncleanness, and making rash oaths. It then establishes tiered provisions based on financial ability so that even those who cannot afford a lamb or two birds can bring fine flour and receive the same forgiveness. Starting at verse 14, the law introduces the guilt offering, requiring a ram or equivalent silver—plus full restitution and an added fifth—for unintentional offenses against the LORD's holy things.",
+      "context_zh": "利未记第五章延续耶和华在西奈山向摩西颁布祭祀条例的教导，承接第四章关于赎罪祭的规定，并在第十四节以新的“耶和华对摩西说”开启赎过祭的段落。",
+      "context_en": "Leviticus 5 continues the LORD's instructions to Moses concerning the sacrificial system, extending the sin offering rules from chapter 4 before opening a new speech to Moses in verse 14 on the guilt offering.",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "即便是最贫穷、只能献细面粉的人，在祭司代为赎罪后同样蒙神赦免；赦免的标准取决于真诚认罪，而非供物的昂贵程度。",
+      "key_verse_note_en": "Even the poorest worshiper bringing only fine flour receives the exact same promise of atonement and forgiveness; reconciliation with God depends on genuine confession, not the monetary value of the offering.",
+      "briefing_intro_zh": "欢迎来到利未记第五章。这一章继续讲解赎罪祭，并引入赎过祭的条例。你将会听见四种需要认罪的具体情况，也会看到神体恤穷人的恩典安排，以及冒犯圣物后诚实赔偿的原则。请安静倾听。",
+      "briefing_intro_en": "Welcome to Leviticus chapter five. Here the instructions continue from the sin offering to the guilt offering. Listen for four specific situations that call for honest confession, God's thoughtful provisions for the poor, and the requirement to make full restitution when something holy is harmed. Let's listen together.",
+      "briefing_takeaway_zh": "这一章提醒我们，神既看重公义与诚实赔偿，也绝不因人的贫穷而关上赦免之门。哪怕只是简单的细面粉，只要真诚认罪，就能蒙神赦免。",
+      "briefing_takeaway_en": "This chapter reminds us that God cares deeply about honest confession and fair restitution, yet never prices anyone out of grace. Even a humble offering of flour brings full atonement and forgiveness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "听见发誓的声音，他本是见证",
+          "modern_phrase": "如果有人当庭作证，却不肯把自己所知所见的说出来",
+          "bsb_phrase": "failing to testify when he hears a public charge about something he has witnessed",
+          "original_term": "קוֹל אָלָה (qol alah) — voice of a public oath or judicial adjuration",
+          "explanation_zh": "1919年和合本直译为“听见发誓的声音”，现代读者容易误以为是偶然听见别人赌咒或私下起誓。新译本与BSB清楚呈现出这里是指法庭公开宣誓传唤证人的处境，拒绝作证就是妨碍公义。",
+          "explanation_en": "The 1919 CUV translates the Hebrew literally as hearing 'the voice of an oath,' which can sound to modern readers like overhearing someone swear privately. Both cmncbs and BSB clarify that this refers to a formal public summons to testify in court, where staying silent actively obstructs justice."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "他的力量若不够献两只斑鸠或是两只雏鸽",
+          "modern_phrase": "他若献不起两只斑鸠或雏鸽",
+          "bsb_phrase": "if he cannot afford two turtledoves or two young pigeons",
+          "original_term": "תַּגִּיעַ יָדוֹ (taggia yado) — idiom literally meaning 'his hand reaches,' i.e., having sufficient financial means",
+          "explanation_zh": "和合本沿用古汉语直译“力量若不够”，容易让人联想到体力不足而非经济拮据。现代译文“献不起”与BSB的“cannot afford”准确传达了希伯来成语的原意，彰显律法对贫穷者的体恤。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'if his strength is not enough,' which modern readers may take to mean physical weakness rather than poverty. Modern phrasing ('cannot afford') faithfully captures the original idiom about financial means and highlights the law's compassion for the poor."
+        }
+      ]
+    },
+    "6": {
+      "title_zh": "赔偿与祭司献祭条例",
+      "title_en": "Restitution and Priestly Offering Laws",
+      "summary_zh": "本章先完成赎过祭的规定：凡欺骗、抢掠或起假誓损害同胞的人，就是失信于耶和华，必须如数归还并加赔五分之一，再献公绵羊赎罪。随后，耶和华向摩西颁布祭司执行燔祭、素祭与赎罪祭的具体条例，要求祭坛上的火不可熄灭，祭司必须身着合宜衣物处理灰烬与血迹。条例也规定了祭司享用部分祭物的权利，以及受膏素祭或血入圣所的赎罪祭必须全部焚烧的界线。",
+      "summary_en": "This chapter closes the instructions on the guilt offering: anyone who deceives, extorts, or swears falsely against a neighbor acts unfaithfully toward the LORD and must repay the loss in full plus a fifth before presenting a ram for atonement. God then gives Moses detailed instructions for the priests concerning the burnt, grain, and sin offerings, emphasizing that the altar fire must never go out and specifying how ashes, garments, and cooking vessels are to be handled. It also defines which portions priests may eat in the holy courtyard and when an offering must be burned completely.",
+      "context_zh": "利未记前半部分（1至7章）记录耶和华向摩西颁布的各种献祭律例。本章从一般民众与祭司共遵的赎过祭（1至7节），过渡到专门指示亚伦及其子孙如何主持祭祀的新段落（8节起）。",
+      "context_en": "In the opening section of Leviticus (chapters 1–7), the LORD speaks to Moses to establish Israel's sacrificial system. Chapter 6 concludes the guilt offering laws for the community (vv. 1–7) before shifting to instructions specifically for Aaron and his sons as officiating priests (vv. 8–30).",
+      "key_verse_ref": "13",
+      "key_verse_note_zh": "坛上不可熄灭的火，象征神同在的临格与持续不断、随时可亲近的敬拜与赎罪渠道。",
+      "key_verse_note_en": "The fire that must never go out symbolizes continual devotion to God and an always-open way for His people to draw near through sacrifice.",
+      "briefing_intro_zh": "欢迎来到利未记第六章。神在这里提醒我们，伤害邻舍其实就是失信于神，悔改必须配上实际的赔偿。接着，经文转向祭司的事奉条例，你会听见那团永不熄灭的祭坛之火。现在让我们一起聆听。",
+      "briefing_intro_en": "Welcome to Leviticus chapter 6. Here God reminds us that wronging a neighbor is also an act of unfaithfulness to Him, so forgiveness walks hand in hand with restitution. Then the focus shifts to the priests, centered on an altar fire that must never go out. Let us listen closely.",
+      "briefing_takeaway_zh": "神看重我们与祂的关系，也看重我们如何对待身边的人。愿你今天的生命如同祭坛上不灭的火，在诚实与敬虔中，持续向神敞开。",
+      "briefing_takeaway_en": "God cares deeply about how we treat one another, not just what happens at the altar. May your life stay lit like that steady fire—faithful, honest, and continually open to His grace.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2-3",
+          "verse_start": 2,
+          "cuv_phrase": "干犯耶和华",
+          "modern_phrase": "失信于耶和华",
+          "bsb_phrase": "acts unfaithfully against the LORD",
+          "original_term": "מָעַל (ma'al) — breach of trust, unfaithfulness",
+          "explanation_zh": "和合本的「干犯耶和华」表达庄重，但意思较为宽泛；原文字根指背弃契约或辜负信任。现代译本的「失信于耶和华」与英文「acts unfaithfully」更精准地揭示出：欺骗同胞在本质上就是背叛了与神立约的信实关系。",
+          "explanation_en": "While the 1919 CUV phrasing respectfully conveys offending the LORD, it sounds somewhat general. Modern renderings clarify the Hebrew idea of a breach of trust, showing that defrauding a neighbor is fundamentally a violation of covenant faithfulness to God."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "在铁鏊上",
+          "modern_phrase": "用煎锅",
+          "bsb_phrase": "on a griddle",
+          "original_term": "מַחֲבַת (machavat) — flat baking pan or griddle",
+          "explanation_zh": "「铁鏊」是古汉语中对平底烙饼器具的称呼，现代读者往往感到陌生。当代中文译本用「煎锅」配合英文「griddle」，让人立刻联想到日常烤饼的平底锅具，使祭司献素祭的画面清晰具体。",
+          "explanation_en": "The 1919 CUV uses an archaic term for a flat metal baking plate that few modern Chinese readers recognize. Rendering it as a frying pan or griddle immediately brings the everyday cooking utensil to mind, making the priestly preparation vivid and concrete."
+        }
+      ]
+    },
+    "7": {
+      "title_zh": "赎过祭与平安祭条例",
+      "title_en": "Laws for Guilt and Peace Offerings",
+      "summary_zh": "本章继续阐明以色列人献祭的细则，先规定了赎过祭的献祭方式，以及赎过祭、赎罪祭、燔祭和素祭中归给祭司的份。接着详细说明平安祭的条例，区分感恩祭、还愿祭和自愿祭的食用期限，并重申严禁食用动物的脂肪和血。最后明确平安祭中摇祭的胸肉和举祭的右腿永远归给祭司，并总结了耶和华在西奈山吩咐的六种献祭条例。",
+      "summary_en": "This chapter continues the instructions for Israel's sacrifices, detailing the guilt offering and specifying which portions of the guilt, sin, burnt, and grain offerings belong to the priests. It then outlines the peace offering, setting strict time limits for eating thanksgiving, vow, and freewill offerings while forbidding the consumption of animal fat and blood. Finally, it establishes the wave breast and right thigh as the priests' permanent share and concludes the entire set of six sacrificial laws given at Mount Sinai.",
+      "context_zh": "本章处于利未记开头关于献祭条例（第1至7章）的收尾部分。耶和华在西奈山继续对摩西说话，并指示他向以色列人和祭司阐明献祭与分肉的细则。",
+      "context_en": "This chapter closes Leviticus's opening section on sacrificial regulations (chapters 1–7). At Mount Sinai, the LORD continues speaking to Moses, instructing him to convey these rules for offerings and priestly portions to the Israelites.",
+      "key_verse_ref": "37-38",
+      "key_verse_note_zh": "这两节为利未记第1至7章的献祭律法画上句号，汇总了在西奈山领受的六大祭礼，显明敬拜与祭司事奉都源于耶和华的吩咐。",
+      "key_verse_note_en": "These closing verses wrap up the sacrificial code of Leviticus 1–7, summarizing all six offerings and grounding Israel's worship and priesthood in the LORD's command at Mount Sinai.",
+      "briefing_intro_zh": "欢迎收听利未记第七章。这一章为前面几章的献祭条例画上句号，重点讲到赎过祭、平安祭的吃法，以及祭司在献祭中当得的份。读的时候，不妨留意神如何既看重敬拜的圣洁，也贴心地顾念事奉之人的需要。",
+      "briefing_intro_en": "Welcome to Leviticus chapter seven. This chapter wraps up the sacrificial laws from the opening chapters, covering the guilt offering, the peace offering, and the portions set aside for the priests. As you listen, notice how God cares deeply about both holiness in worship and provision for those who serve.",
+      "briefing_takeaway_zh": "在细密的条例背后，神其实在建立一种既有敬畏、也有感恩共享的关系。愿我们今天也带着洁净的心，欢喜回应神的恩典，并在群体中彼此供应。",
+      "briefing_takeaway_en": "Beneath these detailed regulations, God is shaping a community marked by reverence, gratitude, and shared tables. May we respond to his grace today with pure hearts and generous care for one another.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "赎愆祭",
+          "modern_phrase": "赎过祭",
+          "bsb_phrase": "guilt offering",
+          "original_term": "אָשָׁם (asham) — guilt or reparation offering",
+          "explanation_zh": "1919年和合本沿用古字“愆”，现代读者容易感到生疏。2022年译本改译为“赎过祭”，与BSB的“guilt offering”相呼应，更直接地表达出这一祭礼是为人犯下的过错与亏欠所献的赔补之祭。",
+          "explanation_en": "The 1919 CUV uses the archaic literary character 愆 (qiān), which is unfamiliar to many modern readers. The 2022 rendering 赎过祭 echoes the BSB's \"guilt offering,\" making clear right away that this sacrifice addresses guilt and wrongdoing requiring reparation."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "煎盘中做的，并铁鏊上做的",
+          "modern_phrase": "用平底锅或煎锅做的",
+          "bsb_phrase": "cooked in a pan or on a griddle",
+          "original_term": "מַרְחֶשֶׁת (marcheshet) & מַחֲבַת (machavat) — pan and griddle",
+          "explanation_zh": "和合本中的“铁鏊”是极少见的古旧器物名称，常令现代读者不知所指。现代译本改用日常词汇“平底锅或煎锅”，配合BSB的“a pan or on a griddle”，让人一眼就能想象出当时烘烤素祭所用的厨具。",
+          "explanation_en": "The CUV term 铁鏊 (tiě ào) is a rare, archaic word for a baking plate that leaves many contemporary readers guessing. Translating the two utensils as \"flat pan or frying pan\" alongside the BSB's \"pan or on a griddle\" immediately pictures the everyday cookware used for grain offerings."
+        }
+      ]
+    },
+    "8": {
+      "title_zh": "祭司受膏与授职礼",
+      "title_en": "Ordination of Aaron and His Sons",
+      "summary_zh": "摩西遵照耶和华的吩咐，把全体会众招聚到会幕门口，正式为亚伦和他的儿子们举行授圣职礼。他先用水洗净他们，给亚伦穿上圣衣、戴上胸牌与圣冠，再用膏油膏抹圣幕、祭坛和亚伦，随后依次献上赎罪祭公牛、燔祭公绵羊和授圣职公绵羊，并将血和膏油洒在他们与衣服上使之圣洁。最后，摩西吩咐亚伦父子在会幕门口吃祭肉与无酵饼，并日夜留守七天以完成授圣职礼，他们都一一遵行。",
+      "summary_en": "Following the Lord's instructions, Moses gathers the whole congregation at the entrance to the Tent of Meeting to formally ordain Aaron and his sons as priests. He washes them, dresses Aaron in the sacred garments with the breastpiece and holy diadem, anoints the tabernacle, altar, and Aaron with oil, and offers the sin offering bull, burnt offering ram, and ordination ram, finally sprinkling oil and blood on the priests and their garments. Moses then instructs Aaron and his sons to eat the boiled meat and bread and remain at the entrance day and night for seven days to complete their ordination, and they obey everything commanded.",
+      "context_zh": "利未记前七章交代了各类献祭的条例，本章转入记述，耶和华向摩西说话，命他当众执行此前颁布的祭司就职礼仪。摩西不仅口头传话，更亲自示范每一步仪式，带领亚伦父子按规矩进入圣职。",
+      "context_en": "After detailing the laws for the offerings in the earlier chapters of Leviticus, the book shifts here to narrative as the Lord speaks to Moses and commands him to carry out the priestly ordination before the whole assembly. Moses personally enacts every step of the ceremony so Aaron and his sons see exactly how to serve in holiness.",
+      "key_verse_ref": "36",
+      "key_verse_note_zh": "本章多次强调摩西“都遵照耶和华的吩咐”（第9、13、17、21、29、35节），第36节以亚伦父子的全面顺服作为全章的收尾，说明受膏与事奉的核心在于忠实遵行神的命令。",
+      "key_verse_note_en": "Echoing the chapter's repeated refrain that everything was done just as the Lord commanded (vv. 9, 13, 17, 21, 29, 35), verse 36 closes the ceremony by highlighting Aaron and his sons' complete obedience.",
+      "briefing_intro_zh": "利未记第八章带我们来到会幕门口，见证祭司正式就职的庄严典礼。耶和华吩咐摩西为亚伦父子洗净、穿戴圣衣、膏立并献祭。聆听时，请留意那句反复出现的主题：这一切都遵照耶和华的吩咐。",
+      "briefing_intro_en": "Leviticus chapter eight brings us to the entrance of the Tent of Meeting for a solemn ceremony: the ordination of Aaron and his sons. As Moses washes, clothes, anoints, and offers sacrifices for them, listen for the chapter's steady refrain, everything is done just as the Lord commanded.",
+      "briefing_takeaway_zh": "亚伦父子在会幕门口守了七天，完整遵行了主的吩咐。真正的服侍不是凭自己的想法，而是带着洁净的心，一步步顺服神的话语。",
+      "briefing_takeaway_en": "Aaron and his sons stayed at the Tent of Meeting for seven days, obeying every instruction. Faithful service begins with being cleansed by God and faithfully following what he has spoken.",
+      "clarity_notes": [
+        {
+          "verse_ref": "15",
+          "verse_start": 15,
+          "cuv_phrase": "坛就洁净了",
+          "modern_phrase": "为祭坛赎罪",
+          "bsb_phrase": "so that atonement could be made on it",
+          "original_term": "לְכַפֵּר עָלָיו (lekapper alav) — to make atonement on it",
+          "explanation_zh": "和合本在此重复了前面的“洁净”，而原文使用的是专门表达“赎罪”（kaphar）的动词，与前面的洁净、成圣各不相同。现代译本和BSB清晰还原了这一神学层次：祭坛先被血洁净、分别为圣，好作为赎罪之用。",
+          "explanation_en": "The 1919 CUV repeats the word for cleansing here, smoothing over a distinct Hebrew verb meaning to make atonement (kaphar). Both cmncbs and BSB preserve this nuance, showing that the altar was purified and consecrated specifically so atonement could be made on it."
+        },
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "肝上的网子",
+          "modern_phrase": "肝叶",
+          "bsb_phrase": "the lobe of the liver",
+          "original_term": "יֹתֶרֶת הַכָּבֵד (yoteret hakkaved) — lobe or appendage of the liver",
+          "explanation_zh": "和合本译作“肝上的网子”，字面虽古朴，但现代读者容易误解为某种膜状物；现代译本与BSB改用清晰的解剖学用语“肝叶”，准确传达出希伯来原文所指被献上焚烧的肝脏部位。",
+          "explanation_en": "While the 1919 CUV renders this Hebrew anatomical phrase literally as a 'net on the liver,' that wording can puzzle modern readers. Both cmncbs and BSB adopt the clear, accurate term 'lobe of the liver,' reflecting the exact portion offered on the altar."
+        }
+      ]
+    },
+    "9": {
+      "title_zh": "亚伦献祭与神火降临",
+      "title_en": "Aaron Begins His Ministry and Fire Falls",
+      "summary_zh": "祭司就职七天之后的第八天，摩西召来亚伦父子和以色列众长老，吩咐他们预备各样祭物。亚伦先为自己献上赎罪祭和燔祭，再为全体以色列人献上赎罪祭、燔祭、素祭和平安祭。献祭完毕，摩西和亚伦为民众祝福，耶和华的荣耀向众人显现，并降火烧尽祭坛上的祭物，百姓见状欢呼俯伏。",
+      "summary_en": "On the eighth day following the priests' seven-day period of preparation, Moses summons Aaron, his sons, and the elders of Israel to prepare offerings for both the priests and the people. Aaron first offers a sin offering and burnt offering for himself before presenting the people's sin, burnt, grain, and peace offerings. After Moses and Aaron bless the assembly, the glory of the LORD appears and fire consumes the offerings on the altar, prompting the people to shout for joy and fall facedown.",
+      "context_zh": "本章紧接上一章七天祭司就职的预备期，进入祭司正式在会幕事奉的第一天。主要由摩西向亚伦和以色列会众传达耶和华的指示，并记录亚伦与儿子们首度执行献祭仪式。",
+      "context_en": "Following the seven-day period of probation and ordination in chapter 8, this chapter marks the first day of active priestly ministry at the Tent of Meeting. Moses speaks to direct Aaron and the Israelite assembly according to the LORD's commands.",
+      "key_verse_ref": "23-24",
+      "key_verse_note_zh": "这两节是本章的高潮：摩西和亚伦走出会幕祝福百姓后，耶和华的荣耀显现，神火烧尽祭坛上的祭物，印证神接纳了所献的祭、赎罪之工和祭司职分。",
+      "key_verse_note_en": "These verses form the climax of the chapter: after Moses and Aaron bless the assembly, God's glory appears and fire consumes the offerings, confirming that the LORD accepted the atonement, the sacrifices, and the priesthood.",
+      "briefing_intro_zh": "欢迎来到利未记第九章。七天的就职礼刚刚结束，到了第八天，亚伦正式作为大祭司站到祭坛前，第一次为自己和全体以色列人献祭。今天你会看到，敬拜不只是繁琐的仪式，更是人与神相遇的时刻。",
+      "briefing_intro_en": "Welcome to Leviticus chapter nine. After seven days of preparation, the eighth day has finally arrived. Aaron steps up to the altar to offer his first sacrifices, both for himself and for the whole nation. Listen closely for how careful obedience leads to a breathtaking encounter with God's glory.",
+      "briefing_takeaway_zh": "当火从耶和华面前降下，民众欢呼俯伏。这一切说明神接纳了献祭，也亲自向他们显现。愿我们今天也带着敬畏与喜乐亲近祂。",
+      "briefing_takeaway_en": "When fire falls from the presence of the LORD, the people shout for joy and fall facedown. God accepted their offerings and drew near to them. May we approach him today with that same reverence and gladness.",
+      "clarity_notes": [
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "抹在坛的四角上",
+          "modern_phrase": "抹在祭坛凸起的四角上",
+          "bsb_phrase": "applied it to the horns of the altar",
+          "original_term": "קַרְנֹת הַמִּזְבֵּחַ (qarnot ha-mizbe'ach) — the horns of the altar",
+          "explanation_zh": "1919年和合本译作“坛的四角”，现代读者容易误以为只是祭坛普通的四个方角。当代译本与BSB忠实呈现了原文“角状突起”的意象，让献血礼仪的画面更准确清晰。",
+          "explanation_en": "The 1919 CUV wording can sound like four ordinary flat corners of the altar. Both cmncbs and BSB reflect the Hebrew imagery of protruding horn-shaped projections, making the ritual action much clearer to modern readers."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "脂油和腰子，并肝上取的网子",
+          "modern_phrase": "脂肪、肾脏和肝叶",
+          "bsb_phrase": "the fat, the kidneys, and the lobe of the liver",
+          "original_term": "כְּלָיוֹת (kelayot) — kidneys; יֹתֶרֶת עַל־הַכָּבֵד (yoteret al-hakaved) — lobe/appendage on the liver",
+          "explanation_zh": "1919年和合本沿用旧称“脂油”、“腰子”以及字面较晦涩的“肝上取的网子”，今人难以直接理解。现代中文译本与BSB改用准确的解剖学词汇“脂肪、肾脏和肝叶”，忠实还原了原文所指的祭牲部位。",
+          "explanation_en": "The 1919 CUV uses archaic terms for fat and kidneys along with the opaque phrase literally meaning 'the net taken from the liver.' The modern Chinese and BSB renderings clarify the Hebrew anatomical terms precisely as the fat, the kidneys, and the lobe of the liver."
+        }
+      ]
+    },
+    "10": {
+      "title_zh": "凡火之灾与祭司圣职",
+      "title_en": "Unauthorized Fire and Priestly Holiness",
+      "summary_zh": "亚伦的儿子拿答和亚比户违背耶和华的吩咐献上凡火，被耶和华面前出来的火吞噬而死，摩西随即为亚伦和剩下的儿子规定了禁止公开哀悼、不可离岗以及进会幕前禁酒的严肃律例，以区分圣洁与世俗并教导以色列人。在随后的赎罪祭事宜中，摩西发现公山羊已被焚烧未吃而发怒，但亚伦坦承在遭遇如此灾祸之日难以悦纳地吃这祭肉，摩西听后感到满意。",
+      "summary_en": "Aaron’s sons Nadab and Abihu offer unauthorized fire contrary to the LORD’s command and are consumed by fire from His presence, prompting Moses to restrict Aaron and his surviving sons from mourning rituals and leaving the Tent of Meeting while the LORD forbids priests from drinking wine before entering so they can teach and distinguish holy from common. Later, Moses grows angry when he finds the sin offering goat burned rather than eaten in the holy place, yet he is satisfied when Aaron explains that eating it after such a tragedy would not have been acceptable to the LORD.",
+      "context_zh": "本章紧接上一章会幕献祭刚被上帝以火悦纳的高潮时刻，气氛骤然转为对圣洁敬拜的严厉警戒。叙述中先后由摩西、耶和华以及亚伦发言，既阐明了亲近上帝的界线，也展现了律例实践中的体恤。",
+      "context_en": "Set immediately after God’s fire signaled acceptance of the tabernacle offerings in the previous chapter, this narrative shifts sharply from celebration to solemn warning. Moses, the LORD, and Aaron each speak, framing both the strict boundaries of sacred worship and thoughtful discernment amid grief.",
+      "key_verse_ref": "3",
+      "key_verse_note_zh": "摩西重申上帝的圣洁原则：亲近并事奉祂的人必须尊祂为圣，好让祂在众民面前彰显荣耀；亚伦的默默无言流露出深沉的哀痛与敬畏。",
+      "key_verse_note_en": "Moses summarizes the core principle of the chapter—those who draw near to serve God must honor His holiness before all people—while Aaron’s silence captures both devastating grief and reverent submission.",
+      "briefing_intro_zh": "欢迎来到利未记第十章。就在上一章上帝刚以火显明悦纳之后，本章的氛围骤然转为严肃的警戒。一起聆听这段关于圣洁敬拜与祭司责任的经文，也留意亚伦在骤失爱子后的沉默与回应。",
+      "briefing_intro_en": "Welcome to Leviticus chapter ten. Just after God’s fire showed His acceptance of the offerings in the previous chapter, the mood turns sharply sobering. As you listen, notice what this tragedy teaches about approaching a holy God, and pay close attention to Aaron’s quiet grief and final answer.",
+      "briefing_takeaway_zh": "亲近圣洁的上帝，需要敬畏与顺服，而非随己意行事。章末摩西接纳亚伦的解释，也显明律例之中仍包含对丧亲伤痛的理解与体恤。",
+      "briefing_takeaway_en": "Approaching a holy God calls for reverence and obedience rather than our own terms. Yet the closing exchange between Aaron and Moses reminds us that reverence also leaves room for honest grief and compassionate discernment.",
+      "clarity_notes": [
+        {
+          "verse_ref": "1",
+          "verse_start": 1,
+          "cuv_phrase": "献上凡火，是耶和华没有吩咐他们的",
+          "modern_phrase": "献上凡火。他们这样做不合耶和华的吩咐。",
+          "bsb_phrase": "offered unauthorized fire before the LORD, contrary to His command.",
+          "original_term": "אֵשׁ זָרָה ('esh zarah) — strange or unauthorized fire",
+          "explanation_zh": "和合本的“是耶和华没有吩咐他们的”沿用较古朴的语序，容易被淡读为单纯遗漏；现代中文译本与BSB的“unauthorized fire”和“contrary to His command”更鲜明地还原了希伯来词组强调“违背吩咐、未经授权之火”的严重性质。",
+          "explanation_en": "The 1919 CUV phrasing is literal but slightly understated, and “凡火” alone can sound merely ordinary; pairing the modern Chinese sentence break with BSB’s “unauthorized fire … contrary to His command” clearly conveys the Hebrew force of approaching God with an unapproved, foreign fire."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "便以为美",
+          "modern_phrase": "感到满意",
+          "bsb_phrase": "he was satisfied",
+          "original_term": "וַיִּיטַב בְּעֵינָיו (vayyitav be'einav) — it was good in his eyes, acceptable",
+          "explanation_zh": "和合本的“便以为美”是较文言的表达，现代读者容易误以为是“觉得很美丽”；现代译本译作“感到满意”，配合BSB的“he was satisfied”，准确表达了摩西认可并接纳了亚伦的解释。",
+          "explanation_en": "In 1919 CUV, “便以为美” reflects an archaic idiom that can confuse modern readers who associate “美” with physical beauty. Both cmncbs (“感到满意”) and BSB (“he was satisfied”) clearly convey the Hebrew idiom meaning Moses found Aaron’s reasoning right and acceptable."
+        }
+      ]
+    },
+    "11": {
+      "title_zh": "食物条例与圣洁呼召",
+      "title_en": "Dietary Laws and the Call to Holiness",
+      "summary_zh": "耶和华向摩西和亚伦颁布了分辨洁净与不洁净动物的条例，涵盖地上的走兽、水中的生物、飞禽与昆虫，以及接触动物尸体后的洁净规矩。这些条例禁止以色列人食用或沾染被视为不洁净或可憎的动物，并说明了器物、水泉和种子受污秽时的处理方式。全章的根基在于耶和华拯救以色列人出埃及，呼召他们活出分别归主的圣洁。",
+      "summary_en": "The LORD gives Moses and Aaron detailed regulations distinguishing clean from unclean creatures across land animals, water life, birds, flying insects, and crawling creatures, along with rules for handling contact with carcasses. He explains how household items, ovens, springs, and seeds are affected by ritual impurity. The entire chapter rests on God's rescue of Israel from Egypt and his call for them to be holy because he is holy.",
+      "context_zh": "本章开启了利未记中关于洁净与不洁净条例的段落（第11至15章），将焦点延伸至以色列人的日常饮食与生活。说话者是耶和华，祂向摩西和亚伦颁布这些教导，命他们转告全体以色列人。",
+      "context_en": "Chapter 11 opens the section of Leviticus devoted to purity regulations (chapters 11 through 15), bringing holiness into everyday meals and household life. The LORD speaks directly to Moses and Aaron, instructing them to deliver these laws to the Israelites.",
+      "key_verse_ref": "44-45",
+      "key_verse_note_zh": "这两节经文揭示了全章饮食条例的属灵核心：以色列人分辨洁净与不洁净，是为了回应耶和华领他们出埃及的恩典，效法祂的圣洁。",
+      "key_verse_note_en": "These verses reveal the theological heart of the chapter: Israel distinguishes clean from unclean in response to God rescuing them from Egypt, reflecting the holiness of their God.",
+      "briefing_intro_zh": "欢迎收听利未记第十一章。这一章列出了许多饮食与洁净的条例，读起来或许显得琐碎。但上帝正是借着日常的餐桌与分辨，带领以色列人活出圣洁。让我们一起聆听这章经文，体会其中的深意。",
+      "briefing_intro_en": "Welcome to Leviticus chapter eleven. At first glance, these detailed lists of clean and unclean animals can feel distant or confusing. Yet God uses everyday meals to remind Israel who they are as a people set apart. Listen for the heart behind these laws as we read together.",
+      "briefing_takeaway_zh": "这一章的核心不只是饮食禁忌，而是上帝那句温暖的呼召：你们要圣洁，因为我是圣洁的。愿我们在今天的日常选择中，也学习分别自己归给上帝。",
+      "briefing_takeaway_en": "The heart of this chapter is not merely a list of restrictions, but God's call to reflect his character: be holy, because I am holy. May our everyday choices honor the God who rescued us.",
+      "clarity_notes": [
+        {
+          "verse_ref": "5",
+          "verse_start": 5,
+          "cuv_phrase": "沙番—因为倒嚼不分蹄",
+          "modern_phrase": "石獾不洁净，因为它虽反刍但蹄子不分瓣",
+          "bsb_phrase": "The rock badger, though it chews the cud, does not have a divided hoof",
+          "original_term": "שָׁפָן (shaphan) — rock badger or hyrax",
+          "explanation_zh": "1919年和合本将希伯来文音译为“沙番”，并使用较古旧的农牧词汇“倒嚼”，现代读者难以辨识其指代的动物。现代中文译本改译为“石獾”和“反刍”，与BSB的译法一致，清晰还原了这种外观似在反刍却不分蹄的小型动物。",
+          "explanation_en": "The 1919 CUV transliterates the Hebrew word as 沙番 and uses the older term 倒嚼 for chewing the cud, which can obscure the animal's identity for modern readers. The modern Chinese rendering 石獾 and 反刍 aligns with the BSB, clearly identifying the rock badger (hyrax) and why it was classified as unclean."
+        },
+        {
+          "verse_ref": "9",
+          "verse_start": 9,
+          "cuv_phrase": "有翅有鳞的",
+          "modern_phrase": "有鳍有鳞的",
+          "bsb_phrase": "with fins and scales",
+          "original_term": "סְנַפִּיר וְקַשְׂקֶשֶׂת (senappir ve-qasqeset) — fins and scales",
+          "explanation_zh": "“翅”在现代汉语中通常指鸟类的翅膀，沿用和合本的旧译容易让读者感到困惑。现代中文译本准确改用“鳍”，与BSB一致，明确表达水中洁净生物须兼具鱼鳍与鱼鳞的特征。",
+          "explanation_en": "In contemporary Chinese, 翅 typically refers to a bird's wing, making the 1919 CUV phrase potentially puzzling. Rendering the Hebrew as 鳍 matches the BSB's fins and immediately clarifies the defining physical features of clean aquatic creatures."
+        }
+      ]
+    },
+    "12": {
+      "title_zh": "产后洁净的条例",
+      "title_en": "Purification After Childbirth",
+      "summary_zh": "耶和华向摩西颁布妇人产后洁净的条例，分别规定了生男婴和生女婴后的不洁净期与洁净期，并要求男婴在第八天接受割礼。这里的不洁净源于产后的流血而非生育本身有罪，重点在于通过洁净礼仪保护圣所并恢复产妇与群体的正常往来。期满后，产妇需带羊羔和鸟类献上燔祭与赎罪祭，而经济困难者可用两只斑鸠或雏鸽替代羊羔。",
+      "summary_en": "The LORD gives Moses regulations for a mother’s ceremonial purification after childbirth, specifying distinct waiting periods for a son and a daughter, along with circumcision on the eighth day for a boy. Rather than treating childbirth as sinful, these laws address the bodily discharge of blood to protect what is sacred and restore the mother to community fellowship. When her purification ends, she brings a lamb and a bird for burnt and sin offerings, with a compassionate provision allowing two birds for those who cannot afford a lamb.",
+      "context_zh": "利未记正处于洁净条例的核心段落中，紧接关于洁净与不洁净食物的教导。本章继续由耶和华直接向摩西说话，指示他将有关产后流血与洁净的规矩传达给以色列人。",
+      "context_en": "Leviticus is in the midst of its purity regulations, following laws on clean and unclean foods. Here, the LORD continues speaking directly to Moses, instructing him to pass these childbirth purification laws along to the Israelites.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这一节展现出神在礼仪律法中的体恤：祂顾念经济困难的家庭，允许用两只斑鸠或雏鸽替代羊羔，使每一位母亲都能平等地完成洁净礼并回到群体中。",
+      "key_verse_note_en": "This verse highlights God’s compassionate provision for families of limited means, allowing two birds in place of a lamb so every mother can be fully cleansed and restored to community fellowship.",
+      "briefing_intro_zh": "欢迎来到利未记第十二章。这一章很简短，神向摩西颁布了产后洁净的条例。别误会，这里的不洁净不是说生育有罪，而是针对产后流血设立的恢复期。一起来听神如何既有圣洁要求，也满有体恤。",
+      "briefing_intro_en": "Welcome to Leviticus chapter twelve. In this brief chapter, God gives Moses regulations for purification after childbirth. Rather than viewing birth as sinful, these laws address postnatal bleeding to set aside time for recovery and protect what is sacred. Listen for how God pairs holiness with genuine compassion.",
+      "briefing_takeaway_zh": "听完这一章，最动人的是结尾的体恤：买不起羊羔的母亲，带两只小鸟就能献祭洁净。神的心意从不是设下门槛，而是迎接每个人回到群体中。",
+      "briefing_takeaway_en": "The most moving detail comes at the very end: a mother who cannot afford a lamb may bring two birds instead. God never sets barriers too high; he warmly welcomes every worshipper back into fellowship.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "在产血不洁之中，要家居三十三天",
+          "modern_phrase": "因产后流血，要等三十三天才能洁净",
+          "bsb_phrase": "continue in purification from her bleeding for thirty-three days",
+          "original_term": "בִּדְמֵי טָהֳרָה (bidmei tohorah) — blood of purification",
+          "explanation_zh": "和合本忠实传达了产妇需停留隔离的意思，但“家居”略显古旧，且原文直译是“在洁净之血中”。现代中文译本与 BSB 更清楚地呈现了这三十三天是产后流血的洁净过渡期，帮助读者理解条例的重心在于恢复洁净。",
+          "explanation_en": "While the 1919 CUV faithfully conveys the waiting period, “家居” sounds slightly archaic and emphasizes uncleanness. The Hebrew literally speaks of continuing in the blood of purification, so modern Chinese and BSB clarify that these thirty-three days form a transitional period of purification from bleeding."
+        },
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "她的力量若不够献一只羊羔",
+          "modern_phrase": "她若负担不起一只羊羔",
+          "bsb_phrase": "if she cannot afford a lamb",
+          "original_term": "לֹא תִמְצָא יָדָהּ דֵּי שֶׂה (lo timtsa yadah dei seh) — her hand does not find enough for a lamb",
+          "explanation_zh": "和合本直译了希伯来语中表达经济能力的习语，但“力量若不够”在现代汉语里容易被误解为体力不足。现代中文译本和 BSB 直接点出这是针对负担不起羊羔的家庭所设立的体恤条文。",
+          "explanation_en": "The 1919 CUV reflects the older literal idiom “if her strength is not enough,” which can sound like physical weakness to modern readers. Both cmncbs and BSB accurately capture the underlying Hebrew idiom as financial inability, clearly highlighting God’s care for poorer households."
+        }
+      ]
+    },
+    "13": {
+      "title_zh": "皮肤病与霉变的条例",
+      "title_en": "Laws on Skin Diseases and Mildew",
+      "summary_zh": "耶和华向摩西和亚伦颁布辨别皮肤病与衣物霉变的条例，由祭司负责检查并判定洁净与否。通过观察病灶深浅、毛发颜色与是否扩散，并在不确定时进行七天隔离复查，祭司得以区分无害症状与需处理的病症。若确认感染不洁，患者须独自住在营外，而无法清除的霉变衣物则须焚烧，以维护整个群体的圣洁与健康。",
+      "summary_en": "The Lord gives Moses and Aaron detailed guidelines for priests to examine and diagnose various skin conditions and mildew on clothing or leather. By observing whether a blemish is deeper than the skin, changes hair color, or spreads, and using seven-day quarantine periods for uncertain cases, priests distinguish harmless marks from defiling infections. Those confirmed unclean must live alone outside the camp, and stubbornly mildewed garments must be burned to protect the community.",
+      "context_zh": "在《利未记》关于洁净与不洁净的律例中，本章记录耶和华直接向摩西和亚伦颁布的指引。祭司在这里不仅履行宗教职分，也担任社区的诊断者，按清晰标准分辨人体与衣物的异常状况。",
+      "context_en": "Within Leviticus's section on clean and unclean regulations, this chapter records the Lord speaking directly to Moses and Aaron to establish diagnostic rules for abnormal conditions. Here priests serve not only a religious role but also as community examiners overseeing physical and ritual wholeness.",
+      "key_verse_ref": "45-46",
+      "key_verse_note_zh": "这两节展现了严重不洁在古以色列带来的沉重社会隔离，也让人深刻体会患者在身心受创时被隔绝于营外的孤寂与无助。",
+      "key_verse_note_en": "These verses show the heavy social cost of being declared unclean in ancient Israel, highlighting the isolation and vulnerability of those separated outside the camp.",
+      "briefing_intro_zh": "欢迎来到利未记第十三章。这一章读起来像一份谨慎的古代诊断手册。耶和华教导祭司仔细察看皮肤症状与衣物霉变，避免仓促定案，用观察与隔离守护群体。让我们静心聆听今天的经文。",
+      "briefing_intro_en": "Welcome to Leviticus chapter thirteen. This chapter reads a bit like an ancient diagnostic guide. Here the Lord instructs the priests to examine skin conditions and mildew carefully, using patience and quarantine rather than hasty judgment to protect the community. Let's listen thoughtfully.",
+      "briefing_takeaway_zh": "仔细的检查与七天等待提醒我们，上帝看重社群的健康，也不愿任何人被草率排斥。那些营外的孤独，让我们更懂得珍惜被接纳与恢复的恩典。",
+      "briefing_takeaway_en": "These careful exams and seven-day waits remind us that God values the community's wellbeing without rushing to exclude anyone. Hearing the loneliness outside the camp invites us to treasure mercy, belonging, and restoration.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "成了大麻风的灾病",
+          "modern_phrase": "出现麻风病症状",
+          "bsb_phrase": "may be an infectious skin disease",
+          "original_term": "צָרַעַת (tsara'at) — abnormal or infectious skin condition",
+          "explanation_zh": "1919年和合本直译作“成了大麻风的灾病”，容易让人误以为单指现代医学的汉森氏麻风病且已确诊。现代中文圣经与BSB分别译为“出现麻风病症状”和“可能是传染性皮肤病”，更贴合希伯来原文涵盖多种皮肤异常、且需祭司进一步判断的本意。",
+          "explanation_en": "The 1919 CUV wording can sound like a confirmed diagnosis of modern Hansen's disease (leprosy). Pairing the modern Chinese phrasing with the BSB's 'may be an infectious skin disease' clarifies that the Hebrew term covers a broader range of skin abnormalities awaiting examination."
+        },
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "将有灾病的人关锁七天",
+          "modern_phrase": "把他隔离七天",
+          "bsb_phrase": "isolate the infected person for seven days",
+          "original_term": "סָגַר (sagar) — to shut in / quarantine for observation",
+          "explanation_zh": "和合本使用“关锁”一词，在现代语境里容易听起来像是惩罚性的囚禁。现代译本与BSB改用“隔离”，更准确传达出原文仅为期七天的医学与礼仪观察措施，目的是防止潜在传染并避免误判。",
+          "explanation_en": "In modern Chinese, the 1919 CUV verb '关锁' (shut up or lock up) can sound punitive, like imprisonment. Both the modern Chinese text and the BSB render it as 'isolate,' faithfully reflecting a cautious seven-day quarantine for observation rather than punishment."
+        }
+      ]
+    },
+    "14": {
+      "title_zh": "重归洁净的恢复条例",
+      "title_en": "Cleansing Rites for People and Houses",
+      "summary_zh": "本章接续上一章的诊断规则，详细规定了皮肤病患者痊愈后的洁净礼仪，包括用两只活鸟洒血放飞、在营外等候七天，以及第八天在会幕门口献祭并抹血抹油，使康复者重新回归群体。经文也体恤经济困难的人，允许他们献上较少的祭物。后半章则阐明迦南地房屋发霉的检查、修补、拆除与洁净步骤，最终总结了分辨洁净与不洁净的各项条例。",
+      "summary_en": "Following the diagnostic rules of chapter 13, this chapter sets out the cleansing rites for a person healed of a serious skin disease, including a ritual with two live birds, seven days outside the tent, and eighth-day offerings with blood and oil to restore the person to the community. It also provides a merciful alternative for the poor who cannot afford the full offerings. The chapter concludes with procedures for inspecting, repairing, demolishing, or cleansing mildewed houses in Canaan, followed by a summary of all these regulations.",
+      "context_zh": "本章属于利未记中关于洁净条例的段落，紧接第十三章对皮肤病与发霉的判断标准。前段由耶和华对摩西颁布关于康复者的洁净礼，后段由耶和华对摩西和亚伦颁布关于迦南房屋发霉的处理条例。",
+      "context_en": "This chapter continues the purity laws of Leviticus, picking up directly after chapter 13's guidelines for diagnosing skin diseases and mildew. The LORD first speaks to Moses about cleansing healed individuals, then speaks to both Moses and Aaron about mildew in houses once Israel enters Canaan.",
+      "key_verse_ref": "7",
+      "key_verse_note_zh": "祭司用掺了清水的鸟血洒在康复者身上七次，宣布他洁净，并将另一只活鸟放回田野。这象征着不洁已被彻底带离，正如赎罪日将山羊放到旷野象征除净罪污一样，宣告此人可以重新回到神的群体中。",
+      "key_verse_note_en": "The priest sprinkles the healed person seven times with bird's blood over fresh water, pronounces him clean, and releases the live bird into the open field. Just as the goat released to Azazel on the Day of Atonement symbolized carrying sin away, the freed bird vividly pictures the removal of uncleanness and restoration to community.",
+      "briefing_intro_zh": "欢迎来到利未记第十四章。继上一章的诊断后，这一章转向痊愈与恢复。神为康复的病人和发霉的房屋设立了洁净礼仪，甚至体恤穷人减轻祭物，好让人重新回到群体之中。让我们一起安静来听。",
+      "briefing_intro_en": "Welcome to Leviticus chapter fourteen. After chapter thirteen covered how to diagnose skin diseases and mildew, this chapter turns to healing and restoration. God provides detailed cleansing rites, including affordable options for the poor, to bring healed individuals and restored homes back into community life. Let us listen together.",
+      "briefing_takeaway_zh": "神不仅分辨洁净与否，更乐意开一条恢复的路。从放飞的活鸟到体恤穷人的祭物，这段经文提醒我们，神渴望把受隔离的人重新带回他的同在和群体中。",
+      "briefing_takeaway_en": "God does not only diagnose uncleanness; he actively makes a way for restoration. From the released live bird to the provision for the poor, this chapter shows God's desire to welcome the isolated back into fellowship.",
+      "clarity_notes": [
+        {
+          "verse_ref": "12",
+          "verse_start": 12,
+          "cuv_phrase": "赎愆祭",
+          "modern_phrase": "赎过祭",
+          "bsb_phrase": "guilt offering",
+          "original_term": "אָשָׁם (asham) — guilt or reparation offering",
+          "explanation_zh": "和合本使用的“愆”字在现代汉语中较少使用，一般读者不易直接领会其含义。现代译本作“赎过祭”，配合英文BSB的“guilt offering”，更清楚地表达出这是为过犯或洁净期间无法履行的献祭义务所献的赔偿性祭物。",
+          "explanation_en": "The character 愆 in the 1919 CUV is somewhat archaic for everyday readers today. Modern Chinese's 赎过祭 and BSB's 'guilt offering' convey the sense of restitution and reparation for guilt or missed obligations much more clearly."
+        },
+        {
+          "verse_ref": "34",
+          "verse_start": 34,
+          "cuv_phrase": "房屋中有大麻风的灾病",
+          "modern_phrase": "房屋中有发霉现象",
+          "bsb_phrase": "a contamination of mildew into a house",
+          "original_term": "נֶגַע צָרַעַת (nega tsara'at) — plague or contamination of scaly blight or mildew",
+          "explanation_zh": "希伯来词 צָרַעַת 的词义范围很广，既指人的皮肤病，也指衣物或石墙上的霉变。和合本将其统一译为“大麻风”，容易让现代读者困惑房屋怎会生出麻风病；现代中文译本作“发霉现象”，与BSB的“a contamination of mildew”一致，更准确地传达了经文的实际意思。",
+          "explanation_en": "The Hebrew term tsara'at covers a broad range of surface blemishes, from skin conditions to fungal growths on fabric and walls. Because the 1919 CUV translates it uniformly as 'leprosy' (大麻风), readers can be puzzled about how a house catches leprosy; modern renderings clarifying it as mildew accurately reflect the original context."
+        }
+      ]
+    },
+    "15": {
+      "title_zh": "身体排泄与洁净条例",
+      "title_en": "Laws on Bodily Discharges and Cleansing",
+      "summary_zh": "耶和华向摩西和亚伦颁布关于男女身体排泄与礼仪洁净的条例。本章分别处理男人异常的漏症、正常的遗精与夫妻同房，以及女人正常的月经和异常的血漏，并规定了相应的隔离、清洗、等待七天与献两只斑鸠或雏鸽的洁净礼。这些条例的最终目的，是使以色列人保持洁净，免得玷污上帝设在他们中间的圣幕。",
+      "summary_en": "The LORD gives Moses and Aaron regulations governing bodily discharges and ritual cleansing for both men and women. The chapter addresses abnormal male discharges, ordinary emissions of semen and marital intercourse, normal menstruation, and prolonged female bleeding, prescribing washing, waiting periods, and simple bird offerings after abnormal conditions end. All of these guidelines serve a single goal: protecting the holiness of God's tabernacle dwelling among Israel.",
+      "context_zh": "本章属于利未记洁净条例段落的结语部分，紧接第十三至十四章关于皮肤病与洁净礼的指示。耶和华继续向摩西和亚伦说话，将焦点转向个人与家庭中的身体排泄问题。",
+      "context_en": "This chapter continues the LORD's instructions to Moses and Aaron on ritual purity in Leviticus, following the regulations on skin diseases and cleansing rituals in chapters 13–14. It concludes this section by turning to bodily discharges affecting ordinary household life.",
+      "key_verse_ref": "31",
+      "key_verse_note_zh": "第31节揭示了整章繁琐条例背后的神学核心：维持礼仪上的洁净并非出于歧视或羞耻，而是为了保护以色列人，使他们不致玷污上帝设在他们中间的圣幕而招致死亡。",
+      "key_verse_note_en": "Verse 31 reveals the theological anchor behind all the detailed instructions in this chapter: ritual separation was not meant to shame people, but to protect Israel from dying by defiling God's tabernacle dwelling in their midst.",
+      "briefing_intro_zh": "欢迎来到利未记第十五章。这一章讲到男女身体排泄与洁净的条例，内容虽显得私密琐碎，却显出上帝对百姓的守护。祂教导人在日常与病痛中维持洁净，好平安靠近祂的居所。听的时候，留意第三十一节的提醒。",
+      "briefing_intro_en": "Welcome to Leviticus chapter fifteen. These rules about bodily discharges may feel private or unfamiliar today, yet they reveal God's care for His people's wholeness. Through washing, waiting, and worship, Israel learned to live safely near God's presence. As you listen, notice the heart of the chapter in verse thirty-one.",
+      "briefing_takeaway_zh": "读完这一章，我们看见礼仪上的不洁净并不等同于道德过犯，上帝总是为人预备恢复与洁净的途径，好让百姓安心住在祂的同在中。",
+      "briefing_takeaway_en": "This chapter reminds us that ritual uncleanness was not simply moral guilt, but a temporary state affecting wholeness. God thoughtfully provided a path back to cleansing so His people could continue living safely near His presence.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "人若梦遗",
+          "modern_phrase": "男人若遗精",
+          "bsb_phrase": "When a man has an emission of semen",
+          "original_term": "שִׁכְבַת־זָרַע (shikhvat-zera) — emission of semen",
+          "explanation_zh": "1919年和合本的“梦遗”把范围局限在夜间睡梦中的情况，且只用了宽泛的“人”字。现代中文译本与BSB忠实呈现希伯来文原意，指男子任何情形下的遗精或精液排出。",
+          "explanation_en": "The 1919 CUV wording narrows this phrase to a nocturnal emission during sleep and leaves the subject as a generic person. Both cmncbs and BSB accurately capture the broader Hebrew expression for any male emission of semen."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "有月经病的",
+          "modern_phrase": "行经的女人",
+          "bsb_phrase": "a woman in her menstrual period",
+          "original_term": "הַדָּוָה בְּנִדָּתָהּ (haddavah beniddatah) — one unwell in her menstruation",
+          "explanation_zh": "和合本“有月经病的”直译了希伯来文中表示“身体不适”的字词，在现代汉语里容易让人误解为患了妇科疾病，并与第25节的异常血漏混淆。现代译本与BSB清楚标明这里总结的是正常行经的女性。",
+          "explanation_en": "By rendering the Hebrew idiom for being indisposed as having a menstrual illness, the 1919 CUV can sound as though it describes a medical disorder rather than the normal cycle from verses 19–24. Modern Chinese and BSB clarify that this summary simply refers to a woman during her monthly period."
+        }
+      ]
+    },
+    "16": {
+      "title_zh": "一年一次的赎罪日",
+      "title_en": "The Annual Day of Atonement",
+      "summary_zh": "耶和华规定每年七月十日为赎罪日，只有大祭司穿着圣洁的细麻衣，带牛羊之血和香烟进入至圣所，为圣所、会幕、祭坛、自己和全体会众赎罪。随后，他按手在另一只活山羊头上，承认以色列人一切的罪，派人将其送到旷野，象征罪被彻底带走。百姓和寄居的外族人都要在这一天停止工作、禁食自卑，守为永久的安息日。",
+      "summary_en": "The LORD establishes the tenth day of the seventh month as the annual Day of Atonement, when only the high priest, dressed in plain sacred linen, may enter the Most Holy Place with incense and sacrificial blood to make atonement for the sanctuary, the Tent of Meeting, the altar, himself, and all the people. Afterward, he lays both hands on a live goat, confesses all of Israel’s iniquities over it, and sends it away into the wilderness to carry their sins far from the camp. Natives and resident foreigners alike are commanded to rest from all work and humble themselves through fasting as a permanent statute.",
+      "context_zh": "本章紧接亚伦的两个儿子擅自靠近耶和华而死的事件（利未记10章），耶和华在此向摩西颁布最庄严的年度赎罪条例。整章内容是神亲自对摩西的吩咐，指示他如何教导哥哥亚伦及后继的大祭司安全而恭敬地来到至圣的施恩座前。",
+      "context_en": "This chapter follows the aftermath of the death of Aaron’s two sons when they approached the LORD improperly. The LORD speaks directly to Moses, giving precise instructions for how Aaron and future high priests may solemnly enter the Most Holy Place once a year.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "第30节道出了赎罪日的真正核心：神设立这一切庄严的礼仪，不是为了繁琐的规矩，而是要为百姓赎罪，使他们在耶和华面前得着洁净，脱离一切的罪。",
+      "key_verse_note_en": "Verse 30 reveals the heart of the Day of Atonement: these solemn rituals exist so that God’s people may be cleansed and stand free from all their sins before the LORD.",
+      "briefing_intro_zh": "欢迎来到利未记第十六章。亚伦的两个儿子死后，神亲自指示摩西设立以色列最庄严的赎罪日。今天我们将听到大祭司进入至圣所献祭、并把罪送往旷野的礼仪，一起感受神的圣洁与怜悯。",
+      "briefing_intro_en": "Welcome to Leviticus chapter sixteen. After the death of Aaron’s two sons, the LORD gives Moses instructions for Israel’s most solemn day, the Day of Atonement. Listen closely to the sacred rituals that cleanse the sanctuary and carry the people’s sins away into the wilderness.",
+      "briefing_takeaway_zh": "赎罪日提醒我们，人不能随意来到至圣的神面前，但神亲自设立了洁净与赦免的道路。愿我们怀着敬畏与感恩，在祂的恩典中卸下重担，重新洁净。",
+      "briefing_takeaway_en": "The Day of Atonement reminds us that God is deeply holy, yet mercifully provides the way for cleansing. Rest today in gratitude, knowing that God does not leave His people trapped in their sins.",
+      "clarity_notes": [
+        {
+          "verse_ref": "8",
+          "verse_start": 8,
+          "cuv_phrase": "为那两只羊拈阄",
+          "modern_phrase": "为这两只羊抽签",
+          "bsb_phrase": "casts lots for the two goats",
+          "original_term": "גּוֹרָל (goral) — lot, casting lots to discern a decision",
+          "explanation_zh": "和合本中的“拈阄”是民国时期较书面且冷僻的旧词，现代读者未必一眼明白。现代中文译本译作“抽签”，搭配BSB的“casts lots”，更直白地传达出大祭司通过抽签交托神决定两只公山羊各自用途的做法。",
+          "explanation_en": "The 1919 CUV term “拈阄” is archaic and unfamiliar to many modern Chinese readers. The modern rendering “抽签,” alongside BSB’s “casts lots,” immediately clarifies that Aaron drew lots to determine which goat belonged to the LORD and which would be sent into the wilderness."
+        },
+        {
+          "verse_ref": "29",
+          "verse_start": 29,
+          "cuv_phrase": "刻苦己心",
+          "modern_phrase": "禁食",
+          "bsb_phrase": "humble yourselves",
+          "original_term": "עָנָה נֶפֶשׁ (anah nephesh) — humbling or denying oneself, practiced as fasting",
+          "explanation_zh": "和合本的“刻苦己心”直译古风浓厚，现代读者容易误解为自我折磨或刻意压抑。现代中文译本结合传统实践译作“禁食”，而BSB则点出内在姿态“humble yourselves”，两者合看既清楚说明了外在的禁食守节，也保留了内在谦卑悔改的原意。",
+          "explanation_en": "The literal 1919 CUV phrase “刻苦己心” can sound to modern ears like harsh self-punishment. Reading the modern Chinese “禁食” together with BSB’s “humble yourselves” illuminates both the concrete outward practice of fasting and the inward posture of humility behind the Hebrew idiom."
+        }
+      ]
+    },
+    "17": {
+      "title_zh": "集中献祭与禁食血",
+      "title_en": "Centralized Sacrifice and Blood Laws",
+      "summary_zh": "本章开启了关于以色列圣洁生活的律例，上帝要求百姓和寄居者必须将祭牲带到会幕门口献祭，不得在野外私自宰杀献给山羊神。同时，律法严禁吃任何动物的血，因为血承载着生命，被上帝专门赐给祭坛用来为人赎罪。即使误食自然死亡或被野兽撕裂的动物，也必须通过洗衣沐浴来恢复洁净。",
+      "summary_en": "This chapter opens the laws on Israel's holiness by commanding both Israelites and resident foreigners to bring all sacrifices to the entrance of the Tent of Meeting rather than offering them in open fields to goat demons. It strictly forbids eating blood because life is in the blood, which God gave for making atonement on the altar. Even eating an animal found dead or mauled by wild beasts requires washing clothes and bathing to become clean by evening.",
+      "context_zh": "从利未记第十七章起，经文进入关于以色列群体如何活出圣洁的核心段落（17至26章）。上帝在这里亲自向摩西说话，吩咐他转告亚伦父子和全体以色列人。",
+      "context_en": "Leviticus 17 begins the major section on how Israel was to observe holiness in community life (chapters 17–26). Here the LORD speaks directly to Moses, instructing him to pass these commands to Aaron, his sons, and all the Israelites.",
+      "key_verse_ref": "11",
+      "key_verse_note_zh": "这一节揭示了禁食血与祭坛献祭的核心神学意义：血代表生命，是上帝亲自赐下用于赎罪的途径，因此必须归给上帝而不可随意食用。",
+      "key_verse_note_en": "This verse anchors the chapter's theology: blood represents life, and God specifically appointed it on the altar to make atonement for souls, which is why it must be honored and never consumed.",
+      "briefing_intro_zh": "欢迎来到利未记第十七章。从这里起，上帝开始教导以色列人在生活中活出圣洁。他要求祭物都带到会幕门口，也严禁百姓吃血。听的时候，请特别留意第十一节关于生命与赎罪的解释。",
+      "briefing_intro_en": "Welcome to Leviticus chapter seventeen. This chapter begins a new section on how Israel was to live in holiness. You will hear why every sacrifice belonged at the Tent of Meeting and why blood was never to be eaten. As you listen, notice verse eleven on life and atonement.",
+      "briefing_takeaway_zh": "这一章提醒我们，生命本身是神圣的，唯独属于赐生命的上帝。无论是在会幕前献祭，还是妥善掩埋血，都在教导人们以敬畏之心对待上帝的恩典与赎罪的怜悯。",
+      "briefing_takeaway_en": "This chapter reminds us that life belongs to God and must be treated with reverence. By bringing sacrifices to the Tent of Meeting and honoring blood, Israel learned to depend on God's appointed way of atonement.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "献祭给他们行邪淫所随从的鬼魔",
+          "modern_phrase": "献祭物给山羊神，与其苟合",
+          "bsb_phrase": "offer their sacrifices to the goat demons to which they have prostituted themselves",
+          "original_term": "שְׂעִירִם (seirim) — goat demons; זָנָה (zanah) — commit fornication / spiritual adultery",
+          "explanation_zh": "和合本用较笼统的“鬼魔”和古旧的“行邪淫所随从的”来翻译，当代人不易看出其中的具体背景。现代中文译本和 BSB 更忠实地还原了“山羊神”这一异教偶像意象，同时保留了用婚姻不忠比喻拜偶像的警示意味。",
+          "explanation_en": "The 1919 CUV generalizes the idol to 'demons' and uses archaic phrasing that can obscure the historical image. Both the modern Chinese and BSB preserve the specific Hebrew reference to 'goat demons' while clarifying the metaphor of spiritual unfaithfulness."
+        },
+        {
+          "verse_ref": "10",
+          "verse_start": 10,
+          "cuv_phrase": "我必向那吃血的人变脸，把他从民中剪除",
+          "modern_phrase": "耶和华必严惩，把他从民中铲除",
+          "bsb_phrase": "I will set My face against that person and cut him off from among his people",
+          "original_term": "וְנָתַתִּי פָנַי (venatatti fanai) — set my face against (impose stern judgment)",
+          "explanation_zh": "在现代汉语里，和合本的“变脸”容易被误解为单纯的情绪改变，而“剪除”也偏书面化。现代中文译本意译为“严惩”和“铲除”，结合 BSB 对希伯来习语的直译，让上帝严厉审判的语气更加清晰直接。",
+          "explanation_en": "In modern Chinese, the CUV's literal 'change face' can sound like a mere mood shift, and '剪除' feels literary. The modern Chinese conveys the idiom's real force as 'sternly punish' while BSB preserves the Hebrew expression 'set My face against,' making God's judicial warning unmistakably clear."
+        }
+      ]
+    },
+    "18": {
+      "title_zh": "持守圣洁的伦理界限",
+      "title_en": "Boundaries of Purity and Covenant Loyalty",
+      "summary_zh": "耶和华借着摩西告诫以色列人，不可效法曾居住的埃及和将要进入的迦南之恶俗，而要遵行上帝的典章律例。本章详细列出禁止乱伦、淫乱、向摩洛献儿女为祭、同性性行为与兽交等界限，阐明这些行为会玷污人与土地。上帝警告，无论本地人或寄居的外族人都当遵守，免得像从前的居民一样被那地吐出。",
+      "summary_en": "Speaking through Moses, the LORD commands Israel not to imitate the practices of Egypt or Canaan, but to walk in His decrees and statutes. The chapter sets clear boundaries forbidding incest, adultery, sacrificing children to Molech, male same-sex relations, and bestiality, warning that these acts defile both people and the land. Both native-born Israelites and foreigners living among them must obey, lest the land vomit them out just as it did the nations before them.",
+      "context_zh": "在利未记第十八至二十章的圣洁教导中，本章与第二十章前后呼应，中间夹着第十九章的日常圣洁生活劝勉。这里耶和华亲自对摩西说话，在“我是耶和华你们的上帝”这一立约宣告的框架下，向以色列会众颁布命令。",
+      "context_en": "Within Leviticus 18–20, this chapter pairs with chapter 20 on sexual and moral boundaries to bracket chapter 19’s call to everyday holiness. Here the LORD speaks directly to Moses for Israel, framing every command with the covenant refrain, I am the LORD your God.",
+      "key_verse_ref": "4-5",
+      "key_verse_note_zh": "这两节揭示了本章所有命令的根基：顺服不是盲目的规条，而是立约之民对“我是耶和华”的回应，且神所赐的律例是为让人“因此而活”。",
+      "key_verse_note_en": "These verses reveal the foundation for every command in the chapter: obedience is a covenant response to the LORD’s identity, and His statutes are given so that those who keep them will live by them.",
+      "briefing_intro_zh": "欢迎收听利未记第十八章。走出埃及、前往迦南的以色列人，蒙召不效法周围列国的恶俗，要守住家庭与道德的界限。聆听时，请留意“我是耶和华”这句话，这是立约之神亲切的提醒。",
+      "briefing_intro_en": "Welcome to Leviticus chapter eighteen. Speaking through Moses, God calls Israel—caught between Egypt and Canaan—to live by a different standard of family honor and moral purity. As you listen, notice the repeated reminder, I am the Lord, anchoring every command in covenant relationship.",
+      "briefing_takeaway_zh": "这一章提醒我们，上帝的界限不是冷冰冰的束缚，而是为了保护家庭、尊重生命，并使我们在他的恩典中远离玷污、活出分别为圣的人生。",
+      "briefing_takeaway_en": "This chapter reminds us that God’s boundaries are not harsh restrictions, but loving guardrails designed to protect families, honor human dignity, and keep us flourishing as a people set apart for him.",
+      "clarity_notes": [
+        {
+          "verse_ref": "6",
+          "verse_start": 6,
+          "cuv_phrase": "不可露骨肉之亲的下体，亲近他们",
+          "modern_phrase": "不可与近亲乱伦",
+          "bsb_phrase": "approach any close relative to have sexual relations",
+          "original_term": "גָּלָה עֶרְוָה (galah ervah) — idiom literally meaning to uncover nakedness, i.e., sexual relations",
+          "explanation_zh": "和合本忠实直译了希伯来文习惯语“露……的下体”，但现代读者容易误解为单纯的暴露身体；新译本与BSB直接点明这是禁止与近亲发生性关系的乱伦禁令，使原意一目了然。",
+          "explanation_en": "The 1919 CUV faithfully translates the Hebrew idiom literally as uncovering nakedness, which can puzzle modern readers who take it as mere physical exposure. Both the modern Chinese and BSB clarify that the phrase refers directly to incestuous sexual relations with close relatives."
+        },
+        {
+          "verse_ref": "21",
+          "verse_start": 21,
+          "cuv_phrase": "不可使你的儿女经火归与摩洛",
+          "modern_phrase": "不可把儿女当作祭物献给假神摩洛",
+          "bsb_phrase": "give any of your children to be sacrificed to Molech",
+          "original_term": "הֶעֱבִיר לַמֹּלֶךְ (he'evir la-Molekh) — to hand over / offer to Molech",
+          "explanation_zh": "和合本沿用古旧表述“经火归与”，现代读者未必清楚这究竟是某种洁净仪式还是活人献祭；现代中文与BSB清楚译作把儿女当作祭物献给假神摩洛，准确传达了经文的严肃警告。",
+          "explanation_en": "The traditional CUV wording of passing children through fire can leave modern readers unsure whether this describes a purification rite or actual sacrifice. The modern Chinese and BSB make the meaning unmistakably clear by identifying it as offering children as sacrifices to the false god Molech."
+        }
+      ]
+    },
+    "19": {
+      "title_zh": "日常里的圣洁与爱邻",
+      "title_en": "Holiness in Everyday Life",
+      "summary_zh": "上帝呼召以色列全体会众活出圣洁，因为耶和华自己是圣洁的。本章以“我是耶和华”反复提醒子民，将敬拜上帝与日常伦理紧密相连，涵盖孝敬父母、守安息日、周济穷人与寄居者、诚实公义，以及不怀恨报复、爱邻如己等教导。经文也包含若干律例与风俗禁令，并吩咐子民敬重长者、善待外族人、使用公道的度量衡。",
+      "summary_en": "God calls the entire congregation of Israel to be holy because the LORD Himself is holy. Punctuated repeatedly by the reminder 'I am the LORD,' this chapter weaves together worship and everyday ethics, covering respect for parents, keeping Sabbaths, leaving gleanings for the poor and foreigners, honest dealings, fair judgment, and loving one's neighbor as oneself. It also includes specific ritual regulations and concludes by commanding respect for the elderly, love for foreigners living among them, and honest weights and measures.",
+      "context_zh": "这是《利未记》第19章，耶和华直接对摩西说话，嘱咐他把圣洁的呼召传达给以色列全体会众。本章位于书中关于圣洁生活的教导段落，反复以“我是耶和华”作为顺服的根基。",
+      "context_en": "In Leviticus 19, the LORD speaks directly to Moses, instructing him to deliver this call to holiness to the entire congregation of Israel. Situated in the book's teachings on holy living, this chapter repeatedly anchors every command in the declaration, 'I am the LORD.'",
+      "key_verse_ref": "18",
+      "key_verse_note_zh": "这节经文把全章对圣洁的呼召落实到人际关系中：圣洁不只关乎献祭与礼仪，也体现在放下报复与埋怨、以诚实和仁爱对待身边的人。",
+      "key_verse_note_en": "This verse brings the chapter's call to holiness directly into everyday relationships, showing that holiness is not limited to rituals and offerings but means setting aside revenge and grudges to love your neighbor as yourself.",
+      "briefing_intro_zh": "欢迎来到《利未记》第十九章。上帝呼召以色列人圣洁，却不只停留在礼仪里，而是走进日常生活：孝敬父母、照顾穷人、公平诚实、爱邻如己。让我们带着这份期待，一起安静倾听这一章。",
+      "briefing_intro_en": "Welcome to Leviticus chapter nineteen. God begins with a call to be holy, and then immediately brings holiness into everyday life, honoring parents, leaving food for the poor, telling the truth, and loving your neighbor. Listen for the quiet rhythm of 'I am the LORD' throughout the chapter.",
+      "briefing_takeaway_zh": "原来圣洁并不遥远，它就藏在按时付出的工钱、公道的秤、敬重长者，以及善待邻舍与外族人的爱里。愿我们今天在日常小事上，活出这份诚实与温柔。",
+      "briefing_takeaway_en": "Holiness turns out to be remarkably practical. It shows up in prompt wages, honest scales, respect for elders, and loving both neighbor and foreigner. May that quiet honesty and kindness shape your ordinary day today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "16",
+          "verse_start": 16,
+          "cuv_phrase": "与邻舍为敌，置之于死",
+          "modern_phrase": "危害邻居的生命安全",
+          "bsb_phrase": "endanger the life of your neighbor",
+          "original_term": "לֹא תַעֲמֹד עַל־דַּם רֵעֶךָ (lo ta'amod al-dam re'ekha) — do not stand against or idly by your neighbor's blood",
+          "explanation_zh": "1919年和合本将这句希伯来习语译得偏窄，听起来像直接敌对并置人于死地；现代中文译本与BSB则忠实呈现了原文更宽广的含义，禁止任何危及他人生命安全的行为，无论是诬告、搬弄是非还是袖手旁观。",
+          "explanation_en": "The 1919 CUV renders this Hebrew idiom narrowly, making it sound like actively becoming an enemy and putting someone to death. Modern translations like cmncbs and BSB more clearly reflect the broader sense of the original phrase, forbidding any action or neglect that endangers a neighbor's life."
+        },
+        {
+          "verse_ref": "23",
+          "verse_start": 23,
+          "cuv_phrase": "如未受割礼的一样",
+          "modern_phrase": "要视它们是不洁净的",
+          "bsb_phrase": "regard the fruit as forbidden",
+          "original_term": "עֲרֵלִים (arelim) — uncircumcised, used metaphorically for forbidden or ritually unclean",
+          "explanation_zh": "和合本严格直译了希伯来词“未受割礼”，但现代读者容易困惑果子为何与割礼有关。现代中文译本与BSB直接点出这一比喻在律法中的实际意思，即前三年的果子属于不可食用、尚未洁净奉献之物。",
+          "explanation_en": "The 1919 CUV preserves the literal Hebrew metaphor 'uncircumcised,' which can puzzle modern readers who wonder how it applies to fruit. Both cmncbs and BSB clarify its practical meaning in context: the fruit from the first three years is treated as unclean and forbidden to eat."
+        }
+      ]
+    },
+    "20": {
+      "title_zh": "分别为圣的律例与刑罚",
+      "title_en": "Penalties and the Call to Holiness",
+      "summary_zh": "本章中，耶和华向摩西颁布违背圣洁戒律的严厉刑罚，涉及把儿女献给摩洛、求问灵媒巫师、咒骂父母，以及通奸、乱伦、与兽交合等严重罪行，并强调社区若纵容罪恶同样要承担责任。这些命令与前面关于迦南各族恶行的警告及洁净与不洁净动物的区分相连。贯穿全章的根基在于神已经把以色列人从万族中分别出来，呼召他们成为圣洁的子民。",
+      "summary_en": "In this chapter, the Lord gives Moses strict penalties for violating holiness laws, including child sacrifice to Molech, turning to mediums and spiritists, cursing parents, adultery, incest, and other grave sexual offenses, emphasizing that the community shares responsibility if it ignores such evils. These commands connect directly to warnings against adopting the customs of the nations being driven out and instructions to distinguish clean from unclean animals. The entire chapter rests on God setting Israel apart from the nations to be a holy people belonging to him.",
+      "context_zh": "本章位于利未记关于圣洁法规的段落中，紧接第十八章禁止乱伦与第十九章日常圣洁生活之后，由耶和华直接向摩西宣讲。它进一步交代违背此前伦理与敬拜规范时所应执行的刑罚。",
+      "context_en": "Set within Leviticus’s holiness section, this chapter follows the prohibitions on sexual misconduct in chapter 18 and everyday holiness laws in chapter 19, with the Lord speaking directly to Moses. It spells out the legal penalties for violating the worship and ethical standards introduced earlier.",
+      "key_verse_ref": "26",
+      "key_verse_note_zh": "这节经文总结了全章严格律例与刑罚的最终目的：神并非只求外在顺从，而是呼召子民反映他的圣洁本性，单单归属于他。",
+      "key_verse_note_en": "This verse captures the ultimate purpose behind every law and penalty in the chapter: Israel is called to reflect God’s own holiness and belong exclusively to him.",
+      "briefing_intro_zh": "欢迎收听利未记第二十章。这一章里，耶和华向摩西说明违背圣洁戒律的严重后果，涵盖偶像崇拜、家庭伦理与洁净条例。聆听时，请留意全章核心：神把百姓分别出来，是要他们圣洁归他。",
+      "briefing_intro_en": "Welcome to Leviticus chapter twenty. Here the Lord speaks to Moses about the serious consequences of idolatry, occult practices, and breaking family boundaries. As you listen, notice the heart beneath these sobering commands: God is setting Israel apart from the nations to be a holy people who belong completely to him.",
+      "briefing_takeaway_zh": "这一章的刑罚虽沉重，却显明神极度看重生命、家庭与公义。愿我们今天也记起自己是被神分别出来的人，活出圣洁而诚实的生命。",
+      "briefing_takeaway_en": "These penalties sound sobering, yet they reveal how deeply God protects life, family, and faithful community. Today, remember that you too are set apart by the Lord, invited to reflect his holiness in everyday choices.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "佯为不见",
+          "modern_phrase": "对此置之不理",
+          "bsb_phrase": "hide their eyes",
+          "original_term": "הַעְלֵם יַעְלִימוּ עֵינֵיהֶם (ʿalam ʿenayim) — hide the eyes, deliberately look away",
+          "explanation_zh": "1919年和合本译作「佯为不见」，忠实传达了假装看不见的意思，但措辞偏书面文言。现代译本的「对此置之不理」搭配英文的「hide their eyes」，更直观地表达出希伯来文刻意漠视、纵容恶行的法律责任。",
+          "explanation_en": "The 1919 CUV accurately renders the sense with the classical phrase \"佯为不见\" (pretend not to see), though its literary diction can feel dated today. Pairing modern Chinese \"对此置之不理\" (deliberately ignore it) with the BSB’s literal \"hide their eyes\" makes the Hebrew idiom of willful neglect and communal complicity immediately clear."
+        },
+        {
+          "verse_ref": "17",
+          "verse_start": 17,
+          "cuv_phrase": "露了姊妹的下体",
+          "modern_phrase": "与自己的姊妹乱伦，羞辱了她",
+          "bsb_phrase": "uncovered the nakedness of his sister",
+          "original_term": "גָּלָה עֶרְוָה (galah ʿervah) — uncover nakedness, an idiom for forbidden sexual relations",
+          "explanation_zh": "和合本忠实直译了希伯来文「露了下体」这一委婉语，但现代读者容易误解为单纯的暴露行为。现代译本直接点明「与自己的姊妹乱伦，羞辱了她」，再对照英文保留的原意，能更准确地帮助读者理解经文所指的乱伦罪行与羞辱后果。",
+          "explanation_en": "The CUV faithfully preserves the literal Hebrew euphemism \"uncover nakedness,\" yet modern Chinese readers can easily mistake it for mere indecent exposure. The modern Chinese rendering clarifies that the offense is incest that brings shame, while the BSB retains the original Hebrew idiom for transparent comparison."
+        }
+      ]
+    },
+    "21": {
+      "title_zh": "祭司的圣洁条例",
+      "title_en": "Holiness Regulations for the Priests",
+      "summary_zh": "本章记录耶和华向摩西颁布的祭司圣洁条例，涵盖普通祭司、大祭司以及有身体残疾的祭司子孙。普通祭司不可随意因丧事沾染自己，也不可仿效异教割身剃发或娶妓女及被休的女人；大祭司则须守更严格的标准，连父母去世也不可靠近，并须娶本族处女为妻。最后，亚伦后裔中有残疾的人虽不可近前到祭坛献祭，但仍可享用圣与至圣的食物。",
+      "summary_en": "This chapter records the LORD’s holiness regulations for ordinary priests, the high priest, and descendants of Aaron with physical defects. Ordinary priests may not defile themselves for the dead except close family, practice pagan mourning marks, or marry a prostitute or divorced woman, while the high priest faces stricter rules against leaving the sanctuary or mourning even for his parents. Finally, any descendant of Aaron with a physical defect may not approach the veil or altar to offer sacrifices, yet he is still permitted to eat the holy and most holy food.",
+      "context_zh": "利未记第21章开启了关于祭司规范的重要段落，由耶和华亲自向摩西吩咐，并由摩西转达给亚伦父子和全体以色列人。这些条例将上帝的圣洁直接联系到祭司群体日常的服事与家庭生活中。",
+      "context_en": "Leviticus 21 opens a major section of priestly regulations spoken by the LORD to Moses and relayed to Aaron, his sons, and all the Israelites. These laws directly connect God’s holiness to the daily ministry, mourning practices, and family life of Israel’s priesthood.",
+      "key_verse_ref": "8",
+      "key_verse_note_zh": "这一节揭示了整章所有规定的根本原因：祭司代表上帝向百姓献祭，而那使他们分别为圣的耶和华本身是圣洁的。类似的宣告也在第15节和第23节反复出现，成为本章的信仰核心。",
+      "key_verse_note_en": "This verse reveals the foundational reason behind every regulation in the chapter: the priests offer the food of God, and the LORD who sets them apart is himself holy. Echoed again in verses 15 and 23, this refrain anchors the entire passage.",
+      "briefing_intro_zh": "欢迎来到利未记第二十一章。在这一章，上帝向摩西颁布了关于祭司与大祭司的圣洁条例。聆听时，请留意耶和华是圣洁的这一核心信念，它贯穿了所有关于丧葬、婚姻与献祭的规定。",
+      "briefing_intro_en": "Welcome to Leviticus chapter twenty-one. Here, the LORD gives Moses specific holiness standards for the priests, the high priest, and Aaron’s descendants. As you listen, notice the repeated reason behind every rule: God himself is holy, and he is the one who sets his people apart.",
+      "briefing_takeaway_zh": "这章提醒我们，亲近圣洁的上帝需要敬畏与分别。即便有身体残疾的祭司不能近坛献祭，他依然被允许享用圣物，这让我们看见圣洁条例中的体恤与尊严。",
+      "briefing_takeaway_en": "This chapter reminds us that approaching a holy God calls for reverence. Even more striking, a priest with a physical defect could not serve at the altar, yet he was still honored to eat the holy food.",
+      "clarity_notes": [
+        {
+          "verse_ref": "4",
+          "verse_start": 4,
+          "cuv_phrase": "既在民中为首，就不可从俗沾染自己",
+          "modern_phrase": "不可因姻亲的关系而玷污自己",
+          "bsb_phrase": "not to defile himself for those related to him by marriage, and so profane himself",
+          "original_term": "בַּעַל (ba'al) — husband / chief",
+          "explanation_zh": "希伯来词 ba'al 既可指首领，也可指丈夫或姻亲。和合本延续较早传统译作民中为首并加上意译从俗，现代中文译本与 BSB 则顺着第2至3节的亲属清单，将本节清晰地还原为不可因姻亲丧事而使自己不洁净。",
+          "explanation_en": "The Hebrew word ba'al can mean either a chief or a husband, and by extension one’s relatives by marriage. While the 1919 CUV followed an older tradition rendering it as being a chief among the people, modern translations like cmncbs and BSB clearly connect verse 4 back to the family list in verses 2 and 3, specifying in-laws."
+        },
+        {
+          "verse_ref": "20",
+          "verse_start": 20,
+          "cuv_phrase": "损坏肾子的",
+          "modern_phrase": "睪丸受损的",
+          "bsb_phrase": "a crushed testicle",
+          "original_term": "מְרוֹחַ אָשֶׁךְ (meroach ashekh) — crushed testicle",
+          "explanation_zh": "1919年和合本中的肾子是旧时对睾丸的称呼，现代读者极易误解为肾脏。现代译本与 BSB 改用准确清晰的现代生理词汇，忠实传达了原文关于生殖器官受损的含义。",
+          "explanation_en": "In 1919 Chinese usage, the term translated here referred to testicles, yet modern readers almost always mistake it for kidneys. Updating this archaic term in cmncbs alongside the BSB reading removes confusion and faithfully conveys the Hebrew meaning."
+        }
+      ]
+    },
+    "22": {
+      "title_zh": "圣物洁净与祭牲标准",
+      "title_en": "Sacred Offerings and Unblemished Sacrifices",
+      "summary_zh": "本章阐述了祭司处理圣物的洁净规范，以及百姓献祭时对祭牲的严格标准。不洁净的祭司和祭司家以外的人都不可吃圣物，误吃者需如数偿还并加赔五分之一。所有祭牲都必须无残疾，新生牲畜需满七天才能献上，全章以“不可亵渎我的圣名”作结，呼召以色列人以敬畏与圣洁回应拯救他们的耶和华。",
+      "summary_en": "This chapter sets out purity rules for priests handling sacred offerings alongside strict quality standards for sacrificial animals. Unclean priests and those outside the priestly household may not eat the consecrated food, and anyone who eats it in error must repay it plus a fifth. Offerings must be free from defects and newborns must remain with their mothers for seven days, closing with a reminder to honor God's holy name as the LORD who brought Israel out of Egypt.",
+      "context_zh": "利未记第22章延续圣洁法典的教导，耶和华分三段向摩西晓谕，指示对象包括亚伦父子与全以色列会众，将圣洁的要求延伸到祭司饮食与日常献祭的品质中。",
+      "context_en": "Leviticus 22 continues the Holiness Code through three direct speeches from the LORD to Moses, addressed to Aaron, his sons, and all Israel, extending holiness standards from priestly meals to the quality of every sacrifice.",
+      "key_verse_ref": "32-33",
+      "key_verse_note_zh": "这两节揭示了全章各项规范的核心动机：守护圣物与献上无残疾的祭牲并非繁琐礼仪，而是为了尊崇耶和华的圣名，回应那位领以色列人出埃及并使他们圣洁的上帝。",
+      "key_verse_note_en": "These closing verses anchor every rule in the chapter: guarding sacred food and offering unblemished animals is not mere ritual, but a way of honoring God's holy name in response to the LORD who rescued Israel from Egypt and makes them holy.",
+      "briefing_intro_zh": "欢迎来到利未记第二十二章。今天我们要听上帝如何规范祭司处理圣物的界限，以及对祭牲品质的要求。听的时候可以留意那句反复出现的宣告：我是使你们圣洁的耶和华。",
+      "briefing_intro_en": "Welcome to Leviticus chapter 22. In this chapter, God sets careful boundaries for how priests handle sacred offerings and what kinds of animals Israel may bring to the altar. As you listen, notice the heartbeat behind every rule: honoring the holy name of the LORD who rescues and sanctifies his people.",
+      "briefing_takeaway_zh": "这一章提醒我们，敬拜不是敷衍的例行公事。上帝配得我们最纯净、最用心的献上，因为是他先救赎了我们，并呼召我们成为圣洁。",
+      "briefing_takeaway_en": "This chapter reminds us that worship is never meant to be careless or leftover. Because God first rescued us and calls us holy, he is worthy of our reverence and our very best.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "要远离以色列人所分别为圣、归给我的圣物",
+          "modern_phrase": "要谨慎处理以色列人献给我的圣物",
+          "bsb_phrase": "treat with respect the sacred offerings that the Israelites have consecrated to Me",
+          "original_term": "נָזַר (nazar) — to keep separate, treat with cautious reverence",
+          "explanation_zh": "1919年和合本直译为“要远离”，容易让现代读者感到困惑，因为祭司的本分正是经手并享用这些圣物。现代译本译为“谨慎处理”与“treat with respect”，更准确地传达出希伯来文动词中怀着敬畏之心、谨慎区隔以免亵渎的含义。",
+          "explanation_en": "The 1919 CUV translates this literally as 'keep away from,' which can puzzle modern readers since priests were assigned to handle and eat these offerings. The modern renderings 'handle carefully' and 'treat with respect' more clearly capture the Hebrew verb's sense of reverent restraint so that sacred things are not profaned."
+        },
+        {
+          "verse_ref": "24",
+          "verse_start": 24,
+          "cuv_phrase": "肾子损伤的，或是压碎的，或是破裂的，或是骟了的",
+          "modern_phrase": "睪丸受损、被压碎、破裂或被阉割的牲畜",
+          "bsb_phrase": "an animal whose testicles are bruised, crushed, torn, or cut",
+          "original_term": "מָעוּךְ וְכָתוּת וְנָתוּק וְכָרוּת (ma'uk, katut, natuq, karut) — bruised, crushed, torn, or cut",
+          "explanation_zh": "1919年和合本沿用了古旧委婉语“肾子”及较生僻的“骟了的”，现代读者容易误解为动物的肾脏问题。现代中英文译本直接阐明所指的是生殖器官受损或被阉割的牲畜，让人清楚理解这条律法禁止献上残缺的祭牲。",
+          "explanation_en": "The 1919 CUV uses the dated Chinese euphemism '肾子' (historically meaning testes, though today easily misread as kidneys) along with the less familiar term '骟了的.' Both cmncbs and BSB translate directly and plainly, clarifying that the law forbids offering castrated animals or those with damaged reproductive organs."
+        }
+      ]
+    },
+    "23": {
+      "title_zh": "耶和华所定的节期",
+      "title_en": "The Appointed Feasts of the LORD",
+      "summary_zh": "耶和华向摩西颁布了以色列的圣历，从每周的安息日开始，依次规定了春季的逾越节、除酵节、初熟祭和五十天后的新谷物之祭。接着又设立了秋季的吹号纪念日、赎罪日和欢庆丰收的住棚节。这些节期提醒百姓放下日常工作，举行圣会，纪念上帝出埃及的拯救，并顾念穷人与外族人。",
+      "summary_en": "The LORD gives Moses Israel's sacred calendar, beginning with the weekly Sabbath and moving through the spring observances of Passover, Unleavened Bread, Firstfruits, and the fifty-day new grain offering. He then establishes the autumn feasts: a day of trumpet blasts, the solemn Day of Atonement, and the joyful Feast of Tabernacles. Together these appointed times call the people to rest, gather in sacred assembly, remember God's deliverance from Egypt, and care for the poor and the foreign resident.",
+      "context_zh": "本章位于《利未记》关于圣洁生活与敬拜条例的教导之中。耶和华多次对摩西说话，吩咐他向全体以色列人宣布这些世代当守的节期。",
+      "context_en": "This chapter sits within Leviticus's instructions on holy living and sacred worship. Repeatedly addressing Moses, the LORD commands him to proclaim these appointed feasts to all the Israelites as permanent statutes.",
+      "key_verse_ref": "2",
+      "key_verse_note_zh": "本章的核心纲领：时间本身也属于耶和华，百姓要在上帝所定的日子放下劳作，聚集举行圣会。",
+      "key_verse_note_en": "This verse sets the theme for the entire chapter: time itself belongs to the LORD, who calls His people to pause and gather in sacred assembly on His appointed days.",
+      "briefing_intro_zh": "欢迎来到利未记第二十三章。上帝在这一章为以色列人安排了一整年的节奏，从安息日到逾越节、收获祭、赎罪日和住棚节。听的时候，不妨留意这些节期如何把休息、感恩与照顾穷人融为一体。",
+      "briefing_intro_en": "Welcome to Leviticus chapter 23. Here, God shapes Israel's entire year around sacred rhythms, moving from the weekly Sabbath to Passover, harvest offerings, the Day of Atonement, and the Feast of Tabernacles. As you listen, notice how rest, remembrance, and care for the poor belong together.",
+      "briefing_takeaway_zh": "读完这一章，你会发现敬拜不只是仪式，更是一种有节奏的生活。我们在忙碌中停下来纪念上帝，也记得为身边有需要的人留出空间。",
+      "briefing_takeaway_en": "As we finish this chapter, we see that worship is more than ritual. It is a rhythm of life, pausing from our labor to remember God and leaving room for those in need.",
+      "clarity_notes": [
+        {
+          "verse_ref": "7",
+          "verse_start": 7,
+          "cuv_phrase": "什么劳碌的工都不可做",
+          "modern_phrase": "不可做日常工作",
+          "bsb_phrase": "you are not to do any regular work",
+          "original_term": "מְלֶאכֶת עֲבֹדָה (melekhet avodah) — ordinary occupational work",
+          "explanation_zh": "和合本译作“劳碌的工”，现代读者容易误解为只禁止辛苦的体力活。现代译本与BSB更清晰地传达了原文指的是“日常职业工作”，以区别于安息日和赎罪日连任何工作都不可做的更严要求。",
+          "explanation_en": "The 1919 CUV phrasing (\"laborious work\") can sound like it forbids only exhausting physical toil. Modern Chinese and the BSB more clearly reflect the Hebrew term for ordinary occupational work, distinguishing it from the stricter ban on all work on the weekly Sabbath and Day of Atonement."
+        },
+        {
+          "verse_ref": "27",
+          "verse_start": 27,
+          "cuv_phrase": "刻苦己心",
+          "modern_phrase": "禁食",
+          "bsb_phrase": "humble yourselves",
+          "original_term": "עָנָה נֶפֶשׁ (anah nephesh) — to humble or afflict oneself, often through fasting",
+          "explanation_zh": "和合本的“刻苦己心”略显文言且含义宽泛。现代译本结合礼仪传统译为“禁食”以点明具体做法，而BSB译为“谦卑自己”，两者合看更能完整呈现赎罪日内在悔改与外在操练的含义。",
+          "explanation_en": "The 1919 CUV's literary idiom (\"afflict one's heart\") can feel vague to modern readers. Modern Chinese highlights the traditional practice of fasting, while the BSB captures the inward posture of humbling oneself; together they illuminate the full intent of the Day of Atonement."
+        }
+      ]
+    },
+    "24": {
+      "title_zh": "常明之灯与公义律法",
+      "title_en": "Perpetual Lamps, Sacred Bread, and Equal Justice",
+      "summary_zh": "耶和华指示摩西，让以色列人供应纯橄榄油，使会幕里的金灯台从晚到早常明，并每逢安息日在金桌上摆设十二个细面饼和纯乳香，作为归给祭司的至圣之物。随后，一名母亲是以色列人、父亲是埃及人的男子在营中打架时亵渎并咒诅圣名，被关押等候神的指示。神吩咐会众在营外用石头打死他，并重申凡咒诅圣名、杀人、杀牲或伤人的都要按公义受罚，本地人与外族人同守一套律法。",
+      "summary_en": "The LORD instructs Moses to have the Israelites bring pure pressed olive oil so the golden lampstand stays lit continually from evening until morning, and to arrange twelve loaves of fine flour with pure frankincense on the gold table every Sabbath as a most holy portion for Aaron and his sons. Next, a man born to an Israelite mother and an Egyptian father fights with an Israelite in the camp and blasphemes the Name with a curse, so he is placed in custody to await the LORD’s verdict. God commands the whole assembly to stone him outside the camp and declares proportional penalties for homicide, animal loss, and injury, applying the same standard of law to both native Israelites and foreign residents.",
+      "context_zh": "利未记第二十四章位于圣洁与节期条例之后，继续由耶和华直接向摩西颁布吩咐。前段延续会幕敬拜的日常规范，后段则通过营中发生的一宗真实案件，具体阐明亵渎圣名与公义审判的律法。",
+      "context_en": "Following the regulations on holiness and sacred festivals in Leviticus, the LORD continues speaking directly to Moses. The chapter pairs ongoing instructions for worship inside the Tent of Meeting with a concrete case study in the camp addressing blasphemy and equal justice.",
+      "key_verse_ref": "22",
+      "key_verse_note_zh": "这节经文以“我是你们的上帝耶和华”作为根基，宣告无论是以色列人还是外族人，都适用同一套公义标准，凸显神圣律法的公平与一致。",
+      "key_verse_note_en": "Anchored by the declaration “I am the LORD your God,” this verse establishes one fair standard of law for both native Israelites and foreign residents, highlighting the impartiality of God’s justice.",
+      "briefing_intro_zh": "欢迎收听利未记第二十四章。本章从圣所里常亮的灯火和陈设饼开始，接着转向营中一宗亵渎圣名的案件。让我们一同留意，上帝如何将日常的敬拜与公平的律法紧密相连。",
+      "briefing_intro_en": "Welcome to Leviticus chapter twenty-four. This chapter begins with the quiet rhythm of keeping the sanctuary lamps lit and setting out fresh bread each Sabbath, then moves to a sobering case of blasphemy in the camp. Listen for how God unites holy worship with equal justice.",
+      "briefing_takeaway_zh": "愿这一章提醒我们，敬拜不止在会幕的灯光和饼桌旁，也体现在日常言语的敬畏，以及对本地人与外族人一视同仁的公义之中。",
+      "briefing_takeaway_en": "May this chapter remind us that honoring God reaches beyond the lampstand and the table. It shapes how we speak of His name and calls us to uphold one fair standard of justice for neighbor and stranger alike.",
+      "clarity_notes": [
+        {
+          "verse_ref": "3",
+          "verse_start": 3,
+          "cuv_phrase": "经理这灯",
+          "modern_phrase": "负责照看",
+          "bsb_phrase": "tend the lamps",
+          "original_term": "עָרַךְ (arak) — to arrange, set in order, tend",
+          "explanation_zh": "1919年和合本沿用早期书面语动词“经理”，在当代中文里很容易被误读为名词“经理”。现代中文译作“负责照看”，与英文“tend the lamps”相呼应，准确传达亚伦每晚细致打理、维持灯火常明的祭司职责。",
+          "explanation_en": "The 1919 CUV uses the archaic verb phrase “经理这灯,” using a word that today almost exclusively means the noun “manager.” Modern Chinese “负责照看” and BSB’s “tend the lamps” clearly reflect Aaron’s hands-on priestly duty to arrange and maintain the lights continually."
+        },
+        {
+          "verse_ref": "11",
+          "verse_start": 11,
+          "cuv_phrase": "亵渎了圣名，并且咒诅",
+          "modern_phrase": "他说咒诅的话，亵渎了上帝的名",
+          "bsb_phrase": "blasphemed the Name with a curse",
+          "original_term": "נָקַב (naqab) + קָלַל (qalal) — to pierce/blaspheme and to curse; הַשֵּׁם (ha-Shem) — the Name",
+          "explanation_zh": "和合本将两个动词并列译为“亵渎了圣名，并且咒诅”，容易让人以为是先后两件分开的行为。现代译本与BSB将两者的关系交代清楚：这名男子正是在争斗中说出咒诅的话，从而亵渎了上帝的圣名。",
+          "explanation_en": "The 1919 CUV stacks the two verbs side by side (“亵渎了圣名，并且咒诅”), which can read like two separate actions. Both cmncbs and BSB clarify the Hebrew phrasing: the man blasphemed God’s Name specifically by uttering a curse during the fight."
+        }
+      ]
+    },
+    "25": {
+      "title_zh": "安息年与禧年的释放",
+      "title_en": "The Sabbath Year and Jubilee",
+      "summary_zh": "本章规定以色列人每第七年要让土地完全休耕守安息年，并在第五十年的赎罪日吹号宣告禧年，使人得自由、各归祖业与本家，同时应许第六年的收成足够吃三年。由于土地本属耶和华、以色列人只是寄居的过客，土地不可永远出售，须按距下个禧年的年数公平定价并保留赎回权，同时区分城内房屋、无墙乡村房屋与利未人城邑的规定。经文也吩咐以色列人帮扶穷困同胞、不可放债取利，不可苛待或奴役卖身的同胞（与允许购买外族奴隶的规定相对），到了禧年他们和子女都要重获自由，因为以色列人是上帝从埃及领出来的仆人。",
+      "summary_en": "This chapter commands Israel to give the land a complete Sabbath rest every seventh year and to proclaim a Year of Jubilee on the Day of Atonement in the fiftieth year, freeing people and restoring ancestral land, backed by God's promise of a three-year harvest in the sixth year. Because the land belongs to the LORD and the Israelites are merely tenants, land may not be sold permanently but must be priced by remaining harvest years with rights of redemption, alongside distinct rules for walled-city houses, village homes, and Levitical cities. Finally, the law calls for interest-free care for impoverished Israelites and forbids treating indebted countrymen as harsh slaves—unlike the provisions allowing foreign slaves—ensuring they and their children go free at the Jubilee as servants redeemed by God from Egypt.",
+      "context_zh": "利未记接近尾声，耶和华在西奈山上再次向摩西颁布律例，吩咐以色列人进入将要赐给他们的迦南地后如何生活。这一章将安息的原则从每周第七日延伸到土地与整个经济秩序。",
+      "context_en": "Near the close of Leviticus, the LORD speaks to Moses on Mount Sinai, instructing Israel on how to live once they enter the land of Canaan. This chapter extends the principle of Sabbath rest to the land itself and to Israel's economic life.",
+      "key_verse_ref": "23",
+      "key_verse_note_zh": "这节经文道出了安息年与禧年制度的根本神学依据：土地真正的主人是上帝，人只是受托居住的过客，因此财富与产业都不能被绝对占有或永久垄断。",
+      "key_verse_note_en": "This verse anchors the entire Sabbath-year and Jubilee system: God is the true owner of the land, and his people live on it as guests and tenants, keeping wealth and property from being held permanently at others' expense.",
+      "briefing_intro_zh": "今天我们读利未记第二十五章。在西奈山上，上帝描绘了关于安息、公平与自由的蓝图。土地每七年要休息，每五十年迎回禧年。聆听时，请留意上帝如何借着土地与债务的制度，提醒百姓他才是真正的主人。",
+      "briefing_intro_en": "Today we're reading Leviticus chapter twenty-five. On Mount Sinai, God outlines a vision of rest, fairness, and liberty—with a Sabbath year for the land and a Jubilee every fiftieth year. As you listen, notice how these laws remind Israel that God truly owns the land.",
+      "briefing_takeaway_zh": "利未记第二十五章提醒我们，土地、时间与资源都属于上帝。学会放手、信任他的供应，并顾念身旁陷入困境的人，就是活出禧年自由的精神。",
+      "briefing_takeaway_en": "Leviticus twenty-five reminds us that our land, time, and resources ultimately belong to God. Learning to rest, trust his provision, and uphold struggling neighbors reflects the heart of the Jubilee.",
+      "clarity_notes": [
+        {
+          "verse_ref": "28",
+          "verse_start": 28,
+          "cuv_phrase": "地业要出买主的手",
+          "modern_phrase": "买主必须把土地归还原主",
+          "bsb_phrase": "it is to be released",
+          "original_term": "יָצָא (yatsa) — to go out, be released",
+          "explanation_zh": "和合本直译希伯来文动词，写作“出买主的手”，保留了原文色彩但现代读者容易感到生硬。现代中文译本与 BSB 直接点出产权解除并归还原主的意思，读起来清晰明了。",
+          "explanation_en": "The 1919 CUV renders the Hebrew idiom literally as 'go out of the buyer's hand,' which sounds somewhat opaque to modern readers. Both the modern Chinese version and the BSB make the legal intent clear: the property is released and returned to its original owner."
+        },
+        {
+          "verse_ref": "35",
+          "verse_start": 35,
+          "cuv_phrase": "手中缺乏",
+          "modern_phrase": "难以维生",
+          "bsb_phrase": "cannot support himself",
+          "original_term": "מָטָה יָדוֹ (matah yado) — literally 'his hand falters'",
+          "explanation_zh": "和合本沿用古典表达“手中缺乏”，容易让人以为只是手头一时拮据；希伯来文原意是“他的手发软站不住”，比喻失去谋生能力。现代中文译本的“难以维生”与 BSB 的“cannot support himself”更准确传达了同胞面临的生存困境。",
+          "explanation_en": "The 1919 CUV's 'lacking in hand' can sound merely like a temporary cash shortage, whereas the Hebrew idiom pictures a faltering hand unable to hold itself up. The modern Chinese wording and BSB clearly capture the meaning: losing the ability to sustain oneself."
+        }
+      ]
+    },
+    "26": {
+      "title_zh": "盟约的祝福与管教",
+      "title_en": "Covenant Blessings, Discipline, and Faithfulness",
+      "summary_zh": "本章为西奈山颁布的律例作结，重申禁止偶像与谨守安息日的命令，随后清晰列出盟约的两条道路：遵行神命令必蒙雨水丰收、境内平安与神同在的祝福，违背盟约则会面临灾病、干旱、战祸与被掳等层层加重的管教。尽管警告严厉，神最后仍应许只要子民谦卑认罪，祂必顾念与列祖所立的约，绝不彻底弃绝他们。",
+      "summary_en": "Closing the laws given at Mount Sinai, this chapter reaffirms the prohibitions against idols and the call to keep the Sabbath, then sets out two covenant paths. Obedience brings seasonal rain, abundant harvests, peace, and God's dwelling presence, while persistent rebellion brings escalating discipline—illness, drought, defeat, and exile so the land can enjoy its Sabbaths. Yet even in severe warning, God promises that when the people humble themselves and confess, He will remember His covenant with their ancestors and never completely reject them.",
+      "context_zh": "这是《利未记》中神在西奈山借摩西颁布圣洁律法的结语部分（见第46节），由耶和华亲自向以色列百姓宣讲立约后的祝福、惩戒与恩典应许。",
+      "context_en": "This chapter concludes the body of holiness laws delivered through Moses at Mount Sinai (see verse 46), with the LORD Himself speaking directly to Israel about the blessings, warnings, and enduring promise of His covenant.",
+      "key_verse_ref": "44-45",
+      "key_verse_note_zh": "在长达二十多节严厉的背约警告之后，这两节揭示了盟约最深的根基：人的违背会招致管教，却无法取消神起誓的信实，祂因顾念与先祖所立的约而不将子民尽行灭绝。",
+      "key_verse_note_en": "After more than twenty verses of sobering covenant warnings, these verses reveal the unshakable foundation of the relationship: human failure brings real discipline, yet it cannot nullify God's sworn faithfulness to His ancestral covenant.",
+      "briefing_intro_zh": "欢迎来到利未记第二十六章。本章是西奈山律法的高潮与总结，耶和华向以色列人阐明顺服带来的丰盛祝福，以及违背盟约将面临的层层管教。聆听时，请特别留意结尾处那句绝不毁约的温暖应许。",
+      "briefing_intro_en": "Welcome to Leviticus chapter 26, the powerful climax of the laws given at Mount Sinai. Here God lays out two clear paths for Israel: rich blessings for obedience and escalating discipline for rebellion. As you listen, pay special attention to the enduring promise of mercy at the very end.",
+      "briefing_takeaway_zh": "管教虽严厉，却从不是神放弃子民的终点。只要人愿谦卑认罪，神仍记念祂所立的约。愿我们今天也带着敬畏与感恩回应祂的信实。",
+      "briefing_takeaway_en": "Even God's hardest warnings are never the final word. When His people humble themselves and confess, He remembers His covenant. May we respond to His lasting faithfulness with reverence and gratitude today.",
+      "clarity_notes": [
+        {
+          "verse_ref": "26",
+          "verse_start": 26,
+          "cuv_phrase": "我要折断你们的杖，就是断绝你们的粮",
+          "modern_phrase": "我要断绝你们的粮源",
+          "bsb_phrase": "I cut off your supply of bread",
+          "original_term": "מַטֵּה־לָחֶם (matteh-lechem) — staff/support of bread",
+          "explanation_zh": "和合本直译了希伯来成语“粮之杖”，初读容易让人疑惑“杖”指什么；现代中文译本与BSB直接译出其引申义，即维持生命的基本粮食供应，更准确地传达了饥荒的紧迫感。",
+          "explanation_en": "The 1919 CUV preserves the literal Hebrew idiom 'staff of bread,' which can sound puzzling without a gloss. Both cmncbs and BSB convey the idiom's actual sense—the vital supply of food sustaining life—making the threat of famine immediately clear."
+        },
+        {
+          "verse_ref": "30",
+          "verse_start": 30,
+          "cuv_phrase": "砍下你们的日像",
+          "modern_phrase": "拆掉你们的香坛",
+          "bsb_phrase": "cut down your incense altars",
+          "original_term": "חַמָּנִים (chammanim) — incense altars/braziers",
+          "explanation_zh": "早期译本受当时字源研究限制，将此希伯来词译为“日像”；后来的考古与语言学证据确认它是指异教敬拜中使用的“香坛”，现代中文译本与BSB的译法更为精准可靠。",
+          "explanation_en": "Older translations like the 1919 CUV rendered this rare Hebrew noun as 'sun images' based on earlier etymological theories. Later archaeological and lexical evidence confirmed it refers to 'incense altars,' reflected clearly in both cmncbs and BSB."
+        }
+      ]
+    },
+    "27": {
+      "title_zh": "许愿估价与十一奉献",
+      "title_en": "Vows, Valuations, and Tithes",
+      "summary_zh": "本章作为利未记的结语，详细规定了向耶和华许下特别之愿的估价与赎回规则，涵盖奉献人（按年龄性别估价，贫穷者可由祭司酌情减免）、牲畜、房屋及田产（依禧年远近计算）。经文也明确指出头胎洁净牲畜本属耶和华，永献之物不可卖不可赎，而土地出产和牛羊的十分之一都是圣物，若赎回出产须加付五分之一，牲畜则不可挑拣更换。",
+      "summary_en": "As the closing chapter of Leviticus, this passage details rules for valuing and redeeming special vows made to the LORD, covering persons (scaled by age and sex, with adjustments for the poor), animals, houses, and land calculated relative to the Year of Jubilee. It also clarifies that clean firstborn livestock already belong to God, devoted things cannot be sold or redeemed, and tithes of crops and herds are holy to the LORD, with produce redeemable only at a twenty-percent surcharge and livestock chosen without inspection or substitution.",
+      "context_zh": "本章是利未记最后一章，耶和华在西奈山继续向摩西颁布诫命，总结整卷书关于圣洁生活、履行承诺与敬拜奉献的条例。",
+      "context_en": "In this final chapter of Leviticus, the LORD continues speaking to Moses on Mount Sinai, concluding the book's commands on holiness, faithful vows, and offerings.",
+      "key_verse_ref": "30",
+      "key_verse_note_zh": "这一节提醒以色列人，土地出产的十分之一原本就属于耶和华，是圣洁的份，呼召人在日常收获中承认神的供应并存心敬畏。",
+      "key_verse_note_en": "This verse reminds Israel that a tenth of the land's produce already belongs to the LORD as something holy, calling God's people to honor His provision in everyday faithfulness.",
+      "briefing_intro_zh": "欢迎来到利未记最后一章。当我们向神许下承诺，应该怎样认真兑现呢？这一章就像一本贴心的准则，教导以色列人如何诚实履行许愿、赎回奉献，也提醒我们分辨哪些原本就属于神。让我们静下心来一起聆听。",
+      "briefing_intro_en": "Welcome to the closing chapter of Leviticus. Have you ever wondered how seriously God takes the promises we make to Him? This chapter lays out practical guidelines for fulfilling vows, redeeming dedicated gifts, and honoring what already belongs to the Lord. Let's listen together with attentive hearts.",
+      "briefing_takeaway_zh": "读完利未记的结尾，我们看见神既看重承诺的真诚，也体恤贫穷人的难处。愿我们在神面前说话算数，心怀感恩，把最好的部分坦然献给祂。",
+      "briefing_takeaway_en": "As Leviticus concludes, we see a God who values honest, thoughtful commitments while still making gracious room for the poor. May our promises before Him reflect both integrity and grateful trust in His provision.",
+      "clarity_notes": [
+        {
+          "verse_ref": "2",
+          "verse_start": 2,
+          "cuv_phrase": "人还特许的愿，被许的人要按你所估的价值归给耶和华",
+          "modern_phrase": "如果有人许下特别的愿，以付身价的方式奉献一个人给耶和华，就要为被奉献者估定身价",
+          "bsb_phrase": "When someone makes a special vow to the LORD involving the value of persons",
+          "original_term": "יַפְלִא נֶדֶר (yafli neder) — making a special or extraordinary vow",
+          "explanation_zh": "1919年和合本中的「特许」原意指特别许下的愿，但现代读者容易误解为「特别许可」；同时「被许的人……归给耶和华」表达较含蓄。现代中文译本与BSB清楚点明这是通过支付估定银价来履行特别许愿，避免了误读。",
+          "explanation_en": "In the 1919 CUV, the phrase for a special vow sounds like 'specially permitted' in modern Chinese, and wording about dedicating a person can feel opaque. Both cmncbs and BSB clarify that this vow involves paying an assessed monetary value rather than sacrificing a life."
+        },
+        {
+          "verse_ref": "33",
+          "verse_start": 33,
+          "cuv_phrase": "不可问是好是坏",
+          "modern_phrase": "不论是好是坏，不可挑拣",
+          "bsb_phrase": "He must not inspect whether it is good or bad",
+          "original_term": "לֹא יְבַקֵּר (lo yevaqqer) — do not inspect, examine, or distinguish",
+          "explanation_zh": "和合本里的「问」沿用了古汉语「过问、查究」的意思，今天容易被读成「询问」。现代中文译本译作「不论是好是坏，不可挑拣」，配合BSB的「must not inspect」，更准确地传达了不可刻意挑选、以次充好的原意。",
+          "explanation_en": "The 1919 CUV uses an older sense of the verb meaning 'to concern oneself with or examine,' which modern readers often read simply as 'ask.' Both cmncbs ('do not pick and choose') and BSB ('must not inspect') clearly convey the Hebrew command against sorting the tenth animal to keep the better one."
+        }
+      ]
+    }
+  }
+}
