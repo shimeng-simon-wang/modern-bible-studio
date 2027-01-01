@@ -70,9 +70,11 @@ function readInitialRoute(): { bookId: string; chapter: number; verse: number | 
   const params = new URLSearchParams(window.location.search);
   const urlBook = params.get('book');
   if (urlBook) {
-    const bookId = urlBook.toUpperCase();
-    const chapter = Math.max(1, Number(params.get('ch') || 1));
-    const verse = params.get('v') ? Number(params.get('v')) : null;
+    const bookId = urlBook.trim().toUpperCase();
+    const rawCh = Math.floor(Number(params.get('ch') || 1));
+    const chapter = Number.isFinite(rawCh) && rawCh >= 1 ? rawCh : 1;
+    const rawV = Math.floor(Number(params.get('v') || 0));
+    const verse = Number.isFinite(rawV) && rawV >= 1 ? rawV : null;
     return { bookId, chapter, verse };
   }
   const saved = loadLastPosition();
@@ -407,6 +409,7 @@ export function App() {
       })
       .catch((err) => {
         if (cancelled) return;
+        setChapterData(null);
         setError(err instanceof Error ? err.message : 'Failed to load chapter');
         setLoading(false);
       });
@@ -1124,7 +1127,7 @@ export function App() {
 
       <main className={`reader-stage layout-${layout} ${readingMode === 'flip' ? 'reader-stage-flip' : ''}`}>
         {loading && (
-          <div style={{ padding: '3rem 0', textAlign: 'center', color: 'var(--ink-muted)' }}>
+          <div role="status" aria-live="polite" style={{ padding: '3rem 0', textAlign: 'center', color: 'var(--ink-muted)' }}>
             正在加载双语经文…
           </div>
         )}

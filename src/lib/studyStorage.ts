@@ -69,7 +69,7 @@ export function loadStudyEntries(
     const raw = storage.getItem(STUDY_ENTRIES_STORAGE_KEY);
     if (!raw) return {};
     const parsed = JSON.parse(raw);
-    return parsed && typeof parsed === 'object' ? (parsed as Record<string, VerseStudyEntry>) : {};
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? (parsed as Record<string, VerseStudyEntry>) : {};
   } catch {
     return {};
   }

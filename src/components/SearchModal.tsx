@@ -61,21 +61,26 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
     };
   }, []);
 
+  const searchSeqRef = useRef(0);
+
   const runSearch = async (q: string, targetMode: 'fts' | 'hybrid' = mode) => {
     const trimmed = q.trim();
+    const seq = ++searchSeqRef.current;
     if (!trimmed) {
       setData(null);
+      setError(null);
+      setLoading(false);
       return;
     }
     setLoading(true);
     setError(null);
     try {
       const res = await searchBible(trimmed, targetMode);
-      setData(res);
+      if (seq === searchSeqRef.current) setData(res);
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Search failed');
+      if (seq === searchSeqRef.current) setError(err instanceof Error ? err.message : 'Search failed');
     } finally {
-      setLoading(false);
+      if (seq === searchSeqRef.current) setLoading(false);
     }
   };
 

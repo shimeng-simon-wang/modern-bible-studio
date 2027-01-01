@@ -13,7 +13,15 @@ async function getJson<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(url, init);
   if (!res.ok) {
     const errText = await res.text().catch(() => '');
-    throw new Error(errText || `Request failed (${res.status})`);
+    let message = errText;
+    try {
+      const parsed = JSON.parse(errText);
+      if (parsed && typeof parsed.error === 'string') message = parsed.error;
+    } catch {
+      // plain-text or HTML body
+    }
+    if (!message || /^\s*</.test(message)) message = `Request failed (${res.status})`;
+    throw new Error(message);
   }
   return res.json() as Promise<T>;
 }
