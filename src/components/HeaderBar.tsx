@@ -133,10 +133,10 @@ export function HeaderBar({
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
-          aria-label="现代读经室 · 回到顶部"
+          aria-label="悦读圣经 · 回到顶部"
         >
           <img src="/icon.svg" alt="" width={26} height={26} />
-          <span className="brand-label-text">现代读经室</span>
+          <span className="brand-label-text">悦读圣经</span>
         </a>
 
         <div className="chapter-stepper" role="group" aria-label="章节导航">

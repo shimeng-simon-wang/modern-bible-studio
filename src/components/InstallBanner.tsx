@@ -34,7 +34,7 @@ export function InstallBanner({ pwaState, onInstall }: InstallBannerProps) {
     <div className="install-banner" role="region" aria-label="安装应用" data-testid="install-banner">
       <span className="install-banner-text">
         {pwaState.canInstall
-          ? '把现代读经室安装到主屏幕，离线也能读经。'
+          ? '把悦读圣经安装到主屏幕，离线也能读经。'
           : '在 Safari 点“分享”→“添加到主屏幕”，离线也能读经。'}
       </span>
       {pwaState.canInstall && (

@@ -167,7 +167,7 @@ export function exportStudyNotebookMarkdown(
 ): string {
   const list = Object.values(entriesMap).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
   const lines: string[] = [
-    '# 现代读经室 · 个人灵修笔记本 (Modern Bible Studio Study Notebook)',
+    '# 悦读圣经 · 个人灵修笔记本 (Joyful Reader Study Notebook)',
     '',
     `> 导出日期 / Exported: ${generatedDate} · 共 ${list.length} 条记录`,
     '',

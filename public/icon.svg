@@ -1,8 +1,72 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#2A2018"/>
-  <path d="M13 18.5C13 16.567 14.567 15 16.5 15H27C29.761 15 32 17.239 32 20V48C32 45.791 30.209 44 28 44H16.5C14.567 44 13 42.433 13 40.5V18.5Z" fill="#F5EBDC"/>
-  <path d="M51 18.5C51 16.567 49.433 15 47.5 15H37C34.239 15 32 17.239 32 20V48C32 45.791 33.791 44 36 44H47.5C49.433 44 51 42.433 51 40.5V18.5Z" fill="#E8D7BE"/>
-  <path d="M32 20V48" stroke="#9A5A2A" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M19 24H27M19 30H27M19 36H25" stroke="#9A5A2A" stroke-width="2" stroke-linecap="round"/>
-  <path d="M37 24H45M37 30H45M37 36H43" stroke="#6E4627" stroke-width="2" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="yr-bg" cx="32" cy="19" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#56351E"/>
+      <stop offset="48%" stop-color="#311F13"/>
+      <stop offset="100%" stop-color="#1E140D"/>
+    </radialGradient>
+    <radialGradient id="yr-halo" cx="32" cy="23" r="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD98C" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#E5A24C" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E5A24C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="yr-sun" x1="32" y1="14" x2="32" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0BF"/>
+      <stop offset="55%" stop-color="#F5C065"/>
+      <stop offset="100%" stop-color="#D68735"/>
+    </linearGradient>
+    <linearGradient id="yr-page-l" x1="12" y1="24" x2="32" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBF2"/>
+      <stop offset="100%" stop-color="#F3E5CE"/>
+    </linearGradient>
+    <linearGradient id="yr-page-r" x1="52" y1="24" x2="32" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5E8D1"/>
+      <stop offset="100%" stop-color="#E3CEAE"/>
+    </linearGradient>
+    <linearGradient id="yr-cover" x1="32" y1="42" x2="32" y2="53" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CC7D3B"/>
+      <stop offset="100%" stop-color="#8F4B1E"/>
+    </linearGradient>
+    <linearGradient id="yr-ribbon" x1="32" y1="46" x2="32" y2="56.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D66B43"/>
+      <stop offset="100%" stop-color="#A84323"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm espresso squircle with soft dawn glow -->
+  <rect width="64" height="64" rx="16" fill="url(#yr-bg)"/>
+  <circle cx="32" cy="23" r="18" fill="url(#yr-halo)"/>
+
+  <!-- Joyful morning sun rays fanning from the open Word -->
+  <g stroke="#F8CE7D" stroke-width="2" stroke-linecap="round">
+    <line x1="32" y1="8.5" x2="32" y2="12.5"/>
+    <line x1="22.8" y1="11.2" x2="25" y2="14.5"/>
+    <line x1="41.2" y1="11.2" x2="39" y2="14.5"/>
+    <line x1="16.2" y1="17.2" x2="19.6" y2="19.1"/>
+    <line x1="47.8" y1="17.2" x2="44.4" y2="19.1"/>
+  </g>
+
+  <!-- Rising golden sun disc emerging above the open spine -->
+  <circle cx="32" cy="25.5" r="7.4" fill="url(#yr-sun)"/>
+
+  <!-- Subtle bookmark ribbon tucked below the spine -->
+  <path d="M29.7 46.5H34.3V56L32 54.1L29.7 56V46.5Z" fill="url(#yr-ribbon)"/>
+
+  <!-- Warm terracotta book cover cradle forming a gentle joyful smile curve -->
+  <path d="M9.5 42.8C15.5 46.6 24.2 48.2 32 50.6C39.8 48.2 48.5 46.6 54.5 42.8C54.9 44.3 54.1 46 52.5 46.9C46.5 50.1 38.8 51.3 32 53.2C25.2 51.3 17.5 50.1 11.5 46.9C9.9 46 9.1 44.3 9.5 42.8Z" fill="url(#yr-cover)"/>
+
+  <!-- Open cream-parchment pages curving gracefully upward like wings / a smile -->
+  <path d="M11.2 26.2C11.2 24.9 12.4 23.9 13.7 24.1C20.2 24.9 26.9 26.6 32 30.2V48.2C26.5 45.2 19.6 43.9 13.3 43.1C12.1 42.9 11.2 41.9 11.2 40.7V26.2Z" fill="url(#yr-page-l)"/>
+  <path d="M52.8 26.2C52.8 24.9 51.6 23.9 50.3 24.1C43.8 24.9 37.1 26.6 32 30.2V48.2C37.5 45.2 44.4 43.9 50.7 43.1C51.9 42.9 52.8 41.9 52.8 40.7V26.2Z" fill="url(#yr-page-r)"/>
+
+  <!-- Center spine crease -->
+  <path d="M32 30.2V48.2" stroke="#A6612E" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Delicate curved Scripture lines on left & right pages -->
+  <g stroke-width="1.75" stroke-linecap="round" fill="none">
+    <path d="M16.2 30.6C20.2 31.1 24.2 32.1 27.2 33.4" stroke="#B6723B"/>
+    <path d="M16.2 36.4C20.2 36.9 24.2 37.9 27.2 39.2" stroke="#B6723B"/>
+    <path d="M47.8 30.6C43.8 31.1 39.8 32.1 36.8 33.4" stroke="#8C542B"/>
+    <path d="M47.8 36.4C43.8 36.9 39.8 37.9 36.8 39.2" stroke="#8C542B"/>
+  </g>
 </svg>

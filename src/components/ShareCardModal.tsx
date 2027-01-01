@@ -153,7 +153,7 @@ export function ShareCardModal({
 
     ctx.fillStyle = 'rgba(227, 163, 101, 0.72)';
     ctx.font = '500 22px "Inter", sans-serif';
-    ctx.fillText('现代读经室 · Biblica Open Contemporary Bible (CC BY-SA 4.0) & BSB (Public Domain)', 88, canvas.height - 76, MAX_W);
+    ctx.fillText('悦读圣经 · Biblica Open Contemporary Bible (CC BY-SA 4.0) & BSB (Public Domain)', 88, canvas.height - 76, MAX_W);
 
     const a = document.createElement('a');
     a.href = canvas.toDataURL('image/png');

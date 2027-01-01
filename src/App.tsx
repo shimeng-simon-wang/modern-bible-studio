@@ -426,10 +426,10 @@ export function App() {
       }),
     );
     setVisitedList(markChapterVisited(chapterData.book.id, chapterData.chapter));
-    document.title = `${zhName} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter} | 现代读经室`;
+    document.title = `${zhName} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter} | 悦读圣经`;
     engineRef.current?.setChapterInfo({
       title: `${zhName} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter}`,
-      album: `${zhName} (${chapterData.book.name_en}) · 现代读经室`,
+      album: `${zhName} (${chapterData.book.name_en}) · 悦读圣经`,
     });
   }, [chapterData, engineRef, zhScript]);
 

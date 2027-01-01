@@ -175,10 +175,10 @@ export function buildMediaSessionMetadata(
   voiceLabel = '',
 ) {
   return {
-    title: segment?.label || chapterInfo?.title || 'Modern Bible Studio',
+    title: segment?.label || chapterInfo?.title || '悦读圣经 · Joyful Reader',
     // Narrator name only (e.g. 诗意叙事女声); never a model id.
-    artist: chapterInfo?.artist || (voiceLabel ? `现代读经室 · ${voiceLabel}` : '现代读经室'),
-    album: chapterInfo?.album || '现代读经室',
+    artist: chapterInfo?.artist || (voiceLabel ? `悦读圣经 · ${voiceLabel}` : '悦读圣经'),
+    album: chapterInfo?.album || '悦读圣经',
     artwork: [
       { src: '/icon.svg', sizes: '512x512', type: 'image/svg+xml' },
       { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },

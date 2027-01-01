@@ -1,4 +1,4 @@
-# 现代读经室 · Modern Bible Studio
+# 悦读圣经 · Joyful Reader (Modern Bible Studio)
 
 A clean, heirloom-editorial bilingual Bible reading & audio study studio built to make modern Scripture effortless to read, verify, and listen to—pairing **Biblica® Open Chinese Contemporary Bible™** (`cmncbs` Simplified & `cmncbt` Traditional, CC BY-SA 4.0) side-by-side with the **Berean Standard Bible** (`BSB`, Public Domain), with **新标点和合本** (`CUV 1919`, Public Domain) always one tap away as a respectful cross-reference.
 

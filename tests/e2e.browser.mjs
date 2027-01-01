@@ -106,7 +106,10 @@ async function main() {
     const heading = await page.textContent('[data-testid="chapter-heading"]');
     assert.ok(heading.includes('路得记') && heading.includes('1'), `Unexpected heading: ${heading}`);
     const ruthTitle = await page.title();
-    assert.ok(ruthTitle.includes('路得记') && ruthTitle.includes('Ruth 1'), `Unexpected page title: ${ruthTitle}`);
+    assert.ok(
+      ruthTitle.includes('路得记') && ruthTitle.includes('Ruth 1') && ruthTitle.includes('悦读圣经'),
+      `Unexpected page title: ${ruthTitle}`,
+    );
     assert.equal(await page.locator('h1').count(), 1, 'Expected single <h1> per page');
 
     // No mode switcher, no audio bar, no verse sheet on initial load
