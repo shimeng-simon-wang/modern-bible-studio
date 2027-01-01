@@ -1,4 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useModalDialog } from '../hooks/useModalDialog';
 import {
   HIGHLIGHT_SWATCHES,
   exportStudyNotebookMarkdown,
@@ -24,7 +25,6 @@ export function StudyNotebookModal({
 }: StudyNotebookModalProps) {
   const titleId = useId();
   const filterInputId = useId();
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const [filter, setFilter] = useState<NotebookFilter>('all');
   const [query, setQuery] = useState('');
   const [copied, setCopied] = useState(false);
@@ -36,39 +36,11 @@ export function StudyNotebookModal({
     [],
   );
 
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (open && !dialog.open) {
+  const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose, {
+    onOpen: () => {
       setCopied(false);
-      dialog.showModal();
-    } else if (!open && dialog.open) {
-      dialog.close();
-    }
-  }, [open]);
-
-  // Safari fallback for closedby="any"
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
-    let pressedOutside = false;
-    const isOutside = (e: PointerEvent) => {
-      const r = dialog.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    const onDown = (e: PointerEvent) => {
-      pressedOutside = isOutside(e);
-    };
-    const onUp = (e: PointerEvent) => {
-      if (pressedOutside && isOutside(e)) dialog.close();
-    };
-    dialog.addEventListener('pointerdown', onDown);
-    dialog.addEventListener('pointerup', onUp);
-    return () => {
-      dialog.removeEventListener('pointerdown', onDown);
-      dialog.removeEventListener('pointerup', onUp);
-    };
-  }, []);
+    },
+  });
 
   const allList = useMemo(
     () => Object.values(entries).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)),
@@ -117,13 +89,8 @@ export function StudyNotebookModal({
 
   return (
     <dialog
-      ref={dialogRef}
       aria-labelledby={titleId}
-      {...({ closedby: 'any' } as Record<string, string>)}
-      onClose={() => {
-        if (dialogRef.current) dialogRef.current.returnValue = '';
-        onClose();
-      }}
+      {...dialogProps}
       data-testid="study-notebook-dialog"
     >
       <div className="modal-header">

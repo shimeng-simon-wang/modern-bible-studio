@@ -192,8 +192,9 @@ async function main() {
     await page.click('[data-testid="sleep-btn-off"]');
 
     await page.check('[data-testid="auto-advance-toggle"]');
-    const storedAuto = await page.evaluate(() => localStorage.getItem('mbs-auto-advance'));
-    assert.equal(storedAuto, 'true', 'Auto-advance preference should persist to localStorage');
+    await page.waitForFunction(() => JSON.parse(localStorage.getItem('mbs-reader-prefs-v2') || '{}').autoAdvance === true);
+    const storedAuto = await page.evaluate(() => JSON.parse(localStorage.getItem('mbs-reader-prefs-v2') || '{}').autoAdvance);
+    assert.equal(storedAuto, true, 'Auto-advance preference should persist to localStorage');
     await page.uncheck('[data-testid="auto-advance-toggle"]');
     await page.keyboard.press('Escape');
 

@@ -20,6 +20,7 @@ import type {
   LayoutMode,
   PlayableAudioTrack,
   SleepTimerMode,
+  StudioAudioTrack,
   StudioAudioVerseTiming,
   VerseWeight,
 } from './types';
@@ -343,6 +344,19 @@ export function computeVerseSeekFraction(
     elapsed += Math.max(0.5, item.weight);
   }
   return Math.max(0, Math.min(0.999, elapsed / totalWeight));
+}
+
+/**
+ * Seconds to seek to inside a studio drama so playback starts just before `verseStart`
+ * (first timing at/after the verse, else the last timing). Null when the track has no timings.
+ */
+export function findStudioSeekSec(
+  studio: Pick<StudioAudioTrack, 'verses'> | null | undefined,
+  verseStart: number,
+): number | null {
+  if (!studio || !studio.verses || studio.verses.length === 0) return null;
+  const match = studio.verses.find((vt) => vt.v >= verseStart) || studio.verses[studio.verses.length - 1];
+  return match ? Math.max(0, match.t - 0.15) : null;
 }
 
 export class ScriptureAudioEngine {

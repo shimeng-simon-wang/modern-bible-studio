@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react';
+import { useModalDialog } from '../hooks/useModalDialog';
 import type { AlignedVerse, ZhScript } from '../lib/types';
 
 interface ShareCardModalProps {
@@ -19,7 +20,6 @@ export function ShareCardModal({
   onClose,
 }: ShareCardModalProps) {
   const titleId = useId();
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const [includeCuv, setIncludeCuv] = useState(true);
   const [copied, setCopied] = useState(false);
   const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -30,39 +30,11 @@ export function ShareCardModal({
     [],
   );
 
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (verse && !dialog.open) {
+  const { dialogProps } = useModalDialog(verse != null, onClose, {
+    onOpen: () => {
       setCopied(false);
-      dialog.showModal();
-    } else if (!verse && dialog.open) {
-      dialog.close();
-    }
-  }, [verse]);
-
-  // Safari fallback for closedby="any"
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
-    let pressedOutside = false;
-    const isOutside = (e: PointerEvent) => {
-      const r = dialog.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    const onDown = (e: PointerEvent) => {
-      pressedOutside = isOutside(e);
-    };
-    const onUp = (e: PointerEvent) => {
-      if (pressedOutside && isOutside(e)) dialog.close();
-    };
-    dialog.addEventListener('pointerdown', onDown);
-    dialog.addEventListener('pointerup', onUp);
-    return () => {
-      dialog.removeEventListener('pointerdown', onDown);
-      dialog.removeEventListener('pointerup', onUp);
-    };
-  }, []);
+    },
+  });
 
   const zhText = verse ? (zhScript === 'cmncbt' ? verse.cmncbt : verse.cmncbs) : '';
   const refLabel = verse ? `${bookNameZh} ${chapter}:${verse.verseLabel} · ${bookNameEn} ${chapter}:${verse.verseLabel}` : '';
@@ -191,13 +163,8 @@ export function ShareCardModal({
 
   return (
     <dialog
-      ref={dialogRef}
       aria-labelledby={titleId}
-      {...({ closedby: 'any' } as Record<string, string>)}
-      onClose={() => {
-        if (dialogRef.current) dialogRef.current.returnValue = '';
-        onClose();
-      }}
+      {...dialogProps}
       data-testid="share-card-dialog"
     >
       <div className="modal-header">

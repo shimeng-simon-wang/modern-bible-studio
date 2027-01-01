@@ -1,6 +1,11 @@
 /**
- * Persistent reader display preferences (layout, Chinese script, font scale, scroll vs book-flip mode)
- * and pure pagination geometry helpers for Book-Flip mode across Mobile, Tablet, and Desktop Web.
+ * Persistent reader preferences (layout, Chinese script, font scale, scroll vs book-flip mode,
+ * audio voice / speed / track choices) and pure pagination geometry helpers for Book-Flip mode
+ * across Mobile, Tablet, and Desktop Web.
+ *
+ * v2 absorbs the previously scattered `mbs-voice-id` / `mbs-auto-advance` keys and adds the
+ * playback rate and per-language track choice. `color-scheme` intentionally keeps its own key
+ * because the pre-paint inline script in index.html reads it before React loads.
  */
 import type { AppMode, LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
 
@@ -11,24 +16,42 @@ export interface ReaderPrefs {
   readingMode: ReadingMode;
   appMode: AppMode;
   textFlow: TextFlowMode;
+  playbackRate: number;
+  preferredZhVoice: string;
+  autoAdvance: boolean;
+  preferredTrackByLang: { zh?: string; en?: string };
 }
 
-export const READER_PREFS_STORAGE_KEY = 'mbs-reader-prefs-v1';
+export const READER_PREFS_STORAGE_KEY = 'mbs-reader-prefs-v2';
+export const LEGACY_PREFS_KEYS = {
+  v1: 'mbs-reader-prefs-v1',
+  voice: 'mbs-voice-id',
+  autoAdvance: 'mbs-auto-advance',
+} as const;
 
-const DEFAULT_PREFS: ReaderPrefs = {
+export const ZH_VOICE_IDS = ['voice_a9q5t4vjrjca', 'voice_lce9ffuevaxv'] as const;
+export const PLAYBACK_RATES = [0.85, 1, 1.15, 1.3] as const;
+
+export const DEFAULT_READER_PREFS: ReaderPrefs = {
   layout: 'parallel',
   zhScript: 'cmncbs',
   fontScale: 1,
   readingMode: 'scroll',
   appMode: 'read',
   textFlow: 'paragraph',
+  playbackRate: 1,
+  preferredZhVoice: ZH_VOICE_IDS[0],
+  autoAdvance: false,
+  preferredTrackByLang: {},
 };
+const DEFAULT_PREFS = DEFAULT_READER_PREFS;
 
 const VALID_LAYOUTS = new Set<LayoutMode>(['parallel', 'three-col', 'zh-only', 'en-only']);
 const VALID_SCRIPTS = new Set<ZhScript>(['cmncbs', 'cmncbt']);
 const VALID_MODES = new Set<ReadingMode>(['scroll', 'flip']);
 const VALID_APP_MODES = new Set<AppMode>(['read', 'listen', 'study']);
 const VALID_TEXT_FLOWS = new Set<TextFlowMode>(['paragraph', 'verse']);
+const VALID_VOICES = new Set<string>(ZH_VOICE_IDS);
 
 interface StorageLike {
   getItem(key: string): string | null;
@@ -43,26 +66,66 @@ function getDefaultStorage(): StorageLike | null {
   }
 }
 
-export function loadReaderPrefs(storage: StorageLike | null = getDefaultStorage()): ReaderPrefs {
-  if (!storage) return { ...DEFAULT_PREFS };
+function parseJsonObject(raw: string | null): Record<string, unknown> | null {
+  if (!raw) return null;
   try {
-    const raw = storage.getItem(READER_PREFS_STORAGE_KEY);
-    if (!raw) return { ...DEFAULT_PREFS };
     const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== 'object') return { ...DEFAULT_PREFS };
-    return {
-      layout: VALID_LAYOUTS.has(parsed.layout) ? parsed.layout : DEFAULT_PREFS.layout,
-      zhScript: VALID_SCRIPTS.has(parsed.zhScript) ? parsed.zhScript : DEFAULT_PREFS.zhScript,
-      fontScale:
-        typeof parsed.fontScale === 'number' && parsed.fontScale >= 0.8 && parsed.fontScale <= 1.5
-          ? parsed.fontScale
-          : DEFAULT_PREFS.fontScale,
-      readingMode: VALID_MODES.has(parsed.readingMode) ? parsed.readingMode : DEFAULT_PREFS.readingMode,
-      appMode: VALID_APP_MODES.has(parsed.appMode) ? parsed.appMode : DEFAULT_PREFS.appMode,
-      textFlow: VALID_TEXT_FLOWS.has(parsed.textFlow) ? parsed.textFlow : DEFAULT_PREFS.textFlow,
-    };
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : null;
   } catch {
-    return { ...DEFAULT_PREFS };
+    return null;
+  }
+}
+
+function sanitizeTrackMap(value: unknown): { zh?: string; en?: string } {
+  if (!value || typeof value !== 'object') return {};
+  const out: { zh?: string; en?: string } = {};
+  const v = value as Record<string, unknown>;
+  if (typeof v.zh === 'string' && v.zh.length <= 80) out.zh = v.zh;
+  if (typeof v.en === 'string' && v.en.length <= 80) out.en = v.en;
+  return out;
+}
+
+/** Validates any partial/untrusted object into a complete ReaderPrefs. */
+export function sanitizeReaderPrefs(parsed: Record<string, unknown> | null): ReaderPrefs {
+  if (!parsed) return { ...DEFAULT_PREFS, preferredTrackByLang: {} };
+  const p = parsed as Record<string, any>;
+  return {
+    layout: VALID_LAYOUTS.has(p.layout) ? p.layout : DEFAULT_PREFS.layout,
+    zhScript: VALID_SCRIPTS.has(p.zhScript) ? p.zhScript : DEFAULT_PREFS.zhScript,
+    fontScale:
+      typeof p.fontScale === 'number' && p.fontScale >= 0.8 && p.fontScale <= 1.5
+        ? p.fontScale
+        : DEFAULT_PREFS.fontScale,
+    readingMode: VALID_MODES.has(p.readingMode) ? p.readingMode : DEFAULT_PREFS.readingMode,
+    appMode: VALID_APP_MODES.has(p.appMode) ? p.appMode : DEFAULT_PREFS.appMode,
+    textFlow: VALID_TEXT_FLOWS.has(p.textFlow) ? p.textFlow : DEFAULT_PREFS.textFlow,
+    playbackRate:
+      typeof p.playbackRate === 'number' && p.playbackRate >= 0.5 && p.playbackRate <= 2
+        ? p.playbackRate
+        : DEFAULT_PREFS.playbackRate,
+    preferredZhVoice: VALID_VOICES.has(p.preferredZhVoice) ? p.preferredZhVoice : DEFAULT_PREFS.preferredZhVoice,
+    autoAdvance: typeof p.autoAdvance === 'boolean' ? p.autoAdvance : DEFAULT_PREFS.autoAdvance,
+    preferredTrackByLang: sanitizeTrackMap(p.preferredTrackByLang),
+  };
+}
+
+export function loadReaderPrefs(storage: StorageLike | null = getDefaultStorage()): ReaderPrefs {
+  if (!storage) return sanitizeReaderPrefs(null);
+  try {
+    const v2 = parseJsonObject(storage.getItem(READER_PREFS_STORAGE_KEY));
+    if (v2) return sanitizeReaderPrefs(v2);
+
+    // First run on v2: migrate v1 + the legacy standalone keys.
+    const v1 = parseJsonObject(storage.getItem(LEGACY_PREFS_KEYS.v1)) || {};
+    const legacyVoice = storage.getItem(LEGACY_PREFS_KEYS.voice);
+    const legacyAuto = storage.getItem(LEGACY_PREFS_KEYS.autoAdvance);
+    return sanitizeReaderPrefs({
+      ...v1,
+      preferredZhVoice: legacyVoice ?? undefined,
+      autoAdvance: legacyAuto === 'true' ? true : legacyAuto === 'false' ? false : undefined,
+    });
+  } catch {
+    return sanitizeReaderPrefs(null);
   }
 }
 

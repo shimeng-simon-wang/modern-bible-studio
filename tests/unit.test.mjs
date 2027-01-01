@@ -84,6 +84,7 @@ import {
   buildMediaSessionMetadata,
   computeSpokenWeight,
   computeVerseSeekFraction,
+  findStudioSeekSec,
   findVerseAtTime,
   formatAudioTime,
   formatSleepRemaining,
@@ -117,6 +118,7 @@ import {
   saveReaderPrefs,
 } from '../src/lib/readerPrefs.ts';
 import { groupVersesIntoBlocks } from '../src/lib/paragraphBlocks.ts';
+import { LAYOUT_LABELS, LAYOUT_ORDER, TRANSLATION_NAMES, dayLabel, layoutTranslationSummary } from '../src/lib/labels.ts';
 
 test('USFM parser cleans inline tags, extracts footnotes, and preserves merged verses', () => {
   const sample = `
@@ -893,6 +895,13 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
     setItem: (k, v) => mem.set(k, String(v)),
   };
 
+  const AUDIO_DEFAULTS = {
+    playbackRate: 1,
+    preferredZhVoice: 'voice_a9q5t4vjrjca',
+    autoAdvance: false,
+    preferredTrackByLang: {},
+  };
+
   assert.deepEqual(loadReaderPrefs(mockStorage), {
     appMode: 'read',
     layout: 'parallel',
@@ -900,25 +909,37 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
     fontScale: 1,
     readingMode: 'scroll',
     textFlow: 'paragraph',
+    ...AUDIO_DEFAULTS,
   });
 
-  saveReaderPrefs(
-    { appMode: 'listen', layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse' },
-    mockStorage,
-  );
-  assert.deepEqual(loadReaderPrefs(mockStorage), {
-    appMode: 'listen',
-    layout: 'zh-only',
-    zhScript: 'cmncbt',
-    fontScale: 1.15,
-    readingMode: 'flip',
-    textFlow: 'verse',
-  });
+  // v1 + legacy standalone keys migrate on first v2 load
+  mem.set('mbs-reader-prefs-v1', JSON.stringify({ appMode: 'study', layout: 'en-only', fontScale: 1.3 }));
+  mem.set('mbs-voice-id', 'voice_lce9ffuevaxv');
+  mem.set('mbs-auto-advance', 'true');
+  const migrated = loadReaderPrefs(mockStorage);
+  assert.equal(migrated.appMode, 'study');
+  assert.equal(migrated.layout, 'en-only');
+  assert.equal(migrated.fontScale, 1.3);
+  assert.equal(migrated.preferredZhVoice, 'voice_lce9ffuevaxv');
+  assert.equal(migrated.autoAdvance, true);
+  mem.set('mbs-voice-id', 'evil-voice');
+  assert.equal(loadReaderPrefs(mockStorage).preferredZhVoice, 'voice_a9q5t4vjrjca');
 
-  // Invalid stored appMode / textFlow safely fall back to defaults
-  mem.set('mbs-reader-prefs-v1', JSON.stringify({ appMode: 'bogus', textFlow: 'invalid', layout: 'parallel' }));
+  const saved = {
+    appMode: 'listen', layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse',
+    playbackRate: 1.15, preferredZhVoice: 'voice_lce9ffuevaxv', autoAdvance: true,
+    preferredTrackByLang: { zh: 'studio-zh', en: 'bsb:souer' },
+  };
+  saveReaderPrefs(saved, mockStorage);
+  assert.ok(mem.has('mbs-reader-prefs-v2'));
+  assert.deepEqual(loadReaderPrefs(mockStorage), saved);
+
+  // Invalid stored appMode / textFlow / rate / track map safely fall back to defaults
+  mem.set('mbs-reader-prefs-v2', JSON.stringify({ appMode: 'bogus', textFlow: 'invalid', layout: 'parallel', playbackRate: 9, preferredTrackByLang: 'x' }));
   assert.equal(loadReaderPrefs(mockStorage).appMode, 'read');
   assert.equal(loadReaderPrefs(mockStorage).textFlow, 'paragraph');
+  assert.equal(loadReaderPrefs(mockStorage).playbackRate, 1);
+  assert.deepEqual(loadReaderPrefs(mockStorage).preferredTrackByLang, {});
 
   // Flowing paragraph & poetry block grouping uses per-translation paragraphBreaks & poetryFlags
   const sampleVerses = [
@@ -1356,3 +1377,25 @@ test('Whole-Bible 2-Voice Mandarin pipeline: quote extraction, Song of Songs hea
 
 
 
+
+test('findStudioSeekSec picks the first timing at/after the verse (with 0.15 s lead) and handles empty tracks', () => {
+  const studio = { verses: [{ v: 1, t: 0 }, { v: 2, t: 10 }, { v: 4, t: 30 }] };
+  assert.equal(findStudioSeekSec(studio, 1), 0);
+  assert.equal(findStudioSeekSec(studio, 2), 9.85);
+  assert.equal(findStudioSeekSec(studio, 3), 29.85);
+  assert.equal(findStudioSeekSec(studio, 99), 29.85);
+  assert.equal(findStudioSeekSec({ verses: [] }, 1), null);
+  assert.equal(findStudioSeekSec(null, 1), null);
+});
+
+test('Plain-language labels: every layout named, no translation codes, day label', () => {
+  assert.deepEqual([...LAYOUT_ORDER].sort(), ['en-only', 'parallel', 'three-col', 'zh-only']);
+  for (const layout of LAYOUT_ORDER) {
+    assert.ok(LAYOUT_LABELS[layout]);
+    assert.ok(!/cmncb|CUV/.test(LAYOUT_LABELS[layout]));
+    assert.ok(!/cmncb/.test(layoutTranslationSummary(layout, 'cmncbs')));
+  }
+  assert.equal(LAYOUT_LABELS.parallel, '双语');
+  assert.equal(layoutTranslationSummary('parallel', 'cmncbt'), `${TRANSLATION_NAMES.cmncbt} + ${TRANSLATION_NAMES.bsb}`);
+  assert.equal(dayLabel(3), '第 3 天');
+});

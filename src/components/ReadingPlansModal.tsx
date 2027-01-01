@@ -1,4 +1,5 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { useId, useState } from 'react';
+import { useModalDialog } from '../hooks/useModalDialog';
 import {
   READING_PLANS,
   getPlanStats,
@@ -21,54 +22,17 @@ export function ReadingPlansModal({
   onClose,
 }: ReadingPlansModalProps) {
   const titleId = useId();
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const [activePlanId, setActivePlanId] = useState(READING_PLANS[0].id);
 
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (open && !dialog.open) {
-      dialog.showModal();
-    } else if (!open && dialog.open) {
-      dialog.close();
-    }
-  }, [open]);
-
-  // Safari fallback for closedby="any"
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
-    let pressedOutside = false;
-    const isOutside = (e: PointerEvent) => {
-      const r = dialog.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    const onDown = (e: PointerEvent) => {
-      pressedOutside = isOutside(e);
-    };
-    const onUp = (e: PointerEvent) => {
-      if (pressedOutside && isOutside(e)) dialog.close();
-    };
-    dialog.addEventListener('pointerdown', onDown);
-    dialog.addEventListener('pointerup', onUp);
-    return () => {
-      dialog.removeEventListener('pointerdown', onDown);
-      dialog.removeEventListener('pointerup', onUp);
-    };
-  }, []);
+  const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose);
 
   const activePlan = READING_PLANS.find((p) => p.id === activePlanId) || READING_PLANS[0];
   const stats = getPlanStats(activePlan, progress);
 
   return (
     <dialog
-      ref={dialogRef}
       aria-labelledby={titleId}
-      {...({ closedby: 'any' } as Record<string, string>)}
-      onClose={() => {
-        if (dialogRef.current) dialogRef.current.returnValue = '';
-        onClose();
-      }}
+      {...dialogProps}
       data-testid="reading-plans-dialog"
     >
       <div className="modal-header">

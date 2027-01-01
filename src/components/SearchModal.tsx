@@ -1,4 +1,5 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { useId, useRef, useState } from 'react';
+import { useModalDialog } from '../hooks/useModalDialog';
 import { searchBible } from '../lib/api';
 import type { SearchResponse, ZhScript } from '../lib/types';
 
@@ -19,7 +20,6 @@ const EXAMPLE_QUERIES = [
 
 export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProps) {
   const titleId = useId();
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
   const [mode, setMode] = useState<'fts' | 'hybrid'>('fts');
@@ -27,39 +27,11 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
   const [data, setData] = useState<SearchResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (open && !dialog.open) {
-      dialog.showModal();
+  const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose, {
+    afterOpen: () => {
       setTimeout(() => inputRef.current?.focus(), 30);
-    } else if (!open && dialog.open) {
-      dialog.close();
-    }
-  }, [open]);
-
-  // Safari fallback for closedby="any"
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
-    let pressedOutside = false;
-    const isOutside = (e: PointerEvent) => {
-      const r = dialog.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    const onDown = (e: PointerEvent) => {
-      pressedOutside = isOutside(e);
-    };
-    const onUp = (e: PointerEvent) => {
-      if (pressedOutside && isOutside(e)) dialog.close();
-    };
-    dialog.addEventListener('pointerdown', onDown);
-    dialog.addEventListener('pointerup', onUp);
-    return () => {
-      dialog.removeEventListener('pointerdown', onDown);
-      dialog.removeEventListener('pointerup', onUp);
-    };
-  }, []);
+    },
+  });
 
   const searchSeqRef = useRef(0);
 
@@ -86,13 +58,8 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
 
   return (
     <dialog
-      ref={dialogRef}
       aria-labelledby={titleId}
-      {...({ closedby: 'any' } as Record<string, string>)}
-      onClose={() => {
-        if (dialogRef.current) dialogRef.current.returnValue = '';
-        onClose();
-      }}
+      {...dialogProps}
       data-testid="search-dialog"
     >
       <div className="modal-header">
