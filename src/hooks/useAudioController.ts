@@ -196,7 +196,7 @@ export function useAudioController(opts: AudioControllerOptions) {
           segments: [
             {
               id: `bsb-human-${narrator}-${bookId}-${chapter}`,
-              label: `${chapterData.book.name_en} ${chapter} · BSB (Bob Souer)`,
+              label: `${chapterData.book.name_en} ${chapter} · Bob Souer`,
               verseStart: fromVerseIndex > 0 ? targetVerse : bsbWeights[0]?.v || 1,
               verseWeights: bsbWeights,
               leadInSec: 2.2,

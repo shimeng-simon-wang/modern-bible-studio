@@ -1,24 +1,16 @@
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
 import { formatAudioTime, formatSleepRemaining, type PlayerStatus } from '../lib/audioPlayer';
-import type {
-  LayoutMode,
-  PlayableAudioTrack,
-  SleepTimerMode,
-  ZhScript,
-} from '../lib/types';
+import { AUDIO_TOAST_MAX } from '../lib/breakpoints';
+import type { PlayableAudioTrack, SleepTimerMode } from '../lib/types';
 
 interface AudioStudioBarProps {
   status: PlayerStatus;
-  layout: LayoutMode;
-  zhScript: ZhScript;
   tracks: PlayableAudioTrack[];
   activeTrack: PlayableAudioTrack | null;
   totalVerses: number;
   playbackRate: number;
   autoAdvance: boolean;
   sleepTimer: SleepTimerMode;
-  onChangeLayout: (layout: LayoutMode) => void;
-  onChangeScript: (script: ZhScript) => void;
   onSelectTrack: (trackId: string) => void;
   onChangeRate: (rate: number) => void;
   onChangeAutoAdvance: (enabled: boolean) => void;
@@ -31,13 +23,6 @@ interface AudioStudioBarProps {
   onSeekTime: (seconds: number) => void;
   onSeekRelative: (deltaSec: number) => void;
 }
-
-const LAYOUT_SHORT: Record<LayoutMode, string> = {
-  parallel: '双语',
-  'three-col': '三栏',
-  'zh-only': '仅中',
-  'en-only': 'EN',
-};
 
 const SPEED_OPTIONS = [0.85, 1, 1.15, 1.3] as const;
 
@@ -57,16 +42,12 @@ function getTrackIcon(track: PlayableAudioTrack | null): string {
 
 export function AudioStudioBar({
   status,
-  layout,
-  zhScript,
   tracks,
   activeTrack,
   totalVerses,
   playbackRate,
   autoAdvance,
   sleepTimer,
-  onChangeLayout,
-  onChangeScript,
   onSelectTrack,
   onChangeRate,
   onChangeAutoAdvance,
@@ -171,6 +152,19 @@ export function AudioStudioBar({
         ? formatSleepRemaining(status.sleepRemainingSec)
         : '';
 
+  // On narrow screens the status line is hidden, so surface errors as a transient toast instead.
+  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const errorMessage = status.state === 'error' ? status.errorMessage || '音频暂不可用' : null;
+  useEffect(() => {
+    if (!errorMessage || window.innerWidth > AUDIO_TOAST_MAX) {
+      setToastMessage(null);
+      return;
+    }
+    setToastMessage(errorMessage);
+    const timer = window.setTimeout(() => setToastMessage(null), 6000);
+    return () => window.clearTimeout(timer);
+  }, [errorMessage]);
+
   const hasCustomSetting = sleepTimer !== 'off' || autoAdvance || playbackRate !== 1;
 
   // Clean, human-readable status (zero raw cache debug headers or stale labels)
@@ -188,11 +182,16 @@ export function AudioStudioBar({
   } else if (activeTrack) {
     statusText = '就绪 · 点击经节即播';
   } else {
-    statusText = '本章暂无音频';
+    statusText = '本章暂无录音';
   }
 
   return (
     <aside ref={barRef} className="audio-bar" aria-label="Audio Scripture player" data-testid="audio-studio-bar">
+      {toastMessage && (
+        <div className="audio-error-toast" role="status" data-testid="audio-error-toast">
+          {toastMessage}
+        </div>
+      )}
       {showTimeScrubber && scrubberDuration > 0 && (
         <div className="audio-scrubber-row" data-testid="audio-scrubber-row">
           <label htmlFor={scrubberId} className="sr-only">
@@ -264,7 +263,7 @@ export function AudioStudioBar({
               data-testid="audio-play-btn"
             >
               <span aria-hidden="true">▶</span>
-              <span>{isStudioMode ? '播放原声' : '播放'}</span>
+              <span>{!activeTrack ? '本章暂无录音' : isStudioMode ? '播放原声' : '播放'}</span>
             </button>
           ) : (
             <>
@@ -338,17 +337,11 @@ export function AudioStudioBar({
             type="button"
             className={`nav-pill audio-hub-trigger ${hasCustomSetting ? 'primary-pill' : ''}`}
             {...({ popovertarget: audioHubId } as Record<string, string>)}
-            aria-label="Language, audio track, voice, and player settings"
+            aria-label="Audio track, voice, and player settings"
             data-testid="audio-hub-btn"
           >
-            <span className="audio-hub-lang-tag" data-testid="audio-hub-lang-tag">
-              {LAYOUT_SHORT[layout]}
-            </span>
-            <span className="audio-hub-divider" aria-hidden="true">
-              ·
-            </span>
             <span className="audio-hub-track-label" data-testid="audio-hub-track-label">
-              {getTrackIcon(activeTrack)} {activeTrack?.shortLabel || '无音频'}
+              {getTrackIcon(activeTrack)} {activeTrack?.shortLabel || '无录音'}
             </span>
             {hasCustomSetting && <span className="audio-hub-dot" aria-hidden="true" />}
             <span className="audio-hub-caret" aria-hidden="true">
@@ -398,54 +391,11 @@ export function AudioStudioBar({
         {...({ popover: 'auto' } as Record<string, string>)}
         className="audio-settings-popover"
         role="dialog"
-        aria-label="Audio, voice, and language settings"
+        aria-label="Audio track and player settings"
         data-testid="audio-hub-popover"
       >
         <div className="popover-section">
-          <div className="audio-hub-section-head">
-            <span className="popover-label">阅读语言 · ZH / EN</span>
-            {layout !== 'en-only' && (
-              <button
-                type="button"
-                className="audio-script-chip"
-                onClick={() => onChangeScript(zhScript === 'cmncbs' ? 'cmncbt' : 'cmncbs')}
-                data-testid="audio-script-toggle"
-                title="切换简体 / 繁體中文（自动重置当前朗读）"
-              >
-                {zhScript === 'cmncbs' ? '简体' : '繁體'} ⇄
-              </button>
-            )}
-          </div>
-          <div className="segmented" role="group" aria-label="Reading language">
-            <button
-              type="button"
-              aria-pressed={layout === 'zh-only'}
-              onClick={() => onChangeLayout('zh-only')}
-              data-testid="audio-lang-zh"
-            >
-              仅中文
-            </button>
-            <button
-              type="button"
-              aria-pressed={layout === 'en-only'}
-              onClick={() => onChangeLayout('en-only')}
-              data-testid="audio-lang-en"
-            >
-              EN · BSB
-            </button>
-            <button
-              type="button"
-              aria-pressed={layout === 'parallel' || layout === 'three-col'}
-              onClick={() => onChangeLayout('parallel')}
-              data-testid="audio-lang-parallel"
-            >
-              中英双语
-            </button>
-          </div>
-        </div>
-
-        <div className="popover-section">
-          <span className="popover-label">本章可用音频 · Cached Audio</span>
+          <span className="popover-label">本章录音</span>
           <div className="audio-track-list" role="group" aria-label="Available cached audio tracks" data-testid="audio-track-list">
             {tracks.map((track) => {
               const isSelected = activeTrack?.id === track.id;
@@ -482,13 +432,13 @@ export function AudioStudioBar({
           </div>
           {!hasZhTrack && (
             <div className="pwa-status-note" data-testid="no-zh-audio-note">
-              本卷中文语音暂未收录，已自动就绪全本 BSB 英文真人朗读。
+              本卷暂无中文朗读，已为你准备好英文真人朗读。
             </div>
           )}
         </div>
 
         <div className="popover-section">
-          <span className="popover-label">倍速 · Speed</span>
+          <span className="popover-label">倍速</span>
           <div className="segmented" role="group" aria-label="Playback speed">
             {SPEED_OPTIONS.map((rate) => (
               <button
@@ -505,7 +455,7 @@ export function AudioStudioBar({
         </div>
 
         <div className="popover-section">
-          <span className="popover-label">定时停播 · Sleep Timer</span>
+          <span className="popover-label">定时停播</span>
           <div className="segmented" role="group" aria-label="Sleep timer">
             {SLEEP_OPTIONS.map((opt) => (
               <button

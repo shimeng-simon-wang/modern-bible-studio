@@ -213,7 +213,7 @@ export function BookDrawer({
                 className="book-filter-input"
                 value={bookQuery}
                 onChange={(e) => setBookQuery(e.target.value)}
-                placeholder="快速找书卷（如 诗篇 / John / ROM）…"
+                placeholder="如 诗篇 / 约翰 / Romans"
                 autoComplete="off"
                 data-testid="book-filter-input"
               />
@@ -256,7 +256,7 @@ export function BookDrawer({
                           <span
                             className="studio-pill-mini"
                             data-testid={`book-studio-badge-${b.id}`}
-                            title={`含 ${studioCount} 章原声配乐吟唱广播剧`}
+                            title={`${studioCount} 章有原声广播剧`}
                           >
                             🎵 原声剧
                           </span>
@@ -264,7 +264,7 @@ export function BookDrawer({
                           <span
                             className="studio-pill-mini"
                             data-testid={`book-zh-audio-badge-${b.id}`}
-                            title="已预缓存全本男女双声标准普通话朗读"
+                            title="整卷都有中文朗读"
                           >
                             🎙 朗读
                           </span>

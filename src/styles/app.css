@@ -220,6 +220,10 @@ button {
   overflow: hidden;
 }
 
+.book-picker-ch {
+  flex-shrink: 0;
+}
+
 .book-picker-zh {
   min-width: 0;
   overflow: hidden;
@@ -437,7 +441,7 @@ button {
 .audio-settings-popover {
   position: fixed;
   width: min(23.5rem, calc(100dvw - 1.2rem));
-  max-height: min(34rem, calc(100dvh - var(--bar-height) - var(--audio-bar-height, 4rem) - 1.2rem));
+  max-height: min(42rem, calc(100dvh - var(--bar-height) - var(--audio-bar-height, 4rem) - 1.2rem));
   bottom: calc(var(--audio-bar-height, 4.2rem) + 0.55rem);
   left: clamp(0.65rem, 2.2vw, 1.6rem);
 }
@@ -620,13 +624,6 @@ button {
   margin: 0;
   font-size: 0.86rem;
   color: var(--ink-muted);
-}
-
-.chapter-quick-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
 }
 
 /* Scripture-first Action Strip + Clean Collapsible Insights */
@@ -3245,12 +3242,6 @@ dialog::backdrop {
   cursor: not-allowed;
 }
 
-.lang-cycle-pill {
-  font-size: 0.8rem;
-  font-weight: 600;
-  min-width: 2.65rem;
-}
-
 /* Responsive Breakpoints — Zero Wrapping & Crisp Mobile Ergonomics */
 @media (max-width: 1180px) {
   .brand-label-text,
@@ -3265,7 +3256,6 @@ dialog::backdrop {
   .nav-label-lg,
   .nav-label-md,
   .audio-status-text,
-  .shortcuts-section,
   .book-edge-turn-btn,
   .book-footer-title {
     display: none;
@@ -3315,8 +3305,7 @@ dialog::backdrop {
   .audio-rate-chip,
   .audio-seek-step-btn,
   .book-page-scrubber,
-  .mode-switch-icon,
-  .study-header-pill {
+  .mode-switch-icon {
     display: none;
   }
 
@@ -3346,10 +3335,18 @@ dialog::backdrop {
     padding: 0.2rem 0.32rem;
   }
 
-  .lang-cycle-pill {
-    min-width: 2.05rem;
-    padding: 0.2rem 0.34rem;
-    font-size: 0.73rem;
+  .lang-menu-pill {
+    padding: 0.2rem 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  .flip-toggle-pill {
+    display: none;
+  }
+
+  .chapter-step-btn {
+    min-width: 1.6rem;
+    padding: 0.2rem 0.1rem;
   }
 
   .reader-stage {
@@ -3359,12 +3356,6 @@ dialog::backdrop {
   .reader-stage-flip {
     height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px));
     padding: 0.45rem 0.45rem 0.4rem;
-  }
-
-  .chapter-quick-bar .nav-pill {
-    padding: 0.26rem 0.6rem;
-    font-size: 0.79rem;
-    min-height: 1.95rem;
   }
 
   .audio-hub-trigger {
@@ -3399,16 +3390,7 @@ dialog::backdrop {
 .audio-status-text.is-error {
   color: light-dark(#a3321f, #f0a08e);
 }
-@media (max-width: 820px) {
-  .audio-status-text.is-error {
-    display: inline;
-    max-width: 46vw;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    font-size: 0.78rem;
-  }
-}
+
 
 /* Chapter load error card (theme-aware) */
 .chapter-error-card {
@@ -3428,4 +3410,326 @@ dialog::backdrop {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+}
+
+
+/* ---------------------------------------------------------------------------
+ * Phase 2: language menu, chapter stepper, slim settings, banners, toasts
+ * ------------------------------------------------------------------------- */
+
+/* Phones get full-size touch targets even when the pointer media query lies (emulators, hybrids). */
+@media (max-width: 720px) {
+  :root {
+    --tap-min: 44px;
+  }
+}
+
+.chapter-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.chapter-step-btn {
+  font-size: 1.15rem;
+  line-height: 1;
+  border-color: transparent;
+  background: transparent;
+}
+
+.chapter-step-btn:hover:not(:disabled) {
+  background: var(--bg-subtle);
+}
+
+.lang-menu-pill {
+  font-weight: 600;
+  anchor-name: --lang-menu-anchor;
+}
+
+.lang-menu-popover {
+  margin: 0;
+  inset: auto;
+  position: fixed;
+  top: calc(var(--bar-height) + 0.45rem);
+  right: clamp(0.65rem, 2.2vw, 1.6rem);
+  width: min(17rem, calc(100dvw - 1.3rem));
+  padding: 0.45rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+@supports (position-area: block-end) {
+  .lang-menu-popover {
+    position-anchor: --lang-menu-anchor;
+    top: auto;
+    right: auto;
+    margin-block-start: 0.4rem;
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: block-end span-inline-end, block-end center;
+  }
+}
+
+.lang-menu-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.lang-menu-option {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: 'title check' 'hint check';
+  align-items: center;
+  gap: 0.05rem 0.6rem;
+  min-height: var(--tap-min);
+  padding: 0.5rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--ink-primary);
+  text-align: start;
+}
+
+.lang-menu-option:hover {
+  background: var(--bg-subtle);
+}
+
+.lang-menu-option[aria-pressed='true'] {
+  background: var(--bg-accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+
+.lang-menu-option-title {
+  grid-area: title;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.lang-menu-option-hint {
+  grid-area: hint;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.lang-menu-option-check {
+  grid-area: check;
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+/* Constant "翻页" label; the pressed state carries the meaning. */
+.flip-toggle-pill[aria-pressed='true'] {
+  background: var(--bg-accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+  color: var(--accent-strong);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+/* Settings extras sit below the 5 rows and aren't counted as sections. */
+.popover-extra {
+  display: flex;
+  margin-top: 0.7rem;
+}
+
+.settings-mobile-tools {
+  display: none;
+  gap: 0.4rem;
+}
+
+.settings-mobile-tools .nav-pill {
+  flex: 1 1 0;
+}
+
+.settings-shortcuts-hint {
+  width: 100%;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.35rem;
+  border: none;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 0.76rem;
+}
+
+.settings-shortcuts-hint:hover {
+  color: var(--ink-primary);
+}
+
+.settings-shortcuts-hint kbd,
+.shortcuts-list kbd {
+  display: inline-block;
+  min-width: 1.4rem;
+  padding: 0.05rem 0.35rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--ink-primary);
+}
+
+.settings-popover > .nav-pill.popover-extra {
+  width: 100%;
+}
+
+@media (max-width: 720px) {
+  .desktop-tool-pill,
+  .settings-shortcuts-hint {
+    display: none;
+  }
+
+  .settings-mobile-tools {
+    display: flex;
+  }
+}
+
+.shortcuts-dialog {
+  width: min(26rem, calc(100dvw - 1.5rem));
+}
+
+.shortcuts-list {
+  display: grid;
+  gap: 0.15rem;
+  margin: 0;
+}
+
+.shortcuts-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.shortcuts-row:last-child {
+  border-bottom: none;
+}
+
+.shortcuts-row dt {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.shortcuts-row dd {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.88rem;
+}
+
+.install-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 48rem;
+  margin: 0.6rem auto 0;
+  padding: 0.5rem 0.6rem 0.5rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+}
+
+.install-banner-text {
+  flex: 1 1 auto;
+}
+
+.audio-error-toast {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.5rem);
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100dvw - 1.5rem);
+  padding: 0.55rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: light-dark(#3b1d17, #f3d6cf);
+  color: light-dark(#fff4f1, #3b1d17);
+  font-size: 0.85rem;
+  box-shadow: var(--shadow-lg);
+  pointer-events: none;
+}
+
+/* A6: comfortable tap targets everywhere (32px on mouse, 44px on touch / phones). */
+.top-bar .nav-pill,
+.top-bar .icon-btn,
+.mode-switch-btn,
+.segmented button,
+.micro-btn,
+.canticle-jump-btn,
+.clarity-ref-btn,
+.book-footer-bar button,
+.audio-bar button,
+.modal-header .icon-btn,
+.install-banner button,
+.chapter-footer-nav .nav-pill {
+  min-height: var(--tap-min);
+}
+
+.top-bar .book-picker-pill {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.chapter-stepper {
+  max-width: 100%;
+}
+
+.chapter-step-btn {
+  flex-shrink: 0;
+}
+
+.top-bar .icon-btn,
+.modal-header .icon-btn,
+.audio-bar .icon-btn {
+  min-width: var(--tap-min);
+}
+
+.micro-btn {
+  justify-content: center;
+}
+
+@media (max-width: 720px) {
+  .top-bar {
+    padding: 0.2rem 0.35rem;
+    gap: 0.2rem;
+  }
+
+  .top-bar-group {
+    gap: 0.16rem;
+  }
+
+  .mode-switcher {
+    padding: 1px;
+    gap: 0.05rem;
+  }
+
+  .mode-switch-btn {
+    padding: 0.14rem 0.34rem;
+    font-size: 0.72rem;
+  }
+
+  .top-bar .icon-btn,
+  .top-bar .compact-action-btn {
+    min-width: 2.25rem;
+    padding: 0.2rem 0.36rem;
+  }
+
+  .top-bar .chapter-step-btn {
+    min-width: 1.45rem;
+    padding: 0.2rem 0.08rem;
+  }
+
+  .top-bar .book-picker-pill {
+    padding: 0.2rem 0.36rem;
+    font-size: 0.74rem;
+  }
 }

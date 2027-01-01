@@ -24,7 +24,7 @@ export const LAYOUT_ORDER: LayoutMode[] = ['parallel', 'zh-only', 'en-only', 'th
 export const TRANSLATION_NAMES = {
   cmncbs: '当代译本',
   cmncbt: '當代譯本',
-  bsb: '英文 BSB',
+  bsb: '英文译本',
   cuv: '和合本',
 } as const;
 
@@ -32,7 +32,7 @@ export function zhTranslationName(script: ZhScript): string {
   return script === 'cmncbt' ? TRANSLATION_NAMES.cmncbt : TRANSLATION_NAMES.cmncbs;
 }
 
-/** Human description of what's on screen for a layout, e.g. "当代译本 + 英文 BSB". */
+/** Human description of what's on screen for a layout, e.g. "当代译本 + 英文译本". */
 export function layoutTranslationSummary(layout: LayoutMode, script: ZhScript): string {
   const zh = zhTranslationName(script);
   if (layout === 'zh-only') return zh;

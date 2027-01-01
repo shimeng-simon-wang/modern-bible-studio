@@ -141,17 +141,6 @@ export function saveReaderPrefs(
   }
 }
 
-/**
- * Cycles the quick 1-tap reading language view smoothly:
- * parallel (双语) -> zh-only (仅中文) -> en-only (BSB) -> parallel (双语)
- * (if currently in three-col, jumps to zh-only so users can always isolate 1 language in 1 tap).
- */
-export function cycleLanguageLayout(current: LayoutMode): LayoutMode {
-  if (current === 'parallel' || current === 'three-col') return 'zh-only';
-  if (current === 'zh-only') return 'en-only';
-  return 'parallel';
-}
-
 export interface BookSpreadMetrics {
   columnsPerSpread: 1 | 2;
   columnWidth: number;

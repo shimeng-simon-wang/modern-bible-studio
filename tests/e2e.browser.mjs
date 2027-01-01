@@ -127,6 +127,36 @@ async function main() {
     assert.ok(v16Text.includes('不要逼我撇你而去'), 'cmncbs text missing');
     assert.ok(v16Text.includes('wherever you go'), 'BSB text missing');
 
+    // Phase 2 A1/A2/A3/A4/A7 checks on first load:
+    // - One language menu pill (no legacy cycle/script/cuv toggles or duplicate chapter-quick-bar)
+    assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), '双语');
+    assert.equal(await page.locator('[data-testid="lang-cycle-btn"]').count(), 0);
+    assert.equal(await page.locator('[data-testid="prev-chapter-btn"]').count(), 0);
+    assert.equal(await page.locator('[data-testid="next-chapter-btn"]').count(), 0);
+    await page.waitForSelector('[data-testid="header-prev-chapter"]');
+    await page.waitForSelector('[data-testid="header-next-chapter"]');
+    // - Plans & notebook header pills are visible on desktop in ALL modes (even Read)
+    await page.waitForSelector('[data-testid="plans-btn"]');
+    await page.waitForSelector('[data-testid="notebook-btn"]');
+    // - Settings has 4 sections in bilingual layout (hides 排版) and hides admin lexicon by default
+    await page.click('[data-testid="settings-btn"]');
+    assert.equal(await page.locator('[data-testid="settings-popover"] .popover-section').count(), 4);
+    assert.equal(await page.locator('[data-testid="open-lexicon-from-settings"]').count(), 0, 'Lexicon must be hidden for non-admin readers');
+    await page.keyboard.press('Escape');
+    // - `?` opens Keyboard Shortcuts dialog
+    await page.keyboard.press('?');
+    await page.waitForSelector('[data-testid="shortcuts-dialog"][open]');
+    await page.keyboard.press('Escape');
+    // - Zero translation codes (cmncbs / cmncbt / BSB / CUV) outside .attribution-footer
+    const leakedCodes = await page.evaluate(() => {
+      const clone = document.body.cloneNode(true);
+      clone.querySelectorAll('.attribution-footer, script, style').forEach((n) => n.remove());
+      const txt = clone.textContent || '';
+      const m = txt.match(/\b(cmncbs|cmncbt|BSB|CUV)\b/g);
+      return m ? [...new Set(m)] : [];
+    });
+    assert.deepEqual(leakedCodes, [], `Translation codes leaked outside attribution footer: ${leakedCodes.join(', ')}`);
+
     // =========================================================================
     // 2. AUDIO PLAYER MODE (`listen` / 听经) — Unified Audio & Language Hub + live cursor + Book-Flip auto-turn + clean reset
     // =========================================================================
@@ -142,8 +172,8 @@ async function main() {
     assert.equal(await page.locator('[data-testid="chapter-brief-details"]').count(), 0, 'Listen mode keeps study accordions hidden');
     assert.equal(await page.locator('.verse-actions').count(), 0, 'Listen mode renders zero per-verse study toolbars');
 
-    // Verify clean bottom bar: unified hub trigger pill + timeline scrubber + ZERO debug strings (HIT-GCS / PREFETCH)
-    assert.equal((await page.textContent('[data-testid="audio-hub-lang-tag"]'))?.trim(), '双语');
+    // Verify clean bottom bar: track-only hub trigger pill + timeline scrubber + ZERO debug strings (HIT-GCS / PREFETCH)
+    assert.equal(await page.locator('[data-testid="audio-hub-lang-tag"]').count(), 0, 'Language tag moved out of audio hub');
     const ruthTrackLabel = (await page.textContent('[data-testid="audio-hub-track-label"]'))?.trim() || '';
     assert.ok(ruthTrackLabel.includes('中文原声剧'), `Expected Ruth 1 default track 中文原声剧, got: ${ruthTrackLabel}`);
     const ruthBarText = (await page.textContent('[data-testid="audio-studio-bar"]')) || '';
@@ -161,6 +191,7 @@ async function main() {
     assert.equal(await page.locator('[data-testid="audio-mode-select"]').count(), 0, 'Legacy split mode <select> must be removed');
     assert.equal(await page.locator('[data-testid="audio-model-select"]').count(), 0, 'Dynamic speech model selector must be removed');
     assert.equal(await page.locator('[data-testid="voice-preview-btn"]').count(), 0, 'Dynamic voice preview button must be removed');
+    assert.equal(await page.locator('[data-testid="audio-lang-zh"]').count(), 0, 'Language controls belong in header LanguageMenu, not Audio Hub');
 
     const ruthTrackIds = await page
       .locator('[data-testid="audio-track-list"] button')
@@ -198,7 +229,10 @@ async function main() {
     await page.uncheck('[data-testid="auto-advance-toggle"]');
     await page.keyboard.press('Escape');
 
-    // Open Pronunciation Lexicon cleanly via Header Settings popover
+    // Visit /?admin=1 to unlock Pronunciation Lexicon in Settings (sets mbs-admin=1)
+    await page.goto(`${baseUrl}/?book=RUT&ch=1&admin=1`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="verse-row-1"]');
+    assert.equal(await page.evaluate(() => localStorage.getItem('mbs-admin')), '1');
     await page.click('[data-testid="settings-btn"]');
     await page.click('[data-testid="open-lexicon-from-settings"]');
     await page.waitForSelector('[data-testid="lexicon-entry-拿俄米"]');
@@ -233,11 +267,12 @@ async function main() {
       'Default cached Mandarin track on John 1 must be Voice #1 (voice_a9q5t4vjrjca)',
     );
 
-    // Switch to zh-only right inside the Unified Audio Hub
-    await page.click('[data-testid="audio-lang-zh"]');
     await page.keyboard.press('Escape');
-    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
-    assert.equal((await page.textContent('[data-testid="audio-hub-lang-tag"]'))?.trim(), '仅中');
+
+    // Switch to zh-only via the single header LanguageMenu
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-zh-only"]');
+    assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), '中文');
     assert.equal(await page.locator('[data-text-flow="paragraph"]').count(), 1, 'Single-language zh-only should default to flowing book paragraphs');
     assert.ok((await page.locator('[data-testid="prose-paragraph"]').count()) >= 15, 'John 1 cmncbs should render authentic flowing paragraphs');
     const emptyHeadingCount = await page.evaluate(() =>
@@ -245,8 +280,13 @@ async function main() {
     );
     assert.equal(emptyHeadingCount, 0, 'Single-language zh-only must never render empty dashed heading rows');
 
-    // Verify 1-tap Settings toggle between Paragraph (自然段落) and Verse-by-Verse (逐节分行)
+    // Verify Settings has exactly 5 sections in single-language mode and toggles Paragraph / Verse flow
     await page.click('[data-testid="settings-btn"]');
+    assert.equal(
+      await page.locator('[data-testid="settings-popover"] .popover-section').count(),
+      5,
+      'Settings must have exactly 5 sections in single-language mode',
+    );
     await page.click('[data-testid="flow-verse-btn"]');
     assert.equal(await page.locator('[data-text-flow="verse"]').count(), 1, 'Switching to verse flow should render verse-by-verse rows');
     assert.equal(await page.locator('[data-testid="prose-paragraph"]').count(), 0);
@@ -256,6 +296,13 @@ async function main() {
 
     await page.click('[data-testid="reading-mode-toggle-btn"]'); // scroll -> flip
     await page.waitForSelector('[data-testid="book-flip-stage"]');
+    assert.equal((await page.textContent('[data-testid="reading-mode-toggle-btn"]'))?.trim(), '翻页', 'Flip button keeps constant label');
+    assert.equal(await page.getAttribute('[data-testid="reading-mode-toggle-btn"]', 'aria-pressed'), 'true');
+    assert.equal(
+      await page.locator('[data-testid="book-edge-prev-btn"]').isDisabled(),
+      true,
+      'Flip side chevron must stay disabled on page 1 (turns pages only; footer changes chapter)',
+    );
     await page.waitForTimeout(300);
 
     const desktopFlipGap = await page.evaluate(() => {
@@ -313,18 +360,25 @@ async function main() {
     assert.ok(liveStatusText.includes('正在朗读 · 第'), `Expected clean live reading status, got: ${liveStatusText}`);
     assert.ok(!/HIT-GCS|PREFETCH|BSB-GCS|STUDIO-MUSICAL/i.test(liveStatusText), `Status must not leak debug cache headers: ${liveStatusText}`);
 
-    // Switch ZH -> EN right inside the Unified Audio Hub while audio is actively playing on Spread 1:
-    // MUST immediately stop playback, select mirrored BSB Souer, clear status cleanly, AND reset Book-Flip to Page 1!
-    await page.click('[data-testid="audio-hub-btn"]');
-    await page.waitForSelector('[data-testid="audio-lang-en"]');
-    await page.click('[data-testid="audio-lang-en"]');
-    assert.equal(
-      await page.getAttribute('[data-testid="audio-track-bsb:souer"]', 'aria-pressed'),
-      'true',
-      'Switching to EN Bible must automatically select mirrored BSB Souer',
-    );
-    await page.keyboard.press('Escape');
-    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), 'EN');
+    // Capture the first visible verse on Spread 1 before switching ZH -> EN
+    const anchorBeforeSwitch = await page.evaluate(() => {
+      const vp = document.querySelector('.book-viewport')?.getBoundingClientRect();
+      if (!vp) return null;
+      for (const el of document.querySelectorAll('[id^="v-"]')) {
+        const r = el.getClientRects()[0];
+        if (r && r.left >= vp.left - 4 && r.left < vp.right - 8 && r.width > 0) {
+          return Number(el.id.slice(2));
+        }
+      }
+      return null;
+    });
+    assert.ok(anchorBeforeSwitch && anchorBeforeSwitch > 1, `Expected Spread 1 anchor verse > 1, got: ${anchorBeforeSwitch}`);
+
+    // Switch ZH -> EN via LanguageMenu while playing on Spread 1:
+    // MUST stop playback (spoken language changed), select mirrored BSB Souer, AND keep the anchor verse on screen!
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-en-only"]');
+    assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), 'English');
     await page.waitForFunction(
       () => document.querySelectorAll('[data-testid^="verse-row-"].is-active-audio').length === 0,
       null,
@@ -334,23 +388,39 @@ async function main() {
     const postResetStatus = (await page.textContent('[data-testid="audio-status-text"]')) || '';
     assert.ok(postResetStatus.includes('就绪'), `Expected clean idle status after ZH->EN switch, got: ${postResetStatus}`);
     await page.waitForFunction(
-      () => /^第 1[–\s/]/.test((document.querySelector('[data-testid="book-page-indicator"]')?.textContent || '').trim()),
-      null,
+      (anchor) => {
+        const vp = document.querySelector('.book-viewport')?.getBoundingClientRect();
+        const el = document.getElementById(`v-${anchor}`);
+        const r = el?.getClientRects()[0];
+        return Boolean(vp && r && r.left >= vp.left - 12 && r.left < vp.right - 4);
+      },
+      anchorBeforeSwitch,
       { timeout: 3000 },
     );
+    const pageAfterEnSwitch = (await page.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
+    assert.ok(!/^第 1[–\s/]/.test(pageAfterEnSwitch), `ZH->EN must stay on anchor verse page instead of resetting to page 1, got: ${pageAfterEnSwitch}`);
+
+    await page.click('[data-testid="audio-hub-btn"]');
+    assert.equal(
+      await page.getAttribute('[data-testid="audio-track-bsb:souer"]', 'aria-pressed'),
+      'true',
+      'Switching to EN Bible must automatically select mirrored BSB Souer',
+    );
+    await page.keyboard.press('Escape');
     assert.equal(await page.locator('.verse-actions').count(), 0, 'Resetting reading must leave 0 lingering verse toolbars');
 
-    // Exit Book-Flip & test switching cached Mandarin voice while playing -> must immediately stop & reset cleanly!
+    // Exit Book-Flip & switch back to bilingual via LanguageMenu
     await page.click('[data-testid="exit-flip-mode-btn"]');
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-parallel"]');
+    assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), '双语');
     await page.click('[data-testid="audio-hub-btn"]');
-    await page.click('[data-testid="audio-lang-parallel"]');
     assert.equal(
       await page.getAttribute('[data-testid="audio-track-zh:voice_a9q5t4vjrjca"]', 'aria-pressed'),
       'true',
       'Switching back to bilingual on John 1 must restore Voice #1 Mandarin track',
     );
     await page.keyboard.press('Escape');
-    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '双语');
 
     // Start playing verse 1, then switch to poetic female voice inside hub -> playback must stop & reset cleanly!
     await page.click('[data-testid="verse-row-1"]');
@@ -414,24 +484,29 @@ async function main() {
     assert.ok(clarityCount >= 1, 'Expected at least 1 Modern Clarity Spotlight card on Ruth 1');
     await page.click('[data-testid="chapter-brief-details"] summary');
 
-    // Toggle Simplified (cmncbs) -> Traditional (cmncbt)
-    await page.click('[data-testid="script-toggle-btn"]');
+    // Toggle Simplified -> Traditional via Settings (the single place for 简/繁)
+    await page.click('[data-testid="settings-btn"]');
+    await page.click('[data-testid="script-hant-btn"]');
+    await page.keyboard.press('Escape');
     const v16Hant = await page.textContent('[data-testid="verse-row-16"]');
-    assert.ok(v16Hant.includes('路得說'), 'Expected Traditional Chinese cmncbt after script toggle');
-    await page.click('[data-testid="script-toggle-btn"]');
+    assert.ok(v16Hant.includes('路得說'), 'Expected Traditional Chinese after Settings script toggle');
+    await page.click('[data-testid="settings-btn"]');
+    await page.click('[data-testid="script-hans-btn"]');
+    await page.keyboard.press('Escape');
 
-    // Select Verse 16 -> Inline CUV peek + 3-Column mode + Highlight + Bookmark + Private Note
+    // Select Verse 16 -> Inline CUV peek + 3-Column mode (preserves selection!) + Highlight + Bookmark + Private Note
     await page.click('[data-testid="verse-row-16"]');
     await page.click('[data-testid="peek-cuv-16"]');
     const cuvDrawer = await page.textContent('[data-testid="cuv-drawer-16"]');
     assert.ok(cuvDrawer.includes('不要催我回去'), 'Expected CUV 1919 cross-reference drawer');
 
-    await page.click('[data-testid="cuv-col-toggle-btn"]');
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-three-col"]');
     await page.waitForSelector('[data-testid="cuv-col-16"]');
-    assert.equal(await page.locator('.verse-actions').count(), 0, 'Switching Bible layout must reset open verse selection');
-    await page.click('[data-testid="cuv-col-toggle-btn"]');
-
-    await page.click('[data-testid="verse-row-16"]');
+    assert.equal(await page.locator('[data-testid="verse-actions-16"]').count(), 1, 'Switching Bible layout must preserve selected verse');
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-parallel"]');
+    await page.waitForSelector('[data-testid="verse-actions-16"]');
     await page.click('[data-testid="bookmark-btn-16"]');
     await page.click('[data-testid="note-btn-16"]');
     await page.click('[data-testid="highlight-gold-16"]');
@@ -566,9 +641,10 @@ async function main() {
     assert.equal(await page.locator('[data-testid="no-zh-audio-note"]').count(), 0);
     await page.keyboard.press('Escape');
 
-    // Language toggle + Desktop 2-Page Book-Flip in Study mode + docked single-verse Study Tray in flowing prose
-    await page.click('[data-testid="lang-cycle-btn"]'); // parallel -> zh-only
-    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
+    // Language menu + Desktop 2-Page Book-Flip in Study mode + docked single-verse Study Tray in flowing prose
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-zh-only"]');
+    assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), '中文');
     assert.equal(await page.locator('.verse-en').count(), 0, 'zh-only mode should hide English column');
     assert.ok((await page.locator('.verse-zh').count()) > 0, 'zh-only mode should show Chinese column');
     assert.ok((await page.locator('[data-testid="prose-paragraph"]').count()) >= 5, 'Genesis 1 zh-only should flow in authentic paragraphs');
@@ -599,8 +675,9 @@ async function main() {
 
     await page.click('[data-testid="exit-flip-mode-btn"]');
     assert.equal(await page.locator('[data-testid="book-flip-stage"]').count(), 0);
-    await page.click('[data-testid="lang-cycle-btn"]');
-    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), 'EN');
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-en-only"]');
+    assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), 'English');
     assert.equal(await page.locator('.verse-zh').count(), 0, 'en-only mode should hide Chinese column');
     assert.ok((await page.locator('.verse-en').count()) > 0, 'en-only mode should show English BSB column');
     assert.ok((await page.locator('[data-testid="prose-paragraph"]').count()) >= 5, 'Genesis 1 en-only should flow in BSB paragraphs');
@@ -610,8 +687,9 @@ async function main() {
     await page.waitForSelector('[data-testid="poetry-stanza"]');
     assert.ok((await page.locator('[data-testid="poetry-stanza"]').count()) >= 1, 'Luke 1 should render Magnificat as poetic stanza');
 
-    await page.click('[data-testid="lang-cycle-btn"]');
-    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '双语');
+    await page.click('[data-testid="lang-menu-btn"]');
+    await page.click('[data-testid="lang-option-parallel"]');
+    assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), '双语');
 
     // Bilingual Share Card modal + Dark Mode toggle
     await page.click('[data-testid="verse-row-1"]');
@@ -638,25 +716,34 @@ async function main() {
     await mobilePage.waitForSelector('[data-testid="verse-row-1"]');
     const mobileReadMetrics = await mobilePage.evaluate(() => {
       const topBar = document.querySelector('.top-bar')?.getBoundingClientRect();
-      const picker = document.querySelector('[data-testid="book-picker-btn"]')?.getBoundingClientRect();
+      const stepper = document.querySelector('.chapter-stepper')?.getBoundingClientRect();
       const switcher = document.querySelector('[data-testid="app-mode-switcher"]')?.getBoundingClientRect();
       const right = document.querySelector('.top-bar-right')?.getBoundingClientRect();
       const v1 = document.querySelector('[data-testid="verse-row-1"]')?.getBoundingClientRect();
+      const smallButtons = Array.from(document.querySelectorAll('button'))
+        .map((b) => ({
+          id: b.getAttribute('data-testid') || b.textContent?.trim().slice(0, 12) || 'btn',
+          rect: b.getBoundingClientRect(),
+        }))
+        .filter(({ rect }) => rect.width > 0 && rect.height > 0 && rect.height < 43.5)
+        .map(({ id, rect }) => `${id}:${Math.round(rect.height)}px`);
       return {
         overflowX: document.documentElement.scrollWidth - window.innerWidth,
         topBarHeight: topBar ? Math.round(topBar.height) : 999,
         audioBarCount: document.querySelectorAll('[data-testid="audio-studio-bar"]').length,
-        pickerToSwitcherGap: picker && switcher ? Math.round(switcher.left - picker.right) : -999,
+        pickerToSwitcherGap: stepper && switcher ? Math.round(switcher.left - stepper.right) : -999,
         switcherToRightGap: switcher && right ? Math.round(right.left - switcher.right) : -999,
         v1Top: v1 ? Math.round(v1.top) : 999,
+        smallButtons,
       };
     });
     assert.equal(mobileReadMetrics.overflowX, 0, `Mobile horizontal overflow detected: ${mobileReadMetrics.overflowX}px`);
     assert.ok(mobileReadMetrics.topBarHeight <= 60, `Mobile top bar too tall: ${mobileReadMetrics.topBarHeight}px`);
     assert.equal(mobileReadMetrics.audioBarCount, 0, 'Mobile Pure Read default must hide AudioStudioBar');
-    assert.ok(mobileReadMetrics.pickerToSwitcherGap >= 2, `Mobile header collision (picker->switcher): ${mobileReadMetrics.pickerToSwitcherGap}px`);
+    assert.ok(mobileReadMetrics.pickerToSwitcherGap >= 2, `Mobile header collision (stepper->switcher): ${mobileReadMetrics.pickerToSwitcherGap}px`);
     assert.ok(mobileReadMetrics.switcherToRightGap >= 2, `Mobile header collision (switcher->right): ${mobileReadMetrics.switcherToRightGap}px`);
     assert.ok(mobileReadMetrics.v1Top < 460, `Verse 1 should appear near top on 390x844 mobile Read mode, got y=${mobileReadMetrics.v1Top}px`);
+    assert.deepEqual(mobileReadMetrics.smallButtons, [], `Mobile buttons under 44px tall: ${mobileReadMetrics.smallButtons.join(', ')}`);
 
     // Mobile BookDrawer 2-step drill-down: selecting Exodus in 39-book OT tab IMMEDIATELY flips to Chapters at the top (zero scrolling past 39 books!)
     await mobilePage.click('[data-testid="book-picker-btn"]');
@@ -682,24 +769,34 @@ async function main() {
 
     // Listen + Book-Flip on long book name `1CO 13` (哥林多前书 13): zero overlap, zero footer clipping, clean flip, mobile hub popover fits cleanly!
     await mobilePage.click('[data-testid="app-mode-listen"]');
-    await mobilePage.click('[data-testid="reading-mode-toggle-btn"]');
+    await mobilePage.click('[data-testid="settings-btn"]');
+    await mobilePage.click('[data-testid="mode-flip-btn"]');
+    await mobilePage.keyboard.press('Escape');
     await mobilePage.goto(`${baseUrl}/?book=1CO&ch=13`, { waitUntil: 'networkidle' });
     await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
     await mobilePage.waitForSelector('[data-testid="audio-studio-bar"]');
     await mobilePage.waitForTimeout(300);
 
     const mobileListenFlip = await mobilePage.evaluate(() => {
-      const picker = document.querySelector('[data-testid="book-picker-btn"]')?.getBoundingClientRect();
+      const stepper = document.querySelector('.chapter-stepper')?.getBoundingClientRect();
       const switcher = document.querySelector('[data-testid="app-mode-switcher"]')?.getBoundingClientRect();
       const right = document.querySelector('.top-bar-right')?.getBoundingClientRect();
       const footer = document.querySelector('[data-testid="book-footer-bar"]')?.getBoundingClientRect();
       const audio = document.querySelector('[data-testid="audio-studio-bar"]')?.getBoundingClientRect();
+      const smallButtons = Array.from(document.querySelectorAll('button'))
+        .map((b) => ({
+          id: b.getAttribute('data-testid') || b.textContent?.trim().slice(0, 12) || 'btn',
+          rect: b.getBoundingClientRect(),
+        }))
+        .filter(({ rect }) => rect.width > 0 && rect.height > 0 && rect.height < 43.5)
+        .map(({ id, rect }) => `${id}:${Math.round(rect.height)}px`);
       return {
         overflowX: document.documentElement.scrollWidth - window.innerWidth,
         audioBarHeight: audio ? Math.round(audio.height) : 999,
-        pickerToSwitcherGap: picker && switcher ? Math.round(switcher.left - picker.right) : -999,
+        pickerToSwitcherGap: stepper && switcher ? Math.round(switcher.left - stepper.right) : -999,
         switcherToRightGap: switcher && right ? Math.round(right.left - switcher.right) : -999,
         footerToAudioGap: footer && audio ? Math.round(audio.top - footer.bottom) : -999,
+        smallButtons,
       };
     });
     assert.equal(mobileListenFlip.overflowX, 0, `Mobile Listen Flip overflow: ${mobileListenFlip.overflowX}px`);
@@ -707,6 +804,7 @@ async function main() {
     assert.ok(mobileListenFlip.pickerToSwitcherGap >= 2, `1CO 13 header collision: ${mobileListenFlip.pickerToSwitcherGap}px`);
     assert.ok(mobileListenFlip.switcherToRightGap >= 2, `1CO 13 right header collision: ${mobileListenFlip.switcherToRightGap}px`);
     assert.ok(mobileListenFlip.footerToAudioGap >= 2, `Mobile Book-Flip footer clipped behind AudioStudioBar: ${mobileListenFlip.footerToAudioGap}px`);
+    assert.deepEqual(mobileListenFlip.smallButtons, [], `Mobile Listen Flip buttons under 44px tall: ${mobileListenFlip.smallButtons.join(', ')}`);
 
     // Tap Unified Audio Hub pill on 390x844 mobile: popover must stay 100% inside viewport & clear AudioStudioBar
     await mobilePage.click('[data-testid="audio-hub-btn"]');
@@ -734,7 +832,7 @@ async function main() {
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join('; ')}`);
     console.log(
-      `E2E headless browser suite PASSED (3-mode Read/Listen/Study, live verse cursor + Book-Flip auto-turn, single-verse Study selection, Desktop 2-page & Mobile 390x844 [top=${mobileReadMetrics.topBarHeight}px, audio=${mobileListenFlip.audioBarHeight}px, footerGap=${mobileListenFlip.footerToAudioGap}px, 1CO13Gap=${mobileListenFlip.pickerToSwitcherGap}px], 0 errors).`,
+      `E2E headless browser suite PASSED (Phase 2 Tier A: unified LanguageMenu, 5-row Settings, admin-gated lexicon, anchor-preserving ZH↔EN Book-Flip, plain-language labels, >=44px mobile tap targets [top=${mobileReadMetrics.topBarHeight}px, audio=${mobileListenFlip.audioBarHeight}px, footerGap=${mobileListenFlip.footerToAudioGap}px, 1CO13Gap=${mobileListenFlip.pickerToSwitcherGap}px], 0 errors).`,
     );
   } finally {
     await browser.close();

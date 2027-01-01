@@ -42,6 +42,47 @@ import { PronunciationModal } from './components/PronunciationModal';
 import { ShareCardModal } from './components/ShareCardModal';
 import { ReadingPlansModal } from './components/ReadingPlansModal';
 import { StudyNotebookModal } from './components/StudyNotebookModal';
+import { ShortcutsDialog } from './components/ShortcutsDialog';
+import { InstallBanner } from './components/InstallBanner';
+import { resolveBestAudioTrack } from './lib/audioPlayer';
+
+/** `/?admin=1` unlocks maintainer tools (TTS lexicon) on this device; `/?admin=0` turns them off. */
+function readAdminFlag(): boolean {
+  try {
+    const param = new URLSearchParams(window.location.search).get('admin');
+    if (param === '1') localStorage.setItem('mbs-admin', '1');
+    else if (param === '0') localStorage.removeItem('mbs-admin');
+    return localStorage.getItem('mbs-admin') === '1';
+  } catch {
+    return false;
+  }
+}
+
+/** First verse visible on screen (`v-N` ids), used to keep the reader's place across view switches. */
+function findAnchorVerse(readingMode: 'scroll' | 'flip'): number | null {
+  const nodes = Array.from(document.querySelectorAll<HTMLElement>('[id^="v-"]'));
+  if (readingMode === 'flip') {
+    const vp = document.querySelector('.book-viewport')?.getBoundingClientRect();
+    if (!vp) return null;
+    for (const el of nodes) {
+      const r = el.getClientRects()[0];
+      if (r && r.left >= vp.left - 4 && r.left < vp.right - 8 && r.width > 0) {
+        const n = Number(el.id.slice(2));
+        if (Number.isFinite(n)) return n;
+      }
+    }
+    return null;
+  }
+  const topSafe = (document.querySelector('.top-bar')?.getBoundingClientRect().bottom ?? 64) + 4;
+  for (const el of nodes) {
+    const r = el.getBoundingClientRect();
+    if (r.bottom > topSafe && r.height > 0) {
+      const n = Number(el.id.slice(2));
+      if (Number.isFinite(n)) return n;
+    }
+  }
+  return null;
+}
 
 function readInitialRoute(): { bookId: string; chapter: number; verse: number | null } {
   const params = new URLSearchParams(window.location.search);
@@ -96,6 +137,9 @@ export function App() {
   const [notebookOpen, setNotebookOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [lexiconOpen, setLexiconOpen] = useState(false);
+  const [shortcutsOpen, setShortcutsOpen] = useState(false);
+  const [isAdmin] = useState(readAdminFlag);
+  const [flipAnchor, setFlipAnchor] = useState<{ verse: number } | null>(null);
   const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
 
   const [planProgress, setPlanProgress] = useState<PlanProgressMap>(() => loadPlanProgress());
@@ -164,46 +208,58 @@ export function App() {
     if (appModeRef.current === 'read') setPref('appMode', 'listen');
   }, [setPref]);
 
-  // Reset current reading (stop audio, clear status/error/verse focus, return to top / Page 1, align cached audio track)
-  // whenever switching between Chinese & English Bibles or Simplified/Traditional script
-  const resetReadingForBibleSwitch = useCallback(() => {
-    audio.stop();
-    setHighlightVerse(null);
-    setSelectedVerse(null);
-    setFlipInitialEdge('start');
-    setReadProgress(0);
-    try {
-      const url = new URL(window.location.href);
-      if (url.searchParams.has('v')) {
-        url.searchParams.delete('v');
-        window.history.replaceState({}, '', url.toString());
+  /**
+   * Switch language layout or 简/繁 without losing the reader's place: keep the first visible verse
+   * on screen, keep the selected verse, and stop audio only when the *spoken* language changes.
+   */
+  const switchBibleView = useCallback(
+    (next: { layout?: LayoutMode; zhScript?: ZhScript }) => {
+      const anchor = findAnchorVerse(readingModeRef.current);
+      if (next.layout && next.layout !== layout) {
+        const wantLang = next.layout === 'en-only' ? 'en' : 'zh';
+        const selected = audio.playableTracks.find((t) => t.id === audio.selectedTrackId) || null;
+        const keepSelection = selected?.lang === wantLang;
+        const nextTrack = resolveBestAudioTrack(
+          audio.playableTracks,
+          next.layout,
+          keepSelection ? selected.id : null,
+          preferredZhVoice,
+        );
+        if (nextTrack?.lang !== audio.activeTrack?.lang) {
+          audio.stop();
+          setHighlightVerse(null);
+        }
+        if (!keepSelection) audio.setSelectedTrackId(null);
+        setPref('layout', next.layout);
       }
-    } catch {
-      // ignore history errors
-    }
-    if (readingModeRef.current !== 'flip') {
-      window.scrollTo({ top: 0 });
-    }
-    // Clear any manual track override so activeTrack auto-resolves cleanly for the new language/chapter
-    audio.setSelectedTrackId(null);
-  }, [audio.stop, audio.setSelectedTrackId]);
+      // Mandarin audio always reads the simplified text, so a script switch never touches playback.
+      if (next.zhScript && next.zhScript !== zhScript) setPref('zhScript', next.zhScript);
+
+      if (anchor == null) return;
+      if (readingModeRef.current === 'flip') {
+        setFlipAnchor({ verse: anchor });
+        return;
+      }
+      const el = document.getElementById(`v-${anchor}`);
+      const offset = el ? el.getBoundingClientRect().top : 0;
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          const target = document.getElementById(`v-${anchor}`);
+          if (target) window.scrollBy({ top: target.getBoundingClientRect().top - offset });
+        });
+      });
+    },
+    [audio, layout, preferredZhVoice, setPref, zhScript],
+  );
 
   const handleChangeLayout = useCallback(
-    (nextLayout: LayoutMode) => {
-      if (nextLayout === layout) return;
-      resetReadingForBibleSwitch();
-      setPref('layout', nextLayout);
-    },
-    [layout, resetReadingForBibleSwitch, setPref],
+    (nextLayout: LayoutMode) => switchBibleView({ layout: nextLayout }),
+    [switchBibleView],
   );
 
   const handleChangeScript = useCallback(
-    (nextScript: ZhScript) => {
-      if (nextScript === zhScript) return;
-      resetReadingForBibleSwitch();
-      setPref('zhScript', nextScript);
-    },
-    [resetReadingForBibleSwitch, setPref, zhScript],
+    (nextScript: ZhScript) => switchBibleView({ zhScript: nextScript }),
+    [switchBibleView],
   );
 
   // Subscribe to PWA installability & online/offline status
@@ -451,7 +507,10 @@ export function App() {
         return;
       }
 
-      if (e.key === '1') {
+      if (e.key === '?') {
+        e.preventDefault();
+        setShortcutsOpen(true);
+      } else if (e.key === '1') {
         handleChangeAppMode('read');
       } else if (e.key === '2') {
         handleChangeAppMode('listen');
@@ -568,7 +627,6 @@ export function App() {
       layout={layout}
       zhScript={zhScript}
       textFlow={textFlow}
-      showQuickNav={readingMode !== 'flip'}
       activeAudioVerse={activeAudioVerse}
       highlightVerse={highlightVerse}
       selectedVerse={selectedVerse}
@@ -582,7 +640,6 @@ export function App() {
       onShareVerse={setShareVerse}
       onUpdateStudy={handleUpdateStudyEntry}
       onJumpToRef={jumpToRef}
-      onGoToChapter={goToChapter}
       onTogglePlanDay={handleTogglePlanDay}
       onJumpToVerse={(v) => {
         setHighlightVerse(v);
@@ -615,6 +672,12 @@ export function App() {
         savedCount={savedCount}
         readProgress={readProgress}
         pwaState={pwaState}
+        isAdmin={isAdmin}
+        hasPrevChapter={Boolean(chapterData?.navigation.prev)}
+        hasNextChapter={Boolean(chapterData?.navigation.next)}
+        onPrevChapter={() => goToChapter('prev')}
+        onNextChapter={() => goToChapter('next')}
+        onOpenShortcuts={() => setShortcutsOpen(true)}
         onOpenBooks={() => setBooksOpen(true)}
         onOpenPlans={() => setPlansOpen(true)}
         onOpenNotebook={() => setNotebookOpen(true)}
@@ -627,8 +690,9 @@ export function App() {
         onChangeFontScale={(s) => setPref('fontScale', s)}
         onChangeColorScheme={applyColorScheme}
         onOpenLexicon={() => setLexiconOpen(true)}
-        onInstallApp={handleInstallApp}
       />
+
+      <InstallBanner pwaState={pwaState} onInstall={handleInstallApp} />
 
       <main className={`reader-stage layout-${layout} ${readingMode === 'flip' ? 'reader-stage-flip' : ''}`}>
         {loading && (
@@ -681,7 +745,8 @@ export function App() {
         {!loading && chapterData && readingMode === 'flip' && (
           <BookFlipStage
             chapterKey={`${chapterData.book.id}:${chapterData.chapter}`}
-            resetKey={`${chapterData.book.id}:${chapterData.chapter}:${layout}:${zhScript}`}
+            resetKey={`${chapterData.book.id}:${chapterData.chapter}`}
+            anchorVerse={flipAnchor}
             layoutKey={`${appMode}:${layout}:${zhScript}:${textFlow}:${fontScale}`}
             chapterTitleLabel={`${bookTitleZh} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter}`}
             layout={layout}
@@ -740,16 +805,12 @@ export function App() {
       {appMode !== 'read' && (
         <AudioStudioBar
           status={playerStatus}
-          layout={layout}
-          zhScript={zhScript}
           tracks={audio.playableTracks}
           activeTrack={audio.activeTrack}
           totalVerses={chapterData?.verses.length || 0}
           playbackRate={playbackRate}
           autoAdvance={autoAdvance}
           sleepTimer={audio.sleepTimer}
-          onChangeLayout={handleChangeLayout}
-          onChangeScript={handleChangeScript}
           onSelectTrack={audio.selectTrack}
           onChangeRate={(r) => setPref('playbackRate', r)}
           onChangeAutoAdvance={(enabled) => setPref('autoAdvance', enabled)}
@@ -796,6 +857,8 @@ export function App() {
         onJump={(b, c, v) => navigate(b, c, v)}
         onClose={() => setSearchOpen(false)}
       />
+
+      <ShortcutsDialog open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
 
       <PronunciationModal open={lexiconOpen} onClose={() => setLexiconOpen(false)} />
 

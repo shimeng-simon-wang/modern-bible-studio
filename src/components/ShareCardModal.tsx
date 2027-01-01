@@ -43,7 +43,7 @@ export function ShareCardModal({
     if (!verse) return;
     const lines = [
       `【${refLabel}】`,
-      `${zhText}（当代译本 ${zhScript}）`,
+      `${zhText}（当代译本）`,
       `${verse.bsb} (BSB)`,
     ];
     if (includeCuv && verse.cuv) {
@@ -168,7 +168,7 @@ export function ShareCardModal({
       data-testid="share-card-dialog"
     >
       <div className="modal-header">
-        <h2 id={titleId}>分享双语经文卡 · Bilingual Share Card</h2>
+        <h2 id={titleId}>分享经文卡片</h2>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="Close share card">
             ✕
@@ -198,7 +198,7 @@ export function ShareCardModal({
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
             <button type="button" className="nav-pill active-pill" onClick={downloadCardPng} data-testid="download-card-btn">
-              ⬇ 下载精美图片卡 (PNG)
+              ⬇ 下载图片
             </button>
             <button type="button" className="nav-pill" onClick={copyPlainText} data-testid="copy-card-text-btn">
               {copied ? '✓ 已复制文本' : '📋 复制双语经文'}

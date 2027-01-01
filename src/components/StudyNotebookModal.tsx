@@ -164,7 +164,7 @@ export function StudyNotebookModal({
               disabled={allList.length === 0}
               data-testid="notebook-copy-md-btn"
             >
-              {copied ? '✓ 已复制' : '📋 复制 MD'}
+              {copied ? '✓ 已复制' : '📋 复制笔记'}
             </button>
             <button
               type="button"
@@ -173,7 +173,7 @@ export function StudyNotebookModal({
               disabled={allList.length === 0}
               data-testid="notebook-export-md-btn"
             >
-              ⬇ 导出 .md
+              ⬇ 导出笔记
             </button>
           </div>
         </div>

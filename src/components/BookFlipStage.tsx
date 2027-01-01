@@ -25,6 +25,11 @@ interface BookFlipStageProps {
   fontScale: number;
   initialEdge: 'start' | 'end';
   targetVerse: number | null;
+  /**
+   * Verse to keep on screen across a language / script switch. A new object (even for the same
+   * verse) re-anchors once after the next reflow, then normal paging resumes.
+   */
+  anchorVerse?: { verse: number } | null;
   /** When true, re-snap to targetVerse whenever pagination reflows (e.g. an open study panel grows). */
   followTargetOnReflow?: boolean;
   hasPrevChapter: boolean;
@@ -58,6 +63,7 @@ export function BookFlipStage({
   fontScale,
   initialEdge,
   targetVerse,
+  anchorVerse = null,
   followTargetOnReflow = false,
   hasPrevChapter,
   hasNextChapter,
@@ -73,6 +79,8 @@ export function BookFlipStage({
   const [viewportSize, setViewportSize] = useState({ width: 960, height: 600 });
   const [scrollWidth, setScrollWidth] = useState(960);
   const [spreadIndex, setSpreadIndex] = useState(0);
+  const spreadIndexRef = useRef(0);
+  spreadIndexRef.current = spreadIndex;
   const [dragDx, setDragDx] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [turnPulse, setTurnPulse] = useState<'next' | 'prev' | null>(null);
@@ -86,6 +94,8 @@ export function BookFlipStage({
     dx: number;
   }>({ startX: 0, startY: 0, lockedAxis: null, active: false, dx: 0 });
   const pulseTimerRef = useRef<number | null>(null);
+  const pendingAnchorRef = useRef<number | null>(null);
+  const measureRafRef = useRef<number | null>(null);
 
   const metrics: BookSpreadMetrics = computeBookSpreadMetrics({
     viewportWidth: viewportSize.width,
@@ -94,6 +104,39 @@ export function BookFlipStage({
   });
 
   const effectiveResetKey = resetKey || chapterKey;
+
+  /** Spread index that contains verse `v`, or null when it isn't rendered / measurable yet. */
+  const spreadIndexForVerse = useCallback(
+    (v: number): number | null => {
+      const track = trackRef.current;
+      const vp = viewportRef.current;
+      if (!track || !vp) return null;
+      vp.scrollLeft = 0;
+      vp.scrollTop = 0;
+      const el = document.getElementById(`v-${v}`);
+      if (!el) return null;
+      const trackRect = track.getBoundingClientRect();
+      const elRect = el.getClientRects()[0] || el.getBoundingClientRect();
+      // Rects are measured with the current translate applied; undo it via the track's own left edge.
+      const relLeft = elRect.left - trackRect.left;
+      if (relLeft < -16) return null;
+      const m = computeBookSpreadMetrics({
+        viewportWidth: Math.max(240, Math.floor(vp.getBoundingClientRect().width)),
+        layout,
+        scrollWidth: track.scrollWidth,
+      });
+      return Math.max(0, Math.min(m.totalSpreads - 1, Math.floor((Math.max(0, relLeft) + 12) / m.spreadStride)));
+    },
+    [layout],
+  );
+
+  // A language/script switch keeps the reader on the same passage instead of jumping to page 1.
+  useLayoutEffect(() => {
+    if (anchorVerse) {
+      pendingAnchorRef.current = anchorVerse.verse;
+      pendingEdgeRef.current = null;
+    }
+  }, [anchorVerse]);
 
   // Reset initial edge synchronously whenever chapter or Bible translation/language changes
   useLayoutEffect(() => {
@@ -114,8 +157,10 @@ export function BookFlipStage({
     const h = Math.max(220, Math.floor(rect.height));
     setViewportSize((prev) => (prev.width === w && prev.height === h ? prev : { width: w, height: h }));
 
-    // Measure scrollWidth on next frame after column-width/height apply
-    requestAnimationFrame(() => {
+    // Cancel any stale measurement from an earlier mutation before scheduling the new one.
+    if (measureRafRef.current != null) cancelAnimationFrame(measureRafRef.current);
+    measureRafRef.current = requestAnimationFrame(() => {
+      measureRafRef.current = null;
       if (!trackRef.current || !viewportRef.current) return;
       viewportRef.current.scrollLeft = 0;
       viewportRef.current.scrollTop = 0;
@@ -128,7 +173,11 @@ export function BookFlipStage({
         scrollWidth: sw,
       });
 
-      if (pendingEdgeRef.current === 'end') {
+      if (pendingAnchorRef.current != null) {
+        const idx = spreadIndexForVerse(pendingAnchorRef.current);
+        pendingAnchorRef.current = null;
+        setSpreadIndex(idx ?? Math.max(0, Math.min(spreadIndexRef.current, m.totalSpreads - 1)));
+      } else if (pendingEdgeRef.current === 'end') {
         pendingEdgeRef.current = null;
         setSpreadIndex(Math.max(0, m.totalSpreads - 1));
       } else if (pendingEdgeRef.current === 'start') {
@@ -138,7 +187,7 @@ export function BookFlipStage({
         setSpreadIndex((prev) => Math.max(0, Math.min(prev, m.totalSpreads - 1)));
       }
     });
-  }, [layout]);
+  }, [layout, spreadIndexForVerse]);
 
   // Measure on mount, chapter change, appMode/layout/font change, resize, font load, and drawer mutations
   useLayoutEffect(() => {
@@ -159,6 +208,10 @@ export function BookFlipStage({
     return () => {
       ro.disconnect();
       mo.disconnect();
+      if (measureRafRef.current != null) {
+        cancelAnimationFrame(measureRafRef.current);
+        measureRafRef.current = null;
+      }
     };
   }, [chapterKey, layoutKey, layout, fontScale, measureLayout]);
 
@@ -166,29 +219,13 @@ export function BookFlipStage({
   useEffect(() => {
     if (!targetVerse) return;
     const raf = requestAnimationFrame(() => {
-      const track = trackRef.current;
-      const vp = viewportRef.current;
-      if (!track || !vp) return;
-      vp.scrollLeft = 0;
-      vp.scrollTop = 0;
-      const el = document.getElementById(`v-${targetVerse}`);
-      if (!el) return;
-      const trackRect = track.getBoundingClientRect();
-      const elRect = el.getClientRects()[0] || el.getBoundingClientRect();
-      const relLeft = elRect.left - trackRect.left;
-      if (relLeft >= -16) {
-        const m = computeBookSpreadMetrics({
-          viewportWidth: Math.max(240, Math.floor(vp.getBoundingClientRect().width)),
-          layout,
-          scrollWidth: track.scrollWidth,
-        });
-        const idx = Math.max(0, Math.min(m.totalSpreads - 1, Math.floor((Math.max(0, relLeft) + 12) / m.spreadStride)));
-        pendingEdgeRef.current = null;
-        setSpreadIndex((prev) => (prev === idx ? prev : idx));
-      }
+      const idx = spreadIndexForVerse(targetVerse);
+      if (idx == null) return;
+      pendingEdgeRef.current = null;
+      setSpreadIndex((prev) => (prev === idx ? prev : idx));
     });
     return () => cancelAnimationFrame(raf);
-  }, [targetVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height, followTargetOnReflow ? scrollWidth : 0]);
+  }, [targetVerse, spreadIndexForVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height, followTargetOnReflow ? scrollWidth : 0]);
 
   // Report subtle chapter progress to top hairline bar
   useEffect(() => {
@@ -234,6 +271,19 @@ export function BookFlipStage({
       onPrevChapter();
     }
   }, [spreadIndex, hasPrevChapter, onPrevChapter, triggerTurnPulse]);
+
+  // The paper-edge chevrons only turn pages; chapter changes are explicit in the footer / header.
+  const pageNext = useCallback(() => {
+    if (spreadIndex >= metrics.totalSpreads - 1) return;
+    setSpreadIndex((prev) => Math.min(metrics.totalSpreads - 1, prev + 1));
+    triggerTurnPulse('next');
+  }, [spreadIndex, metrics.totalSpreads, triggerTurnPulse]);
+
+  const pagePrev = useCallback(() => {
+    if (spreadIndex <= 0) return;
+    setSpreadIndex((prev) => Math.max(0, prev - 1));
+    triggerTurnPulse('prev');
+  }, [spreadIndex, triggerTurnPulse]);
 
   // Keyboard arrow & PageUp/PageDown turning
   useEffect(() => {
@@ -357,10 +407,10 @@ export function BookFlipStage({
         <button
           type="button"
           className="book-edge-turn-btn book-edge-prev"
-          onClick={goPrev}
-          disabled={!canGoPrev}
-          aria-label={spreadIndex > 0 ? 'Previous page' : 'Previous chapter'}
-          title={spreadIndex > 0 ? '上一页 (←)' : '上一章 (←)'}
+          onClick={pagePrev}
+          disabled={spreadIndex <= 0}
+          aria-label="上一页"
+          title="上一页 (←)"
           data-testid="book-edge-prev-btn"
         >
           ‹
@@ -394,10 +444,10 @@ export function BookFlipStage({
         <button
           type="button"
           className="book-edge-turn-btn book-edge-next"
-          onClick={goNext}
-          disabled={!canGoNext}
-          aria-label={spreadIndex < metrics.totalSpreads - 1 ? 'Next page' : 'Next chapter'}
-          title={spreadIndex < metrics.totalSpreads - 1 ? '下一页 (→)' : '下一章 (→)'}
+          onClick={pageNext}
+          disabled={spreadIndex >= metrics.totalSpreads - 1}
+          aria-label="下一页"
+          title="下一页 (→)"
           data-testid="book-edge-next-btn"
         >
           ›
@@ -428,7 +478,7 @@ export function BookFlipStage({
               max={metrics.totalSpreads - 1}
               step={1}
               value={spreadIndex}
-              aria-label="Jump to page in chapter"
+              aria-label="跳到本章某一页"
               aria-valuetext={pageLabel}
               onChange={(e) => setSpreadIndex(Number(e.target.value))}
               data-testid="book-page-scrubber"
@@ -441,7 +491,7 @@ export function BookFlipStage({
             type="button"
             className="micro-btn"
             onClick={onExitFlipMode}
-            title="Switch back to vertical scroll mode"
+            title="切换回上下滚动"
             data-testid="exit-flip-mode-btn"
           >
             滚动

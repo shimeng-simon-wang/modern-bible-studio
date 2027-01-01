@@ -172,12 +172,13 @@ export function resolveSegmentVerseAtTime(
 export function buildMediaSessionMetadata(
   segment: AudioSegment | null,
   chapterInfo: ChapterMediaInfo | null,
-  voiceLabel = 'Gemini 3.8 TTS',
+  voiceLabel = '',
 ) {
   return {
     title: segment?.label || chapterInfo?.title || 'Modern Bible Studio',
-    artist: chapterInfo?.artist || `现代读经室 · ${voiceLabel}`,
-    album: chapterInfo?.album || 'Modern Bible Studio (cmncbs + BSB)',
+    // Narrator name only (e.g. 诗意叙事女声); never a model id.
+    artist: chapterInfo?.artist || (voiceLabel ? `现代读经室 · ${voiceLabel}` : '现代读经室'),
+    album: chapterInfo?.album || '现代读经室',
     artwork: [
       { src: '/icon.svg', sizes: '512x512', type: 'image/svg+xml' },
       { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
@@ -254,9 +255,7 @@ export function getPlayableAudioTracks(
       label: `中文 · ${v.shortLabel}`,
       shortLabel: v.shortLabel,
       description:
-        v.id === 'voice_a9q5t4vjrjca'
-          ? '标准普通话男中音旁白 · 女声对话 · 全本 66 卷'
-          : '标准普通话女声旁白 · 当代译本',
+        v.id === 'voice_a9q5t4vjrjca' ? '男声旁白 · 女声对话 · 全本 66 卷' : '普通话女声旁白',
       badge: v.id === 'voice_a9q5t4vjrjca' ? '男女双声' : v.gender === 'female' ? '女声' : '男声',
     });
   }
@@ -266,12 +265,10 @@ export function getPlayableAudioTracks(
       id: 'studio-en',
       mode: 'studio-en',
       lang: 'en',
-      label: 'EN · BSB 原声剧',
-      shortLabel: 'BSB 原声剧',
-      description: data.studioAudio.en.hasSinging
-        ? 'BSB Studio Musical Drama · Singing'
-        : 'BSB Full-Cast Audio Drama',
-      badge: data.studioAudio.en.hasSinging ? 'Musical' : 'Drama',
+      label: '英文原声剧',
+      shortLabel: '英文原声剧',
+      description: data.studioAudio.en.hasSinging ? '英文多声部广播剧 · 含配乐吟唱' : '英文多声部原声广播剧',
+      badge: data.studioAudio.en.hasSinging ? '含吟唱' : '原声剧',
       durationSec: data.studioAudio.en.durationSec,
       hasSinging: data.studioAudio.en.hasSinging,
     });
@@ -288,9 +285,9 @@ export function getPlayableAudioTracks(
       mode: 'bsb-human',
       lang: 'en',
       narratorId: narrator,
-      label: narrator === 'souer' ? 'EN · Bob Souer (BSB)' : `EN · BSB (${narrator})`,
-      shortLabel: narrator === 'souer' ? 'BSB 真人' : `BSB (${narrator})`,
-      description: 'BSB 英文真人朗读 · 全本已缓存',
+      label: narrator === 'souer' ? '英文 · Bob Souer 真人朗读' : `英文 · ${narrator} 真人朗读`,
+      shortLabel: narrator === 'souer' ? '英文真人' : `英文 · ${narrator}`,
+      description: '英文真人朗读 · 全本 66 卷',
       badge: '全本',
     });
   }

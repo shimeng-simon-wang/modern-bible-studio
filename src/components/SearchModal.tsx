@@ -15,7 +15,7 @@ const EXAMPLE_QUERIES = [
   { label: '经文速跳：约3:16', q: '约3:16', mode: 'fts' as const },
   { label: '当代关键词：近亲救赎', q: '拿俄米', mode: 'fts' as const },
   { label: 'English: green pastures', q: 'green pastures', mode: 'fts' as const },
-  { label: '语义检索：面对焦虑与忧虑', q: '面对焦虑与忧虑', mode: 'hybrid' as const },
+  { label: '按意思找：面对焦虑与忧虑', q: '面对焦虑与忧虑', mode: 'hybrid' as const },
 ];
 
 export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProps) {
@@ -63,7 +63,7 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
       data-testid="search-dialog"
     >
       <div className="modal-header">
-        <h2 id={titleId}>双语与和合本桥梁搜索 · Search Scripture</h2>
+        <h2 id={titleId}>搜索经文</h2>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="Close search">
             ✕
@@ -115,7 +115,7 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
                 if (query.trim()) runSearch(query, 'fts');
               }}
             >
-              精确全文 (简/繁/和合/BSB)
+              经文原句
             </button>
             <button
               type="button"
@@ -126,11 +126,11 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
               }}
               data-testid="search-mode-hybrid"
             >
-              + 语义概念联想
+              按意思找
             </button>
           </div>
           <span style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>
-            搜和合本旧词，自动带你读当代译本 + BSB
+            也可以搜和合本的旧说法
           </span>
         </div>
 
@@ -187,7 +187,7 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
         {data?.semantic && data.semantic.length > 0 && (
           <div>
             <div className="popover-label" style={{ marginBottom: '0.4rem' }}>
-              Semantic Chapters · 跨语言主题联想
+              相关章节
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
               {data.semantic.map((s) => (
@@ -217,7 +217,7 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
         {data && data.results.length > 0 && (
           <div>
             <div className="popover-label" style={{ marginBottom: '0.4rem' }}>
-              Verse Matches ({data.results.length})
+              匹配经文 ({data.results.length})
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
               {data.results.map((hit) => (
@@ -261,7 +261,7 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
 
         {data && !data.reference && data.results.length === 0 && data.semantic.length === 0 && !loading && (
           <div style={{ fontSize: '0.9rem', color: 'var(--ink-muted)' }}>
-            未找到匹配经文。试试切换“语义概念联想”或输入更短的关键词。
+            未找到匹配经文。试试“按意思找”或输入更短的关键词。
           </div>
         )}
       </div>

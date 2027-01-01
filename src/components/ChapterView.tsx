@@ -11,6 +11,7 @@ import type {
   TextFlowMode,
   ZhScript,
 } from '../lib/types';
+import { layoutTranslationSummary, TRANSLATION_NAMES, zhTranslationName } from '../lib/labels';
 import { InsightPanel } from './InsightPanel';
 import { ParagraphBlockView } from './ParagraphBlockView';
 import { VerseRow } from './VerseRow';
@@ -24,7 +25,6 @@ interface ChapterViewProps {
   layout: LayoutMode;
   zhScript: ZhScript;
   textFlow: TextFlowMode;
-  showQuickNav: boolean;
   activeAudioVerse: number | null;
   highlightVerse: number | null;
   selectedVerse: number | null;
@@ -41,7 +41,6 @@ interface ChapterViewProps {
     patch: { highlight?: HighlightColor; bookmarked?: boolean; note?: string },
   ) => void;
   onJumpToRef: (bookId: string, chapter: number, verse?: number) => void;
-  onGoToChapter: (dir: ChapterDirection) => void;
   onTogglePlanDay: (planId: string, dayId: string) => void;
   onJumpToVerse: (verse: number) => void;
   onJumpToCanticle: (lang: 'zh' | 'en', startVerse: number) => void;
@@ -55,7 +54,6 @@ export function ChapterView({
   layout,
   zhScript,
   textFlow,
-  showQuickNav,
   activeAudioVerse,
   highlightVerse,
   selectedVerse,
@@ -69,7 +67,6 @@ export function ChapterView({
   onShareVerse,
   onUpdateStudy,
   onJumpToRef,
-  onGoToChapter,
   onTogglePlanDay,
   onJumpToVerse,
   onJumpToCanticle,
@@ -93,8 +90,6 @@ export function ChapterView({
     return groupVersesIntoBlocks(chapterData.verses, layout === 'en-only' ? 'en-only' : 'zh-only', zhScript);
   }, [chapterData, layout, useParagraphFlow, zhScript]);
 
-  const { navigation } = chapterData;
-
   return (
     <>
       <header className={`chapter-hero chapter-hero-${appMode}`}>
@@ -108,49 +103,15 @@ export function ChapterView({
             </span>
             {appMode === 'study' && hasCurated && (
               <span className="pilot-badge" data-testid="pilot-badge">
-                ✦ 双语精读
+                {isSingleLang ? '✦ 精读' : '✦ 双语精读'}
               </span>
             )}
           </div>
-
-          {showQuickNav && (
-            <div className="chapter-quick-bar">
-              {navigation.prev && (
-                <button
-                  type="button"
-                  className="nav-pill"
-                  onClick={() => onGoToChapter('prev')}
-                  data-testid="prev-chapter-btn"
-                  title="Previous chapter ([)"
-                >
-                  ← 上一章
-                </button>
-              )}
-              {navigation.next && (
-                <button
-                  type="button"
-                  className="nav-pill"
-                  onClick={() => onGoToChapter('next')}
-                  data-testid="next-chapter-btn"
-                  title="Next chapter (])"
-                >
-                  下一章 →
-                </button>
-              )}
-            </div>
-          )}
         </div>
 
         {appMode !== 'read' && (
           <p className="chapter-subtitle">
-            {chapterData.book.genre_zh} · {chapterData.book.genre_en} ·{' '}
-            {layout === 'zh-only'
-              ? zhScript === 'cmncbt'
-                ? '當代譯本 (cmncbt)'
-                : '当代译本 (cmncbs)'
-              : layout === 'en-only'
-                ? 'Berean Standard Bible (BSB)'
-                : `${zhScript === 'cmncbt' ? '當代譯本 (cmncbt)' : '当代译本 (cmncbs)'} + Berean Standard Bible (BSB)`}
+            {chapterData.book.genre_zh} · {layoutTranslationSummary(layout, zhScript)}
           </p>
         )}
       </header>
@@ -180,9 +141,9 @@ export function ChapterView({
 
       {appMode === 'study' && !isSingleLang && (
         <div className={`columns-legend layout-${layout}`} aria-hidden="true">
-          <span>{zhScript === 'cmncbt' ? '當代譯本開放資源 · cmncbt (2023)' : '当代译本开放资源 · cmncbs (2022)'}</span>
-          <span>Berean Standard Bible · BSB (2023)</span>
-          {layout === 'three-col' && <span>新标点和合本 · CUV (1919 交叉参考)</span>}
+          <span title={zhScript === 'cmncbt' ? 'cmncbt (2023)' : 'cmncbs (2022)'}>{zhTranslationName(zhScript)}</span>
+          <span title="Berean Standard Bible (2023)">{TRANSLATION_NAMES.bsb}</span>
+          {layout === 'three-col' && <span title="CUV (1919)">{TRANSLATION_NAMES.cuv} (1919)</span>}
         </div>
       )}
 

@@ -1,5 +1,6 @@
 import { useId, useState } from 'react';
 import { useModalDialog } from '../hooks/useModalDialog';
+import { dayLabel } from '../lib/labels';
 import {
   READING_PLANS,
   getPlanStats,
@@ -122,7 +123,7 @@ export function ReadingPlansModal({
                       onChange={() => onToggleDay(activePlan.id, day.dayId)}
                       data-testid={`plan-check-${day.dayId}`}
                     />
-                    <span className="plan-day-num">Day {day.dayNumber}</span>
+                    <span className="plan-day-num">{dayLabel(day.dayNumber)}</span>
                   </label>
 
                   <div className="plan-day-info">

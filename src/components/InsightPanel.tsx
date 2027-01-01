@@ -1,5 +1,6 @@
 import { parseCanticleStartVerse } from '../lib/audioPlayer';
 import type { ReadingPlan, ReadingPlanDay } from '../lib/readingPlans';
+import { dayLabel } from '../lib/labels';
 import type { AppMode, ChapterResponse, LayoutMode } from '../lib/types';
 
 interface InsightPanelProps {
@@ -91,11 +92,11 @@ export function InsightPanel({
                 className={`nav-pill ${matchingPlan.isCompleted ? 'clarity-action-pill' : ''}`}
                 onClick={() => onTogglePlanDay(matchingPlan.plan.id, matchingPlan.day.dayId)}
                 data-testid="plan-chapter-complete-btn"
-                title={`${matchingPlan.plan.titleZh} · Day ${matchingPlan.day.dayNumber}`}
+                title={`${matchingPlan.plan.titleZh} · ${dayLabel(matchingPlan.day.dayNumber)}`}
               >
                 {matchingPlan.isCompleted
-                  ? `✓ 已完成 Day ${matchingPlan.day.dayNumber}`
-                  : `○ 打卡计划 Day ${matchingPlan.day.dayNumber}`}
+                  ? `✓ 已完成${dayLabel(matchingPlan.day.dayNumber)}`
+                  : `○ 打卡 · ${dayLabel(matchingPlan.day.dayNumber)}`}
               </button>
             </div>
           )}
@@ -182,7 +183,7 @@ export function InsightPanel({
               {clarityNotes.length > 0 && (
                 <div className="clarity-section-flat">
                   <div className="popover-label" style={{ marginBottom: '0.5rem', color: 'var(--clarity-ink)' }}>
-                    ✦ 现代译文亮点 · Why cmncbs + BSB Read Clearer Than 1919 CUV
+                    ✦ 现代译文亮点 · 为什么比和合本更易懂
                   </div>
                   <div className="clarity-spotlight-list">
                     {clarityNotes.map((note, idx) => (
@@ -200,15 +201,15 @@ export function InsightPanel({
 
                         <div className="clarity-diff-grid">
                           <div className="diff-cell">
-                            <small>和合本 CUV (1919)</small>
+                            <small>和合本 (1919)</small>
                             <span>{note.cuv_phrase}</span>
                           </div>
                           <div className="diff-cell modern-cell">
-                            <small>当代译本 cmncbs (2022)</small>
+                            <small>当代译本</small>
                             <strong>{note.modern_phrase}</strong>
                           </div>
                           <div className="diff-cell modern-cell">
-                            <small>Berean Standard Bible</small>
+                            <small title="Berean Standard Bible (BSB)">英文译本</small>
                             <span>{note.bsb_phrase}</span>
                           </div>
                         </div>
@@ -270,7 +271,7 @@ export function InsightPanel({
                   </div>
 
                   <div className="why-modern-callout">
-                    <strong>为什么用《当代译本》+ BSB 读《{book.name_zh_hans}》特别清晰？</strong>
+                    <strong>为什么用《当代译本》+ 英文译本读《{book.name_zh_hans}》特别清晰？</strong>
                     <p style={{ margin: 0, fontSize: '0.88rem', lineHeight: 1.7 }}>{bookIntro.why_modern_helps_zh}</p>
                     <p style={{ margin: '0.35rem 0 0', fontSize: '0.82rem', color: 'var(--ink-secondary)' }}>
                       {bookIntro.why_modern_helps_en}

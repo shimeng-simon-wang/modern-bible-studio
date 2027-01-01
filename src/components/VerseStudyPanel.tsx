@@ -338,7 +338,7 @@ export function VerseStudyPanel({
       {drawerTab === 'cuv' && (
         <div className="verse-drawer" data-testid={`cuv-drawer-${verse.verseStart}`}>
           <div>
-            <div className="verse-drawer-label">新标点和合本 (CUV 1919 · Cross-Reference)</div>
+            <div className="verse-drawer-label">和合本 (1919)</div>
             <p style={{ margin: '0.25rem 0 0', fontFamily: 'var(--font-serif-zh)', lineHeight: 1.75 }}>
               {verse.cuv || '（和合本无对应节）'}
             </p>
@@ -405,7 +405,7 @@ export function VerseStudyPanel({
           )}
           {verse.footnotes.bsb.length > 0 && (
             <div>
-              <div className="verse-drawer-label">BSB Footnotes</div>
+              <div className="verse-drawer-label">英文脚注</div>
               <p style={{ margin: '0.2rem 0 0', fontSize: '0.86rem' }}>{verse.footnotes.bsb.join(' · ')}</p>
             </div>
           )}

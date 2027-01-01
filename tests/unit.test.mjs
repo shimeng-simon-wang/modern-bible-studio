@@ -112,7 +112,6 @@ import {
 import { parseTskReferences } from '../src/lib/refJump.ts';
 import {
   computeBookSpreadMetrics,
-  cycleLanguageLayout,
   formatBookPageLabel,
   loadReaderPrefs,
   saveReaderPrefs,
@@ -1029,10 +1028,10 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
     [2],
   );
 
-  assert.equal(cycleLanguageLayout('parallel'), 'zh-only');
-  assert.equal(cycleLanguageLayout('three-col'), 'zh-only');
-  assert.equal(cycleLanguageLayout('zh-only'), 'en-only');
-  assert.equal(cycleLanguageLayout('en-only'), 'parallel');
+  // The language menu lists every layout exactly once, in menu order.
+  assert.deepEqual([...LAYOUT_ORDER].sort(), ['en-only', 'parallel', 'three-col', 'zh-only']);
+  assert.equal(LAYOUT_LABELS['zh-only'], '中文');
+  assert.equal(LAYOUT_LABELS['en-only'], 'English');
 
   // Desktop single-language -> true 2-page spread
   const wideZh = computeBookSpreadMetrics({
@@ -1393,7 +1392,7 @@ test('Plain-language labels: every layout named, no translation codes, day label
   for (const layout of LAYOUT_ORDER) {
     assert.ok(LAYOUT_LABELS[layout]);
     assert.ok(!/cmncb|CUV/.test(LAYOUT_LABELS[layout]));
-    assert.ok(!/cmncb/.test(layoutTranslationSummary(layout, 'cmncbs')));
+    assert.ok(!/cmncb|BSB|CUV/.test(layoutTranslationSummary(layout, 'cmncbs')));
   }
   assert.equal(LAYOUT_LABELS.parallel, '双语');
   assert.equal(layoutTranslationSummary('parallel', 'cmncbt'), `${TRANSLATION_NAMES.cmncbt} + ${TRANSLATION_NAMES.bsb}`);
