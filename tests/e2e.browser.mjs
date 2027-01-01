@@ -214,8 +214,11 @@ async function main() {
     );
 
     // Tapping Verse 16 replaces Verse 1 in the SAME sheet (strictly single selection)
+    // Ruth is not covered by Calvin's commentaries, so Calvin triggers stay cleanly hidden
+    assert.equal(await page.locator('[data-testid="chapter-chip-calvin"]').count(), 0, 'Ruth 1 must hide Calvin chip');
     await page.click('[data-testid="verse-row-16"]');
     assert.equal(await page.locator('[data-testid="verse-sheet"]').count(), 1);
+    assert.equal(await page.locator('[data-testid="sheet-calvin"]').count(), 0, 'Ruth 1 must hide Calvin verse button');
     assert.equal((await page.textContent('[data-testid="verse-sheet-title"]'))?.trim(), '路得记 1:16');
 
     // Merged 对照和合本 button shows CUV (1919) + clarity note
@@ -394,10 +397,28 @@ async function main() {
     assert.equal(await page.locator('[data-testid="audio-studio-bar"]').count(), 0);
     assert.equal(await page.evaluate(() => 'mediaSession' in navigator), true);
 
-    // John 1: zh-only paragraphs, Settings 5 rows, Book-Flip non-reflow verse selection,
+    // John 1: Calvin commentary chip + InsightSheet chapter tab + VerseSheet per-verse drawer,
+    // zh-only paragraphs, Settings 5 rows, Book-Flip non-reflow verse selection,
     // sheet-play live cursor + Book-Flip auto-turn + anchor-preserving ZH->EN switch
     await page.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="verse-row-1"]');
+    // Chapter-level Calvin chip opens InsightSheet on Calvin tab
+    await page.waitForSelector('[data-testid="chapter-chip-calvin"]');
+    await page.click('[data-testid="chapter-chip-calvin"]');
+    await page.waitForSelector('[data-testid="insight-calvin-content"]');
+    const jhnCalvinChapterText = (await page.textContent('[data-testid="insight-calvin-content"]')) || '';
+    assert.ok(jhnCalvinChapterText.includes('In the beginning'), 'Expected Calvin John 1 exposition in InsightSheet');
+    await page.keyboard.press('Escape');
+
+    // Verse-level Calvin tab inside VerseSheet + seamless transition to full-chapter Calvin view
+    await page.click('[data-testid="verse-row-1"]');
+    await page.waitForSelector('[data-testid="sheet-calvin"]');
+    await page.click('[data-testid="sheet-calvin"]');
+    await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-entry-1"]');
+    await page.click('[data-testid="sheet-open-full-calvin"]');
+    await page.waitForSelector('[data-testid="insight-calvin-content"]');
+    await page.keyboard.press('Escape');
+
     await page.click('[data-testid="lang-menu-btn"]');
     await page.click('[data-testid="lang-option-zh-only"]');
     assert.equal((await page.textContent('[data-testid="lang-menu-btn"]'))?.replace('▾', '').trim(), '中文');

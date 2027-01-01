@@ -2,7 +2,14 @@ import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import type { UiCopy, UiLocale } from '../lib/i18n';
 import { buildShareUrl } from '../lib/routing';
 import type { HighlightColor, VerseStudyEntry } from '../lib/studyStorage';
-import type { AlignedVerse, ClarityNote, InterlinearWord, LayoutMode, ZhScript } from '../lib/types';
+import type {
+  AlignedVerse,
+  CalvinChapterResponse,
+  ClarityNote,
+  InterlinearWord,
+  LayoutMode,
+  ZhScript,
+} from '../lib/types';
 import { SheetShell } from './SheetShell';
 import { VerseStudyPanel, type SheetTab } from './VerseStudyPanel';
 
@@ -21,8 +28,14 @@ interface VerseSheetProps {
   tskNote?: string;
   interlinearWords?: InterlinearWord[];
   interlinearLoading?: boolean;
+  hasCalvinCommentary?: boolean;
+  calvinCommentary?: CalvinChapterResponse | null;
+  calvinLoading?: boolean;
+  calvinError?: string | null;
   uiCopy: UiCopy;
   onRequestInterlinear: () => void;
+  onRequestCalvin?: () => void;
+  onOpenFullCalvin?: () => void;
   onPlayFromHere: () => void;
   onShareVerse: (verse: AlignedVerse) => void;
   onUpdateStudy?: (
@@ -52,8 +65,14 @@ export function VerseSheet({
   tskNote,
   interlinearWords,
   interlinearLoading,
+  hasCalvinCommentary,
+  calvinCommentary,
+  calvinLoading,
+  calvinError,
   uiCopy,
   onRequestInterlinear,
+  onRequestCalvin,
+  onOpenFullCalvin,
   onPlayFromHere,
   onShareVerse,
   onUpdateStudy,
@@ -147,6 +166,8 @@ export function VerseSheet({
     setActiveTab(tab);
     if (tab === 'interlinear') {
       onRequestInterlinear();
+    } else if (tab === 'calvin') {
+      onRequestCalvin?.();
     }
   };
 
@@ -309,11 +330,26 @@ export function VerseSheet({
                   {uiCopy.notesAndRefs}
                 </button>
               )}
+
+              {hasCalvinCommentary && (
+                <button
+                  type="button"
+                  className={`nav-pill sheet-secondary-btn ${activeTab === 'calvin' ? 'active-pill' : ''}`}
+                  aria-pressed={activeTab === 'calvin'}
+                  onClick={() => toggleTab('calvin')}
+                  data-testid="sheet-calvin"
+                >
+                  {uiCopy.calvinTabBtn}
+                </button>
+              )}
             </div>
           </div>
 
           <VerseStudyPanel
             verse={verse}
+            chapter={chapter}
+            uiLocale={uiLocale}
+            uiCopy={uiCopy}
             activeTab={activeTab}
             studyEntry={studyEntry}
             clarityNote={clarityNote}
@@ -321,6 +357,10 @@ export function VerseSheet({
             tskNote={tskNote}
             interlinearWords={interlinearWords}
             interlinearLoading={interlinearLoading}
+            calvinCommentary={calvinCommentary}
+            calvinLoading={calvinLoading}
+            calvinError={calvinError}
+            onOpenFullCalvin={onOpenFullCalvin}
             onUpdateStudy={onUpdateStudy}
             onJumpToRef={onJumpToRef}
           />

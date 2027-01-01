@@ -87,6 +87,9 @@ export function AboutModal({
               ).
             </li>
             <li>
+              <strong>John Calvin&apos;s Collected Commentaries · 加尔文圣经注释</strong> (Calvin Translation Society, 1844–1856, 48 books) — Public Domain (via CrossWire / Free Use Bible API).
+            </li>
+            <li>
               <strong>应用源代码 · Application Source</strong> — MIT License (Open Source)。
             </li>
           </ul>

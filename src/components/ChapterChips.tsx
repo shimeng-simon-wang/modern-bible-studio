@@ -4,7 +4,7 @@ import { dayLabel } from '../lib/labels';
 import type { ReadingPlan, ReadingPlanDay } from '../lib/readingPlans';
 import type { ChapterResponse, LayoutMode } from '../lib/types';
 
-export type InsightSheetTab = 'guide' | 'intro';
+export type InsightSheetTab = 'guide' | 'intro' | 'calvin';
 
 interface ChapterChipsProps {
   focusMode: boolean;
@@ -23,7 +23,7 @@ interface ChapterChipsProps {
 
 /**
  * Compact single-row chapter chips below the heading:
- * `📖 本章导读`, `🏛 书卷简介`, `♫ <canticle>` (plays immediately), `○ 打卡 第 N 天`, and `↗ 分享本章`.
+ * `📖 本章导读`, `🏛 书卷简介`, `📜 加尔文` (on 48 covered books), `♫ <canticle>`, `○ 打卡 第 N 天`, and `↗ 分享本章`.
  */
 export function ChapterChips({
   focusMode,
@@ -41,7 +41,7 @@ export function ChapterChips({
 }: ChapterChipsProps) {
   if (focusMode) return null;
 
-  const { book, curatedSummary, clarityNotes, studioAudio } = data;
+  const { book, curatedSummary, clarityNotes, studioAudio, hasCalvinCommentary } = data;
   const hasIntro = Boolean(book.curated_intro || book.tyndale_intro);
   const studioZh = studioAudio?.zh || null;
   const studioEn = studioAudio?.en || null;
@@ -55,7 +55,12 @@ export function ChapterChips({
     (canticleLang === 'en' ? studioEn?.canticles : studioZh?.canticles) || [];
 
   const hasAnyChip = Boolean(
-    curatedSummary || hasIntro || canticlesList.length > 0 || (matchingPlan && onTogglePlanDay) || onShareChapter,
+    curatedSummary ||
+      hasIntro ||
+      hasCalvinCommentary ||
+      canticlesList.length > 0 ||
+      (matchingPlan && onTogglePlanDay) ||
+      onShareChapter,
   );
   if (!hasAnyChip) return null;
 
@@ -87,6 +92,18 @@ export function ChapterChips({
           data-testid="chapter-chip-intro"
         >
           <span>{uiCopy.bookIntro}</span>
+        </button>
+      )}
+
+      {hasCalvinCommentary && (
+        <button
+          type="button"
+          className={`nav-pill chapter-chip ${activeSheet === 'calvin' ? 'active-pill' : ''}`}
+          aria-pressed={activeSheet === 'calvin'}
+          onClick={() => onOpenInsightSheet('calvin')}
+          data-testid="chapter-chip-calvin"
+        >
+          <span>{uiCopy.calvinChip}</span>
         </button>
       )}
 

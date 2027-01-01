@@ -1,4 +1,6 @@
-import type { ChapterResponse } from '../lib/types';
+import type { UiCopy, UiLocale } from '../lib/i18n';
+import type { CalvinChapterResponse, ChapterResponse } from '../lib/types';
+import { CalvinChapterView } from './CalvinCommentaryView';
 import type { InsightSheetTab } from './ChapterChips';
 import { SheetShell } from './SheetShell';
 
@@ -6,21 +8,33 @@ interface InsightSheetProps {
   tab: InsightSheetTab | null;
   data: ChapterResponse | null;
   bookTitleZh: string;
+  uiLocale: UiLocale;
+  uiCopy: UiCopy;
+  calvinCommentary: CalvinChapterResponse | null;
+  calvinLoading: boolean;
+  calvinError?: string | null;
   onChangeTab: (tab: InsightSheetTab) => void;
   onJumpToVerse: (verseStart: number) => void;
+  onJumpToRef?: (bookId: string, chapter: number, verseStart: number) => void;
   onClose: () => void;
 }
 
 /**
- * Chapter Guide & Book Introduction rendered inside the shared SheetShell
- * (right dock on desktop, swipeable bottom sheet on mobile).
+ * Chapter Guide, Book Introduction, and John Calvin's Commentary rendered inside
+ * the shared SheetShell (right dock on desktop, swipeable bottom sheet on mobile).
  */
 export function InsightSheet({
   tab,
   data,
   bookTitleZh,
+  uiLocale,
+  uiCopy,
+  calvinCommentary,
+  calvinLoading,
+  calvinError,
   onChangeTab,
   onJumpToVerse,
+  onJumpToRef,
   onClose,
 }: InsightSheetProps) {
   const open = Boolean(tab && data);
@@ -30,20 +44,28 @@ export function InsightSheet({
   const bookIntro = book?.curated_intro || null;
   const hasGuide = Boolean(curatedSummary);
   const hasIntro = Boolean(bookIntro || book?.tyndale_intro);
+  const hasCalvin = Boolean(data?.hasCalvinCommentary);
+  const availableTabCount = Number(hasGuide) + Number(hasIntro) + Number(hasCalvin);
 
   const title =
-    tab === 'guide'
-      ? curatedSummary
-        ? `本章导读 · ${curatedSummary.title_zh}`
-        : `${bookTitleZh} 第 ${data?.chapter || ''} 章导读`
-      : `${bookTitleZh} 书卷简介`;
+    tab === 'calvin'
+      ? `${bookTitleZh} ${data?.chapter || ''} · ${uiCopy.calvinSheetTitle}`
+      : tab === 'guide'
+        ? curatedSummary
+          ? `本章导读 · ${curatedSummary.title_zh}`
+          : `${bookTitleZh} 第 ${data?.chapter || ''} 章导读`
+        : `${bookTitleZh} 书卷简介`;
 
   const subtitle =
-    tab === 'guide'
-      ? curatedSummary?.title_en
-      : book
-        ? `${book.name_en} · ${book.genre_zh}`
-        : undefined;
+    tab === 'calvin'
+      ? book
+        ? `John Calvin on ${book.name_en} ${data?.chapter || ''}`
+        : undefined
+      : tab === 'guide'
+        ? curatedSummary?.title_en
+        : book
+          ? `${book.name_en} · ${book.genre_zh}`
+          : undefined;
 
   return (
     <SheetShell
@@ -54,30 +76,48 @@ export function InsightSheet({
       onClose={onClose}
       returnFocus={() =>
         document.querySelector<HTMLElement>(
-          tab === 'intro' ? '[data-testid="chapter-chip-intro"]' : '[data-testid="chapter-chip-guide"]',
+          tab === 'intro'
+            ? '[data-testid="chapter-chip-intro"]'
+            : tab === 'calvin'
+              ? '[data-testid="chapter-chip-calvin"]'
+              : '[data-testid="chapter-chip-guide"]',
         )
       }
     >
       {data && tab && (
         <div className="insight-sheet-body">
-          {hasGuide && hasIntro && (
-            <div className="segmented insight-sheet-tabs" role="group" aria-label="导读与简介切换">
-              <button
-                type="button"
-                aria-pressed={tab === 'guide'}
-                onClick={() => onChangeTab('guide')}
-                data-testid="insight-tab-guide"
-              >
-                📖 本章导读
-              </button>
-              <button
-                type="button"
-                aria-pressed={tab === 'intro'}
-                onClick={() => onChangeTab('intro')}
-                data-testid="insight-tab-intro"
-              >
-                🏛 书卷简介
-              </button>
+          {availableTabCount >= 2 && (
+            <div className="segmented insight-sheet-tabs" role="group" aria-label="导读、简介与注释切换">
+              {hasGuide && (
+                <button
+                  type="button"
+                  aria-pressed={tab === 'guide'}
+                  onClick={() => onChangeTab('guide')}
+                  data-testid="insight-tab-guide"
+                >
+                  {uiCopy.chapterGuide}
+                </button>
+              )}
+              {hasIntro && (
+                <button
+                  type="button"
+                  aria-pressed={tab === 'intro'}
+                  onClick={() => onChangeTab('intro')}
+                  data-testid="insight-tab-intro"
+                >
+                  {uiCopy.bookIntro}
+                </button>
+              )}
+              {hasCalvin && (
+                <button
+                  type="button"
+                  aria-pressed={tab === 'calvin'}
+                  onClick={() => onChangeTab('calvin')}
+                  data-testid="insight-tab-calvin"
+                >
+                  {uiCopy.calvinChip}
+                </button>
+              )}
             </div>
           )}
 
@@ -208,6 +248,19 @@ export function InsightSheet({
                 </div>
               )}
             </div>
+          )}
+
+          {tab === 'calvin' && (
+            <CalvinChapterView
+              commentary={calvinCommentary}
+              loading={calvinLoading}
+              error={calvinError}
+              chapter={data.chapter}
+              uiLocale={uiLocale}
+              uiCopy={uiCopy}
+              onJumpToVerse={onJumpToVerse}
+              onJumpToRef={onJumpToRef}
+            />
           )}
         </div>
       )}

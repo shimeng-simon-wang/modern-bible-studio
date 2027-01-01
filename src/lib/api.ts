@@ -1,5 +1,6 @@
 import type {
   BookListItem,
+  CalvinChapterResponse,
   ChapterResponse,
   DramaticScriptResponse,
   InterlinearResponse,
@@ -57,6 +58,13 @@ export async function searchBible(
 
 export async function fetchInterlinear(bookId: string, chapter: number): Promise<InterlinearResponse> {
   return getJson<InterlinearResponse>(`/api/interlinear/${encodeURIComponent(bookId)}/${chapter}`);
+}
+
+export async function fetchCalvinCommentary(
+  bookId: string,
+  chapter: number,
+): Promise<CalvinChapterResponse> {
+  return getJson<CalvinChapterResponse>(`/api/commentary/calvin/${encodeURIComponent(bookId)}/${chapter}`);
 }
 
 export async function fetchTtsConfig(refresh = false): Promise<TtsConfigResponse> {

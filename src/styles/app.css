@@ -5819,3 +5819,244 @@ input[type='checkbox'].ui-switch:focus-visible {
 .font-preview-en-inter {
   font-family: 'Inter', -apple-system, sans-serif;
 }
+
+/* ---------------------------------------------------------------------------
+ * John Calvin's Collected Commentaries — Heirloom Editorial Sheet Styling
+ * ------------------------------------------------------------------------- */
+
+.calvin-chapter-view,
+.calvin-verse-drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+}
+
+.calvin-source-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.45rem 0.68rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.calvin-entry-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.45rem;
+  padding: 0.06rem 0.4rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-accent-soft);
+  color: var(--accent-strong);
+  font-weight: 700;
+  font-size: 0.72rem;
+}
+
+/* Single-row horizontal verse-jump strip (Modern Web Guidance scroller pattern) */
+.calvin-verse-strip {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.36rem;
+  overflow-x: auto;
+  padding: 0.12rem 0.05rem 0.28rem;
+  scroll-snap-type: inline proximity;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.calvin-verse-pill {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  min-height: 2rem;
+  padding: 0.22rem 0.58rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.calvin-verse-pill:hover,
+.calvin-verse-pill:focus-visible {
+  border-color: var(--accent);
+  background: var(--bg-accent-soft);
+  color: var(--accent-strong);
+}
+
+.calvin-entries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.calvin-entry-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.58rem;
+  padding: 0.85rem 0.92rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  scroll-margin-top: 0.75rem;
+}
+
+.calvin-verse-drawer .calvin-entry-card {
+  padding: 0.72rem 0.8rem;
+}
+
+/* Defer off-screen rendering for long Calvin chapters (Modern Web Guidance) */
+.calvin-card-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 240px;
+}
+
+.calvin-entry-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.calvin-range-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.calvin-read-meta {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.calvin-digest-box {
+  padding: 0.68rem 0.78rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-clarity);
+  border: 1px solid var(--clarity-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.calvin-digest-label {
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--clarity-ink);
+  letter-spacing: 0.02em;
+}
+
+.calvin-digest-quote {
+  margin: 0.1rem 0 0;
+  padding-left: 0.68rem;
+  border-left: 2.5px solid var(--clarity-ink);
+  color: var(--ink-primary);
+  font-size: 0.88rem;
+  line-height: 1.62;
+}
+
+.calvin-lemma {
+  margin: 0;
+  padding-bottom: 0.42rem;
+  border-bottom: 1px dashed var(--border);
+  font-family: var(--font-serif-en);
+  font-size: 0.94rem;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--accent-strong);
+  line-height: 1.55;
+}
+
+.calvin-prose {
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+  font-family: var(--font-serif-en);
+  font-size: 0.93rem;
+  line-height: 1.72;
+  color: var(--ink-primary);
+}
+
+.calvin-para {
+  margin: 0;
+}
+
+.calvin-more-details {
+  margin-top: 0.15rem;
+}
+
+.calvin-more-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.15rem;
+  padding: 0.25rem 0.72rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--accent-strong);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.calvin-more-summary::-webkit-details-marker {
+  display: none;
+}
+
+.calvin-more-summary::before {
+  content: '▸';
+  font-size: 0.72rem;
+}
+
+.calvin-more-details[open] .calvin-more-summary::before {
+  content: '▾';
+}
+
+.calvin-more-body {
+  margin-top: 0.62rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+}
+
+.calvin-cited-block {
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.calvin-sheet-footer-action {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0.2rem;
+}
+
+@media (pointer: coarse) {
+  .calvin-verse-pill {
+    min-height: var(--tap-min);
+    padding-inline: 0.78rem;
+  }
+
+  .calvin-more-summary {
+    min-height: var(--tap-min);
+  }
+}
+

@@ -4,16 +4,22 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
-echo "=== [1/6] Checking open Bible corpus database ==="
-if [ ! -f data/bible.db ]; then
-  echo "data/bible.db not found — downloading open archives and building SQLite corpus..."
+echo "=== [1/6] Checking open Bible & Calvin commentary databases ==="
+if [ ! -f data/bible.db ] || [ ! -f data/calvin.db ]; then
+  echo "SQLite database(s) not found — downloading open archives and building corpus..."
   node scripts/download-raw.mjs
-  node --no-warnings scripts/ingest.mjs
+  if [ ! -f data/bible.db ]; then
+    node --no-warnings scripts/ingest.mjs
+  fi
+  if [ ! -f data/calvin.db ]; then
+    node --no-warnings scripts/build-calvin-db.mjs
+  fi
 fi
 
 echo "=== [2/6] Checking server & script JS syntax ==="
 for f in server/*.mjs \
   scripts/download-raw.mjs \
+  scripts/build-calvin-db.mjs \
   scripts/usfm-parser.mjs \
   scripts/cjk-tokenizer.mjs \
   scripts/insights-loader.mjs \

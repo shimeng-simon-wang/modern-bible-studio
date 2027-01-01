@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { fetchBooks, fetchChapter, fetchInterlinear } from './lib/api';
+import { fetchBooks, fetchCalvinCommentary, fetchChapter, fetchInterlinear } from './lib/api';
 import { ensureReadingFontsLoaded } from './lib/fonts';
 import { getUiCopy, resolveUiLocale } from './lib/i18n';
 import {
@@ -38,6 +38,7 @@ import {
 import type {
   AlignedVerse,
   BookListItem,
+  CalvinChapterResponse,
   ChapterResponse,
   InterlinearResponse,
   LayoutMode,
@@ -250,6 +251,10 @@ export function App() {
 
   const [interlinear, setInterlinear] = useState<InterlinearResponse | null>(null);
   const [interlinearLoading, setInterlinearLoading] = useState(false);
+  const [calvinCommentary, setCalvinCommentary] = useState<CalvinChapterResponse | null>(null);
+  const [calvinLoading, setCalvinLoading] = useState(false);
+  const [calvinError, setCalvinError] = useState<string | null>(null);
+  const calvinReqKeyRef = useRef<string>('');
 
   const chapterDataRef = useRef<ChapterResponse | null>(null);
   chapterDataRef.current = chapterData;
@@ -444,6 +449,10 @@ export function App() {
     setLoading(true);
     setError(null);
     setInterlinear(null);
+    setCalvinCommentary(null);
+    setCalvinLoading(false);
+    setCalvinError(null);
+    calvinReqKeyRef.current = '';
     setSelectedVerse(null);
     setInsightSheetTab(null);
 
@@ -617,6 +626,36 @@ export function App() {
       .catch(() => {})
       .finally(() => setInterlinearLoading(false));
   }, [bookId, chapter, interlinear, interlinearLoading]);
+
+  const handleRequestCalvin = useCallback(() => {
+    if (!chapterDataRef.current?.hasCalvinCommentary) return;
+    const reqKey = `${bookId}:${chapter}`;
+    if (calvinCommentary && calvinCommentary.bookId === bookId && calvinCommentary.chapter === chapter) {
+      return;
+    }
+    if (calvinLoading && calvinReqKeyRef.current === reqKey) return;
+    calvinReqKeyRef.current = reqKey;
+    setCalvinLoading(true);
+    setCalvinError(null);
+    fetchCalvinCommentary(bookId, chapter)
+      .then((res) => {
+        if (calvinReqKeyRef.current !== reqKey) return;
+        setCalvinCommentary(res);
+      })
+      .catch((err) => {
+        if (calvinReqKeyRef.current !== reqKey) return;
+        setCalvinError(err instanceof Error ? err.message : '加载加尔文注释失败');
+      })
+      .finally(() => {
+        if (calvinReqKeyRef.current === reqKey) setCalvinLoading(false);
+      });
+  }, [bookId, chapter, calvinCommentary, calvinLoading]);
+
+  useEffect(() => {
+    if (insightSheetTab === 'calvin') {
+      handleRequestCalvin();
+    }
+  }, [insightSheetTab, handleRequestCalvin]);
 
   const playChapter = useCallback(
     (...args: Parameters<typeof audio.playChapter>) => {
@@ -1157,7 +1196,7 @@ export function App() {
               <a href="https://berean.bible" target="_blank" rel="noopener noreferrer">
                 berean.bible
               </a>
-              ) · <strong>新标点和合本 (CUV 1919)</strong>: Public Domain · <strong>Tyndale Open Study Notes</strong>: CC BY-SA 4.0.
+              ) · <strong>新标点和合本 (CUV 1919)</strong>: Public Domain · <strong>Tyndale Open Study Notes</strong>: CC BY-SA 4.0 · <strong>John Calvin&apos;s Commentaries</strong>: Public Domain.
               <div className="attribution-footer-actions">
                 <button
                   type="button"
@@ -1177,6 +1216,11 @@ export function App() {
         tab={insightSheetTab}
         data={chapterData}
         bookTitleZh={bookTitleZh}
+        uiLocale={uiLocale}
+        uiCopy={uiCopy}
+        calvinCommentary={calvinCommentary}
+        calvinLoading={calvinLoading}
+        calvinError={calvinError}
         onChangeTab={setInsightSheetTab}
         onJumpToVerse={(v) => {
           setInsightSheetTab(null);
@@ -1185,6 +1229,10 @@ export function App() {
           if (readingMode !== 'flip') {
             document.getElementById(`v-${v}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
           }
+        }}
+        onJumpToRef={(b, c, v) => {
+          setInsightSheetTab(null);
+          jumpToRef(b, c, v);
         }}
         onClose={() => setInsightSheetTab(null)}
       />
@@ -1208,8 +1256,17 @@ export function App() {
         tskNote={selectedVerseObj ? chapterData?.studyNotes.tsk[String(selectedVerseObj.verseStart)] : undefined}
         interlinearWords={selectedVerseObj ? interlinear?.verses[String(selectedVerseObj.verseStart)] : undefined}
         interlinearLoading={interlinearLoading}
+        hasCalvinCommentary={Boolean(chapterData?.hasCalvinCommentary)}
+        calvinCommentary={calvinCommentary}
+        calvinLoading={calvinLoading}
+        calvinError={calvinError}
         uiCopy={uiCopy}
         onRequestInterlinear={handleRequestInterlinear}
+        onRequestCalvin={handleRequestCalvin}
+        onOpenFullCalvin={() => {
+          setSelectedVerse(null);
+          setInsightSheetTab('calvin');
+        }}
         onPlayFromHere={() => {
           if (selectedVerseIndex >= 0) handlePlayFromVerse(selectedVerseIndex);
         }}

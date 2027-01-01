@@ -4,8 +4,8 @@
  * - Stale-while-revalidate caching for immutable book metadata & interlinear data
  * - Passes Range requests & streaming audio endpoints (/api/studio-audio, /api/tts) directly to network
  */
-const SHELL_CACHE = 'mbs-shell-v14';
-const API_CACHE = 'mbs-api-v14';
+const SHELL_CACHE = 'mbs-shell-v15';
+const API_CACHE = 'mbs-api-v15';
 
 const SHELL_ASSETS = [
   '/',
@@ -70,6 +70,7 @@ function isCacheableCorpusApi(pathname) {
   return (
     pathname === '/api/books' ||
     pathname.startsWith('/api/interlinear/') ||
+    pathname.startsWith('/api/commentary/') ||
     pathname === '/api/studio-audio/manifest'
   );
 }

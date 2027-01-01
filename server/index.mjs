@@ -40,6 +40,7 @@ import {
 } from './pronunciation.mjs';
 import { createLruCache, createRateLimiter } from './rate-limit.mjs';
 import { buildBookSlugIndex, buildPageMeta, injectHtmlMeta } from './html-meta.mjs';
+import { CalvinCommentaryStore } from './calvin.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -64,6 +65,7 @@ const CSP_POLICY = [
 
 export function createApp({
   dbPath,
+  calvinDbPath,
   readOnlyDb,
   semanticRateLimitMax = Number(process.env.SEMANTIC_RATE_LIMIT_MAX || 15),
   interlinearRateLimitMax = Number(process.env.INTERLINEAR_RATE_LIMIT_MAX || 60),
@@ -73,10 +75,20 @@ export function createApp({
   app.set('trust proxy', 1);
 
   const store = new BibleStore(dbPath, readOnlyDb !== undefined ? { readOnly: readOnlyDb } : undefined);
+  const calvinStore = new CalvinCommentaryStore(calvinDbPath);
+  const origStoreClose = store.close.bind(store);
+  store.close = () => {
+    try {
+      calvinStore.close();
+    } finally {
+      origStoreClose();
+    }
+  };
   const bookSlugMap = buildBookSlugIndex(store.listBooks());
   const embeddingCache = createLruCache(500);
   const semanticLimiter = createRateLimiter({ windowMs: 60_000, max: semanticRateLimitMax });
   const interlinearLimiter = createRateLimiter({ windowMs: 60_000, max: interlinearRateLimitMax });
+  const commentaryLimiter = createRateLimiter({ windowMs: 60_000, max: 120 });
   let embedClient = null;
   let cachedIndexHtml = null;
   let cachedIndexMtime = 0;
@@ -129,6 +141,7 @@ export function createApp({
     res.json({
       ok: true,
       stats: store.getStats(),
+      calvinCommentary: calvinStore.getStats(),
       studioAudio: getStudioAudioStats(),
       cachedZhBooks: getCachedZhBookIds(),
       mirroredBsbNarrators: getMirroredBsbNarrators(),
@@ -178,6 +191,7 @@ export function createApp({
       studioAudio: getChapterStudioAudio(data.book.id, data.chapter),
       cachedZhVoices: getCachedZhVoicesForChapter(data.book.id, data.chapter),
       mirroredBsbNarrators,
+      hasCalvinCommentary: calvinStore.hasChapter(data.book.id, data.chapter),
     });
   });
 
@@ -218,6 +232,29 @@ export function createApp({
     }
     try {
       const payload = await store.getInterlinear(chapterData.book.id, chapterData.chapter);
+      res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
+      return res.json(payload);
+    } catch (err) {
+      return res.status(502).json({ error: err.message });
+    }
+  });
+
+  app.get('/api/commentary/calvin/:bookId/:chapter', async (req, res) => {
+    const chapterData = store.getChapter(req.params.bookId, req.params.chapter);
+    if (!chapterData) return res.status(404).json({ error: 'Chapter not found' });
+    const rl = commentaryLimiter.check(req.ip);
+    if (!rl.allowed) {
+      res.setHeader('Retry-After', String(rl.retryAfterSec));
+      return res.status(429).json({ error: '请求过于频繁，请稍后再试 · Too many commentary requests.' });
+    }
+    try {
+      const maxVerse = chapterData.verses.reduce((m, v) => Math.max(m, v.verseEnd || v.verseStart), 0) || null;
+      const payload = await calvinStore.getChapter(chapterData.book.id, chapterData.chapter, maxVerse);
+      if (!payload) {
+        return res.status(404).json({
+          error: '加尔文未就本卷或本章撰写注释 · John Calvin did not write a commentary on this chapter.',
+        });
+      }
       res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
       return res.json(payload);
     } catch (err) {

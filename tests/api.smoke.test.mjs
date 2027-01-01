@@ -393,6 +393,41 @@ test('Wave 1 hardening: robots.txt, security headers, Cache-Control, dynamic OG 
   }
 });
 
+test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage flag, Romans 8 & Psalm 23 endpoints, and 404 on uncovered books', async () => {
+  const health = await (await fetch(`${baseUrl}/api/health`)).json();
+  assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
+  assert.equal(health.calvinCommentary.books, 48);
+  assert.equal(health.calvinCommentary.chapters, 801);
+
+  // Ruth is one of the 18 books Calvin did not write a commentary on
+  const rutCh = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
+  assert.equal(rutCh.hasCalvinCommentary, false);
+  const rutCalvin = await fetch(`${baseUrl}/api/commentary/calvin/RUT/1`);
+  assert.equal(rutCalvin.status, 404);
+
+  // Romans 8: 39 verse-level entries from offline gzipped SQLite
+  const romCh = await (await fetch(`${baseUrl}/api/chapters/ROM/8`)).json();
+  assert.equal(romCh.hasCalvinCommentary, true);
+  const romRes = await fetch(`${baseUrl}/api/commentary/calvin/ROM/8`);
+  assert.equal(romRes.status, 200);
+  assert.ok((romRes.headers.get('cache-control') || '').includes('max-age=86400'));
+  const romCalvin = await romRes.json();
+  assert.equal(romCalvin.source, 'offline-db');
+  assert.equal(romCalvin.entryCount, 39);
+  assert.equal(romCalvin.entries[0].verseStart, 1);
+  assert.ok(romCalvin.entries[0].lemma && romCalvin.entries[0].lemma.includes('There is then'));
+  assert.ok(romCalvin.entries[2].paragraphs.length >= 10, 'Long Romans 8:3 entry should split cleanly into paragraphs');
+
+  // Psalm 23: single whole-psalm entry spans verses 1..6
+  const psaRes = await fetch(`${baseUrl}/api/commentary/calvin/PSA/23`);
+  assert.equal(psaRes.status, 200);
+  const psaCalvin = await psaRes.json();
+  assert.equal(psaCalvin.entries.length, 1);
+  assert.equal(psaCalvin.entries[0].verseStart, 1);
+  assert.equal(psaCalvin.entries[0].verseEnd, 6);
+  assert.equal(psaCalvin.entries[0].lemma, 'PSALM 23');
+});
+
 
 
 

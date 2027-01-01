@@ -13,6 +13,12 @@ import {
 } from '../server/pronunciation.mjs';
 import { alignChapterVerses } from '../server/db.mjs';
 import {
+  buildCalvinChapterEntries,
+  formatCalvinText,
+  resolveCalvinEntryForVerse,
+  splitLongParagraph,
+} from '../server/calvin-format.mjs';
+import {
   VOICE_PRESETS,
   buildTtsInteractionRequest,
   buildWavHeader,
@@ -1855,4 +1861,51 @@ test('Reading font preferences (SiYuanHeiTi, Kaiti, Literata, Roboto, Inter) san
   assert.equal(literataOnly.length, 1);
   assert.ok(literataOnly[0].href.includes('family=Literata'));
 });
+
+test('John Calvin commentary formatter: lemma extraction, abbreviation-safe paragraph splits, and verse-range resolution', () => {
+  const romSample =
+    '1. There is then, etc. After having described the contest (cf. Rom. 7:15 and Ps. 32:1), he returns to the consolation which was very needful for them.';
+  const fmt = formatCalvinText(romSample);
+  assert.equal(fmt.lemma, '1. There is then, etc.');
+  assert.equal(fmt.paragraphs.length, 1);
+  assert.ok(fmt.paragraphs[0].startsWith('After having described'));
+
+  const psFmt = formatCalvinText('PSALM 23.\nThis psalm is a thanksgiving.\n1. The Lord is my shepherd.');
+  assert.equal(psFmt.lemma, 'PSALM 23');
+  assert.equal(psFmt.paragraphs.length, 2);
+
+  // Long single-block prose (> 760 chars) splits cleanly without breaking abbreviations like Rom. / Ps. / etc.
+  const longBlock = Array.from(
+    { length: 12 },
+    (_, i) => `Sentence ${i + 1} cites Rom. 8:${i + 1} and Ps. 23:1 to explain the grace of God clearly and faithfully.`,
+  ).join(' ');
+  const parts = splitLongParagraph(longBlock);
+  assert.ok(parts.length >= 2, `Expected long prose to split into >=2 paragraphs, got ${parts.length}`);
+  assert.ok(!parts.some((p) => /\bRom\.$|\bPs\.$/.test(p)), 'Must never split right after biblical abbreviations');
+
+  // Whole-chapter Psalm 23 entry spans 1..6 and resolves verse 4
+  const psaEntries = buildCalvinChapterEntries(
+    [{ type: 'verse', number: 1, content: ['PSALM 23.\nDavid praises the Lord as his shepherd across all six verses.'] }],
+    6,
+  );
+  assert.equal(psaEntries.length, 1);
+  assert.equal(psaEntries[0].verseStart, 1);
+  assert.equal(psaEntries[0].verseEnd, 6);
+  const psaMatch = resolveCalvinEntryForVerse(psaEntries, 4);
+  assert.equal(psaMatch?.entry.verseStart, 1);
+  assert.equal(psaMatch?.isRangeMatch, true);
+
+  // Combined pericope entries (e.g. Matthew 26:1 covering vv.1-2, then v.3) resolve verse 2 to v.1-2
+  const matEntries = buildCalvinChapterEntries(
+    [
+      { type: 'verse', number: 1, content: ['1. Christ confirms his prediction of the cross.'] },
+      { type: 'verse', number: 3, content: ['3. Then assembled together the chief priests.'] },
+    ],
+    4,
+  );
+  assert.equal(matEntries[0].verseEnd, 2);
+  assert.equal(resolveCalvinEntryForVerse(matEntries, 2)?.entry.verseStart, 1);
+  assert.equal(resolveCalvinEntryForVerse(matEntries, 3)?.entry.verseStart, 3);
+});
+
 

@@ -179,6 +179,7 @@ export interface ChapterResponse {
   } | null;
   cachedZhVoices?: CachedZhVoice[];
   mirroredBsbNarrators?: string[];
+  hasCalvinCommentary?: boolean;
   curatedSummary: ChapterCuratedSummary | null;
   clarityNotes: ClarityNote[];
   studyNotes: {
@@ -290,6 +291,33 @@ export interface InterlinearResponse {
   chapter: number;
   license: string;
   verses: Record<string, InterlinearWord[]>;
+}
+
+export interface CalvinDigest {
+  summary_zh: string;
+  key_quote_zh?: string;
+  modern_en?: string;
+}
+
+export interface CalvinVerseEntry {
+  verseStart: number;
+  verseEnd: number;
+  lemma: string | null;
+  paragraphs: string[];
+  charCount: number;
+  digest?: CalvinDigest | null;
+}
+
+export interface CalvinChapterResponse {
+  bookId: string;
+  chapter: number;
+  author: string;
+  authorZh: string;
+  edition: string;
+  source: 'offline-db' | 'helloao-live';
+  entryCount: number;
+  chapterDigest?: CalvinDigest | null;
+  entries: CalvinVerseEntry[];
 }
 
 export interface LexiconEntry {

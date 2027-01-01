@@ -43,6 +43,11 @@ const SOURCES = [
     label: 'Treasury of Scripture Knowledge Cross-References (Public Domain)',
     url: 'https://bible.helloao.org/api/c/tsk/complete.json',
   },
+  {
+    name: 'calvincommentaries_complete.json',
+    label: "John Calvin's Collected Commentaries (48 Books, Public Domain)",
+    url: 'https://bible.helloao.org/api/c/calvincommentaries/complete.json',
+  },
 ];
 
 fs.mkdirSync(RAW_DIR, { recursive: true });

@@ -1,4 +1,6 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { resolveCalvinEntryForVerse } from '../lib/calvin';
+import type { UiCopy, UiLocale } from '../lib/i18n';
 import { parseTskReferences } from '../lib/refJump';
 import {
   HIGHLIGHT_SWATCHES,
@@ -7,14 +9,19 @@ import {
 } from '../lib/studyStorage';
 import type {
   AlignedVerse,
+  CalvinChapterResponse,
   ClarityNote,
   InterlinearWord,
 } from '../lib/types';
+import { CalvinEntryCard } from './CalvinCommentaryView';
 
-export type SheetTab = 'none' | 'note' | 'compare' | 'interlinear' | 'notes';
+export type SheetTab = 'none' | 'note' | 'compare' | 'interlinear' | 'notes' | 'calvin';
 
 interface VerseStudyPanelProps {
   verse: AlignedVerse;
+  chapter: number;
+  uiLocale: UiLocale;
+  uiCopy: UiCopy;
   activeTab: SheetTab;
   studyEntry?: VerseStudyEntry;
   clarityNote?: ClarityNote;
@@ -22,6 +29,10 @@ interface VerseStudyPanelProps {
   tskNote?: string;
   interlinearWords?: InterlinearWord[];
   interlinearLoading?: boolean;
+  calvinCommentary?: CalvinChapterResponse | null;
+  calvinLoading?: boolean;
+  calvinError?: string | null;
+  onOpenFullCalvin?: () => void;
   onUpdateStudy?: (
     verse: AlignedVerse,
     patch: { highlight?: HighlightColor; bookmarked?: boolean; note?: string },
@@ -31,10 +42,14 @@ interface VerseStudyPanelProps {
 
 /**
  * Drawers rendered inside VerseSheet (note/highlight editor with draft autosave,
- * merged 和合本 + 译文亮点 comparison, Berean Interlinear, and footnotes / Tyndale / TSK).
+ * merged 和合本 + 译文亮点 comparison, Berean Interlinear, John Calvin's Commentary,
+ * and footnotes / Tyndale / TSK).
  */
 export function VerseStudyPanel({
   verse,
+  chapter,
+  uiLocale,
+  uiCopy,
   activeTab,
   studyEntry,
   clarityNote,
@@ -42,6 +57,10 @@ export function VerseStudyPanel({
   tskNote,
   interlinearWords,
   interlinearLoading,
+  calvinCommentary,
+  calvinLoading,
+  calvinError,
+  onOpenFullCalvin,
   onUpdateStudy,
   onJumpToRef,
 }: VerseStudyPanelProps) {
@@ -301,6 +320,42 @@ export function VerseStudyPanel({
                 {tskNote.slice(0, 600)}
               </p>
             )}
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  if (activeTab === 'calvin') {
+    const resolved = resolveCalvinEntryForVerse(calvinCommentary?.entries, verse.verseStart);
+    return (
+      <div className="verse-drawer calvin-verse-drawer" data-testid="sheet-calvin-drawer">
+        <div className="verse-drawer-label">{uiCopy.calvinSourceNote}</div>
+        {calvinLoading && <span className="sheet-muted-note">{uiCopy.calvinLoading}</span>}
+        {!calvinLoading && calvinError && <span className="sheet-muted-note">{calvinError}</span>}
+        {!calvinLoading && !calvinError && resolved && (
+          <CalvinEntryCard
+            entry={resolved.entry}
+            chapter={chapter}
+            uiLocale={uiLocale}
+            uiCopy={uiCopy}
+            collapseAfter={4}
+            onJumpToRef={onJumpToRef}
+          />
+        )}
+        {!calvinLoading && !calvinError && !resolved && (
+          <p className="sheet-muted-note">{uiCopy.calvinNoVerseEntry}</p>
+        )}
+        {onOpenFullCalvin && (
+          <div className="calvin-sheet-footer-action">
+            <button
+              type="button"
+              className="nav-pill"
+              onClick={onOpenFullCalvin}
+              data-testid="sheet-open-full-calvin"
+            >
+              {uiCopy.calvinReadFullChapter}
+            </button>
           </div>
         )}
       </div>

@@ -5,6 +5,8 @@ dist/
 data/raw/
 data/bible.db
 data/bible.db-*
+data/calvin.db
+data/calvin.db-*
 data/audio_cache/
 data/interlinear_cache/
 *.log

@@ -95,6 +95,17 @@ export interface UiCopy {
   lexiconAdmin: string;
   chapterGuide: string;
   bookIntro: string;
+  calvinChip: string;
+  calvinTabBtn: string;
+  calvinSheetTitle: string;
+  calvinLoading: string;
+  calvinReadFullChapter: string;
+  calvinNoVerseEntry: string;
+  calvinSourceNote: string;
+  calvinCitedRefs: string;
+  calvinDigestBadge: string;
+  calvinExpandMore: (remaining: number) => string;
+  calvinReadMinutes: (min: number) => string;
   shareChapter: string;
   copiedLink: string;
   browseBooks: string;
@@ -224,6 +235,17 @@ const ZH_HANS: UiCopy = {
   lexiconAdmin: '朗读正音词典（管理）',
   chapterGuide: '📖 本章导读',
   bookIntro: '🏛 书卷简介',
+  calvinChip: '📜 加尔文',
+  calvinTabBtn: '加尔文注释',
+  calvinSheetTitle: '加尔文注释',
+  calvinLoading: '正在加载加尔文注释…',
+  calvinReadFullChapter: '阅读本章完整加尔文注释 →',
+  calvinNoVerseEntry: '加尔文未单独注解本节，可浏览本章其余注释段落。',
+  calvinSourceNote: '约翰·加尔文圣经注释（1844–1856 公版英译）',
+  calvinCitedRefs: '引用经文（点击直达）',
+  calvinDigestBadge: '中文精要 · 基于加尔文公版原文',
+  calvinExpandMore: (n) => `展开其余 ${n} 段原文`,
+  calvinReadMinutes: (m) => `约 ${m} 分钟`,
   shareChapter: '分享本章',
   copiedLink: '✓ 已复制链接',
   browseBooks: '经卷目录',
@@ -348,6 +370,17 @@ const ZH_HANT: UiCopy = {
   lexiconAdmin: '朗讀正音詞典（管理）',
   chapterGuide: '📖 本章導讀',
   bookIntro: '🏛 書卷簡介',
+  calvinChip: '📜 加爾文',
+  calvinTabBtn: '加爾文注釋',
+  calvinSheetTitle: '加爾文注釋',
+  calvinLoading: '正在載入加爾文注釋…',
+  calvinReadFullChapter: '閱讀本章完整加爾文注釋 →',
+  calvinNoVerseEntry: '加爾文未單獨注解本節，可瀏覽本章其餘注釋段落。',
+  calvinSourceNote: '約翰·加爾文聖經注釋（1844–1856 公版英譯）',
+  calvinCitedRefs: '引用經文（點擊直達）',
+  calvinDigestBadge: '中文精要 · 基於加爾文公版原文',
+  calvinExpandMore: (n) => `展開其餘 ${n} 段原文`,
+  calvinReadMinutes: (m) => `約 ${m} 分鐘`,
   shareChapter: '分享本章',
   copiedLink: '✓ 已複製連結',
   browseBooks: '經卷目錄',
@@ -472,6 +505,17 @@ const EN: UiCopy = {
   lexiconAdmin: 'Pronunciation Lexicon (Admin)',
   chapterGuide: '📖 Chapter Guide',
   bookIntro: '🏛 Book Intro',
+  calvinChip: '📜 Calvin',
+  calvinTabBtn: 'Calvin',
+  calvinSheetTitle: "Calvin's Commentary",
+  calvinLoading: "Loading Calvin's Commentary…",
+  calvinReadFullChapter: "Read full chapter in Calvin's Commentary →",
+  calvinNoVerseEntry: 'Calvin did not comment on this specific verse; browse the chapter commentary.',
+  calvinSourceNote: "John Calvin's Commentaries (CTS 1844–1856, Public Domain)",
+  calvinCitedRefs: 'Cited Scripture (tap to jump)',
+  calvinDigestBadge: 'Bilingual Digest · Based on Calvin',
+  calvinExpandMore: (n) => `Read ${n} more paragraphs`,
+  calvinReadMinutes: (m) => `~${m} min read`,
   shareChapter: 'Share chapter',
   copiedLink: '✓ Link copied',
   browseBooks: 'Books',
