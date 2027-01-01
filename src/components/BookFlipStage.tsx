@@ -268,6 +268,7 @@ export function BookFlipStage({
 
     const onFontsReady = () => measureLayout();
     document.fonts?.ready?.then(onFontsReady).catch(() => {});
+    document.fonts?.addEventListener?.('loadingdone', onFontsReady);
 
     const onViewportResize = () => measureLayout();
     window.visualViewport?.addEventListener('resize', onViewportResize);
@@ -276,6 +277,7 @@ export function BookFlipStage({
     return () => {
       ro.disconnect();
       mo.disconnect();
+      document.fonts?.removeEventListener?.('loadingdone', onFontsReady);
       window.visualViewport?.removeEventListener('resize', onViewportResize);
       window.removeEventListener('orientationchange', onViewportResize);
       if (measureRafRef.current != null) {

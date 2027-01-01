@@ -49,6 +49,11 @@ export interface UiCopy {
   offline: string;
   settings: string;
   fontSize: string;
+  zhFontLabel: string;
+  enFontLabel: string;
+  zhFontSerif: string;
+  zhFontSans: string;
+  zhFontKai: string;
   colorScheme: string;
   themeSystem: string;
   themeLight: string;
@@ -173,6 +178,11 @@ const ZH_HANS: UiCopy = {
   offline: '离线',
   settings: '阅读设置',
   fontSize: '字号',
+  zhFontLabel: '中文字体',
+  enFontLabel: '英文字体',
+  zhFontSerif: '宋体',
+  zhFontSans: '思源黑体',
+  zhFontKai: '楷体',
   colorScheme: '配色',
   themeSystem: '跟随系统',
   themeLight: '羊皮纸',
@@ -292,6 +302,11 @@ const ZH_HANT: UiCopy = {
   offline: '離線',
   settings: '閱讀設定',
   fontSize: '字號',
+  zhFontLabel: '中文字體',
+  enFontLabel: '英文字體',
+  zhFontSerif: '宋體',
+  zhFontSans: '思源黑體',
+  zhFontKai: '楷體',
   colorScheme: '配色',
   themeSystem: '跟隨系統',
   themeLight: '羊皮紙',
@@ -411,6 +426,11 @@ const EN: UiCopy = {
   offline: 'Offline',
   settings: 'Reading settings',
   fontSize: 'Size',
+  zhFontLabel: 'ZH font',
+  enFontLabel: 'EN font',
+  zhFontSerif: 'Songti',
+  zhFontSans: 'SiYuanHei',
+  zhFontKai: 'Kaiti',
   colorScheme: 'Theme',
   themeSystem: 'System',
   themeLight: 'Paper',

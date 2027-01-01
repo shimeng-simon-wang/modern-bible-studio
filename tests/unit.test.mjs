@@ -128,6 +128,7 @@ import {
 } from '../src/lib/readerPrefs.ts';
 import { groupVersesIntoBlocks } from '../src/lib/paragraphBlocks.ts';
 import { LAYOUT_LABELS, LAYOUT_ORDER, TRANSLATION_NAMES, dayLabel, layoutTranslationSummary } from '../src/lib/labels.ts';
+import { getOptionalFontStylesheets } from '../src/lib/fonts.ts';
 import { refreshPwaApp } from '../src/lib/pwa.ts';
 import { pruneDiskCacheByBytes, touchCacheFile } from '../server/disk-cache.mjs';
 import { createLruCache, createRateLimiter } from '../server/rate-limit.mjs';
@@ -923,6 +924,8 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
     zhScript: 'cmncbs',
     uiLang: 'auto',
     fontScale: 1,
+    zhFont: 'serif',
+    enFont: 'serif',
     readingMode: 'scroll',
     textFlow: 'paragraph',
     showVerseNumbers: true,
@@ -946,7 +949,7 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
   assert.equal(loadReaderPrefs(mockStorage).preferredZhVoice, 'voice_a9q5t4vjrjca');
 
   const saved = {
-    focusMode: true, layout: 'zh-only', zhScript: 'cmncbt', uiLang: 'en', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse',
+    focusMode: true, layout: 'zh-only', zhScript: 'cmncbt', uiLang: 'en', fontScale: 1.15, zhFont: 'sans', enFont: 'roboto', readingMode: 'flip', textFlow: 'verse',
     showVerseNumbers: false, showHeadings: false,
     playbackRate: 1.15, preferredZhVoice: 'voice_lce9ffuevaxv', autoAdvance: true,
     preferredTrackByLang: { zh: 'studio-zh', en: 'bsb:souer' },
@@ -1815,3 +1818,41 @@ test('Standalone PWA refresh activates waiting SW, clears only app caches when o
     'public/sw.js must listen for SKIP_WAITING and call self.skipWaiting()',
   );
 });
+
+test('Reading font preferences (SiYuanHeiTi, Kaiti, Literata, Roboto, Inter) sanitize cleanly and load on demand', () => {
+  const mem = new Map();
+  const mockStorage = {
+    getItem: (k) => (mem.has(k) ? mem.get(k) : null),
+    setItem: (k, v) => mem.set(k, String(v)),
+  };
+
+  const defaults = loadReaderPrefs(mockStorage);
+  assert.equal(defaults.zhFont, 'serif');
+  assert.equal(defaults.enFont, 'serif');
+
+  saveReaderPrefs({ ...defaults, zhFont: 'sans', enFont: 'roboto' }, mockStorage);
+  const reloaded = loadReaderPrefs(mockStorage);
+  assert.equal(reloaded.zhFont, 'sans');
+  assert.equal(reloaded.enFont, 'roboto');
+
+  // Unknown/untrusted font IDs sanitize safely back to defaults
+  mockStorage.setItem(
+    'mbs-reader-prefs-v2',
+    JSON.stringify({ zhFont: 'comic-sans', enFont: 'papyrus' }),
+  );
+  const sanitized = loadReaderPrefs(mockStorage);
+  assert.equal(sanitized.zhFont, 'serif');
+  assert.equal(sanitized.enFont, 'serif');
+
+  // Lazy font stylesheet resolver stays empty for defaults/native fonts and loads Noto Sans SC/TC, Roboto, Literata on demand
+  assert.deepEqual(getOptionalFontStylesheets('serif', 'serif'), []);
+  assert.deepEqual(getOptionalFontStylesheets('kai', 'inter'), []);
+  const sansRoboto = getOptionalFontStylesheets('sans', 'roboto');
+  assert.equal(sansRoboto.length, 2);
+  assert.ok(sansRoboto[0].href.includes('Noto+Sans+SC') && sansRoboto[0].href.includes('Noto+Sans+TC'));
+  assert.ok(sansRoboto[1].href.includes('family=Roboto'));
+  const literataOnly = getOptionalFontStylesheets('serif', 'literata');
+  assert.equal(literataOnly.length, 1);
+  assert.ok(literataOnly[0].href.includes('family=Literata'));
+});
+

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchBooks, fetchChapter, fetchInterlinear } from './lib/api';
+import { ensureReadingFontsLoaded } from './lib/fonts';
 import { getUiCopy, resolveUiLocale } from './lib/i18n';
 import {
   getPwaState,
@@ -193,6 +194,8 @@ export function App() {
     uiLang,
     layout,
     fontScale,
+    zhFont,
+    enFont,
     readingMode,
     textFlow,
     showVerseNumbers,
@@ -234,6 +237,10 @@ export function App() {
     [layout, uiLang, zhScript],
   );
   const uiCopy = useMemo(() => getUiCopy(uiLocale), [uiLocale]);
+
+  useEffect(() => {
+    ensureReadingFontsLoaded(zhFont, enFont);
+  }, [zhFont, enFont]);
 
   const [planProgress, setPlanProgress] = useState<PlanProgressMap>(() => loadPlanProgress());
   const [studyEntries, setStudyEntries] = useState<Record<string, VerseStudyEntry>>(() => loadStudyEntries());
@@ -973,6 +980,8 @@ export function App() {
       id="top"
       className={`${zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'} ${focusMode ? 'is-focus-mode' : ''} ${readingMode === 'flip' ? 'is-book-flip-mode' : ''} ${isBookImmersive ? 'is-book-immersive' : ''} ${showAudioBar ? 'has-audio-bar' : ''} ${hasAnySheetOpen ? 'has-sheet-open' : ''}`}
       data-focus-mode={focusMode ? 'true' : 'false'}
+      data-zh-font={zhFont}
+      data-en-font={enFont}
     >
       <HeaderBar
         bookTitleZh={bookTitleZh}
@@ -990,6 +999,8 @@ export function App() {
         readingMode={readingMode}
         textFlow={textFlow}
         fontScale={fontScale}
+        zhFont={zhFont}
+        enFont={enFont}
         colorScheme={colorScheme}
         savedCount={savedCount}
         readProgress={readProgress}
@@ -1016,6 +1027,8 @@ export function App() {
         onChangeReadingMode={(m) => setPref('readingMode', m)}
         onChangeTextFlow={(f) => setPref('textFlow', f)}
         onChangeFontScale={(s) => setPref('fontScale', s)}
+        onChangeZhFont={(f) => setPref('zhFont', f)}
+        onChangeEnFont={(f) => setPref('enFont', f)}
         onChangeColorScheme={applyColorScheme}
         onOpenLexicon={() => setLexiconOpen(true)}
         isRefreshing={refreshingApp}
@@ -1083,7 +1096,7 @@ export function App() {
             chapterKey={`${chapterData.book.id}:${chapterData.chapter}`}
             resetKey={`${chapterData.book.id}:${chapterData.chapter}`}
             anchorVerse={flipAnchor}
-            layoutKey={`${focusMode}:${layout}:${zhScript}:${textFlow}:${fontScale}:${showVerseNumbers}:${showHeadings}`}
+            layoutKey={`${focusMode}:${layout}:${zhScript}:${textFlow}:${fontScale}:${zhFont}:${enFont}:${showVerseNumbers}:${showHeadings}`}
             chapterTitleLabel={`${bookTitleZh} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter}`}
             layout={layout}
             fontScale={fontScale}

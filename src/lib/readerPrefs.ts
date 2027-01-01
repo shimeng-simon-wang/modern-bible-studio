@@ -9,12 +9,15 @@
  */
 import type { LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
 import type { UiLangPref } from './i18n';
+import type { EnFontId, ZhFontId } from './fonts';
 
 export interface ReaderPrefs {
   layout: LayoutMode;
   zhScript: ZhScript;
   uiLang: UiLangPref;
   fontScale: number;
+  zhFont: ZhFontId;
+  enFont: EnFontId;
   readingMode: ReadingMode;
   focusMode: boolean;
   textFlow: TextFlowMode;
@@ -41,6 +44,8 @@ export const DEFAULT_READER_PREFS: ReaderPrefs = {
   zhScript: 'cmncbs',
   uiLang: 'auto',
   fontScale: 1,
+  zhFont: 'serif',
+  enFont: 'serif',
   readingMode: 'scroll',
   focusMode: false,
   textFlow: 'paragraph',
@@ -56,6 +61,8 @@ const DEFAULT_PREFS = DEFAULT_READER_PREFS;
 const VALID_LAYOUTS = new Set<LayoutMode>(['parallel', 'three-col', 'zh-only', 'en-only']);
 const VALID_SCRIPTS = new Set<ZhScript>(['cmncbs', 'cmncbt']);
 const VALID_UI_LANGS = new Set<UiLangPref>(['auto', 'zh-Hans', 'zh-Hant', 'en']);
+const VALID_ZH_FONTS = new Set<ZhFontId>(['serif', 'sans', 'kai']);
+const VALID_EN_FONTS = new Set<EnFontId>(['serif', 'literata', 'roboto', 'inter']);
 const VALID_MODES = new Set<ReadingMode>(['scroll', 'flip']);
 const VALID_TEXT_FLOWS = new Set<TextFlowMode>(['paragraph', 'verse']);
 const VALID_VOICES = new Set<string>(ZH_VOICE_IDS);
@@ -104,6 +111,8 @@ export function sanitizeReaderPrefs(parsed: Record<string, unknown> | null): Rea
       typeof p.fontScale === 'number' && p.fontScale >= 0.8 && p.fontScale <= 1.5
         ? p.fontScale
         : DEFAULT_PREFS.fontScale,
+    zhFont: VALID_ZH_FONTS.has(p.zhFont) ? p.zhFont : DEFAULT_PREFS.zhFont,
+    enFont: VALID_EN_FONTS.has(p.enFont) ? p.enFont : DEFAULT_PREFS.enFont,
     readingMode: VALID_MODES.has(p.readingMode) ? p.readingMode : DEFAULT_PREFS.readingMode,
     // Legacy `appMode: 'read'` intentionally migrates to focusMode: false so readers get the modeless sheet.
     focusMode: typeof p.focusMode === 'boolean' ? p.focusMode : DEFAULT_PREFS.focusMode,

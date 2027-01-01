@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef } from 'react';
+import type { EnFontId, ZhFontId } from '../lib/fonts';
 import type { UiCopy, UiLangPref } from '../lib/i18n';
 import type { PwaState } from '../lib/pwa';
 import type { LayoutMode, ReadingMode, TextFlowMode, ZhScript } from '../lib/types';
@@ -38,6 +39,8 @@ interface HeaderBarProps {
   readingMode: ReadingMode;
   textFlow: TextFlowMode;
   fontScale: number;
+  zhFont: ZhFontId;
+  enFont: EnFontId;
   colorScheme: ColorSchemePref;
   savedCount: number;
   readProgress: number;
@@ -64,6 +67,8 @@ interface HeaderBarProps {
   onChangeReadingMode: (mode: ReadingMode) => void;
   onChangeTextFlow: (flow: TextFlowMode) => void;
   onChangeFontScale: (scale: number) => void;
+  onChangeZhFont: (font: ZhFontId) => void;
+  onChangeEnFont: (font: EnFontId) => void;
   onChangeColorScheme: (scheme: ColorSchemePref) => void;
   onOpenLexicon: () => void;
   isRefreshing?: boolean;
@@ -86,6 +91,8 @@ export function HeaderBar({
   readingMode,
   textFlow,
   fontScale,
+  zhFont,
+  enFont,
   colorScheme,
   savedCount,
   readProgress,
@@ -112,6 +119,8 @@ export function HeaderBar({
   onChangeReadingMode,
   onChangeTextFlow,
   onChangeFontScale,
+  onChangeZhFont,
+  onChangeEnFont,
   onChangeColorScheme,
   onOpenLexicon,
   isRefreshing = false,
@@ -410,6 +419,81 @@ export function HeaderBar({
                 data-testid="mode-flip-btn"
               >
                 {uiCopy.modeFlip}
+              </button>
+            </div>
+          </div>
+
+          <div className="popover-extra settings-font-row">
+            <span className="popover-label">{uiCopy.zhFontLabel}</span>
+            <div className="segmented" role="group" aria-label={uiCopy.zhFontLabel}>
+              <button
+                type="button"
+                className="font-preview-zh-serif"
+                aria-pressed={zhFont === 'serif'}
+                onClick={() => onChangeZhFont('serif')}
+                data-testid="zhfont-serif-btn"
+              >
+                {uiCopy.zhFontSerif}
+              </button>
+              <button
+                type="button"
+                className="font-preview-zh-sans"
+                aria-pressed={zhFont === 'sans'}
+                onClick={() => onChangeZhFont('sans')}
+                data-testid="zhfont-sans-btn"
+              >
+                {uiCopy.zhFontSans}
+              </button>
+              <button
+                type="button"
+                className="font-preview-zh-kai"
+                aria-pressed={zhFont === 'kai'}
+                onClick={() => onChangeZhFont('kai')}
+                data-testid="zhfont-kai-btn"
+              >
+                {uiCopy.zhFontKai}
+              </button>
+            </div>
+          </div>
+
+          <div className="popover-extra settings-font-row">
+            <span className="popover-label">{uiCopy.enFontLabel}</span>
+            <div className="segmented settings-enfont-seg" role="group" aria-label={uiCopy.enFontLabel}>
+              <button
+                type="button"
+                className="font-preview-en-serif"
+                aria-pressed={enFont === 'serif'}
+                onClick={() => onChangeEnFont('serif')}
+                data-testid="enfont-serif-btn"
+              >
+                Serif
+              </button>
+              <button
+                type="button"
+                className="font-preview-en-literata"
+                aria-pressed={enFont === 'literata'}
+                onClick={() => onChangeEnFont('literata')}
+                data-testid="enfont-literata-btn"
+              >
+                Literata
+              </button>
+              <button
+                type="button"
+                className="font-preview-en-roboto"
+                aria-pressed={enFont === 'roboto'}
+                onClick={() => onChangeEnFont('roboto')}
+                data-testid="enfont-roboto-btn"
+              >
+                Roboto
+              </button>
+              <button
+                type="button"
+                className="font-preview-en-inter"
+                aria-pressed={enFont === 'inter'}
+                onClick={() => onChangeEnFont('inter')}
+                data-testid="enfont-inter-btn"
+              >
+                Inter
               </button>
             </div>
           </div>

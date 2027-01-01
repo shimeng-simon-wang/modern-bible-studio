@@ -605,9 +605,31 @@ async function main() {
     await page.click('[data-testid="lang-menu-btn"]');
     await page.click('[data-testid="lang-option-parallel"]');
 
-    // Dark Mode toggle + UI Language toggle + PWA Refresh + About & Licenses modal
+    // Dark Mode toggle + Reading Font pickers (SiYuanHeiTi & Roboto) + UI Language toggle + PWA Refresh + About modal
     await page.click('[data-testid="settings-btn"]');
     await page.waitForSelector('[data-testid="refresh-app-btn"]');
+    await page.click('[data-testid="zhfont-sans-btn"]');
+    await page.click('[data-testid="enfont-roboto-btn"]');
+    const fontCheck = await page.evaluate(() => {
+      const root = document.getElementById('top');
+      const cs = root ? getComputedStyle(root) : null;
+      return {
+        zhAttr: root?.getAttribute('data-zh-font'),
+        enAttr: root?.getAttribute('data-en-font'),
+        zhVar: cs?.getPropertyValue('--font-serif-zh') || '',
+        enVar: cs?.getPropertyValue('--font-serif-en') || '',
+        zhLink: document.getElementById('mbs-font-zh-sans')?.getAttribute('href') || '',
+        enLink: document.getElementById('mbs-font-en-roboto')?.getAttribute('href') || '',
+      };
+    });
+    assert.equal(fontCheck.zhAttr, 'sans');
+    assert.equal(fontCheck.enAttr, 'roboto');
+    assert.ok(fontCheck.zhVar.includes('Noto Sans SC'), `Expected SiYuanHeiTi (Noto Sans SC), got: ${fontCheck.zhVar}`);
+    assert.ok(fontCheck.enVar.includes('Roboto'), `Expected Roboto, got: ${fontCheck.enVar}`);
+    assert.ok(fontCheck.zhLink.includes('Noto+Sans+SC'), `Expected lazy Noto Sans SC stylesheet, got: ${fontCheck.zhLink}`);
+    assert.ok(fontCheck.enLink.includes('Roboto'), `Expected lazy Roboto stylesheet, got: ${fontCheck.enLink}`);
+    await page.click('[data-testid="zhfont-serif-btn"]');
+    await page.click('[data-testid="enfont-serif-btn"]');
     await page.click('[data-testid="theme-dark-btn"]');
     assert.equal(await page.getAttribute('meta[name="color-scheme"]', 'content'), 'dark');
     await page.click('[data-testid="uilang-en-btn"]');
@@ -972,16 +994,24 @@ async function main() {
     );
     await mobilePage.click('[data-testid="book-immersive-btn"]');
     await mobilePage.waitForTimeout(250);
-    const immMetrics = await mobilePage.evaluate(() => ({
-      vpH: Math.round(document.querySelector('.book-viewport')?.getBoundingClientRect().height || 0),
-      tabBarCount: document.querySelectorAll('[data-testid="mobile-tab-bar"]').length,
-      immersiveAttr: document.querySelector('[data-testid="book-flip-stage"]')?.getAttribute('data-immersive'),
-    }));
+    const immMetrics = await mobilePage.evaluate(() => {
+      const vp = document.querySelector('.book-viewport')?.getBoundingClientRect();
+      return {
+        vpTop: Math.round(vp?.top || 0),
+        vpH: Math.round(vp?.height || 0),
+        tabBarCount: document.querySelectorAll('[data-testid="mobile-tab-bar"]').length,
+        immersiveAttr: document.querySelector('[data-testid="book-flip-stage"]')?.getAttribute('data-immersive'),
+      };
+    });
     assert.equal(immMetrics.immersiveAttr, 'true', 'Immersive toggle must activate data-immersive="true"');
     assert.equal(immMetrics.tabBarCount, 0, 'Immersive Book-Flip must hide mobile tab bar');
     assert.ok(
-      immMetrics.vpH >= beforeImmH + 85,
-      `Immersive Book-Flip must reclaim >=85px height, got before=${beforeImmH} after=${immMetrics.vpH}`,
+      immMetrics.vpTop >= 18,
+      `Immersive Book-Flip must clear iOS top status-bar shadow (>=18px), got vpTop=${immMetrics.vpTop}`,
+    );
+    assert.ok(
+      immMetrics.vpH >= beforeImmH + 68,
+      `Immersive Book-Flip must reclaim >=68px height, got before=${beforeImmH} after=${immMetrics.vpH}`,
     );
     await mobilePage.click('[data-testid="book-immersive-btn"]');
     await mobilePage.waitForSelector('[data-testid="mobile-tab-bar"]');
