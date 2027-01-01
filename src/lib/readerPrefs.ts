@@ -8,10 +8,12 @@
  * because the pre-paint inline script in index.html reads it before React loads.
  */
 import type { LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
+import type { UiLangPref } from './i18n';
 
 export interface ReaderPrefs {
   layout: LayoutMode;
   zhScript: ZhScript;
+  uiLang: UiLangPref;
   fontScale: number;
   readingMode: ReadingMode;
   focusMode: boolean;
@@ -35,6 +37,7 @@ export const PLAYBACK_RATES = [0.85, 1, 1.15, 1.3] as const;
 export const DEFAULT_READER_PREFS: ReaderPrefs = {
   layout: 'parallel',
   zhScript: 'cmncbs',
+  uiLang: 'auto',
   fontScale: 1,
   readingMode: 'scroll',
   focusMode: false,
@@ -48,6 +51,7 @@ const DEFAULT_PREFS = DEFAULT_READER_PREFS;
 
 const VALID_LAYOUTS = new Set<LayoutMode>(['parallel', 'three-col', 'zh-only', 'en-only']);
 const VALID_SCRIPTS = new Set<ZhScript>(['cmncbs', 'cmncbt']);
+const VALID_UI_LANGS = new Set<UiLangPref>(['auto', 'zh-Hans', 'zh-Hant', 'en']);
 const VALID_MODES = new Set<ReadingMode>(['scroll', 'flip']);
 const VALID_TEXT_FLOWS = new Set<TextFlowMode>(['paragraph', 'verse']);
 const VALID_VOICES = new Set<string>(ZH_VOICE_IDS);
@@ -91,6 +95,7 @@ export function sanitizeReaderPrefs(parsed: Record<string, unknown> | null): Rea
   return {
     layout: VALID_LAYOUTS.has(p.layout) ? p.layout : DEFAULT_PREFS.layout,
     zhScript: VALID_SCRIPTS.has(p.zhScript) ? p.zhScript : DEFAULT_PREFS.zhScript,
+    uiLang: VALID_UI_LANGS.has(p.uiLang) ? p.uiLang : DEFAULT_PREFS.uiLang,
     fontScale:
       typeof p.fontScale === 'number' && p.fontScale >= 0.8 && p.fontScale <= 1.5
         ? p.fontScale
@@ -115,12 +120,17 @@ export function loadReaderPrefs(storage: StorageLike | null = getDefaultStorage(
     const v2 = parseJsonObject(storage.getItem(READER_PREFS_STORAGE_KEY));
     if (v2) return sanitizeReaderPrefs(v2);
 
-    // First run on v2: migrate v1 + the legacy standalone keys.
-    const v1 = parseJsonObject(storage.getItem(LEGACY_PREFS_KEYS.v1)) || {};
+    // First run on v2: migrate v1 + the legacy standalone keys, or auto-detect zh-Hant on brand-new devices.
+    const rawV1 = parseJsonObject(storage.getItem(LEGACY_PREFS_KEYS.v1));
     const legacyVoice = storage.getItem(LEGACY_PREFS_KEYS.voice);
     const legacyAuto = storage.getItem(LEGACY_PREFS_KEYS.autoAdvance);
+    if (!rawV1 && !legacyVoice && !legacyAuto) {
+      const navLang = typeof navigator !== 'undefined' ? navigator.language || '' : '';
+      const initialScript: ZhScript = /^zh[-_](tw|hk|mo|hant)/i.test(navLang) ? 'cmncbt' : 'cmncbs';
+      return sanitizeReaderPrefs({ zhScript: initialScript });
+    }
     return sanitizeReaderPrefs({
-      ...v1,
+      ...(rawV1 || {}),
       preferredZhVoice: legacyVoice ?? undefined,
       autoAdvance: legacyAuto === 'true' ? true : legacyAuto === 'false' ? false : undefined,
     });

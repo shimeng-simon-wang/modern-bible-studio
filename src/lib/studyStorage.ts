@@ -301,3 +301,139 @@ export function markChapterVisited(
   return next;
 }
 
+export interface StudyBackupPayload {
+  version: 1;
+  app: 'joyful-reader';
+  exportedAt: string;
+  studyEntries: Record<string, VerseStudyEntry>;
+  planProgress: Record<string, string[]>;
+}
+
+const VALID_HIGHLIGHTS = new Set<HighlightColor>(['gold', 'sage', 'clay', 'slate']);
+
+export function exportBackupJson({
+  studyEntries,
+  planProgress,
+  exportedAt = new Date().toISOString(),
+}: {
+  studyEntries: Record<string, VerseStudyEntry>;
+  planProgress: Record<string, string[]>;
+  exportedAt?: string;
+}): string {
+  const payload: StudyBackupPayload = {
+    version: 1,
+    app: 'joyful-reader',
+    exportedAt,
+    studyEntries,
+    planProgress,
+  };
+  return JSON.stringify(payload, null, 2);
+}
+
+/**
+ * Validates an imported JSON backup and merges it cleanly into existing entries & plan progress
+ * (newest `updatedAt` wins per verse; reading-plan day IDs are unioned so no progress is lost).
+ */
+export function parseAndMergeBackupJson(
+  rawJson: string,
+  currentEntries: Record<string, VerseStudyEntry>,
+  currentPlanProgress: Record<string, string[]>,
+): {
+  studyEntries: Record<string, VerseStudyEntry>;
+  planProgress: Record<string, string[]>;
+  mergedNoteCount: number;
+  mergedPlanDays: number;
+} {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(rawJson);
+  } catch {
+    throw new Error('Invalid JSON backup');
+  }
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error('Backup root must be a JSON object');
+  }
+  const obj = parsed as Record<string, unknown>;
+  const rawEntries = obj.studyEntries;
+  const rawPlans = obj.planProgress;
+  if (
+    (rawEntries !== undefined && (typeof rawEntries !== 'object' || rawEntries === null || Array.isArray(rawEntries))) ||
+    (rawPlans !== undefined && (typeof rawPlans !== 'object' || rawPlans === null || Array.isArray(rawPlans))) ||
+    (rawEntries === undefined && rawPlans === undefined)
+  ) {
+    throw new Error('Backup is missing studyEntries and planProgress');
+  }
+
+  const nextEntries: Record<string, VerseStudyEntry> = { ...currentEntries };
+  let mergedNoteCount = 0;
+
+  if (rawEntries && typeof rawEntries === 'object') {
+    for (const [k, rawVal] of Object.entries(rawEntries as Record<string, unknown>)) {
+      if (!rawVal || typeof rawVal !== 'object' || Array.isArray(rawVal)) continue;
+      const v = rawVal as Record<string, unknown>;
+      if (
+        typeof v.bookId !== 'string' ||
+        !Number.isFinite(Number(v.chapter)) ||
+        !Number.isFinite(Number(v.verseStart))
+      ) {
+        continue;
+      }
+      const key = makeVerseKey(v.bookId, Number(v.chapter), Number(v.verseStart));
+      const highlight = VALID_HIGHLIGHTS.has(v.highlight as HighlightColor)
+        ? (v.highlight as HighlightColor)
+        : undefined;
+      const bookmarked = Boolean(v.bookmarked);
+      const note = typeof v.note === 'string' && v.note.trim() ? v.note.trim().slice(0, 8000) : undefined;
+      if (!highlight && !bookmarked && !note) continue;
+
+      const updatedAt = typeof v.updatedAt === 'string' ? v.updatedAt : new Date().toISOString();
+      const existing = nextEntries[key] || nextEntries[k];
+      if (!existing || updatedAt >= existing.updatedAt) {
+        nextEntries[key] = {
+          key,
+          bookId: v.bookId.toUpperCase(),
+          bookNameZh: typeof v.bookNameZh === 'string' ? v.bookNameZh : v.bookId.toUpperCase(),
+          bookNameEn: typeof v.bookNameEn === 'string' ? v.bookNameEn : v.bookId.toUpperCase(),
+          chapter: Number(v.chapter),
+          verseStart: Number(v.verseStart),
+          verseLabel: typeof v.verseLabel === 'string' ? v.verseLabel : String(v.verseStart),
+          zhText: typeof v.zhText === 'string' ? v.zhText : '',
+          bsbText: typeof v.bsbText === 'string' ? v.bsbText : '',
+          highlight,
+          bookmarked,
+          note,
+          updatedAt,
+        };
+      }
+      mergedNoteCount++;
+    }
+  }
+
+  const nextPlans: Record<string, string[]> = {};
+  for (const [planId, days] of Object.entries(currentPlanProgress)) {
+    nextPlans[planId] = Array.isArray(days) ? [...days] : [];
+  }
+  let mergedPlanDays = 0;
+  if (rawPlans && typeof rawPlans === 'object') {
+    for (const [planId, rawDays] of Object.entries(rawPlans as Record<string, unknown>)) {
+      if (!Array.isArray(rawDays)) continue;
+      const set = new Set<string>(nextPlans[planId] || []);
+      for (const d of rawDays) {
+        if (typeof d === 'string' && d.trim()) {
+          set.add(d.trim());
+          mergedPlanDays++;
+        }
+      }
+      nextPlans[planId] = Array.from(set);
+    }
+  }
+
+  return {
+    studyEntries: nextEntries,
+    planProgress: nextPlans,
+    mergedNoteCount,
+    mergedPlanDays,
+  };
+}
+
+

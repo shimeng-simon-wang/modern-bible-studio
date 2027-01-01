@@ -4371,3 +4371,323 @@ dialog::backdrop {
 .audio-hub-more-body {
   padding-top: 0.55rem;
 }
+
+/* Visually stable async font fallbacks (Modern Web Guidance) */
+.verse-en,
+.verse-cell-en,
+.prose-paragraph-en,
+.chapter-title-en {
+  font-size-adjust: from-font;
+}
+
+/* Wave 2: Compact Studio Musical Drama Spotlight Banner */
+.studio-drama-banner,
+.deeplink-play-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  margin: 0 0 0.55rem;
+  padding: 0.42rem 0.65rem 0.42rem 0.85rem;
+  border-radius: 12px;
+  background: linear-gradient(
+    95deg,
+    light-dark(#f9eedd, #2d2116) 0%,
+    light-dark(#f4e4cd, #241b13) 100%
+  );
+  border: 1px solid light-dark(#e3c59e, #4c3723);
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.deeplink-play-cta {
+  background: linear-gradient(
+    95deg,
+    light-dark(#f7e5cc, #342416) 0%,
+    light-dark(#f3dcbd, #291c11) 100%
+  );
+  border-color: var(--accent);
+}
+
+.studio-drama-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.6rem;
+  min-width: 0;
+}
+
+.studio-drama-pill {
+  font-weight: 700;
+  font-size: 0.84rem;
+  color: var(--accent-strong);
+}
+
+.studio-drama-meta {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+}
+
+.studio-drama-duration {
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  padding: 0.1rem 0.42rem;
+  border-radius: 999px;
+  background: light-dark(rgb(154 86 36 / 0.11), rgb(227 163 101 / 0.15));
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+.studio-drama-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.book-track .studio-drama-banner {
+  margin-bottom: 0.45rem;
+  padding: 0.35rem 0.55rem;
+}
+
+/* Wave 2: Share Card 2.0 Studio */
+.share-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.share-controls-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  align-items: flex-end;
+}
+
+.share-control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.share-select {
+  min-height: var(--tap-min);
+  padding: 0.35rem 0.65rem;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-size: 0.84rem;
+  font-family: inherit;
+}
+
+.share-image-stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem;
+  border-radius: 14px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.share-rendered-img {
+  display: block;
+  width: auto;
+  max-width: min(100%, 22rem);
+  max-height: min(46vh, 21.5rem);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  user-select: none;
+  -webkit-touch-callout: default;
+}
+
+.share-image-stage.is-story .share-rendered-img {
+  max-width: min(100%, 14.5rem);
+  max-height: min(48vh, 23rem);
+}
+
+.share-wechat-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.share-cuv-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.share-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+/* Wave 2: Settings UI Language & Footer Links */
+.settings-uilang-row {
+  display: grid;
+  grid-template-columns: 3.8rem 1fr;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.settings-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.settings-footer-links .settings-shortcuts-hint {
+  margin: 0;
+  border-top: 0;
+  padding: 0.25rem 0.35rem;
+  width: auto;
+  min-height: var(--tap-min);
+}
+
+/* Wave 2: Reading Plan Share Action */
+.plan-head-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+/* Wave 2: Study Notebook Safety Tip & Restore Status */
+.notebook-safety-tip {
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  background: var(--bg-accent-soft);
+  border: 1px solid light-dark(#e3c59e, #4c3723);
+  color: var(--ink-secondary);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.notebook-restore-status {
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.notebook-restore-status.is-ok {
+  background: var(--bg-clarity);
+  border: 1px solid var(--clarity-border);
+  color: var(--clarity-ink);
+}
+
+.notebook-restore-status.is-err {
+  background: light-dark(#fdecea, #361c1a);
+  border: 1px solid light-dark(#e7b4ae, #6b3530);
+  color: light-dark(#a1281d, #f6a199);
+}
+
+/* Wave 2: About, Licenses & Feedback Modal */
+.about-header-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.about-logo-img {
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.about-subtitle {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-top: 0.15rem;
+}
+
+.about-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.about-lead {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: var(--ink-primary);
+}
+
+.about-card {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.about-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.92rem;
+  color: var(--ink-primary);
+}
+
+.about-card p {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.about-license-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.83rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.about-license-list a,
+.attribution-footer a {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.about-feedback-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.attribution-footer-actions {
+  margin-top: 0.65rem;
+}
+
+@media (max-width: 720px) {
+  .studio-drama-banner {
+    padding: 0.5rem 0.65rem;
+  }
+
+  .studio-drama-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .studio-drama-actions .nav-pill {
+    flex: 1;
+    justify-content: center;
+  }
+}
+

@@ -38,19 +38,94 @@ import {
   loadPronunciationLexicon,
   upsertPronunciationEntry,
 } from './pronunciation.mjs';
+import { createLruCache, createRateLimiter } from './rate-limit.mjs';
+import { buildBookSlugIndex, buildPageMeta, injectHtmlMeta } from './html-meta.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(ROOT, 'dist');
+const PUBLIC_DIR = path.join(ROOT, 'public');
 
-export function createApp({ dbPath } = {}) {
+const CSP_POLICY = [
+  "default-src 'self'",
+  "script-src 'self'",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src 'self' https://fonts.gstatic.com data:",
+  "img-src 'self' data: blob:",
+  "media-src 'self' blob: data:",
+  "connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com",
+  "worker-src 'self'",
+  "manifest-src 'self'",
+  "object-src 'none'",
+  "base-uri 'none'",
+  "frame-ancestors 'self'",
+  "form-action 'self'",
+].join('; ');
+
+export function createApp({
+  dbPath,
+  readOnlyDb,
+  semanticRateLimitMax = Number(process.env.SEMANTIC_RATE_LIMIT_MAX || 15),
+  interlinearRateLimitMax = Number(process.env.INTERLINEAR_RATE_LIMIT_MAX || 60),
+} = {}) {
   const app = express();
-  const store = new BibleStore(dbPath);
+  app.disable('x-powered-by');
+  app.set('trust proxy', 1);
+
+  const store = new BibleStore(dbPath, readOnlyDb !== undefined ? { readOnly: readOnlyDb } : undefined);
+  const bookSlugMap = buildBookSlugIndex(store.listBooks());
+  const embeddingCache = createLruCache(500);
+  const semanticLimiter = createRateLimiter({ windowMs: 60_000, max: semanticRateLimitMax });
+  const interlinearLimiter = createRateLimiter({ windowMs: 60_000, max: interlinearRateLimitMax });
   let embedClient = null;
+  let cachedIndexHtml = null;
+  let cachedIndexMtime = 0;
+
+  const readIndexTemplate = () => {
+    const indexPath = path.join(DIST_DIR, 'index.html');
+    if (!fs.existsSync(indexPath)) return null;
+    const st = fs.statSync(indexPath);
+    if (!cachedIndexHtml || cachedIndexMtime !== st.mtimeMs) {
+      cachedIndexHtml = fs.readFileSync(indexPath, 'utf8');
+      cachedIndexMtime = st.mtimeMs;
+    }
+    return cachedIndexHtml;
+  };
+
+  // Baseline security headers on all responses (Modern Web Guidance)
+  app.use((req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader('Permissions-Policy', 'camera=(), geolocation=(), microphone=()');
+    res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+    res.setHeader('Cross-Origin-Opener-Policy', 'same-origin-allow-popups');
+    if (req.secure || req.get('x-forwarded-proto') === 'https') {
+      res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+    }
+    next();
+  });
 
   app.use(express.json({ limit: '1mb' }));
 
+  // Lexicon edits & forced voice discovery are admin-only in production:
+  // allowed with a matching X-Admin-Token when LEXICON_ADMIN_TOKEN is set, else only outside Cloud Run.
+  const canWriteLexicon = (req) => {
+    const token = process.env.LEXICON_ADMIN_TOKEN;
+    if (token) return req.get('x-admin-token') === token;
+    return !process.env.K_SERVICE;
+  };
+
+  app.get('/robots.txt', (_req, res) => {
+    const candidates = [path.join(DIST_DIR, 'robots.txt'), path.join(PUBLIC_DIR, 'robots.txt')];
+    const file = candidates.find((p) => fs.existsSync(p));
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.type('text/plain; charset=utf-8');
+    if (file) return res.sendFile(file);
+    return res.send('User-agent: *\nAllow: /\nDisallow: /api/\n');
+  });
+
   app.get('/api/health', (_req, res) => {
+    res.setHeader('Cache-Control', 'no-store');
     res.json({
       ok: true,
       stats: store.getStats(),
@@ -75,12 +150,14 @@ export function createApp({ dbPath } = {}) {
       studioChapters: studioByBook[b.id] || [],
       hasCachedZhAudio: cachedZhSet.has(b.id),
     }));
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
     res.json({ books });
   });
 
   app.get('/api/books/:bookId', (req, res) => {
     const book = store.getBook(req.params.bookId);
     if (!book) return res.status(404).json({ error: 'Book not found' });
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
     return res.json(book);
   });
 
@@ -94,6 +171,7 @@ export function createApp({ dbPath } = {}) {
         cachedBsbLinks[narrator] = data.bsbAudioLinks[narrator];
       }
     }
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
     return res.json({
       ...data,
       bsbAudioLinks: cachedBsbLinks,
@@ -104,6 +182,7 @@ export function createApp({ dbPath } = {}) {
   });
 
   app.get('/api/studio-audio/manifest', (_req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
     res.json(loadStudioAudioManifest());
   });
 
@@ -125,14 +204,21 @@ export function createApp({ dbPath } = {}) {
       zhScript: zhScript === 'cmncbt' ? 'cmncbt' : 'cmncbs',
       usePrebuiltFallback,
     });
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
     return res.json(script);
   });
 
   app.get('/api/interlinear/:bookId/:chapter', async (req, res) => {
     const chapterData = store.getChapter(req.params.bookId, req.params.chapter);
     if (!chapterData) return res.status(404).json({ error: 'Chapter not found' });
+    const rl = interlinearLimiter.check(req.ip);
+    if (!rl.allowed) {
+      res.setHeader('Retry-After', String(rl.retryAfterSec));
+      return res.status(429).json({ error: '请求过于频繁，请稍后再试 · Too many interlinear requests.' });
+    }
     try {
       const payload = await store.getInterlinear(chapterData.book.id, chapterData.chapter);
+      res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
       return res.json(payload);
     } catch (err) {
       return res.status(502).json({ error: err.message });
@@ -140,7 +226,7 @@ export function createApp({ dbPath } = {}) {
   });
 
   app.get('/api/search', async (req, res) => {
-    const q = String(req.query.q || '').trim();
+    const q = String(req.query.q || '').trim().slice(0, 160);
     const rawMode = String(req.query.mode || 'fts');
     const mode = rawMode === 'semantic' || rawMode === 'hybrid' ? rawMode : 'fts';
     const rawLimit = Math.floor(Number(req.query.limit || 25));
@@ -152,21 +238,35 @@ export function createApp({ dbPath } = {}) {
 
     const fts = store.searchFullText(q, limit);
     let semantic = [];
+    let semanticRateLimited = false;
 
     if ((mode === 'semantic' || mode === 'hybrid') && process.env.GEMINI_API_KEY) {
-      try {
-        if (!embedClient) embedClient = new GoogleGenAI({});
-        const embRes = await embedClient.models.embedContent({
-          model: 'gemini-embedding-2',
-          contents: [{ role: 'user', parts: [{ text: q }] }],
-          config: { taskType: 'RETRIEVAL_QUERY', outputDimensionality: 256 },
-        });
-        const vec = embRes.embeddings?.[0]?.values;
-        if (vec) {
-          semantic = store.semanticSearchByVector(vec, 10);
+      const cacheKey = q.toLowerCase();
+      const cachedVec = embeddingCache.get(cacheKey);
+      if (cachedVec) {
+        semantic = store.semanticSearchByVector(cachedVec, 10);
+      } else {
+        const rl = semanticLimiter.check(req.ip);
+        if (!rl.allowed) {
+          semanticRateLimited = true;
+          res.setHeader('Retry-After', String(rl.retryAfterSec));
+        } else {
+          try {
+            if (!embedClient) embedClient = new GoogleGenAI({});
+            const embRes = await embedClient.models.embedContent({
+              model: 'gemini-embedding-2',
+              contents: [{ role: 'user', parts: [{ text: q }] }],
+              config: { taskType: 'RETRIEVAL_QUERY', outputDimensionality: 256 },
+            });
+            const vec = embRes.embeddings?.[0]?.values;
+            if (vec) {
+              embeddingCache.set(cacheKey, vec);
+              semantic = store.semanticSearchByVector(vec, 10);
+            }
+          } catch (err) {
+            console.warn('[semantic search fallback]', err.message);
+          }
         }
-      } catch (err) {
-        console.warn('[semantic search fallback]', err.message);
       }
     }
 
@@ -176,13 +276,15 @@ export function createApp({ dbPath } = {}) {
       reference: fts.reference,
       results: fts.results,
       semantic,
+      ...(semanticRateLimited ? { semanticRateLimited: true } : {}),
     });
   });
 
-  // TTS config (with live /v1beta/voices custom Voice Design discovery), preview, and streaming
+  // TTS config (live /v1beta/voices refresh is admin-only to prevent upstream quota abuse)
   app.get('/api/tts/config', async (req, res) => {
-    const forceRefresh = req.query.refresh === '1';
+    const forceRefresh = req.query.refresh === '1' && canWriteLexicon(req);
     const voices = await getAvailableVoices({ forceRefresh });
+    res.setHeader('Cache-Control', 'public, max-age=300');
     res.json({
       configured: Boolean(process.env.GEMINI_API_KEY),
       models: TTS_MODELS,
@@ -203,14 +305,6 @@ export function createApp({ dbPath } = {}) {
     const { text = '', lang = 'zh' } = req.body || {};
     res.json(applyPronunciationLexicon(String(text), String(lang)));
   });
-
-  // Lexicon edits re-key every cached TTS passage, so writes are admin-only in production:
-  // allowed with a matching X-Admin-Token when LEXICON_ADMIN_TOKEN is set, else only outside Cloud Run.
-  const canWriteLexicon = (req) => {
-    const token = process.env.LEXICON_ADMIN_TOKEN;
-    if (token) return req.get('x-admin-token') === token;
-    return !process.env.K_SERVICE;
-  };
 
   app.post('/api/lexicon', (req, res) => {
     if (!canWriteLexicon(req)) {
@@ -251,13 +345,41 @@ export function createApp({ dbPath } = {}) {
       res.setHeader('Cache-Control', 'public, max-age=3600');
       next();
     });
-    app.use(express.static(DIST_DIR));
+    // Hashed Vite bundles are content-addressed -> 1-year immutable cache
+    app.use(
+      '/assets',
+      express.static(path.join(DIST_DIR, 'assets'), {
+        maxAge: '1y',
+        immutable: true,
+        fallthrough: true,
+      }),
+    );
     // Missing hashed bundles must 404 (not return the SPA shell as 200 with text/html)
     app.use('/assets', (_req, res) => {
       res.status(404).type('text/plain').send('Not found');
     });
-    app.get(/^(?!\/api\/).*/, (_req, res) => {
-      res.sendFile(path.join(DIST_DIR, 'index.html'));
+    // Static files (icons, og-card, theme-init.js) — disable automatic index.html so `/` gets dynamic OG meta
+    app.use(
+      express.static(DIST_DIR, {
+        index: false,
+        setHeaders(res, filePath) {
+          if (filePath.endsWith('sw.js')) return;
+          if (/\.(?:png|svg|ico|webp|jpg|jpeg|js)$/.test(filePath)) {
+            res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
+          }
+        },
+      }),
+    );
+    app.get(/^(?!\/api\/).*/, (req, res) => {
+      const template = readIndexTemplate();
+      if (!template) {
+        return res.status(404).type('text/plain').send('Not found');
+      }
+      const meta = buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio });
+      const html = injectHtmlMeta(template, meta);
+      res.setHeader('Content-Security-Policy', CSP_POLICY);
+      res.setHeader('Cache-Control', 'no-cache');
+      res.type('text/html; charset=utf-8').send(html);
     });
   }
 

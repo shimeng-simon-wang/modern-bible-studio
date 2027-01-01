@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 import { buildFtsQuery } from '../scripts/cjk-tokenizer.mjs';
 import { parseBibleReference } from './ref-parser.mjs';
+import { createLruCache } from './rate-limit.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -160,13 +161,18 @@ export function alignChapterVerses(rows) {
 }
 
 export class BibleStore {
-  constructor(dbPath = process.env.BIBLE_DB_PATH || path.join(ROOT, 'data', 'bible.db')) {
+  constructor(
+    dbPath = process.env.BIBLE_DB_PATH || path.join(ROOT, 'data', 'bible.db'),
+    { readOnly = Boolean(process.env.K_SERVICE) } = {},
+  ) {
     if (!fs.existsSync(dbPath)) {
       throw new Error(`Bible SQLite database not found at ${dbPath}. Run 'npm run db:build'.`);
     }
     this.dbPath = dbPath;
-    this.db = new DatabaseSync(dbPath);
+    this._readOnly = Boolean(readOnly);
+    this.db = new DatabaseSync(dbPath, this._readOnly ? { readOnly: true } : {});
     this._embeddingCache = null;
+    this._interlinearMemCache = createLruCache(60);
     const bookCols = this.db.prepare('PRAGMA table_info(books)').all();
     this._hasFeaturedCol = bookCols.some((c) => c.name === 'is_featured');
   }
@@ -464,11 +470,17 @@ export class BibleStore {
   async getInterlinear(bookId, chapterNum) {
     const id = bookId.toUpperCase();
     const ch = Number(chapterNum);
+    const cacheKey = `${id}:${ch}`;
+    const memHit = this._interlinearMemCache.get(cacheKey);
+    if (memHit) return memHit;
+
     const cached = this.db
       .prepare('SELECT payload_json FROM interlinear_cache WHERE book_id = ? AND chapter = ?')
       .get(id, ch);
     if (cached) {
-      return parseJsonSafe(cached.payload_json, null);
+      const parsed = parseJsonSafe(cached.payload_json, null);
+      if (parsed) this._interlinearMemCache.set(cacheKey, parsed);
+      return parsed;
     }
 
     const url = `https://bible.helloao.org/api/d/bsb-interlinear/${id}/${ch}.json`;
@@ -502,14 +514,17 @@ export class BibleStore {
       verses: byVerse,
     };
 
-    try {
-      this.db
-        .prepare(
-          'INSERT OR REPLACE INTO interlinear_cache (book_id, chapter, payload_json, fetched_at) VALUES (?, ?, ?, ?)',
-        )
-        .run(id, ch, JSON.stringify(payload), new Date().toISOString());
-    } catch {
-      // Non-fatal if DB is opened read-only
+    this._interlinearMemCache.set(cacheKey, payload);
+    if (!this._readOnly) {
+      try {
+        this.db
+          .prepare(
+            'INSERT OR REPLACE INTO interlinear_cache (book_id, chapter, payload_json, fetched_at) VALUES (?, ?, ?, ?)',
+          )
+          .run(id, ch, JSON.stringify(payload), new Date().toISOString());
+      } catch {
+        // Non-fatal if DB is opened read-only
+      }
     }
     return payload;
   }

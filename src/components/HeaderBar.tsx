@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef } from 'react';
+import type { UiCopy, UiLangPref } from '../lib/i18n';
 import type { PwaState } from '../lib/pwa';
 import type { LayoutMode, ReadingMode, TextFlowMode, ZhScript } from '../lib/types';
 import { LanguageMenu } from './LanguageMenu';
@@ -29,6 +30,8 @@ interface HeaderBarProps {
   audioOpen: boolean;
   audioPlaying: boolean;
   zhScript: ZhScript;
+  uiLang: UiLangPref;
+  uiCopy: UiCopy;
   layout: LayoutMode;
   readingMode: ReadingMode;
   textFlow: TextFlowMode;
@@ -47,9 +50,11 @@ interface HeaderBarProps {
   onOpenNotebook: () => void;
   onOpenSearch: () => void;
   onOpenShortcuts: () => void;
+  onOpenAbout: () => void;
   onChangeFocusMode: (focus: boolean) => void;
   onToggleAudioBar: () => void;
   onChangeScript: (script: ZhScript) => void;
+  onChangeUiLang: (lang: UiLangPref) => void;
   onChangeLayout: (layout: LayoutMode) => void;
   onChangeReadingMode: (mode: ReadingMode) => void;
   onChangeTextFlow: (flow: TextFlowMode) => void;
@@ -66,6 +71,8 @@ export function HeaderBar({
   audioOpen,
   audioPlaying,
   zhScript,
+  uiLang,
+  uiCopy,
   layout,
   readingMode,
   textFlow,
@@ -84,9 +91,11 @@ export function HeaderBar({
   onOpenNotebook,
   onOpenSearch,
   onOpenShortcuts,
+  onOpenAbout,
   onChangeFocusMode,
   onToggleAudioBar,
   onChangeScript,
+  onChangeUiLang,
   onChangeLayout,
   onChangeReadingMode,
   onChangeTextFlow,
@@ -133,20 +142,20 @@ export function HeaderBar({
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
-          aria-label="悦读圣经 · 回到顶部"
+          aria-label={uiCopy.brandAria}
         >
           <img src="/icon.svg" alt="" width={26} height={26} />
-          <span className="brand-label-text">悦读圣经</span>
+          <span className="brand-label-text">{uiCopy.brandName}</span>
         </a>
 
-        <div className="chapter-stepper" role="group" aria-label="章节导航">
+        <div className="chapter-stepper" role="group" aria-label="Chapter navigation">
           <button
             type="button"
             className="icon-btn chapter-step-btn"
             onClick={onPrevChapter}
             disabled={!hasPrevChapter}
-            aria-label="上一章"
-            title="上一章 ( [ )"
+            aria-label={uiCopy.prevChapter}
+            title={`${uiCopy.prevChapter} ( [ )`}
             data-testid="header-prev-chapter"
           >
             ‹
@@ -167,8 +176,8 @@ export function HeaderBar({
             className="icon-btn chapter-step-btn"
             onClick={onNextChapter}
             disabled={!hasNextChapter}
-            aria-label="下一章"
-            title="下一章 ( ] )"
+            aria-label={uiCopy.nextChapter}
+            title={`${uiCopy.nextChapter} ( ] )`}
             data-testid="header-next-chapter"
           >
             ›
@@ -176,8 +185,8 @@ export function HeaderBar({
         </div>
 
         {!pwaState.isOnline && (
-          <span className="offline-pill" data-testid="offline-indicator" title="离线模式：已缓存章节可继续阅读">
-            离线
+          <span className="offline-pill" data-testid="offline-indicator" title="Offline cached reading">
+            {uiCopy.offline}
           </span>
         )}
       </div>
@@ -190,12 +199,12 @@ export function HeaderBar({
           className={`nav-pill compact-action-btn listen-header-pill ${audioOpen || audioPlaying ? 'primary-pill' : ''}`}
           onClick={onToggleAudioBar}
           aria-pressed={audioOpen || audioPlaying}
-          aria-label={audioPlaying ? '正在朗读，点击暂停或管理播放器' : '朗读本章 (Space)'}
-          title="朗读本章 (Space)"
+          aria-label={audioPlaying ? `${uiCopy.listen} (Active)` : `${uiCopy.listen} (Space)`}
+          title={`${uiCopy.listen} (Space)`}
           data-testid="listen-btn"
         >
           <span aria-hidden="true">🎧</span>
-          <span className="nav-label-md">朗读</span>
+          <span className="nav-label-md">{uiCopy.listen}</span>
         </button>
 
         <button
@@ -204,14 +213,14 @@ export function HeaderBar({
           onClick={() => onChangeReadingMode(readingMode === 'flip' ? 'scroll' : 'flip')}
           aria-pressed={readingMode === 'flip'}
           data-testid="reading-mode-toggle-btn"
-          aria-label="仿纸书翻页 (F)"
-          title="切换仿纸书翻页 / 垂直滚动 (F)"
+          aria-label={`${uiCopy.modeFlip} (F)`}
+          title={`${uiCopy.modeFlip} (F)`}
         >
           <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11a3 3 0 0 1 3 3v14.5a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 1 2 16V5.5z" />
             <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13a3 3 0 0 0-3 3v14.5a2 2 0 0 1 2-2h7.5A2.5 2.5 0 0 0 22 16V5.5z" />
           </svg>
-          <span className="nav-label-md">翻页</span>
+          <span className="nav-label-md">{uiCopy.flip}</span>
         </button>
 
         <button
@@ -219,14 +228,14 @@ export function HeaderBar({
           className="nav-pill compact-action-btn desktop-tool-pill"
           onClick={onOpenPlans}
           data-testid="plans-btn"
-          aria-label="读经计划 (P)"
-          title="读经计划 (P)"
+          aria-label={`${uiCopy.plans} (P)`}
+          title={`${uiCopy.plans} (P)`}
         >
           <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <rect x="3" y="4" width="18" height="18" rx="3" />
             <path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4" />
           </svg>
-          <span className="nav-label-md">计划</span>
+          <span className="nav-label-md">{uiCopy.plans}</span>
         </button>
 
         <button
@@ -234,13 +243,13 @@ export function HeaderBar({
           className="nav-pill compact-action-btn desktop-tool-pill"
           onClick={onOpenNotebook}
           data-testid="notebook-btn"
-          aria-label={`我的笔记（${savedCount} 条）(N)`}
-          title="书签、高亮与笔记 (N)"
+          aria-label={`${uiCopy.notebook} (${savedCount}) (N)`}
+          title={`${uiCopy.notebook} (N)`}
         >
           <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M6 3h11a2 2 0 0 1 2 2v16l-7-3.5L5 21V5a2 2 0 0 1 1-2z" />
           </svg>
-          <span className="nav-label-md">笔记</span>
+          <span className="nav-label-md">{uiCopy.notebook}</span>
           {savedCount > 0 && (
             <span className="nav-count-dot" data-testid="notebook-count-badge">
               {savedCount}
@@ -253,14 +262,14 @@ export function HeaderBar({
           className="nav-pill compact-action-btn desktop-tool-pill"
           onClick={onOpenSearch}
           data-testid="search-btn"
-          aria-label="搜索经文 (⌘K)"
-          title="搜索经文 (⌘K)"
+          aria-label={`${uiCopy.search} (⌘K)`}
+          title={`${uiCopy.search} (⌘K)`}
         >
           <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" />
           </svg>
-          <span className="nav-label-lg">搜索</span>
+          <span className="nav-label-lg">{uiCopy.search}</span>
           <kbd className="kbd-hint">⌘K</kbd>
         </button>
 
@@ -268,7 +277,7 @@ export function HeaderBar({
           type="button"
           className="icon-btn"
           {...({ popovertarget: settingsId } as Record<string, string>)}
-          aria-label="阅读设置"
+          aria-label={uiCopy.settings}
           data-testid="settings-btn"
         >
           <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -282,12 +291,12 @@ export function HeaderBar({
           {...({ popover: 'auto' } as Record<string, string>)}
           className="settings-popover"
           role="dialog"
-          aria-label="阅读设置"
+          aria-label={uiCopy.settings}
           data-testid="settings-popover"
         >
           <div className="popover-section">
-            <span className="popover-label">字号</span>
-            <div className="segmented" role="group" aria-label="字号">
+            <span className="popover-label">{uiCopy.fontSize}</span>
+            <div className="segmented" role="group" aria-label={uiCopy.fontSize}>
               {FONT_PRESETS.map((preset) => (
                 <button
                   key={preset.value}
@@ -303,15 +312,15 @@ export function HeaderBar({
           </div>
 
           <div className="popover-section">
-            <span className="popover-label">配色</span>
-            <div className="segmented" role="group" aria-label="配色">
+            <span className="popover-label">{uiCopy.colorScheme}</span>
+            <div className="segmented" role="group" aria-label={uiCopy.colorScheme}>
               <button
                 type="button"
                 aria-pressed={colorScheme === 'light dark'}
                 onClick={() => onChangeColorScheme('light dark')}
                 data-testid="theme-system-btn"
               >
-                跟随系统
+                {uiCopy.themeSystem}
               </button>
               <button
                 type="button"
@@ -319,7 +328,7 @@ export function HeaderBar({
                 onClick={() => onChangeColorScheme('light')}
                 data-testid="theme-light-btn"
               >
-                羊皮纸
+                {uiCopy.themeLight}
               </button>
               <button
                 type="button"
@@ -327,14 +336,14 @@ export function HeaderBar({
                 onClick={() => onChangeColorScheme('dark')}
                 data-testid="theme-dark-btn"
               >
-                夜间
+                {uiCopy.themeDark}
               </button>
             </div>
           </div>
 
           <div className="popover-section">
-            <span className="popover-label">简 / 繁</span>
-            <div className="segmented" role="group" aria-label="简体或繁体">
+            <span className="popover-label">{uiCopy.scriptLabel}</span>
+            <div className="segmented" role="group" aria-label={uiCopy.scriptLabel}>
               <button
                 type="button"
                 aria-pressed={zhScript === 'cmncbs'}
@@ -356,15 +365,15 @@ export function HeaderBar({
 
           {isSingleLanguage && (
             <div className="popover-section">
-              <span className="popover-label">排版</span>
-              <div className="segmented" role="group" aria-label="排版">
+              <span className="popover-label">{uiCopy.textFlowLabel}</span>
+              <div className="segmented" role="group" aria-label={uiCopy.textFlowLabel}>
                 <button
                   type="button"
                   aria-pressed={textFlow === 'paragraph'}
                   onClick={() => onChangeTextFlow('paragraph')}
                   data-testid="flow-paragraph-btn"
                 >
-                  自然段落
+                  {uiCopy.flowParagraph}
                 </button>
                 <button
                   type="button"
@@ -372,22 +381,22 @@ export function HeaderBar({
                   onClick={() => onChangeTextFlow('verse')}
                   data-testid="flow-verse-btn"
                 >
-                  逐节分行
+                  {uiCopy.flowVerse}
                 </button>
               </div>
             </div>
           )}
 
           <div className="popover-section">
-            <span className="popover-label">翻页</span>
-            <div className="segmented" role="group" aria-label="阅读方式">
+            <span className="popover-label">{uiCopy.readingModeLabel}</span>
+            <div className="segmented" role="group" aria-label={uiCopy.readingModeLabel}>
               <button
                 type="button"
                 aria-pressed={readingMode === 'scroll'}
                 onClick={() => onChangeReadingMode('scroll')}
                 data-testid="mode-scroll-btn"
               >
-                上下滚动
+                {uiCopy.modeScroll}
               </button>
               <button
                 type="button"
@@ -395,15 +404,53 @@ export function HeaderBar({
                 onClick={() => onChangeReadingMode('flip')}
                 data-testid="mode-flip-btn"
               >
-                仿纸书翻页
+                {uiCopy.modeFlip}
+              </button>
+            </div>
+          </div>
+
+          <div className="popover-extra settings-uilang-row">
+            <span className="popover-label">{uiCopy.uiLangLabel}</span>
+            <div className="segmented" role="group" aria-label={uiCopy.uiLangLabel}>
+              <button
+                type="button"
+                aria-pressed={uiLang === 'auto'}
+                onClick={() => onChangeUiLang('auto')}
+                data-testid="uilang-auto-btn"
+              >
+                {uiCopy.uiLangAuto}
+              </button>
+              <button
+                type="button"
+                aria-pressed={uiLang === 'zh-Hans'}
+                onClick={() => onChangeUiLang('zh-Hans')}
+                data-testid="uilang-hans-btn"
+              >
+                简
+              </button>
+              <button
+                type="button"
+                aria-pressed={uiLang === 'zh-Hant'}
+                onClick={() => onChangeUiLang('zh-Hant')}
+                data-testid="uilang-hant-btn"
+              >
+                繁
+              </button>
+              <button
+                type="button"
+                aria-pressed={uiLang === 'en'}
+                onClick={() => onChangeUiLang('en')}
+                data-testid="uilang-en-btn"
+              >
+                EN
               </button>
             </div>
           </div>
 
           <label className="popover-extra settings-focus-row">
             <span>
-              <strong>专注阅读</strong>
-              <small>隐藏导读与经节提示，只留经文</small>
+              <strong>{uiCopy.focusTitle}</strong>
+              <small>{uiCopy.focusDesc}</small>
             </span>
             <input
               type="checkbox"
@@ -413,14 +460,24 @@ export function HeaderBar({
             />
           </label>
 
-          <button
-            type="button"
-            className="popover-extra settings-shortcuts-hint"
-            onClick={onOpenShortcuts}
-            data-testid="open-shortcuts-from-settings"
-          >
-            按 <kbd>?</kbd> 查看快捷键
-          </button>
+          <div className="popover-extra settings-footer-links">
+            <button
+              type="button"
+              className="settings-shortcuts-hint"
+              onClick={onOpenShortcuts}
+              data-testid="open-shortcuts-from-settings"
+            >
+              <kbd>?</kbd> {uiCopy.shortcutsHint}
+            </button>
+            <button
+              type="button"
+              className="settings-shortcuts-hint"
+              onClick={onOpenAbout}
+              data-testid="open-about-from-settings"
+            >
+              ℹ {uiCopy.aboutAndLicenses}
+            </button>
+          </div>
 
           {isAdmin && (
             <button
@@ -429,7 +486,7 @@ export function HeaderBar({
               onClick={onOpenLexicon}
               data-testid="open-lexicon-from-settings"
             >
-              朗读正音词典（管理）
+              {uiCopy.lexiconAdmin}
             </button>
           )}
         </div>

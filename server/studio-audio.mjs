@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { CACHE_DIR } from './tts.mjs';
 import { getGcsCacheConfig, resolveGcsAccessToken } from './gcs-cache.mjs';
 import { streamFileWithRange } from './file-stream.mjs';
+import { pruneDiskCacheByBytes, touchCacheFile } from './disk-cache.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -100,6 +101,7 @@ function findLocalStudioFile(filename) {
   for (const dir of [STUDIO_LOCAL_DIR, STUDIO_FALLBACK_DIR]) {
     const p = path.join(dir, filename);
     if (fs.existsSync(p) && fs.statSync(p).size > 1000) {
+      touchCacheFile(p);
       return p;
     }
   }
@@ -129,6 +131,7 @@ async function fetchStudioFileFromGcs(filename, gcsPrefix = 'studio-dramas/', { 
   const tmp = `${dst}.gcs.${process.pid}.${Date.now()}.tmp`;
   fs.writeFileSync(tmp, buf);
   fs.renameSync(tmp, dst);
+  pruneDiskCacheByBytes(CACHE_DIR, undefined, { keepPath: dst });
   return dst;
 }
 

@@ -1,10 +1,12 @@
 import { useEffect, useRef } from 'react';
+import type { UiCopy } from '../lib/i18n';
 
 export type MobileActiveTab = 'read' | 'search' | 'plans' | 'notebook';
 
 interface MobileTabBarProps {
   activeTab: MobileActiveTab;
   savedCount: number;
+  uiCopy: UiCopy;
   onSelectRead: () => void;
   onOpenSearch: () => void;
   onOpenPlans: () => void;
@@ -18,6 +20,7 @@ interface MobileTabBarProps {
 export function MobileTabBar({
   activeTab,
   savedCount,
+  uiCopy,
   onSelectRead,
   onOpenSearch,
   onOpenPlans,
@@ -45,7 +48,7 @@ export function MobileTabBar({
   }, []);
 
   return (
-    <nav ref={navRef} className="mobile-tab-bar" aria-label="主导航" data-testid="mobile-tab-bar">
+    <nav ref={navRef} className="mobile-tab-bar" aria-label="Primary navigation" data-testid="mobile-tab-bar">
       <button
         type="button"
         className="mobile-tab-btn"
@@ -57,7 +60,7 @@ export function MobileTabBar({
           <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11a3 3 0 0 1 3 3v14.5a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 1 2 16V5.5z" />
           <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13a3 3 0 0 0-3 3v14.5a2 2 0 0 1 2-2h7.5A2.5 2.5 0 0 0 22 16V5.5z" />
         </svg>
-        <span>阅读</span>
+        <span>{uiCopy.readTab}</span>
       </button>
 
       <button
@@ -71,7 +74,7 @@ export function MobileTabBar({
           <circle cx="11" cy="11" r="7" />
           <path d="m20 20-3.5-3.5" />
         </svg>
-        <span>搜索</span>
+        <span>{uiCopy.search}</span>
       </button>
 
       <button
@@ -85,7 +88,7 @@ export function MobileTabBar({
           <rect x="3" y="4" width="18" height="18" rx="3" />
           <path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4" />
         </svg>
-        <span>计划</span>
+        <span>{uiCopy.plans}</span>
       </button>
 
       <button
@@ -105,7 +108,7 @@ export function MobileTabBar({
             </span>
           )}
         </span>
-        <span>笔记</span>
+        <span>{uiCopy.notebook}</span>
       </button>
     </nav>
   );

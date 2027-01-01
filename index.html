@@ -9,35 +9,35 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="悦读圣经" />
-    <script>
-      try {
-        document.querySelector('meta[name="color-scheme"]').content =
-          localStorage.getItem('color-scheme') ?? 'light dark';
-      } catch {}
-    </script>
+    <script src="/theme-init.js"></script>
     <title>悦读圣经 · Joyful Reader</title>
     <meta
       name="description"
-      content="Side-by-side Contemporary Chinese (cmncbs / cmncbt) and Berean Standard Bible (BSB) reader with CUV Clarity Notes, 66-book bilingual study guides, Ruth & Luke studio musical dramas, reading plans, and offline study notebook."
+      content="中英现代圣经并排精读（当代译本 + Berean Standard Bible），收录全本 66 卷双语导读、现代译文亮点、路得记与路加福音原声音乐剧及离线灵修笔记。"
     />
+    <link rel="canonical" href="https://joyful-reader.cloud.run/" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="悦读圣经 · Joyful Reader" />
+    <meta property="og:url" content="https://joyful-reader.cloud.run/" />
     <meta property="og:title" content="悦读圣经 · Joyful Reader" />
     <meta
       property="og:description"
-      content="中英现代圣经并排精读（当代译本 cmncbs/t + BSB），收录全本 66 卷双语导读、现代译文亮点、路得记与路加福音原声音乐剧及离线灵修笔记。"
+      content="中英现代圣经并排精读（当代译本 + Berean Standard Bible），收录全本 66 卷双语导读、现代译文亮点、路得记与路加福音原声音乐剧及离线灵修笔记。"
     />
-    <meta property="og:image" content="/og-card.png" />
+    <meta property="og:image" content="https://joyful-reader.cloud.run/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="悦读圣经 · Joyful Reader" />
+    <meta
+      name="twitter:description"
+      content="中英现代圣经并排精读（当代译本 + Berean Standard Bible），收录全本 66 卷双语导读、现代译文亮点、路得记与路加福音原声音乐剧及离线灵修笔记。"
+    />
+    <meta name="twitter:image" content="https://joyful-reader.cloud.run/og-card.png" />
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body>
     <div id="root"></div>

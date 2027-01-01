@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchBooks, fetchChapter, fetchInterlinear } from './lib/api';
+import { getUiCopy, resolveUiLocale } from './lib/i18n';
 import {
   getPwaState,
   subscribePwaState,
@@ -9,9 +10,12 @@ import {
 import {
   findMatchingPlanDay,
   loadPlanProgress,
+  READING_PLANS,
+  savePlanProgress,
   togglePlanDay,
   type PlanProgressMap,
 } from './lib/readingPlans';
+import { buildChapterPath, buildShareUrl, parseAppUrl } from './lib/routing';
 import {
   deleteStudyEntry,
   loadLastPosition,
@@ -22,6 +26,7 @@ import {
   markChapterVisited,
   recordRecentChapter,
   saveLastPosition,
+  saveStudyEntries,
   upsertStudyEntry,
   type HighlightColor,
   type RecentChapterEntry,
@@ -48,6 +53,7 @@ import { ShareCardModal } from './components/ShareCardModal';
 import { ReadingPlansModal } from './components/ReadingPlansModal';
 import { StudyNotebookModal } from './components/StudyNotebookModal';
 import { ShortcutsDialog } from './components/ShortcutsDialog';
+import { AboutModal } from './components/AboutModal';
 import { InstallBanner } from './components/InstallBanner';
 import { VerseSheet } from './components/VerseSheet';
 import { InsightSheet } from './components/InsightSheet';
@@ -93,22 +99,58 @@ function findAnchorVerse(readingMode: 'scroll' | 'flip'): number | null {
   return null;
 }
 
-function readInitialRoute(): { bookId: string; chapter: number; verse: number | null } {
-  const params = new URLSearchParams(window.location.search);
-  const urlBook = params.get('book');
-  if (urlBook) {
-    const bookId = urlBook.trim().toUpperCase();
-    const rawCh = Math.floor(Number(params.get('ch') || 1));
-    const chapter = Number.isFinite(rawCh) && rawCh >= 1 ? rawCh : 1;
-    const rawV = Math.floor(Number(params.get('v') || 0));
-    const verse = Number.isFinite(rawV) && rawV >= 1 ? rawV : null;
-    return { bookId, chapter, verse };
+function readInitialRoute(): {
+  bookId: string;
+  chapter: number;
+  verse: number | null;
+  planId: string | null;
+  playRequested: boolean;
+  langParam: 'en' | 'zh-Hant' | 'zh-Hans' | null;
+} {
+  const parsed = parseAppUrl(window.location.pathname, window.location.search);
+  const validPlan =
+    parsed.planId && READING_PLANS.some((p) => p.id === parsed.planId) ? parsed.planId : null;
+
+  if (parsed.bookId && parsed.chapter) {
+    return {
+      bookId: parsed.bookId,
+      chapter: parsed.chapter,
+      verse: parsed.verse,
+      planId: validPlan,
+      playRequested: parsed.playRequested,
+      langParam: parsed.langParam,
+    };
+  }
+  if (validPlan) {
+    const plan = READING_PLANS.find((p) => p.id === validPlan)!;
+    return {
+      bookId: plan.days[0]?.bookId || 'RUT',
+      chapter: plan.days[0]?.chapter || 1,
+      verse: null,
+      planId: validPlan,
+      playRequested: parsed.playRequested,
+      langParam: parsed.langParam,
+    };
   }
   const saved = loadLastPosition();
   if (saved) {
-    return { bookId: saved.bookId, chapter: saved.chapter, verse: null };
+    return {
+      bookId: saved.bookId,
+      chapter: saved.chapter,
+      verse: null,
+      planId: null,
+      playRequested: parsed.playRequested,
+      langParam: parsed.langParam,
+    };
   }
-  return { bookId: 'RUT', chapter: 1, verse: null };
+  return {
+    bookId: 'RUT',
+    chapter: 1,
+    verse: null,
+    planId: null,
+    playRequested: parsed.playRequested,
+    langParam: parsed.langParam,
+  };
 }
 
 function readStoredScheme(): ColorSchemePref {
@@ -119,6 +161,14 @@ function readStoredScheme(): ColorSchemePref {
     // ignore
   }
   return 'light dark';
+}
+
+function readDramaDismissed(): boolean {
+  try {
+    return sessionStorage.getItem('mbs-drama-banner-dismissed') === '1';
+  } catch {
+    return false;
+  }
 }
 
 export function App() {
@@ -137,6 +187,7 @@ export function App() {
   const {
     focusMode,
     zhScript,
+    uiLang,
     layout,
     fontScale,
     readingMode,
@@ -153,15 +204,28 @@ export function App() {
   const [playerOpen, setPlayerOpen] = useState(false);
 
   const [booksOpen, setBooksOpen] = useState(false);
-  const [plansOpen, setPlansOpen] = useState(false);
+  const [plansOpen, setPlansOpen] = useState(() => Boolean(initial.planId));
+  const [initialPlanId, setInitialPlanId] = useState<string | null>(initial.planId);
   const [notebookOpen, setNotebookOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [lexiconOpen, setLexiconOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
   const [isAdmin] = useState(readAdminFlag);
   const [flipAnchor, setFlipAnchor] = useState<{ verse: number } | null>(null);
   const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
   const [insightSheetTab, setInsightSheetTab] = useState<InsightSheetTab | null>(null);
+  const [dramaBannerDismissed, setDramaBannerDismissed] = useState<boolean>(readDramaDismissed);
+  const [showDeepLinkPlayCta, setShowDeepLinkPlayCta] = useState<boolean>(initial.playRequested);
+  const [chapterShareCopied, setChapterShareCopied] = useState(false);
+  const chapterShareTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const historyActionRef = useRef<'initial' | 'push' | 'pop'>('initial');
+
+  const uiLocale = useMemo(
+    () => resolveUiLocale({ uiLang, layout, zhScript }),
+    [layout, uiLang, zhScript],
+  );
+  const uiCopy = useMemo(() => getUiCopy(uiLocale), [uiLocale]);
 
   const [planProgress, setPlanProgress] = useState<PlanProgressMap>(() => loadPlanProgress());
   const [studyEntries, setStudyEntries] = useState<Record<string, VerseStudyEntry>>(() => loadStudyEntries());
@@ -198,6 +262,8 @@ export function App() {
       setPlayerOpen(true);
     },
     onAdvanceToChapter: (nextBook, nextChapter) => {
+      historyActionRef.current = 'push';
+      setShowDeepLinkPlayCta(false);
       setBookId(nextBook);
       setChapter(nextChapter);
       setHighlightVerse(null);
@@ -387,17 +453,46 @@ export function App() {
     };
   }, [bookId, chapter, reloadNonce]);
 
-  // Keep URL query params and jump-to-verse scroll synced without refetching the chapter
+  // Apply explicit deep-link ?lang= override once on mount (e.g. YouTube English or Traditional links)
   useEffect(() => {
-    const url = new URL(window.location.href);
-    url.searchParams.set('book', bookId);
-    url.searchParams.set('ch', String(chapter));
-    if (highlightVerse) {
-      url.searchParams.set('v', String(highlightVerse));
-    } else {
-      url.searchParams.delete('v');
+    if (initial.langParam === 'en') {
+      setPref('uiLang', 'en');
+    } else if (initial.langParam === 'zh-Hant') {
+      setPref('zhScript', 'cmncbt');
+    } else if (initial.langParam === 'zh-Hans') {
+      setPref('zhScript', 'cmncbs');
     }
-    window.history.replaceState({}, '', url.toString());
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = uiLocale;
+  }, [uiLocale]);
+
+  useEffect(
+    () => () => {
+      if (chapterShareTimerRef.current) clearTimeout(chapterShareTimerRef.current);
+    },
+    [],
+  );
+
+  // Clean URL history sync (`/RUT/1`, `/JHN/3?v=16`) + browser Back/Forward support
+  useEffect(() => {
+    const nextPath = buildChapterPath({
+      bookId,
+      chapter,
+      verse: highlightVerse,
+      play: showDeepLinkPlayCta,
+    });
+    const currentPath = `${window.location.pathname}${window.location.search}`;
+    const action = historyActionRef.current;
+    historyActionRef.current = 'initial';
+
+    if (action === 'push' && currentPath !== nextPath) {
+      window.history.pushState({ bookId, chapter, verse: highlightVerse }, '', nextPath);
+    } else if (action !== 'pop' && currentPath !== nextPath) {
+      window.history.replaceState({ bookId, chapter, verse: highlightVerse }, '', nextPath);
+    }
 
     if (!loading && chapterData && highlightVerse && readingMode !== 'flip') {
       const timer = setTimeout(() => {
@@ -405,7 +500,25 @@ export function App() {
       }, 80);
       return () => clearTimeout(timer);
     }
-  }, [bookId, chapter, chapterData, highlightVerse, loading, readingMode]);
+  }, [bookId, chapter, chapterData, highlightVerse, loading, readingMode, showDeepLinkPlayCta]);
+
+  useEffect(() => {
+    const onPopState = () => {
+      const parsed = parseAppUrl(window.location.pathname, window.location.search);
+      historyActionRef.current = 'pop';
+      if (parsed.bookId && parsed.chapter) {
+        setBookId(parsed.bookId);
+        setChapter(parsed.chapter);
+        setHighlightVerse(parsed.verse);
+      }
+      if (parsed.planId && READING_PLANS.some((p) => p.id === parsed.planId)) {
+        setInitialPlanId(parsed.planId);
+        setPlansOpen(true);
+      }
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
   // Sync document title, reading history, and Media Session chapter metadata
   useEffect(() => {
@@ -453,6 +566,8 @@ export function App() {
   const navigate = useCallback(
     (nextBookId: string, nextChapter: number, nextVerse?: number) => {
       audio.queueAutoPlay(null);
+      historyActionRef.current = 'push';
+      setShowDeepLinkPlayCta(false);
       setBookId(nextBookId);
       setChapter(nextChapter);
       setHighlightVerse(nextVerse ?? null);
@@ -587,6 +702,8 @@ export function App() {
         if (autoPlayStudio) audio.playChapter('studio-zh', 0);
         return;
       }
+      historyActionRef.current = 'push';
+      setShowDeepLinkPlayCta(false);
       audio.queueAutoPlay(autoPlayStudio ? 'studio-zh' : null);
       setBookId(targetBook);
       setChapter(targetChapter);
@@ -696,6 +813,86 @@ export function App() {
   // Active audio verse ALWAYS takes priority over a jump highlight; selecting a verse never reflows/turns Flip pages.
   const activeFlipVerse = activeAudioVerse ?? highlightVerse;
 
+  const handleDismissDramaBanner = useCallback(() => {
+    setDramaBannerDismissed(true);
+    try {
+      sessionStorage.setItem('mbs-drama-banner-dismissed', '1');
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  const handlePlayStudioDrama = useCallback(() => {
+    if (!chapterDataRef.current) return;
+    const preferredTrackId =
+      layout === 'en-only' && chapterDataRef.current.studioAudio?.en
+        ? 'studio-en'
+        : chapterDataRef.current.studioAudio?.zh
+          ? 'studio-zh'
+          : 'studio-en';
+    setShowDeepLinkPlayCta(false);
+    playChapter(preferredTrackId, 0);
+  }, [layout, playChapter]);
+
+  const handlePlayDeepLink = useCallback(() => {
+    setShowDeepLinkPlayCta(false);
+    const data = chapterDataRef.current;
+    if (!data) return;
+    if (highlightVerse) {
+      const idx = data.verses.findIndex(
+        (v) => highlightVerse >= v.verseStart && highlightVerse <= v.verseEnd,
+      );
+      if (idx >= 0) {
+        handlePlayFromVerse(idx);
+        return;
+      }
+    }
+    playChapter();
+  }, [handlePlayFromVerse, highlightVerse, playChapter]);
+
+  const handleShareChapter = useCallback(async () => {
+    if (!chapterDataRef.current || typeof window === 'undefined') return;
+    const data = chapterDataRef.current;
+    const hasStudio = Boolean(data.studioAudio?.zh || data.studioAudio?.en);
+    const url = buildShareUrl(window.location.origin, {
+      bookId: data.book.id,
+      chapter: data.chapter,
+      play: hasStudio,
+      lang: uiLocale === 'en' ? 'en' : uiLocale === 'zh-Hant' ? 'zh-Hant' : null,
+    });
+    const title = hasStudio
+      ? `${bookTitleZh} 第${data.chapter}章（含原声音乐剧）· ${bookTitleEn} ${data.chapter}`
+      : `${bookTitleZh} 第${data.chapter}章 · ${bookTitleEn} ${data.chapter}`;
+    const text = `【${title}】\n📖 ${uiCopy.brandName}：${url}`;
+
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title, text, url });
+        return;
+      } catch {
+        // user dismissed or unsupported -> fall back to clipboard
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      setChapterShareCopied(true);
+      if (chapterShareTimerRef.current) clearTimeout(chapterShareTimerRef.current);
+      chapterShareTimerRef.current = setTimeout(() => setChapterShareCopied(false), 2200);
+    } catch {
+      // ignore
+    }
+  }, [bookTitleEn, bookTitleZh, uiCopy.brandName, uiLocale]);
+
+  const handleRestoreBackup = useCallback(
+    (restored: { studyEntries: Record<string, VerseStudyEntry>; planProgress: PlanProgressMap }) => {
+      saveStudyEntries(restored.studyEntries);
+      savePlanProgress(restored.planProgress);
+      setStudyEntries(restored.studyEntries);
+      setPlanProgress(restored.planProgress);
+    },
+    [],
+  );
+
   const chapterHeaderBlock = chapterData ? (
     <ChapterView
       chapterData={chapterData}
@@ -710,6 +907,16 @@ export function App() {
       studyEntries={studyEntries}
       activeInsightSheet={insightSheetTab}
       matchingPlan={matchingPlan}
+      uiCopy={uiCopy}
+      dramaBannerDismissed={dramaBannerDismissed}
+      deepLinkPlayVerse={highlightVerse}
+      showDeepLinkPlayCta={showDeepLinkPlayCta}
+      chapterShareCopied={chapterShareCopied}
+      onPlayStudioDrama={handlePlayStudioDrama}
+      onPlayDeepLink={handlePlayDeepLink}
+      onDismissDramaBanner={handleDismissDramaBanner}
+      onDismissDeepLinkCta={() => setShowDeepLinkPlayCta(false)}
+      onShareChapter={handleShareChapter}
       onOpenInsightSheet={handleOpenInsightSheet}
       onSelectVerse={handleSelectVerse}
       onTogglePlanDay={handleTogglePlanDay}
@@ -739,6 +946,8 @@ export function App() {
         audioOpen={showAudioBar}
         audioPlaying={isAudioPlaying}
         zhScript={zhScript}
+        uiLang={uiLang}
+        uiCopy={uiCopy}
         layout={layout}
         readingMode={readingMode}
         textFlow={textFlow}
@@ -753,6 +962,7 @@ export function App() {
         onPrevChapter={() => goToChapter('prev')}
         onNextChapter={() => goToChapter('next')}
         onOpenShortcuts={() => setShortcutsOpen(true)}
+        onOpenAbout={() => setAboutOpen(true)}
         onOpenBooks={() => setBooksOpen(true)}
         onOpenPlans={() => setPlansOpen(true)}
         onOpenNotebook={() => setNotebookOpen(true)}
@@ -760,6 +970,7 @@ export function App() {
         onChangeFocusMode={(next) => setPref('focusMode', next)}
         onToggleAudioBar={handleToggleAudioBar}
         onChangeScript={handleChangeScript}
+        onChangeUiLang={(next) => setPref('uiLang', next)}
         onChangeLayout={handleChangeLayout}
         onChangeReadingMode={(m) => setPref('readingMode', m)}
         onChangeTextFlow={(f) => setPref('textFlow', f)}
@@ -848,17 +1059,17 @@ export function App() {
               <div>
                 {chapterData.navigation.prev && (
                   <button type="button" className="nav-pill" onClick={() => goToChapter('prev')}>
-                    ← 上一章
+                    ← {uiCopy.prevChapter}
                   </button>
                 )}
               </div>
               <button type="button" className="nav-pill" onClick={() => setBooksOpen(true)}>
-                经卷目录 ({books.length || 66} 卷)
+                {uiCopy.browseBooks} ({books.length || 66})
               </button>
               <div>
                 {chapterData.navigation.next && (
                   <button type="button" className="nav-pill primary-pill" onClick={() => goToChapter('next')}>
-                    下一章 →
+                    {uiCopy.nextChapter} →
                   </button>
                 )}
               </div>
@@ -868,10 +1079,26 @@ export function App() {
               <strong>经文版权与开放授权声明 · Scripture Attributions:</strong>
               <br />
               • <strong>Biblica® 圣经当代译本™开放资源</strong>（简体 cmncbs © 1979–2022 / 繁體 cmncbt © 1979–2023 Biblica, Inc.）按{' '}
-              <strong>CC BY-SA 4.0</strong> 开放授权提供。“Biblica”为国际圣经协会注册商标，获授权使用。经文文字保持原貌，朗读正音仅于语音合成内部处理。
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+                <strong>CC BY-SA 4.0</strong>
+              </a>{' '}
+              开放授权提供。“Biblica”为国际圣经协会注册商标，获授权使用。经文文字保持原貌，朗读正音仅于语音合成内部处理。
               <br />
-              • <strong>Berean Standard Bible (BSB)</strong> &amp; Interlinear: Public Domain (CC0 2023, berean.bible) ·{' '}
-              <strong>新标点和合本 (CUV 1919)</strong>: Public Domain · <strong>Tyndale Open Study Notes</strong>: CC BY-SA 4.0.
+              • <strong>Berean Standard Bible (BSB)</strong> &amp; Interlinear: Public Domain (CC0 2023,{' '}
+              <a href="https://berean.bible" target="_blank" rel="noopener noreferrer">
+                berean.bible
+              </a>
+              ) · <strong>新标点和合本 (CUV 1919)</strong>: Public Domain · <strong>Tyndale Open Study Notes</strong>: CC BY-SA 4.0.
+              <div className="attribution-footer-actions">
+                <button
+                  type="button"
+                  className="nav-pill"
+                  onClick={() => setAboutOpen(true)}
+                  data-testid="footer-about-btn"
+                >
+                  ℹ {uiCopy.aboutAndLicenses}
+                </button>
+              </div>
             </footer>
           </>
         )}
@@ -907,6 +1134,7 @@ export function App() {
         tskNote={selectedVerseObj ? chapterData?.studyNotes.tsk[String(selectedVerseObj.verseStart)] : undefined}
         interlinearWords={selectedVerseObj ? interlinear?.verses[String(selectedVerseObj.verseStart)] : undefined}
         interlinearLoading={interlinearLoading}
+        uiCopy={uiCopy}
         onRequestInterlinear={handleRequestInterlinear}
         onPlayFromHere={() => {
           if (selectedVerseIndex >= 0) handlePlayFromVerse(selectedVerseIndex);
@@ -944,6 +1172,7 @@ export function App() {
       <MobileTabBar
         activeTab={mobileActiveTab}
         savedCount={savedCount}
+        uiCopy={uiCopy}
         onSelectRead={handleSelectReadTab}
         onOpenSearch={() => setSearchOpen(true)}
         onOpenPlans={() => setPlansOpen(true)}
@@ -964,7 +1193,9 @@ export function App() {
 
       <ReadingPlansModal
         open={plansOpen}
+        initialPlanId={initialPlanId}
         progress={planProgress}
+        uiCopy={uiCopy}
         onToggleDay={handleTogglePlanDay}
         onOpenChapter={handleOpenPlanChapter}
         onClose={() => setPlansOpen(false)}
@@ -973,8 +1204,12 @@ export function App() {
       <StudyNotebookModal
         open={notebookOpen}
         entries={studyEntries}
+        planProgress={planProgress}
+        isStandalone={pwaState.isStandalone}
+        uiCopy={uiCopy}
         onJump={(b, c, v) => navigate(b, c, v)}
         onDelete={handleDeleteStudyEntry}
+        onRestoreBackup={handleRestoreBackup}
         onClose={() => setNotebookOpen(false)}
       />
 
@@ -987,14 +1222,20 @@ export function App() {
 
       <ShortcutsDialog open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
 
+      <AboutModal open={aboutOpen} uiCopy={uiCopy} onClose={() => setAboutOpen(false)} />
+
       <PronunciationModal open={lexiconOpen} onClose={() => setLexiconOpen(false)} />
 
       <ShareCardModal
         verse={shareVerse}
+        chapterVerses={chapterData?.verses || []}
+        bookId={bookId}
         bookNameZh={bookTitleZh}
         bookNameEn={bookTitleEn}
         chapter={chapter}
         zhScript={zhScript}
+        uiLocale={uiLocale}
+        uiCopy={uiCopy}
         onClose={() => setShareVerse(null)}
       />
     </div>

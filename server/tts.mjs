@@ -16,6 +16,7 @@ import { GoogleGenAI } from '@google/genai';
 import { applyPronunciationLexicon } from './pronunciation.mjs';
 import { fetchFromGcsCache, getGcsCacheConfig, uploadToGcsCache } from './gcs-cache.mjs';
 import { pipeFileToResponse } from './file-stream.mjs';
+import { pruneDiskCacheByBytes, touchCacheFile } from './disk-cache.mjs';
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -487,6 +488,7 @@ export async function saveAudioToCache(
     }
   }
 
+  pruneDiskCacheByBytes(cacheDir, undefined, { keepPath: savedPath });
   return { filePath: savedPath, mimeType: savedMime };
 }
 
@@ -494,14 +496,15 @@ export function isDynamicTtsAllowed(env = process.env) {
   return String(env.ALLOW_DYNAMIC_TTS || '').toLowerCase() === 'true';
 }
 
-export function getCacheStats(cacheDir = CACHE_DIR) {
+export function getCacheStats(cacheDir = CACHE_DIR, { includeBucket = !process.env.K_SERVICE } = {}) {
   const gcs = getGcsCacheConfig();
+  const baseBucket = includeBucket ? { gcsBucket: gcs.bucket || null } : {};
   if (!fs.existsSync(cacheDir)) {
     return {
       files: 0,
       totalMb: 0,
       gcsEnabled: gcs.enabled,
-      gcsBucket: gcs.bucket || null,
+      ...baseBucket,
       dynamicTtsEnabled: isDynamicTtsAllowed(),
     };
   }
@@ -523,7 +526,7 @@ export function getCacheStats(cacheDir = CACHE_DIR) {
     files,
     totalMb: Math.round((bytes / 1024 / 1024) * 100) / 100,
     gcsEnabled: gcs.enabled,
-    gcsBucket: gcs.bucket || null,
+    ...baseBucket,
     dynamicTtsEnabled: isDynamicTtsAllowed(),
   };
 }
@@ -655,6 +658,7 @@ export async function handleTtsStreamRequest(req, res) {
   if (!bypassCache) {
     const localHit = findCachedAudio(cacheKey);
     if (localHit) {
+      touchCacheFile(localHit.filePath);
       res.setHeader('Content-Type', localHit.mimeType);
       res.setHeader('X-Audio-Cache', 'HIT');
       res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
@@ -665,6 +669,7 @@ export async function handleTtsStreamRequest(req, res) {
     if (getGcsCacheConfig().enabled) {
       const gcsHit = await fetchFromGcsCache(cacheKey, CACHE_DIR);
       if (gcsHit) {
+        pruneDiskCacheByBytes(CACHE_DIR, undefined, { keepPath: gcsHit.filePath });
         res.setHeader('Content-Type', gcsHit.mimeType);
         res.setHeader('X-Audio-Cache', 'HIT-GCS');
         res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');

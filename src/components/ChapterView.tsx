@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import type { UiCopy } from '../lib/i18n';
 import { groupVersesIntoBlocks } from '../lib/paragraphBlocks';
 import { makeVerseKey, type VerseStudyEntry } from '../lib/studyStorage';
 import type { ReadingPlan, ReadingPlanDay } from '../lib/readingPlans';
@@ -15,6 +16,14 @@ import { VerseRow } from './VerseRow';
 
 export type ChapterDirection = 'prev' | 'next';
 
+function formatShortDuration(sec?: number): string {
+  if (!sec || !Number.isFinite(sec) || sec <= 0) return '';
+  const total = Math.round(sec);
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+
 interface ChapterViewProps {
   chapterData: ChapterResponse;
   bookTitleZh: string;
@@ -28,14 +37,24 @@ interface ChapterViewProps {
   studyEntries: Record<string, VerseStudyEntry>;
   activeInsightSheet: InsightSheetTab | null;
   matchingPlan: { plan: ReadingPlan; day: ReadingPlanDay; isCompleted: boolean } | null;
+  uiCopy: UiCopy;
+  dramaBannerDismissed?: boolean;
+  deepLinkPlayVerse?: number | null;
+  showDeepLinkPlayCta?: boolean;
+  chapterShareCopied?: boolean;
+  onPlayStudioDrama?: () => void;
+  onPlayDeepLink?: () => void;
+  onDismissDramaBanner?: () => void;
+  onDismissDeepLinkCta?: () => void;
+  onShareChapter?: () => void;
   onOpenInsightSheet: (tab: InsightSheetTab) => void;
-  onSelectVerse: (verse: number | null) => void;
   onTogglePlanDay: (planId: string, dayId: string) => void;
+  onSelectVerse: (verse: number | null) => void;
   onJumpToVerse: (verse: number) => void;
   onJumpToCanticle: (lang: 'zh' | 'en', startVerse: number) => void;
 }
 
-/** Chapter title area, insights, superscription, column legend and the verse list. */
+/** Chapter title area, studio drama spotlight, insights, superscription, column legend and the verse list. */
 export function ChapterView({
   chapterData,
   bookTitleZh,
@@ -49,6 +68,16 @@ export function ChapterView({
   studyEntries,
   activeInsightSheet,
   matchingPlan,
+  uiCopy,
+  dramaBannerDismissed,
+  deepLinkPlayVerse,
+  showDeepLinkPlayCta,
+  chapterShareCopied,
+  onPlayStudioDrama,
+  onPlayDeepLink,
+  onDismissDramaBanner,
+  onDismissDeepLinkCta,
+  onShareChapter,
   onOpenInsightSheet,
   onSelectVerse,
   onTogglePlanDay,
@@ -60,6 +89,12 @@ export function ChapterView({
   const hasCurated = Boolean(
     chapterData.curatedSummary || chapterData.book.has_curated_intro || chapterData.book.is_pilot,
   );
+
+  const featuredStudio =
+    layout === 'en-only'
+      ? chapterData.studioAudio?.en || chapterData.studioAudio?.zh || null
+      : chapterData.studioAudio?.zh || chapterData.studioAudio?.en || null;
+  const dramaDuration = formatShortDuration(featuredStudio?.durationSec);
 
   const clarityByVerse = useMemo(() => {
     const map = new Map<number, ChapterResponse['clarityNotes'][number]>();
@@ -100,12 +135,70 @@ export function ChapterView({
         )}
       </header>
 
+      {showDeepLinkPlayCta && onPlayDeepLink && (
+        <div className="deeplink-play-cta" role="region" aria-label="Play linked passage" data-testid="deeplink-play-cta">
+          <button
+            type="button"
+            className="nav-pill active-pill"
+            onClick={onPlayDeepLink}
+            data-testid="deeplink-play-btn"
+          >
+            ▶ {deepLinkPlayVerse ? uiCopy.deepLinkPlayVerse(deepLinkPlayVerse) : uiCopy.deepLinkPlayChapter}
+          </button>
+          {onDismissDeepLinkCta && (
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={onDismissDeepLinkCta}
+              aria-label={uiCopy.dramaDismiss}
+            >
+              ✕
+            </button>
+          )}
+        </div>
+      )}
+
+      {!focusMode && !dramaBannerDismissed && featuredStudio && onPlayStudioDrama && (
+        <div className="studio-drama-banner" role="region" aria-label={uiCopy.dramaBadge} data-testid="studio-drama-banner">
+          <div className="studio-drama-info">
+            <span className="studio-drama-pill">🎵 {uiCopy.dramaBadge}</span>
+            {featuredStudio.hasSinging && <span className="studio-drama-meta">{uiCopy.dramaSingingTag}</span>}
+            {dramaDuration && <span className="studio-drama-duration">{dramaDuration}</span>}
+          </div>
+          <div className="studio-drama-actions">
+            <button
+              type="button"
+              className="nav-pill active-pill"
+              onClick={onPlayStudioDrama}
+              data-testid="drama-banner-play-btn"
+            >
+              ▶ {uiCopy.dramaListenNow}
+            </button>
+            {onDismissDramaBanner && (
+              <button
+                type="button"
+                className="icon-btn"
+                onClick={onDismissDramaBanner}
+                aria-label={uiCopy.dramaDismiss}
+                title={uiCopy.dramaDismiss}
+                data-testid="drama-banner-dismiss-btn"
+              >
+                ✕
+              </button>
+            )}
+          </div>
+        </div>
+      )}
+
       <ChapterChips
         focusMode={focusMode}
         layout={layout}
         data={chapterData}
         activeSheet={activeInsightSheet}
         matchingPlan={matchingPlan}
+        uiCopy={uiCopy}
+        chapterShareCopied={chapterShareCopied}
+        onShareChapter={onShareChapter}
         onOpenInsightSheet={onOpenInsightSheet}
         onTogglePlanDay={onTogglePlanDay}
         onJumpToVerse={onJumpToVerse}

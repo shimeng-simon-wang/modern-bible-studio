@@ -12,13 +12,15 @@ import { fileURLToPath } from 'node:url';
 import { getGcsCacheConfig, resolveGcsAccessToken } from './gcs-cache.mjs';
 import { getMirroredBsbNarrators } from './prewarmed-audio.mjs';
 import { streamFileWithRange as streamFileWithRangeShared } from './file-stream.mjs';
+import { CACHE_DIR } from './tts.mjs';
+import { pruneDiskCacheByBytes } from './disk-cache.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 export const VALID_BSB_NARRATORS = new Set(getMirroredBsbNarrators());
 export const BSB_LOCAL_CACHE_DIR =
-  process.env.BSB_AUDIO_CACHE_DIR || path.join(ROOT, 'data', 'audio_cache', 'bsb-human');
+  process.env.BSB_AUDIO_CACHE_DIR || path.join(CACHE_DIR, 'bsb-human');
 const MAX_LOCAL_BSB_FILES = Number(process.env.BSB_LOCAL_CACHE_MAX_FILES || 25);
 
 export function buildBsbGcsObjectName(narrator, bookId, chapter, prefix = 'bsb-human/') {
@@ -164,6 +166,7 @@ export function createBsbAudioHandler(store, { baseDir = BSB_LOCAL_CACHE_DIR, fe
       const gotGcs = await fetchBsbFromGcs(narrator, bookId, chapter, localPath, { fetchImpl });
       if (gotGcs) {
         pruneLocalBsbCache(baseDir);
+        pruneDiskCacheByBytes(CACHE_DIR, undefined, { keepPath: localPath });
         return streamFileWithRange(req, res, localPath, 'HIT-GCS');
       }
     } catch (err) {
@@ -185,6 +188,7 @@ export function createBsbAudioHandler(store, { baseDir = BSB_LOCAL_CACHE_DIR, fe
       fs.writeFileSync(tmp, buf);
       fs.renameSync(tmp, localPath);
       pruneLocalBsbCache(baseDir);
+      pruneDiskCacheByBytes(CACHE_DIR, undefined, { keepPath: localPath });
 
       // Write through to GCS asynchronously so future requests never leave GCP
       uploadBsbBufferToGcs(narrator, bookId, chapter, buf, { fetchImpl }).catch((err) => {

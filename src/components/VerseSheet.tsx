@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
+import type { UiCopy } from '../lib/i18n';
 import type { HighlightColor, VerseStudyEntry } from '../lib/studyStorage';
 import type { AlignedVerse, ClarityNote, InterlinearWord } from '../lib/types';
 import { SheetShell } from './SheetShell';
@@ -14,6 +15,7 @@ interface VerseSheetProps {
   tskNote?: string;
   interlinearWords?: InterlinearWord[];
   interlinearLoading?: boolean;
+  uiCopy: UiCopy;
   onRequestInterlinear: () => void;
   onPlayFromHere: () => void;
   onShareVerse: (verse: AlignedVerse) => void;
@@ -39,6 +41,7 @@ export function VerseSheet({
   tskNote,
   interlinearWords,
   interlinearLoading,
+  uiCopy,
   onRequestInterlinear,
   onPlayFromHere,
   onShareVerse,
@@ -130,7 +133,7 @@ export function VerseSheet({
             onClick={() => onShareVerse(verse)}
             data-testid="sheet-share"
           >
-            分享
+            {uiCopy.share}
           </button>
         ) : null
       }
@@ -141,7 +144,7 @@ export function VerseSheet({
             ref={toolbarRef}
             className="sheet-primary-actions"
             role="toolbar"
-            aria-label={`${bookTitleZh} ${chapter}:${verse.verseLabel} 常用操作`}
+            aria-label={`${bookTitleZh} ${chapter}:${verse.verseLabel}`}
             onKeyDown={handleToolbarKeyDown}
           >
             <button
@@ -152,7 +155,7 @@ export function VerseSheet({
               onClick={onPlayFromHere}
               data-testid="sheet-play"
             >
-              ▶ 从此朗读
+              {uiCopy.playFromHere}
             </button>
 
             <button
@@ -164,7 +167,7 @@ export function VerseSheet({
               onClick={handleToggleBookmark}
               data-testid="sheet-bookmark"
             >
-              {studyEntry?.bookmarked ? '★ 已收藏' : '☆ 收藏'}
+              {studyEntry?.bookmarked ? uiCopy.bookmarked : uiCopy.bookmark}
             </button>
 
             <button
@@ -176,7 +179,7 @@ export function VerseSheet({
               onClick={() => toggleTab('note')}
               data-testid="sheet-note"
             >
-              ✎ 笔记
+              {uiCopy.note}
             </button>
 
             <button
@@ -188,7 +191,7 @@ export function VerseSheet({
               onClick={() => toggleTab('compare')}
               data-testid="sheet-compare"
             >
-              <span>对照和合本</span>
+              <span>{uiCopy.compareCuv}</span>
               {clarityNote && (
                 <span className="sheet-clarity-badge" aria-label="含现代译文亮点" title="含现代译文亮点">
                   ✦
@@ -198,8 +201,8 @@ export function VerseSheet({
           </div>
 
           <div className="sheet-secondary-group">
-            <span className="sheet-group-label">深入研读 · 英文资料</span>
-            <div className="sheet-secondary-actions" role="group" aria-label="深入研读">
+            <span className="sheet-group-label">{uiCopy.deepStudyGroup}</span>
+            <div className="sheet-secondary-actions" role="group" aria-label={uiCopy.deepStudyGroup}>
               <button
                 type="button"
                 className={`nav-pill sheet-secondary-btn ${activeTab === 'interlinear' ? 'active-pill' : ''}`}
@@ -207,7 +210,7 @@ export function VerseSheet({
                 onClick={() => toggleTab('interlinear')}
                 data-testid="sheet-interlinear"
               >
-                原文词义
+                {uiCopy.interlinear}
               </button>
 
               {hasNotes && (
@@ -218,7 +221,7 @@ export function VerseSheet({
                   onClick={() => toggleTab('notes')}
                   data-testid="sheet-notes"
                 >
-                  注释与串珠
+                  {uiCopy.notesAndRefs}
                 </button>
               )}
             </div>

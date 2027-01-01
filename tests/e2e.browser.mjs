@@ -246,9 +246,16 @@ async function main() {
       document.querySelector('[data-testid="sheet-interlinear-drawer"]')?.textContent?.includes('H5281'),
     );
 
-    // Bilingual Share Card from VerseSheet header + Escape closes modal
+    // Bilingual Share Card 2.0 from VerseSheet header (multi-verse range, themes, 9:16 story, live PNG <img>)
     await page.click('[data-testid="sheet-share"]');
     await page.waitForSelector('[data-testid="share-card-dialog"][open]');
+    await page.waitForSelector('[data-testid="share-card-preview-img"]');
+    const imgSrc = await page.getAttribute('[data-testid="share-card-preview-img"]', 'src');
+    assert.ok(imgSrc && imgSrc.startsWith('data:image/png;base64,'), 'Share card must render a live PNG <img> preview for WeChat long-press');
+    await page.selectOption('[data-testid="share-range-select"]', '3');
+    await page.click('[data-testid="share-theme-parchment"]');
+    await page.click('[data-testid="share-aspect-story"]');
+    await page.waitForSelector('[data-testid="copy-card-link-btn"]');
     await page.keyboard.press('Escape');
 
     // Close sheet cleanly via ✕
@@ -577,10 +584,46 @@ async function main() {
     await page.click('[data-testid="lang-menu-btn"]');
     await page.click('[data-testid="lang-option-parallel"]');
 
-    // Dark Mode toggle
+    // Dark Mode toggle + UI Language toggle + About & Licenses modal
     await page.click('[data-testid="settings-btn"]');
     await page.click('[data-testid="theme-dark-btn"]');
     assert.equal(await page.getAttribute('meta[name="color-scheme"]', 'content'), 'dark');
+    await page.click('[data-testid="uilang-en-btn"]');
+    assert.equal(await page.evaluate(() => document.documentElement.lang), 'en');
+    assert.ok(((await page.textContent('.brand-label-text')) || '').includes('Joyful Reader'));
+    await page.click('[data-testid="uilang-auto-btn"]');
+    assert.equal(await page.evaluate(() => document.documentElement.lang), 'zh-Hans');
+    await page.click('[data-testid="open-about-from-settings"]');
+    await page.waitForSelector('[data-testid="about-dialog"][open]');
+    await page.waitForSelector('[data-testid="about-feedback-link"]');
+    await page.keyboard.press('Escape');
+
+    // Clean semantic URL + browser Back button (popstate) + Studio Drama banner + ?play=1 & ?plan= deep links
+    await page.goto(`${baseUrl}/RUT/1`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="studio-drama-banner"]');
+    await page.waitForSelector('[data-testid="chapter-share-btn"]');
+    await page.click('[data-testid="header-next-chapter"]');
+    await page.waitForFunction(() => window.location.pathname === '/RUT/2');
+    await page.goBack();
+    await page.waitForFunction(() => window.location.pathname === '/RUT/1');
+    await page.waitForFunction(() => document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('第 1 章'));
+
+    await page.goto(`${baseUrl}/RUT/1?v=16&play=1`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="deeplink-play-cta"]');
+    await page.click('[data-testid="deeplink-play-btn"]');
+    await page.waitForSelector('[data-testid="audio-studio-bar"]');
+    await page.click('[data-testid="audio-close-btn"]');
+
+    await page.goto(`${baseUrl}/?plan=luke-drama`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="reading-plans-dialog"][open]');
+    assert.equal(await page.getAttribute('[data-testid="plan-tab-luke-drama"]', 'aria-pressed'), 'true');
+    await page.waitForSelector('[data-testid="plan-share-btn"]');
+    await page.keyboard.press('Escape');
+
+    // Notebook JSON Backup & Restore controls visible
+    await page.click('[data-testid="notebook-btn"]');
+    await page.waitForSelector('[data-testid="notebook-backup-json-btn"]');
+    await page.waitForSelector('[data-testid="notebook-restore-json-btn"]');
     await page.keyboard.press('Escape');
 
     // =========================================================================

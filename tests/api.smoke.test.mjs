@@ -339,5 +339,60 @@ test('GET /api/bsb-audio/:narrator/:bookId/:chapter rejects uncached narrators a
   }
 });
 
+test('Wave 1 hardening: robots.txt, security headers, Cache-Control, dynamic OG metadata, and interlinear rate limiting', async () => {
+  const robotsRes = await fetch(`${baseUrl}/robots.txt`);
+  assert.equal(robotsRes.status, 200);
+  assert.ok((robotsRes.headers.get('content-type') || '').includes('text/plain'));
+  const robotsText = await robotsRes.text();
+  assert.ok(robotsText.includes('Allow: /') && robotsText.includes('Disallow: /api/'));
+
+  const booksRes = await fetch(`${baseUrl}/api/books`);
+  assert.equal(booksRes.headers.get('x-powered-by'), null, 'X-Powered-By must be disabled');
+  assert.equal(booksRes.headers.get('x-content-type-options'), 'nosniff');
+  assert.equal(booksRes.headers.get('x-frame-options'), 'SAMEORIGIN');
+  assert.equal(booksRes.headers.get('referrer-policy'), 'strict-origin-when-cross-origin');
+  assert.ok((booksRes.headers.get('cache-control') || '').includes('max-age=3600'));
+
+  const distDir = path.resolve(process.cwd(), 'dist');
+  if (fs.existsSync(distDir)) {
+    const jhnHtmlRes = await fetch(`${baseUrl}/JHN/3?v=16`);
+    assert.equal(jhnHtmlRes.status, 200);
+    const csp = jhnHtmlRes.headers.get('content-security-policy') || '';
+    assert.ok(csp.includes("script-src 'self'") && !csp.includes("'unsafe-inline'; style") && csp.includes("object-src 'none'"));
+    const jhnHtml = await jhnHtmlRes.text();
+    assert.ok(jhnHtml.includes('约翰福音 3:16'), 'Dynamic OG title must include verse ref');
+    assert.ok(jhnHtml.includes('上帝爱世人'), 'Dynamic OG description must include verse text');
+    assert.ok(jhnHtml.includes('/og-card.png"'), 'OG image must be present');
+    assert.ok(/<meta property="og:image" content="https?:\/\/[^"]+\/og-card\.png"/.test(jhnHtml), 'OG image must be an absolute URL');
+    assert.ok(/<link rel="canonical" href="https?:\/\/[^"]+\/JHN\/3"/.test(jhnHtml), 'Verse URL must canonicalize to chapter URL');
+
+    const rutHtml = await (await fetch(`${baseUrl}/RUT/1`)).text();
+    assert.ok(rutHtml.includes('原声音乐剧'), 'Ruth 1 dynamic OG title should highlight Studio Musical Drama');
+
+    const planHtml = await (await fetch(`${baseUrl}/?plan=ruth-musical`)).text();
+    assert.ok(planHtml.includes('路得记 · 4 日原声音乐之旅'), 'Plan invite link should inject plan OG title');
+  }
+
+  // Dedicated instance with tight interlinear rate limit (max=2)
+  const limited = createApp({ interlinearRateLimitMax: 2 });
+  const limServer = await new Promise((resolve) => {
+    const s = limited.app.listen(0, '127.0.0.1', () => resolve(s));
+  });
+  try {
+    const limUrl = `http://127.0.0.1:${limServer.address().port}`;
+    const r1 = await fetch(`${limUrl}/api/interlinear/RUT/1`);
+    const r2 = await fetch(`${limUrl}/api/interlinear/RUT/1`);
+    const r3 = await fetch(`${limUrl}/api/interlinear/RUT/1`);
+    assert.equal(r1.status, 200);
+    assert.equal(r2.status, 200);
+    assert.equal(r3.status, 429, '3rd rapid interlinear request must be rate-limited with 429');
+    assert.ok(Number(r3.headers.get('retry-after')) >= 1);
+  } finally {
+    await new Promise((resolve) => limServer.close(resolve));
+    limited.store.close();
+  }
+});
+
+
 
 

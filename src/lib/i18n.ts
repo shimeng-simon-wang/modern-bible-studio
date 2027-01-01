@@ -1,0 +1,403 @@
+/**
+ * Lightweight zero-dependency bilingual UI chrome translations (`zh-Hans`, `zh-Hant`, `en`).
+ * Defaults cleanly to following the reader's chosen Scripture layout & script, with manual override.
+ */
+import type { LayoutMode, ZhScript } from './types';
+
+export type UiLocale = 'zh-Hans' | 'zh-Hant' | 'en';
+export type UiLangPref = 'auto' | UiLocale;
+
+export function resolveUiLocale({
+  uiLang,
+  layout,
+  zhScript,
+}: {
+  uiLang: UiLangPref;
+  layout: LayoutMode;
+  zhScript: ZhScript;
+}): UiLocale {
+  if (uiLang !== 'auto') return uiLang;
+  if (layout === 'en-only') return 'en';
+  if (zhScript === 'cmncbt') return 'zh-Hant';
+  return 'zh-Hans';
+}
+
+/**
+ * Auto-detects Traditional Chinese locales (Taiwan / Hong Kong / Macau) on first visit
+ * without disrupting overseas Chinese bilingual defaults on English-OS phones.
+ */
+export function detectInitialZhScript(
+  navigatorLang = typeof navigator !== 'undefined' ? navigator.language || '' : '',
+): ZhScript {
+  if (/^zh[-_](tw|hk|mo|hant)/i.test(navigatorLang)) {
+    return 'cmncbt';
+  }
+  return 'cmncbs';
+}
+
+export interface UiCopy {
+  brandName: string;
+  brandAria: string;
+  prevChapter: string;
+  nextChapter: string;
+  listen: string;
+  flip: string;
+  plans: string;
+  notebook: string;
+  search: string;
+  readTab: string;
+  offline: string;
+  settings: string;
+  fontSize: string;
+  colorScheme: string;
+  themeSystem: string;
+  themeLight: string;
+  themeDark: string;
+  scriptLabel: string;
+  uiLangLabel: string;
+  uiLangAuto: string;
+  textFlowLabel: string;
+  flowParagraph: string;
+  flowVerse: string;
+  readingModeLabel: string;
+  modeScroll: string;
+  modeFlip: string;
+  focusTitle: string;
+  focusDesc: string;
+  shortcutsHint: string;
+  aboutAndLicenses: string;
+  lexiconAdmin: string;
+  chapterGuide: string;
+  bookIntro: string;
+  shareChapter: string;
+  copiedLink: string;
+  browseBooks: string;
+  // Studio musical drama banner
+  dramaBadge: string;
+  dramaSingingTag: string;
+  dramaListenNow: string;
+  dramaShare: string;
+  dramaDismiss: string;
+  // Deep-link audio CTA
+  deepLinkPlayVerse: (v: number) => string;
+  deepLinkPlayChapter: string;
+  // VerseSheet
+  playFromHere: string;
+  bookmark: string;
+  bookmarked: string;
+  note: string;
+  compareCuv: string;
+  share: string;
+  deepStudyGroup: string;
+  interlinear: string;
+  notesAndRefs: string;
+  // Share Card 2.0
+  shareCardTitle: string;
+  passageRange: string;
+  cardTheme: string;
+  themeDawn: string;
+  themeWalnut: string;
+  themeParchment: string;
+  cardAspect: string;
+  aspectSquare: string;
+  aspectStory: string;
+  includeCuvLabel: string;
+  wechatSaveHint: string;
+  nativeShareBtn: string;
+  downloadPngBtn: string;
+  copyQuoteAndLink: string;
+  copyDirectLink: string;
+  copiedText: string;
+  // Notebook Backup & Restore
+  backupJsonBtn: string;
+  restoreJsonBtn: string;
+  storageSafetyTip: string;
+  backupRestored: (notes: number, plans: number) => string;
+  backupInvalid: string;
+  // Reading plans sharing
+  inviteGroupBtn: string;
+  inviteCopied: string;
+  // About modal
+  aboutTitle: string;
+  aboutSubtitle: string;
+  aboutMission: string;
+  aboutPrivacyTitle: string;
+  aboutPrivacyBody: string;
+  aboutLicensesTitle: string;
+  aboutFeedbackTitle: string;
+  aboutFeedbackBtn: string;
+}
+
+const ZH_HANS: UiCopy = {
+  brandName: '悦读圣经',
+  brandAria: '悦读圣经 · 回到顶部',
+  prevChapter: '上一章',
+  nextChapter: '下一章',
+  listen: '朗读',
+  flip: '翻页',
+  plans: '计划',
+  notebook: '笔记',
+  search: '搜索',
+  readTab: '阅读',
+  offline: '离线',
+  settings: '阅读设置',
+  fontSize: '字号',
+  colorScheme: '配色',
+  themeSystem: '跟随系统',
+  themeLight: '羊皮纸',
+  themeDark: '夜间',
+  scriptLabel: '简 / 繁',
+  uiLangLabel: '界面',
+  uiLangAuto: '跟随',
+  textFlowLabel: '排版',
+  flowParagraph: '自然段落',
+  flowVerse: '逐节分行',
+  readingModeLabel: '翻页',
+  modeScroll: '上下滚动',
+  modeFlip: '仿纸书翻页',
+  focusTitle: '专注阅读',
+  focusDesc: '隐藏导读与经节提示，只留经文',
+  shortcutsHint: '查看快捷键',
+  aboutAndLicenses: '关于 · 版权与反馈',
+  lexiconAdmin: '朗读正音词典（管理）',
+  chapterGuide: '📖 本章导读',
+  bookIntro: '🏛 书卷简介',
+  shareChapter: '分享本章',
+  copiedLink: '✓ 已复制链接',
+  browseBooks: '经卷目录',
+  dramaBadge: '原创原声音乐剧',
+  dramaSingingTag: '含圣诗唱段',
+  dramaListenNow: '立即聆听',
+  dramaShare: '分享',
+  dramaDismiss: '隐藏提示',
+  deepLinkPlayVerse: (v) => `播放此段朗读（从第 ${v} 节起）`,
+  deepLinkPlayChapter: '播放本章音频',
+  playFromHere: '▶ 从此朗读',
+  bookmark: '☆ 收藏',
+  bookmarked: '★ 已收藏',
+  note: '✎ 笔记',
+  compareCuv: '对照和合本',
+  share: '分享',
+  deepStudyGroup: '深入研读 · 英文资料',
+  interlinear: '原文词义',
+  notesAndRefs: '注释与串珠',
+  shareCardTitle: '分享经文卡片',
+  passageRange: '经节范围',
+  cardTheme: '卡片风格',
+  themeDawn: '晨曦暖光',
+  themeWalnut: '胡桃鎏金',
+  themeParchment: '宣纸手札',
+  cardAspect: '画幅',
+  aspectSquare: '方形卡片',
+  aspectStory: '9:16 竖屏',
+  includeCuvLabel: '附带和合本参考对照（方便微信/小组对比阅读）',
+  wechatSaveHint: '提示：微信内可直接长按上方卡片图片保存或转发给好友',
+  nativeShareBtn: '📤 分享卡片',
+  downloadPngBtn: '⬇ 下载图片',
+  copyQuoteAndLink: '📋 复制经文与链接',
+  copyDirectLink: '🔗 复制链接',
+  copiedText: '✓ 已复制',
+  backupJsonBtn: '⬇ 备份数据',
+  restoreJsonBtn: '⬆ 恢复备份',
+  storageSafetyTip: '笔记与计划保存在本机浏览器中，建议添加到主屏幕或定期导出备份。',
+  backupRestored: (notes, plans) => `已合并恢复 ${notes} 条笔记记录与 ${plans} 项读经打卡。`,
+  backupInvalid: '备份文件格式无效，请选择悦读圣经导出的 JSON 备份文件。',
+  inviteGroupBtn: '📤 邀请小组同读',
+  inviteCopied: '✓ 已复制小组邀请',
+  aboutTitle: '关于悦读圣经 · Joyful Reader',
+  aboutSubtitle: '100% 免费 · 零广告 · 无需登录 · 隐私本地优先',
+  aboutMission:
+    '悦读圣经致力于提供清澈、现代、忠实原文的中英双语圣经阅读体验，融合当代中文译本、Berean Standard Bible、1919 和合本译文亮点对照、全本 66 卷双语导读与原创原声圣经音乐剧。',
+  aboutPrivacyTitle: '隐私承诺',
+  aboutPrivacyBody:
+    '您的高亮、书签、私人默想笔记和读经计划进度全部仅保存在您的设备本地（localStorage），不上传服务器，不植入任何广告或第三方追踪代码。',
+  aboutLicensesTitle: '开放经文与资料授权',
+  aboutFeedbackTitle: '反馈与纠错',
+  aboutFeedbackBtn: '提交建议或反馈音画问题 →',
+};
+
+const ZH_HANT: UiCopy = {
+  brandName: '悅讀聖經',
+  brandAria: '悅讀聖經 · 回到頂部',
+  prevChapter: '上一章',
+  nextChapter: '下一章',
+  listen: '朗讀',
+  flip: '翻頁',
+  plans: '計劃',
+  notebook: '筆記',
+  search: '搜尋',
+  readTab: '閱讀',
+  offline: '離線',
+  settings: '閱讀設定',
+  fontSize: '字號',
+  colorScheme: '配色',
+  themeSystem: '跟隨系統',
+  themeLight: '羊皮紙',
+  themeDark: '夜間',
+  scriptLabel: '簡 / 繁',
+  uiLangLabel: '介面',
+  uiLangAuto: '跟隨',
+  textFlowLabel: '排版',
+  flowParagraph: '自然段落',
+  flowVerse: '逐節分行',
+  readingModeLabel: '翻頁',
+  modeScroll: '上下捲動',
+  modeFlip: '仿紙書翻頁',
+  focusTitle: '專注閱讀',
+  focusDesc: '隱藏導讀與經節提示，只留經文',
+  shortcutsHint: '檢視快捷鍵',
+  aboutAndLicenses: '關於 · 版權與回饋',
+  lexiconAdmin: '朗讀正音詞典（管理）',
+  chapterGuide: '📖 本章導讀',
+  bookIntro: '🏛 書卷簡介',
+  shareChapter: '分享本章',
+  copiedLink: '✓ 已複製連結',
+  browseBooks: '經卷目錄',
+  dramaBadge: '原創原聲音樂劇',
+  dramaSingingTag: '含聖詩唱段',
+  dramaListenNow: '立即聆聽',
+  dramaShare: '分享',
+  dramaDismiss: '隱藏提示',
+  deepLinkPlayVerse: (v) => `播放此段朗讀（從第 ${v} 節起）`,
+  deepLinkPlayChapter: '播放本章音訊',
+  playFromHere: '▶ 從此朗讀',
+  bookmark: '☆ 收藏',
+  bookmarked: '★ 已收藏',
+  note: '✎ 筆記',
+  compareCuv: '對照和合本',
+  share: '分享',
+  deepStudyGroup: '深入研讀 · 英文資料',
+  interlinear: '原文詞義',
+  notesAndRefs: '註釋與串珠',
+  shareCardTitle: '分享經文卡片',
+  passageRange: '經節範圍',
+  cardTheme: '卡片風格',
+  themeDawn: '晨曦暖光',
+  themeWalnut: '胡桃鎏金',
+  themeParchment: '宣紙手札',
+  cardAspect: '畫幅',
+  aspectSquare: '方形卡片',
+  aspectStory: '9:16 豎屏',
+  includeCuvLabel: '附帶和合本參考對照（方便小組對比閱讀）',
+  wechatSaveHint: '提示：微信或手機內可直接長按上方卡片圖片儲存或轉發給好友',
+  nativeShareBtn: '📤 分享卡片',
+  downloadPngBtn: '⬇ 下載圖片',
+  copyQuoteAndLink: '📋 複製經文與連結',
+  copyDirectLink: '🔗 複製連結',
+  copiedText: '✓ 已複製',
+  backupJsonBtn: '⬇ 備份資料',
+  restoreJsonBtn: '⬆ 還原備份',
+  storageSafetyTip: '筆記與計劃儲存在本機瀏覽器中，建議加入主畫面或定期匯出備份。',
+  backupRestored: (notes, plans) => `已合併還原 ${notes} 條筆記記錄與 ${plans} 項讀經打卡。`,
+  backupInvalid: '備份檔案格式無效，請選擇悅讀聖經匯出的 JSON 備份檔。',
+  inviteGroupBtn: '📤 邀請小組同讀',
+  inviteCopied: '✓ 已複製小組邀請',
+  aboutTitle: '關於悅讀聖經 · Joyful Reader',
+  aboutSubtitle: '100% 免費 · 零廣告 · 無需登入 · 隱私本機優先',
+  aboutMission:
+    '悅讀聖經致力於提供清澈、現代、忠實原文的中英雙語聖經閱讀體驗，融合當代中文譯本、Berean Standard Bible、1919 和合本譯文亮點對照、全本 66 卷雙語導讀與原創原聲聖經音樂劇。',
+  aboutPrivacyTitle: '隱私承諾',
+  aboutPrivacyBody:
+    '您的高亮、書籤、私人默想筆記和讀經計劃進度全部僅儲存在您的裝置本機（localStorage），不上傳伺服器，不植入任何廣告或第三方追蹤程式。',
+  aboutLicensesTitle: '開放經文與資料授權',
+  aboutFeedbackTitle: '回饋與勘誤',
+  aboutFeedbackBtn: '提交建議或回報音畫問題 →',
+};
+
+const EN: UiCopy = {
+  brandName: 'Joyful Reader',
+  brandAria: 'Joyful Reader · Back to top',
+  prevChapter: 'Previous chapter',
+  nextChapter: 'Next chapter',
+  listen: 'Listen',
+  flip: 'Flip',
+  plans: 'Plans',
+  notebook: 'Notes',
+  search: 'Search',
+  readTab: 'Read',
+  offline: 'Offline',
+  settings: 'Reading settings',
+  fontSize: 'Size',
+  colorScheme: 'Theme',
+  themeSystem: 'System',
+  themeLight: 'Paper',
+  themeDark: 'Dark',
+  scriptLabel: 'Chinese',
+  uiLangLabel: 'UI',
+  uiLangAuto: 'Auto',
+  textFlowLabel: 'Layout',
+  flowParagraph: 'Paragraphs',
+  flowVerse: 'Verse by verse',
+  readingModeLabel: 'Paging',
+  modeScroll: 'Scroll',
+  modeFlip: 'Book Flip',
+  focusTitle: 'Focus mode',
+  focusDesc: 'Hide study guides and badges for pure reading',
+  shortcutsHint: 'Keyboard shortcuts',
+  aboutAndLicenses: 'About · Licenses & Feedback',
+  lexiconAdmin: 'Pronunciation Lexicon (Admin)',
+  chapterGuide: '📖 Chapter Guide',
+  bookIntro: '🏛 Book Intro',
+  shareChapter: 'Share chapter',
+  copiedLink: '✓ Link copied',
+  browseBooks: 'Books',
+  dramaBadge: 'Studio Musical Drama',
+  dramaSingingTag: 'Includes sung canticles',
+  dramaListenNow: 'Listen now',
+  dramaShare: 'Share',
+  dramaDismiss: 'Dismiss',
+  deepLinkPlayVerse: (v) => `Play audio from verse ${v}`,
+  deepLinkPlayChapter: 'Play chapter audio',
+  playFromHere: '▶ Play from here',
+  bookmark: '☆ Save',
+  bookmarked: '★ Saved',
+  note: '✎ Note',
+  compareCuv: 'Compare CUV',
+  share: 'Share',
+  deepStudyGroup: 'Deep Study · Original & Notes',
+  interlinear: 'Interlinear',
+  notesAndRefs: 'Notes & Cross-Refs',
+  shareCardTitle: 'Share Verse Card',
+  passageRange: 'Passage',
+  cardTheme: 'Style',
+  themeDawn: 'Morning Dawn',
+  themeWalnut: 'Walnut Gold',
+  themeParchment: 'Parchment',
+  cardAspect: 'Format',
+  aspectSquare: 'Square Card',
+  aspectStory: '9:16 Story',
+  includeCuvLabel: 'Include 1919 CUV comparison line',
+  wechatSaveHint: 'Tip: On mobile / WeChat, press and hold the card image above to save or forward.',
+  nativeShareBtn: '📤 Share Card',
+  downloadPngBtn: '⬇ Save PNG',
+  copyQuoteAndLink: '📋 Copy Quote & Link',
+  copyDirectLink: '🔗 Copy Link',
+  copiedText: '✓ Copied',
+  backupJsonBtn: '⬇ Backup JSON',
+  restoreJsonBtn: '⬆ Restore',
+  storageSafetyTip: 'Notes live locally in this browser. Install to Home Screen or export a JSON backup to keep them safe.',
+  backupRestored: (notes, plans) => `Restored & merged ${notes} study entries and ${plans} plan check-ins.`,
+  backupInvalid: 'Invalid backup file. Please select a JSON backup exported from Joyful Reader.',
+  inviteGroupBtn: '📤 Share Plan',
+  inviteCopied: '✓ Invite copied',
+  aboutTitle: 'About Joyful Reader · 悦读圣经',
+  aboutSubtitle: '100% Free · Zero Ads · No Account Required · Local-First Privacy',
+  aboutMission:
+    'Joyful Reader offers a calm, modern bilingual Bible reading experience pairing the Biblica Open Chinese Contemporary Bible and the Public Domain Berean Standard Bible with 1919 CUV clarity notes, 66-book study guides, and original studio musical dramas.',
+  aboutPrivacyTitle: 'Privacy Pledge',
+  aboutPrivacyBody:
+    'Your highlights, bookmarks, personal notes, and reading-plan progress stay strictly on your own device (localStorage). We never run ads, sell data, or load third-party tracking scripts.',
+  aboutLicensesTitle: 'Open Scripture & Dataset Licenses',
+  aboutFeedbackTitle: 'Feedback & Bug Reports',
+  aboutFeedbackBtn: 'Share feedback or report an issue →',
+};
+
+export const UI_STRINGS: Record<UiLocale, UiCopy> = {
+  'zh-Hans': ZH_HANS,
+  'zh-Hant': ZH_HANT,
+  en: EN,
+};
+
+export function getUiCopy(locale: UiLocale): UiCopy {
+  return UI_STRINGS[locale] || ZH_HANS;
+}

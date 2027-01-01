@@ -103,6 +103,7 @@ import {
 } from '../src/lib/readingPlans.ts';
 import {
   deleteStudyEntry,
+  exportBackupJson,
   exportStudyNotebookMarkdown,
   loadLastPosition,
   loadRecentChapters,
@@ -110,6 +111,7 @@ import {
   makeChapterKey,
   makeVerseKey,
   markChapterVisited,
+  parseAndMergeBackupJson,
   recordRecentChapter,
   saveLastPosition,
   upsertStudyEntry,
@@ -123,6 +125,11 @@ import {
 } from '../src/lib/readerPrefs.ts';
 import { groupVersesIntoBlocks } from '../src/lib/paragraphBlocks.ts';
 import { LAYOUT_LABELS, LAYOUT_ORDER, TRANSLATION_NAMES, dayLabel, layoutTranslationSummary } from '../src/lib/labels.ts';
+import { pruneDiskCacheByBytes, touchCacheFile } from '../server/disk-cache.mjs';
+import { createLruCache, createRateLimiter } from '../server/rate-limit.mjs';
+import { buildBookSlugIndex, injectHtmlMeta, parseShareRoute } from '../server/html-meta.mjs';
+import { buildChapterPath, parseAppUrl } from '../src/lib/routing.ts';
+import { detectInitialZhScript, getUiCopy, resolveUiLocale } from '../src/lib/i18n.ts';
 
 test('USFM parser cleans inline tags, extracts footnotes, and preserves merged verses', () => {
   const sample = `
@@ -910,6 +917,7 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
     focusMode: false,
     layout: 'parallel',
     zhScript: 'cmncbs',
+    uiLang: 'auto',
     fontScale: 1,
     readingMode: 'scroll',
     textFlow: 'paragraph',
@@ -930,7 +938,7 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
   assert.equal(loadReaderPrefs(mockStorage).preferredZhVoice, 'voice_a9q5t4vjrjca');
 
   const saved = {
-    focusMode: true, layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse',
+    focusMode: true, layout: 'zh-only', zhScript: 'cmncbt', uiLang: 'en', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse',
     playbackRate: 1.15, preferredZhVoice: 'voice_lce9ffuevaxv', autoAdvance: true,
     preferredTrackByLang: { zh: 'studio-zh', en: 'bsb:souer' },
   };
@@ -938,10 +946,11 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
   assert.ok(mem.has('mbs-reader-prefs-v2'));
   assert.deepEqual(loadReaderPrefs(mockStorage), saved);
 
-  // Invalid stored focusMode / textFlow / rate / track map safely fall back to defaults
-  mem.set('mbs-reader-prefs-v2', JSON.stringify({ focusMode: 'yes', textFlow: 'invalid', layout: 'parallel', playbackRate: 9, preferredTrackByLang: 'x' }));
+  // Invalid stored focusMode / textFlow / rate / uiLang / track map safely fall back to defaults
+  mem.set('mbs-reader-prefs-v2', JSON.stringify({ focusMode: 'yes', textFlow: 'invalid', uiLang: 'klingon', layout: 'parallel', playbackRate: 9, preferredTrackByLang: 'x' }));
   assert.equal(loadReaderPrefs(mockStorage).focusMode, false);
   assert.equal(loadReaderPrefs(mockStorage).textFlow, 'paragraph');
+  assert.equal(loadReaderPrefs(mockStorage).uiLang, 'auto');
   assert.equal(loadReaderPrefs(mockStorage).playbackRate, 1);
   assert.deepEqual(loadReaderPrefs(mockStorage).preferredTrackByLang, {});
 
@@ -1437,3 +1446,137 @@ test('Recent chapters (max 6, deduped MRU) and visited chapters (capped at 2000)
   const afterRepeat = markChapterVisited('RUT', 1, storage);
   assert.equal(afterRepeat.filter((k) => k === 'RUT:1').length, 1);
 });
+
+test('Disk cache byte-budget LRU pruner evicts oldest files first while protecting touched and kept files', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mbs-lru-test-'));
+  try {
+    const sub = path.join(tmpDir, 'studio-dramas');
+    fs.mkdirSync(sub, { recursive: true });
+    const fOld = path.join(tmpDir, 'old.mp3');
+    const fMid = path.join(sub, 'mid.mp3');
+    const fNew = path.join(tmpDir, 'new.mp3');
+    fs.writeFileSync(fOld, Buffer.alloc(1000, 1));
+    fs.writeFileSync(fMid, Buffer.alloc(1000, 2));
+    fs.writeFileSync(fNew, Buffer.alloc(1000, 3));
+
+    const t0 = new Date(Date.now() - 30_000);
+    const t1 = new Date(Date.now() - 20_000);
+    const t2 = new Date(Date.now() - 10_000);
+    fs.utimesSync(fOld, t0, t0);
+    fs.utimesSync(fMid, t1, t1);
+    fs.utimesSync(fNew, t2, t2);
+
+    // Touching fOld makes it the most recent so fMid gets evicted first under a 2100-byte budget
+    touchCacheFile(fOld);
+    const res = pruneDiskCacheByBytes(tmpDir, 2100, { keepPath: fNew });
+    assert.equal(res.removed, 1);
+    assert.equal(fs.existsSync(fMid), false, 'Least-recently-used file should be evicted');
+    assert.equal(fs.existsSync(fOld), true, 'Recently touched file should stay');
+    assert.equal(fs.existsSync(fNew), true, 'Protected keepPath file should stay');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('Rate limiter sliding window & bounded LRU cache enforce quotas cleanly', () => {
+  const limiter = createRateLimiter({ windowMs: 1000, max: 2, maxKeys: 10 });
+  assert.equal(limiter.check('1.2.3.4', 100).allowed, true);
+  assert.equal(limiter.check('1.2.3.4', 200).allowed, true);
+  const blocked = limiter.check('1.2.3.4', 300);
+  assert.equal(blocked.allowed, false);
+  assert.equal(blocked.remaining, 0);
+  assert.equal(limiter.check('1.2.3.4', 1200).allowed, true, 'Window resets after windowMs');
+
+  const cache = createLruCache(2);
+  cache.set('a', 1);
+  cache.set('b', 2);
+  assert.equal(cache.get('a'), 1); // a becomes most recent
+  cache.set('c', 3); // evicts b
+  assert.equal(cache.get('b'), undefined);
+  assert.equal(cache.get('a'), 1);
+  assert.equal(cache.get('c'), 3);
+});
+
+test('Server HTML meta parser, XSS escaping, clean URL routing, i18n, and JSON notebook backup merge cleanly', () => {
+  const slugMap = buildBookSlugIndex([
+    { id: 'RUT', name_en: 'Ruth' },
+    { id: 'JHN', name_en: 'John' },
+    { id: 'PSA', name_en: 'Psalms' },
+  ]);
+  assert.deepEqual(parseShareRoute('/ruth/1/16-17', new URLSearchParams(), slugMap), {
+    bookId: 'RUT',
+    chapter: 1,
+    verseStart: 16,
+    verseEnd: 17,
+    planId: null,
+  });
+  assert.deepEqual(parseShareRoute('/', new URLSearchParams('?book=JHN&ch=3&v=16'), slugMap), {
+    bookId: 'JHN',
+    chapter: 3,
+    verseStart: 16,
+    verseEnd: 16,
+    planId: null,
+  });
+  assert.equal(parseShareRoute('/', new URLSearchParams('?plan=ruth-musical'), slugMap).planId, 'ruth-musical');
+
+  const injected = injectHtmlMeta(
+    '<html><head><title>Old</title><meta property="og:title" content="x" /></head></html>',
+    {
+      title: '约翰福音 3:16 <script>"bad"</script>',
+      description: 'desc',
+      ogTitle: '约翰福音 3:16 "quote"',
+      ogDescription: '上帝爱世人',
+      ogUrl: 'https://joyful-reader.cloud.run/JHN/3?v=16',
+      ogImage: 'https://joyful-reader.cloud.run/og-card.png',
+      canonicalUrl: 'https://joyful-reader.cloud.run/JHN/3',
+    },
+  );
+  assert.ok(!injected.includes('<script>'), 'HTML title must escape script tags');
+  assert.ok(injected.includes('&quot;quote&quot;'), 'OG attribute must escape quotes');
+  assert.ok(injected.includes('rel="canonical" href="https://joyful-reader.cloud.run/JHN/3"'));
+
+  // Client routing + i18n
+  const parsed = parseAppUrl('/john/3/16', '?play=1&lang=en');
+  assert.equal(parsed.bookId, 'JHN');
+  assert.equal(parsed.chapter, 3);
+  assert.equal(parsed.verse, 16);
+  assert.equal(parsed.playRequested, true);
+  assert.equal(parsed.langParam, 'en');
+  assert.equal(buildChapterPath({ bookId: 'RUT', chapter: 1, verse: 16, verseEnd: 17 }), '/RUT/1?v=16&ve=17');
+
+  assert.equal(detectInitialZhScript('zh-TW'), 'cmncbt');
+  assert.equal(detectInitialZhScript('zh-HK'), 'cmncbt');
+  assert.equal(detectInitialZhScript('en-US'), 'cmncbs');
+  assert.equal(resolveUiLocale({ uiLang: 'auto', layout: 'en-only', zhScript: 'cmncbs' }), 'en');
+  assert.equal(resolveUiLocale({ uiLang: 'auto', layout: 'parallel', zhScript: 'cmncbt' }), 'zh-Hant');
+  assert.equal(getUiCopy('en').brandName, 'Joyful Reader');
+  assert.equal(getUiCopy('zh-Hant').brandName, '悅讀聖經');
+
+  // JSON Backup & Merge-Restore
+  const backupStr = exportBackupJson({
+    studyEntries: {
+      'JHN:3:16': {
+        key: 'JHN:3:16',
+        bookId: 'JHN',
+        bookNameZh: '约翰福音',
+        bookNameEn: 'John',
+        chapter: 3,
+        verseStart: 16,
+        verseLabel: '16',
+        zhText: '上帝爱世人',
+        bsbText: 'For God so loved the world',
+        highlight: 'gold',
+        bookmarked: true,
+        note: '恩典核心',
+        updatedAt: '2027-01-01T12:00:00.000Z',
+      },
+    },
+    planProgress: { 'ruth-musical': ['ruth-1', 'ruth-2'] },
+  });
+  const merged = parseAndMergeBackupJson(backupStr, {}, { 'ruth-musical': ['ruth-1', 'ruth-3'] });
+  assert.equal(merged.mergedNoteCount, 1);
+  assert.equal(merged.studyEntries['JHN:3:16'].note, '恩典核心');
+  assert.deepEqual(merged.planProgress['ruth-musical'].sort(), ['ruth-1', 'ruth-2', 'ruth-3']);
+  assert.throws(() => parseAndMergeBackupJson('not json', {}, {}));
+});
+

@@ -1,0 +1,26 @@
+# 悦读圣经 · Joyful Reader
+# Allow brand/homepage discovery while protecting dynamic APIs, audio streams, and search endpoints.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /*?q=
+Disallow: /*&q=
+
+# Block high-volume AI training crawlers from scraping Scripture/audio endpoints
+User-agent: GPTBot
+Disallow: /api/
+
+User-agent: ClaudeBot
+Disallow: /api/
+
+User-agent: anthropic-ai
+Disallow: /api/
+
+User-agent: CCBot
+Disallow: /api/
+
+User-agent: Bytespider
+Disallow: /api/
+
+User-agent: Amazonbot
+Disallow: /api/

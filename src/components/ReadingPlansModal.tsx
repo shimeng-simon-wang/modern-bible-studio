@@ -1,5 +1,6 @@
-import { useId, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { useModalDialog } from '../hooks/useModalDialog';
+import type { UiCopy } from '../lib/i18n';
 import { dayLabel } from '../lib/labels';
 import {
   READING_PLANS,
@@ -9,7 +10,9 @@ import {
 
 interface ReadingPlansModalProps {
   open: boolean;
+  initialPlanId?: string | null;
   progress: PlanProgressMap;
+  uiCopy: UiCopy;
   onToggleDay: (planId: string, dayId: string) => void;
   onOpenChapter: (bookId: string, chapter: number, autoPlayStudio?: boolean) => void;
   onClose: () => void;
@@ -17,18 +20,68 @@ interface ReadingPlansModalProps {
 
 export function ReadingPlansModal({
   open,
+  initialPlanId,
   progress,
+  uiCopy,
   onToggleDay,
   onOpenChapter,
   onClose,
 }: ReadingPlansModalProps) {
   const titleId = useId();
   const [activePlanId, setActivePlanId] = useState(READING_PLANS[0].id);
+  const [inviteCopied, setInviteCopied] = useState(false);
+  const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose);
+  useEffect(() => {
+    if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
+      setActivePlanId(initialPlanId);
+    }
+  }, [initialPlanId]);
+
+  useEffect(
+    () => () => {
+      if (copiedTimerRef.current) clearTimeout(copiedTimerRef.current);
+    },
+    [],
+  );
+
+  const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose, {
+    onOpen: () => {
+      setInviteCopied(false);
+      if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
+        setActivePlanId(initialPlanId);
+      }
+    },
+  });
 
   const activePlan = READING_PLANS.find((p) => p.id === activePlanId) || READING_PLANS[0];
   const stats = getPlanStats(activePlan, progress);
+
+  const handleSharePlan = async () => {
+    if (typeof window === 'undefined') return;
+    const planUrl = `${window.location.origin}/?plan=${encodeURIComponent(activePlan.id)}`;
+    const inviteText = `邀请一起参加《${activePlan.titleZh}》（${activePlan.titleEn}）\n${activePlan.descriptionZh}\n📖 ${uiCopy.brandName}：${planUrl}`;
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({
+          title: `${activePlan.titleZh} · ${uiCopy.brandName}`,
+          text: inviteText,
+          url: planUrl,
+        });
+        return;
+      } catch {
+        // fall through to clipboard if cancelled/unsupported
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(inviteText);
+      setInviteCopied(true);
+      if (copiedTimerRef.current) clearTimeout(copiedTimerRef.current);
+      copiedTimerRef.current = setTimeout(() => setInviteCopied(false), 2400);
+    } catch {
+      // ignore
+    }
+  };
 
   return (
     <dialog
@@ -83,17 +136,27 @@ export function ReadingPlansModal({
               <p className="plan-detail-desc">{activePlan.descriptionZh}</p>
               <p className="plan-detail-desc-en">{activePlan.descriptionEn}</p>
             </div>
-            <button
-              type="button"
-              className="nav-pill active-pill"
-              onClick={() => {
-                onOpenChapter(stats.nextDay.bookId, stats.nextDay.chapter, Boolean(stats.nextDay.hasStudioAudio));
-                dialogRef.current?.close();
-              }}
-              data-testid="plan-continue-btn"
-            >
-              {stats.completed === 0 ? '开始第 1 天 →' : stats.completed < stats.total ? `继续第 ${stats.nextDay.dayNumber} 天 →` : '重温第 1 天 →'}
-            </button>
+            <div className="plan-head-actions">
+              <button
+                type="button"
+                className="nav-pill"
+                onClick={handleSharePlan}
+                data-testid="plan-share-btn"
+              >
+                {inviteCopied ? uiCopy.inviteCopied : uiCopy.inviteGroupBtn}
+              </button>
+              <button
+                type="button"
+                className="nav-pill active-pill"
+                onClick={() => {
+                  onOpenChapter(stats.nextDay.bookId, stats.nextDay.chapter, Boolean(stats.nextDay.hasStudioAudio));
+                  dialogRef.current?.close();
+                }}
+                data-testid="plan-continue-btn"
+              >
+                {stats.completed === 0 ? '开始第 1 天 →' : stats.completed < stats.total ? `继续第 ${stats.nextDay.dayNumber} 天 →` : '重温第 1 天 →'}
+              </button>
+            </div>
           </div>
 
           <div

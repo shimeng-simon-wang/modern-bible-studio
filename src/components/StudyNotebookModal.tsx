@@ -1,16 +1,27 @@
-import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type ChangeEvent } from 'react';
 import { useModalDialog } from '../hooks/useModalDialog';
+import type { UiCopy } from '../lib/i18n';
+import type { PlanProgressMap } from '../lib/readingPlans';
 import {
   HIGHLIGHT_SWATCHES,
+  exportBackupJson,
   exportStudyNotebookMarkdown,
+  parseAndMergeBackupJson,
   type VerseStudyEntry,
 } from '../lib/studyStorage';
 
 interface StudyNotebookModalProps {
   open: boolean;
   entries: Record<string, VerseStudyEntry>;
+  planProgress: PlanProgressMap;
+  isStandalone: boolean;
+  uiCopy: UiCopy;
   onJump: (bookId: string, chapter: number, verseStart: number) => void;
   onDelete: (key: string) => void;
+  onRestoreBackup: (restored: {
+    studyEntries: Record<string, VerseStudyEntry>;
+    planProgress: PlanProgressMap;
+  }) => void;
   onClose: () => void;
 }
 
@@ -19,15 +30,21 @@ type NotebookFilter = 'all' | 'bookmarks' | 'highlights' | 'notes';
 export function StudyNotebookModal({
   open,
   entries,
+  planProgress,
+  isStandalone,
+  uiCopy,
   onJump,
   onDelete,
+  onRestoreBackup,
   onClose,
 }: StudyNotebookModalProps) {
   const titleId = useId();
   const filterInputId = useId();
+  const fileInputRef = useRef<HTMLInputElement>(null);
   const [filter, setFilter] = useState<NotebookFilter>('all');
   const [query, setQuery] = useState('');
   const [copied, setCopied] = useState(false);
+  const [restoreStatus, setRestoreStatus] = useState<{ kind: 'ok' | 'err'; msg: string } | null>(null);
   const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(
     () => () => {
@@ -39,6 +56,7 @@ export function StudyNotebookModal({
   const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose, {
     onOpen: () => {
       setCopied(false);
+      setRestoreStatus(null);
     },
   });
 
@@ -82,10 +100,43 @@ export function StudyNotebookModal({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `modern-bible-studio-notes-${new Date().toISOString().slice(0, 10)}.md`;
+    a.download = `joyful-reader-notes-${new Date().toISOString().slice(0, 10)}.md`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
+
+  const handleDownloadBackupJson = () => {
+    const raw = exportBackupJson({ studyEntries: entries, planProgress });
+    const blob = new Blob([raw], { type: 'application/json;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `joyful-reader-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
+  const handleImportBackupFile = async (e: ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const merged = parseAndMergeBackupJson(text, entries, planProgress);
+      onRestoreBackup({
+        studyEntries: merged.studyEntries,
+        planProgress: merged.planProgress,
+      });
+      setRestoreStatus({
+        kind: 'ok',
+        msg: uiCopy.backupRestored(merged.mergedNoteCount, merged.mergedPlanDays),
+      });
+    } catch {
+      setRestoreStatus({ kind: 'err', msg: uiCopy.backupInvalid });
+    }
+  };
+
+  const hasPlanProgress = Object.values(planProgress).some((d) => Array.isArray(d) && d.length > 0);
 
   return (
     <dialog
@@ -97,7 +148,7 @@ export function StudyNotebookModal({
         <div>
           <h2 id={titleId}>灵修笔记本 · Study Notebook ({allList.length})</h2>
           <div style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginTop: '0.15rem' }}>
-            高亮、收藏与个人默想笔记仅保存在您的设备本地，支持一键导出 Markdown
+            高亮、收藏与个人默想笔记仅保存在您的设备本地，支持 Markdown 导出与 JSON 完整备份恢复
           </div>
         </div>
         <form method="dialog">
@@ -108,6 +159,22 @@ export function StudyNotebookModal({
       </div>
 
       <div className="modal-body">
+        {allList.length >= 3 && !isStandalone && (
+          <div className="notebook-safety-tip" role="note" data-testid="notebook-safety-tip">
+            <span>💡 {uiCopy.storageSafetyTip}</span>
+          </div>
+        )}
+
+        {restoreStatus && (
+          <div
+            role={restoreStatus.kind === 'err' ? 'alert' : 'status'}
+            className={`notebook-restore-status is-${restoreStatus.kind}`}
+            data-testid="notebook-restore-status"
+          >
+            {restoreStatus.msg}
+          </div>
+        )}
+
         <div className="notebook-toolbar">
           <div className="segmented" role="group" aria-label="Filter saved entries">
             <button
@@ -175,6 +242,31 @@ export function StudyNotebookModal({
             >
               ⬇ 导出笔记
             </button>
+            <button
+              type="button"
+              className="nav-pill"
+              onClick={handleDownloadBackupJson}
+              disabled={allList.length === 0 && !hasPlanProgress}
+              data-testid="notebook-backup-json-btn"
+            >
+              {uiCopy.backupJsonBtn}
+            </button>
+            <button
+              type="button"
+              className="nav-pill"
+              onClick={() => fileInputRef.current?.click()}
+              data-testid="notebook-restore-json-btn"
+            >
+              {uiCopy.restoreJsonBtn}
+            </button>
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept="application/json,.json"
+              className="sr-only"
+              onChange={handleImportBackupFile}
+              data-testid="notebook-restore-file-input"
+            />
           </div>
         </div>
 
@@ -184,7 +276,7 @@ export function StudyNotebookModal({
               <>
                 <p style={{ margin: 0, fontWeight: 600 }}>尚无保存的经文高亮或笔记</p>
                 <p style={{ margin: '0.35rem 0 0', fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>
-                  在研经模式点击任意经节，选择 <strong>☆ 收藏</strong> 或 <strong>✎ 高亮与笔记</strong>，即可记录灵修感悟并随时导出。
+                  点击任意经节，选择 <strong>☆ 收藏</strong> 或 <strong>✎ 笔记</strong>，即可记录灵修感悟并随时导出或备份。
                 </p>
               </>
             ) : (
