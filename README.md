@@ -33,18 +33,54 @@ GEMINI_API_KEY="your-key" npm start
 
 Open `http://localhost:8080`.
 
-### Content Generation & Audio Pre-Warm Scripts
+### Content Generation, Audio Pre-Warm & Gemini API Cost Controls
+
+All bulk Gemini API scripts share [`scripts/cost-guard.mjs`](scripts/cost-guard.mjs) and enforce cost-safe defaults, live token (`input`, `output`, `thinking`) + cumulative USD spend logging, `--dry-run`, `--sample <N>` calibration projections, and hard `--max-usd` budget caps (default `$5.00`).
+
+#### Cost Model Reference (Effective Jan 1, 2027)
+
+| Workload | Recommended Model | Default Thinking / Tier | Standard Rate (per 1M tok) | Flex / Batch (50% off) | Typical Cost |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Bulk JSON insights / summaries | `gemini-3.5-flash-lite` | `minimal` · `flex` | $0.30 in / $2.50 out\* | $0.15 in / $1.25 out\* | ~$2.80 full 66 books (Flex/Batch) |
+| High-craft small-set text | `gemini-helium` | **explicit `low`** · `flex` | $1.50 in / $7.50 out\* | $0.75 in / $3.75 out\* | Avoid default `high` (thinking bills at full output rate) |
+| Semantic embeddings | `gemini-embedding-2` | `standard` | $0.20 in | $0.10 in (Batch) | ~$0.05–$0.10 full 1,189 chapters |
+| Short audio briefings TTS | `gemini-3.8-flash-lite-tts` | `flex` or `--batch` | $1.00 text / $12.00 audio (~$1.08/hr) | $0.50 text / $6.00 audio (~$0.54/hr) | ~$0.20–$0.60 for pilot briefings |
+| Expressive studio TTS | `gemini-3.8-flash-tts` | `flex` or `--batch` | $1.00 text / $18.00 audio (~$1.62/hr) | $0.50 text / $9.00 audio (~$0.81/hr) | Reserve for small hero clips |
+
+*\*Thinking tokens (`total_thought_tokens`) are billed at the full output token rate alongside `total_output_tokens`. `gemini-helium` / `gemini-4-*` default to `thinking_level: "high"` unless explicitly constrained — `scripts/generate-insights.mjs` always passes an explicit `generation_config.thinking_level` (`minimal` on Flash-Lite, `low` on Gemini 4).*
+
+#### Safe 3-Step Bulk Workflow (`--dry-run` → `--sample` → `--max-usd`)
 
 ```bash
-# Generate or resume curated bilingual insights for all 66 books (per-book data/insights/*.json)
-GEMINI_API_KEY="..." npm run insights:all
+# 1. Dry-run to inspect pending count and projected USD (zero API calls)
+node --no-warnings scripts/generate-insights.mjs --books=GEN,EXO --dry-run
 
-# Refresh 256-dim bilingual semantic chapter embeddings across all 1,189 chapters
-GEMINI_API_KEY="..." node --no-warnings scripts/generate-embeddings.mjs --refresh-all
+# 2. Calibrate on 3–5 real items to inspect input/output/thinking tokens & projected full-run USD
+GEMINI_API_KEY="..." node --no-warnings scripts/generate-insights.mjs --books=GEN,EXO --sample 5
+
+# 3. Run approved batch with cost-safe defaults (gemini-3.5-flash-lite, minimal thinking, Flex 50% off) and hard cap
+GEMINI_API_KEY="..." npm run insights:all -- --tier=flex --max-usd 5.00
+
+# Refresh 256-dim bilingual semantic chapter embeddings (supports --dry-run, --sample, --max-usd)
+GEMINI_API_KEY="..." node --no-warnings scripts/generate-embeddings.mjs --refresh-all --dry-run
+GEMINI_API_KEY="..." node --no-warnings scripts/generate-embeddings.mjs --refresh-all --max-usd 1.00
 npm run db:build
+```
 
-# Pre-warm 64 kbps MP3 audio cache (supports --books, --chapters, --mode, --tier=flex, --batch)
-GEMINI_API_KEY="..." npm run audio:prewarm -- --books=RUT,ROM,JHN --chapters=PSA:1,PSA:23 --mode=zh,briefing --tier=flex
+#### Post-Jan 1, 2027 TTS Audio Policy
+
+- **Do NOT bulk pre-warm full-Bible Scripture TTS** (~80 hrs/language = $85–$140 Standard). Rely on:
+  1. Reused pre-produced Studio Musical Audio-Drama masters (Ruth 1–4 & Luke 1–9, `cmncbs` + `BSB`),
+  2. Free public-domain **BSB human audio** for English, and
+  3. On-demand lazy local + GCS write-through caching (`AUDIO_CACHE_GCS_BUCKET`) for full chapters as readers actually listen.
+- **Briefing pre-warming** defaults to `--mode=briefing-only` (short 20–35s intro + takeaway bookends only), `gemini-3.8-flash-lite-tts`, `--tier=flex` (50% off), pilot scope, and `--max-usd 5.00`:
+
+```bash
+# Inspect plan & post-Jan 1, 2027 cost estimate first
+node --no-warnings scripts/prewarm-audio.mjs --books=RUT,ROM,JHN --mode=briefing-only --dry-run
+
+# Calibrate on 5 chunks before running full pilot briefings (Flex or --batch for 50% off)
+GEMINI_API_KEY="..." npm run audio:prewarm -- --books=RUT,ROM,JHN --mode=briefing-only --tier=flex --sample 5 --max-usd 2.00
 ```
 
 Optional Cloud Run / GCS persistent audio caching: set `AUDIO_CACHE_GCS_BUCKET="your-bucket"` (and optional `AUDIO_CACHE_GCS_PREFIX="audio-cache/"`).

@@ -4,20 +4,34 @@
  * and Modern Clarity Notes (CUV 1919 vs cmncbs 2022 + BSB) for any subset or ALL 66 books
  * (1,189 chapters) into per-book Git-friendly JSON files under data/insights/<BOOK_ID>.json.
  *
- * Uses `gemini-helium` with strict JSON Schema output grounded strictly in verbatim
- * cmncbs + BSB + CUV verses + Tyndale Open Study Notes from data/bible.db.
- * 100% resumable and idempotent: migrates and preserves existing pilot books without regenerating.
+ * Cost-Safe Defaults (Permanent Cost-Control Policy):
+ *  - Default model: `gemini-3.5-flash-lite` (thinking_level="minimal", $0.30/$2.50 Std, 50% off Flex)
+ *  - Default tier: `flex` (50% discount for offline bulk generation)
+ *  - Gemini 4 / `gemini-helium` automatically enforces `thinking_level: "low"` unless explicitly overridden
+ *  - Built-in `--dry-run`, `--sample <N>` calibration report, live token (in/out/thinking) + USD logging,
+ *    and hard `--max-usd` budget cap (default $5.00).
  *
- * Usage:
- *   node --no-warnings scripts/generate-insights.mjs --all
- *   node --no-warnings scripts/generate-insights.mjs --books=GEN,EXO,MAT
- *   node --no-warnings scripts/generate-insights.mjs --all --concurrency=24
+ * Safe Workflow:
+ *   node --no-warnings scripts/generate-insights.mjs --books=GEN,EXO --dry-run
+ *   node --no-warnings scripts/generate-insights.mjs --books=GEN,EXO --sample 5
+ *   node --no-warnings scripts/generate-insights.mjs --all --tier=flex --max-usd 5.00
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 import { GoogleGenAI } from '@google/genai';
+import {
+  CostTracker,
+  DEFAULT_BULK_TEXT_MODEL,
+  DEFAULT_MAX_USD,
+  computeUsdCost,
+  extractUsageTokens,
+  parsePositiveFloatFlag,
+  parsePositiveIntFlag,
+  readFlagValue,
+  resolveSafeThinkingLevel,
+} from './cost-guard.mjs';
 import {
   INSIGHTS_DIR,
   loadBookInsights,
@@ -123,46 +137,111 @@ export const CHAPTER_INSIGHT_SCHEMA = {
   ],
 };
 
-function parseArgs(argv, defaultAll = true) {
+export function parseInsightsArgs(argv = process.argv.slice(2), defaultAll = true) {
   const allFlag = argv.includes('--all');
-  const onlyArg = argv.find((a) => a.startsWith('--books='));
-  const concArg = argv.find((a) => a.startsWith('--concurrency='));
-  const modelArg = argv.find((a) => a.startsWith('--model='));
+  const onlyArg = readFlagValue(argv, '--books');
+  const model = readFlagValue(argv, '--model') || process.env.GEMINI_TEXT_MODEL || DEFAULT_BULK_TEXT_MODEL;
+  const requestedThinking = readFlagValue(argv, '--thinking-level') || process.env.GEMINI_THINKING_LEVEL || null;
+  const { level: thinkingLevel, warning: thinkingWarning } = resolveSafeThinkingLevel(model, requestedThinking);
+  const rawTier = (readFlagValue(argv, '--tier') || 'flex').toLowerCase();
+  const tier = rawTier === 'standard' ? 'standard' : 'flex';
+  const concurrency = parsePositiveIntFlag(
+    argv,
+    '--concurrency',
+    Number(process.env.INSIGHTS_CONCURRENCY || 16),
+  );
+  const sample = parsePositiveIntFlag(argv, '--sample', null);
+  const maxUsd = parsePositiveFloatFlag(argv, '--max-usd', DEFAULT_MAX_USD);
   const dryRun = argv.includes('--dry-run');
 
   return {
     all: allFlag || (!onlyArg && defaultAll),
     books: onlyArg
       ? onlyArg
-          .slice('--books='.length)
           .split(',')
           .map((s) => s.trim().toUpperCase())
           .filter(Boolean)
       : null,
-    concurrency: Number(concArg?.slice('--concurrency='.length) || process.env.INSIGHTS_CONCURRENCY || 20),
-    model: modelArg?.slice('--model='.length) || process.env.GEMINI_TEXT_MODEL || 'gemini-helium',
+    concurrency,
+    model,
+    thinkingLevel,
+    thinkingWarning,
+    tier,
+    sample,
+    maxUsd,
     dryRun,
   };
 }
 
-async function callJsonWithRetry(ai, model, prompt, schema, label, retries = 5) {
+/**
+ * Builds an Interactions API request with explicit generation_config.thinking_level
+ * so Gemini 4 / Helium models can never silently default to thinking_level="high".
+ */
+export function buildInsightInteractionRequest({
+  model,
+  thinkingLevel,
+  tier = 'flex',
+  prompt,
+  schema,
+}) {
+  const { level } = resolveSafeThinkingLevel(model, thinkingLevel);
+  const req = {
+    model,
+    input: prompt,
+    store: false,
+    generation_config: {
+      thinking_level: level,
+    },
+    response_format: {
+      type: 'text',
+      mime_type: 'application/json',
+      schema,
+    },
+  };
+  if (tier === 'flex') {
+    req.service_tier = 'flex';
+  }
+  return req;
+}
+
+function estimatePreflightUsd({ missingIntros, missingChapters, model, tier, thinkingLevel }) {
+  // Empirical averages per book intro / chapter prompt+JSON response
+  const thinkingMult =
+    thinkingLevel === 'minimal'
+      ? 0.05
+      : thinkingLevel === 'low'
+        ? 0.45
+        : thinkingLevel === 'medium'
+          ? 1.2
+          : 2.7;
+  const estInputTokens = missingIntros * 1400 + missingChapters * 3400;
+  const estOutputTokens = missingIntros * 750 + missingChapters * 1150;
+  const estThinkingTokens = Math.round(estOutputTokens * thinkingMult);
+  const estUsd = computeUsdCost({
+    model,
+    tier,
+    inputTokens: estInputTokens,
+    outputTokens: estOutputTokens,
+    thinkingTokens: estThinkingTokens,
+  });
+  return { estInputTokens, estOutputTokens, estThinkingTokens, estUsd };
+}
+
+async function callJsonWithRetry(ai, { model, thinkingLevel, tier, prompt, schema, label, retries = 5 }) {
   let lastErr;
+  const req = buildInsightInteractionRequest({ model, thinkingLevel, tier, prompt, schema });
   for (let attempt = 1; attempt <= retries; attempt++) {
     try {
-      const interaction = await ai.interactions.create({
-        model,
-        input: prompt,
-        store: false,
-        response_format: {
-          type: 'text',
-          mime_type: 'application/json',
-          schema,
-        },
-      });
+      const interaction = await ai.interactions.create(req);
       const text = interaction.output_text;
       if (!text) throw new Error('Empty output_text from model');
       const parsed = JSON.parse(text);
-      return parsed;
+      const usage = extractUsageTokens(interaction, {
+        inputTokens: Math.ceil(prompt.length * 0.6),
+        outputTokens: Math.ceil(text.length * 0.6),
+        thinkingTokens: 0,
+      });
+      return { parsed, usage };
     } catch (err) {
       lastErr = err;
       const backoffMs = Math.min(20000, 1000 * Math.pow(1.8, attempt) + Math.random() * 600);
@@ -173,10 +252,11 @@ async function callJsonWithRetry(ai, model, prompt, schema, label, retries = 5) 
   throw lastErr;
 }
 
-async function runPool(items, concurrency, worker) {
+async function runPool(items, concurrency, shouldStop, worker) {
   let cursor = 0;
   const runners = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
     while (cursor < items.length) {
+      if (shouldStop()) return;
       const idx = cursor++;
       await worker(items[idx], idx);
     }
@@ -185,7 +265,10 @@ async function runPool(items, concurrency, worker) {
 }
 
 export async function runGenerateInsights({ argv = process.argv.slice(2), defaultAll = true } = {}) {
-  const opts = parseArgs(argv, defaultAll);
+  const opts = parseInsightsArgs(argv, defaultAll);
+  if (opts.thinkingWarning) {
+    console.warn(`[cost-guard] ${opts.thinkingWarning}`);
+  }
   if (!opts.dryRun && !process.env.GEMINI_API_KEY) {
     throw new Error('GEMINI_API_KEY is required.');
   }
@@ -221,37 +304,95 @@ export async function runGenerateInsights({ argv = process.argv.slice(2), defaul
     bookStates.set(bookId, existing);
   }
 
-  const bookIntroTasks = targetBookIds
+  const allBookIntroTasks = targetBookIds
     .filter((id) => !bookStates.get(id).intro)
     .map((id) => dbBookMap.get(id));
 
-  const chapterTasks = [];
+  const allChapterTasks = [];
   for (const bookId of targetBookIds) {
     const book = dbBookMap.get(bookId);
     const state = bookStates.get(bookId);
     for (let ch = 1; ch <= book.chapter_count; ch++) {
       if (!state.chapters[String(ch)]) {
-        chapterTasks.push({ book, chapter: ch, key: `${bookId}:${ch}` });
+        allChapterTasks.push({ book, chapter: ch, key: `${bookId}:${ch}` });
       }
     }
   }
 
+  const totalPendingAll = allBookIntroTasks.length + allChapterTasks.length;
+
+  // Apply --sample <N> calibration limit across pending intros + chapters
+  let bookIntroTasks = allBookIntroTasks;
+  let chapterTasks = allChapterTasks;
+  if (opts.sample != null) {
+    bookIntroTasks = allBookIntroTasks.slice(0, opts.sample);
+    const remainingForChapters = Math.max(0, opts.sample - bookIntroTasks.length);
+    chapterTasks = allChapterTasks.slice(0, remainingForChapters);
+  }
+
+  const fullEst = estimatePreflightUsd({
+    missingIntros: allBookIntroTasks.length,
+    missingChapters: allChapterTasks.length,
+    model: opts.model,
+    tier: opts.tier,
+    thinkingLevel: opts.thinkingLevel,
+  });
+  const runEst = estimatePreflightUsd({
+    missingIntros: bookIntroTasks.length,
+    missingChapters: chapterTasks.length,
+    model: opts.model,
+    tier: opts.tier,
+    thinkingLevel: opts.thinkingLevel,
+  });
+
   console.log(
-    `[plan] Target books: ${targetBookIds.length} | Missing book intros: ${bookIntroTasks.length} | Missing chapters: ${chapterTasks.length} | concurrency=${opts.concurrency} | model=${opts.model}`,
+    `[plan] Target books: ${targetBookIds.length} | Missing intros: ${allBookIntroTasks.length} | Missing chapters: ${allChapterTasks.length}` +
+      (opts.sample != null ? ` | SAMPLE MODE: running ${bookIntroTasks.length + chapterTasks.length} items` : ''),
+  );
+  console.log(
+    `[plan] model=${opts.model} | thinking_level=${opts.thinkingLevel} | tier=${opts.tier} | concurrency=${opts.concurrency} | max-usd=$${opts.maxUsd.toFixed(2)}`,
+  );
+  console.log(
+    `[estimate] This run: ~$${runEst.estUsd.toFixed(4)} USD (full pending ${totalPendingAll} calls: ~$${fullEst.estUsd.toFixed(2)} USD)`,
   );
 
-  if (opts.dryRun) {
+  if (opts.dryRun || bookIntroTasks.length + chapterTasks.length === 0) {
     db.close();
-    return { targetBooks: targetBookIds.length, missingIntros: bookIntroTasks.length, missingChapters: chapterTasks.length };
+    return {
+      targetBooks: targetBookIds.length,
+      missingIntros: allBookIntroTasks.length,
+      missingChapters: allChapterTasks.length,
+      estUsd: runEst.estUsd,
+      fullEstUsd: fullEst.estUsd,
+    };
   }
+
+  if (runEst.estUsd > opts.maxUsd) {
+    db.close();
+    throw new Error(
+      `[cost-guard] Projected run cost (~$${runEst.estUsd.toFixed(2)}) exceeds --max-usd=$${opts.maxUsd.toFixed(2)}. ` +
+        `Run a 3-5 item calibration first (--sample 5) or raise --max-usd explicitly after review.`,
+    );
+  }
+
+  const tracker = new CostTracker({
+    model: opts.model,
+    tier: opts.tier,
+    maxUsd: opts.maxUsd,
+    thinkingLevel: opts.thinkingLevel,
+  });
 
   const ai = new GoogleGenAI({});
 
   // 1. Generate missing Book Introductions concurrently
   let doneBooks = 0;
-  await runPool(bookIntroTasks, opts.concurrency, async (book) => {
-    const tyndaleSnippet = (book.tyndale_intro || '').slice(0, 3500);
-    const prompt = `You are a thoughtful, orthodox, denomination-neutral bilingual biblical scholar writing for Modern Bible Studio (which pairs Biblica Open Chinese Contemporary Bible cmncbs with the Berean Standard Bible BSB, alongside CUV 1919 as a respected cross-reference).
+  await runPool(
+    bookIntroTasks,
+    opts.concurrency,
+    () => tracker.isOverBudget(),
+    async (book) => {
+      const tyndaleSnippet = (book.tyndale_intro || '').slice(0, 3500);
+      const prompt = `You are a thoughtful, orthodox, denomination-neutral bilingual biblical scholar writing for Modern Bible Studio (which pairs Biblica Open Chinese Contemporary Bible cmncbs with the Berean Standard Bible BSB, alongside CUV 1919 as a respected cross-reference).
 
 Write a crisp, warm, scholarly bilingual Book Introduction for:
 - Book: ${book.name_en} (${book.name_zh_hans} / ${book.name_zh_hant}), ${book.chapter_count} chapters, Genre: ${book.genre_en} (${book.genre_zh}).
@@ -264,14 +405,26 @@ Requirements:
 - Be respectful of CUV (1919) while honestly explaining how cmncbs + BSB clarify structure, poetry, or rhetoric in this book.
 - Provide 3-6 concise outline sections and 3-5 core themes.`;
 
-    const intro = await callJsonWithRetry(ai, opts.model, prompt, BOOK_INTRO_SCHEMA, `book:${book.id}`);
-    const state = bookStates.get(book.id);
-    state.intro = intro;
-    state.model = opts.model;
-    saveBookInsights(book.id, state);
-    doneBooks++;
-    console.log(`[book ${doneBooks}/${bookIntroTasks.length}] Saved intro for ${book.id} (${book.name_zh_hans} / ${book.name_en})`);
-  });
+      const { parsed: intro, usage } = await callJsonWithRetry(ai, {
+        model: opts.model,
+        thinkingLevel: opts.thinkingLevel,
+        tier: opts.tier,
+        prompt,
+        schema: BOOK_INTRO_SCHEMA,
+        label: `book:${book.id}`,
+      });
+      tracker.record(usage);
+
+      const state = bookStates.get(book.id);
+      state.intro = intro;
+      state.model = opts.model;
+      saveBookInsights(book.id, state);
+      doneBooks++;
+      console.log(
+        `[book ${doneBooks}/${bookIntroTasks.length}] Saved intro for ${book.id} (${book.name_zh_hans}) | ${tracker.formatLiveStats()}`,
+      );
+    },
+  );
 
   // 2. Generate missing Chapter Insights concurrently, saving per-book incrementally
   const getVerses = db.prepare(
@@ -285,25 +438,29 @@ Requirements:
   let completed = 0;
   const startedAt = Date.now();
 
-  await runPool(chapterTasks, opts.concurrency, async ({ book, chapter, key }) => {
-    const rows = getVerses.all(book.id, chapter);
-    const byTr = { cmncbs: [], bsb: [], cuv: [] };
-    for (const r of rows) {
-      if (byTr[r.translation]) {
-        byTr[r.translation].push(`[${r.verse_label}] ${r.text}`);
+  await runPool(
+    chapterTasks,
+    opts.concurrency,
+    () => tracker.isOverBudget(),
+    async ({ book, chapter, key }) => {
+      const rows = getVerses.all(book.id, chapter);
+      const byTr = { cmncbs: [], bsb: [], cuv: [] };
+      for (const r of rows) {
+        if (byTr[r.translation]) {
+          byTr[r.translation].push(`[${r.verse_label}] ${r.text}`);
+        }
       }
-    }
-    const tyndaleNotes = getTyndale
-      .all(book.id, chapter)
-      .map((n) => `v.${n.verse}: ${n.note}`)
-      .join('\n')
-      .slice(0, 1800);
+      const tyndaleNotes = getTyndale
+        .all(book.id, chapter)
+        .map((n) => `v.${n.verse}: ${n.note}`)
+        .join('\n')
+        .slice(0, 1800);
 
-    const cmncbsText = byTr.cmncbs.join('\n').slice(0, 6500);
-    const bsbText = byTr.bsb.join('\n').slice(0, 6500);
-    const cuvText = byTr.cuv.join('\n').slice(0, 6500);
+      const cmncbsText = byTr.cmncbs.join('\n').slice(0, 6500);
+      const bsbText = byTr.bsb.join('\n').slice(0, 6500);
+      const cuvText = byTr.cuv.join('\n').slice(0, 6500);
 
-    const prompt = `You are a bilingual biblical scholar writing concise, trustworthy study briefs for Modern Bible Studio (${book.name_en} / ${book.name_zh_hans} Chapter ${chapter}).
+      const prompt = `You are a bilingual biblical scholar writing concise, trustworthy study briefs for Modern Bible Studio (${book.name_en} / ${book.name_zh_hans} Chapter ${chapter}).
 
 Exact chapter texts:
 --- cmncbs (Modern Chinese 2022) ---
@@ -323,36 +480,46 @@ Requirements:
 2. Write warm, clear, concise bilingual summaries and 20-second spoken audio briefing scripts (natural for TTS, no bullet symbols or markdown).
 3. In clarity_notes, pick 1 to 2 standout verses in THIS chapter where 1919 CUV uses archaic grammar, outdated vocabulary, or opaque idioms that cmncbs + BSB make dramatically clearer. Quote EXACT phrases verbatim from the CUV, cmncbs, and BSB lines above, include the underlying Hebrew/Greek term or concept, and explain respectfully why the modern wording illuminates the original intent.`;
 
-    const result = await callJsonWithRetry(ai, opts.model, prompt, CHAPTER_INSIGHT_SCHEMA, key);
-    if (!Array.isArray(result.clarity_notes)) {
-      result.clarity_notes = [];
-    }
+      const { parsed: result, usage } = await callJsonWithRetry(ai, {
+        model: opts.model,
+        thinkingLevel: opts.thinkingLevel,
+        tier: opts.tier,
+        prompt,
+        schema: CHAPTER_INSIGHT_SCHEMA,
+        label: key,
+      });
+      tracker.record(usage);
 
-    const state = bookStates.get(book.id);
-    state.chapters[String(chapter)] = result;
-    state.model = opts.model;
+      if (!Array.isArray(result.clarity_notes)) {
+        result.clarity_notes = [];
+      }
 
-    completed++;
-    const dirty = (bookDirty.get(book.id) || 0) + 1;
-    const isBookComplete = Object.keys(state.chapters).length >= book.chapter_count;
-    if (dirty >= 4 || isBookComplete) {
-      bookDirty.set(book.id, 0);
-      saveBookInsights(book.id, state);
-    } else {
-      bookDirty.set(book.id, dirty);
-    }
+      const state = bookStates.get(book.id);
+      state.chapters[String(chapter)] = result;
+      state.model = opts.model;
 
-    if (completed % 20 === 0 || completed === chapterTasks.length) {
-      const elapsedSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
-      const rate = (completed / elapsedSec).toFixed(1);
-      const etaSec = Math.round((chapterTasks.length - completed) / Math.max(0.1, completed / elapsedSec));
-      console.log(
-        `[progress] ${completed}/${chapterTasks.length} chapters (${rate}/s, ETA ~${etaSec}s) — latest: ${key} (${result.title_zh})`,
-      );
-    }
-  });
+      completed++;
+      const dirty = (bookDirty.get(book.id) || 0) + 1;
+      const isBookComplete = Object.keys(state.chapters).length >= book.chapter_count;
+      if (dirty >= 4 || isBookComplete || opts.sample != null) {
+        bookDirty.set(book.id, 0);
+        saveBookInsights(book.id, state);
+      } else {
+        bookDirty.set(book.id, dirty);
+      }
 
-  // Final flush for any remaining dirty books
+      if (completed % 10 === 0 || completed === chapterTasks.length || opts.sample != null) {
+        const elapsedSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
+        const rate = (completed / elapsedSec).toFixed(1);
+        const etaSec = Math.round((chapterTasks.length - completed) / Math.max(0.1, completed / elapsedSec));
+        console.log(
+          `[progress] ${completed}/${chapterTasks.length} chapters (${rate}/s, ETA ~${etaSec}s) — ${key} (${result.title_zh}) | ${tracker.formatLiveStats()}`,
+        );
+      }
+    },
+  );
+
+  // Final flush for any remaining dirty books (ensuring zero progress lost on budget cap stop)
   for (const [bookId, dirty] of bookDirty.entries()) {
     if (dirty > 0) {
       saveBookInsights(bookId, bookStates.get(bookId));
@@ -360,6 +527,16 @@ Requirements:
   }
 
   db.close();
+
+  if (tracker.isOverBudget()) {
+    console.warn(
+      `[cost-guard] HARD STOP: cumulative spend ($${tracker.totalUsd.toFixed(4)}) reached --max-usd=$${opts.maxUsd.toFixed(2)}. All completed work was flushed cleanly to data/insights/.`,
+    );
+  }
+
+  if (opts.sample != null) {
+    console.log('\n' + tracker.formatCalibrationReport(totalPendingAll));
+  }
 
   const totalFiles = fs.existsSync(INSIGHTS_DIR)
     ? fs.readdirSync(INSIGHTS_DIR).filter((f) => f.endsWith('.json')).length
@@ -373,7 +550,7 @@ Requirements:
     for (const c of chs) totalClarityNotes += (c.clarity_notes || []).length;
   }
   console.log(
-    `Done! ${totalFiles} book files in data/insights/ (${totalChaptersSaved} chapters, ${totalClarityNotes} clarity notes across targeted books).`,
+    `Done! ${totalFiles} book files in data/insights/ (${totalChaptersSaved} chapters, ${totalClarityNotes} clarity notes across targeted books) | ${tracker.formatLiveStats()}`,
   );
 }
 
@@ -383,3 +560,4 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     process.exit(1);
   });
 }
+

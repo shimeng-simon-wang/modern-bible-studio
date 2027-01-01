@@ -25,6 +25,7 @@ node --check \
   scripts/usfm-parser.mjs \
   scripts/cjk-tokenizer.mjs \
   scripts/insights-loader.mjs \
+  scripts/cost-guard.mjs \
   scripts/ingest.mjs \
   scripts/generate-insights.mjs \
   scripts/generate-pilot-insights.mjs \

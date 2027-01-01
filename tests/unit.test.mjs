@@ -40,6 +40,18 @@ import {
   parsePrewarmArgs,
 } from '../scripts/prewarm-audio.mjs';
 import {
+  CostTracker,
+  computeUsdCost,
+  estimateTtsCost,
+  extractUsageTokens,
+  resolveSafeThinkingLevel,
+} from '../scripts/cost-guard.mjs';
+import {
+  buildInsightInteractionRequest,
+  parseInsightsArgs,
+} from '../scripts/generate-insights.mjs';
+import { parseEmbeddingArgs } from '../scripts/generate-embeddings.mjs';
+import {
   getChapterStudioAudio,
   getStudioAudioStats,
   loadStudioAudioManifest,
@@ -494,5 +506,138 @@ test('Studio Musical Audio manifest loads 26 Ruth & Luke tracks and findVerseAtT
   assert.equal(findVerseAtTime(sampleTimings, 220.0), 17);
   assert.equal(findVerseAtTime([], 5), null);
 });
+
+test('Gemini cost-control guardrails enforce safe defaults, thinking_level, post-2027 TTS rates, and --max-usd caps', () => {
+  // 1. Safe thinking_level resolution (Flash-Lite -> minimal, Gemini 4/Helium -> low, never silent high)
+  assert.equal(resolveSafeThinkingLevel('gemini-3.5-flash-lite').level, 'minimal');
+  assert.equal(resolveSafeThinkingLevel('gemini-helium').level, 'low');
+  assert.equal(resolveSafeThinkingLevel('gemini-4-hydrogen').level, 'low');
+  const normMin = resolveSafeThinkingLevel('gemini-helium', 'minimal');
+  assert.equal(normMin.level, 'low');
+  assert.ok(normMin.warning?.includes('normalized to "low"'));
+  const highWarn = resolveSafeThinkingLevel('gemini-helium', 'high');
+  assert.equal(highWarn.level, 'high');
+  assert.ok(highWarn.warning?.includes('High-cost warning'));
+  assert.throws(() => resolveSafeThinkingLevel('gemini-helium', 'invalid'));
+
+  // 2. Output + thinking token billing & Flex 50% discount
+  const heliumStd = computeUsdCost({
+    model: 'gemini-helium',
+    tier: 'standard',
+    inputTokens: 1_000_000,
+    outputTokens: 1_000_000,
+    thinkingTokens: 3_000_000,
+  });
+  // $1.50 input + (1M + 3M) * $7.50 = $31.50
+  assert.equal(Number(heliumStd.toFixed(2)), 31.5);
+  const flashLiteFlex = computeUsdCost({
+    model: 'gemini-3.5-flash-lite',
+    tier: 'flex',
+    inputTokens: 1_000_000,
+    outputTokens: 1_000_000,
+    thinkingTokens: 0,
+  });
+  // $0.15 + $1.25 = $1.40
+  assert.equal(Number(flashLiteFlex.toFixed(2)), 1.4);
+
+  // 3. Post-Jan 1, 2027 TTS rates (1 hr = 3600s = 90,000 audio tokens -> $1.08 Std / $0.54 Flex for flash-lite-tts)
+  const ttsHrStd = estimateTtsCost({
+    model: 'gemini-3.8-flash-lite-tts',
+    tier: 'standard',
+    chars: 0,
+    audioSeconds: 3600,
+  });
+  assert.equal(ttsHrStd.estUsd, 1.08);
+  const ttsHrFlex = estimateTtsCost({
+    model: 'gemini-3.8-flash-lite-tts',
+    tier: 'flex',
+    chars: 0,
+    audioSeconds: 3600,
+  });
+  assert.equal(ttsHrFlex.estUsd, 0.54);
+  const ttsFlashStd = estimateTtsCost({
+    model: 'gemini-3.8-flash-tts',
+    tier: 'standard',
+    chars: 0,
+    audioSeconds: 3600,
+  });
+  assert.equal(ttsFlashStd.estUsd, 1.62);
+
+  // 4. Interactions usage extraction + CostTracker hard --max-usd budget stop & calibration projection
+  const u = extractUsageTokens({
+    usage: { total_input_tokens: 2000, total_output_tokens: 1000, total_thought_tokens: 3000 },
+  });
+  assert.deepEqual(u, { inputTokens: 2000, outputTokens: 1000, thinkingTokens: 3000, fromApi: true });
+
+  const tracker = new CostTracker({ model: 'gemini-helium', tier: 'standard', maxUsd: 0.05, thinkingLevel: 'low' });
+  tracker.record(u); // $0.003 + $0.03 = $0.033
+  assert.equal(tracker.isOverBudget(), false);
+  tracker.record(u); // $0.066 >= $0.05 -> HARD STOP
+  assert.equal(tracker.isOverBudget(), true);
+  const report = tracker.formatCalibrationReport(100);
+  assert.ok(report.includes('Projected full run (100 calls)'));
+  assert.ok(report.includes('75% of billed output'));
+
+  // 5. CLI parsers & Interactions request builder across bulk scripts
+  const insDefaults = parseInsightsArgs([]);
+  assert.equal(insDefaults.model, 'gemini-3.5-flash-lite');
+  assert.equal(insDefaults.thinkingLevel, 'minimal');
+  assert.equal(insDefaults.tier, 'flex');
+  assert.equal(insDefaults.maxUsd, 5.0);
+
+  const insCustom = parseInsightsArgs([
+    '--books=GEN,EXO',
+    '--model',
+    'gemini-helium',
+    '--sample',
+    '5',
+    '--max-usd',
+    '2.50',
+    '--dry-run',
+  ]);
+  assert.equal(insCustom.model, 'gemini-helium');
+  assert.equal(insCustom.thinkingLevel, 'low');
+  assert.equal(insCustom.sample, 5);
+  assert.equal(insCustom.maxUsd, 2.5);
+  assert.equal(insCustom.dryRun, true);
+
+  const req = buildInsightInteractionRequest({
+    model: 'gemini-helium',
+    tier: 'flex',
+    prompt: 'hello',
+    schema: { type: 'object' },
+  });
+  assert.equal(req.generation_config.thinking_level, 'low');
+  assert.equal(req.service_tier, 'flex');
+
+  const prewarmDefaults = parsePrewarmArgs([]);
+  assert.deepEqual(prewarmDefaults.modes, ['briefing-only']);
+  assert.equal(prewarmDefaults.model, 'gemini-3.8-flash-lite-tts');
+  assert.equal(prewarmDefaults.tier, 'flex');
+  assert.equal(prewarmDefaults.maxUsd, 5.0);
+
+  const briefingOnlyChunks = buildChapterPrewarmChunks(
+    {
+      book: { id: 'RUT', name_zh_hans: '路得记' },
+      chapter: 1,
+      curatedSummary: {
+        title_zh: '患难见真情',
+        briefing_intro_zh: '开场导读。',
+        briefing_takeaway_zh: '章末默想。',
+      },
+      verses: [
+        { verseStart: 1, verseEnd: 1, verseLabel: '1', cmncbs: '第一节经文。', bsb: 'Verse one.' },
+      ],
+    },
+    { modes: ['briefing-only'], model: 'gemini-3.8-flash-lite-tts', voice: 'voice_lce9ffuevaxv' },
+  );
+  assert.equal(briefingOnlyChunks.length, 2, 'briefing-only should generate ONLY intro + takeaway, skipping full Scripture');
+
+  const embOpts = parseEmbeddingArgs(['--sample', '5', '--max-usd', '1.25', '--dry-run']);
+  assert.equal(embOpts.sample, 5);
+  assert.equal(embOpts.maxUsd, 1.25);
+  assert.equal(embOpts.dryRun, true);
+});
+
 
 
