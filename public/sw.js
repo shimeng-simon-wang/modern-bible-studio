@@ -64,7 +64,11 @@ self.addEventListener('fetch', (event) => {
   ) {
     return;
   }
-  if (url.pathname.startsWith('/api/tts/') || url.pathname.startsWith('/api/search')) {
+  if (
+    url.pathname.startsWith('/api/bsb-audio/') ||
+    url.pathname.startsWith('/api/tts/') ||
+    url.pathname.startsWith('/api/search')
+  ) {
     return;
   }
 

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createApp } from '../server/index.mjs';
 import { STUDIO_LOCAL_DIR } from '../server/studio-audio.mjs';
+import { getBsbLocalFilePath } from '../server/bsb-audio.mjs';
 
 let server;
 let store;
@@ -244,5 +245,37 @@ test('PWA manifest, Service Worker headers, raster icons, and OG preview card ar
     assert.ok((r.headers.get('content-type') || '').includes('image/png'), `Expected PNG content-type for ${asset}`);
   }
 });
+
+test('GET /api/bsb-audio/:narrator/:bookId/:chapter validates inputs and serves HTTP 206 Range audio', async () => {
+  const badNarrator = await fetch(`${baseUrl}/api/bsb-audio/invalid/JHN/1`);
+  assert.equal(badNarrator.status, 400);
+
+  const badChapter = await fetch(`${baseUrl}/api/bsb-audio/souer/JHN/99`);
+  assert.equal(badChapter.status, 404);
+
+  const localMp3 = getBsbLocalFilePath('souer', 'JHN', 1);
+  let createdFixture = false;
+  if (!fs.existsSync(localMp3)) {
+    fs.mkdirSync(path.dirname(localMp3), { recursive: true });
+    fs.writeFileSync(localMp3, Buffer.alloc(4096, 0xaa));
+    createdFixture = true;
+  }
+  try {
+    const rangeRes = await fetch(`${baseUrl}/api/bsb-audio/souer/JHN/1`, {
+      headers: { Range: 'bytes=0-1023' },
+    });
+    assert.equal(rangeRes.status, 206);
+    assert.equal(rangeRes.headers.get('content-type'), 'audio/mpeg');
+    assert.equal(rangeRes.headers.get('accept-ranges'), 'bytes');
+    assert.ok((rangeRes.headers.get('content-range') || '').startsWith('bytes 0-1023/'));
+    const chunk = new Uint8Array(await rangeRes.arrayBuffer());
+    assert.equal(chunk.byteLength, 1024);
+  } finally {
+    if (createdFixture && fs.existsSync(localMp3)) {
+      fs.unlinkSync(localMp3);
+    }
+  }
+});
+
 
 

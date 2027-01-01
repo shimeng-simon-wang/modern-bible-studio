@@ -501,21 +501,24 @@ export function App() {
       }
 
       if (mode === 'bsb-human') {
-        const directUrl = chapterData.bsbAudioLinks?.[bsbNarrator] || Object.values(chapterData.bsbAudioLinks || {})[0];
-        if (!directUrl) return [];
+        const availableNarrators = Object.keys(chapterData.bsbAudioLinks || {});
+        if (availableNarrators.length === 0) return [];
+        const activeNarrator = chapterData.bsbAudioLinks?.[bsbNarrator] ? bsbNarrator : availableNarrators[0];
+        const directUrl = `/api/bsb-audio/${encodeURIComponent(activeNarrator)}/${encodeURIComponent(bookId)}/${chapter}`;
         const bsbWeights = chapterData.verses
           .filter((v) => Boolean(v.bsb))
           .map((v) => ({ v: v.verseStart, weight: computeSpokenWeight(v.bsb) }));
         return [
           {
-            id: `bsb-human-${bookId}-${chapter}`,
-            label: `${chapterData.book.name_en} ${chapter} · BSB Human (${bsbNarrator})`,
+            id: `bsb-human-${activeNarrator}-${bookId}-${chapter}`,
+            label: `${chapterData.book.name_en} ${chapter} · BSB Human (${activeNarrator})`,
             verseStart: bsbWeights[0]?.v || 1,
             verseWeights: bsbWeights,
             leadInSec: 2.2,
             text: '',
             lang: 'en',
             directUrl,
+            cacheLabel: activeNarrator === 'souer' ? 'BSB-GCS' : 'BSB-HUMAN',
           },
         ];
       }

@@ -25,6 +25,7 @@ import {
   handleStudioAudioRequest,
   loadStudioAudioManifest,
 } from './studio-audio.mjs';
+import { createBsbAudioHandler } from './bsb-audio.mjs';
 import {
   applyPronunciationLexicon,
   deletePronunciationEntry,
@@ -86,6 +87,7 @@ export function createApp({ dbPath } = {}) {
   });
 
   app.get('/api/studio-audio/:bookId/:chapter/:lang', handleStudioAudioRequest);
+  app.get('/api/bsb-audio/:narrator/:bookId/:chapter', createBsbAudioHandler(store));
 
   // Verbatim multi-voice dramatic narration script for any narrative chapter
   app.get('/api/chapters/:bookId/:chapter/dramatic-script', (req, res) => {

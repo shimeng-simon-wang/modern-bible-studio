@@ -58,6 +58,11 @@ import {
   loadStudioAudioManifest,
 } from '../server/studio-audio.mjs';
 import {
+  buildBsbGcsObjectName,
+  getBsbLocalFilePath,
+  pruneLocalBsbCache,
+} from '../server/bsb-audio.mjs';
+import {
   ScriptureAudioEngine,
   buildMediaSessionMetadata,
   computeSpokenWeight,
@@ -1087,6 +1092,35 @@ test('Audio cursor resolver tracks every verse in 2-verse chunks, studio timings
   assert.equal(last.activeVerse, null);
   assert.equal(last.activeSegment, null);
 });
+
+test('BSB human audio GCS naming and bounded local cache LRU pruning work cleanly', () => {
+  assert.equal(buildBsbGcsObjectName('souer', 'jhn', 1), 'bsb-human/souer/JHN_1.mp3');
+  assert.equal(buildBsbGcsObjectName('David', '1co', 13, 'custom/'), 'custom/david/1CO_13.mp3');
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mbs-bsb-cache-'));
+  try {
+    const f1 = getBsbLocalFilePath('souer', 'GEN', 1, tmpDir);
+    const f2 = getBsbLocalFilePath('souer', 'GEN', 2, tmpDir);
+    const f3 = getBsbLocalFilePath('souer', 'GEN', 3, tmpDir);
+    fs.mkdirSync(path.dirname(f1), { recursive: true });
+    fs.writeFileSync(f1, Buffer.alloc(2048, 1));
+    fs.writeFileSync(f2, Buffer.alloc(2048, 2));
+    fs.writeFileSync(f3, Buffer.alloc(2048, 3));
+    const t0 = Date.now() / 1000;
+    fs.utimesSync(f1, t0 - 30, t0 - 30);
+    fs.utimesSync(f2, t0 - 10, t0 - 10);
+    fs.utimesSync(f3, t0, t0);
+
+    const removed = pruneLocalBsbCache(tmpDir, 2);
+    assert.equal(removed, 1);
+    assert.equal(fs.existsSync(f1), false, 'Oldest cached chapter should be evicted');
+    assert.equal(fs.existsSync(f2), true);
+    assert.equal(fs.existsSync(f3), true);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
 
 
 
