@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { createApp } from '../server/index.mjs';
+import { STUDIO_LOCAL_DIR } from '../server/studio-audio.mjs';
 
 let server;
 let store;
@@ -154,3 +157,52 @@ test('POST /api/tts/stream validates empty text and malformed multi-speaker turn
   });
   assert.equal(res2.status, 400);
 });
+
+test('GET /api/studio-audio/manifest, chapter payloads, and HTTP 206 Range streaming work for Ruth 1-4 & Luke 1-9', async () => {
+  const health = await (await fetch(`${baseUrl}/api/health`)).json();
+  assert.equal(health.studioAudio.tracks, 26);
+  assert.deepEqual(health.studioAudio.books, ['LUK', 'RUT']);
+
+  const manifestRes = await fetch(`${baseUrl}/api/studio-audio/manifest`);
+  assert.equal(manifestRes.status, 200);
+  const manifestBody = await manifestRes.json();
+  assert.equal(Object.keys(manifestBody.tracks).length, 26);
+
+  const rut1 = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
+  assert.ok(rut1.studioAudio?.zh?.url === '/api/studio-audio/RUT/1/zh');
+  assert.ok(rut1.studioAudio?.en?.url === '/api/studio-audio/RUT/1/en');
+  assert.equal(rut1.studioAudio.zh.hasSinging, true);
+  assert.ok(rut1.studioAudio.zh.verses.length === 22);
+
+  const luk1 = await (await fetch(`${baseUrl}/api/chapters/LUK/1`)).json();
+  assert.equal(luk1.studioAudio?.zh?.canticles.length, 2);
+  assert.equal(luk1.studioAudio?.en?.canticles.length, 2);
+
+  const missingRes = await fetch(`${baseUrl}/api/studio-audio/GEN/1/zh`);
+  assert.equal(missingRes.status, 404);
+
+  // Verify HTTP 206 Partial Content byte-range seeking (using real file locally or temp fixture in CI)
+  const localMp3 = path.join(STUDIO_LOCAL_DIR, 'RUT_01_zh.mp3');
+  let createdFixture = false;
+  if (!fs.existsSync(localMp3)) {
+    fs.mkdirSync(STUDIO_LOCAL_DIR, { recursive: true });
+    fs.writeFileSync(localMp3, Buffer.alloc(4096, 0xff));
+    createdFixture = true;
+  }
+  try {
+    const rangeRes = await fetch(`${baseUrl}/api/studio-audio/RUT/1/zh`, {
+      headers: { Range: 'bytes=0-1023' },
+    });
+    assert.equal(rangeRes.status, 206);
+    assert.equal(rangeRes.headers.get('content-type'), 'audio/mpeg');
+    assert.equal(rangeRes.headers.get('accept-ranges'), 'bytes');
+    assert.ok((rangeRes.headers.get('content-range') || '').startsWith('bytes 0-1023/'));
+    const chunk = new Uint8Array(await rangeRes.arrayBuffer());
+    assert.equal(chunk.byteLength, 1024);
+  } finally {
+    if (createdFixture && fs.existsSync(localMp3)) {
+      fs.unlinkSync(localMp3);
+    }
+  }
+});
+

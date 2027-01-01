@@ -17,6 +17,7 @@ node --check \
   server/db.mjs \
   server/tts.mjs \
   server/dramatic.mjs \
+  server/studio-audio.mjs \
   server/gcs-cache.mjs \
   server/pronunciation.mjs \
   server/ref-parser.mjs \

@@ -19,6 +19,12 @@ import {
 } from './tts.mjs';
 import { buildChapterDramaticScript } from './dramatic.mjs';
 import {
+  getChapterStudioAudio,
+  getStudioAudioStats,
+  handleStudioAudioRequest,
+  loadStudioAudioManifest,
+} from './studio-audio.mjs';
+import {
   applyPronunciationLexicon,
   deletePronunciationEntry,
   loadPronunciationLexicon,
@@ -40,6 +46,7 @@ export function createApp({ dbPath } = {}) {
     res.json({
       ok: true,
       stats: store.getStats(),
+      studioAudio: getStudioAudioStats(),
       tts: {
         configured: Boolean(process.env.GEMINI_API_KEY),
         models: TTS_MODELS,
@@ -62,8 +69,17 @@ export function createApp({ dbPath } = {}) {
   app.get('/api/chapters/:bookId/:chapter', (req, res) => {
     const data = store.getChapter(req.params.bookId, req.params.chapter);
     if (!data) return res.status(404).json({ error: 'Chapter not found' });
-    return res.json(data);
+    return res.json({
+      ...data,
+      studioAudio: getChapterStudioAudio(data.book.id, data.chapter),
+    });
   });
+
+  app.get('/api/studio-audio/manifest', (_req, res) => {
+    res.json(loadStudioAudioManifest());
+  });
+
+  app.get('/api/studio-audio/:bookId/:chapter/:lang', handleStudioAudioRequest);
 
   // Verbatim multi-voice dramatic narration script for any narrative chapter
   app.get('/api/chapters/:bookId/:chapter/dramatic-script', (req, res) => {

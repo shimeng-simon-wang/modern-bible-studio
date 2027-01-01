@@ -232,6 +232,11 @@ export function App() {
         if (cancelled) return;
         setChapterData(data);
         setLoading(false);
+        setAudioMode((prev) => {
+          if (prev === 'studio-zh' && !data.studioAudio?.zh) return 'zh';
+          if (prev === 'studio-en' && !data.studioAudio?.en) return 'en';
+          return prev;
+        });
         const zhName = zhScript === 'cmncbt' ? data.book.name_zh_hant : data.book.name_zh_hans;
         document.title = `${zhName} 第${data.chapter}章 · ${data.book.name_en} ${data.chapter} | 现代读经室`;
         engineRef.current?.setChapterInfo({
@@ -324,6 +329,38 @@ export function App() {
       const bookZh = zhScript === 'cmncbt' ? chapterData.book.name_zh_hant : chapterData.book.name_zh_hans;
       const langZh = zhScript === 'cmncbt' ? 'zh-Hant' : 'zh';
       const verses = chapterData.verses.slice(fromVerseIndex);
+
+      if (mode === 'studio-zh' || mode === 'studio-en') {
+        const track = mode === 'studio-en' ? chapterData.studioAudio?.en : chapterData.studioAudio?.zh;
+        if (track) {
+          const targetVerse = verses[0]?.verseStart || 1;
+          let seekOffsetSec = 0;
+          if (fromVerseIndex > 0 && track.verses.length > 0) {
+            const match =
+              track.verses.find((vt) => vt.v >= targetVerse) ||
+              track.verses[track.verses.length - 1];
+            if (match) seekOffsetSec = Math.max(0, match.t - 0.15);
+          }
+          return [
+            {
+              id: `studio-${track.lang}-${bookId}-${chapter}`,
+              label:
+                track.lang === 'en'
+                  ? `🎵 ${chapterData.book.name_en} ${chapter} · Studio Musical Drama`
+                  : `🎵 ${bookZh} 第${chapter}章 · 原声广播剧${track.hasSinging ? ' (含吟唱)' : ''}`,
+              verseStart: targetVerse,
+              text: '',
+              lang: track.lang === 'en' ? 'en' : langZh,
+              directUrl: track.url,
+              cacheLabel: track.hasSinging ? 'STUDIO-MUSICAL' : 'STUDIO-DRAMA',
+              verseTimings: track.verses,
+              seekOffsetSec,
+            },
+          ];
+        }
+        // Seamless fallback when auto-advancing past available studio chapters (e.g. Luke 10+)
+        mode = mode === 'studio-en' ? 'en' : 'zh';
+      }
 
       if (mode === 'bsb-human') {
         const directUrl = chapterData.bsbAudioLinks?.[bsbNarrator] || Object.values(chapterData.bsbAudioLinks || {})[0];
@@ -444,8 +481,10 @@ export function App() {
 
   const playChapter = useCallback(
     async (overrideMode?: AudioMode, fromVerseIdx = 0) => {
-      const mode = overrideMode || audioMode;
-      if (overrideMode) setAudioMode(overrideMode);
+      let mode = overrideMode || audioMode;
+      if (mode === 'studio-zh' && !chapterData?.studioAudio?.zh) mode = 'zh';
+      if (mode === 'studio-en' && !chapterData?.studioAudio?.en) mode = 'en';
+      if (overrideMode || mode !== audioMode) setAudioMode(mode);
       engineRef.current?.setOptions({
         model: ttsModel,
         voice,
@@ -473,6 +512,7 @@ export function App() {
       bookId,
       buildAudioSegments,
       chapter,
+      chapterData,
       dramaticScript,
       layout,
       playbackRate,
@@ -480,6 +520,31 @@ export function App() {
       voice,
       zhScript,
     ],
+  );
+
+  const handlePlayFromVerse = useCallback(
+    (verseIdx: number) => {
+      const verse = chapterData?.verses[verseIdx];
+      if (
+        verse &&
+        (audioMode === 'studio-zh' || audioMode === 'studio-en') &&
+        playerStatus.state !== 'idle'
+      ) {
+        const lang = audioMode === 'studio-en' ? 'en' : 'zh';
+        const track = lang === 'en' ? chapterData?.studioAudio?.en : chapterData?.studioAudio?.zh;
+        const expectedId = `studio-${lang}-${bookId}-${chapter}`;
+        if (track && playerStatus.activeSegment?.id === expectedId && track.verses.length > 0) {
+          const match =
+            track.verses.find((vt) => vt.v >= verse.verseStart) ||
+            track.verses[track.verses.length - 1];
+          if (match && engineRef.current?.seekActiveTrack(Math.max(0, match.t - 0.15), verse.verseStart)) {
+            return;
+          }
+        }
+      }
+      playChapter(audioMode === 'bsb-human' ? 'zh' : audioMode, verseIdx);
+    },
+    [audioMode, bookId, chapter, chapterData, playChapter, playerStatus.activeSegment?.id, playerStatus.state],
   );
 
   // Trigger seamless Auto-Advance playback after next chapter loads
@@ -604,6 +669,7 @@ export function App() {
                 document.getElementById(`v-${v}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
               }}
               onPlayBriefing={() => playChapter('briefing', 0)}
+              onPlayStudioAudio={(lang) => playChapter(lang === 'en' ? 'studio-en' : 'studio-zh', 0)}
             />
 
             {(chapterData.superscriptions.cmncbs || chapterData.superscriptions.bsb) && (
@@ -644,7 +710,7 @@ export function App() {
                   interlinearWords={interlinear?.verses[String(v.verseStart)]}
                   interlinearLoading={interlinearLoading}
                   onRequestInterlinear={handleRequestInterlinear}
-                  onPlayFromHere={() => playChapter(audioMode === 'bsb-human' ? 'zh' : audioMode, idx)}
+                  onPlayFromHere={() => handlePlayFromVerse(idx)}
                   onShareVerse={setShareVerse}
                 />
               ))}
@@ -705,6 +771,7 @@ export function App() {
         autoAdvance={autoAdvance}
         sleepTimer={sleepTimer}
         dramaticScript={dramaticScript}
+        studioAudio={chapterData?.studioAudio}
         ttsConfig={ttsConfig}
         availableBsbNarrators={availableBsbNarrators}
         onChangeMode={setAudioMode}

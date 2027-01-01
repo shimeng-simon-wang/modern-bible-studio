@@ -12,7 +12,7 @@
  *  - Sleep Timer (`off` | `15m` | `30m` | `chapter`) with live countdown
  *  - Media Session API (`navigator.mediaSession`) lock-screen / Bluetooth metadata & controls
  */
-import type { DramaticSpeaker, DramaticTurn, SleepTimerMode } from './types';
+import type { DramaticSpeaker, DramaticTurn, SleepTimerMode, StudioAudioVerseTiming } from './types';
 
 export interface AudioSegment {
   id: string;
@@ -23,6 +23,9 @@ export interface AudioSegment {
   style?: string;
   voice?: string;
   directUrl?: string;
+  cacheLabel?: string;
+  verseTimings?: StudioAudioVerseTiming[];
+  seekOffsetSec?: number;
   turns?: DramaticTurn[];
   speakers?: DramaticSpeaker[];
 }
@@ -59,6 +62,22 @@ export function formatSleepRemaining(sec: number | null): string {
   const mins = Math.floor(sec / 60);
   const rem = sec % 60;
   return `${mins}:${String(rem).padStart(2, '0')}`;
+}
+
+export function findVerseAtTime(
+  timings: StudioAudioVerseTiming[] | undefined,
+  currentSec: number,
+): number | null {
+  if (!timings || timings.length === 0) return null;
+  let active = timings[0].v;
+  for (let i = 0; i < timings.length; i++) {
+    if (currentSec + 0.25 >= timings[i].t) {
+      active = timings[i].v;
+    } else {
+      break;
+    }
+  }
+  return active;
 }
 
 export function buildMediaSessionMetadata(
@@ -451,7 +470,12 @@ export class ScriptureAudioEngine {
 
     try {
       if (segment.directUrl) {
-        await this.playUrlAudio(segment.directUrl, 'DIRECT-BSB');
+        await this.playUrlAudio(
+          segment.directUrl,
+          segment.cacheLabel || 'DIRECT-BSB',
+          segment.verseTimings,
+          segment.seekOffsetSec,
+        );
       } else {
         const prefetchedPromise = this.prefetchMap.get(segment.id);
         if (prefetchedPromise) {
@@ -492,6 +516,21 @@ export class ScriptureAudioEngine {
     }
   }
 
+  seekActiveTrack(seconds: number, verseStart?: number): boolean {
+    if (!this.activeHtmlAudio) return false;
+    try {
+      this.activeHtmlAudio.currentTime = Math.max(0, seconds);
+      const cur = this.queue[this.currentIdx];
+      if (cur && verseStart != null) {
+        cur.verseStart = verseStart;
+        this.emit({ activeSegment: { ...cur } });
+      }
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
   private async playPrefetchedAudio(prefetched: PrefetchedAudio) {
     if (prefetched.kind === 'blob' && prefetched.blob) {
       const objUrl = URL.createObjectURL(prefetched.blob);
@@ -514,13 +553,52 @@ export class ScriptureAudioEngine {
     }
   }
 
-  private playUrlAudio(url: string, cacheState: string): Promise<void> {
+  private playUrlAudio(
+    url: string,
+    cacheState: string,
+    verseTimings?: StudioAudioVerseTiming[],
+    seekOffsetSec?: number,
+  ): Promise<void> {
     return new Promise((resolve, reject) => {
       const audio = new Audio(url);
+      audio.preload = 'auto';
       audio.playbackRate = this.playbackRate;
       this.activeHtmlAudio = audio;
 
+      let appliedSeek = false;
+      const applySeekIfNeeded = () => {
+        if (!appliedSeek && seekOffsetSec && seekOffsetSec > 0) {
+          appliedSeek = true;
+          try {
+            audio.currentTime = seekOffsetSec;
+          } catch {
+            // ignore seek error before metadata
+          }
+        }
+      };
+
+      audio.onloadedmetadata = () => {
+        applySeekIfNeeded();
+      };
+
+      let lastSyncedVerse = this.queue[this.currentIdx]?.verseStart ?? null;
+      if (verseTimings && verseTimings.length > 0) {
+        audio.ontimeupdate = () => {
+          if (this.isStopped) return;
+          const v = findVerseAtTime(verseTimings, audio.currentTime);
+          if (v != null && v !== lastSyncedVerse) {
+            lastSyncedVerse = v;
+            const cur = this.queue[this.currentIdx];
+            if (cur) {
+              cur.verseStart = v;
+              this.emit({ state: 'playing', cacheState, activeSegment: { ...cur } });
+            }
+          }
+        };
+      }
+
       audio.onplaying = () => {
+        applySeekIfNeeded();
         if (!this.isStopped) this.emit({ state: 'playing', cacheState });
       };
       audio.onended = () => {

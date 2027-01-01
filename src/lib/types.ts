@@ -1,7 +1,32 @@
 export type ZhScript = 'cmncbs' | 'cmncbt';
 export type LayoutMode = 'parallel' | 'three-col' | 'zh-only' | 'en-only';
-export type AudioMode = 'zh' | 'en' | 'bilingual' | 'briefing' | 'dramatic' | 'bsb-human';
+export type AudioMode =
+  | 'zh'
+  | 'en'
+  | 'bilingual'
+  | 'briefing'
+  | 'dramatic'
+  | 'studio-zh'
+  | 'studio-en'
+  | 'bsb-human';
 export type SleepTimerMode = 'off' | '15m' | '30m' | 'chapter';
+
+export interface StudioAudioVerseTiming {
+  v: number;
+  t: number;
+}
+
+export interface StudioAudioTrack {
+  bookId: string;
+  chapter: number;
+  lang: 'zh' | 'en';
+  url: string;
+  durationSec: number;
+  hasSinging: boolean;
+  canticles: string[];
+  sourceLabel: string;
+  verses: StudioAudioVerseTiming[];
+}
 
 export interface BookListItem {
   id: string;
@@ -114,6 +139,10 @@ export interface ChapterResponse {
     cuv: string | null;
   };
   bsbAudioLinks: Record<string, string>;
+  studioAudio?: {
+    zh: StudioAudioTrack | null;
+    en: StudioAudioTrack | null;
+  } | null;
   curatedSummary: ChapterCuratedSummary | null;
   clarityNotes: ClarityNote[];
   studyNotes: {

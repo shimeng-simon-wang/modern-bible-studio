@@ -4,6 +4,7 @@ import type {
   AudioMode,
   DramaticScriptResponse,
   SleepTimerMode,
+  StudioAudioTrack,
   TtsConfigResponse,
 } from '../lib/types';
 
@@ -17,6 +18,7 @@ interface AudioStudioBarProps {
   autoAdvance: boolean;
   sleepTimer: SleepTimerMode;
   dramaticScript: DramaticScriptResponse | null;
+  studioAudio?: { zh: StudioAudioTrack | null; en: StudioAudioTrack | null } | null;
   ttsConfig: TtsConfigResponse | null;
   availableBsbNarrators: string[];
   onChangeMode: (mode: AudioMode) => void;
@@ -50,6 +52,7 @@ export function AudioStudioBar({
   autoAdvance,
   sleepTimer,
   dramaticScript,
+  studioAudio,
   ttsConfig,
   availableBsbNarrators,
   onChangeMode,
@@ -68,6 +71,8 @@ export function AudioStudioBar({
 }: AudioStudioBarProps) {
   const autoAdvanceId = useId();
   const isActive = status.state === 'playing' || status.state === 'loading' || status.state === 'paused';
+  const isStudioMode = audioMode === 'studio-zh' || audioMode === 'studio-en';
+  const activeStudioTrack = audioMode === 'studio-en' ? studioAudio?.en : studioAudio?.zh;
 
   const allVoices = ttsConfig?.voices || [
     {
@@ -126,6 +131,12 @@ export function AudioStudioBar({
           aria-label="Audio reading mode"
           data-testid="audio-mode-select"
         >
+          {studioAudio?.zh && (
+            <option value="studio-zh">🎵 音乐广播剧 · 原声配乐吟唱 (cmncbs)</option>
+          )}
+          {studioAudio?.en && (
+            <option value="studio-en">🎵 Studio Musical Drama · Score &amp; Singing (BSB)</option>
+          )}
           <option value="zh">现代中文朗读 (cmncbs/t)</option>
           <option value="dramatic">🎭 多声部戏剧朗读 (Dramatized Cast)</option>
           <option value="bilingual">中英交替朗读 (ZH ↔ BSB)</option>
@@ -149,6 +160,10 @@ export function AudioStudioBar({
               </option>
             ))}
           </select>
+        ) : isStudioMode ? (
+          <span className="bridge-tag" data-testid="studio-audio-badge">
+            {activeStudioTrack?.hasSinging ? '♫ 含配乐吟唱 · 经节同步' : '🎬 原声多声部广播剧'}
+          </span>
         ) : (
           <>
             {audioMode !== 'dramatic' && (
@@ -259,9 +274,11 @@ export function AudioStudioBar({
             ? status.errorMessage
             : status.activeSegment
               ? `${status.activeSegment.label} (${status.segmentIndex + 1}/${status.totalSegments})${status.cacheState ? ` · ${status.cacheState}` : ''}`
-              : audioMode === 'dramatic' && dramaticScript
-                ? `🎭 戏剧配音就绪 · ${dramaticScript.cast.length} 声部 (${dramaticScript.cast.map((c) => c.labelZh).join(' / ')})`
-                : '就绪 · 点击朗读或任意经节的 ▶ 按钮'}
+              : isStudioMode && activeStudioTrack
+                ? `${activeStudioTrack.sourceLabel} · 点击 ▶ 播放或点任意经节跳转`
+                : audioMode === 'dramatic' && dramaticScript
+                  ? `🎭 戏剧配音就绪 · ${dramaticScript.cast.length} 声部 (${dramaticScript.cast.map((c) => c.labelZh).join(' / ')})`
+                  : '就绪 · 点击朗读或任意经节的 ▶ 按钮'}
         </span>
 
         {sleepCountdown && (

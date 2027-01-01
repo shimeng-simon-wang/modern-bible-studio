@@ -108,6 +108,19 @@ async function main() {
     assert.ok(voiceOptionValues.includes('Sulafat'), 'Prebuilt Sulafat voice should be selectable');
     await page.waitForSelector('[data-testid="voice-preview-btn"]');
 
+    // Verify Studio Musical Audio-Drama buttons & canticles on Ruth 1
+    await page.waitForSelector('[data-testid="play-studio-zh-btn"]');
+    await page.waitForSelector('[data-testid="play-studio-en-btn"]');
+    const ruthCanticles = await page.textContent('[data-testid="studio-canticles-row"]');
+    assert.ok(ruthCanticles.includes('你往哪里去'), `Expected Ruth 1 canticle badge, got: ${ruthCanticles}`);
+
+    // Switch to Studio Musical Drama mode and verify singing/verse-sync badge
+    await page.selectOption('[data-testid="audio-mode-select"]', 'studio-zh');
+    await page.waitForSelector('[data-testid="studio-audio-badge"]');
+    const studioBadgeText = await page.textContent('[data-testid="studio-audio-badge"]');
+    assert.ok(studioBadgeText.includes('含配乐吟唱'), `Unexpected studio badge: ${studioBadgeText}`);
+    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
+
     // Switch to Dramatized Cast mode on Ruth 1 and verify multi-voice cast status
     await page.selectOption('[data-testid="audio-mode-select"]', 'dramatic');
     await page.waitForFunction(() =>
@@ -151,9 +164,19 @@ async function main() {
     const ps23Text = await page.textContent('[data-testid="verse-row-1"]');
     assert.ok(ps23Text.includes('一无所缺'), 'Expected cmncbs Psalm 23:1 after CUV jump');
 
-    // 7. Test Book Drawer Featured 8-book tab switching to Genesis 1 (newly curated non-pilot book!)
+    // 7. Test Book Drawer Featured 8-book tab switching to Luke 1 (Magnificat/Benedictus studio audio) & Genesis 1
     await page.click('[data-testid="book-picker-btn"]');
     await page.waitForSelector('[data-testid="tab-featured-books"]');
+    await page.click('[data-testid="book-tile-LUK"]');
+    await page.click('[data-testid="chapter-btn-LUK-1"]');
+    await page.waitForFunction(() =>
+      document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('路加福音'),
+    );
+    await page.waitForSelector('[data-testid="play-studio-zh-btn"]');
+    const lukCanticles = await page.textContent('[data-testid="studio-canticles-row"]');
+    assert.ok(lukCanticles.includes('尊主颂') && lukCanticles.includes('撒迦利亚颂'), `Unexpected Luke 1 canticles: ${lukCanticles}`);
+
+    await page.click('[data-testid="book-picker-btn"]');
     await page.waitForSelector('[data-testid="book-tile-GEN"]');
     await page.click('[data-testid="book-tile-GEN"]');
     await page.click('[data-testid="chapter-btn-GEN-1"]');
@@ -163,6 +186,7 @@ async function main() {
     await page.waitForSelector('[data-testid="chapter-brief-details"]');
     const genClarityCount = await page.locator('[data-testid="clarity-card"]').count();
     assert.ok(genClarityCount >= 1, 'Expected curated Modern Clarity Spotlight cards on Genesis 1');
+    assert.equal(await page.locator('[data-testid="play-studio-zh-btn"]').count(), 0, 'Genesis 1 should not show studio drama button');
 
     // 8. Test Pronunciation Lexicon modal
     await page.click('[data-testid="audio-lexicon-btn"]');

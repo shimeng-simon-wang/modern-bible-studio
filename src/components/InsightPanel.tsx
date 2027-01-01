@@ -4,11 +4,14 @@ interface InsightPanelProps {
   data: ChapterResponse;
   onJumpToVerse: (verseStart: number) => void;
   onPlayBriefing: () => void;
+  onPlayStudioAudio?: (lang: 'zh' | 'en') => void;
 }
 
-export function InsightPanel({ data, onJumpToVerse, onPlayBriefing }: InsightPanelProps) {
-  const { book, chapter, curatedSummary, clarityNotes } = data;
+export function InsightPanel({ data, onJumpToVerse, onPlayBriefing, onPlayStudioAudio }: InsightPanelProps) {
+  const { book, chapter, curatedSummary, clarityNotes, studioAudio } = data;
   const bookIntro = book.curated_intro;
+  const studioZh = studioAudio?.zh || null;
+  const studioEn = studioAudio?.en || null;
 
   return (
     <section className="insights-stack" aria-label="Book introduction and chapter summary">
@@ -52,15 +55,47 @@ export function InsightPanel({ data, onJumpToVerse, onPlayBriefing }: InsightPan
                 ★ 核心经文 v.{curatedSummary.key_verse_ref}：{curatedSummary.key_verse_note_zh}
               </button>
 
-              <button
-                type="button"
-                className="nav-pill primary-pill"
-                onClick={onPlayBriefing}
-                data-testid="play-briefing-btn"
-              >
-                🎧 听本章导读 + 经文 (Briefing)
-              </button>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
+                {studioZh && onPlayStudioAudio && (
+                  <button
+                    type="button"
+                    className="nav-pill active-pill"
+                    onClick={() => onPlayStudioAudio('zh')}
+                    data-testid="play-studio-zh-btn"
+                  >
+                    🎵 中文原声广播剧{studioZh.hasSinging ? ' (含配乐吟唱)' : ''}
+                  </button>
+                )}
+                {studioEn && onPlayStudioAudio && (
+                  <button
+                    type="button"
+                    className="nav-pill primary-pill"
+                    onClick={() => onPlayStudioAudio('en')}
+                    data-testid="play-studio-en-btn"
+                  >
+                    🎵 BSB Musical Drama
+                  </button>
+                )}
+                <button
+                  type="button"
+                  className="nav-pill primary-pill"
+                  onClick={onPlayBriefing}
+                  data-testid="play-briefing-btn"
+                >
+                  🎧 听本章导读 + 经文 (Briefing)
+                </button>
+              </div>
             </div>
+
+            {(studioZh?.canticles?.length || studioEn?.canticles?.length) ? (
+              <div className="insight-meta-row" data-testid="studio-canticles-row">
+                {(studioZh?.canticles || studioEn?.canticles || []).map((c, idx) => (
+                  <span key={idx} className="bridge-tag">
+                    ♫ {c}
+                  </span>
+                ))}
+              </div>
+            ) : null}
 
             {clarityNotes.length > 0 && (
               <div>

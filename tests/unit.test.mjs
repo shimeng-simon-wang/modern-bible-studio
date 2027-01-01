@@ -40,8 +40,14 @@ import {
   parsePrewarmArgs,
 } from '../scripts/prewarm-audio.mjs';
 import {
+  getChapterStudioAudio,
+  getStudioAudioStats,
+  loadStudioAudioManifest,
+} from '../server/studio-audio.mjs';
+import {
   ScriptureAudioEngine,
   buildMediaSessionMetadata,
+  findVerseAtTime,
   formatSleepRemaining,
 } from '../src/lib/audioPlayer.ts';
 
@@ -447,4 +453,46 @@ test('Media Session metadata builder and Sleep Timer state transitions work clea
   assert.equal(emitted[emitted.length - 1].sleepTimerMode, 'off');
   engine.stop();
 });
+
+test('Studio Musical Audio manifest loads 26 Ruth & Luke tracks and findVerseAtTime syncs accurately', () => {
+  const manifest = loadStudioAudioManifest();
+  const stats = getStudioAudioStats();
+  assert.equal(stats.tracks, 26);
+  assert.deepEqual(stats.books, ['LUK', 'RUT']);
+  assert.ok(stats.totalDurationMin > 100);
+  assert.equal(manifest.gcsPrefix, 'studio-dramas/');
+
+  const rut1 = getChapterStudioAudio('RUT', 1);
+  assert.ok(rut1?.zh && rut1?.en);
+  assert.equal(rut1.zh.hasSinging, true);
+  assert.equal(rut1.en.hasSinging, true);
+  assert.equal(rut1.zh.verses.length, 22);
+  assert.equal(rut1.en.verses.length, 22);
+
+  const luk1 = getChapterStudioAudio('LUK', 1);
+  assert.ok(luk1?.zh && luk1?.en);
+  assert.equal(luk1.zh.canticles.length, 2);
+  assert.equal(luk1.en.canticles.length, 2);
+
+  const luk2 = getChapterStudioAudio('LUK', 2);
+  assert.ok(luk2?.zh && luk2?.en);
+  assert.equal(luk2.zh.canticles.length, 2);
+  assert.ok(luk2.en.verses.length === 52, 'Stitched Luke 2 EN should include all 52 verses');
+
+  assert.equal(getChapterStudioAudio('GEN', 1), null);
+
+  const sampleTimings = [
+    { v: 1, t: 3.5 },
+    { v: 2, t: 14.0 },
+    { v: 16, t: 192.4 },
+    { v: 17, t: 215.8 },
+  ];
+  assert.equal(findVerseAtTime(sampleTimings, 0), 1);
+  assert.equal(findVerseAtTime(sampleTimings, 13.5), 1);
+  assert.equal(findVerseAtTime(sampleTimings, 13.85), 2);
+  assert.equal(findVerseAtTime(sampleTimings, 200.0), 16);
+  assert.equal(findVerseAtTime(sampleTimings, 220.0), 17);
+  assert.equal(findVerseAtTime([], 5), null);
+});
+
 
