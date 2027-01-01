@@ -506,12 +506,12 @@ test('Media Session metadata builder and Sleep Timer state transitions work clea
   engine.stop();
 });
 
-test('Studio Musical Audio manifest loads 26 Ruth & Luke tracks and findVerseAtTime syncs accurately', () => {
+test('Studio Musical Audio manifest loads 28 Ruth & Luke tracks and findVerseAtTime syncs accurately', () => {
   const manifest = loadStudioAudioManifest();
   const stats = getStudioAudioStats();
-  assert.equal(stats.tracks, 26);
+  assert.equal(stats.tracks, 28);
   assert.deepEqual(stats.books, ['LUK', 'RUT']);
-  assert.ok(stats.totalDurationMin > 100);
+  assert.ok(stats.totalDurationMin > 110);
   assert.equal(manifest.gcsPrefix, 'studio-dramas/');
 
   const rut1 = getChapterStudioAudio('RUT', 1);
@@ -530,6 +530,15 @@ test('Studio Musical Audio manifest loads 26 Ruth & Luke tracks and findVerseAtT
   assert.ok(luk2?.zh && luk2?.en);
   assert.equal(luk2.zh.canticles.length, 2);
   assert.ok(luk2.en.verses.length === 52, 'Stitched Luke 2 EN should include all 52 verses');
+
+  const luk10 = getChapterStudioAudio('LUK', 10);
+  assert.ok(luk10?.zh && luk10?.en);
+  assert.equal(luk10.zh.hasSinging, true);
+  assert.equal(luk10.en.hasSinging, true);
+  assert.equal(luk10.zh.canticles.length, 1);
+  assert.equal(luk10.en.canticles.length, 1);
+  assert.equal(luk10.zh.verses.length, 42);
+  assert.equal(luk10.en.verses.length, 42);
 
   assert.equal(getChapterStudioAudio('GEN', 1), null);
 
@@ -689,11 +698,12 @@ test('Audio timeline helpers, canticle verse parser, studio chapter map, 150-ent
   assert.equal(parseCanticleStartVerse('圣诗一：玛丽亚《尊主颂》Magnificat (1:46–55)'), 46);
   assert.equal(parseCanticleStartVerse('Canticle III · The Angels’ Chorus / Gloria (2:14)'), 14);
   assert.equal(parseCanticleStartVerse('圣诗：《论四福与论四祸》Beatitudes & Woes (6:20–26)'), 20);
+  assert.equal(parseCanticleStartVerse('圣诗：《耶稣喜乐颂赞》Song of Praise (10:21–22)'), 21);
   assert.equal(parseCanticleStartVerse('No verse reference'), null);
 
   const byBook = getStudioChaptersByBook();
   assert.deepEqual(byBook.RUT, [1, 2, 3, 4]);
-  assert.deepEqual(byBook.LUK, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(byBook.LUK, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
 
   // Verify newly expanded 66-book Mandarin polyphone & rare proper name lexicon rules
   const otNtSample =

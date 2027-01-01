@@ -1,5 +1,5 @@
 /**
- * Pre-produced Studio Musical Audio-Drama manager (Ruth 1–4, Luke 1–9, cmncbs & BSB).
+ * Pre-produced Studio Musical Audio-Drama manager (Ruth 1–4, Luke 1–10, cmncbs & BSB).
  *
  * Serves chapter-sliced 128 kbps stereo MP3s (including multi-voice cast, Lyria 4 chamber score,
  * and character singing) with full HTTP Range (206 Partial Content) seeking support and exact

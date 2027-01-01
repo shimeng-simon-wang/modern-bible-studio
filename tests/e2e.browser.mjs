@@ -237,8 +237,8 @@ async function main() {
     await page.click('[data-testid="book-tile-LUK"]');
     await page.waitForSelector('[data-testid="chapter-studio-legend"]');
     await page.waitForSelector('[data-testid="chapter-studio-dot-LUK-1"]');
-    await page.waitForSelector('[data-testid="chapter-studio-dot-LUK-9"]');
-    assert.equal(await page.locator('[data-testid="chapter-studio-dot-LUK-10"]').count(), 0);
+    await page.waitForSelector('[data-testid="chapter-studio-dot-LUK-10"]');
+    assert.equal(await page.locator('[data-testid="chapter-studio-dot-LUK-11"]').count(), 0);
     await page.click('[data-testid="chapter-btn-LUK-1"]');
     await page.waitForFunction(() =>
       document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('路加福音'),

@@ -57,7 +57,7 @@ test('GET /api/books returns 66 curated books and 8 featured entry books', async
   const luk = body.books.find((b) => b.id === 'LUK');
   const gen = body.books.find((b) => b.id === 'GEN');
   assert.deepEqual(rut.studioChapters, [1, 2, 3, 4]);
-  assert.deepEqual(luk.studioChapters, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(luk.studioChapters, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
   assert.deepEqual(gen.studioChapters, []);
 });
 
@@ -164,15 +164,15 @@ test('POST /api/tts/stream validates empty text and malformed multi-speaker turn
   assert.equal(res2.status, 400);
 });
 
-test('GET /api/studio-audio/manifest, chapter payloads, and HTTP 206 Range streaming work for Ruth 1-4 & Luke 1-9', async () => {
+test('GET /api/studio-audio/manifest, chapter payloads, and HTTP 206 Range streaming work for Ruth 1-4 & Luke 1-10', async () => {
   const health = await (await fetch(`${baseUrl}/api/health`)).json();
-  assert.equal(health.studioAudio.tracks, 26);
+  assert.equal(health.studioAudio.tracks, 28);
   assert.deepEqual(health.studioAudio.books, ['LUK', 'RUT']);
 
   const manifestRes = await fetch(`${baseUrl}/api/studio-audio/manifest`);
   assert.equal(manifestRes.status, 200);
   const manifestBody = await manifestRes.json();
-  assert.equal(Object.keys(manifestBody.tracks).length, 26);
+  assert.equal(Object.keys(manifestBody.tracks).length, 28);
 
   const rut1 = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
   assert.ok(rut1.studioAudio?.zh?.url === '/api/studio-audio/RUT/1/zh');
@@ -183,6 +183,12 @@ test('GET /api/studio-audio/manifest, chapter payloads, and HTTP 206 Range strea
   const luk1 = await (await fetch(`${baseUrl}/api/chapters/LUK/1`)).json();
   assert.equal(luk1.studioAudio?.zh?.canticles.length, 2);
   assert.equal(luk1.studioAudio?.en?.canticles.length, 2);
+
+  const luk10 = await (await fetch(`${baseUrl}/api/chapters/LUK/10`)).json();
+  assert.equal(luk10.studioAudio?.zh?.hasSinging, true);
+  assert.equal(luk10.studioAudio?.en?.hasSinging, true);
+  assert.equal(luk10.studioAudio?.zh?.verses.length, 42);
+  assert.equal(luk10.studioAudio?.en?.verses.length, 42);
 
   const missingRes = await fetch(`${baseUrl}/api/studio-audio/GEN/1/zh`);
   assert.equal(missingRes.status, 404);

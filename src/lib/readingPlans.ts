@@ -84,11 +84,11 @@ export const READING_PLANS: ReadingPlan[] = [
   },
   {
     id: 'luke-drama',
-    titleZh: '路加福音 1–9 · 原声广播剧精读',
-    titleEn: 'Luke 1–9 · Studio Musical Drama',
-    badgeZh: '🎵 9章原声剧 · 含五大圣诗',
-    descriptionZh: '聆听玛丽亚《尊主颂》、天使《荣耀颂》与登山平原宝训，细读弥赛亚降临与门徒呼召。',
-    descriptionEn: 'Experience Luke 1–9 with full studio musical dramas, canticles, and clear side-by-side modern translations.',
+    titleZh: '路加福音 1–10 · 原声广播剧精读',
+    titleEn: 'Luke 1–10 · Studio Musical Drama',
+    badgeZh: '🎵 10章原声剧 · 含六大圣诗',
+    descriptionZh: '聆听玛丽亚《尊主颂》、天使《荣耀颂》、登山平原宝训与耶稣喜乐颂赞，细读弥赛亚降临与门徒差遣。',
+    descriptionEn: 'Experience Luke 1–10 with full studio musical dramas, canticles, and clear side-by-side modern translations.',
     days: [
       { dayId: 'luk-1', dayNumber: 1, bookId: 'LUK', chapter: 1, refZh: '路加福音 第1章', refEn: 'Luke 1', titleZh: '天使报喜、尊主颂与撒迦利亚颂', titleEn: 'Annunciation, Magnificat & Benedictus', hasStudioAudio: true },
       { dayId: 'luk-2', dayNumber: 2, bookId: 'LUK', chapter: 2, refZh: '路加福音 第2章', refEn: 'Luke 2', titleZh: '伯利恒降生、荣耀颂与西面颂', titleEn: 'Birth in Bethlehem, Gloria & Nunc Dimittis', hasStudioAudio: true },
@@ -99,6 +99,7 @@ export const READING_PLANS: ReadingPlan[] = [
       { dayId: 'luk-7', dayNumber: 7, bookId: 'LUK', chapter: 7, refZh: '路加福音 第7章', refEn: 'Luke 7', titleZh: '百夫长的信心与香膏浇主脚', titleEn: 'The Centurion’s Faith & Forgiven Much', hasStudioAudio: true },
       { dayId: 'luk-8', dayNumber: 8, bookId: 'LUK', chapter: 8, refZh: '路加福音 第8章', refEn: 'Luke 8', titleZh: '撒种比喻与平静风浪', titleEn: 'Parable of the Sower & Calming the Storm', hasStudioAudio: true },
       { dayId: 'luk-9', dayNumber: 9, bookId: 'LUK', chapter: 9, refZh: '路加福音 第9章', refEn: 'Luke 9', titleZh: '五饼二鱼、登山变像与背十架', titleEn: 'Feeding 5,000, Transfiguration & Cross', hasStudioAudio: true },
+      { dayId: 'luk-10', dayNumber: 10, bookId: 'LUK', chapter: 10, refZh: '路加福音 第10章', refEn: 'Luke 10', titleZh: '差遣七十门徒、喜乐颂赞与好撒玛利亚人', titleEn: 'Sending the Seventy-Two, Song of Praise & Good Samaritan', hasStudioAudio: true },
     ],
   },
   {
