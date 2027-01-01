@@ -60,10 +60,12 @@ import {
 import {
   ScriptureAudioEngine,
   buildMediaSessionMetadata,
+  computeSpokenWeight,
   findVerseAtTime,
   formatAudioTime,
   formatSleepRemaining,
   parseCanticleStartVerse,
+  resolveSegmentVerseAtTime,
 } from '../src/lib/audioPlayer.ts';
 import {
   READING_PLANS,
@@ -855,7 +857,7 @@ test('Reading plans progress, Study Notebook Markdown export, last position, and
   );
 });
 
-test('Reader prefs persistence, language cycling, and Book-Flip 2-page/1-page pagination math', () => {
+test('Reader prefs persistence (including 3-mode appMode), language cycling, and Book-Flip 2-page/1-page pagination math', () => {
   const mem = new Map();
   const mockStorage = {
     getItem: (k) => (mem.has(k) ? mem.get(k) : null),
@@ -863,6 +865,7 @@ test('Reader prefs persistence, language cycling, and Book-Flip 2-page/1-page pa
   };
 
   assert.deepEqual(loadReaderPrefs(mockStorage), {
+    appMode: 'read',
     layout: 'parallel',
     zhScript: 'cmncbs',
     fontScale: 1,
@@ -870,15 +873,20 @@ test('Reader prefs persistence, language cycling, and Book-Flip 2-page/1-page pa
   });
 
   saveReaderPrefs(
-    { layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip' },
+    { appMode: 'listen', layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip' },
     mockStorage,
   );
   assert.deepEqual(loadReaderPrefs(mockStorage), {
+    appMode: 'listen',
     layout: 'zh-only',
     zhScript: 'cmncbt',
     fontScale: 1.15,
     readingMode: 'flip',
   });
+
+  // Invalid stored appMode safely falls back to 'read'
+  mem.set('mbs-reader-prefs-v1', JSON.stringify({ appMode: 'bogus', layout: 'parallel' }));
+  assert.equal(loadReaderPrefs(mockStorage).appMode, 'read');
 
   assert.equal(cycleLanguageLayout('parallel'), 'zh-only');
   assert.equal(cycleLanguageLayout('three-col'), 'zh-only');
@@ -916,6 +924,78 @@ test('Reader prefs persistence, language cycling, and Book-Flip 2-page/1-page pa
   assert.equal(mob.columnsPerSpread, 1);
   assert.equal(mob.totalSpreads, 3);
 });
+
+test('Audio cursor resolver tracks every verse in 2-verse chunks, studio timings, and whole-chapter BSB audio', () => {
+  const w7 = computeSpokenWeight('他作为见证人来为光做见证，叫世人可以借着他相信。');
+  const w8 = computeSpokenWeight('约翰不是那光，而是那光的见证人。');
+  assert.ok(w7 > w8, `Longer v7 (${w7}) should outweigh shorter v8 (${w8})`);
+
+  const groupedSeg = {
+    id: 'zh-7',
+    label: '约翰福音 1:7-8',
+    verseStart: 7,
+    verseWeights: [
+      { v: 7, weight: w7 },
+      { v: 8, weight: w8 },
+    ],
+    text: '...',
+    lang: 'zh',
+  };
+  assert.equal(resolveSegmentVerseAtTime(groupedSeg, 0, 14), 7, 'Start of chunk highlights v7');
+  assert.equal(resolveSegmentVerseAtTime(groupedSeg, 6.0, 14), 7, 'Mid-v7 still highlights v7');
+  assert.equal(resolveSegmentVerseAtTime(groupedSeg, 11.5, 14), 8, 'Late in chunk cleanly advances cursor to v8');
+  assert.equal(resolveSegmentVerseAtTime(groupedSeg, 14.0, 14), 8, 'End of chunk stays on v8');
+
+  // Exact Studio SRT timings override weights
+  const studioSeg = {
+    id: 'studio-ruth-1',
+    label: 'Ruth 1 Studio',
+    verseStart: 1,
+    verseTimings: [
+      { v: 1, t: 4.5 },
+      { v: 16, t: 183.0 },
+      { v: 17, t: 205.2 },
+    ],
+    text: '',
+    lang: 'zh',
+  };
+  assert.equal(resolveSegmentVerseAtTime(studioSeg, 10, 295), 1);
+  assert.equal(resolveSegmentVerseAtTime(studioSeg, 183.0, 295), 16);
+  assert.equal(resolveSegmentVerseAtTime(studioSeg, 206.0, 295), 17);
+
+  // Whole-chapter BSB human audio honors leadInSec before proportional split
+  const bsbSeg = {
+    id: 'bsb-1',
+    label: 'John 1 (BSB)',
+    verseStart: 1,
+    leadInSec: 4.0,
+    verseWeights: [
+      { v: 1, weight: 50 },
+      { v: 2, weight: 50 },
+    ],
+    text: '',
+    lang: 'en',
+  };
+  assert.equal(resolveSegmentVerseAtTime(bsbSeg, 2.0, 24), 1, 'During chapter title lead-in stays on v1');
+  assert.equal(resolveSegmentVerseAtTime(bsbSeg, 16.0, 24), 2, 'Past midpoint of spoken body advances to v2');
+
+  // Fallback for single-verse or briefing segment
+  assert.equal(resolveSegmentVerseAtTime({ id: 'b', label: 'Intro', text: '', lang: 'zh' }, 5, 20), null);
+  assert.equal(
+    resolveSegmentVerseAtTime({ id: 's', label: 'v3', verseStart: 3, text: '', lang: 'zh' }, 5, 20),
+    3,
+  );
+
+  // Engine stop() always clears activeVerse cleanly
+  const statuses = [];
+  const engine = new ScriptureAudioEngine((st) => statuses.push(st));
+  engine.stop();
+  const last = statuses[statuses.length - 1];
+  assert.equal(last.state, 'idle');
+  assert.equal(last.activeVerse, null);
+  assert.equal(last.activeSegment, null);
+});
+
 
 
 

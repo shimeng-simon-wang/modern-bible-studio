@@ -1,4 +1,4 @@
-import { useId, type CSSProperties } from 'react';
+import { useEffect, useId, useRef, type CSSProperties } from 'react';
 import { formatAudioTime, formatSleepRemaining, type PlayerStatus } from '../lib/audioPlayer';
 import type {
   AudioMode,
@@ -74,6 +74,7 @@ export function AudioStudioBar({
   const autoAdvanceId = useId();
   const scrubberId = useId();
   const audioSettingsId = useId();
+  const barRef = useRef<HTMLElement>(null);
   const isActive = status.state === 'playing' || status.state === 'loading' || status.state === 'paused';
   const isStudioMode = audioMode === 'studio-zh' || audioMode === 'studio-en';
   const activeStudioTrack = audioMode === 'studio-en' ? studioAudio?.en : studioAudio?.zh;
@@ -91,6 +92,23 @@ export function AudioStudioBar({
     '--attr-max': Math.max(1, scrubberDuration),
     '--control-value': scrubberTime,
   } as CSSProperties;
+
+  // Dynamically sync exact AudioStudioBar height to CSS var so Book-Flip & Scroll NEVER clip or obscure content
+  useEffect(() => {
+    const el = barRef.current;
+    if (!el) return;
+    const syncHeight = () => {
+      const h = Math.ceil(el.getBoundingClientRect().height);
+      document.documentElement.style.setProperty('--audio-bar-height', `${h}px`);
+    };
+    syncHeight();
+    const ro = new ResizeObserver(syncHeight);
+    ro.observe(el);
+    return () => {
+      ro.disconnect();
+      document.documentElement.style.setProperty('--audio-bar-height', '0px');
+    };
+  }, [showScrubber]);
 
   const allVoices = ttsConfig?.voices || [
     {
@@ -144,8 +162,11 @@ export function AudioStudioBar({
   const hasCustomAudioSetting =
     sleepTimer !== 'off' || autoAdvance || playbackRate !== 1;
 
+  const activeVerseTag =
+    status.activeVerse != null && status.state !== 'idle' ? `第 ${status.activeVerse} 节 · ` : '';
+
   return (
-    <aside className="audio-bar" aria-label="Audio Scripture player" data-testid="audio-studio-bar">
+    <aside ref={barRef} className="audio-bar" aria-label="Audio Scripture player" data-testid="audio-studio-bar">
       {showScrubber && scrubberDuration > 0 && (
         <div className="audio-scrubber-row" data-testid="audio-scrubber-row">
           <label htmlFor={scrubberId} className="sr-only">
@@ -192,7 +213,7 @@ export function AudioStudioBar({
               <button type="button" className="icon-btn audio-icon-sm" onClick={() => onSkip(1)} aria-label="Next segment">
                 ⏭
               </button>
-              <button type="button" className="icon-btn audio-icon-sm" onClick={onStop} aria-label="Stop playback">
+              <button type="button" className="icon-btn audio-icon-sm" onClick={onStop} aria-label="Stop playback" data-testid="audio-stop-btn">
                 ■
               </button>
             </>
@@ -230,11 +251,11 @@ export function AudioStudioBar({
 
         <div className="audio-status">
           <span className={`status-dot ${status.state}`} aria-hidden="true" />
-          <span className="audio-status-text">
+          <span className="audio-status-text" data-testid="audio-status-text">
             {status.state === 'error'
               ? status.errorMessage
               : status.activeSegment
-                ? `${status.activeSegment.label} (${status.segmentIndex + 1}/${status.totalSegments})${status.cacheState ? ` · ${status.cacheState}` : ''}`
+                ? `${activeVerseTag}${status.activeSegment.label} (${status.segmentIndex + 1}/${status.totalSegments})${status.cacheState ? ` · ${status.cacheState}` : ''}`
                 : isStudioMode && activeStudioTrack
                   ? `${activeStudioTrack.sourceLabel} · 拖动进度条或点击经节跳转`
                   : audioMode === 'dramatic' && dramaticScript

@@ -12,12 +12,20 @@
  *  - Sleep Timer (`off` | `15m` | `30m` | `chapter`) with live countdown
  *  - Media Session API (`navigator.mediaSession`) lock-screen / Bluetooth metadata & controls
  */
-import type { DramaticSpeaker, DramaticTurn, SleepTimerMode, StudioAudioVerseTiming } from './types';
+import type {
+  DramaticSpeaker,
+  DramaticTurn,
+  SleepTimerMode,
+  StudioAudioVerseTiming,
+  VerseWeight,
+} from './types';
 
 export interface AudioSegment {
   id: string;
   label: string;
   verseStart?: number;
+  verseWeights?: VerseWeight[];
+  leadInSec?: number;
   text: string;
   lang: 'zh' | 'zh-Hant' | 'en';
   style?: string;
@@ -41,6 +49,7 @@ export interface PlayerStatus {
   segmentIndex: number;
   totalSegments: number;
   activeSegment: AudioSegment | null;
+  activeVerse: number | null;
   cacheState: string;
   errorMessage: string | null;
   prefetchedNext: boolean;
@@ -103,6 +112,57 @@ export function findVerseAtTime(
   return active;
 }
 
+/**
+ * Estimates relative spoken duration weight for a verse inside a multi-verse audio chunk.
+ * Accounts for visible characters plus natural breath/punctuation pauses so cursor handoff
+ * between grouped verses (e.g. v7 -> v8) aligns accurately with speech without extra API calls.
+ */
+export function computeSpokenWeight(text: string): number {
+  const clean = String(text || '').trim();
+  if (!clean) return 1;
+  const baseChars = clean.replace(/\s+/g, '').length;
+  const majorPauses = (clean.match(/[。！？；.!?;]/g) || []).length * 3.0;
+  const minorPauses = (clean.match(/[，、：,:—–]/g) || []).length * 1.4;
+  return Math.max(2, baseChars + majorPauses + minorPauses + 2.5);
+}
+
+/**
+ * Resolves the exact verse currently being spoken at `currentSec` within `durationSec`:
+ *  1. Uses exact SRT `verseTimings` when present (Studio Musical Audio-Drama).
+ *  2. Uses proportional spoken-weight splits for multi-verse TTS / Dramatic / BSB Human tracks.
+ *  3. Falls back cleanly to `segment.verseStart`.
+ */
+export function resolveSegmentVerseAtTime(
+  segment: AudioSegment | null | undefined,
+  currentSec: number,
+  durationSec: number,
+): number | null {
+  if (!segment) return null;
+  if (segment.verseTimings && segment.verseTimings.length > 0) {
+    return findVerseAtTime(segment.verseTimings, currentSec);
+  }
+  if (segment.verseWeights && segment.verseWeights.length > 1 && durationSec > 0) {
+    const totalWeight = segment.verseWeights.reduce((sum, item) => sum + Math.max(0.5, item.weight), 0);
+    if (totalWeight > 0) {
+      const leadIn = Math.min(segment.leadInSec ?? 0.15, durationSec * 0.15);
+      const bodyDur = Math.max(0.1, durationSec - leadIn);
+      let elapsedWeight = 0;
+      let active = segment.verseWeights[0].v;
+      for (let i = 0; i < segment.verseWeights.length; i++) {
+        const boundarySec = leadIn + (elapsedWeight / totalWeight) * bodyDur;
+        if (currentSec + 0.18 >= boundarySec) {
+          active = segment.verseWeights[i].v;
+        } else {
+          break;
+        }
+        elapsedWeight += Math.max(0.5, segment.verseWeights[i].weight);
+      }
+      return active;
+    }
+  }
+  return segment.verseStart ?? null;
+}
+
 export function buildMediaSessionMetadata(
   segment: AudioSegment | null,
   chapterInfo: ChapterMediaInfo | null,
@@ -125,6 +185,7 @@ export class ScriptureAudioEngine {
   private abortController: AbortController | null = null;
   private activeHtmlAudio: HTMLAudioElement | null = null;
   private scheduledSources: AudioBufferSourceNode[] = [];
+  private pcmTickInterval: ReturnType<typeof setInterval> | null = null;
   private queue: AudioSegment[] = [];
   private currentIdx = 0;
   private playbackRate = 1.0;
@@ -133,6 +194,7 @@ export class ScriptureAudioEngine {
   private voiceLabel = 'Voice Design';
   private isStopped = true;
   private isPreviewing = false;
+  private playbackSessionId = 0;
   private chapterInfo: ChapterMediaInfo | null = null;
   private onStatus: (status: PlayerStatus) => void;
   private onQueueComplete?: () => void;
@@ -147,6 +209,7 @@ export class ScriptureAudioEngine {
   private sleepInterval: ReturnType<typeof setInterval> | null = null;
   private lastCacheState = '';
   private lastState: PlayerStatus['state'] = 'idle';
+  private lastActiveVerse: number | null = null;
   private currentTimeSec = 0;
   private durationSec = 0;
   private canSeek = false;
@@ -168,18 +231,28 @@ export class ScriptureAudioEngine {
     return null;
   }
 
+  private clearPcmTick() {
+    if (this.pcmTickInterval) {
+      clearInterval(this.pcmTickInterval);
+      this.pcmTickInterval = null;
+    }
+  }
+
   private emit(partial: Partial<PlayerStatus>) {
     if (partial.state) this.lastState = partial.state;
     if (partial.cacheState !== undefined) this.lastCacheState = partial.cacheState;
+    if (partial.activeVerse !== undefined) this.lastActiveVerse = partial.activeVerse;
     if (partial.currentTimeSec !== undefined) this.currentTimeSec = partial.currentTimeSec;
     if (partial.durationSec !== undefined) this.durationSec = partial.durationSec;
     if (partial.canSeek !== undefined) this.canSeek = partial.canSeek;
     const nextSeg = this.queue[this.currentIdx + 1];
+    const activeSeg = partial.activeSegment !== undefined ? partial.activeSegment : this.queue[this.currentIdx] || null;
     const status: PlayerStatus = {
       state: this.lastState,
       segmentIndex: this.currentIdx,
       totalSegments: this.queue.length,
-      activeSegment: this.queue[this.currentIdx] || null,
+      activeSegment: activeSeg,
+      activeVerse: this.lastActiveVerse,
       cacheState: this.lastCacheState,
       errorMessage: null,
       prefetchedNext: Boolean(nextSeg && this.prefetchMap.has(nextSeg.id)),
@@ -312,16 +385,29 @@ export class ScriptureAudioEngine {
   }
 
   stop(opts: { keepSleepTimer?: boolean } = {}) {
+    this.playbackSessionId++;
     this.isStopped = true;
     this.isPreviewing = false;
+    this.clearPcmTick();
     this.abortController?.abort();
     this.abortController = null;
     this.clearPrefetchCache();
 
     if (this.activeHtmlAudio) {
-      this.activeHtmlAudio.pause();
-      this.activeHtmlAudio.src = '';
+      const prevAudio = this.activeHtmlAudio;
       this.activeHtmlAudio = null;
+      prevAudio.onloadedmetadata = null;
+      prevAudio.ondurationchange = null;
+      prevAudio.ontimeupdate = null;
+      prevAudio.onplaying = null;
+      prevAudio.onended = null;
+      prevAudio.onerror = null;
+      try {
+        prevAudio.pause();
+        prevAudio.src = '';
+      } catch {
+        // ignore media teardown error
+      }
     }
     for (const src of this.scheduledSources) {
       try {
@@ -337,6 +423,7 @@ export class ScriptureAudioEngine {
     this.emit({
       state: 'idle',
       activeSegment: null,
+      activeVerse: null,
       segmentIndex: 0,
       totalSegments: 0,
       cacheState: '',
@@ -373,11 +460,12 @@ export class ScriptureAudioEngine {
   async playQueue(segments: AudioSegment[], startIndex = 0) {
     this.stop({ keepSleepTimer: true });
     if (!segments.length) return;
+    const sessionId = ++this.playbackSessionId;
     this.queue = segments;
     this.currentIdx = Math.max(0, Math.min(startIndex, segments.length - 1));
     this.isStopped = false;
     this.isPreviewing = false;
-    await this.playCurrentSegment();
+    await this.playCurrentSegment(sessionId);
   }
 
   /**
@@ -385,6 +473,7 @@ export class ScriptureAudioEngine {
    */
   async previewVoice(opts: { voice: string; model: string; label?: string }) {
     this.stop({ keepSleepTimer: true });
+    const sessionId = ++this.playbackSessionId;
     this.isStopped = false;
     this.isPreviewing = true;
     const previewSeg: AudioSegment = {
@@ -396,7 +485,7 @@ export class ScriptureAudioEngine {
     };
     this.queue = [previewSeg];
     this.currentIdx = 0;
-    this.emit({ state: 'loading', cacheState: '', isPreviewing: true });
+    this.emit({ state: 'loading', activeVerse: null, cacheState: '', isPreviewing: true });
 
     try {
       const controller = new AbortController();
@@ -407,9 +496,10 @@ export class ScriptureAudioEngine {
         signal: controller.signal,
         body: JSON.stringify({ voice: opts.voice, model: opts.model }),
       });
-      await this.consumeTtsResponse(response, controller);
+      if (sessionId !== this.playbackSessionId || this.isStopped) return;
+      await this.consumeTtsResponse(response, controller, previewSeg, sessionId);
     } catch (err) {
-      if (this.isStopped || (err instanceof DOMException && err.name === 'AbortError')) return;
+      if (sessionId !== this.playbackSessionId || this.isStopped || (err instanceof DOMException && err.name === 'AbortError')) return;
       this.emit({
         state: 'error',
         errorMessage: err instanceof Error ? err.message : 'Voice preview failed',
@@ -418,7 +508,7 @@ export class ScriptureAudioEngine {
       return;
     }
 
-    if (!this.isStopped) {
+    if (sessionId === this.playbackSessionId && !this.isStopped) {
       this.stop({ keepSleepTimer: true });
     }
   }
@@ -454,7 +544,7 @@ export class ScriptureAudioEngine {
   /**
    * Background-prefetches the next segment in the queue so transitions are completely seamless.
    */
-  private prefetchSegmentAt(index: number) {
+  private prefetchSegmentAt(index: number, sessionId: number) {
     const seg = this.queue[index];
     if (!seg || seg.directUrl || this.prefetchMap.has(seg.id)) return;
 
@@ -489,22 +579,36 @@ export class ScriptureAudioEngine {
 
     this.prefetchMap.set(seg.id, promise);
     promise.then(() => {
-      if (!this.isStopped) this.emit({});
+      if (sessionId === this.playbackSessionId && !this.isStopped) this.emit({});
     });
   }
 
-  private async playCurrentSegment() {
-    if (this.isStopped || this.currentIdx >= this.queue.length) {
-      this.stop({ keepSleepTimer: true });
+  private async playCurrentSegment(sessionId: number) {
+    if (sessionId !== this.playbackSessionId || this.isStopped || this.currentIdx >= this.queue.length) {
+      if (sessionId === this.playbackSessionId && !this.isStopped) {
+        this.stop({ keepSleepTimer: true });
+      }
       return;
     }
 
     const segment = this.queue[this.currentIdx];
-    this.emit({ state: 'loading', cacheState: '' });
+    const initialVerse =
+      segment.seekOffsetSec && segment.verseTimings?.length
+        ? findVerseAtTime(segment.verseTimings, segment.seekOffsetSec)
+        : segment.verseStart ?? null;
+    this.emit({
+      state: 'loading',
+      activeSegment: segment,
+      activeVerse: initialVerse,
+      cacheState: '',
+      currentTimeSec: segment.seekOffsetSec || 0,
+      durationSec: 0,
+      canSeek: false,
+    });
 
     // Kick off next-segment background prefetch immediately for zero-gap transitions
     if (this.currentIdx + 1 < this.queue.length) {
-      this.prefetchSegmentAt(this.currentIdx + 1);
+      this.prefetchSegmentAt(this.currentIdx + 1, sessionId);
     }
 
     try {
@@ -512,7 +616,8 @@ export class ScriptureAudioEngine {
         await this.playUrlAudio(
           segment.directUrl,
           segment.cacheLabel || 'DIRECT-BSB',
-          segment.verseTimings,
+          segment,
+          sessionId,
           segment.seekOffsetSec,
         );
       } else {
@@ -520,20 +625,21 @@ export class ScriptureAudioEngine {
         if (prefetchedPromise) {
           this.prefetchMap.delete(segment.id);
           const prefetched = await prefetchedPromise;
-          if (!this.isStopped && prefetched) {
-            await this.playPrefetchedAudio(prefetched);
-          } else if (!this.isStopped) {
-            await this.streamOrPlayTtsSegment(segment);
+          if (sessionId !== this.playbackSessionId || this.isStopped) return;
+          if (prefetched) {
+            await this.playPrefetchedAudio(prefetched, segment, sessionId);
+          } else {
+            await this.streamOrPlayTtsSegment(segment, sessionId);
           }
         } else {
-          await this.streamOrPlayTtsSegment(segment);
+          await this.streamOrPlayTtsSegment(segment, sessionId);
         }
       }
 
-      if (!this.isStopped) {
+      if (sessionId === this.playbackSessionId && !this.isStopped) {
         this.currentIdx++;
         if (this.currentIdx < this.queue.length) {
-          await this.playCurrentSegment();
+          await this.playCurrentSegment(sessionId);
         } else {
           // Natural end of chapter queue!
           const stoppedByChapterTimer = this.sleepMode === 'chapter';
@@ -547,7 +653,7 @@ export class ScriptureAudioEngine {
         }
       }
     } catch (err) {
-      if (this.isStopped || (err instanceof DOMException && err.name === 'AbortError')) {
+      if (sessionId !== this.playbackSessionId || this.isStopped || (err instanceof DOMException && err.name === 'AbortError')) {
         return;
       }
       const message = err instanceof Error ? err.message : 'Audio playback error';
@@ -560,39 +666,31 @@ export class ScriptureAudioEngine {
     try {
       const clamped = Math.max(0, seconds);
       this.activeHtmlAudio.currentTime = clamped;
-      const cur = this.queue[this.currentIdx];
+      const cur = this.queue[this.currentIdx] || null;
+      const dur = Number.isFinite(this.activeHtmlAudio.duration) && this.activeHtmlAudio.duration > 0
+        ? this.activeHtmlAudio.duration
+        : this.durationSec;
       const resolvedVerse =
         verseStart != null
           ? verseStart
-          : cur?.verseTimings?.length
-            ? findVerseAtTime(cur.verseTimings, clamped) ?? undefined
-            : undefined;
-      if (cur && resolvedVerse != null) {
-        cur.verseStart = resolvedVerse;
-        this.emit({
-          currentTimeSec: clamped,
-          durationSec: Number.isFinite(this.activeHtmlAudio.duration) ? this.activeHtmlAudio.duration : this.durationSec,
-          canSeek: true,
-          activeSegment: { ...cur },
-        });
-      } else {
-        this.emit({
-          currentTimeSec: clamped,
-          durationSec: Number.isFinite(this.activeHtmlAudio.duration) ? this.activeHtmlAudio.duration : this.durationSec,
-          canSeek: true,
-        });
-      }
+          : resolveSegmentVerseAtTime(cur, clamped, dur);
+      this.emit({
+        currentTimeSec: clamped,
+        durationSec: dur,
+        canSeek: dur > 0,
+        activeVerse: resolvedVerse,
+      });
       return true;
     } catch {
       return false;
     }
   }
 
-  private async playPrefetchedAudio(prefetched: PrefetchedAudio) {
+  private async playPrefetchedAudio(prefetched: PrefetchedAudio, segment: AudioSegment, sessionId: number) {
     if (prefetched.kind === 'blob' && prefetched.blob) {
       const objUrl = URL.createObjectURL(prefetched.blob);
       try {
-        await this.playUrlAudio(objUrl, prefetched.cacheState);
+        await this.playUrlAudio(objUrl, prefetched.cacheState, segment, sessionId);
       } finally {
         URL.revokeObjectURL(objUrl);
       }
@@ -606,6 +704,8 @@ export class ScriptureAudioEngine {
         prefetched.sampleRate || 24000,
         prefetched.cacheState,
         controller,
+        segment,
+        sessionId,
       );
     }
   }
@@ -613,14 +713,21 @@ export class ScriptureAudioEngine {
   private playUrlAudio(
     url: string,
     cacheState: string,
-    verseTimings?: StudioAudioVerseTiming[],
+    segment: AudioSegment,
+    sessionId: number,
     seekOffsetSec?: number,
   ): Promise<void> {
     return new Promise((resolve, reject) => {
+      if (sessionId !== this.playbackSessionId || this.isStopped) {
+        resolve();
+        return;
+      }
       const audio = new Audio(url);
       audio.preload = 'auto';
       audio.playbackRate = this.playbackRate;
       this.activeHtmlAudio = audio;
+
+      const isCurrent = () => sessionId === this.playbackSessionId && !this.isStopped && this.activeHtmlAudio === audio;
 
       let appliedSeek = false;
       const applySeekIfNeeded = () => {
@@ -635,13 +742,16 @@ export class ScriptureAudioEngine {
       };
 
       const emitDurationMeta = () => {
-        if (this.isStopped) return;
+        if (!isCurrent()) return;
         const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
+        const nowSec = audio.currentTime || 0;
+        const resolvedVerse = resolveSegmentVerseAtTime(segment, nowSec, dur);
         if (dur > 0) {
           this.emit({
-            currentTimeSec: audio.currentTime || 0,
+            currentTimeSec: nowSec,
             durationSec: dur,
             canSeek: true,
+            activeVerse: resolvedVerse,
           });
         }
       };
@@ -654,59 +764,65 @@ export class ScriptureAudioEngine {
         emitDurationMeta();
       };
 
-      let lastSyncedVerse = this.queue[this.currentIdx]?.verseStart ?? null;
       let lastEmittedSec = -1;
       audio.ontimeupdate = () => {
-        if (this.isStopped) return;
+        if (!isCurrent()) return;
         const nowSec = audio.currentTime || 0;
         const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : this.durationSec;
-        let verseChanged = false;
-        if (verseTimings && verseTimings.length > 0) {
-          const v = findVerseAtTime(verseTimings, nowSec);
-          if (v != null && v !== lastSyncedVerse) {
-            lastSyncedVerse = v;
-            verseChanged = true;
-            const cur = this.queue[this.currentIdx];
-            if (cur) cur.verseStart = v;
-          }
-        }
+        const resolvedVerse = resolveSegmentVerseAtTime(segment, nowSec, dur);
+        const verseChanged = resolvedVerse !== this.lastActiveVerse;
         const wholeSec = Math.floor(nowSec);
         if (verseChanged || wholeSec !== lastEmittedSec) {
           lastEmittedSec = wholeSec;
-          const cur = this.queue[this.currentIdx];
           this.emit({
             state: audio.paused ? 'paused' : 'playing',
             cacheState,
             currentTimeSec: nowSec,
             durationSec: dur,
             canSeek: dur > 0,
-            ...(verseChanged && cur ? { activeSegment: { ...cur } } : {}),
+            activeVerse: resolvedVerse,
           });
         }
       };
 
       audio.onplaying = () => {
         applySeekIfNeeded();
+        if (!isCurrent()) return;
+        const nowSec = audio.currentTime || 0;
         const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : this.durationSec;
-        if (!this.isStopped) {
-          this.emit({
-            state: 'playing',
-            cacheState,
-            currentTimeSec: audio.currentTime || 0,
-            durationSec: dur,
-            canSeek: dur > 0,
-          });
-        }
+        const resolvedVerse = resolveSegmentVerseAtTime(segment, nowSec, dur);
+        this.emit({
+          state: 'playing',
+          cacheState,
+          currentTimeSec: nowSec,
+          durationSec: dur,
+          canSeek: dur > 0,
+          activeVerse: resolvedVerse,
+        });
       };
       audio.onended = () => {
-        this.activeHtmlAudio = null;
+        if (this.activeHtmlAudio === audio) {
+          this.activeHtmlAudio = null;
+        }
         resolve();
       };
       audio.onerror = () => {
-        this.activeHtmlAudio = null;
+        if (this.activeHtmlAudio === audio) {
+          this.activeHtmlAudio = null;
+        }
+        if (!isCurrent()) {
+          resolve();
+          return;
+        }
         reject(new Error('Could not load audio track.'));
       };
-      audio.play().catch(reject);
+      audio.play().catch((err) => {
+        if (!isCurrent()) {
+          resolve();
+          return;
+        }
+        reject(err);
+      });
     });
   }
 
@@ -715,9 +831,11 @@ export class ScriptureAudioEngine {
     sampleRate: number,
     cacheState: string,
     controller: AbortController,
+    segment: AudioSegment,
+    sessionId: number,
   ) {
     const evenLen = bytes.length - (bytes.length % 2);
-    if (evenLen < 2) return;
+    if (evenLen < 2 || sessionId !== this.playbackSessionId || this.isStopped) return;
     const ctx = this.ensureAudioContext();
     const sampleCount = evenLen / 2;
     const view = new DataView(bytes.buffer, bytes.byteOffset, evenLen);
@@ -732,24 +850,58 @@ export class ScriptureAudioEngine {
     src.playbackRate.value = this.playbackRate;
     src.connect(ctx.destination);
     this.scheduledSources = [src];
-    src.start(ctx.currentTime + 0.01);
-    this.emit({ state: 'playing', cacheState });
+    const startedAt = ctx.currentTime + 0.01;
+    const totalDur = buffer.duration;
+    src.start(startedAt);
+    this.emit({
+      state: 'playing',
+      cacheState,
+      currentTimeSec: 0,
+      durationSec: totalDur,
+      canSeek: false,
+      activeVerse: resolveSegmentVerseAtTime(segment, 0, totalDur),
+    });
+
+    this.clearPcmTick();
+    this.pcmTickInterval = setInterval(() => {
+      if (sessionId !== this.playbackSessionId || this.isStopped) {
+        this.clearPcmTick();
+        return;
+      }
+      if (ctx.state !== 'running') return;
+      const elapsed = Math.max(0, Math.min(totalDur, (ctx.currentTime - startedAt) * this.playbackRate));
+      const resolvedVerse = resolveSegmentVerseAtTime(segment, elapsed, totalDur);
+      if (resolvedVerse !== this.lastActiveVerse || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
+        this.emit({
+          state: 'playing',
+          cacheState,
+          currentTimeSec: elapsed,
+          durationSec: totalDur,
+          canSeek: false,
+          activeVerse: resolvedVerse,
+        });
+      }
+    }, 180);
 
     const durationMs = Math.ceil((buffer.duration / this.playbackRate) * 1000) + 40;
-    await new Promise<void>((resolve) => {
-      const timer = setTimeout(resolve, durationMs);
-      controller.signal.addEventListener(
-        'abort',
-        () => {
-          clearTimeout(timer);
-          resolve();
-        },
-        { once: true },
-      );
-    });
+    try {
+      await new Promise<void>((resolve) => {
+        const timer = setTimeout(resolve, durationMs);
+        controller.signal.addEventListener(
+          'abort',
+          () => {
+            clearTimeout(timer);
+            resolve();
+          },
+          { once: true },
+        );
+      });
+    } finally {
+      this.clearPcmTick();
+    }
   }
 
-  private async streamOrPlayTtsSegment(segment: AudioSegment) {
+  private async streamOrPlayTtsSegment(segment: AudioSegment, sessionId: number) {
     const controller = new AbortController();
     this.abortController = controller;
 
@@ -759,11 +911,17 @@ export class ScriptureAudioEngine {
       signal: controller.signal,
       body: JSON.stringify(this.buildRequestBody(segment)),
     });
+    if (sessionId !== this.playbackSessionId || this.isStopped) return;
 
-    await this.consumeTtsResponse(response, controller);
+    await this.consumeTtsResponse(response, controller, segment, sessionId);
   }
 
-  private async consumeTtsResponse(response: Response, controller: AbortController) {
+  private async consumeTtsResponse(
+    response: Response,
+    controller: AbortController,
+    segment: AudioSegment,
+    sessionId: number,
+  ) {
     if (!response.ok) {
       let msg = `TTS error (${response.status})`;
       try {
@@ -778,12 +936,13 @@ export class ScriptureAudioEngine {
     const contentType = response.headers.get('content-type') || '';
     const cacheState = response.headers.get('x-audio-cache') || '';
 
-    // Cache HIT (MP3 or WAV): play via blob URL with full speed control
+    // Cache HIT (MP3 or WAV): play via blob URL with full speed control & exact verse timing
     if (contentType.includes('audio/mpeg') || contentType.includes('audio/wav')) {
       const blob = await response.blob();
+      if (sessionId !== this.playbackSessionId || this.isStopped) return;
       const objUrl = URL.createObjectURL(blob);
       try {
-        await this.playUrlAudio(objUrl, cacheState || 'HIT');
+        await this.playUrlAudio(objUrl, cacheState || 'HIT', segment, sessionId);
       } finally {
         URL.revokeObjectURL(objUrl);
       }
@@ -800,8 +959,39 @@ export class ScriptureAudioEngine {
 
     let leftoverByte: Uint8Array | null = null;
     let nextStartTime = ctx.currentTime + 0.06;
+    let streamStartCtxTime = nextStartTime;
     let startedPlaying = false;
+    let totalReceivedAudioSec = 0;
+    let streamFinished = false;
+    const estCharsPerSec = segment.lang === 'en' ? 14.0 : 3.4;
+    const estFallbackDur = Math.max(1.5, (segment.text?.length || 12) / estCharsPerSec);
     this.scheduledSources = [];
+
+    const startLiveCursorTicker = () => {
+      this.clearPcmTick();
+      this.pcmTickInterval = setInterval(() => {
+        if (sessionId !== this.playbackSessionId || this.isStopped) {
+          this.clearPcmTick();
+          return;
+        }
+        if (ctx.state !== 'running') return;
+        const estTotalDur = streamFinished
+          ? Math.max(0.5, totalReceivedAudioSec)
+          : Math.max(estFallbackDur, totalReceivedAudioSec);
+        const elapsed = Math.max(0, Math.min(estTotalDur, (ctx.currentTime - streamStartCtxTime) * this.playbackRate));
+        const resolvedVerse = resolveSegmentVerseAtTime(segment, elapsed, estTotalDur);
+        if (resolvedVerse !== this.lastActiveVerse || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
+          this.emit({
+            state: 'playing',
+            cacheState: cacheState || 'LIVE',
+            currentTimeSec: elapsed,
+            durationSec: estTotalDur,
+            canSeek: false,
+            activeVerse: resolvedVerse,
+          });
+        }
+      }, 180);
+    };
 
     const schedulePcmBytes = (rawBytes: Uint8Array) => {
       let bytes = rawBytes;
@@ -834,12 +1024,22 @@ export class ScriptureAudioEngine {
 
       const startAt = Math.max(nextStartTime, ctx.currentTime + 0.015);
       src.start(startAt);
+      totalReceivedAudioSec += buffer.duration;
       nextStartTime = startAt + buffer.duration / this.playbackRate;
       this.scheduledSources.push(src);
 
       if (!startedPlaying) {
         startedPlaying = true;
-        this.emit({ state: 'playing', cacheState: cacheState || 'LIVE' });
+        streamStartCtxTime = startAt;
+        this.emit({
+          state: 'playing',
+          cacheState: cacheState || 'LIVE',
+          currentTimeSec: 0,
+          durationSec: Math.max(estFallbackDur, totalReceivedAudioSec),
+          canSeek: false,
+          activeVerse: resolveSegmentVerseAtTime(segment, 0, estFallbackDur),
+        });
+        startLiveCursorTicker();
       }
     };
 
@@ -847,53 +1047,58 @@ export class ScriptureAudioEngine {
     let pendingBytes = 0;
     const FLUSH_THRESHOLD = 9600;
 
-    while (true) {
-      const { value, done } = await reader.read();
-      if (this.isStopped) {
-        reader.cancel().catch(() => {});
-        return;
-      }
-      if (value && value.length > 0) {
-        pending.push(value);
-        pendingBytes += value.length;
-        if (pendingBytes >= FLUSH_THRESHOLD) {
-          const combined = new Uint8Array(pendingBytes);
-          let off = 0;
-          for (const p of pending) {
-            combined.set(p, off);
-            off += p.length;
-          }
-          pending = [];
-          pendingBytes = 0;
-          schedulePcmBytes(combined);
+    try {
+      while (true) {
+        const { value, done } = await reader.read();
+        if (sessionId !== this.playbackSessionId || this.isStopped) {
+          reader.cancel().catch(() => {});
+          return;
         }
+        if (value && value.length > 0) {
+          pending.push(value);
+          pendingBytes += value.length;
+          if (pendingBytes >= FLUSH_THRESHOLD) {
+            const combined = new Uint8Array(pendingBytes);
+            let off = 0;
+            for (const p of pending) {
+              combined.set(p, off);
+              off += p.length;
+            }
+            pending = [];
+            pendingBytes = 0;
+            schedulePcmBytes(combined);
+          }
+        }
+        if (done) break;
       }
-      if (done) break;
-    }
 
-    if (pendingBytes > 0) {
-      const combined = new Uint8Array(pendingBytes);
-      let off = 0;
-      for (const p of pending) {
-        combined.set(p, off);
-        off += p.length;
+      if (pendingBytes > 0) {
+        const combined = new Uint8Array(pendingBytes);
+        let off = 0;
+        for (const p of pending) {
+          combined.set(p, off);
+          off += p.length;
+        }
+        schedulePcmBytes(combined);
       }
-      schedulePcmBytes(combined);
-    }
+      streamFinished = true;
 
-    const remainingSec = Math.max(0, nextStartTime - ctx.currentTime);
-    if (remainingSec > 0) {
-      await new Promise<void>((resolve) => {
-        const timer = setTimeout(resolve, Math.ceil(remainingSec * 1000) + 60);
-        controller.signal.addEventListener(
-          'abort',
-          () => {
-            clearTimeout(timer);
-            resolve();
-          },
-          { once: true },
-        );
-      });
+      const remainingSec = Math.max(0, nextStartTime - ctx.currentTime);
+      if (remainingSec > 0 && sessionId === this.playbackSessionId && !this.isStopped) {
+        await new Promise<void>((resolve) => {
+          const timer = setTimeout(resolve, Math.ceil(remainingSec * 1000) + 60);
+          controller.signal.addEventListener(
+            'abort',
+            () => {
+              clearTimeout(timer);
+              resolve();
+            },
+            { once: true },
+          );
+        });
+      }
+    } finally {
+      this.clearPcmTick();
     }
   }
 }

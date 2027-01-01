@@ -5,15 +5,24 @@ import {
   type HighlightColor,
   type VerseStudyEntry,
 } from '../lib/studyStorage';
-import type { AlignedVerse, ClarityNote, InterlinearWord, LayoutMode, ZhScript } from '../lib/types';
+import type {
+  AlignedVerse,
+  AppMode,
+  ClarityNote,
+  InterlinearWord,
+  LayoutMode,
+  ZhScript,
+} from '../lib/types';
 
 interface VerseRowProps {
   verse: AlignedVerse;
+  appMode: AppMode;
   zhScript: ZhScript;
   layout: LayoutMode;
-  immersiveFlip?: boolean;
   isActiveAudio: boolean;
   isHighlighted: boolean;
+  isSelected: boolean;
+  onSelectVerse: (verseStart: number | null) => void;
   studyEntry?: VerseStudyEntry;
   clarityNote?: ClarityNote;
   tyndaleNote?: string;
@@ -32,11 +41,13 @@ interface VerseRowProps {
 
 export function VerseRow({
   verse,
+  appMode,
   zhScript,
   layout,
-  immersiveFlip = false,
   isActiveAudio,
   isHighlighted,
+  isSelected,
+  onSelectVerse,
   studyEntry,
   clarityNote,
   tyndaleNote,
@@ -51,7 +62,6 @@ export function VerseRow({
 }: VerseRowProps) {
   const noteInputId = useId();
   const [drawerTab, setDrawerTab] = useState<'none' | 'cuv' | 'interlinear' | 'notes' | 'study'>('none');
-  const [toolsRevealed, setToolsRevealed] = useState(false);
   const [draftNote, setDraftNote] = useState(studyEntry?.note || '');
   const [noteSavedFlash, setNoteSavedFlash] = useState(false);
 
@@ -59,18 +69,29 @@ export function VerseRow({
     setDraftNote(studyEntry?.note || '');
   }, [studyEntry?.note, verse.verseStart]);
 
+  // Close any open study drawer whenever this verse is deselected or user leaves Study mode
   useEffect(() => {
-    if (!immersiveFlip) setToolsRevealed(false);
-  }, [immersiveFlip, verse.verseStart]);
+    if (appMode !== 'study' || !isSelected) {
+      setDrawerTab('none');
+    }
+  }, [appMode, isSelected, verse.verseStart]);
 
   const zhText = zhScript === 'cmncbt' ? verse.cmncbt : verse.cmncbs;
   const headingZh = zhScript === 'cmncbt' ? verse.headings.cmncbt : verse.headings.cmncbs;
   const headingEn = verse.headings.bsb;
-  const hasHeading = Boolean(headingZh || headingEn);
+  const hasHeading =
+    layout === 'zh-only'
+      ? Boolean(headingZh)
+      : layout === 'en-only'
+        ? Boolean(headingEn)
+        : Boolean(headingZh || headingEn);
 
   const parsedTskRefs = useMemo(() => (tskNote ? parseTskReferences(tskNote, 18) : []), [tskNote]);
 
   const toggleTab = (tab: 'cuv' | 'interlinear' | 'notes' | 'study') => {
+    if (!isSelected) {
+      onSelectVerse(verse.verseStart);
+    }
     if (drawerTab === tab) {
       setDrawerTab('none');
       return;
@@ -108,8 +129,13 @@ export function VerseRow({
     setTimeout(() => setNoteSavedFlash(false), 1800);
   };
 
+  const isStudyMode = appMode === 'study';
+  const isListenMode = appMode === 'listen';
+  const isReadMode = appMode === 'read';
   const userHighlightClass = studyEntry?.highlight ? `user-hl-${studyEntry.highlight}` : '';
-  const showActions = !immersiveFlip || toolsRevealed || drawerTab !== 'none' || isActiveAudio;
+  // Strictly ONE selected verse shows study actions at a time, and ONLY in Study mode!
+  const showStudyActions = isStudyMode && isSelected;
+  const showDrawer = isStudyMode && isSelected && drawerTab !== 'none';
 
   return (
     <>
@@ -123,14 +149,22 @@ export function VerseRow({
 
       <article
         id={`v-${verse.verseStart}`}
-        className={`verse-row ${verse.paragraphBreak ? 'paragraph-gap' : ''} ${userHighlightClass} ${isActiveAudio ? 'is-active-audio' : ''} ${isHighlighted ? 'is-highlighted' : ''} ${drawerTab !== 'none' ? 'has-open-drawer' : ''} ${immersiveFlip ? 'is-immersive-flip' : ''}`}
+        className={`verse-row mode-${appMode} ${verse.paragraphBreak ? 'paragraph-gap' : ''} ${userHighlightClass} ${isActiveAudio ? 'is-active-audio' : ''} ${isHighlighted ? 'is-highlighted' : ''} ${showStudyActions ? 'is-selected-study' : ''} ${showDrawer ? 'has-open-drawer' : ''}`}
         data-testid={`verse-row-${verse.verseStart}`}
         onClick={(e) => {
-          if (!immersiveFlip) return;
+          if (isReadMode) return;
           const target = e.target as HTMLElement | null;
-          if (target?.closest('button, a, input, textarea, select, label')) return;
+          if (target?.closest('button, a, input, textarea, select, label, .verse-drawer')) return;
           if (window.getSelection()?.toString()) return;
-          setToolsRevealed((prev) => !prev);
+          if (isListenMode) {
+            e.stopPropagation();
+            onPlayFromHere();
+            return;
+          }
+          if (isStudyMode) {
+            e.stopPropagation();
+            onSelectVerse(isSelected ? null : verse.verseStart);
+          }
         }}
       >
         <div className="verse-columns">
@@ -138,7 +172,10 @@ export function VerseRow({
             <p className="verse-zh">
               <span className="verse-num">
                 {verse.verseLabel}
-                {studyEntry?.bookmarked && (
+                {isActiveAudio && (
+                  <span className="verse-audio-pulse" aria-label="Currently reading" title="正在朗读本节" />
+                )}
+                {isStudyMode && studyEntry?.bookmarked && (
                   <span className="verse-mark-star" title="已添加书签" aria-label="Bookmarked">
                     ★
                   </span>
@@ -150,7 +187,12 @@ export function VerseRow({
 
           {layout !== 'zh-only' && (
             <p className="verse-en">
-              <span className="verse-num">{verse.verseLabel}</span>
+              <span className="verse-num">
+                {verse.verseLabel}
+                {layout === 'en-only' && isActiveAudio && (
+                  <span className="verse-audio-pulse" aria-label="Currently reading" title="Currently reading aloud" />
+                )}
+              </span>
               {verse.bsb}
             </p>
           )}
@@ -163,109 +205,158 @@ export function VerseRow({
           )}
         </div>
 
-        {studyEntry?.note && drawerTab !== 'study' && (
-          <button
-            type="button"
-            className="verse-note-preview"
-            onClick={() => toggleTab('study')}
-            data-testid={`verse-note-preview-${verse.verseStart}`}
-          >
-            <span aria-hidden="true">✎</span>
-            <span>{studyEntry.note}</span>
-          </button>
-        )}
-
-        {showActions && (
-        <div className="verse-actions">
-          <button
-            type="button"
-            className="micro-btn"
-            onClick={onPlayFromHere}
-            title="Start reading aloud from this verse"
-            data-testid={`play-verse-${verse.verseStart}`}
-          >
+        {/* Quiet 1-tap play hover cue in Listen mode (no layout shift, never stuck!) */}
+        {isListenMode && !isActiveAudio && (
+          <span className="verse-listen-cue" aria-hidden="true">
             ▶ 朗读
-          </button>
-
-          {onUpdateStudy && (
-            <>
-              <button
-                type="button"
-                className={`micro-btn ${studyEntry?.bookmarked ? 'is-open' : ''}`}
-                onClick={handleToggleBookmark}
-                aria-pressed={Boolean(studyEntry?.bookmarked)}
-                title="Bookmark verse"
-                data-testid={`bookmark-btn-${verse.verseStart}`}
-              >
-                {studyEntry?.bookmarked ? '★ 已收藏' : '☆ 收藏'}
-              </button>
-
-              <button
-                type="button"
-                className={`micro-btn ${drawerTab === 'study' || studyEntry?.highlight || studyEntry?.note ? 'is-open' : ''}`}
-                onClick={() => toggleTab('study')}
-                title="Highlight and add private note"
-                data-testid={`note-btn-${verse.verseStart}`}
-              >
-                ✎ 高亮与笔记
-              </button>
-            </>
-          )}
-
-          {layout !== 'three-col' && (
-            <button
-              type="button"
-              className={`micro-btn ${drawerTab === 'cuv' ? 'is-open' : ''}`}
-              onClick={() => toggleTab('cuv')}
-              data-testid={`peek-cuv-${verse.verseStart}`}
-            >
-              和合本参考
-            </button>
-          )}
-
-          {clarityNote && (
-            <button
-              type="button"
-              className={`micro-btn clarity-pill ${drawerTab === 'cuv' ? 'is-open' : ''}`}
-              onClick={() => toggleTab('cuv')}
-              data-testid={`clarity-pill-${verse.verseStart}`}
-            >
-              ✦ 译文亮点
-            </button>
-          )}
-
-          <button
-            type="button"
-            className={`micro-btn ${drawerTab === 'interlinear' ? 'is-open' : ''}`}
-            onClick={() => toggleTab('interlinear')}
-            data-testid={`interlinear-btn-${verse.verseStart}`}
-          >
-            原文词义
-          </button>
-
-          {(tyndaleNote || tskNote || verse.footnotes.cmncbs.length > 0 || verse.footnotes.bsb.length > 0) && (
-            <button
-              type="button"
-              className={`micro-btn ${drawerTab === 'notes' ? 'is-open' : ''}`}
-              onClick={() => toggleTab('notes')}
-              data-testid={`notes-btn-${verse.verseStart}`}
-            >
-              注释与串珠
-            </button>
-          )}
-
-          <button
-            type="button"
-            className="micro-btn"
-            onClick={() => onShareVerse(verse)}
-            data-testid={`share-verse-${verse.verseStart}`}
-          >
-            分享卡片
-          </button>
-        </div>
+          </span>
         )}
 
-        {drawerTab === 'study' && onUpdateStudy && (
+        {/* Quiet inline study cues on unselected verses in Study mode */}
+        {isStudyMode && !isSelected && (clarityNote || studyEntry?.note) && (
+          <div className="verse-quiet-cues">
+            {clarityNote && (
+              <button
+                type="button"
+                className="micro-btn clarity-pill"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  toggleTab('cuv');
+                }}
+                data-testid={`clarity-cue-${verse.verseStart}`}
+              >
+                ✦ 译文亮点
+              </button>
+            )}
+            {studyEntry?.note && (
+              <button
+                type="button"
+                className="verse-note-preview"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  toggleTab('study');
+                }}
+                data-testid={`verse-note-preview-${verse.verseStart}`}
+              >
+                <span aria-hidden="true">✎</span>
+                <span>{studyEntry.note}</span>
+              </button>
+            )}
+          </div>
+        )}
+
+        {showStudyActions && (
+          <div
+            className="verse-actions"
+            role="toolbar"
+            aria-label={`Verse ${verse.verseLabel} study tools`}
+            data-testid={`verse-actions-${verse.verseStart}`}
+          >
+            <button
+              type="button"
+              className="micro-btn"
+              onClick={onPlayFromHere}
+              title="Start reading aloud from this verse"
+              data-testid={`play-verse-${verse.verseStart}`}
+            >
+              ▶ 朗读
+            </button>
+
+            {onUpdateStudy && (
+              <>
+                <button
+                  type="button"
+                  className={`micro-btn ${studyEntry?.bookmarked ? 'is-open' : ''}`}
+                  onClick={handleToggleBookmark}
+                  aria-pressed={Boolean(studyEntry?.bookmarked)}
+                  title="Bookmark verse"
+                  data-testid={`bookmark-btn-${verse.verseStart}`}
+                >
+                  {studyEntry?.bookmarked ? '★ 已收藏' : '☆ 收藏'}
+                </button>
+
+                <button
+                  type="button"
+                  className={`micro-btn ${drawerTab === 'study' || studyEntry?.highlight || studyEntry?.note ? 'is-open' : ''}`}
+                  onClick={() => toggleTab('study')}
+                  aria-pressed={drawerTab === 'study'}
+                  title="Highlight and add private note"
+                  data-testid={`note-btn-${verse.verseStart}`}
+                >
+                  ✎ 高亮与笔记
+                </button>
+              </>
+            )}
+
+            {layout !== 'three-col' && (
+              <button
+                type="button"
+                className={`micro-btn ${drawerTab === 'cuv' ? 'is-open' : ''}`}
+                onClick={() => toggleTab('cuv')}
+                aria-pressed={drawerTab === 'cuv'}
+                data-testid={`peek-cuv-${verse.verseStart}`}
+              >
+                和合本参考
+              </button>
+            )}
+
+            {clarityNote && (
+              <button
+                type="button"
+                className={`micro-btn clarity-pill ${drawerTab === 'cuv' ? 'is-open' : ''}`}
+                onClick={() => toggleTab('cuv')}
+                aria-pressed={drawerTab === 'cuv'}
+                data-testid={`clarity-pill-${verse.verseStart}`}
+              >
+                ✦ 译文亮点
+              </button>
+            )}
+
+            <button
+              type="button"
+              className={`micro-btn ${drawerTab === 'interlinear' ? 'is-open' : ''}`}
+              onClick={() => toggleTab('interlinear')}
+              aria-pressed={drawerTab === 'interlinear'}
+              data-testid={`interlinear-btn-${verse.verseStart}`}
+            >
+              原文词义
+            </button>
+
+            {(tyndaleNote || tskNote || verse.footnotes.cmncbs.length > 0 || verse.footnotes.bsb.length > 0) && (
+              <button
+                type="button"
+                className={`micro-btn ${drawerTab === 'notes' ? 'is-open' : ''}`}
+                onClick={() => toggleTab('notes')}
+                aria-pressed={drawerTab === 'notes'}
+                data-testid={`notes-btn-${verse.verseStart}`}
+              >
+                注释与串珠
+              </button>
+            )}
+
+            <button
+              type="button"
+              className="micro-btn"
+              onClick={() => onShareVerse(verse)}
+              data-testid={`share-verse-${verse.verseStart}`}
+            >
+              分享卡片
+            </button>
+
+            <button
+              type="button"
+              className="micro-btn verse-actions-close"
+              onClick={() => onSelectVerse(null)}
+              aria-label="Close verse study tools"
+              title="收起经节工具 (Esc)"
+              data-testid={`close-verse-actions-${verse.verseStart}`}
+            >
+              ✕
+            </button>
+          </div>
+        )}
+
+        {showDrawer && drawerTab === 'study' && onUpdateStudy && (
           <div className="verse-drawer study-drawer" data-testid={`study-drawer-${verse.verseStart}`}>
             <div className="study-swatch-row">
               <span className="verse-drawer-label">经文高亮 · Highlight</span>
@@ -346,7 +437,7 @@ export function VerseRow({
           </div>
         )}
 
-        {drawerTab === 'cuv' && (
+        {showDrawer && drawerTab === 'cuv' && (
           <div className="verse-drawer" data-testid={`cuv-drawer-${verse.verseStart}`}>
             <div>
               <div className="verse-drawer-label">新标点和合本 (CUV 1919 · Cross-Reference)</div>
@@ -368,7 +459,7 @@ export function VerseRow({
           </div>
         )}
 
-        {drawerTab === 'interlinear' && (
+        {showDrawer && drawerTab === 'interlinear' && (
           <div className="verse-drawer" data-testid={`interlinear-drawer-${verse.verseStart}`}>
             <div className="verse-drawer-label">Berean Interlinear · 希伯来文 / 希腊文逐词对照</div>
             {interlinearLoading && <span style={{ fontSize: '0.84rem', color: 'var(--ink-muted)' }}>正在加载原文逐词表…</span>}
@@ -390,7 +481,7 @@ export function VerseRow({
           </div>
         )}
 
-        {drawerTab === 'notes' && (
+        {showDrawer && drawerTab === 'notes' && (
           <div className="verse-drawer" data-testid={`notes-drawer-${verse.verseStart}`}>
             {verse.footnotes.cmncbs.length > 0 && (
               <div>

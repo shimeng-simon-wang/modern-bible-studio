@@ -2,21 +2,21 @@
 /**
  * Headless Chromium E2E browser test suite via playwright-core.
  * Launches the real Express server serving built dist/, opens Chrome, and verifies:
- *  - Scripture-first above-the-fold layout (Verse 1 immediately visible, single <h1>, collapsed Chapter Brief)
- *  - Side-by-side cmncbs + BSB rendering with zero console/page errors
- *  - Simplified (cmncbs) <-> Traditional (cmncbt) script toggle
- *  - Inline CUV cross-reference peek + 3-Column CUV comparison mode + Berean Interlinear
- *  - Curated Book Intro, Chapter Brief, and Modern Clarity Spotlight cards (Ruth 1, Luke 1, Genesis 1)
- *  - CUV-to-Modern bridge search ("必不致缺乏" -> Psalm 23) + dynamic document.title updates
- *  - Featured 8-book Book Drawer tab, Studio Audio badges, & full 66-book navigation
- *  - Sleek Audio Studio Mini-Player + floating Audio Settings popover (Voice Design `voice_lce9ffuevaxv`,
- *    Preview Voice, Dramatized Cast, Studio Musical Drama scrubber, Sleep Timer, Auto-Advance, Media Session)
- *  - Guided Reading Plans modal + progress persistence
- *  - Personal Study Notebook (4-color highlight, bookmark, private note, Markdown export, jump back)
- *  - Clickable TSK cross-reference pills navigating directly across books
- *  - Pronunciation Lexicon modal & Bilingual Share Card modal
- *  - Light/Dark theme switcher via <meta name="color-scheme">
- *  - Mobile viewport (390x844) single-row header/player ergonomics & zero horizontal overflow
+ *  - 3 First-Class Experience Modes:
+ *      1. Pure Read Mode (default `read` / 纯读): zero audio player, zero study accordions, zero verse action buttons
+ *      2. Audio Player Mode (`listen` / 听经): 1-tap verse playback, live intra-chunk verse-by-verse cursor
+ *         movement (no stuck even verses), automatic Book-Flip page turn across spreads, clean Stop clearing
+ *         active state with zero lingering verse controls, Book-Flip footer strictly above AudioStudioBar,
+ *         plus Audio Settings popover (Charon default, Male/Female voices, Voice Design, Sleep Timer, Auto-Advance,
+ *         Lexicon, Studio Audio scrubber, Dramatized Cast, Media Session API)
+ *      3. Detail Study Mode (`study` / 研经): strict single-verse selection (clicking Verse B closes Verse A;
+ *         Escape/✕ closes cleanly), Chapter Brief & Modern Clarity Spotlight cards, cmncbs <-> cmncbt,
+ *         CUV peek + 3-col, Berean Interlinear, Personal Study Notebook, Reading Plans, Book Intro,
+ *         clickable TSK cross-references, CUV bridge search, Featured 8-book drawer + Studio badges,
+ *         Bilingual Share Card, and Dark Mode
+ *  - Zero stray empty dashed section dividers in single-language (`zh-only` / `en-only`) modes
+ *  - Desktop 2-page Book-Flip spread + Mobile (390x844) Read & Listen Book-Flip with long book names
+ *    (`1CO 13` 哥林多前书 13): zero horizontal overflow, zero top-bar button collisions, zero footer clipping
  */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -37,12 +37,34 @@ function resolveChromeExecutable() {
   return undefined;
 }
 
+/** Builds a valid silent 16-bit mono WAV buffer for deterministic, $0-cost CI audio playback tests. */
+function buildSilentWavBuffer(durationSec = 1.6, sampleRate = 8000) {
+  const numSamples = Math.max(1, Math.floor(durationSec * sampleRate));
+  const dataSize = numSamples * 2;
+  const buf = Buffer.alloc(44 + dataSize);
+  buf.write('RIFF', 0);
+  buf.writeUInt32LE(36 + dataSize, 4);
+  buf.write('WAVE', 8);
+  buf.write('fmt ', 12);
+  buf.writeUInt32LE(16, 16);
+  buf.writeUInt16LE(1, 20); // PCM
+  buf.writeUInt16LE(1, 22); // mono
+  buf.writeUInt32LE(sampleRate, 24);
+  buf.writeUInt32LE(sampleRate * 2, 28);
+  buf.writeUInt16LE(2, 32);
+  buf.writeUInt16LE(16, 34);
+  buf.write('data', 36);
+  buf.writeUInt32LE(dataSize, 40);
+  return buf;
+}
+
 async function main() {
   const { app, store } = createApp();
   const server = await new Promise((resolve) => {
     const s = app.listen(0, '127.0.0.1', () => resolve(s));
   });
   const baseUrl = `http://127.0.0.1:${server.address().port}`;
+  const mockTtsWav = buildSilentWavBuffer(1.5, 8000);
 
   const executablePath = resolveChromeExecutable();
   const browser = await chromium.launch({
@@ -61,7 +83,21 @@ async function main() {
     });
     page.on('pageerror', (err) => pageErrors.push(err.message));
 
-    // 1. Load default Ruth 1 — verify Scripture-first above-the-fold layout & single <h1>
+    // Deterministic offline WAV mock for /api/tts/stream so CI tests real HTMLAudioElement cursor tracking at $0 cost
+    await page.route('**/api/tts/stream', async (route) => {
+      await route.fulfill({
+        status: 200,
+        headers: {
+          'Content-Type': 'audio/wav',
+          'X-Audio-Cache': 'HIT',
+        },
+        body: mockTtsWav,
+      });
+    });
+
+    // =========================================================================
+    // 1. PURE READ MODE (default `read` / 纯读) — zero audio bar, zero study clutter
+    // =========================================================================
     await page.goto(baseUrl, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="chapter-heading"]');
     const heading = await page.textContent('[data-testid="chapter-heading"]');
@@ -72,84 +108,40 @@ async function main() {
     const h1Count = await page.locator('h1').count();
     assert.equal(h1Count, 1, `Expected single <h1> per page for clean semantics, got ${h1Count}`);
 
-    // Chapter Brief starts collapsed so Verse 1 appears immediately above the fold
-    const briefOpenInitial = await page.locator('[data-testid="chapter-brief-details"]').getAttribute('open');
-    assert.equal(briefOpenInitial, null, 'Chapter Brief should start collapsed so Scripture is visible above the fold');
-    const v1BoxDesktop = await page.locator('[data-testid="verse-row-1"]').boundingBox();
-    assert.ok(v1BoxDesktop && v1BoxDesktop.y < 620, `Expected Verse 1 visible above fold on desktop, got y=${v1BoxDesktop?.y}`);
+    assert.equal(await page.getAttribute('[data-testid="app-mode-read"]', 'aria-pressed'), 'true');
+    assert.equal(await page.locator('[data-testid="audio-studio-bar"]').count(), 0, 'Pure Read mode must hide AudioStudioBar');
+    assert.equal(await page.locator('[data-testid="chapter-brief-details"]').count(), 0, 'Pure Read mode must hide Chapter Brief');
+    assert.equal(await page.locator('[data-testid="book-intro-details"]').count(), 0, 'Pure Read mode must hide Book Intro');
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Pure Read mode must render zero verse action buttons');
+
+    // Clicking around verses in Pure Read mode must NOT spawn any extra controls
+    await page.click('[data-testid="verse-row-1"]');
+    await page.click('[data-testid="verse-row-16"]');
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Clicking verses in Pure Read mode must open zero controls');
+
+    const v1BoxRead = await page.locator('[data-testid="verse-row-1"]').boundingBox();
+    assert.ok(v1BoxRead && v1BoxRead.y < 420, `Expected Verse 1 near top in Pure Read mode, got y=${v1BoxRead?.y}`);
 
     // Verify cmncbs + BSB both visible side-by-side on Ruth 1:16
     const v16Text = await page.textContent('[data-testid="verse-row-16"]');
     assert.ok(v16Text.includes('不要逼我撇你而去'), 'cmncbs text missing');
     assert.ok(v16Text.includes('wherever you go'), 'BSB text missing');
 
-    // Expand Curated Chapter Brief & verify Modern Clarity Spotlight cards
-    await page.click('[data-testid="chapter-brief-details"] summary');
-    const clarityCount = await page.locator('[data-testid="clarity-card"]').count();
-    assert.ok(clarityCount >= 1, 'Expected at least 1 Modern Clarity Spotlight card on Ruth 1');
-    await page.click('[data-testid="chapter-brief-details"] summary');
-
-    // 2. Toggle Simplified (cmncbs) -> Traditional (cmncbt)
-    await page.click('[data-testid="script-toggle-btn"]');
-    const v16Hant = await page.textContent('[data-testid="verse-row-16"]');
-    assert.ok(v16Hant.includes('路得說'), 'Expected Traditional Chinese cmncbt after script toggle');
-    await page.click('[data-testid="script-toggle-btn"]');
-
-    // 3. Inline CUV cross-reference peek + 3-Column mode + Berean Interlinear
-    await page.click('[data-testid="peek-cuv-16"]');
-    const cuvDrawer = await page.textContent('[data-testid="cuv-drawer-16"]');
-    assert.ok(cuvDrawer.includes('不要催我回去'), 'Expected CUV 1919 cross-reference drawer');
-
-    await page.click('[data-testid="cuv-col-toggle-btn"]');
-    await page.waitForSelector('[data-testid="cuv-col-16"]');
-    await page.click('[data-testid="cuv-col-toggle-btn"]');
-
-    await page.click('[data-testid="interlinear-btn-2"]');
-    await page.waitForFunction(() =>
-      document.querySelector('[data-testid="interlinear-drawer-2"]')?.textContent?.includes('H5281'),
-    );
-
-    // 4. Personal Study Notebook: Highlight + Bookmark + Private Note on Ruth 1:16 -> verify Notebook modal
-    await page.click('[data-testid="bookmark-btn-16"]');
-    await page.click('[data-testid="note-btn-16"]');
-    await page.click('[data-testid="highlight-gold-16"]');
-    await page.fill('[data-testid="note-textarea-16"]', '路得的盟约之爱：无论顺逆都忠贞相随。');
-    await page.click('[data-testid="save-note-btn-16"]');
-    const v16Class = await page.getAttribute('[data-testid="verse-row-16"]', 'class');
-    assert.ok(v16Class.includes('user-hl-gold'), `Expected gold highlight class, got: ${v16Class}`);
-    const badgeCountText = await page.textContent('[data-testid="notebook-count-badge"]');
-    assert.equal((badgeCountText || '').trim(), '1', 'Notebook header badge should show 1 saved verse');
-
-    await page.click('[data-testid="notebook-btn"]');
-    await page.waitForSelector('[data-testid="study-notebook-dialog"][open]');
-    const noteCardText = await page.textContent('[data-testid="notebook-entry-RUT:1:16"]');
-    assert.ok(noteCardText.includes('路得的盟约之爱'), 'Saved private note missing inside Study Notebook');
-    assert.equal(await page.locator('[data-testid="notebook-export-md-btn"]').isDisabled(), false);
-    await page.keyboard.press('Escape');
-
-    // 5. Guided Reading Plans modal + progress persistence + direct chapter open
-    await page.click('[data-testid="plans-btn"]');
-    await page.waitForSelector('[data-testid="reading-plans-dialog"][open]');
-    await page.check('[data-testid="plan-check-ruth-1"]');
-    const planStored = await page.evaluate(() => localStorage.getItem('mbs-plan-progress'));
-    assert.ok((planStored || '').includes('ruth-1'), 'Reading plan completion should persist to localStorage');
-    await page.click('[data-testid="plan-tab-psalms-peace"]');
-    await page.waitForSelector('[data-testid="plan-day-psa-23"]');
-    await page.keyboard.press('Escape');
-
-    // 6. Open Book Intro <details>
-    await page.click('[data-testid="book-intro-details"] summary');
-    const bookIntroText = await page.textContent('[data-testid="book-intro-details"]');
-    assert.ok(bookIntroText.includes('核心信息') || bookIntroText.includes('Big Idea'));
-
-    // 7. Audio Studio Mini-Player + Floating Audio Settings Popover
+    // =========================================================================
+    // 2. AUDIO PLAYER MODE (`listen` / 听经) — verse-by-verse cursor + Book-Flip auto-turn + clean Stop
+    // =========================================================================
+    await page.click('[data-testid="app-mode-listen"]');
+    assert.equal(await page.getAttribute('[data-testid="app-mode-listen"]', 'aria-pressed'), 'true');
+    await page.waitForSelector('[data-testid="audio-studio-bar"]');
     await page.waitForSelector('[data-testid="play-studio-zh-btn"]');
     await page.waitForSelector('[data-testid="play-studio-en-btn"]');
     const ruthCanticles = await page.textContent('[data-testid="studio-canticles-row"]');
     assert.ok(ruthCanticles.includes('你往哪里去'), `Expected Ruth 1 canticle badge, got: ${ruthCanticles}`);
     await page.waitForSelector('[data-testid="canticle-jump-btn-0"]');
+    assert.equal(await page.locator('[data-testid="chapter-brief-details"]').count(), 0, 'Listen mode keeps study accordions hidden');
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Listen mode renders zero per-verse study toolbars');
 
-    // Open Audio Settings popover & verify Book of Luke Narrator Charon default, Male/Female voices, Preview button, Sleep Timer, Auto-Advance
+    // Open Audio Settings popover & verify Book of Luke Narrator Charon default, voices, Preview, Sleep Timer, Auto-Advance, Lexicon
     await page.click('[data-testid="audio-settings-btn"]');
     await page.waitForSelector('[data-testid="audio-voice-select"]');
     const defaultVoiceVal = await page.locator('[data-testid="audio-voice-select"]').inputValue();
@@ -205,7 +197,177 @@ async function main() {
     const hasMediaSession = await page.evaluate(() => 'mediaSession' in navigator);
     assert.equal(hasMediaSession, true, 'Expected navigator.mediaSession in Chromium');
 
-    // 8. Clickable TSK Cross-Reference pill on Ruth 1:1 jumps across books cleanly
+    // Navigate to John 1 in Listen + zh-only + Book-Flip to verify:
+    //  a) zero empty dashed section headings in zh-only
+    //  b) Book-Flip footer strictly above AudioStudioBar (no clipping!)
+    //  c) 1-tap verse playback advances cursor from last verse on Spread 0 -> first verse on Spread 1
+    //     AND automatically turns Book-Flip from Spread 0 to Spread 1!
+    //  d) Stop clears active audio highlight and leaves 0 verse toolbars!
+    await page.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="verse-row-1"]');
+    await page.click('[data-testid="lang-cycle-btn"]'); // parallel -> zh-only
+    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
+    const emptyHeadingCount = await page.evaluate(() =>
+      Array.from(document.querySelectorAll('.section-heading-row')).filter((el) => !(el.textContent || '').trim()).length,
+    );
+    assert.equal(emptyHeadingCount, 0, 'Single-language zh-only must never render empty dashed heading rows');
+
+    await page.click('[data-testid="reading-mode-toggle-btn"]'); // scroll -> flip
+    await page.waitForSelector('[data-testid="book-flip-stage"]');
+    await page.waitForTimeout(300);
+
+    const desktopFlipGap = await page.evaluate(() => {
+      const footer = document.querySelector('[data-testid="book-footer-bar"]')?.getBoundingClientRect();
+      const audio = document.querySelector('[data-testid="audio-studio-bar"]')?.getBoundingClientRect();
+      return footer && audio ? Math.round(audio.top - footer.bottom) : -999;
+    });
+    assert.ok(desktopFlipGap >= 2, `Book-Flip footer must clear AudioStudioBar cleanly, got gap=${desktopFlipGap}px`);
+
+    // Find the exact last verse on Spread 0 and tap it: Chunk 0 plays [lastOnSpread0, lastOnSpread0 + 1]
+    const boundary = await page.evaluate(() => {
+      const track = document.querySelector('.book-track');
+      const vp = document.querySelector('.book-viewport');
+      const trackLeft = track.getBoundingClientRect().left;
+      const stride = Math.floor(vp.getBoundingClientRect().width) + 52;
+      const rows = Array.from(document.querySelectorAll('[id^="v-"]')).map((el) => ({
+        v: Number(el.id.replace('v-', '')),
+        spread: Math.floor((Math.max(0, el.getBoundingClientRect().left - trackLeft) + 12) / stride),
+      }));
+      const onSpread0 = rows.filter((r) => r.spread === 0);
+      const last0 = onSpread0[onSpread0.length - 1];
+      const nextVerse = rows.find((r) => r.v === last0.v + 1);
+      return { last0: last0.v, nextV: nextVerse?.v || last0.v + 1, nextSpread: nextVerse?.spread ?? 1 };
+    });
+    assert.equal(boundary.nextSpread, 1, `Expected verse ${boundary.nextV} to sit on Spread 1`);
+    const spreadBeforeAutoTurn = (await page.textContent('[data-testid="book-page-indicator"]'))?.trim();
+
+    await page.click(`[data-testid="verse-row-${boundary.last0}"]`);
+    await page.waitForFunction(
+      (v) => document.querySelector(`[data-testid="verse-row-${v}"]`)?.classList.contains('is-active-audio'),
+      boundary.last0,
+      { timeout: 5000 },
+    );
+    // Inside the 1.5s mocked WAV chunk, cursor MUST advance from boundary.last0 -> boundary.nextV AND auto-flip page!
+    await page.waitForFunction(
+      (v) => document.querySelector(`[data-testid="verse-row-${v}"]`)?.classList.contains('is-active-audio'),
+      boundary.nextV,
+      { timeout: 6000 },
+    );
+    await page.waitForFunction(
+      (before) => (document.querySelector('[data-testid="book-page-indicator"]')?.textContent || '').trim() !== before,
+      spreadBeforeAutoTurn,
+      { timeout: 4000 },
+    );
+    const spreadAfterAutoTurn = (await page.textContent('[data-testid="book-page-indicator"]'))?.trim();
+    assert.notEqual(spreadAfterAutoTurn, spreadBeforeAutoTurn, 'Book-Flip must auto-turn when audio advances onto next spread');
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Listen mode must never show per-verse study buttons');
+
+    // Click Stop -> clears active audio highlight and leaves 0 lingering controls
+    await page.click('[data-testid="audio-stop-btn"]');
+    await page.waitForFunction(() => document.querySelectorAll('.verse-row.is-active-audio').length === 0, null, { timeout: 3000 });
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Stopping playback must leave 0 lingering verse toolbars');
+
+    // Exit Book-Flip & restore Parallel before switching to Study mode on Ruth 1
+    await page.click('[data-testid="exit-flip-mode-btn"]');
+    await page.click('[data-testid="lang-cycle-btn"]'); // zh-only -> en-only
+    await page.click('[data-testid="lang-cycle-btn"]'); // en-only -> parallel
+    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '双语');
+
+    // =========================================================================
+    // 3. DETAIL STUDY MODE (`study` / 研经) — single-verse selection + full scholarly suite
+    // =========================================================================
+    await page.goto(`${baseUrl}/?book=RUT&ch=1`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="verse-row-1"]');
+    await page.click('[data-testid="app-mode-study"]');
+    assert.equal(await page.getAttribute('[data-testid="app-mode-study"]', 'aria-pressed'), 'true');
+    await page.waitForSelector('[data-testid="chapter-brief-details"]');
+    await page.waitForSelector('[data-testid="plans-btn"]');
+    await page.waitForSelector('[data-testid="notebook-btn"]');
+
+    // Chapter Brief starts collapsed so Verse 1 appears immediately above the fold
+    const briefOpenInitial = await page.locator('[data-testid="chapter-brief-details"]').getAttribute('open');
+    assert.equal(briefOpenInitial, null, 'Chapter Brief should start collapsed so Scripture is visible above the fold');
+    const v1BoxStudy = await page.locator('[data-testid="verse-row-1"]').boundingBox();
+    assert.ok(v1BoxStudy && v1BoxStudy.y < 620, `Expected Verse 1 visible above fold in Study mode, got y=${v1BoxStudy?.y}`);
+
+    // Strict Single-Verse Selection: clicking Verse 1 then Verse 16 MUST close Verse 1 (never 2 verses stuck open!)
+    await page.click('[data-testid="verse-row-1"]');
+    await page.waitForSelector('[data-testid="verse-actions-1"]');
+    assert.equal(await page.locator('.verse-actions').count(), 1, 'Only 1 verse toolbar should be open after clicking Verse 1');
+
+    await page.click('[data-testid="verse-row-16"]');
+    await page.waitForSelector('[data-testid="verse-actions-16"]');
+    assert.equal(await page.locator('[data-testid="verse-actions-1"]').count(), 0, 'Selecting Verse 16 must close Verse 1 controls');
+    assert.equal(await page.locator('.verse-actions').count(), 1, 'At most 1 verse toolbar may be open at once');
+
+    // Close via explicit ✕ close button -> 0 open
+    await page.click('[data-testid="close-verse-actions-16"]');
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Closing selected verse must leave 0 verse toolbars');
+
+    // Expand Curated Chapter Brief & verify Modern Clarity Spotlight cards
+    await page.click('[data-testid="chapter-brief-details"] summary');
+    const clarityCount = await page.locator('[data-testid="clarity-card"]').count();
+    assert.ok(clarityCount >= 1, 'Expected at least 1 Modern Clarity Spotlight card on Ruth 1');
+    await page.click('[data-testid="chapter-brief-details"] summary');
+
+    // Toggle Simplified (cmncbs) -> Traditional (cmncbt)
+    await page.click('[data-testid="script-toggle-btn"]');
+    const v16Hant = await page.textContent('[data-testid="verse-row-16"]');
+    assert.ok(v16Hant.includes('路得說'), 'Expected Traditional Chinese cmncbt after script toggle');
+    await page.click('[data-testid="script-toggle-btn"]');
+
+    // Select Verse 16 -> Inline CUV peek + 3-Column mode + Highlight + Bookmark + Private Note
+    await page.click('[data-testid="verse-row-16"]');
+    await page.click('[data-testid="peek-cuv-16"]');
+    const cuvDrawer = await page.textContent('[data-testid="cuv-drawer-16"]');
+    assert.ok(cuvDrawer.includes('不要催我回去'), 'Expected CUV 1919 cross-reference drawer');
+
+    await page.click('[data-testid="cuv-col-toggle-btn"]');
+    await page.waitForSelector('[data-testid="cuv-col-16"]');
+    await page.click('[data-testid="cuv-col-toggle-btn"]');
+
+    await page.click('[data-testid="bookmark-btn-16"]');
+    await page.click('[data-testid="note-btn-16"]');
+    await page.click('[data-testid="highlight-gold-16"]');
+    await page.fill('[data-testid="note-textarea-16"]', '路得的盟约之爱：无论顺逆都忠贞相随。');
+    await page.click('[data-testid="save-note-btn-16"]');
+    const v16Class = await page.getAttribute('[data-testid="verse-row-16"]', 'class');
+    assert.ok(v16Class.includes('user-hl-gold'), `Expected gold highlight class, got: ${v16Class}`);
+    const badgeCountText = await page.textContent('[data-testid="notebook-count-badge"]');
+    assert.equal((badgeCountText || '').trim(), '1', 'Notebook header badge should show 1 saved verse');
+
+    // Select Verse 2 -> Berean Interlinear (closes Verse 16 automatically!)
+    await page.click('[data-testid="verse-row-2"]');
+    await page.click('[data-testid="interlinear-btn-2"]');
+    await page.waitForFunction(() =>
+      document.querySelector('[data-testid="interlinear-drawer-2"]')?.textContent?.includes('H5281'),
+    );
+
+    // Study Notebook modal
+    await page.click('[data-testid="notebook-btn"]');
+    await page.waitForSelector('[data-testid="study-notebook-dialog"][open]');
+    const noteCardText = await page.textContent('[data-testid="notebook-entry-RUT:1:16"]');
+    assert.ok(noteCardText.includes('路得的盟约之爱'), 'Saved private note missing inside Study Notebook');
+    assert.equal(await page.locator('[data-testid="notebook-export-md-btn"]').isDisabled(), false);
+    await page.keyboard.press('Escape');
+
+    // Guided Reading Plans modal + progress persistence
+    await page.click('[data-testid="plans-btn"]');
+    await page.waitForSelector('[data-testid="reading-plans-dialog"][open]');
+    await page.check('[data-testid="plan-check-ruth-1"]');
+    const planStored = await page.evaluate(() => localStorage.getItem('mbs-plan-progress'));
+    assert.ok((planStored || '').includes('ruth-1'), 'Reading plan completion should persist to localStorage');
+    await page.click('[data-testid="plan-tab-psalms-peace"]');
+    await page.waitForSelector('[data-testid="plan-day-psa-23"]');
+    await page.keyboard.press('Escape');
+
+    // Open Book Intro <details>
+    await page.click('[data-testid="book-intro-details"] summary');
+    const bookIntroText = await page.textContent('[data-testid="book-intro-details"]');
+    assert.ok(bookIntroText.includes('核心信息') || bookIntroText.includes('Big Idea'));
+
+    // Clickable TSK Cross-Reference pill on Ruth 1:1 jumps across books cleanly
+    await page.click('[data-testid="verse-row-1"]');
     await page.click('[data-testid="notes-btn-1"]');
     await page.waitForSelector('[data-testid="tsk-ref-pill-1-0"]');
     await page.click('[data-testid="tsk-ref-pill-1-0"]');
@@ -214,7 +376,7 @@ async function main() {
       return h.length > 0 && !h.includes('路得记 第 1 章');
     });
 
-    // 9. Open Search Modal, test CUV bridge ("必不致缺乏") -> jump to Psalm 23!
+    // Search Modal CUV bridge ("必不致缺乏") -> jump to Psalm 23!
     await page.click('[data-testid="search-btn"]');
     await page.waitForSelector('[data-testid="search-input"]');
     await page.fill('[data-testid="search-input"]', '必不致缺乏');
@@ -229,7 +391,7 @@ async function main() {
     const ps23Text = await page.textContent('[data-testid="verse-row-1"]');
     assert.ok(ps23Text.includes('一无所缺'), 'Expected cmncbs Psalm 23:1 after CUV jump');
 
-    // 10. Book Drawer Featured 8-book tab: Studio Audio badges on Ruth & Luke + Genesis 1 curated clarity notes
+    // Book Drawer Featured 8-book tab: Studio Audio badges on Ruth & Luke 1-10 + Genesis 1 curated clarity notes
     await page.click('[data-testid="book-picker-btn"]');
     await page.waitForSelector('[data-testid="tab-featured-books"]');
     await page.waitForSelector('[data-testid="book-studio-badge-RUT"]');
@@ -260,13 +422,12 @@ async function main() {
     assert.ok(genClarityCount >= 1, 'Expected curated Modern Clarity Spotlight cards on Genesis 1');
     assert.equal(await page.locator('[data-testid="play-studio-zh-btn"]').count(), 0, 'Genesis 1 should not show studio drama button');
 
-    // 11. 1-tap Language View toggle (双语 -> 仅中文 -> EN -> 双语) & Desktop 2-Page Book-Flip Mode
-    await page.click('[data-testid="lang-cycle-btn"]');
+    // Language toggle + Desktop 2-Page Book-Flip in Study mode
+    await page.click('[data-testid="lang-cycle-btn"]'); // parallel -> zh-only
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
     assert.equal(await page.locator('.verse-en').count(), 0, 'zh-only mode should hide English column');
     assert.ok((await page.locator('.verse-zh').count()) > 0, 'zh-only mode should show Chinese column');
 
-    // Enter Book-Flip mode on Desktop while in zh-only -> true 2-page spread!
     await page.click('[data-testid="reading-mode-toggle-btn"]');
     await page.waitForSelector('[data-testid="book-flip-stage"]');
     const spreadClass = await page.locator('.book-spread-paper').getAttribute('class');
@@ -274,7 +435,6 @@ async function main() {
     const pageLabel1 = (await page.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
     assert.ok(pageLabel1.includes('1'), `Expected initial page indicator to start at 1, got: ${pageLabel1}`);
 
-    // Test next page button & ArrowLeft keyboard return when chapter spans >1 spread
     const nextDisabled = await page.locator('[data-testid="book-next-page-btn"]').isDisabled();
     if (!nextDisabled) {
       await page.click('[data-testid="book-next-page-btn"]');
@@ -285,7 +445,6 @@ async function main() {
       assert.equal(pageLabelBack, pageLabel1, 'ArrowLeft should flip cleanly back to previous spread');
     }
 
-    // Exit Book-Flip mode & cycle to EN-only then back to Parallel
     await page.click('[data-testid="exit-flip-mode-btn"]');
     assert.equal(await page.locator('[data-testid="book-flip-stage"]').count(), 0);
     await page.click('[data-testid="lang-cycle-btn"]');
@@ -295,7 +454,8 @@ async function main() {
     await page.click('[data-testid="lang-cycle-btn"]');
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '双语');
 
-    // 12. Bilingual Share Card modal + Dark Mode toggle
+    // Bilingual Share Card modal + Dark Mode toggle
+    await page.click('[data-testid="verse-row-1"]');
     await page.click('[data-testid="share-verse-1"]');
     await page.waitForSelector('[data-testid="share-card-dialog"][open]');
     await page.keyboard.press('Escape');
@@ -305,47 +465,79 @@ async function main() {
     const scheme = await page.getAttribute('meta[name="color-scheme"]', 'content');
     assert.equal(scheme, 'dark', 'Expected meta color-scheme=dark');
 
-    // 13. Mobile 390x844 ergonomics check: single-row header/player, zero horizontal overflow, Verse 1 above fold, plus Mobile Book-Flip
+    // =========================================================================
+    // 4. MOBILE 390x844 ERGONOMICS — Read, Listen Book-Flip, Long Book Name (1CO 13)
+    // =========================================================================
     const mobilePage = await browser.newPage({ viewport: { width: 390, height: 844 } });
     mobilePage.on('console', (msg) => {
       if (msg.type() === 'error') consoleErrors.push(`[mobile] ${msg.text()}`);
     });
     mobilePage.on('pageerror', (err) => pageErrors.push(`[mobile] ${err.message}`));
 
+    // Pure Read default on Ruth 1
     await mobilePage.goto(`${baseUrl}/?book=RUT&ch=1`, { waitUntil: 'networkidle' });
     await mobilePage.waitForSelector('[data-testid="verse-row-1"]');
-    const mobileMetrics = await mobilePage.evaluate(() => {
+    const mobileReadMetrics = await mobilePage.evaluate(() => {
       const topBar = document.querySelector('.top-bar')?.getBoundingClientRect();
-      const audioBar = document.querySelector('.audio-bar')?.getBoundingClientRect();
+      const picker = document.querySelector('[data-testid="book-picker-btn"]')?.getBoundingClientRect();
+      const switcher = document.querySelector('[data-testid="app-mode-switcher"]')?.getBoundingClientRect();
+      const right = document.querySelector('.top-bar-right')?.getBoundingClientRect();
       const v1 = document.querySelector('[data-testid="verse-row-1"]')?.getBoundingClientRect();
       return {
         overflowX: document.documentElement.scrollWidth - window.innerWidth,
         topBarHeight: topBar ? Math.round(topBar.height) : 999,
-        audioBarHeight: audioBar ? Math.round(audioBar.height) : 999,
+        audioBarCount: document.querySelectorAll('[data-testid="audio-studio-bar"]').length,
+        pickerToSwitcherGap: picker && switcher ? Math.round(switcher.left - picker.right) : -999,
+        switcherToRightGap: switcher && right ? Math.round(right.left - switcher.right) : -999,
         v1Top: v1 ? Math.round(v1.top) : 999,
       };
     });
-    assert.equal(mobileMetrics.overflowX, 0, `Mobile horizontal overflow detected: ${mobileMetrics.overflowX}px`);
-    assert.ok(mobileMetrics.topBarHeight <= 64, `Mobile top bar too tall: ${mobileMetrics.topBarHeight}px`);
-    assert.ok(mobileMetrics.audioBarHeight <= 76, `Mobile mini-player too tall: ${mobileMetrics.audioBarHeight}px`);
-    assert.ok(mobileMetrics.v1Top < 680, `Verse 1 should appear above the fold on 390x844 mobile, got y=${mobileMetrics.v1Top}px`);
+    assert.equal(mobileReadMetrics.overflowX, 0, `Mobile horizontal overflow detected: ${mobileReadMetrics.overflowX}px`);
+    assert.ok(mobileReadMetrics.topBarHeight <= 60, `Mobile top bar too tall: ${mobileReadMetrics.topBarHeight}px`);
+    assert.equal(mobileReadMetrics.audioBarCount, 0, 'Mobile Pure Read default must hide AudioStudioBar');
+    assert.ok(mobileReadMetrics.pickerToSwitcherGap >= 2, `Mobile header collision (picker->switcher): ${mobileReadMetrics.pickerToSwitcherGap}px`);
+    assert.ok(mobileReadMetrics.switcherToRightGap >= 2, `Mobile header collision (switcher->right): ${mobileReadMetrics.switcherToRightGap}px`);
+    assert.ok(mobileReadMetrics.v1Top < 460, `Verse 1 should appear near top on 390x844 mobile Read mode, got y=${mobileReadMetrics.v1Top}px`);
 
-    // Enable Book-Flip mode on Mobile and verify multi-page pagination & clean forward turn
+    // Listen + Book-Flip on long book name `1CO 13` (哥林多前书 13): zero overlap, zero footer clipping, clean flip!
+    await mobilePage.click('[data-testid="app-mode-listen"]');
     await mobilePage.click('[data-testid="reading-mode-toggle-btn"]');
+    await mobilePage.goto(`${baseUrl}/?book=1CO&ch=13`, { waitUntil: 'networkidle' });
     await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
+    await mobilePage.waitForSelector('[data-testid="audio-studio-bar"]');
+    await mobilePage.waitForTimeout(300);
+
+    const mobileListenFlip = await mobilePage.evaluate(() => {
+      const picker = document.querySelector('[data-testid="book-picker-btn"]')?.getBoundingClientRect();
+      const switcher = document.querySelector('[data-testid="app-mode-switcher"]')?.getBoundingClientRect();
+      const right = document.querySelector('.top-bar-right')?.getBoundingClientRect();
+      const footer = document.querySelector('[data-testid="book-footer-bar"]')?.getBoundingClientRect();
+      const audio = document.querySelector('[data-testid="audio-studio-bar"]')?.getBoundingClientRect();
+      return {
+        overflowX: document.documentElement.scrollWidth - window.innerWidth,
+        audioBarHeight: audio ? Math.round(audio.height) : 999,
+        pickerToSwitcherGap: picker && switcher ? Math.round(switcher.left - picker.right) : -999,
+        switcherToRightGap: switcher && right ? Math.round(right.left - switcher.right) : -999,
+        footerToAudioGap: footer && audio ? Math.round(audio.top - footer.bottom) : -999,
+      };
+    });
+    assert.equal(mobileListenFlip.overflowX, 0, `Mobile Listen Flip overflow: ${mobileListenFlip.overflowX}px`);
+    assert.ok(mobileListenFlip.audioBarHeight <= 76, `Mobile mini-player too tall: ${mobileListenFlip.audioBarHeight}px`);
+    assert.ok(mobileListenFlip.pickerToSwitcherGap >= 2, `1CO 13 header collision: ${mobileListenFlip.pickerToSwitcherGap}px`);
+    assert.ok(mobileListenFlip.switcherToRightGap >= 2, `1CO 13 right header collision: ${mobileListenFlip.switcherToRightGap}px`);
+    assert.ok(mobileListenFlip.footerToAudioGap >= 2, `Mobile Book-Flip footer clipped behind AudioStudioBar: ${mobileListenFlip.footerToAudioGap}px`);
+
     const mobPage1 = (await mobilePage.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
     assert.ok(mobPage1.startsWith('第 1 /'), `Expected mobile flip page 1, got: ${mobPage1}`);
     await mobilePage.click('[data-testid="book-next-page-btn"]');
     const mobPage2 = (await mobilePage.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
     assert.ok(mobPage2.startsWith('第 2 /'), `Expected mobile flip page 2 after next click, got: ${mobPage2}`);
-    const mobileFlipOverflow = await mobilePage.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-    assert.equal(mobileFlipOverflow, 0, `Mobile flip horizontal overflow: ${mobileFlipOverflow}px`);
     await mobilePage.close();
 
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join('; ')}`);
     console.log(
-      `E2E headless browser suite PASSED (13 end-to-end checks including Desktop 2-page & Mobile Book-Flip [top=${mobileMetrics.topBarHeight}px, audio=${mobileMetrics.audioBarHeight}px, v1.y=${mobileMetrics.v1Top}px], 0 errors).`,
+      `E2E headless browser suite PASSED (3-mode Read/Listen/Study, live verse cursor + Book-Flip auto-turn, single-verse Study selection, Desktop 2-page & Mobile 390x844 [top=${mobileReadMetrics.topBarHeight}px, audio=${mobileListenFlip.audioBarHeight}px, footerGap=${mobileListenFlip.footerToAudioGap}px, 1CO13Gap=${mobileListenFlip.pickerToSwitcherGap}px], 0 errors).`,
     );
   } finally {
     await browser.close();

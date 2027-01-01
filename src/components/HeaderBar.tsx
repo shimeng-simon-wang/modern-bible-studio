@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef } from 'react';
 import type { PwaState } from '../lib/pwa';
 import { cycleLanguageLayout } from '../lib/readerPrefs';
-import type { LayoutMode, ReadingMode, ZhScript } from '../lib/types';
+import type { AppMode, LayoutMode, ReadingMode, ZhScript } from '../lib/types';
 
 export type ColorSchemePref = 'light dark' | 'light' | 'dark';
 
@@ -9,6 +9,7 @@ interface HeaderBarProps {
   bookTitleZh: string;
   bookTitleEn: string;
   chapter: number;
+  appMode: AppMode;
   zhScript: ZhScript;
   layout: LayoutMode;
   readingMode: ReadingMode;
@@ -21,6 +22,7 @@ interface HeaderBarProps {
   onOpenPlans: () => void;
   onOpenNotebook: () => void;
   onOpenSearch: () => void;
+  onChangeAppMode: (mode: AppMode) => void;
   onChangeScript: (script: ZhScript) => void;
   onChangeLayout: (layout: LayoutMode) => void;
   onChangeReadingMode: (mode: ReadingMode) => void;
@@ -41,6 +43,7 @@ export function HeaderBar({
   bookTitleZh,
   bookTitleEn,
   chapter,
+  appMode,
   zhScript,
   layout,
   readingMode,
@@ -53,6 +56,7 @@ export function HeaderBar({
   onOpenPlans,
   onOpenNotebook,
   onOpenSearch,
+  onChangeAppMode,
   onChangeScript,
   onChangeLayout,
   onChangeReadingMode,
@@ -128,6 +132,48 @@ export function HeaderBar({
         )}
       </div>
 
+      {/* First-class 3-Mode Experience Switcher: Pure Read | Listen | Study */}
+      <div
+        className="mode-switcher"
+        role="group"
+        aria-label="Experience mode · 阅读体验模式"
+        data-testid="app-mode-switcher"
+      >
+        <button
+          type="button"
+          className="mode-switch-btn"
+          aria-pressed={appMode === 'read'}
+          onClick={() => onChangeAppMode('read')}
+          title="纯读模式 · 沉浸无干扰读经，隐藏播放器与研经控件 (1)"
+          data-testid="app-mode-read"
+        >
+          <span className="mode-switch-icon" aria-hidden="true">📖</span>
+          <span>纯读</span>
+        </button>
+        <button
+          type="button"
+          className="mode-switch-btn"
+          aria-pressed={appMode === 'listen'}
+          onClick={() => onChangeAppMode('listen')}
+          title="听经模式 · 语音播放器与经节实时高亮跟随 (2)"
+          data-testid="app-mode-listen"
+        >
+          <span className="mode-switch-icon" aria-hidden="true">🎧</span>
+          <span>听经</span>
+        </button>
+        <button
+          type="button"
+          className="mode-switch-btn"
+          aria-pressed={appMode === 'study'}
+          onClick={() => onChangeAppMode('study')}
+          title="研经模式 · 导读、和合本对照、原文词义、高亮笔记与计划 (3)"
+          data-testid="app-mode-study"
+        >
+          <span className="mode-switch-icon" aria-hidden="true">✦</span>
+          <span>研经</span>
+        </button>
+      </div>
+
       <div className="top-bar-group top-bar-right">
         <button
           type="button"
@@ -156,39 +202,43 @@ export function HeaderBar({
           <span className="nav-label-md">{readingMode === 'flip' ? '翻页中' : '翻页'}</span>
         </button>
 
-        <button
-          type="button"
-          className="nav-pill compact-action-btn"
-          onClick={onOpenPlans}
-          data-testid="plans-btn"
-          aria-label="Reading plans (P)"
-          title="读经计划 · Guided Reading Plans (P)"
-        >
-          <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <rect x="3" y="4" width="18" height="18" rx="3" />
-            <path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4" />
-          </svg>
-          <span className="nav-label-md">计划</span>
-        </button>
+        {appMode === 'study' && (
+          <>
+            <button
+              type="button"
+              className="nav-pill compact-action-btn study-header-pill"
+              onClick={onOpenPlans}
+              data-testid="plans-btn"
+              aria-label="Reading plans (P)"
+              title="读经计划 · Guided Reading Plans (P)"
+            >
+              <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="3" />
+                <path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4" />
+              </svg>
+              <span className="nav-label-md">计划</span>
+            </button>
 
-        <button
-          type="button"
-          className="nav-pill compact-action-btn"
-          onClick={onOpenNotebook}
-          data-testid="notebook-btn"
-          aria-label={`Study notebook (${savedCount} saved)`}
-          title="灵修笔记与书签 · Study Notebook (N)"
-        >
-          <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <path d="M6 3h11a2 2 0 0 1 2 2v16l-7-3.5L5 21V5a2 2 0 0 1 1-2z" />
-          </svg>
-          <span className="nav-label-md">笔记</span>
-          {savedCount > 0 && (
-            <span className="nav-count-dot" data-testid="notebook-count-badge">
-              {savedCount}
-            </span>
-          )}
-        </button>
+            <button
+              type="button"
+              className="nav-pill compact-action-btn study-header-pill"
+              onClick={onOpenNotebook}
+              data-testid="notebook-btn"
+              aria-label={`Study notebook (${savedCount} saved)`}
+              title="灵修笔记与书签 · Study Notebook (N)"
+            >
+              <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M6 3h11a2 2 0 0 1 2 2v16l-7-3.5L5 21V5a2 2 0 0 1 1-2z" />
+              </svg>
+              <span className="nav-label-md">笔记</span>
+              {savedCount > 0 && (
+                <span className="nav-count-dot" data-testid="notebook-count-badge">
+                  {savedCount}
+                </span>
+              )}
+            </button>
+          </>
+        )}
 
         <button
           type="button"
@@ -206,25 +256,29 @@ export function HeaderBar({
           <kbd className="kbd-hint">⌘K</kbd>
         </button>
 
-        <button
-          type="button"
-          className="nav-pill desktop-only-pill"
-          onClick={() => onChangeScript(zhScript === 'cmncbs' ? 'cmncbt' : 'cmncbs')}
-          data-testid="script-toggle-btn"
-          title="Switch Simplified (cmncbs) / Traditional (cmncbt)"
-        >
-          {zhScript === 'cmncbs' ? '简 · 当代' : '繁 · 當代'}
-        </button>
+        {appMode === 'study' && (
+          <>
+            <button
+              type="button"
+              className="nav-pill desktop-only-pill"
+              onClick={() => onChangeScript(zhScript === 'cmncbs' ? 'cmncbt' : 'cmncbs')}
+              data-testid="script-toggle-btn"
+              title="Switch Simplified (cmncbs) / Traditional (cmncbt)"
+            >
+              {zhScript === 'cmncbs' ? '简 · 当代' : '繁 · 當代'}
+            </button>
 
-        <button
-          type="button"
-          className={`nav-pill desktop-only-pill ${layout === 'three-col' ? 'active-pill' : ''}`}
-          onClick={() => onChangeLayout(layout === 'three-col' ? 'parallel' : 'three-col')}
-          data-testid="cuv-col-toggle-btn"
-          title="Toggle 3-column CUV cross-reference view"
-        >
-          {layout === 'three-col' ? '和合本对照：开' : '+ 和合本'}
-        </button>
+            <button
+              type="button"
+              className={`nav-pill desktop-only-pill ${layout === 'three-col' ? 'active-pill' : ''}`}
+              onClick={() => onChangeLayout(layout === 'three-col' ? 'parallel' : 'three-col')}
+              data-testid="cuv-col-toggle-btn"
+              title="Toggle 3-column CUV cross-reference view"
+            >
+              {layout === 'three-col' ? '和合本对照：开' : '+ 和合本'}
+            </button>
+          </>
+        )}
 
         <button
           type="button"
@@ -246,7 +300,34 @@ export function HeaderBar({
           aria-label="Reading settings"
         >
           <div className="popover-section">
-            <span className="popover-label">Reading Mode · 翻页 / 滚动</span>
+            <span className="popover-label">Experience Mode · 体验模式 (1 / 2 / 3)</span>
+            <div className="segmented" role="group" aria-label="Experience mode">
+              <button
+                type="button"
+                aria-pressed={appMode === 'read'}
+                onClick={() => onChangeAppMode('read')}
+              >
+                📖 纯读
+              </button>
+              <button
+                type="button"
+                aria-pressed={appMode === 'listen'}
+                onClick={() => onChangeAppMode('listen')}
+              >
+                🎧 听经
+              </button>
+              <button
+                type="button"
+                aria-pressed={appMode === 'study'}
+                onClick={() => onChangeAppMode('study')}
+              >
+                ✦ 研经
+              </button>
+            </div>
+          </div>
+
+          <div className="popover-section">
+            <span className="popover-label">Page Flow · 翻页 / 滚动</span>
             <div className="segmented" role="group" aria-label="Reading mode">
               <button
                 type="button"
@@ -419,18 +500,37 @@ export function HeaderBar({
           <div className="popover-section shortcuts-section">
             <span className="popover-label">Shortcuts · 键盘快捷键</span>
             <div className="shortcuts-grid">
+              <span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 纯读/听经/研经</span>
+              <span><kbd>F</kbd> 翻页/滚动</span>
               <span><kbd>[</kbd> <kbd>]</kbd> 上/下一章</span>
               <span><kbd>←</kbd> <kbd>→</kbd> 翻页</span>
-              <span><kbd>F</kbd> 翻页/滚动</span>
               <span><kbd>/</kbd> 搜索经文</span>
               <span><kbd>B</kbd> 经卷目录</span>
-              <span><kbd>P</kbd> 读经计划</span>
-              <span><kbd>N</kbd> 灵修笔记</span>
+              <span><kbd>P</kbd> <kbd>N</kbd> 计划/笔记</span>
               <span><kbd>Space</kbd> 朗读/暂停</span>
             </div>
           </div>
 
           <div className="popover-section">
+            <span className="popover-label">Tools · 灵修工具</span>
+            <div className="settings-tools-grid">
+              <button
+                type="button"
+                className="nav-pill"
+                onClick={onOpenPlans}
+                data-testid="open-plans-from-settings"
+              >
+                📅 读经计划
+              </button>
+              <button
+                type="button"
+                className="nav-pill"
+                onClick={onOpenNotebook}
+                data-testid="open-notebook-from-settings"
+              >
+                🔖 笔记{savedCount > 0 ? ` (${savedCount})` : ''}
+              </button>
+            </div>
             <button
               type="button"
               className="nav-pill"

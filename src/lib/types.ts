@@ -1,6 +1,7 @@
 export type ZhScript = 'cmncbs' | 'cmncbt';
 export type LayoutMode = 'parallel' | 'three-col' | 'zh-only' | 'en-only';
 export type ReadingMode = 'scroll' | 'flip';
+export type AppMode = 'read' | 'listen' | 'study';
 export type AudioMode =
   | 'zh'
   | 'en'
@@ -15,6 +16,11 @@ export type SleepTimerMode = 'off' | '15m' | '30m' | 'chapter';
 export interface StudioAudioVerseTiming {
   v: number;
   t: number;
+}
+
+export interface VerseWeight {
+  v: number;
+  weight: number;
 }
 
 export interface StudioAudioTrack {

@@ -18,6 +18,7 @@ import type { LayoutMode } from '../lib/types';
 
 interface BookFlipStageProps {
   chapterKey: string;
+  layoutKey: string;
   chapterTitleLabel: string;
   layout: LayoutMode;
   fontScale: number;
@@ -37,6 +38,7 @@ const INTERACTIVE_SELECTOR =
 
 export function BookFlipStage({
   chapterKey,
+  layoutKey,
   chapterTitleLabel,
   layout,
   fontScale,
@@ -87,6 +89,8 @@ export function BookFlipStage({
     const vp = viewportRef.current;
     const track = trackRef.current;
     if (!vp || !track) return;
+    if (vp.scrollLeft !== 0) vp.scrollLeft = 0;
+    if (vp.scrollTop !== 0) vp.scrollTop = 0;
     const rect = vp.getBoundingClientRect();
     const w = Math.max(240, Math.floor(rect.width));
     const h = Math.max(220, Math.floor(rect.height));
@@ -95,11 +99,13 @@ export function BookFlipStage({
     // Measure scrollWidth on next frame after column-width/height apply
     requestAnimationFrame(() => {
       if (!trackRef.current || !viewportRef.current) return;
+      viewportRef.current.scrollLeft = 0;
+      viewportRef.current.scrollTop = 0;
       const sw = trackRef.current.scrollWidth;
       setScrollWidth(sw);
 
       const m = computeBookSpreadMetrics({
-        viewportWidth: viewportRef.current.getBoundingClientRect().width,
+        viewportWidth: Math.max(240, Math.floor(viewportRef.current.getBoundingClientRect().width)),
         layout,
         scrollWidth: sw,
       });
@@ -116,7 +122,7 @@ export function BookFlipStage({
     });
   }, [layout]);
 
-  // Measure on mount, chapter change, layout/font change, resize, font load, and drawer mutations
+  // Measure on mount, chapter change, appMode/layout/font change, resize, font load, and drawer mutations
   useLayoutEffect(() => {
     measureLayout();
     const vp = viewportRef.current;
@@ -136,7 +142,7 @@ export function BookFlipStage({
       ro.disconnect();
       mo.disconnect();
     };
-  }, [chapterKey, layout, fontScale, measureLayout]);
+  }, [chapterKey, layoutKey, layout, fontScale, measureLayout]);
 
   // Jump cleanly to target verse spread when searching / clicking canticle / active audio syncing
   useEffect(() => {
@@ -145,24 +151,26 @@ export function BookFlipStage({
       const track = trackRef.current;
       const vp = viewportRef.current;
       if (!track || !vp) return;
+      vp.scrollLeft = 0;
+      vp.scrollTop = 0;
       const el = document.getElementById(`v-${targetVerse}`);
       if (!el) return;
       const trackRect = track.getBoundingClientRect();
       const elRect = el.getBoundingClientRect();
       const relLeft = elRect.left - trackRect.left;
-      if (relLeft >= 0) {
+      if (relLeft >= -16) {
         const m = computeBookSpreadMetrics({
-          viewportWidth: vp.getBoundingClientRect().width,
+          viewportWidth: Math.max(240, Math.floor(vp.getBoundingClientRect().width)),
           layout,
           scrollWidth: track.scrollWidth,
         });
-        const idx = Math.max(0, Math.min(m.totalSpreads - 1, Math.floor((relLeft + 8) / m.spreadStride)));
+        const idx = Math.max(0, Math.min(m.totalSpreads - 1, Math.floor((Math.max(0, relLeft) + 12) / m.spreadStride)));
         pendingEdgeRef.current = null;
-        setSpreadIndex(idx);
+        setSpreadIndex((prev) => (prev === idx ? prev : idx));
       }
     });
     return () => cancelAnimationFrame(raf);
-  }, [targetVerse, chapterKey, layout, viewportSize.width, viewportSize.height]);
+  }, [targetVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height]);
 
   // Report subtle chapter progress to top hairline bar
   useEffect(() => {

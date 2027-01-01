@@ -1,8 +1,9 @@
 import { parseCanticleStartVerse } from '../lib/audioPlayer';
 import type { ReadingPlan, ReadingPlanDay } from '../lib/readingPlans';
-import type { ChapterResponse } from '../lib/types';
+import type { AppMode, ChapterResponse } from '../lib/types';
 
 interface InsightPanelProps {
+  appMode: AppMode;
   data: ChapterResponse;
   matchingPlan?: { plan: ReadingPlan; day: ReadingPlanDay; isCompleted: boolean } | null;
   onTogglePlanDay?: (planId: string, dayId: string) => void;
@@ -13,6 +14,7 @@ interface InsightPanelProps {
 }
 
 export function InsightPanel({
+  appMode,
   data,
   matchingPlan,
   onTogglePlanDay,
@@ -21,12 +23,89 @@ export function InsightPanel({
   onPlayStudioAudio,
   onJumpToCanticle,
 }: InsightPanelProps) {
+  // Pure Read mode: zero extra insight cards, buttons, or audio clutter above Scripture
+  if (appMode === 'read') return null;
+
   const { book, chapter, curatedSummary, clarityNotes, studioAudio } = data;
   const bookIntro = book.curated_intro;
   const studioZh = studioAudio?.zh || null;
   const studioEn = studioAudio?.en || null;
   const canticleLang: 'zh' | 'en' = studioZh?.canticles?.length ? 'zh' : 'en';
   const canticlesList = (studioZh?.canticles?.length ? studioZh.canticles : studioEn?.canticles) || [];
+
+  // Listen mode: only sleek 1-tap audio/canticle bar (no bulky study accordions or plan badges)
+  if (appMode === 'listen') {
+    return (
+      <section className="insights-stack insights-listen-strip" aria-label="Chapter audio quick controls" data-testid="listen-quick-strip">
+        <div className="chapter-action-strip" data-testid="chapter-action-strip">
+          <div className="chapter-action-primary">
+            {studioZh && onPlayStudioAudio && (
+              <button
+                type="button"
+                className="nav-pill active-pill"
+                onClick={() => onPlayStudioAudio('zh')}
+                data-testid="play-studio-zh-btn"
+              >
+                🎵 中文原声剧{studioZh.hasSinging ? ' (含吟唱)' : ''}
+              </button>
+            )}
+            {studioEn && onPlayStudioAudio && (
+              <button
+                type="button"
+                className="nav-pill primary-pill"
+                onClick={() => onPlayStudioAudio('en')}
+                data-testid="play-studio-en-btn"
+              >
+                🎵 BSB Musical Drama
+              </button>
+            )}
+            <button
+              type="button"
+              className="nav-pill"
+              onClick={onPlayBriefing}
+              data-testid="play-briefing-btn"
+            >
+              🎧 听导读 + 经文
+            </button>
+            <span className="listen-tap-hint">点击任意经节即可从该节开始朗读</span>
+          </div>
+
+          {canticlesList.length > 0 && (
+            <div className="insight-meta-row" data-testid="studio-canticles-row">
+              {canticlesList.map((c, idx) => {
+                const startVerse = parseCanticleStartVerse(c);
+                return (
+                  <button
+                    key={idx}
+                    type="button"
+                    className="canticle-jump-btn"
+                    onClick={() => {
+                      if (startVerse != null) {
+                        if (onJumpToCanticle) {
+                          onJumpToCanticle(canticleLang, startVerse);
+                        } else {
+                          onJumpToVerse(startVerse);
+                        }
+                      } else if (onPlayStudioAudio) {
+                        onPlayStudioAudio(canticleLang);
+                      }
+                    }}
+                    title={startVerse != null ? `点击直接跳转到第 ${startVerse} 节聆听原声圣诗演唱` : '播放原声广播剧'}
+                    data-testid={`canticle-jump-btn-${idx}`}
+                  >
+                    <span>♫ {c}</span>
+                    <span className="canticle-jump-cta" aria-hidden="true">
+                      ▶ 试听
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className="insights-stack" aria-label="Chapter audio, introduction, and study summary">
