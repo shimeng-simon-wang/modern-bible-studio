@@ -58,6 +58,17 @@ import {
 } from '../scripts/generate-insights.mjs';
 import { parseEmbeddingArgs } from '../scripts/generate-embeddings.mjs';
 import {
+  TAGS_PATH,
+  extractChapterQuotes,
+  tagSongOfSongsChapter,
+} from '../scripts/tag-female-dialogue.mjs';
+import {
+  FEMALE_VOICE,
+  MALE_STYLE,
+  MALE_VOICE,
+  buildTwoVoiceChapterChunks,
+} from '../scripts/prewarm-two-voice-bible.mjs';
+import {
   getChapterStudioAudio,
   getStudioAudioStats,
   getStudioChaptersByBook,
@@ -1139,9 +1150,12 @@ test('Pre-warmed cached audio registry, dynamic TTS off-by-default guard, and ca
   assert.equal(isDynamicTtsAllowed({ ALLOW_DYNAMIC_TTS: 'false' }), false);
   assert.equal(isDynamicTtsAllowed({ ALLOW_DYNAMIC_TTS: 'true' }), true);
 
-  // 2. Pre-warmed manifest maps exact cached Mandarin voices per book (never accented Charon)
+  // 2. Pre-warmed manifest maps exact cached Mandarin voices across all 66 books (never accented Charon)
   assert.deepEqual(getMirroredBsbNarrators(), ['souer']);
-  assert.deepEqual(getCachedZhBookIds().sort(), ['ACT', 'JHN', 'MAT', 'MRK', 'PRO', 'PSA', 'ROM']);
+  assert.equal(getCachedZhBookIds().length, 66);
+  for (const id of ['GEN', 'RUT', 'EST', 'SNG', 'MAT', 'MRK', 'LUK', 'JHN', 'ACT', 'ROM', 'PSA', 'PRO', 'REV']) {
+    assert.ok(getCachedZhBookIds().includes(id), `Expected ${id} in cachedZhBookIds`);
+  }
   assert.deepEqual(
     getCachedZhVoicesForChapter('JHN', 1).map((v) => v.id),
     ['voice_a9q5t4vjrjca', 'voice_lce9ffuevaxv'],
@@ -1154,17 +1168,31 @@ test('Pre-warmed cached audio registry, dynamic TTS off-by-default guard, and ca
     getCachedZhVoicesForChapter('PSA', 23).map((v) => v.id),
     ['voice_a9q5t4vjrjca'],
   );
-  assert.deepEqual(getCachedZhVoicesForChapter('GEN', 1), []);
-  assert.deepEqual(getCachedZhVoicesForChapter('RUT', 1), []);
+  assert.deepEqual(
+    getCachedZhVoicesForChapter('GEN', 1).map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
+  assert.deepEqual(
+    getCachedZhVoicesForChapter('RUT', 1).map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
+  assert.deepEqual(
+    getCachedZhVoicesForChapter('SNG', 2).map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
+  assert.deepEqual(
+    getCachedZhVoicesForChapter('REV', 22).map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
 
   // 3. Cached-only audio mode availability & layout alignment
   const ruthData = {
     studioAudio: { zh: { lang: 'zh' }, en: { lang: 'en' } },
-    cachedZhVoices: [],
+    cachedZhVoices: [{ id: 'voice_a9q5t4vjrjca', label: 'Baritone', shortLabel: '温厚男中音', gender: 'male', model: 'gemini-3.8-flash-lite-tts' }],
     mirroredBsbNarrators: ['souer'],
     bsbAudioLinks: { souer: 'https://example.com/rut1.mp3' },
   };
-  assert.deepEqual(getAvailableAudioModes(ruthData), ['studio-zh', 'studio-en', 'bsb-human']);
+  assert.deepEqual(getAvailableAudioModes(ruthData), ['studio-zh', 'studio-en', 'zh', 'bsb-human']);
   assert.equal(resolveBestAudioMode(ruthData, 'parallel', null), 'studio-zh');
   assert.equal(resolveBestAudioMode(ruthData, 'en-only', null), 'studio-en');
 
@@ -1179,14 +1207,14 @@ test('Pre-warmed cached audio registry, dynamic TTS off-by-default guard, and ca
   assert.equal(resolveBestAudioMode(jhnData, 'en-only', null), 'bsb-human');
   assert.equal(resolveBestAudioMode(jhnData, 'parallel', 'bsb-human'), 'bsb-human');
 
-  const genData = {
+  const noZhData = {
     studioAudio: null,
     cachedZhVoices: [],
     mirroredBsbNarrators: ['souer'],
     bsbAudioLinks: { souer: 'https://example.com/gen1.mp3' },
   };
-  assert.deepEqual(getAvailableAudioModes(genData), ['bsb-human']);
-  assert.equal(resolveBestAudioMode(genData, 'zh-only', 'zh'), 'bsb-human');
+  assert.deepEqual(getAvailableAudioModes(noZhData), ['bsb-human']);
+  assert.equal(resolveBestAudioMode(noZhData, 'zh-only', 'zh'), 'bsb-human');
 
   // 4. Proportional seek fraction inside 2-verse cached chunk or whole-chapter BSB
   const pairWeights = [
@@ -1202,15 +1230,17 @@ test('Pre-warmed cached audio registry, dynamic TTS off-by-default guard, and ca
       zh: { lang: 'zh', durationSec: 295, hasSinging: true, url: '/api/studio-audio/RUT/1/zh', canticles: [], sourceLabel: '', verses: [], bookId: 'RUT', chapter: 1 },
       en: { lang: 'en', durationSec: 300, hasSinging: true, url: '/api/studio-audio/RUT/1/en', canticles: [], sourceLabel: '', verses: [], bookId: 'RUT', chapter: 1 },
     },
-    cachedZhVoices: [],
+    cachedZhVoices: [{ id: 'voice_a9q5t4vjrjca', label: 'Baritone', shortLabel: '温厚男中音', gender: 'male', model: 'gemini-3.8-flash-lite-tts' }],
     mirroredBsbNarrators: ['souer'],
     bsbAudioLinks: { souer: 'https://example.com/rut1.mp3', david: 'https://ignored', hays: 'https://ignored' },
   });
   assert.deepEqual(
     ruthTracks.map((t) => t.id),
-    ['studio-zh', 'studio-en', 'bsb:souer'],
-    'Must strictly omit uncached david/hays narrators',
+    ['studio-zh', 'zh:voice_a9q5t4vjrjca', 'studio-en', 'bsb:souer'],
+    'Must strictly omit uncached david/hays narrators while keeping Studio + full-Bible 2-voice Mandarin',
   );
+  assert.equal(ruthTracks[1].badge, '男女双声');
+  assert.ok(ruthTracks[1].description.includes('全本 66 卷'));
   assert.equal(resolveBestAudioTrack(ruthTracks, 'parallel', null)?.id, 'studio-zh');
   assert.equal(resolveBestAudioTrack(ruthTracks, 'en-only', null)?.id, 'studio-en');
 
@@ -1241,6 +1271,82 @@ test('Pre-warmed cached audio registry, dynamic TTS off-by-default guard, and ca
   assert.equal(afterTick.errorMessage, null);
   eng.setSleepTimer('off');
   eng.stop();
+});
+
+test('Whole-Bible 2-Voice Mandarin pipeline: quote extraction, Song of Songs headings, chunk turns, cache-key parity, and 召见/宣召 lexicon', () => {
+  // 1. Lexicon rules spotted during Esther 4 audit (TTS-only; never alter displayed text)
+  const zhaoResult = applyPronunciationLexicon('王已经三十天没有召见我，未蒙宣召不可进去。', 'zh');
+  assert.equal(zhaoResult.spokenText, '王已经三十天没有照见我，未蒙宣照不可进去。');
+  const ruleIds = zhaoResult.appliedRules.map((r) => r.id);
+  assert.ok(ruleIds.includes('summon-zhaojian-zh'));
+  assert.ok(ruleIds.includes('summon-xuanzhao-zh'));
+
+  // 2. Deterministic outer-quote extraction preserves nested single quotes inside enclosing female speech
+  const sampleVerses = [
+    { verse_start: 14, text: '耶稣说：“喝我所赐的水，永远不会再渴。”' },
+    { verse_start: 15, text: '妇人说：“先生，请把这水赐给我，叫我不再渴，有人说‘真好’。”' },
+  ];
+  const { quotes } = extractChapterQuotes(sampleVerses);
+  assert.equal(quotes.length, 2);
+  assert.equal(quotes[0].startVerse, 14);
+  assert.equal(quotes[1].startVerse, 15);
+  assert.ok(quotes[1].text.includes('‘真好’'), 'Nested single quotes must stay inside outer female quote');
+
+  // 3. buildTwoVoiceChapterChunks isolates female turns, keeps Voice #1 cache key identical to server/tts.mjs
+  const chunks = buildTwoVoiceChapterChunks('JHN', 4, sampleVerses, {
+    mode: 'quotes',
+    femaleQuoteIds: [1],
+  });
+  assert.equal(chunks.length, 1);
+  assert.equal(chunks[0].hasFemale, true);
+  assert.equal(chunks[0].turns.length, 2);
+  assert.equal(chunks[0].turns[0].gender, 'male');
+  assert.equal(chunks[0].turns[1].gender, 'female');
+  assert.ok(chunks[0].turns[0].text.includes('耶稣说'));
+  assert.ok(chunks[0].turns[0].text.includes('妇人说：'));
+  assert.equal(chunks[0].turns[1].text, '先生，请把这水赐给我，叫我不再渴，有人说‘真好’。');
+
+  const expectedKey = computeAudioCacheKey({
+    model: 'gemini-3.8-flash-lite-tts',
+    voice: MALE_VOICE,
+    style: MALE_STYLE,
+    spokenText: applyPronunciationLexicon(sampleVerses.map((v) => v.text).join('\n'), 'zh').spokenText,
+  });
+  assert.equal(chunks[0].cacheKey, expectedKey, '2-voice chunk must reuse exact Voice #1 cache key');
+  assert.equal(MALE_VOICE, 'voice_a9q5t4vjrjca');
+  assert.equal(FEMALE_VOICE, 'voice_lce9ffuevaxv');
+
+  // 4. Deterministic Song of Songs speaker-heading tagger
+  const sngVerses = [
+    { verse_start: 1, heading: '女子：', text: '我是沙仑的玫瑰，谷中的百合。' },
+    { verse_start: 2, heading: '男子：', text: '我的佳偶在众女子中，宛如荆棘中的百合。' },
+    { verse_start: 3, heading: '耶路撒冷的少女：', text: '请听她的声音。' },
+    { verse_start: 4, heading: '女子的兄长：', text: '我们有个小妹妹。' },
+  ];
+  const sngTag = tagSongOfSongsChapter(sngVerses);
+  assert.equal(sngTag.mode, 'verses');
+  assert.deepEqual(sngTag.femaleVerses, [1, 3]);
+  const sngChunks = buildTwoVoiceChapterChunks('SNG', 2, sngVerses, sngTag);
+  assert.equal(sngChunks.length, 2);
+  assert.deepEqual(
+    sngChunks[0].turns.map((t) => t.gender),
+    ['female', 'male'],
+  );
+  assert.deepEqual(
+    sngChunks[1].turns.map((t) => t.gender),
+    ['female', 'male'],
+  );
+
+  // 5. Committed whole-Bible female_dialogue_tags.json covers all 1,189 chapters
+  assert.equal(fs.existsSync(TAGS_PATH), true, 'data/female_dialogue_tags.json must exist');
+  const tagsDoc = JSON.parse(fs.readFileSync(TAGS_PATH, 'utf8'));
+  const chapterKeys = Object.keys(tagsDoc.chapters || {});
+  assert.equal(chapterKeys.length, 1189, `Expected all 1,189 chapters tagged, got ${chapterKeys.length}`);
+  assert.equal(tagsDoc.chapters['SNG:2']?.mode, 'verses');
+  assert.ok((tagsDoc.chapters['SNG:2']?.femaleVerses?.length || 0) > 0, 'SNG 2 should have female verses');
+  assert.ok((tagsDoc.chapters['GEN:3']?.femaleQuoteIds?.length || 0) > 0, 'GEN 3 (Eve) should have female quotes');
+  assert.ok((tagsDoc.chapters['EST:4']?.femaleQuoteIds?.length || 0) > 0, 'EST 4 (Esther) should have female quotes');
+  assert.ok((tagsDoc.chapters['JHN:4']?.femaleQuoteIds?.length || 0) > 0, 'JHN 4 (Samaritan woman) should have female quotes');
 });
 
 

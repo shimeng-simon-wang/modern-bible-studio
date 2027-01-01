@@ -46,12 +46,13 @@ test('GET /api/health reports full 66-book / 1,189-chapter curated corpus and ca
   assert.ok(body.tts.voices.some((v) => v.id === 'voice_lce9ffuevaxv'));
   assert.equal(body.tts.dynamicGenerationEnabled, false);
   assert.deepEqual(body.mirroredBsbNarrators, ['souer']);
-  for (const id of ['MAT', 'MRK', 'JHN', 'ACT', 'ROM', 'PSA', 'PRO']) {
+  assert.equal(body.cachedZhBooks.length, 66);
+  for (const id of ['GEN', 'RUT', 'EST', 'SNG', 'MAT', 'MRK', 'LUK', 'JHN', 'ACT', 'ROM', 'PSA', 'PRO', 'REV']) {
     assert.ok(body.cachedZhBooks.includes(id), `Expected ${id} in cachedZhBooks`);
   }
 });
 
-test('GET /api/books returns 66 curated books, 8 featured books, Studio Audio chapters, and cachedZhAudio flags', async () => {
+test('GET /api/books returns 66 curated books, 8 featured books, Studio Audio chapters, and full 66-book cachedZhAudio flags', async () => {
   const res = await fetch(`${baseUrl}/api/books`);
   assert.equal(res.status, 200);
   const body = await res.json();
@@ -70,7 +71,8 @@ test('GET /api/books returns 66 curated books, 8 featured books, Studio Audio ch
   assert.deepEqual(gen.studioChapters, []);
   assert.equal(jhn.hasCachedZhAudio, true);
   assert.equal(mat.hasCachedZhAudio, true);
-  assert.equal(gen.hasCachedZhAudio, false);
+  assert.equal(gen.hasCachedZhAudio, true);
+  assert.equal(body.books.every((b) => b.hasCachedZhAudio), true);
 });
 
 test('GET /api/chapters/RUT/1 returns aligned cmncbs, cmncbt, BSB, CUV, audio links, and curated insights', async () => {
@@ -86,13 +88,16 @@ test('GET /api/chapters/RUT/1 returns aligned cmncbs, cmncbt, BSB, CUV, audio li
   assert.ok(v16.cuv.includes('不要催我回去'));
   assert.ok(body.bsbAudioLinks.souer);
   assert.deepEqual(body.mirroredBsbNarrators, ['souer']);
-  assert.deepEqual(body.cachedZhVoices, []);
+  assert.deepEqual(
+    body.cachedZhVoices.map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
   assert.ok(body.book.curated_intro, 'Ruth book curated intro should be present');
   assert.ok(body.curatedSummary, 'Ruth 1 curated summary should be present');
   assert.ok(body.clarityNotes.length >= 1, 'Ruth 1 should include Modern Clarity Notes');
 });
 
-test('Chapter payloads report exact cachedZhVoices per book (JHN: 2 voices, MAT: 1 voice, GEN: 0 voices)', async () => {
+test('Chapter payloads report exact cachedZhVoices per book (JHN: 2 voices, MAT/GEN/REV: 1 two-voice track)', async () => {
   const jhn = await (await fetch(`${baseUrl}/api/chapters/JHN/1`)).json();
   assert.deepEqual(
     jhn.cachedZhVoices.map((v) => v.id),
@@ -104,7 +109,15 @@ test('Chapter payloads report exact cachedZhVoices per book (JHN: 2 voices, MAT:
     ['voice_a9q5t4vjrjca'],
   );
   const gen = await (await fetch(`${baseUrl}/api/chapters/GEN/1`)).json();
-  assert.deepEqual(gen.cachedZhVoices, []);
+  assert.deepEqual(
+    gen.cachedZhVoices.map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
+  const rev = await (await fetch(`${baseUrl}/api/chapters/REV/22`)).json();
+  assert.deepEqual(
+    rev.cachedZhVoices.map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
 });
 
 test('Newly curated non-pilot books (GEN 1, MAT 5, REV 21) include bilingual intros, briefings, and Clarity Notes', async () => {

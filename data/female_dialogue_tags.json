@@ -1,0 +1,9286 @@
+{
+  "version": 1,
+  "model": "gemini-3.5-flash-lite",
+  "updatedAt": "2027-01-01T06:22:58.648Z",
+  "chapters": {
+    "1CH:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1CH:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "1CH:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1CH:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1CH:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "1CH:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1CH:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1CH:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "1CH:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1CH:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "1CH:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "1CH:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1CH:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1CH:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1CH:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "雅比斯的母亲"
+      },
+      "quoteCount": 2
+    },
+    "1CH:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CH:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CO:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "1CO:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1CO:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1CO:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "1CO:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CO:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1CO:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "1CO:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CO:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1CO:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "1CO:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CO:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CO:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1CO:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CO:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1CO:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1JN:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1JN:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1JN:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1JN:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1JN:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1KI:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3,
+        5,
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "拔示巴",
+        "5": "拔示巴",
+        "9": "拔示巴"
+      },
+      "quoteCount": 19
+    },
+    "1KI:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "示巴女王"
+      },
+      "quoteCount": 1
+    },
+    "1KI:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "1KI:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "1KI:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 16
+    },
+    "1KI:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1KI:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1KI:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1KI:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5,
+        7,
+        12
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "撒勒法的寡妇",
+        "7": "撒勒法的寡妇",
+        "12": "撒勒法的寡妇"
+      },
+      "quoteCount": 13
+    },
+    "1KI:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 23
+    },
+    "1KI:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "耶洗别"
+      },
+      "quoteCount": 12
+    },
+    "1KI:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        4,
+        6,
+        8,
+        9,
+        11
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "拔示巴",
+        "4": "拔示巴",
+        "6": "拔示巴",
+        "8": "拔示巴",
+        "9": "拔示巴",
+        "11": "拔示巴"
+      },
+      "quoteCount": 22
+    },
+    "1KI:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 29
+    },
+    "1KI:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "耶洗别",
+        "4": "耶洗别",
+        "5": "耶洗别",
+        "6": "耶洗别"
+      },
+      "quoteCount": 11
+    },
+    "1KI:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 27
+    },
+    "1KI:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "其中一个",
+        "4": "另一个女人",
+        "5": "第一个女人",
+        "6": "活孩子的母亲",
+        "7": "另一个女人"
+      },
+      "quoteCount": 9
+    },
+    "1KI:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1KI:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1KI:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1KI:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1KI:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "1KI:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1PE:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1PE:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "1PE:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1PE:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1PE:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1SA:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "哈娜",
+        "3": "哈娜",
+        "5": "哈娜",
+        "6": "哈娜",
+        "7": "哈娜",
+        "9": "哈娜"
+      },
+      "quoteCount": 10
+    },
+    "1SA:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "1SA:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "1SA:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "1SA:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "1SA:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 27
+    },
+    "1SA:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 17
+    },
+    "1SA:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 18
+    },
+    "1SA:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 19
+    },
+    "1SA:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "妇女们"
+      },
+      "quoteCount": 11
+    },
+    "1SA:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3,
+        6
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "米甲",
+        "6": "米甲"
+      },
+      "quoteCount": 8
+    },
+    "1SA:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "哈娜"
+      },
+      "quoteCount": 7
+    },
+    "1SA:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 18
+    },
+    "1SA:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "1SA:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "1SA:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "1SA:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "1SA:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2,
+        3,
+        5,
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "拿八的一个仆人",
+        "3": "亚比该",
+        "5": "亚比该",
+        "9": "亚比该"
+      },
+      "quoteCount": 10
+    },
+    "1SA:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "1SA:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "1SA:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        16
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "4": "巫婆",
+        "6": "巫婆",
+        "8": "巫婆",
+        "10": "巫婆",
+        "12": "巫婆",
+        "16": "巫婆"
+      },
+      "quoteCount": 18
+    },
+    "1SA:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "1SA:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "1SA:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "1SA:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1SA:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        7,
+        8,
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "7": "身旁的妇人",
+        "8": "非尼哈的妻子",
+        "9": "非尼哈的妻子"
+      },
+      "quoteCount": 10
+    },
+    "1SA:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "1SA:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "1SA:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "1SA:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "1SA:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        10
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "10": "少女"
+      },
+      "quoteCount": 20
+    },
+    "1TH:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1TH:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1TH:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1TH:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1TH:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1TI:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1TI:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1TI:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "1TI:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "1TI:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "1TI:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CH:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "2CH:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CH:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CH:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CH:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 26
+    },
+    "2CH:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CH:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "2CH:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CH:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "亚她利雅"
+      },
+      "quoteCount": 4
+    },
+    "2CH:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "2CH:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "2CH:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CH:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CH:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CH:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CH:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        4
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "4": "户勒妲"
+      },
+      "quoteCount": 5
+    },
+    "2CH:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CH:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "2CH:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CH:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CH:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "示巴女王"
+      },
+      "quoteCount": 1
+    },
+    "2CO:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CO:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CO:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2CO:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CO:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CO:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CO:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CO:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CO:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "2CO:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2CO:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2CO:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2CO:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2JN:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2KI:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "2KI:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 18
+    },
+    "2KI:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "亚她利雅"
+      },
+      "quoteCount": 4
+    },
+    "2KI:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2KI:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "2KI:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2KI:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2KI:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2KI:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "2KI:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "2KI:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "2KI:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 23
+    },
+    "2KI:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "2KI:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2KI:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "户勒妲"
+      },
+      "quoteCount": 6
+    },
+    "2KI:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "2KI:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2KI:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2KI:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "2KI:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        2,
+        4,
+        7,
+        9,
+        14,
+        16,
+        18,
+        19,
+        21,
+        23,
+        25
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "先知的妻子",
+        "2": "妇人",
+        "4": "妇人",
+        "7": "妇人",
+        "9": "妇人",
+        "14": "妇人",
+        "16": "母亲",
+        "18": "妇人",
+        "19": "妇人",
+        "21": "妇人",
+        "23": "妇人",
+        "25": "母亲"
+      },
+      "quoteCount": 34
+    },
+    "2KI:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "以色列少女"
+      },
+      "quoteCount": 19
+    },
+    "2KI:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        17,
+        19
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "17": "妇人",
+        "19": "妇人"
+      },
+      "quoteCount": 23
+    },
+    "2KI:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "2KI:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "2KI:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        24
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "24": "耶洗别"
+      },
+      "quoteCount": 29
+    },
+    "2PE:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2PE:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2PE:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2SA:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "2SA:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2SA:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "2SA:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "2SA:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        8,
+        10
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "8": "她玛",
+        "10": "她玛"
+      },
+      "quoteCount": 21
+    },
+    "2SA:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "提哥亚妇人",
+        "3": "提哥亚妇人",
+        "5": "提哥亚妇人",
+        "7": "提哥亚妇人",
+        "9": "提哥亚妇人",
+        "11": "提哥亚妇人",
+        "13": "提哥亚妇人",
+        "15": "提哥亚妇人"
+      },
+      "quoteCount": 22
+    },
+    "2SA:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "2SA:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "2SA:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "2SA:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 29
+    },
+    "2SA:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 18
+    },
+    "2SA:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "2SA:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "聪明的妇人",
+        "6": "聪明的妇人",
+        "8": "聪明的妇人",
+        "10": "聪明的妇人",
+        "12": "聪明的妇人"
+      },
+      "quoteCount": 13
+    },
+    "2SA:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "2SA:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "2SA:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2SA:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "2SA:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "2SA:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "2SA:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "2SA:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "米甲"
+      },
+      "quoteCount": 3
+    },
+    "2SA:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "2SA:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2SA:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "2TH:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2TH:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2TH:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2TI:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2TI:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "2TI:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "2TI:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "3JN:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ACT:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "ACT:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "ACT:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ACT:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        4,
+        6
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "4": "罗大",
+        "6": "罗大"
+      },
+      "quoteCount": 10
+    },
+    "ACT:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "ACT:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ACT:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "ACT:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "吕底亚"
+      },
+      "quoteCount": 11
+    },
+    "ACT:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "ACT:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ACT:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "ACT:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "ACT:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ACT:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "ACT:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "ACT:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 17
+    },
+    "ACT:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ACT:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "ACT:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "ACT:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ACT:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ACT:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ACT:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ACT:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "撒非喇"
+      },
+      "quoteCount": 10
+    },
+    "ACT:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ACT:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ACT:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "ACT:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "AMO:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "AMO:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "AMO:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "AMO:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "AMO:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "AMO:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "AMO:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "AMO:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "AMO:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "COL:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "COL:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "COL:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "COL:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "DAN:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "DAN:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "DAN:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DAN:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "DAN:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "DAN:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "DAN:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "DAN:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "太后"
+      },
+      "quoteCount": 4
+    },
+    "DAN:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "DAN:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DAN:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "DAN:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "DEU:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "DEU:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "DEU:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "DEU:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "DEU:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "DEU:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ECC:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ECC:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ECC:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ECC:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ECC:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ECC:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ECC:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ECC:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ECC:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ECC:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ECC:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ECC:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EPH:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EPH:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EPH:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EPH:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EPH:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EPH:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EST:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EST:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EST:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EST:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EST:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "以斯帖",
+        "2": "以斯帖"
+      },
+      "quoteCount": 3
+    },
+    "EST:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        4,
+        6
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "以斯帖",
+        "4": "以斯帖",
+        "6": "细利斯"
+      },
+      "quoteCount": 7
+    },
+    "EST:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "EST:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "以斯帖",
+        "3": "以斯帖"
+      },
+      "quoteCount": 7
+    },
+    "EST:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "以斯帖"
+      },
+      "quoteCount": 2
+    },
+    "EST:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "以斯帖"
+      },
+      "quoteCount": 2
+    },
+    "EXO:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "接生婆"
+      },
+      "quoteCount": 4
+    },
+    "EXO:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "EXO:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EXO:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "EXO:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "EXO:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "EXO:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "米利暗"
+      },
+      "quoteCount": 4
+    },
+    "EXO:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "EXO:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "EXO:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "EXO:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "EXO:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "法老女儿",
+        "1": "米利暗",
+        "2": "法老女儿",
+        "3": "法老女儿",
+        "4": "法老女儿"
+      },
+      "quoteCount": 12
+    },
+    "EXO:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "EXO:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "EXO:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "EXO:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "EXO:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EXO:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 17
+    },
+    "EXO:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "EXO:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "EXO:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EXO:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EXO:37": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EXO:38": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EXO:39": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        17,
+        18
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "17": "西坡拉",
+        "18": "西坡拉"
+      },
+      "quoteCount": 20
+    },
+    "EXO:40": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EXO:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "EXO:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "EXO:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "EXO:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "EXO:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "EZK:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EZK:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "EZK:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "EZK:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "百姓"
+      },
+      "quoteCount": 5
+    },
+    "EZK:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "EZK:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:37": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "EZK:38": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:39": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "EZK:40": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:41": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:42": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:43": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:44": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:45": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:46": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:47": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZK:48": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZK:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "EZK:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZK:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "EZK:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "EZR:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZR:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZR:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "EZR:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "EZR:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "EZR:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "EZR:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZR:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZR:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "EZR:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "GAL:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "GAL:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "GAL:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "GAL:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "GAL:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "GAL:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "GEN:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "GEN:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "GEN:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "GEN:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "GEN:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "GEN:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "GEN:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "GEN:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        4,
+        8,
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "撒莱",
+        "1": "撒莱",
+        "4": "夏甲",
+        "8": "夏甲",
+        "9": "夏甲"
+      },
+      "quoteCount": 10
+    },
+    "GEN:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "GEN:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        6,
+        8
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "6": "撒拉",
+        "8": "撒拉"
+      },
+      "quoteCount": 24
+    },
+    "GEN:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        12,
+        13
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "12": "大女儿",
+        "13": "大女儿"
+      },
+      "quoteCount": 14
+    },
+    "GEN:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "GEN:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "GEN:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "撒拉",
+        "1": "撒拉",
+        "3": "夏甲"
+      },
+      "quoteCount": 10
+    },
+    "GEN:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "GEN:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "GEN:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5,
+        6,
+        8,
+        10,
+        16,
+        20,
+        21,
+        22
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "利百加",
+        "6": "利百加",
+        "8": "利百加",
+        "10": "利百加",
+        "16": "利百加的母亲",
+        "20": "利百加",
+        "21": "利百加的母亲",
+        "22": "利百加"
+      },
+      "quoteCount": 24
+    },
+    "GEN:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "利百加"
+      },
+      "quoteCount": 6
+    },
+    "GEN:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "GEN:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3,
+        5,
+        30,
+        31
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "利百加",
+        "5": "利百加",
+        "30": "利百加",
+        "31": "利百加"
+      },
+      "quoteCount": 32
+    },
+    "GEN:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "GEN:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "15": "利亚",
+        "16": "利亚",
+        "17": "利亚",
+        "18": "利亚"
+      },
+      "quoteCount": 19
+    },
+    "GEN:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        8
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "女人",
+        "8": "女人"
+      },
+      "quoteCount": 13
+    },
+    "GEN:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "拉结",
+        "2": "拉结",
+        "3": "拉结",
+        "4": "拉结",
+        "5": "利亚",
+        "6": "利亚",
+        "7": "拉结",
+        "8": "利亚",
+        "9": "拉结",
+        "10": "利亚",
+        "11": "利亚",
+        "12": "利亚",
+        "13": "拉结",
+        "14": "拉结"
+      },
+      "quoteCount": 21
+    },
+    "GEN:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3,
+        7
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "拉结和利亚",
+        "7": "拉结"
+      },
+      "quoteCount": 13
+    },
+    "GEN:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 16
+    },
+    "GEN:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "GEN:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "GEN:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        4
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "4": "接生婆"
+      },
+      "quoteCount": 5
+    },
+    "GEN:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "GEN:37": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 18
+    },
+    "GEN:38": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        4,
+        6,
+        8,
+        15,
+        17,
+        18
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "4": "她玛",
+        "6": "她玛",
+        "8": "她玛",
+        "15": "她玛",
+        "17": "接生婆",
+        "18": "接生婆"
+      },
+      "quoteCount": 19
+    },
+    "GEN:39": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "波提乏的妻子",
+        "1": "波提乏的妻子",
+        "2": "波提乏的妻子"
+      },
+      "quoteCount": 3
+    },
+    "GEN:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "夏娃",
+        "9": "夏娃"
+      },
+      "quoteCount": 10
+    },
+    "GEN:40": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "GEN:41": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "GEN:42": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 17
+    },
+    "GEN:43": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "GEN:44": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "GEN:45": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "GEN:46": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "GEN:47": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "GEN:48": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "GEN:49": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "GEN:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "GEN:50": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "GEN:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "GEN:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "GEN:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "GEN:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "HAB:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HAB:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HAB:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "HAG:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "HAG:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "HEB:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "HEB:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "HEB:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HEB:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "HEB:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HEB:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "HEB:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HEB:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "HEB:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HEB:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HEB:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "HEB:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HEB:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HOS:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "HOS:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "HOS:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HOS:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "HOS:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HOS:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HOS:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "HOS:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HOS:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HOS:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HOS:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "HOS:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HOS:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "HOS:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ISA:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ISA:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ISA:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "ISA:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "以赛亚"
+      },
+      "quoteCount": 6
+    },
+    "ISA:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ISA:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "ISA:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ISA:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "ISA:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ISA:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ISA:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:37": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ISA:38": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "ISA:39": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "ISA:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "女人"
+      },
+      "quoteCount": 1
+    },
+    "ISA:40": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "ISA:41": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:42": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:43": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:44": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "ISA:45": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:46": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:47": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "列国 / 诗中拟人化或对巴比伦的女性化描写"
+      },
+      "quoteCount": 1
+    },
+    "ISA:48": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:49": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "锡安"
+      },
+      "quoteCount": 9
+    },
+    "ISA:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:50": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:51": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:52": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:53": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:54": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:55": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:56": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:57": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:58": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:59": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ISA:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "ISA:60": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:61": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ISA:62": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "ISA:63": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:64": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ISA:65": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ISA:66": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "ISA:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "ISA:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JAS:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JAS:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "JAS:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "JAS:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JAS:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "JDG:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        6
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "6": "押撒"
+      },
+      "quoteCount": 8
+    },
+    "JDG:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "JDG:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        11
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "11": "耶弗他的女儿"
+      },
+      "quoteCount": 12
+    },
+    "JDG:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JDG:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        3,
+        13
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "玛挪亚的妻子",
+        "3": "玛挪亚的妻子",
+        "13": "玛挪亚的妻子"
+      },
+      "quoteCount": 14
+    },
+    "JDG:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        7
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "7": "参孙的妻子"
+      },
+      "quoteCount": 11
+    },
+    "JDG:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "JDG:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "大利拉",
+        "4": "大利拉",
+        "5": "大利拉",
+        "7": "大利拉",
+        "8": "大利拉",
+        "10": "大利拉",
+        "11": "大利拉",
+        "13": "大利拉",
+        "14": "大利拉"
+      },
+      "quoteCount": 22
+    },
+    "JDG:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "米迦的母亲",
+        "2": "米迦的母亲"
+      },
+      "quoteCount": 7
+    },
+    "JDG:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "JDG:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "JDG:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JDG:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "JDG:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JDG:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JDG:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "底波拉",
+        "2": "底波拉",
+        "3": "底波拉",
+        "4": "雅亿",
+        "7": "雅亿"
+      },
+      "quoteCount": 8
+    },
+    "JDG:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "底波拉"
+      },
+      "quoteCount": 1
+    },
+    "JDG:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 19
+    },
+    "JDG:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "JDG:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "JDG:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "JER:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "JER:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JER:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JER:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JER:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "JER:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JER:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JER:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JER:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JER:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JER:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "JER:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "JER:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JER:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JER:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "JER:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "JER:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "JER:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JER:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JER:37": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JER:38": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "JER:39": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JER:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        8
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "8": "锡安"
+      },
+      "quoteCount": 9
+    },
+    "JER:40": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "JER:41": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JER:42": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:43": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JER:44": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "在场的妇女",
+        "2": "烧香的妇女"
+      },
+      "quoteCount": 5
+    },
+    "JER:45": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JER:46": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "埃及"
+      },
+      "quoteCount": 4
+    },
+    "JER:47": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JER:48": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JER:49": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "JER:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:50": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:51": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "JER:52": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "JER:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "JER:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JER:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JER:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "JHN:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 27
+    },
+    "JHN:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "JHN:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        10,
+        12,
+        14,
+        15,
+        16,
+        22
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "玛大与玛丽亚",
+        "10": "玛大",
+        "12": "玛大",
+        "14": "玛大",
+        "15": "玛大",
+        "16": "玛丽亚",
+        "22": "玛大"
+      },
+      "quoteCount": 30
+    },
+    "JHN:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 17
+    },
+    "JHN:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 17
+    },
+    "JHN:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JHN:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JHN:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "JHN:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JHN:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        10
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "10": "看门的婢女"
+      },
+      "quoteCount": 31
+    },
+    "JHN:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 26
+    },
+    "JHN:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "耶稣的母亲",
+        "2": "祂母亲"
+      },
+      "quoteCount": 11
+    },
+    "JHN:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "抹大拉的玛丽亚",
+        "2": "抹大拉的玛丽亚",
+        "4": "抹大拉的玛丽亚",
+        "6": "抹大拉的玛丽亚",
+        "8": "抹大拉的玛丽亚"
+      },
+      "quoteCount": 19
+    },
+    "JHN:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 23
+    },
+    "JHN:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "JHN:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        15,
+        20
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "撒玛利亚妇人",
+        "3": "撒玛利亚妇人",
+        "5": "撒玛利亚妇人",
+        "7": "撒玛利亚妇人",
+        "9": "撒玛利亚妇人",
+        "11": "撒玛利亚妇人",
+        "15": "撒玛利亚妇人",
+        "20": "撒玛利亚妇人"
+      },
+      "quoteCount": 28
+    },
+    "JHN:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "JHN:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 25
+    },
+    "JHN:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 23
+    },
+    "JHN:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 29
+    },
+    "JHN:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 33
+    },
+    "JOB:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "JOB:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "约伯的妻子"
+      },
+      "quoteCount": 7
+    },
+    "JOB:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:37": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:38": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:39": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:40": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JOB:41": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:42": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JOB:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOB:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOL:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "JOL:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JOL:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JON:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "JON:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JON:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JON:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JOS:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JOS:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "JOS:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOS:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "JOS:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOS:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOS:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "押撒"
+      },
+      "quoteCount": 3
+    },
+    "JOS:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "JOS:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "西罗非哈的女儿们"
+      },
+      "quoteCount": 5
+    },
+    "JOS:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "JOS:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "JOS:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "喇合",
+        "3": "喇合",
+        "5": "喇合",
+        "7": "喇合"
+      },
+      "quoteCount": 9
+    },
+    "JOS:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOS:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOS:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JOS:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "JOS:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "JOS:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "JOS:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "JOS:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "JOS:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JOS:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "JOS:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "JOS:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "JUD:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LAM:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "耶路撒冷",
+        "1": "耶路撒冷",
+        "2": "耶路撒冷"
+      },
+      "quoteCount": 3
+    },
+    "LAM:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "母亲",
+        "3": "哀哭的妇人"
+      },
+      "quoteCount": 4
+    },
+    "LAM:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LAM:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "LAM:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "LEV:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "LEV:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "LEV:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "LEV:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LEV:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "LEV:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "LEV:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "LEV:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "LEV:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "LEV:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LEV:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LEV:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LUK:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "伊丽莎白",
+        "6": "玛丽亚",
+        "8": "玛丽亚",
+        "9": "伊丽莎白",
+        "10": "玛丽亚",
+        "11": "伊丽莎白"
+      },
+      "quoteCount": 16
+    },
+    "LUK:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        14
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "14": "玛大"
+      },
+      "quoteCount": 16
+    },
+    "LUK:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "妇人"
+      },
+      "quoteCount": 11
+    },
+    "LUK:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "LUK:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "LUK:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "LUK:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LUK:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "LUK:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "LUK:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 19
+    },
+    "LUK:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "LUK:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "玛丽亚"
+      },
+      "quoteCount": 7
+    },
+    "LUK:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 17
+    },
+    "LUK:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "LUK:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        23
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "23": "婢女"
+      },
+      "quoteCount": 36
+    },
+    "LUK:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 22
+    },
+    "LUK:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "LUK:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "LUK:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "LUK:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 18
+    },
+    "LUK:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "LUK:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 22
+    },
+    "LUK:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 21
+    },
+    "LUK:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 31
+    },
+    "MAL:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "MAL:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "MAL:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "MAL:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MAT:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "MAT:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MAT:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "MAT:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "MAT:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "MAT:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        2
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "2": "希罗底的女儿"
+      },
+      "quoteCount": 14
+    },
+    "MAT:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        7,
+        10,
+        12
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "7": "迦南的妇人",
+        "10": "迦南的妇人",
+        "12": "迦南的妇人"
+      },
+      "quoteCount": 18
+    },
+    "MAT:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "MAT:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 16
+    },
+    "MAT:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "MAT:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 18
+    },
+    "MAT:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "MAT:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "3": "西庇太的妻子"
+      },
+      "quoteCount": 12
+    },
+    "MAT:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 24
+    },
+    "MAT:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "MAT:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MAT:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "MAT:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MAT:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        35,
+        37
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "35": "有一个婢女",
+        "37": "另一个婢女"
+      },
+      "quoteCount": 42
+    },
+    "MAT:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "9": "彼拉多夫人"
+      },
+      "quoteCount": 30
+    },
+    "MAT:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "MAT:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "MAT:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "MAT:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MAT:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MAT:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MAT:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 19
+    },
+    "MAT:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        10
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "10": "患了十二年血漏病的女人"
+      },
+      "quoteCount": 21
+    },
+    "MIC:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MIC:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "MIC:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "MIC:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "MIC:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "MIC:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "MIC:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "MRK:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "MRK:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 31
+    },
+    "MRK:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "MRK:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "MRK:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "MRK:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        28,
+        30
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "28": "大祭司的婢女",
+        "30": "婢女"
+      },
+      "quoteCount": 34
+    },
+    "MRK:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 19
+    },
+    "MRK:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "MRK:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "MRK:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "MRK:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 13
+    },
+    "MRK:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        7
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "7": "患血漏的妇人"
+      },
+      "quoteCount": 16
+    },
+    "MRK:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        11
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "11": "希罗底"
+      },
+      "quoteCount": 20
+    },
+    "MRK:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        7
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "7": "叙利亚腓尼基妇人"
+      },
+      "quoteCount": 12
+    },
+    "MRK:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 21
+    },
+    "MRK:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 22
+    },
+    "NAM:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NAM:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NAM:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NEH:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NEH:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NEH:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "NEH:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "NEH:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "NEH:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "NEH:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "NEH:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "NEH:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "NEH:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "NEH:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NEH:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "NEH:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NUM:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NUM:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "NUM:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "NUM:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "米利暗"
+      },
+      "quoteCount": 6
+    },
+    "NUM:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "NUM:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "NUM:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "NUM:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 15
+    },
+    "NUM:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "NUM:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "NUM:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NUM:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NUM:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 8
+    },
+    "NUM:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 10
+    },
+    "NUM:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 20
+    },
+    "NUM:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 14
+    },
+    "NUM:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "NUM:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "NUM:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "NUM:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "西罗非哈的女儿"
+      },
+      "quoteCount": 5
+    },
+    "NUM:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NUM:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NUM:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "NUM:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NUM:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "NUM:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "NUM:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "NUM:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "NUM:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NUM:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NUM:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "NUM:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "NUM:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NUM:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "NUM:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "NUM:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "OBA:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PHM:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PHP:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PHP:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PHP:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PHP:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "智慧"
+      },
+      "quoteCount": 2
+    },
+    "PRO:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PRO:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PRO:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PRO:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PRO:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PRO:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PRO:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        1,
+        2,
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "1": "水蛭的两个女儿",
+        "2": "水蛭的两个女儿",
+        "3": "淫妇"
+      },
+      "quoteCount": 4
+    },
+    "PRO:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "她的丈夫"
+      },
+      "quoteCount": 1
+    },
+    "PRO:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PRO:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PRO:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PRO:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "淫妇"
+      },
+      "quoteCount": 1
+    },
+    "PRO:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "智慧"
+      },
+      "quoteCount": 1
+    },
+    "PRO:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "智慧",
+        "1": "智慧",
+        "2": "愚昧",
+        "3": "愚昧"
+      },
+      "quoteCount": 4
+    },
+    "PSA:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:100": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:101": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:102": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:103": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:104": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:105": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:106": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:107": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:108": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:109": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:110": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:111": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:112": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:113": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:114": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:115": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:116": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "PSA:117": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:118": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "PSA:119": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:120": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:121": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:122": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:123": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:124": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:125": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:126": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:127": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:128": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:129": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:130": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:131": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:132": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "PSA:133": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:134": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:135": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:136": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:137": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:138": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:139": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:140": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:141": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:142": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:143": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:144": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:145": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:146": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:147": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:148": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:149": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:150": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "PSA:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:23": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:24": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:25": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:26": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:27": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:28": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:29": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:30": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:31": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:32": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:33": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:34": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:35": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "PSA:36": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:37": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:38": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:39": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:40": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:41": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "PSA:42": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "PSA:43": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:44": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:45": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:46": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:47": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:48": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:49": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:50": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "PSA:51": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:52": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:53": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:54": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:55": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:56": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:57": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:58": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:59": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:60": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:61": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:62": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:63": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:64": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:65": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:66": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:67": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:68": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "妇女"
+      },
+      "quoteCount": 2
+    },
+    "PSA:69": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:70": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:71": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:72": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:73": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:74": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:75": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:76": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:77": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:78": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:79": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:80": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:81": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:82": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:83": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:84": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:85": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:86": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:87": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "PSA:88": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:89": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:90": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:91": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:92": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:93": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:94": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "PSA:95": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:96": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "PSA:97": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:98": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "PSA:99": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "REV:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "REV:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "REV:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "REV:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "REV:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "REV:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "REV:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "REV:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "REV:17": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "REV:18": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "REV:19": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "REV:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "REV:20": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "REV:21": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 4
+    },
+    "REV:22": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        5
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "5": "新娘"
+      },
+      "quoteCount": 8
+    },
+    "REV:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "REV:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "REV:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "REV:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 7
+    },
+    "REV:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "REV:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "REV:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ROM:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ROM:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "ROM:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "ROM:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ROM:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ROM:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ROM:15": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "ROM:16": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ROM:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ROM:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ROM:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 6
+    },
+    "ROM:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ROM:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ROM:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ROM:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ROM:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "RUT:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "拿俄米",
+        "1": "俄珥巴和路得",
+        "2": "拿俄米",
+        "3": "拿俄米",
+        "4": "路得",
+        "5": "妇女们",
+        "6": "拿俄米"
+      },
+      "quoteCount": 7
+    },
+    "RUT:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        7,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "路得",
+        "1": "拿俄米",
+        "7": "路得",
+        "9": "路得",
+        "12": "拿俄米",
+        "13": "路得",
+        "14": "拿俄米",
+        "15": "拿俄米",
+        "16": "路得",
+        "17": "拿俄米"
+      },
+      "quoteCount": 18
+    },
+    "RUT:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        9
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "0": "拿俄米",
+        "1": "路得",
+        "3": "路得",
+        "7": "拿俄米",
+        "8": "路得",
+        "9": "拿俄米"
+      },
+      "quoteCount": 10
+    },
+    "RUT:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [
+        9,
+        10
+      ],
+      "femaleVerses": [],
+      "speakers": {
+        "9": "妇女们",
+        "10": "邻居的妇女们"
+      },
+      "quoteCount": 11
+    },
+    "SNG:1": {
+      "mode": "verses",
+      "femaleVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "2": "女子：",
+        "3": "女子",
+        "4": "女子",
+        "5": "耶路撒冷的少女： · 女子：",
+        "6": "女子",
+        "7": "女子",
+        "8": "耶路撒冷的少女：",
+        "12": "女子：",
+        "13": "女子",
+        "14": "女子",
+        "16": "女子：",
+        "17": "女子"
+      }
+    },
+    "SNG:2": {
+      "mode": "verses",
+      "femaleVerses": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "1": "女子：",
+        "3": "女子：",
+        "4": "女子",
+        "5": "女子",
+        "6": "女子",
+        "7": "女子",
+        "8": "女子",
+        "9": "女子",
+        "10": "女子",
+        "11": "女子",
+        "12": "女子",
+        "13": "女子",
+        "16": "女子：",
+        "17": "女子"
+      }
+    },
+    "SNG:3": {
+      "mode": "verses",
+      "femaleVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "6": "耶路撒冷的少女：",
+        "7": "女子",
+        "8": "女子",
+        "9": "女子",
+        "10": "女子",
+        "11": "女子"
+      }
+    },
+    "SNG:4": {
+      "mode": "verses",
+      "femaleVerses": [
+        16
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "16": "女子："
+      }
+    },
+    "SNG:5": {
+      "mode": "verses",
+      "femaleVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "2": "耶路撒冷的少女： · 女子：",
+        "3": "女子",
+        "4": "女子",
+        "5": "女子",
+        "6": "女子",
+        "7": "女子",
+        "8": "女子",
+        "9": "耶路撒冷的少女：",
+        "10": "女子：",
+        "11": "女子",
+        "12": "女子",
+        "13": "女子",
+        "14": "女子",
+        "15": "女子",
+        "16": "女子"
+      }
+    },
+    "SNG:6": {
+      "mode": "verses",
+      "femaleVerses": [
+        1,
+        2,
+        3,
+        13
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "1": "耶路撒冷的少女：",
+        "2": "女子：",
+        "3": "女子",
+        "13": "耶路撒冷的少女："
+      }
+    },
+    "SNG:7": {
+      "mode": "verses",
+      "femaleVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "10": "女子：",
+        "11": "女子",
+        "12": "女子",
+        "13": "女子"
+      }
+    },
+    "SNG:8": {
+      "mode": "verses",
+      "femaleVerses": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14
+      ],
+      "femaleQuoteIds": [],
+      "speakers": {
+        "5": "耶路撒冷的少女：",
+        "6": "女子：",
+        "7": "女子",
+        "10": "女子：",
+        "11": "女子",
+        "12": "女子",
+        "14": "女子："
+      }
+    },
+    "TIT:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "TIT:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "TIT:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ZEC:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "ZEC:10": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ZEC:11": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 9
+    },
+    "ZEC:12": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ZEC:13": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ZEC:14": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ZEC:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ZEC:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ZEC:4": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 12
+    },
+    "ZEC:5": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 11
+    },
+    "ZEC:6": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 5
+    },
+    "ZEC:7": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    },
+    "ZEC:8": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ZEC:9": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 0
+    },
+    "ZEP:1": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 2
+    },
+    "ZEP:2": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 1
+    },
+    "ZEP:3": {
+      "mode": "quotes",
+      "femaleQuoteIds": [],
+      "femaleVerses": [],
+      "speakers": {},
+      "quoteCount": 3
+    }
+  }
+}

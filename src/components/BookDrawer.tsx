@@ -295,7 +295,7 @@ export function BookDrawer({
                           <span
                             className="studio-pill-mini"
                             data-testid={`book-zh-audio-badge-${b.id}`}
-                            title="已预缓存标准普通话男声朗读"
+                            title="已预缓存全本男女双声标准普通话朗读"
                           >
                             🎙 朗读
                           </span>
@@ -348,7 +348,7 @@ export function BookDrawer({
               )}
               {!(activeBook.studioChapters?.length || 0) && activeBook.hasCachedZhAudio && (
                 <span className="studio-pill-mini" data-testid="chapter-zh-audio-legend">
-                  🎙 全卷已缓存中文朗读
+                  🎙 全本男女双声中文朗读
                 </span>
               )}
             </div>

@@ -167,8 +167,8 @@ async function main() {
       .evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')));
     assert.deepEqual(
       ruthTrackIds,
-      ['audio-track-studio-zh', 'audio-track-studio-en', 'audio-track-bsb:souer'],
-      `Ruth 1 should only expose cached Studio + mirrored BSB Souer tracks, got: ${ruthTrackIds.join(', ')}`,
+      ['audio-track-studio-zh', 'audio-track-zh:voice_a9q5t4vjrjca', 'audio-track-studio-en', 'audio-track-bsb:souer'],
+      `Ruth 1 should expose cached Studio + full-Bible 2-voice Mandarin + mirrored BSB Souer tracks, got: ${ruthTrackIds.join(', ')}`,
     );
     assert.equal(await page.getAttribute('[data-testid="audio-track-studio-zh"]', 'aria-pressed'), 'true');
     const ruthHubText = (await page.textContent('[data-testid="audio-hub-popover"]')) || '';
@@ -554,10 +554,15 @@ async function main() {
       .evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')));
     assert.deepEqual(
       genTrackIds,
-      ['audio-track-bsb:souer'],
-      `Genesis 1 (uncached Mandarin) must ONLY expose mirrored BSB Souer audio, got: ${genTrackIds.join(', ')}`,
+      ['audio-track-zh:voice_a9q5t4vjrjca', 'audio-track-bsb:souer'],
+      `Genesis 1 should expose full-Bible 2-voice Mandarin + mirrored BSB Souer audio, got: ${genTrackIds.join(', ')}`,
     );
-    await page.waitForSelector('[data-testid="no-zh-audio-note"]');
+    assert.equal(
+      await page.getAttribute('[data-testid="audio-track-zh:voice_a9q5t4vjrjca"]', 'aria-pressed'),
+      'true',
+      'Genesis 1 should auto-select full-Bible 2-voice Mandarin baritone by default in parallel layout',
+    );
+    assert.equal(await page.locator('[data-testid="no-zh-audio-note"]').count(), 0);
     await page.keyboard.press('Escape');
 
     // Language toggle + Desktop 2-Page Book-Flip in Study mode + docked single-verse Study Tray in flowing prose

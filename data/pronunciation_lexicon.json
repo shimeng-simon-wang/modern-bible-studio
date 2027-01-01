@@ -1051,6 +1051,34 @@
       "spoken": "以馬午斯",
       "lang": "zh-Hant",
       "notes": "Traditional Chinese counterpart for Emmaus. (2x in cmncbt)"
+    },
+    {
+      "id": "summon-zhaojian-zh",
+      "source": "召见",
+      "spoken": "照见",
+      "lang": "zh",
+      "notes": "Fixes 1st-tone zhāo drift on 召见 (must be 4th-tone zhào jiàn, e.g. Esther 4:11, Matt 2:7)."
+    },
+    {
+      "id": "summon-zhaojian-zh-hant",
+      "source": "召見",
+      "spoken": "照見",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 召见 (4th-tone zhào jiàn)."
+    },
+    {
+      "id": "summon-xuanzhao-zh",
+      "source": "宣召",
+      "spoken": "宣照",
+      "lang": "zh",
+      "notes": "Fixes 1st-tone zhāo drift on 宣召 (must be 4th-tone xuān zhào, e.g. Esther 4:11)."
+    },
+    {
+      "id": "summon-xuanzhao-zh-hant",
+      "source": "宣召",
+      "spoken": "宣照",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 宣召 (4th-tone xuān zhào)."
     }
   ]
 }

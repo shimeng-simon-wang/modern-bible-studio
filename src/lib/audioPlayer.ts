@@ -254,9 +254,9 @@ export function getPlayableAudioTracks(
       shortLabel: v.shortLabel,
       description:
         v.id === 'voice_a9q5t4vjrjca'
-          ? '标准普通话男中音 · 当代译本'
+          ? '标准普通话男中音旁白 · 女声对话 · 全本 66 卷'
           : '标准普通话女声旁白 · 当代译本',
-      badge: v.gender === 'female' ? '女声' : '男声',
+      badge: v.id === 'voice_a9q5t4vjrjca' ? '男女双声' : v.gender === 'female' ? '女声' : '男声',
     });
   }
 
@@ -379,6 +379,7 @@ export class ScriptureAudioEngine {
   private currentTimeSec = 0;
   private durationSec = 0;
   private canSeek = false;
+  private consecutiveMissingSkips = 0;
 
   constructor(
     onStatus: (status: PlayerStatus) => void,
@@ -592,6 +593,7 @@ export class ScriptureAudioEngine {
       }
     }
     this.scheduledSources = [];
+    this.consecutiveMissingSkips = 0;
     if (!opts.keepSleepTimer && this.sleepMode === 'chapter') {
       this.sleepMode = 'off';
     }
@@ -836,6 +838,7 @@ export class ScriptureAudioEngine {
       }
 
       if (sessionId === this.playbackSessionId && !this.isStopped) {
+        this.consecutiveMissingSkips = 0;
         this.currentIdx++;
         if (this.currentIdx < this.queue.length) {
           await this.playCurrentSegment(sessionId);
@@ -853,6 +856,13 @@ export class ScriptureAudioEngine {
       }
     } catch (err) {
       if (sessionId !== this.playbackSessionId || this.isStopped || (err instanceof DOMException && err.name === 'AbortError')) {
+        return;
+      }
+      const status = (err as Error & { status?: number })?.status;
+      if (status === 404 && this.consecutiveMissingSkips < 1 && this.currentIdx + 1 < this.queue.length) {
+        this.consecutiveMissingSkips += 1;
+        this.currentIdx += 1;
+        await this.playCurrentSegment(sessionId);
         return;
       }
       const message = err instanceof Error ? err.message : 'Audio playback error';
@@ -1138,7 +1148,9 @@ export class ScriptureAudioEngine {
       } catch {
         // ignore parse error
       }
-      throw new Error(msg);
+      const err = new Error(msg) as Error & { status?: number };
+      err.status = response.status;
+      throw err;
     }
 
     const contentType = response.headers.get('content-type') || '';

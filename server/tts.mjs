@@ -42,7 +42,7 @@ export const TTS_MODELS = [
 export const VOICE_PRESETS = [
   {
     id: 'voice_a9q5t4vjrjca',
-    label: '🎙 温厚男中音 · 标准普通话旁白 (Mandarin Warm Baritone · 诗箴/福音/使徒/罗马书)',
+    label: '🎙 温厚男中音 · 全本 66 卷男女双声 (Mandarin Baritone + Female Dialogue)',
     langHint: 'zh',
     source: 'voice-design',
     gender: 'male',
