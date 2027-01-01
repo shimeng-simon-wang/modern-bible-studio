@@ -82,13 +82,30 @@ export function alignChapterVerses(rows) {
     const headingZhHant = hantMatches.find((v) => v.heading)?.heading || headingZhHans;
     const headingEn = bsbMatches.find((v) => v.heading)?.heading || null;
 
+    const zhHansBreak = Boolean(anchor.paragraphBreak);
+    const zhHantBreak = hantMatches.length ? hantMatches.some((v) => v.paragraphBreak) : zhHansBreak;
+    const bsbBreak = bsbMatches.some((v) => v.paragraphBreak);
+    const zhHansPoetry = Boolean(anchor.isPoetry);
+    const zhHantPoetry = hantMatches.length ? hantMatches.some((v) => v.isPoetry) : zhHansPoetry;
+    const bsbPoetry = bsbMatches.some((v) => v.isPoetry);
+
     aligned.push({
       verseStart: start,
       verseEnd: end,
       verseLabel: anchor.verseLabel,
       isMerged: end > start,
-      paragraphBreak: anchor.paragraphBreak || bsbMatches.some((v) => v.paragraphBreak),
-      isPoetry: anchor.isPoetry || bsbMatches.some((v) => v.isPoetry),
+      paragraphBreak: zhHansBreak || bsbBreak,
+      isPoetry: zhHansPoetry || bsbPoetry,
+      paragraphBreaks: {
+        cmncbs: zhHansBreak,
+        cmncbt: zhHantBreak,
+        bsb: bsbBreak,
+      },
+      poetryFlags: {
+        cmncbs: zhHansPoetry,
+        cmncbt: zhHantPoetry,
+        bsb: bsbPoetry,
+      },
       headings: {
         cmncbs: headingZhHans,
         cmncbt: headingZhHant,
@@ -119,6 +136,16 @@ export function alignChapterVerses(rows) {
       isMerged: false,
       paragraphBreak: bsbV.paragraphBreak,
       isPoetry: bsbV.isPoetry,
+      paragraphBreaks: {
+        cmncbs: false,
+        cmncbt: false,
+        bsb: Boolean(bsbV.paragraphBreak),
+      },
+      poetryFlags: {
+        cmncbs: false,
+        cmncbt: false,
+        bsb: Boolean(bsbV.isPoetry),
+      },
       headings: { cmncbs: null, cmncbt: null, bsb: bsbV.heading },
       cmncbs: '',
       cmncbt: '',

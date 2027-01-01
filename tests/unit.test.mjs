@@ -89,6 +89,7 @@ import {
   loadReaderPrefs,
   saveReaderPrefs,
 } from '../src/lib/readerPrefs.ts';
+import { groupVersesIntoBlocks } from '../src/lib/paragraphBlocks.ts';
 
 test('USFM parser cleans inline tags, extracts footnotes, and preserves merged verses', () => {
   const sample = `
@@ -870,10 +871,11 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
     zhScript: 'cmncbs',
     fontScale: 1,
     readingMode: 'scroll',
+    textFlow: 'paragraph',
   });
 
   saveReaderPrefs(
-    { appMode: 'listen', layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip' },
+    { appMode: 'listen', layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse' },
     mockStorage,
   );
   assert.deepEqual(loadReaderPrefs(mockStorage), {
@@ -882,11 +884,101 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
     zhScript: 'cmncbt',
     fontScale: 1.15,
     readingMode: 'flip',
+    textFlow: 'verse',
   });
 
-  // Invalid stored appMode safely falls back to 'read'
-  mem.set('mbs-reader-prefs-v1', JSON.stringify({ appMode: 'bogus', layout: 'parallel' }));
+  // Invalid stored appMode / textFlow safely fall back to defaults
+  mem.set('mbs-reader-prefs-v1', JSON.stringify({ appMode: 'bogus', textFlow: 'invalid', layout: 'parallel' }));
   assert.equal(loadReaderPrefs(mockStorage).appMode, 'read');
+  assert.equal(loadReaderPrefs(mockStorage).textFlow, 'paragraph');
+
+  // Flowing paragraph & poetry block grouping uses per-translation paragraphBreaks & poetryFlags
+  const sampleVerses = [
+    {
+      verseStart: 1,
+      verseEnd: 1,
+      verseLabel: '1',
+      isMerged: false,
+      paragraphBreak: true,
+      isPoetry: false,
+      paragraphBreaks: { cmncbs: true, cmncbt: true, bsb: true },
+      poetryFlags: { cmncbs: false, cmncbt: false, bsb: false },
+      headings: { cmncbs: '序言', cmncbt: '序言', bsb: 'Prologue' },
+      cmncbs: '第一句。',
+      cmncbt: '第一句。',
+      bsb: 'First sentence.',
+      cuv: '',
+      footnotes: { cmncbs: [], cmncbt: [], bsb: [], cuv: [] },
+    },
+    {
+      verseStart: 2,
+      verseEnd: 2,
+      verseLabel: '2',
+      isMerged: false,
+      paragraphBreak: true,
+      isPoetry: false,
+      // BSB breaks paragraph on v2 while cmncbs keeps v1+v2 in one paragraph!
+      paragraphBreaks: { cmncbs: false, cmncbt: false, bsb: true },
+      poetryFlags: { cmncbs: false, cmncbt: false, bsb: false },
+      headings: { cmncbs: null, cmncbt: null, bsb: null },
+      cmncbs: '第二句。',
+      cmncbt: '第二句。',
+      bsb: 'Second paragraph in BSB.',
+      cuv: '',
+      footnotes: { cmncbs: [], cmncbt: [], bsb: [], cuv: [] },
+    },
+    {
+      verseStart: 3,
+      verseEnd: 3,
+      verseLabel: '3',
+      isMerged: false,
+      paragraphBreak: false,
+      isPoetry: true,
+      paragraphBreaks: { cmncbs: false, cmncbt: false, bsb: false },
+      poetryFlags: { cmncbs: true, cmncbt: true, bsb: true },
+      headings: { cmncbs: null, cmncbt: null, bsb: null },
+      cmncbs: '我的心尊主为大，',
+      cmncbt: '我的心尊主為大，',
+      bsb: 'My soul magnifies the Lord,',
+      cuv: '',
+      footnotes: { cmncbs: [], cmncbt: [], bsb: [], cuv: [] },
+    },
+    {
+      verseStart: 4,
+      verseEnd: 4,
+      verseLabel: '4',
+      isMerged: false,
+      paragraphBreak: true,
+      isPoetry: false,
+      paragraphBreaks: { cmncbs: true, cmncbt: true, bsb: true },
+      poetryFlags: { cmncbs: false, cmncbt: false, bsb: false },
+      headings: { cmncbs: null, cmncbt: null, bsb: null },
+      cmncbs: '随后回到叙述。',
+      cmncbt: '隨後回到敘述。',
+      bsb: 'Back to prose narrative.',
+      cuv: '',
+      footnotes: { cmncbs: [], cmncbt: [], bsb: [], cuv: [] },
+    },
+  ];
+
+  const zhBlocks = groupVersesIntoBlocks(sampleVerses, 'zh-only', 'cmncbs');
+  assert.equal(zhBlocks.length, 3, 'cmncbs should produce prose(v1-2) -> poetry(v3) -> prose(v4)');
+  assert.equal(zhBlocks[0].kind, 'prose');
+  assert.equal(zhBlocks[0].heading, '序言');
+  assert.deepEqual(
+    zhBlocks[0].items.map((x) => x.verse.verseStart),
+    [1, 2],
+  );
+  assert.equal(zhBlocks[1].kind, 'poetry');
+  assert.equal(zhBlocks[2].kind, 'prose');
+
+  const bsbBlocks = groupVersesIntoBlocks(sampleVerses, 'en-only', 'cmncbs');
+  assert.equal(bsbBlocks.length, 4, 'BSB should respect its own v2 paragraph break -> 4 blocks');
+  assert.equal(bsbBlocks[0].heading, 'Prologue');
+  assert.deepEqual(
+    bsbBlocks[1].items.map((x) => x.verse.verseStart),
+    [2],
+  );
 
   assert.equal(cycleLanguageLayout('parallel'), 'zh-only');
   assert.equal(cycleLanguageLayout('three-col'), 'zh-only');

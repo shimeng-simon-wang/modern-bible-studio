@@ -937,7 +937,7 @@ button {
 .verse-row {
   position: relative;
   border-radius: 11px;
-  padding: 0.65rem 0.85rem;
+  padding: 0.5rem 0.85rem;
   border: 1px solid transparent;
   border-left: 3px solid transparent;
   transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
@@ -946,7 +946,11 @@ button {
 }
 
 .verse-row.paragraph-gap {
-  margin-top: 0.55rem;
+  margin-top: 1.05rem;
+}
+
+.verse-row.is-poetry {
+  padding-left: 1.55rem;
 }
 
 .verse-row.mode-listen,
@@ -998,6 +1002,204 @@ button {
   background: var(--bg-clarity);
   border-color: var(--clarity-border);
   border-left-color: var(--clarity-ink);
+}
+
+/* Book-Style Flowing Prose Paragraphs & Poetic Stanzas (Single-Language Mode) */
+.verses-flow-list {
+  display: block;
+  max-width: 44rem;
+  margin-inline: auto;
+  padding-top: 0.2rem;
+}
+
+.book-track .verses-flow-list {
+  max-width: none;
+  margin-inline: 0;
+  padding-top: 0;
+}
+
+.scripture-flow-block {
+  display: block;
+}
+
+.flow-heading-row {
+  margin-top: 1.35rem;
+  margin-bottom: 0.55rem;
+}
+
+.scripture-flow-block:first-child .flow-heading-row {
+  margin-top: 0.4rem;
+}
+
+.prose-paragraph {
+  margin: 0 0 1.05em;
+  orphans: 3;
+  widows: 3;
+  white-space: pre-line;
+}
+
+.prose-paragraph.prose-zh {
+  text-indent: 2em;
+  line-height: 2;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+.prose-paragraph.prose-en {
+  line-height: 1.82;
+  text-align: left;
+  hyphens: auto;
+}
+
+.poetry-stanza {
+  margin: 0.65rem 0 1.15rem;
+  padding-left: clamp(1rem, 2.8vw, 2.1rem);
+  orphans: 2;
+  widows: 2;
+}
+
+.poetry-stanza.poetry-zh {
+  line-height: 1.98;
+}
+
+.poetry-stanza.poetry-en {
+  line-height: 1.78;
+}
+
+.flow-verse {
+  position: relative;
+  border-radius: 4px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  scroll-margin-top: calc(var(--bar-height) + 1.1rem);
+  scroll-margin-bottom: calc(var(--audio-bar-height, 0px) + 1.5rem);
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.flow-verse-poetry {
+  display: block;
+  text-indent: -0.75rem;
+  padding-left: 0.75rem;
+  margin-bottom: 0.24rem;
+  white-space: pre-line;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.flow-verse.mode-listen,
+.flow-verse.mode-study {
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .flow-verse.mode-listen:hover,
+  .flow-verse.mode-study:hover {
+    background: color-mix(in srgb, var(--bg-subtle) 85%, transparent);
+  }
+}
+
+.flow-verse-num {
+  font-family: var(--font-sans);
+  font-size: 0.66em;
+  font-weight: 650;
+  color: color-mix(in srgb, var(--accent) 80%, var(--ink-muted));
+  margin: 0 0.16em 0 0.3em;
+  vertical-align: 0.34em;
+  line-height: 0;
+  user-select: none;
+}
+
+.flow-verse.is-block-first .flow-verse-num,
+.flow-verse-poetry .flow-verse-num {
+  margin-left: 0;
+}
+
+.prose-en .flow-verse-num,
+.poetry-en .flow-verse-num {
+  margin-right: 0.26em;
+}
+
+.flow-clarity-dot {
+  display: inline;
+  padding: 0 0.15em;
+  margin-left: 0.08em;
+  border: none;
+  background: transparent;
+  color: var(--clarity-ink);
+  font-size: 0.95em;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.flow-verse.user-hl-gold {
+  background: var(--hl-gold-bg);
+  padding: 0.05em 0.1em;
+}
+.flow-verse.user-hl-sage {
+  background: var(--hl-sage-bg);
+  padding: 0.05em 0.1em;
+}
+.flow-verse.user-hl-clay {
+  background: var(--hl-clay-bg);
+  padding: 0.05em 0.1em;
+}
+.flow-verse.user-hl-slate {
+  background: var(--hl-slate-bg);
+  padding: 0.05em 0.1em;
+}
+
+.flow-verse.is-highlighted {
+  background: var(--bg-clarity);
+  box-shadow: inset 0 -2px 0 var(--clarity-ink);
+  padding: 0.05em 0.12em;
+}
+
+.flow-verse.is-selected-study {
+  background: var(--bg-accent-soft);
+  box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--accent) 72%, transparent);
+  padding: 0.05em 0.12em;
+}
+
+.flow-verse.is-active-audio {
+  background: color-mix(in srgb, var(--accent) 18%, var(--bg-accent-soft));
+  box-shadow: inset 0 -2.5px 0 var(--accent);
+  padding: 0.05em 0.14em;
+}
+
+@media (forced-colors: active) {
+  .flow-verse.is-active-audio,
+  .flow-verse.is-selected-study {
+    outline: 2px solid Highlight;
+  }
+}
+
+.flow-study-tray {
+  margin: 0.35rem 0 1.15rem;
+  padding: 0.55rem 0.78rem 0.7rem;
+  border-radius: 12px;
+  background: var(--bg-surface);
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border-strong));
+  border-left: 3px solid var(--accent);
+  box-shadow: var(--shadow-sm);
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.flow-study-tray .verse-actions {
+  margin-top: 0;
+}
+
+.verse-actions-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  background: var(--bg-accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.73rem;
+  font-weight: 700;
+  margin-right: 0.1rem;
 }
 
 .verse-audio-pulse {
@@ -2363,13 +2565,31 @@ dialog::backdrop {
 }
 
 .book-track .verse-row {
-  padding: 0.45rem 0.6rem;
+  padding: 0.42rem 0.6rem;
   break-inside: avoid;
   page-break-inside: avoid;
 }
 
 .book-track .verse-row.paragraph-gap {
-  margin-top: 0.35rem;
+  margin-top: 0.65rem;
+}
+
+.book-track .verse-row.is-poetry {
+  padding-left: 1.2rem;
+}
+
+.book-track .prose-paragraph {
+  margin: 0 0 0.85em;
+}
+
+.book-track .poetry-stanza {
+  margin: 0.5rem 0 0.85rem;
+  padding-left: clamp(0.8rem, 1.8vw, 1.5rem);
+}
+
+.book-track .flow-heading-row {
+  margin-top: 0.85rem;
+  margin-bottom: 0.38rem;
 }
 
 .book-track .verse-row.has-open-drawer {

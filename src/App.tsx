@@ -38,6 +38,7 @@ import {
   loadReaderPrefs,
   saveReaderPrefs,
 } from './lib/readerPrefs';
+import { groupVersesIntoBlocks } from './lib/paragraphBlocks';
 import type {
   AlignedVerse,
   AppMode,
@@ -49,6 +50,7 @@ import type {
   LayoutMode,
   ReadingMode,
   SleepTimerMode,
+  TextFlowMode,
   TtsConfigResponse,
   ZhScript,
 } from './lib/types';
@@ -57,6 +59,7 @@ import { BookDrawer } from './components/BookDrawer';
 import { BookFlipStage } from './components/BookFlipStage';
 import { SearchModal } from './components/SearchModal';
 import { InsightPanel } from './components/InsightPanel';
+import { ParagraphBlockView } from './components/ParagraphBlockView';
 import { VerseRow } from './components/VerseRow';
 import { AudioStudioBar } from './components/AudioStudioBar';
 import { PronunciationModal } from './components/PronunciationModal';
@@ -118,6 +121,7 @@ export function App() {
   const [layout, setLayout] = useState<LayoutMode>(initialPrefs.layout);
   const [fontScale, setFontScale] = useState(initialPrefs.fontScale);
   const [readingMode, setReadingMode] = useState<ReadingMode>(initialPrefs.readingMode);
+  const [textFlow, setTextFlow] = useState<TextFlowMode>(initialPrefs.textFlow);
   const [flipInitialEdge, setFlipInitialEdge] = useState<'start' | 'end'>('start');
   const [colorScheme, setColorScheme] = useState<ColorSchemePref>(readStoredScheme);
   const [readProgress, setReadProgress] = useState(0);
@@ -196,8 +200,8 @@ export function App() {
   selectedVerseRef.current = selectedVerse;
 
   useEffect(() => {
-    saveReaderPrefs({ layout, zhScript, fontScale, readingMode, appMode });
-  }, [layout, zhScript, fontScale, readingMode, appMode]);
+    saveReaderPrefs({ layout, zhScript, fontScale, readingMode, appMode, textFlow });
+  }, [layout, zhScript, fontScale, readingMode, appMode, textFlow]);
 
   useEffect(() => {
     if (appMode === 'read') {
@@ -910,6 +914,16 @@ export function App() {
 
   // Active audio verse ALWAYS takes priority over a stale jump highlight so Book-Flip turns pages cleanly!
   const activeFlipVerse = activeAudioVerse ?? highlightVerse;
+  const isSingleLang = layout === 'zh-only' || layout === 'en-only';
+  const useParagraphFlow = isSingleLang && textFlow === 'paragraph';
+  const scriptureBlocks = useMemo(() => {
+    if (!chapterData || !useParagraphFlow) return [];
+    return groupVersesIntoBlocks(
+      chapterData.verses,
+      layout === 'en-only' ? 'en-only' : 'zh-only',
+      zhScript,
+    );
+  }, [chapterData, layout, useParagraphFlow, zhScript]);
 
   const chapterHeaderBlock = chapterData ? (
     <>
@@ -1011,7 +1025,7 @@ export function App() {
         </div>
       )}
 
-      {appMode === 'study' && (
+      {appMode === 'study' && !isSingleLang && (
         <div className={`columns-legend layout-${layout}`} aria-hidden="true">
           <span>{zhScript === 'cmncbt' ? '當代譯本開放資源 · cmncbt (2023)' : '当代译本开放资源 · cmncbs (2022)'}</span>
           <span>Berean Standard Bible · BSB (2023)</span>
@@ -1019,34 +1033,68 @@ export function App() {
         </div>
       )}
 
-      <section className="verses-list" aria-label="Scripture text">
-        {chapterData.verses.map((v, idx) => (
-          <VerseRow
-            key={`${chapterData.book.id}-${chapterData.chapter}-${v.verseStart}-${v.verseLabel}`}
-            verse={v}
-            appMode={appMode}
-            zhScript={zhScript}
-            layout={layout}
-            isActiveAudio={activeAudioVerse === v.verseStart}
-            isHighlighted={highlightVerse === v.verseStart}
-            isSelected={selectedVerse === v.verseStart}
-            onSelectVerse={setSelectedVerse}
-            studyEntry={studyEntries[makeVerseKey(chapterData.book.id, chapterData.chapter, v.verseStart)]}
-            clarityNote={clarityByVerse.get(v.verseStart)}
-            tyndaleNote={chapterData.studyNotes.tyndale[String(v.verseStart)]}
-            tskNote={chapterData.studyNotes.tsk[String(v.verseStart)]}
-            interlinearWords={interlinear?.verses[String(v.verseStart)]}
-            interlinearLoading={interlinearLoading}
-            onRequestInterlinear={handleRequestInterlinear}
-            onPlayFromHere={() => handlePlayFromVerse(idx)}
-            onShareVerse={setShareVerse}
-            onUpdateStudy={handleUpdateStudyEntry}
-            onJumpToRef={(b, c, vs) => {
-              setFlipInitialEdge('start');
-              navigate(b, c, vs);
-            }}
-          />
-        ))}
+      <section
+        className={useParagraphFlow ? 'verses-flow-list' : 'verses-list'}
+        aria-label="Scripture text"
+        data-text-flow={useParagraphFlow ? 'paragraph' : 'verse'}
+      >
+        {useParagraphFlow
+          ? scriptureBlocks.map((block) => (
+              <ParagraphBlockView
+                key={`${chapterData.book.id}-${chapterData.chapter}-${block.id}`}
+                block={block}
+                bookId={chapterData.book.id}
+                chapter={chapterData.chapter}
+                appMode={appMode}
+                lang={layout === 'en-only' ? 'en-only' : 'zh-only'}
+                zhScript={zhScript}
+                activeAudioVerse={activeAudioVerse}
+                highlightVerse={highlightVerse}
+                selectedVerse={selectedVerse}
+                onSelectVerse={setSelectedVerse}
+                studyEntries={studyEntries}
+                clarityByVerse={clarityByVerse}
+                tyndaleNotes={chapterData.studyNotes.tyndale}
+                tskNotes={chapterData.studyNotes.tsk}
+                interlinearByVerse={interlinear?.verses}
+                interlinearLoading={interlinearLoading}
+                onRequestInterlinear={handleRequestInterlinear}
+                onPlayFromIndex={handlePlayFromVerse}
+                onShareVerse={setShareVerse}
+                onUpdateStudy={handleUpdateStudyEntry}
+                onJumpToRef={(b, c, vs) => {
+                  setFlipInitialEdge('start');
+                  navigate(b, c, vs);
+                }}
+              />
+            ))
+          : chapterData.verses.map((v, idx) => (
+              <VerseRow
+                key={`${chapterData.book.id}-${chapterData.chapter}-${v.verseStart}-${v.verseLabel}`}
+                verse={v}
+                appMode={appMode}
+                zhScript={zhScript}
+                layout={layout}
+                isActiveAudio={activeAudioVerse === v.verseStart}
+                isHighlighted={highlightVerse === v.verseStart}
+                isSelected={selectedVerse === v.verseStart}
+                onSelectVerse={setSelectedVerse}
+                studyEntry={studyEntries[makeVerseKey(chapterData.book.id, chapterData.chapter, v.verseStart)]}
+                clarityNote={clarityByVerse.get(v.verseStart)}
+                tyndaleNote={chapterData.studyNotes.tyndale[String(v.verseStart)]}
+                tskNote={chapterData.studyNotes.tsk[String(v.verseStart)]}
+                interlinearWords={interlinear?.verses[String(v.verseStart)]}
+                interlinearLoading={interlinearLoading}
+                onRequestInterlinear={handleRequestInterlinear}
+                onPlayFromHere={() => handlePlayFromVerse(idx)}
+                onShareVerse={setShareVerse}
+                onUpdateStudy={handleUpdateStudyEntry}
+                onJumpToRef={(b, c, vs) => {
+                  setFlipInitialEdge('start');
+                  navigate(b, c, vs);
+                }}
+              />
+            ))}
       </section>
     </>
   ) : null;
@@ -1065,6 +1113,7 @@ export function App() {
         zhScript={zhScript}
         layout={layout}
         readingMode={readingMode}
+        textFlow={textFlow}
         fontScale={fontScale}
         colorScheme={colorScheme}
         savedCount={savedCount}
@@ -1078,6 +1127,7 @@ export function App() {
         onChangeScript={setZhScript}
         onChangeLayout={setLayout}
         onChangeReadingMode={setReadingMode}
+        onChangeTextFlow={setTextFlow}
         onChangeFontScale={setFontScale}
         onChangeColorScheme={applyColorScheme}
         onOpenLexicon={() => setLexiconOpen(true)}
@@ -1100,7 +1150,7 @@ export function App() {
         {!loading && chapterData && readingMode === 'flip' && (
           <BookFlipStage
             chapterKey={`${chapterData.book.id}:${chapterData.chapter}`}
-            layoutKey={`${appMode}:${layout}:${fontScale}`}
+            layoutKey={`${appMode}:${layout}:${textFlow}:${fontScale}`}
             chapterTitleLabel={`${bookTitleZh} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter}`}
             layout={layout}
             fontScale={fontScale}

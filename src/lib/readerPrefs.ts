@@ -2,7 +2,7 @@
  * Persistent reader display preferences (layout, Chinese script, font scale, scroll vs book-flip mode)
  * and pure pagination geometry helpers for Book-Flip mode across Mobile, Tablet, and Desktop Web.
  */
-import type { AppMode, LayoutMode, ReadingMode, ZhScript } from './types';
+import type { AppMode, LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
 
 export interface ReaderPrefs {
   layout: LayoutMode;
@@ -10,6 +10,7 @@ export interface ReaderPrefs {
   fontScale: number;
   readingMode: ReadingMode;
   appMode: AppMode;
+  textFlow: TextFlowMode;
 }
 
 export const READER_PREFS_STORAGE_KEY = 'mbs-reader-prefs-v1';
@@ -20,12 +21,14 @@ const DEFAULT_PREFS: ReaderPrefs = {
   fontScale: 1,
   readingMode: 'scroll',
   appMode: 'read',
+  textFlow: 'paragraph',
 };
 
 const VALID_LAYOUTS = new Set<LayoutMode>(['parallel', 'three-col', 'zh-only', 'en-only']);
 const VALID_SCRIPTS = new Set<ZhScript>(['cmncbs', 'cmncbt']);
 const VALID_MODES = new Set<ReadingMode>(['scroll', 'flip']);
 const VALID_APP_MODES = new Set<AppMode>(['read', 'listen', 'study']);
+const VALID_TEXT_FLOWS = new Set<TextFlowMode>(['paragraph', 'verse']);
 
 interface StorageLike {
   getItem(key: string): string | null;
@@ -56,6 +59,7 @@ export function loadReaderPrefs(storage: StorageLike | null = getDefaultStorage(
           : DEFAULT_PREFS.fontScale,
       readingMode: VALID_MODES.has(parsed.readingMode) ? parsed.readingMode : DEFAULT_PREFS.readingMode,
       appMode: VALID_APP_MODES.has(parsed.appMode) ? parsed.appMode : DEFAULT_PREFS.appMode,
+      textFlow: VALID_TEXT_FLOWS.has(parsed.textFlow) ? parsed.textFlow : DEFAULT_PREFS.textFlow,
     };
   } catch {
     return { ...DEFAULT_PREFS };

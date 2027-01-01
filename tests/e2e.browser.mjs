@@ -207,10 +207,21 @@ async function main() {
     await page.waitForSelector('[data-testid="verse-row-1"]');
     await page.click('[data-testid="lang-cycle-btn"]'); // parallel -> zh-only
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
+    assert.equal(await page.locator('[data-text-flow="paragraph"]').count(), 1, 'Single-language zh-only should default to flowing book paragraphs');
+    assert.ok((await page.locator('[data-testid="prose-paragraph"]').count()) >= 15, 'John 1 cmncbs should render authentic flowing paragraphs');
     const emptyHeadingCount = await page.evaluate(() =>
       Array.from(document.querySelectorAll('.section-heading-row')).filter((el) => !(el.textContent || '').trim()).length,
     );
     assert.equal(emptyHeadingCount, 0, 'Single-language zh-only must never render empty dashed heading rows');
+
+    // Verify 1-tap Settings toggle between Paragraph (自然段落) and Verse-by-Verse (逐节分行)
+    await page.click('[data-testid="settings-btn"]');
+    await page.click('[data-testid="flow-verse-btn"]');
+    assert.equal(await page.locator('[data-text-flow="verse"]').count(), 1, 'Switching to verse flow should render verse-by-verse rows');
+    assert.equal(await page.locator('[data-testid="prose-paragraph"]').count(), 0);
+    await page.click('[data-testid="flow-paragraph-btn"]');
+    assert.equal(await page.locator('[data-text-flow="paragraph"]').count(), 1, 'Switching back should restore flowing paragraphs');
+    await page.keyboard.press('Escape');
 
     await page.click('[data-testid="reading-mode-toggle-btn"]'); // scroll -> flip
     await page.waitForSelector('[data-testid="book-flip-stage"]');
@@ -223,16 +234,19 @@ async function main() {
     });
     assert.ok(desktopFlipGap >= 2, `Book-Flip footer must clear AudioStudioBar cleanly, got gap=${desktopFlipGap}px`);
 
-    // Find the exact last verse on Spread 0 and tap it: Chunk 0 plays [lastOnSpread0, lastOnSpread0 + 1]
+    // Find the exact last verse on Spread 0 inside flowing paragraphs and tap it: Chunk 0 plays [lastOnSpread0, lastOnSpread0 + 1]
     const boundary = await page.evaluate(() => {
       const track = document.querySelector('.book-track');
       const vp = document.querySelector('.book-viewport');
       const trackLeft = track.getBoundingClientRect().left;
       const stride = Math.floor(vp.getBoundingClientRect().width) + 52;
-      const rows = Array.from(document.querySelectorAll('[id^="v-"]')).map((el) => ({
-        v: Number(el.id.replace('v-', '')),
-        spread: Math.floor((Math.max(0, el.getBoundingClientRect().left - trackLeft) + 12) / stride),
-      }));
+      const rows = Array.from(document.querySelectorAll('[id^="v-"]')).map((el) => {
+        const r = el.getClientRects()[0] || el.getBoundingClientRect();
+        return {
+          v: Number(el.id.replace('v-', '')),
+          spread: Math.floor((Math.max(0, r.left - trackLeft) + 12) / stride),
+        };
+      });
       const onSpread0 = rows.filter((r) => r.spread === 0);
       const last0 = onSpread0[onSpread0.length - 1];
       const nextVerse = rows.find((r) => r.v === last0.v + 1);
@@ -264,7 +278,7 @@ async function main() {
 
     // Click Stop -> clears active audio highlight and leaves 0 lingering controls
     await page.click('[data-testid="audio-stop-btn"]');
-    await page.waitForFunction(() => document.querySelectorAll('.verse-row.is-active-audio').length === 0, null, { timeout: 3000 });
+    await page.waitForFunction(() => document.querySelectorAll('[data-testid^="verse-row-"].is-active-audio').length === 0, null, { timeout: 3000 });
     assert.equal(await page.locator('.verse-actions').count(), 0, 'Stopping playback must leave 0 lingering verse toolbars');
 
     // Exit Book-Flip & restore Parallel before switching to Study mode on Ruth 1
@@ -422,11 +436,19 @@ async function main() {
     assert.ok(genClarityCount >= 1, 'Expected curated Modern Clarity Spotlight cards on Genesis 1');
     assert.equal(await page.locator('[data-testid="play-studio-zh-btn"]').count(), 0, 'Genesis 1 should not show studio drama button');
 
-    // Language toggle + Desktop 2-Page Book-Flip in Study mode
+    // Language toggle + Desktop 2-Page Book-Flip in Study mode + docked single-verse Study Tray in flowing prose
     await page.click('[data-testid="lang-cycle-btn"]'); // parallel -> zh-only
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
     assert.equal(await page.locator('.verse-en').count(), 0, 'zh-only mode should hide English column');
     assert.ok((await page.locator('.verse-zh').count()) > 0, 'zh-only mode should show Chinese column');
+    assert.ok((await page.locator('[data-testid="prose-paragraph"]').count()) >= 5, 'Genesis 1 zh-only should flow in authentic paragraphs');
+
+    // Clicking a verse inside flowing prose opens the docked contextual Study Tray cleanly
+    await page.click('[data-testid="verse-row-1"]');
+    await page.waitForSelector('[data-testid="verse-actions-1"]');
+    assert.equal(await page.locator('.flow-study-tray').count(), 1, 'Expected docked contextual Study Tray below flowing paragraph');
+    await page.click('[data-testid="close-verse-actions-1"]');
+    assert.equal(await page.locator('.flow-study-tray').count(), 0);
 
     await page.click('[data-testid="reading-mode-toggle-btn"]');
     await page.waitForSelector('[data-testid="book-flip-stage"]');
@@ -451,6 +473,13 @@ async function main() {
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), 'EN');
     assert.equal(await page.locator('.verse-zh').count(), 0, 'en-only mode should hide Chinese column');
     assert.ok((await page.locator('.verse-en').count()) > 0, 'en-only mode should show English BSB column');
+    assert.ok((await page.locator('[data-testid="prose-paragraph"]').count()) >= 5, 'Genesis 1 en-only should flow in BSB paragraphs');
+
+    // Quick poetry check on Luke 1 (Magnificat renders as indented poetry-stanza!)
+    await page.goto(`${baseUrl}/?book=LUK&ch=1`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="poetry-stanza"]');
+    assert.ok((await page.locator('[data-testid="poetry-stanza"]').count()) >= 1, 'Luke 1 should render Magnificat as poetic stanza');
+
     await page.click('[data-testid="lang-cycle-btn"]');
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '双语');
 

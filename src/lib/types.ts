@@ -2,6 +2,7 @@ export type ZhScript = 'cmncbs' | 'cmncbt';
 export type LayoutMode = 'parallel' | 'three-col' | 'zh-only' | 'en-only';
 export type ReadingMode = 'scroll' | 'flip';
 export type AppMode = 'read' | 'listen' | 'study';
+export type TextFlowMode = 'paragraph' | 'verse';
 export type AudioMode =
   | 'zh'
   | 'en'
@@ -104,6 +105,16 @@ export interface AlignedVerse {
   isMerged: boolean;
   paragraphBreak: boolean;
   isPoetry: boolean;
+  paragraphBreaks?: {
+    cmncbs: boolean;
+    cmncbt: boolean;
+    bsb: boolean;
+  };
+  poetryFlags?: {
+    cmncbs: boolean;
+    cmncbt: boolean;
+    bsb: boolean;
+  };
   headings: {
     cmncbs: string | null;
     cmncbt: string | null;

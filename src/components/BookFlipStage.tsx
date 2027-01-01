@@ -156,7 +156,7 @@ export function BookFlipStage({
       const el = document.getElementById(`v-${targetVerse}`);
       if (!el) return;
       const trackRect = track.getBoundingClientRect();
-      const elRect = el.getBoundingClientRect();
+      const elRect = el.getClientRects()[0] || el.getBoundingClientRect();
       const relLeft = elRect.left - trackRect.left;
       if (relLeft >= -16) {
         const m = computeBookSpreadMetrics({

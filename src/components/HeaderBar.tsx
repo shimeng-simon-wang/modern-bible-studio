@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef } from 'react';
 import type { PwaState } from '../lib/pwa';
 import { cycleLanguageLayout } from '../lib/readerPrefs';
-import type { AppMode, LayoutMode, ReadingMode, ZhScript } from '../lib/types';
+import type { AppMode, LayoutMode, ReadingMode, TextFlowMode, ZhScript } from '../lib/types';
 
 export type ColorSchemePref = 'light dark' | 'light' | 'dark';
 
@@ -13,6 +13,7 @@ interface HeaderBarProps {
   zhScript: ZhScript;
   layout: LayoutMode;
   readingMode: ReadingMode;
+  textFlow: TextFlowMode;
   fontScale: number;
   colorScheme: ColorSchemePref;
   savedCount: number;
@@ -26,6 +27,7 @@ interface HeaderBarProps {
   onChangeScript: (script: ZhScript) => void;
   onChangeLayout: (layout: LayoutMode) => void;
   onChangeReadingMode: (mode: ReadingMode) => void;
+  onChangeTextFlow: (flow: TextFlowMode) => void;
   onChangeFontScale: (scale: number) => void;
   onChangeColorScheme: (scheme: ColorSchemePref) => void;
   onOpenLexicon: () => void;
@@ -47,6 +49,7 @@ export function HeaderBar({
   zhScript,
   layout,
   readingMode,
+  textFlow,
   fontScale,
   colorScheme,
   savedCount,
@@ -60,6 +63,7 @@ export function HeaderBar({
   onChangeScript,
   onChangeLayout,
   onChangeReadingMode,
+  onChangeTextFlow,
   onChangeFontScale,
   onChangeColorScheme,
   onOpenLexicon,
@@ -384,6 +388,33 @@ export function HeaderBar({
                 BSB
               </button>
             </div>
+          </div>
+
+          <div className="popover-section">
+            <span className="popover-label">Typography · 单语正文排版</span>
+            <div className="segmented" role="group" aria-label="Single-language text flow">
+              <button
+                type="button"
+                aria-pressed={textFlow === 'paragraph'}
+                onClick={() => onChangeTextFlow('paragraph')}
+                data-testid="flow-paragraph-btn"
+              >
+                ¶ 自然段落 (书本)
+              </button>
+              <button
+                type="button"
+                aria-pressed={textFlow === 'verse'}
+                onClick={() => onChangeTextFlow('verse')}
+                data-testid="flow-verse-btn"
+              >
+                逐节分行
+              </button>
+            </div>
+            <span style={{ fontSize: '0.73rem', color: 'var(--ink-muted)' }}>
+              {layout === 'zh-only' || layout === 'en-only'
+                ? '自然段落保留原书分段与诗歌缩进；双语对照自动逐节对齐。'
+                : '切换至“仅中 / EN”即可体验自然段落与诗歌书本排版。'}
+            </span>
           </div>
 
           <div className="popover-section">
