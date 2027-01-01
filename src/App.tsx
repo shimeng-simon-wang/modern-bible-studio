@@ -132,7 +132,13 @@ export function App() {
   const [ttsConfig, setTtsConfig] = useState<TtsConfigResponse | null>(null);
   const [audioMode, setAudioMode] = useState<AudioMode>('zh');
   const [ttsModel, setTtsModel] = useState('gemini-3.8-flash-lite-tts');
-  const [voice, setVoice] = useState('voice_lce9ffuevaxv');
+  const [voice, setVoice] = useState(() => {
+    try {
+      return localStorage.getItem('mbs-voice-id') || 'Charon';
+    } catch {
+      return 'Charon';
+    }
+  });
   const [bsbNarrator, setBsbNarrator] = useState('souer');
   const [playbackRate, setPlaybackRate] = useState(1.0);
   const [autoAdvance, setAutoAdvance] = useState(() => readStoredBool('mbs-auto-advance', false));
@@ -177,6 +183,14 @@ export function App() {
   useEffect(() => {
     saveReaderPrefs({ layout, zhScript, fontScale, readingMode });
   }, [layout, zhScript, fontScale, readingMode]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('mbs-voice-id', voice);
+    } catch {
+      // ignore
+    }
+  }, [voice]);
 
   const handleToggleAutoAdvance = useCallback((enabled: boolean) => {
     setAutoAdvance(enabled);

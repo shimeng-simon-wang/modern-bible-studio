@@ -94,10 +94,27 @@ export function AudioStudioBar({
 
   const allVoices = ttsConfig?.voices || [
     {
-      id: 'voice_lce9ffuevaxv',
-      label: '✦ 诗意叙事女声 · Voice Design (Mandarin Epic Narrator)',
+      id: 'Charon',
+      label: '🎙 Charon · 路加福音男声旁白 (Book of Luke Narrator)',
+      langHint: 'bilingual',
+      source: 'prebuilt' as const,
+      gender: 'male',
+      defaultStyle: 'warm, dignified, steady documentary Bible narrator with crisp unhurried chest tone',
+    },
+    {
+      id: 'voice_nhak3au5oc3r',
+      label: '✦ 沉静男中音 · Voice Design (Mandarin Psalms Baritone)',
       langHint: 'zh',
       source: 'voice-design' as const,
+      gender: 'male',
+      defaultStyle: 'warm, deep, serene evening Scripture meditation',
+    },
+    {
+      id: 'voice_lce9ffuevaxv',
+      label: '✦ 诗意叙事女声 · 路得记旁白 (Voice Design)',
+      langHint: 'zh',
+      source: 'voice-design' as const,
+      gender: 'female',
       defaultStyle: 'warm, reverent Mandarin narration',
     },
     {
@@ -105,11 +122,17 @@ export function AudioStudioBar({
       label: 'Sulafat · Warm Devotional (Prebuilt)',
       langHint: 'bilingual',
       source: 'prebuilt' as const,
+      gender: 'female',
       defaultStyle: 'warm devotional narration',
     },
   ];
-  const customVoices = allVoices.filter((v) => v.source === 'voice-design' || v.id.startsWith('voice_'));
-  const prebuiltVoices = allVoices.filter((v) => v.source !== 'voice-design' && !v.id.startsWith('voice_'));
+  const maleVoices = allVoices.filter((v) => String(v.gender || '').toLowerCase() === 'male');
+  const femaleVoices = allVoices.filter((v) => String(v.gender || '').toLowerCase() === 'female');
+  const otherVoices = allVoices.filter(
+    (v) =>
+      String(v.gender || '').toLowerCase() !== 'male' &&
+      String(v.gender || '').toLowerCase() !== 'female',
+  );
 
   const sleepCountdown =
     sleepTimer === 'chapter'
@@ -286,22 +309,33 @@ export function AudioStudioBar({
                 aria-label="Voice selection"
                 data-testid="audio-voice-select"
               >
-                {customVoices.length > 0 && (
-                  <optgroup label="✦ Voice Design 定制声线">
-                    {customVoices.map((v) => (
+                {maleVoices.length > 0 && (
+                  <optgroup label="🎙 精选男声 · Male Voices (路加福音 & 圣经旁白)">
+                    {maleVoices.map((v) => (
                       <option key={v.id} value={v.id}>
                         {v.label}
                       </option>
                     ))}
                   </optgroup>
                 )}
-                <optgroup label="Prebuilt 精选声线">
-                  {prebuiltVoices.map((v) => (
-                    <option key={v.id} value={v.id}>
-                      {v.label}
-                    </option>
-                  ))}
-                </optgroup>
+                {femaleVoices.length > 0 && (
+                  <optgroup label="🎙 精选女声 · Female Voices (路得记 & 灵修朗读)">
+                    {femaleVoices.map((v) => (
+                      <option key={v.id} value={v.id}>
+                        {v.label}
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
+                {otherVoices.length > 0 && (
+                  <optgroup label="✦ 其他定制声线 · Custom Voices">
+                    {otherVoices.map((v) => (
+                      <option key={v.id} value={v.id}>
+                        {v.label}
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
               </select>
 
               <button

@@ -129,7 +129,7 @@ export class ScriptureAudioEngine {
   private currentIdx = 0;
   private playbackRate = 1.0;
   private model = 'gemini-3.8-flash-lite-tts';
-  private voice = 'voice_lce9ffuevaxv';
+  private voice = 'Charon';
   private voiceLabel = 'Voice Design';
   private isStopped = true;
   private isPreviewing = false;

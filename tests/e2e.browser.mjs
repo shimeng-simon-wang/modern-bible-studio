@@ -149,12 +149,17 @@ async function main() {
     assert.ok(ruthCanticles.includes('你往哪里去'), `Expected Ruth 1 canticle badge, got: ${ruthCanticles}`);
     await page.waitForSelector('[data-testid="canticle-jump-btn-0"]');
 
-    // Open Audio Settings popover & verify Voice Design narrator, Preview button, Sleep Timer, Auto-Advance
+    // Open Audio Settings popover & verify Book of Luke Narrator Charon default, Male/Female voices, Preview button, Sleep Timer, Auto-Advance
     await page.click('[data-testid="audio-settings-btn"]');
     await page.waitForSelector('[data-testid="audio-voice-select"]');
+    const defaultVoiceVal = await page.locator('[data-testid="audio-voice-select"]').inputValue();
+    assert.equal(defaultVoiceVal, 'Charon', `Expected default voice to be Book of Luke narrator Charon, got: ${defaultVoiceVal}`);
     const voiceOptionValues = await page
       .locator('[data-testid="audio-voice-select"] option')
       .evaluateAll((els) => els.map((e) => e.getAttribute('value')));
+    assert.ok(voiceOptionValues.includes('Charon'), 'Book of Luke narrator Charon should be selectable');
+    assert.ok(voiceOptionValues.includes('Orus'), 'Male voice Orus should be selectable');
+    assert.ok(voiceOptionValues.includes('voice_nhak3au5oc3r'), 'Voice Design male Psalms baritone should be selectable');
     assert.ok(voiceOptionValues.includes('voice_lce9ffuevaxv'), 'Voice Design narrator voice_lce9ffuevaxv should be selectable');
     assert.ok(voiceOptionValues.includes('Sulafat'), 'Prebuilt Sulafat voice should be selectable');
     await page.waitForSelector('[data-testid="voice-preview-btn"]');

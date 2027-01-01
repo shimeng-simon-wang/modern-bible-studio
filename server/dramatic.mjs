@@ -247,8 +247,29 @@ export function buildChapterDramaticScript({
 } = {}) {
   const isEn = lang === 'en';
   const castBank = isEn ? DRAMATIC_CAST_PROFILES.en : DRAMATIC_CAST_PROFILES.zh;
+  const useRuthFemaleNarrator = String(bookId || '').toUpperCase() === 'RUT';
   const pickVoice = (role) => {
     const profile = castBank[role] || castBank.Narrator;
+    if (!useRuthFemaleNarrator && role === 'Narrator') {
+      return {
+        speaker: profile.speaker,
+        voice: 'Charon',
+        style: isEn
+          ? 'warm, dignified standard American English documentary Bible narrator with steady unhurried chest voice'
+          : 'crisp standard Beijing Mandarin documentary Bible narrator with steady unhurried chest tone',
+        labelZh: '旁白叙述 (路加男声)',
+        labelEn: 'Documentary Narrator (Charon)',
+      };
+    }
+    if (!useRuthFemaleNarrator && role === 'MaleSpeaker') {
+      return {
+        speaker: profile.speaker,
+        voice: 'Schedar',
+        style: profile.style,
+        labelZh: profile.labelZh,
+        labelEn: profile.labelEn,
+      };
+    }
     return {
       speaker: profile.speaker,
       voice: usePrebuiltFallback ? profile.fallbackVoice : profile.voice,

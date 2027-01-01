@@ -236,6 +236,9 @@ test('WAV header builder, deterministic cache keys, Voice Design presets, and mu
   assert.equal(hdr.toString('ascii', 8, 12), 'WAVE');
   assert.equal(hdr.readUInt32LE(40), 48000);
 
+  assert.equal(VOICE_PRESETS[0].id, 'Charon', 'Book of Luke documentary male narrator Charon must be the default voice');
+  assert.ok(VOICE_PRESETS.some((v) => v.id === 'Orus' && v.gender === 'male'), 'Male voice Orus should be configured');
+  assert.ok(VOICE_PRESETS.some((v) => v.id === 'Schedar' && v.gender === 'male'), 'Male voice Schedar should be configured');
   assert.ok(VOICE_PRESETS.some((v) => v.id === 'voice_lce9ffuevaxv'), 'Flagship Voice Design narrator must be configured');
   assert.ok(VOICE_PRESETS.some((v) => v.id === 'Sulafat'), 'Prebuilt Sulafat voice must remain available');
 
@@ -331,6 +334,18 @@ test('Dramatic script builder preserves 100% verbatim Scripture text and maps mu
     .join('')
     .replace(/\s+/g, '');
   assert.equal(reconstructed, expected);
+
+  // Gospel of Luke & other books use Book of Luke Documentary Male Narrator (Charon) + Disciples (Schedar)
+  const lukeScript = buildChapterDramaticScript({
+    bookId: 'LUK',
+    chapter: 10,
+    verses: [
+      { verseStart: 17, verseEnd: 17, verseLabel: '17', cmncbs: '那七十个门徒兴高采烈地回来，说：“主啊，我们奉你的名甚至降服了鬼魔！”', bsb: 'The seventy-two returned with joy and said, "Lord, even the demons submit to us in Your name."' },
+    ],
+    lang: 'zh',
+  });
+  assert.ok(lukeScript.cast.some((c) => c.speaker === 'Narrator' && c.voice === 'Charon'));
+  assert.ok(lukeScript.cast.some((c) => c.speaker === 'MaleSpeaker' && c.voice === 'Schedar'));
 });
 
 test('Per-book insights loader persists, sorts chapters, and overlays cleanly over legacy JSON', () => {

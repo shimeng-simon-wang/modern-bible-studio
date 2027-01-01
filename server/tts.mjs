@@ -36,17 +36,18 @@ export const TTS_MODELS = [
 
 /**
  * Curated Voice Design personas (stored in project via Gemini Voice Design) + Prebuilt voices.
- * voice_lce9ffuevaxv is the flagship Mandarin Cinematic Epic Narrator from Ruth Series.
+ * Charon is the locked Documentary Male Narrator from the Gospel of Luke series (Ep 1-9, ZH & EN);
+ * voice_lce9ffuevaxv is the Mandarin Cinematic Epic Female Narrator from the Ruth series.
  */
 export const VOICE_PRESETS = [
   {
-    id: 'voice_lce9ffuevaxv',
-    label: '✦ 诗意叙事女声 · Voice Design (Mandarin Epic Narrator)',
-    langHint: 'zh',
-    source: 'voice-design',
-    gender: 'female',
-    defaultStyle: 'warm, reverent, unhurried Mandarin Scripture narration with literary clarity',
-    previewText: '耶和华是我的牧者，我一无所缺。祂让我躺卧在青草地上，领我到宁静的水边。',
+    id: 'Charon',
+    label: '🎙 Charon · 路加福音男声旁白 (Book of Luke Narrator)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'male',
+    defaultStyle: 'warm, dignified, steady documentary Bible narrator with crisp unhurried chest tone',
+    previewText: '太初，道已经存在，道与上帝同在，道就是上帝。',
   },
   {
     id: 'voice_nhak3au5oc3r',
@@ -68,12 +69,66 @@ export const VOICE_PRESETS = [
   },
   {
     id: 'voice_y6j9265km5m3',
-    label: '✦ 温情对话男声 · Voice Design (Warm Everyday Male ZH)',
+    label: '✦ 路加福音温情男声 · Voice Design (Luke Jesus Warm Male ZH)',
     langHint: 'zh',
     source: 'voice-design',
     gender: 'male',
     defaultStyle: 'compassionate, intimate, natural conversational Mandarin speaking gently and sincerely',
     previewText: '上帝爱世人，甚至把祂的独生子赐给他们，使一切信祂的人不致灭亡，反得永生。',
+  },
+  {
+    id: 'Orus',
+    label: 'Orus · 沉稳学者男声 (Book of Luke Scholar · Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'male',
+    defaultStyle: 'cultured, clear, steady male narrator with composed scholarly cadence',
+    previewText: '因此，如今那些在基督耶稣里的人不被定罪，因为赐人生命之圣灵的律已经在基督耶稣里使我获得自由。',
+  },
+  {
+    id: 'Schedar',
+    label: 'Schedar · 明朗叙事男声 (Book of Luke Cast · Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'male',
+    defaultStyle: 'clear, earnest, balanced everyday male Bible storyteller',
+    previewText: '不要惧怕！我给你们带来大喜的好消息，是关乎万民的。',
+  },
+  {
+    id: 'Iapetus',
+    label: 'Iapetus · 浑厚温和男中音 (Warm Baritone · Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'male',
+    defaultStyle: 'deep, warm, unhurried resonant baritone narration with quiet authority',
+    previewText: '你们要休息，要知道我是上帝；我必在列国中被尊崇，在全地上被尊崇。',
+  },
+  {
+    id: 'Fenrir',
+    label: 'Fenrir · 宏阔叙事男声 (Epic Storyteller · Prebuilt)',
+    langHint: 'bilingual',
+    source: 'prebuilt',
+    gender: 'male',
+    defaultStyle: 'expressive, clear, resonant male storyteller with strong narrative presence',
+    previewText: '起初，上帝创造了天地。大地混沌荒凉，深渊一片黑暗，上帝的灵运行在水面上。',
+  },
+  {
+    id: 'voice_2t9rpu90g1v9',
+    label: '✦ Contemplative Baritone EN · Voice Design (BSB Psalms)',
+    langHint: 'en',
+    source: 'voice-design',
+    gender: 'male',
+    defaultStyle: 'warm, deep, calm American English baritone reading with serene spiritual reverence',
+    previewText: 'Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me.',
+  },
+  {
+    id: 'voice_lce9ffuevaxv',
+    label: '✦ 诗意叙事女声 · 路得记旁白 (Voice Design · 已预缓存约翰/罗马书)',
+    langHint: 'zh',
+    source: 'voice-design',
+    gender: 'female',
+    defaultStyle: 'warm, reverent, unhurried Mandarin Scripture narration with literary clarity',
+    previewText: '耶和华是我的牧者，我一无所缺。祂让我躺卧在青草地上，领我到宁静的水边。',
   },
   {
     id: 'voice_c3xnhygcxzz1',
@@ -94,15 +149,6 @@ export const VOICE_PRESETS = [
     previewText: 'The LORD is my shepherd; I shall not want. He makes me lie down in green pastures.',
   },
   {
-    id: 'voice_2t9rpu90g1v9',
-    label: '✦ Contemplative Baritone EN · Voice Design (BSB Psalms)',
-    langHint: 'en',
-    source: 'voice-design',
-    gender: 'male',
-    defaultStyle: 'warm, deep, calm American English baritone reading with serene spiritual reverence',
-    previewText: 'Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me.',
-  },
-  {
     id: 'Sulafat',
     label: 'Sulafat · Warm Devotional (Prebuilt)',
     langHint: 'bilingual',
@@ -119,15 +165,6 @@ export const VOICE_PRESETS = [
     gender: 'female',
     defaultStyle: 'soft, peaceful, meditative Scripture reading with clear articulation',
     previewText: '你去哪里，我就去哪里；你住在哪里，我就住在哪里。',
-  },
-  {
-    id: 'Charon',
-    label: 'Charon · Grounded Storyteller (Prebuilt)',
-    langHint: 'bilingual',
-    source: 'prebuilt',
-    gender: 'male',
-    defaultStyle: 'steady, clear, warm male narration with natural pauses between sentences',
-    previewText: '太初有道，道与上帝同在，道就是上帝。',
   },
   {
     id: 'Gacrux',
