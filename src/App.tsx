@@ -918,7 +918,9 @@ export function App() {
   const hasCurated = Boolean(chapterData?.curatedSummary || chapterData?.book.has_curated_intro || chapterData?.book.is_pilot);
 
   // Active audio verse ALWAYS takes priority over a stale jump highlight so Book-Flip turns pages cleanly!
-  const activeFlipVerse = activeAudioVerse ?? highlightVerse;
+  // Flip mode follows the live audio verse, then the open study verse (its panel can push it
+  // onto the next page), then a search/jump highlight.
+  const activeFlipVerse = activeAudioVerse ?? (appMode === 'study' ? selectedVerse : null) ?? highlightVerse;
   const isSingleLang = layout === 'zh-only' || layout === 'en-only';
   const useParagraphFlow = isSingleLang && textFlow === 'paragraph';
   const scriptureBlocks = useMemo(() => {
@@ -1196,6 +1198,7 @@ export function App() {
             fontScale={fontScale}
             initialEdge={flipInitialEdge}
             targetVerse={activeFlipVerse}
+            followTargetOnReflow={activeAudioVerse == null && appMode === 'study' && selectedVerse != null}
             hasPrevChapter={Boolean(chapterData.navigation.prev)}
             hasNextChapter={Boolean(chapterData.navigation.next)}
             onPrevChapter={() => {

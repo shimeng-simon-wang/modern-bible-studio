@@ -130,7 +130,7 @@ export function StudyNotebookModal({
         <div>
           <h2 id={titleId}>灵修笔记本 · Study Notebook ({allList.length})</h2>
           <div style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginTop: '0.15rem' }}>
-            高亮、书签与个人默想笔记仅保存在您的设备本地，支持一键导出 Markdown
+            高亮、收藏与个人默想笔记仅保存在您的设备本地，支持一键导出 Markdown
           </div>
         </div>
         <form method="dialog">
@@ -157,7 +157,7 @@ export function StudyNotebookModal({
               onClick={() => setFilter('bookmarks')}
               data-testid="notebook-filter-bookmarks"
             >
-              ★ 书签
+              ★ 收藏
             </button>
             <button
               type="button"
@@ -217,7 +217,7 @@ export function StudyNotebookModal({
               <>
                 <p style={{ margin: 0, fontWeight: 600 }}>尚无保存的经文高亮或笔记</p>
                 <p style={{ margin: '0.35rem 0 0', fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>
-                  在任意经节下方点击 <strong>★ 书签</strong> 或 <strong>✎ 笔记与高亮</strong>，即可记录灵修感悟并随时导出。
+                  在研经模式点击任意经节，选择 <strong>☆ 收藏</strong> 或 <strong>✎ 高亮与笔记</strong>，即可记录灵修感悟并随时导出。
                 </p>
               </>
             ) : (
@@ -250,7 +250,7 @@ export function StudyNotebookModal({
                     </button>
 
                     <div className="notebook-entry-meta">
-                      {entry.bookmarked && <span className="meta-chip">★ 书签</span>}
+                      {entry.bookmarked && <span className="meta-chip">★ 收藏</span>}
                       {swatch && (
                         <span className="meta-chip">
                           <span

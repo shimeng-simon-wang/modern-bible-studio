@@ -676,7 +676,7 @@ export async function handleTtsStreamRequest(req, res) {
 
   if (!isDynamicTtsAllowed()) {
     return res.status(404).json({
-      error: 'Cached audio is not available for this passage (dynamic TTS streaming is disabled).',
+      error: '本段朗读音频尚未缓存，请在音频菜单中改选其他音轨 · Audio for this passage isn’t available yet — try another track.',
       cacheKey,
     });
   }

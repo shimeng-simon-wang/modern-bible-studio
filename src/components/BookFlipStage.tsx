@@ -25,6 +25,8 @@ interface BookFlipStageProps {
   fontScale: number;
   initialEdge: 'start' | 'end';
   targetVerse: number | null;
+  /** When true, re-snap to targetVerse whenever pagination reflows (e.g. an open study panel grows). */
+  followTargetOnReflow?: boolean;
   hasPrevChapter: boolean;
   hasNextChapter: boolean;
   onPrevChapter: () => void;
@@ -56,6 +58,7 @@ export function BookFlipStage({
   fontScale,
   initialEdge,
   targetVerse,
+  followTargetOnReflow = false,
   hasPrevChapter,
   hasNextChapter,
   onPrevChapter,
@@ -185,7 +188,7 @@ export function BookFlipStage({
       }
     });
     return () => cancelAnimationFrame(raf);
-  }, [targetVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height]);
+  }, [targetVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height, followTargetOnReflow ? scrollWidth : 0]);
 
   // Report subtle chapter progress to top hairline bar
   useEffect(() => {
