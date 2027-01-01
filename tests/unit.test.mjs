@@ -105,7 +105,12 @@ import {
   deleteStudyEntry,
   exportStudyNotebookMarkdown,
   loadLastPosition,
+  loadRecentChapters,
+  loadVisitedChapters,
+  makeChapterKey,
   makeVerseKey,
+  markChapterVisited,
+  recordRecentChapter,
   saveLastPosition,
   upsertStudyEntry,
 } from '../src/lib/studyStorage.ts';
@@ -1397,4 +1402,38 @@ test('Plain-language labels: every layout named, no translation codes, day label
   assert.equal(LAYOUT_LABELS.parallel, '双语');
   assert.equal(layoutTranslationSummary('parallel', 'cmncbt'), `${TRANSLATION_NAMES.cmncbt} + ${TRANSLATION_NAMES.bsb}`);
   assert.equal(dayLabel(3), '第 3 天');
+});
+
+test('Recent chapters (max 6, deduped MRU) and visited chapters (capped at 2000) persist cleanly', () => {
+  const mem = new Map();
+  const storage = {
+    getItem: (k) => (mem.has(k) ? mem.get(k) : null),
+    setItem: (k, v) => mem.set(k, v),
+  };
+
+  for (let ch = 1; ch <= 8; ch++) {
+    recordRecentChapter({ bookId: 'PSA', chapter: ch, bookNameZh: '诗篇', bookNameEn: 'Psalms' }, storage);
+  }
+  let recent = loadRecentChapters(storage);
+  assert.equal(recent.length, 6, 'Recent chapters must cap at 6 entries');
+  assert.deepEqual(
+    recent.map((r) => r.chapter),
+    [8, 7, 6, 5, 4, 3],
+  );
+
+  // Re-visiting an older chapter moves it to the top without creating a duplicate
+  recordRecentChapter({ bookId: 'PSA', chapter: 5, bookNameZh: '诗篇', bookNameEn: 'Psalms' }, storage);
+  recent = loadRecentChapters(storage);
+  assert.equal(recent.length, 6);
+  assert.equal(recent[0].chapter, 5);
+
+  // Visited chapters dedupe and enforce the 2000-entry cap
+  const prefill = Array.from({ length: 2005 }, (_, i) => `PSA:${i + 1}`);
+  storage.setItem('mbs-visited-v1', JSON.stringify(prefill));
+  assert.equal(loadVisitedChapters(storage).length, 2000);
+  const afterMark = markChapterVisited('RUT', 1, storage);
+  assert.equal(afterMark.length, 2000);
+  assert.equal(afterMark[afterMark.length - 1], makeChapterKey('RUT', 1));
+  const afterRepeat = markChapterVisited('RUT', 1, storage);
+  assert.equal(afterRepeat.filter((k) => k === 'RUT:1').length, 1);
 });

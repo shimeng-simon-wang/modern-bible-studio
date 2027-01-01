@@ -198,3 +198,106 @@ export function exportStudyNotebookMarkdown(
   lines.push('*Scripture: Biblica® Open Chinese Contemporary Bible (CC BY-SA 4.0) & Berean Standard Bible (Public Domain).*');
   return lines.join('\n');
 }
+
+export interface RecentChapterEntry {
+  bookId: string;
+  chapter: number;
+  bookNameZh: string;
+  bookNameEn: string;
+  updatedAt: string;
+}
+
+export const RECENT_CHAPTERS_STORAGE_KEY = 'mbs-recent-v1';
+export const VISITED_CHAPTERS_STORAGE_KEY = 'mbs-visited-v1';
+export const MAX_RECENT_CHAPTERS = 6;
+export const MAX_VISITED_CHAPTERS = 2000;
+
+export function makeChapterKey(bookId: string, chapter: number): string {
+  return `${bookId.toUpperCase()}:${chapter}`;
+}
+
+export function loadRecentChapters(
+  storage: StorageLike | null = getDefaultStorage(),
+): RecentChapterEntry[] {
+  if (!storage) return [];
+  try {
+    const raw = storage.getItem(RECENT_CHAPTERS_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed
+      .filter(
+        (item): item is RecentChapterEntry =>
+          Boolean(item) &&
+          typeof item.bookId === 'string' &&
+          Number.isFinite(item.chapter) &&
+          item.chapter >= 1 &&
+          typeof item.bookNameZh === 'string',
+      )
+      .slice(0, MAX_RECENT_CHAPTERS);
+  } catch {
+    return [];
+  }
+}
+
+export function recordRecentChapter(
+  entry: Omit<RecentChapterEntry, 'updatedAt'>,
+  storage: StorageLike | null = getDefaultStorage(),
+): RecentChapterEntry[] {
+  const existing = loadRecentChapters(storage);
+  const key = makeChapterKey(entry.bookId, entry.chapter);
+  const next: RecentChapterEntry[] = [
+    {
+      bookId: entry.bookId.toUpperCase(),
+      chapter: entry.chapter,
+      bookNameZh: entry.bookNameZh,
+      bookNameEn: entry.bookNameEn,
+      updatedAt: new Date().toISOString(),
+    },
+    ...existing.filter((item) => makeChapterKey(item.bookId, item.chapter) !== key),
+  ].slice(0, MAX_RECENT_CHAPTERS);
+  if (storage) {
+    try {
+      storage.setItem(RECENT_CHAPTERS_STORAGE_KEY, JSON.stringify(next));
+    } catch {
+      // ignore quota errors
+    }
+  }
+  return next;
+}
+
+export function loadVisitedChapters(
+  storage: StorageLike | null = getDefaultStorage(),
+): string[] {
+  if (!storage) return [];
+  try {
+    const raw = storage.getItem(VISITED_CHAPTERS_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter((x): x is string => typeof x === 'string' && x.includes(':')).slice(-MAX_VISITED_CHAPTERS);
+  } catch {
+    return [];
+  }
+}
+
+export function markChapterVisited(
+  bookId: string,
+  chapter: number,
+  storage: StorageLike | null = getDefaultStorage(),
+): string[] {
+  const key = makeChapterKey(bookId, chapter);
+  const existing = loadVisitedChapters(storage);
+  const without = existing.filter((k) => k !== key);
+  without.push(key);
+  const next = without.length > MAX_VISITED_CHAPTERS ? without.slice(without.length - MAX_VISITED_CHAPTERS) : without;
+  if (storage) {
+    try {
+      storage.setItem(VISITED_CHAPTERS_STORAGE_KEY, JSON.stringify(next));
+    } catch {
+      // ignore quota errors
+    }
+  }
+  return next;
+}
+

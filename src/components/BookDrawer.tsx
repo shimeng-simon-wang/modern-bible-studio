@@ -1,5 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useModalDialog } from '../hooks/useModalDialog';
+import { isMobileViewport, MOBILE_MAX } from '../lib/breakpoints';
+import { makeChapterKey, type RecentChapterEntry } from '../lib/studyStorage';
 import type { BookListItem, ZhScript } from '../lib/types';
 
 interface BookDrawerProps {
@@ -8,43 +10,61 @@ interface BookDrawerProps {
   currentBookId: string;
   currentChapter: number;
   zhScript: ZhScript;
+  recentChapters: RecentChapterEntry[];
+  visitedChapters: Set<string>;
   onSelect: (bookId: string, chapter: number) => void;
   onClose: () => void;
 }
 
 const FEATURED_FALLBACK = new Set(['RUT', 'LUK', 'JHN', 'ROM', 'PSA', 'GEN', 'MAT', 'PRO']);
 
+/**
+ * 2-tap Book & Chapter picker:
+ *  - One scrollable list with sticky section headers: 最近阅读 · 精选 · 旧约 · 新约
+ *  - Desktop (> 720 px): split pane with the selected book's chapter grid always visible on the right
+ *  - Mobile (<= 720 px): tapping a book expands its chapter grid inline directly below the tile (2 taps total)
+ *  - Visited chapters display a subtle dot
+ */
 export function BookDrawer({
   open,
   books,
   currentBookId,
   currentChapter,
   zhScript,
+  recentChapters,
+  visitedChapters,
   onSelect,
   onClose,
 }: BookDrawerProps) {
   const titleId = useId();
   const searchInputId = useId();
   const chaptersScrollRef = useRef<HTMLDivElement>(null);
-  const chaptersHeadingRef = useRef<HTMLHeadingElement>(null);
 
   const [selectedBookId, setSelectedBookId] = useState(currentBookId);
-  const [tab, setTab] = useState<'featured' | 'OT' | 'NT'>('featured');
+  const [expandedMobileKey, setExpandedMobileKey] = useState<string | null>(null);
   const [bookQuery, setBookQuery] = useState('');
-  const [mobileStep, setMobileStep] = useState<'books' | 'chapters'>('books');
+  const [isMobile, setIsMobile] = useState(() => isMobileViewport());
 
   useEffect(() => {
     setSelectedBookId(currentBookId);
   }, [currentBookId]);
 
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return;
+    const mq = window.matchMedia(`(max-width: ${MOBILE_MAX}px)`);
+    const update = () => setIsMobile(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
+
   const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose, {
     onOpen: () => {
       setSelectedBookId(currentBookId);
+      setExpandedMobileKey(null);
       setBookQuery('');
-      setMobileStep('books');
     },
     afterOpen: () => {
-      // Gently reveal the active chapter in the always-visible desktop chapter pane
       requestAnimationFrame(() => {
         const currentBtn = chaptersScrollRef.current?.querySelector<HTMLElement>('.chapter-btn.is-current');
         if (currentBtn) {
@@ -59,53 +79,137 @@ export function BookDrawer({
   const isFeaturedBook = (b: BookListItem) =>
     typeof b.is_featured === 'boolean' ? b.is_featured : FEATURED_FALLBACK.has(b.id);
 
-  const featuredCount = books.filter(isFeaturedBook).length || 8;
-  const curatedCount = books.filter((b) => b.has_curated_intro).length;
+  const featuredBooks = useMemo(() => books.filter(isFeaturedBook), [books]);
+  const otBooks = useMemo(() => books.filter((b) => b.testament === 'OT'), [books]);
+  const ntBooks = useMemo(() => books.filter((b) => b.testament === 'NT'), [books]);
 
   const trimmedQuery = bookQuery.trim().toLowerCase();
   const filteredBooks = useMemo(() => {
-    if (trimmedQuery) {
-      return books.filter(
-        (b) =>
-          b.name_zh_hans.toLowerCase().includes(trimmedQuery) ||
-          b.name_zh_hant.toLowerCase().includes(trimmedQuery) ||
-          b.name_en.toLowerCase().includes(trimmedQuery) ||
-          b.id.toLowerCase().includes(trimmedQuery),
-      );
-    }
-    return books.filter((b) => {
-      if (tab === 'featured') return isFeaturedBook(b);
-      return b.testament === tab;
-    });
-  }, [books, tab, trimmedQuery]);
+    if (!trimmedQuery) return null;
+    return books.filter(
+      (b) =>
+        b.name_zh_hans.toLowerCase().includes(trimmedQuery) ||
+        b.name_zh_hant.toLowerCase().includes(trimmedQuery) ||
+        b.name_en.toLowerCase().includes(trimmedQuery) ||
+        b.id.toLowerCase().includes(trimmedQuery),
+    );
+  }, [books, trimmedQuery]);
 
   const activeBook = books.find((b) => b.id === selectedBookId) || books[0];
-  const activeBookZh = activeBook
-    ? zhScript === 'cmncbt'
-      ? activeBook.name_zh_hant
-      : activeBook.name_zh_hans
-    : '';
+  const bookLabelZh = (b: BookListItem) => (zhScript === 'cmncbt' ? b.name_zh_hant : b.name_zh_hans);
+  const activeBookZh = activeBook ? bookLabelZh(activeBook) : '';
 
-  const handleSelectBook = (bookId: string) => {
+  const chooseChapter = (bookId: string, ch: number) => {
+    onSelect(bookId, ch);
+    dialogRef.current?.close();
+  };
+
+  const handleTapBook = (bookId: string, sectionKey: string) => {
     setSelectedBookId(bookId);
-    setMobileStep('chapters');
+    if (isMobile) {
+      const mobileKey = `${sectionKey}:${bookId}`;
+      setExpandedMobileKey((prev) => (prev === mobileKey ? null : mobileKey));
+      return;
+    }
     requestAnimationFrame(() => {
-      if (chaptersScrollRef.current) {
-        if (bookId === currentBookId) {
-          const currentBtn = chaptersScrollRef.current.querySelector<HTMLElement>('.chapter-btn.is-current');
-          if (currentBtn) {
-            currentBtn.scrollIntoView({ block: 'nearest' });
-          } else {
-            chaptersScrollRef.current.scrollTop = 0;
-          }
-        } else {
-          chaptersScrollRef.current.scrollTop = 0;
+      if (!chaptersScrollRef.current) return;
+      if (bookId === currentBookId) {
+        const currentBtn = chaptersScrollRef.current.querySelector<HTMLElement>('.chapter-btn.is-current');
+        if (currentBtn) {
+          currentBtn.scrollIntoView({ block: 'nearest' });
+          return;
         }
       }
-      if (typeof window !== 'undefined' && window.matchMedia('(max-width: 720px)').matches) {
-        chaptersHeadingRef.current?.focus({ preventScroll: true });
-      }
+      chaptersScrollRef.current.scrollTop = 0;
     });
+  };
+
+  const renderChapterGrid = (book: BookListItem) => (
+    <div className="chapter-grid">
+      {Array.from({ length: book.chapter_count }, (_, i) => i + 1).map((ch) => {
+        const hasStudio = Boolean(book.studioChapters?.includes(ch));
+        const isCurrent = book.id === currentBookId && ch === currentChapter;
+        const isVisited = visitedChapters.has(makeChapterKey(book.id, ch));
+        return (
+          <button
+            key={ch}
+            type="button"
+            className={`chapter-btn ${isCurrent ? 'is-current' : ''} ${hasStudio ? 'has-studio-audio' : ''} ${isVisited ? 'is-visited' : ''}`}
+            onClick={() => chooseChapter(book.id, ch)}
+            aria-label={hasStudio ? `第 ${ch} 章（含原声广播剧）` : `第 ${ch} 章`}
+            data-visited={isVisited ? 'true' : undefined}
+            data-testid={`chapter-btn-${book.id}-${ch}`}
+          >
+            <span>{ch}</span>
+            {hasStudio && (
+              <span
+                className="chapter-studio-note"
+                aria-hidden="true"
+                data-testid={`chapter-studio-dot-${book.id}-${ch}`}
+              >
+                ♪
+              </span>
+            )}
+            {isVisited && !isCurrent && <span className="chapter-visited-dot" aria-hidden="true" />}
+          </button>
+        );
+      })}
+    </div>
+  );
+
+  const renderBookRow = (b: BookListItem, sectionKey: 'featured' | 'ot' | 'nt' | 'search') => {
+    const nameZh = bookLabelZh(b);
+    const studioCount = b.studioChapters?.length || 0;
+    const isCanonical = sectionKey !== 'featured';
+    const mobileKey = `${sectionKey}:${b.id}`;
+    const isExpandedMobile = isMobile && expandedMobileKey === mobileKey;
+    const isSelectedDesktop = !isMobile && b.id === selectedBookId;
+
+    return (
+      <div
+        key={mobileKey}
+        className={`book-accordion-item ${isExpandedMobile ? 'is-expanded' : ''}`}
+      >
+        <button
+          type="button"
+          className={`book-tile ${isSelectedDesktop || isExpandedMobile ? 'is-current' : ''} ${b.has_curated_intro ? 'is-pilot' : ''}`}
+          aria-pressed={!isMobile ? isSelectedDesktop : undefined}
+          aria-expanded={isMobile ? isExpandedMobile : undefined}
+          onClick={() => handleTapBook(b.id, sectionKey)}
+          data-testid={isCanonical ? `book-tile-${b.id}` : `featured-book-tile-${b.id}`}
+        >
+          <div className="book-tile-top">
+            <strong className="book-tile-name">{nameZh}</strong>
+            {studioCount > 0 ? (
+              <span
+                className="studio-pill-mini"
+                data-testid={isCanonical ? `book-studio-badge-${b.id}` : undefined}
+                title={`${studioCount} 章有原声广播剧`}
+              >
+                🎵 原声剧
+              </span>
+            ) : b.hasCachedZhAudio ? (
+              <span
+                className="studio-pill-mini"
+                data-testid={isCanonical ? `book-zh-audio-badge-${b.id}` : undefined}
+                title="整卷都有中文朗读"
+              >
+                🎙 朗读
+              </span>
+            ) : null}
+          </div>
+          <span className="book-tile-meta">
+            {b.name_en} · {b.chapter_count} 章
+          </span>
+        </button>
+
+        {isExpandedMobile && (
+          <div className="book-inline-chapters" data-testid={`inline-chapters-${b.id}`}>
+            {renderChapterGrid(b)}
+          </div>
+        )}
+      </div>
+    );
   };
 
   return (
@@ -117,95 +221,22 @@ export function BookDrawer({
     >
       <div className="modal-header">
         <div>
-          <h2 id={titleId}>选择经卷与章节 · Choose Book &amp; Chapter</h2>
-          {curatedCount > 0 && (
-            <div className="book-drawer-subnote">
-              ✦ 全本 {curatedCount} 卷均已收录双语导读与现代译文亮点
-            </div>
-          )}
+          <h2 id={titleId}>选择经卷与章节</h2>
+          <div className="book-drawer-subnote">全本 66 卷 · 点经卷即选章节</div>
         </div>
         <form method="dialog">
-          <button type="submit" className="icon-btn" aria-label="Close book picker">
+          <button type="submit" className="icon-btn" aria-label="关闭经卷目录">
             ✕
           </button>
         </form>
       </div>
 
-      {/* Mobile 2-step switcher: instant jump between Book list and Chapter grid without scrolling */}
-      <div
-        className="book-drawer-mobile-steps"
-        role="group"
-        aria-label="选择步骤 · Navigation step"
-        data-testid="book-drawer-mobile-steps"
-      >
-        <button
-          type="button"
-          className="book-step-btn"
-          aria-pressed={mobileStep === 'books'}
-          onClick={() => setMobileStep('books')}
-          data-testid="book-step-books-btn"
-        >
-          1. 选经卷
-        </button>
-        <button
-          type="button"
-          className="book-step-btn"
-          aria-pressed={mobileStep === 'chapters'}
-          onClick={() => {
-            setMobileStep('chapters');
-            requestAnimationFrame(() => {
-              if (chaptersScrollRef.current) chaptersScrollRef.current.scrollTop = 0;
-            });
-          }}
-          data-testid="book-step-chapters-btn"
-        >
-          2. 选章节 · {activeBookZh}
-        </button>
-      </div>
-
-      <div className="book-drawer-split" data-mobile-step={mobileStep}>
-        {/* Left Pane: Books filter tabs + instant search + independently scrollable book grid */}
-        <section className="book-drawer-books-pane" aria-label="经卷列表 · Books">
+      <div className="book-drawer-split">
+        <section className="book-drawer-books-pane" aria-label="经卷列表">
           <div className="book-drawer-pane-controls">
-            <div className="segmented book-drawer-tabs" role="group" aria-label="Book filter">
-              <button
-                type="button"
-                aria-pressed={!trimmedQuery && tab === 'featured'}
-                onClick={() => {
-                  setBookQuery('');
-                  setTab('featured');
-                }}
-                data-testid="tab-featured-books"
-              >
-                ✦ 精选 ({featuredCount})
-              </button>
-              <button
-                type="button"
-                aria-pressed={!trimmedQuery && tab === 'OT'}
-                onClick={() => {
-                  setBookQuery('');
-                  setTab('OT');
-                }}
-                data-testid="tab-ot-books"
-              >
-                旧约 OT (39)
-              </button>
-              <button
-                type="button"
-                aria-pressed={!trimmedQuery && tab === 'NT'}
-                onClick={() => {
-                  setBookQuery('');
-                  setTab('NT');
-                }}
-                data-testid="tab-nt-books"
-              >
-                新约 NT (27)
-              </button>
-            </div>
-
             <div className="book-filter-input-wrap">
               <label htmlFor={searchInputId} className="sr-only">
-                快速筛选经卷 · Filter books by Chinese or English name
+                筛选经卷
               </label>
               <input
                 id={searchInputId}
@@ -222,7 +253,7 @@ export function BookDrawer({
                   type="button"
                   className="book-filter-clear"
                   onClick={() => setBookQuery('')}
-                  aria-label="Clear book filter"
+                  aria-label="清空筛选"
                   data-testid="book-filter-clear-btn"
                 >
                   ✕
@@ -232,87 +263,76 @@ export function BookDrawer({
           </div>
 
           <div className="book-drawer-pane-scroll" data-testid="books-pane-scroll">
-            {filteredBooks.length === 0 ? (
-              <div className="book-drawer-empty">未找到匹配经卷 · No matching books</div>
+            {filteredBooks ? (
+              filteredBooks.length === 0 ? (
+                <div className="book-drawer-empty">未找到匹配经卷</div>
+              ) : (
+                <div className="books-grid">
+                  {filteredBooks.map((b) => renderBookRow(b, 'search'))}
+                </div>
+              )
             ) : (
-              <div className="books-grid">
-                {filteredBooks.map((b) => {
-                  const nameZh = zhScript === 'cmncbt' ? b.name_zh_hant : b.name_zh_hans;
-                  const featured = isFeaturedBook(b);
-                  const studioCount = b.studioChapters?.length || 0;
-                  const isSelected = b.id === selectedBookId;
-                  return (
-                    <button
-                      key={b.id}
-                      type="button"
-                      className={`book-tile ${isSelected ? 'is-current' : ''} ${b.has_curated_intro ? 'is-pilot' : ''}`}
-                      aria-pressed={isSelected}
-                      onClick={() => handleSelectBook(b.id)}
-                      data-testid={`book-tile-${b.id}`}
-                    >
-                      <div className="book-tile-top">
-                        <strong className="book-tile-name">{nameZh}</strong>
-                        {studioCount > 0 ? (
-                          <span
-                            className="studio-pill-mini"
-                            data-testid={`book-studio-badge-${b.id}`}
-                            title={`${studioCount} 章有原声广播剧`}
-                          >
-                            🎵 原声剧
-                          </span>
-                        ) : b.hasCachedZhAudio ? (
-                          <span
-                            className="studio-pill-mini"
-                            data-testid={`book-zh-audio-badge-${b.id}`}
-                            title="整卷都有中文朗读"
-                          >
-                            🎙 朗读
-                          </span>
-                        ) : featured ? (
-                          <span className="book-tile-tag is-featured">★精选</span>
-                        ) : null}
-                      </div>
-                      <span className="book-tile-meta">
-                        {b.name_en} · {b.chapter_count} 章
-                      </span>
-                    </button>
-                  );
-                })}
+              <div className="book-sections-list">
+                {recentChapters.length > 0 && (
+                  <div className="book-section-block" data-testid="recent-chapters-section">
+                    <div className="book-section-sticky">最近阅读</div>
+                    <div className="recent-chapters-row">
+                      {recentChapters.map((r) => (
+                        <button
+                          key={`${r.bookId}:${r.chapter}`}
+                          type="button"
+                          className={`nav-pill recent-chapter-pill ${r.bookId === currentBookId && r.chapter === currentChapter ? 'primary-pill' : ''}`}
+                          onClick={() => chooseChapter(r.bookId, r.chapter)}
+                          data-testid={`recent-chapter-${r.bookId}-${r.chapter}`}
+                        >
+                          {r.bookNameZh} {r.chapter}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                <div className="book-section-block">
+                  <div className="book-section-sticky">✦ 精选 ({featuredBooks.length})</div>
+                  <div className="books-grid">
+                    {featuredBooks.map((b) => renderBookRow(b, 'featured'))}
+                  </div>
+                </div>
+
+                <div className="book-section-block">
+                  <div className="book-section-sticky">旧约 ({otBooks.length})</div>
+                  <div className="books-grid">
+                    {otBooks.map((b) => renderBookRow(b, 'ot'))}
+                  </div>
+                </div>
+
+                <div className="book-section-block">
+                  <div className="book-section-sticky">新约 ({ntBooks.length})</div>
+                  <div className="books-grid">
+                    {ntBooks.map((b) => renderBookRow(b, 'nt'))}
+                  </div>
+                </div>
               </div>
             )}
           </div>
         </section>
 
-        {/* Right Pane (Desktop) / Step 2 View (Mobile): Immediately visible Chapter Grid */}
-        {activeBook && (
+        {!isMobile && activeBook && (
           <section
             className="book-drawer-chapters-pane"
             aria-label={`${activeBookZh} 章节列表`}
             data-testid="book-chapters-pane"
           >
             <div className="book-chapters-header">
-              <button
-                type="button"
-                className="book-back-mobile-btn"
-                onClick={() => setMobileStep('books')}
-                data-testid="book-back-to-books-btn"
-              >
-                ← 换经卷
-              </button>
               <div className="book-chapters-title-group">
-                <h3
-                  ref={chaptersHeadingRef}
-                  tabIndex={-1}
-                  className="book-chapters-heading"
-                  data-testid="selected-book-chapters-heading"
-                >
+                <h3 className="book-chapters-heading" data-testid="selected-book-chapters-heading">
                   {activeBookZh} · {activeBook.name_en}
                 </h3>
-                <span className="book-chapters-count">共 {activeBook.chapter_count} 章 — 点击即达</span>
+                <span className="book-chapters-count">共 {activeBook.chapter_count} 章 · 小圆点表示已读过</span>
               </div>
               {(activeBook.studioChapters?.length || 0) > 0 && (
                 <span className="studio-pill-mini" data-testid="chapter-studio-legend">
-                  ♪ = 原声音乐广播剧 ({activeBook.studioChapters!.length} 章)
+                  ♪ = 原声广播剧 ({activeBook.studioChapters!.length} 章)
                 </span>
               )}
               {!(activeBook.studioChapters?.length || 0) && activeBook.hasCachedZhAudio && (
@@ -327,35 +347,7 @@ export function BookDrawer({
               className="book-drawer-pane-scroll book-chapters-scroll"
               data-testid="chapters-pane-scroll"
             >
-              <div className="chapter-grid">
-                {Array.from({ length: activeBook.chapter_count }, (_, i) => i + 1).map((ch) => {
-                  const hasStudio = Boolean(activeBook.studioChapters?.includes(ch));
-                  return (
-                    <button
-                      key={ch}
-                      type="button"
-                      className={`chapter-btn ${activeBook.id === currentBookId && ch === currentChapter ? 'is-current' : ''} ${hasStudio ? 'has-studio-audio' : ''}`}
-                      onClick={() => {
-                        onSelect(activeBook.id, ch);
-                        dialogRef.current?.close();
-                      }}
-                      aria-label={hasStudio ? `Chapter ${ch} (Studio Musical Audio-Drama available)` : `Chapter ${ch}`}
-                      data-testid={`chapter-btn-${activeBook.id}-${ch}`}
-                    >
-                      <span>{ch}</span>
-                      {hasStudio && (
-                        <span
-                          className="chapter-studio-note"
-                          aria-hidden="true"
-                          data-testid={`chapter-studio-dot-${activeBook.id}-${ch}`}
-                        >
-                          ♪
-                        </span>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
+              {renderChapterGrid(activeBook)}
             </div>
           </section>
         )}

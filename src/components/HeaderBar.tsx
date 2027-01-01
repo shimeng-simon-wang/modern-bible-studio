@@ -250,7 +250,7 @@ export function HeaderBar({
 
         <button
           type="button"
-          className="nav-pill compact-action-btn"
+          className="nav-pill compact-action-btn desktop-tool-pill"
           onClick={onOpenSearch}
           data-testid="search-btn"
           aria-label="搜索经文 (⌘K)"
@@ -412,15 +412,6 @@ export function HeaderBar({
               data-testid="focus-mode-toggle"
             />
           </label>
-
-          <div className="popover-extra settings-mobile-tools">
-            <button type="button" className="nav-pill" onClick={onOpenPlans} data-testid="open-plans-from-settings">
-              读经计划
-            </button>
-            <button type="button" className="nav-pill" onClick={onOpenNotebook} data-testid="open-notebook-from-settings">
-              我的笔记{savedCount > 0 ? ` (${savedCount})` : ''}
-            </button>
-          </div>
 
           <button
             type="button"

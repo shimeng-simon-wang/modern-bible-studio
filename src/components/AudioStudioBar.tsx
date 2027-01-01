@@ -398,7 +398,7 @@ export function AudioStudioBar({
         </div>
       </div>
 
-      {/* ONE Unified Popover: ZH/EN Switch + Flat Cached Tracks & Voices + 1-Tap Speed/Sleep/Auto-Advance */}
+      {/* Grouped Audio Hub: 中文 / English tracks + collapsible 更多 (speed, sleep, auto-advance) */}
       <div
         id={audioHubId}
         {...({ popover: 'auto' } as Record<string, string>)}
@@ -409,37 +409,50 @@ export function AudioStudioBar({
       >
         <div className="popover-section">
           <span className="popover-label">本章录音</span>
-          <div className="audio-track-list" role="group" aria-label="Available cached audio tracks" data-testid="audio-track-list">
-            {tracks.map((track) => {
-              const isSelected = activeTrack?.id === track.id;
+          <div className="audio-track-list" role="group" aria-label="可用录音" data-testid="audio-track-list">
+            {(['zh', 'en'] as const).map((langGroup) => {
+              const groupTracks = tracks.filter((t) => t.lang === langGroup);
+              if (groupTracks.length === 0) return null;
               return (
-                <button
-                  key={track.id}
-                  type="button"
-                  className="audio-track-card"
-                  aria-pressed={isSelected}
-                  onClick={() => onSelectTrack(track.id)}
-                  data-testid={`audio-track-${track.id}`}
+                <div
+                  key={langGroup}
+                  className="audio-track-group"
+                  data-testid={`audio-track-group-${langGroup}`}
                 >
-                  <span className="audio-track-icon" aria-hidden="true">
-                    {getTrackIcon(track)}
-                  </span>
-                  <span className="audio-track-meta">
-                    <span className="audio-track-title-row">
-                      <span className="audio-track-title">{track.label}</span>
-                      {track.badge && <span className="audio-track-badge">{track.badge}</span>}
-                    </span>
-                    <span className="audio-track-desc">{track.description}</span>
-                  </span>
-                  <span className="audio-track-right">
-                    {track.durationSec ? (
-                      <span className="audio-track-dur">{formatAudioTime(track.durationSec)}</span>
-                    ) : null}
-                    <span className="audio-track-check" aria-hidden="true">
-                      {isSelected ? '✓' : ''}
-                    </span>
-                  </span>
-                </button>
+                  <div className="audio-track-group-label">{langGroup === 'zh' ? '中文' : 'English'}</div>
+                  {groupTracks.map((track) => {
+                    const isSelected = activeTrack?.id === track.id;
+                    return (
+                      <button
+                        key={track.id}
+                        type="button"
+                        className="audio-track-card"
+                        aria-pressed={isSelected}
+                        onClick={() => onSelectTrack(track.id)}
+                        data-testid={`audio-track-${track.id}`}
+                      >
+                        <span className="audio-track-icon" aria-hidden="true">
+                          {getTrackIcon(track)}
+                        </span>
+                        <span className="audio-track-meta">
+                          <span className="audio-track-title-row">
+                            <span className="audio-track-title">{track.label}</span>
+                            {track.badge && <span className="audio-track-badge">{track.badge}</span>}
+                          </span>
+                          <span className="audio-track-desc">{track.description}</span>
+                        </span>
+                        <span className="audio-track-right">
+                          {track.durationSec ? (
+                            <span className="audio-track-dur">{formatAudioTime(track.durationSec)}</span>
+                          ) : null}
+                          <span className="audio-track-check" aria-hidden="true">
+                            {isSelected ? '✓' : ''}
+                          </span>
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
               );
             })}
           </div>
@@ -450,52 +463,71 @@ export function AudioStudioBar({
           )}
         </div>
 
-        <div className="popover-section">
-          <span className="popover-label">倍速</span>
-          <div className="segmented" role="group" aria-label="Playback speed">
-            {SPEED_OPTIONS.map((rate) => (
-              <button
-                key={rate}
-                type="button"
-                aria-pressed={playbackRate === rate}
-                onClick={() => onChangeRate(rate)}
-                data-testid={`speed-btn-${rate}`}
-              >
-                {rate === 1 ? '1.0×' : `${rate}×`}
-              </button>
-            ))}
-          </div>
-        </div>
+        <details className="audio-hub-more" data-testid="audio-hub-more">
+          <summary className="audio-hub-more-summary">
+            <span>更多设置（倍速 · 定时 · 连播）</span>
+            {hasCustomSetting && (
+              <span className="audio-hub-more-pill">
+                {[
+                  playbackRate !== 1 ? `${playbackRate}×` : null,
+                  sleepTimer !== 'off' ? SLEEP_OPTIONS.find((o) => o.value === sleepTimer)?.label : null,
+                  autoAdvance ? '连播' : null,
+                ]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </span>
+            )}
+          </summary>
 
-        <div className="popover-section">
-          <span className="popover-label">定时停播</span>
-          <div className="segmented" role="group" aria-label="Sleep timer">
-            {SLEEP_OPTIONS.map((opt) => (
-              <button
-                key={opt.value}
-                type="button"
-                aria-pressed={sleepTimer === opt.value}
-                onClick={() => onChangeSleepTimer(opt.value)}
-                data-testid={`sleep-btn-${opt.value}`}
-              >
-                {opt.label}
-              </button>
-            ))}
-          </div>
+          <div className="audio-hub-more-body">
+            <div className="popover-section">
+              <span className="popover-label">倍速</span>
+              <div className="segmented" role="group" aria-label="Playback speed">
+                {SPEED_OPTIONS.map((rate) => (
+                  <button
+                    key={rate}
+                    type="button"
+                    aria-pressed={playbackRate === rate}
+                    onClick={() => onChangeRate(rate)}
+                    data-testid={`speed-btn-${rate}`}
+                  >
+                    {rate === 1 ? '1.0×' : `${rate}×`}
+                  </button>
+                ))}
+              </div>
+            </div>
 
-          <div className="audio-popover-footer">
-            <label htmlFor={autoAdvanceId} className="audio-switch-label audio-switch-full">
-              <input
-                id={autoAdvanceId}
-                type="checkbox"
-                checked={autoAdvance}
-                onChange={(e) => onChangeAutoAdvance(e.target.checked)}
-                data-testid="auto-advance-toggle"
-              />
-              <span>本章播完自动连播下一章</span>
-            </label>
+            <div className="popover-section">
+              <span className="popover-label">定时停播</span>
+              <div className="segmented" role="group" aria-label="Sleep timer">
+                {SLEEP_OPTIONS.map((opt) => (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    aria-pressed={sleepTimer === opt.value}
+                    onClick={() => onChangeSleepTimer(opt.value)}
+                    data-testid={`sleep-btn-${opt.value}`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="audio-popover-footer">
+                <label htmlFor={autoAdvanceId} className="audio-switch-label audio-switch-full">
+                  <input
+                    id={autoAdvanceId}
+                    type="checkbox"
+                    checked={autoAdvance}
+                    onChange={(e) => onChangeAutoAdvance(e.target.checked)}
+                    data-testid="auto-advance-toggle"
+                  />
+                  <span>本章播完自动连播下一章</span>
+                </label>
+              </div>
+            </div>
           </div>
-        </div>
+        </details>
       </div>
     </aside>
   );

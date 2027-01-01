@@ -15,11 +15,16 @@ import {
 import {
   deleteStudyEntry,
   loadLastPosition,
+  loadRecentChapters,
   loadStudyEntries,
+  loadVisitedChapters,
   makeVerseKey,
+  markChapterVisited,
+  recordRecentChapter,
   saveLastPosition,
   upsertStudyEntry,
   type HighlightColor,
+  type RecentChapterEntry,
   type VerseStudyEntry,
 } from './lib/studyStorage';
 import type {
@@ -45,6 +50,9 @@ import { StudyNotebookModal } from './components/StudyNotebookModal';
 import { ShortcutsDialog } from './components/ShortcutsDialog';
 import { InstallBanner } from './components/InstallBanner';
 import { VerseSheet } from './components/VerseSheet';
+import { InsightSheet } from './components/InsightSheet';
+import type { InsightSheetTab } from './components/ChapterChips';
+import { MobileTabBar, type MobileActiveTab } from './components/MobileTabBar';
 import { resolveBestAudioTrack } from './lib/audioPlayer';
 
 /** `/?admin=1` unlocks maintainer tools (TTS lexicon) on this device; `/?admin=0` turns them off. */
@@ -126,8 +134,18 @@ export function App() {
   const [reloadNonce, setReloadNonce] = useState(0);
 
   const { prefs, setPref } = useReaderPrefs();
-  const { focusMode, zhScript, layout, fontScale, readingMode, textFlow, playbackRate, preferredZhVoice, autoAdvance } =
-    prefs;
+  const {
+    focusMode,
+    zhScript,
+    layout,
+    fontScale,
+    readingMode,
+    textFlow,
+    playbackRate,
+    preferredZhVoice,
+    preferredTrackByLang,
+    autoAdvance,
+  } = prefs;
   const [flipInitialEdge, setFlipInitialEdge] = useState<'start' | 'end'>('start');
   const [colorScheme, setColorScheme] = useState<ColorSchemePref>(readStoredScheme);
   const [readProgress, setReadProgress] = useState(0);
@@ -143,9 +161,13 @@ export function App() {
   const [isAdmin] = useState(readAdminFlag);
   const [flipAnchor, setFlipAnchor] = useState<{ verse: number } | null>(null);
   const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
+  const [insightSheetTab, setInsightSheetTab] = useState<InsightSheetTab | null>(null);
 
   const [planProgress, setPlanProgress] = useState<PlanProgressMap>(() => loadPlanProgress());
   const [studyEntries, setStudyEntries] = useState<Record<string, VerseStudyEntry>>(() => loadStudyEntries());
+  const [recentChapters, setRecentChapters] = useState<RecentChapterEntry[]>(() => loadRecentChapters());
+  const [visitedList, setVisitedList] = useState<string[]>(() => loadVisitedChapters());
+  const visitedChaptersSet = useMemo(() => new Set(visitedList), [visitedList]);
 
   const [interlinear, setInterlinear] = useState<InterlinearResponse | null>(null);
   const [interlinearLoading, setInterlinearLoading] = useState(false);
@@ -166,8 +188,11 @@ export function App() {
     readingMode,
     playbackRate,
     preferredZhVoice,
+    preferredTrackByLang,
     autoAdvance,
     onPreferredZhVoiceChange: (voiceId) => setPref('preferredZhVoice', voiceId),
+    onPreferredTrackChange: (lang, trackId) =>
+      setPref('preferredTrackByLang', (prev) => ({ ...prev, [lang]: trackId })),
     onPlaybackStart: () => {
       setHighlightVerse(null);
       setPlayerOpen(true);
@@ -227,10 +252,11 @@ export function App() {
         const wantLang = next.layout === 'en-only' ? 'en' : 'zh';
         const selected = audio.playableTracks.find((t) => t.id === audio.selectedTrackId) || null;
         const keepSelection = selected?.lang === wantLang;
+        const savedLangTrack = preferredTrackByLang[wantLang];
         const nextTrack = resolveBestAudioTrack(
           audio.playableTracks,
           next.layout,
-          keepSelection ? selected.id : null,
+          keepSelection ? selected.id : savedLangTrack || null,
           preferredZhVoice,
         );
         if (nextTrack?.lang !== audio.activeTrack?.lang) {
@@ -257,7 +283,7 @@ export function App() {
         });
       });
     },
-    [audio, layout, preferredZhVoice, setPref, zhScript],
+    [audio, layout, preferredTrackByLang, preferredZhVoice, setPref, zhScript],
   );
 
   const handleChangeLayout = useCallback(
@@ -338,6 +364,7 @@ export function App() {
     setError(null);
     setInterlinear(null);
     setSelectedVerse(null);
+    setInsightSheetTab(null);
 
     fetchChapter(bookId, chapter)
       .then((data) => {
@@ -390,6 +417,15 @@ export function App() {
       bookNameZh: zhName,
       bookNameEn: chapterData.book.name_en,
     });
+    setRecentChapters(
+      recordRecentChapter({
+        bookId: chapterData.book.id,
+        chapter: chapterData.chapter,
+        bookNameZh: zhName,
+        bookNameEn: chapterData.book.name_en,
+      }),
+    );
+    setVisitedList(markChapterVisited(chapterData.book.id, chapterData.chapter));
     document.title = `${zhName} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter} | 现代读经室`;
     engineRef.current?.setChapterInfo({
       title: `${zhName} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter}`,
@@ -625,6 +661,38 @@ export function App() {
     return (chapterData.clarityNotes || []).find((n) => n.verse_start === selectedVerseObj.verseStart);
   }, [chapterData, selectedVerseObj]);
 
+  const handleSelectVerse = useCallback((verseStart: number | null) => {
+    setSelectedVerse(verseStart);
+    if (verseStart != null) setInsightSheetTab(null);
+  }, []);
+
+  const handleOpenInsightSheet = useCallback((tab: InsightSheetTab) => {
+    setSelectedVerse(null);
+    setInsightSheetTab((prev) => (prev === tab ? null : tab));
+  }, []);
+
+  const handleSelectReadTab = useCallback(() => {
+    setSearchOpen(false);
+    setPlansOpen(false);
+    setNotebookOpen(false);
+    setBooksOpen(false);
+    setSelectedVerse(null);
+    setInsightSheetTab(null);
+    if (readingModeRef.current !== 'flip') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }, []);
+
+  const mobileActiveTab: MobileActiveTab = searchOpen
+    ? 'search'
+    : plansOpen
+      ? 'plans'
+      : notebookOpen
+        ? 'notebook'
+        : 'read';
+
+  const hasAnySheetOpen = Boolean(selectedVerseObj || (insightSheetTab && chapterData));
+
   // Active audio verse ALWAYS takes priority over a jump highlight; selecting a verse never reflows/turns Flip pages.
   const activeFlipVerse = activeAudioVerse ?? highlightVerse;
 
@@ -640,10 +708,13 @@ export function App() {
       highlightVerse={highlightVerse}
       selectedVerse={selectedVerse}
       studyEntries={studyEntries}
+      activeInsightSheet={insightSheetTab}
       matchingPlan={matchingPlan}
-      onSelectVerse={setSelectedVerse}
+      onOpenInsightSheet={handleOpenInsightSheet}
+      onSelectVerse={handleSelectVerse}
       onTogglePlanDay={handleTogglePlanDay}
       onJumpToVerse={(v) => {
+        setInsightSheetTab(null);
         setHighlightVerse(v);
         setSelectedVerse(v);
         if (readingMode !== 'flip') {
@@ -657,7 +728,7 @@ export function App() {
   return (
     <div
       id="top"
-      className={`${zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'} ${focusMode ? 'is-focus-mode' : ''} ${readingMode === 'flip' ? 'is-book-flip-mode' : ''} ${selectedVerseObj ? 'has-sheet-open' : ''}`}
+      className={`${zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'} ${focusMode ? 'is-focus-mode' : ''} ${readingMode === 'flip' ? 'is-book-flip-mode' : ''} ${hasAnySheetOpen ? 'has-sheet-open' : ''}`}
       data-focus-mode={focusMode ? 'true' : 'false'}
     >
       <HeaderBar
@@ -699,7 +770,7 @@ export function App() {
 
       <InstallBanner pwaState={pwaState} onInstall={handleInstallApp} />
 
-      <main className={`reader-stage layout-${layout} ${readingMode === 'flip' ? 'reader-stage-flip' : ''} ${selectedVerseObj ? 'has-sheet-open' : ''}`}>
+      <main className={`reader-stage layout-${layout} ${readingMode === 'flip' ? 'reader-stage-flip' : ''} ${hasAnySheetOpen ? 'has-sheet-open' : ''}`}>
         {loading && (
           <div role="status" aria-live="polite" className="chapter-loading">
             正在加载双语经文…
@@ -806,6 +877,22 @@ export function App() {
         )}
       </main>
 
+      <InsightSheet
+        tab={insightSheetTab}
+        data={chapterData}
+        bookTitleZh={bookTitleZh}
+        onChangeTab={setInsightSheetTab}
+        onJumpToVerse={(v) => {
+          setInsightSheetTab(null);
+          setHighlightVerse(v);
+          setSelectedVerse(v);
+          if (readingMode !== 'flip') {
+            document.getElementById(`v-${v}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }}
+        onClose={() => setInsightSheetTab(null)}
+      />
+
       <VerseSheet
         bookTitleZh={bookTitleZh}
         chapter={chapter}
@@ -854,12 +941,23 @@ export function App() {
         />
       )}
 
+      <MobileTabBar
+        activeTab={mobileActiveTab}
+        savedCount={savedCount}
+        onSelectRead={handleSelectReadTab}
+        onOpenSearch={() => setSearchOpen(true)}
+        onOpenPlans={() => setPlansOpen(true)}
+        onOpenNotebook={() => setNotebookOpen(true)}
+      />
+
       <BookDrawer
         open={booksOpen}
         books={books}
         currentBookId={bookId}
         currentChapter={chapter}
         zhScript={zhScript}
+        recentChapters={recentChapters}
+        visitedChapters={visitedChaptersSet}
         onSelect={(b, c) => navigate(b, c)}
         onClose={() => setBooksOpen(false)}
       />

@@ -125,10 +125,14 @@ async function main() {
     await page.waitForSelector('[data-testid="plans-btn"]');
     await page.waitForSelector('[data-testid="notebook-btn"]');
 
-    // Chapter Brief starts collapsed so Verse 1 appears immediately above the fold
-    assert.equal(await page.locator('[data-testid="chapter-brief-details"]').getAttribute('open'), null);
+    // Chapter Chips sit in one compact row (no inline <details> cards, no InsightSheet open on initial load)
+    await page.waitForSelector('[data-testid="chapter-chips-bar"]');
+    await page.waitForSelector('[data-testid="chapter-chip-guide"]');
+    await page.waitForSelector('[data-testid="chapter-chip-intro"]');
+    assert.equal(await page.locator('[data-testid="insight-sheet"]').count(), 0);
+    assert.equal(await page.locator('[data-testid="chapter-brief-details"]').count(), 0);
     const v1BoxInitial = await page.locator('[data-testid="verse-row-1"]').boundingBox();
-    assert.ok(v1BoxInitial && v1BoxInitial.y < 620, `Expected Verse 1 visible above fold, got y=${v1BoxInitial?.y}`);
+    assert.ok(v1BoxInitial && v1BoxInitial.y < 520, `Expected Verse 1 visible high above fold, got y=${v1BoxInitial?.y}`);
 
     // Verify cmncbs + BSB both visible side-by-side on Ruth 1:16
     const v16Text = await page.textContent('[data-testid="verse-row-16"]');
@@ -152,9 +156,9 @@ async function main() {
     assert.equal(await page.locator('[data-testid="settings-popover"] .popover-section').count(), 4);
     assert.equal(await page.locator('[data-testid="open-lexicon-from-settings"]').count(), 0, 'Lexicon hidden for non-admin');
     await page.check('[data-testid="focus-mode-toggle"]');
-    assert.equal(await page.locator('[data-testid="chapter-brief-details"]').count(), 0, 'Focus mode hides InsightPanel');
+    assert.equal(await page.locator('[data-testid="chapter-chips-bar"]').count(), 0, 'Focus mode hides ChapterChips');
     await page.uncheck('[data-testid="focus-mode-toggle"]');
-    await page.waitForSelector('[data-testid="chapter-brief-details"]');
+    await page.waitForSelector('[data-testid="chapter-chips-bar"]');
     await page.keyboard.press('Escape');
 
     // `?` opens Keyboard Shortcuts dialog (without legacy 1/2/3 rows)
@@ -266,13 +270,19 @@ async function main() {
     await page.waitForSelector('[data-testid="plan-day-psa-23"]');
     await page.keyboard.press('Escape');
 
-    // Expand Curated Chapter Brief + Clarity Spotlight + Book Intro
-    await page.click('[data-testid="chapter-brief-details"] summary');
-    assert.ok((await page.locator('[data-testid="clarity-card"]').count()) >= 1, 'Expected Clarity Spotlight cards on Ruth 1');
-    await page.click('[data-testid="chapter-brief-details"] summary');
-    await page.click('[data-testid="book-intro-details"] summary');
-    const bookIntroText = await page.textContent('[data-testid="book-intro-details"]');
+    // Chapter Chips -> InsightSheet (Guide with Clarity cards, Intro tab, and clarity jump -> VerseSheet)
+    await page.click('[data-testid="chapter-chip-guide"]');
+    await page.waitForSelector('[data-testid="insight-sheet"]');
+    assert.ok((await page.locator('[data-testid="clarity-card"]').count()) >= 1, 'Expected Clarity Spotlight cards in InsightSheet');
+    await page.click('[data-testid="insight-tab-intro"]');
+    const bookIntroText = await page.textContent('[data-testid="insight-intro-content"]');
     assert.ok(bookIntroText.includes('核心信息') || bookIntroText.includes('Big Idea'));
+    // Switch back to Guide and jump via key-verse button -> swaps InsightSheet cleanly to VerseSheet
+    await page.click('[data-testid="insight-tab-guide"]');
+    await page.click('[data-testid="insight-key-verse-btn"]');
+    await page.waitForSelector('[data-testid="verse-sheet"]');
+    assert.equal(await page.locator('[data-testid="insight-sheet"]').count(), 0, 'Jumping to a verse swaps InsightSheet for VerseSheet');
+    await page.click('[data-testid="sheet-close"]');
 
     // Clickable TSK Cross-Reference pill via VerseSheet jumps across books cleanly
     await page.click('[data-testid="verse-row-1"]');
@@ -297,10 +307,10 @@ async function main() {
     await page.waitForSelector('[data-testid="lexicon-entry-拿俄米"]');
     await page.keyboard.press('Escape');
 
-    // Ruth 1 canticle quick-jump pill visible; tapping listen-btn opens AudioStudioBar & starts playback
+    // Ruth 1 canticle chip visible and starts studio audio immediately on tap
     const ruthCanticles = await page.textContent('[data-testid="studio-canticles-row"]');
     assert.ok(ruthCanticles.includes('你往哪里去'), `Expected Ruth 1 canticle badge, got: ${ruthCanticles}`);
-    await page.click('[data-testid="listen-btn"]');
+    await page.click('[data-testid="canticle-jump-btn-0"]');
     await page.waitForSelector('[data-testid="audio-studio-bar"]');
     const ruthTrackLabel = (await page.textContent('[data-testid="audio-hub-track-label"]'))?.trim() || '';
     assert.ok(ruthTrackLabel.includes('中文原声剧'), `Expected Ruth 1 default track 中文原声剧, got: ${ruthTrackLabel}`);
@@ -310,10 +320,12 @@ async function main() {
     await page.waitForSelector('[data-testid="audio-scrubber"]');
     assert.ok(/^\d+:\d{2}$/.test(((await page.textContent('[data-testid="audio-time-duration"]')) || '').trim()));
 
-    // Audio Hub popover: cached tracks, speed, sleep, auto-advance (zero language block)
+    // Audio Hub popover: grouped 中文 / English tracks + audio-hub-more disclosure holding speed, sleep, auto-advance
     await page.click('[data-testid="audio-hub-btn"]');
     await page.waitForSelector('[data-testid="audio-hub-popover"]');
     assert.equal(await page.locator('[data-testid="audio-lang-zh"]').count(), 0);
+    await page.waitForSelector('[data-testid="audio-track-group-zh"]');
+    await page.waitForSelector('[data-testid="audio-track-group-en"]');
     const ruthTrackIds = await page
       .locator('[data-testid="audio-track-list"] button')
       .evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')));
@@ -323,10 +335,10 @@ async function main() {
       'audio-track-studio-en',
       'audio-track-bsb:souer',
     ]);
+    await page.click('[data-testid="audio-hub-more"] summary');
     await page.click('[data-testid="speed-btn-1.15"]');
     await page.waitForSelector('[data-testid="audio-rate-badge"]');
     assert.equal((await page.textContent('[data-testid="audio-rate-badge"]'))?.trim(), '1.15×');
-    await page.click('[data-testid="speed-btn-1"]');
     await page.click('[data-testid="sleep-btn-15m"]');
     await page.waitForSelector('[data-testid="sleep-timer-badge"]');
     await page.click('[data-testid="sleep-btn-chapter"]');
@@ -335,6 +347,16 @@ async function main() {
     await page.check('[data-testid="auto-advance-toggle"]');
     await page.waitForFunction(() => JSON.parse(localStorage.getItem('mbs-reader-prefs-v2') || '{}').autoAdvance === true);
     await page.uncheck('[data-testid="auto-advance-toggle"]');
+    await page.keyboard.press('Escape');
+
+    // Speed (1.15x) must survive a full reload; restore 1.0x afterwards
+    await page.reload({ waitUntil: 'networkidle' });
+    await page.click('[data-testid="listen-btn"]');
+    await page.waitForSelector('[data-testid="audio-rate-badge"]');
+    assert.equal((await page.textContent('[data-testid="audio-rate-badge"]'))?.trim(), '1.15×');
+    await page.click('[data-testid="audio-hub-btn"]');
+    await page.click('[data-testid="audio-hub-more"] summary');
+    await page.click('[data-testid="speed-btn-1"]');
     await page.keyboard.press('Escape');
 
     // Closing the audio bar stops playback and hides it
@@ -515,13 +537,16 @@ async function main() {
     await page.waitForFunction(() => document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('诗篇'));
     assert.ok((await page.textContent('[data-testid="verse-row-1"]')).includes('一无所缺'));
 
-    // Book Drawer Split-Pane on Desktop
+    // Book Drawer Split-Pane on Desktop (sticky sections, recent chapters, visited dot, no legacy tabs)
     await page.click('[data-testid="book-picker-btn"]');
-    await page.waitForSelector('[data-testid="tab-featured-books"]');
+    assert.equal(await page.locator('[data-testid="tab-featured-books"]').count(), 0, 'Legacy book drawer tabs removed');
+    await page.waitForSelector('[data-testid="recent-chapters-section"]');
+    await page.waitForSelector('[data-testid="recent-chapter-RUT-1"]');
     await page.waitForSelector('[data-testid="book-studio-badge-RUT"]');
     await page.waitForSelector('[data-testid="book-studio-badge-LUK"]');
     await page.waitForSelector('[data-testid="book-zh-audio-badge-JHN"]');
-    await page.click('[data-testid="tab-ot-books"]');
+    await page.click('[data-testid="book-tile-RUT"]');
+    assert.equal(await page.getAttribute('[data-testid="chapter-btn-RUT-1"]', 'data-visited'), 'true');
     await page.click('[data-testid="book-tile-EXO"]');
     await page.waitForSelector('[data-testid="chapter-btn-EXO-1"]');
     const desktopSplitVisible = await page.evaluate(() => {
@@ -619,16 +644,45 @@ async function main() {
     await mobilePage.click('[data-testid="sheet-close"]');
     assert.equal(await mobilePage.locator('[data-testid="verse-sheet"]').count(), 0);
 
-    // Mobile BookDrawer 2-step drill-down
-    await mobilePage.click('[data-testid="book-picker-btn"]');
-    await mobilePage.waitForSelector('[data-testid="book-drawer-mobile-steps"]');
-    await mobilePage.click('[data-testid="tab-ot-books"]');
-    await mobilePage.click('[data-testid="book-tile-EXO"]');
-    await mobilePage.waitForSelector('[data-testid="chapter-btn-EXO-1"]');
-    assert.equal(await mobilePage.getAttribute('.book-drawer-split', 'data-mobile-step'), 'chapters');
-    await mobilePage.click('[data-testid="book-back-to-books-btn"]');
-    assert.equal(await mobilePage.getAttribute('.book-drawer-split', 'data-mobile-step'), 'books');
+    // Mobile Tab Bar (B1): present, >= 44px tall, opens Plans / Notebook / Search dialogs
+    await mobilePage.waitForSelector('[data-testid="mobile-tab-bar"]');
+    const tabBarMetrics = await mobilePage.evaluate(() => {
+      const bar = document.querySelector('[data-testid="mobile-tab-bar"]')?.getBoundingClientRect();
+      const btns = Array.from(document.querySelectorAll('[data-testid="mobile-tab-bar"] button')).map((b) => ({
+        id: b.getAttribute('data-testid'),
+        h: Math.round(b.getBoundingClientRect().height),
+      }));
+      return { height: bar ? Math.round(bar.height) : 0, btns };
+    });
+    assert.ok(tabBarMetrics.height >= 44, `Mobile tab bar too short: ${tabBarMetrics.height}px`);
+    assert.equal(tabBarMetrics.btns.length, 4, 'Expected 4 mobile tabs');
+    for (const btn of tabBarMetrics.btns) {
+      assert.ok(btn.h >= 44, `Tab ${btn.id} under 44px: ${btn.h}px`);
+    }
+    await mobilePage.click('[data-testid="tab-plans"]');
+    await mobilePage.waitForSelector('[data-testid="reading-plans-dialog"][open]');
     await mobilePage.keyboard.press('Escape');
+    await mobilePage.click('[data-testid="tab-notebook"]');
+    await mobilePage.waitForSelector('[data-testid="study-notebook-dialog"][open]');
+    await mobilePage.keyboard.press('Escape');
+    await mobilePage.click('[data-testid="tab-search"]');
+    await mobilePage.waitForSelector('[data-testid="search-dialog"][open]');
+    await mobilePage.keyboard.press('Escape');
+    // Temporary mobile tools row in Settings removed now that tab bar is live
+    await mobilePage.click('[data-testid="settings-btn"]');
+    assert.equal(await mobilePage.locator('[data-testid="open-plans-from-settings"]').count(), 0);
+    await mobilePage.keyboard.press('Escape');
+
+    // Mobile BookDrawer 2-tap inline accordion: tap book-tile-EXO -> chapter-btn-EXO-1 appears inline -> tap navigates!
+    await mobilePage.click('[data-testid="book-picker-btn"]');
+    await mobilePage.waitForSelector('[data-testid="recent-chapter-RUT-1"]');
+    await mobilePage.locator('[data-testid="book-tile-EXO"]').scrollIntoViewIfNeeded();
+    await mobilePage.click('[data-testid="book-tile-EXO"]');
+    await mobilePage.waitForSelector('[data-testid="inline-chapters-EXO"] [data-testid="chapter-btn-EXO-1"]');
+    await mobilePage.click('[data-testid="chapter-btn-EXO-1"]');
+    await mobilePage.waitForFunction(() =>
+      document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('出埃及记'),
+    );
 
     // Long book name `1CO 13` (哥林多前书 13) + Audio Bar + Book-Flip on 390×844
     await mobilePage.goto(`${baseUrl}/?book=1CO&ch=13`, { waitUntil: 'networkidle' });
@@ -646,6 +700,7 @@ async function main() {
       const right = document.querySelector('.top-bar-right')?.getBoundingClientRect();
       const footer = document.querySelector('[data-testid="book-footer-bar"]')?.getBoundingClientRect();
       const audio = document.querySelector('[data-testid="audio-studio-bar"]')?.getBoundingClientRect();
+      const tabBar = document.querySelector('[data-testid="mobile-tab-bar"]')?.getBoundingClientRect();
       const audioMain = document.querySelector('.audio-main-row')?.getBoundingClientRect();
       const smallButtons = Array.from(document.querySelectorAll('button'))
         .map((b) => ({
@@ -660,6 +715,7 @@ async function main() {
         audioMainHeight: audioMain ? Math.round(audioMain.height) : 999,
         headerGap: left && right ? Math.round(right.left - left.right) : -999,
         footerToAudioGap: footer && audio ? Math.round(audio.top - footer.bottom) : -999,
+        audioToTabGap: audio && tabBar ? Math.round(tabBar.top - audio.bottom) : -999,
         smallButtons,
       };
     });
@@ -668,6 +724,7 @@ async function main() {
     assert.ok(mobileListenFlip.audioBarHeight <= 96, `Mobile audio bar (with live scrubber) too tall: ${mobileListenFlip.audioBarHeight}px`);
     assert.ok(mobileListenFlip.headerGap >= 2, `1CO 13 header collision: ${mobileListenFlip.headerGap}px`);
     assert.ok(mobileListenFlip.footerToAudioGap >= 2, `Mobile Book-Flip footer clipped: ${mobileListenFlip.footerToAudioGap}px`);
+    assert.ok(mobileListenFlip.audioToTabGap >= -1, `Mobile AudioStudioBar overlaps MobileTabBar: ${mobileListenFlip.audioToTabGap}px`);
     assert.deepEqual(mobileListenFlip.smallButtons, [], `Mobile Flip buttons < 44px: ${mobileListenFlip.smallButtons.join(', ')}`);
 
     // Audio Hub popover fits inside 390×844 viewport & clears AudioStudioBar
@@ -696,7 +753,7 @@ async function main() {
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join('; ')}`);
     console.log(
-      `E2E headless browser suite PASSED (Phase 3 modeless VerseSheet [dock=360px, mobSheetTop=${mobileSheetMetrics.top}px], Focus toggle, on-demand Audio + live cursor + Flip auto-turn + non-reflow selection, Mobile 390x844 [top=${mobileReadMetrics.topBarHeight}px, audio=${mobileListenFlip.audioBarHeight}px, footerGap=${mobileListenFlip.footerToAudioGap}px, 1CO13Gap=${mobileListenFlip.headerGap}px], 0 errors).`,
+      `E2E headless browser suite PASSED (Phase 4 complete: MobileTabBar [tabH=${tabBarMetrics.height}px, audioToTabGap=${mobileListenFlip.audioToTabGap}px], 2-tap BookDrawer + recent/visited, ChapterChips + InsightSheet, grouped Audio Hub + persisted speed, VerseSheet [dock=360px, mobSheetTop=${mobileSheetMetrics.top}px], Mobile 390x844 [top=${mobileReadMetrics.topBarHeight}px, audio=${mobileListenFlip.audioBarHeight}px, footerGap=${mobileListenFlip.footerToAudioGap}px, 1CO13Gap=${mobileListenFlip.headerGap}px], 0 errors).`,
     );
   } finally {
     await browser.close();

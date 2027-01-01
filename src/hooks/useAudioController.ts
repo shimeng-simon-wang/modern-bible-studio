@@ -45,8 +45,10 @@ interface AudioControllerOptions {
   readingMode: ReadingMode;
   playbackRate: number;
   preferredZhVoice: string;
+  preferredTrackByLang: { zh?: string; en?: string };
   autoAdvance: boolean;
   onPreferredZhVoiceChange: (voiceId: string) => void;
+  onPreferredTrackChange: (lang: 'zh' | 'en', trackId: string) => void;
   /** Called whenever playback is (re)started by the user, e.g. to clear a jump highlight. */
   onPlaybackStart?: () => void;
   /** Called on natural queue completion when auto-advance should go to the next chapter. */
@@ -70,6 +72,7 @@ export function useAudioController(opts: AudioControllerOptions) {
     readingMode,
     playbackRate,
     preferredZhVoice,
+    preferredTrackByLang,
     autoAdvance,
   } = opts;
   const optsRef = useRef(opts);
@@ -94,9 +97,16 @@ export function useAudioController(opts: AudioControllerOptions) {
   const pendingAutoPlayTrackRef = useRef<string | null>(null);
 
   const playableTracks = useMemo(() => getPlayableAudioTracks(chapterData), [chapterData]);
+  const effectivePreferredTrackId = useMemo(() => {
+    if (selectedTrackId) return selectedTrackId;
+    const wantLang = layout === 'en-only' ? 'en' : 'zh';
+    const saved = preferredTrackByLang[wantLang];
+    return saved && playableTracks.some((t) => t.id === saved) ? saved : null;
+  }, [layout, playableTracks, preferredTrackByLang, selectedTrackId]);
+
   const activeTrack = useMemo(
-    () => resolveBestAudioTrack(playableTracks, layout, selectedTrackId, preferredZhVoice),
-    [playableTracks, layout, selectedTrackId, preferredZhVoice],
+    () => resolveBestAudioTrack(playableTracks, layout, effectivePreferredTrackId, preferredZhVoice),
+    [playableTracks, layout, effectivePreferredTrackId, preferredZhVoice],
   );
   const activeTrackRef = useRef<PlayableAudioTrack | null>(null);
   activeTrackRef.current = activeTrack;
@@ -382,11 +392,15 @@ export function useAudioController(opts: AudioControllerOptions) {
       stop();
       optsRef.current.onPlaybackStart?.();
       setSelectedTrackId(trackId);
+      const track = playableTracks.find((t) => t.id === trackId);
+      if (track) {
+        optsRef.current.onPreferredTrackChange(track.lang, trackId);
+      }
       if (trackId.startsWith('zh:')) {
         optsRef.current.onPreferredZhVoiceChange(trackId.slice(3));
       }
     },
-    [stop],
+    [playableTracks, stop],
   );
 
   const changeSleepTimer = useCallback((mode: SleepTimerMode) => {

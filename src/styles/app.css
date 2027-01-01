@@ -441,8 +441,8 @@ button {
 .audio-settings-popover {
   position: fixed;
   width: min(23.5rem, calc(100dvw - 1.2rem));
-  max-height: min(42rem, calc(100dvh - var(--bar-height) - var(--audio-bar-height, 4rem) - 1.2rem));
-  bottom: calc(var(--audio-bar-height, 4.2rem) + 0.55rem);
+  max-height: min(42rem, calc(100dvh - var(--bar-height) - var(--audio-bar-height, 4rem) - var(--tabbar-height, 0px) - 1.2rem));
+  bottom: calc(var(--audio-bar-height, 4.2rem) + var(--tabbar-height, 0px) + 0.55rem);
   left: clamp(0.65rem, 2.2vw, 1.6rem);
 }
 
@@ -553,7 +553,7 @@ button {
   container-type: inline-size;
   max-width: 78rem;
   margin: 0 auto;
-  padding: 1.15rem clamp(0.85rem, 3vw, 2rem) calc(var(--audio-bar-height, 0px) + 2.5rem);
+  padding: 1.15rem clamp(0.85rem, 3vw, 2rem) calc(var(--audio-bar-height, 0px) + var(--tabbar-height, 0px) + 2.5rem);
 }
 
 .chapter-hero-focus {
@@ -1631,8 +1631,8 @@ button {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: 0;
-  z-index: 25;
+  bottom: var(--tabbar-height, 0px);
+  z-index: var(--z-audio, 25);
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
@@ -2937,7 +2937,7 @@ dialog::backdrop {
 
 .reader-stage-flip {
   max-width: 82rem;
-  height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px));
+  height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px) - var(--tabbar-height, 0px));
   padding: 0.7rem clamp(0.6rem, 2vw, 1.7rem) 0.55rem;
   display: flex;
   flex-direction: column;
@@ -3334,11 +3334,11 @@ dialog::backdrop {
   }
 
   .reader-stage {
-    padding: 0.9rem 0.75rem calc(var(--audio-bar-height, 0px) + 2.2rem);
+    padding: 0.9rem 0.75rem calc(var(--audio-bar-height, 0px) + var(--tabbar-height, 0px) + 2.2rem);
   }
 
   .reader-stage-flip {
-    height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px));
+    height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px) - var(--tabbar-height, 0px));
     padding: 0.45rem 0.45rem 0.4rem;
   }
 
@@ -3350,7 +3350,7 @@ dialog::backdrop {
 
   .audio-settings-popover {
     position-area: none;
-    inset: auto 0.6rem calc(var(--audio-bar-height, 4rem) + 0.45rem) 0.6rem;
+    inset: auto 0.6rem calc(var(--audio-bar-height, 4rem) + var(--tabbar-height, 0px) + 0.45rem) 0.6rem;
     width: auto;
     margin: 0;
   }
@@ -3521,15 +3521,6 @@ dialog::backdrop {
   margin-top: 0.7rem;
 }
 
-.settings-mobile-tools {
-  display: none;
-  gap: 0.4rem;
-}
-
-.settings-mobile-tools .nav-pill {
-  flex: 1 1 0;
-}
-
 .settings-shortcuts-hint {
   width: 100%;
   justify-content: center;
@@ -3569,9 +3560,6 @@ dialog::backdrop {
     display: none;
   }
 
-  .settings-mobile-tools {
-    display: flex;
-  }
 }
 
 .shortcuts-dialog {
@@ -4050,4 +4038,324 @@ dialog::backdrop {
     padding: 0.2rem 0.5rem;
     font-size: 0.82rem;
   }
+}
+
+
+/* ---------------------------------------------------------------------------
+ * Phase 4: MobileTabBar, 2-tap BookDrawer, ChapterChips + InsightSheet, Audio Hub groups
+ * ------------------------------------------------------------------------- */
+
+/* B1: Fixed 4-tab bar on phones (<= 720px) */
+.mobile-tab-bar {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .mobile-tab-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: var(--z-tabbar, 26);
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: color-mix(in srgb, var(--bg-surface) 95%, transparent);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--border-strong);
+    padding: 0.18rem 0.25rem calc(0.18rem + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -4px 16px light-dark(rgb(36 26 18 / 0.06), rgb(0 0 0 / 0.4));
+  }
+
+  .mobile-tab-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.15rem;
+    min-height: 48px;
+    padding: 0.22rem 0.2rem;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--ink-muted);
+    font-size: 0.72rem;
+    font-weight: 500;
+  }
+
+  .mobile-tab-btn[aria-current='page'] {
+    color: var(--accent-strong);
+    font-weight: 700;
+  }
+
+  .mobile-tab-icon-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .mobile-tab-badge {
+    position: absolute;
+    top: -0.32rem;
+    right: -0.58rem;
+    min-width: 1.05rem;
+    height: 1.05rem;
+    padding: 0 0.26rem;
+    border-radius: 999px;
+    background: var(--accent-strong);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1.05rem;
+    text-align: center;
+  }
+
+  /* Tab bar absorbs safe-area bottom inset, so AudioStudioBar sits flush above it */
+  .audio-bar {
+    padding-bottom: 0.42rem;
+  }
+
+  /* Mobile header now holds only ‹ book › · language · 🎧 · ⚙, giving long book names generous room */
+  .top-bar .book-picker-pill {
+    max-width: min(14.5rem, 56vw);
+  }
+}
+
+/* B4: 2-tap BookDrawer sticky sections, recent pills, mobile inline accordion, visited dots */
+.book-sections-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding-bottom: 0.85rem;
+}
+
+.book-section-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.book-section-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 0.35rem 0.2rem;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+
+.recent-chapters-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding-top: 0.15rem;
+}
+
+.recent-chapter-pill {
+  font-size: 0.82rem;
+  padding: 0.28rem 0.68rem;
+}
+
+.book-accordion-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-accordion-item > .book-tile {
+  width: 100%;
+  min-height: var(--tap-min);
+}
+
+.book-accordion-item.is-expanded {
+  grid-column: 1 / -1;
+}
+
+.book-inline-chapters {
+  margin-top: 0.45rem;
+  padding: 0.55rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.chapter-btn {
+  position: relative;
+  min-height: var(--tap-min);
+}
+
+.chapter-visited-dot {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent);
+  opacity: 0.8;
+}
+
+/* B5: ChapterChips + InsightSheet */
+.chapter-chips-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.95rem;
+}
+
+.chapter-canticles-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.chapter-chip {
+  font-size: 0.83rem;
+  padding: 0.3rem 0.72rem;
+}
+
+.chapter-chip-badge {
+  color: var(--clarity-ink);
+  font-weight: 700;
+  font-size: 0.76rem;
+}
+
+.chapter-chip.active-pill .chapter-chip-badge {
+  color: inherit;
+  opacity: 0.92;
+}
+
+@media (max-width: 720px) {
+  .book-tile-name {
+    white-space: nowrap;
+  }
+
+  .book-tile .studio-pill-mini {
+    padding: 0.06rem 0.32rem;
+    font-size: 0.66rem;
+  }
+}
+
+.insight-sheet-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.insight-sheet-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.insight-sheet-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.insight-key-verse-btn {
+  text-align: start;
+  width: 100%;
+  justify-content: flex-start;
+  white-space: normal;
+  line-height: 1.45;
+  padding: 0.5rem 0.75rem;
+}
+
+.insight-clarity-heading {
+  margin-bottom: 0.45rem;
+  color: var(--clarity-ink);
+}
+
+.insight-sheet-diff-grid {
+  grid-template-columns: 1fr;
+}
+
+.insight-sheet-big-idea {
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+.insight-sheet-en-block {
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--border);
+}
+
+.insight-outline-heading {
+  margin-bottom: 0.35rem;
+}
+
+.insight-outline-range {
+  color: var(--accent-strong);
+}
+
+/* B6: Grouped Audio Hub + 更多 disclosure */
+.audio-track-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+}
+
+.audio-track-group + .audio-track-group {
+  margin-top: 0.45rem;
+}
+
+.audio-track-group-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+  padding: 0.1rem 0.15rem;
+}
+
+.audio-hub-more {
+  border-top: 1px solid var(--border);
+  padding-top: 0.55rem;
+}
+
+.audio-hub-more-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: var(--tap-min);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  list-style: none;
+}
+
+.audio-hub-more-summary::-webkit-details-marker {
+  display: none;
+}
+
+.audio-hub-more-summary::after {
+  content: '▾';
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  transition: transform 0.15s ease;
+}
+
+.audio-hub-more[open] > .audio-hub-more-summary::after {
+  transform: rotate(180deg);
+}
+
+.audio-hub-more-pill {
+  margin-left: auto;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--bg-accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.audio-hub-more-body {
+  padding-top: 0.55rem;
 }

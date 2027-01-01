@@ -9,7 +9,7 @@ import type {
   ZhScript,
 } from '../lib/types';
 import { layoutTranslationSummary, TRANSLATION_NAMES, zhTranslationName } from '../lib/labels';
-import { InsightPanel } from './InsightPanel';
+import { ChapterChips, type InsightSheetTab } from './ChapterChips';
 import { ParagraphBlockView } from './ParagraphBlockView';
 import { VerseRow } from './VerseRow';
 
@@ -26,7 +26,9 @@ interface ChapterViewProps {
   highlightVerse: number | null;
   selectedVerse: number | null;
   studyEntries: Record<string, VerseStudyEntry>;
+  activeInsightSheet: InsightSheetTab | null;
   matchingPlan: { plan: ReadingPlan; day: ReadingPlanDay; isCompleted: boolean } | null;
+  onOpenInsightSheet: (tab: InsightSheetTab) => void;
   onSelectVerse: (verse: number | null) => void;
   onTogglePlanDay: (planId: string, dayId: string) => void;
   onJumpToVerse: (verse: number) => void;
@@ -45,7 +47,9 @@ export function ChapterView({
   highlightVerse,
   selectedVerse,
   studyEntries,
+  activeInsightSheet,
   matchingPlan,
+  onOpenInsightSheet,
   onSelectVerse,
   onTogglePlanDay,
   onJumpToVerse,
@@ -96,11 +100,13 @@ export function ChapterView({
         )}
       </header>
 
-      <InsightPanel
+      <ChapterChips
         focusMode={focusMode}
         layout={layout}
         data={chapterData}
+        activeSheet={activeInsightSheet}
         matchingPlan={matchingPlan}
+        onOpenInsightSheet={onOpenInsightSheet}
         onTogglePlanDay={onTogglePlanDay}
         onJumpToVerse={onJumpToVerse}
         onJumpToCanticle={onJumpToCanticle}
