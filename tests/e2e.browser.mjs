@@ -255,7 +255,42 @@ async function main() {
     assert.ok(genClarityCount >= 1, 'Expected curated Modern Clarity Spotlight cards on Genesis 1');
     assert.equal(await page.locator('[data-testid="play-studio-zh-btn"]').count(), 0, 'Genesis 1 should not show studio drama button');
 
-    // 11. Bilingual Share Card modal + Dark Mode toggle
+    // 11. 1-tap Language View toggle (双语 -> 仅中文 -> EN -> 双语) & Desktop 2-Page Book-Flip Mode
+    await page.click('[data-testid="lang-cycle-btn"]');
+    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
+    assert.equal(await page.locator('.verse-en').count(), 0, 'zh-only mode should hide English column');
+    assert.ok((await page.locator('.verse-zh').count()) > 0, 'zh-only mode should show Chinese column');
+
+    // Enter Book-Flip mode on Desktop while in zh-only -> true 2-page spread!
+    await page.click('[data-testid="reading-mode-toggle-btn"]');
+    await page.waitForSelector('[data-testid="book-flip-stage"]');
+    const spreadClass = await page.locator('.book-spread-paper').getAttribute('class');
+    assert.ok((spreadClass || '').includes('is-two-page-spread'), `Expected 2-page spread on wide zh-only, got: ${spreadClass}`);
+    const pageLabel1 = (await page.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
+    assert.ok(pageLabel1.includes('1'), `Expected initial page indicator to start at 1, got: ${pageLabel1}`);
+
+    // Test next page button & ArrowLeft keyboard return when chapter spans >1 spread
+    const nextDisabled = await page.locator('[data-testid="book-next-page-btn"]').isDisabled();
+    if (!nextDisabled) {
+      await page.click('[data-testid="book-next-page-btn"]');
+      const pageLabel2 = (await page.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
+      assert.notEqual(pageLabel2, pageLabel1, 'Turning forward should advance Book-Flip page indicator');
+      await page.keyboard.press('ArrowLeft');
+      const pageLabelBack = (await page.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
+      assert.equal(pageLabelBack, pageLabel1, 'ArrowLeft should flip cleanly back to previous spread');
+    }
+
+    // Exit Book-Flip mode & cycle to EN-only then back to Parallel
+    await page.click('[data-testid="exit-flip-mode-btn"]');
+    assert.equal(await page.locator('[data-testid="book-flip-stage"]').count(), 0);
+    await page.click('[data-testid="lang-cycle-btn"]');
+    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), 'EN');
+    assert.equal(await page.locator('.verse-zh').count(), 0, 'en-only mode should hide Chinese column');
+    assert.ok((await page.locator('.verse-en').count()) > 0, 'en-only mode should show English BSB column');
+    await page.click('[data-testid="lang-cycle-btn"]');
+    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '双语');
+
+    // 12. Bilingual Share Card modal + Dark Mode toggle
     await page.click('[data-testid="share-verse-1"]');
     await page.waitForSelector('[data-testid="share-card-dialog"][open]');
     await page.keyboard.press('Escape');
@@ -265,7 +300,7 @@ async function main() {
     const scheme = await page.getAttribute('meta[name="color-scheme"]', 'content');
     assert.equal(scheme, 'dark', 'Expected meta color-scheme=dark');
 
-    // 12. Mobile 390x844 ergonomics check: single-row header/player, zero horizontal overflow, Verse 1 above fold
+    // 13. Mobile 390x844 ergonomics check: single-row header/player, zero horizontal overflow, Verse 1 above fold, plus Mobile Book-Flip
     const mobilePage = await browser.newPage({ viewport: { width: 390, height: 844 } });
     mobilePage.on('console', (msg) => {
       if (msg.type() === 'error') consoleErrors.push(`[mobile] ${msg.text()}`);
@@ -289,12 +324,23 @@ async function main() {
     assert.ok(mobileMetrics.topBarHeight <= 64, `Mobile top bar too tall: ${mobileMetrics.topBarHeight}px`);
     assert.ok(mobileMetrics.audioBarHeight <= 76, `Mobile mini-player too tall: ${mobileMetrics.audioBarHeight}px`);
     assert.ok(mobileMetrics.v1Top < 680, `Verse 1 should appear above the fold on 390x844 mobile, got y=${mobileMetrics.v1Top}px`);
+
+    // Enable Book-Flip mode on Mobile and verify multi-page pagination & clean forward turn
+    await mobilePage.click('[data-testid="reading-mode-toggle-btn"]');
+    await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
+    const mobPage1 = (await mobilePage.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
+    assert.ok(mobPage1.startsWith('第 1 /'), `Expected mobile flip page 1, got: ${mobPage1}`);
+    await mobilePage.click('[data-testid="book-next-page-btn"]');
+    const mobPage2 = (await mobilePage.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
+    assert.ok(mobPage2.startsWith('第 2 /'), `Expected mobile flip page 2 after next click, got: ${mobPage2}`);
+    const mobileFlipOverflow = await mobilePage.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    assert.equal(mobileFlipOverflow, 0, `Mobile flip horizontal overflow: ${mobileFlipOverflow}px`);
     await mobilePage.close();
 
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join('; ')}`);
     console.log(
-      `E2E headless browser suite PASSED (12 end-to-end checks including mobile 390x844 [top=${mobileMetrics.topBarHeight}px, audio=${mobileMetrics.audioBarHeight}px, v1.y=${mobileMetrics.v1Top}px], 0 errors).`,
+      `E2E headless browser suite PASSED (13 end-to-end checks including Desktop 2-page & Mobile Book-Flip [top=${mobileMetrics.topBarHeight}px, audio=${mobileMetrics.audioBarHeight}px, v1.y=${mobileMetrics.v1Top}px], 0 errors).`,
     );
   } finally {
     await browser.close();

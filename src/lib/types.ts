@@ -1,5 +1,6 @@
 export type ZhScript = 'cmncbs' | 'cmncbt';
 export type LayoutMode = 'parallel' | 'three-col' | 'zh-only' | 'en-only';
+export type ReadingMode = 'scroll' | 'flip';
 export type AudioMode =
   | 'zh'
   | 'en'

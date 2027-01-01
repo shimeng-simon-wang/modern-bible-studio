@@ -2024,8 +2024,309 @@ dialog::backdrop {
   color: #b7a896;
 }
 
+/* Book-Flip Paginated Reader (Desktop 2-Page Spread, Tablet & Mobile Swipe) */
+.is-book-flip-mode .top-bar {
+  transform: none !important;
+}
+
+.reader-stage-flip {
+  max-width: 82rem;
+  height: calc(100dvh - var(--bar-height) - 3.6rem);
+  padding: 0.7rem clamp(0.6rem, 2vw, 1.7rem) 0.5rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.book-flip-shell {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  gap: 0.5rem;
+}
+
+.book-spread-paper {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  padding: clamp(0.95rem, 2.2vw, 1.75rem) clamp(3rem, 4.4vw, 3.85rem);
+  border-radius: 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  box-shadow:
+    0 12px 30px light-dark(rgb(42 32 24 / 0.08), rgb(0 0 0 / 0.45)),
+    inset 0 1px 0 light-dark(rgb(255 255 255 / 0.85), rgb(255 255 255 / 0.03));
+  overflow: hidden;
+}
+
+/* Subtle heirloom center book-spine crease inside the 52px column gutter of 2-page open spreads */
+.book-spread-paper.is-two-page-spread.has-book-spine::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2.2rem;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 3;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    light-dark(rgb(42 30 18 / 0.035), rgb(0 0 0 / 0.16)) 36%,
+    light-dark(rgb(42 30 18 / 0.085), rgb(0 0 0 / 0.36)) 50%,
+    light-dark(rgb(42 30 18 / 0.035), rgb(0 0 0 / 0.16)) 64%,
+    transparent 100%
+  );
+}
+
+.verse-row.is-immersive-flip {
+  cursor: pointer;
+}
+
+.book-viewport {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.book-track {
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .book-track {
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+.book-track.is-dragging {
+  transition: none !important;
+  user-select: none;
+}
+
+/* Soft page-turn light/shadow sweep (compositor-only, opted in when motion allowed) */
+.book-turn-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .book-turn-sheen.book-turn-next {
+    background: linear-gradient(
+      to left,
+      transparent 0%,
+      light-dark(rgb(42 30 18 / 0.09), rgb(0 0 0 / 0.28)) 50%,
+      transparent 100%
+    );
+    animation: book-sheen-next 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .book-turn-sheen.book-turn-prev {
+    background: linear-gradient(
+      to right,
+      transparent 0%,
+      light-dark(rgb(42 30 18 / 0.09), rgb(0 0 0 / 0.28)) 50%,
+      transparent 100%
+    );
+    animation: book-sheen-prev 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes book-sheen-next {
+  0% {
+    opacity: 0.9;
+    transform: translate3d(40%, 0, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-45%, 0, 0);
+  }
+}
+
+@keyframes book-sheen-prev {
+  0% {
+    opacity: 0.9;
+    transform: translate3d(-40%, 0, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(45%, 0, 0);
+  }
+}
+
+/* Pagination flow polish inside Book-Flip track */
+.book-track .chapter-hero {
+  padding-bottom: 0.55rem;
+  margin-bottom: 0.55rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.book-track .chapter-title-zh {
+  font-size: clamp(1.3rem, 1.05rem + 1vw, 1.75rem);
+}
+
+.book-track .insights-stack {
+  margin-bottom: 0.65rem;
+  gap: 0.45rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.book-track .section-heading-row {
+  margin-top: 0.6rem;
+  margin-bottom: 0.25rem;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.book-track .verse-row {
+  padding: 0.45rem 0.6rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.book-track .verse-row.paragraph-gap {
+  margin-top: 0.35rem;
+}
+
+.book-track .verse-row.has-open-drawer {
+  break-inside: auto;
+  page-break-inside: auto;
+}
+
+.book-track .verse-drawer {
+  max-height: 35dvh;
+  overflow-y: auto;
+}
+
+.book-track .verse-actions {
+  opacity: 0.52;
+  margin-top: 0.3rem;
+}
+
+/* Floating translucent left/right page-turn buttons on Web & Tablet */
+.book-edge-turn-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 4.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg-page) 85%, transparent);
+  color: var(--ink-secondary);
+  font-size: 1.45rem;
+  line-height: 1;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.book-edge-prev {
+  left: 0.45rem;
+}
+
+.book-edge-next {
+  right: 0.45rem;
+}
+
+.book-edge-turn-btn:hover:not(:disabled) {
+  background: var(--bg-accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.book-edge-turn-btn:disabled {
+  opacity: 0.22;
+  cursor: not-allowed;
+}
+
+.book-edge-turn-btn:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Quiet Book Footer Bar */
+.book-footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.22rem 0.4rem;
+  min-height: 2.1rem;
+  flex-shrink: 0;
+}
+
+.book-footer-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.book-footer-title {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.book-footer-pages {
+  font-size: 0.79rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.book-page-scrubber {
+  width: min(11rem, 24vw);
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.book-footer-right {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.book-footer-turn-btn {
+  font-weight: 600;
+  padding: 0.22rem 0.68rem;
+}
+
+.book-footer-turn-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.lang-cycle-pill {
+  font-size: 0.8rem;
+  font-weight: 600;
+  min-width: 2.65rem;
+}
+
 /* Responsive Breakpoints — Zero Wrapping & Crisp Mobile Ergonomics */
-@media (max-width: 1024px) {
+@media (max-width: 1120px) {
   .brand-label-text,
   .desktop-only-pill,
   .kbd-hint,
@@ -2034,17 +2335,19 @@ dialog::backdrop {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 780px) {
   .nav-label-lg,
   .nav-label-md,
   .audio-status-text,
   .audio-settings-label,
-  .shortcuts-section {
+  .shortcuts-section,
+  .book-edge-turn-btn,
+  .book-footer-title {
     display: none;
   }
 
   .compact-action-btn {
-    padding: 0.3rem 0.58rem;
+    padding: 0.28rem 0.52rem;
   }
 
   .audio-settings-trigger {
@@ -2054,31 +2357,56 @@ dialog::backdrop {
   .audio-mode-select {
     max-width: 11.5rem;
   }
+
+  .book-spread-paper {
+    padding: 0.85rem 0.9rem;
+    border-radius: 13px;
+  }
 }
 
 @media (max-width: 560px) {
   .top-bar {
-    gap: 0.35rem;
-    padding: 0.38rem 0.6rem;
+    gap: 0.28rem;
+    padding: 0.36rem 0.5rem;
   }
 
   .top-bar-group {
-    gap: 0.3rem;
+    gap: 0.24rem;
   }
 
   .book-picker-en,
   .insight-summary-en,
-  .audio-rate-chip {
+  .audio-rate-chip,
+  .book-page-scrubber {
     display: none;
   }
 
   .book-picker-pill {
-    padding: 0.28rem 0.62rem;
-    font-size: 0.84rem;
+    padding: 0.26rem 0.52rem;
+    font-size: 0.81rem;
+    max-width: 34vw;
+  }
+
+  .compact-action-btn,
+  .icon-btn {
+    min-height: 2rem;
+    min-width: 2rem;
+    padding: 0.24rem 0.42rem;
+  }
+
+  .lang-cycle-pill {
+    min-width: 2.3rem;
+    padding: 0.24rem 0.44rem;
+    font-size: 0.76rem;
   }
 
   .reader-stage {
     padding: 0.9rem 0.75rem 6rem;
+  }
+
+  .reader-stage-flip {
+    height: calc(100dvh - var(--bar-height) - 3.45rem);
+    padding: 0.45rem 0.45rem 0.35rem;
   }
 
   .chapter-quick-bar .nav-pill {
@@ -2097,3 +2425,4 @@ dialog::backdrop {
     font-size: 0.82rem;
   }
 }
+

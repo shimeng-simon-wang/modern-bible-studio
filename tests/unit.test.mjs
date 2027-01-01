@@ -80,6 +80,13 @@ import {
   upsertStudyEntry,
 } from '../src/lib/studyStorage.ts';
 import { parseTskReferences } from '../src/lib/refJump.ts';
+import {
+  computeBookSpreadMetrics,
+  cycleLanguageLayout,
+  formatBookPageLabel,
+  loadReaderPrefs,
+  saveReaderPrefs,
+} from '../src/lib/readerPrefs.ts';
 
 test('USFM parser cleans inline tags, extracts footnotes, and preserves merged verses', () => {
   const sample = `
@@ -822,6 +829,69 @@ test('Reading plans progress, Study Notebook Markdown export, last position, and
     ],
   );
 });
+
+test('Reader prefs persistence, language cycling, and Book-Flip 2-page/1-page pagination math', () => {
+  const mem = new Map();
+  const mockStorage = {
+    getItem: (k) => (mem.has(k) ? mem.get(k) : null),
+    setItem: (k, v) => mem.set(k, String(v)),
+  };
+
+  assert.deepEqual(loadReaderPrefs(mockStorage), {
+    layout: 'parallel',
+    zhScript: 'cmncbs',
+    fontScale: 1,
+    readingMode: 'scroll',
+  });
+
+  saveReaderPrefs(
+    { layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip' },
+    mockStorage,
+  );
+  assert.deepEqual(loadReaderPrefs(mockStorage), {
+    layout: 'zh-only',
+    zhScript: 'cmncbt',
+    fontScale: 1.15,
+    readingMode: 'flip',
+  });
+
+  assert.equal(cycleLanguageLayout('parallel'), 'zh-only');
+  assert.equal(cycleLanguageLayout('three-col'), 'zh-only');
+  assert.equal(cycleLanguageLayout('zh-only'), 'en-only');
+  assert.equal(cycleLanguageLayout('en-only'), 'parallel');
+
+  // Desktop single-language -> true 2-page spread
+  const wideZh = computeBookSpreadMetrics({
+    viewportWidth: 1100,
+    layout: 'zh-only',
+    scrollWidth: 2252, // 2 spreads of (1100 + 52) - 52
+  });
+  assert.equal(wideZh.columnsPerSpread, 2);
+  assert.equal(wideZh.totalSpreads, 2);
+  assert.equal(wideZh.totalPages, 4);
+  assert.equal(formatBookPageLabel(0, wideZh), '第 1–2 / 4 页');
+  assert.equal(formatBookPageLabel(1, wideZh), '第 3–4 / 4 页');
+
+  // Desktop bilingual -> 1 facing spread (zh left + BSB right)
+  const wideBi = computeBookSpreadMetrics({
+    viewportWidth: 1100,
+    layout: 'parallel',
+    scrollWidth: 3404,
+  });
+  assert.equal(wideBi.columnsPerSpread, 1);
+  assert.equal(wideBi.totalSpreads, 3);
+  assert.equal(formatBookPageLabel(1, wideBi), '第 2 / 3 页');
+
+  // Mobile -> 1 single page
+  const mob = computeBookSpreadMetrics({
+    viewportWidth: 350,
+    layout: 'zh-only',
+    scrollWidth: 1106,
+  });
+  assert.equal(mob.columnsPerSpread, 1);
+  assert.equal(mob.totalSpreads, 3);
+});
+
 
 
 

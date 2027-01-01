@@ -29,6 +29,10 @@ import {
   type HighlightColor,
   type VerseStudyEntry,
 } from './lib/studyStorage';
+import {
+  loadReaderPrefs,
+  saveReaderPrefs,
+} from './lib/readerPrefs';
 import type {
   AlignedVerse,
   AudioMode,
@@ -37,12 +41,14 @@ import type {
   DramaticScriptResponse,
   InterlinearResponse,
   LayoutMode,
+  ReadingMode,
   SleepTimerMode,
   TtsConfigResponse,
   ZhScript,
 } from './lib/types';
 import { HeaderBar, type ColorSchemePref } from './components/HeaderBar';
 import { BookDrawer } from './components/BookDrawer';
+import { BookFlipStage } from './components/BookFlipStage';
 import { SearchModal } from './components/SearchModal';
 import { InsightPanel } from './components/InsightPanel';
 import { VerseRow } from './components/VerseRow';
@@ -99,9 +105,12 @@ export function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const [zhScript, setZhScript] = useState<ZhScript>('cmncbs');
-  const [layout, setLayout] = useState<LayoutMode>('parallel');
-  const [fontScale, setFontScale] = useState(1);
+  const initialPrefs = useMemo(() => loadReaderPrefs(), []);
+  const [zhScript, setZhScript] = useState<ZhScript>(initialPrefs.zhScript);
+  const [layout, setLayout] = useState<LayoutMode>(initialPrefs.layout);
+  const [fontScale, setFontScale] = useState(initialPrefs.fontScale);
+  const [readingMode, setReadingMode] = useState<ReadingMode>(initialPrefs.readingMode);
+  const [flipInitialEdge, setFlipInitialEdge] = useState<'start' | 'end'>('start');
   const [colorScheme, setColorScheme] = useState<ColorSchemePref>(readStoredScheme);
   const [readProgress, setReadProgress] = useState(0);
   const [pwaState, setPwaState] = useState<PwaState>(() => getPwaState());
@@ -165,6 +174,10 @@ export function App() {
   const playerStateRef = useRef(playerStatus.state);
   playerStateRef.current = playerStatus.state;
 
+  useEffect(() => {
+    saveReaderPrefs({ layout, zhScript, fontScale, readingMode });
+  }, [layout, zhScript, fontScale, readingMode]);
+
   const handleToggleAutoAdvance = useCallback((enabled: boolean) => {
     setAutoAdvance(enabled);
     try {
@@ -182,8 +195,9 @@ export function App() {
   // Subscribe to PWA installability & online/offline status
   useEffect(() => subscribePwaState(setPwaState), []);
 
-  // Track chapter reading scroll progress for subtle top hairline meter
+  // Track chapter reading scroll progress for subtle top hairline meter (scroll mode only)
   useEffect(() => {
+    if (readingMode === 'flip') return;
     const updateProgress = () => {
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;
       if (scrollable <= 20) {
@@ -199,7 +213,7 @@ export function App() {
       window.removeEventListener('scroll', updateProgress);
       window.removeEventListener('resize', updateProgress);
     };
-  }, [chapterData]);
+  }, [chapterData, readingMode]);
 
   // Sync color-scheme meta & cross-tab storage per Modern Web Guidance
   const applyColorScheme = useCallback((scheme: ColorSchemePref) => {
@@ -622,6 +636,8 @@ export function App() {
         setPlansOpen(true);
       } else if (e.key.toLowerCase() === 'n') {
         setNotebookOpen(true);
+      } else if (e.key.toLowerCase() === 'f') {
+        setReadingMode((prev) => (prev === 'flip' ? 'scroll' : 'flip'));
       } else if (e.key === ' ' && target?.tagName !== 'BUTTON' && target?.tagName !== 'A') {
         e.preventDefault();
         if (playerStateRef.current === 'idle') {
@@ -785,14 +801,153 @@ export function App() {
   const availableBsbNarrators = Object.keys(chapterData?.bsbAudioLinks || {});
   const hasCurated = Boolean(chapterData?.curatedSummary || chapterData?.book.has_curated_intro || chapterData?.book.is_pilot);
 
+  const activeFlipVerse =
+    highlightVerse ?? (playerStatus.state === 'playing' ? playerStatus.activeSegment?.verseStart ?? null : null);
+
+  const chapterHeaderBlock = chapterData ? (
+    <>
+      <header className="chapter-hero">
+        <div className="chapter-hero-top">
+          <div className="chapter-title-wrap">
+            <h1 className="chapter-title-zh" data-testid="chapter-heading">
+              {bookTitleZh} 第 {chapterData.chapter} 章
+            </h1>
+            <span className="chapter-title-en">
+              {chapterData.book.name_en} {chapterData.chapter}
+            </span>
+            {hasCurated && (
+              <span className="pilot-badge" data-testid="pilot-badge">
+                ✦ 双语精读
+              </span>
+            )}
+          </div>
+
+          {readingMode !== 'flip' && (
+            <div className="chapter-quick-bar">
+              {chapterData.navigation.prev && (
+                <button
+                  type="button"
+                  className="nav-pill"
+                  onClick={() => {
+                    setFlipInitialEdge('start');
+                    navigate(chapterData.navigation.prev!.bookId, chapterData.navigation.prev!.chapter);
+                  }}
+                  data-testid="prev-chapter-btn"
+                  title="Previous chapter ([)"
+                >
+                  ← 上一章
+                </button>
+              )}
+              {chapterData.navigation.next && (
+                <button
+                  type="button"
+                  className="nav-pill"
+                  onClick={() => {
+                    setFlipInitialEdge('start');
+                    navigate(chapterData.navigation.next!.bookId, chapterData.navigation.next!.chapter);
+                  }}
+                  data-testid="next-chapter-btn"
+                  title="Next chapter (])"
+                >
+                  下一章 →
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+
+        <p className="chapter-subtitle">
+          {chapterData.book.genre_zh} · {chapterData.book.genre_en} ·{' '}
+          {layout === 'zh-only'
+            ? zhScript === 'cmncbt'
+              ? '當代譯本 (cmncbt)'
+              : '当代译本 (cmncbs)'
+            : layout === 'en-only'
+              ? 'Berean Standard Bible (BSB)'
+              : `${zhScript === 'cmncbt' ? '當代譯本 (cmncbt)' : '当代译本 (cmncbs)'} + Berean Standard Bible (BSB)`}
+        </p>
+      </header>
+
+      <InsightPanel
+        data={chapterData}
+        matchingPlan={matchingPlan}
+        onTogglePlanDay={handleTogglePlanDay}
+        onJumpToVerse={(v) => {
+          setHighlightVerse(v);
+          if (readingMode !== 'flip') {
+            document.getElementById(`v-${v}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }}
+        onPlayBriefing={() => playChapter('briefing', 0)}
+        onPlayStudioAudio={(lang) => playChapter(lang === 'en' ? 'studio-en' : 'studio-zh', 0)}
+        onJumpToCanticle={handleJumpToCanticle}
+      />
+
+      {(chapterData.superscriptions.cmncbs || chapterData.superscriptions.bsb) && (
+        <div className="superscription-banner">
+          {layout !== 'en-only' && (
+            <div style={{ fontFamily: 'var(--font-serif-zh)' }}>
+              {zhScript === 'cmncbt'
+                ? chapterData.superscriptions.cmncbt
+                : chapterData.superscriptions.cmncbs}
+            </div>
+          )}
+          {layout !== 'zh-only' && chapterData.superscriptions.bsb && (
+            <div style={{ fontFamily: 'var(--font-serif-en)', color: 'var(--ink-secondary)', marginTop: '0.2rem' }}>
+              {chapterData.superscriptions.bsb}
+            </div>
+          )}
+        </div>
+      )}
+
+      <div className={`columns-legend layout-${layout}`} aria-hidden="true">
+        <span>{zhScript === 'cmncbt' ? '當代譯本開放資源 · cmncbt (2023)' : '当代译本开放资源 · cmncbs (2022)'}</span>
+        <span>Berean Standard Bible · BSB (2023)</span>
+        {layout === 'three-col' && <span>新标点和合本 · CUV (1919 交叉参考)</span>}
+      </div>
+
+      <section className="verses-list" aria-label="Scripture text">
+        {chapterData.verses.map((v, idx) => (
+          <VerseRow
+            key={`${chapterData.book.id}-${chapterData.chapter}-${v.verseStart}-${v.verseLabel}`}
+            verse={v}
+            zhScript={zhScript}
+            layout={layout}
+            immersiveFlip={readingMode === 'flip'}
+            isActiveAudio={playerStatus.activeSegment?.verseStart === v.verseStart && playerStatus.state !== 'idle'}
+            isHighlighted={highlightVerse === v.verseStart}
+            studyEntry={studyEntries[makeVerseKey(chapterData.book.id, chapterData.chapter, v.verseStart)]}
+            clarityNote={clarityByVerse.get(v.verseStart)}
+            tyndaleNote={chapterData.studyNotes.tyndale[String(v.verseStart)]}
+            tskNote={chapterData.studyNotes.tsk[String(v.verseStart)]}
+            interlinearWords={interlinear?.verses[String(v.verseStart)]}
+            interlinearLoading={interlinearLoading}
+            onRequestInterlinear={handleRequestInterlinear}
+            onPlayFromHere={() => handlePlayFromVerse(idx)}
+            onShareVerse={setShareVerse}
+            onUpdateStudy={handleUpdateStudyEntry}
+            onJumpToRef={(b, c, vs) => {
+              setFlipInitialEdge('start');
+              navigate(b, c, vs);
+            }}
+          />
+        ))}
+      </section>
+    </>
+  ) : null;
+
   return (
-    <div id="top" className={zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'}>
+    <div
+      id="top"
+      className={`${zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'} ${readingMode === 'flip' ? 'is-book-flip-mode' : ''}`}
+    >
       <HeaderBar
         bookTitleZh={bookTitleZh}
         bookTitleEn={bookTitleEn}
         chapter={chapter}
         zhScript={zhScript}
         layout={layout}
+        readingMode={readingMode}
         fontScale={fontScale}
         colorScheme={colorScheme}
         savedCount={savedCount}
@@ -804,13 +959,14 @@ export function App() {
         onOpenSearch={() => setSearchOpen(true)}
         onChangeScript={setZhScript}
         onChangeLayout={setLayout}
+        onChangeReadingMode={setReadingMode}
         onChangeFontScale={setFontScale}
         onChangeColorScheme={applyColorScheme}
         onOpenLexicon={() => setLexiconOpen(true)}
         onInstallApp={handleInstallApp}
       />
 
-      <main className={`reader-stage layout-${layout}`}>
+      <main className={`reader-stage layout-${layout} ${readingMode === 'flip' ? 'reader-stage-flip' : ''}`}>
         {loading && (
           <div style={{ padding: '3rem 0', textAlign: 'center', color: 'var(--ink-muted)' }}>
             正在加载双语经文与导读…
@@ -823,119 +979,36 @@ export function App() {
           </div>
         )}
 
-        {!loading && chapterData && (
+        {!loading && chapterData && readingMode === 'flip' && (
+          <BookFlipStage
+            chapterKey={`${chapterData.book.id}:${chapterData.chapter}`}
+            chapterTitleLabel={`${bookTitleZh} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter}`}
+            layout={layout}
+            fontScale={fontScale}
+            initialEdge={flipInitialEdge}
+            targetVerse={activeFlipVerse}
+            hasPrevChapter={Boolean(chapterData.navigation.prev)}
+            hasNextChapter={Boolean(chapterData.navigation.next)}
+            onPrevChapter={() => {
+              if (!chapterData.navigation.prev) return;
+              setFlipInitialEdge('end');
+              navigate(chapterData.navigation.prev.bookId, chapterData.navigation.prev.chapter);
+            }}
+            onNextChapter={() => {
+              if (!chapterData.navigation.next) return;
+              setFlipInitialEdge('start');
+              navigate(chapterData.navigation.next.bookId, chapterData.navigation.next.chapter);
+            }}
+            onExitFlipMode={() => setReadingMode('scroll')}
+            onProgressChange={setReadProgress}
+          >
+            {chapterHeaderBlock}
+          </BookFlipStage>
+        )}
+
+        {!loading && chapterData && readingMode !== 'flip' && (
           <>
-            <header className="chapter-hero">
-              <div className="chapter-hero-top">
-                <div className="chapter-title-wrap">
-                  <h1 className="chapter-title-zh" data-testid="chapter-heading">
-                    {bookTitleZh} 第 {chapterData.chapter} 章
-                  </h1>
-                  <span className="chapter-title-en">
-                    {chapterData.book.name_en} {chapterData.chapter}
-                  </span>
-                  {hasCurated && (
-                    <span className="pilot-badge" data-testid="pilot-badge">
-                      ✦ 双语精读
-                    </span>
-                  )}
-                </div>
-
-                <div className="chapter-quick-bar">
-                  {chapterData.navigation.prev && (
-                    <button
-                      type="button"
-                      className="nav-pill"
-                      onClick={() =>
-                        navigate(chapterData.navigation.prev!.bookId, chapterData.navigation.prev!.chapter)
-                      }
-                      data-testid="prev-chapter-btn"
-                      title="Previous chapter ([)"
-                    >
-                      ← 上一章
-                    </button>
-                  )}
-                  {chapterData.navigation.next && (
-                    <button
-                      type="button"
-                      className="nav-pill"
-                      onClick={() =>
-                        navigate(chapterData.navigation.next!.bookId, chapterData.navigation.next!.chapter)
-                      }
-                      data-testid="next-chapter-btn"
-                      title="Next chapter (])"
-                    >
-                      下一章 →
-                    </button>
-                  )}
-                </div>
-              </div>
-
-              <p className="chapter-subtitle">
-                {chapterData.book.genre_zh} · {chapterData.book.genre_en} ·{' '}
-                {zhScript === 'cmncbt' ? '當代譯本 (cmncbt)' : '当代译本 (cmncbs)'} + Berean Standard Bible (BSB)
-              </p>
-            </header>
-
-            <InsightPanel
-              data={chapterData}
-              matchingPlan={matchingPlan}
-              onTogglePlanDay={handleTogglePlanDay}
-              onJumpToVerse={(v) => {
-                setHighlightVerse(v);
-                document.getElementById(`v-${v}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-              }}
-              onPlayBriefing={() => playChapter('briefing', 0)}
-              onPlayStudioAudio={(lang) => playChapter(lang === 'en' ? 'studio-en' : 'studio-zh', 0)}
-              onJumpToCanticle={handleJumpToCanticle}
-            />
-
-            {(chapterData.superscriptions.cmncbs || chapterData.superscriptions.bsb) && (
-              <div className="superscription-banner">
-                {layout !== 'en-only' && (
-                  <div style={{ fontFamily: 'var(--font-serif-zh)' }}>
-                    {zhScript === 'cmncbt'
-                      ? chapterData.superscriptions.cmncbt
-                      : chapterData.superscriptions.cmncbs}
-                  </div>
-                )}
-                {layout !== 'zh-only' && chapterData.superscriptions.bsb && (
-                  <div style={{ fontFamily: 'var(--font-serif-en)', color: 'var(--ink-secondary)', marginTop: '0.2rem' }}>
-                    {chapterData.superscriptions.bsb}
-                  </div>
-                )}
-              </div>
-            )}
-
-            <div className={`columns-legend layout-${layout}`} aria-hidden="true">
-              <span>{zhScript === 'cmncbt' ? '當代譯本開放資源 · cmncbt (2023)' : '当代译本开放资源 · cmncbs (2022)'}</span>
-              <span>Berean Standard Bible · BSB (2023)</span>
-              {layout === 'three-col' && <span>新标点和合本 · CUV (1919 交叉参考)</span>}
-            </div>
-
-            <section className="verses-list" aria-label="Scripture text">
-              {chapterData.verses.map((v, idx) => (
-                <VerseRow
-                  key={`${chapterData.book.id}-${chapterData.chapter}-${v.verseStart}-${v.verseLabel}`}
-                  verse={v}
-                  zhScript={zhScript}
-                  layout={layout}
-                  isActiveAudio={playerStatus.activeSegment?.verseStart === v.verseStart && playerStatus.state !== 'idle'}
-                  isHighlighted={highlightVerse === v.verseStart}
-                  studyEntry={studyEntries[makeVerseKey(chapterData.book.id, chapterData.chapter, v.verseStart)]}
-                  clarityNote={clarityByVerse.get(v.verseStart)}
-                  tyndaleNote={chapterData.studyNotes.tyndale[String(v.verseStart)]}
-                  tskNote={chapterData.studyNotes.tsk[String(v.verseStart)]}
-                  interlinearWords={interlinear?.verses[String(v.verseStart)]}
-                  interlinearLoading={interlinearLoading}
-                  onRequestInterlinear={handleRequestInterlinear}
-                  onPlayFromHere={() => handlePlayFromVerse(idx)}
-                  onShareVerse={setShareVerse}
-                  onUpdateStudy={handleUpdateStudyEntry}
-                  onJumpToRef={navigate}
-                />
-              ))}
-            </section>
+            {chapterHeaderBlock}
 
             <nav className="chapter-footer-nav" aria-label="Chapter navigation">
               <div>
@@ -943,9 +1016,10 @@ export function App() {
                   <button
                     type="button"
                     className="nav-pill"
-                    onClick={() =>
-                      navigate(chapterData.navigation.prev!.bookId, chapterData.navigation.prev!.chapter)
-                    }
+                    onClick={() => {
+                      setFlipInitialEdge('start');
+                      navigate(chapterData.navigation.prev!.bookId, chapterData.navigation.prev!.chapter);
+                    }}
                   >
                     ← 上一章
                   </button>
@@ -959,9 +1033,10 @@ export function App() {
                   <button
                     type="button"
                     className="nav-pill primary-pill"
-                    onClick={() =>
-                      navigate(chapterData.navigation.next!.bookId, chapterData.navigation.next!.chapter)
-                    }
+                    onClick={() => {
+                      setFlipInitialEdge('start');
+                      navigate(chapterData.navigation.next!.bookId, chapterData.navigation.next!.chapter);
+                    }}
                   >
                     下一章 →
                   </button>

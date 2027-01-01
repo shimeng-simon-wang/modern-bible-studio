@@ -11,6 +11,7 @@ interface VerseRowProps {
   verse: AlignedVerse;
   zhScript: ZhScript;
   layout: LayoutMode;
+  immersiveFlip?: boolean;
   isActiveAudio: boolean;
   isHighlighted: boolean;
   studyEntry?: VerseStudyEntry;
@@ -33,6 +34,7 @@ export function VerseRow({
   verse,
   zhScript,
   layout,
+  immersiveFlip = false,
   isActiveAudio,
   isHighlighted,
   studyEntry,
@@ -49,12 +51,17 @@ export function VerseRow({
 }: VerseRowProps) {
   const noteInputId = useId();
   const [drawerTab, setDrawerTab] = useState<'none' | 'cuv' | 'interlinear' | 'notes' | 'study'>('none');
+  const [toolsRevealed, setToolsRevealed] = useState(false);
   const [draftNote, setDraftNote] = useState(studyEntry?.note || '');
   const [noteSavedFlash, setNoteSavedFlash] = useState(false);
 
   useEffect(() => {
     setDraftNote(studyEntry?.note || '');
   }, [studyEntry?.note, verse.verseStart]);
+
+  useEffect(() => {
+    if (!immersiveFlip) setToolsRevealed(false);
+  }, [immersiveFlip, verse.verseStart]);
 
   const zhText = zhScript === 'cmncbt' ? verse.cmncbt : verse.cmncbs;
   const headingZh = zhScript === 'cmncbt' ? verse.headings.cmncbt : verse.headings.cmncbs;
@@ -102,6 +109,7 @@ export function VerseRow({
   };
 
   const userHighlightClass = studyEntry?.highlight ? `user-hl-${studyEntry.highlight}` : '';
+  const showActions = !immersiveFlip || toolsRevealed || drawerTab !== 'none' || isActiveAudio;
 
   return (
     <>
@@ -115,8 +123,15 @@ export function VerseRow({
 
       <article
         id={`v-${verse.verseStart}`}
-        className={`verse-row ${verse.paragraphBreak ? 'paragraph-gap' : ''} ${userHighlightClass} ${isActiveAudio ? 'is-active-audio' : ''} ${isHighlighted ? 'is-highlighted' : ''} ${drawerTab !== 'none' ? 'has-open-drawer' : ''}`}
+        className={`verse-row ${verse.paragraphBreak ? 'paragraph-gap' : ''} ${userHighlightClass} ${isActiveAudio ? 'is-active-audio' : ''} ${isHighlighted ? 'is-highlighted' : ''} ${drawerTab !== 'none' ? 'has-open-drawer' : ''} ${immersiveFlip ? 'is-immersive-flip' : ''}`}
         data-testid={`verse-row-${verse.verseStart}`}
+        onClick={(e) => {
+          if (!immersiveFlip) return;
+          const target = e.target as HTMLElement | null;
+          if (target?.closest('button, a, input, textarea, select, label')) return;
+          if (window.getSelection()?.toString()) return;
+          setToolsRevealed((prev) => !prev);
+        }}
       >
         <div className="verse-columns">
           {layout !== 'en-only' && (
@@ -160,6 +175,7 @@ export function VerseRow({
           </button>
         )}
 
+        {showActions && (
         <div className="verse-actions">
           <button
             type="button"
@@ -247,6 +263,7 @@ export function VerseRow({
             分享卡片
           </button>
         </div>
+        )}
 
         {drawerTab === 'study' && onUpdateStudy && (
           <div className="verse-drawer study-drawer" data-testid={`study-drawer-${verse.verseStart}`}>

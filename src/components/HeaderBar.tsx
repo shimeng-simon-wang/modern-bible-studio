@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef } from 'react';
 import type { PwaState } from '../lib/pwa';
-import type { LayoutMode, ZhScript } from '../lib/types';
+import { cycleLanguageLayout } from '../lib/readerPrefs';
+import type { LayoutMode, ReadingMode, ZhScript } from '../lib/types';
 
 export type ColorSchemePref = 'light dark' | 'light' | 'dark';
 
@@ -10,6 +11,7 @@ interface HeaderBarProps {
   chapter: number;
   zhScript: ZhScript;
   layout: LayoutMode;
+  readingMode: ReadingMode;
   fontScale: number;
   colorScheme: ColorSchemePref;
   savedCount: number;
@@ -21,11 +23,19 @@ interface HeaderBarProps {
   onOpenSearch: () => void;
   onChangeScript: (script: ZhScript) => void;
   onChangeLayout: (layout: LayoutMode) => void;
+  onChangeReadingMode: (mode: ReadingMode) => void;
   onChangeFontScale: (scale: number) => void;
   onChangeColorScheme: (scheme: ColorSchemePref) => void;
   onOpenLexicon: () => void;
   onInstallApp: () => void;
 }
+
+const LAYOUT_SHORT_LABELS: Record<LayoutMode, string> = {
+  parallel: '双语',
+  'three-col': '三栏',
+  'zh-only': '仅中',
+  'en-only': 'EN',
+};
 
 export function HeaderBar({
   bookTitleZh,
@@ -33,6 +43,7 @@ export function HeaderBar({
   chapter,
   zhScript,
   layout,
+  readingMode,
   fontScale,
   colorScheme,
   savedCount,
@@ -44,6 +55,7 @@ export function HeaderBar({
   onOpenSearch,
   onChangeScript,
   onChangeLayout,
+  onChangeReadingMode,
   onChangeFontScale,
   onChangeColorScheme,
   onOpenLexicon,
@@ -52,13 +64,17 @@ export function HeaderBar({
   const settingsId = useId();
   const barRef = useRef<HTMLElement>(null);
 
-  // Fallback for browsers without CSS scroll-state container queries
+  // Fallback for browsers without CSS scroll-state container queries (disabled in Book-Flip mode)
   useEffect(() => {
+    const bar = barRef.current;
+    if (!bar) return;
+    if (readingMode === 'flip') {
+      bar.classList.remove('is-hidden');
+      return;
+    }
     if (typeof CSS !== 'undefined' && CSS.supports('container-type', 'scroll-state')) {
       return;
     }
-    const bar = barRef.current;
-    if (!bar) return;
     let lastY = window.scrollY;
     const onScroll = () => {
       const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
@@ -69,7 +85,7 @@ export function HeaderBar({
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  }, [readingMode]);
 
   const systemScheme =
     typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches
@@ -113,6 +129,33 @@ export function HeaderBar({
       </div>
 
       <div className="top-bar-group top-bar-right">
+        <button
+          type="button"
+          className={`nav-pill compact-action-btn lang-cycle-pill ${layout === 'zh-only' || layout === 'en-only' ? 'primary-pill' : ''}`}
+          onClick={() => onChangeLayout(cycleLanguageLayout(layout))}
+          data-testid="lang-cycle-btn"
+          aria-label={`Switch reading language view (current: ${LAYOUT_SHORT_LABELS[layout]})`}
+          title="一键切换：双语 / 仅中文 / 仅英文 BSB"
+        >
+          {LAYOUT_SHORT_LABELS[layout]}
+        </button>
+
+        <button
+          type="button"
+          className={`nav-pill compact-action-btn ${readingMode === 'flip' ? 'primary-pill' : ''}`}
+          onClick={() => onChangeReadingMode(readingMode === 'flip' ? 'scroll' : 'flip')}
+          aria-pressed={readingMode === 'flip'}
+          data-testid="reading-mode-toggle-btn"
+          aria-label={readingMode === 'flip' ? 'Switch to scroll mode' : 'Switch to Book-Flip page turn mode (F)'}
+          title="切换仿纸书翻页 / 垂直滚动模式 (F)"
+        >
+          <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11a3 3 0 0 1 3 3v14.5a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 1 2 16V5.5z" />
+            <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13a3 3 0 0 0-3 3v14.5a2 2 0 0 1 2-2h7.5A2.5 2.5 0 0 0 22 16V5.5z" />
+          </svg>
+          <span className="nav-label-md">{readingMode === 'flip' ? '翻页中' : '翻页'}</span>
+        </button>
+
         <button
           type="button"
           className="nav-pill compact-action-btn"
@@ -203,12 +246,35 @@ export function HeaderBar({
           aria-label="Reading settings"
         >
           <div className="popover-section">
+            <span className="popover-label">Reading Mode · 翻页 / 滚动</span>
+            <div className="segmented" role="group" aria-label="Reading mode">
+              <button
+                type="button"
+                aria-pressed={readingMode === 'scroll'}
+                onClick={() => onChangeReadingMode('scroll')}
+                data-testid="mode-scroll-btn"
+              >
+                垂直滚动 · Scroll
+              </button>
+              <button
+                type="button"
+                aria-pressed={readingMode === 'flip'}
+                onClick={() => onChangeReadingMode('flip')}
+                data-testid="mode-flip-btn"
+              >
+                📖 仿纸书翻页 · Flip
+              </button>
+            </div>
+          </div>
+
+          <div className="popover-section">
             <span className="popover-label">Layout · 阅读排布</span>
             <div className="segmented" role="group" aria-label="Reading layout">
               <button
                 type="button"
                 aria-pressed={layout === 'parallel'}
                 onClick={() => onChangeLayout('parallel')}
+                data-testid="layout-parallel-btn"
               >
                 中英并排
               </button>
@@ -216,6 +282,7 @@ export function HeaderBar({
                 type="button"
                 aria-pressed={layout === 'three-col'}
                 onClick={() => onChangeLayout('three-col')}
+                data-testid="layout-threecol-btn"
               >
                 三栏和合
               </button>
@@ -223,6 +290,7 @@ export function HeaderBar({
                 type="button"
                 aria-pressed={layout === 'zh-only'}
                 onClick={() => onChangeLayout('zh-only')}
+                data-testid="layout-zh-btn"
               >
                 仅中文
               </button>
@@ -230,6 +298,7 @@ export function HeaderBar({
                 type="button"
                 aria-pressed={layout === 'en-only'}
                 onClick={() => onChangeLayout('en-only')}
+                data-testid="layout-en-btn"
               >
                 BSB
               </button>
@@ -351,6 +420,8 @@ export function HeaderBar({
             <span className="popover-label">Shortcuts · 键盘快捷键</span>
             <div className="shortcuts-grid">
               <span><kbd>[</kbd> <kbd>]</kbd> 上/下一章</span>
+              <span><kbd>←</kbd> <kbd>→</kbd> 翻页</span>
+              <span><kbd>F</kbd> 翻页/滚动</span>
               <span><kbd>/</kbd> 搜索经文</span>
               <span><kbd>B</kbd> 经卷目录</span>
               <span><kbd>P</kbd> 读经计划</span>
