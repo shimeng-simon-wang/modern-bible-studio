@@ -1043,6 +1043,42 @@ async function main() {
       latePageBounds && latePageBounds.count > 0 && latePageBounds.maxOverR <= 0.5,
       `Late Book-Flip page text clipped on right edge: ${JSON.stringify(latePageBounds)}`,
     );
+
+    // Matthew 26 Book-Flip regression guard: locked 100dvh viewport (no vertical rubber-band pushing .top-bar)
+    // AND every section heading stays atomic on 1 column (never sliced at bottom or clipped at top boundary).
+    await mobilePage.goto(`${baseUrl}/MAT/26`, { waitUntil: 'networkidle' });
+    await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
+    await mobilePage.waitForTimeout(300);
+    const mat26Audit = await mobilePage.evaluate(() => {
+      const vp = document.querySelector('.book-viewport')?.getBoundingClientRect();
+      const trR = document.querySelector('.book-track')?.getBoundingClientRect();
+      const docOverflowY = document.documentElement.scrollHeight - window.innerHeight;
+      if (!vp || !trR) return null;
+      const stride = Math.floor(vp.width) + 28;
+      const broken = [];
+      const all = Array.from(document.querySelectorAll('.book-track .section-heading-row'));
+      for (const el of all) {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const rects = Array.from(range.getClientRects()).filter((r) => r.width > 1 && r.height > 1);
+        const box = el.getBoundingClientRect();
+        const cols = [...new Set(rects.map((r) => Math.floor((r.left - trR.left + 8) / stride)))];
+        const topRel = box.top - trR.top;
+        const botRel = box.bottom - trR.top;
+        if (cols.length !== 1 || box.height > 90 || topRel < -1 || botRel > vp.height + 1) {
+          broken.push({ text: el.textContent?.trim(), cols, h: Math.round(box.height), topRel: Math.round(topRel), botRel: Math.round(botRel) });
+        }
+      }
+      return { docOverflowY, totalHeadings: all.length, broken };
+    });
+    assert.ok(
+      mat26Audit && mat26Audit.totalHeadings >= 8 && mat26Audit.broken.length === 0,
+      `Matthew 26 section headings split or clipped: ${JSON.stringify(mat26Audit)}`,
+    );
+    assert.ok(
+      mat26Audit.docOverflowY <= 1,
+      `Book-Flip document must lock to 100dvh without vertical overflow, got ${mat26Audit.docOverflowY}px`,
+    );
     await mobilePage.close();
 
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);

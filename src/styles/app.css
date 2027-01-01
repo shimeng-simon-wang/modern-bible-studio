@@ -2951,13 +2951,35 @@ dialog::backdrop {
 }
 
 /* Book-Flip Paginated Reader (Desktop 2-Page Spread, Tablet & Mobile Swipe) */
+html:has(.is-book-flip-mode) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.is-book-flip-mode {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
 .is-book-flip-mode .top-bar {
+  position: relative;
+  flex-shrink: 0;
   transform: none !important;
+}
+
+.is-book-flip-mode .install-banner {
+  flex-shrink: 0;
 }
 
 .reader-stage-flip {
   max-width: 82rem;
-  height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px) - var(--tabbar-height, 0px));
+  width: 100%;
+  flex: 1 1 0;
+  min-height: 0;
+  height: auto;
+  margin-bottom: calc(var(--audio-bar-height, 0px) + var(--tabbar-height, 0px));
   padding: 0.7rem clamp(0.6rem, 2vw, 1.7rem) 0.55rem;
   display: flex;
   flex-direction: column;
@@ -3014,7 +3036,7 @@ dialog::backdrop {
   min-height: 0;
   width: 100%;
   overflow: hidden;
-  touch-action: pan-y;
+  touch-action: pan-x;
 }
 
 .book-track {
@@ -3025,6 +3047,7 @@ dialog::backdrop {
 
 .book-track .verses-flow-list,
 .book-track .verses-list {
+  display: block;
   box-sizing: border-box;
   padding-inline: 1px;
 }
@@ -3099,6 +3122,7 @@ dialog::backdrop {
   margin-bottom: 0.55rem;
   break-inside: avoid;
   page-break-inside: avoid;
+  -webkit-column-break-inside: avoid;
 }
 
 .book-track .chapter-title-zh {
@@ -3110,19 +3134,39 @@ dialog::backdrop {
   gap: 0.45rem;
   break-inside: avoid;
   page-break-inside: avoid;
+  -webkit-column-break-inside: avoid;
 }
 
+/* Atomic block-formatting-context headings never slice across columns and stay attached to their first verse */
 .book-track .section-heading-row {
-  margin-top: 0.6rem;
-  margin-bottom: 0.25rem;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  margin-top: 0;
+  margin-bottom: 0.28rem;
+  padding: 0.62rem 0.4rem 0.28rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  -webkit-column-break-inside: avoid;
   break-after: avoid;
   page-break-after: avoid;
+  -webkit-column-break-after: avoid;
+}
+
+@container (min-width: 48rem) {
+  .layout-parallel .book-track .section-heading-row,
+  .layout-three-col .book-track .section-heading-row {
+    display: grid;
+  }
 }
 
 .book-track .verse-row {
   padding: 0.42rem 0.6rem;
+  margin-bottom: 0.2rem;
   break-inside: avoid;
   page-break-inside: avoid;
+  -webkit-column-break-inside: avoid;
 }
 
 .book-track .verse-row.paragraph-gap {
@@ -3150,8 +3194,17 @@ dialog::backdrop {
 }
 
 .book-track .flow-heading-row {
-  margin-top: 0.85rem;
+  margin-top: 0;
   margin-bottom: 0.38rem;
+  padding: 0.68rem 0.15rem 0.28rem;
+}
+
+.book-track .scripture-flow-block:first-child .flow-heading-row {
+  padding-top: 0.28rem;
+}
+
+.book-track .flow-verse-poetry {
+  -webkit-column-break-inside: avoid;
 }
 
 .book-track .verse-row.has-open-drawer {
@@ -3373,8 +3426,7 @@ dialog::backdrop {
   }
 
   .reader-stage-flip {
-    height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px) - var(--tabbar-height, 0px));
-    padding: 0 0 0.22rem;
+    padding: 0 0 0.25rem;
   }
 
   /* Full-bleed edge-to-edge paper on phones: reclaim outer card borders & padding for Scripture */
@@ -4213,7 +4265,7 @@ dialog::backdrop {
 }
 
 .is-book-immersive .reader-stage-flip {
-  height: calc(100dvh - var(--audio-bar-height, 0px));
+  margin-bottom: var(--audio-bar-height, 0px);
   /* Clear iOS status-bar translucent top vignette (~18-20px below safe-area-inset-top) */
   padding-top: calc(env(safe-area-inset-top, 0px) + 1.25rem);
 }
