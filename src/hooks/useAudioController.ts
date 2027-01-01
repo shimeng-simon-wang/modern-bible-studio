@@ -24,6 +24,7 @@ const IDLE_STATUS: PlayerStatus = {
   totalSegments: 0,
   activeSegment: null,
   activeVerse: null,
+  activeVerseProgress: 0,
   cacheState: '',
   errorMessage: null,
   prefetchedNext: false,

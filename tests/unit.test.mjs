@@ -94,6 +94,7 @@ import {
   resolveBestAudioMode,
   resolveBestAudioTrack,
   resolveSegmentVerseAtTime,
+  resolveSegmentVerseProgress,
 } from '../src/lib/audioPlayer.ts';
 import {
   READING_PLANS,
@@ -122,6 +123,7 @@ import {
   computeBookSpreadMetrics,
   formatBookPageLabel,
   loadReaderPrefs,
+  resolveSpreadForVerseProgress,
   saveReaderPrefs,
 } from '../src/lib/readerPrefs.ts';
 import { groupVersesIntoBlocks } from '../src/lib/paragraphBlocks.ts';
@@ -1634,5 +1636,84 @@ test('Whole-Bible Progress Map computation, plan daily time estimates, and visit
   assert.deepEqual(merged.visitedChapters.sort(), ['JHN:1', 'RUT:1', 'RUT:2']);
   assert.equal(merged.mergedVisitedCount, 2);
 });
+
+test('Mid-verse Book-Flip smart page turn: intra-verse progress resolver & split-spread geometry math', () => {
+  // 1. Studio Drama SRT timings produce smooth 0..1 progress within each verse
+  const studioSeg = {
+    id: 'studio-ruth-1',
+    label: 'Ruth 1',
+    verseStart: 1,
+    verseTimings: [
+      { v: 16, t: 100 },
+      { v: 17, t: 120 },
+    ],
+    text: '',
+    lang: 'zh',
+  };
+  const atStart = resolveSegmentVerseProgress(studioSeg, 100, 150);
+  assert.equal(atStart.verse, 16);
+  assert.equal(atStart.progress, 0);
+
+  const atMid = resolveSegmentVerseProgress(studioSeg, 110, 150);
+  assert.equal(atMid.verse, 16);
+  assert.equal(Number(atMid.progress.toFixed(2)), 0.5);
+
+  const atNext = resolveSegmentVerseProgress(studioSeg, 120, 150);
+  assert.equal(atNext.verse, 17);
+  assert.equal(atNext.progress, 0);
+
+  // 2. Multi-verse spoken-weight chunk resolves progress independently for v7 and v8
+  const chunkSeg = {
+    id: 'zh-7',
+    label: 'John 1:7-8',
+    verseStart: 7,
+    leadInSec: 0,
+    verseWeights: [
+      { v: 7, weight: 60 },
+      { v: 8, weight: 40 },
+    ],
+    text: '',
+    lang: 'zh',
+  };
+  const v7Mid = resolveSegmentVerseProgress(chunkSeg, 3.0, 10.0); // v7 spans 0..6s -> 3s is 50%
+  assert.equal(v7Mid.verse, 7);
+  assert.equal(Number(v7Mid.progress.toFixed(2)), 0.5);
+
+  const v8Mid = resolveSegmentVerseProgress(chunkSeg, 8.0, 10.0); // v8 spans 6..10s -> 8s is 50%
+  assert.equal(v8Mid.verse, 8);
+  assert.equal(Number(v8Mid.progress.toFixed(2)), 0.5);
+
+  // 3. Split-verse spread resolver flips right as narrator crosses page boundary (with gentle 0.06 lead)
+  const split2Pages = [
+    { spread: 1, weight: 250 }, // 25% of verse at bottom of Page 2
+    { spread: 2, weight: 750 }, // 75% of verse at top of Page 3
+  ];
+  assert.equal(resolveSpreadForVerseProgress(split2Pages, 0.0), 1, 'Starts on Page 2 for opening lines');
+  assert.equal(resolveSpreadForVerseProgress(split2Pages, 0.15), 1, 'Still on Page 2 while reading opening lines');
+  assert.equal(resolveSpreadForVerseProgress(split2Pages, 0.22), 2, 'Turns mid-verse to Page 3 as Page 2 lines finish');
+  assert.equal(resolveSpreadForVerseProgress(split2Pages, 0.8), 2, 'Remains on Page 3 through end of verse');
+
+  // Tiny orphan stub (< 6% lead) at bottom of Page 2 skips straight to main body on Page 3
+  const orphanStub = [
+    { spread: 1, weight: 40 },
+    { spread: 2, weight: 960 },
+  ];
+  assert.equal(resolveSpreadForVerseProgress(orphanStub, 0.0), 2);
+
+  // Extra-long verse spanning 3 mobile pages transitions 0 -> 1 -> 2 cleanly
+  const split3Pages = [
+    { spread: 0, weight: 300 },
+    { spread: 1, weight: 400 },
+    { spread: 2, weight: 300 },
+  ];
+  assert.equal(resolveSpreadForVerseProgress(split3Pages, 0.1), 0);
+  assert.equal(resolveSpreadForVerseProgress(split3Pages, 0.45), 1);
+  assert.equal(resolveSpreadForVerseProgress(split3Pages, 0.8), 2);
+
+  // Unbroken verse always stays on its single spread
+  assert.equal(resolveSpreadForVerseProgress([{ spread: 4, weight: 500 }], 0.95), 4);
+  assert.equal(resolveSpreadForVerseProgress([], 0.5), null);
+});
+
 
 

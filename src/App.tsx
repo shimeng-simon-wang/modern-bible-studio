@@ -1071,6 +1071,9 @@ export function App() {
             fontScale={fontScale}
             initialEdge={flipInitialEdge}
             targetVerse={activeFlipVerse}
+            targetVerseProgress={activeAudioVerse != null ? playerStatus.activeVerseProgress : 0}
+            targetVerseAudioActive={activeAudioVerse != null}
+            spokenLang={audio.activeTrack?.lang === 'en' ? 'en' : 'zh'}
             hasPrevChapter={Boolean(chapterData.navigation.prev)}
             hasNextChapter={Boolean(chapterData.navigation.next)}
             onPrevChapter={() => goToChapter('prev', 'end')}

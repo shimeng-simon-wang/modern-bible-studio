@@ -828,12 +828,106 @@ async function main() {
     await mobilePage.click('[data-testid="book-next-page-btn"]');
     const mobPage2 = (await mobilePage.textContent('[data-testid="book-page-indicator"]'))?.trim() || '';
     assert.ok(mobPage2.startsWith('第 2 /'), `Expected mobile flip page 2, got: ${mobPage2}`);
+
+    // Mobile 390×844 Mid-Verse Smart Page Turn: a flowing-prose verse crossing a mobile page boundary
+    // MUST flip to its continuation page MID-VERSE (while still active), not wait until the next verse!
+    const longMockWav = buildSilentWavBuffer(6.0, 8000);
+    await mobilePage.unroute('**/api/tts/stream');
+    await mobilePage.route('**/api/tts/stream', async (route) => {
+      await route.fulfill({
+        status: 200,
+        headers: { 'Content-Type': 'audio/wav', 'X-Audio-Cache': 'HIT' },
+        body: longMockWav,
+      });
+    });
+    await mobilePage.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
+    await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
+    await mobilePage.click('[data-testid="lang-menu-btn"]');
+    await mobilePage.click('[data-testid="lang-option-zh-only"]');
+    // Mount AudioStudioBar first so the mobile Book-Flip viewport height is locked before scanning splits
+    await mobilePage.click('[data-testid="listen-btn"]');
+    await mobilePage.waitForSelector('[data-testid="audio-studio-bar"]');
+    await mobilePage.waitForTimeout(350);
+    await mobilePage.click('[data-testid="audio-pause-btn"]');
+    await mobilePage.waitForTimeout(200);
+
+    const splitCandidate = await mobilePage.evaluate(() => {
+      const track = document.querySelector('.book-track');
+      const vp = document.querySelector('.book-viewport');
+      if (!track || !vp) return null;
+      const trackLeft = track.getBoundingClientRect().left;
+      const vpW = Math.max(240, Math.floor(vp.getBoundingClientRect().width));
+      const stride = vpW + 28; // mobile single-column gap in computeBookSpreadMetrics
+
+      const verses = Array.from(document.querySelectorAll('[id^="v-"]'));
+      for (const el of verses) {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const rects = Array.from(range.getClientRects()).filter((r) => r.width > 1 && r.height > 1);
+        const bySpread = new Map();
+        for (const r of rects) {
+          const sp = Math.max(0, Math.floor((Math.max(0, r.left - trackLeft) + 12) / stride));
+          bySpread.set(sp, (bySpread.get(sp) || 0) + r.width);
+        }
+        const entries = Array.from(bySpread.entries()).sort((a, b) => a[0] - b[0]);
+        if (entries.length >= 2) {
+          const total = entries.reduce((s, [, w]) => s + w, 0);
+          const firstShare = entries[0][1] / total;
+          if (firstShare >= 0.18 && firstShare <= 0.78) {
+            return {
+              v: Number(el.id.slice(2)),
+              startSpread: entries[0][0],
+              endSpread: entries[1][0],
+              firstShare: Number(firstShare.toFixed(2)),
+            };
+          }
+        }
+      }
+      return null;
+    });
+    assert.ok(splitCandidate, 'Expected at least one split flowing-prose verse across mobile Book-Flip pages on JHN 1');
+
+    // Navigate directly to startSpread via scrubber, start playing the split verse, and assert mid-verse page turn
+    await mobilePage.locator('[data-testid="book-page-scrubber"]').evaluate((el, sp) => {
+      const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+      setter.call(el, String(sp));
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+    }, splitCandidate.startSpread);
+    await mobilePage.waitForTimeout(350);
+    await mobilePage.click(`[data-testid="verse-row-${splitCandidate.v}"]`);
+    await mobilePage.waitForSelector('[data-testid="sheet-play"]');
+    await mobilePage.click('[data-testid="sheet-play"]');
+    await mobilePage.click('[data-testid="sheet-close"]');
+
+    // Starts on startSpread while split verse is active
+    await mobilePage.waitForFunction(
+      ({ v, startPage }) => {
+        const active = document.querySelector(`[data-testid="verse-row-${v}"]`)?.classList.contains('is-active-audio');
+        const ind = (document.querySelector('[data-testid="book-page-indicator"]')?.textContent || '').trim();
+        return Boolean(active) && ind.startsWith(`第 ${startPage} /`);
+      },
+      { v: splitCandidate.v, startPage: splitCandidate.startSpread + 1 },
+      { timeout: 4000 },
+    );
+
+    // Flips to endSpread MID-VERSE while the EXACT SAME verse is still `.is-active-audio`!
+    await mobilePage.waitForFunction(
+      ({ v, endPage }) => {
+        const active = document.querySelector(`[data-testid="verse-row-${v}"]`)?.classList.contains('is-active-audio');
+        const ind = (document.querySelector('[data-testid="book-page-indicator"]')?.textContent || '').trim();
+        return Boolean(active) && ind.startsWith(`第 ${endPage} /`);
+      },
+      { v: splitCandidate.v, endPage: splitCandidate.endSpread + 1 },
+      { timeout: 5500 },
+    );
+    await mobilePage.click('[data-testid="audio-close-btn"]');
     await mobilePage.close();
 
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join('; ')}`);
     console.log(
-      `E2E headless browser suite PASSED (Phase 4 complete: MobileTabBar [tabH=${tabBarMetrics.height}px, audioToTabGap=${mobileListenFlip.audioToTabGap}px], 2-tap BookDrawer + recent/visited, ChapterChips + InsightSheet, grouped Audio Hub + persisted speed, VerseSheet [dock=360px, mobSheetTop=${mobileSheetMetrics.top}px], Mobile 390x844 [top=${mobileReadMetrics.topBarHeight}px, audio=${mobileListenFlip.audioBarHeight}px, footerGap=${mobileListenFlip.footerToAudioGap}px, 1CO13Gap=${mobileListenFlip.headerGap}px], 0 errors).`,
+      `E2E headless browser suite PASSED (Phase 4 complete: MobileTabBar [tabH=${tabBarMetrics.height}px, audioToTabGap=${mobileListenFlip.audioToTabGap}px], 2-tap BookDrawer + recent/visited, ChapterChips + InsightSheet, grouped Audio Hub + persisted speed, VerseSheet [dock=360px, mobSheetTop=${mobileSheetMetrics.top}px], Mobile 390x844 [top=${mobileReadMetrics.topBarHeight}px, audio=${mobileListenFlip.audioBarHeight}px, footerGap=${mobileListenFlip.footerToAudioGap}px, 1CO13Gap=${mobileListenFlip.headerGap}px, midVerseTurn=v${splitCandidate.v} p${splitCandidate.startSpread + 1}->p${splitCandidate.endSpread + 1} @${Math.round(splitCandidate.firstShare * 100)}%], 0 errors).`,
     );
   } finally {
     await browser.close();

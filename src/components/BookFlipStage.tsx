@@ -12,7 +12,9 @@ import {
 import {
   computeBookSpreadMetrics,
   formatBookPageLabel,
+  resolveSpreadForVerseProgress,
   type BookSpreadMetrics,
+  type SpreadFragment,
 } from '../lib/readerPrefs';
 import type { LayoutMode } from '../lib/types';
 
@@ -25,6 +27,12 @@ interface BookFlipStageProps {
   fontScale: number;
   initialEdge: 'start' | 'end';
   targetVerse: number | null;
+  /** Normalized 0..1 progress inside `targetVerse` when driven by live audio playback. */
+  targetVerseProgress?: number;
+  /** True when `targetVerse` tracks live audio (enables mid-verse page turning across split spreads). */
+  targetVerseAudioActive?: boolean;
+  /** Spoken audio language ('zh' | 'en') so bilingual rows measure the language currently being read. */
+  spokenLang?: 'zh' | 'en';
   /**
    * Verse to keep on screen across a language / script switch. A new object (even for the same
    * verse) re-anchors once after the next reflow, then normal paging resumes.
@@ -61,6 +69,9 @@ export function BookFlipStage({
   fontScale,
   initialEdge,
   targetVerse,
+  targetVerseProgress = 0,
+  targetVerseAudioActive = false,
+  spokenLang = 'zh',
   anchorVerse = null,
   hasPrevChapter,
   hasNextChapter,
@@ -94,6 +105,14 @@ export function BookFlipStage({
   const pendingAnchorRef = useRef<number | null>(null);
   const anchorUntilRef = useRef<number>(0);
   const measureRafRef = useRef<number | null>(null);
+  const lastAutoTurnRef = useRef<{ verse: number | null; spread: number; progress: number }>({
+    verse: null,
+    spread: -1,
+    progress: 0,
+  });
+  const manualOverrideVerseRef = useRef<number | null>(null);
+  const targetVerseRef = useRef<number | null>(targetVerse);
+  targetVerseRef.current = targetVerse;
 
   const metrics: BookSpreadMetrics = computeBookSpreadMetrics({
     viewportWidth: viewportSize.width,
@@ -103,9 +122,13 @@ export function BookFlipStage({
 
   const effectiveResetKey = resetKey || chapterKey;
 
-  /** Spread index that contains verse `v`, or null when it isn't rendered / measurable yet. */
+  /**
+   * Spread index for verse `v`. When `useProgress` is true and the verse spans multiple pages
+   * (e.g. flowing prose or long mobile verses), measures every line box via `Range.getClientRects()`
+   * so Book-Flip turns smoothly to the continuation page right as audio crosses the page break.
+   */
   const spreadIndexForVerse = useCallback(
-    (v: number): number | null => {
+    (v: number, progress = 0, useProgress = false): number | null => {
       const track = trackRef.current;
       const vp = viewportRef.current;
       if (!track || !vp) return null;
@@ -114,18 +137,52 @@ export function BookFlipStage({
       const el = document.getElementById(`v-${v}`);
       if (!el) return null;
       const trackRect = track.getBoundingClientRect();
-      const elRect = el.getClientRects()[0] || el.getBoundingClientRect();
-      // Rects are measured with the current translate applied; undo it via the track's own left edge.
-      const relLeft = elRect.left - trackRect.left;
-      if (relLeft < -16) return null;
+      const textTarget = el.classList.contains('verse-row')
+        ? spokenLang === 'en'
+          ? el.querySelector('.verse-en') || el
+          : el.querySelector('.verse-zh') || el
+        : el;
+
+      let rawRects: DOMRect[] = [];
+      if (useProgress && typeof document.createRange === 'function') {
+        try {
+          const range = document.createRange();
+          range.selectNodeContents(textTarget);
+          rawRects = Array.from(range.getClientRects()).filter((r) => r.width > 1 && r.height > 1);
+        } catch {
+          rawRects = [];
+        }
+      }
+      if (rawRects.length === 0) {
+        rawRects = Array.from(textTarget.getClientRects()).filter((r) => r.width > 1 && r.height > 1);
+      }
+      if (rawRects.length === 0) {
+        const br = el.getBoundingClientRect();
+        if (br.width > 0 && br.height > 0) rawRects = [br];
+      }
+      if (rawRects.length === 0) return null;
+
       const m = computeBookSpreadMetrics({
         viewportWidth: Math.max(240, Math.floor(vp.getBoundingClientRect().width)),
         layout,
         scrollWidth: track.scrollWidth,
       });
-      return Math.max(0, Math.min(m.totalSpreads - 1, Math.floor((Math.max(0, relLeft) + 12) / m.spreadStride)));
+
+      const fragments: SpreadFragment[] = [];
+      for (const r of rawRects) {
+        const relLeft = r.left - trackRect.left;
+        if (relLeft < -16) continue;
+        const sp = Math.max(0, Math.min(m.totalSpreads - 1, Math.floor((Math.max(0, relLeft) + 12) / m.spreadStride)));
+        fragments.push({ spread: sp, weight: r.width });
+      }
+      if (fragments.length === 0) return null;
+
+      if (!useProgress) {
+        return fragments.reduce((min, f) => Math.min(min, f.spread), fragments[0].spread);
+      }
+      return resolveSpreadForVerseProgress(fragments, progress, 0.06);
     },
-    [layout],
+    [layout, spokenLang],
   );
 
   // A language/script switch keeps the reader on the same passage instead of jumping to page 1.
@@ -137,9 +194,11 @@ export function BookFlipStage({
     }
   }, [anchorVerse]);
 
-  // Reset initial edge synchronously whenever chapter or Bible translation/language changes
+  // Reset initial edge & auto-turn guards synchronously whenever chapter changes
   useLayoutEffect(() => {
     pendingEdgeRef.current = initialEdge;
+    lastAutoTurnRef.current = { verse: null, spread: -1, progress: 0 };
+    manualOverrideVerseRef.current = null;
     if (initialEdge === 'start') {
       setSpreadIndex(0);
     }
@@ -173,7 +232,7 @@ export function BookFlipStage({
       });
 
       if (pendingAnchorRef.current != null) {
-        const idx = spreadIndexForVerse(pendingAnchorRef.current);
+        const idx = spreadIndexForVerse(pendingAnchorRef.current, 0, false);
         if (performance.now() >= anchorUntilRef.current) {
           pendingAnchorRef.current = null;
         }
@@ -216,28 +275,6 @@ export function BookFlipStage({
     };
   }, [chapterKey, layoutKey, layout, fontScale, measureLayout]);
 
-  // Jump cleanly to target verse spread when searching / clicking canticle / active audio syncing
-  useEffect(() => {
-    if (!targetVerse) return;
-    const raf = requestAnimationFrame(() => {
-      const idx = spreadIndexForVerse(targetVerse);
-      if (idx == null) return;
-      pendingEdgeRef.current = null;
-      setSpreadIndex((prev) => (prev === idx ? prev : idx));
-    });
-    return () => cancelAnimationFrame(raf);
-  }, [targetVerse, spreadIndexForVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height]);
-
-  // Report subtle chapter progress to top hairline bar
-  useEffect(() => {
-    if (!onProgressChange) return;
-    if (metrics.totalSpreads <= 1) {
-      onProgressChange(100);
-    } else {
-      onProgressChange(Math.round((spreadIndex / (metrics.totalSpreads - 1)) * 100));
-    }
-  }, [spreadIndex, metrics.totalSpreads, onProgressChange]);
-
   const triggerTurnPulse = useCallback((dir: 'next' | 'prev') => {
     pendingAnchorRef.current = null;
     anchorUntilRef.current = 0;
@@ -249,13 +286,83 @@ export function BookFlipStage({
     }, 300);
   }, []);
 
+  // Jump cleanly to target verse (and advance mid-verse across split spreads during live audio playback)
+  useEffect(() => {
+    if (!targetVerse) {
+      lastAutoTurnRef.current = { verse: null, spread: -1, progress: 0 };
+      manualOverrideVerseRef.current = null;
+      return;
+    }
+    if (manualOverrideVerseRef.current != null && manualOverrideVerseRef.current !== targetVerse) {
+      manualOverrideVerseRef.current = null;
+    }
+    if (targetVerseAudioActive && manualOverrideVerseRef.current === targetVerse) {
+      return;
+    }
+
+    const raf = requestAnimationFrame(() => {
+      const idx = spreadIndexForVerse(targetVerse, targetVerseProgress, targetVerseAudioActive);
+      if (idx == null) return;
+      const prevAuto = lastAutoTurnRef.current;
+      const sameVerseForward =
+        targetVerseAudioActive &&
+        prevAuto.verse === targetVerse &&
+        targetVerseProgress >= prevAuto.progress - 0.15;
+
+      // Stay monotonic within the same active verse so tiny timing jitter never flips backwards
+      if (sameVerseForward && idx < prevAuto.spread) {
+        lastAutoTurnRef.current = { verse: targetVerse, spread: prevAuto.spread, progress: targetVerseProgress };
+        return;
+      }
+
+      pendingEdgeRef.current = null;
+      const prevSpread = spreadIndexRef.current;
+      lastAutoTurnRef.current = { verse: targetVerse, spread: idx, progress: targetVerseProgress };
+      if (prevSpread !== idx) {
+        setSpreadIndex(idx);
+        if (targetVerseAudioActive) {
+          triggerTurnPulse(idx > prevSpread ? 'next' : 'prev');
+        }
+      }
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [
+    targetVerse,
+    targetVerseProgress,
+    targetVerseAudioActive,
+    spreadIndexForVerse,
+    triggerTurnPulse,
+    chapterKey,
+    layoutKey,
+    layout,
+    viewportSize.width,
+    viewportSize.height,
+  ]);
+
+  // Report subtle chapter progress to top hairline bar
+  useEffect(() => {
+    if (!onProgressChange) return;
+    if (metrics.totalSpreads <= 1) {
+      onProgressChange(100);
+    } else {
+      onProgressChange(Math.round((spreadIndex / (metrics.totalSpreads - 1)) * 100));
+    }
+  }, [spreadIndex, metrics.totalSpreads, onProgressChange]);
+
   useEffect(() => {
     return () => {
       if (pulseTimerRef.current) window.clearTimeout(pulseTimerRef.current);
     };
   }, []);
 
+  const markManualTurn = useCallback(() => {
+    if (targetVerseRef.current != null) {
+      manualOverrideVerseRef.current = targetVerseRef.current;
+    }
+  }, []);
+
   const goNext = useCallback(() => {
+    markManualTurn();
     if (spreadIndex < metrics.totalSpreads - 1) {
       setSpreadIndex((prev) => Math.min(metrics.totalSpreads - 1, prev + 1));
       triggerTurnPulse('next');
@@ -263,9 +370,10 @@ export function BookFlipStage({
       triggerTurnPulse('next');
       onNextChapter();
     }
-  }, [spreadIndex, metrics.totalSpreads, hasNextChapter, onNextChapter, triggerTurnPulse]);
+  }, [spreadIndex, metrics.totalSpreads, hasNextChapter, onNextChapter, triggerTurnPulse, markManualTurn]);
 
   const goPrev = useCallback(() => {
+    markManualTurn();
     if (spreadIndex > 0) {
       setSpreadIndex((prev) => Math.max(0, prev - 1));
       triggerTurnPulse('prev');
@@ -273,20 +381,22 @@ export function BookFlipStage({
       triggerTurnPulse('prev');
       onPrevChapter();
     }
-  }, [spreadIndex, hasPrevChapter, onPrevChapter, triggerTurnPulse]);
+  }, [spreadIndex, hasPrevChapter, onPrevChapter, triggerTurnPulse, markManualTurn]);
 
   // The paper-edge chevrons only turn pages; chapter changes are explicit in the footer / header.
   const pageNext = useCallback(() => {
+    markManualTurn();
     if (spreadIndex >= metrics.totalSpreads - 1) return;
     setSpreadIndex((prev) => Math.min(metrics.totalSpreads - 1, prev + 1));
     triggerTurnPulse('next');
-  }, [spreadIndex, metrics.totalSpreads, triggerTurnPulse]);
+  }, [spreadIndex, metrics.totalSpreads, triggerTurnPulse, markManualTurn]);
 
   const pagePrev = useCallback(() => {
+    markManualTurn();
     if (spreadIndex <= 0) return;
     setSpreadIndex((prev) => Math.max(0, prev - 1));
     triggerTurnPulse('prev');
-  }, [spreadIndex, triggerTurnPulse]);
+  }, [spreadIndex, triggerTurnPulse, markManualTurn]);
 
   // Keyboard arrow & PageUp/PageDown turning
   useEffect(() => {
@@ -483,7 +593,10 @@ export function BookFlipStage({
               value={spreadIndex}
               aria-label="跳到本章某一页"
               aria-valuetext={pageLabel}
-              onChange={(e) => setSpreadIndex(Number(e.target.value))}
+              onChange={(e) => {
+                markManualTurn();
+                setSpreadIndex(Number(e.target.value));
+              }}
               data-testid="book-page-scrubber"
             />
           )}

@@ -223,3 +223,49 @@ export function formatBookPageLabel(
   }
   return `第 ${spreadIndex + 1} / ${metrics.totalSpreads} 页`;
 }
+
+export interface SpreadFragment {
+  spread: number;
+  /** Horizontal line-box width (px) on this spread — proportional to visible character count. */
+  weight: number;
+}
+
+/**
+ * Resolves which Book-Flip spread should be displayed for a verse that may span multiple pages.
+ * Aggregates line-box widths per spread and advances to the continuation spread as `verseProgress`
+ * crosses each page's share (with a gentle `lead` look-ahead so eyes never stall at the bottom margin).
+ */
+export function resolveSpreadForVerseProgress(
+  fragments: SpreadFragment[],
+  verseProgress: number,
+  lead = 0.06,
+): number | null {
+  if (!fragments || fragments.length === 0) return null;
+
+  const bySpread = new Map<number, number>();
+  for (const f of fragments) {
+    if (!Number.isFinite(f.spread) || f.spread < 0) continue;
+    const w = Math.max(0, Number.isFinite(f.weight) ? f.weight : 0);
+    if (w <= 0) continue;
+    bySpread.set(f.spread, (bySpread.get(f.spread) || 0) + w);
+  }
+  const ordered = Array.from(bySpread.entries()).sort((a, b) => a[0] - b[0]);
+  if (ordered.length === 0) return null;
+  if (ordered.length === 1) return ordered[0][0];
+
+  const totalWeight = ordered.reduce((sum, [, w]) => sum + w, 0);
+  if (totalWeight <= 0) return ordered[0][0];
+
+  const clamped = Math.max(0, Math.min(1, Number.isFinite(verseProgress) ? verseProgress : 0));
+  const effectiveProgress = Math.min(1, clamped + Math.max(0, Number.isFinite(lead) ? lead : 0));
+
+  let cumulative = 0;
+  for (let i = 0; i < ordered.length; i++) {
+    const [spread, weight] = ordered[i];
+    cumulative += weight / totalWeight;
+    if (effectiveProgress < cumulative || i === ordered.length - 1) {
+      return spread;
+    }
+  }
+  return ordered[ordered.length - 1][0];
+}

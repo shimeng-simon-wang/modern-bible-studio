@@ -56,6 +56,8 @@ export interface PlayerStatus {
   totalSegments: number;
   activeSegment: AudioSegment | null;
   activeVerse: number | null;
+  /** Normalized 0..1 reading progress within `activeVerse` (used for mid-verse Book-Flip turns). */
+  activeVerseProgress: number;
   cacheState: string;
   errorMessage: string | null;
   prefetchedNext: boolean;
@@ -102,6 +104,11 @@ export function parseCanticleStartVerse(label: string): number | null {
   return Number.isFinite(v) && v > 0 ? v : null;
 }
 
+function clampUnit(val: number): number {
+  if (!Number.isFinite(val)) return 0;
+  return Math.max(0, Math.min(1, val));
+}
+
 export function findVerseAtTime(
   timings: StudioAudioVerseTiming[] | undefined,
   currentSec: number,
@@ -133,6 +140,83 @@ export function computeSpokenWeight(text: string): number {
 }
 
 /**
+ * Resolves BOTH the active verse AND normalized intra-verse progress (`0..1`) at `currentSec`:
+ *  1. Exact SRT `verseTimings` intervals (Studio Musical Audio-Drama).
+ *  2. Proportional spoken-weight intervals (2-voice Mandarin chunks & whole-chapter BSB).
+ *  3. Single-verse segment fallback (`currentSec / durationSec`).
+ */
+export function resolveSegmentVerseProgress(
+  segment: AudioSegment | null | undefined,
+  currentSec: number,
+  durationSec: number,
+): { verse: number | null; progress: number } {
+  if (!segment) return { verse: null, progress: 0 };
+
+  if (segment.verseTimings && segment.verseTimings.length > 0) {
+    const timings = segment.verseTimings;
+    let activeIdx = 0;
+    for (let i = 0; i < timings.length; i++) {
+      if (currentSec + 0.25 >= timings[i].t) {
+        activeIdx = i;
+      } else {
+        break;
+      }
+    }
+    const startSec = timings[activeIdx].t;
+    const endSec =
+      activeIdx + 1 < timings.length
+        ? timings[activeIdx + 1].t
+        : Math.max(durationSec, startSec + 0.5);
+    const span = Math.max(0.2, endSec - startSec);
+    return {
+      verse: timings[activeIdx].v,
+      progress: clampUnit((currentSec - startSec) / span),
+    };
+  }
+
+  if (segment.verseWeights && segment.verseWeights.length > 1 && durationSec > 0) {
+    const weights = segment.verseWeights;
+    const totalWeight = weights.reduce((sum, item) => sum + Math.max(0.5, item.weight), 0);
+    if (totalWeight > 0) {
+      const leadIn = Math.min(segment.leadInSec ?? 0.15, durationSec * 0.15);
+      const bodyDur = Math.max(0.1, durationSec - leadIn);
+      let elapsedWeight = 0;
+      let activeIdx = 0;
+      let activeStartSec = leadIn;
+      let activeEndSec = durationSec;
+
+      for (let i = 0; i < weights.length; i++) {
+        const w = Math.max(0.5, weights[i].weight);
+        const startSec = leadIn + (elapsedWeight / totalWeight) * bodyDur;
+        const endSec = leadIn + ((elapsedWeight + w) / totalWeight) * bodyDur;
+        if (currentSec + 0.18 >= startSec) {
+          activeIdx = i;
+          activeStartSec = startSec;
+          activeEndSec = endSec;
+        } else {
+          break;
+        }
+        elapsedWeight += w;
+      }
+      const span = Math.max(0.2, activeEndSec - activeStartSec);
+      return {
+        verse: weights[activeIdx].v,
+        progress: clampUnit((currentSec - activeStartSec) / span),
+      };
+    }
+  }
+
+  const verse = segment.verseStart ?? null;
+  if (verse == null) return { verse: null, progress: 0 };
+  const leadIn = durationSec > 0 ? Math.min(segment.leadInSec ?? 0.1, durationSec * 0.12) : 0;
+  const span = Math.max(0.2, durationSec - leadIn);
+  return {
+    verse,
+    progress: durationSec > 0 ? clampUnit((currentSec - leadIn) / span) : 0,
+  };
+}
+
+/**
  * Resolves the exact verse currently being spoken at `currentSec` within `durationSec`:
  *  1. Uses exact SRT `verseTimings` when present (Studio Musical Audio-Drama).
  *  2. Uses proportional spoken-weight splits for multi-verse TTS / Dramatic / BSB Human tracks.
@@ -143,30 +227,7 @@ export function resolveSegmentVerseAtTime(
   currentSec: number,
   durationSec: number,
 ): number | null {
-  if (!segment) return null;
-  if (segment.verseTimings && segment.verseTimings.length > 0) {
-    return findVerseAtTime(segment.verseTimings, currentSec);
-  }
-  if (segment.verseWeights && segment.verseWeights.length > 1 && durationSec > 0) {
-    const totalWeight = segment.verseWeights.reduce((sum, item) => sum + Math.max(0.5, item.weight), 0);
-    if (totalWeight > 0) {
-      const leadIn = Math.min(segment.leadInSec ?? 0.15, durationSec * 0.15);
-      const bodyDur = Math.max(0.1, durationSec - leadIn);
-      let elapsedWeight = 0;
-      let active = segment.verseWeights[0].v;
-      for (let i = 0; i < segment.verseWeights.length; i++) {
-        const boundarySec = leadIn + (elapsedWeight / totalWeight) * bodyDur;
-        if (currentSec + 0.18 >= boundarySec) {
-          active = segment.verseWeights[i].v;
-        } else {
-          break;
-        }
-        elapsedWeight += Math.max(0.5, segment.verseWeights[i].weight);
-      }
-      return active;
-    }
-  }
-  return segment.verseStart ?? null;
+  return resolveSegmentVerseProgress(segment, currentSec, durationSec).verse;
 }
 
 export function buildMediaSessionMetadata(
@@ -386,6 +447,7 @@ export class ScriptureAudioEngine {
   private lastCacheState = '';
   private lastState: PlayerStatus['state'] = 'idle';
   private lastActiveVerse: number | null = null;
+  private lastActiveVerseProgress = 0;
   private lastErrorMessage: string | null = null;
   private currentTimeSec = 0;
   private durationSec = 0;
@@ -424,6 +486,9 @@ export class ScriptureAudioEngine {
     if (partial.state) this.lastState = partial.state;
     if (partial.cacheState !== undefined) this.lastCacheState = partial.cacheState;
     if (partial.activeVerse !== undefined) this.lastActiveVerse = partial.activeVerse;
+    if (partial.activeVerseProgress !== undefined) {
+      this.lastActiveVerseProgress = clampUnit(partial.activeVerseProgress);
+    }
     if (partial.errorMessage !== undefined) this.lastErrorMessage = partial.errorMessage;
     if (partial.currentTimeSec !== undefined) this.currentTimeSec = partial.currentTimeSec;
     if (partial.durationSec !== undefined) this.durationSec = partial.durationSec;
@@ -436,6 +501,7 @@ export class ScriptureAudioEngine {
       totalSegments: this.queue.length,
       activeSegment: activeSeg,
       activeVerse: this.lastActiveVerse,
+      activeVerseProgress: this.lastActiveVerseProgress,
       cacheState: this.lastCacheState,
       errorMessage: this.lastErrorMessage,
       prefetchedNext: Boolean(nextSeg && this.prefetchMap.has(nextSeg.id)),
@@ -656,6 +722,7 @@ export class ScriptureAudioEngine {
       state: 'idle',
       activeSegment: null,
       activeVerse: null,
+      activeVerseProgress: 0,
       segmentIndex: 0,
       totalSegments: 0,
       cacheState: '',
@@ -728,7 +795,7 @@ export class ScriptureAudioEngine {
     };
     this.queue = [previewSeg];
     this.currentIdx = 0;
-    this.emit({ state: 'loading', activeVerse: null, cacheState: '', errorMessage: null, isPreviewing: true });
+    this.emit({ state: 'loading', activeVerse: null, activeVerseProgress: 0, cacheState: '', errorMessage: null, isPreviewing: true });
 
     try {
       const controller = new AbortController();
@@ -865,6 +932,7 @@ export class ScriptureAudioEngine {
       state: 'loading',
       activeSegment: segment,
       activeVerse: initialVerse,
+      activeVerseProgress: 0,
       cacheState: '',
       currentTimeSec: segment.seekOffsetSec || 0,
       durationSec: 0,
@@ -943,15 +1011,15 @@ export class ScriptureAudioEngine {
       const dur = Number.isFinite(this.activeHtmlAudio.duration) && this.activeHtmlAudio.duration > 0
         ? this.activeHtmlAudio.duration
         : this.durationSec;
-      const resolvedVerse =
-        verseStart != null
-          ? verseStart
-          : resolveSegmentVerseAtTime(cur, clamped, dur);
+      const resolved = resolveSegmentVerseProgress(cur, clamped, dur);
+      const resolvedVerse = verseStart != null ? verseStart : resolved.verse;
+      const resolvedProgress = verseStart != null && verseStart !== resolved.verse ? 0 : resolved.progress;
       this.emit({
         currentTimeSec: clamped,
         durationSec: dur,
         canSeek: dur > 0,
         activeVerse: resolvedVerse,
+        activeVerseProgress: resolvedProgress,
       });
       return true;
     } catch {
@@ -1041,13 +1109,14 @@ export class ScriptureAudioEngine {
         if (!isCurrent()) return;
         const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
         const nowSec = audio.currentTime || 0;
-        const resolvedVerse = resolveSegmentVerseAtTime(segment, nowSec, dur);
+        const resolved = resolveSegmentVerseProgress(segment, nowSec, dur);
         if (dur > 0) {
           this.emit({
             currentTimeSec: nowSec,
             durationSec: dur,
             canSeek: true,
-            activeVerse: resolvedVerse,
+            activeVerse: resolved.verse,
+            activeVerseProgress: resolved.progress,
           });
         }
       };
@@ -1065,10 +1134,11 @@ export class ScriptureAudioEngine {
         if (!isCurrent()) return;
         const nowSec = audio.currentTime || 0;
         const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : this.durationSec;
-        const resolvedVerse = resolveSegmentVerseAtTime(segment, nowSec, dur);
-        const verseChanged = resolvedVerse !== this.lastActiveVerse;
+        const resolved = resolveSegmentVerseProgress(segment, nowSec, dur);
+        const verseChanged = resolved.verse !== this.lastActiveVerse;
+        const progressChanged = Math.abs(resolved.progress - this.lastActiveVerseProgress) >= 0.07;
         const wholeSec = Math.floor(nowSec);
-        if (verseChanged || wholeSec !== lastEmittedSec) {
+        if (verseChanged || progressChanged || wholeSec !== lastEmittedSec) {
           lastEmittedSec = wholeSec;
           this.emit({
             state: audio.paused ? 'paused' : 'playing',
@@ -1076,7 +1146,8 @@ export class ScriptureAudioEngine {
             currentTimeSec: nowSec,
             durationSec: dur,
             canSeek: dur > 0,
-            activeVerse: resolvedVerse,
+            activeVerse: resolved.verse,
+            activeVerseProgress: resolved.progress,
           });
         }
       };
@@ -1086,14 +1157,15 @@ export class ScriptureAudioEngine {
         if (!isCurrent()) return;
         const nowSec = audio.currentTime || 0;
         const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : this.durationSec;
-        const resolvedVerse = resolveSegmentVerseAtTime(segment, nowSec, dur);
+        const resolved = resolveSegmentVerseProgress(segment, nowSec, dur);
         this.emit({
           state: 'playing',
           cacheState,
           currentTimeSec: nowSec,
           durationSec: dur,
           canSeek: dur > 0,
-          activeVerse: resolvedVerse,
+          activeVerse: resolved.verse,
+          activeVerseProgress: resolved.progress,
         });
       };
       audio.onended = () => {
@@ -1157,13 +1229,15 @@ export class ScriptureAudioEngine {
     const startedAt = ctx.currentTime + 0.01;
     const totalDur = buffer.duration;
     src.start(startedAt);
+    const initialPcm = resolveSegmentVerseProgress(segment, 0, totalDur);
     this.emit({
       state: 'playing',
       cacheState,
       currentTimeSec: 0,
       durationSec: totalDur,
       canSeek: false,
-      activeVerse: resolveSegmentVerseAtTime(segment, 0, totalDur),
+      activeVerse: initialPcm.verse,
+      activeVerseProgress: initialPcm.progress,
     });
 
     this.clearPcmTick();
@@ -1174,15 +1248,17 @@ export class ScriptureAudioEngine {
       }
       if (ctx.state !== 'running') return;
       const elapsed = Math.max(0, Math.min(totalDur, (ctx.currentTime - startedAt) * rate));
-      const resolvedVerse = resolveSegmentVerseAtTime(segment, elapsed, totalDur);
-      if (resolvedVerse !== this.lastActiveVerse || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
+      const resolved = resolveSegmentVerseProgress(segment, elapsed, totalDur);
+      const progressChanged = Math.abs(resolved.progress - this.lastActiveVerseProgress) >= 0.07;
+      if (resolved.verse !== this.lastActiveVerse || progressChanged || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
         this.emit({
           state: 'playing',
           cacheState,
           currentTimeSec: elapsed,
           durationSec: totalDur,
           canSeek: false,
-          activeVerse: resolvedVerse,
+          activeVerse: resolved.verse,
+          activeVerseProgress: resolved.progress,
         });
       }
     }, 180);
@@ -1275,15 +1351,17 @@ export class ScriptureAudioEngine {
           ? Math.max(0.5, totalReceivedAudioSec)
           : Math.max(estFallbackDur, totalReceivedAudioSec);
         const elapsed = Math.max(0, Math.min(estTotalDur, (ctx.currentTime - streamStartCtxTime) * rate));
-        const resolvedVerse = resolveSegmentVerseAtTime(segment, elapsed, estTotalDur);
-        if (resolvedVerse !== this.lastActiveVerse || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
+        const resolved = resolveSegmentVerseProgress(segment, elapsed, estTotalDur);
+        const progressChanged = Math.abs(resolved.progress - this.lastActiveVerseProgress) >= 0.07;
+        if (resolved.verse !== this.lastActiveVerse || progressChanged || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
           this.emit({
             state: 'playing',
             cacheState: cacheState || 'LIVE',
             currentTimeSec: elapsed,
             durationSec: estTotalDur,
             canSeek: false,
-            activeVerse: resolvedVerse,
+            activeVerse: resolved.verse,
+            activeVerseProgress: resolved.progress,
           });
         }
       }, 180);
@@ -1327,13 +1405,15 @@ export class ScriptureAudioEngine {
       if (!startedPlaying) {
         startedPlaying = true;
         streamStartCtxTime = startAt;
+        const initialStream = resolveSegmentVerseProgress(segment, 0, estFallbackDur);
         this.emit({
           state: 'playing',
           cacheState: cacheState || 'LIVE',
           currentTimeSec: 0,
           durationSec: Math.max(estFallbackDur, totalReceivedAudioSec),
           canSeek: false,
-          activeVerse: resolveSegmentVerseAtTime(segment, 0, estFallbackDur),
+          activeVerse: initialStream.verse,
+          activeVerseProgress: initialStream.progress,
         });
         startLiveCursorTicker();
       }
