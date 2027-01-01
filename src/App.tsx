@@ -218,6 +218,7 @@ export function App() {
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
   const [presentationOpen, setPresentationOpen] = useState(false);
+  const [bookImmersive, setBookImmersive] = useState(false);
   const [isAdmin] = useState(readAdminFlag);
   const [flipAnchor, setFlipAnchor] = useState<{ verse: number } | null>(null);
   const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
@@ -965,10 +966,12 @@ export function App() {
     />
   ) : null;
 
+  const isBookImmersive = readingMode === 'flip' && bookImmersive;
+
   return (
     <div
       id="top"
-      className={`${zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'} ${focusMode ? 'is-focus-mode' : ''} ${readingMode === 'flip' ? 'is-book-flip-mode' : ''} ${hasAnySheetOpen ? 'has-sheet-open' : ''}`}
+      className={`${zhScript === 'cmncbt' ? 'script-hant' : 'script-hans'} ${focusMode ? 'is-focus-mode' : ''} ${readingMode === 'flip' ? 'is-book-flip-mode' : ''} ${isBookImmersive ? 'is-book-immersive' : ''} ${showAudioBar ? 'has-audio-bar' : ''} ${hasAnySheetOpen ? 'has-sheet-open' : ''}`}
       data-focus-mode={focusMode ? 'true' : 'false'}
     >
       <HeaderBar
@@ -1091,9 +1094,14 @@ export function App() {
             spokenLang={audio.activeTrack?.lang === 'en' ? 'en' : 'zh'}
             hasPrevChapter={Boolean(chapterData.navigation.prev)}
             hasNextChapter={Boolean(chapterData.navigation.next)}
+            immersive={isBookImmersive}
             onPrevChapter={() => goToChapter('prev', 'end')}
             onNextChapter={() => goToChapter('next', 'start')}
-            onExitFlipMode={() => setPref('readingMode', 'scroll')}
+            onExitFlipMode={() => {
+              setBookImmersive(false);
+              setPref('readingMode', 'scroll');
+            }}
+            onToggleImmersive={() => setBookImmersive((prev) => !prev)}
             onProgressChange={setReadProgress}
           >
             {chapterHeaderBlock}
@@ -1228,6 +1236,7 @@ export function App() {
         activeTab={mobileActiveTab}
         savedCount={savedCount}
         uiCopy={uiCopy}
+        hidden={isBookImmersive}
         onSelectRead={handleSelectReadTab}
         onOpenSearch={() => setSearchOpen(true)}
         onOpenPlans={() => setPlansOpen(true)}

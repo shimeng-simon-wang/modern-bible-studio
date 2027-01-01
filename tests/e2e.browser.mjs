@@ -956,6 +956,62 @@ async function main() {
       mobilePage.url().includes('book=JHN&ch=1') || mobilePage.url().includes('/JHN/1'),
       `Expected chapter URL preserved after refresh, got ${mobilePage.url()}`,
     );
+
+    // iPhone 18 Pro (402×815) Book-Flip regression guard: zero right-edge clipping on late pages of LUK 1
+    // AND 1-tap maximize (book-immersive-btn) expands reading viewport height cleanly.
+    await mobilePage.setViewportSize({ width: 402, height: 815 });
+    await mobilePage.click('[data-testid="settings-btn"]');
+    await mobilePage.click('[data-testid="font-1.3-btn"]');
+    await mobilePage.keyboard.press('Escape');
+    await mobilePage.goto(`${baseUrl}/LUK/1`, { waitUntil: 'networkidle' });
+    await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
+    await mobilePage.waitForTimeout(300);
+
+    const beforeImmH = await mobilePage.evaluate(
+      () => Math.round(document.querySelector('.book-viewport')?.getBoundingClientRect().height || 0),
+    );
+    await mobilePage.click('[data-testid="book-immersive-btn"]');
+    await mobilePage.waitForTimeout(250);
+    const immMetrics = await mobilePage.evaluate(() => ({
+      vpH: Math.round(document.querySelector('.book-viewport')?.getBoundingClientRect().height || 0),
+      tabBarCount: document.querySelectorAll('[data-testid="mobile-tab-bar"]').length,
+      immersiveAttr: document.querySelector('[data-testid="book-flip-stage"]')?.getAttribute('data-immersive'),
+    }));
+    assert.equal(immMetrics.immersiveAttr, 'true', 'Immersive toggle must activate data-immersive="true"');
+    assert.equal(immMetrics.tabBarCount, 0, 'Immersive Book-Flip must hide mobile tab bar');
+    assert.ok(
+      immMetrics.vpH >= beforeImmH + 85,
+      `Immersive Book-Flip must reclaim >=85px height, got before=${beforeImmH} after=${immMetrics.vpH}`,
+    );
+    await mobilePage.click('[data-testid="book-immersive-btn"]');
+    await mobilePage.waitForSelector('[data-testid="mobile-tab-bar"]');
+
+    // Step to Page 10 of LUK 1 and verify 0px right-edge text clipping (no cumulative sub-pixel column drift)
+    for (let i = 0; i < 9; i++) {
+      await mobilePage.click('[data-testid="book-next-page-btn"]');
+    }
+    await mobilePage.waitForTimeout(380);
+    const latePageBounds = await mobilePage.evaluate(() => {
+      const vp = document.querySelector('.book-viewport')?.getBoundingClientRect();
+      if (!vp) return null;
+      let maxOverR = -999;
+      let count = 0;
+      for (const el of document.querySelectorAll('.book-track .flow-verse')) {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        for (const r of range.getClientRects()) {
+          if (r.width > 1 && r.height > 1 && r.right > vp.left + 2 && r.left < vp.right - 2) {
+            maxOverR = Math.max(maxOverR, r.right - vp.right);
+            count++;
+          }
+        }
+      }
+      return { count, maxOverR: Number(maxOverR.toFixed(2)) };
+    });
+    assert.ok(
+      latePageBounds && latePageBounds.count > 0 && latePageBounds.maxOverR <= 0.5,
+      `Late Book-Flip page text clipped on right edge: ${JSON.stringify(latePageBounds)}`,
+    );
     await mobilePage.close();
 
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);

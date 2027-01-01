@@ -1087,7 +1087,31 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
     scrollWidth: 1106,
   });
   assert.equal(mob.columnsPerSpread, 1);
+  assert.equal(mob.trackWidth, 350);
   assert.equal(mob.totalSpreads, 3);
+
+  // Sub-pixel mobile (iPhone 18 Pro 356.844px) & odd fractional desktop (1123.7px) lock exact integers <= viewportWidth
+  const fracMob = computeBookSpreadMetrics({
+    viewportWidth: 356.844,
+    layout: 'zh-only',
+    scrollWidth: 5745,
+  });
+  assert.equal(Number.isInteger(fracMob.trackWidth), true);
+  assert.equal(Number.isInteger(fracMob.columnWidth), true);
+  assert.equal(Number.isInteger(fracMob.spreadStride), true);
+  assert.ok(fracMob.trackWidth <= 356.844);
+  assert.equal(fracMob.spreadStride, fracMob.trackWidth + fracMob.columnGap);
+
+  const oddDesk = computeBookSpreadMetrics({
+    viewportWidth: 1123.7,
+    layout: 'zh-only',
+    scrollWidth: 4600,
+  });
+  assert.equal(oddDesk.columnsPerSpread, 2);
+  assert.equal(Number.isInteger(oddDesk.columnWidth), true);
+  assert.equal(Number.isInteger(oddDesk.trackWidth), true);
+  assert.equal(oddDesk.trackWidth, oddDesk.columnWidth * 2 + oddDesk.columnGap);
+  assert.ok(oddDesk.trackWidth <= 1123.7);
 });
 
 test('Audio cursor resolver tracks every verse in 2-verse chunks, studio timings, and whole-chapter BSB audio', () => {

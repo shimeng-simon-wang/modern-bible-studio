@@ -161,6 +161,8 @@ export function saveReaderPrefs(
 
 export interface BookSpreadMetrics {
   columnsPerSpread: 1 | 2;
+  /** Exact integer width (px) to lock `.book-track` so browser multi-column stride matches JS 1:1. */
+  trackWidth: number;
   columnWidth: number;
   columnGap: number;
   spreadStride: number;
@@ -173,6 +175,8 @@ export interface BookSpreadMetrics {
  *  - Single-language (`zh-only` or `en-only`) on Tablet/Desktop (>= 880px): true 2-page open book spread!
  *  - Bilingual (`parallel` / `three-col`) or Mobile (< 880px): 1 paginated column per spread
  *    (in desktop parallel mode, Chinese and BSB already form the left & right facing pages!).
+ *  - Locks `trackWidth` and `columnWidth` to exact integers <= `viewportWidth` so CSS multi-column
+ *    never drifts sub-pixels rightward across pages (preventing right-edge clipping on long chapters).
  */
 export function computeBookSpreadMetrics({
   viewportWidth,
@@ -188,11 +192,14 @@ export function computeBookSpreadMetrics({
   const safeW = Math.max(240, Math.floor(viewportWidth));
   const isTwoPageSingleLang = safeW >= 880 && (layout === 'zh-only' || layout === 'en-only');
   const columnsPerSpread: 1 | 2 = isTwoPageSingleLang ? 2 : 1;
-  const columnGap = gap ?? (safeW >= 880 ? 52 : 28);
-  const columnWidth = columnsPerSpread === 2 ? (safeW - columnGap) / 2 : safeW;
-  const spreadStride = safeW + columnGap;
+  const columnGap = Math.max(0, Math.round(gap ?? (safeW >= 880 ? 52 : 28)));
+  const columnWidth =
+    columnsPerSpread === 2 ? Math.floor((safeW - columnGap) / 2) : safeW;
+  const trackWidth =
+    columnsPerSpread === 2 ? columnWidth * 2 + columnGap : columnWidth;
+  const spreadStride = trackWidth + columnGap;
 
-  const effectiveScroll = Math.max(safeW, scrollWidth);
+  const effectiveScroll = Math.max(trackWidth, scrollWidth);
   const totalSpreads = Math.max(1, Math.ceil((effectiveScroll - 6) / spreadStride));
   const totalPages =
     columnsPerSpread === 2
@@ -201,6 +208,7 @@ export function computeBookSpreadMetrics({
 
   return {
     columnsPerSpread,
+    trackWidth,
     columnWidth,
     columnGap,
     spreadStride,

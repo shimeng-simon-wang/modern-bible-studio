@@ -7,6 +7,7 @@ interface MobileTabBarProps {
   activeTab: MobileActiveTab;
   savedCount: number;
   uiCopy: UiCopy;
+  hidden?: boolean;
   onSelectRead: () => void;
   onOpenSearch: () => void;
   onOpenPlans: () => void;
@@ -21,6 +22,7 @@ export function MobileTabBar({
   activeTab,
   savedCount,
   uiCopy,
+  hidden = false,
   onSelectRead,
   onOpenSearch,
   onOpenPlans,
@@ -29,6 +31,10 @@ export function MobileTabBar({
   const navRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
+    if (hidden) {
+      document.documentElement.style.setProperty('--tabbar-height', '0px');
+      return;
+    }
     const el = navRef.current;
     if (!el) return;
     const syncHeight = () => {
@@ -45,7 +51,9 @@ export function MobileTabBar({
       window.removeEventListener('resize', syncHeight);
       document.documentElement.style.setProperty('--tabbar-height', '0px');
     };
-  }, []);
+  }, [hidden]);
+
+  if (hidden) return null;
 
   return (
     <nav ref={navRef} className="mobile-tab-bar" aria-label="Primary navigation" data-testid="mobile-tab-bar">

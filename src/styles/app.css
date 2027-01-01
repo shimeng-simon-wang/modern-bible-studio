@@ -1160,13 +1160,18 @@ button {
 }
 
 .flow-verse-num {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.14em;
+  white-space: nowrap;
+  text-indent: 0;
   font-family: var(--font-sans);
   font-size: 0.66em;
   font-weight: 650;
   color: color-mix(in srgb, var(--accent) 80%, var(--ink-muted));
-  margin: 0 0.16em 0 0.3em;
+  margin: 0 0.18em 0 0.3em;
   vertical-align: 0.34em;
-  line-height: 0;
+  line-height: 1;
   user-select: none;
 }
 
@@ -3013,6 +3018,13 @@ dialog::backdrop {
 .book-track {
   will-change: transform;
   transform: translate3d(0, 0, 0);
+  box-sizing: border-box;
+}
+
+.book-track .verses-flow-list,
+.book-track .verses-list {
+  box-sizing: border-box;
+  padding-inline: 1px;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -3121,12 +3133,13 @@ dialog::backdrop {
 
 .book-track .prose-paragraph,
 .book-track .poetry-stanza {
-  orphans: 2;
-  widows: 2;
+  orphans: 1;
+  widows: 1;
+  text-wrap: wrap;
 }
 
 .book-track .prose-paragraph {
-  margin: 0 0 0.85em;
+  margin: 0 0 0.65em;
 }
 
 .book-track .poetry-stanza {
@@ -3302,7 +3315,8 @@ dialog::backdrop {
 @media (max-width: 580px) {
   .top-bar {
     gap: 0.28rem;
-    padding: 0.34rem 0.45rem;
+    min-height: 3.2rem;
+    padding: 0.22rem 0.45rem;
   }
 
   .top-bar-group {
@@ -3353,12 +3367,65 @@ dialog::backdrop {
   }
 
   .reader-stage {
-    padding: 0.9rem 0.75rem calc(var(--audio-bar-height, 0px) + var(--tabbar-height, 0px) + 2.2rem);
+    padding: 0.85rem 0.65rem calc(var(--audio-bar-height, 0px) + var(--tabbar-height, 0px) + 2.1rem);
   }
 
   .reader-stage-flip {
     height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px) - var(--tabbar-height, 0px));
-    padding: 0.45rem 0.45rem 0.4rem;
+    padding: 0 0 0.22rem;
+  }
+
+  /* Full-bleed edge-to-edge paper on phones: reclaim outer card borders & padding for Scripture */
+  .book-flip-shell {
+    gap: 0;
+  }
+
+  .book-spread-paper {
+    padding: 0.32rem 0.7rem 0.18rem;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .book-track .prose-paragraph.prose-zh {
+    line-height: 1.78;
+    margin-bottom: 0.55em;
+  }
+
+  .book-track .prose-paragraph.prose-en {
+    line-height: 1.66;
+    margin-bottom: 0.55em;
+  }
+
+  .book-track .verse-row {
+    padding: 0.32rem 0.25rem;
+  }
+
+  .book-footer-bar {
+    gap: 0.25rem;
+    padding: 0 0.45rem;
+    border-top: 1px solid color-mix(in srgb, var(--border) 55%, transparent);
+  }
+
+  .book-footer-bar .micro-btn {
+    border-color: transparent;
+    background: transparent;
+    color: var(--ink-secondary);
+    padding: 0.18rem 0.46rem;
+    font-size: 0.8rem;
+  }
+
+  .book-footer-bar .micro-btn:hover:not(:disabled),
+  .book-footer-bar .book-immersive-btn.is-active {
+    background: var(--bg-subtle);
+    color: var(--accent-strong);
+  }
+
+  .book-footer-bar .book-immersive-btn {
+    min-width: 2.75rem;
+    padding-inline: 0.35rem;
+    font-size: 0.95rem;
   }
 
   .audio-hub-trigger {
@@ -4081,7 +4148,7 @@ dialog::backdrop {
     background: color-mix(in srgb, var(--bg-surface) 95%, transparent);
     backdrop-filter: blur(14px);
     border-top: 1px solid var(--border-strong);
-    padding: 0.18rem 0.25rem calc(0.18rem + env(safe-area-inset-bottom, 0px));
+    padding: 0.08rem 0.25rem calc(0.08rem + env(safe-area-inset-bottom, 0px));
     box-shadow: 0 -4px 16px light-dark(rgb(36 26 18 / 0.06), rgb(0 0 0 / 0.4));
   }
 
@@ -4090,14 +4157,14 @@ dialog::backdrop {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.15rem;
-    min-height: 48px;
-    padding: 0.22rem 0.2rem;
+    gap: 0.1rem;
+    min-height: 44px;
+    padding: 0.14rem 0.2rem;
     border: none;
     border-radius: var(--radius-sm);
     background: transparent;
     color: var(--ink-muted);
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     font-weight: 500;
   }
 
@@ -4136,6 +4203,30 @@ dialog::backdrop {
   .top-bar .book-picker-pill {
     max-width: min(14.5rem, 56vw);
   }
+}
+
+/* 1-tap Immersive / Maximized Book-Flip reading (hides top bar & mobile tab bar, respects safe-area insets) */
+.is-book-immersive .top-bar {
+  display: none;
+}
+
+.is-book-immersive .reader-stage-flip {
+  height: calc(100dvh - var(--audio-bar-height, 0px));
+  padding-top: max(0.2rem, env(safe-area-inset-top, 0px));
+}
+
+.is-book-immersive:not(.has-audio-bar) .book-footer-bar {
+  padding-bottom: max(0.12rem, env(safe-area-inset-bottom, 0px));
+}
+
+.is-book-immersive .audio-bar {
+  padding-bottom: max(0.45rem, env(safe-area-inset-bottom, 0px));
+}
+
+.book-immersive-btn.is-active {
+  background: var(--bg-accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  color: var(--accent-strong);
 }
 
 /* B4: 2-tap BookDrawer sticky sections, recent pills, mobile inline accordion, visited dots */

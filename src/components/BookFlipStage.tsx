@@ -40,9 +40,11 @@ interface BookFlipStageProps {
   anchorVerse?: { verse: number } | null;
   hasPrevChapter: boolean;
   hasNextChapter: boolean;
+  immersive?: boolean;
   onPrevChapter: () => void;
   onNextChapter: () => void;
   onExitFlipMode: () => void;
+  onToggleImmersive?: () => void;
   onProgressChange?: (percent: number) => void;
   children: ReactNode;
 }
@@ -75,9 +77,11 @@ export function BookFlipStage({
   anchorVerse = null,
   hasPrevChapter,
   hasNextChapter,
+  immersive = false,
   onPrevChapter,
   onNextChapter,
   onExitFlipMode,
+  onToggleImmersive,
   onProgressChange,
   children,
 }: BookFlipStageProps) {
@@ -265,15 +269,21 @@ export function BookFlipStage({
     const onFontsReady = () => measureLayout();
     document.fonts?.ready?.then(onFontsReady).catch(() => {});
 
+    const onViewportResize = () => measureLayout();
+    window.visualViewport?.addEventListener('resize', onViewportResize);
+    window.addEventListener('orientationchange', onViewportResize);
+
     return () => {
       ro.disconnect();
       mo.disconnect();
+      window.visualViewport?.removeEventListener('resize', onViewportResize);
+      window.removeEventListener('orientationchange', onViewportResize);
       if (measureRafRef.current != null) {
         cancelAnimationFrame(measureRafRef.current);
         measureRafRef.current = null;
       }
     };
-  }, [chapterKey, layoutKey, layout, fontScale, measureLayout]);
+  }, [chapterKey, layoutKey, layout, fontScale, immersive, measureLayout]);
 
   const triggerTurnPulse = useCallback((dir: 'next' | 'prev') => {
     pendingAnchorRef.current = null;
@@ -398,7 +408,7 @@ export function BookFlipStage({
     triggerTurnPulse('prev');
   }, [spreadIndex, triggerTurnPulse, markManualTurn]);
 
-  // Keyboard arrow & PageUp/PageDown turning
+  // Keyboard arrow & PageUp/PageDown turning (plus Escape to exit immersive fullscreen)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.isComposing || e.keyCode === 229) return;
@@ -415,7 +425,10 @@ export function BookFlipStage({
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (isModalUiOpen()) return;
 
-      if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+      if (e.key === 'Escape' && immersive && onToggleImmersive) {
+        e.preventDefault();
+        onToggleImmersive();
+      } else if (e.key === 'ArrowRight' || e.key === 'PageDown') {
         e.preventDefault();
         goNext();
       } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
@@ -425,7 +438,7 @@ export function BookFlipStage({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [goNext, goPrev]);
+  }, [goNext, goPrev, immersive, onToggleImmersive]);
 
   // Natural finger-tracking swipe gestures
   const handleTouchStart = (e: TouchEvent<HTMLDivElement>) => {
@@ -500,7 +513,10 @@ export function BookFlipStage({
     viewportSize.width >= 880 &&
     (metrics.columnsPerSpread === 2 || layout === 'parallel');
 
+  // Locking explicit integer `width: metrics.trackWidth` guarantees CSS multi-column lays out
+  // columns at the exact same integer stride as `translate3d`, eliminating cumulative sub-pixel drift.
   const trackStyle: CSSProperties = {
+    width: `${metrics.trackWidth}px`,
     height: `${viewportSize.height}px`,
     columnWidth: `${metrics.columnWidth}px`,
     columnGap: `${metrics.columnGap}px`,
@@ -513,7 +529,11 @@ export function BookFlipStage({
   const canGoNext = spreadIndex < metrics.totalSpreads - 1 || hasNextChapter;
 
   return (
-    <div className="book-flip-shell" data-testid="book-flip-stage">
+    <div
+      className={`book-flip-shell ${immersive ? 'is-immersive' : ''}`}
+      data-testid="book-flip-stage"
+      data-immersive={immersive ? 'true' : 'false'}
+    >
       <div
         className={`book-spread-paper ${showBookSpine ? 'has-book-spine' : ''} ${metrics.columnsPerSpread === 2 ? 'is-two-page-spread' : 'is-single-spread'}`}
       >
@@ -603,6 +623,27 @@ export function BookFlipStage({
         </div>
 
         <div className="book-footer-right">
+          {onToggleImmersive && (
+            <button
+              type="button"
+              className={`micro-btn book-immersive-btn ${immersive ? 'is-active' : ''}`}
+              onClick={onToggleImmersive}
+              aria-pressed={immersive}
+              aria-label={immersive ? '退出全屏阅读' : '最大化阅读空间'}
+              title={immersive ? '退出全屏阅读 (Esc)' : '最大化阅读空间'}
+              data-testid="book-immersive-btn"
+            >
+              {immersive ? (
+                <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7" />
+                </svg>
+              ) : (
+                <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+              )}
+            </button>
+          )}
           <button
             type="button"
             className="micro-btn"
