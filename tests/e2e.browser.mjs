@@ -605,8 +605,9 @@ async function main() {
     await page.click('[data-testid="lang-menu-btn"]');
     await page.click('[data-testid="lang-option-parallel"]');
 
-    // Dark Mode toggle + UI Language toggle + About & Licenses modal
+    // Dark Mode toggle + UI Language toggle + PWA Refresh + About & Licenses modal
     await page.click('[data-testid="settings-btn"]');
+    await page.waitForSelector('[data-testid="refresh-app-btn"]');
     await page.click('[data-testid="theme-dark-btn"]');
     assert.equal(await page.getAttribute('meta[name="color-scheme"]', 'content'), 'dark');
     await page.click('[data-testid="uilang-en-btn"]');
@@ -616,6 +617,7 @@ async function main() {
     assert.equal(await page.evaluate(() => document.documentElement.lang), 'zh-Hans');
     await page.click('[data-testid="open-about-from-settings"]');
     await page.waitForSelector('[data-testid="about-dialog"][open]');
+    await page.waitForSelector('[data-testid="about-refresh-app-btn"]');
     await page.waitForSelector('[data-testid="about-feedback-link"]');
     await page.keyboard.press('Escape');
 
@@ -748,9 +750,28 @@ async function main() {
     await mobilePage.click('[data-testid="tab-search"]');
     await mobilePage.waitForSelector('[data-testid="search-dialog"][open]');
     await mobilePage.keyboard.press('Escape');
-    // Temporary mobile tools row in Settings removed now that tab bar is live
+    // Temporary mobile tools row in Settings removed now that tab bar is live; PWA Refresh & About stay visible >= 44px
     await mobilePage.click('[data-testid="settings-btn"]');
     assert.equal(await mobilePage.locator('[data-testid="open-plans-from-settings"]').count(), 0);
+    await mobilePage.waitForSelector('[data-testid="refresh-app-btn"]');
+    const mobSettingsFooterMetrics = await mobilePage.evaluate(() => {
+      const refBtn = document.querySelector('[data-testid="refresh-app-btn"]')?.getBoundingClientRect();
+      const aboutBtn = document.querySelector('[data-testid="open-about-from-settings"]')?.getBoundingClientRect();
+      return {
+        refreshH: refBtn ? Math.round(refBtn.height) : 0,
+        refreshW: refBtn ? Math.round(refBtn.width) : 0,
+        aboutH: aboutBtn ? Math.round(aboutBtn.height) : 0,
+        aboutW: aboutBtn ? Math.round(aboutBtn.width) : 0,
+      };
+    });
+    assert.ok(
+      mobSettingsFooterMetrics.refreshW > 0 && mobSettingsFooterMetrics.refreshH >= 44,
+      `Mobile Refresh button must be visible and >= 44px, got ${JSON.stringify(mobSettingsFooterMetrics)}`,
+    );
+    assert.ok(
+      mobSettingsFooterMetrics.aboutW > 0 && mobSettingsFooterMetrics.aboutH >= 44,
+      `Mobile About link must be visible and >= 44px, got ${JSON.stringify(mobSettingsFooterMetrics)}`,
+    );
     await mobilePage.keyboard.press('Escape');
 
     // Mobile BookDrawer 2-tap inline accordion: tap book-tile-EXO -> chapter-btn-EXO-1 appears inline -> tap navigates!
@@ -922,6 +943,19 @@ async function main() {
       { timeout: 5500 },
     );
     await mobilePage.click('[data-testid="audio-close-btn"]');
+
+    // Clicking Refresh App in mobile Settings cleanly reloads and preserves the active chapter URL
+    await mobilePage.click('[data-testid="settings-btn"]');
+    await mobilePage.waitForSelector('[data-testid="refresh-app-btn"]');
+    await Promise.all([
+      mobilePage.waitForNavigation({ waitUntil: 'networkidle' }),
+      mobilePage.click('[data-testid="refresh-app-btn"]'),
+    ]);
+    await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
+    assert.ok(
+      mobilePage.url().includes('book=JHN&ch=1') || mobilePage.url().includes('/JHN/1'),
+      `Expected chapter URL preserved after refresh, got ${mobilePage.url()}`,
+    );
     await mobilePage.close();
 
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);

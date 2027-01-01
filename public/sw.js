@@ -4,8 +4,8 @@
  * - Stale-while-revalidate caching for immutable book metadata & interlinear data
  * - Passes Range requests & streaming audio endpoints (/api/studio-audio, /api/tts) directly to network
  */
-const SHELL_CACHE = 'mbs-shell-v8';
-const API_CACHE = 'mbs-api-v8';
+const SHELL_CACHE = 'mbs-shell-v9';
+const API_CACHE = 'mbs-api-v9';
 
 const SHELL_ASSETS = [
   '/',
@@ -29,6 +29,12 @@ async function precacheShell() {
     // best-effort: bundles will be cached on first use
   }
 }
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

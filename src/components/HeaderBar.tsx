@@ -66,6 +66,8 @@ interface HeaderBarProps {
   onChangeFontScale: (scale: number) => void;
   onChangeColorScheme: (scheme: ColorSchemePref) => void;
   onOpenLexicon: () => void;
+  isRefreshing?: boolean;
+  onRefreshApp: () => void;
 }
 
 export function HeaderBar({
@@ -112,6 +114,8 @@ export function HeaderBar({
   onChangeFontScale,
   onChangeColorScheme,
   onOpenLexicon,
+  isRefreshing = false,
+  onRefreshApp,
 }: HeaderBarProps) {
   const settingsId = useId();
   const barRef = useRef<HTMLElement>(null);
@@ -295,13 +299,20 @@ export function HeaderBar({
           type="button"
           className="icon-btn"
           {...({ popovertarget: settingsId } as Record<string, string>)}
-          aria-label={uiCopy.settings}
+          aria-label={
+            pwaState.updateAvailable
+              ? `${uiCopy.settings} · ${uiCopy.updateReadyShort}`
+              : uiCopy.settings
+          }
           data-testid="settings-btn"
         >
           <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="3" />
             <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
           </svg>
+          {pwaState.updateAvailable && (
+            <span className="settings-update-dot" aria-hidden="true" data-testid="settings-update-dot" />
+          )}
         </button>
 
         <div
@@ -525,6 +536,36 @@ export function HeaderBar({
           <div className="popover-extra settings-footer-links">
             <button
               type="button"
+              className={`settings-footer-link settings-refresh-btn ${pwaState.updateAvailable ? 'has-update' : ''}`}
+              disabled={isRefreshing}
+              onClick={() => {
+                closeSettingsPopover();
+                onRefreshApp();
+              }}
+              data-testid="refresh-app-btn"
+            >
+              <span aria-hidden="true">{isRefreshing ? '⏳' : pwaState.updateAvailable ? '✨' : '🔄'}</span>
+              <span>
+                {isRefreshing
+                  ? uiCopy.refreshingApp
+                  : pwaState.updateAvailable
+                    ? uiCopy.updateReadyShort
+                    : uiCopy.refreshApp}
+              </span>
+            </button>
+            <button
+              type="button"
+              className="settings-footer-link"
+              onClick={() => {
+                closeSettingsPopover();
+                onOpenAbout();
+              }}
+              data-testid="open-about-from-settings"
+            >
+              ℹ {uiCopy.aboutAndLicenses}
+            </button>
+            <button
+              type="button"
               className="settings-shortcuts-hint"
               onClick={() => {
                 closeSettingsPopover();
@@ -533,17 +574,6 @@ export function HeaderBar({
               data-testid="open-shortcuts-from-settings"
             >
               <kbd>?</kbd> {uiCopy.shortcutsHint}
-            </button>
-            <button
-              type="button"
-              className="settings-shortcuts-hint"
-              onClick={() => {
-                closeSettingsPopover();
-                onOpenAbout();
-              }}
-              data-testid="open-about-from-settings"
-            >
-              ℹ {uiCopy.aboutAndLicenses}
             </button>
           </div>
 

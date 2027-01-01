@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import type { UiCopy } from '../lib/i18n';
 import type { PwaState } from '../lib/pwa';
 
 const DISMISS_KEY = 'mbs-install-dismissed';
@@ -13,12 +14,58 @@ function readDismissed(): boolean {
 
 interface InstallBannerProps {
   pwaState: PwaState;
+  uiCopy: UiCopy;
+  isRefreshing?: boolean;
   onInstall: () => void;
+  onRefreshApp: () => void;
 }
 
-/** One-time, dismissible install suggestion (replaces the always-present PWA block in Settings). */
-export function InstallBanner({ pwaState, onInstall }: InstallBannerProps) {
+/**
+ * Displays a dismissible "New version ready" refresh banner whenever a Service Worker
+ * update is available (critical in standalone PWA mode where no browser reload button exists),
+ * or a one-time dismissible install suggestion when running in a regular browser tab.
+ */
+export function InstallBanner({
+  pwaState,
+  uiCopy,
+  isRefreshing = false,
+  onInstall,
+  onRefreshApp,
+}: InstallBannerProps) {
   const [dismissed, setDismissed] = useState(readDismissed);
+  const [updateDismissed, setUpdateDismissed] = useState(false);
+
+  if (pwaState.updateAvailable && !updateDismissed) {
+    return (
+      <div
+        className="install-banner pwa-update-banner"
+        role="status"
+        aria-live="polite"
+        data-testid="pwa-update-banner"
+      >
+        <span className="install-banner-text">✨ {uiCopy.updateAvailableBanner}</span>
+        <button
+          type="button"
+          className="nav-pill primary-pill"
+          onClick={onRefreshApp}
+          disabled={isRefreshing}
+          data-testid="pwa-update-reload-btn"
+        >
+          {isRefreshing ? uiCopy.refreshingApp : uiCopy.updateNowBtn}
+        </button>
+        <button
+          type="button"
+          className="icon-btn"
+          onClick={() => setUpdateDismissed(true)}
+          aria-label="Dismiss update banner"
+          data-testid="pwa-update-dismiss-btn"
+        >
+          ✕
+        </button>
+      </div>
+    );
+  }
+
   if (dismissed || pwaState.isStandalone || (!pwaState.canInstall && !pwaState.isIosSafari)) return null;
 
   const dismiss = () => {

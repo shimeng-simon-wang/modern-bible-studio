@@ -128,6 +128,7 @@ import {
 } from '../src/lib/readerPrefs.ts';
 import { groupVersesIntoBlocks } from '../src/lib/paragraphBlocks.ts';
 import { LAYOUT_LABELS, LAYOUT_ORDER, TRANSLATION_NAMES, dayLabel, layoutTranslationSummary } from '../src/lib/labels.ts';
+import { refreshPwaApp } from '../src/lib/pwa.ts';
 import { pruneDiskCacheByBytes, touchCacheFile } from '../server/disk-cache.mjs';
 import { createLruCache, createRateLimiter } from '../server/rate-limit.mjs';
 import { buildBookSlugIndex, injectHtmlMeta, parseShareRoute } from '../server/html-meta.mjs';
@@ -1715,5 +1716,78 @@ test('Mid-verse Book-Flip smart page turn: intra-verse progress resolver & split
   assert.equal(resolveSpreadForVerseProgress([], 0.5), null);
 });
 
+test('Standalone PWA refresh activates waiting SW, clears only app caches when online, and preserves caches offline', async () => {
+  // 1. Online refresh: sends SKIP_WAITING, calls reg.update(), deletes ONLY mbs-shell-*/mbs-api-*, then reloads
+  const postedMessages = [];
+  const deletedCaches = [];
+  let updateCalls = 0;
+  let reloadCalls = 0;
 
+  await refreshPwaApp({
+    isOnline: true,
+    getRegistration: async () => ({
+      waiting: { postMessage: (msg) => postedMessages.push(msg) },
+      update: async () => {
+        updateCalls += 1;
+      },
+    }),
+    cacheStorage: {
+      keys: async () => ['mbs-shell-v8', 'mbs-api-v9', 'unrelated-third-party-cache'],
+      delete: async (k) => {
+        deletedCaches.push(k);
+        return true;
+      },
+    },
+    reload: () => {
+      reloadCalls += 1;
+    },
+  });
 
+  assert.equal(updateCalls, 1, 'Online refresh must check for a newer SW');
+  assert.ok(
+    postedMessages.some((m) => m && m.type === 'SKIP_WAITING'),
+    'Online refresh must activate waiting SW via SKIP_WAITING',
+  );
+  assert.deepEqual(
+    deletedCaches.sort(),
+    ['mbs-api-v9', 'mbs-shell-v8'],
+    'Online refresh must clear only mbs-shell-* and mbs-api-* caches',
+  );
+  assert.equal(reloadCalls, 1, 'Online refresh must finish with a single reload');
+
+  // 2. Offline refresh: preserves ALL offline caches and skips SW update so offline reading never breaks
+  const offlineDeleted = [];
+  let offlineUpdateCalls = 0;
+  let offlineReloadCalls = 0;
+
+  await refreshPwaApp({
+    isOnline: false,
+    getRegistration: async () => ({
+      waiting: null,
+      update: async () => {
+        offlineUpdateCalls += 1;
+      },
+    }),
+    cacheStorage: {
+      keys: async () => ['mbs-shell-v9', 'mbs-api-v9'],
+      delete: async (k) => {
+        offlineDeleted.push(k);
+        return true;
+      },
+    },
+    reload: () => {
+      offlineReloadCalls += 1;
+    },
+  });
+
+  assert.equal(offlineUpdateCalls, 0, 'Offline refresh must skip network SW update');
+  assert.deepEqual(offlineDeleted, [], 'Offline refresh must preserve offline caches');
+  assert.equal(offlineReloadCalls, 1, 'Offline refresh still reloads current page cleanly');
+
+  // 3. Service Worker handles SKIP_WAITING message
+  const swSource = fs.readFileSync(path.resolve(process.cwd(), 'public', 'sw.js'), 'utf8');
+  assert.ok(
+    swSource.includes("type === 'SKIP_WAITING'") && swSource.includes('self.skipWaiting()'),
+    'public/sw.js must listen for SKIP_WAITING and call self.skipWaiting()',
+  );
+});

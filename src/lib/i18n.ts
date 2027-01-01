@@ -82,6 +82,11 @@ export interface UiCopy {
   presentHint: string;
   shortcutsHint: string;
   aboutAndLicenses: string;
+  refreshApp: string;
+  refreshingApp: string;
+  updateAvailableBanner: string;
+  updateNowBtn: string;
+  updateReadyShort: string;
   lexiconAdmin: string;
   chapterGuide: string;
   bookIntro: string;
@@ -201,6 +206,11 @@ const ZH_HANS: UiCopy = {
   presentHint: '空格播放/暂停 · ↑↓ 切换经节 · Esc 退出（音频继续）',
   shortcutsHint: '查看快捷键',
   aboutAndLicenses: '关于 · 版权与反馈',
+  refreshApp: '刷新应用',
+  refreshingApp: '正在刷新…',
+  updateAvailableBanner: '发现新版本，点击立即刷新以加载最新更新。',
+  updateNowBtn: '立即刷新',
+  updateReadyShort: '更新版本',
   lexiconAdmin: '朗读正音词典（管理）',
   chapterGuide: '📖 本章导读',
   bookIntro: '🏛 书卷简介',
@@ -315,6 +325,11 @@ const ZH_HANT: UiCopy = {
   presentHint: '空白鍵播放/暫停 · ↑↓ 切換經節 · Esc 退出（音訊繼續）',
   shortcutsHint: '檢視快捷鍵',
   aboutAndLicenses: '關於 · 版權與回饋',
+  refreshApp: '重新整理應用',
+  refreshingApp: '正在重新整理…',
+  updateAvailableBanner: '發現新版本，點擊立即重新整理以載入最新更新。',
+  updateNowBtn: '立即更新',
+  updateReadyShort: '更新版本',
   lexiconAdmin: '朗讀正音詞典（管理）',
   chapterGuide: '📖 本章導讀',
   bookIntro: '🏛 書卷簡介',
@@ -429,6 +444,11 @@ const EN: UiCopy = {
   presentHint: 'Space play/pause · ↑↓ step verse · Esc exit (audio keeps playing)',
   shortcutsHint: 'Keyboard shortcuts',
   aboutAndLicenses: 'About · Licenses & Feedback',
+  refreshApp: 'Refresh app',
+  refreshingApp: 'Refreshing…',
+  updateAvailableBanner: 'A new version is ready. Refresh to load the latest update.',
+  updateNowBtn: 'Refresh now',
+  updateReadyShort: 'Update ready',
   lexiconAdmin: 'Pronunciation Lexicon (Admin)',
   chapterGuide: '📖 Chapter Guide',
   bookIntro: '🏛 Book Intro',

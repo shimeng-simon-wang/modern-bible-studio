@@ -5497,4 +5497,76 @@ input[type='checkbox'].ui-switch:focus-visible {
   }
 }
 
+/* Standalone PWA refresh & automatic update indicator */
+.top-bar .icon-btn {
+  position: relative;
+}
 
+.settings-update-dot {
+  position: absolute;
+  top: 0.34rem;
+  right: 0.34rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--bg-surface);
+  pointer-events: none;
+}
+
+.settings-footer-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  min-height: var(--tap-min);
+  padding: 0.28rem 0.62rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.settings-footer-link:hover {
+  color: var(--ink-primary);
+  background: var(--bg-subtle);
+}
+
+.settings-refresh-btn {
+  border-color: var(--border);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.settings-refresh-btn:hover {
+  border-color: var(--border-strong);
+}
+
+.settings-refresh-btn.has-update {
+  background: var(--bg-accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+.settings-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.pwa-update-banner {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: var(--bg-accent-soft);
+  color: var(--ink-primary);
+}
+
+.about-feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}

@@ -3,6 +3,7 @@ import { fetchBooks, fetchChapter, fetchInterlinear } from './lib/api';
 import { getUiCopy, resolveUiLocale } from './lib/i18n';
 import {
   getPwaState,
+  refreshPwaApp,
   subscribePwaState,
   triggerInstallPrompt,
   type PwaState,
@@ -205,6 +206,7 @@ export function App() {
   const [colorScheme, setColorScheme] = useState<ColorSchemePref>(readStoredScheme);
   const [readProgress, setReadProgress] = useState(0);
   const [pwaState, setPwaState] = useState<PwaState>(() => getPwaState());
+  const [refreshingApp, setRefreshingApp] = useState(false);
   const [playerOpen, setPlayerOpen] = useState(false);
 
   const [booksOpen, setBooksOpen] = useState(false);
@@ -765,6 +767,11 @@ export function App() {
     triggerInstallPrompt().catch(() => {});
   }, []);
 
+  const handleRefreshApp = useCallback(() => {
+    setRefreshingApp(true);
+    void refreshPwaApp();
+  }, []);
+
   const matchingPlan = useMemo(
     () => (chapterData ? findMatchingPlanDay(chapterData.book.id, chapterData.chapter, planProgress) : null),
     [chapterData, planProgress],
@@ -1008,9 +1015,17 @@ export function App() {
         onChangeFontScale={(s) => setPref('fontScale', s)}
         onChangeColorScheme={applyColorScheme}
         onOpenLexicon={() => setLexiconOpen(true)}
+        isRefreshing={refreshingApp}
+        onRefreshApp={handleRefreshApp}
       />
 
-      <InstallBanner pwaState={pwaState} onInstall={handleInstallApp} />
+      <InstallBanner
+        pwaState={pwaState}
+        uiCopy={uiCopy}
+        isRefreshing={refreshingApp}
+        onInstall={handleInstallApp}
+        onRefreshApp={handleRefreshApp}
+      />
 
       <main className={`reader-stage layout-${layout} ${readingMode === 'flip' ? 'reader-stage-flip' : ''} ${hasAnySheetOpen ? 'has-sheet-open' : ''}`}>
         {loading && (
@@ -1267,7 +1282,14 @@ export function App() {
 
       <ShortcutsDialog open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
 
-      <AboutModal open={aboutOpen} uiCopy={uiCopy} onClose={() => setAboutOpen(false)} />
+      <AboutModal
+        open={aboutOpen}
+        uiCopy={uiCopy}
+        updateAvailable={pwaState.updateAvailable}
+        isRefreshing={refreshingApp}
+        onRefreshApp={handleRefreshApp}
+        onClose={() => setAboutOpen(false)}
+      />
 
       <PronunciationModal open={lexiconOpen} onClose={() => setLexiconOpen(false)} />
 

@@ -5,10 +5,20 @@ import type { UiCopy } from '../lib/i18n';
 interface AboutModalProps {
   open: boolean;
   uiCopy: UiCopy;
+  updateAvailable?: boolean;
+  isRefreshing?: boolean;
+  onRefreshApp?: () => void;
   onClose: () => void;
 }
 
-export function AboutModal({ open, uiCopy, onClose }: AboutModalProps) {
+export function AboutModal({
+  open,
+  uiCopy,
+  updateAvailable = false,
+  isRefreshing = false,
+  onRefreshApp,
+  onClose,
+}: AboutModalProps) {
   const titleId = useId();
   const { dialogProps } = useModalDialog(open, onClose);
 
@@ -89,15 +99,32 @@ export function AboutModal({ open, uiCopy, onClose }: AboutModalProps) {
               发现多音字读错、译文排版瑕疵或有功能建议？欢迎随时告诉我们。
             </p>
           </div>
-          <a
-            href="https://github.com/shimeng-simon-wang/modern-bible-studio/issues"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="nav-pill primary-pill"
-            data-testid="about-feedback-link"
-          >
-            {uiCopy.aboutFeedbackBtn}
-          </a>
+          <div className="about-feedback-actions">
+            {onRefreshApp && (
+              <button
+                type="button"
+                className={`nav-pill ${updateAvailable ? 'primary-pill' : ''}`}
+                disabled={isRefreshing}
+                onClick={onRefreshApp}
+                data-testid="about-refresh-app-btn"
+              >
+                {isRefreshing
+                  ? `⏳ ${uiCopy.refreshingApp}`
+                  : updateAvailable
+                    ? `✨ ${uiCopy.updateNowBtn}`
+                    : `🔄 ${uiCopy.refreshApp}`}
+              </button>
+            )}
+            <a
+              href="https://github.com/shimeng-simon-wang/modern-bible-studio/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nav-pill primary-pill"
+              data-testid="about-feedback-link"
+            >
+              {uiCopy.aboutFeedbackBtn}
+            </a>
+          </div>
         </section>
       </div>
     </dialog>
