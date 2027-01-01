@@ -21,6 +21,7 @@ import { buildChapterDramaticScript } from './dramatic.mjs';
 import {
   getChapterStudioAudio,
   getStudioAudioStats,
+  getStudioChaptersByBook,
   handleStudioAudioRequest,
   loadStudioAudioManifest,
 } from './studio-audio.mjs';
@@ -57,7 +58,12 @@ export function createApp({ dbPath } = {}) {
   });
 
   app.get('/api/books', (_req, res) => {
-    res.json({ books: store.listBooks() });
+    const studioByBook = getStudioChaptersByBook();
+    const books = store.listBooks().map((b) => ({
+      ...b,
+      studioChapters: studioByBook[b.id] || [],
+    }));
+    res.json({ books });
   });
 
   app.get('/api/books/:bookId', (req, res) => {

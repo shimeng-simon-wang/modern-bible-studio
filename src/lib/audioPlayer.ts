@@ -47,6 +47,9 @@ export interface PlayerStatus {
   isPreviewing: boolean;
   sleepTimerMode: SleepTimerMode;
   sleepRemainingSec: number | null;
+  currentTimeSec: number;
+  durationSec: number;
+  canSeek: boolean;
 }
 
 interface PrefetchedAudio {
@@ -62,6 +65,26 @@ export function formatSleepRemaining(sec: number | null): string {
   const mins = Math.floor(sec / 60);
   const rem = sec % 60;
   return `${mins}:${String(rem).padStart(2, '0')}`;
+}
+
+export function formatAudioTime(sec: number | null | undefined): string {
+  if (sec == null || !Number.isFinite(sec) || sec <= 0) return '0:00';
+  const total = Math.floor(sec);
+  const mins = Math.floor(total / 60);
+  const rem = total % 60;
+  return `${mins}:${String(rem).padStart(2, '0')}`;
+}
+
+/**
+ * Extracts the starting verse number from a canticle chip label, e.g.
+ * "圣诗一：玛丽亚《尊主颂》Magnificat (1:46–55)" -> 46
+ * "Song I (Ruth) · Where You Go, I Will Go (1:16b–17)" -> 16
+ */
+export function parseCanticleStartVerse(label: string): number | null {
+  const m = /\(\s*\d+\s*[:：]\s*(\d+)/.exec(String(label || ''));
+  if (!m) return null;
+  const v = Number.parseInt(m[1], 10);
+  return Number.isFinite(v) && v > 0 ? v : null;
 }
 
 export function findVerseAtTime(
@@ -114,12 +137,15 @@ export class ScriptureAudioEngine {
   private prefetchMap = new Map<string, Promise<PrefetchedAudio | null>>();
   private prefetchControllers = new Map<string, AbortController>();
 
-  // Sleep timer state
+  // Sleep timer & timeline state
   private sleepMode: SleepTimerMode = 'off';
   private sleepDeadlineMs: number | null = null;
   private sleepInterval: ReturnType<typeof setInterval> | null = null;
   private lastCacheState = '';
   private lastState: PlayerStatus['state'] = 'idle';
+  private currentTimeSec = 0;
+  private durationSec = 0;
+  private canSeek = false;
 
   constructor(
     onStatus: (status: PlayerStatus) => void,
@@ -141,6 +167,9 @@ export class ScriptureAudioEngine {
   private emit(partial: Partial<PlayerStatus>) {
     if (partial.state) this.lastState = partial.state;
     if (partial.cacheState !== undefined) this.lastCacheState = partial.cacheState;
+    if (partial.currentTimeSec !== undefined) this.currentTimeSec = partial.currentTimeSec;
+    if (partial.durationSec !== undefined) this.durationSec = partial.durationSec;
+    if (partial.canSeek !== undefined) this.canSeek = partial.canSeek;
     const nextSeg = this.queue[this.currentIdx + 1];
     const status: PlayerStatus = {
       state: this.lastState,
@@ -153,6 +182,9 @@ export class ScriptureAudioEngine {
       isPreviewing: this.isPreviewing,
       sleepTimerMode: this.sleepMode,
       sleepRemainingSec: this.getSleepRemainingSec(),
+      currentTimeSec: this.currentTimeSec,
+      durationSec: this.durationSec,
+      canSeek: this.canSeek,
       ...partial,
     };
     this.onStatus(status);
@@ -306,6 +338,9 @@ export class ScriptureAudioEngine {
       cacheState: '',
       prefetchedNext: false,
       isPreviewing: false,
+      currentTimeSec: 0,
+      durationSec: 0,
+      canSeek: false,
     });
   }
 
@@ -519,11 +554,29 @@ export class ScriptureAudioEngine {
   seekActiveTrack(seconds: number, verseStart?: number): boolean {
     if (!this.activeHtmlAudio) return false;
     try {
-      this.activeHtmlAudio.currentTime = Math.max(0, seconds);
+      const clamped = Math.max(0, seconds);
+      this.activeHtmlAudio.currentTime = clamped;
       const cur = this.queue[this.currentIdx];
-      if (cur && verseStart != null) {
-        cur.verseStart = verseStart;
-        this.emit({ activeSegment: { ...cur } });
+      const resolvedVerse =
+        verseStart != null
+          ? verseStart
+          : cur?.verseTimings?.length
+            ? findVerseAtTime(cur.verseTimings, clamped) ?? undefined
+            : undefined;
+      if (cur && resolvedVerse != null) {
+        cur.verseStart = resolvedVerse;
+        this.emit({
+          currentTimeSec: clamped,
+          durationSec: Number.isFinite(this.activeHtmlAudio.duration) ? this.activeHtmlAudio.duration : this.durationSec,
+          canSeek: true,
+          activeSegment: { ...cur },
+        });
+      } else {
+        this.emit({
+          currentTimeSec: clamped,
+          durationSec: Number.isFinite(this.activeHtmlAudio.duration) ? this.activeHtmlAudio.duration : this.durationSec,
+          canSeek: true,
+        });
       }
       return true;
     } catch {
@@ -577,29 +630,69 @@ export class ScriptureAudioEngine {
         }
       };
 
+      const emitDurationMeta = () => {
+        if (this.isStopped) return;
+        const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
+        if (dur > 0) {
+          this.emit({
+            currentTimeSec: audio.currentTime || 0,
+            durationSec: dur,
+            canSeek: true,
+          });
+        }
+      };
+
       audio.onloadedmetadata = () => {
         applySeekIfNeeded();
+        emitDurationMeta();
+      };
+      audio.ondurationchange = () => {
+        emitDurationMeta();
       };
 
       let lastSyncedVerse = this.queue[this.currentIdx]?.verseStart ?? null;
-      if (verseTimings && verseTimings.length > 0) {
-        audio.ontimeupdate = () => {
-          if (this.isStopped) return;
-          const v = findVerseAtTime(verseTimings, audio.currentTime);
+      let lastEmittedSec = -1;
+      audio.ontimeupdate = () => {
+        if (this.isStopped) return;
+        const nowSec = audio.currentTime || 0;
+        const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : this.durationSec;
+        let verseChanged = false;
+        if (verseTimings && verseTimings.length > 0) {
+          const v = findVerseAtTime(verseTimings, nowSec);
           if (v != null && v !== lastSyncedVerse) {
             lastSyncedVerse = v;
+            verseChanged = true;
             const cur = this.queue[this.currentIdx];
-            if (cur) {
-              cur.verseStart = v;
-              this.emit({ state: 'playing', cacheState, activeSegment: { ...cur } });
-            }
+            if (cur) cur.verseStart = v;
           }
-        };
-      }
+        }
+        const wholeSec = Math.floor(nowSec);
+        if (verseChanged || wholeSec !== lastEmittedSec) {
+          lastEmittedSec = wholeSec;
+          const cur = this.queue[this.currentIdx];
+          this.emit({
+            state: audio.paused ? 'paused' : 'playing',
+            cacheState,
+            currentTimeSec: nowSec,
+            durationSec: dur,
+            canSeek: dur > 0,
+            ...(verseChanged && cur ? { activeSegment: { ...cur } } : {}),
+          });
+        }
+      };
 
       audio.onplaying = () => {
         applySeekIfNeeded();
-        if (!this.isStopped) this.emit({ state: 'playing', cacheState });
+        const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : this.durationSec;
+        if (!this.isStopped) {
+          this.emit({
+            state: 'playing',
+            cacheState,
+            currentTimeSec: audio.currentTime || 0,
+            durationSec: dur,
+            canSeek: dur > 0,
+          });
+        }
       };
       audio.onended = () => {
         this.activeHtmlAudio = null;

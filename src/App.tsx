@@ -100,6 +100,9 @@ export function App() {
     isPreviewing: false,
     sleepTimerMode: 'off',
     sleepRemainingSec: null,
+    currentTimeSec: 0,
+    durationSec: 0,
+    canSeek: false,
   });
 
   const engineRef = useRef<ScriptureAudioEngine | null>(null);
@@ -324,6 +327,7 @@ export function App() {
       mode: AudioMode,
       fromVerseIndex = 0,
       overrideDramatic?: DramaticScriptResponse | null,
+      overrideSeekSec?: number,
     ): AudioSegment[] => {
       if (!chapterData) return [];
       const bookZh = zhScript === 'cmncbt' ? chapterData.book.name_zh_hant : chapterData.book.name_zh_hans;
@@ -335,7 +339,9 @@ export function App() {
         if (track) {
           const targetVerse = verses[0]?.verseStart || 1;
           let seekOffsetSec = 0;
-          if (fromVerseIndex > 0 && track.verses.length > 0) {
+          if (overrideSeekSec != null && overrideSeekSec >= 0) {
+            seekOffsetSec = overrideSeekSec;
+          } else if (fromVerseIndex > 0 && track.verses.length > 0) {
             const match =
               track.verses.find((vt) => vt.v >= targetVerse) ||
               track.verses[track.verses.length - 1];
@@ -480,7 +486,7 @@ export function App() {
   );
 
   const playChapter = useCallback(
-    async (overrideMode?: AudioMode, fromVerseIdx = 0) => {
+    async (overrideMode?: AudioMode, fromVerseIdx = 0, overrideSeekSec?: number) => {
       let mode = overrideMode || audioMode;
       if (mode === 'studio-zh' && !chapterData?.studioAudio?.zh) mode = 'zh';
       if (mode === 'studio-en' && !chapterData?.studioAudio?.en) mode = 'en';
@@ -503,7 +509,7 @@ export function App() {
         }
       }
 
-      const segs = buildAudioSegments(mode, fromVerseIdx, fetchedDramatic);
+      const segs = buildAudioSegments(mode, fromVerseIdx, fetchedDramatic, overrideSeekSec);
       engineRef.current?.playQueue(segs, 0);
     },
     [
@@ -545,6 +551,42 @@ export function App() {
       playChapter(audioMode === 'bsb-human' ? 'zh' : audioMode, verseIdx);
     },
     [audioMode, bookId, chapter, chapterData, playChapter, playerStatus.activeSegment?.id, playerStatus.state],
+  );
+
+  const handleJumpToCanticle = useCallback(
+    (lang: 'zh' | 'en', startVerse: number) => {
+      setHighlightVerse(startVerse);
+      document.getElementById(`v-${startVerse}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const targetMode: AudioMode = lang === 'en' ? 'studio-en' : 'studio-zh';
+      const track = lang === 'en' ? chapterData?.studioAudio?.en : chapterData?.studioAudio?.zh;
+      const expectedId = `studio-${lang}-${bookId}-${chapter}`;
+      if (track && playerStatus.state !== 'idle' && playerStatus.activeSegment?.id === expectedId) {
+        const match =
+          track.verses.find((vt) => vt.v >= startVerse) ||
+          track.verses[track.verses.length - 1];
+        if (match && engineRef.current?.seekActiveTrack(Math.max(0, match.t - 0.15), startVerse)) {
+          return;
+        }
+      }
+      const verseIdx = Math.max(
+        0,
+        (chapterData?.verses || []).findIndex((v) => v.verseEnd >= startVerse),
+      );
+      playChapter(targetMode, verseIdx);
+    },
+    [bookId, chapter, chapterData, playChapter, playerStatus.activeSegment?.id, playerStatus.state],
+  );
+
+  const handleSeekAudio = useCallback(
+    (seconds: number) => {
+      if (engineRef.current?.seekActiveTrack(seconds)) {
+        return;
+      }
+      if (audioMode === 'studio-zh' || audioMode === 'studio-en') {
+        playChapter(audioMode, 0, seconds);
+      }
+    },
+    [audioMode, playChapter],
   );
 
   // Trigger seamless Auto-Advance playback after next chapter loads
@@ -670,6 +712,7 @@ export function App() {
               }}
               onPlayBriefing={() => playChapter('briefing', 0)}
               onPlayStudioAudio={(lang) => playChapter(lang === 'en' ? 'studio-en' : 'studio-zh', 0)}
+              onJumpToCanticle={handleJumpToCanticle}
             />
 
             {(chapterData.superscriptions.cmncbs || chapterData.superscriptions.bsb) && (
@@ -786,6 +829,7 @@ export function App() {
         onTogglePause={() => engineRef.current?.togglePause()}
         onStop={() => engineRef.current?.stop({ keepSleepTimer: true })}
         onSkip={(d) => engineRef.current?.skip(d)}
+        onSeek={handleSeekAudio}
         onOpenLexicon={() => setLexiconOpen(true)}
       />
 

@@ -54,13 +54,16 @@ import { parseEmbeddingArgs } from '../scripts/generate-embeddings.mjs';
 import {
   getChapterStudioAudio,
   getStudioAudioStats,
+  getStudioChaptersByBook,
   loadStudioAudioManifest,
 } from '../server/studio-audio.mjs';
 import {
   ScriptureAudioEngine,
   buildMediaSessionMetadata,
   findVerseAtTime,
+  formatAudioTime,
   formatSleepRemaining,
+  parseCanticleStartVerse,
 } from '../src/lib/audioPlayer.ts';
 
 test('USFM parser cleans inline tags, extracts footnotes, and preserves merged verses', () => {
@@ -638,6 +641,60 @@ test('Gemini cost-control guardrails enforce safe defaults, thinking_level, post
   assert.equal(embOpts.maxUsd, 1.25);
   assert.equal(embOpts.dryRun, true);
 });
+
+test('Audio timeline helpers, canticle verse parser, studio chapter map, 150-entry lexicon, and 66-book verse_ref integrity', () => {
+  assert.equal(formatAudioTime(0), '0:00');
+  assert.equal(formatAudioTime(-5), '0:00');
+  assert.equal(formatAudioTime(295.32), '4:55');
+  assert.equal(formatAudioTime(751.7), '12:31');
+
+  assert.equal(parseCanticleStartVerse('圣诗一（路得）· 你往哪里去，我也往那里去 (1:16b–17)'), 16);
+  assert.equal(parseCanticleStartVerse('圣诗一：玛丽亚《尊主颂》Magnificat (1:46–55)'), 46);
+  assert.equal(parseCanticleStartVerse('Canticle III · The Angels’ Chorus / Gloria (2:14)'), 14);
+  assert.equal(parseCanticleStartVerse('圣诗：《论四福与论四祸》Beatitudes & Woes (6:20–26)'), 20);
+  assert.equal(parseCanticleStartVerse('No verse reference'), null);
+
+  const byBook = getStudioChaptersByBook();
+  assert.deepEqual(byBook.RUT, [1, 2, 3, 4]);
+  assert.deepEqual(byBook.LUK, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+
+  // Verify newly expanded 66-book Mandarin polyphone & rare proper name lexicon rules
+  const otNtSample =
+    '千夫长与省长看守牲畜、献供物并领受冠冕，撒母耳与撒玛利亚的迦勒在大马士革和以马忤斯看见预言应验。';
+  const { spokenText } = applyPronunciationLexicon(otNtSample, 'zh');
+  assert.ok(spokenText.includes('千夫掌'));
+  assert.ok(spokenText.includes('省掌'));
+  assert.ok(spokenText.includes('刊守'));
+  assert.ok(spokenText.includes('牲触'));
+  assert.ok(spokenText.includes('共物'));
+  assert.ok(spokenText.includes('官冕'));
+  assert.ok(spokenText.includes('萨母耳'));
+  assert.ok(spokenText.includes('萨玛利亚'));
+  assert.ok(spokenText.includes('加勒'));
+  assert.ok(spokenText.includes('大马士格'));
+  assert.ok(spokenText.includes('以马午斯'));
+  assert.ok(spokenText.includes('映验'));
+
+  // Regression guard: ensure zero double-chapter verse_ref colons (e.g. "8:21") across all 66 insight files
+  const insightsDir = path.resolve(process.cwd(), 'data', 'insights');
+  const files = fs.readdirSync(insightsDir).filter((f) => f.endsWith('.json'));
+  assert.equal(files.length, 66);
+  let totalNotes = 0;
+  for (const f of files) {
+    const doc = JSON.parse(fs.readFileSync(path.join(insightsDir, f), 'utf8'));
+    for (const chObj of Object.values(doc.chapters || {})) {
+      for (const note of chObj.clarity_notes || []) {
+        totalNotes++;
+        assert.ok(
+          !String(note.verse_ref || '').includes(':'),
+          `Unexpected chapter prefix in ${f} verse_ref: ${note.verse_ref}`,
+        );
+      }
+    }
+  }
+  assert.ok(totalNotes >= 2300, `Expected >=2300 curated clarity notes, found ${totalNotes}`);
+});
+
 
 
 

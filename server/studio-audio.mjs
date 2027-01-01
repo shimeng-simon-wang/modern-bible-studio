@@ -80,6 +80,21 @@ export function getStudioAudioStats(manifestPath = STUDIO_MANIFEST_PATH) {
   };
 }
 
+export function getStudioChaptersByBook(manifestPath = STUDIO_MANIFEST_PATH) {
+  const manifest = loadStudioAudioManifest(manifestPath);
+  const map = {};
+  for (const t of Object.values(manifest.tracks || {})) {
+    if (!t?.bookId || !t?.chapter) continue;
+    if (!map[t.bookId]) map[t.bookId] = new Set();
+    map[t.bookId].add(Number(t.chapter));
+  }
+  const out = {};
+  for (const [bookId, chSet] of Object.entries(map)) {
+    out[bookId] = Array.from(chSet).sort((a, b) => a - b);
+  }
+  return out;
+}
+
 function findLocalStudioFile(filename) {
   for (const dir of [STUDIO_LOCAL_DIR, STUDIO_FALLBACK_DIR]) {
     const p = path.join(dir, filename);

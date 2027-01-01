@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "TTS-only phonetic overrides applied strictly before audio synthesis. Displayed Scripture text is NEVER modified.",
   "entries": [
     {
@@ -435,6 +435,622 @@
       "spoken": "细拉",
       "lang": "zh",
       "notes": "Baseline verification entry for Selah in Psalms (72x)."
+    },
+    {
+      "id": "commander-1000-zh",
+      "source": "千夫长",
+      "spoken": "千夫掌",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, commander of a thousand) from cháng across OT/NT. (49x in cmncbs)"
+    },
+    {
+      "id": "commander-1000-zh-hant",
+      "source": "千夫長",
+      "spoken": "千夫掌",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 千夫長. (49x in cmncbt)"
+    },
+    {
+      "id": "commander-50-zh",
+      "source": "五十夫长",
+      "spoken": "五十夫掌",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, commander of fifty) in OT narratives. (14x in cmncbs)"
+    },
+    {
+      "id": "commander-50-zh-hant",
+      "source": "五十夫長",
+      "spoken": "五十夫掌",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 五十夫長. (14x in cmncbt)"
+    },
+    {
+      "id": "commander-10-zh",
+      "source": "十夫长",
+      "spoken": "十夫掌",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, leader of ten) in Exodus/Deuteronomy. (17x in cmncbs)"
+    },
+    {
+      "id": "commander-10-zh-hant",
+      "source": "十夫長",
+      "spoken": "十夫掌",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 十夫長. (17x in cmncbt)"
+    },
+    {
+      "id": "governor-zh",
+      "source": "省长",
+      "spoken": "省掌",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, governor) from cháng across Ezra/Nehemiah/Gospels. (41x in cmncbs)"
+    },
+    {
+      "id": "governor-zh-hant",
+      "source": "省長",
+      "spoken": "省掌",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 省長. (41x in cmncbt)"
+    },
+    {
+      "id": "eldest-daughter-zh",
+      "source": "长女",
+      "spoken": "掌女",
+      "lang": "zh",
+      "notes": "Disambiguates 长 (zhǎng, eldest daughter) in Genesis & 1 Samuel. (2x in cmncbs)"
+    },
+    {
+      "id": "eldest-daughter-zh-hant",
+      "source": "長女",
+      "spoken": "掌女",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 長女. (2x in cmncbt)"
+    },
+    {
+      "id": "livestock-zh",
+      "source": "牲畜",
+      "spoken": "牲触",
+      "lang": "zh",
+      "notes": "Disambiguates 畜 (chù, livestock/cattle) from xù across OT/NT. (204x in cmncbs)"
+    },
+    {
+      "id": "livestock-zh-hant",
+      "source": "牲畜",
+      "spoken": "牲觸",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 牲畜. (204x in cmncbt)"
+    },
+    {
+      "id": "nailed-on-zh",
+      "source": "钉在",
+      "spoken": "定在",
+      "lang": "zh",
+      "notes": "Disambiguates verb 钉 (dìng, nail/fasten to) from noun dīng. (45x in cmncbs)"
+    },
+    {
+      "id": "nailed-on-zh-hant",
+      "source": "釘在",
+      "spoken": "定在",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 釘在. (45x in cmncbt)"
+    },
+    {
+      "id": "detest-abhor-zh",
+      "source": "厌恶",
+      "spoken": "厌误",
+      "lang": "zh",
+      "notes": "Disambiguates 恶 (wù, loathe/detest) from è across Proverbs/Psalms/Prophets. (53x in cmncbs)"
+    },
+    {
+      "id": "detest-abhor-zh-hant",
+      "source": "厭惡",
+      "spoken": "厭誤",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 厭惡. (53x in cmncbt)"
+    },
+    {
+      "id": "offering-gong-zh",
+      "source": "供物",
+      "spoken": "共物",
+      "lang": "zh",
+      "notes": "Disambiguates 供 (gòng, sacrificial offering) from gōng in Leviticus/Numbers. (84x in cmncbs)"
+    },
+    {
+      "id": "offering-gong-zh-hant",
+      "source": "供物",
+      "spoken": "共物",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 供物. (84x in cmncbt)"
+    },
+    {
+      "id": "venerate-gong-zh",
+      "source": "供奉",
+      "spoken": "共奉",
+      "lang": "zh",
+      "notes": "Disambiguates 供 (gòng, worship/serve with offerings) from gōng. (68x in cmncbs)"
+    },
+    {
+      "id": "venerate-gong-zh-hant",
+      "source": "供奉",
+      "spoken": "共奉",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 供奉. (68x in cmncbt)"
+    },
+    {
+      "id": "supply-gong-zh",
+      "source": "供应",
+      "spoken": "攻应",
+      "lang": "zh",
+      "notes": "Disambiguates 供 (gōng, provide/supply) from gòng. (49x in cmncbs)"
+    },
+    {
+      "id": "supply-gong-zh-hant",
+      "source": "供應",
+      "spoken": "攻應",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 供應. (49x in cmncbt)"
+    },
+    {
+      "id": "serve-office-zh",
+      "source": "供职",
+      "spoken": "攻职",
+      "lang": "zh",
+      "notes": "Disambiguates 供 (gōng, serve in priestly office) from gòng. (49x in cmncbs)"
+    },
+    {
+      "id": "serve-office-zh-hant",
+      "source": "供職",
+      "spoken": "攻職",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 供職. (49x in cmncbt)"
+    },
+    {
+      "id": "fulfilled-prophecy-zh",
+      "source": "应验",
+      "spoken": "映验",
+      "lang": "zh",
+      "notes": "Disambiguates 应 (yìng, be fulfilled) from yīng in Gospels & Prophets. (98x in cmncbs)"
+    },
+    {
+      "id": "fulfilled-prophecy-zh-hant",
+      "source": "應驗",
+      "spoken": "映驗",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 應驗. (98x in cmncbt)"
+    },
+    {
+      "id": "plant-crop-zh",
+      "source": "栽种",
+      "spoken": "栽仲",
+      "lang": "zh",
+      "notes": "Disambiguates verb 种 (zhòng, plant) from noun zhǒng. (42x in cmncbs)"
+    },
+    {
+      "id": "plant-crop-zh-hant",
+      "source": "栽種",
+      "spoken": "栽仲",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 栽種. (42x in cmncbt)"
+    },
+    {
+      "id": "till-sow-zh",
+      "source": "耕种",
+      "spoken": "耕仲",
+      "lang": "zh",
+      "notes": "Disambiguates verb 种 (zhòng, farm/cultivate) from noun zhǒng. (31x in cmncbs)"
+    },
+    {
+      "id": "till-sow-zh-hant",
+      "source": "耕種",
+      "spoken": "耕仲",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 耕種. (31x in cmncbt)"
+    },
+    {
+      "id": "broadcast-sow-zh",
+      "source": "播种",
+      "spoken": "播仲",
+      "lang": "zh",
+      "notes": "Disambiguates verb 种 (zhòng, sow seed) from noun zhǒng. (11x in cmncbs)"
+    },
+    {
+      "id": "broadcast-sow-zh-hant",
+      "source": "播種",
+      "spoken": "播仲",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 播種. (11x in cmncbt)"
+    },
+    {
+      "id": "watch-guard-zh",
+      "source": "看守",
+      "spoken": "刊守",
+      "lang": "zh",
+      "notes": "Disambiguates 看 (kān, guard/keep watch) from kàn across Genesis/Psalms/Gospels. (61x in cmncbs)"
+    },
+    {
+      "id": "watch-guard-zh-hant",
+      "source": "看守",
+      "spoken": "刊守",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 看守. (61x in cmncbt)"
+    },
+    {
+      "id": "custody-guard-zh",
+      "source": "看管",
+      "spoken": "刊管",
+      "lang": "zh",
+      "notes": "Disambiguates 看 (kān, tend/guard) from kàn. (11x in cmncbs)"
+    },
+    {
+      "id": "custody-guard-zh-hant",
+      "source": "看管",
+      "spoken": "刊管",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 看管. (11x in cmncbt)"
+    },
+    {
+      "id": "musician-zh",
+      "source": "乐手",
+      "spoken": "月手",
+      "lang": "zh",
+      "notes": "Disambiguates 乐 (yuè, musician) from lè in Chronicles/Nehemiah/Psalms. (36x in cmncbs)"
+    },
+    {
+      "id": "musician-zh-hant",
+      "source": "樂手",
+      "spoken": "月手",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 樂手. (36x in cmncbt)"
+    },
+    {
+      "id": "crown-guan-zh",
+      "source": "冠冕",
+      "spoken": "官冕",
+      "lang": "zh",
+      "notes": "Disambiguates noun 冠 (guān, crown) from verb guàn in Psalms/Epistles/Revelation. (33x in cmncbs)"
+    },
+    {
+      "id": "crown-guan-zh-hant",
+      "source": "冠冕",
+      "spoken": "官冕",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 冠冕. (33x in cmncbt)"
+    },
+    {
+      "id": "return-restore-zh",
+      "source": "归还",
+      "spoken": "归环",
+      "lang": "zh",
+      "notes": "Disambiguates 还 (huán, return/restore) from hái. (17x in cmncbs)"
+    },
+    {
+      "id": "return-restore-zh-hant",
+      "source": "歸還",
+      "spoken": "歸環",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 歸還. (17x in cmncbt)"
+    },
+    {
+      "id": "repay-zh",
+      "source": "偿还",
+      "spoken": "偿环",
+      "lang": "zh",
+      "notes": "Disambiguates 还 (huán, repay/make restitution) from hái. (17x in cmncbs)"
+    },
+    {
+      "id": "repay-zh-hant",
+      "source": "償還",
+      "spoken": "償環",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 償還. (17x in cmncbt)"
+    },
+    {
+      "id": "surrender-zh",
+      "source": "投降",
+      "spoken": "投祥",
+      "lang": "zh",
+      "notes": "Disambiguates 降 (xiáng, surrender) from jiàng in Kings/Jeremiah. (15x in cmncbs)"
+    },
+    {
+      "id": "surrender-zh-hant",
+      "source": "投降",
+      "spoken": "投祥",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 投降. (15x in cmncbt)"
+    },
+    {
+      "id": "carry-back-zh",
+      "source": "背着",
+      "spoken": "悲着",
+      "lang": "zh",
+      "notes": "Disambiguates verb 背 (bēi, carry on one's back) from bèi. (13x in cmncbs)"
+    },
+    {
+      "id": "carry-back-zh-hant",
+      "source": "背著",
+      "spoken": "悲著",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 背著. (13x in cmncbt)"
+    },
+    {
+      "id": "dynasty-zh",
+      "source": "王朝",
+      "spoken": "王潮",
+      "lang": "zh",
+      "notes": "Disambiguates 朝 (cháo, royal dynasty) from zhāo. (13x in cmncbs)"
+    },
+    {
+      "id": "dynasty-zh-hant",
+      "source": "王朝",
+      "spoken": "王潮",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 王朝. (13x in cmncbt)"
+    },
+    {
+      "id": "wander-zh",
+      "source": "漂泊",
+      "spoken": "漂博",
+      "lang": "zh",
+      "notes": "Disambiguates 泊 (bó, drift/wander) from pō. (8x in cmncbs)"
+    },
+    {
+      "id": "count-census-zh",
+      "source": "数点",
+      "spoken": "暑点",
+      "lang": "zh",
+      "notes": "Disambiguates verb 数 (shǔ, tally/take census) from noun shù in Numbers/Samuel. (3x in cmncbs)"
+    },
+    {
+      "id": "count-census-zh-hant",
+      "source": "數點",
+      "spoken": "暑點",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for 數點. (3x in cmncbt)"
+    },
+    {
+      "id": "chaldeans-zh",
+      "source": "迦勒底",
+      "spoken": "加勒底",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Chaldeans/Babylon (OT, 87x). (87x in cmncbs)"
+    },
+    {
+      "id": "chaldeans-zh-hant",
+      "source": "迦勒底",
+      "spoken": "加勒底",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Chaldeans. (87x in cmncbt)"
+    },
+    {
+      "id": "caleb-zh",
+      "source": "迦勒",
+      "spoken": "加勒",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Caleb (Numbers/Joshua/Judges). (159x in cmncbs)"
+    },
+    {
+      "id": "caleb-zh-hant",
+      "source": "迦勒",
+      "spoken": "加勒",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Caleb. (159x in cmncbt)"
+    },
+    {
+      "id": "gad-zh",
+      "source": "迦得",
+      "spoken": "加得",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Tribe of Gad (86x). (86x in cmncbs)"
+    },
+    {
+      "id": "gad-zh-hant",
+      "source": "迦得",
+      "spoken": "加得",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Gad. (86x in cmncbt)"
+    },
+    {
+      "id": "gath-zh",
+      "source": "迦特",
+      "spoken": "加特",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Gath (48x). (48x in cmncbs)"
+    },
+    {
+      "id": "geba-zh",
+      "source": "迦巴",
+      "spoken": "加巴",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Geba (31x). (31x in cmncbs)"
+    },
+    {
+      "id": "carmel-plain-zh",
+      "source": "迦密",
+      "spoken": "加密",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Carmel (30x). (30x in cmncbs)"
+    },
+    {
+      "id": "gaza-zh",
+      "source": "迦萨",
+      "spoken": "加萨",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Gaza (23x). (23x in cmncbs)"
+    },
+    {
+      "id": "gaza-zh-hant",
+      "source": "迦薩",
+      "spoken": "加薩",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Gaza. (23x in cmncbt)"
+    },
+    {
+      "id": "micah-zh",
+      "source": "弥迦",
+      "spoken": "弥加",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on 迦 in Micah. (2x in cmncbs)"
+    },
+    {
+      "id": "micah-zh-hant",
+      "source": "彌迦",
+      "spoken": "彌加",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Micah. (2x in cmncbt)"
+    },
+    {
+      "id": "thessalonica-zh",
+      "source": "帖撒罗尼迦",
+      "spoken": "帖撒罗尼加",
+      "lang": "zh",
+      "notes": "Prevents jiā/gā drift on final 迦 in Thessalonica. (9x in cmncbs)"
+    },
+    {
+      "id": "thessalonica-zh-hant",
+      "source": "帖撒羅尼迦",
+      "spoken": "帖撒羅尼加",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Thessalonica. (9x in cmncbt)"
+    },
+    {
+      "id": "samuel-zh",
+      "source": "撒母耳",
+      "spoken": "萨母耳",
+      "lang": "zh",
+      "notes": "Keeps 撒 at clear sā rather than 3rd-tone sǎ in Samuel (149x). (149x in cmncbs)"
+    },
+    {
+      "id": "samuel-zh-hant",
+      "source": "撒母耳",
+      "spoken": "薩母耳",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Samuel. (149x in cmncbt)"
+    },
+    {
+      "id": "samaria-zh",
+      "source": "撒玛利亚",
+      "spoken": "萨玛利亚",
+      "lang": "zh",
+      "notes": "Keeps 撒 at clear sā in Samaria (133x). (133x in cmncbs)"
+    },
+    {
+      "id": "samaria-zh-hant",
+      "source": "撒瑪利亞",
+      "spoken": "薩瑪利亞",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Samaria. (133x in cmncbt)"
+    },
+    {
+      "id": "sarah-zh",
+      "source": "撒拉",
+      "spoken": "萨拉",
+      "lang": "zh",
+      "notes": "Keeps 撒 at clear sā in Sarah (Genesis/Hebrews, 74x). (74x in cmncbs)"
+    },
+    {
+      "id": "sarah-zh-hant",
+      "source": "撒拉",
+      "spoken": "薩拉",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Sarah. (74x in cmncbt)"
+    },
+    {
+      "id": "satan-zh",
+      "source": "撒旦",
+      "spoken": "萨旦",
+      "lang": "zh",
+      "notes": "Keeps 撒 at clear sā in Satan (Job/Gospels/Epistles, 51x). (51x in cmncbs)"
+    },
+    {
+      "id": "satan-zh-hant",
+      "source": "撒旦",
+      "spoken": "薩旦",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Satan. (51x in cmncbt)"
+    },
+    {
+      "id": "nebuchadnezzar-zh",
+      "source": "尼布甲尼撒",
+      "spoken": "尼布甲尼萨",
+      "lang": "zh",
+      "notes": "Keeps final 撒 at clear sā in Nebuchadnezzar (88x). (88x in cmncbs)"
+    },
+    {
+      "id": "nebuchadnezzar-zh-hant",
+      "source": "尼布甲尼撒",
+      "spoken": "尼布甲尼薩",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Nebuchadnezzar. (88x in cmncbt)"
+    },
+    {
+      "id": "eleazar-zh",
+      "source": "以利亚撒",
+      "spoken": "以利亚萨",
+      "lang": "zh",
+      "notes": "Keeps final 撒 at clear sā in Eleazar (78x). (78x in cmncbs)"
+    },
+    {
+      "id": "eleazar-zh-hant",
+      "source": "以利亞撒",
+      "spoken": "以利亞薩",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Eleazar. (78x in cmncbt)"
+    },
+    {
+      "id": "damascus-zh",
+      "source": "大马士革",
+      "spoken": "大马士格",
+      "lang": "zh",
+      "notes": "Clarifies 2nd-tone gé in Damascus (58x). (58x in cmncbs)"
+    },
+    {
+      "id": "damascus-zh-hant",
+      "source": "大馬士革",
+      "spoken": "大馬士格",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Damascus. (58x in cmncbt)"
+    },
+    {
+      "id": "ophir-zh",
+      "source": "俄斐",
+      "spoken": "鹅斐",
+      "lang": "zh",
+      "notes": "Prevents 4th-tone è drift on 俄 in Ophir (15x). (15x in cmncbs)"
+    },
+    {
+      "id": "obadiah-zh",
+      "source": "俄巴底亚",
+      "spoken": "鹅巴底亚",
+      "lang": "zh",
+      "notes": "Prevents 4th-tone è drift on 俄 in Obadiah. (7x in cmncbs)"
+    },
+    {
+      "id": "obadiah-zh-hant",
+      "source": "俄巴底亞",
+      "spoken": "鵝巴底亞",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Obadiah. (7x in cmncbt)"
+    },
+    {
+      "id": "amos-zh",
+      "source": "阿摩司",
+      "spoken": "啊摩司",
+      "lang": "zh",
+      "notes": "Prevents ē drift on 阿 in Amos. (8x in cmncbs)"
+    },
+    {
+      "id": "emmaus-zh",
+      "source": "以马忤斯",
+      "spoken": "以马午斯",
+      "lang": "zh",
+      "notes": "Clarifies rare character 忤 (wǔ) in Emmaus (Luke 24). (2x in cmncbs)"
+    },
+    {
+      "id": "emmaus-zh-hant",
+      "source": "以馬忤斯",
+      "spoken": "以馬午斯",
+      "lang": "zh-Hant",
+      "notes": "Traditional Chinese counterpart for Emmaus. (2x in cmncbt)"
     }
   ]
 }

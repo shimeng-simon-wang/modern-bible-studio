@@ -53,6 +53,12 @@ test('GET /api/books returns 66 curated books and 8 featured entry books', async
   assert.equal(curated.length, 66);
   const featured = body.books.filter((b) => b.is_featured).map((b) => b.id).sort();
   assert.deepEqual(featured, ['GEN', 'JHN', 'LUK', 'MAT', 'PRO', 'PSA', 'ROM', 'RUT']);
+  const rut = body.books.find((b) => b.id === 'RUT');
+  const luk = body.books.find((b) => b.id === 'LUK');
+  const gen = body.books.find((b) => b.id === 'GEN');
+  assert.deepEqual(rut.studioChapters, [1, 2, 3, 4]);
+  assert.deepEqual(luk.studioChapters, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(gen.studioChapters, []);
 });
 
 test('GET /api/chapters/RUT/1 returns aligned cmncbs, cmncbt, BSB, CUV, audio links, and curated insights', async () => {

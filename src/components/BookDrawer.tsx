@@ -136,6 +136,7 @@ export function BookDrawer({
           {filteredBooks.map((b) => {
             const nameZh = zhScript === 'cmncbt' ? b.name_zh_hant : b.name_zh_hans;
             const featured = isFeaturedBook(b);
+            const studioCount = b.studioChapters?.length || 0;
             return (
               <button
                 key={b.id}
@@ -144,9 +145,17 @@ export function BookDrawer({
                 onClick={() => setSelectedBookId(b.id)}
                 data-testid={`book-tile-${b.id}`}
               >
-                <div style={{ display: 'flex', width: '100%', justifyContent: 'space-between', alignItems: 'center' }}>
+                <div style={{ display: 'flex', width: '100%', justifyContent: 'space-between', alignItems: 'center', gap: '0.25rem' }}>
                   <strong style={{ fontSize: '0.94rem' }}>{nameZh}</strong>
-                  {featured ? (
+                  {studioCount > 0 ? (
+                    <span
+                      className="studio-pill-mini"
+                      data-testid={`book-studio-badge-${b.id}`}
+                      title={`含 ${studioCount} 章原声配乐吟唱广播剧`}
+                    >
+                      🎵 原声剧
+                    </span>
+                  ) : featured ? (
                     <span style={{ fontSize: '0.7rem', color: 'var(--accent-strong)', fontWeight: 600 }}>★精选</span>
                   ) : b.has_curated_intro ? (
                     <span style={{ fontSize: '0.7rem', color: 'var(--clarity-ink)' }}>✦导读</span>
@@ -162,25 +171,45 @@ export function BookDrawer({
 
         {activeBook && (
           <div style={{ borderTop: '1px solid var(--border)', paddingTop: '0.85rem' }}>
-            <div style={{ marginBottom: '0.55rem', fontWeight: 600, fontSize: '0.9rem' }}>
-              {zhScript === 'cmncbt' ? activeBook.name_zh_hant : activeBook.name_zh_hans} ·{' '}
-              {activeBook.name_en} — 选择章节
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.4rem', marginBottom: '0.55rem' }}>
+              <span style={{ fontWeight: 600, fontSize: '0.9rem' }}>
+                {zhScript === 'cmncbt' ? activeBook.name_zh_hant : activeBook.name_zh_hans} ·{' '}
+                {activeBook.name_en} — 选择章节
+              </span>
+              {(activeBook.studioChapters?.length || 0) > 0 && (
+                <span className="studio-pill-mini" data-testid="chapter-studio-legend">
+                  ♪ = 含原声音乐广播剧 ({activeBook.studioChapters!.length} 章)
+                </span>
+              )}
             </div>
             <div className="chapter-grid">
-              {Array.from({ length: activeBook.chapter_count }, (_, i) => i + 1).map((ch) => (
-                <button
-                  key={ch}
-                  type="button"
-                  className={`chapter-btn ${activeBook.id === currentBookId && ch === currentChapter ? 'is-current' : ''}`}
-                  onClick={() => {
-                    onSelect(activeBook.id, ch);
-                    dialogRef.current?.close();
-                  }}
-                  data-testid={`chapter-btn-${activeBook.id}-${ch}`}
-                >
-                  {ch}
-                </button>
-              ))}
+              {Array.from({ length: activeBook.chapter_count }, (_, i) => i + 1).map((ch) => {
+                const hasStudio = Boolean(activeBook.studioChapters?.includes(ch));
+                return (
+                  <button
+                    key={ch}
+                    type="button"
+                    className={`chapter-btn ${activeBook.id === currentBookId && ch === currentChapter ? 'is-current' : ''} ${hasStudio ? 'has-studio-audio' : ''}`}
+                    onClick={() => {
+                      onSelect(activeBook.id, ch);
+                      dialogRef.current?.close();
+                    }}
+                    aria-label={hasStudio ? `Chapter ${ch} (Studio Musical Audio-Drama available)` : `Chapter ${ch}`}
+                    data-testid={`chapter-btn-${activeBook.id}-${ch}`}
+                  >
+                    <span>{ch}</span>
+                    {hasStudio && (
+                      <span
+                        className="chapter-studio-note"
+                        aria-hidden="true"
+                        data-testid={`chapter-studio-dot-${activeBook.id}-${ch}`}
+                      >
+                        ♪
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
             </div>
           </div>
         )}

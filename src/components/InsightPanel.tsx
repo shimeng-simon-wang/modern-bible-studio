@@ -1,3 +1,4 @@
+import { parseCanticleStartVerse } from '../lib/audioPlayer';
 import type { ChapterResponse } from '../lib/types';
 
 interface InsightPanelProps {
@@ -5,13 +6,22 @@ interface InsightPanelProps {
   onJumpToVerse: (verseStart: number) => void;
   onPlayBriefing: () => void;
   onPlayStudioAudio?: (lang: 'zh' | 'en') => void;
+  onJumpToCanticle?: (lang: 'zh' | 'en', startVerse: number) => void;
 }
 
-export function InsightPanel({ data, onJumpToVerse, onPlayBriefing, onPlayStudioAudio }: InsightPanelProps) {
+export function InsightPanel({
+  data,
+  onJumpToVerse,
+  onPlayBriefing,
+  onPlayStudioAudio,
+  onJumpToCanticle,
+}: InsightPanelProps) {
   const { book, chapter, curatedSummary, clarityNotes, studioAudio } = data;
   const bookIntro = book.curated_intro;
   const studioZh = studioAudio?.zh || null;
   const studioEn = studioAudio?.en || null;
+  const canticleLang: 'zh' | 'en' = studioZh?.canticles?.length ? 'zh' : 'en';
+  const canticlesList = (studioZh?.canticles?.length ? studioZh.canticles : studioEn?.canticles) || [];
 
   return (
     <section className="insights-stack" aria-label="Book introduction and chapter summary">
@@ -87,13 +97,36 @@ export function InsightPanel({ data, onJumpToVerse, onPlayBriefing, onPlayStudio
               </div>
             </div>
 
-            {(studioZh?.canticles?.length || studioEn?.canticles?.length) ? (
+            {canticlesList.length > 0 ? (
               <div className="insight-meta-row" data-testid="studio-canticles-row">
-                {(studioZh?.canticles || studioEn?.canticles || []).map((c, idx) => (
-                  <span key={idx} className="bridge-tag">
-                    ♫ {c}
-                  </span>
-                ))}
+                {canticlesList.map((c, idx) => {
+                  const startVerse = parseCanticleStartVerse(c);
+                  return (
+                    <button
+                      key={idx}
+                      type="button"
+                      className="canticle-jump-btn"
+                      onClick={() => {
+                        if (startVerse != null) {
+                          if (onJumpToCanticle) {
+                            onJumpToCanticle(canticleLang, startVerse);
+                          } else {
+                            onJumpToVerse(startVerse);
+                          }
+                        } else if (onPlayStudioAudio) {
+                          onPlayStudioAudio(canticleLang);
+                        }
+                      }}
+                      title={startVerse != null ? `点击直接跳转到第 ${startVerse} 节聆听原声圣诗演唱` : '播放原声广播剧'}
+                      data-testid={`canticle-jump-btn-${idx}`}
+                    >
+                      <span>♫ {c}</span>
+                      <span className="canticle-jump-cta" aria-hidden="true">
+                        ▶ 试听
+                      </span>
+                    </button>
+                  );
+                })}
               </div>
             ) : null}
 

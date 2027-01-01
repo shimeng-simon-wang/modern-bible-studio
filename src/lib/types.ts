@@ -43,6 +43,7 @@ export interface BookListItem {
   is_pilot: boolean;
   is_featured: boolean;
   has_curated_intro: boolean;
+  studioChapters?: number[];
 }
 
 export interface BookCuratedIntro {
