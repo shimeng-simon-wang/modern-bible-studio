@@ -540,8 +540,9 @@ async function main() {
     assert.equal(await page.getAttribute('[data-testid="audio-track-bsb:souer"]', 'aria-pressed'), 'true');
     await page.keyboard.press('Escape');
 
-    // Exit Book-Flip, restore bilingual, test voice switch stops cleanly, then close audio bar
-    await page.click('[data-testid="exit-flip-mode-btn"]');
+    // Exit Book-Flip via top toggle (redundant footer 滚动 button removed), restore bilingual, test voice switch stops cleanly, then close audio bar
+    assert.equal(await page.locator('[data-testid="exit-flip-mode-btn"]').count(), 0);
+    await page.click('[data-testid="reading-mode-toggle-btn"]');
     await page.click('[data-testid="lang-menu-btn"]');
     await page.click('[data-testid="lang-option-parallel"]');
     await page.click('[data-testid="audio-hub-btn"]');

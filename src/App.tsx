@@ -1024,7 +1024,10 @@ export function App() {
         onChangeScript={handleChangeScript}
         onChangeUiLang={(next) => setPref('uiLang', next)}
         onChangeLayout={handleChangeLayout}
-        onChangeReadingMode={(m) => setPref('readingMode', m)}
+        onChangeReadingMode={(m) => {
+          if (m !== 'flip') setBookImmersive(false);
+          setPref('readingMode', m);
+        }}
         onChangeTextFlow={(f) => setPref('textFlow', f)}
         onChangeFontScale={(s) => setPref('fontScale', s)}
         onChangeZhFont={(f) => setPref('zhFont', f)}
@@ -1110,10 +1113,6 @@ export function App() {
             immersive={isBookImmersive}
             onPrevChapter={() => goToChapter('prev', 'end')}
             onNextChapter={() => goToChapter('next', 'start')}
-            onExitFlipMode={() => {
-              setBookImmersive(false);
-              setPref('readingMode', 'scroll');
-            }}
             onToggleImmersive={() => setBookImmersive((prev) => !prev)}
             onProgressChange={setReadProgress}
           >

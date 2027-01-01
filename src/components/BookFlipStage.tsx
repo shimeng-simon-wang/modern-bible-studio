@@ -43,7 +43,6 @@ interface BookFlipStageProps {
   immersive?: boolean;
   onPrevChapter: () => void;
   onNextChapter: () => void;
-  onExitFlipMode: () => void;
   onToggleImmersive?: () => void;
   onProgressChange?: (percent: number) => void;
   children: ReactNode;
@@ -80,7 +79,6 @@ export function BookFlipStage({
   immersive = false,
   onPrevChapter,
   onNextChapter,
-  onExitFlipMode,
   onToggleImmersive,
   onProgressChange,
   children,
@@ -646,15 +644,6 @@ export function BookFlipStage({
               )}
             </button>
           )}
-          <button
-            type="button"
-            className="micro-btn"
-            onClick={onExitFlipMode}
-            title="切换回上下滚动"
-            data-testid="exit-flip-mode-btn"
-          >
-            滚动
-          </button>
           <button
             type="button"
             className="micro-btn book-footer-turn-btn"
