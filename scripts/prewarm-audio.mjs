@@ -577,7 +577,7 @@ async function main() {
       async (chunk) => {
         const { buf, isWav, audioSeconds, usage, usedTier } = await synthesizeViaInteractions(ai, chunk, opts.tier);
         tracker.record({ ...usage, audioSeconds, tier: usedTier });
-        await saveAudioToCache(chunk.cacheKey, buf, { isWav, cacheDir: CACHE_DIR });
+        await saveAudioToCache(chunk.cacheKey, buf, { isWav, cacheDir: CACHE_DIR, awaitGcs: true });
         done++;
         if (done % 10 === 0 || done === pending.length || opts.sample != null) {
           const elapsedSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));

@@ -16,6 +16,7 @@ import {
   getCacheStats,
   handleTtsPreviewRequest,
   handleTtsStreamRequest,
+  isDynamicTtsAllowed,
 } from './tts.mjs';
 import { buildChapterDramaticScript } from './dramatic.mjs';
 import {
@@ -26,6 +27,11 @@ import {
   loadStudioAudioManifest,
 } from './studio-audio.mjs';
 import { createBsbAudioHandler } from './bsb-audio.mjs';
+import {
+  getCachedZhBookIds,
+  getCachedZhVoicesForChapter,
+  getMirroredBsbNarrators,
+} from './prewarmed-audio.mjs';
 import {
   applyPronunciationLexicon,
   deletePronunciationEntry,
@@ -49,8 +55,11 @@ export function createApp({ dbPath } = {}) {
       ok: true,
       stats: store.getStats(),
       studioAudio: getStudioAudioStats(),
+      cachedZhBooks: getCachedZhBookIds(),
+      mirroredBsbNarrators: getMirroredBsbNarrators(),
       tts: {
         configured: Boolean(process.env.GEMINI_API_KEY),
+        dynamicGenerationEnabled: isDynamicTtsAllowed(),
         models: TTS_MODELS,
         voices: VOICE_PRESETS,
         cache: getCacheStats(),
@@ -60,9 +69,11 @@ export function createApp({ dbPath } = {}) {
 
   app.get('/api/books', (_req, res) => {
     const studioByBook = getStudioChaptersByBook();
+    const cachedZhSet = new Set(getCachedZhBookIds());
     const books = store.listBooks().map((b) => ({
       ...b,
       studioChapters: studioByBook[b.id] || [],
+      hasCachedZhAudio: cachedZhSet.has(b.id),
     }));
     res.json({ books });
   });
@@ -79,6 +90,8 @@ export function createApp({ dbPath } = {}) {
     return res.json({
       ...data,
       studioAudio: getChapterStudioAudio(data.book.id, data.chapter),
+      cachedZhVoices: getCachedZhVoicesForChapter(data.book.id, data.chapter),
+      mirroredBsbNarrators: getMirroredBsbNarrators(),
     });
   });
 

@@ -155,6 +155,14 @@ export function BookDrawer({
                     >
                       🎵 原声剧
                     </span>
+                  ) : b.hasCachedZhAudio ? (
+                    <span
+                      className="studio-pill-mini"
+                      data-testid={`book-zh-audio-badge-${b.id}`}
+                      title="已预缓存标准普通话男声朗读"
+                    >
+                      🎙 中文朗读
+                    </span>
                   ) : featured ? (
                     <span style={{ fontSize: '0.7rem', color: 'var(--accent-strong)', fontWeight: 600 }}>★精选</span>
                   ) : b.has_curated_intro ? (

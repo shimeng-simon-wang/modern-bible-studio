@@ -41,8 +41,18 @@ export const TTS_MODELS = [
  */
 export const VOICE_PRESETS = [
   {
+    id: 'voice_a9q5t4vjrjca',
+    label: '🎙 温厚男中音 · 标准普通话旁白 (Mandarin Warm Baritone · 诗箴/福音/使徒/罗马书)',
+    langHint: 'zh',
+    source: 'voice-design',
+    gender: 'male',
+    defaultStyle:
+      'Standard Mainland Mandarin Chinese (Putonghua / 标准普通话), pure native Beijing/CCTV broadcast pronunciation, zero foreign accent and zero Cantonese inflection; warm, composed, trustworthy documentary Bible narration with natural unhurried phrasing',
+    previewText: '太初，道已经存在，道与上帝同在，道就是上帝。',
+  },
+  {
     id: 'Charon',
-    label: '🎙 Charon · 路加福音男声旁白 (Book of Luke Narrator · 已预缓存诗箴/福音/使徒/罗马书)',
+    label: 'Charon · 路加福音男声旁白 (Prebuilt)',
     langHint: 'bilingual',
     source: 'prebuilt',
     gender: 'male',
@@ -418,7 +428,7 @@ export function findCachedAudio(cacheKey, cacheDir = CACHE_DIR) {
 export async function saveAudioToCache(
   cacheKey,
   audioBuffer,
-  { isWav = false, cacheDir = CACHE_DIR, syncGcs = true } = {},
+  { isWav = false, cacheDir = CACHE_DIR, syncGcs = true, awaitGcs = false } = {},
 ) {
   if (!audioBuffer || audioBuffer.length < 400) return null;
   fs.mkdirSync(cacheDir, { recursive: true });
@@ -455,25 +465,57 @@ export async function saveAudioToCache(
   }
 
   if (syncGcs && getGcsCacheConfig().enabled) {
-    uploadToGcsCache(cacheKey, savedPath, savedMime).catch((err) => {
-      console.warn('[tts gcs cache upload warning]', err.message);
-    });
+    const doUpload = async () => {
+      for (let attempt = 1; attempt <= 3; attempt++) {
+        try {
+          const ok = await uploadToGcsCache(cacheKey, savedPath, savedMime);
+          if (ok) return true;
+        } catch (err) {
+          if (attempt === 3) console.warn('[tts gcs cache upload warning]', err.message);
+        }
+        await new Promise((r) => setTimeout(r, 400 * attempt));
+      }
+      return false;
+    };
+    if (awaitGcs) {
+      await doUpload();
+    } else {
+      doUpload().catch((err) => {
+        console.warn('[tts gcs cache upload warning]', err.message);
+      });
+    }
   }
 
   return { filePath: savedPath, mimeType: savedMime };
 }
 
+export function isDynamicTtsAllowed(env = process.env) {
+  return String(env.ALLOW_DYNAMIC_TTS || '').toLowerCase() === 'true';
+}
+
 export function getCacheStats(cacheDir = CACHE_DIR) {
   const gcs = getGcsCacheConfig();
   if (!fs.existsSync(cacheDir)) {
-    return { files: 0, totalMb: 0, gcsEnabled: gcs.enabled, gcsBucket: gcs.bucket || null };
+    return {
+      files: 0,
+      totalMb: 0,
+      gcsEnabled: gcs.enabled,
+      gcsBucket: gcs.bucket || null,
+      dynamicTtsEnabled: isDynamicTtsAllowed(),
+    };
   }
   let files = 0;
   let bytes = 0;
   for (const name of fs.readdirSync(cacheDir)) {
+    if (name.includes('.tmp.')) continue;
     if (name.endsWith('.mp3') || name.endsWith('.wav')) {
-      files++;
-      bytes += fs.statSync(path.join(cacheDir, name)).size;
+      try {
+        const size = fs.statSync(path.join(cacheDir, name)).size;
+        files++;
+        bytes += size;
+      } catch {
+        // Ignore transient concurrent cache write/eviction races
+      }
     }
   }
   return {
@@ -481,13 +523,13 @@ export function getCacheStats(cacheDir = CACHE_DIR) {
     totalMb: Math.round((bytes / 1024 / 1024) * 100) / 100,
     gcsEnabled: gcs.enabled,
     gcsBucket: gcs.bucket || null,
+    dynamicTtsEnabled: isDynamicTtsAllowed(),
   };
 }
 
 /**
- * Streams Gemini 3.8 TTS audio (single-speaker or multi-speaker dramatic cast) directly
- * to an Express response while writing through to local MP3 + optional GCS cache,
- * or serves immediately from local/GCS cache on hit.
+ * Serves pre-warmed/cached TTS audio from local disk cache -> GCS read/write-through cache.
+ * Dynamic live TTS generation/streaming is disabled by default unless ALLOW_DYNAMIC_TTS=true.
  */
 export async function handleTtsStreamRequest(req, res) {
   const {
@@ -629,6 +671,13 @@ export async function handleTtsStreamRequest(req, res) {
         return;
       }
     }
+  }
+
+  if (!isDynamicTtsAllowed()) {
+    return res.status(404).json({
+      error: 'Cached audio is not available for this passage (dynamic TTS streaming is disabled).',
+      cacheKey,
+    });
   }
 
   if (!process.env.GEMINI_API_KEY) {

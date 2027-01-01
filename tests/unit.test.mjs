@@ -17,8 +17,14 @@ import {
   buildTtsInteractionRequest,
   buildWavHeader,
   computeAudioCacheKey,
+  isDynamicTtsAllowed,
   mergeVoiceLists,
 } from '../server/tts.mjs';
+import {
+  getCachedZhBookIds,
+  getCachedZhVoicesForChapter,
+  getMirroredBsbNarrators,
+} from '../server/prewarmed-audio.mjs';
 import {
   buildChapterDramaticScript,
   inferSpeakerRole,
@@ -66,10 +72,13 @@ import {
   ScriptureAudioEngine,
   buildMediaSessionMetadata,
   computeSpokenWeight,
+  computeVerseSeekFraction,
   findVerseAtTime,
   formatAudioTime,
   formatSleepRemaining,
+  getAvailableAudioModes,
   parseCanticleStartVerse,
+  resolveBestAudioMode,
   resolveSegmentVerseAtTime,
 } from '../src/lib/audioPlayer.ts';
 import {
@@ -244,7 +253,8 @@ test('WAV header builder, deterministic cache keys, Voice Design presets, and mu
   assert.equal(hdr.toString('ascii', 8, 12), 'WAVE');
   assert.equal(hdr.readUInt32LE(40), 48000);
 
-  assert.equal(VOICE_PRESETS[0].id, 'Charon', 'Book of Luke documentary male narrator Charon must be the default voice');
+  assert.equal(VOICE_PRESETS[0].id, 'voice_a9q5t4vjrjca', 'Ear-audited Mandarin Warm Baritone voice_a9q5t4vjrjca must be the default voice');
+  assert.ok(VOICE_PRESETS.some((v) => v.id === 'Charon' && v.gender === 'male'), 'Charon should remain configured in presets');
   assert.ok(VOICE_PRESETS.some((v) => v.id === 'Orus' && v.gender === 'male'), 'Male voice Orus should be configured');
   assert.ok(VOICE_PRESETS.some((v) => v.id === 'Schedar' && v.gender === 'male'), 'Male voice Schedar should be configured');
   assert.ok(VOICE_PRESETS.some((v) => v.id === 'voice_lce9ffuevaxv'), 'Flagship Voice Design narrator must be configured');
@@ -1119,6 +1129,70 @@ test('BSB human audio GCS naming and bounded local cache LRU pruning work cleanl
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
+});
+
+test('Pre-warmed cached audio registry, dynamic TTS off-by-default guard, and cached-only audio mode resolver', () => {
+  // 1. Dynamic runtime TTS generation MUST default to disabled (cache-only)
+  assert.equal(isDynamicTtsAllowed({}), false);
+  assert.equal(isDynamicTtsAllowed({ ALLOW_DYNAMIC_TTS: 'false' }), false);
+  assert.equal(isDynamicTtsAllowed({ ALLOW_DYNAMIC_TTS: 'true' }), true);
+
+  // 2. Pre-warmed manifest maps exact cached Mandarin voices per book (never accented Charon)
+  assert.deepEqual(getMirroredBsbNarrators(), ['souer']);
+  assert.deepEqual(getCachedZhBookIds().sort(), ['ACT', 'JHN', 'MAT', 'MRK', 'PRO', 'PSA', 'ROM']);
+  assert.deepEqual(
+    getCachedZhVoicesForChapter('JHN', 1).map((v) => v.id),
+    ['voice_a9q5t4vjrjca', 'voice_lce9ffuevaxv'],
+  );
+  assert.deepEqual(
+    getCachedZhVoicesForChapter('ROM', 8).map((v) => v.id),
+    ['voice_a9q5t4vjrjca', 'voice_lce9ffuevaxv'],
+  );
+  assert.deepEqual(
+    getCachedZhVoicesForChapter('PSA', 23).map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
+  assert.deepEqual(getCachedZhVoicesForChapter('GEN', 1), []);
+  assert.deepEqual(getCachedZhVoicesForChapter('RUT', 1), []);
+
+  // 3. Cached-only audio mode availability & layout alignment
+  const ruthData = {
+    studioAudio: { zh: { lang: 'zh' }, en: { lang: 'en' } },
+    cachedZhVoices: [],
+    mirroredBsbNarrators: ['souer'],
+    bsbAudioLinks: { souer: 'https://example.com/rut1.mp3' },
+  };
+  assert.deepEqual(getAvailableAudioModes(ruthData), ['studio-zh', 'studio-en', 'bsb-human']);
+  assert.equal(resolveBestAudioMode(ruthData, 'parallel', null), 'studio-zh');
+  assert.equal(resolveBestAudioMode(ruthData, 'en-only', null), 'studio-en');
+
+  const jhnData = {
+    studioAudio: null,
+    cachedZhVoices: [{ id: 'voice_a9q5t4vjrjca', label: 'Baritone', shortLabel: '温厚男中音', gender: 'male', model: 'gemini-3.8-flash-lite-tts' }],
+    mirroredBsbNarrators: ['souer'],
+    bsbAudioLinks: { souer: 'https://example.com/jhn1.mp3' },
+  };
+  assert.deepEqual(getAvailableAudioModes(jhnData), ['zh', 'bsb-human']);
+  assert.equal(resolveBestAudioMode(jhnData, 'zh-only', null), 'zh');
+  assert.equal(resolveBestAudioMode(jhnData, 'en-only', null), 'bsb-human');
+  assert.equal(resolveBestAudioMode(jhnData, 'parallel', 'bsb-human'), 'bsb-human');
+
+  const genData = {
+    studioAudio: null,
+    cachedZhVoices: [],
+    mirroredBsbNarrators: ['souer'],
+    bsbAudioLinks: { souer: 'https://example.com/gen1.mp3' },
+  };
+  assert.deepEqual(getAvailableAudioModes(genData), ['bsb-human']);
+  assert.equal(resolveBestAudioMode(genData, 'zh-only', 'zh'), 'bsb-human');
+
+  // 4. Proportional seek fraction inside 2-verse cached chunk or whole-chapter BSB
+  const pairWeights = [
+    { v: 1, weight: 30 },
+    { v: 2, weight: 70 },
+  ];
+  assert.equal(computeVerseSeekFraction(pairWeights, 1), 0);
+  assert.equal(Number(computeVerseSeekFraction(pairWeights, 2).toFixed(2)), 0.3);
 });
 
 

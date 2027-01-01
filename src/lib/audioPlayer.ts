@@ -13,8 +13,11 @@
  *  - Media Session API (`navigator.mediaSession`) lock-screen / Bluetooth metadata & controls
  */
 import type {
+  AudioMode,
+  ChapterResponse,
   DramaticSpeaker,
   DramaticTurn,
+  LayoutMode,
   SleepTimerMode,
   StudioAudioVerseTiming,
   VerseWeight,
@@ -34,6 +37,7 @@ export interface AudioSegment {
   cacheLabel?: string;
   verseTimings?: StudioAudioVerseTiming[];
   seekOffsetSec?: number;
+  seekFraction?: number;
   turns?: DramaticTurn[];
   speakers?: DramaticSpeaker[];
 }
@@ -180,6 +184,59 @@ export function buildMediaSessionMetadata(
   };
 }
 
+export function getAvailableAudioModes(
+  data: Pick<ChapterResponse, 'studioAudio' | 'cachedZhVoices' | 'mirroredBsbNarrators' | 'bsbAudioLinks'> | null | undefined,
+): AudioMode[] {
+  if (!data) return [];
+  const modes: AudioMode[] = [];
+  if (data.studioAudio?.zh) modes.push('studio-zh');
+  if (data.studioAudio?.en) modes.push('studio-en');
+  if ((data.cachedZhVoices?.length || 0) > 0) modes.push('zh');
+  const allowedNarrators =
+    data.mirroredBsbNarrators && data.mirroredBsbNarrators.length > 0
+      ? data.mirroredBsbNarrators
+      : Object.keys(data.bsbAudioLinks || {});
+  if (allowedNarrators.some((n) => Boolean(data.bsbAudioLinks?.[n]))) {
+    modes.push('bsb-human');
+  }
+  return modes;
+}
+
+export function resolveBestAudioMode(
+  data: Pick<ChapterResponse, 'studioAudio' | 'cachedZhVoices' | 'mirroredBsbNarrators' | 'bsbAudioLinks'> | null | undefined,
+  layout: LayoutMode,
+  preferredMode?: AudioMode | null,
+): AudioMode {
+  const available = getAvailableAudioModes(data);
+  if (available.length === 0) return 'bsb-human';
+  if (preferredMode && available.includes(preferredMode)) {
+    return preferredMode;
+  }
+  const priority: AudioMode[] =
+    layout === 'en-only'
+      ? ['studio-en', 'bsb-human', 'studio-zh', 'zh']
+      : ['studio-zh', 'zh', 'bsb-human', 'studio-en'];
+  for (const candidate of priority) {
+    if (available.includes(candidate)) return candidate;
+  }
+  return available[0];
+}
+
+export function computeVerseSeekFraction(
+  weights: VerseWeight[] | undefined,
+  targetVerseStart: number,
+): number {
+  if (!weights || weights.length <= 1) return 0;
+  const totalWeight = weights.reduce((sum, item) => sum + Math.max(0.5, item.weight), 0);
+  if (totalWeight <= 0) return 0;
+  let elapsed = 0;
+  for (const item of weights) {
+    if (item.v >= targetVerseStart) break;
+    elapsed += Math.max(0.5, item.weight);
+  }
+  return Math.max(0, Math.min(0.95, elapsed / totalWeight));
+}
+
 export class ScriptureAudioEngine {
   private ctx: AudioContext | null = null;
   private abortController: AbortController | null = null;
@@ -190,8 +247,8 @@ export class ScriptureAudioEngine {
   private currentIdx = 0;
   private playbackRate = 1.0;
   private model = 'gemini-3.8-flash-lite-tts';
-  private voice = 'Charon';
-  private voiceLabel = 'Voice Design';
+  private voice = 'voice_a9q5t4vjrjca';
+  private voiceLabel = '温厚男中音';
   private isStopped = true;
   private isPreviewing = false;
   private playbackSessionId = 0;
@@ -731,10 +788,19 @@ export class ScriptureAudioEngine {
 
       let appliedSeek = false;
       const applySeekIfNeeded = () => {
-        if (!appliedSeek && seekOffsetSec && seekOffsetSec > 0) {
+        if (appliedSeek) return;
+        const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
+        let targetSec = 0;
+        if (seekOffsetSec && seekOffsetSec > 0) {
+          targetSec = seekOffsetSec;
+        } else if (segment.seekFraction && segment.seekFraction > 0 && dur > 0) {
+          const leadIn = Math.min(segment.leadInSec ?? 0.15, dur * 0.15);
+          targetSec = leadIn + segment.seekFraction * Math.max(0.1, dur - leadIn);
+        }
+        if (targetSec > 0) {
           appliedSeek = true;
           try {
-            audio.currentTime = seekOffsetSec;
+            audio.currentTime = targetSec;
           } catch {
             // ignore seek error before metadata
           }

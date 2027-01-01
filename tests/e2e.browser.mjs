@@ -141,20 +141,28 @@ async function main() {
     assert.equal(await page.locator('[data-testid="chapter-brief-details"]').count(), 0, 'Listen mode keeps study accordions hidden');
     assert.equal(await page.locator('.verse-actions').count(), 0, 'Listen mode renders zero per-verse study toolbars');
 
-    // Open Audio Settings popover & verify Book of Luke Narrator Charon default, voices, Preview, Sleep Timer, Auto-Advance, Lexicon
-    await page.click('[data-testid="audio-settings-btn"]');
-    await page.waitForSelector('[data-testid="audio-voice-select"]');
-    const defaultVoiceVal = await page.locator('[data-testid="audio-voice-select"]').inputValue();
-    assert.equal(defaultVoiceVal, 'Charon', `Expected default voice to be Book of Luke narrator Charon, got: ${defaultVoiceVal}`);
-    const voiceOptionValues = await page
-      .locator('[data-testid="audio-voice-select"] option')
+    // Verify Ruth 1 ONLY offers pre-produced Studio Audio + mirrored BSB Human (zero dynamic TTS options!)
+    const ruthModeValues = await page
+      .locator('[data-testid="audio-mode-select"] option')
       .evaluateAll((els) => els.map((e) => e.getAttribute('value')));
-    assert.ok(voiceOptionValues.includes('Charon'), 'Book of Luke narrator Charon should be selectable');
-    assert.ok(voiceOptionValues.includes('Orus'), 'Male voice Orus should be selectable');
-    assert.ok(voiceOptionValues.includes('voice_nhak3au5oc3r'), 'Voice Design male Psalms baritone should be selectable');
-    assert.ok(voiceOptionValues.includes('voice_lce9ffuevaxv'), 'Voice Design narrator voice_lce9ffuevaxv should be selectable');
-    assert.ok(voiceOptionValues.includes('Sulafat'), 'Prebuilt Sulafat voice should be selectable');
-    await page.waitForSelector('[data-testid="voice-preview-btn"]');
+    assert.deepEqual(
+      ruthModeValues,
+      ['studio-zh', 'studio-en', 'bsb-human'],
+      `Ruth 1 should only expose cached Studio + BSB tracks, got: ${ruthModeValues.join(', ')}`,
+    );
+    assert.equal(await page.locator('[data-testid="audio-mode-select"]').inputValue(), 'studio-zh');
+    await page.waitForSelector('[data-testid="studio-audio-badge"]');
+    const studioBadgeText = await page.textContent('[data-testid="studio-audio-badge"]');
+    assert.ok(studioBadgeText.includes('含配乐吟唱'), `Unexpected studio badge: ${studioBadgeText}`);
+    await page.waitForSelector('[data-testid="audio-scrubber"]');
+    const durationText = await page.textContent('[data-testid="audio-time-duration"]');
+    assert.ok(/^\d+:\d{2}$/.test((durationText || '').trim()), `Expected mm:ss duration readout, got: ${durationText}`);
+
+    // Open Audio Settings popover: zero dynamic speech model dropdown or live Preview Voice button!
+    await page.click('[data-testid="audio-settings-btn"]');
+    await page.waitForSelector('[data-testid="sleep-timer-select"]');
+    assert.equal(await page.locator('[data-testid="audio-model-select"]').count(), 0, 'Dynamic speech model selector must be removed');
+    assert.equal(await page.locator('[data-testid="voice-preview-btn"]').count(), 0, 'Dynamic voice preview button must be removed');
 
     await page.selectOption('[data-testid="sleep-timer-select"]', '15m');
     await page.waitForSelector('[data-testid="sleep-timer-badge"]');
@@ -170,41 +178,58 @@ async function main() {
     const storedAuto = await page.evaluate(() => localStorage.getItem('mbs-auto-advance'));
     assert.equal(storedAuto, 'true', 'Auto-advance preference should persist to localStorage');
     await page.uncheck('[data-testid="auto-advance-toggle"]');
-
-    // Open Pronunciation Lexicon directly from Audio Settings popover
-    await page.click('[data-testid="audio-lexicon-btn"]');
-    await page.waitForSelector('[data-testid="lexicon-entry-拿俄米"]');
     await page.keyboard.press('Escape');
 
-    // Switch to Studio Musical Drama mode & verify singing badge + scrubber + duration
-    await page.selectOption('[data-testid="audio-mode-select"]', 'studio-zh');
-    await page.waitForSelector('[data-testid="studio-audio-badge"]');
-    const studioBadgeText = await page.textContent('[data-testid="studio-audio-badge"]');
-    assert.ok(studioBadgeText.includes('含配乐吟唱'), `Unexpected studio badge: ${studioBadgeText}`);
-    await page.waitForSelector('[data-testid="audio-scrubber"]');
-    const durationText = await page.textContent('[data-testid="audio-time-duration"]');
-    assert.ok(/^\d+:\d{2}$/.test((durationText || '').trim()), `Expected mm:ss duration readout, got: ${durationText}`);
-    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
-
-    // Switch to Dramatized Cast mode on Ruth 1 & verify multi-voice cast status
-    await page.selectOption('[data-testid="audio-mode-select"]', 'dramatic');
-    await page.waitForFunction(() =>
-      document.querySelector('[data-testid="audio-studio-bar"]')?.textContent?.includes('声部'),
-    );
-    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
+    // Open Pronunciation Lexicon cleanly via Header Settings popover
+    await page.click('[data-testid="settings-btn"]');
+    await page.click('[data-testid="open-lexicon-from-settings"]');
+    await page.waitForSelector('[data-testid="lexicon-entry-拿俄米"]');
+    await page.keyboard.press('Escape');
 
     // Verify Media Session API support present in Chromium
     const hasMediaSession = await page.evaluate(() => 'mediaSession' in navigator);
     assert.equal(hasMediaSession, true, 'Expected navigator.mediaSession in Chromium');
 
     // Navigate to John 1 in Listen + zh-only + Book-Flip to verify:
-    //  a) zero empty dashed section headings in zh-only
-    //  b) Book-Flip footer strictly above AudioStudioBar (no clipping!)
-    //  c) 1-tap verse playback advances cursor from last verse on Spread 0 -> first verse on Spread 1
+    //  a) John 1 exposes ONLY cached Mandarin (`zh`) + mirrored BSB Human (`bsb-human`)
+    //  b) Cached Mandarin voice selector defaults to Voice #1 (`voice_a9q5t4vjrjca`) + `voice_lce9ffuevaxv` (NO Charon!)
+    //  c) zero empty dashed section headings in zh-only
+    //  d) Book-Flip footer strictly above AudioStudioBar (no clipping!)
+    //  e) 1-tap verse playback advances cursor from last verse on Spread 0 -> first verse on Spread 1
     //     AND automatically turns Book-Flip from Spread 0 to Spread 1!
-    //  d) Stop clears active audio highlight and leaves 0 verse toolbars!
+    //  f) Switching ZH -> EN Bible while playing on Spread 1 IMMEDIATELY resets reading:
+    //     stops playback (0 active audio highlights), switches audio mode to `bsb-human`, AND resets Book-Flip to Page 1!
     await page.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="verse-row-1"]');
+
+    const jhnModeValues = await page
+      .locator('[data-testid="audio-mode-select"] option')
+      .evaluateAll((els) => els.map((e) => e.getAttribute('value')));
+    assert.deepEqual(
+      jhnModeValues,
+      ['zh', 'bsb-human'],
+      `John 1 should expose only cached Mandarin + mirrored BSB, got: ${jhnModeValues.join(', ')}`,
+    );
+    assert.equal(await page.locator('[data-testid="audio-mode-select"]').inputValue(), 'zh');
+
+    await page.click('[data-testid="audio-settings-btn"]');
+    await page.waitForSelector('[data-testid="audio-voice-select"]');
+    const defaultVoiceVal = await page.locator('[data-testid="audio-voice-select"]').inputValue();
+    assert.equal(
+      defaultVoiceVal,
+      'voice_a9q5t4vjrjca',
+      `Expected default cached Mandarin voice to be Voice #1 (voice_a9q5t4vjrjca), got: ${defaultVoiceVal}`,
+    );
+    const voiceOptionValues = await page
+      .locator('[data-testid="audio-voice-select"] option')
+      .evaluateAll((els) => els.map((e) => e.getAttribute('value')));
+    assert.deepEqual(
+      voiceOptionValues,
+      ['voice_a9q5t4vjrjca', 'voice_lce9ffuevaxv'],
+      `John 1 voice selector must ONLY list pre-cached Mandarin voices, got: ${voiceOptionValues.join(', ')}`,
+    );
+    await page.keyboard.press('Escape');
+
     await page.click('[data-testid="lang-cycle-btn"]'); // parallel -> zh-only
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '仅中');
     assert.equal(await page.locator('[data-text-flow="paragraph"]').count(), 1, 'Single-language zh-only should default to flowing book paragraphs');
@@ -234,7 +259,8 @@ async function main() {
     });
     assert.ok(desktopFlipGap >= 2, `Book-Flip footer must clear AudioStudioBar cleanly, got gap=${desktopFlipGap}px`);
 
-    // Find the exact last verse on Spread 0 inside flowing paragraphs and tap it: Chunk 0 plays [lastOnSpread0, lastOnSpread0 + 1]
+    // Find the exact last verse on Spread 0 inside flowing paragraphs and tap it:
+    // Aligned 2-verse cache chunking + proportional cursor must advance from last0 -> nextV AND auto-flip page!
     const boundary = await page.evaluate(() => {
       const track = document.querySelector('.book-track');
       const vp = document.querySelector('.book-viewport');
@@ -261,7 +287,6 @@ async function main() {
       boundary.last0,
       { timeout: 5000 },
     );
-    // Inside the 1.5s mocked WAV chunk, cursor MUST advance from boundary.last0 -> boundary.nextV AND auto-flip page!
     await page.waitForFunction(
       (v) => document.querySelector(`[data-testid="verse-row-${v}"]`)?.classList.contains('is-active-audio'),
       boundary.nextV,
@@ -276,16 +301,37 @@ async function main() {
     assert.notEqual(spreadAfterAutoTurn, spreadBeforeAutoTurn, 'Book-Flip must auto-turn when audio advances onto next spread');
     assert.equal(await page.locator('.verse-actions').count(), 0, 'Listen mode must never show per-verse study buttons');
 
-    // Click Stop -> clears active audio highlight and leaves 0 lingering controls
-    await page.click('[data-testid="audio-stop-btn"]');
-    await page.waitForFunction(() => document.querySelectorAll('[data-testid^="verse-row-"].is-active-audio').length === 0, null, { timeout: 3000 });
-    assert.equal(await page.locator('.verse-actions').count(), 0, 'Stopping playback must leave 0 lingering verse toolbars');
+    // Switch ZH -> EN Bible while audio is actively playing on Spread 1:
+    // MUST immediately stop playback, switch audio track to `bsb-human`, AND reset Book-Flip to Page 1!
+    await page.click('[data-testid="lang-cycle-btn"]'); // zh-only -> en-only
+    assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), 'EN');
+    await page.waitForFunction(
+      () => document.querySelectorAll('[data-testid^="verse-row-"].is-active-audio').length === 0,
+      null,
+      { timeout: 3000 },
+    );
+    await page.waitForSelector('[data-testid="audio-play-btn"]');
+    assert.equal(
+      await page.locator('[data-testid="audio-mode-select"]').inputValue(),
+      'bsb-human',
+      'Switching to EN Bible must automatically align audio track to mirrored BSB Human',
+    );
+    await page.waitForFunction(
+      () => /^第 1[–\s/]/.test((document.querySelector('[data-testid="book-page-indicator"]')?.textContent || '').trim()),
+      null,
+      { timeout: 3000 },
+    );
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Resetting reading must leave 0 lingering verse toolbars');
 
     // Exit Book-Flip & restore Parallel before switching to Study mode on Ruth 1
     await page.click('[data-testid="exit-flip-mode-btn"]');
-    await page.click('[data-testid="lang-cycle-btn"]'); // zh-only -> en-only
     await page.click('[data-testid="lang-cycle-btn"]'); // en-only -> parallel
     assert.equal((await page.textContent('[data-testid="lang-cycle-btn"]'))?.trim(), '双语');
+    assert.equal(
+      await page.locator('[data-testid="audio-mode-select"]').inputValue(),
+      'zh',
+      'Switching back to bilingual Chinese+BSB on John 1 must restore cached Mandarin track',
+    );
 
     // =========================================================================
     // 3. DETAIL STUDY MODE (`study` / 研经) — single-verse selection + full scholarly suite
@@ -338,8 +384,10 @@ async function main() {
 
     await page.click('[data-testid="cuv-col-toggle-btn"]');
     await page.waitForSelector('[data-testid="cuv-col-16"]');
+    assert.equal(await page.locator('.verse-actions').count(), 0, 'Switching Bible layout must reset open verse selection');
     await page.click('[data-testid="cuv-col-toggle-btn"]');
 
+    await page.click('[data-testid="verse-row-16"]');
     await page.click('[data-testid="bookmark-btn-16"]');
     await page.click('[data-testid="note-btn-16"]');
     await page.click('[data-testid="highlight-gold-16"]');
@@ -405,11 +453,12 @@ async function main() {
     const ps23Text = await page.textContent('[data-testid="verse-row-1"]');
     assert.ok(ps23Text.includes('一无所缺'), 'Expected cmncbs Psalm 23:1 after CUV jump');
 
-    // Book Drawer Featured 8-book tab: Studio Audio badges on Ruth & Luke 1-10 + Genesis 1 curated clarity notes
+    // Book Drawer Featured 8-book tab: Studio Audio badges on Ruth & Luke 1-10 + Mandarin Audio badge on John + Genesis 1 curated clarity notes
     await page.click('[data-testid="book-picker-btn"]');
     await page.waitForSelector('[data-testid="tab-featured-books"]');
     await page.waitForSelector('[data-testid="book-studio-badge-RUT"]');
     await page.waitForSelector('[data-testid="book-studio-badge-LUK"]');
+    await page.waitForSelector('[data-testid="book-zh-audio-badge-JHN"]');
     await page.click('[data-testid="book-tile-LUK"]');
     await page.waitForSelector('[data-testid="chapter-studio-legend"]');
     await page.waitForSelector('[data-testid="chapter-studio-dot-LUK-1"]');
@@ -435,6 +484,14 @@ async function main() {
     const genClarityCount = await page.locator('[data-testid="clarity-card"]').count();
     assert.ok(genClarityCount >= 1, 'Expected curated Modern Clarity Spotlight cards on Genesis 1');
     assert.equal(await page.locator('[data-testid="play-studio-zh-btn"]').count(), 0, 'Genesis 1 should not show studio drama button');
+    const genModeValues = await page
+      .locator('[data-testid="audio-mode-select"] option')
+      .evaluateAll((els) => els.map((e) => e.getAttribute('value')));
+    assert.deepEqual(
+      genModeValues,
+      ['bsb-human'],
+      `Genesis 1 (uncached Mandarin) must ONLY expose mirrored BSB Human audio, got: ${genModeValues.join(', ')}`,
+    );
 
     // Language toggle + Desktop 2-Page Book-Flip in Study mode + docked single-verse Study Tray in flowing prose
     await page.click('[data-testid="lang-cycle-btn"]'); // parallel -> zh-only

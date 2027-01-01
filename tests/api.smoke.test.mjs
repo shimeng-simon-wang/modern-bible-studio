@@ -27,7 +27,7 @@ test.after(async () => {
   store.close();
 });
 
-test('GET /api/health reports full 66-book / 1,189-chapter curated corpus and TTS models', async () => {
+test('GET /api/health reports full 66-book / 1,189-chapter curated corpus and cache-only audio metadata', async () => {
   const res = await fetch(`${baseUrl}/api/health`);
   assert.equal(res.status, 200);
   const body = await res.json();
@@ -42,10 +42,16 @@ test('GET /api/health reports full 66-book / 1,189-chapter curated corpus and TT
   assert.equal(body.stats.embeddings, 1189);
   assert.ok(body.tts.models.some((m) => m.id === 'gemini-3.8-flash-lite-tts'));
   assert.ok(body.tts.models.some((m) => m.id === 'gemini-3.8-flash-tts'));
+  assert.equal(body.tts.voices[0].id, 'voice_a9q5t4vjrjca');
   assert.ok(body.tts.voices.some((v) => v.id === 'voice_lce9ffuevaxv'));
+  assert.equal(body.tts.dynamicGenerationEnabled, false);
+  assert.deepEqual(body.mirroredBsbNarrators, ['souer']);
+  for (const id of ['MAT', 'MRK', 'JHN', 'ACT', 'ROM', 'PSA', 'PRO']) {
+    assert.ok(body.cachedZhBooks.includes(id), `Expected ${id} in cachedZhBooks`);
+  }
 });
 
-test('GET /api/books returns 66 curated books and 8 featured entry books', async () => {
+test('GET /api/books returns 66 curated books, 8 featured books, Studio Audio chapters, and cachedZhAudio flags', async () => {
   const res = await fetch(`${baseUrl}/api/books`);
   assert.equal(res.status, 200);
   const body = await res.json();
@@ -56,10 +62,15 @@ test('GET /api/books returns 66 curated books and 8 featured entry books', async
   assert.deepEqual(featured, ['GEN', 'JHN', 'LUK', 'MAT', 'PRO', 'PSA', 'ROM', 'RUT']);
   const rut = body.books.find((b) => b.id === 'RUT');
   const luk = body.books.find((b) => b.id === 'LUK');
+  const jhn = body.books.find((b) => b.id === 'JHN');
+  const mat = body.books.find((b) => b.id === 'MAT');
   const gen = body.books.find((b) => b.id === 'GEN');
   assert.deepEqual(rut.studioChapters, [1, 2, 3, 4]);
   assert.deepEqual(luk.studioChapters, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
   assert.deepEqual(gen.studioChapters, []);
+  assert.equal(jhn.hasCachedZhAudio, true);
+  assert.equal(mat.hasCachedZhAudio, true);
+  assert.equal(gen.hasCachedZhAudio, false);
 });
 
 test('GET /api/chapters/RUT/1 returns aligned cmncbs, cmncbt, BSB, CUV, audio links, and curated insights', async () => {
@@ -74,9 +85,26 @@ test('GET /api/chapters/RUT/1 returns aligned cmncbs, cmncbt, BSB, CUV, audio li
   assert.ok(v16.bsb.includes('wherever you go'));
   assert.ok(v16.cuv.includes('不要催我回去'));
   assert.ok(body.bsbAudioLinks.souer);
+  assert.deepEqual(body.mirroredBsbNarrators, ['souer']);
+  assert.deepEqual(body.cachedZhVoices, []);
   assert.ok(body.book.curated_intro, 'Ruth book curated intro should be present');
   assert.ok(body.curatedSummary, 'Ruth 1 curated summary should be present');
   assert.ok(body.clarityNotes.length >= 1, 'Ruth 1 should include Modern Clarity Notes');
+});
+
+test('Chapter payloads report exact cachedZhVoices per book (JHN: 2 voices, MAT: 1 voice, GEN: 0 voices)', async () => {
+  const jhn = await (await fetch(`${baseUrl}/api/chapters/JHN/1`)).json();
+  assert.deepEqual(
+    jhn.cachedZhVoices.map((v) => v.id),
+    ['voice_a9q5t4vjrjca', 'voice_lce9ffuevaxv'],
+  );
+  const mat = await (await fetch(`${baseUrl}/api/chapters/MAT/5`)).json();
+  assert.deepEqual(
+    mat.cachedZhVoices.map((v) => v.id),
+    ['voice_a9q5t4vjrjca'],
+  );
+  const gen = await (await fetch(`${baseUrl}/api/chapters/GEN/1`)).json();
+  assert.deepEqual(gen.cachedZhVoices, []);
 });
 
 test('Newly curated non-pilot books (GEN 1, MAT 5, REV 21) include bilingual intros, briefings, and Clarity Notes', async () => {
@@ -111,6 +139,7 @@ test('GET /api/tts/config includes Voice Design personas alongside prebuilt voic
   const res = await fetch(`${baseUrl}/api/tts/config`);
   assert.equal(res.status, 200);
   const body = await res.json();
+  assert.equal(body.voices[0].id, 'voice_a9q5t4vjrjca');
   assert.ok(body.voices.some((v) => v.id === 'voice_lce9ffuevaxv' && v.source === 'voice-design'));
   assert.ok(body.voices.some((v) => v.id === 'Sulafat' && v.source === 'prebuilt'));
   assert.ok(body.voices.some((v) => v.id === 'Kore'));
@@ -149,7 +178,7 @@ test('POST /api/lexicon/preview applies Mandarin Biblical pronunciation fixes cl
   assert.ok(body.appliedRules.length >= 3);
 });
 
-test('POST /api/tts/stream validates empty text and malformed multi-speaker turns with HTTP 400', async () => {
+test('POST /api/tts/stream validates bad inputs (400) and rejects uncached dynamic synthesis (404)', async () => {
   const res1 = await fetch(`${baseUrl}/api/tts/stream`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -163,6 +192,17 @@ test('POST /api/tts/stream validates empty text and malformed multi-speaker turn
     body: JSON.stringify({ turns: [{ speaker: 'Narrator', text: '   ' }], speakers: [{ speaker: 'Narrator', voice: 'Sulafat' }] }),
   });
   assert.equal(res2.status, 400);
+
+  const resUncached = await fetch(`${baseUrl}/api/tts/stream`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      text: 'This uncached dynamic test string must never trigger paid live TTS streaming.',
+      voice: 'voice_a9q5t4vjrjca',
+      lang: 'zh',
+    }),
+  });
+  assert.equal(resUncached.status, 404, 'Dynamic TTS generation must be blocked with HTTP 404 by default');
 });
 
 test('GET /api/studio-audio/manifest, chapter payloads, and HTTP 206 Range streaming work for Ruth 1-4 & Luke 1-10', async () => {

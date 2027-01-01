@@ -18,6 +18,7 @@ import type { LayoutMode } from '../lib/types';
 
 interface BookFlipStageProps {
   chapterKey: string;
+  resetKey?: string;
   layoutKey: string;
   chapterTitleLabel: string;
   layout: LayoutMode;
@@ -38,6 +39,7 @@ const INTERACTIVE_SELECTOR =
 
 export function BookFlipStage({
   chapterKey,
+  resetKey,
   layoutKey,
   chapterTitleLabel,
   layout,
@@ -77,13 +79,15 @@ export function BookFlipStage({
     scrollWidth,
   });
 
-  // Reset initial edge whenever chapter changes
-  useEffect(() => {
+  const effectiveResetKey = resetKey || chapterKey;
+
+  // Reset initial edge synchronously whenever chapter or Bible translation/language changes
+  useLayoutEffect(() => {
     pendingEdgeRef.current = initialEdge;
     if (initialEdge === 'start') {
       setSpreadIndex(0);
     }
-  }, [chapterKey, initialEdge]);
+  }, [effectiveResetKey, initialEdge]);
 
   const measureLayout = useCallback(() => {
     const vp = viewportRef.current;

@@ -3,16 +3,16 @@ export type LayoutMode = 'parallel' | 'three-col' | 'zh-only' | 'en-only';
 export type ReadingMode = 'scroll' | 'flip';
 export type AppMode = 'read' | 'listen' | 'study';
 export type TextFlowMode = 'paragraph' | 'verse';
-export type AudioMode =
-  | 'zh'
-  | 'en'
-  | 'bilingual'
-  | 'briefing'
-  | 'dramatic'
-  | 'studio-zh'
-  | 'studio-en'
-  | 'bsb-human';
+export type AudioMode = 'studio-zh' | 'studio-en' | 'zh' | 'bsb-human';
 export type SleepTimerMode = 'off' | '15m' | '30m' | 'chapter';
+
+export interface CachedZhVoice {
+  id: string;
+  label: string;
+  shortLabel: string;
+  gender: string;
+  model: string;
+}
 
 export interface StudioAudioVerseTiming {
   v: number;
@@ -52,6 +52,7 @@ export interface BookListItem {
   is_featured: boolean;
   has_curated_intro: boolean;
   studioChapters?: number[];
+  hasCachedZhAudio?: boolean;
 }
 
 export interface BookCuratedIntro {
@@ -162,6 +163,8 @@ export interface ChapterResponse {
     zh: StudioAudioTrack | null;
     en: StudioAudioTrack | null;
   } | null;
+  cachedZhVoices?: CachedZhVoice[];
+  mirroredBsbNarrators?: string[];
   curatedSummary: ChapterCuratedSummary | null;
   clarityNotes: ClarityNote[];
   studyNotes: {
