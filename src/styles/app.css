@@ -133,6 +133,10 @@ button {
 }
 
 /* Compact single-row sticky top bar (<10% viewport height on mobile & desktop) */
+.ios-pwa-top-sentinel {
+  display: none;
+}
+
 .top-bar {
   position: sticky;
   top: 0;
@@ -148,6 +152,30 @@ button {
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
   transition: transform 0.22s ease;
+}
+
+/* iOS 26/27 Home Screen PWA (Liquid Glass scroll pocket): WebKit disables its ~40pt top-edge
+ * blur only when it hit-tests an opaque, full-width, >10px-tall fixed/sticky element at
+ * (center, 4px) without backdrop-filter. Keep .top-bar opaque in standalone mode and provide
+ * a 12px fixed page-colored sentinel behind it for expanded fullscreen & scroll-hidden states. */
+@media (display-mode: standalone) {
+  .ios-pwa-top-sentinel {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: max(12px, env(safe-area-inset-top, 0px));
+    z-index: 19;
+    pointer-events: none;
+    background-color: var(--bg-page);
+  }
+
+  .top-bar {
+    background: var(--bg-page);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
 }
 
 @container scroll-state((scrolled: bottom) and (scrollable: top)) {
@@ -2963,8 +2991,16 @@ html:has(.is-book-flip-mode) {
   overflow: hidden;
 }
 
+.is-book-flip-mode:not(.is-book-immersive) {
+  padding-top: var(--bar-height);
+}
+
 .is-book-flip-mode .top-bar {
-  position: relative;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--bar-height);
   flex-shrink: 0;
   transform: none !important;
 }
@@ -3368,9 +3404,13 @@ html:has(.is-book-flip-mode) {
 }
 
 @media (max-width: 580px) {
+  :root {
+    --bar-height: 3.25rem;
+  }
+
   .top-bar {
     gap: 0.28rem;
-    min-height: 3.2rem;
+    min-height: var(--bar-height);
     padding: 0.22rem 0.45rem;
   }
 
@@ -4266,8 +4306,8 @@ html:has(.is-book-flip-mode) {
 
 .is-book-immersive .reader-stage-flip {
   margin-bottom: var(--audio-bar-height, 0px);
-  /* Clear iOS status-bar translucent top vignette (~18-20px below safe-area-inset-top) */
-  padding-top: calc(env(safe-area-inset-top, 0px) + 1.25rem);
+  /* Clear the 12px fixed iOS PWA top sentinel + comfortable breathing room above Line 1 */
+  padding-top: calc(env(safe-area-inset-top, 0px) + 0.9rem);
 }
 
 .is-book-immersive:not(.has-audio-bar) .book-footer-bar {

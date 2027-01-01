@@ -1044,7 +1044,8 @@ async function main() {
       `Late Book-Flip page text clipped on right edge: ${JSON.stringify(latePageBounds)}`,
     );
 
-    // Matthew 26 Book-Flip regression guard: locked 100dvh viewport (no vertical rubber-band pushing .top-bar)
+    // Matthew 26 Book-Flip regression guard: locked 100dvh viewport (no vertical rubber-band pushing .top-bar),
+    // fixed full-width .top-bar + first-child .ios-pwa-top-sentinel (prevents iOS 26/27 PWA top-edge blur),
     // AND every section heading stays atomic on 1 column (never sliced at bottom or clipped at top boundary).
     await mobilePage.goto(`${baseUrl}/MAT/26`, { waitUntil: 'networkidle' });
     await mobilePage.waitForSelector('[data-testid="book-flip-stage"]');
@@ -1052,8 +1053,13 @@ async function main() {
     const mat26Audit = await mobilePage.evaluate(() => {
       const vp = document.querySelector('.book-viewport')?.getBoundingClientRect();
       const trR = document.querySelector('.book-track')?.getBoundingClientRect();
+      const topBarEl = document.querySelector('.top-bar');
+      const topBarR = topBarEl?.getBoundingClientRect();
+      const stageR = document.querySelector('.reader-stage-flip')?.getBoundingClientRect();
+      const sentinel = document.body.firstElementChild;
+      const statusMeta = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]')?.getAttribute('content') || '';
       const docOverflowY = document.documentElement.scrollHeight - window.innerHeight;
-      if (!vp || !trR) return null;
+      if (!vp || !trR || !topBarEl || !topBarR || !stageR) return null;
       const stride = Math.floor(vp.width) + 28;
       const broken = [];
       const all = Array.from(document.querySelectorAll('.book-track .section-heading-row'));
@@ -1069,7 +1075,18 @@ async function main() {
           broken.push({ text: el.textContent?.trim(), cols, h: Math.round(box.height), topRel: Math.round(topRel), botRel: Math.round(botRel) });
         }
       }
-      return { docOverflowY, totalHeadings: all.length, broken };
+      return {
+        docOverflowY,
+        totalHeadings: all.length,
+        broken,
+        hasFirstChildSentinel: Boolean(sentinel?.classList.contains('ios-pwa-top-sentinel')),
+        statusMeta,
+        topBarPos: getComputedStyle(topBarEl).position,
+        topBarTop: Math.round(topBarR.top),
+        topBarWidthRatio: Number((topBarR.width / window.innerWidth).toFixed(2)),
+        topBarHeight: Math.round(topBarR.height),
+        stageClearsTopBar: Math.round(stageR.top - topBarR.bottom),
+      };
     });
     assert.ok(
       mat26Audit && mat26Audit.totalHeadings >= 8 && mat26Audit.broken.length === 0,
@@ -1078,6 +1095,17 @@ async function main() {
     assert.ok(
       mat26Audit.docOverflowY <= 1,
       `Book-Flip document must lock to 100dvh without vertical overflow, got ${mat26Audit.docOverflowY}px`,
+    );
+    assert.equal(mat26Audit.hasFirstChildSentinel, true, 'body first child must be .ios-pwa-top-sentinel');
+    assert.notEqual(mat26Audit.statusMeta, 'black-translucent', 'status bar meta must not be black-translucent');
+    assert.equal(mat26Audit.topBarPos, 'fixed', `Book-Flip .top-bar must stay position: fixed for WebKit top-edge check, got ${mat26Audit.topBarPos}`);
+    assert.ok(
+      mat26Audit.topBarTop === 0 && mat26Audit.topBarWidthRatio >= 0.9 && mat26Audit.topBarHeight > 10,
+      `Book-Flip .top-bar must satisfy WebKit fixed top-edge rules: ${JSON.stringify(mat26Audit)}`,
+    );
+    assert.ok(
+      mat26Audit.stageClearsTopBar >= -1,
+      `Book-Flip stage must start below fixed .top-bar without overlap, got ${mat26Audit.stageClearsTopBar}px`,
     );
     await mobilePage.close();
 
