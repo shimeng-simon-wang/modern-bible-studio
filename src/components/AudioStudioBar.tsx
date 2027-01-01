@@ -23,6 +23,7 @@ interface AudioStudioBarProps {
   onJumpSegment: (index: number) => void;
   onSeekTime: (seconds: number) => void;
   onSeekRelative: (deltaSec: number) => void;
+  onOpenPresentation?: () => void;
 }
 
 const SPEED_OPTIONS = [0.85, 1, 1.15, 1.3] as const;
@@ -61,6 +62,7 @@ export function AudioStudioBar({
   onJumpSegment,
   onSeekTime,
   onSeekRelative,
+  onOpenPresentation,
 }: AudioStudioBarProps) {
   const autoAdvanceId = useId();
   const scrubberId = useId();
@@ -383,6 +385,19 @@ export function AudioStudioBar({
             >
               {playbackRate}×
             </span>
+          )}
+
+          {onOpenPresentation && (
+            <button
+              type="button"
+              className="icon-btn audio-icon-sm audio-present-btn"
+              onClick={onOpenPresentation}
+              aria-label="全屏共读"
+              title="全屏共读（投影 / 小组同听）"
+              data-testid="audio-present-btn"
+            >
+              📺
+            </button>
           )}
 
           <button

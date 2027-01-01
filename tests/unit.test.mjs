@@ -102,6 +102,7 @@ import {
   togglePlanDay,
 } from '../src/lib/readingPlans.ts';
 import {
+  computeBibleProgress,
   deleteStudyEntry,
   exportBackupJson,
   exportStudyNotebookMarkdown,
@@ -921,6 +922,8 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
     fontScale: 1,
     readingMode: 'scroll',
     textFlow: 'paragraph',
+    showVerseNumbers: true,
+    showHeadings: true,
     ...AUDIO_DEFAULTS,
   });
 
@@ -932,6 +935,8 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
   assert.equal(migrated.focusMode, false, 'Legacy appMode:read must migrate to focusMode:false');
   assert.equal(migrated.layout, 'en-only');
   assert.equal(migrated.fontScale, 1.3);
+  assert.equal(migrated.showVerseNumbers, true);
+  assert.equal(migrated.showHeadings, true);
   assert.equal(migrated.preferredZhVoice, 'voice_lce9ffuevaxv');
   assert.equal(migrated.autoAdvance, true);
   mem.set('mbs-voice-id', 'evil-voice');
@@ -939,6 +944,7 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
 
   const saved = {
     focusMode: true, layout: 'zh-only', zhScript: 'cmncbt', uiLang: 'en', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse',
+    showVerseNumbers: false, showHeadings: false,
     playbackRate: 1.15, preferredZhVoice: 'voice_lce9ffuevaxv', autoAdvance: true,
     preferredTrackByLang: { zh: 'studio-zh', en: 'bsb:souer' },
   };
@@ -946,10 +952,12 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
   assert.ok(mem.has('mbs-reader-prefs-v2'));
   assert.deepEqual(loadReaderPrefs(mockStorage), saved);
 
-  // Invalid stored focusMode / textFlow / rate / uiLang / track map safely fall back to defaults
-  mem.set('mbs-reader-prefs-v2', JSON.stringify({ focusMode: 'yes', textFlow: 'invalid', uiLang: 'klingon', layout: 'parallel', playbackRate: 9, preferredTrackByLang: 'x' }));
+  // Invalid stored focusMode / textFlow / display switches / rate / uiLang / track map safely fall back to defaults
+  mem.set('mbs-reader-prefs-v2', JSON.stringify({ focusMode: 'yes', textFlow: 'invalid', showVerseNumbers: 'no', showHeadings: 0, uiLang: 'klingon', layout: 'parallel', playbackRate: 9, preferredTrackByLang: 'x' }));
   assert.equal(loadReaderPrefs(mockStorage).focusMode, false);
   assert.equal(loadReaderPrefs(mockStorage).textFlow, 'paragraph');
+  assert.equal(loadReaderPrefs(mockStorage).showVerseNumbers, true);
+  assert.equal(loadReaderPrefs(mockStorage).showHeadings, true);
   assert.equal(loadReaderPrefs(mockStorage).uiLang, 'auto');
   assert.equal(loadReaderPrefs(mockStorage).playbackRate, 1);
   assert.deepEqual(loadReaderPrefs(mockStorage).preferredTrackByLang, {});
@@ -1579,4 +1587,52 @@ test('Server HTML meta parser, XSS escaping, clean URL routing, i18n, and JSON n
   assert.deepEqual(merged.planProgress['ruth-musical'].sort(), ['ruth-1', 'ruth-2', 'ruth-3']);
   assert.throws(() => parseAndMergeBackupJson('not json', {}, {}));
 });
+
+test('Whole-Bible Progress Map computation, plan daily time estimates, and visitedChapters backup merge', () => {
+  for (const plan of READING_PLANS) {
+    assert.ok(
+      Number.isFinite(plan.estMinutesPerDay) && plan.estMinutesPerDay >= 2 && plan.estMinutesPerDay <= 30,
+      `Expected realistic estMinutesPerDay for plan ${plan.id}, got ${plan.estMinutesPerDay}`,
+    );
+  }
+
+  const sampleBooks = [
+    { id: 'RUT', name_zh_hans: '路得记', name_zh_hant: '路得記', name_en: 'Ruth', testament: 'OT', chapter_count: 4 },
+    { id: 'PSA', name_zh_hans: '诗篇', name_zh_hant: '詩篇', name_en: 'Psalms', testament: 'OT', chapter_count: 150 },
+    { id: 'PHM', name_zh_hans: '腓利门书', name_zh_hant: '腓利門書', name_en: 'Philemon', testament: 'NT', chapter_count: 1 },
+    { id: 'JHN', name_zh_hans: '约翰福音', name_zh_hant: '約翰福音', name_en: 'John', testament: 'NT', chapter_count: 21 },
+  ];
+
+  const empty = computeBibleProgress(sampleBooks, []);
+  assert.equal(empty.totalRead, 0);
+  assert.equal(empty.totalChapters, 176);
+  assert.equal(empty.percentLabel, '0%');
+  assert.equal(empty.completedBooks, 0);
+  assert.equal(empty.byBook[0].nextUnreadChapter, 1);
+
+  const partial = computeBibleProgress(sampleBooks, ['RUT:1', 'RUT:3', 'PHM:1', 'JHN:1', 'JHN:2']);
+  assert.equal(partial.totalRead, 5);
+  assert.equal(partial.otRead, 2);
+  assert.equal(partial.otTotal, 154);
+  assert.equal(partial.ntRead, 3);
+  assert.equal(partial.ntTotal, 22);
+  assert.equal(partial.completedBooks, 1);
+  assert.equal(partial.percentLabel, '2.8%');
+  assert.equal(partial.byBook[0].readCount, 2);
+  assert.equal(partial.byBook[0].nextUnreadChapter, 2, 'Ruth read ch 1 & 3 -> next unread should be ch 2');
+  assert.equal(partial.byBook[2].isComplete, true);
+  assert.equal(partial.byBook[2].nextUnreadChapter, 1, 'Completed book cycles cleanly back to ch 1');
+  assert.equal(partial.byBook[3].nextUnreadChapter, 3);
+
+  // Backup export/restore unions visitedChapters cleanly
+  const backupWithVisited = exportBackupJson({
+    studyEntries: {},
+    planProgress: {},
+    visitedChapters: ['RUT:1', 'RUT:2'],
+  });
+  const merged = parseAndMergeBackupJson(backupWithVisited, {}, {}, ['RUT:1', 'JHN:1']);
+  assert.deepEqual(merged.visitedChapters.sort(), ['JHN:1', 'RUT:1', 'RUT:2']);
+  assert.equal(merged.mergedVisitedCount, 2);
+});
+
 

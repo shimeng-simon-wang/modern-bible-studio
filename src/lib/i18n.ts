@@ -59,11 +59,27 @@ export interface UiCopy {
   textFlowLabel: string;
   flowParagraph: string;
   flowVerse: string;
+  flowVerseDesc: string;
+  showVerseNumbersTitle: string;
+  showVerseNumbersDesc: string;
+  showHeadingsTitle: string;
+  showHeadingsDesc: string;
   readingModeLabel: string;
   modeScroll: string;
   modeFlip: string;
   focusTitle: string;
   focusDesc: string;
+  presentMode: string;
+  presentModeDesc: string;
+  presentExit: string;
+  presentFullscreen: string;
+  presentExitFullscreen: string;
+  presentThemeLight: string;
+  presentThemeDark: string;
+  presentLayoutBilingual: string;
+  presentLayoutZh: string;
+  presentLayoutEn: string;
+  presentHint: string;
   shortcutsHint: string;
   aboutAndLicenses: string;
   lexiconAdmin: string;
@@ -87,6 +103,7 @@ export interface UiCopy {
   bookmarked: string;
   note: string;
   compareCuv: string;
+  copyVerse: string;
   share: string;
   deepStudyGroup: string;
   interlinear: string;
@@ -114,7 +131,16 @@ export interface UiCopy {
   storageSafetyTip: string;
   backupRestored: (notes: number, plans: number) => string;
   backupInvalid: string;
-  // Reading plans sharing
+  // Reading plans & Bible Progress Map
+  plansTabLabel: string;
+  progressTabLabel: string;
+  planMinutesPerDay: (min: number) => string;
+  progressSummaryTitle: string;
+  progressChaptersRead: (read: number, total: number) => string;
+  progressOldTestament: string;
+  progressNewTestament: string;
+  progressCompletedBooks: (done: number, total: number) => string;
+  progressMapTip: string;
   inviteGroupBtn: string;
   inviteCopied: string;
   // About modal
@@ -152,11 +178,27 @@ const ZH_HANS: UiCopy = {
   textFlowLabel: '排版',
   flowParagraph: '自然段落',
   flowVerse: '逐节分行',
+  flowVerseDesc: '单语模式下每节单独成行',
+  showVerseNumbersTitle: '显示节号',
+  showVerseNumbersDesc: '关闭后呈现纯净书卷排版',
+  showHeadingsTitle: '显示小标题',
+  showHeadingsDesc: '关闭后连续阅读，不中断文脉',
   readingModeLabel: '翻页',
   modeScroll: '上下滚动',
   modeFlip: '仿纸书翻页',
   focusTitle: '专注阅读',
   focusDesc: '隐藏导读与经节提示，只留经文',
+  presentMode: '全屏共读',
+  presentModeDesc: '投影 / 电视 / 小组同听大字模式',
+  presentExit: '退出共读',
+  presentFullscreen: '全屏',
+  presentExitFullscreen: '退出全屏',
+  presentThemeLight: '亮色',
+  presentThemeDark: '暗色',
+  presentLayoutBilingual: '双语',
+  presentLayoutZh: '中文',
+  presentLayoutEn: 'EN',
+  presentHint: '空格播放/暂停 · ↑↓ 切换经节 · Esc 退出（音频继续）',
   shortcutsHint: '查看快捷键',
   aboutAndLicenses: '关于 · 版权与反馈',
   lexiconAdmin: '朗读正音词典（管理）',
@@ -177,6 +219,7 @@ const ZH_HANS: UiCopy = {
   bookmarked: '★ 已收藏',
   note: '✎ 笔记',
   compareCuv: '对照和合本',
+  copyVerse: '复制',
   share: '分享',
   deepStudyGroup: '深入研读 · 英文资料',
   interlinear: '原文词义',
@@ -202,6 +245,15 @@ const ZH_HANS: UiCopy = {
   storageSafetyTip: '笔记与计划保存在本机浏览器中，建议添加到主屏幕或定期导出备份。',
   backupRestored: (notes, plans) => `已合并恢复 ${notes} 条笔记记录与 ${plans} 项读经打卡。`,
   backupInvalid: '备份文件格式无效，请选择悦读圣经导出的 JSON 备份文件。',
+  plansTabLabel: '📖 读经计划',
+  progressTabLabel: '🗺 全本进度',
+  planMinutesPerDay: (min) => `约 ${min} 分钟/天`,
+  progressSummaryTitle: '全本圣经阅读足迹',
+  progressChaptersRead: (read, total) => `已读 ${read} / ${total} 章`,
+  progressOldTestament: '旧约',
+  progressNewTestament: '新约',
+  progressCompletedBooks: (done, total) => `已读完 ${done} / ${total} 卷`,
+  progressMapTip: '打开任何一章即自动记录在本机，点击书卷直接前往下一未读章节。',
   inviteGroupBtn: '📤 邀请小组同读',
   inviteCopied: '✓ 已复制小组邀请',
   aboutTitle: '关于悦读圣经 · Joyful Reader',
@@ -240,11 +292,27 @@ const ZH_HANT: UiCopy = {
   textFlowLabel: '排版',
   flowParagraph: '自然段落',
   flowVerse: '逐節分行',
+  flowVerseDesc: '單語模式下每節單獨成行',
+  showVerseNumbersTitle: '顯示節號',
+  showVerseNumbersDesc: '關閉後呈現純淨書卷排版',
+  showHeadingsTitle: '顯示小標題',
+  showHeadingsDesc: '關閉後連續閱讀，不中斷文脈',
   readingModeLabel: '翻頁',
   modeScroll: '上下捲動',
   modeFlip: '仿紙書翻頁',
   focusTitle: '專注閱讀',
   focusDesc: '隱藏導讀與經節提示，只留經文',
+  presentMode: '全屏共讀',
+  presentModeDesc: '投影 / 電視 / 小組同聽大字模式',
+  presentExit: '退出共讀',
+  presentFullscreen: '全螢幕',
+  presentExitFullscreen: '退出全螢幕',
+  presentThemeLight: '亮色',
+  presentThemeDark: '暗色',
+  presentLayoutBilingual: '雙語',
+  presentLayoutZh: '中文',
+  presentLayoutEn: 'EN',
+  presentHint: '空白鍵播放/暫停 · ↑↓ 切換經節 · Esc 退出（音訊繼續）',
   shortcutsHint: '檢視快捷鍵',
   aboutAndLicenses: '關於 · 版權與回饋',
   lexiconAdmin: '朗讀正音詞典（管理）',
@@ -265,6 +333,7 @@ const ZH_HANT: UiCopy = {
   bookmarked: '★ 已收藏',
   note: '✎ 筆記',
   compareCuv: '對照和合本',
+  copyVerse: '複製',
   share: '分享',
   deepStudyGroup: '深入研讀 · 英文資料',
   interlinear: '原文詞義',
@@ -290,6 +359,15 @@ const ZH_HANT: UiCopy = {
   storageSafetyTip: '筆記與計劃儲存在本機瀏覽器中，建議加入主畫面或定期匯出備份。',
   backupRestored: (notes, plans) => `已合併還原 ${notes} 條筆記記錄與 ${plans} 項讀經打卡。`,
   backupInvalid: '備份檔案格式無效，請選擇悅讀聖經匯出的 JSON 備份檔。',
+  plansTabLabel: '📖 讀經計劃',
+  progressTabLabel: '🗺 全本進度',
+  planMinutesPerDay: (min) => `約 ${min} 分鐘/天`,
+  progressSummaryTitle: '全本聖經閱讀足跡',
+  progressChaptersRead: (read, total) => `已讀 ${read} / ${total} 章`,
+  progressOldTestament: '舊約',
+  progressNewTestament: '新約',
+  progressCompletedBooks: (done, total) => `已讀完 ${done} / ${total} 卷`,
+  progressMapTip: '打開任何一章即自動記錄在本機，點擊書卷直接前往下一未讀章節。',
   inviteGroupBtn: '📤 邀請小組同讀',
   inviteCopied: '✓ 已複製小組邀請',
   aboutTitle: '關於悅讀聖經 · Joyful Reader',
@@ -328,11 +406,27 @@ const EN: UiCopy = {
   textFlowLabel: 'Layout',
   flowParagraph: 'Paragraphs',
   flowVerse: 'Verse by verse',
+  flowVerseDesc: 'Start each verse on its own line (single-language)',
+  showVerseNumbersTitle: 'Verse numbers',
+  showVerseNumbersDesc: 'Turn off for a clean Reader’s Bible flow',
+  showHeadingsTitle: 'Section headings',
+  showHeadingsDesc: 'Turn off to read continuously without breaks',
   readingModeLabel: 'Paging',
   modeScroll: 'Scroll',
   modeFlip: 'Book Flip',
   focusTitle: 'Focus mode',
   focusDesc: 'Hide study guides and badges for pure reading',
+  presentMode: 'Present',
+  presentModeDesc: 'Full-screen group reading for TV, Zoom & fellowship',
+  presentExit: 'Exit Present',
+  presentFullscreen: 'Fullscreen',
+  presentExitFullscreen: 'Exit Fullscreen',
+  presentThemeLight: 'Light',
+  presentThemeDark: 'Dark',
+  presentLayoutBilingual: 'Bilingual',
+  presentLayoutZh: '中文',
+  presentLayoutEn: 'EN',
+  presentHint: 'Space play/pause · ↑↓ step verse · Esc exit (audio keeps playing)',
   shortcutsHint: 'Keyboard shortcuts',
   aboutAndLicenses: 'About · Licenses & Feedback',
   lexiconAdmin: 'Pronunciation Lexicon (Admin)',
@@ -353,6 +447,7 @@ const EN: UiCopy = {
   bookmarked: '★ Saved',
   note: '✎ Note',
   compareCuv: 'Compare CUV',
+  copyVerse: 'Copy',
   share: 'Share',
   deepStudyGroup: 'Deep Study · Original & Notes',
   interlinear: 'Interlinear',
@@ -378,6 +473,15 @@ const EN: UiCopy = {
   storageSafetyTip: 'Notes live locally in this browser. Install to Home Screen or export a JSON backup to keep them safe.',
   backupRestored: (notes, plans) => `Restored & merged ${notes} study entries and ${plans} plan check-ins.`,
   backupInvalid: 'Invalid backup file. Please select a JSON backup exported from Joyful Reader.',
+  plansTabLabel: '📖 Reading Plans',
+  progressTabLabel: '🗺 Bible Progress',
+  planMinutesPerDay: (min) => `~${min} min/day`,
+  progressSummaryTitle: 'Whole-Bible Reading Map',
+  progressChaptersRead: (read, total) => `${read} / ${total} chapters read`,
+  progressOldTestament: 'Old Testament',
+  progressNewTestament: 'New Testament',
+  progressCompletedBooks: (done, total) => `${done} / ${total} books completed`,
+  progressMapTip: 'Every chapter you read is tracked privately on this device. Tap any book to jump to its next unread chapter.',
   inviteGroupBtn: '📤 Share Plan',
   inviteCopied: '✓ Invite copied',
   aboutTitle: 'About Joyful Reader · 悦读圣经',

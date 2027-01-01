@@ -31,6 +31,8 @@ interface ChapterViewProps {
   layout: LayoutMode;
   zhScript: ZhScript;
   textFlow: TextFlowMode;
+  showVerseNumbers: boolean;
+  showHeadings: boolean;
   activeAudioVerse: number | null;
   highlightVerse: number | null;
   selectedVerse: number | null;
@@ -43,6 +45,7 @@ interface ChapterViewProps {
   showDeepLinkPlayCta?: boolean;
   chapterShareCopied?: boolean;
   onPlayStudioDrama?: () => void;
+  onOpenPresentation?: (autoPlayStudio?: boolean) => void;
   onPlayDeepLink?: () => void;
   onDismissDramaBanner?: () => void;
   onDismissDeepLinkCta?: () => void;
@@ -62,6 +65,8 @@ export function ChapterView({
   layout,
   zhScript,
   textFlow,
+  showVerseNumbers,
+  showHeadings,
   activeAudioVerse,
   highlightVerse,
   selectedVerse,
@@ -74,6 +79,7 @@ export function ChapterView({
   showDeepLinkPlayCta,
   chapterShareCopied,
   onPlayStudioDrama,
+  onOpenPresentation,
   onPlayDeepLink,
   onDismissDramaBanner,
   onDismissDeepLinkCta,
@@ -174,6 +180,17 @@ export function ChapterView({
             >
               ▶ {uiCopy.dramaListenNow}
             </button>
+            {onOpenPresentation && (
+              <button
+                type="button"
+                className="nav-pill"
+                onClick={() => onOpenPresentation(false)}
+                title={uiCopy.presentModeDesc}
+                data-testid="drama-banner-present-btn"
+              >
+                📺 {uiCopy.presentMode}
+              </button>
+            )}
             {onDismissDramaBanner && (
               <button
                 type="button"
@@ -230,6 +247,8 @@ export function ChapterView({
         className={useParagraphFlow ? 'verses-flow-list' : 'verses-list'}
         aria-label="Scripture text"
         data-text-flow={useParagraphFlow ? 'paragraph' : 'verse'}
+        data-verse-numbers={showVerseNumbers ? 'on' : 'off'}
+        data-headings={showHeadings ? 'on' : 'off'}
       >
         {useParagraphFlow
           ? scriptureBlocks.map((block) => (
@@ -241,6 +260,8 @@ export function ChapterView({
                 lang={layout === 'en-only' ? 'en-only' : 'zh-only'}
                 zhScript={zhScript}
                 focusMode={focusMode}
+                showVerseNumbers={showVerseNumbers}
+                showHeadings={showHeadings}
                 activeAudioVerse={activeAudioVerse}
                 highlightVerse={highlightVerse}
                 selectedVerse={selectedVerse}
@@ -256,6 +277,8 @@ export function ChapterView({
                 zhScript={zhScript}
                 layout={layout}
                 focusMode={focusMode}
+                showVerseNumbers={showVerseNumbers}
+                showHeadings={showHeadings}
                 isActiveAudio={activeAudioVerse === v.verseStart}
                 isHighlighted={highlightVerse === v.verseStart}
                 isSelected={selectedVerse === v.verseStart}

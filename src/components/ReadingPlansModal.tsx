@@ -1,16 +1,23 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useModalDialog } from '../hooks/useModalDialog';
-import type { UiCopy } from '../lib/i18n';
+import type { UiCopy, UiLocale } from '../lib/i18n';
 import { dayLabel } from '../lib/labels';
 import {
   READING_PLANS,
   getPlanStats,
   type PlanProgressMap,
 } from '../lib/readingPlans';
+import { computeBibleProgress } from '../lib/studyStorage';
+import type { BookListItem, ZhScript } from '../lib/types';
+import { BibleProgressMap } from './BibleProgressMap';
 
 interface ReadingPlansModalProps {
   open: boolean;
   initialPlanId?: string | null;
+  books: BookListItem[];
+  visitedChapters: Set<string>;
+  zhScript: ZhScript;
+  uiLocale: UiLocale;
   progress: PlanProgressMap;
   uiCopy: UiCopy;
   onToggleDay: (planId: string, dayId: string) => void;
@@ -21,6 +28,10 @@ interface ReadingPlansModalProps {
 export function ReadingPlansModal({
   open,
   initialPlanId,
+  books,
+  visitedChapters,
+  zhScript,
+  uiLocale,
   progress,
   uiCopy,
   onToggleDay,
@@ -28,6 +39,7 @@ export function ReadingPlansModal({
   onClose,
 }: ReadingPlansModalProps) {
   const titleId = useId();
+  const [view, setView] = useState<'plans' | 'progress'>('plans');
   const [activePlanId, setActivePlanId] = useState(READING_PLANS[0].id);
   const [inviteCopied, setInviteCopied] = useState(false);
   const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -35,6 +47,7 @@ export function ReadingPlansModal({
   useEffect(() => {
     if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
       setActivePlanId(initialPlanId);
+      setView('plans');
     }
   }, [initialPlanId]);
 
@@ -50,9 +63,15 @@ export function ReadingPlansModal({
       setInviteCopied(false);
       if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
         setActivePlanId(initialPlanId);
+        setView('plans');
       }
     },
   });
+
+  const bibleSummary = useMemo(
+    () => computeBibleProgress(books, visitedChapters),
+    [books, visitedChapters],
+  );
 
   const activePlan = READING_PLANS.find((p) => p.id === activePlanId) || READING_PLANS[0];
   const stats = getPlanStats(activePlan, progress);
@@ -91,7 +110,7 @@ export function ReadingPlansModal({
     >
       <div className="modal-header">
         <div>
-          <h2 id={titleId}>灵修读经计划 · Guided Reading Plans</h2>
+          <h2 id={titleId}>灵修读经计划与进度 · Plans &amp; Progress</h2>
           <div style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginTop: '0.15rem' }}>
             进度自动保存在本机，随时点击章节即刻阅读或聆听原声广播剧
           </div>
@@ -104,131 +123,178 @@ export function ReadingPlansModal({
       </div>
 
       <div className="modal-body">
-        <div className="plan-selector-list" role="group" aria-label="Reading plans">
-          {READING_PLANS.map((plan) => {
-            const pStats = getPlanStats(plan, progress);
-            const selected = plan.id === activePlan.id;
-            return (
-              <button
-                key={plan.id}
-                type="button"
-                aria-pressed={selected}
-                className={`plan-tab-card ${selected ? 'is-selected' : ''}`}
-                onClick={() => setActivePlanId(plan.id)}
-                data-testid={`plan-tab-${plan.id}`}
-              >
-                <div className="plan-tab-top">
-                  <strong>{plan.titleZh}</strong>
-                  <span className="plan-count-pill">
-                    {pStats.completed}/{pStats.total}
-                  </span>
-                </div>
-                <span className="plan-tab-sub">{plan.badgeZh}</span>
-              </button>
-            );
-          })}
+        <div className="plans-view-switcher">
+          <div className="segmented" role="group" aria-label="Plans or Bible Progress">
+            <button
+              type="button"
+              aria-pressed={view === 'plans'}
+              onClick={() => setView('plans')}
+              data-testid="plans-view-plans"
+            >
+              {uiCopy.plansTabLabel}
+            </button>
+            <button
+              type="button"
+              aria-pressed={view === 'progress'}
+              onClick={() => setView('progress')}
+              data-testid="plans-view-progress"
+            >
+              {uiCopy.progressTabLabel} ({bibleSummary.totalRead}/{bibleSummary.totalChapters || 1189})
+            </button>
+          </div>
         </div>
 
-        <section className="plan-detail-section" aria-label={activePlan.titleEn}>
-          <div className="plan-detail-head">
-            <div>
-              <h3 className="plan-detail-title">{activePlan.titleZh}</h3>
-              <p className="plan-detail-desc">{activePlan.descriptionZh}</p>
-              <p className="plan-detail-desc-en">{activePlan.descriptionEn}</p>
-            </div>
-            <div className="plan-head-actions">
-              <button
-                type="button"
-                className="nav-pill"
-                onClick={handleSharePlan}
-                data-testid="plan-share-btn"
-              >
-                {inviteCopied ? uiCopy.inviteCopied : uiCopy.inviteGroupBtn}
-              </button>
-              <button
-                type="button"
-                className="nav-pill active-pill"
-                onClick={() => {
-                  onOpenChapter(stats.nextDay.bookId, stats.nextDay.chapter, Boolean(stats.nextDay.hasStudioAudio));
-                  dialogRef.current?.close();
-                }}
-                data-testid="plan-continue-btn"
-              >
-                {stats.completed === 0 ? '开始第 1 天 →' : stats.completed < stats.total ? `继续第 ${stats.nextDay.dayNumber} 天 →` : '重温第 1 天 →'}
-              </button>
-            </div>
-          </div>
-
-          <div
-            className="plan-progress-track"
-            role="progressbar"
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-valuenow={stats.percent}
-            aria-label="Plan completion"
-          >
-            <div className="plan-progress-fill" style={{ width: `${stats.percent}%` }} />
-          </div>
-
-          <div className="plan-days-list">
-            {activePlan.days.map((day) => {
-              const isDone = stats.doneSet.has(day.dayId);
-              return (
-                <div
-                  key={day.dayId}
-                  className={`plan-day-row ${isDone ? 'is-done' : ''}`}
-                  data-testid={`plan-day-${day.dayId}`}
-                >
-                  <label className="plan-day-check">
-                    <input
-                      type="checkbox"
-                      checked={isDone}
-                      onChange={() => onToggleDay(activePlan.id, day.dayId)}
-                      data-testid={`plan-check-${day.dayId}`}
-                    />
-                    <span className="plan-day-num">{dayLabel(day.dayNumber)}</span>
-                  </label>
-
-                  <div className="plan-day-info">
-                    <div className="plan-day-ref">
-                      <strong>{day.refZh}</strong>
-                      <span className="plan-day-ref-en">{day.refEn}</span>
+        {view === 'progress' ? (
+          <BibleProgressMap
+            books={books}
+            visitedChapters={visitedChapters}
+            zhScript={zhScript}
+            uiLocale={uiLocale}
+            uiCopy={uiCopy}
+            onSelectChapter={(b, c) => {
+              onOpenChapter(b, c, false);
+              dialogRef.current?.close();
+            }}
+          />
+        ) : (
+          <>
+            <div className="plan-selector-list" role="group" aria-label="Reading plans">
+              {READING_PLANS.map((plan) => {
+                const pStats = getPlanStats(plan, progress);
+                const selected = plan.id === activePlan.id;
+                return (
+                  <button
+                    key={plan.id}
+                    type="button"
+                    aria-pressed={selected}
+                    className={`plan-tab-card ${selected ? 'is-selected' : ''}`}
+                    onClick={() => setActivePlanId(plan.id)}
+                    data-testid={`plan-tab-${plan.id}`}
+                  >
+                    <div className="plan-tab-top">
+                      <strong>{plan.titleZh}</strong>
+                      <span className="plan-count-pill">
+                        {pStats.completed}/{pStats.total}
+                      </span>
                     </div>
-                    <div className="plan-day-topic">{day.titleZh}</div>
-                  </div>
+                    <div className="plan-tab-meta-row">
+                      <span className="plan-tab-sub">{plan.badgeZh}</span>
+                      <span className="plan-time-badge" data-testid={`plan-time-${plan.id}`}>
+                        ⏱ {uiCopy.planMinutesPerDay(plan.estMinutesPerDay)}
+                      </span>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
 
-                  <div className="plan-day-actions">
-                    {day.hasStudioAudio && (
-                      <button
-                        type="button"
-                        className="micro-btn clarity-pill"
-                        onClick={() => {
-                          onOpenChapter(day.bookId, day.chapter, true);
-                          dialogRef.current?.close();
-                        }}
-                        title="Open chapter and play Studio Musical Drama"
-                        data-testid={`plan-play-${day.dayId}`}
-                      >
-                        🎵 听原声
-                      </button>
-                    )}
-                    <button
-                      type="button"
-                      className="micro-btn"
-                      onClick={() => {
-                        onOpenChapter(day.bookId, day.chapter, false);
-                        dialogRef.current?.close();
-                      }}
-                      data-testid={`plan-open-${day.dayId}`}
-                    >
-                      阅读 ↗
-                    </button>
+            <section className="plan-detail-section" aria-label={activePlan.titleEn}>
+              <div className="plan-detail-head">
+                <div>
+                  <div className="plan-detail-title-row">
+                    <h3 className="plan-detail-title">{activePlan.titleZh}</h3>
+                    <span className="plan-time-badge">
+                      ⏱ {uiCopy.planMinutesPerDay(activePlan.estMinutesPerDay)}
+                    </span>
                   </div>
+                  <p className="plan-detail-desc">{activePlan.descriptionZh}</p>
+                  <p className="plan-detail-desc-en">{activePlan.descriptionEn}</p>
                 </div>
-              );
-            })}
-          </div>
-        </section>
+                <div className="plan-head-actions">
+                  <button
+                    type="button"
+                    className="nav-pill"
+                    onClick={handleSharePlan}
+                    data-testid="plan-share-btn"
+                  >
+                    {inviteCopied ? uiCopy.inviteCopied : uiCopy.inviteGroupBtn}
+                  </button>
+                  <button
+                    type="button"
+                    className="nav-pill active-pill"
+                    onClick={() => {
+                      onOpenChapter(stats.nextDay.bookId, stats.nextDay.chapter, Boolean(stats.nextDay.hasStudioAudio));
+                      dialogRef.current?.close();
+                    }}
+                    data-testid="plan-continue-btn"
+                  >
+                    {stats.completed === 0 ? '开始第 1 天 →' : stats.completed < stats.total ? `继续第 ${stats.nextDay.dayNumber} 天 →` : '重温第 1 天 →'}
+                  </button>
+                </div>
+              </div>
+
+              <div
+                className="plan-progress-track"
+                role="progressbar"
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={stats.percent}
+                aria-label="Plan completion"
+              >
+                <div className="plan-progress-fill" style={{ width: `${stats.percent}%` }} />
+              </div>
+
+              <div className="plan-days-list">
+                {activePlan.days.map((day) => {
+                  const isDone = stats.doneSet.has(day.dayId);
+                  return (
+                    <div
+                      key={day.dayId}
+                      className={`plan-day-row ${isDone ? 'is-done' : ''}`}
+                      data-testid={`plan-day-${day.dayId}`}
+                    >
+                      <label className="plan-day-check">
+                        <input
+                          type="checkbox"
+                          checked={isDone}
+                          onChange={() => onToggleDay(activePlan.id, day.dayId)}
+                          data-testid={`plan-check-${day.dayId}`}
+                        />
+                        <span className="plan-day-num">{dayLabel(day.dayNumber)}</span>
+                      </label>
+
+                      <div className="plan-day-info">
+                        <div className="plan-day-ref">
+                          <strong>{day.refZh}</strong>
+                          <span className="plan-day-ref-en">{day.refEn}</span>
+                        </div>
+                        <div className="plan-day-topic">{day.titleZh}</div>
+                      </div>
+
+                      <div className="plan-day-actions">
+                        {day.hasStudioAudio && (
+                          <button
+                            type="button"
+                            className="micro-btn clarity-pill"
+                            onClick={() => {
+                              onOpenChapter(day.bookId, day.chapter, true);
+                              dialogRef.current?.close();
+                            }}
+                            title="Open chapter and play Studio Musical Drama"
+                            data-testid={`plan-play-${day.dayId}`}
+                          >
+                            🎵 听原声
+                          </button>
+                        )}
+                        <button
+                          type="button"
+                          className="micro-btn"
+                          onClick={() => {
+                            onOpenChapter(day.bookId, day.chapter, false);
+                            dialogRef.current?.close();
+                          }}
+                          data-testid={`plan-open-${day.dayId}`}
+                        >
+                          阅读 ↗
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+          </>
+        )}
       </div>
     </dialog>
   );

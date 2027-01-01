@@ -20,6 +20,7 @@ export interface ReadingPlan {
   titleZh: string;
   titleEn: string;
   badgeZh: string;
+  estMinutesPerDay: number;
   descriptionZh: string;
   descriptionEn: string;
   days: ReadingPlanDay[];
@@ -33,6 +34,7 @@ export const READING_PLANS: ReadingPlan[] = [
     titleZh: '路得记 · 4 日原声音乐之旅',
     titleEn: 'Ruth · 4-Day Musical Journey',
     badgeZh: '🎵 全4章含原声配乐吟唱',
+    estMinutesPerDay: 5,
     descriptionZh: '四天精读《路得记》，配原声多声部广播剧与吟唱，细味“慈爱 (hesed)”与近亲救赎。',
     descriptionEn: 'Walk through all 4 chapters of Ruth with our studio musical audio-drama and bilingual clarity notes.',
     days: [
@@ -87,6 +89,7 @@ export const READING_PLANS: ReadingPlan[] = [
     titleZh: '路加福音 1–10 · 原声广播剧精读',
     titleEn: 'Luke 1–10 · Studio Musical Drama',
     badgeZh: '🎵 10章原声剧 · 含六大圣诗',
+    estMinutesPerDay: 8,
     descriptionZh: '聆听玛丽亚《尊主颂》、天使《荣耀颂》、登山平原宝训与耶稣喜乐颂赞，细读弥赛亚降临与门徒差遣。',
     descriptionEn: 'Experience Luke 1–10 with full studio musical dramas, canticles, and clear side-by-side modern translations.',
     days: [
@@ -107,6 +110,7 @@ export const READING_PLANS: ReadingPlan[] = [
     titleZh: '诗篇 · 7 日安息与信靠',
     titleEn: 'Psalms · 7 Days of Peace & Trust',
     badgeZh: '✦ 晨祷晚祷经典',
+    estMinutesPerDay: 4,
     descriptionZh: '七篇最安慰人心的诗篇，用自然现代汉语与优美 BSB 英文重温牧者同在与山岭守护。',
     descriptionEn: 'Seven beloved Psalms of refuge, mercy, and renewal for quiet morning or evening meditation.',
     days: [
@@ -124,6 +128,7 @@ export const READING_PLANS: ReadingPlan[] = [
     titleZh: '10 日福音核心脉络',
     titleEn: '10-Day Heart of the Gospel',
     badgeZh: '✦ 从创造到恩典',
+    estMinutesPerDay: 6,
     descriptionZh: '十章串起旧约创造、受苦仆人、约翰福音与罗马书，快速把握整本圣经的核心福音信息。',
     descriptionEn: 'Ten landmark chapters tracing creation, promise, the incarnation, grace, and life in the Spirit.',
     days: [
@@ -144,6 +149,7 @@ export const READING_PLANS: ReadingPlan[] = [
     titleZh: '7 日现代译文亮点导览',
     titleEn: '7-Day CUV-to-Modern Clarity Tour',
     badgeZh: '✦ 和合本对照精选',
+    estMinutesPerDay: 5,
     descriptionZh: '精选七章最能体会《当代译本》+ BSB 较 1919 和合本豁然开朗之处的经典经文。',
     descriptionEn: 'Seven chapters where Contemporary Chinese + BSB illuminate classic 1919 CUV idioms with fresh clarity.',
     days: [

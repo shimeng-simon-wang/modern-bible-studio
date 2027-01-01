@@ -18,6 +18,8 @@ export interface ReaderPrefs {
   readingMode: ReadingMode;
   focusMode: boolean;
   textFlow: TextFlowMode;
+  showVerseNumbers: boolean;
+  showHeadings: boolean;
   playbackRate: number;
   preferredZhVoice: string;
   autoAdvance: boolean;
@@ -42,6 +44,8 @@ export const DEFAULT_READER_PREFS: ReaderPrefs = {
   readingMode: 'scroll',
   focusMode: false,
   textFlow: 'paragraph',
+  showVerseNumbers: true,
+  showHeadings: true,
   playbackRate: 1,
   preferredZhVoice: ZH_VOICE_IDS[0],
   autoAdvance: false,
@@ -104,6 +108,10 @@ export function sanitizeReaderPrefs(parsed: Record<string, unknown> | null): Rea
     // Legacy `appMode: 'read'` intentionally migrates to focusMode: false so readers get the modeless sheet.
     focusMode: typeof p.focusMode === 'boolean' ? p.focusMode : DEFAULT_PREFS.focusMode,
     textFlow: VALID_TEXT_FLOWS.has(p.textFlow) ? p.textFlow : DEFAULT_PREFS.textFlow,
+    showVerseNumbers:
+      typeof p.showVerseNumbers === 'boolean' ? p.showVerseNumbers : DEFAULT_PREFS.showVerseNumbers,
+    showHeadings:
+      typeof p.showHeadings === 'boolean' ? p.showHeadings : DEFAULT_PREFS.showHeadings,
     playbackRate:
       typeof p.playbackRate === 'number' && p.playbackRate >= 0.5 && p.playbackRate <= 2
         ? p.playbackRate

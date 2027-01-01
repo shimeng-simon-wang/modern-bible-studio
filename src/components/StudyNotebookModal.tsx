@@ -14,6 +14,7 @@ interface StudyNotebookModalProps {
   open: boolean;
   entries: Record<string, VerseStudyEntry>;
   planProgress: PlanProgressMap;
+  visitedChapters: string[];
   isStandalone: boolean;
   uiCopy: UiCopy;
   onJump: (bookId: string, chapter: number, verseStart: number) => void;
@@ -21,6 +22,7 @@ interface StudyNotebookModalProps {
   onRestoreBackup: (restored: {
     studyEntries: Record<string, VerseStudyEntry>;
     planProgress: PlanProgressMap;
+    visitedChapters: string[];
   }) => void;
   onClose: () => void;
 }
@@ -31,6 +33,7 @@ export function StudyNotebookModal({
   open,
   entries,
   planProgress,
+  visitedChapters,
   isStandalone,
   uiCopy,
   onJump,
@@ -106,7 +109,7 @@ export function StudyNotebookModal({
   };
 
   const handleDownloadBackupJson = () => {
-    const raw = exportBackupJson({ studyEntries: entries, planProgress });
+    const raw = exportBackupJson({ studyEntries: entries, planProgress, visitedChapters });
     const blob = new Blob([raw], { type: 'application/json;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -122,10 +125,11 @@ export function StudyNotebookModal({
     if (!file) return;
     try {
       const text = await file.text();
-      const merged = parseAndMergeBackupJson(text, entries, planProgress);
+      const merged = parseAndMergeBackupJson(text, entries, planProgress, visitedChapters);
       onRestoreBackup({
         studyEntries: merged.studyEntries,
         planProgress: merged.planProgress,
+        visitedChapters: merged.visitedChapters,
       });
       setRestoreStatus({
         kind: 'ok',
@@ -136,7 +140,9 @@ export function StudyNotebookModal({
     }
   };
 
-  const hasPlanProgress = Object.values(planProgress).some((d) => Array.isArray(d) && d.length > 0);
+  const hasPlanProgress =
+    Object.values(planProgress).some((d) => Array.isArray(d) && d.length > 0) ||
+    visitedChapters.length > 0;
 
   return (
     <dialog

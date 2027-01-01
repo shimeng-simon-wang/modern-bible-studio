@@ -8,6 +8,8 @@ interface VerseRowProps {
   zhScript: ZhScript;
   layout: LayoutMode;
   focusMode: boolean;
+  showVerseNumbers: boolean;
+  showHeadings: boolean;
   isActiveAudio: boolean;
   isHighlighted: boolean;
   isSelected: boolean;
@@ -21,6 +23,8 @@ export function VerseRow({
   zhScript,
   layout,
   focusMode,
+  showVerseNumbers,
+  showHeadings,
   isActiveAudio,
   isHighlighted,
   isSelected,
@@ -38,11 +42,12 @@ export function VerseRow({
   const headingZh = zhScript === 'cmncbt' ? verse.headings.cmncbt : verse.headings.cmncbs;
   const headingEn = verse.headings.bsb;
   const hasHeading =
-    layout === 'zh-only'
+    showHeadings &&
+    (layout === 'zh-only'
       ? Boolean(headingZh)
       : layout === 'en-only'
         ? Boolean(headingEn)
-        : Boolean(headingZh || headingEn);
+        : Boolean(headingZh || headingEn));
 
   const scriptKey = zhScript === 'cmncbt' ? 'cmncbt' : 'cmncbs';
   const hasParagraphBreak =
@@ -91,6 +96,7 @@ export function VerseRow({
               <VerseNumber
                 label={verse.verseLabel}
                 className="verse-num"
+                showNumber={showVerseNumbers}
                 isActiveAudio={isActiveAudio}
                 isBookmarked={Boolean(studyEntry?.bookmarked)}
                 hasClarity={hasClarity}
@@ -106,6 +112,7 @@ export function VerseRow({
               <VerseNumber
                 label={verse.verseLabel}
                 className="verse-num"
+                showNumber={showVerseNumbers}
                 isActiveAudio={layout === 'en-only' && isActiveAudio}
                 isBookmarked={layout === 'en-only' && Boolean(studyEntry?.bookmarked)}
                 hasClarity={layout === 'en-only' && hasClarity}
@@ -118,7 +125,7 @@ export function VerseRow({
 
           {layout === 'three-col' && (
             <p className="verse-cuv-col" data-testid={`cuv-col-${verse.verseStart}`}>
-              <span className="verse-num">{verse.verseLabel}</span>
+              {showVerseNumbers && <span className="verse-num">{verse.verseLabel}</span>}
               {verse.cuv}
             </p>
           )}

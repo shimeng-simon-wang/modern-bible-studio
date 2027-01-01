@@ -27,6 +27,7 @@ import {
   recordRecentChapter,
   saveLastPosition,
   saveStudyEntries,
+  saveVisitedChapters,
   upsertStudyEntry,
   type HighlightColor,
   type RecentChapterEntry,
@@ -59,6 +60,7 @@ import { VerseSheet } from './components/VerseSheet';
 import { InsightSheet } from './components/InsightSheet';
 import type { InsightSheetTab } from './components/ChapterChips';
 import { MobileTabBar, type MobileActiveTab } from './components/MobileTabBar';
+import { PresentationMode } from './components/PresentationMode';
 import { resolveBestAudioTrack } from './lib/audioPlayer';
 
 /** `/?admin=1` unlocks maintainer tools (TTS lexicon) on this device; `/?admin=0` turns them off. */
@@ -192,6 +194,8 @@ export function App() {
     fontScale,
     readingMode,
     textFlow,
+    showVerseNumbers,
+    showHeadings,
     playbackRate,
     preferredZhVoice,
     preferredTrackByLang,
@@ -211,6 +215,7 @@ export function App() {
   const [lexiconOpen, setLexiconOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [presentationOpen, setPresentationOpen] = useState(false);
   const [isAdmin] = useState(readAdminFlag);
   const [flipAnchor, setFlipAnchor] = useState<{ verse: number } | null>(null);
   const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
@@ -652,7 +657,7 @@ export function App() {
           target.tagName === 'SELECT' ||
           target.isContentEditable);
       if (isEditing || e.metaKey || e.ctrlKey || e.altKey) return;
-      if (document.querySelector('dialog[open]')) return;
+      if (document.querySelector('dialog[open], [data-testid="presentation-mode"]')) return;
       try {
         if (document.querySelector('[popover]:popover-open')) return;
       } catch {
@@ -834,6 +839,18 @@ export function App() {
     playChapter(preferredTrackId, 0);
   }, [layout, playChapter]);
 
+  const handleOpenPresentation = useCallback(
+    (autoPlayStudio = false) => {
+      setSelectedVerse(null);
+      setInsightSheetTab(null);
+      setPresentationOpen(true);
+      if (autoPlayStudio && chapterDataRef.current) {
+        handlePlayStudioDrama();
+      }
+    },
+    [handlePlayStudioDrama],
+  );
+
   const handlePlayDeepLink = useCallback(() => {
     setShowDeepLinkPlayCta(false);
     const data = chapterDataRef.current;
@@ -884,11 +901,17 @@ export function App() {
   }, [bookTitleEn, bookTitleZh, uiCopy.brandName, uiLocale]);
 
   const handleRestoreBackup = useCallback(
-    (restored: { studyEntries: Record<string, VerseStudyEntry>; planProgress: PlanProgressMap }) => {
+    (restored: {
+      studyEntries: Record<string, VerseStudyEntry>;
+      planProgress: PlanProgressMap;
+      visitedChapters: string[];
+    }) => {
       saveStudyEntries(restored.studyEntries);
       savePlanProgress(restored.planProgress);
+      saveVisitedChapters(restored.visitedChapters);
       setStudyEntries(restored.studyEntries);
       setPlanProgress(restored.planProgress);
+      setVisitedList(restored.visitedChapters);
     },
     [],
   );
@@ -901,6 +924,8 @@ export function App() {
       layout={layout}
       zhScript={zhScript}
       textFlow={textFlow}
+      showVerseNumbers={showVerseNumbers}
+      showHeadings={showHeadings}
       activeAudioVerse={activeAudioVerse}
       highlightVerse={highlightVerse}
       selectedVerse={selectedVerse}
@@ -913,6 +938,7 @@ export function App() {
       showDeepLinkPlayCta={showDeepLinkPlayCta}
       chapterShareCopied={chapterShareCopied}
       onPlayStudioDrama={handlePlayStudioDrama}
+      onOpenPresentation={handleOpenPresentation}
       onPlayDeepLink={handlePlayDeepLink}
       onDismissDramaBanner={handleDismissDramaBanner}
       onDismissDeepLinkCta={() => setShowDeepLinkPlayCta(false)}
@@ -943,6 +969,8 @@ export function App() {
         bookTitleEn={bookTitleEn}
         chapter={chapter}
         focusMode={focusMode}
+        showVerseNumbers={showVerseNumbers}
+        showHeadings={showHeadings}
         audioOpen={showAudioBar}
         audioPlaying={isAudioPlaying}
         zhScript={zhScript}
@@ -963,11 +991,14 @@ export function App() {
         onNextChapter={() => goToChapter('next')}
         onOpenShortcuts={() => setShortcutsOpen(true)}
         onOpenAbout={() => setAboutOpen(true)}
+        onOpenPresentation={() => handleOpenPresentation(false)}
         onOpenBooks={() => setBooksOpen(true)}
         onOpenPlans={() => setPlansOpen(true)}
         onOpenNotebook={() => setNotebookOpen(true)}
         onOpenSearch={() => setSearchOpen(true)}
         onChangeFocusMode={(next) => setPref('focusMode', next)}
+        onChangeShowVerseNumbers={(next) => setPref('showVerseNumbers', next)}
+        onChangeShowHeadings={(next) => setPref('showHeadings', next)}
         onToggleAudioBar={handleToggleAudioBar}
         onChangeScript={handleChangeScript}
         onChangeUiLang={(next) => setPref('uiLang', next)}
@@ -1034,7 +1065,7 @@ export function App() {
             chapterKey={`${chapterData.book.id}:${chapterData.chapter}`}
             resetKey={`${chapterData.book.id}:${chapterData.chapter}`}
             anchorVerse={flipAnchor}
-            layoutKey={`${focusMode}:${layout}:${zhScript}:${textFlow}:${fontScale}`}
+            layoutKey={`${focusMode}:${layout}:${zhScript}:${textFlow}:${fontScale}:${showVerseNumbers}:${showHeadings}`}
             chapterTitleLabel={`${bookTitleZh} 第${chapterData.chapter}章 · ${chapterData.book.name_en} ${chapterData.chapter}`}
             layout={layout}
             fontScale={fontScale}
@@ -1121,8 +1152,13 @@ export function App() {
       />
 
       <VerseSheet
+        bookId={bookId}
         bookTitleZh={bookTitleZh}
+        bookTitleEn={bookTitleEn}
         chapter={chapter}
+        zhScript={zhScript}
+        layout={layout}
+        uiLocale={uiLocale}
         verse={selectedVerseObj}
         studyEntry={
           selectedVerseObj && chapterData
@@ -1166,6 +1202,7 @@ export function App() {
           onJumpSegment={(idx) => engineRef.current?.jumpToSegment(idx)}
           onSeekTime={audio.seekTo}
           onSeekRelative={(d) => engineRef.current?.seekRelative(d)}
+          onOpenPresentation={() => handleOpenPresentation(false)}
         />
       )}
 
@@ -1194,6 +1231,10 @@ export function App() {
       <ReadingPlansModal
         open={plansOpen}
         initialPlanId={initialPlanId}
+        books={books}
+        visitedChapters={visitedChaptersSet}
+        zhScript={zhScript}
+        uiLocale={uiLocale}
         progress={planProgress}
         uiCopy={uiCopy}
         onToggleDay={handleTogglePlanDay}
@@ -1205,6 +1246,7 @@ export function App() {
         open={notebookOpen}
         entries={studyEntries}
         planProgress={planProgress}
+        visitedChapters={visitedList}
         isStandalone={pwaState.isStandalone}
         uiCopy={uiCopy}
         onJump={(b, c, v) => navigate(b, c, v)}
@@ -1237,6 +1279,36 @@ export function App() {
         uiLocale={uiLocale}
         uiCopy={uiCopy}
         onClose={() => setShareVerse(null)}
+      />
+
+      <PresentationMode
+        open={presentationOpen}
+        chapterData={chapterData}
+        bookTitleZh={bookTitleZh}
+        zhScript={zhScript}
+        layout={layout}
+        showVerseNumbers={showVerseNumbers}
+        showHeadings={showHeadings}
+        uiCopy={uiCopy}
+        audioStatus={playerStatus}
+        tracks={audio.playableTracks}
+        activeTrack={audio.activeTrack}
+        playbackRate={playbackRate}
+        hasPrevChapter={Boolean(chapterData?.navigation.prev)}
+        hasNextChapter={Boolean(chapterData?.navigation.next)}
+        onChangeLayout={handleChangeLayout}
+        onSelectTrack={audio.selectTrack}
+        onChangeRate={(r) => setPref('playbackRate', r)}
+        onPlayChapter={() => playChapter()}
+        onPlayFromVerse={handlePlayFromVerse}
+        onTogglePause={() => engineRef.current?.togglePause()}
+        onSkipSegment={(d) => engineRef.current?.skip(d)}
+        onSeekTime={audio.seekTo}
+        onSeekRelative={(d) => engineRef.current?.seekRelative(d)}
+        onJumpToCanticle={handleJumpToCanticle}
+        onPrevChapter={() => goToChapter('prev')}
+        onNextChapter={() => goToChapter('next')}
+        onClose={() => setPresentationOpen(false)}
       />
     </div>
   );

@@ -44,7 +44,7 @@ const INTERACTIVE_SELECTOR =
 
 /** True when a modal dialog or an open popover (settings / audio hub) should own keyboard input. */
 function isModalUiOpen(): boolean {
-  if (document.querySelector('dialog[open]')) return true;
+  if (document.querySelector('dialog[open], [data-testid="presentation-mode"]')) return true;
   try {
     return Boolean(document.querySelector('[popover]:popover-open'));
   } catch {

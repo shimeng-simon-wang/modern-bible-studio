@@ -1,13 +1,19 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
-import type { UiCopy } from '../lib/i18n';
+import type { UiCopy, UiLocale } from '../lib/i18n';
+import { buildShareUrl } from '../lib/routing';
 import type { HighlightColor, VerseStudyEntry } from '../lib/studyStorage';
-import type { AlignedVerse, ClarityNote, InterlinearWord } from '../lib/types';
+import type { AlignedVerse, ClarityNote, InterlinearWord, LayoutMode, ZhScript } from '../lib/types';
 import { SheetShell } from './SheetShell';
 import { VerseStudyPanel, type SheetTab } from './VerseStudyPanel';
 
 interface VerseSheetProps {
+  bookId: string;
   bookTitleZh: string;
+  bookTitleEn: string;
   chapter: number;
+  zhScript: ZhScript;
+  layout: LayoutMode;
+  uiLocale: UiLocale;
   verse: AlignedVerse | null;
   studyEntry?: VerseStudyEntry;
   clarityNote?: ClarityNote;
@@ -32,8 +38,13 @@ interface VerseSheetProps {
  * Replaces per-verse inline toolbars and the 3-mode Read / Listen / Study gate.
  */
 export function VerseSheet({
+  bookId,
   bookTitleZh,
+  bookTitleEn,
   chapter,
+  zhScript,
+  layout,
+  uiLocale,
   verse,
   studyEntry,
   clarityNote,
@@ -51,8 +62,10 @@ export function VerseSheet({
 }: VerseSheetProps) {
   const [activeTab, setActiveTab] = useState<SheetTab>('none');
   const [rovingIndex, setRovingIndex] = useState(0);
+  const [copied, setCopied] = useState(false);
   const toolbarRef = useRef<HTMLDivElement>(null);
   const lastVerseStartRef = useRef<number | null>(null);
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   if (verse) {
     lastVerseStartRef.current = verse.verseStart;
@@ -62,7 +75,69 @@ export function VerseSheet({
   useEffect(() => {
     setActiveTab('none');
     setRovingIndex(0);
+    setCopied(false);
   }, [verse?.verseStart]);
+
+  useEffect(
+    () => () => {
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    },
+    [],
+  );
+
+  const handleCopyVerse = async () => {
+    if (!verse) return;
+    const zhText = (zhScript === 'cmncbt' ? verse.cmncbt : verse.cmncbs).trim();
+    const enText = (verse.bsb || '').trim();
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://joyful-reader.cloud.run';
+    const shareUrl = buildShareUrl(origin, {
+      bookId,
+      chapter,
+      verse: verse.verseStart,
+      lang: uiLocale === 'en' ? 'en' : uiLocale === 'zh-Hant' ? 'zh-Hant' : null,
+    });
+    const lines: string[] = [];
+    if (layout === 'en-only') {
+      lines.push(`“${enText}”`);
+      lines.push(`— ${bookTitleEn} ${chapter}:${verse.verseLabel}`);
+    } else if (layout === 'zh-only') {
+      lines.push(`「${zhText}」`);
+      lines.push(`—— ${bookTitleZh} ${chapter}:${verse.verseLabel}`);
+    } else {
+      if (zhText) lines.push(`「${zhText}」`);
+      if (enText) lines.push(`“${enText}”`);
+      lines.push(`—— ${bookTitleZh} ${chapter}:${verse.verseLabel} · ${bookTitleEn} ${chapter}:${verse.verseLabel}`);
+    }
+    lines.push(`📖 ${uiCopy.brandName}：${shareUrl}`);
+    const textToCopy = lines.join('\n');
+    let didCopy = false;
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(textToCopy);
+        didCopy = true;
+      }
+    } catch {
+      // fall through to legacy textarea copy fallback
+    }
+    if (!didCopy && typeof document !== 'undefined') {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = textToCopy;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch {
+        // ignore
+      }
+    }
+    setCopied(true);
+    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = setTimeout(() => setCopied(false), 2000);
+  };
 
   const toggleTab = (tab: Exclude<SheetTab, 'none'>) => {
     if (activeTab === tab) {
@@ -127,14 +202,24 @@ export function VerseSheet({
       }
       headerActions={
         verse ? (
-          <button
-            type="button"
-            className="nav-pill sheet-share-btn"
-            onClick={() => onShareVerse(verse)}
-            data-testid="sheet-share"
-          >
-            {uiCopy.share}
-          </button>
+          <div className="sheet-header-action-group">
+            <button
+              type="button"
+              className="nav-pill sheet-copy-btn"
+              onClick={handleCopyVerse}
+              data-testid="sheet-copy"
+            >
+              {copied ? uiCopy.copiedText : uiCopy.copyVerse}
+            </button>
+            <button
+              type="button"
+              className="nav-pill sheet-share-btn"
+              onClick={() => onShareVerse(verse)}
+              data-testid="sheet-share"
+            >
+              {uiCopy.share}
+            </button>
+          </div>
         ) : null
       }
     >

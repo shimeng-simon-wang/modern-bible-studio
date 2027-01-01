@@ -27,6 +27,8 @@ interface HeaderBarProps {
   bookTitleEn: string;
   chapter: number;
   focusMode: boolean;
+  showVerseNumbers: boolean;
+  showHeadings: boolean;
   audioOpen: boolean;
   audioPlaying: boolean;
   zhScript: ZhScript;
@@ -51,7 +53,10 @@ interface HeaderBarProps {
   onOpenSearch: () => void;
   onOpenShortcuts: () => void;
   onOpenAbout: () => void;
+  onOpenPresentation: () => void;
   onChangeFocusMode: (focus: boolean) => void;
+  onChangeShowVerseNumbers: (show: boolean) => void;
+  onChangeShowHeadings: (show: boolean) => void;
   onToggleAudioBar: () => void;
   onChangeScript: (script: ZhScript) => void;
   onChangeUiLang: (lang: UiLangPref) => void;
@@ -68,6 +73,8 @@ export function HeaderBar({
   bookTitleEn,
   chapter,
   focusMode,
+  showVerseNumbers,
+  showHeadings,
   audioOpen,
   audioPlaying,
   zhScript,
@@ -92,7 +99,10 @@ export function HeaderBar({
   onOpenSearch,
   onOpenShortcuts,
   onOpenAbout,
+  onOpenPresentation,
   onChangeFocusMode,
+  onChangeShowVerseNumbers,
+  onChangeShowHeadings,
   onToggleAudioBar,
   onChangeScript,
   onChangeUiLang,
@@ -105,6 +115,14 @@ export function HeaderBar({
 }: HeaderBarProps) {
   const settingsId = useId();
   const barRef = useRef<HTMLElement>(null);
+  const closeSettingsPopover = () => {
+    const el = document.getElementById(settingsId) as (HTMLElement & { hidePopover?: () => void }) | null;
+    try {
+      el?.hidePopover?.();
+    } catch {
+      // ignore if already closed or unsupported
+    }
+  };
 
   // Fallback for browsers without CSS scroll-state container queries (disabled in Book-Flip mode)
   useEffect(() => {
@@ -363,30 +381,6 @@ export function HeaderBar({
             </div>
           </div>
 
-          {isSingleLanguage && (
-            <div className="popover-section">
-              <span className="popover-label">{uiCopy.textFlowLabel}</span>
-              <div className="segmented" role="group" aria-label={uiCopy.textFlowLabel}>
-                <button
-                  type="button"
-                  aria-pressed={textFlow === 'paragraph'}
-                  onClick={() => onChangeTextFlow('paragraph')}
-                  data-testid="flow-paragraph-btn"
-                >
-                  {uiCopy.flowParagraph}
-                </button>
-                <button
-                  type="button"
-                  aria-pressed={textFlow === 'verse'}
-                  onClick={() => onChangeTextFlow('verse')}
-                  data-testid="flow-verse-btn"
-                >
-                  {uiCopy.flowVerse}
-                </button>
-              </div>
-            </div>
-          )}
-
           <div className="popover-section">
             <span className="popover-label">{uiCopy.readingModeLabel}</span>
             <div className="segmented" role="group" aria-label={uiCopy.readingModeLabel}>
@@ -447,24 +441,95 @@ export function HeaderBar({
             </div>
           </div>
 
-          <label className="popover-extra settings-focus-row">
-            <span>
-              <strong>{uiCopy.focusTitle}</strong>
-              <small>{uiCopy.focusDesc}</small>
-            </span>
-            <input
-              type="checkbox"
-              checked={focusMode}
-              onChange={(e) => onChangeFocusMode(e.target.checked)}
-              data-testid="focus-mode-toggle"
-            />
-          </label>
+          <div className="popover-extra settings-switch-list" data-testid="settings-switch-list">
+            <label className="settings-switch-row">
+              <span>
+                <strong>{uiCopy.showVerseNumbersTitle}</strong>
+                <small>{uiCopy.showVerseNumbersDesc}</small>
+              </span>
+              <input
+                type="checkbox"
+                role="switch"
+                {...({ switch: '' } as Record<string, string>)}
+                className="ui-switch"
+                checked={showVerseNumbers}
+                onChange={(e) => onChangeShowVerseNumbers(e.target.checked)}
+                data-testid="show-verse-numbers-switch"
+              />
+            </label>
+
+            <label className="settings-switch-row">
+              <span>
+                <strong>{uiCopy.showHeadingsTitle}</strong>
+                <small>{uiCopy.showHeadingsDesc}</small>
+              </span>
+              <input
+                type="checkbox"
+                role="switch"
+                {...({ switch: '' } as Record<string, string>)}
+                className="ui-switch"
+                checked={showHeadings}
+                onChange={(e) => onChangeShowHeadings(e.target.checked)}
+                data-testid="show-headings-switch"
+              />
+            </label>
+
+            {isSingleLanguage && (
+              <label className="settings-switch-row">
+                <span>
+                  <strong>{uiCopy.flowVerse}</strong>
+                  <small>{uiCopy.flowVerseDesc}</small>
+                </span>
+                <input
+                  type="checkbox"
+                  role="switch"
+                  {...({ switch: '' } as Record<string, string>)}
+                  className="ui-switch"
+                  checked={textFlow === 'verse'}
+                  onChange={(e) => onChangeTextFlow(e.target.checked ? 'verse' : 'paragraph')}
+                  data-testid="flow-verse-switch"
+                />
+              </label>
+            )}
+
+            <label className="settings-switch-row">
+              <span>
+                <strong>{uiCopy.focusTitle}</strong>
+                <small>{uiCopy.focusDesc}</small>
+              </span>
+              <input
+                type="checkbox"
+                role="switch"
+                {...({ switch: '' } as Record<string, string>)}
+                className="ui-switch"
+                checked={focusMode}
+                onChange={(e) => onChangeFocusMode(e.target.checked)}
+                data-testid="focus-mode-toggle"
+              />
+            </label>
+          </div>
+
+          <button
+            type="button"
+            className="popover-extra nav-pill settings-present-btn"
+            onClick={() => {
+              closeSettingsPopover();
+              onOpenPresentation();
+            }}
+            data-testid="open-presentation-from-settings"
+          >
+            <span>📺 {uiCopy.presentMode}</span>
+            <small>{uiCopy.presentModeDesc}</small>
+          </button>
 
           <div className="popover-extra settings-footer-links">
             <button
               type="button"
               className="settings-shortcuts-hint"
-              onClick={onOpenShortcuts}
+              onClick={() => {
+                closeSettingsPopover();
+                onOpenShortcuts();
+              }}
               data-testid="open-shortcuts-from-settings"
             >
               <kbd>?</kbd> {uiCopy.shortcutsHint}
@@ -472,7 +537,10 @@ export function HeaderBar({
             <button
               type="button"
               className="settings-shortcuts-hint"
-              onClick={onOpenAbout}
+              onClick={() => {
+                closeSettingsPopover();
+                onOpenAbout();
+              }}
               data-testid="open-about-from-settings"
             >
               ℹ {uiCopy.aboutAndLicenses}
@@ -483,7 +551,10 @@ export function HeaderBar({
             <button
               type="button"
               className="popover-extra nav-pill"
-              onClick={onOpenLexicon}
+              onClick={() => {
+                closeSettingsPopover();
+                onOpenLexicon();
+              }}
               data-testid="open-lexicon-from-settings"
             >
               {uiCopy.lexiconAdmin}

@@ -11,6 +11,8 @@ interface ParagraphBlockViewProps {
   lang: 'zh-only' | 'en-only';
   zhScript: ZhScript;
   focusMode: boolean;
+  showVerseNumbers: boolean;
+  showHeadings: boolean;
   activeAudioVerse: number | null;
   highlightVerse: number | null;
   selectedVerse: number | null;
@@ -26,6 +28,7 @@ function FlowVerseSpan({
   lang,
   zhScript,
   focusMode,
+  showVerseNumbers,
   kind,
   posInBlock,
   isActiveAudio,
@@ -41,6 +44,7 @@ function FlowVerseSpan({
   lang: 'zh-only' | 'en-only';
   zhScript: ZhScript;
   focusMode: boolean;
+  showVerseNumbers: boolean;
   kind: ScriptureBlock['kind'];
   posInBlock: number;
   isActiveAudio: boolean;
@@ -84,6 +88,7 @@ function FlowVerseSpan({
         as="sup"
         label={verse.verseLabel}
         className="flow-verse-num"
+        showNumber={showVerseNumbers}
         isActiveAudio={isActiveAudio}
         isBookmarked={Boolean(studyEntry?.bookmarked)}
         hasClarity={hasClarity}
@@ -112,6 +117,8 @@ export function ParagraphBlockView({
   lang,
   zhScript,
   focusMode,
+  showVerseNumbers,
+  showHeadings,
   activeAudioVerse,
   highlightVerse,
   selectedVerse,
@@ -130,6 +137,7 @@ export function ParagraphBlockView({
       lang={lang}
       zhScript={zhScript}
       focusMode={focusMode}
+      showVerseNumbers={showVerseNumbers}
       kind={block.kind}
       posInBlock={pos}
       isActiveAudio={activeAudioVerse === it.verse.verseStart}
@@ -146,7 +154,7 @@ export function ParagraphBlockView({
       className={`scripture-flow-block block-${block.kind}`}
       data-testid={block.kind === 'poetry' ? 'poetry-stanza-block' : 'prose-paragraph-block'}
     >
-      {block.heading && (
+      {showHeadings && block.heading && (
         <div className="section-heading-row flow-heading-row">
           <div className={isEn ? 'section-heading-en' : 'section-heading-zh'}>{block.heading}</div>
         </div>

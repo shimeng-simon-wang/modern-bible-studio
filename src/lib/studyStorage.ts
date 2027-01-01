@@ -281,6 +281,21 @@ export function loadVisitedChapters(
   }
 }
 
+export function saveVisitedChapters(
+  visited: string[],
+  storage: StorageLike | null = getDefaultStorage(),
+): void {
+  if (!storage) return;
+  try {
+    const deduped = Array.from(new Set(visited.filter((x) => typeof x === 'string' && x.includes(':'))));
+    const bounded =
+      deduped.length > MAX_VISITED_CHAPTERS ? deduped.slice(deduped.length - MAX_VISITED_CHAPTERS) : deduped;
+    storage.setItem(VISITED_CHAPTERS_STORAGE_KEY, JSON.stringify(bounded));
+  } catch {
+    // ignore quota errors
+  }
+}
+
 export function markChapterVisited(
   bookId: string,
   chapter: number,
@@ -301,12 +316,136 @@ export function markChapterVisited(
   return next;
 }
 
+export interface BookProgressInput {
+  id: string;
+  name_zh_hans: string;
+  name_zh_hant: string;
+  name_en: string;
+  testament: 'OT' | 'NT';
+  chapter_count: number;
+}
+
+export interface BookProgressItem {
+  bookId: string;
+  nameZhHans: string;
+  nameZhHant: string;
+  nameEn: string;
+  testament: 'OT' | 'NT';
+  readCount: number;
+  totalCount: number;
+  percent: number;
+  isComplete: boolean;
+  nextUnreadChapter: number;
+}
+
+export interface BibleProgressSummary {
+  totalRead: number;
+  totalChapters: number;
+  percent: number;
+  percentLabel: string;
+  otRead: number;
+  otTotal: number;
+  ntRead: number;
+  ntTotal: number;
+  completedBooks: number;
+  totalBooks: number;
+  byBook: BookProgressItem[];
+}
+
+export function computeBibleProgress(
+  books: BookProgressInput[],
+  visited: Set<string> | string[],
+): BibleProgressSummary {
+  const visitedSet =
+    visited instanceof Set
+      ? visited
+      : new Set(visited.map((k) => k.toUpperCase()));
+
+  let totalRead = 0;
+  let totalChapters = 0;
+  let otRead = 0;
+  let otTotal = 0;
+  let ntRead = 0;
+  let ntTotal = 0;
+  let completedBooks = 0;
+
+  const byBook: BookProgressItem[] = books.map((book) => {
+    const bookId = book.id.toUpperCase();
+    const totalCount = Math.max(1, book.chapter_count);
+    let readCount = 0;
+    let nextUnreadChapter = 1;
+    let foundUnread = false;
+
+    for (let ch = 1; ch <= totalCount; ch++) {
+      if (visitedSet.has(`${bookId}:${ch}`)) {
+        readCount++;
+      } else if (!foundUnread) {
+        nextUnreadChapter = ch;
+        foundUnread = true;
+      }
+    }
+
+    const isComplete = readCount >= totalCount;
+    if (isComplete) {
+      completedBooks++;
+      nextUnreadChapter = 1;
+    }
+
+    totalRead += readCount;
+    totalChapters += totalCount;
+    if (book.testament === 'OT') {
+      otRead += readCount;
+      otTotal += totalCount;
+    } else {
+      ntRead += readCount;
+      ntTotal += totalCount;
+    }
+
+    return {
+      bookId,
+      nameZhHans: book.name_zh_hans,
+      nameZhHant: book.name_zh_hant,
+      nameEn: book.name_en,
+      testament: book.testament,
+      readCount,
+      totalCount,
+      percent: Math.round((readCount / totalCount) * 100),
+      isComplete,
+      nextUnreadChapter,
+    };
+  });
+
+  const rawPct = totalChapters > 0 ? (totalRead / totalChapters) * 100 : 0;
+  const percent = Math.round(rawPct);
+  const percentLabel =
+    totalRead === 0
+      ? '0%'
+      : rawPct < 10
+        ? `${rawPct.toFixed(1)}%`
+        : `${Math.round(rawPct)}%`;
+
+  return {
+    totalRead,
+    totalChapters,
+    percent,
+    percentLabel,
+    otRead,
+    otTotal,
+    ntRead,
+    ntTotal,
+    completedBooks,
+    totalBooks: books.length,
+    byBook,
+  };
+}
+
 export interface StudyBackupPayload {
   version: 1;
   app: 'joyful-reader';
   exportedAt: string;
   studyEntries: Record<string, VerseStudyEntry>;
   planProgress: Record<string, string[]>;
+  visitedChapters?: string[];
 }
 
 const VALID_HIGHLIGHTS = new Set<HighlightColor>(['gold', 'sage', 'clay', 'slate']);
@@ -314,10 +453,12 @@ const VALID_HIGHLIGHTS = new Set<HighlightColor>(['gold', 'sage', 'clay', 'slate
 export function exportBackupJson({
   studyEntries,
   planProgress,
+  visitedChapters,
   exportedAt = new Date().toISOString(),
 }: {
   studyEntries: Record<string, VerseStudyEntry>;
   planProgress: Record<string, string[]>;
+  visitedChapters?: string[];
   exportedAt?: string;
 }): string {
   const payload: StudyBackupPayload = {
@@ -326,23 +467,27 @@ export function exportBackupJson({
     exportedAt,
     studyEntries,
     planProgress,
+    ...(visitedChapters && visitedChapters.length > 0 ? { visitedChapters } : {}),
   };
   return JSON.stringify(payload, null, 2);
 }
 
 /**
- * Validates an imported JSON backup and merges it cleanly into existing entries & plan progress
- * (newest `updatedAt` wins per verse; reading-plan day IDs are unioned so no progress is lost).
+ * Validates an imported JSON backup and merges it cleanly into existing entries, plan progress,
+ * and visited-chapter history (newest `updatedAt` wins per verse; plan & visited IDs are unioned).
  */
 export function parseAndMergeBackupJson(
   rawJson: string,
   currentEntries: Record<string, VerseStudyEntry>,
   currentPlanProgress: Record<string, string[]>,
+  currentVisitedChapters: string[] = [],
 ): {
   studyEntries: Record<string, VerseStudyEntry>;
   planProgress: Record<string, string[]>;
+  visitedChapters: string[];
   mergedNoteCount: number;
   mergedPlanDays: number;
+  mergedVisitedCount: number;
 } {
   let parsed: unknown;
   try {
@@ -356,10 +501,12 @@ export function parseAndMergeBackupJson(
   const obj = parsed as Record<string, unknown>;
   const rawEntries = obj.studyEntries;
   const rawPlans = obj.planProgress;
+  const rawVisited = obj.visitedChapters;
   if (
     (rawEntries !== undefined && (typeof rawEntries !== 'object' || rawEntries === null || Array.isArray(rawEntries))) ||
     (rawPlans !== undefined && (typeof rawPlans !== 'object' || rawPlans === null || Array.isArray(rawPlans))) ||
-    (rawEntries === undefined && rawPlans === undefined)
+    (rawVisited !== undefined && !Array.isArray(rawVisited)) ||
+    (rawEntries === undefined && rawPlans === undefined && rawVisited === undefined)
   ) {
     throw new Error('Backup is missing studyEntries and planProgress');
   }
@@ -428,11 +575,25 @@ export function parseAndMergeBackupJson(
     }
   }
 
+  const visitedSet = new Set<string>(currentVisitedChapters.map((k) => k.toUpperCase()));
+  let mergedVisitedCount = 0;
+  if (Array.isArray(rawVisited)) {
+    for (const item of rawVisited) {
+      if (typeof item === 'string' && /^[A-Z0-9]{2,4}:\d{1,3}$/i.test(item.trim())) {
+        visitedSet.add(item.trim().toUpperCase());
+        mergedVisitedCount++;
+      }
+    }
+  }
+  const visitedChapters = Array.from(visitedSet).slice(-MAX_VISITED_CHAPTERS);
+
   return {
     studyEntries: nextEntries,
     planProgress: nextPlans,
+    visitedChapters,
     mergedNoteCount,
     mergedPlanDays,
+    mergedVisitedCount,
   };
 }
 

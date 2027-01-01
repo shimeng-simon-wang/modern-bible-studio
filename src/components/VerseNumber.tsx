@@ -2,6 +2,7 @@ interface VerseNumberProps {
   label: string;
   as?: 'span' | 'sup';
   className: string;
+  showNumber?: boolean;
   isActiveAudio?: boolean;
   isBookmarked?: boolean;
   hasClarity?: boolean;
@@ -14,16 +15,22 @@ export function VerseNumber({
   label,
   as = 'span',
   className,
+  showNumber = true,
   isActiveAudio = false,
   isBookmarked = false,
   hasClarity = false,
   hasNote = false,
   showIndicators = true,
 }: VerseNumberProps) {
+  const hasVisibleBadge =
+    isActiveAudio || (showIndicators && (isBookmarked || hasNote || hasClarity));
+  if (!showNumber && !hasVisibleBadge) {
+    return null;
+  }
   const Tag = as;
   return (
-    <Tag className={className}>
-      {label}
+    <Tag className={`${className}${showNumber ? '' : ' is-number-hidden'}`}>
+      {showNumber && label}
       {isActiveAudio && (
         <span className="verse-audio-pulse" title="正在朗读本节">
           <span className="sr-only">正在朗读本节</span>

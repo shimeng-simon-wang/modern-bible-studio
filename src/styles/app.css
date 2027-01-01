@@ -4689,5 +4689,806 @@ dialog::backdrop {
     flex: 1;
     justify-content: center;
   }
+
+  .audio-present-btn {
+    display: none;
+  }
 }
+
+/* ============================================================================
+   Accessible Pill Switch Controls (native <input type="checkbox" switch> + CSS fallback)
+   ============================================================================ */
+.settings-switch-list {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.settings-switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: var(--tap-min);
+  padding: 0.5rem 0.72rem;
+  cursor: pointer;
+}
+
+.settings-switch-row + .settings-switch-row {
+  border-top: 1px solid var(--border);
+}
+
+.settings-switch-row > span {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  min-width: 0;
+}
+
+.settings-switch-row strong {
+  font-size: 0.84rem;
+  font-weight: 650;
+  color: var(--ink-primary);
+}
+
+.settings-switch-row small {
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: var(--ink-muted);
+}
+
+input[type='checkbox'].ui-switch {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  width: 2.55rem;
+  height: 1.44rem;
+  margin: 0;
+  flex-shrink: 0;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: light-dark(#cfc6ba, #463d34);
+  accent-color: var(--accent-strong);
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+input[type='checkbox'].ui-switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 1.06rem;
+  height: 1.06rem;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+  transition: transform 0.16s ease;
+}
+
+input[type='checkbox'].ui-switch:checked {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+}
+
+input[type='checkbox'].ui-switch:checked::after {
+  transform: translateX(1.1rem);
+}
+
+input[type='checkbox'].ui-switch:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  input[type='checkbox'].ui-switch,
+  input[type='checkbox'].ui-switch::after {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  input[type='checkbox'].ui-switch {
+    border: 2px solid ButtonText;
+    background: Canvas;
+  }
+  input[type='checkbox'].ui-switch::after {
+    background: ButtonText;
+  }
+  input[type='checkbox'].ui-switch:checked {
+    background: Highlight;
+    border-color: Highlight;
+  }
+  input[type='checkbox'].ui-switch:checked::after {
+    background: HighlightText;
+  }
+}
+
+.settings-present-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  width: 100%;
+  padding: 0.55rem 0.78rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-accent-soft);
+  border-color: light-dark(#e3c59e, #4c3723);
+  text-align: left;
+}
+
+.settings-present-btn > span {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.settings-present-btn > small {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--ink-secondary);
+}
+
+/* Hidden verse numbers cleanup */
+.verse-num.is-number-hidden {
+  min-width: auto;
+  margin-right: 0.24rem;
+}
+
+.flow-verse-num.is-number-hidden {
+  margin-left: 0.08em;
+  margin-right: 0.08em;
+}
+
+/* VerseSheet 1-tap Copy + Share action pair */
+.sheet-header-action-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.sheet-copy-btn,
+.sheet-share-btn {
+  padding-inline: 0.68rem;
+  white-space: nowrap;
+}
+
+/* AudioStudioBar Presentation button */
+.audio-present-btn {
+  color: var(--ink-secondary);
+  border-color: transparent;
+  background: transparent;
+}
+
+.audio-present-btn:hover {
+  color: var(--accent-strong);
+  background: var(--bg-subtle);
+}
+
+/* BookDrawer compact whole-Bible progress hairline */
+.book-drawer-subnote {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.drawer-progress-mini-bar {
+  display: inline-block;
+  width: 4.8rem;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.drawer-progress-mini-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent-strong);
+}
+
+/* Reading Plans view switcher, daily time badges & 66-book Bible Progress Map */
+.plans-view-switcher {
+  margin-bottom: 0.85rem;
+}
+
+.plans-view-switcher .segmented {
+  width: 100%;
+}
+
+.plan-tab-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+}
+
+.plan-detail-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.plan-time-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.46rem;
+  border-radius: 999px;
+  background: var(--bg-accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bible-progress-map {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.progress-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.progress-summary-card .plan-progress-track {
+  background: var(--border);
+}
+
+.progress-summary-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.progress-summary-title {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--ink-primary);
+}
+
+.progress-summary-tip {
+  margin: 0.2rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.progress-summary-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.progress-summary-metric strong {
+  font-size: 1.45rem;
+  line-height: 1.1;
+  color: var(--accent-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-summary-metric span {
+  font-size: 0.76rem;
+  color: var(--ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-summary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.progress-testament-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.progress-testament-heading {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.progress-book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.2rem, 1fr));
+  gap: 0.45rem;
+}
+
+.progress-book-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.22rem;
+  min-height: var(--tap-min);
+  padding: 0.45rem 0.55rem 0.52rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.progress-book-tile:hover {
+  border-color: var(--accent);
+  background: var(--bg-subtle);
+}
+
+.progress-book-tile.has-read {
+  border-color: light-dark(#dfc199, #5a422b);
+  background: light-dark(#fdf7ee, #261f18);
+}
+
+.progress-book-tile.is-complete {
+  border-color: light-dark(#7fb38f, #3f6e50);
+  background: light-dark(#eff8f2, #18291f);
+}
+
+.progress-book-name {
+  font-size: 0.81rem;
+  font-weight: 650;
+  line-height: 1.25;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progress-book-count {
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-book-tile.is-complete .progress-book-count {
+  color: light-dark(#2b6e42, #7ad196);
+  font-weight: 700;
+}
+
+.progress-book-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: light-dark(rgb(0 0 0 / 0.06), rgb(255 255 255 / 0.08));
+}
+
+.progress-book-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--accent-strong);
+}
+
+.progress-book-tile.is-complete .progress-book-bar-fill {
+  background: light-dark(#2f7d4b, #69c787);
+}
+
+/* ============================================================================
+   Presentation / Group-Listening Mode (TV / Projector / Zoom Theater)
+   ============================================================================ */
+.present-overlay {
+  --present-bg: #14110d;
+  --present-surface: #1e1914;
+  --present-border: #332a21;
+  --present-ink: #f6efe4;
+  --present-ink-en: #d7c9b6;
+  --present-muted: #a49480;
+  --present-accent: #e5a356;
+  --present-spotlight-bg: rgba(229, 163, 86, 0.11);
+
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  display: flex;
+  flex-direction: column;
+  background: var(--present-bg);
+  color: var(--present-ink);
+}
+
+.present-overlay.present-theme-light {
+  --present-bg: #fbf7f0;
+  --present-surface: #f2eadc;
+  --present-border: #dfd3c0;
+  --present-ink: #1f1a15;
+  --present-ink-en: #4b4137;
+  --present-muted: #756859;
+  --present-accent: #9a5624;
+  --present-spotlight-bg: rgba(154, 86, 36, 0.09);
+}
+
+.present-top-bar {
+  flex-shrink: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem 0.9rem;
+  padding: 0.65rem clamp(0.85rem, 2.5vw, 1.8rem);
+  background: var(--present-surface);
+  border-bottom: 1px solid var(--present-border);
+}
+
+.present-title-group {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.present-book-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--present-ink);
+}
+
+.present-book-en {
+  font-size: 0.84rem;
+  color: var(--present-muted);
+}
+
+.present-top-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.present-segmented {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: 10px;
+  background: var(--present-bg);
+  border: 1px solid var(--present-border);
+}
+
+.present-segmented button {
+  min-height: var(--tap-min);
+  padding: 0.25rem 0.65rem;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--present-muted);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.present-segmented button[aria-pressed='true'] {
+  background: var(--present-accent);
+  color: #17120c;
+}
+
+.present-theme-light .present-segmented button[aria-pressed='true'] {
+  color: #ffffff;
+}
+
+.present-font-group {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.present-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: var(--tap-min);
+  padding: 0.3rem 0.72rem;
+  border-radius: 10px;
+  border: 1px solid var(--present-border);
+  background: transparent;
+  color: var(--present-ink);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.present-pill-btn:hover:not(:disabled) {
+  border-color: var(--present-accent);
+  color: var(--present-accent);
+}
+
+.present-pill-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.present-exit-btn {
+  border-color: var(--present-accent);
+  color: var(--present-accent);
+}
+
+.present-stage-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  padding: clamp(1.5rem, 4vh, 3rem) clamp(1rem, 5vw, 3.5rem) clamp(4rem, 12vh, 8rem);
+}
+
+.present-stage-inner {
+  width: min(56rem, 100%);
+  margin: 0 auto;
+}
+
+.present-hero {
+  text-align: center;
+  margin-bottom: clamp(1.8rem, 4vh, 3rem);
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--present-border);
+}
+
+.present-hero h1 {
+  margin: 0;
+  font-family: var(--font-serif-zh);
+  font-size: clamp(1.7rem, 1.35rem + 1.4vw, 2.7rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--present-ink);
+}
+
+.present-hero-en {
+  margin: 0.35rem 0 0;
+  font-family: var(--font-serif-en);
+  font-size: clamp(1.02rem, 0.92rem + 0.45vw, 1.35rem);
+  color: var(--present-muted);
+}
+
+.present-canticles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.present-canticle-chip {
+  min-height: var(--tap-min);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--present-accent);
+  background: var(--present-spotlight-bg);
+  color: var(--present-accent);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.present-verses-stack {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.85rem, 2vh, 1.4rem);
+}
+
+.present-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.85rem;
+  margin: 1.3rem 0 0.25rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px dashed var(--present-border);
+}
+
+.present-heading-zh {
+  font-size: calc(1.05rem * var(--present-scale, 1));
+  font-weight: 700;
+  color: var(--present-accent);
+}
+
+.present-heading-en {
+  font-family: var(--font-serif-en);
+  font-size: calc(0.95rem * var(--present-scale, 1));
+  font-style: italic;
+  color: var(--present-muted);
+}
+
+.present-verse-card {
+  position: relative;
+  padding: clamp(0.85rem, 1.8vh, 1.25rem) clamp(4.6rem, 6vw, 5.4rem) clamp(0.85rem, 1.8vh, 1.25rem) clamp(0.95rem, 2vw, 1.55rem);
+  border-radius: 16px;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+  transition: opacity 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.present-stage-inner.has-spotlight .present-verse-card {
+  opacity: 0.38;
+}
+
+.present-stage-inner.has-spotlight .present-verse-card:hover {
+  opacity: 0.72;
+}
+
+.present-stage-inner.has-spotlight .present-verse-card.is-spotlight {
+  opacity: 1;
+  background: var(--present-spotlight-bg);
+  border-left-color: var(--present-accent);
+}
+
+.present-verse-num {
+  display: inline-block;
+  margin-right: 0.42em;
+  font-family: var(--font-sans);
+  font-size: 0.56em;
+  font-weight: 700;
+  color: var(--present-accent);
+  vertical-align: 0.28em;
+}
+
+.present-text-zh {
+  margin: 0;
+  font-family: var(--font-serif-zh);
+  font-size: calc(clamp(1.55rem, 1.22rem + 1.15vw, 2.45rem) * var(--present-scale, 1));
+  line-height: 1.72;
+  color: var(--present-ink);
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+
+.present-text-en {
+  margin: 0.45rem 0 0;
+  font-family: var(--font-serif-en);
+  font-size: calc(clamp(1.18rem, 0.98rem + 0.65vw, 1.72rem) * var(--present-scale, 1));
+  line-height: 1.58;
+  color: var(--present-ink-en);
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+
+.present-text-en:first-child {
+  margin-top: 0;
+  font-size: calc(clamp(1.42rem, 1.15rem + 0.95vw, 2.2rem) * var(--present-scale, 1));
+  color: var(--present-ink);
+}
+
+.present-verse-play-chip {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.65rem;
+  min-height: var(--tap-min);
+  padding: 0.22rem 0.62rem;
+  border-radius: 999px;
+  border: 1px solid var(--present-accent);
+  background: var(--present-surface);
+  color: var(--present-accent);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.present-bottom-bar {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.6rem clamp(0.85rem, 2.5vw, 1.8rem) calc(0.65rem + env(safe-area-inset-bottom, 0px));
+  background: var(--present-surface);
+  border-top: 1px solid var(--present-border);
+}
+
+.present-scrubber-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.present-time {
+  font-size: 0.78rem;
+  color: var(--present-muted);
+  font-variant-numeric: tabular-nums;
+  min-width: 2.6rem;
+}
+
+.present-scrubber {
+  flex: 1;
+  accent-color: var(--present-accent);
+  cursor: pointer;
+}
+
+.present-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem 0.85rem;
+}
+
+.present-playback-cluster,
+.present-chapter-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.present-play-btn {
+  min-height: var(--tap-min);
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--present-accent);
+  background: var(--present-accent);
+  color: #17120c;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.present-theme-light .present-play-btn {
+  color: #ffffff;
+}
+
+.present-play-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.present-track-select {
+  min-height: var(--tap-min);
+  max-width: 14.5rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 10px;
+  border: 1px solid var(--present-border);
+  background: var(--present-bg);
+  color: var(--present-ink);
+  font-family: inherit;
+  font-size: 0.82rem;
+}
+
+.present-hint-text {
+  font-size: 0.76rem;
+  color: var(--present-muted);
+}
+
+@media (max-width: 720px) {
+  .present-desktop-only {
+    display: none;
+  }
+
+  .present-top-bar {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .present-track-select {
+    max-width: 10.5rem;
+  }
+
+  .progress-book-grid {
+    grid-template-columns: repeat(auto-fill, minmax(5.2rem, 1fr));
+  }
+}
+
 

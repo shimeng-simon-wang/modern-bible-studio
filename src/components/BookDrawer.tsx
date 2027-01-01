@@ -1,7 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useModalDialog } from '../hooks/useModalDialog';
 import { isMobileViewport, MOBILE_MAX } from '../lib/breakpoints';
-import { makeChapterKey, type RecentChapterEntry } from '../lib/studyStorage';
+import { computeBibleProgress, makeChapterKey, type RecentChapterEntry } from '../lib/studyStorage';
 import type { BookListItem, ZhScript } from '../lib/types';
 
 interface BookDrawerProps {
@@ -82,6 +82,10 @@ export function BookDrawer({
   const featuredBooks = useMemo(() => books.filter(isFeaturedBook), [books]);
   const otBooks = useMemo(() => books.filter((b) => b.testament === 'OT'), [books]);
   const ntBooks = useMemo(() => books.filter((b) => b.testament === 'NT'), [books]);
+  const bibleProgress = useMemo(
+    () => computeBibleProgress(books, visitedChapters),
+    [books, visitedChapters],
+  );
 
   const trimmedQuery = bookQuery.trim().toLowerCase();
   const filteredBooks = useMemo(() => {
@@ -222,7 +226,15 @@ export function BookDrawer({
       <div className="modal-header">
         <div>
           <h2 id={titleId}>选择经卷与章节</h2>
-          <div className="book-drawer-subnote">全本 66 卷 · 点经卷即选章节</div>
+          <div className="book-drawer-subnote" data-testid="drawer-bible-progress">
+            <span>全本 66 卷 · 已读 {bibleProgress.totalRead} / {bibleProgress.totalChapters || 1189} 章 ({bibleProgress.percentLabel})</span>
+            <span className="drawer-progress-mini-bar" aria-hidden="true">
+              <span
+                className="drawer-progress-mini-fill"
+                style={{ width: `${Math.min(100, Math.max(bibleProgress.totalRead > 0 ? 2 : 0, bibleProgress.percent))}%` }}
+              />
+            </span>
+          </div>
         </div>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="关闭经卷目录">

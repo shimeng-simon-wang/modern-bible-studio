@@ -154,10 +154,19 @@ async function main() {
     });
     assert.deepEqual(leakedCodes, [], `Translation codes leaked outside attribution footer: ${leakedCodes.join(', ')}`);
 
-    // Settings has 4 sections in bilingual (hides 排版), hides admin lexicon, and Focus Mode hides insights
+    // Settings has 4 segmented sections + pill switches (verse numbers, headings, focus mode) and hides admin lexicon
     await page.click('[data-testid="settings-btn"]');
     assert.equal(await page.locator('[data-testid="settings-popover"] .popover-section').count(), 4);
     assert.equal(await page.locator('[data-testid="open-lexicon-from-settings"]').count(), 0, 'Lexicon hidden for non-admin');
+    await page.uncheck('[data-testid="show-verse-numbers-switch"]');
+    assert.equal(await page.locator('[data-verse-numbers="off"]').count(), 1, 'Verse numbers switch should disable verse numerals');
+    await page.check('[data-testid="show-verse-numbers-switch"]');
+    assert.equal(await page.locator('[data-verse-numbers="on"]').count(), 1);
+    await page.uncheck('[data-testid="show-headings-switch"]');
+    assert.equal(await page.locator('[data-headings="off"]').count(), 1, 'Headings switch should hide section headings');
+    assert.equal(await page.locator('.section-heading-row').count(), 0, 'All section heading rows must hide when showHeadings is off');
+    await page.check('[data-testid="show-headings-switch"]');
+    assert.ok((await page.locator('.section-heading-row').count()) >= 1, 'Section headings should reappear when showHeadings is on');
     await page.check('[data-testid="focus-mode-toggle"]');
     assert.equal(await page.locator('[data-testid="chapter-chips-bar"]').count(), 0, 'Focus mode hides ChapterChips');
     await page.uncheck('[data-testid="focus-mode-toggle"]');
@@ -181,7 +190,12 @@ async function main() {
     await page.waitForSelector('[data-testid="sheet-bookmark"]');
     await page.waitForSelector('[data-testid="sheet-note"]');
     await page.waitForSelector('[data-testid="sheet-compare"]');
+    await page.waitForSelector('[data-testid="sheet-copy"]');
     await page.waitForSelector('[data-testid="sheet-share"]');
+    await page.click('[data-testid="sheet-copy"]');
+    await page.waitForFunction(() =>
+      document.querySelector('[data-testid="sheet-copy"]')?.textContent?.includes('已复制'),
+    );
 
     // Desktop layout: docked right (360px wide) and verse text stays completely visible beside it
     const desktopDock = await page.evaluate(() => {
@@ -270,14 +284,20 @@ async function main() {
     assert.equal(await page.locator('[data-testid="notebook-export-md-btn"]').isDisabled(), false);
     await page.keyboard.press('Escape');
 
-    // Guided Reading Plans modal + progress persistence
+    // Guided Reading Plans modal + daily time badges + Whole-Bible Progress Map tab
     await page.click('[data-testid="plans-btn"]');
     await page.waitForSelector('[data-testid="reading-plans-dialog"][open]');
+    assert.ok(((await page.textContent('[data-testid="plan-time-ruth-musical"]')) || '').includes('分钟/天'));
     await page.check('[data-testid="plan-check-ruth-1"]');
     const planStored = await page.evaluate(() => localStorage.getItem('mbs-plan-progress'));
     assert.ok((planStored || '').includes('ruth-1'), 'Reading plan completion should persist');
     await page.click('[data-testid="plan-tab-psalms-peace"]');
     await page.waitForSelector('[data-testid="plan-day-psa-23"]');
+    await page.click('[data-testid="plans-view-progress"]');
+    await page.waitForSelector('[data-testid="bible-progress-map"]');
+    await page.waitForSelector('[data-testid="progress-book-RUT"]');
+    assert.ok(((await page.textContent('[data-testid="bible-progress-metric"]')) || '').includes('/ 1189'));
+    await page.click('[data-testid="plans-view-plans"]');
     await page.keyboard.press('Escape');
 
     // Chapter Chips -> InsightSheet (Guide with Clarity cards, Intro tab, and clarity jump -> VerseSheet)
@@ -388,12 +408,12 @@ async function main() {
     );
     assert.equal(emptyHeadingCount, 0, 'Single-language zh-only must never render empty dashed heading rows');
 
-    // Settings has exactly 5 sections in single-language mode and toggles Paragraph / Verse flow
+    // Settings keeps 4 segmented sections and adds the 逐节分行 pill switch in single-language mode
     await page.click('[data-testid="settings-btn"]');
-    assert.equal(await page.locator('[data-testid="settings-popover"] .popover-section').count(), 5);
-    await page.click('[data-testid="flow-verse-btn"]');
+    assert.equal(await page.locator('[data-testid="settings-popover"] .popover-section').count(), 4);
+    await page.check('[data-testid="flow-verse-switch"]');
     assert.equal(await page.locator('[data-text-flow="verse"]').count(), 1);
-    await page.click('[data-testid="flow-paragraph-btn"]');
+    await page.uncheck('[data-testid="flow-verse-switch"]');
     assert.equal(await page.locator('[data-text-flow="paragraph"]').count(), 1);
     await page.keyboard.press('Escape');
 
@@ -547,9 +567,10 @@ async function main() {
     await page.waitForFunction(() => document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('诗篇'));
     assert.ok((await page.textContent('[data-testid="verse-row-1"]')).includes('一无所缺'));
 
-    // Book Drawer Split-Pane on Desktop (sticky sections, recent chapters, visited dot, no legacy tabs)
+    // Book Drawer Split-Pane on Desktop (sticky sections, recent chapters, visited dot, whole-Bible progress, no legacy tabs)
     await page.click('[data-testid="book-picker-btn"]');
     assert.equal(await page.locator('[data-testid="tab-featured-books"]').count(), 0, 'Legacy book drawer tabs removed');
+    await page.waitForSelector('[data-testid="drawer-bible-progress"]');
     await page.waitForSelector('[data-testid="recent-chapters-section"]');
     await page.waitForSelector('[data-testid="recent-chapter-RUT-1"]');
     await page.waitForSelector('[data-testid="book-studio-badge-RUT"]');
@@ -598,9 +619,22 @@ async function main() {
     await page.waitForSelector('[data-testid="about-feedback-link"]');
     await page.keyboard.press('Escape');
 
-    // Clean semantic URL + browser Back button (popstate) + Studio Drama banner + ?play=1 & ?plan= deep links
+    // Clean semantic URL + browser Back button (popstate) + Studio Drama banner + Presentation Mode + ?play=1 & ?plan= deep links
     await page.goto(`${baseUrl}/RUT/1`, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="studio-drama-banner"]');
+    await page.waitForSelector('[data-testid="drama-banner-present-btn"]');
+    await page.click('[data-testid="drama-banner-present-btn"]');
+    await page.waitForSelector('[data-testid="presentation-mode"]');
+    assert.equal(await page.getAttribute('[data-testid="presentation-mode"]', 'data-present-theme'), 'dark');
+    await page.click('[data-testid="present-theme-toggle"]');
+    assert.equal(await page.getAttribute('[data-testid="presentation-mode"]', 'data-present-theme'), 'light');
+    await page.click('[data-testid="present-font-inc"]');
+    await page.click('[data-testid="present-verse-16"]');
+    const presentV16Class = await page.getAttribute('[data-testid="present-verse-16"]', 'class');
+    assert.ok((presentV16Class || '').includes('is-spotlight'), 'Clicking a verse in Presentation Mode must spotlight it');
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('[data-testid="presentation-mode"]').count(), 0, 'Escape must exit Presentation Mode cleanly');
+
     await page.waitForSelector('[data-testid="chapter-share-btn"]');
     await page.click('[data-testid="header-next-chapter"]');
     await page.waitForFunction(() => window.location.pathname === '/RUT/2');
