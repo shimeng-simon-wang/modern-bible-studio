@@ -308,6 +308,17 @@ button {
   border-color: var(--accent);
   color: var(--accent-ink);
   font-weight: 600;
+  transition: none;
+}
+
+.nav-pill.active-pill:hover {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+  color: var(--accent-ink);
+}
+
+.nav-pill.active-pill .sheet-clarity-badge {
+  color: inherit;
 }
 
 .nav-pill.clarity-action-pill {
@@ -4314,8 +4325,7 @@ dialog::backdrop {
 }
 
 .audio-hub-more {
-  border-top: 1px solid var(--border);
-  padding-top: 0.55rem;
+  padding-top: 0.15rem;
 }
 
 .audio-hub-more-summary {
