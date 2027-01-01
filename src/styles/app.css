@@ -410,8 +410,21 @@ button {
 
 .audio-settings-popover {
   position: fixed;
+  width: min(23.5rem, calc(100dvw - 1.2rem));
+  max-height: min(34rem, calc(100dvh - var(--bar-height) - var(--audio-bar-height, 4rem) - 1.2rem));
   bottom: calc(var(--audio-bar-height, 4.2rem) + 0.55rem);
-  right: clamp(0.65rem, 2.2vw, 1.6rem);
+  left: clamp(0.65rem, 2.2vw, 1.6rem);
+}
+
+@supports (position-area: block-start) {
+  .audio-settings-popover {
+    position-anchor: --audio-hub-anchor;
+    inset: auto;
+    margin: 0;
+    margin-block-end: 0.5rem;
+    position-area: block-start span-inline-end;
+    position-try-fallbacks: block-start span-inline-start, block-start center, flip-inline;
+  }
 }
 
 [popover]:is(:popover-open, .\:popover-open) {
@@ -1744,45 +1757,220 @@ button {
   font-size: 0.82rem;
 }
 
-.audio-select {
-  min-height: 2.1rem;
-  padding: 0.24rem 0.6rem;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--bg-subtle);
-  font-size: 0.8rem;
+.audio-seek-step-btn {
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 0.18rem 0.44rem;
+}
+
+.audio-verse-readout {
+  min-width: 3.6rem;
+}
+
+.audio-hub-trigger {
+  anchor-name: --audio-hub-anchor;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  max-width: min(19rem, 56vw);
   min-width: 0;
-  max-width: 14rem;
+  padding: 0.28rem 0.72rem;
+  font-size: 0.81rem;
+  overflow: hidden;
 }
 
-.audio-select-full {
-  width: 100%;
-  max-width: none;
-  border-radius: 10px;
+.audio-hub-lang-tag {
+  font-weight: 700;
+  color: var(--accent-strong);
+  flex-shrink: 0;
 }
 
-.audio-popover-voice-row {
+.audio-hub-divider {
+  opacity: 0.45;
+  flex-shrink: 0;
+}
+
+.audio-hub-track-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.audio-hub-dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.audio-hub-caret {
+  font-size: 0.7rem;
+  opacity: 0.7;
+  flex-shrink: 0;
+}
+
+.audio-hub-section-head {
   display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-
-.audio-popover-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.55rem;
-}
-
-.audio-popover-grid > div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-}
-
-.audio-popover-footer-row {
-  flex-direction: row;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.audio-script-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  min-height: 1.55rem;
+  padding: 0.1rem 0.52rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+
+@media (hover: hover) {
+  .audio-script-chip:hover {
+    border-color: var(--accent);
+    color: var(--accent-strong);
+  }
+}
+
+.audio-track-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.audio-track-card {
+  display: flex;
+  align-items: center;
+  gap: 0.62rem;
+  width: 100%;
+  min-height: 2.85rem;
+  padding: 0.52rem 0.68rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-page);
+  color: var(--ink-primary);
+  text-align: left;
+  transition: background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+@media (hover: hover) {
+  .audio-track-card:hover:not([aria-pressed='true']) {
+    background: var(--bg-subtle);
+    border-color: var(--border-strong);
+  }
+}
+
+.audio-track-card[aria-pressed='true'] {
+  background: var(--bg-accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 62%, var(--border-strong));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
+.audio-track-card:focus-visible,
+.audio-script-chip:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.audio-track-icon {
+  font-size: 1.05rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.audio-track-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.audio-track-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.36rem;
+  min-width: 0;
+}
+
+.audio-track-title {
+  font-size: 0.85rem;
+  font-weight: 650;
+  color: var(--ink-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.audio-track-card[aria-pressed='true'] .audio-track-title {
+  color: var(--accent-strong);
+}
+
+.audio-track-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.04rem 0.38rem;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  font-size: 0.67rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.audio-track-card[aria-pressed='true'] .audio-track-badge {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  color: var(--accent-strong);
+}
+
+.audio-track-desc {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.audio-track-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.audio-track-dur {
+  font-size: 0.73rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+}
+
+.audio-track-check {
+  width: 1.15rem;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+@media (forced-colors: active) {
+  .audio-track-card[aria-pressed='true'] {
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+}
+
+.audio-popover-footer {
+  margin-top: 0.2rem;
 }
 
 .audio-status {
@@ -1806,18 +1994,22 @@ button {
 .audio-switch-label {
   display: inline-flex;
   align-items: center;
-  gap: 0.38rem;
-  min-height: 2rem;
-  padding: 0.18rem 0.58rem;
-  border-radius: 999px;
+  gap: 0.45rem;
+  min-height: 2.15rem;
+  padding: 0.24rem 0.68rem;
+  border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--bg-subtle);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 500;
   color: var(--ink-secondary);
   cursor: pointer;
   user-select: none;
   white-space: nowrap;
+}
+
+.audio-switch-full {
+  width: 100%;
 }
 
 .audio-switch-label input[type='checkbox'] {
@@ -1829,7 +2021,6 @@ button {
 }
 
 .audio-switch-label input[type='checkbox']:focus-visible,
-.audio-select:focus-visible,
 .play-btn:focus-visible,
 .nav-pill:focus-visible,
 .icon-btn:focus-visible,
@@ -1856,6 +2047,24 @@ button {
 
 .status-dot.loading {
   background: var(--accent);
+}
+
+.status-dot.paused {
+  background: var(--accent);
+  opacity: 0.72;
+}
+
+.status-dot.error {
+  background: #c83e32;
+}
+
+@media (pointer: coarse) {
+  .audio-track-card {
+    min-height: 3.1rem;
+  }
+  .audio-switch-label {
+    min-height: 2.5rem;
+  }
 }
 
 /* Native Modal <dialog> per Modern Web Guidance */
@@ -2190,33 +2399,250 @@ dialog::backdrop {
   white-space: pre-wrap;
 }
 
-/* Book Drawer & Search */
+/* Book Drawer: Desktop Split-Pane + Mobile 2-Step Drill-Down (Zero Scroll Past Books) */
+.book-drawer-dialog {
+  width: min(58rem, calc(100dvw - 1.5rem));
+  height: min(82dvh, 43rem);
+  overflow: hidden;
+}
+
+.book-drawer-subnote {
+  font-size: 0.76rem;
+  color: var(--clarity-ink);
+  margin-top: 0.14rem;
+}
+
+.book-drawer-mobile-steps {
+  display: none;
+}
+
+.book-step-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.35rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.book-step-btn[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.book-drawer-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(17.5rem, 0.88fr);
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.book-drawer-books-pane,
+.book-drawer-chapters-pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.book-drawer-books-pane {
+  padding: 0.8rem 1rem 0;
+  gap: 0.65rem;
+}
+
+.book-drawer-chapters-pane {
+  padding: 0.8rem 1rem 0;
+  gap: 0.65rem;
+  border-left: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg-subtle) 42%, var(--bg-surface));
+}
+
+.book-drawer-pane-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.book-drawer-tabs {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.book-drawer-tabs button {
+  justify-content: center;
+  padding-inline: 0.4rem;
+  font-size: 0.8rem;
+}
+
+.book-filter-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.book-filter-input {
+  width: 100%;
+  min-height: 2.25rem;
+  padding: 0.35rem 2rem 0.35rem 0.72rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--ink-primary);
+  font-size: 0.85rem;
+}
+
+.book-filter-clear {
+  position: absolute;
+  right: 0.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 999px;
+  border: none;
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+  font-size: 0.76rem;
+}
+
+.book-drawer-pane-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-bottom: 1rem;
+  padding-right: 0.15rem;
+}
+
+.book-drawer-empty {
+  padding: 1.8rem 1rem;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  border-radius: 10px;
+  border: 1px dashed var(--border-strong);
+}
+
 .books-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
-  gap: 0.45rem;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0.42rem;
 }
 
 .book-tile {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.15rem;
-  padding: 0.55rem 0.7rem;
+  gap: 0.14rem;
+  min-height: 3.15rem;
+  padding: 0.5rem 0.65rem;
   border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--bg-page);
   text-align: left;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.book-tile-top {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.book-tile-name {
+  font-size: 0.92rem;
+  line-height: 1.25;
+}
+
+.book-tile-meta {
+  font-size: 0.73rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.book-tile-tag.is-featured {
+  font-size: 0.68rem;
+  color: var(--accent-strong);
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 .book-tile:hover,
-.book-tile.is-current {
+.book-tile.is-current,
+.book-tile[aria-pressed='true'] {
   border-color: var(--accent);
   background: var(--bg-accent-soft);
 }
 
-.book-tile.is-pilot {
+.book-tile.is-pilot:not(.is-current) {
   border-color: var(--clarity-border);
+}
+
+.book-chapters-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.book-back-mobile-btn {
+  display: none;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2.1rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--ink-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.book-chapters-title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.book-chapters-heading {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.book-chapters-heading:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.book-chapters-count {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
 }
 
 .studio-pill-mini {
@@ -2235,8 +2661,8 @@ dialog::backdrop {
 
 .chapter-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(3rem, 1fr));
-  gap: 0.4rem;
+  grid-template-columns: repeat(auto-fill, minmax(2.9rem, 1fr));
+  gap: 0.38rem;
 }
 
 .chapter-btn {
@@ -2244,17 +2670,18 @@ dialog::backdrop {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 2.4rem;
+  min-height: 2.5rem;
   border-radius: 9px;
   border: 1px solid var(--border);
-  background: var(--bg-page);
+  background: var(--bg-surface);
   font-weight: 600;
   font-size: 0.88rem;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
 }
 
 .chapter-btn.has-studio-audio {
   border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  background: color-mix(in srgb, var(--bg-accent-soft) 55%, var(--bg-page));
+  background: color-mix(in srgb, var(--bg-accent-soft) 55%, var(--bg-surface));
 }
 
 .chapter-studio-note {
@@ -2276,6 +2703,72 @@ dialog::backdrop {
 .chapter-btn:hover .chapter-studio-note,
 .chapter-btn.is-current .chapter-studio-note {
   color: var(--accent-ink);
+}
+
+@media (max-width: 720px) {
+  .book-drawer-dialog {
+    width: calc(100dvw - 1rem);
+    height: min(86dvh, 42rem);
+  }
+
+  .book-drawer-mobile-steps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem;
+    padding: 0.5rem 0.9rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-subtle);
+    flex-shrink: 0;
+  }
+
+  .book-drawer-split {
+    grid-template-columns: 1fr;
+  }
+
+  .book-drawer-split[data-mobile-step='books'] .book-drawer-chapters-pane {
+    display: none;
+  }
+
+  .book-drawer-split[data-mobile-step='chapters'] .book-drawer-books-pane {
+    display: none;
+  }
+
+  .book-drawer-books-pane {
+    padding: 0.7rem 0.9rem 0;
+  }
+
+  .book-drawer-chapters-pane {
+    border-left: none;
+    background: var(--bg-surface);
+    padding: 0.75rem 0.9rem 0;
+  }
+
+  .book-back-mobile-btn {
+    display: inline-flex;
+  }
+
+  .books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chapter-grid {
+    grid-template-columns: repeat(auto-fill, minmax(3.15rem, 1fr));
+  }
+}
+
+@media (pointer: coarse) {
+  .book-step-btn,
+  .chapter-btn {
+    min-height: 2.75rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .book-tile[aria-pressed='true'],
+  .book-step-btn[aria-pressed='true'],
+  .chapter-btn.is-current {
+    outline: 2px solid Highlight;
+  }
 }
 
 .search-result-card {
@@ -2730,7 +3223,6 @@ dialog::backdrop {
   .nav-label-lg,
   .nav-label-md,
   .audio-status-text,
-  .audio-settings-label,
   .shortcuts-section,
   .book-edge-turn-btn,
   .book-footer-title,
@@ -2742,12 +3234,17 @@ dialog::backdrop {
     padding: 0.28rem 0.5rem;
   }
 
-  .audio-settings-trigger {
-    padding: 0.3rem 0.62rem;
+  .audio-controls {
+    flex: 1 1 auto;
   }
 
-  .audio-mode-select {
-    max-width: 11.5rem;
+  .audio-status {
+    flex: 0 0 auto;
+  }
+
+  .audio-hub-trigger {
+    max-width: min(14.5rem, 58vw);
+    padding: 0.26rem 0.62rem;
   }
 
   .book-spread-paper {
@@ -2775,6 +3272,7 @@ dialog::backdrop {
   .book-picker-en,
   .insight-summary-en,
   .audio-rate-chip,
+  .audio-seek-step-btn,
   .book-page-scrubber,
   .mode-switch-icon,
   .study-header-pill {
@@ -2828,9 +3326,17 @@ dialog::backdrop {
     min-height: 1.95rem;
   }
 
-  .audio-mode-select {
-    max-width: 9.8rem;
-    font-size: 0.76rem;
+  .audio-hub-trigger {
+    max-width: min(13rem, 56vw);
+    padding: 0.24rem 0.54rem;
+    font-size: 0.77rem;
+  }
+
+  .audio-settings-popover {
+    position-area: none;
+    inset: auto 0.6rem calc(var(--audio-bar-height, 4rem) + 0.45rem) 0.6rem;
+    width: auto;
+    margin: 0;
   }
 
   .play-btn {

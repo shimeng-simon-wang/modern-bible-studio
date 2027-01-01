@@ -1,24 +1,24 @@
 import { parseCanticleStartVerse } from '../lib/audioPlayer';
 import type { ReadingPlan, ReadingPlanDay } from '../lib/readingPlans';
-import type { AppMode, ChapterResponse } from '../lib/types';
+import type { AppMode, ChapterResponse, LayoutMode } from '../lib/types';
 
 interface InsightPanelProps {
   appMode: AppMode;
+  layout: LayoutMode;
   data: ChapterResponse;
   matchingPlan?: { plan: ReadingPlan; day: ReadingPlanDay; isCompleted: boolean } | null;
   onTogglePlanDay?: (planId: string, dayId: string) => void;
   onJumpToVerse: (verseStart: number) => void;
-  onPlayStudioAudio?: (lang: 'zh' | 'en') => void;
   onJumpToCanticle?: (lang: 'zh' | 'en', startVerse: number) => void;
 }
 
 export function InsightPanel({
   appMode,
+  layout,
   data,
   matchingPlan,
   onTogglePlanDay,
   onJumpToVerse,
-  onPlayStudioAudio,
   onJumpToCanticle,
 }: InsightPanelProps) {
   // Pure Read mode: zero extra insight cards, buttons, or audio clutter above Scripture
@@ -28,106 +28,63 @@ export function InsightPanel({
   const bookIntro = book.curated_intro;
   const studioZh = studioAudio?.zh || null;
   const studioEn = studioAudio?.en || null;
-  const canticleLang: 'zh' | 'en' = studioZh?.canticles?.length ? 'zh' : 'en';
-  const canticlesList = (studioZh?.canticles?.length ? studioZh.canticles : studioEn?.canticles) || [];
+  const preferEnCanticles = layout === 'en-only' && Boolean(studioEn?.canticles?.length);
+  const canticleLang: 'zh' | 'en' = preferEnCanticles
+    ? 'en'
+    : studioZh?.canticles?.length
+      ? 'zh'
+      : 'en';
+  const canticlesList =
+    (canticleLang === 'en' ? studioEn?.canticles : studioZh?.canticles) || [];
 
-  // Listen mode: show Studio Musical & Canticle strip ONLY when pre-produced Studio Audio exists
+  // Listen mode: keep Scripture completely calm — only show Canticle quick-jump pills when a chapter has sung canticles
   if (appMode === 'listen') {
-    if (!studioZh && !studioEn) return null;
+    if (canticlesList.length === 0) return null;
     return (
-      <section className="insights-stack insights-listen-strip" aria-label="Chapter studio audio quick controls" data-testid="listen-quick-strip">
+      <section className="insights-stack insights-listen-strip" aria-label="Chapter canticle quick jumps" data-testid="listen-quick-strip">
         <div className="chapter-action-strip" data-testid="chapter-action-strip">
-          <div className="chapter-action-primary">
-            {studioZh && onPlayStudioAudio && (
-              <button
-                type="button"
-                className="nav-pill active-pill"
-                onClick={() => onPlayStudioAudio('zh')}
-                data-testid="play-studio-zh-btn"
-              >
-                🎵 中文原声剧{studioZh.hasSinging ? ' (含吟唱)' : ''}
-              </button>
-            )}
-            {studioEn && onPlayStudioAudio && (
-              <button
-                type="button"
-                className="nav-pill primary-pill"
-                onClick={() => onPlayStudioAudio('en')}
-                data-testid="play-studio-en-btn"
-              >
-                🎵 BSB Musical Drama
-              </button>
-            )}
-            <span className="listen-tap-hint">点击任意经节即可从该节开始播放</span>
-          </div>
-
-          {canticlesList.length > 0 && (
-            <div className="insight-meta-row" data-testid="studio-canticles-row">
-              {canticlesList.map((c, idx) => {
-                const startVerse = parseCanticleStartVerse(c);
-                return (
-                  <button
-                    key={idx}
-                    type="button"
-                    className="canticle-jump-btn"
-                    onClick={() => {
-                      if (startVerse != null) {
-                        if (onJumpToCanticle) {
-                          onJumpToCanticle(canticleLang, startVerse);
-                        } else {
-                          onJumpToVerse(startVerse);
-                        }
-                      } else if (onPlayStudioAudio) {
-                        onPlayStudioAudio(canticleLang);
+          <div className="insight-meta-row" data-testid="studio-canticles-row">
+            {canticlesList.map((c, idx) => {
+              const startVerse = parseCanticleStartVerse(c);
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  className="canticle-jump-btn"
+                  onClick={() => {
+                    if (startVerse != null) {
+                      if (onJumpToCanticle) {
+                        onJumpToCanticle(canticleLang, startVerse);
+                      } else {
+                        onJumpToVerse(startVerse);
                       }
-                    }}
-                    title={startVerse != null ? `点击直接跳转到第 ${startVerse} 节聆听原声圣诗演唱` : '播放原声广播剧'}
-                    data-testid={`canticle-jump-btn-${idx}`}
-                  >
-                    <span>♫ {c}</span>
-                    <span className="canticle-jump-cta" aria-hidden="true">
-                      ▶ 试听
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-          )}
+                    }
+                  }}
+                  title={startVerse != null ? `点击直接跳转到第 ${startVerse} 节聆听原声圣诗演唱` : '跳转圣诗'}
+                  data-testid={`canticle-jump-btn-${idx}`}
+                >
+                  <span>♫ {c}</span>
+                  <span className="canticle-jump-cta" aria-hidden="true">
+                    ▶ 试听
+                  </span>
+                </button>
+              );
+            })}
+          </div>
         </div>
       </section>
     );
   }
 
-  const hasStudyActionStrip = Boolean(studioZh || studioEn || (matchingPlan && onTogglePlanDay));
+  const hasStudyActionStrip = Boolean(canticlesList.length > 0 || (matchingPlan && onTogglePlanDay));
 
   return (
     <section className="insights-stack" aria-label="Chapter audio, introduction, and study summary">
-      {/* Flat Chapter Action Strip — only shown when Studio Audio or active Reading Plan applies */}
+      {/* Flat Chapter Action Strip — only shown when Reading Plan or sung Canticles apply */}
       {hasStudyActionStrip && (
         <div className="chapter-action-strip" data-testid="chapter-action-strip">
-          <div className="chapter-action-primary">
-            {studioZh && onPlayStudioAudio && (
-              <button
-                type="button"
-                className="nav-pill active-pill"
-                onClick={() => onPlayStudioAudio('zh')}
-                data-testid="play-studio-zh-btn"
-              >
-                🎵 中文原声剧{studioZh.hasSinging ? ' (含吟唱)' : ''}
-              </button>
-            )}
-            {studioEn && onPlayStudioAudio && (
-              <button
-                type="button"
-                className="nav-pill primary-pill"
-                onClick={() => onPlayStudioAudio('en')}
-                data-testid="play-studio-en-btn"
-              >
-                🎵 BSB Musical Drama
-              </button>
-            )}
-
-            {matchingPlan && onTogglePlanDay && (
+          {matchingPlan && onTogglePlanDay && (
+            <div className="chapter-action-primary">
               <button
                 type="button"
                 className={`nav-pill ${matchingPlan.isCompleted ? 'clarity-action-pill' : ''}`}
@@ -139,8 +96,8 @@ export function InsightPanel({
                   ? `✓ 已完成 Day ${matchingPlan.day.dayNumber}`
                   : `○ 打卡计划 Day ${matchingPlan.day.dayNumber}`}
               </button>
-            )}
-          </div>
+            </div>
+          )}
 
           {canticlesList.length > 0 && (
             <div className="insight-meta-row" data-testid="studio-canticles-row">
@@ -158,11 +115,9 @@ export function InsightPanel({
                         } else {
                           onJumpToVerse(startVerse);
                         }
-                      } else if (onPlayStudioAudio) {
-                        onPlayStudioAudio(canticleLang);
                       }
                     }}
-                    title={startVerse != null ? `点击直接跳转到第 ${startVerse} 节聆听原声圣诗演唱` : '播放原声广播剧'}
+                    title={startVerse != null ? `点击直接跳转到第 ${startVerse} 节聆听原声圣诗演唱` : '跳转圣诗'}
                     data-testid={`canticle-jump-btn-${idx}`}
                   >
                     <span>♫ {c}</span>

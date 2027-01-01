@@ -87,11 +87,19 @@ export function createApp({ dbPath } = {}) {
   app.get('/api/chapters/:bookId/:chapter', (req, res) => {
     const data = store.getChapter(req.params.bookId, req.params.chapter);
     if (!data) return res.status(404).json({ error: 'Chapter not found' });
+    const mirroredBsbNarrators = getMirroredBsbNarrators();
+    const cachedBsbLinks = {};
+    for (const narrator of mirroredBsbNarrators) {
+      if (data.bsbAudioLinks?.[narrator]) {
+        cachedBsbLinks[narrator] = data.bsbAudioLinks[narrator];
+      }
+    }
     return res.json({
       ...data,
+      bsbAudioLinks: cachedBsbLinks,
       studioAudio: getChapterStudioAudio(data.book.id, data.chapter),
       cachedZhVoices: getCachedZhVoicesForChapter(data.book.id, data.chapter),
-      mirroredBsbNarrators: getMirroredBsbNarrators(),
+      mirroredBsbNarrators,
     });
   });
 

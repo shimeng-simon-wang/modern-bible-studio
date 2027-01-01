@@ -10,11 +10,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getGcsCacheConfig, resolveGcsAccessToken } from './gcs-cache.mjs';
+import { getMirroredBsbNarrators } from './prewarmed-audio.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
-export const VALID_BSB_NARRATORS = new Set(['souer', 'david', 'hays']);
+export const VALID_BSB_NARRATORS = new Set(getMirroredBsbNarrators());
 export const BSB_LOCAL_CACHE_DIR =
   process.env.BSB_AUDIO_CACHE_DIR || path.join(ROOT, 'data', 'audio_cache', 'bsb-human');
 const MAX_LOCAL_BSB_FILES = Number(process.env.BSB_LOCAL_CACHE_MAX_FILES || 25);

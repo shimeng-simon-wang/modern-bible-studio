@@ -14,6 +14,21 @@ export interface CachedZhVoice {
   model: string;
 }
 
+export interface PlayableAudioTrack {
+  id: string;
+  mode: AudioMode;
+  lang: 'zh' | 'en';
+  voiceId?: string;
+  model?: string;
+  narratorId?: string;
+  label: string;
+  shortLabel: string;
+  description: string;
+  badge?: string;
+  durationSec?: number;
+  hasSinging?: boolean;
+}
+
 export interface StudioAudioVerseTiming {
   v: number;
   t: number;

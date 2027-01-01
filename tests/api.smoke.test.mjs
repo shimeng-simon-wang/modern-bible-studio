@@ -286,9 +286,18 @@ test('PWA manifest, Service Worker headers, raster icons, and OG preview card ar
   }
 });
 
-test('GET /api/bsb-audio/:narrator/:bookId/:chapter validates inputs and serves HTTP 206 Range audio', async () => {
+test('GET /api/bsb-audio/:narrator/:bookId/:chapter rejects uncached narrators and serves HTTP 206 Range for mirrored souer', async () => {
   const badNarrator = await fetch(`${baseUrl}/api/bsb-audio/invalid/JHN/1`);
   assert.equal(badNarrator.status, 400);
+
+  const uncachedDavid = await fetch(`${baseUrl}/api/bsb-audio/david/JHN/1`);
+  assert.equal(uncachedDavid.status, 400, 'Uncached BSB narrator david must be rejected');
+
+  const uncachedHays = await fetch(`${baseUrl}/api/bsb-audio/hays/JHN/1`);
+  assert.equal(uncachedHays.status, 400, 'Uncached BSB narrator hays must be rejected');
+
+  const rutCh = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
+  assert.deepEqual(Object.keys(rutCh.bsbAudioLinks), ['souer'], 'Chapter payload must only include cached BSB narrator souer');
 
   const badChapter = await fetch(`${baseUrl}/api/bsb-audio/souer/JHN/99`);
   assert.equal(badChapter.status, 404);

@@ -77,8 +77,10 @@ import {
   formatAudioTime,
   formatSleepRemaining,
   getAvailableAudioModes,
+  getPlayableAudioTracks,
   parseCanticleStartVerse,
   resolveBestAudioMode,
+  resolveBestAudioTrack,
   resolveSegmentVerseAtTime,
 } from '../src/lib/audioPlayer.ts';
 import {
@@ -1193,6 +1195,52 @@ test('Pre-warmed cached audio registry, dynamic TTS off-by-default guard, and ca
   ];
   assert.equal(computeVerseSeekFraction(pairWeights, 1), 0);
   assert.equal(Number(computeVerseSeekFraction(pairWeights, 2).toFixed(2)), 0.3);
+
+  // 5. Unified PlayableAudioTrack list excludes uncached BSB narrators (david/hays) and resolves cleanly by language
+  const ruthTracks = getPlayableAudioTracks({
+    studioAudio: {
+      zh: { lang: 'zh', durationSec: 295, hasSinging: true, url: '/api/studio-audio/RUT/1/zh', canticles: [], sourceLabel: '', verses: [], bookId: 'RUT', chapter: 1 },
+      en: { lang: 'en', durationSec: 300, hasSinging: true, url: '/api/studio-audio/RUT/1/en', canticles: [], sourceLabel: '', verses: [], bookId: 'RUT', chapter: 1 },
+    },
+    cachedZhVoices: [],
+    mirroredBsbNarrators: ['souer'],
+    bsbAudioLinks: { souer: 'https://example.com/rut1.mp3', david: 'https://ignored', hays: 'https://ignored' },
+  });
+  assert.deepEqual(
+    ruthTracks.map((t) => t.id),
+    ['studio-zh', 'studio-en', 'bsb:souer'],
+    'Must strictly omit uncached david/hays narrators',
+  );
+  assert.equal(resolveBestAudioTrack(ruthTracks, 'parallel', null)?.id, 'studio-zh');
+  assert.equal(resolveBestAudioTrack(ruthTracks, 'en-only', null)?.id, 'studio-en');
+
+  const jhnTracks = getPlayableAudioTracks({
+    studioAudio: null,
+    cachedZhVoices: [
+      { id: 'voice_a9q5t4vjrjca', label: 'Baritone', shortLabel: '温厚男中音', gender: 'male', model: 'gemini-3.8-flash-lite-tts' },
+      { id: 'voice_lce9ffuevaxv', label: 'Narrator', shortLabel: '诗意女声', gender: 'female', model: 'gemini-3.8-flash-lite-tts' },
+    ],
+    mirroredBsbNarrators: ['souer'],
+    bsbAudioLinks: { souer: 'https://example.com/jhn1.mp3' },
+  });
+  assert.deepEqual(jhnTracks.map((t) => t.id), ['zh:voice_a9q5t4vjrjca', 'zh:voice_lce9ffuevaxv', 'bsb:souer']);
+  assert.equal(resolveBestAudioTrack(jhnTracks, 'zh-only', null, 'voice_a9q5t4vjrjca')?.id, 'zh:voice_a9q5t4vjrjca');
+  assert.equal(resolveBestAudioTrack(jhnTracks, 'zh-only', null, 'voice_lce9ffuevaxv')?.id, 'zh:voice_lce9ffuevaxv');
+  assert.equal(resolveBestAudioTrack(jhnTracks, 'en-only', null, 'voice_a9q5t4vjrjca')?.id, 'bsb:souer');
+
+  // 6. ScriptureAudioEngine.stop() must clear queue & error state so subsequent sleep-timer ticks stay cleanly idle
+  const log = [];
+  const eng = new ScriptureAudioEngine((st) => log.push(st));
+  eng.stop();
+  eng.setSleepTimer('15m');
+  const afterTick = log[log.length - 1];
+  assert.equal(afterTick.state, 'idle');
+  assert.equal(afterTick.activeSegment, null);
+  assert.equal(afterTick.totalSegments, 0);
+  assert.equal(afterTick.activeVerse, null);
+  assert.equal(afterTick.errorMessage, null);
+  eng.setSleepTimer('off');
+  eng.stop();
 });
 
 

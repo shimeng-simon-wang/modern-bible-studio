@@ -18,6 +18,7 @@ import type {
   DramaticSpeaker,
   DramaticTurn,
   LayoutMode,
+  PlayableAudioTrack,
   SleepTimerMode,
   StudioAudioVerseTiming,
   VerseWeight,
@@ -222,6 +223,113 @@ export function resolveBestAudioMode(
   return available[0];
 }
 
+export function getPlayableAudioTracks(
+  data: Pick<ChapterResponse, 'studioAudio' | 'cachedZhVoices' | 'mirroredBsbNarrators' | 'bsbAudioLinks'> | null | undefined,
+): PlayableAudioTrack[] {
+  if (!data) return [];
+  const tracks: PlayableAudioTrack[] = [];
+
+  if (data.studioAudio?.zh) {
+    tracks.push({
+      id: 'studio-zh',
+      mode: 'studio-zh',
+      lang: 'zh',
+      label: '中文原声剧',
+      shortLabel: '中文原声剧',
+      description: data.studioAudio.zh.hasSinging ? '多声部广播剧 · 含配乐吟唱' : '多声部原声广播剧',
+      badge: data.studioAudio.zh.hasSinging ? '含吟唱' : '原声剧',
+      durationSec: data.studioAudio.zh.durationSec,
+      hasSinging: data.studioAudio.zh.hasSinging,
+    });
+  }
+
+  for (const v of data.cachedZhVoices || []) {
+    tracks.push({
+      id: `zh:${v.id}`,
+      mode: 'zh',
+      lang: 'zh',
+      voiceId: v.id,
+      model: v.model || 'gemini-3.8-flash-lite-tts',
+      label: `中文 · ${v.shortLabel}`,
+      shortLabel: v.shortLabel,
+      description:
+        v.id === 'voice_a9q5t4vjrjca'
+          ? '标准普通话男中音 · 当代译本'
+          : '标准普通话女声旁白 · 当代译本',
+      badge: v.gender === 'female' ? '女声' : '男声',
+    });
+  }
+
+  if (data.studioAudio?.en) {
+    tracks.push({
+      id: 'studio-en',
+      mode: 'studio-en',
+      lang: 'en',
+      label: 'EN · BSB 原声剧',
+      shortLabel: 'BSB 原声剧',
+      description: data.studioAudio.en.hasSinging
+        ? 'BSB Studio Musical Drama · Singing'
+        : 'BSB Full-Cast Audio Drama',
+      badge: data.studioAudio.en.hasSinging ? 'Musical' : 'Drama',
+      durationSec: data.studioAudio.en.durationSec,
+      hasSinging: data.studioAudio.en.hasSinging,
+    });
+  }
+
+  const allowedNarrators =
+    data.mirroredBsbNarrators && data.mirroredBsbNarrators.length > 0
+      ? data.mirroredBsbNarrators
+      : [];
+  for (const narrator of allowedNarrators) {
+    if (!data.bsbAudioLinks?.[narrator]) continue;
+    tracks.push({
+      id: `bsb:${narrator}`,
+      mode: 'bsb-human',
+      lang: 'en',
+      narratorId: narrator,
+      label: narrator === 'souer' ? 'EN · Bob Souer (BSB)' : `EN · BSB (${narrator})`,
+      shortLabel: narrator === 'souer' ? 'BSB 真人' : `BSB (${narrator})`,
+      description: 'BSB 英文真人朗读 · 全本已缓存',
+      badge: '全本',
+    });
+  }
+
+  return tracks;
+}
+
+export function resolveBestAudioTrack(
+  tracks: PlayableAudioTrack[],
+  layout: LayoutMode,
+  preferredTrackId?: string | null,
+  preferredZhVoiceId?: string | null,
+): PlayableAudioTrack | null {
+  if (!tracks.length) return null;
+  if (preferredTrackId) {
+    const exact = tracks.find((t) => t.id === preferredTrackId);
+    if (exact) return exact;
+  }
+
+  if (layout === 'en-only') {
+    return (
+      tracks.find((t) => t.id === 'studio-en') ||
+      tracks.find((t) => t.mode === 'bsb-human') ||
+      tracks.find((t) => t.lang === 'en') ||
+      tracks[0]
+    );
+  }
+
+  const preferredZhTrack = preferredZhVoiceId
+    ? tracks.find((t) => t.id === `zh:${preferredZhVoiceId}`)
+    : null;
+  return (
+    tracks.find((t) => t.id === 'studio-zh') ||
+    preferredZhTrack ||
+    tracks.find((t) => t.lang === 'zh') ||
+    tracks.find((t) => t.mode === 'bsb-human') ||
+    tracks[0]
+  );
+}
+
 export function computeVerseSeekFraction(
   weights: VerseWeight[] | undefined,
   targetVerseStart: number,
@@ -267,6 +375,7 @@ export class ScriptureAudioEngine {
   private lastCacheState = '';
   private lastState: PlayerStatus['state'] = 'idle';
   private lastActiveVerse: number | null = null;
+  private lastErrorMessage: string | null = null;
   private currentTimeSec = 0;
   private durationSec = 0;
   private canSeek = false;
@@ -299,6 +408,7 @@ export class ScriptureAudioEngine {
     if (partial.state) this.lastState = partial.state;
     if (partial.cacheState !== undefined) this.lastCacheState = partial.cacheState;
     if (partial.activeVerse !== undefined) this.lastActiveVerse = partial.activeVerse;
+    if (partial.errorMessage !== undefined) this.lastErrorMessage = partial.errorMessage;
     if (partial.currentTimeSec !== undefined) this.currentTimeSec = partial.currentTimeSec;
     if (partial.durationSec !== undefined) this.durationSec = partial.durationSec;
     if (partial.canSeek !== undefined) this.canSeek = partial.canSeek;
@@ -311,7 +421,7 @@ export class ScriptureAudioEngine {
       activeSegment: activeSeg,
       activeVerse: this.lastActiveVerse,
       cacheState: this.lastCacheState,
-      errorMessage: null,
+      errorMessage: this.lastErrorMessage,
       prefetchedNext: Boolean(nextSeg && this.prefetchMap.has(nextSeg.id)),
       isPreviewing: this.isPreviewing,
       sleepTimerMode: this.sleepMode,
@@ -418,6 +528,12 @@ export class ScriptureAudioEngine {
     safeSet('nexttrack', () => {
       this.skip(1).catch(() => {});
     });
+    safeSet('seekbackward', (details) => {
+      this.seekRelative(-(details?.seekOffset || 15));
+    });
+    safeSet('seekforward', (details) => {
+      this.seekRelative(details?.seekOffset || 15);
+    });
     safeSet('stop', () => {
       this.stop();
     });
@@ -445,6 +561,8 @@ export class ScriptureAudioEngine {
     this.playbackSessionId++;
     this.isStopped = true;
     this.isPreviewing = false;
+    this.queue = [];
+    this.currentIdx = 0;
     this.clearPcmTick();
     this.abortController?.abort();
     this.abortController = null;
@@ -475,7 +593,7 @@ export class ScriptureAudioEngine {
     }
     this.scheduledSources = [];
     if (!opts.keepSleepTimer && this.sleepMode === 'chapter') {
-      // keep user choice unless triggered at end
+      this.sleepMode = 'off';
     }
     this.emit({
       state: 'idle',
@@ -484,6 +602,7 @@ export class ScriptureAudioEngine {
       segmentIndex: 0,
       totalSegments: 0,
       cacheState: '',
+      errorMessage: null,
       prefetchedNext: false,
       isPreviewing: false,
       currentTimeSec: 0,
@@ -496,7 +615,7 @@ export class ScriptureAudioEngine {
     if (this.activeHtmlAudio) {
       if (this.activeHtmlAudio.paused) {
         await this.activeHtmlAudio.play();
-        this.emit({ state: 'playing' });
+        this.emit({ state: 'playing', errorMessage: null });
       } else {
         this.activeHtmlAudio.pause();
         this.emit({ state: 'paused' });
@@ -509,17 +628,18 @@ export class ScriptureAudioEngine {
         this.emit({ state: 'paused' });
       } else if (this.ctx.state === 'suspended') {
         await this.ctx.resume();
-        this.emit({ state: 'playing' });
+        this.emit({ state: 'playing', errorMessage: null });
       }
     }
   }
 
   async playQueue(segments: AudioSegment[], startIndex = 0) {
+    const nextQueue = segments.slice();
     this.stop({ keepSleepTimer: true });
-    if (!segments.length) return;
+    if (!nextQueue.length) return;
     const sessionId = ++this.playbackSessionId;
-    this.queue = segments;
-    this.currentIdx = Math.max(0, Math.min(startIndex, segments.length - 1));
+    this.queue = nextQueue;
+    this.currentIdx = Math.max(0, Math.min(startIndex, nextQueue.length - 1));
     this.isStopped = false;
     this.isPreviewing = false;
     await this.playCurrentSegment(sessionId);
@@ -542,7 +662,7 @@ export class ScriptureAudioEngine {
     };
     this.queue = [previewSeg];
     this.currentIdx = 0;
-    this.emit({ state: 'loading', activeVerse: null, cacheState: '', isPreviewing: true });
+    this.emit({ state: 'loading', activeVerse: null, cacheState: '', errorMessage: null, isPreviewing: true });
 
     try {
       const controller = new AbortController();
@@ -577,7 +697,29 @@ export class ScriptureAudioEngine {
       this.stop({ keepSleepTimer: true });
       return;
     }
-    await this.playQueue(this.queue, target);
+    await this.jumpToSegment(target);
+  }
+
+  async jumpToSegment(index: number) {
+    if (!this.queue.length) return;
+    const target = Math.max(0, Math.min(index, this.queue.length - 1));
+    const cleanQueue = this.queue.map((seg) => ({
+      ...seg,
+      seekFraction: undefined,
+      seekOffsetSec: undefined,
+    }));
+    await this.playQueue(cleanQueue, target);
+  }
+
+  seekRelative(deltaSec: number): boolean {
+    if (!this.activeHtmlAudio) return false;
+    const dur =
+      Number.isFinite(this.activeHtmlAudio.duration) && this.activeHtmlAudio.duration > 0
+        ? this.activeHtmlAudio.duration
+        : this.durationSec;
+    if (dur <= 0) return false;
+    const target = Math.max(0, Math.min(Math.max(0, dur - 0.5), (this.activeHtmlAudio.currentTime || 0) + deltaSec));
+    return this.seekActiveTrack(target);
   }
 
   private buildRequestBody(segment: AudioSegment) {
