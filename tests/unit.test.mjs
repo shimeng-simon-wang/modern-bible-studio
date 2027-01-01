@@ -887,7 +887,7 @@ test('Reading plans progress, Study Notebook Markdown export, last position, and
   );
 });
 
-test('Reader prefs persistence (including 3-mode appMode), language cycling, and Book-Flip 2-page/1-page pagination math', () => {
+test('Reader prefs persistence (focusMode + legacy appMode migration), language labels, and Book-Flip 2-page/1-page pagination math', () => {
   const mem = new Map();
   const mockStorage = {
     getItem: (k) => (mem.has(k) ? mem.get(k) : null),
@@ -902,7 +902,7 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
   };
 
   assert.deepEqual(loadReaderPrefs(mockStorage), {
-    appMode: 'read',
+    focusMode: false,
     layout: 'parallel',
     zhScript: 'cmncbs',
     fontScale: 1,
@@ -912,11 +912,11 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
   });
 
   // v1 + legacy standalone keys migrate on first v2 load
-  mem.set('mbs-reader-prefs-v1', JSON.stringify({ appMode: 'study', layout: 'en-only', fontScale: 1.3 }));
+  mem.set('mbs-reader-prefs-v1', JSON.stringify({ appMode: 'read', layout: 'en-only', fontScale: 1.3 }));
   mem.set('mbs-voice-id', 'voice_lce9ffuevaxv');
   mem.set('mbs-auto-advance', 'true');
   const migrated = loadReaderPrefs(mockStorage);
-  assert.equal(migrated.appMode, 'study');
+  assert.equal(migrated.focusMode, false, 'Legacy appMode:read must migrate to focusMode:false');
   assert.equal(migrated.layout, 'en-only');
   assert.equal(migrated.fontScale, 1.3);
   assert.equal(migrated.preferredZhVoice, 'voice_lce9ffuevaxv');
@@ -925,7 +925,7 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
   assert.equal(loadReaderPrefs(mockStorage).preferredZhVoice, 'voice_a9q5t4vjrjca');
 
   const saved = {
-    appMode: 'listen', layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse',
+    focusMode: true, layout: 'zh-only', zhScript: 'cmncbt', fontScale: 1.15, readingMode: 'flip', textFlow: 'verse',
     playbackRate: 1.15, preferredZhVoice: 'voice_lce9ffuevaxv', autoAdvance: true,
     preferredTrackByLang: { zh: 'studio-zh', en: 'bsb:souer' },
   };
@@ -933,9 +933,9 @@ test('Reader prefs persistence (including 3-mode appMode), language cycling, and
   assert.ok(mem.has('mbs-reader-prefs-v2'));
   assert.deepEqual(loadReaderPrefs(mockStorage), saved);
 
-  // Invalid stored appMode / textFlow / rate / track map safely fall back to defaults
-  mem.set('mbs-reader-prefs-v2', JSON.stringify({ appMode: 'bogus', textFlow: 'invalid', layout: 'parallel', playbackRate: 9, preferredTrackByLang: 'x' }));
-  assert.equal(loadReaderPrefs(mockStorage).appMode, 'read');
+  // Invalid stored focusMode / textFlow / rate / track map safely fall back to defaults
+  mem.set('mbs-reader-prefs-v2', JSON.stringify({ focusMode: 'yes', textFlow: 'invalid', layout: 'parallel', playbackRate: 9, preferredTrackByLang: 'x' }));
+  assert.equal(loadReaderPrefs(mockStorage).focusMode, false);
   assert.equal(loadReaderPrefs(mockStorage).textFlow, 'paragraph');
   assert.equal(loadReaderPrefs(mockStorage).playbackRate, 1);
   assert.deepEqual(loadReaderPrefs(mockStorage).preferredTrackByLang, {});

@@ -1,7 +1,6 @@
 export type ZhScript = 'cmncbs' | 'cmncbt';
 export type LayoutMode = 'parallel' | 'three-col' | 'zh-only' | 'en-only';
 export type ReadingMode = 'scroll' | 'flip';
-export type AppMode = 'read' | 'listen' | 'study';
 export type TextFlowMode = 'paragraph' | 'verse';
 export type AudioMode = 'studio-zh' | 'studio-en' | 'zh' | 'bsb-human';
 export type SleepTimerMode = 'off' | '15m' | '30m' | 'chapter';

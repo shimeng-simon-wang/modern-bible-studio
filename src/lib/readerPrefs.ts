@@ -7,14 +7,14 @@
  * playback rate and per-language track choice. `color-scheme` intentionally keeps its own key
  * because the pre-paint inline script in index.html reads it before React loads.
  */
-import type { AppMode, LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
+import type { LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
 
 export interface ReaderPrefs {
   layout: LayoutMode;
   zhScript: ZhScript;
   fontScale: number;
   readingMode: ReadingMode;
-  appMode: AppMode;
+  focusMode: boolean;
   textFlow: TextFlowMode;
   playbackRate: number;
   preferredZhVoice: string;
@@ -37,7 +37,7 @@ export const DEFAULT_READER_PREFS: ReaderPrefs = {
   zhScript: 'cmncbs',
   fontScale: 1,
   readingMode: 'scroll',
-  appMode: 'read',
+  focusMode: false,
   textFlow: 'paragraph',
   playbackRate: 1,
   preferredZhVoice: ZH_VOICE_IDS[0],
@@ -49,7 +49,6 @@ const DEFAULT_PREFS = DEFAULT_READER_PREFS;
 const VALID_LAYOUTS = new Set<LayoutMode>(['parallel', 'three-col', 'zh-only', 'en-only']);
 const VALID_SCRIPTS = new Set<ZhScript>(['cmncbs', 'cmncbt']);
 const VALID_MODES = new Set<ReadingMode>(['scroll', 'flip']);
-const VALID_APP_MODES = new Set<AppMode>(['read', 'listen', 'study']);
 const VALID_TEXT_FLOWS = new Set<TextFlowMode>(['paragraph', 'verse']);
 const VALID_VOICES = new Set<string>(ZH_VOICE_IDS);
 
@@ -97,7 +96,8 @@ export function sanitizeReaderPrefs(parsed: Record<string, unknown> | null): Rea
         ? p.fontScale
         : DEFAULT_PREFS.fontScale,
     readingMode: VALID_MODES.has(p.readingMode) ? p.readingMode : DEFAULT_PREFS.readingMode,
-    appMode: VALID_APP_MODES.has(p.appMode) ? p.appMode : DEFAULT_PREFS.appMode,
+    // Legacy `appMode: 'read'` intentionally migrates to focusMode: false so readers get the modeless sheet.
+    focusMode: typeof p.focusMode === 'boolean' ? p.focusMode : DEFAULT_PREFS.focusMode,
     textFlow: VALID_TEXT_FLOWS.has(p.textFlow) ? p.textFlow : DEFAULT_PREFS.textFlow,
     playbackRate:
       typeof p.playbackRate === 'number' && p.playbackRate >= 0.5 && p.playbackRate <= 2

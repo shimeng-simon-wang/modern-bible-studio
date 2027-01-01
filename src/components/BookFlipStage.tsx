@@ -30,8 +30,6 @@ interface BookFlipStageProps {
    * verse) re-anchors once after the next reflow, then normal paging resumes.
    */
   anchorVerse?: { verse: number } | null;
-  /** When true, re-snap to targetVerse whenever pagination reflows (e.g. an open study panel grows). */
-  followTargetOnReflow?: boolean;
   hasPrevChapter: boolean;
   hasNextChapter: boolean;
   onPrevChapter: () => void;
@@ -64,7 +62,6 @@ export function BookFlipStage({
   initialEdge,
   targetVerse,
   anchorVerse = null,
-  followTargetOnReflow = false,
   hasPrevChapter,
   hasNextChapter,
   onPrevChapter,
@@ -95,6 +92,7 @@ export function BookFlipStage({
   }>({ startX: 0, startY: 0, lockedAxis: null, active: false, dx: 0 });
   const pulseTimerRef = useRef<number | null>(null);
   const pendingAnchorRef = useRef<number | null>(null);
+  const anchorUntilRef = useRef<number>(0);
   const measureRafRef = useRef<number | null>(null);
 
   const metrics: BookSpreadMetrics = computeBookSpreadMetrics({
@@ -134,6 +132,7 @@ export function BookFlipStage({
   useLayoutEffect(() => {
     if (anchorVerse) {
       pendingAnchorRef.current = anchorVerse.verse;
+      anchorUntilRef.current = performance.now() + 350;
       pendingEdgeRef.current = null;
     }
   }, [anchorVerse]);
@@ -175,7 +174,9 @@ export function BookFlipStage({
 
       if (pendingAnchorRef.current != null) {
         const idx = spreadIndexForVerse(pendingAnchorRef.current);
-        pendingAnchorRef.current = null;
+        if (performance.now() >= anchorUntilRef.current) {
+          pendingAnchorRef.current = null;
+        }
         setSpreadIndex(idx ?? Math.max(0, Math.min(spreadIndexRef.current, m.totalSpreads - 1)));
       } else if (pendingEdgeRef.current === 'end') {
         pendingEdgeRef.current = null;
@@ -189,7 +190,7 @@ export function BookFlipStage({
     });
   }, [layout, spreadIndexForVerse]);
 
-  // Measure on mount, chapter change, appMode/layout/font change, resize, font load, and drawer mutations
+  // Measure on mount, chapter change, layout/font change, resize, font load, and drawer mutations
   useLayoutEffect(() => {
     measureLayout();
     const vp = viewportRef.current;
@@ -225,7 +226,7 @@ export function BookFlipStage({
       setSpreadIndex((prev) => (prev === idx ? prev : idx));
     });
     return () => cancelAnimationFrame(raf);
-  }, [targetVerse, spreadIndexForVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height, followTargetOnReflow ? scrollWidth : 0]);
+  }, [targetVerse, spreadIndexForVerse, chapterKey, layoutKey, layout, viewportSize.width, viewportSize.height]);
 
   // Report subtle chapter progress to top hairline bar
   useEffect(() => {
@@ -238,6 +239,8 @@ export function BookFlipStage({
   }, [spreadIndex, metrics.totalSpreads, onProgressChange]);
 
   const triggerTurnPulse = useCallback((dir: 'next' | 'prev') => {
+    pendingAnchorRef.current = null;
+    anchorUntilRef.current = 0;
     if (pulseTimerRef.current) window.clearTimeout(pulseTimerRef.current);
     setTurnPulse(dir);
     pulseTimerRef.current = window.setTimeout(() => {

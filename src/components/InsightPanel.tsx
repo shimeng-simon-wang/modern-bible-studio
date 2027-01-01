@@ -1,10 +1,10 @@
 import { parseCanticleStartVerse } from '../lib/audioPlayer';
 import type { ReadingPlan, ReadingPlanDay } from '../lib/readingPlans';
 import { dayLabel } from '../lib/labels';
-import type { AppMode, ChapterResponse, LayoutMode } from '../lib/types';
+import type { ChapterResponse, LayoutMode } from '../lib/types';
 
 interface InsightPanelProps {
-  appMode: AppMode;
+  focusMode: boolean;
   layout: LayoutMode;
   data: ChapterResponse;
   matchingPlan?: { plan: ReadingPlan; day: ReadingPlanDay; isCompleted: boolean } | null;
@@ -14,7 +14,7 @@ interface InsightPanelProps {
 }
 
 export function InsightPanel({
-  appMode,
+  focusMode,
   layout,
   data,
   matchingPlan,
@@ -22,8 +22,8 @@ export function InsightPanel({
   onJumpToVerse,
   onJumpToCanticle,
 }: InsightPanelProps) {
-  // Pure Read mode: zero extra insight cards, buttons, or audio clutter above Scripture
-  if (appMode === 'read') return null;
+  // Focus mode hides extra insight cards and strips above Scripture
+  if (focusMode) return null;
 
   const { book, chapter, curatedSummary, clarityNotes, studioAudio } = data;
   const bookIntro = book.curated_intro;
@@ -37,46 +37,6 @@ export function InsightPanel({
       : 'en';
   const canticlesList =
     (canticleLang === 'en' ? studioEn?.canticles : studioZh?.canticles) || [];
-
-  // Listen mode: keep Scripture completely calm — only show Canticle quick-jump pills when a chapter has sung canticles
-  if (appMode === 'listen') {
-    if (canticlesList.length === 0) return null;
-    return (
-      <section className="insights-stack insights-listen-strip" aria-label="Chapter canticle quick jumps" data-testid="listen-quick-strip">
-        <div className="chapter-action-strip" data-testid="chapter-action-strip">
-          <div className="insight-meta-row" data-testid="studio-canticles-row">
-            {canticlesList.map((c, idx) => {
-              const startVerse = parseCanticleStartVerse(c);
-              return (
-                <button
-                  key={idx}
-                  type="button"
-                  className="canticle-jump-btn"
-                  disabled={startVerse == null}
-                  onClick={() => {
-                    if (startVerse != null) {
-                      if (onJumpToCanticle) {
-                        onJumpToCanticle(canticleLang, startVerse);
-                      } else {
-                        onJumpToVerse(startVerse);
-                      }
-                    }
-                  }}
-                  title={startVerse != null ? `点击直接跳转到第 ${startVerse} 节聆听原声圣诗演唱` : '跳转圣诗'}
-                  data-testid={`canticle-jump-btn-${idx}`}
-                >
-                  <span>♫ {c}</span>
-                  <span className="canticle-jump-cta" aria-hidden="true">
-                    ▶ 试听
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-    );
-  }
 
   const hasStudyActionStrip = Boolean(canticlesList.length > 0 || (matchingPlan && onTogglePlanDay));
 

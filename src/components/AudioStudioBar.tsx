@@ -18,6 +18,7 @@ interface AudioStudioBarProps {
   onPlayChapter: () => void;
   onTogglePause: () => void;
   onStop: () => void;
+  onClose: () => void;
   onSkipSegment: (delta: number) => void;
   onJumpSegment: (index: number) => void;
   onSeekTime: (seconds: number) => void;
@@ -55,6 +56,7 @@ export function AudioStudioBar({
   onPlayChapter,
   onTogglePause,
   onStop,
+  onClose,
   onSkipSegment,
   onJumpSegment,
   onSeekTime,
@@ -382,6 +384,17 @@ export function AudioStudioBar({
               {playbackRate}×
             </span>
           )}
+
+          <button
+            type="button"
+            className="icon-btn audio-icon-sm audio-close-btn"
+            onClick={onClose}
+            aria-label="关闭播放器"
+            title="停止并关闭播放器"
+            data-testid="audio-close-btn"
+          >
+            ✕
+          </button>
         </div>
       </div>
 

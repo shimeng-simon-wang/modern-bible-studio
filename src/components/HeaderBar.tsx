@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef } from 'react';
 import type { PwaState } from '../lib/pwa';
-import type { AppMode, LayoutMode, ReadingMode, TextFlowMode, ZhScript } from '../lib/types';
+import type { LayoutMode, ReadingMode, TextFlowMode, ZhScript } from '../lib/types';
 import { LanguageMenu } from './LanguageMenu';
 
 export type ColorSchemePref = 'light dark' | 'light' | 'dark';
@@ -25,7 +25,9 @@ interface HeaderBarProps {
   bookTitleZh: string;
   bookTitleEn: string;
   chapter: number;
-  appMode: AppMode;
+  focusMode: boolean;
+  audioOpen: boolean;
+  audioPlaying: boolean;
   zhScript: ZhScript;
   layout: LayoutMode;
   readingMode: ReadingMode;
@@ -45,7 +47,8 @@ interface HeaderBarProps {
   onOpenNotebook: () => void;
   onOpenSearch: () => void;
   onOpenShortcuts: () => void;
-  onChangeAppMode: (mode: AppMode) => void;
+  onChangeFocusMode: (focus: boolean) => void;
+  onToggleAudioBar: () => void;
   onChangeScript: (script: ZhScript) => void;
   onChangeLayout: (layout: LayoutMode) => void;
   onChangeReadingMode: (mode: ReadingMode) => void;
@@ -59,7 +62,9 @@ export function HeaderBar({
   bookTitleZh,
   bookTitleEn,
   chapter,
-  appMode,
+  focusMode,
+  audioOpen,
+  audioPlaying,
   zhScript,
   layout,
   readingMode,
@@ -79,7 +84,8 @@ export function HeaderBar({
   onOpenNotebook,
   onOpenSearch,
   onOpenShortcuts,
-  onChangeAppMode,
+  onChangeFocusMode,
+  onToggleAudioBar,
   onChangeScript,
   onChangeLayout,
   onChangeReadingMode,
@@ -176,50 +182,21 @@ export function HeaderBar({
         )}
       </div>
 
-      {/* First-class 3-Mode Experience Switcher: Pure Read | Listen | Study */}
-      <div
-        className="mode-switcher"
-        role="group"
-        aria-label="阅读体验模式"
-        data-testid="app-mode-switcher"
-      >
-        <button
-          type="button"
-          className="mode-switch-btn"
-          aria-pressed={appMode === 'read'}
-          onClick={() => onChangeAppMode('read')}
-          title="纯读模式 · 沉浸无干扰读经，隐藏播放器与研经控件 (1)"
-          data-testid="app-mode-read"
-        >
-          <span className="mode-switch-icon" aria-hidden="true">📖</span>
-          <span>纯读</span>
-        </button>
-        <button
-          type="button"
-          className="mode-switch-btn"
-          aria-pressed={appMode === 'listen'}
-          onClick={() => onChangeAppMode('listen')}
-          title="听经模式 · 语音播放器与经节实时高亮跟随 (2)"
-          data-testid="app-mode-listen"
-        >
-          <span className="mode-switch-icon" aria-hidden="true">🎧</span>
-          <span>听经</span>
-        </button>
-        <button
-          type="button"
-          className="mode-switch-btn"
-          aria-pressed={appMode === 'study'}
-          onClick={() => onChangeAppMode('study')}
-          title="研经模式 · 导读、和合本对照、原文词义、高亮笔记与计划 (3)"
-          data-testid="app-mode-study"
-        >
-          <span className="mode-switch-icon" aria-hidden="true">✦</span>
-          <span>研经</span>
-        </button>
-      </div>
-
       <div className="top-bar-group top-bar-right">
         <LanguageMenu layout={layout} onChangeLayout={onChangeLayout} />
+
+        <button
+          type="button"
+          className={`nav-pill compact-action-btn listen-header-pill ${audioOpen || audioPlaying ? 'primary-pill' : ''}`}
+          onClick={onToggleAudioBar}
+          aria-pressed={audioOpen || audioPlaying}
+          aria-label={audioPlaying ? '正在朗读，点击暂停或管理播放器' : '朗读本章 (Space)'}
+          title="朗读本章 (Space)"
+          data-testid="listen-btn"
+        >
+          <span aria-hidden="true">🎧</span>
+          <span className="nav-label-md">朗读</span>
+        </button>
 
         <button
           type="button"
@@ -422,6 +399,19 @@ export function HeaderBar({
               </button>
             </div>
           </div>
+
+          <label className="popover-extra settings-focus-row">
+            <span>
+              <strong>专注阅读</strong>
+              <small>隐藏导读与经节提示，只留经文</small>
+            </span>
+            <input
+              type="checkbox"
+              checked={focusMode}
+              onChange={(e) => onChangeFocusMode(e.target.checked)}
+              data-testid="focus-mode-toggle"
+            />
+          </label>
 
           <div className="popover-extra settings-mobile-tools">
             <button type="button" className="nav-pill" onClick={onOpenPlans} data-testid="open-plans-from-settings">

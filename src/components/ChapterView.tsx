@@ -1,12 +1,9 @@
 import { useMemo } from 'react';
 import { groupVersesIntoBlocks } from '../lib/paragraphBlocks';
-import { makeVerseKey, type HighlightColor, type VerseStudyEntry } from '../lib/studyStorage';
+import { makeVerseKey, type VerseStudyEntry } from '../lib/studyStorage';
 import type { ReadingPlan, ReadingPlanDay } from '../lib/readingPlans';
 import type {
-  AlignedVerse,
-  AppMode,
   ChapterResponse,
-  InterlinearResponse,
   LayoutMode,
   TextFlowMode,
   ZhScript,
@@ -21,7 +18,7 @@ export type ChapterDirection = 'prev' | 'next';
 interface ChapterViewProps {
   chapterData: ChapterResponse;
   bookTitleZh: string;
-  appMode: AppMode;
+  focusMode: boolean;
   layout: LayoutMode;
   zhScript: ZhScript;
   textFlow: TextFlowMode;
@@ -29,18 +26,8 @@ interface ChapterViewProps {
   highlightVerse: number | null;
   selectedVerse: number | null;
   studyEntries: Record<string, VerseStudyEntry>;
-  interlinear: InterlinearResponse | null;
-  interlinearLoading: boolean;
   matchingPlan: { plan: ReadingPlan; day: ReadingPlanDay; isCompleted: boolean } | null;
   onSelectVerse: (verse: number | null) => void;
-  onRequestInterlinear: () => void;
-  onPlayFromIndex: (verseIdx: number) => void;
-  onShareVerse: (verse: AlignedVerse) => void;
-  onUpdateStudy: (
-    verse: AlignedVerse,
-    patch: { highlight?: HighlightColor; bookmarked?: boolean; note?: string },
-  ) => void;
-  onJumpToRef: (bookId: string, chapter: number, verse?: number) => void;
   onTogglePlanDay: (planId: string, dayId: string) => void;
   onJumpToVerse: (verse: number) => void;
   onJumpToCanticle: (lang: 'zh' | 'en', startVerse: number) => void;
@@ -50,7 +37,7 @@ interface ChapterViewProps {
 export function ChapterView({
   chapterData,
   bookTitleZh,
-  appMode,
+  focusMode,
   layout,
   zhScript,
   textFlow,
@@ -58,15 +45,8 @@ export function ChapterView({
   highlightVerse,
   selectedVerse,
   studyEntries,
-  interlinear,
-  interlinearLoading,
   matchingPlan,
   onSelectVerse,
-  onRequestInterlinear,
-  onPlayFromIndex,
-  onShareVerse,
-  onUpdateStudy,
-  onJumpToRef,
   onTogglePlanDay,
   onJumpToVerse,
   onJumpToCanticle,
@@ -92,7 +72,7 @@ export function ChapterView({
 
   return (
     <>
-      <header className={`chapter-hero chapter-hero-${appMode}`}>
+      <header className={`chapter-hero ${focusMode ? 'chapter-hero-focus' : ''}`}>
         <div className="chapter-hero-top">
           <div className="chapter-title-wrap">
             <h1 className="chapter-title-zh" data-testid="chapter-heading">
@@ -101,7 +81,7 @@ export function ChapterView({
             <span className="chapter-title-en">
               {chapterData.book.name_en} {chapterData.chapter}
             </span>
-            {appMode === 'study' && hasCurated && (
+            {!focusMode && hasCurated && (
               <span className="pilot-badge" data-testid="pilot-badge">
                 {isSingleLang ? '✦ 精读' : '✦ 双语精读'}
               </span>
@@ -109,7 +89,7 @@ export function ChapterView({
           </div>
         </div>
 
-        {appMode !== 'read' && (
+        {!focusMode && (
           <p className="chapter-subtitle">
             {chapterData.book.genre_zh} · {layoutTranslationSummary(layout, zhScript)}
           </p>
@@ -117,7 +97,7 @@ export function ChapterView({
       </header>
 
       <InsightPanel
-        appMode={appMode}
+        focusMode={focusMode}
         layout={layout}
         data={chapterData}
         matchingPlan={matchingPlan}
@@ -139,7 +119,7 @@ export function ChapterView({
         </div>
       )}
 
-      {appMode === 'study' && !isSingleLang && (
+      {!focusMode && !isSingleLang && (
         <div className={`columns-legend layout-${layout}`} aria-hidden="true">
           <span title={zhScript === 'cmncbt' ? 'cmncbt (2023)' : 'cmncbs (2022)'}>{zhTranslationName(zhScript)}</span>
           <span title="Berean Standard Bible (2023)">{TRANSLATION_NAMES.bsb}</span>
@@ -159,48 +139,30 @@ export function ChapterView({
                 block={block}
                 bookId={chapterData.book.id}
                 chapter={chapterData.chapter}
-                appMode={appMode}
                 lang={layout === 'en-only' ? 'en-only' : 'zh-only'}
                 zhScript={zhScript}
+                focusMode={focusMode}
                 activeAudioVerse={activeAudioVerse}
                 highlightVerse={highlightVerse}
                 selectedVerse={selectedVerse}
-                onSelectVerse={onSelectVerse}
                 studyEntries={studyEntries}
                 clarityByVerse={clarityByVerse}
-                tyndaleNotes={chapterData.studyNotes.tyndale}
-                tskNotes={chapterData.studyNotes.tsk}
-                interlinearByVerse={interlinear?.verses}
-                interlinearLoading={interlinearLoading}
-                onRequestInterlinear={onRequestInterlinear}
-                onPlayFromIndex={onPlayFromIndex}
-                onShareVerse={onShareVerse}
-                onUpdateStudy={onUpdateStudy}
-                onJumpToRef={onJumpToRef}
+                onSelectVerse={onSelectVerse}
               />
             ))
-          : chapterData.verses.map((v, idx) => (
+          : chapterData.verses.map((v) => (
               <VerseRow
                 key={`${chapterData.book.id}-${chapterData.chapter}-${v.verseStart}-${v.verseLabel}`}
                 verse={v}
-                appMode={appMode}
                 zhScript={zhScript}
                 layout={layout}
+                focusMode={focusMode}
                 isActiveAudio={activeAudioVerse === v.verseStart}
                 isHighlighted={highlightVerse === v.verseStart}
                 isSelected={selectedVerse === v.verseStart}
-                onSelectVerse={onSelectVerse}
+                hasClarity={clarityByVerse.has(v.verseStart)}
                 studyEntry={studyEntries[makeVerseKey(chapterData.book.id, chapterData.chapter, v.verseStart)]}
-                clarityNote={clarityByVerse.get(v.verseStart)}
-                tyndaleNote={chapterData.studyNotes.tyndale[String(v.verseStart)]}
-                tskNote={chapterData.studyNotes.tsk[String(v.verseStart)]}
-                interlinearWords={interlinear?.verses[String(v.verseStart)]}
-                interlinearLoading={interlinearLoading}
-                onRequestInterlinear={onRequestInterlinear}
-                onPlayFromHere={() => onPlayFromIndex(idx)}
-                onShareVerse={onShareVerse}
-                onUpdateStudy={onUpdateStudy}
-                onJumpToRef={onJumpToRef}
+                onSelectVerse={onSelectVerse}
               />
             ))}
       </section>
