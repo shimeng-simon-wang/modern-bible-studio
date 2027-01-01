@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef } from 'react';
+import type { PwaState } from '../lib/pwa';
 import type { LayoutMode, ZhScript } from '../lib/types';
 
 export type ColorSchemePref = 'light dark' | 'light' | 'dark';
@@ -11,13 +12,19 @@ interface HeaderBarProps {
   layout: LayoutMode;
   fontScale: number;
   colorScheme: ColorSchemePref;
+  savedCount: number;
+  readProgress: number;
+  pwaState: PwaState;
   onOpenBooks: () => void;
+  onOpenPlans: () => void;
+  onOpenNotebook: () => void;
   onOpenSearch: () => void;
   onChangeScript: (script: ZhScript) => void;
   onChangeLayout: (layout: LayoutMode) => void;
   onChangeFontScale: (scale: number) => void;
   onChangeColorScheme: (scheme: ColorSchemePref) => void;
   onOpenLexicon: () => void;
+  onInstallApp: () => void;
 }
 
 export function HeaderBar({
@@ -28,13 +35,19 @@ export function HeaderBar({
   layout,
   fontScale,
   colorScheme,
+  savedCount,
+  readProgress,
+  pwaState,
   onOpenBooks,
+  onOpenPlans,
+  onOpenNotebook,
   onOpenSearch,
   onChangeScript,
   onChangeLayout,
   onChangeFontScale,
   onChangeColorScheme,
   onOpenLexicon,
+  onInstallApp,
 }: HeaderBarProps) {
   const settingsId = useId();
   const barRef = useRef<HTMLElement>(null);
@@ -65,7 +78,7 @@ export function HeaderBar({
 
   return (
     <header ref={barRef} className="top-bar">
-      <div className="top-bar-group">
+      <div className="top-bar-group top-bar-left">
         <a
           href="#top"
           className="brand-mark"
@@ -73,6 +86,7 @@ export function HeaderBar({
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
+          aria-label="Modern Bible Studio — Scroll to top"
         >
           <img src="/icon.svg" alt="" width={26} height={26} />
           <span className="brand-label-text">现代读经室</span>
@@ -80,34 +94,78 @@ export function HeaderBar({
 
         <button
           type="button"
-          className="nav-pill primary-pill"
+          className="nav-pill primary-pill book-picker-pill"
           onClick={onOpenBooks}
           data-testid="book-picker-btn"
         >
-          <span>
+          <span className="book-picker-zh">
             {bookTitleZh} {chapter}
           </span>
-          <span style={{ opacity: 0.72, fontWeight: 400 }}>{bookTitleEn}</span>
+          <span className="book-picker-en">{bookTitleEn}</span>
           <span aria-hidden="true">▾</span>
         </button>
+
+        {!pwaState.isOnline && (
+          <span className="offline-pill" data-testid="offline-indicator" title="离线模式：已缓存章节可继续阅读">
+            离线
+          </span>
+        )}
       </div>
 
-      <div className="top-bar-group">
+      <div className="top-bar-group top-bar-right">
         <button
           type="button"
-          className="nav-pill"
+          className="nav-pill compact-action-btn"
+          onClick={onOpenPlans}
+          data-testid="plans-btn"
+          aria-label="Reading plans (P)"
+          title="读经计划 · Guided Reading Plans (P)"
+        >
+          <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="3" />
+            <path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4" />
+          </svg>
+          <span className="nav-label-md">计划</span>
+        </button>
+
+        <button
+          type="button"
+          className="nav-pill compact-action-btn"
+          onClick={onOpenNotebook}
+          data-testid="notebook-btn"
+          aria-label={`Study notebook (${savedCount} saved)`}
+          title="灵修笔记与书签 · Study Notebook (N)"
+        >
+          <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M6 3h11a2 2 0 0 1 2 2v16l-7-3.5L5 21V5a2 2 0 0 1 1-2z" />
+          </svg>
+          <span className="nav-label-md">笔记</span>
+          {savedCount > 0 && (
+            <span className="nav-count-dot" data-testid="notebook-count-badge">
+              {savedCount}
+            </span>
+          )}
+        </button>
+
+        <button
+          type="button"
+          className="nav-pill compact-action-btn"
           onClick={onOpenSearch}
           data-testid="search-btn"
           aria-label="Search Scripture (Cmd/Ctrl+K)"
+          title="搜索经文与和合本桥梁 (⌘K)"
         >
-          <span aria-hidden="true">⌕</span>
-          <span>搜索 / Search</span>
+          <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <span className="nav-label-lg">搜索</span>
           <kbd className="kbd-hint">⌘K</kbd>
         </button>
 
         <button
           type="button"
-          className="nav-pill"
+          className="nav-pill desktop-only-pill"
           onClick={() => onChangeScript(zhScript === 'cmncbs' ? 'cmncbt' : 'cmncbs')}
           data-testid="script-toggle-btn"
           title="Switch Simplified (cmncbs) / Traditional (cmncbt)"
@@ -117,12 +175,12 @@ export function HeaderBar({
 
         <button
           type="button"
-          className={`nav-pill ${layout === 'three-col' ? 'active-pill' : ''}`}
+          className={`nav-pill desktop-only-pill ${layout === 'three-col' ? 'active-pill' : ''}`}
           onClick={() => onChangeLayout(layout === 'three-col' ? 'parallel' : 'three-col')}
           data-testid="cuv-col-toggle-btn"
           title="Toggle 3-column CUV cross-reference view"
         >
-          {layout === 'three-col' ? '和合本对照：开' : '+ 和合本对照'}
+          {layout === 'three-col' ? '和合本对照：开' : '+ 和合本'}
         </button>
 
         <button
@@ -132,7 +190,10 @@ export function HeaderBar({
           aria-label="Reading settings"
           data-testid="settings-btn"
         >
-          ⚙
+          <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+          </svg>
         </button>
 
         <div
@@ -260,6 +321,45 @@ export function HeaderBar({
           </div>
 
           <div className="popover-section">
+            <span className="popover-label">App &amp; Offline · 安装与离线</span>
+            {pwaState.canInstall ? (
+              <button
+                type="button"
+                className="nav-pill active-pill"
+                style={{ width: '100%' }}
+                onClick={onInstallApp}
+                data-testid="pwa-install-btn"
+              >
+                📲 安装到主屏幕 · Install App (PWA)
+              </button>
+            ) : pwaState.isStandalone ? (
+              <div className="pwa-status-note">
+                ✓ 已安装为独立应用 · 读过的章节自动离线缓存
+              </div>
+            ) : pwaState.isIosSafari ? (
+              <div className="pwa-status-note">
+                iPhone / iPad：点击 Safari 底部分享图标，选择“添加到主屏幕”即可像原生 App 离线读经。
+              </div>
+            ) : (
+              <div className="pwa-status-note">
+                ✦ 已启用离线缓存 · 可在浏览器地址栏或菜单安装为桌面/手机应用
+              </div>
+            )}
+          </div>
+
+          <div className="popover-section shortcuts-section">
+            <span className="popover-label">Shortcuts · 键盘快捷键</span>
+            <div className="shortcuts-grid">
+              <span><kbd>[</kbd> <kbd>]</kbd> 上/下一章</span>
+              <span><kbd>/</kbd> 搜索经文</span>
+              <span><kbd>B</kbd> 经卷目录</span>
+              <span><kbd>P</kbd> 读经计划</span>
+              <span><kbd>N</kbd> 灵修笔记</span>
+              <span><kbd>Space</kbd> 朗读/暂停</span>
+            </div>
+          </div>
+
+          <div className="popover-section">
             <button
               type="button"
               className="nav-pill"
@@ -267,10 +367,17 @@ export function HeaderBar({
               onClick={onOpenLexicon}
               data-testid="open-lexicon-from-settings"
             >
-              🎙 朗读正音词典 · TTS Pronunciation Lexicon
+              🎙 朗读正音词典 · TTS Lexicon
             </button>
           </div>
         </div>
+      </div>
+
+      <div className="reading-progress-track" aria-hidden="true">
+        <div
+          className="reading-progress-fill"
+          style={{ width: `${Math.max(0, Math.min(100, readProgress))}%` }}
+        />
       </div>
     </header>
   );

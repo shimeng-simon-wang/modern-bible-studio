@@ -195,6 +195,16 @@ export function createApp({ dbPath } = {}) {
 
   // Serve built frontend in production / verification mode
   if (fs.existsSync(DIST_DIR)) {
+    app.get('/sw.js', (_req, res, next) => {
+      res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+      res.setHeader('Service-Worker-Allowed', '/');
+      next();
+    });
+    app.get('/manifest.webmanifest', (_req, res, next) => {
+      res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
+      res.setHeader('Cache-Control', 'public, max-age=3600');
+      next();
+    });
     app.use(express.static(DIST_DIR));
     app.get(/^(?!\/api\/).*/, (_req, res) => {
       res.sendFile(path.join(DIST_DIR, 'index.html'));

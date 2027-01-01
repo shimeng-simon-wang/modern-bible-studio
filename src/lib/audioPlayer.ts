@@ -112,7 +112,11 @@ export function buildMediaSessionMetadata(
     title: segment?.label || chapterInfo?.title || 'Modern Bible Studio',
     artist: chapterInfo?.artist || `现代读经室 · ${voiceLabel}`,
     album: chapterInfo?.album || 'Modern Bible Studio (cmncbs + BSB)',
-    artwork: [{ src: '/icon.svg', sizes: '512x512', type: 'image/svg+xml' }],
+    artwork: [
+      { src: '/icon.svg', sizes: '512x512', type: 'image/svg+xml' },
+      { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
   };
 }
 

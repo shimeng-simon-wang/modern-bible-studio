@@ -2,16 +2,21 @@
 /**
  * Headless Chromium E2E browser test suite via playwright-core.
  * Launches the real Express server serving built dist/, opens Chrome, and verifies:
+ *  - Scripture-first above-the-fold layout (Verse 1 immediately visible, single <h1>, collapsed Chapter Brief)
  *  - Side-by-side cmncbs + BSB rendering with zero console/page errors
  *  - Simplified (cmncbs) <-> Traditional (cmncbt) script toggle
  *  - Inline CUV cross-reference peek + 3-Column CUV comparison mode + Berean Interlinear
- *  - Curated Book Intro, Chapter Brief, and Modern Clarity Spotlight cards (including newly curated books like Genesis)
+ *  - Curated Book Intro, Chapter Brief, and Modern Clarity Spotlight cards (Ruth 1, Luke 1, Genesis 1)
  *  - CUV-to-Modern bridge search ("必不致缺乏" -> Psalm 23) + dynamic document.title updates
- *  - Featured 8-book Book Drawer tab & full 66-book navigation
- *  - Audio Studio Bar: Voice Design selector (`voice_lce9ffuevaxv`), Preview Voice button,
- *    Dramatized Cast mode (`dramatic`), Sleep Timer countdown, Auto-Advance switch, and Media Session readiness
+ *  - Featured 8-book Book Drawer tab, Studio Audio badges, & full 66-book navigation
+ *  - Sleek Audio Studio Mini-Player + floating Audio Settings popover (Voice Design `voice_lce9ffuevaxv`,
+ *    Preview Voice, Dramatized Cast, Studio Musical Drama scrubber, Sleep Timer, Auto-Advance, Media Session)
+ *  - Guided Reading Plans modal + progress persistence
+ *  - Personal Study Notebook (4-color highlight, bookmark, private note, Markdown export, jump back)
+ *  - Clickable TSK cross-reference pills navigating directly across books
  *  - Pronunciation Lexicon modal & Bilingual Share Card modal
  *  - Light/Dark theme switcher via <meta name="color-scheme">
+ *  - Mobile viewport (390x844) single-row header/player ergonomics & zero horizontal overflow
  */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -56,7 +61,7 @@ async function main() {
     });
     page.on('pageerror', (err) => pageErrors.push(err.message));
 
-    // 1. Load default Ruth 1
+    // 1. Load default Ruth 1 — verify Scripture-first above-the-fold layout & single <h1>
     await page.goto(baseUrl, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="chapter-heading"]');
     const heading = await page.textContent('[data-testid="chapter-heading"]');
@@ -64,15 +69,25 @@ async function main() {
     const ruthTitle = await page.title();
     assert.ok(ruthTitle.includes('路得记') && ruthTitle.includes('Ruth 1'), `Unexpected page title: ${ruthTitle}`);
 
+    const h1Count = await page.locator('h1').count();
+    assert.equal(h1Count, 1, `Expected single <h1> per page for clean semantics, got ${h1Count}`);
+
+    // Chapter Brief starts collapsed so Verse 1 appears immediately above the fold
+    const briefOpenInitial = await page.locator('[data-testid="chapter-brief-details"]').getAttribute('open');
+    assert.equal(briefOpenInitial, null, 'Chapter Brief should start collapsed so Scripture is visible above the fold');
+    const v1BoxDesktop = await page.locator('[data-testid="verse-row-1"]').boundingBox();
+    assert.ok(v1BoxDesktop && v1BoxDesktop.y < 620, `Expected Verse 1 visible above fold on desktop, got y=${v1BoxDesktop?.y}`);
+
     // Verify cmncbs + BSB both visible side-by-side on Ruth 1:16
     const v16Text = await page.textContent('[data-testid="verse-row-16"]');
     assert.ok(v16Text.includes('不要逼我撇你而去'), 'cmncbs text missing');
     assert.ok(v16Text.includes('wherever you go'), 'BSB text missing');
 
-    // Verify Curated Chapter Brief & Modern Clarity Spotlight rendered
-    await page.waitForSelector('[data-testid="chapter-brief-details"]');
+    // Expand Curated Chapter Brief & verify Modern Clarity Spotlight cards
+    await page.click('[data-testid="chapter-brief-details"] summary');
     const clarityCount = await page.locator('[data-testid="clarity-card"]').count();
     assert.ok(clarityCount >= 1, 'Expected at least 1 Modern Clarity Spotlight card on Ruth 1');
+    await page.click('[data-testid="chapter-brief-details"] summary');
 
     // 2. Toggle Simplified (cmncbs) -> Traditional (cmncbt)
     await page.click('[data-testid="script-toggle-btn"]');
@@ -94,12 +109,48 @@ async function main() {
       document.querySelector('[data-testid="interlinear-drawer-2"]')?.textContent?.includes('H5281'),
     );
 
-    // 4. Open Book Intro <details>
+    // 4. Personal Study Notebook: Highlight + Bookmark + Private Note on Ruth 1:16 -> verify Notebook modal
+    await page.click('[data-testid="bookmark-btn-16"]');
+    await page.click('[data-testid="note-btn-16"]');
+    await page.click('[data-testid="highlight-gold-16"]');
+    await page.fill('[data-testid="note-textarea-16"]', '路得的盟约之爱：无论顺逆都忠贞相随。');
+    await page.click('[data-testid="save-note-btn-16"]');
+    const v16Class = await page.getAttribute('[data-testid="verse-row-16"]', 'class');
+    assert.ok(v16Class.includes('user-hl-gold'), `Expected gold highlight class, got: ${v16Class}`);
+    const badgeCountText = await page.textContent('[data-testid="notebook-count-badge"]');
+    assert.equal((badgeCountText || '').trim(), '1', 'Notebook header badge should show 1 saved verse');
+
+    await page.click('[data-testid="notebook-btn"]');
+    await page.waitForSelector('[data-testid="study-notebook-dialog"][open]');
+    const noteCardText = await page.textContent('[data-testid="notebook-entry-RUT:1:16"]');
+    assert.ok(noteCardText.includes('路得的盟约之爱'), 'Saved private note missing inside Study Notebook');
+    assert.equal(await page.locator('[data-testid="notebook-export-md-btn"]').isDisabled(), false);
+    await page.keyboard.press('Escape');
+
+    // 5. Guided Reading Plans modal + progress persistence + direct chapter open
+    await page.click('[data-testid="plans-btn"]');
+    await page.waitForSelector('[data-testid="reading-plans-dialog"][open]');
+    await page.check('[data-testid="plan-check-ruth-1"]');
+    const planStored = await page.evaluate(() => localStorage.getItem('mbs-plan-progress'));
+    assert.ok((planStored || '').includes('ruth-1'), 'Reading plan completion should persist to localStorage');
+    await page.click('[data-testid="plan-tab-psalms-peace"]');
+    await page.waitForSelector('[data-testid="plan-day-psa-23"]');
+    await page.keyboard.press('Escape');
+
+    // 6. Open Book Intro <details>
     await page.click('[data-testid="book-intro-details"] summary');
     const bookIntroText = await page.textContent('[data-testid="book-intro-details"]');
     assert.ok(bookIntroText.includes('核心信息') || bookIntroText.includes('Big Idea'));
 
-    // 5. Audio Studio Bar: Voice Design selector, Preview Voice button, Dramatic Cast, Sleep Timer, Auto-Advance, Media Session
+    // 7. Audio Studio Mini-Player + Floating Audio Settings Popover
+    await page.waitForSelector('[data-testid="play-studio-zh-btn"]');
+    await page.waitForSelector('[data-testid="play-studio-en-btn"]');
+    const ruthCanticles = await page.textContent('[data-testid="studio-canticles-row"]');
+    assert.ok(ruthCanticles.includes('你往哪里去'), `Expected Ruth 1 canticle badge, got: ${ruthCanticles}`);
+    await page.waitForSelector('[data-testid="canticle-jump-btn-0"]');
+
+    // Open Audio Settings popover & verify Voice Design narrator, Preview button, Sleep Timer, Auto-Advance
+    await page.click('[data-testid="audio-settings-btn"]');
     await page.waitForSelector('[data-testid="audio-voice-select"]');
     const voiceOptionValues = await page
       .locator('[data-testid="audio-voice-select"] option')
@@ -108,31 +159,6 @@ async function main() {
     assert.ok(voiceOptionValues.includes('Sulafat'), 'Prebuilt Sulafat voice should be selectable');
     await page.waitForSelector('[data-testid="voice-preview-btn"]');
 
-    // Verify Studio Musical Audio-Drama buttons & clickable canticle jump chips on Ruth 1
-    await page.waitForSelector('[data-testid="play-studio-zh-btn"]');
-    await page.waitForSelector('[data-testid="play-studio-en-btn"]');
-    const ruthCanticles = await page.textContent('[data-testid="studio-canticles-row"]');
-    assert.ok(ruthCanticles.includes('你往哪里去'), `Expected Ruth 1 canticle badge, got: ${ruthCanticles}`);
-    await page.waitForSelector('[data-testid="canticle-jump-btn-0"]');
-
-    // Switch to Studio Musical Drama mode and verify singing badge + interactive range scrubber + duration timer
-    await page.selectOption('[data-testid="audio-mode-select"]', 'studio-zh');
-    await page.waitForSelector('[data-testid="studio-audio-badge"]');
-    const studioBadgeText = await page.textContent('[data-testid="studio-audio-badge"]');
-    assert.ok(studioBadgeText.includes('含配乐吟唱'), `Unexpected studio badge: ${studioBadgeText}`);
-    await page.waitForSelector('[data-testid="audio-scrubber"]');
-    const durationText = await page.textContent('[data-testid="audio-time-duration"]');
-    assert.ok(/^\d+:\d{2}$/.test((durationText || '').trim()), `Expected mm:ss duration readout, got: ${durationText}`);
-    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
-
-    // Switch to Dramatized Cast mode on Ruth 1 and verify multi-voice cast status
-    await page.selectOption('[data-testid="audio-mode-select"]', 'dramatic');
-    await page.waitForFunction(() =>
-      document.querySelector('[data-testid="audio-studio-bar"]')?.textContent?.includes('声部'),
-    );
-    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
-
-    // Test Sleep Timer (15m countdown & chapter end)
     await page.selectOption('[data-testid="sleep-timer-select"]', '15m');
     await page.waitForSelector('[data-testid="sleep-timer-badge"]');
     const timerText15 = await page.textContent('[data-testid="sleep-timer-badge"]');
@@ -143,17 +169,47 @@ async function main() {
     assert.ok((timerTextCh || '').includes('本章后停'), `Expected end-of-chapter badge, got ${timerTextCh}`);
     await page.selectOption('[data-testid="sleep-timer-select"]', 'off');
 
-    // Test Auto-Advance switch persists to localStorage
     await page.check('[data-testid="auto-advance-toggle"]');
     const storedAuto = await page.evaluate(() => localStorage.getItem('mbs-auto-advance'));
     assert.equal(storedAuto, 'true', 'Auto-advance preference should persist to localStorage');
     await page.uncheck('[data-testid="auto-advance-toggle"]');
 
-    // Verify Media Session API support present in Chromium with no errors
+    // Open Pronunciation Lexicon directly from Audio Settings popover
+    await page.click('[data-testid="audio-lexicon-btn"]');
+    await page.waitForSelector('[data-testid="lexicon-entry-拿俄米"]');
+    await page.keyboard.press('Escape');
+
+    // Switch to Studio Musical Drama mode & verify singing badge + scrubber + duration
+    await page.selectOption('[data-testid="audio-mode-select"]', 'studio-zh');
+    await page.waitForSelector('[data-testid="studio-audio-badge"]');
+    const studioBadgeText = await page.textContent('[data-testid="studio-audio-badge"]');
+    assert.ok(studioBadgeText.includes('含配乐吟唱'), `Unexpected studio badge: ${studioBadgeText}`);
+    await page.waitForSelector('[data-testid="audio-scrubber"]');
+    const durationText = await page.textContent('[data-testid="audio-time-duration"]');
+    assert.ok(/^\d+:\d{2}$/.test((durationText || '').trim()), `Expected mm:ss duration readout, got: ${durationText}`);
+    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
+
+    // Switch to Dramatized Cast mode on Ruth 1 & verify multi-voice cast status
+    await page.selectOption('[data-testid="audio-mode-select"]', 'dramatic');
+    await page.waitForFunction(() =>
+      document.querySelector('[data-testid="audio-studio-bar"]')?.textContent?.includes('声部'),
+    );
+    await page.selectOption('[data-testid="audio-mode-select"]', 'zh');
+
+    // Verify Media Session API support present in Chromium
     const hasMediaSession = await page.evaluate(() => 'mediaSession' in navigator);
     assert.equal(hasMediaSession, true, 'Expected navigator.mediaSession in Chromium');
 
-    // 6. Open Search Modal, test CUV bridge ("必不致缺乏") -> jump to Psalm 23!
+    // 8. Clickable TSK Cross-Reference pill on Ruth 1:1 jumps across books cleanly
+    await page.click('[data-testid="notes-btn-1"]');
+    await page.waitForSelector('[data-testid="tsk-ref-pill-1-0"]');
+    await page.click('[data-testid="tsk-ref-pill-1-0"]');
+    await page.waitForFunction(() => {
+      const h = document.querySelector('[data-testid="chapter-heading"]')?.textContent || '';
+      return h.length > 0 && !h.includes('路得记 第 1 章');
+    });
+
+    // 9. Open Search Modal, test CUV bridge ("必不致缺乏") -> jump to Psalm 23!
     await page.click('[data-testid="search-btn"]');
     await page.waitForSelector('[data-testid="search-input"]');
     await page.fill('[data-testid="search-input"]', '必不致缺乏');
@@ -168,7 +224,7 @@ async function main() {
     const ps23Text = await page.textContent('[data-testid="verse-row-1"]');
     assert.ok(ps23Text.includes('一无所缺'), 'Expected cmncbs Psalm 23:1 after CUV jump');
 
-    // 7. Test Book Drawer Featured 8-book tab: verify Studio Audio badges on Ruth & Luke + chapter ♪ indicators
+    // 10. Book Drawer Featured 8-book tab: Studio Audio badges on Ruth & Luke + Genesis 1 curated clarity notes
     await page.click('[data-testid="book-picker-btn"]');
     await page.waitForSelector('[data-testid="tab-featured-books"]');
     await page.waitForSelector('[data-testid="book-studio-badge-RUT"]');
@@ -194,30 +250,52 @@ async function main() {
     await page.waitForFunction(() =>
       document.querySelector('[data-testid="chapter-heading"]')?.textContent?.includes('创世记'),
     );
-    await page.waitForSelector('[data-testid="chapter-brief-details"]');
+    await page.click('[data-testid="chapter-brief-details"] summary');
     const genClarityCount = await page.locator('[data-testid="clarity-card"]').count();
     assert.ok(genClarityCount >= 1, 'Expected curated Modern Clarity Spotlight cards on Genesis 1');
     assert.equal(await page.locator('[data-testid="play-studio-zh-btn"]').count(), 0, 'Genesis 1 should not show studio drama button');
 
-    // 8. Test Pronunciation Lexicon modal
-    await page.click('[data-testid="audio-lexicon-btn"]');
-    await page.waitForSelector('[data-testid="lexicon-entry-拿俄米"]');
-    await page.keyboard.press('Escape');
-
-    // 9. Test Bilingual Share Card modal
+    // 11. Bilingual Share Card modal + Dark Mode toggle
     await page.click('[data-testid="share-verse-1"]');
     await page.waitForSelector('[data-testid="share-card-dialog"][open]');
     await page.keyboard.press('Escape');
 
-    // 10. Test Dark Mode toggle updates <meta name="color-scheme">
     await page.click('[data-testid="settings-btn"]');
     await page.click('[data-testid="theme-dark-btn"]');
     const scheme = await page.getAttribute('meta[name="color-scheme"]', 'content');
     assert.equal(scheme, 'dark', 'Expected meta color-scheme=dark');
 
+    // 12. Mobile 390x844 ergonomics check: single-row header/player, zero horizontal overflow, Verse 1 above fold
+    const mobilePage = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    mobilePage.on('console', (msg) => {
+      if (msg.type() === 'error') consoleErrors.push(`[mobile] ${msg.text()}`);
+    });
+    mobilePage.on('pageerror', (err) => pageErrors.push(`[mobile] ${err.message}`));
+
+    await mobilePage.goto(`${baseUrl}/?book=RUT&ch=1`, { waitUntil: 'networkidle' });
+    await mobilePage.waitForSelector('[data-testid="verse-row-1"]');
+    const mobileMetrics = await mobilePage.evaluate(() => {
+      const topBar = document.querySelector('.top-bar')?.getBoundingClientRect();
+      const audioBar = document.querySelector('.audio-bar')?.getBoundingClientRect();
+      const v1 = document.querySelector('[data-testid="verse-row-1"]')?.getBoundingClientRect();
+      return {
+        overflowX: document.documentElement.scrollWidth - window.innerWidth,
+        topBarHeight: topBar ? Math.round(topBar.height) : 999,
+        audioBarHeight: audioBar ? Math.round(audioBar.height) : 999,
+        v1Top: v1 ? Math.round(v1.top) : 999,
+      };
+    });
+    assert.equal(mobileMetrics.overflowX, 0, `Mobile horizontal overflow detected: ${mobileMetrics.overflowX}px`);
+    assert.ok(mobileMetrics.topBarHeight <= 64, `Mobile top bar too tall: ${mobileMetrics.topBarHeight}px`);
+    assert.ok(mobileMetrics.audioBarHeight <= 76, `Mobile mini-player too tall: ${mobileMetrics.audioBarHeight}px`);
+    assert.ok(mobileMetrics.v1Top < 680, `Verse 1 should appear above the fold on 390x844 mobile, got y=${mobileMetrics.v1Top}px`);
+    await mobilePage.close();
+
     assert.deepEqual(pageErrors, [], `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join('; ')}`);
-    console.log('E2E headless browser suite PASSED (10 end-to-end checks, 0 errors).');
+    console.log(
+      `E2E headless browser suite PASSED (12 end-to-end checks including mobile 390x844 [top=${mobileMetrics.topBarHeight}px, audio=${mobileMetrics.audioBarHeight}px, v1.y=${mobileMetrics.v1Top}px], 0 errors).`,
+    );
   } finally {
     await browser.close();
     await new Promise((resolve) => server.close(resolve));

@@ -65,6 +65,21 @@ import {
   formatSleepRemaining,
   parseCanticleStartVerse,
 } from '../src/lib/audioPlayer.ts';
+import {
+  READING_PLANS,
+  findMatchingPlanDay,
+  getPlanStats,
+  togglePlanDay,
+} from '../src/lib/readingPlans.ts';
+import {
+  deleteStudyEntry,
+  exportStudyNotebookMarkdown,
+  loadLastPosition,
+  makeVerseKey,
+  saveLastPosition,
+  upsertStudyEntry,
+} from '../src/lib/studyStorage.ts';
+import { parseTskReferences } from '../src/lib/refJump.ts';
 
 test('USFM parser cleans inline tags, extracts footnotes, and preserves merged verses', () => {
   const sample = `
@@ -694,6 +709,120 @@ test('Audio timeline helpers, canticle verse parser, studio chapter map, 150-ent
   }
   assert.ok(totalNotes >= 2300, `Expected >=2300 curated clarity notes, found ${totalNotes}`);
 });
+
+test('Reading plans progress, Study Notebook Markdown export, last position, and TSK reference jump parser', () => {
+  const mem = new Map();
+  const mockStorage = {
+    getItem: (k) => (mem.has(k) ? mem.get(k) : null),
+    setItem: (k, v) => mem.set(k, String(v)),
+  };
+
+  // 1. Reading plans
+  assert.equal(READING_PLANS.length, 5);
+  let prog = togglePlanDay('ruth-musical', 'ruth-1', {}, mockStorage);
+  const ruthPlan = READING_PLANS.find((p) => p.id === 'ruth-musical');
+  const st1 = getPlanStats(ruthPlan, prog);
+  assert.equal(st1.completed, 1);
+  assert.equal(st1.percent, 25);
+  assert.equal(st1.nextDay.dayId, 'ruth-2');
+  const match = findMatchingPlanDay('RUT', 1, prog);
+  assert.equal(match?.isCompleted, true);
+  prog = togglePlanDay('ruth-musical', 'ruth-1', prog, mockStorage);
+  assert.equal(getPlanStats(ruthPlan, prog).completed, 0);
+
+  // 2. Study notebook & Markdown export
+  let entries = {};
+  entries = upsertStudyEntry(
+    entries,
+    {
+      bookId: 'RUT',
+      bookNameZh: '路得记',
+      bookNameEn: 'Ruth',
+      chapter: 1,
+      verseStart: 16,
+      verseLabel: '16',
+      zhText: '不要逼我撇你而去。',
+      bsbText: 'Do not urge me to leave you.',
+      highlight: 'gold',
+      bookmarked: true,
+      note: '忠贞的爱。',
+    },
+    mockStorage,
+  );
+  const key = makeVerseKey('RUT', 1, 16);
+  assert.ok(entries[key]);
+  const md = exportStudyNotebookMarkdown(entries, '2027-01-01');
+  assert.ok(md.includes('路得记 1:16'));
+  assert.ok(md.includes('忠贞的爱。'));
+  assert.ok(md.includes('琥珀金'));
+
+  // Clearing highlight, bookmark, and note automatically removes the entry
+  entries = upsertStudyEntry(
+    entries,
+    {
+      bookId: 'RUT',
+      bookNameZh: '路得记',
+      bookNameEn: 'Ruth',
+      chapter: 1,
+      verseStart: 16,
+      verseLabel: '16',
+      zhText: '不要逼我撇你而去。',
+      bsbText: 'Do not urge me to leave you.',
+    },
+    mockStorage,
+  );
+  assert.equal(Object.keys(entries).length, 0);
+
+  // Delete helper + last position round-trip
+  entries = upsertStudyEntry(
+    entries,
+    {
+      bookId: 'PSA',
+      bookNameZh: '诗篇',
+      bookNameEn: 'Psalms',
+      chapter: 23,
+      verseStart: 1,
+      verseLabel: '1',
+      zhText: '耶和华是我的牧者。',
+      bsbText: 'The LORD is my shepherd.',
+      bookmarked: true,
+    },
+    mockStorage,
+  );
+  entries = deleteStudyEntry(entries, makeVerseKey('PSA', 23, 1), mockStorage);
+  assert.equal(Object.keys(entries).length, 0);
+
+  saveLastPosition({ bookId: 'LUK', chapter: 2, bookNameZh: '路加福音', bookNameEn: 'Luke' }, mockStorage);
+  const restored = loadLastPosition(mockStorage);
+  assert.equal(restored?.bookId, 'LUK');
+  assert.equal(restored?.chapter, 2);
+
+  // 3. TSK Cross-reference parser (including exact DB abbreviations Jud vs Jude, De, Lu, Joh, Mr, So, Joe)
+  const tskSample =
+    'Jud 2:16; Ge 12:10; De 28:38; 1Sa 1:1; Ps 23:1-3; So 2:1; Joe 1:10; Mt 1:5; Mr 1:1; Lu 24:28; Joh 13:37; 1Co 13:4; Jude 1:14; Re 21:4; Ge 12:10';
+  const refs = parseTskReferences(tskSample);
+  assert.equal(refs.length, 14, 'Should deduplicate repeat references and parse all 14 distinct TSK refs');
+  assert.deepEqual(
+    refs.map((r) => `${r.bookId}:${r.chapter}:${r.verseStart}`),
+    [
+      'JDG:2:16',
+      'GEN:12:10',
+      'DEU:28:38',
+      '1SA:1:1',
+      'PSA:23:1',
+      'SNG:2:1',
+      'JOL:1:10',
+      'MAT:1:5',
+      'MRK:1:1',
+      'LUK:24:28',
+      'JHN:13:37',
+      '1CO:13:4',
+      'JUD:1:14',
+      'REV:21:4',
+    ],
+  );
+});
+
 
 
 

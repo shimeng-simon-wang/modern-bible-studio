@@ -1,16 +1,59 @@
 {
-  "name": "Modern Bible Studio · 现代读经室",
+  "id": "/",
+  "name": "现代读经室 · Modern Bible Studio",
   "short_name": "现代读经室",
-  "description": "Modern bilingual Bible reading & audio study studio (cmncbs / cmncbt + BSB + CUV cross-reference).",
+  "description": "Side-by-side Contemporary Chinese (cmncbs / cmncbt) & Berean Standard Bible (BSB) reader with CUV Clarity Notes, Studio Musical Dramas, reading plans, and offline study notebook.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#FAF7F1",
-  "theme_color": "#9A5A2A",
+  "theme_color": "#9A5624",
+  "categories": ["books", "education", "lifestyle"],
   "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
     {
       "src": "/icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "路得记原声音乐剧 · Ruth Musical",
+      "short_name": "路得记",
+      "url": "/?book=RUT&ch=1",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "路加福音广播剧 · Luke Drama",
+      "short_name": "路加福音",
+      "url": "/?book=LUK&ch=1",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "诗篇第 23 篇 · Psalm 23",
+      "short_name": "诗篇 23",
+      "url": "/?book=PSA&ch=23",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }

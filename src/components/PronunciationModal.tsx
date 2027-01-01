@@ -94,7 +94,7 @@ export function PronunciationModal({ open, onClose }: PronunciationModalProps) {
       data-testid="lexicon-dialog"
     >
       <div className="modal-header">
-        <h1 id={titleId}>朗读正音词典 · TTS Pronunciation Lexicon</h1>
+        <h2 id={titleId}>朗读正音词典 · TTS Pronunciation Lexicon</h2>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="Close pronunciation lexicon">
             ✕

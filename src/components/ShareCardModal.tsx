@@ -182,7 +182,7 @@ export function ShareCardModal({
       data-testid="share-card-dialog"
     >
       <div className="modal-header">
-        <h1 id={titleId}>分享双语经文卡 · Bilingual Share Card</h1>
+        <h2 id={titleId}>分享双语经文卡 · Bilingual Share Card</h2>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="Close share card">
             ✕

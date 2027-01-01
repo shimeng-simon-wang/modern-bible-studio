@@ -91,7 +91,7 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
       data-testid="search-dialog"
     >
       <div className="modal-header">
-        <h1 id={titleId}>双语与和合本桥梁搜索 · Search Scripture</h1>
+        <h2 id={titleId}>双语与和合本桥梁搜索 · Search Scripture</h2>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="Close search">
             ✕
@@ -113,6 +113,11 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
             className="search-input"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.keyCode === 229)) {
+                e.preventDefault();
+              }
+            }}
             placeholder="输入章句（约3:16）、和合本记忆词（必不致缺乏）或英文/主题…"
             aria-label="Search Scripture"
             data-testid="search-input"

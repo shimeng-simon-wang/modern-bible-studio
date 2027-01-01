@@ -73,6 +73,7 @@ export function AudioStudioBar({
 }: AudioStudioBarProps) {
   const autoAdvanceId = useId();
   const scrubberId = useId();
+  const audioSettingsId = useId();
   const isActive = status.state === 'playing' || status.state === 'loading' || status.state === 'paused';
   const isStudioMode = audioMode === 'studio-zh' || audioMode === 'studio-en';
   const activeStudioTrack = audioMode === 'studio-en' ? studioAudio?.en : studioAudio?.zh;
@@ -117,6 +118,9 @@ export function AudioStudioBar({
         ? formatSleepRemaining(status.sleepRemainingSec)
         : '';
 
+  const hasCustomAudioSetting =
+    sleepTimer !== 'off' || autoAdvance || playbackRate !== 1;
+
   return (
     <aside className="audio-bar" aria-label="Audio Scripture player" data-testid="audio-studio-bar">
       {showScrubber && scrubberDuration > 0 && (
@@ -151,51 +155,110 @@ export function AudioStudioBar({
         <div className="audio-controls">
           {!isActive ? (
             <button type="button" className="play-btn" onClick={onPlayChapter} data-testid="audio-play-btn">
-              ▶ 朗读本章
+              <span aria-hidden="true">▶</span>
+              <span>{isStudioMode ? '播放原声' : '朗读本章'}</span>
             </button>
           ) : (
             <>
               <button type="button" className="play-btn" onClick={onTogglePause} data-testid="audio-pause-btn">
-                {status.state === 'paused' ? '▶ 继续' : status.state === 'loading' ? '⏳ 合成中…' : '⏸ 暂停'}
+                {status.state === 'paused' ? '▶ 继续' : status.state === 'loading' ? '⏳ 合成中' : '⏸ 暂停'}
               </button>
-              <button type="button" className="icon-btn" onClick={() => onSkip(-1)} aria-label="Previous segment">
+              <button type="button" className="icon-btn audio-icon-sm" onClick={() => onSkip(-1)} aria-label="Previous segment">
                 ⏮
               </button>
-              <button type="button" className="icon-btn" onClick={() => onSkip(1)} aria-label="Next segment">
+              <button type="button" className="icon-btn audio-icon-sm" onClick={() => onSkip(1)} aria-label="Next segment">
                 ⏭
               </button>
-              <button type="button" className="icon-btn" onClick={onStop} aria-label="Stop playback">
+              <button type="button" className="icon-btn audio-icon-sm" onClick={onStop} aria-label="Stop playback">
                 ■
               </button>
             </>
           )}
 
           <select
-            className="audio-select"
+            className="audio-select audio-mode-select"
             value={audioMode}
             onChange={(e) => onChangeMode(e.target.value as AudioMode)}
             aria-label="Audio reading mode"
             data-testid="audio-mode-select"
           >
             {studioAudio?.zh && (
-              <option value="studio-zh">🎵 音乐广播剧 · 原声配乐吟唱 (cmncbs)</option>
+              <option value="studio-zh">🎵 中文原声剧 · 配乐吟唱</option>
             )}
             {studioAudio?.en && (
-              <option value="studio-en">🎵 Studio Musical Drama · Score &amp; Singing (BSB)</option>
+              <option value="studio-en">🎵 BSB Musical Drama</option>
             )}
             <option value="zh">现代中文朗读 (cmncbs/t)</option>
-            <option value="dramatic">🎭 多声部戏剧朗读 (Dramatized Cast)</option>
+            <option value="dramatic">🎭 多声部戏剧朗读</option>
             <option value="bilingual">中英交替朗读 (ZH ↔ BSB)</option>
-            <option value="briefing">本章导读 + 经文 (Briefing)</option>
+            <option value="briefing">本章导读 + 经文</option>
             <option value="en">现代英文朗读 (BSB AI)</option>
             {availableBsbNarrators.length > 0 && (
               <option value="bsb-human">BSB 真人朗读 (Public Domain)</option>
             )}
           </select>
 
+          {isStudioMode && (
+            <span className="bridge-tag studio-compact-badge" data-testid="studio-audio-badge">
+              {activeStudioTrack?.hasSinging ? '♫ 含配乐吟唱 · 经节同步' : '🎬 原声广播剧'}
+            </span>
+          )}
+        </div>
+
+        <div className="audio-status">
+          <span className={`status-dot ${status.state}`} aria-hidden="true" />
+          <span className="audio-status-text">
+            {status.state === 'error'
+              ? status.errorMessage
+              : status.activeSegment
+                ? `${status.activeSegment.label} (${status.segmentIndex + 1}/${status.totalSegments})${status.cacheState ? ` · ${status.cacheState}` : ''}`
+                : isStudioMode && activeStudioTrack
+                  ? `${activeStudioTrack.sourceLabel} · 拖动进度条或点击经节跳转`
+                  : audioMode === 'dramatic' && dramaticScript
+                    ? `🎭 ${dramaticScript.cast.length} 声部 (${dramaticScript.cast.map((c) => c.labelZh).join(' / ')})`
+                    : '就绪 · 点击朗读或任意经节 ▶'}
+          </span>
+
+          {sleepCountdown && (
+            <span className="bridge-tag" data-testid="sleep-timer-badge" aria-live="off">
+              ⏱ {sleepCountdown}
+            </span>
+          )}
+
+          {playbackRate !== 1 && (
+            <span className="meta-chip audio-rate-chip" aria-label={`Playback rate ${playbackRate}x`}>
+              {playbackRate}×
+            </span>
+          )}
+
+          <button
+            type="button"
+            className={`nav-pill audio-settings-trigger ${hasCustomAudioSetting ? 'primary-pill' : ''}`}
+            {...({ popovertarget: audioSettingsId } as Record<string, string>)}
+            aria-label="Audio voice, speed, sleep timer, and lexicon settings"
+            data-testid="audio-settings-btn"
+          >
+            <svg className="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M2 14h4M10 8h4M18 16h4" />
+            </svg>
+            <span className="audio-settings-label">音色与定时</span>
+          </button>
+        </div>
+      </div>
+
+      {/* Floating Audio Studio Settings Popover — keeps main bar sleek (~58px) on mobile & desktop */}
+      <div
+        id={audioSettingsId}
+        {...({ popover: 'auto' } as Record<string, string>)}
+        className="audio-settings-popover"
+        aria-label="Audio Studio settings"
+        data-testid="audio-settings-popover"
+      >
+        <div className="popover-section">
+          <span className="popover-label">Narrator Voice · 朗读声线</span>
           {audioMode === 'bsb-human' ? (
             <select
-              className="audio-select"
+              className="audio-select audio-select-full"
               value={bsbNarrator}
               onChange={(e) => onChangeBsbNarrator(e.target.value)}
               aria-label="BSB human narrator"
@@ -207,99 +270,114 @@ export function AudioStudioBar({
               ))}
             </select>
           ) : isStudioMode ? (
-            <span className="bridge-tag" data-testid="studio-audio-badge">
-              {activeStudioTrack?.hasSinging ? '♫ 含配乐吟唱 · 经节同步' : '🎬 原声多声部广播剧'}
-            </span>
+            <div className="pwa-status-note">
+              当前为预制原声多声部音乐剧（{activeStudioTrack?.sourceLabel || 'Studio Master'}），含配乐与经节同步。
+            </div>
+          ) : audioMode === 'dramatic' ? (
+            <div className="pwa-status-note">
+              🎭 多声部自动分角朗读{dramaticScript ? `（本章节共 ${dramaticScript.cast.length} 声部：${dramaticScript.cast.map((c) => c.labelZh).join(' / ')}）` : ''}。
+            </div>
           ) : (
-            <>
-              {audioMode !== 'dramatic' && (
-                <>
-                  <select
-                    className="audio-select"
-                    value={voice}
-                    onChange={(e) => onChangeVoice(e.target.value)}
-                    aria-label="Voice selection"
-                    data-testid="audio-voice-select"
-                  >
-                    {customVoices.length > 0 && (
-                      <optgroup label="✦ Voice Design 定制声线">
-                        {customVoices.map((v) => (
-                          <option key={v.id} value={v.id}>
-                            {v.label}
-                          </option>
-                        ))}
-                      </optgroup>
-                    )}
-                    <optgroup label="Prebuilt 精选声线">
-                      {prebuiltVoices.map((v) => (
-                        <option key={v.id} value={v.id}>
-                          {v.label}
-                        </option>
-                      ))}
-                    </optgroup>
-                  </select>
-
-                  <button
-                    type="button"
-                    className={`micro-btn ${status.isPreviewing ? 'is-open' : ''}`}
-                    onClick={onPreviewVoice}
-                    aria-label="Preview selected voice"
-                    data-testid="voice-preview-btn"
-                  >
-                    {status.isPreviewing ? '🔊 试听中…' : '🔊 试听音色'}
-                  </button>
-                </>
-              )}
-
+            <div className="audio-popover-voice-row">
               <select
-                className="audio-select"
-                value={ttsModel}
-                onChange={(e) => onChangeModel(e.target.value)}
-                aria-label="Speech model"
-                data-testid="audio-model-select"
+                className="audio-select audio-select-full"
+                value={voice}
+                onChange={(e) => onChangeVoice(e.target.value)}
+                aria-label="Voice selection"
+                data-testid="audio-voice-select"
               >
-                {(
-                  ttsConfig?.models || [
-                    { id: 'gemini-3.8-flash-lite-tts', label: 'Flash-Lite TTS (Fast)' },
-                    { id: 'gemini-3.8-flash-tts', label: 'Flash TTS (Studio)' },
-                  ]
-                ).map((m) => (
-                  <option key={m.id} value={m.id}>
-                    {m.id === 'gemini-3.8-flash-lite-tts' ? 'Flash-Lite · 极速' : 'Flash Studio · 电影级'}
-                  </option>
-                ))}
+                {customVoices.length > 0 && (
+                  <optgroup label="✦ Voice Design 定制声线">
+                    {customVoices.map((v) => (
+                      <option key={v.id} value={v.id}>
+                        {v.label}
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
+                <optgroup label="Prebuilt 精选声线">
+                  {prebuiltVoices.map((v) => (
+                    <option key={v.id} value={v.id}>
+                      {v.label}
+                    </option>
+                  ))}
+                </optgroup>
               </select>
-            </>
+
+              <button
+                type="button"
+                className={`micro-btn ${status.isPreviewing ? 'is-open' : ''}`}
+                onClick={onPreviewVoice}
+                aria-label="Preview selected voice"
+                data-testid="voice-preview-btn"
+              >
+                {status.isPreviewing ? '🔊 试听中…' : '🔊 试听音色'}
+              </button>
+            </div>
           )}
+        </div>
 
-          <select
-            className="audio-select"
-            style={{ maxWidth: '5.2rem' }}
-            value={playbackRate}
-            onChange={(e) => onChangeRate(Number(e.target.value))}
-            aria-label="Playback speed"
-            data-testid="playback-rate-select"
-          >
-            <option value={0.85}>0.85×</option>
-            <option value={1}>1.0×</option>
-            <option value={1.15}>1.15×</option>
-            <option value={1.3}>1.3×</option>
-          </select>
+        {!isStudioMode && audioMode !== 'bsb-human' && (
+          <div className="popover-section">
+            <span className="popover-label">Speech Model · 语音引擎</span>
+            <select
+              className="audio-select audio-select-full"
+              value={ttsModel}
+              onChange={(e) => onChangeModel(e.target.value)}
+              aria-label="Speech model"
+              data-testid="audio-model-select"
+            >
+              {(
+                ttsConfig?.models || [
+                  { id: 'gemini-3.8-flash-lite-tts', label: 'Flash-Lite TTS (Fast)' },
+                  { id: 'gemini-3.8-flash-tts', label: 'Flash TTS (Studio)' },
+                ]
+              ).map((m) => (
+                <option key={m.id} value={m.id}>
+                  {m.id === 'gemini-3.8-flash-lite-tts' ? 'Flash-Lite · 极速省流' : 'Flash Studio · 电影级表达'}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
 
-          <select
-            className="audio-select"
-            style={{ maxWidth: '7.5rem' }}
-            value={sleepTimer}
-            onChange={(e) => onChangeSleepTimer(e.target.value as SleepTimerMode)}
-            aria-label="Sleep timer"
-            data-testid="sleep-timer-select"
-          >
-            <option value="off">⏱ 定时：关</option>
-            <option value="15m">⏱ 15 分钟</option>
-            <option value="30m">⏱ 30 分钟</option>
-            <option value="chapter">⏱ 本章结束</option>
-          </select>
+        <div className="popover-section">
+          <div className="audio-popover-grid">
+            <div>
+              <span className="popover-label">Speed · 倍速</span>
+              <select
+                className="audio-select audio-select-full"
+                value={playbackRate}
+                onChange={(e) => onChangeRate(Number(e.target.value))}
+                aria-label="Playback speed"
+                data-testid="playback-rate-select"
+              >
+                <option value={0.85}>0.85× 慢速</option>
+                <option value={1}>1.0× 标准</option>
+                <option value={1.15}>1.15× 轻快</option>
+                <option value={1.3}>1.3× 速听</option>
+              </select>
+            </div>
 
+            <div>
+              <span className="popover-label">Sleep Timer · 定时停播</span>
+              <select
+                className="audio-select audio-select-full"
+                value={sleepTimer}
+                onChange={(e) => onChangeSleepTimer(e.target.value as SleepTimerMode)}
+                aria-label="Sleep timer"
+                data-testid="sleep-timer-select"
+              >
+                <option value="off">关 · Off</option>
+                <option value="15m">15 分钟</option>
+                <option value="30m">30 分钟</option>
+                <option value="chapter">本章结束</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div className="popover-section audio-popover-footer-row">
           <label htmlFor={autoAdvanceId} className="audio-switch-label">
             <input
               id={autoAdvanceId}
@@ -309,29 +387,8 @@ export function AudioStudioBar({
               {...({ switch: '' } as Record<string, string>)}
               data-testid="auto-advance-toggle"
             />
-            <span>连播下章</span>
+            <span>自动连播下一章</span>
           </label>
-        </div>
-
-        <div className="audio-status">
-          <span className={`status-dot ${status.state}`} aria-hidden="true" />
-          <span className="audio-status-text">
-            {status.state === 'error'
-              ? status.errorMessage
-              : status.activeSegment
-                ? `${status.activeSegment.label} (${status.segmentIndex + 1}/${status.totalSegments})${status.cacheState ? ` · ${status.cacheState}` : ''}`
-                : isStudioMode && activeStudioTrack
-                  ? `${activeStudioTrack.sourceLabel} · 点击 ▶ 播放或拖动进度条跳转`
-                  : audioMode === 'dramatic' && dramaticScript
-                    ? `🎭 戏剧配音就绪 · ${dramaticScript.cast.length} 声部 (${dramaticScript.cast.map((c) => c.labelZh).join(' / ')})`
-                    : '就绪 · 点击朗读或任意经节的 ▶ 按钮'}
-          </span>
-
-          {sleepCountdown && (
-            <span className="bridge-tag" data-testid="sleep-timer-badge" aria-live="off">
-              ⏱ {sleepCountdown}
-            </span>
-          )}
 
           <button
             type="button"
@@ -340,7 +397,7 @@ export function AudioStudioBar({
             aria-label="Open Mandarin Biblical TTS pronunciation lexicon"
             data-testid="audio-lexicon-btn"
           >
-            正音词典
+            🎙 正音词典
           </button>
         </div>
       </div>

@@ -1,4 +1,10 @@
-import { useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
+import { parseTskReferences } from '../lib/refJump';
+import {
+  HIGHLIGHT_SWATCHES,
+  type HighlightColor,
+  type VerseStudyEntry,
+} from '../lib/studyStorage';
 import type { AlignedVerse, ClarityNote, InterlinearWord, LayoutMode, ZhScript } from '../lib/types';
 
 interface VerseRowProps {
@@ -7,6 +13,7 @@ interface VerseRowProps {
   layout: LayoutMode;
   isActiveAudio: boolean;
   isHighlighted: boolean;
+  studyEntry?: VerseStudyEntry;
   clarityNote?: ClarityNote;
   tyndaleNote?: string;
   tskNote?: string;
@@ -15,6 +22,11 @@ interface VerseRowProps {
   onRequestInterlinear: () => void;
   onPlayFromHere: () => void;
   onShareVerse: (verse: AlignedVerse) => void;
+  onUpdateStudy?: (
+    verse: AlignedVerse,
+    patch: { highlight?: HighlightColor; bookmarked?: boolean; note?: string },
+  ) => void;
+  onJumpToRef?: (bookId: string, chapter: number, verseStart: number) => void;
 }
 
 export function VerseRow({
@@ -23,6 +35,7 @@ export function VerseRow({
   layout,
   isActiveAudio,
   isHighlighted,
+  studyEntry,
   clarityNote,
   tyndaleNote,
   tskNote,
@@ -31,15 +44,26 @@ export function VerseRow({
   onRequestInterlinear,
   onPlayFromHere,
   onShareVerse,
+  onUpdateStudy,
+  onJumpToRef,
 }: VerseRowProps) {
-  const [drawerTab, setDrawerTab] = useState<'none' | 'cuv' | 'interlinear' | 'notes'>('none');
+  const noteInputId = useId();
+  const [drawerTab, setDrawerTab] = useState<'none' | 'cuv' | 'interlinear' | 'notes' | 'study'>('none');
+  const [draftNote, setDraftNote] = useState(studyEntry?.note || '');
+  const [noteSavedFlash, setNoteSavedFlash] = useState(false);
+
+  useEffect(() => {
+    setDraftNote(studyEntry?.note || '');
+  }, [studyEntry?.note, verse.verseStart]);
 
   const zhText = zhScript === 'cmncbt' ? verse.cmncbt : verse.cmncbs;
   const headingZh = zhScript === 'cmncbt' ? verse.headings.cmncbt : verse.headings.cmncbs;
   const headingEn = verse.headings.bsb;
   const hasHeading = Boolean(headingZh || headingEn);
 
-  const toggleTab = (tab: 'cuv' | 'interlinear' | 'notes') => {
+  const parsedTskRefs = useMemo(() => (tskNote ? parseTskReferences(tskNote, 18) : []), [tskNote]);
+
+  const toggleTab = (tab: 'cuv' | 'interlinear' | 'notes' | 'study') => {
     if (drawerTab === tab) {
       setDrawerTab('none');
       return;
@@ -49,6 +73,35 @@ export function VerseRow({
       onRequestInterlinear();
     }
   };
+
+  const handleToggleBookmark = () => {
+    onUpdateStudy?.(verse, {
+      highlight: studyEntry?.highlight,
+      bookmarked: !studyEntry?.bookmarked,
+      note: studyEntry?.note,
+    });
+  };
+
+  const handleSetHighlight = (color?: HighlightColor) => {
+    const nextColor = studyEntry?.highlight === color ? undefined : color;
+    onUpdateStudy?.(verse, {
+      highlight: nextColor,
+      bookmarked: studyEntry?.bookmarked,
+      note: studyEntry?.note,
+    });
+  };
+
+  const handleSaveNote = () => {
+    onUpdateStudy?.(verse, {
+      highlight: studyEntry?.highlight,
+      bookmarked: studyEntry?.bookmarked,
+      note: draftNote,
+    });
+    setNoteSavedFlash(true);
+    setTimeout(() => setNoteSavedFlash(false), 1800);
+  };
+
+  const userHighlightClass = studyEntry?.highlight ? `user-hl-${studyEntry.highlight}` : '';
 
   return (
     <>
@@ -62,13 +115,20 @@ export function VerseRow({
 
       <article
         id={`v-${verse.verseStart}`}
-        className={`verse-row ${verse.paragraphBreak ? 'paragraph-gap' : ''} ${isActiveAudio ? 'is-active-audio' : ''} ${isHighlighted ? 'is-highlighted' : ''}`}
+        className={`verse-row ${verse.paragraphBreak ? 'paragraph-gap' : ''} ${userHighlightClass} ${isActiveAudio ? 'is-active-audio' : ''} ${isHighlighted ? 'is-highlighted' : ''} ${drawerTab !== 'none' ? 'has-open-drawer' : ''}`}
         data-testid={`verse-row-${verse.verseStart}`}
       >
         <div className="verse-columns">
           {layout !== 'en-only' && (
             <p className="verse-zh">
-              <span className="verse-num">{verse.verseLabel}</span>
+              <span className="verse-num">
+                {verse.verseLabel}
+                {studyEntry?.bookmarked && (
+                  <span className="verse-mark-star" title="已添加书签" aria-label="Bookmarked">
+                    ★
+                  </span>
+                )}
+              </span>
               {zhText || '（本译本未单独分节）'}
             </p>
           )}
@@ -88,6 +148,18 @@ export function VerseRow({
           )}
         </div>
 
+        {studyEntry?.note && drawerTab !== 'study' && (
+          <button
+            type="button"
+            className="verse-note-preview"
+            onClick={() => toggleTab('study')}
+            data-testid={`verse-note-preview-${verse.verseStart}`}
+          >
+            <span aria-hidden="true">✎</span>
+            <span>{studyEntry.note}</span>
+          </button>
+        )}
+
         <div className="verse-actions">
           <button
             type="button"
@@ -98,6 +170,31 @@ export function VerseRow({
           >
             ▶ 朗读
           </button>
+
+          {onUpdateStudy && (
+            <>
+              <button
+                type="button"
+                className={`micro-btn ${studyEntry?.bookmarked ? 'is-open' : ''}`}
+                onClick={handleToggleBookmark}
+                aria-pressed={Boolean(studyEntry?.bookmarked)}
+                title="Bookmark verse"
+                data-testid={`bookmark-btn-${verse.verseStart}`}
+              >
+                {studyEntry?.bookmarked ? '★ 已收藏' : '☆ 收藏'}
+              </button>
+
+              <button
+                type="button"
+                className={`micro-btn ${drawerTab === 'study' || studyEntry?.highlight || studyEntry?.note ? 'is-open' : ''}`}
+                onClick={() => toggleTab('study')}
+                title="Highlight and add private note"
+                data-testid={`note-btn-${verse.verseStart}`}
+              >
+                ✎ 高亮与笔记
+              </button>
+            </>
+          )}
 
           {layout !== 'three-col' && (
             <button
@@ -135,6 +232,7 @@ export function VerseRow({
               type="button"
               className={`micro-btn ${drawerTab === 'notes' ? 'is-open' : ''}`}
               onClick={() => toggleTab('notes')}
+              data-testid={`notes-btn-${verse.verseStart}`}
             >
               注释与串珠
             </button>
@@ -149,6 +247,87 @@ export function VerseRow({
             分享卡片
           </button>
         </div>
+
+        {drawerTab === 'study' && onUpdateStudy && (
+          <div className="verse-drawer study-drawer" data-testid={`study-drawer-${verse.verseStart}`}>
+            <div className="study-swatch-row">
+              <span className="verse-drawer-label">经文高亮 · Highlight</span>
+              <div className="swatch-picker" role="group" aria-label="Verse highlight colors">
+                {HIGHLIGHT_SWATCHES.map((sw) => (
+                  <button
+                    key={sw.id}
+                    type="button"
+                    className={`swatch-btn ${studyEntry?.highlight === sw.id ? 'is-selected' : ''}`}
+                    onClick={() => handleSetHighlight(sw.id)}
+                    aria-pressed={studyEntry?.highlight === sw.id}
+                    title={`${sw.labelZh} (${sw.labelEn})`}
+                    data-testid={`highlight-${sw.id}-${verse.verseStart}`}
+                  >
+                    <span className="swatch-dot" style={{ backgroundColor: sw.dotColor }} />
+                    <span>{sw.labelZh}</span>
+                  </button>
+                ))}
+                {studyEntry?.highlight && (
+                  <button
+                    type="button"
+                    className="micro-btn"
+                    onClick={() => handleSetHighlight(undefined)}
+                  >
+                    清除颜色
+                  </button>
+                )}
+              </div>
+            </div>
+
+            <div>
+              <label htmlFor={noteInputId} className="verse-drawer-label" style={{ display: 'block', marginBottom: '0.35rem' }}>
+                私人灵修笔记 · Personal Note (Cmd/Ctrl+Enter 保存)
+              </label>
+              <textarea
+                id={noteInputId}
+                className="study-note-textarea"
+                rows={3}
+                value={draftNote}
+                onChange={(e) => setDraftNote(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.nativeEvent.isComposing || e.keyCode === 229) return;
+                  if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+                    e.preventDefault();
+                    handleSaveNote();
+                  }
+                }}
+                placeholder="写下你的默想、祷告或查经心得…"
+                data-testid={`note-textarea-${verse.verseStart}`}
+              />
+              <div className="study-note-actions">
+                <button
+                  type="button"
+                  className="nav-pill active-pill"
+                  onClick={handleSaveNote}
+                  data-testid={`save-note-btn-${verse.verseStart}`}
+                >
+                  {noteSavedFlash ? '✓ 已保存' : '保存笔记'}
+                </button>
+                {studyEntry?.note && (
+                  <button
+                    type="button"
+                    className="micro-btn"
+                    onClick={() => {
+                      setDraftNote('');
+                      onUpdateStudy(verse, {
+                        highlight: studyEntry.highlight,
+                        bookmarked: studyEntry.bookmarked,
+                        note: '',
+                      });
+                    }}
+                  >
+                    清空笔记
+                  </button>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
 
         {drawerTab === 'cuv' && (
           <div className="verse-drawer" data-testid={`cuv-drawer-${verse.verseStart}`}>
@@ -195,7 +374,7 @@ export function VerseRow({
         )}
 
         {drawerTab === 'notes' && (
-          <div className="verse-drawer">
+          <div className="verse-drawer" data-testid={`notes-drawer-${verse.verseStart}`}>
             {verse.footnotes.cmncbs.length > 0 && (
               <div>
                 <div className="verse-drawer-label">当代译本脚注</div>
@@ -216,10 +395,26 @@ export function VerseRow({
             )}
             {tskNote && (
               <div>
-                <div className="verse-drawer-label">Treasury of Scripture Knowledge · 串珠经文</div>
-                <p style={{ margin: '0.2rem 0 0', fontSize: '0.82rem', color: 'var(--ink-secondary)', whiteSpace: 'pre-line' }}>
-                  {tskNote.slice(0, 600)}
-                </p>
+                <div className="verse-drawer-label">Treasury of Scripture Knowledge · 串珠经文（点击直达）</div>
+                {parsedTskRefs.length > 0 && onJumpToRef ? (
+                  <div className="tsk-pills-row" data-testid={`tsk-pills-${verse.verseStart}`}>
+                    {parsedTskRefs.map((ref, idx) => (
+                      <button
+                        key={`${ref.bookId}-${ref.chapter}-${ref.verseStart}-${idx}`}
+                        type="button"
+                        className="tsk-ref-pill"
+                        onClick={() => onJumpToRef(ref.bookId, ref.chapter, ref.verseStart)}
+                        data-testid={`tsk-ref-pill-${verse.verseStart}-${idx}`}
+                      >
+                        {ref.label} ↗
+                      </button>
+                    ))}
+                  </div>
+                ) : (
+                  <p style={{ margin: '0.2rem 0 0', fontSize: '0.82rem', color: 'var(--ink-secondary)', whiteSpace: 'pre-line' }}>
+                    {tskNote.slice(0, 600)}
+                  </p>
+                )}
               </div>
             )}
           </div>

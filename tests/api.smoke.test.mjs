@@ -212,3 +212,31 @@ test('GET /api/studio-audio/manifest, chapter payloads, and HTTP 206 Range strea
   }
 });
 
+test('PWA manifest, Service Worker headers, raster icons, and OG preview card are served cleanly', async () => {
+  const distDir = path.resolve(process.cwd(), 'dist');
+  if (!fs.existsSync(distDir)) return;
+
+  const manifestRes = await fetch(`${baseUrl}/manifest.webmanifest`);
+  assert.equal(manifestRes.status, 200);
+  const manifest = await manifestRes.json();
+  assert.equal(manifest.display, 'standalone');
+  assert.ok(manifest.icons.some((i) => i.src === '/icon-192.png' && i.sizes === '192x192'));
+  assert.ok(manifest.icons.some((i) => i.src === '/icon-512.png' && i.sizes === '512x512'));
+  assert.ok(manifest.icons.some((i) => i.src === '/icon-maskable-512.png' && i.purpose === 'maskable'));
+  assert.ok(Array.isArray(manifest.shortcuts) && manifest.shortcuts.length >= 3);
+
+  const swRes = await fetch(`${baseUrl}/sw.js`);
+  assert.equal(swRes.status, 200);
+  assert.ok((swRes.headers.get('cache-control') || '').includes('no-cache'));
+  assert.equal(swRes.headers.get('service-worker-allowed'), '/');
+  const swText = await swRes.text();
+  assert.ok(swText.includes('mbs-shell-v2') && swText.includes('/api/studio-audio/'));
+
+  for (const asset of ['/icon-192.png', '/icon-512.png', '/icon-maskable-512.png', '/apple-touch-icon.png', '/og-card.png']) {
+    const r = await fetch(`${baseUrl}${asset}`);
+    assert.equal(r.status, 200, `Expected 200 for ${asset}`);
+    assert.ok((r.headers.get('content-type') || '').includes('image/png'), `Expected PNG content-type for ${asset}`);
+  }
+});
+
+

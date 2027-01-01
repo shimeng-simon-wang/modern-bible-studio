@@ -7,6 +7,28 @@ import {
   fetchTtsConfig,
 } from './lib/api';
 import { ScriptureAudioEngine, type AudioSegment, type PlayerStatus } from './lib/audioPlayer';
+import {
+  getPwaState,
+  subscribePwaState,
+  triggerInstallPrompt,
+  type PwaState,
+} from './lib/pwa';
+import {
+  findMatchingPlanDay,
+  loadPlanProgress,
+  togglePlanDay,
+  type PlanProgressMap,
+} from './lib/readingPlans';
+import {
+  deleteStudyEntry,
+  loadLastPosition,
+  loadStudyEntries,
+  makeVerseKey,
+  saveLastPosition,
+  upsertStudyEntry,
+  type HighlightColor,
+  type VerseStudyEntry,
+} from './lib/studyStorage';
 import type {
   AlignedVerse,
   AudioMode,
@@ -27,13 +49,23 @@ import { VerseRow } from './components/VerseRow';
 import { AudioStudioBar } from './components/AudioStudioBar';
 import { PronunciationModal } from './components/PronunciationModal';
 import { ShareCardModal } from './components/ShareCardModal';
+import { ReadingPlansModal } from './components/ReadingPlansModal';
+import { StudyNotebookModal } from './components/StudyNotebookModal';
 
 function readInitialRoute(): { bookId: string; chapter: number; verse: number | null } {
   const params = new URLSearchParams(window.location.search);
-  const bookId = (params.get('book') || 'RUT').toUpperCase();
-  const chapter = Math.max(1, Number(params.get('ch') || 1));
-  const verse = params.get('v') ? Number(params.get('v')) : null;
-  return { bookId, chapter, verse };
+  const urlBook = params.get('book');
+  if (urlBook) {
+    const bookId = urlBook.toUpperCase();
+    const chapter = Math.max(1, Number(params.get('ch') || 1));
+    const verse = params.get('v') ? Number(params.get('v')) : null;
+    return { bookId, chapter, verse };
+  }
+  const saved = loadLastPosition();
+  if (saved) {
+    return { bookId: saved.bookId, chapter: saved.chapter, verse: null };
+  }
+  return { bookId: 'RUT', chapter: 1, verse: null };
 }
 
 function readStoredScheme(): ColorSchemePref {
@@ -71,11 +103,18 @@ export function App() {
   const [layout, setLayout] = useState<LayoutMode>('parallel');
   const [fontScale, setFontScale] = useState(1);
   const [colorScheme, setColorScheme] = useState<ColorSchemePref>(readStoredScheme);
+  const [readProgress, setReadProgress] = useState(0);
+  const [pwaState, setPwaState] = useState<PwaState>(() => getPwaState());
 
   const [booksOpen, setBooksOpen] = useState(false);
+  const [plansOpen, setPlansOpen] = useState(false);
+  const [notebookOpen, setNotebookOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [lexiconOpen, setLexiconOpen] = useState(false);
   const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
+
+  const [planProgress, setPlanProgress] = useState<PlanProgressMap>(() => loadPlanProgress());
+  const [studyEntries, setStudyEntries] = useState<Record<string, VerseStudyEntry>>(() => loadStudyEntries());
 
   const [interlinear, setInterlinear] = useState<InterlinearResponse | null>(null);
   const [interlinearLoading, setInterlinearLoading] = useState(false);
@@ -123,6 +162,9 @@ export function App() {
   const audioModeRef = useRef(audioMode);
   audioModeRef.current = audioMode;
 
+  const playerStateRef = useRef(playerStatus.state);
+  playerStateRef.current = playerStatus.state;
+
   const handleToggleAutoAdvance = useCallback((enabled: boolean) => {
     setAutoAdvance(enabled);
     try {
@@ -136,6 +178,28 @@ export function App() {
     setSleepTimer(mode);
     engineRef.current?.setSleepTimer(mode);
   }, []);
+
+  // Subscribe to PWA installability & online/offline status
+  useEffect(() => subscribePwaState(setPwaState), []);
+
+  // Track chapter reading scroll progress for subtle top hairline meter
+  useEffect(() => {
+    const updateProgress = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      if (scrollable <= 20) {
+        setReadProgress(0);
+        return;
+      }
+      setReadProgress(Math.round((window.scrollY / scrollable) * 100));
+    };
+    updateProgress();
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    window.addEventListener('resize', updateProgress, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', updateProgress);
+      window.removeEventListener('resize', updateProgress);
+    };
+  }, [chapterData]);
 
   // Sync color-scheme meta & cross-tab storage per Modern Web Guidance
   const applyColorScheme = useCallback((scheme: ColorSchemePref) => {
@@ -169,18 +233,6 @@ export function App() {
   useEffect(() => {
     document.documentElement.style.setProperty('--reader-scale', String(fontScale));
   }, [fontScale]);
-
-  // Global Cmd/Ctrl+K shortcut for search
-  useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-        e.preventDefault();
-        setSearchOpen(true);
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, []);
 
   // Load books & TTS config (including discovered Voice Design personas) on mount
   useEffect(() => {
@@ -241,6 +293,12 @@ export function App() {
           return prev;
         });
         const zhName = zhScript === 'cmncbt' ? data.book.name_zh_hant : data.book.name_zh_hans;
+        saveLastPosition({
+          bookId: data.book.id,
+          chapter: data.chapter,
+          bookNameZh: zhName,
+          bookNameEn: data.book.name_en,
+        });
         document.title = `${zhName} 第${data.chapter}章 · ${data.book.name_en} ${data.chapter} | 现代读经室`;
         engineRef.current?.setChapterInfo({
           title: `${zhName} 第${data.chapter}章 · ${data.book.name_en} ${data.chapter}`,
@@ -306,12 +364,12 @@ export function App() {
     return () => engineRef.current?.stop();
   }, []);
 
-  const navigate = (nextBookId: string, nextChapter: number, nextVerse?: number) => {
+  const navigate = useCallback((nextBookId: string, nextChapter: number, nextVerse?: number) => {
     pendingAutoPlayModeRef.current = null;
     setBookId(nextBookId);
     setChapter(nextChapter);
     setHighlightVerse(nextVerse ?? null);
-  };
+  }, []);
 
   const handleRequestInterlinear = useCallback(() => {
     if (interlinear || interlinearLoading) return;
@@ -364,7 +422,6 @@ export function App() {
             },
           ];
         }
-        // Seamless fallback when auto-advancing past available studio chapters (e.g. Luke 10+)
         mode = mode === 'studio-en' ? 'en' : 'zh';
       }
 
@@ -430,7 +487,6 @@ export function App() {
         return segs;
       }
 
-      // Group continuous reading into crisp 2-verse paragraphs for smooth natural prosody & fast time-to-first-audio
       const buildGroupedVerses = (lang: 'zh' | 'zh-Hant' | 'en') => {
         const segs: AudioSegment[] = [];
         const GROUP_SIZE = 2;
@@ -528,6 +584,57 @@ export function App() {
     ],
   );
 
+  const playChapterRef = useRef(playChapter);
+  playChapterRef.current = playChapter;
+
+  // Global keyboard shortcuts (respecting text inputs, IME composition, and open modals)
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.isComposing || e.keyCode === 229) return;
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen(true);
+        return;
+      }
+
+      const target = e.target as HTMLElement | null;
+      const isEditing =
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable);
+      if (isEditing || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (document.querySelector('dialog[open]')) return;
+
+      if (e.key === '/') {
+        e.preventDefault();
+        setSearchOpen(true);
+      } else if (e.key === '[') {
+        const prev = chapterDataRef.current?.navigation.prev;
+        if (prev) navigate(prev.bookId, prev.chapter);
+      } else if (e.key === ']') {
+        const next = chapterDataRef.current?.navigation.next;
+        if (next) navigate(next.bookId, next.chapter);
+      } else if (e.key.toLowerCase() === 'b') {
+        setBooksOpen(true);
+      } else if (e.key.toLowerCase() === 'p') {
+        setPlansOpen(true);
+      } else if (e.key.toLowerCase() === 'n') {
+        setNotebookOpen(true);
+      } else if (e.key === ' ' && target?.tagName !== 'BUTTON' && target?.tagName !== 'A') {
+        e.preventDefault();
+        if (playerStateRef.current === 'idle') {
+          playChapterRef.current();
+        } else {
+          engineRef.current?.togglePause();
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [navigate]);
+
   const handlePlayFromVerse = useCallback(
     (verseIdx: number) => {
       const verse = chapterData?.verses[verseIdx];
@@ -589,7 +696,7 @@ export function App() {
     [audioMode, playChapter],
   );
 
-  // Trigger seamless Auto-Advance playback after next chapter loads
+  // Trigger seamless Auto-Advance / Plan Auto-Play after target chapter loads
   useEffect(() => {
     if (!loading && chapterData && pendingAutoPlayModeRef.current) {
       const nextMode = pendingAutoPlayModeRef.current;
@@ -602,6 +709,65 @@ export function App() {
     engineRef.current?.previewVoice({ voice, model: ttsModel, label: activeVoiceLabel });
   }, [activeVoiceLabel, ttsModel, voice]);
 
+  const handleTogglePlanDay = useCallback((planId: string, dayId: string) => {
+    setPlanProgress((prev) => togglePlanDay(planId, dayId, prev));
+  }, []);
+
+  const handleOpenPlanChapter = useCallback(
+    (targetBook: string, targetChapter: number, autoPlayStudio = false) => {
+      if (targetBook === bookId && targetChapter === chapter) {
+        if (autoPlayStudio) playChapter('studio-zh', 0);
+        return;
+      }
+      pendingAutoPlayModeRef.current = autoPlayStudio ? 'studio-zh' : null;
+      setBookId(targetBook);
+      setChapter(targetChapter);
+      setHighlightVerse(null);
+    },
+    [bookId, chapter, playChapter],
+  );
+
+  const bookTitleZh = chapterData
+    ? zhScript === 'cmncbt'
+      ? chapterData.book.name_zh_hant
+      : chapterData.book.name_zh_hans
+    : '路得记';
+  const bookTitleEn = chapterData?.book.name_en || 'Ruth';
+
+  const handleUpdateStudyEntry = useCallback(
+    (
+      verse: AlignedVerse,
+      patch: { highlight?: HighlightColor; bookmarked?: boolean; note?: string },
+    ) => {
+      if (!chapterData) return;
+      const zhText = zhScript === 'cmncbt' ? verse.cmncbt : verse.cmncbs;
+      setStudyEntries((prev) =>
+        upsertStudyEntry(prev, {
+          bookId: chapterData.book.id,
+          bookNameZh: bookTitleZh,
+          bookNameEn: bookTitleEn,
+          chapter: chapterData.chapter,
+          verseStart: verse.verseStart,
+          verseLabel: verse.verseLabel,
+          zhText,
+          bsbText: verse.bsb,
+          highlight: patch.highlight,
+          bookmarked: patch.bookmarked,
+          note: patch.note,
+        }),
+      );
+    },
+    [bookTitleEn, bookTitleZh, chapterData, zhScript],
+  );
+
+  const handleDeleteStudyEntry = useCallback((key: string) => {
+    setStudyEntries((prev) => deleteStudyEntry(prev, key));
+  }, []);
+
+  const handleInstallApp = useCallback(() => {
+    triggerInstallPrompt().catch(() => {});
+  }, []);
+
   const clarityByVerse = useMemo(() => {
     const map = new Map<number, ChapterResponse['clarityNotes'][number]>();
     for (const note of chapterData?.clarityNotes || []) {
@@ -610,12 +776,12 @@ export function App() {
     return map;
   }, [chapterData]);
 
-  const bookTitleZh = chapterData
-    ? zhScript === 'cmncbt'
-      ? chapterData.book.name_zh_hant
-      : chapterData.book.name_zh_hans
-    : '路得记';
-  const bookTitleEn = chapterData?.book.name_en || 'Ruth';
+  const matchingPlan = useMemo(
+    () => (chapterData ? findMatchingPlanDay(chapterData.book.id, chapterData.chapter, planProgress) : null),
+    [chapterData, planProgress],
+  );
+
+  const savedCount = Object.keys(studyEntries).length;
   const availableBsbNarrators = Object.keys(chapterData?.bsbAudioLinks || {});
   const hasCurated = Boolean(chapterData?.curatedSummary || chapterData?.book.has_curated_intro || chapterData?.book.is_pilot);
 
@@ -629,13 +795,19 @@ export function App() {
         layout={layout}
         fontScale={fontScale}
         colorScheme={colorScheme}
+        savedCount={savedCount}
+        readProgress={readProgress}
+        pwaState={pwaState}
         onOpenBooks={() => setBooksOpen(true)}
+        onOpenPlans={() => setPlansOpen(true)}
+        onOpenNotebook={() => setNotebookOpen(true)}
         onOpenSearch={() => setSearchOpen(true)}
         onChangeScript={setZhScript}
         onChangeLayout={setLayout}
         onChangeFontScale={setFontScale}
         onChangeColorScheme={applyColorScheme}
         onOpenLexicon={() => setLexiconOpen(true)}
+        onInstallApp={handleInstallApp}
       />
 
       <main className={`reader-stage layout-${layout}`}>
@@ -664,7 +836,7 @@ export function App() {
                   </span>
                   {hasCurated && (
                     <span className="pilot-badge" data-testid="pilot-badge">
-                      ✦ 双语精读 · 含导读与译文亮点
+                      ✦ 双语精读
                     </span>
                   )}
                 </div>
@@ -678,6 +850,7 @@ export function App() {
                         navigate(chapterData.navigation.prev!.bookId, chapterData.navigation.prev!.chapter)
                       }
                       data-testid="prev-chapter-btn"
+                      title="Previous chapter ([)"
                     >
                       ← 上一章
                     </button>
@@ -690,6 +863,7 @@ export function App() {
                         navigate(chapterData.navigation.next!.bookId, chapterData.navigation.next!.chapter)
                       }
                       data-testid="next-chapter-btn"
+                      title="Next chapter (])"
                     >
                       下一章 →
                     </button>
@@ -700,12 +874,13 @@ export function App() {
               <p className="chapter-subtitle">
                 {chapterData.book.genre_zh} · {chapterData.book.genre_en} ·{' '}
                 {zhScript === 'cmncbt' ? '當代譯本 (cmncbt)' : '当代译本 (cmncbs)'} + Berean Standard Bible (BSB)
-                {chapterData.clarityNotes.length > 0 && ` · 本章收录 ${chapterData.clarityNotes.length} 处现代译文亮点`}
               </p>
             </header>
 
             <InsightPanel
               data={chapterData}
+              matchingPlan={matchingPlan}
+              onTogglePlanDay={handleTogglePlanDay}
               onJumpToVerse={(v) => {
                 setHighlightVerse(v);
                 document.getElementById(`v-${v}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -747,6 +922,7 @@ export function App() {
                   layout={layout}
                   isActiveAudio={playerStatus.activeSegment?.verseStart === v.verseStart && playerStatus.state !== 'idle'}
                   isHighlighted={highlightVerse === v.verseStart}
+                  studyEntry={studyEntries[makeVerseKey(chapterData.book.id, chapterData.chapter, v.verseStart)]}
                   clarityNote={clarityByVerse.get(v.verseStart)}
                   tyndaleNote={chapterData.studyNotes.tyndale[String(v.verseStart)]}
                   tskNote={chapterData.studyNotes.tsk[String(v.verseStart)]}
@@ -755,6 +931,8 @@ export function App() {
                   onRequestInterlinear={handleRequestInterlinear}
                   onPlayFromHere={() => handlePlayFromVerse(idx)}
                   onShareVerse={setShareVerse}
+                  onUpdateStudy={handleUpdateStudyEntry}
+                  onJumpToRef={navigate}
                 />
               ))}
             </section>
@@ -841,6 +1019,22 @@ export function App() {
         zhScript={zhScript}
         onSelect={(b, c) => navigate(b, c)}
         onClose={() => setBooksOpen(false)}
+      />
+
+      <ReadingPlansModal
+        open={plansOpen}
+        progress={planProgress}
+        onToggleDay={handleTogglePlanDay}
+        onOpenChapter={handleOpenPlanChapter}
+        onClose={() => setPlansOpen(false)}
+      />
+
+      <StudyNotebookModal
+        open={notebookOpen}
+        entries={studyEntries}
+        onJump={(b, c, v) => navigate(b, c, v)}
+        onDelete={handleDeleteStudyEntry}
+        onClose={() => setNotebookOpen(false)}
       />
 
       <SearchModal

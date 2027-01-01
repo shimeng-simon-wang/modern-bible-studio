@@ -90,7 +90,7 @@ export function BookDrawer({
     >
       <div className="modal-header">
         <div>
-          <h1 id={titleId}>选择经卷与章节 · Choose Book &amp; Chapter</h1>
+          <h2 id={titleId}>选择经卷与章节 · Choose Book &amp; Chapter</h2>
           {curatedCount > 0 && (
             <div style={{ fontSize: '0.76rem', color: 'var(--clarity-ink)', marginTop: '0.15rem' }}>
               ✦ 全本 {curatedCount} 卷均已收录双语导读与现代译文亮点
