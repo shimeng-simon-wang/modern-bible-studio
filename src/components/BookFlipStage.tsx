@@ -37,6 +37,16 @@ interface BookFlipStageProps {
 const INTERACTIVE_SELECTOR =
   'button, a, input, select, textarea, summary, label, [role="button"], details summary';
 
+/** True when a modal dialog or an open popover (settings / audio hub) should own keyboard input. */
+function isModalUiOpen(): boolean {
+  if (document.querySelector('dialog[open]')) return true;
+  try {
+    return Boolean(document.querySelector('[popover]:popover-open'));
+  } catch {
+    return false;
+  }
+}
+
 export function BookFlipStage({
   chapterKey,
   resetKey,
@@ -70,7 +80,8 @@ export function BookFlipStage({
     startY: number;
     lockedAxis: 'x' | 'y' | null;
     active: boolean;
-  }>({ startX: 0, startY: 0, lockedAxis: null, active: false });
+    dx: number;
+  }>({ startX: 0, startY: 0, lockedAxis: null, active: false, dx: 0 });
   const pulseTimerRef = useRef<number | null>(null);
 
   const metrics: BookSpreadMetrics = computeBookSpreadMetrics({
@@ -236,7 +247,7 @@ export function BookFlipStage({
         return;
       }
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      if (document.querySelector('dialog[open]')) return;
+      if (isModalUiOpen()) return;
 
       if (e.key === 'ArrowRight' || e.key === 'PageDown') {
         e.preventDefault();
@@ -261,6 +272,7 @@ export function BookFlipStage({
       startY: t.clientY,
       lockedAxis: null,
       active: true,
+      dx: 0,
     };
   };
 
@@ -280,7 +292,9 @@ export function BookFlipStage({
     setIsDragging(true);
     const atStartEdge = spreadIndex === 0 && !hasPrevChapter && dx > 0;
     const atEndEdge = spreadIndex >= metrics.totalSpreads - 1 && !hasNextChapter && dx < 0;
-    setDragDx(atStartEdge || atEndEdge ? dx * 0.22 : dx * 0.92);
+    const nextDx = atStartEdge || atEndEdge ? dx * 0.22 : dx * 0.92;
+    st.dx = nextDx;
+    setDragDx(nextDx);
   };
 
   const handleTouchEnd = () => {
@@ -288,7 +302,8 @@ export function BookFlipStage({
     if (!st.active) return;
     st.active = false;
     const threshold = Math.min(64, viewportSize.width * 0.14);
-    const finalDx = dragDx;
+    // Read from the ref: the last touchmove's setState may not have re-rendered yet on a fast flick
+    const finalDx = st.dx;
     setIsDragging(false);
     setDragDx(0);
     if (st.lockedAxis === 'x') {
@@ -411,6 +426,7 @@ export function BookFlipStage({
               step={1}
               value={spreadIndex}
               aria-label="Jump to page in chapter"
+              aria-valuetext={pageLabel}
               onChange={(e) => setSpreadIndex(Number(e.target.value))}
               data-testid="book-page-scrubber"
             />

@@ -30,6 +30,12 @@ export function upsertPronunciationEntry({ source, spoken, lang = 'zh', notes = 
   if (!cleanSource || !cleanSpoken) {
     throw new Error('Both source and spoken strings are required.');
   }
+  if (cleanSource.length > 32 || cleanSpoken.length > 64) {
+    throw new Error('Source must be ≤ 32 characters and spoken ≤ 64 characters.');
+  }
+  if (!['zh', 'zh-Hans', 'zh-Hant', 'en'].includes(lang)) {
+    throw new Error(`Unsupported lexicon language '${String(lang)}'.`);
+  }
 
   const lexicon = loadPronunciationLexicon(lexiconPath);
   const existingIdx = lexicon.entries.findIndex(
@@ -43,12 +49,15 @@ export function upsertPronunciationEntry({ source, spoken, lang = 'zh', notes = 
     source: cleanSource,
     spoken: cleanSpoken,
     lang,
-    notes: String(notes || '').trim(),
+    notes: String(notes || '').trim().slice(0, 200),
   };
 
   if (existingIdx >= 0) {
     lexicon.entries[existingIdx] = entry;
   } else {
+    if (lexicon.entries.length >= 1000) {
+      throw new Error('Lexicon is full (1000 entries max).');
+    }
     lexicon.entries.push(entry);
   }
   savePronunciationLexicon(lexicon, lexiconPath);

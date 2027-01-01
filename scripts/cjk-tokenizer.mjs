@@ -51,8 +51,9 @@ export function buildFtsQuery(query) {
     }
   }
 
-  for (const match of query.matchAll(LATIN_WORD_RE)) {
-    const word = match[0].toLowerCase().replace(/[^a-z0-9]/g, '');
+  // Split on apostrophes/punctuation (unicode61 indexes "don’t" as "don" + "t", "God’s" as "god" + "s")
+  for (const match of query.matchAll(/[A-Za-z0-9]+/g)) {
+    const word = match[0].toLowerCase();
     if (word.length >= 2) {
       terms.push(`${word}*`);
     } else if (word.length === 1) {

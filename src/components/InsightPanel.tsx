@@ -51,6 +51,7 @@ export function InsightPanel({
                   key={idx}
                   type="button"
                   className="canticle-jump-btn"
+                  disabled={startVerse == null}
                   onClick={() => {
                     if (startVerse != null) {
                       if (onJumpToCanticle) {
@@ -108,6 +109,7 @@ export function InsightPanel({
                     key={idx}
                     type="button"
                     className="canticle-jump-btn"
+                    disabled={startVerse == null}
                     onClick={() => {
                       if (startVerse != null) {
                         if (onJumpToCanticle) {

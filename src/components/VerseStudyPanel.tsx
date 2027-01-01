@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { parseTskReferences } from '../lib/refJump';
 import {
   HIGHLIGHT_SWATCHES,
@@ -65,6 +65,37 @@ export function VerseStudyPanel({
     setDraftNote(studyEntry?.note || '');
   }, [studyEntry?.note, verse.verseStart]);
 
+  // Snapshot of the last committed render; cleanups below run before it is refreshed, so they see the
+  // previous verse's entry/draft/callback when the panel closes or switches verses.
+  const lastCommittedRef = useRef({ verse, studyEntry, draftNote, onUpdateStudy });
+  useEffect(() => {
+    lastCommittedRef.current = { verse, studyEntry, draftNote, onUpdateStudy };
+  });
+
+  // Autosave an unsaved note draft when the panel closes or moves to another verse (never silently lose typing)
+  useEffect(
+    () => () => {
+      const snap = lastCommittedRef.current;
+      const saved = (snap.studyEntry?.note || '').trim();
+      if (snap.draftNote.trim() !== saved) {
+        snap.onUpdateStudy?.(snap.verse, {
+          highlight: snap.studyEntry?.highlight,
+          bookmarked: snap.studyEntry?.bookmarked,
+          note: snap.draftNote,
+        });
+      }
+    },
+    [verse.verseStart],
+  );
+
+  const flashTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(
+    () => () => {
+      if (flashTimerRef.current) clearTimeout(flashTimerRef.current);
+    },
+    [],
+  );
+
   const parsedTskRefs = useMemo(() => (tskNote ? parseTskReferences(tskNote, 18) : []), [tskNote]);
 
   const toggleTab = (tab: Exclude<StudyDrawerTab, 'none'>) => {
@@ -102,7 +133,8 @@ export function VerseStudyPanel({
       note: draftNote,
     });
     setNoteSavedFlash(true);
-    setTimeout(() => setNoteSavedFlash(false), 1800);
+    if (flashTimerRef.current) clearTimeout(flashTimerRef.current);
+    flashTimerRef.current = setTimeout(() => setNoteSavedFlash(false), 1800);
   };
 
   return (
@@ -333,7 +365,23 @@ export function VerseStudyPanel({
             <div className="interlinear-grid">
               {interlinearWords.map((w, i) => (
                 <div key={i} className="interlinear-word" title={w.grammar || undefined}>
-                  <div className="interlinear-orig">{w.original}</div>
+                  {(() => {
+                    const isHebrew = /[\u0590-\u05FF]/.test(w.original);
+                    // NFC-compose Greek accents; drop Hebrew cantillation marks (U+0591–U+05AF), which most
+                    // system fonts lack and render as stacked tofu boxes (vowel points are kept)
+                    const display = isHebrew
+                      ? w.original.normalize('NFC').replace(/[\u0591-\u05AF\u05BD\u05C0\u05C3]/g, '')
+                      : w.original.normalize('NFC');
+                    return (
+                      <div
+                        className={`interlinear-orig ${isHebrew ? 'is-hebrew' : 'is-greek'}`}
+                        lang={isHebrew ? 'hbo' : 'grc'}
+                        dir={isHebrew ? 'rtl' : 'ltr'}
+                      >
+                        {display}
+                      </div>
+                    );
+                  })()}
                   {w.translit && <div className="interlinear-translit">{w.translit}</div>}
                   <div className="interlinear-gloss">{w.english}</div>
                   {w.strongs && <div className="interlinear-strongs">{w.strongs}</div>}

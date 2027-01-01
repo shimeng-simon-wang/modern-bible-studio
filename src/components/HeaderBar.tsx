@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type { PwaState } from '../lib/pwa';
 import { cycleLanguageLayout } from '../lib/readerPrefs';
 import type { AppMode, LayoutMode, ReadingMode, TextFlowMode, ZhScript } from '../lib/types';
@@ -95,10 +95,15 @@ export function HeaderBar({
     return () => window.removeEventListener('scroll', onScroll);
   }, [readingMode]);
 
-  const systemScheme =
-    typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches
-      ? 'Dark'
-      : 'Light';
+  const [systemScheme, setSystemScheme] = useState<'Dark' | 'Light'>(() =>
+    typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'Dark' : 'Light',
+  );
+  useEffect(() => {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = () => setSystemScheme(mq.matches ? 'Dark' : 'Light');
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
 
   return (
     <header ref={barRef} className="top-bar">
@@ -301,6 +306,7 @@ export function HeaderBar({
           id={settingsId}
           {...({ popover: 'auto' } as Record<string, string>)}
           className="settings-popover"
+          role="dialog"
           aria-label="Reading settings"
         >
           <div className="popover-section">

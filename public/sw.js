@@ -1,10 +1,11 @@
 /* Modern Bible Studio — Offline-Ready Service Worker
  * - Precaches app shell & PWA icons for fast repeat loads and offline fallback
- * - Stale-while-revalidate caching for visited Bible chapters & book metadata
+ * - Network-first (offline fallback) for chapters, whose audio-track fields change as audio is mirrored
+ * - Stale-while-revalidate caching for immutable book metadata & interlinear data
  * - Passes Range requests & streaming audio endpoints (/api/studio-audio, /api/tts) directly to network
  */
-const SHELL_CACHE = 'mbs-shell-v2';
-const API_CACHE = 'mbs-api-v2';
+const SHELL_CACHE = 'mbs-shell-v3';
+const API_CACHE = 'mbs-api-v3';
 
 const SHELL_ASSETS = [
   '/',
@@ -15,11 +16,22 @@ const SHELL_ASSETS = [
   '/apple-touch-icon.png',
 ];
 
+// Also precache the hashed Vite bundles referenced by the shell so the app works offline after one visit
+async function precacheShell() {
+  const cache = await caches.open(SHELL_CACHE);
+  await cache.addAll(SHELL_ASSETS);
+  try {
+    const html = await (await cache.match('/')).text();
+    const assetUrls = [...new Set(Array.from(html.matchAll(/["'](\/assets\/[^"']+)["']/g), (m) => m[1]))];
+    if (assetUrls.length) await cache.addAll(assetUrls);
+  } catch {
+    // best-effort: bundles will be cached on first use
+  }
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches
-      .open(SHELL_CACHE)
-      .then((cache) => cache.addAll(SHELL_ASSETS))
+    precacheShell()
       .catch(() => {})
       .then(() => self.skipWaiting()),
   );
@@ -40,10 +52,16 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+function offlineJson503() {
+  return new Response(JSON.stringify({ error: '离线模式：本章尚未缓存，联网打开一次即可永久离线阅读。' }), {
+    status: 503,
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+  });
+}
+
 function isCacheableCorpusApi(pathname) {
   return (
     pathname === '/api/books' ||
-    pathname.startsWith('/api/chapters/') ||
     pathname.startsWith('/api/interlinear/') ||
     pathname === '/api/studio-audio/manifest'
   );
@@ -88,7 +106,24 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Immutable Bible chapters & books API: stale-while-revalidate for instant revisit & offline study
+  // Chapter payloads embed live audio availability (cached voices, studio tracks, mirrored narrators):
+  // network-first so track lists are never stale, with cache fallback for offline reading
+  if (url.pathname.startsWith('/api/chapters/')) {
+    event.respondWith(
+      fetch(request)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(API_CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(async () => (await caches.match(request)) || offlineJson503()),
+    );
+    return;
+  }
+
+  // Immutable books & interlinear API: stale-while-revalidate for instant revisit & offline study
   if (isCacheableCorpusApi(url.pathname)) {
     event.respondWith(
       caches.open(API_CACHE).then(async (cache) => {
@@ -107,13 +142,7 @@ self.addEventListener('fetch', (event) => {
           return cached;
         }
         const live = await networkPromise;
-        return (
-          live ||
-          new Response(JSON.stringify({ error: '离线模式：本章尚未缓存，联网打开一次即可永久离线阅读。' }), {
-            status: 503,
-            headers: { 'Content-Type': 'application/json; charset=utf-8' },
-          })
-        );
+        return live || offlineJson503();
       }),
     );
     return;
@@ -145,7 +174,9 @@ self.addEventListener('fetch', (event) => {
         const cached = await cache.match(request);
         if (cached) return cached;
         const live = await fetch(request);
-        if (live.ok) {
+        // Never store the SPA HTML fallback under a script/style URL (e.g. a stale hashed bundle after deploy)
+        const contentType = live.headers.get('content-type') || '';
+        if (live.ok && !contentType.includes('text/html')) {
           cache.put(request, live.clone()).catch(() => {});
         }
         return live;

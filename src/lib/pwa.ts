@@ -31,7 +31,9 @@ export function detectStandalone(): boolean {
 export function detectIosSafari(): boolean {
   if (typeof navigator === 'undefined') return false;
   const ua = navigator.userAgent || '';
-  const isIos = /iPhone|iPad|iPod/i.test(ua);
+  // iPadOS 13+ reports a desktop "Macintosh" UA; detect it via touch support
+  const isIos =
+    /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && (navigator.maxTouchPoints || 0) > 1);
   const isWebkit = /WebKit/i.test(ua);
   const isNotCriOS = !/CriOS|FxiOS|EdgiOS/i.test(ua);
   return isIos && isWebkit && isNotCriOS;

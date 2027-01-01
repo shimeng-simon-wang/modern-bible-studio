@@ -115,7 +115,7 @@ export function createApp({ dbPath } = {}) {
     const data = store.getChapter(req.params.bookId, req.params.chapter);
     if (!data) return res.status(404).json({ error: 'Chapter not found' });
     const lang = String(req.query.lang || 'zh');
-    const zhScript = String(req.query.script || 'cmncbs');
+    const zhScript = String(req.query.script || (lang === 'zh-Hant' ? 'cmncbt' : 'cmncbs'));
     const usePrebuiltFallback = req.query.prebuilt === '1';
     const script = buildChapterDramaticScript({
       bookId: data.book.id,
@@ -129,8 +129,10 @@ export function createApp({ dbPath } = {}) {
   });
 
   app.get('/api/interlinear/:bookId/:chapter', async (req, res) => {
+    const chapterData = store.getChapter(req.params.bookId, req.params.chapter);
+    if (!chapterData) return res.status(404).json({ error: 'Chapter not found' });
     try {
-      const payload = await store.getInterlinear(req.params.bookId, req.params.chapter);
+      const payload = await store.getInterlinear(chapterData.book.id, chapterData.chapter);
       return res.json(payload);
     } catch (err) {
       return res.status(502).json({ error: err.message });
@@ -139,8 +141,10 @@ export function createApp({ dbPath } = {}) {
 
   app.get('/api/search', async (req, res) => {
     const q = String(req.query.q || '').trim();
-    const mode = String(req.query.mode || 'fts');
-    const limit = Math.min(50, Math.max(1, Number(req.query.limit || 25)));
+    const rawMode = String(req.query.mode || 'fts');
+    const mode = rawMode === 'semantic' || rawMode === 'hybrid' ? rawMode : 'fts';
+    const rawLimit = Math.floor(Number(req.query.limit || 25));
+    const limit = Number.isFinite(rawLimit) ? Math.min(50, Math.max(1, rawLimit)) : 25;
 
     if (!q) {
       return res.json({ query: '', mode, reference: null, results: [], semantic: [] });
@@ -200,7 +204,18 @@ export function createApp({ dbPath } = {}) {
     res.json(applyPronunciationLexicon(String(text), String(lang)));
   });
 
+  // Lexicon edits re-key every cached TTS passage, so writes are admin-only in production:
+  // allowed with a matching X-Admin-Token when LEXICON_ADMIN_TOKEN is set, else only outside Cloud Run.
+  const canWriteLexicon = (req) => {
+    const token = process.env.LEXICON_ADMIN_TOKEN;
+    if (token) return req.get('x-admin-token') === token;
+    return !process.env.K_SERVICE;
+  };
+
   app.post('/api/lexicon', (req, res) => {
+    if (!canWriteLexicon(req)) {
+      return res.status(403).json({ error: '发音词典在线编辑已锁定 · Lexicon editing is disabled on this server.' });
+    }
     try {
       const { source, spoken, lang = 'zh', notes = '' } = req.body || {};
       const result = upsertPronunciationEntry({ source, spoken, lang, notes });
@@ -211,9 +226,17 @@ export function createApp({ dbPath } = {}) {
   });
 
   app.delete('/api/lexicon/:id', (req, res) => {
+    if (!canWriteLexicon(req)) {
+      return res.status(403).json({ error: '发音词典在线编辑已锁定 · Lexicon editing is disabled on this server.' });
+    }
     const deleted = deletePronunciationEntry(req.params.id);
     if (!deleted) return res.status(404).json({ error: 'Entry not found' });
     return res.json({ deleted: true, lexicon: loadPronunciationLexicon() });
+  });
+
+  // Unknown API routes -> JSON 404 (never the SPA shell or an HTML error page)
+  app.use('/api', (_req, res) => {
+    res.status(404).json({ error: 'Not found' });
   });
 
   // Serve built frontend in production / verification mode
@@ -229,10 +252,24 @@ export function createApp({ dbPath } = {}) {
       next();
     });
     app.use(express.static(DIST_DIR));
+    // Missing hashed bundles must 404 (not return the SPA shell as 200 with text/html)
+    app.use('/assets', (_req, res) => {
+      res.status(404).type('text/plain').send('Not found');
+    });
     app.get(/^(?!\/api\/).*/, (_req, res) => {
       res.sendFile(path.join(DIST_DIR, 'index.html'));
     });
   }
+
+  // JSON error handler: malformed JSON bodies -> 400, everything else -> 500, never leaking stack traces
+  // eslint-disable-next-line no-unused-vars
+  app.use((err, req, res, _next) => {
+    const status = Number(err?.status || err?.statusCode) || 500;
+    if (status >= 500) console.error('[server error]', req.method, req.originalUrl, err);
+    if (res.headersSent) return res.end();
+    const message = status === 400 && err?.type === 'entity.parse.failed' ? 'Malformed JSON body' : status >= 500 ? 'Internal server error' : err?.message || 'Request error';
+    return res.status(status).json({ error: message });
+  });
 
   return { app, store };
 }

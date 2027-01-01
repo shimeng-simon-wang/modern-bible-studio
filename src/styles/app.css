@@ -406,6 +406,9 @@ button {
 .settings-popover {
   top: calc(var(--bar-height) + 0.45rem);
   right: clamp(0.65rem, 2.2vw, 1.6rem);
+  /* Never extend under the fixed bottom audio bar */
+  max-height: calc(100dvh - var(--bar-height) - var(--audio-bar-height, 0px) - 1.2rem);
+  overscroll-behavior: contain;
 }
 
 .audio-settings-popover {
@@ -1547,6 +1550,17 @@ button {
   font-size: 1.02rem;
   font-weight: 600;
   color: var(--accent-strong);
+}
+
+.interlinear-orig.is-hebrew {
+  font-family: 'SBL Hebrew', 'Ezra SIL', 'Noto Serif Hebrew', 'Noto Sans Hebrew', 'Arial Hebrew', 'Times New Roman', serif;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  text-align: right;
+}
+
+.interlinear-orig.is-greek {
+  font-family: 'SBL Greek', 'Gentium Plus', 'Noto Serif', 'Times New Roman', serif;
 }
 
 .interlinear-translit {
@@ -3345,3 +3359,46 @@ dialog::backdrop {
   }
 }
 
+
+/* Keyboard focus for interactive verses (Listen / Study modes) */
+.verse-row:focus-visible,
+.flow-verse:focus-visible {
+  outline: 2px solid var(--accent, #b8863b);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Playback errors must stay visible on every viewport (status text is otherwise hidden on mobile) */
+.audio-status-text.is-error {
+  color: light-dark(#a3321f, #f0a08e);
+}
+@media (max-width: 820px) {
+  .audio-status-text.is-error {
+    display: inline;
+    max-width: 46vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.78rem;
+  }
+}
+
+/* Chapter load error card (theme-aware) */
+.chapter-error-card {
+  margin: 2rem auto;
+  max-width: 36rem;
+  padding: 1.1rem 1.25rem;
+  border-radius: 14px;
+  border: 1px solid light-dark(#efc5bd, #6b3328);
+  background: light-dark(#fcefec, #2b1a16);
+  color: light-dark(#8f261e, #f3b6a8);
+}
+.chapter-error-card p {
+  margin: 0.4rem 0 0.9rem;
+  color: var(--ink-secondary);
+}
+.chapter-error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

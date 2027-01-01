@@ -12,15 +12,7 @@ if [ ! -f data/bible.db ]; then
 fi
 
 echo "=== [2/6] Checking server & script JS syntax ==="
-node --check \
-  server/index.mjs \
-  server/db.mjs \
-  server/tts.mjs \
-  server/dramatic.mjs \
-  server/studio-audio.mjs \
-  server/gcs-cache.mjs \
-  server/pronunciation.mjs \
-  server/ref-parser.mjs \
+for f in server/*.mjs \
   scripts/download-raw.mjs \
   scripts/usfm-parser.mjs \
   scripts/cjk-tokenizer.mjs \
@@ -30,7 +22,10 @@ node --check \
   scripts/generate-insights.mjs \
   scripts/generate-pilot-insights.mjs \
   scripts/generate-embeddings.mjs \
-  scripts/prewarm-audio.mjs
+  scripts/prewarm-audio.mjs; do
+  # node --check only inspects its first file argument, so check each file.
+  node --check "$f"
+done
 
 echo "=== [3/6] Type-checking & building frontend (Vite) ==="
 npm run build

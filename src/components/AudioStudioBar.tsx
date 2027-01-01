@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, type CSSProperties } from 'react';
+import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
 import { formatAudioTime, formatSleepRemaining, type PlayerStatus } from '../lib/audioPlayer';
 import type {
   LayoutMode,
@@ -97,7 +97,18 @@ export function AudioStudioBar({
     status.canSeek && status.durationSec > 0
       ? status.durationSec
       : activeTrack?.durationSec || 0;
-  const scrubberTime = status.canSeek ? Math.min(status.currentTimeSec, scrubberDuration) : 0;
+  const liveScrubberTime = status.canSeek ? Math.min(status.currentTimeSec, scrubberDuration) : 0;
+  // While dragging, show the local thumb position and only seek on release (native `change`), so the thumb
+  // never snaps back and a single drag never triggers dozens of seeks / chapter restarts.
+  const [dragTime, setDragTime] = useState<number | null>(null);
+  const [dragSegment, setDragSegment] = useState<number | null>(null);
+  const scrubberTime = dragTime ?? liveScrubberTime;
+  const timeScrubberRef = useRef<HTMLInputElement>(null);
+  const segmentScrubberRef = useRef<HTMLInputElement>(null);
+  const onSeekTimeRef = useRef(onSeekTime);
+  onSeekTimeRef.current = onSeekTime;
+  const onJumpSegmentRef = useRef(onJumpSegment);
+  onJumpSegmentRef.current = onJumpSegment;
 
   // Chapter verse-chunk scrubber when playing multi-segment cached Mandarin tracks
   const showSegmentScrubber = isChunkedZhMode && isActive && status.totalSegments > 1;
@@ -112,8 +123,29 @@ export function AudioStudioBar({
   const segmentScrubberStyle = {
     '--attr-min': 0,
     '--attr-max': Math.max(1, status.totalSegments - 1),
-    '--control-value': status.segmentIndex,
+    '--control-value': dragSegment ?? status.segmentIndex,
   } as CSSProperties;
+
+  useEffect(() => {
+    const timeEl = timeScrubberRef.current;
+    const segEl = segmentScrubberRef.current;
+    const commitTime = () => {
+      if (!timeEl) return;
+      onSeekTimeRef.current(Number(timeEl.value));
+      setDragTime(null);
+    };
+    const commitSegment = () => {
+      if (!segEl) return;
+      onJumpSegmentRef.current(Number(segEl.value));
+      setDragSegment(null);
+    };
+    timeEl?.addEventListener('change', commitTime);
+    segEl?.addEventListener('change', commitSegment);
+    return () => {
+      timeEl?.removeEventListener('change', commitTime);
+      segEl?.removeEventListener('change', commitSegment);
+    };
+  });
 
   // Sync exact bar height to CSS variable so Book-Flip & Scroll never clip or obscure content
   useEffect(() => {
@@ -180,7 +212,9 @@ export function AudioStudioBar({
             style={timeScrubberStyle}
             aria-label="Seek audio timeline"
             aria-valuetext={`${formatAudioTime(scrubberTime)} / ${formatAudioTime(scrubberDuration)}`}
-            onChange={(e) => onSeekTime(Number(e.target.value))}
+            ref={timeScrubberRef}
+            onChange={(e) => setDragTime(Number(e.target.value))}
+            onBlur={() => setDragTime(null)}
             data-testid="audio-scrubber"
           />
           <span className="audio-time-readout" data-testid="audio-time-duration">
@@ -204,11 +238,13 @@ export function AudioStudioBar({
             min={0}
             max={Math.max(1, status.totalSegments - 1)}
             step={1}
-            value={status.segmentIndex}
+            value={dragSegment ?? status.segmentIndex}
             style={segmentScrubberStyle}
             aria-label="Jump to verse passage"
             aria-valuetext={`第 ${status.activeVerse || 1} 节，共 ${totalVerses} 节`}
-            onChange={(e) => onJumpSegment(Number(e.target.value))}
+            ref={segmentScrubberRef}
+            onChange={(e) => setDragSegment(Number(e.target.value))}
+            onBlur={() => setDragSegment(null)}
             data-testid="audio-segment-scrubber"
           />
           <span className="audio-time-readout audio-verse-readout" data-testid="audio-verse-total">
@@ -330,7 +366,7 @@ export function AudioStudioBar({
         <div className="audio-status">
           <span className={`status-dot ${status.state}`} aria-hidden="true" />
           <span
-            className="audio-status-text"
+            className={`audio-status-text ${status.state === 'error' ? 'is-error' : ''}`}
             role="status"
             aria-live="polite"
             data-testid="audio-status-text"
@@ -361,6 +397,7 @@ export function AudioStudioBar({
         id={audioHubId}
         {...({ popover: 'auto' } as Record<string, string>)}
         className="audio-settings-popover"
+        role="dialog"
         aria-label="Audio, voice, and language settings"
         data-testid="audio-hub-popover"
       >

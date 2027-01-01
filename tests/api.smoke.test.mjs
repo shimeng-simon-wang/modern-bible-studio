@@ -290,7 +290,7 @@ test('PWA manifest, Service Worker headers, raster icons, and OG preview card ar
   assert.ok((swRes.headers.get('cache-control') || '').includes('no-cache'));
   assert.equal(swRes.headers.get('service-worker-allowed'), '/');
   const swText = await swRes.text();
-  assert.ok(swText.includes('mbs-shell-v2') && swText.includes('/api/studio-audio/'));
+  assert.ok(swText.includes('mbs-shell-v3') && swText.includes('/api/studio-audio/'));
 
   for (const asset of ['/icon-192.png', '/icon-512.png', '/icon-maskable-512.png', '/apple-touch-icon.png', '/og-card.png']) {
     const r = await fetch(`${baseUrl}${asset}`);

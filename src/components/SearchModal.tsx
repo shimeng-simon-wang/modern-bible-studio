@@ -119,11 +119,17 @@ export function SearchModal({ open, zhScript, onJump, onClose }: SearchModalProp
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.keyCode === 229)) {
+              if (e.nativeEvent.isComposing || e.keyCode === 229) {
+                if (e.key === 'Enter') e.preventDefault();
+                return;
+              }
+              // Escape closes the dialog in one press (instead of only clearing the native search field)
+              if (e.key === 'Escape') {
                 e.preventDefault();
+                dialogRef.current?.close();
               }
             }}
-            placeholder="输入章句（约3:16）、和合本记忆词（必不致缺乏）或英文/主题…"
+            placeholder="约3:16 · 必不致缺乏 · green pastures…"
             aria-label="Search Scripture"
             data-testid="search-input"
           />

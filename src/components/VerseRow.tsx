@@ -129,6 +129,17 @@ export function VerseRow({
         id={`v-${verse.verseStart}`}
         className={`verse-row mode-${appMode} ${hasParagraphBreak && !hasHeading ? 'paragraph-gap' : ''} ${hasPoetry ? 'is-poetry' : ''} ${userHighlightClass} ${isActiveAudio ? 'is-active-audio' : ''} ${isHighlighted ? 'is-highlighted' : ''} ${showStudyActions ? 'is-selected-study' : ''} ${showDrawer ? 'has-open-drawer' : ''}`}
         data-testid={`verse-row-${verse.verseStart}`}
+        tabIndex={isReadMode ? undefined : 0}
+        aria-current={showStudyActions ? 'true' : undefined}
+        title={isListenMode ? `从第 ${verse.verseLabel} 节开始播放 · Play from verse ${verse.verseLabel}` : undefined}
+        onKeyDown={(e) => {
+          if (isReadMode || e.target !== e.currentTarget) return;
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            e.stopPropagation();
+            (e.currentTarget as HTMLElement).click();
+          }
+        }}
         onClick={(e) => {
           if (isReadMode) return;
           const target = e.target as HTMLElement | null;
@@ -151,11 +162,14 @@ export function VerseRow({
               <span className="verse-num">
                 {verse.verseLabel}
                 {isActiveAudio && (
-                  <span className="verse-audio-pulse" aria-label="Currently reading" title="正在朗读本节" />
+                  <span className="verse-audio-pulse" title="正在朗读本节">
+                    <span className="sr-only">Currently reading</span>
+                  </span>
                 )}
                 {isStudyMode && studyEntry?.bookmarked && (
-                  <span className="verse-mark-star" title="已添加书签" aria-label="Bookmarked">
-                    ★
+                  <span className="verse-mark-star" title="已添加书签">
+                    <span aria-hidden="true">★</span>
+                    <span className="sr-only">Bookmarked</span>
                   </span>
                 )}
               </span>
@@ -168,7 +182,9 @@ export function VerseRow({
               <span className="verse-num">
                 {verse.verseLabel}
                 {layout === 'en-only' && isActiveAudio && (
-                  <span className="verse-audio-pulse" aria-label="Currently reading" title="Currently reading aloud" />
+                  <span className="verse-audio-pulse" title="Currently reading aloud">
+                    <span className="sr-only">Currently reading</span>
+                  </span>
                 )}
               </span>
               {verse.bsb}

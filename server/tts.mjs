@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { GoogleGenAI } from '@google/genai';
 import { applyPronunciationLexicon } from './pronunciation.mjs';
 import { fetchFromGcsCache, getGcsCacheConfig, uploadToGcsCache } from './gcs-cache.mjs';
+import { pipeFileToResponse } from './file-stream.mjs';
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -657,7 +658,7 @@ export async function handleTtsStreamRequest(req, res) {
       res.setHeader('Content-Type', localHit.mimeType);
       res.setHeader('X-Audio-Cache', 'HIT');
       res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
-      fs.createReadStream(localHit.filePath).pipe(res);
+      pipeFileToResponse(res, localHit.filePath);
       return;
     }
 
@@ -667,7 +668,7 @@ export async function handleTtsStreamRequest(req, res) {
         res.setHeader('Content-Type', gcsHit.mimeType);
         res.setHeader('X-Audio-Cache', 'HIT-GCS');
         res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
-        fs.createReadStream(gcsHit.filePath).pipe(res);
+        pipeFileToResponse(res, gcsHit.filePath);
         return;
       }
     }
@@ -698,8 +699,9 @@ export async function handleTtsStreamRequest(req, res) {
 
     const pcmChunks = [];
     let clientDisconnected = false;
-    req.on('close', () => {
-      clientDisconnected = true;
+    // req 'close' never fires once express.json() consumed the body; the response socket is authoritative.
+    res.on('close', () => {
+      if (!res.writableFinished) clientDisconnected = true;
     });
 
     for await (const event of stream) {
@@ -716,7 +718,8 @@ export async function handleTtsStreamRequest(req, res) {
       res.end();
     }
 
-    if (!clientDisconnected && pcmChunks.length > 0) {
+    // Synthesis completed (already paid for) -> cache it even if the listener navigated away mid-stream
+    if (pcmChunks.length > 0) {
       const fullPcm = Buffer.concat(pcmChunks);
       saveAudioToCache(cacheKey, fullPcm, { isWav: false }).catch((err) => {
         console.warn('[tts cache save warning]', err.message);
@@ -727,7 +730,8 @@ export async function handleTtsStreamRequest(req, res) {
     if (!res.headersSent) {
       res.status(502).json({ error: err.message || 'TTS synthesis failed' });
     } else if (!res.writableEnded) {
-      res.end();
+      // Abort the socket so the client sees a failed (not silently truncated) stream
+      res.destroy(err instanceof Error ? err : new Error('TTS synthesis failed'));
     }
   }
 }

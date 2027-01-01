@@ -86,7 +86,7 @@ export function ReadingPlansModal({
       </div>
 
       <div className="modal-body">
-        <div className="plan-selector-list" role="tablist" aria-label="Reading plans">
+        <div className="plan-selector-list" role="group" aria-label="Reading plans">
           {READING_PLANS.map((plan) => {
             const pStats = getPlanStats(plan, progress);
             const selected = plan.id === activePlan.id;
@@ -94,8 +94,7 @@ export function ReadingPlansModal({
               <button
                 key={plan.id}
                 type="button"
-                role="tab"
-                aria-selected={selected}
+                aria-pressed={selected}
                 className={`plan-tab-card ${selected ? 'is-selected' : ''}`}
                 onClick={() => setActivePlanId(plan.id)}
                 data-testid={`plan-tab-${plan.id}`}
@@ -132,7 +131,14 @@ export function ReadingPlansModal({
             </button>
           </div>
 
-          <div className="plan-progress-track" aria-label={`Plan completion ${stats.percent}%`}>
+          <div
+            className="plan-progress-track"
+            role="progressbar"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={stats.percent}
+            aria-label="Plan completion"
+          >
             <div className="plan-progress-fill" style={{ width: `${stats.percent}%` }} />
           </div>
 

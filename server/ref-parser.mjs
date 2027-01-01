@@ -12,7 +12,7 @@ const BOOK_ALIASES = [
   ['DEU', ['deuteronomy', 'deu', 'deut', 'dt', '申命记', '申命記', '申']],
   ['JOS', ['joshua', 'jos', 'josh', '约书亚记', '約書亞記', '书', '書']],
   ['JDG', ['judges', 'jdg', 'judg', '士师记', '士師記', '士']],
-  ['RUT', ['ruth', 'rut', 'ru', '路得记', '路得記', '得']],
+  ['RUT', ['ruth', 'rut', 'ru', '路得记', '路得記', '路得', '得']],
   ['1SA', ['1 samuel', '1samuel', '1sam', '1sa', '撒母耳记上', '撒母耳記上', '撒上']],
   ['2SA', ['2 samuel', '2samuel', '2sam', '2sa', '撒母耳记下', '撒母耳記下', '撒下']],
   ['1KI', ['1 kings', '1kings', '1ki', '1kgs', '列王纪上', '列王紀上', '王上']],
@@ -47,7 +47,7 @@ const BOOK_ALIASES = [
   ['MAT', ['matthew', 'mat', 'matt', 'mt', '马太福音', '馬太福音', '太']],
   ['MRK', ['mark', 'mrk', 'mk', '马可福音', '馬可福音', '可']],
   ['LUK', ['luke', 'luk', 'lk', '路加福音', '路']],
-  ['JHN', ['john', 'jhn', 'jn', '约翰福音', '約翰福音', '约', '約']],
+  ['JHN', ['john', 'jhn', 'jn', '约翰福音', '約翰福音', '约翰', '約翰', '约', '約']],
   ['ACT', ['acts', 'act', 'ac', '使徒行传', '使徒行傳', '徒']],
   ['ROM', ['romans', 'rom', 'ro', 'rm', '罗马书', '羅馬書', '罗', '羅']],
   ['1CO', ['1 corinthians', '1corinthians', '1cor', '1co', '哥林多前书', '哥林多前書', '林前']],
@@ -89,8 +89,13 @@ export function parseBibleReference(rawInput) {
     .replace(/[－—–~～]/g, '-')
     .replace(/第/g, '')
     .replace(/章/g, ':')
+    .replace(/篇/g, '')
     .replace(/节|節/g, '')
-    .replace(/\s+/g, ' ');
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/\s*:\s*$/, '')
+    // "1 Cor 13:4" / "1 Jn 1:9" -> "1cor 13:4" / "1jn 1:9"
+    .replace(/^([1-3])\s+(?=[a-z])/i, '$1');
 
   const lower = normalized.toLowerCase();
 
@@ -104,6 +109,9 @@ export function parseBibleReference(rawInput) {
     }
 
     if (!rest) {
+      // Bare book name -> chapter 1, but only for unambiguous aliases (avoid "is" -> Isaiah, "来" -> Hebrews)
+      const isLatin = /^[a-z0-9 ]+$/.test(alias);
+      if (isLatin ? alias.replace(/[^a-z]/g, '').length < 3 : alias.length < 2) return null;
       return { bookId, chapter: 1, verseStart: null, verseEnd: null };
     }
 

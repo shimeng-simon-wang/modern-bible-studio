@@ -342,7 +342,7 @@ export function computeVerseSeekFraction(
     if (item.v >= targetVerseStart) break;
     elapsed += Math.max(0.5, item.weight);
   }
-  return Math.max(0, Math.min(0.95, elapsed / totalWeight));
+  return Math.max(0, Math.min(0.999, elapsed / totalWeight));
 }
 
 export class ScriptureAudioEngine {
@@ -380,6 +380,10 @@ export class ScriptureAudioEngine {
   private durationSec = 0;
   private canSeek = false;
   private consecutiveMissingSkips = 0;
+  // Settles the in-flight playUrlAudio() promise when playback is torn down (so finally-blocks revoke blob URLs)
+  private settleActiveAudio: (() => void) | null = null;
+  // True while the user has explicitly paused Web Audio playback (prevents silent auto-resume)
+  private userPaused = false;
 
   constructor(
     onStatus: (status: PlayerStatus) => void,
@@ -498,10 +502,49 @@ export class ScriptureAudioEngine {
     if (!this.ctx) {
       this.ctx = new AudioContext({ sampleRate: 24000 });
     }
-    if (this.ctx.state === 'suspended') {
+    if (this.ctx.state === 'suspended' && !this.userPaused) {
       this.ctx.resume().catch(() => {});
     }
     return this.ctx;
+  }
+
+  /** Stops and forgets every scheduled Web Audio source. */
+  private stopScheduledSources() {
+    for (const src of this.scheduledSources) {
+      try {
+        src.stop();
+      } catch {
+        // already ended
+      }
+    }
+    this.scheduledSources = [];
+  }
+
+  /**
+   * Resolves once the AudioContext clock reaches `endAt` (or on abort). Unlike a wall-clock setTimeout,
+   * this freezes while the context is suspended, so pausing mid-segment never advances the queue.
+   */
+  private waitForCtxTime(ctx: AudioContext, endAt: number, signal: AbortSignal): Promise<void> {
+    return new Promise<void>((resolve) => {
+      let timer: ReturnType<typeof setTimeout> | undefined;
+      const done = () => {
+        if (timer) clearTimeout(timer);
+        signal.removeEventListener('abort', done);
+        resolve();
+      };
+      if (signal.aborted) {
+        resolve();
+        return;
+      }
+      signal.addEventListener('abort', done, { once: true });
+      const check = () => {
+        if (signal.aborted) return done();
+        const rem = endAt - ctx.currentTime;
+        if (rem <= 0 || ctx.state === 'closed') return done();
+        timer = setTimeout(check, Math.min(250, rem * 1000 + 20));
+      };
+      check();
+    });
   }
 
   private registerMediaSessionHandlers() {
@@ -580,19 +623,20 @@ export class ScriptureAudioEngine {
       prevAudio.onerror = null;
       try {
         prevAudio.pause();
-        prevAudio.src = '';
+        prevAudio.removeAttribute('src');
+        prevAudio.load();
       } catch {
         // ignore media teardown error
       }
     }
-    for (const src of this.scheduledSources) {
-      try {
-        src.stop();
-      } catch {
-        // already ended
-      }
+    const settle = this.settleActiveAudio;
+    this.settleActiveAudio = null;
+    settle?.();
+    this.stopScheduledSources();
+    this.userPaused = false;
+    if (this.ctx && this.ctx.state === 'suspended') {
+      this.ctx.resume().catch(() => {});
     }
-    this.scheduledSources = [];
     this.consecutiveMissingSkips = 0;
     if (!opts.keepSleepTimer && this.sleepMode === 'chapter') {
       this.sleepMode = 'off';
@@ -614,24 +658,33 @@ export class ScriptureAudioEngine {
   }
 
   async togglePause() {
-    if (this.activeHtmlAudio) {
-      if (this.activeHtmlAudio.paused) {
-        await this.activeHtmlAudio.play();
-        this.emit({ state: 'playing', errorMessage: null });
-      } else {
-        this.activeHtmlAudio.pause();
-        this.emit({ state: 'paused' });
+    try {
+      if (this.activeHtmlAudio) {
+        if (this.activeHtmlAudio.paused) {
+          await this.activeHtmlAudio.play();
+          this.emit({ state: 'playing', errorMessage: null });
+        } else {
+          this.activeHtmlAudio.pause();
+          this.emit({ state: 'paused' });
+        }
+        return;
       }
-      return;
-    }
-    if (this.ctx) {
-      if (this.ctx.state === 'running') {
-        await this.ctx.suspend();
-        this.emit({ state: 'paused' });
-      } else if (this.ctx.state === 'suspended') {
-        await this.ctx.resume();
-        this.emit({ state: 'playing', errorMessage: null });
+      if (this.ctx) {
+        if (this.ctx.state === 'running') {
+          this.userPaused = true;
+          await this.ctx.suspend();
+          this.emit({ state: 'paused' });
+        } else if (this.ctx.state === 'suspended') {
+          this.userPaused = false;
+          await this.ctx.resume();
+          this.emit({ state: 'playing', errorMessage: null });
+        }
       }
+    } catch (err) {
+      this.emit({
+        state: 'paused',
+        errorMessage: err instanceof Error ? err.message : 'Playback was blocked by the browser.',
+      });
     }
   }
 
@@ -774,7 +827,7 @@ export class ScriptureAudioEngine {
       } catch {
         return null;
       } finally {
-        this.prefetchControllers.delete(seg.id);
+        if (this.prefetchControllers.get(seg.id) === controller) this.prefetchControllers.delete(seg.id);
       }
     })();
 
@@ -926,11 +979,25 @@ export class ScriptureAudioEngine {
     sessionId: number,
     seekOffsetSec?: number,
   ): Promise<void> {
-    return new Promise((resolve, reject) => {
+    return new Promise((rawResolve, rawReject) => {
       if (sessionId !== this.playbackSessionId || this.isStopped) {
-        resolve();
+        rawResolve();
         return;
       }
+      let settled = false;
+      const resolve = () => {
+        if (settled) return;
+        settled = true;
+        if (this.settleActiveAudio === resolve) this.settleActiveAudio = null;
+        rawResolve();
+      };
+      const reject = (err: unknown) => {
+        if (settled) return;
+        settled = true;
+        if (this.settleActiveAudio === resolve) this.settleActiveAudio = null;
+        rawReject(err);
+      };
+      this.settleActiveAudio = resolve;
       const audio = new Audio(url);
       audio.preload = 'auto';
       audio.playbackRate = this.playbackRate;
@@ -944,7 +1011,7 @@ export class ScriptureAudioEngine {
         const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
         let targetSec = 0;
         if (seekOffsetSec && seekOffsetSec > 0) {
-          targetSec = seekOffsetSec;
+          targetSec = dur > 0 ? Math.min(seekOffsetSec, Math.max(0, dur - 0.5)) : seekOffsetSec;
         } else if (segment.seekFraction && segment.seekFraction > 0 && dur > 0) {
           const leadIn = Math.min(segment.leadInSec ?? 0.15, dur * 0.15);
           targetSec = leadIn + segment.seekFraction * Math.max(0.1, dur - leadIn);
@@ -1032,14 +1099,20 @@ export class ScriptureAudioEngine {
           resolve();
           return;
         }
-        reject(new Error('Could not load audio track.'));
+        reject(new Error('音频加载失败，请稍后重试 · Could not load audio track.'));
       };
       audio.play().catch((err) => {
         if (!isCurrent()) {
           resolve();
           return;
         }
-        reject(err);
+        if (err instanceof DOMException && err.name === 'NotSupportedError') {
+          reject(new Error('音频加载失败，请稍后重试 · Could not load audio track.'));
+        } else if (err instanceof DOMException && err.name === 'NotAllowedError') {
+          reject(new Error('浏览器阻止了自动播放，请再次点击播放 · Tap play to start audio.'));
+        } else {
+          reject(err);
+        }
       });
     });
   }
@@ -1063,10 +1136,12 @@ export class ScriptureAudioEngine {
       channel[i] = view.getInt16(i * 2, true) / 32768;
     }
 
+    const rate = this.playbackRate;
     const src = ctx.createBufferSource();
     src.buffer = buffer;
-    src.playbackRate.value = this.playbackRate;
+    src.playbackRate.value = rate;
     src.connect(ctx.destination);
+    this.stopScheduledSources();
     this.scheduledSources = [src];
     const startedAt = ctx.currentTime + 0.01;
     const totalDur = buffer.duration;
@@ -1087,7 +1162,7 @@ export class ScriptureAudioEngine {
         return;
       }
       if (ctx.state !== 'running') return;
-      const elapsed = Math.max(0, Math.min(totalDur, (ctx.currentTime - startedAt) * this.playbackRate));
+      const elapsed = Math.max(0, Math.min(totalDur, (ctx.currentTime - startedAt) * rate));
       const resolvedVerse = resolveSegmentVerseAtTime(segment, elapsed, totalDur);
       if (resolvedVerse !== this.lastActiveVerse || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
         this.emit({
@@ -1101,19 +1176,8 @@ export class ScriptureAudioEngine {
       }
     }, 180);
 
-    const durationMs = Math.ceil((buffer.duration / this.playbackRate) * 1000) + 40;
     try {
-      await new Promise<void>((resolve) => {
-        const timer = setTimeout(resolve, durationMs);
-        controller.signal.addEventListener(
-          'abort',
-          () => {
-            clearTimeout(timer);
-            resolve();
-          },
-          { once: true },
-        );
-      });
+      await this.waitForCtxTime(ctx, startedAt + buffer.duration / rate + 0.04, controller.signal);
     } finally {
       this.clearPcmTick();
     }
@@ -1185,7 +1249,8 @@ export class ScriptureAudioEngine {
     let streamFinished = false;
     const estCharsPerSec = segment.lang === 'en' ? 14.0 : 3.4;
     const estFallbackDur = Math.max(1.5, (segment.text?.length || 12) / estCharsPerSec);
-    this.scheduledSources = [];
+    const rate = this.playbackRate;
+    this.stopScheduledSources();
 
     const startLiveCursorTicker = () => {
       this.clearPcmTick();
@@ -1198,7 +1263,7 @@ export class ScriptureAudioEngine {
         const estTotalDur = streamFinished
           ? Math.max(0.5, totalReceivedAudioSec)
           : Math.max(estFallbackDur, totalReceivedAudioSec);
-        const elapsed = Math.max(0, Math.min(estTotalDur, (ctx.currentTime - streamStartCtxTime) * this.playbackRate));
+        const elapsed = Math.max(0, Math.min(estTotalDur, (ctx.currentTime - streamStartCtxTime) * rate));
         const resolvedVerse = resolveSegmentVerseAtTime(segment, elapsed, estTotalDur);
         if (resolvedVerse !== this.lastActiveVerse || Math.floor(elapsed) !== Math.floor(this.currentTimeSec)) {
           this.emit({
@@ -1239,13 +1304,13 @@ export class ScriptureAudioEngine {
 
       const src = ctx.createBufferSource();
       src.buffer = buffer;
-      src.playbackRate.value = this.playbackRate;
+      src.playbackRate.value = rate;
       src.connect(ctx.destination);
 
       const startAt = Math.max(nextStartTime, ctx.currentTime + 0.015);
       src.start(startAt);
       totalReceivedAudioSec += buffer.duration;
-      nextStartTime = startAt + buffer.duration / this.playbackRate;
+      nextStartTime = startAt + buffer.duration / rate;
       this.scheduledSources.push(src);
 
       if (!startedPlaying) {
@@ -1303,19 +1368,8 @@ export class ScriptureAudioEngine {
       }
       streamFinished = true;
 
-      const remainingSec = Math.max(0, nextStartTime - ctx.currentTime);
-      if (remainingSec > 0 && sessionId === this.playbackSessionId && !this.isStopped) {
-        await new Promise<void>((resolve) => {
-          const timer = setTimeout(resolve, Math.ceil(remainingSec * 1000) + 60);
-          controller.signal.addEventListener(
-            'abort',
-            () => {
-              clearTimeout(timer);
-              resolve();
-            },
-            { once: true },
-          );
-        });
+      if (nextStartTime > ctx.currentTime && sessionId === this.playbackSessionId && !this.isStopped) {
+        await this.waitForCtxTime(ctx, nextStartTime + 0.06, controller.signal);
       }
     } finally {
       this.clearPcmTick();

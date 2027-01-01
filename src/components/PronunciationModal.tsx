@@ -23,6 +23,7 @@ export function PronunciationModal({ open, onClose }: PronunciationModalProps) {
     if (!dialog) return;
     if (open && !dialog.open) {
       dialog.showModal();
+      setMessage(null);
       fetchLexicon()
         .then((res) => setEntries(res.entries || []))
         .catch(() => {});
@@ -77,8 +78,9 @@ export function PronunciationModal({ open, onClose }: PronunciationModalProps) {
     try {
       const res = await removeLexiconEntry(id);
       setEntries(res.lexicon.entries);
-    } catch {
-      // ignore
+      setMessage(null);
+    } catch (err) {
+      setMessage(err instanceof Error ? err.message : '删除失败 · Delete failed');
     }
   };
 
@@ -153,7 +155,7 @@ export function PronunciationModal({ open, onClose }: PronunciationModalProps) {
         </form>
 
         {message && (
-          <div style={{ fontSize: '0.84rem', color: 'var(--clarity-ink)', padding: '0.4rem 0.6rem', background: 'var(--bg-clarity)', borderRadius: '8px' }}>
+          <div role="status" aria-live="polite" style={{ fontSize: '0.84rem', color: 'var(--clarity-ink)', padding: '0.4rem 0.6rem', background: 'var(--bg-clarity)', borderRadius: '8px' }}>
             {message}
           </div>
         )}

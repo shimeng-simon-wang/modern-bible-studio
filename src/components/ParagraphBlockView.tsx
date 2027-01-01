@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { resolveVerseMetaForLang, type ScriptureBlock } from '../lib/paragraphBlocks';
 import { makeVerseKey, type HighlightColor, type VerseStudyEntry } from '../lib/studyStorage';
 import type {
@@ -61,6 +61,8 @@ export function ParagraphBlockView({
   onJumpToRef,
 }: ParagraphBlockViewProps) {
   const [drawerTab, setDrawerTab] = useState<StudyDrawerTab>('none');
+  // Tab requested together with a selection change (e.g. the ✦ clarity cue) that must survive the reset effect below
+  const pendingTabRef = useRef<StudyDrawerTab | null>(null);
 
   const selectedItem =
     appMode === 'study' && selectedVerse != null
@@ -69,7 +71,9 @@ export function ParagraphBlockView({
 
   // Reset drawer when selected verse changes or user leaves Study mode
   useEffect(() => {
-    setDrawerTab('none');
+    const pending = pendingTabRef.current;
+    pendingTabRef.current = null;
+    setDrawerTab(pending ?? 'none');
   }, [appMode, selectedVerse, bookId, chapter]);
 
   const isEn = lang === 'en-only';
@@ -108,6 +112,17 @@ export function ParagraphBlockView({
         ]
           .filter(Boolean)
           .join(' ')}
+        tabIndex={isReadMode ? undefined : 0}
+        aria-current={isSelected ? 'true' : undefined}
+        title={isListenMode ? (isEn ? `Play from verse ${verse.verseLabel}` : `从第 ${verse.verseLabel} 节开始播放`) : undefined}
+        onKeyDown={(e) => {
+          if (isReadMode || e.target !== e.currentTarget) return;
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            e.stopPropagation();
+            (e.currentTarget as HTMLElement).click();
+          }
+        }}
         onClick={(e) => {
           if (isReadMode) return;
           const target = e.target as HTMLElement | null;
@@ -127,11 +142,14 @@ export function ParagraphBlockView({
         <sup className="flow-verse-num">
           {verse.verseLabel}
           {isActiveAudio && (
-            <span className="verse-audio-pulse" aria-label="Currently reading" title="正在朗读本节" />
+            <span className="verse-audio-pulse" title="正在朗读本节">
+              <span className="sr-only">Currently reading</span>
+            </span>
           )}
           {isStudyMode && studyEntry?.bookmarked && (
-            <span className="verse-mark-star" title="已添加书签" aria-label="Bookmarked">
-              ★
+            <span className="verse-mark-star" title="已添加书签">
+              <span aria-hidden="true">★</span>
+              <span className="sr-only">Bookmarked</span>
             </span>
           )}
           {isStudyMode && clarityNote && !isSelected && (
@@ -143,8 +161,12 @@ export function ParagraphBlockView({
               data-testid={`clarity-cue-${verse.verseStart}`}
               onClick={(e) => {
                 e.stopPropagation();
-                onSelectVerse(verse.verseStart);
-                setDrawerTab('cuv');
+                if (selectedVerse === verse.verseStart) {
+                  setDrawerTab('cuv');
+                } else {
+                  pendingTabRef.current = 'cuv';
+                  onSelectVerse(verse.verseStart);
+                }
               }}
             >
               ✦

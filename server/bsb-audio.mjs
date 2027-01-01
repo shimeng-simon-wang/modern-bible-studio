@@ -11,6 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getGcsCacheConfig, resolveGcsAccessToken } from './gcs-cache.mjs';
 import { getMirroredBsbNarrators } from './prewarmed-audio.mjs';
+import { streamFileWithRange as streamFileWithRangeShared } from './file-stream.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -123,36 +124,7 @@ async function uploadBsbBufferToGcs(
 }
 
 function streamFileWithRange(req, res, filePath, cacheHeader) {
-  const stat = fs.statSync(filePath);
-  const fileSize = stat.size;
-  const range = req.headers.range;
-
-  res.setHeader('Content-Type', 'audio/mpeg');
-  res.setHeader('Accept-Ranges', 'bytes');
-  res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
-  res.setHeader('X-Audio-Cache', cacheHeader);
-
-  if (range) {
-    const m = /^bytes=(\d*)-(\d*)$/.exec(String(range).trim());
-    if (!m) {
-      res.status(416).setHeader('Content-Range', `bytes */${fileSize}`);
-      return res.end();
-    }
-    const start = m[1] ? Number(m[1]) : 0;
-    const end = m[2] ? Math.min(Number(m[2]), fileSize - 1) : fileSize - 1;
-    if (start >= fileSize || start > end) {
-      res.status(416).setHeader('Content-Range', `bytes */${fileSize}`);
-      return res.end();
-    }
-    res.status(206);
-    res.setHeader('Content-Range', `bytes ${start}-${end}/${fileSize}`);
-    res.setHeader('Content-Length', String(end - start + 1));
-    fs.createReadStream(filePath, { start, end }).pipe(res);
-    return;
-  }
-
-  res.setHeader('Content-Length', String(fileSize));
-  fs.createReadStream(filePath).pipe(res);
+  return streamFileWithRangeShared(req, res, filePath, { cacheHeader });
 }
 
 /**

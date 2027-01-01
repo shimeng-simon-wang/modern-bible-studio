@@ -28,6 +28,13 @@ export function StudyNotebookModal({
   const [filter, setFilter] = useState<NotebookFilter>('all');
   const [query, setQuery] = useState('');
   const [copied, setCopied] = useState(false);
+  const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(
+    () => () => {
+      if (copiedTimerRef.current) clearTimeout(copiedTimerRef.current);
+    },
+    [],
+  );
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -90,7 +97,8 @@ export function StudyNotebookModal({
     try {
       await navigator.clipboard.writeText(md);
       setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+      if (copiedTimerRef.current) clearTimeout(copiedTimerRef.current);
+      copiedTimerRef.current = setTimeout(() => setCopied(false), 2000);
     } catch {
       // ignore clipboard restriction
     }
@@ -180,9 +188,6 @@ export function StudyNotebookModal({
               placeholder="筛选书卷、经文或笔记…"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.nativeEvent.isComposing || e.keyCode === 229) return;
-              }}
               data-testid="notebook-filter-input"
             />
             <button

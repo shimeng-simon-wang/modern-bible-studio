@@ -115,6 +115,7 @@ export function App() {
   const [chapterData, setChapterData] = useState<ChapterResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [reloadNonce, setReloadNonce] = useState(0);
 
   const initialPrefs = useMemo(() => loadReaderPrefs(), []);
   const [appMode, setAppMode] = useState<AppMode>(initialPrefs.appMode);
@@ -417,7 +418,7 @@ export function App() {
     return () => {
       cancelled = true;
     };
-  }, [bookId, chapter]);
+  }, [bookId, chapter, reloadNonce]);
 
   // Keep URL query params and jump-to-verse scroll synced without refetching the chapter
   useEffect(() => {
@@ -684,6 +685,11 @@ export function App() {
           target.isContentEditable);
       if (isEditing || e.metaKey || e.ctrlKey || e.altKey) return;
       if (document.querySelector('dialog[open]')) return;
+      try {
+        if (document.querySelector('[popover]:popover-open')) return;
+      } catch {
+        // :popover-open unsupported
+      }
 
       if (e.key === 'Escape') {
         if (selectedVerseRef.current != null) {
@@ -847,12 +853,19 @@ export function App() {
     [bookId, chapter, playChapter],
   );
 
+  const catalogBook = books.find((b) => b.id === bookId) || null;
   const bookTitleZh = chapterData
     ? zhScript === 'cmncbt'
       ? chapterData.book.name_zh_hant
       : chapterData.book.name_zh_hans
-    : '路得记';
-  const bookTitleEn = chapterData?.book.name_en || 'Ruth';
+    : catalogBook
+      ? zhScript === 'cmncbt'
+        ? catalogBook.name_zh_hant
+        : catalogBook.name_zh_hans
+      : error
+        ? '选择经卷'
+        : '路得记';
+  const bookTitleEn = chapterData?.book.name_en || catalogBook?.name_en || (error ? 'Choose a book' : 'Ruth');
 
   const handleUpdateStudyEntry = useCallback(
     (
@@ -1133,8 +1146,43 @@ export function App() {
         )}
 
         {error && (
-          <div role="alert" style={{ padding: '1rem', borderRadius: '12px', background: '#fcebeb', color: '#8f261e' }}>
-            {error}
+          <div role="alert" className="chapter-error-card" data-testid="chapter-error">
+            <strong>
+              {/not found/i.test(error) ? '找不到该章节 · Chapter not found' : '经文加载失败 · Could not load this chapter'}
+            </strong>
+            <p>
+              {/not found/i.test(error)
+                ? catalogBook
+                  ? `${bookTitleZh}共 ${catalogBook.chapter_count} 章，请选择有效的章节。`
+                  : '链接中的经卷或章节无效，请从经卷目录重新选择。'
+                : error}
+            </p>
+            <div className="chapter-error-actions">
+              {catalogBook && chapter > catalogBook.chapter_count && (
+                <button
+                  type="button"
+                  className="nav-pill primary-pill"
+                  onClick={() => navigate(catalogBook.id, catalogBook.chapter_count)}
+                >
+                  前往第 {catalogBook.chapter_count} 章
+                </button>
+              )}
+              {!/not found/i.test(error) && (
+                <button
+                  type="button"
+                  className="nav-pill primary-pill"
+                  onClick={() => setReloadNonce((n) => n + 1)}
+                >
+                  重试 · Retry
+                </button>
+              )}
+              <button type="button" className="nav-pill" onClick={() => setBooksOpen(true)}>
+                经卷目录 · Browse books
+              </button>
+              <button type="button" className="nav-pill" onClick={() => navigate('RUT', 1)}>
+                路得记 1 · Ruth 1
+              </button>
+            </div>
           </div>
         )}
 
