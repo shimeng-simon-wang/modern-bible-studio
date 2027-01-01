@@ -95,7 +95,7 @@ export function AudioStudioBar({
   const allVoices = ttsConfig?.voices || [
     {
       id: 'Charon',
-      label: '🎙 Charon · 路加福音男声旁白 (Book of Luke Narrator · 已预缓存约翰/罗马书)',
+      label: '🎙 Charon · 路加福音男声旁白 (Book of Luke Narrator · 已预缓存诗箴/福音/使徒/罗马书)',
       langHint: 'bilingual',
       source: 'prebuilt' as const,
       gender: 'male',
