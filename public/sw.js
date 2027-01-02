@@ -4,8 +4,8 @@
  * - Stale-while-revalidate caching for immutable book metadata & interlinear data
  * - Passes Range requests & streaming audio endpoints (/api/studio-audio, /api/tts) directly to network
  */
-const SHELL_CACHE = 'mbs-shell-v40';
-const API_CACHE = 'mbs-api-v40';
+const SHELL_CACHE = 'mbs-shell-v41';
+const API_CACHE = 'mbs-api-v41';
 
 const SHELL_ASSETS = [
   '/',
