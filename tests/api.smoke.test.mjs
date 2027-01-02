@@ -400,13 +400,13 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.chapters, 801);
   assert.ok(health.calvinCommentary.digests >= 11725, `Expected >=11725 Calvin digests (100% of all 48 Calvin books: 48 book lenses + 801 chapters + 10,876 multi-entry verses), got ${health.calvinCommentary.digests}`);
   assert.equal(health.calvinCommentary.bookLenses, 48, 'Expected 48 Calvin book-level lens cards');
-  for (const bk of ['JHN', 'ROM', 'PSA', 'EPH', 'GAL', 'PHP', 'COL', '1CO', '2CO', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'HEB', 'JAS', '1PE', '2PE', '1JN', 'JUD']) {
+  for (const bk of ['JHN', 'ROM', 'PSA', 'EPH', 'GAL', 'PHP', 'COL', '1CO', '2CO', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'HEB', 'JAS', '1PE', '2PE', '1JN', 'JUD', 'MAT', 'MRK', 'LUK']) {
     assert.ok(
       health.calvinCommentary.zhTranslatedBooks.includes(bk),
       `Expected ${bk} in calvinCommentary.zhTranslatedBooks, got ${JSON.stringify(health.calvinCommentary.zhTranslatedBooks)}`,
     );
   }
-  assert.ok(health.calvinCommentary.zhTranslatedChapters >= 290, `Expected >=290 full-ZH commentary chapters (Flagship + 100% of NT Epistles), got ${health.calvinCommentary.zhTranslatedChapters}`);
+  assert.ok(health.calvinCommentary.zhTranslatedChapters >= 358, `Expected >=358 full-ZH commentary chapters (Flagship + 100% NT Epistles + All 4 Gospels), got ${health.calvinCommentary.zhTranslatedChapters}`);
   assert.equal(health.calvinCommentary.ftsReady, true, 'Expected Calvin FTS5 search index ready');
 
   // /api/books reports per-book calvinCoverage tiers (100% of all 48 Calvin books at verse-level)
