@@ -328,11 +328,26 @@ export function VerseStudyPanel({
 
   if (activeTab === 'calvin') {
     const resolved = resolveCalvinEntryForVerse(calvinCommentary?.entries, verse.verseStart);
+    const showChapterDigestFallback = Boolean(
+      !calvinLoading && !calvinError && calvinCommentary?.chapterDigest && !resolved?.entry.digest,
+    );
     return (
       <div className="verse-drawer calvin-verse-drawer" data-testid="sheet-calvin-drawer">
         <div className="verse-drawer-label">{uiCopy.calvinSourceNote}</div>
         {calvinLoading && <span className="sheet-muted-note">{uiCopy.calvinLoading}</span>}
         {!calvinLoading && calvinError && <span className="sheet-muted-note">{calvinError}</span>}
+        {showChapterDigestFallback && calvinCommentary?.chapterDigest && (
+          <div className="calvin-digest-box" data-testid="sheet-calvin-chapter-digest">
+            <div className="calvin-digest-label">{uiCopy.calvinDigestBadge}</div>
+            <p className="sheet-clarity-zh">{calvinCommentary.chapterDigest.summary_zh}</p>
+            {calvinCommentary.chapterDigest.key_quote_zh && (
+              <blockquote className="calvin-digest-quote">“{calvinCommentary.chapterDigest.key_quote_zh}”</blockquote>
+            )}
+            {calvinCommentary.chapterDigest.modern_en && (
+              <p className="sheet-clarity-en">{calvinCommentary.chapterDigest.modern_en}</p>
+            )}
+          </div>
+        )}
         {!calvinLoading && !calvinError && resolved && (
           <CalvinEntryCard
             entry={resolved.entry}

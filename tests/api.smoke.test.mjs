@@ -398,6 +398,7 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
   assert.equal(health.calvinCommentary.books, 48);
   assert.equal(health.calvinCommentary.chapters, 801);
+  assert.ok(health.calvinCommentary.digests >= 236, `Expected >=236 NT chapter digests, got ${health.calvinCommentary.digests}`);
 
   // Ruth is one of the 18 books Calvin did not write a commentary on
   const rutCh = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
@@ -405,7 +406,7 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const rutCalvin = await fetch(`${baseUrl}/api/commentary/calvin/RUT/1`);
   assert.equal(rutCalvin.status, 404);
 
-  // Romans 8: 39 verse-level entries from offline gzipped SQLite
+  // Romans 8: 39 verse-level entries + chapter-level bilingual Chinese digest from offline gzipped SQLite
   const romCh = await (await fetch(`${baseUrl}/api/chapters/ROM/8`)).json();
   assert.equal(romCh.hasCalvinCommentary, true);
   const romRes = await fetch(`${baseUrl}/api/commentary/calvin/ROM/8`);
@@ -414,6 +415,9 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const romCalvin = await romRes.json();
   assert.equal(romCalvin.source, 'offline-db');
   assert.equal(romCalvin.entryCount, 39);
+  assert.ok(romCalvin.chapterDigest?.summary_zh && romCalvin.chapterDigest.summary_zh.length >= 60);
+  assert.ok(romCalvin.chapterDigest?.key_quote_zh && romCalvin.chapterDigest.key_quote_zh.length >= 15);
+  assert.ok(romCalvin.chapterDigest?.modern_en && romCalvin.chapterDigest.modern_en.length >= 40);
   assert.equal(romCalvin.entries[0].verseStart, 1);
   assert.ok(romCalvin.entries[0].lemma && romCalvin.entries[0].lemma.includes('There is then'));
   assert.ok(romCalvin.entries[2].paragraphs.length >= 10, 'Long Romans 8:3 entry should split cleanly into paragraphs');

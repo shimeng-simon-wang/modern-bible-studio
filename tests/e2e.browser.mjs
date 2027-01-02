@@ -402,19 +402,25 @@ async function main() {
     // sheet-play live cursor + Book-Flip auto-turn + anchor-preserving ZH->EN switch
     await page.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="verse-row-1"]');
-    // Chapter-level Calvin chip opens InsightSheet on Calvin tab
+    // Chapter-level Calvin chip opens InsightSheet on Calvin tab (with Chinese digest!)
     await page.waitForSelector('[data-testid="chapter-chip-calvin"]');
     await page.click('[data-testid="chapter-chip-calvin"]');
     await page.waitForSelector('[data-testid="insight-calvin-content"]');
+    await page.waitForSelector('[data-testid="calvin-chapter-digest"]');
     const jhnCalvinChapterText = (await page.textContent('[data-testid="insight-calvin-content"]')) || '';
     assert.ok(jhnCalvinChapterText.includes('In the beginning'), 'Expected Calvin John 1 exposition in InsightSheet');
+    assert.ok(jhnCalvinChapterText.includes('加尔文'), 'Expected Chinese Calvin chapter digest in InsightSheet');
     await page.keyboard.press('Escape');
 
-    // Verse-level Calvin tab inside VerseSheet + seamless transition to full-chapter Calvin view
+    // Verse-level Calvin tab inside VerseSheet (surfaces verse or chapter digest) + full-chapter transition
     await page.click('[data-testid="verse-row-1"]');
     await page.waitForSelector('[data-testid="sheet-calvin"]');
     await page.click('[data-testid="sheet-calvin"]');
     await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-entry-1"]');
+    assert.ok(
+      (await page.locator('[data-testid="sheet-calvin-drawer"] .calvin-digest-box').count()) >= 1,
+      'Expected Chinese Calvin digest card inside VerseSheet',
+    );
     await page.click('[data-testid="sheet-open-full-calvin"]');
     await page.waitForSelector('[data-testid="insight-calvin-content"]');
     await page.keyboard.press('Escape');

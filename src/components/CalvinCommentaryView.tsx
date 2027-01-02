@@ -184,6 +184,9 @@ export function CalvinChapterView({
         <div className="calvin-digest-box" data-testid="calvin-chapter-digest">
           <div className="calvin-digest-label">{uiCopy.calvinDigestBadge}</div>
           <p className="sheet-clarity-zh">{commentary.chapterDigest.summary_zh}</p>
+          {commentary.chapterDigest.key_quote_zh && (
+            <blockquote className="calvin-digest-quote">“{commentary.chapterDigest.key_quote_zh}”</blockquote>
+          )}
           {commentary.chapterDigest.modern_en && (
             <p className="sheet-clarity-en">{commentary.chapterDigest.modern_en}</p>
           )}
