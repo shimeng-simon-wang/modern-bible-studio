@@ -398,15 +398,15 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
   assert.equal(health.calvinCommentary.books, 48);
   assert.equal(health.calvinCommentary.chapters, 801);
-  assert.ok(health.calvinCommentary.digests >= 7965, `Expected >=7965 Calvin digests (100% NT + Pentateuch + Joshua + Psalms + ZEC/MAL at verse-level), got ${health.calvinCommentary.digests}`);
+  assert.ok(health.calvinCommentary.digests >= 9743, `Expected >=9743 Calvin digests (37/48 books at verse-level including ISA/LAM/EZK/DAN), got ${health.calvinCommentary.digests}`);
   assert.equal(health.calvinCommentary.bookLenses, 48, 'Expected 48 Calvin book-level lens cards');
   assert.equal(health.calvinCommentary.ftsReady, true, 'Expected Calvin FTS5 search index ready');
 
-  // /api/books reports per-book calvinCoverage tiers (100% NT + Pentateuch + Joshua + Psalms + ZEC/MAL at verse-level)
+  // /api/books reports per-book calvinCoverage tiers (37/48 books at verse-level)
   const booksPayload = await (await fetch(`${baseUrl}/api/books`)).json();
   const bookById = Object.fromEntries(booksPayload.books.map((b) => [b.id, b]));
   for (const id of [
-    'GEN', 'EXO', 'LEV', 'NUM', 'DEU', 'JOS', 'PSA', 'ZEC', 'MAL',
+    'GEN', 'EXO', 'LEV', 'NUM', 'DEU', 'JOS', 'PSA', 'ISA', 'LAM', 'EZK', 'DAN', 'ZEC', 'MAL',
     'MAT', 'MRK', 'LUK', 'JHN', 'ACT',
     'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM',
     'HEB', 'JAS', '1PE', '2PE', '1JN', 'JUD',
@@ -495,6 +495,17 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const jos1 = await (await fetch(`${baseUrl}/api/commentary/calvin/JOS/1`)).json();
   const jos18 = jos1.entries.find((e) => e.verseStart === 8);
   assert.ok(jos18?.digest?.summary_zh && jos18.digest.summary_zh.length >= 40, 'Expected JOS 1:8 verse-level Chinese digest');
+
+  // Wave 9 Major Prophets verse-level spot checks (ISA 40:1, LAM 3:22, DAN 7:13)
+  const isa40 = await (await fetch(`${baseUrl}/api/commentary/calvin/ISA/40`)).json();
+  const isa401 = isa40.entries.find((e) => e.verseStart === 1);
+  assert.ok(isa401?.digest?.summary_zh && isa401.digest.summary_zh.length >= 40, 'Expected ISA 40:1 verse-level Chinese digest');
+  const lam3 = await (await fetch(`${baseUrl}/api/commentary/calvin/LAM/3`)).json();
+  const lam322 = lam3.entries.find((e) => e.verseStart === 22);
+  assert.ok(lam322?.digest?.summary_zh && lam322.digest.summary_zh.length >= 40, 'Expected LAM 3:22 verse-level Chinese digest');
+  const dan7 = await (await fetch(`${baseUrl}/api/commentary/calvin/DAN/7`)).json();
+  const dan713 = dan7.entries.find((e) => e.verseStart === 13);
+  assert.ok(dan713?.digest?.summary_zh && dan713.digest.summary_zh.length >= 40, 'Expected DAN 7:13 verse-level Chinese digest');
 
   // Psalm 23: single whole-psalm entry spans verses 1..6 + OT chapter digest + book lens ("灵魂百态的解剖图")
   const psaCh = await (await fetch(`${baseUrl}/api/chapters/PSA/23`)).json();

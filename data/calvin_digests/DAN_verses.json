@@ -1,0 +1,2390 @@
+{
+  "bookId": "DAN",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出，经文两提将圣殿器皿带到示拿地存入庙库，实为换辞重申同一史实；希伯来语常以“殿/家”泛指场所，示拿即巴比伦平原，凸显圣物蒙羞沦落异邦之痛。",
+      "key_quote_zh": "圣殿器皿被掳入巴比伦示拿地庙库，凸显选民沦亡异邦的沉痛开端。",
+      "modern_en": "Calvin notes Daniel repeats the transfer of temple vessels to Shinar's treasury for emphasis, highlighting Judah's humiliating exile."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 3,
+      "summary_zh": "加尔文指出，尼布甲尼撒刻意挑选犹大王室与贵胄子弟侍立宫廷，非取寻常百姓，由此交代但以理与三友皆出身显赫尊贵之家，为后文他们在巴比伦宫廷见证上帝埋下伏笔。",
+      "key_quote_zh": "尼布甲尼撒专挑王室贵胄子弟入宫，却暗中为上帝预备忠心见证人。",
+      "modern_en": "Calvin notes the king chose royal and noble youths rather than commoners, explaining how Daniel and his friends entered palace service."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 4,
+      "summary_zh": "加尔文细释挑选标准：他们非七八岁幼童，乃正值青春成长、体格完好无残缺且容貌俊美、聪慧通达、精力充沛的少年，足能学习迦勒底文字言语并侍立王前。",
+      "key_quote_zh": "巴比伦专挑身心完好俊秀聪颖的少年，企图借宫廷学问收为己用。",
+      "modern_en": "Calvin clarifies these were promising adolescents—unblemished, bright, and vigorous—selected to master Chaldean learning at court."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "加尔文洞察宫廷老辣权谋：王宫向来最工于心计，尼布甲尼撒深知犹太人刚强难驯，便蓄意以王膳美酒骄纵麻痹这些犹大少年，企图令他们在奢华享乐中渐渐忘却故国与信仰。",
+      "key_quote_zh": "王宫最工权谋，蓄意以美膳奢华陶醉少年，使其忘却故国与信仰。",
+      "modern_en": "Calvin exposes courtly cunning: Nebuchadnezzar used royal delicacies to intoxicate stubborn Jewish youths into forgetting their people."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 6,
+      "summary_zh": "加尔文指出，先知无意详写传记，只紧扣主旨简述上帝如何装备他日后承担先知重任；交代他和三友身列拔尖少年之中并被改赐巴比伦名字，正是上帝护理预备的起点。",
+      "key_quote_zh": "但以理简述少年入选与更名经历，唯为显明上帝如何装备他作先知。",
+      "modern_en": "Calvin notes Daniel omits full biography to show briefly how God prepared him and his friends in exile for future prophetic ministry."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 8,
+      "summary_zh": "加尔文赞叹但以理在无可摆脱的俘虏处境中仍坚守敬畏：他忍受无法逃避的改名与外在处境，却立志绝不以王膳美酒玷污自己，始终铭记出身，持守纯全圣洁敬拜上帝。",
+      "key_quote_zh": "在无法摆脱的逆境中仍立志不玷污自己，牢记本源并纯全敬拜上帝。",
+      "modern_en": "Calvin admires Daniel enduring unavoidable exile while resolving never to defile himself with royal fare, staying a pure worshipper."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 9,
+      "summary_zh": "加尔文指出，若此举传至王前必招杀身之祸，太监长竟温和待他，实乃上帝暗中施恩；但以理请求时也必措辞委婉，未当面直斥王膳为污秽，显出敬虔伴随谦和智慧。",
+      "key_quote_zh": "上帝暗中感动太监长施慈爱，使但以理的勇敢请求免遭杀身之祸。",
+      "modern_en": "Calvin notes Daniel's request risked death, showing God's favor softened the chief eunuch while Daniel likely spoke with prudent tact."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 10,
+      "summary_zh": "加尔文指出，太监长虽因畏惧王怒而婉拒请求，却并未向上告密加害，反而温言推辞、隐匿可能害死但以理的缘由，这正是经文称许他显出仁爱善意与友谊的明证。",
+      "key_quote_zh": "太监长虽惧王怒婉拒，却隐而不告、温和体恤，显出上帝赐下的善意。",
+      "modern_en": "Calvin notes the eunuch's kindness appeared not in granting the plea, but in politely refusing without reporting Daniel to the king."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 11,
+      "summary_zh": "加尔文指出，但以理见太监长不允便谦卑转向直管他们的委办，犹如法国宫廷总管手下的执事，提出十日素菜白水试验；如此稳妥变通显出他既坚定守节又通达事理。",
+      "key_quote_zh": "受阻于上官后转与经办委办协商十日之试，显出敬虔中的智慧变通。",
+      "modern_en": "Calvin notes Daniel humbly approached the subordinate steward after the chief refused, wisely proposing a fair ten-day vegetable trial."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 15,
+      "summary_zh": "加尔文指出，粗陋素食竟令但以理等反比吃王膳者更加俊美肥胖，绝非自然常理，乃是上帝借结果公开印证：起初激励他们立志不沾王膳的决断正是出于上帝亲口引导。",
+      "key_quote_zh": "素菜白水竟换来俊美健壮，上帝借奇异果效公开印证仆人的立志。",
+      "modern_en": "Calvin sees their radiant health on plain food as God's miraculous seal confirming that he himself prompted Daniel's bold resolve."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 16,
+      "summary_zh": "加尔文犀利洞察人性：委办一见既无危险又能将王膳美酒收入囊中图利，便立刻爽快应允不再争辩；世人唯因惧怕障碍劳苦才克制贪念，一旦无险可图便欣然趋利。",
+      "key_quote_zh": "委办见既无风险又能私吞王膳美酒，便毫不费力地爽快成全素食。",
+      "modern_en": "Calvin shrewdly observes the steward agreed effortlessly once he saw he could pocket the royal delicacies safely without any risk."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 17,
+      "summary_zh": "加尔文指出，上帝赐四少年超凡学识，特赐但以理明白各样异象梦兆，是为以明确印记确立其先知权柄，叫犹太同胞与外邦列国皆认出他乃满载上帝先知之灵的器皿。",
+      "key_quote_zh": "上帝赐下超凡智慧与解梦恩赐，为以鲜明印记确立但以理先知权柄。",
+      "modern_en": "Calvin explains God granted Daniel unique insight into visions and dreams to establish his prophetic authority before Jews and Gentiles."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 18,
+      "summary_zh": "加尔文指出，三年期满入朝应考，四人智慧竟胜过全国术士十倍，彻底证实上帝在漫长岁月中持续以恩赐妆饰他们，叫他们的敬虔与才干在万邦君王面前大放光彩。",
+      "key_quote_zh": "三年预备后智慧胜过全邦术士十倍，显明上帝长久栽培终必发光。",
+      "modern_en": "Calvin notes their tenfold superiority after three years confirmed how patiently God adorned them to shine before Babylon's king."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 1,
+      "verse": 21,
+      "summary_zh": "加尔文化解“直到居鲁士王元年”与后文居鲁士三年见异象的看似矛盾：此处并非指但以理寿命止于元年，而是指他安稳持续尽先知公职直抵波斯建国、选民蒙释回归的新纪元。",
+      "key_quote_zh": "直待居鲁士元年并非终结其寿，乃标志着他忠心守职见证归回黎明。",
+      "modern_en": "Calvin resolves the chronological puzzle: Daniel continued faithfully in public prophetic office until Cyrus's first year of liberation."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "加尔文探讨尼布甲尼撒“第二年”做梦与三年学业间的纪年张力，指出从上下文可见但以理和三友此时已然登朝供职，可见此纪年当按帝国统治实况领会，不必拘泥表面冲突。",
+      "key_quote_zh": "尼布甲尼撒梦中烦乱惊醒，揭开上帝借异梦彰显万代兴替的宏大序幕。",
+      "modern_en": "Calvin addresses the 'second year' dating puzzle, noting the context clearly shows Daniel and his friends were already active at court."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 2,
+      "summary_zh": "加尔文指出，这绝非寻常一梦，上帝将刺痛心弦的惊恐深印在王心里，叫他虽欲再睡却坐立难安，迫使他急召全部术士星象家，直待得着上帝的真实讲解方肯罢休。",
+      "key_quote_zh": "上帝把惊恐如刺印在王心，使他不得安眠，直待寻求天上真解方休。",
+      "modern_en": "Calvin notes God stamped a sharp sting of terror on the king's mind so he could not rest until he learned the dream's divine meaning."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 3,
+      "summary_zh": "加尔文讽刺迦勒底人狂妄自负，连梦境内容尚一无所知便大言不惭保证解梦；而王坦言心里烦乱急欲明白，正显明他隐约察觉上帝亲手把一道关乎重大的谜题摆在他面前。",
+      "key_quote_zh": "迦勒底术士不知梦境便狂言包解，反衬王心中已隐约察觉天降谜题。",
+      "modern_en": "Calvin mocks the Chaldeans' brash confidence in promising to interpret an unknown dream, while the king sensed a weighty divine riddle."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 5,
+      "summary_zh": "加尔文评析王命术士既述梦又解梦确有苛刻失公之处：术士固然惯于夸口解梦，却从未自称能窥知他人忘却之梦；然而王既失耐性又疑其欺诈，便怒发雷霆施以灭族惨刑威胁。",
+      "key_quote_zh": "暴君失却公允苛求术士先述遗梦，却暗中推动骗术彻底败露无遗。",
+      "modern_en": "Calvin notes Nebuchadnezzar demanded more than the astrologers ever claimed, unfairly forcing them beyond their professed craft."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 6,
+      "summary_zh": "加尔文指出，暴君一边以凌迟毁家恐吓，另一边又抛出厚礼大赏尊荣利诱，恩威并施、软硬兼逼，企图连哄带吓地从术士口中榨出那令他魂不守舍的梦境与讲解。",
+      "key_quote_zh": "暴君既以酷刑威吓又以厚禄利诱，极尽恩威之能却依然束手无策。",
+      "modern_en": "Calvin notes the king paired terror with lavish bribes of gifts and honor, trying every carrot and stick to extract his forgotten dream."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 7,
+      "summary_zh": "加尔文指出，术士这次实话实说自己的本领仅止于解梦，不料竟激起王更不可遏制的狂怒；一般君王常因柔和言语息怒，暴君却固执不听，而迷信骗子也往往顽固捍卫自身荒诞技艺。",
+      "key_quote_zh": "柔和实话反惹暴君狂怒，迷信术士在绝境中依然死守虚妄解梦虚名。",
+      "modern_en": "Calvin observes that the magicians' truthful plea only inflamed the king's fury, while superstitious deceivers still clung to dream-craft."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 8,
+      "summary_zh": "加尔文解读王斥责术士“故意迟延”，指出王看穿他们一见君王忘梦便无计可施，企图拖延时日蒙混过关；于是王更觉受愚弄，决意若不连梦带解一并呈上便尽杀全城哲士。",
+      "key_quote_zh": "王看穿术士空口许诺却企图拖延脱身，遂愤然下令严惩全城哲士。",
+      "modern_en": "Calvin explains the king accused them of stalling once they knew he forgot the dream, resolving to destroy all wise men unless they answered."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 9,
+      "summary_zh": "加尔文指出，王一口咬定术士合谋编造谎言搪塞，实则冤枉他们蓄意欺骗，因为此番他们并非故意作伪而是实在无能；王厌弃这种老套托辞，硬逼他们以述出梦境来证明解梦不虚。",
+      "key_quote_zh": "王厌弃术士的老套托辞并反诬欺诈，硬逼他们先述梦境以证真伪。",
+      "modern_en": "Calvin notes the king unfairly charged them with deliberate fraud, rejecting their stale excuse and demanding the dream itself as proof."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 10,
+      "summary_zh": "加尔文指出，迦勒底人再度申辩古往今来从无任何君王强求术士既判事理又猜事实，他们的推测伎俩充其量只能附会已知之梦，面对未说出的梦境实在江郎才尽。",
+      "key_quote_zh": "迦勒底术士被迫坦言古今无此先例，亲口暴露人间占卜伎俩的局限。",
+      "modern_en": "Calvin notes the Chaldeans appealed to all history, admitting their guesswork could only spin interpretations, never uncover unknown facts."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "加尔文指出，素以无所不知自夸、蒙蔽百姓的巴比伦哲士本极不情愿低头认输，此刻却在绝境中被迫坦承唯独不与血肉同居的上天诸灵方能知晓此事，亲口粉碎了自身全知虚名。",
+      "key_quote_zh": "素以全知自诩的哲士在绝境中被迫认输，承认此事超越一切凡人智慧。",
+      "modern_en": "Calvin observes that proud magi who posed as omniscient were forced in extremity to admit the king's demand surpassed all mortal genius."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 12,
+      "summary_zh": "加尔文指出，尼布甲尼撒竟由恐吓升级为下旨灭绝巴比伦一切哲士，史所罕见；但这滔天怒火背后实有上帝奇妙安排，正为借此把巴比伦一切假智慧彻底扫地，好高举忠仆但以理。",
+      "key_quote_zh": "暴君迁怒滥杀全城哲士背后，正是上帝预备高举但以理的奇妙布局。",
+      "modern_en": "Calvin traces the king's rare, murderous fury to God's providence: exposing Babylon's wise men as frauds set the stage to exalt Daniel."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 13,
+      "summary_zh": "加尔文指出，御旨一出已有部分哲士遇害，但以理和三友起初未蒙传召却被一并株连捉拿；这鲜明暴露出不查实情便草率降旨的君王何等昏庸不公，无辜者竟在糊涂法令下濒临惨死。",
+      "key_quote_zh": "未曾受召却遭一并捉拿待斩，鲜明揭露昏庸君王草率降旨的极端不公。",
+      "modern_en": "Calvin notes Daniel was swept into the slaughter despite never being summoned, exposing the gross injustice of hasty royal decrees."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "加尔文质问尼布甲尼撒昔日既惊叹但以理智慧超群十倍，危急时为何偏将他忘却？足见王虽焦急却并未认真寻求真解；他又考证护卫长亚略职衔与约瑟时期的波提乏完全相同。",
+      "key_quote_zh": "王曾惊叹但以理智慧超群却急时遗忘，显明世人往往轻忽真智慧之源。",
+      "modern_en": "Calvin wonders how the king forgot Daniel's famed wisdom in crisis, showing careless haste, and links Arioch's office to Potiphar's."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 15,
+      "summary_zh": "加尔文指出，但以理问“王的命令为何这样紧急”实为委婉责备王的暴怒与忘恩：既未详察原委便急施酷刑，又未传召曾展露才干的自己便妄判死罪，同时保持极其沉静得体的分寸。",
+      "key_quote_zh": "但以理沉静反问御旨何以如此仓促，委婉点破暴君的急躁与忘恩。",
+      "modern_en": "Calvin sees Daniel's calm question as an oblique rebuke of the king's rash fury and ingratitude in condemning him without a hearing."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 16,
+      "summary_zh": "加尔文留意经文言外之意：护卫长冒抗旨触怒暴君之险竟敢引见但以理，足见他心怀畏惧却仍被上帝暗中折服柔化；因上帝亲自托住忠仆，便叫原本冷酷的执行官甘愿暂缓行刑。",
+      "key_quote_zh": "上帝亲自折服护卫长的心，使他冒抗旨之险仍引见但以理求宽限时日。",
+      "modern_en": "Calvin notes Arioch risked royal wrath by introducing Daniel, proving God quietly tamed the captain's heart to protect his servant."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 17,
+      "summary_zh": "加尔文赞叹但以理求宽限所显露的非凡目标与笃定信心：若次日无答复，他必因欺君招致双倍酷刑；他却毫不胆怯地约齐三友同心祈求天上上帝施怜悯，显明他深信垂听祷告的主绝不误事。",
+      "key_quote_zh": "明知失期必招酷刑仍求宽限同心祈祷，彰显但以理对上帝的笃定信靠。",
+      "modern_en": "Calvin admires Daniel's bold confidence in seeking delay despite facing worse torture if he failed, turning at once to united prayer."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 19,
+      "summary_zh": "加尔文援引雅各书指出，心怀二意如海浪翻腾的祈祷绝不配蒙应允，但以理在夜间异象中立刻蒙启示奥秘，正证明他与三友毫不动摇地凭纯全信心祈求，蒙恩后随即率先颂赞天上的上帝。",
+      "key_quote_zh": "摇摆怀疑的祈祷难蒙垂听，但以理即刻获启示足证其信心坚定不移。",
+      "modern_en": "Calvin cites James 1:6 to argue that God's immediate night revelation proved Daniel and his friends prayed with unwavering faith."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 20,
+      "summary_zh": "加尔文指出，但以理颂赞“上帝的名从亘古直到永远是应当称颂的”，正合我们日日祈愿主名被尊为圣的心志；此刻因刚蒙非凡拯救与启示，先知更满怀激情高举唯独属上帝的智慧与能力。",
+      "key_quote_zh": "蒙恩启示后首先高举主名永受称颂，因一切智慧与能力唯独属于上帝。",
+      "modern_en": "Calvin links Daniel's eternal praise of God's name to daily prayer, noting his special fervor after receiving wisdom and deliverance."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 21,
+      "summary_zh": "加尔文阐明，但以理表明上帝不仅是智慧与能力的源头，更将其沛然流布于天地万代——他改变时候日期、废王立王并赐人智慧；若只空言上帝独一全智而不察其在万事中的运行，便远远不够。",
+      "key_quote_zh": "上帝不仅是智慧与主权的源头，更在废王立王与世事更迭中亲自施展。",
+      "modern_en": "Calvin notes God does not keep wisdom to himself, but actively governs seasons, kings, and human understanding throughout heaven and earth."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 22,
+      "summary_zh": "加尔文指出，此节比前节更进一步：世人寻常才智固已全出圣灵，但每当出现超凡绝伦的洞见、显明深奥隐秘之事并照亮幽暗之时，上帝恩赐的荣光便格外璀璨，因光明本与他同住。",
+      "key_quote_zh": "凡人一切悟性皆出圣灵，而洞悉幽暗奥秘的非凡启示更显主荣璀璨。",
+      "modern_en": "Calvin stresses this goes further: while all intellect comes from the Spirit, rare insight into deep mysteries shines uniquely of God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 23,
+      "summary_zh": "加尔文指出，但以理特称“我列祖的上帝”绝非泛泛客套，而是鲜明地将以色列立约的真上帝与列邦虚构的一切多神偶像截然分开，借公开感恩彻底否定外邦众假神的荒谬虚无。",
+      "key_quote_zh": "特称我列祖的上帝，鲜明把立约真上帝与外邦虚妄假神截然分开。",
+      "modern_en": "Calvin highlights 'God of my fathers' as deliberately setting Israel's true covenant God apart from every fabricated pagan deity."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 24,
+      "summary_zh": "加尔文称许但以理的敬虔次序：在向君王报讯救人之前，必先向上帝献上当得的感恩赞美；继而才急赴亚略处拦阻屠杀哲士，显出既先尊荣上帝、又怀慈怜急于搭救同僚性命的仁者风范。",
+      "key_quote_zh": "先向上帝献感恩赞美，再急赴刑场搭救哲士，尽显先知敬虔与仁厚。",
+      "modern_en": "Calvin praises Daniel's godly order: rendering heartfelt thanks to God first before hurrying to Arioch to spare Babylon's wise men."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 25,
+      "summary_zh": "加尔文解释亚略为何宛如发现生面孔般向王夸功“我在被掳的犹大人中遇见一人”：但以理先前求宽限时多半本就经由亚略转达，而宫廷重臣惯于趁机在君王面前揽功显己。",
+      "key_quote_zh": "亚略夸耀自己在俘虏中寻得解梦者，显出宫廷臣子惯于趁机揽功的常态。",
+      "modern_en": "Calvin suggests Daniel likely made his first plea through Arioch, explaining why the captain now boasted of finding him to win favor."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 26,
+      "summary_zh": "加尔文洞察尼布甲尼撒惊疑发问的心理：他素来深信唯独巴比伦术士掌握全部智慧，既见他们尽数束手无策便彻底绝望，受此成见蒙蔽，根本不敢相信一名犹大俘虏竟真能道出隐秘梦境。",
+      "key_quote_zh": "被世俗智慧成见蒙蔽的君王，难以置信区区俘虏竟能道破天上奥秘。",
+      "modern_en": "Calvin observes the king spoke in stunned disbelief because long prejudice convinced him only his own magi held true wisdom."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 27,
+      "summary_zh": "加尔文指出无需在术士、用法术的、行邪术的等名目细分上钻牛角尖，连犹太注家也仅止猜测；要旨在于但以理一举宣告所有受人推崇的世俗智者全无能力解开此梦，因它绝非出于自然人力。",
+      "key_quote_zh": "无需拘泥巴比伦各派术士名目之辨，要旨在于人间一切学问皆无能解梦。",
+      "modern_en": "Calvin skips hair-splitting over Babylonian titles, stressing Daniel's core point: no human craft can explain a supernatural dream."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 28,
+      "summary_zh": "加尔文以强转折凸显“只有一位在天上的上帝能显明奥秘”：人间一切学问皆被禁锢在有限藩篱之内，唯独天上上帝借圣灵特赐启示，既向君王显明末后大事，也把解梦之能赐给但以理。",
+      "key_quote_zh": "人间学问皆有牢不可破的局限，唯独天上上帝借圣灵能显明末后奥秘。",
+      "modern_en": "Calvin contrasts the narrow bounds of human sciences with God's heavenly revelation, which requires a singular gift of the Spirit."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 29,
+      "summary_zh": "加尔文指出，但以理再度点破王卧床思索未来、乃上帝亲赐异梦，旨在先震醒君王使其以清醒、谦卑、受教之心静听讲解；若无敬畏预备，人必因骄傲疏忽而白白轻慢上帝的亲口教诲。",
+      "key_quote_zh": "唯有先认清上帝是启示之主而生发谦卑受教之心，人方不致轻慢真道。",
+      "modern_en": "Calvin notes Daniel reminded the king that God sent the dream to foster humble docility, lest pride make him despise the message."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 30,
+      "summary_zh": "加尔文称赞但以理未雨绸缪化解“既唯独上帝知奥秘，凡人如你何以能解”的质疑：他坦然否认自己有何过人聪明，将全部荣耀归给上帝，只自居上帝亲手引领效力的卑微传译器皿。",
+      "key_quote_zh": "但以理坦然否认己智而将全部荣耀归于上帝，甘居主手引领的卑微器皿。",
+      "modern_en": "Calvin praises Daniel for disclaiming personal superiority and giving all glory to God, presenting himself purely as God's instrument."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 31,
+      "summary_zh": "加尔文勾勒大像从金头到银胸、铜腹、铁腿及半铁半泥双脚的逐级递降，指出世俗帝国纵在人眼中益显强悍显赫，在上帝天平上却每况愈下，因此罗马虽威震天下，先知反视巴比伦与波斯胜过它。",
+      "key_quote_zh": "大像由金降为铁泥，显明世俗霸权在人眼中渐强、在上帝眼中却渐衰。",
+      "modern_en": "Calvin notes the statue's descent from gold to iron and clay shows earthly empires deteriorating in God's eyes despite growing might."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 33,
+      "summary_zh": "加尔文指出，半铁半泥的双脚象征上帝最终撕裂瓦解帝国的倾覆结局：巴比伦、玛代波斯、马其顿相继兴亡，终归罗马；罗马虽在世人眼中雄伟无匹，上帝却偏赐它泥脚以显露其必崩之脆弱。",
+      "key_quote_zh": "半铁半泥的双脚揭示最雄伟的罗马帝国仍内藏脆弱，终必被上帝瓦解。",
+      "modern_en": "Calvin applies the iron-and-clay feet to Rome's eventual shattering, showing God exposed frailty inside the world's mightiest realm."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 34,
+      "summary_zh": "加尔文解答基督既为“君王借我坐国位”的永恒智慧，为何这块非人手凿出的石头竟砸碎列国大像：基督并非本质上敌视上帝所立的合法政治秩序，乃是因骄狂世俗帝国抵挡真道才被他的国度粉碎。",
+      "key_quote_zh": "基督并非敌视合法政权，乃因世俗帝国狂傲抵挡福音而终被天国粉碎。",
+      "modern_en": "Calvin clarifies Christ breaks earthly empires not as an enemy of lawful government, but accidentally when proud powers oppose his reign."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 38,
+      "summary_zh": "加尔文说明巴比伦帝国列为“金头”，因亚述在此之前尚未全掌东方霸权，且上帝无意追述已逝旧朝，而是从当前屹立于世的巴比伦着眼，向前展开关乎选民与基督降临的万世蓝图。",
+      "key_quote_zh": "预言以巴比伦为金头，非为追述往史，乃从当下展开通向基督的蓝图。",
+      "modern_en": "Calvin explains Babylon stands as the golden head because God ignored past Assyrian rule to chart history forward from Nebuchadnezzar."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 39,
+      "summary_zh": "加尔文指出，此节总括玛代波斯第二帝国与希腊马其顿第三帝国：居鲁士兼并玛代并囊括巴比伦广袤版图，其国势财富并不弱于前朝，所谓“不及你”乃就金属品级与帝国流变趋势而言。",
+      "key_quote_zh": "玛代波斯与马其顿铜国相继兴替，一步步应验天上上帝命定的世局。",
+      "modern_en": "Calvin identifies the second and third realms with Medo-Persia and Macedon, noting Persia rivaled Babylon's wealth despite lesser metal."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 40,
+      "summary_zh": "加尔文坚定将第四铁国指认为罗马帝国，借史实细述亚历山大四位继承人终皆臣服于罗马霸权之下，连马其顿腓力与叙利亚安条克也逐步丧失独立或向罗马纳贡，唯独罗马吻合粉碎列国之象。",
+      "key_quote_zh": "亚历山大诸继承国终皆屈服于罗马铁蹄，确证第四帝国唯指罗马无疑。",
+      "modern_en": "Calvin firmly identifies the fourth iron kingdom with Rome, tracing how Alexander's successors fell piecemeal under Roman supremacy."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 44,
+      "summary_zh": "加尔文指出，连素常极力夸耀本族特权、百般曲解经文的犹太人都不得不与我们一致承认，这块永不败坏、存到永远的国度预言唯独指向弥赛亚基督的永恒国度，无可作他解。",
+      "key_quote_zh": "连犹太人也无可否认，这永不败坏的国度唯独指向基督的永恒掌权。",
+      "modern_en": "Calvin emphasizes that even Jews agree this indestructible kingdom can signify nothing other than the eternal, triumphant reign of Christ."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 46,
+      "summary_zh": "加尔文客观评判尼布甲尼撒俯伏下拜献祭：权势熏天的暴君常自视超乎凡人，他肯谦卑降伏在上帝及其先知面前原有值得称许的敬意，但命人向凡人献祭烧香则逾越界限、沦为可责的错谬崇拜。",
+      "key_quote_zh": "傲慢君王肯俯伏敬重先知原显谦卑，但向凡人献祭烧香则逾越了神圣界限。",
+      "modern_en": "Calvin views the king's prostration as mixed: laudable humility before God's prophet, yet blameworthy excess in ordering sacrifice to a man."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 47,
+      "summary_zh": "加尔文提醒我们切莫轻信王这番极其庄重优美的赞美词就是真悔改归正：不敬虔的世人每逢被上帝奇功震撼，常会一时口若悬河说出敬虔妙语，却转瞬即逝，内心依然深陷往日迷信偶像之中。",
+      "key_quote_zh": "不信者受奇功震撼时也能口出敬虔妙语，却往往转瞬即逝而未离偶像。",
+      "modern_en": "Calvin warns this eloquent confession was not true conversion: startled profane men often praise God warmly for a moment yet keep their idols."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 48,
+      "summary_zh": "加尔文将错谬献祭与世俗尊荣清晰分开：献祭固然不当，但君王赐厚礼、委任但以理治理巴比伦全省与众哲士并无不妥，但以理亦不必拒辞，因上帝仆人本可在合宜公职上造福世人并见证真理。",
+      "key_quote_zh": "献祭崇拜当坚决拒绝，但领受君王委任的合宜公职却可造福世人见证主。",
+      "modern_en": "Calvin separates improper worship from civil honors: neither the king erred in promoting Daniel nor Daniel in accepting high public office."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 2,
+      "verse": 49,
+      "summary_zh": "加尔文细察但以理主动为三友求取政务官职是否带有世俗野心：自己受封原为免得罪骄王，但替友人求官乍看易招野心之嫌，实则须体察他旨在以敬虔同工分担省政、护庇流亡同胞的深意。",
+      "key_quote_zh": "但以理为三友求取省政要职看似易招野心之嫌，实为借敬虔同工护庇选民。",
+      "modern_en": "Calvin weighs whether requesting offices for his three friends looked ambitious, probing Daniel's motives beyond mere personal advancement."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文推测此金像绝非尼布甲尼撒刚认信独一上帝后转瞬所立，中间必隔数年；既然先知未明言缘由，便不必采信拉比所谓“赎罪金像”的臆测，足见暴君一时的敬畏终被骄傲与迷信吞没。",
+      "key_quote_zh": "无需轻信拉比对金像缘由的臆测，它足证暴君一时敬畏终被迷信吞没。",
+      "modern_en": "Calvin infers years passed after the king's confession before he built the statue, rejecting rabbinic guesses where Scripture stays silent."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 2,
+      "summary_zh": "加尔文坦率承认波斯巴比伦官职名如“总督”等非希伯来词根，连犹太注家也妄作穿凿附会、荒诞可笑；读者只需明白王召集全国各级军政司法重臣齐赴开光大典，无需在辞源上白费功夫。",
+      "key_quote_zh": "对异邦官职名目不必强作穿凿，要旨在见王倾全国权贵齐聚偶像盛典。",
+      "modern_en": "Calvin declines strained etymologies for foreign titles like 'satrap,' simply noting the king summoned all ranks of imperial magistrates."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 3,
+      "summary_zh": "加尔文洞察尼布甲尼撒强推划一宗教的政治算计：世俗君王发布宗教法令，向来不是为顺服上帝，只为防止信仰分歧动摇帝国统治；凡不牢牢扎根上帝圣道之人，在王权风暴下必随波逐流。",
+      "key_quote_zh": "世俗君王往往把宗教当稳固私权的工具，无根基者必在王令风暴下屈服。",
+      "modern_en": "Calvin exposes how princes enforce uniform religion for political ease, warning that souls ungrounded in God's Word collapse under royal storms."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 4,
+      "summary_zh": "加尔文指出，传令官放声高呼向万国各族颁布王令，以雷霆威吓震慑人心，叫众人毫无例外地屈从君王意志与世俗潮流，为下文三位希伯来勇士逆流而立的惊人勇气铺开巨大反差。",
+      "key_quote_zh": "传令官高声震慑万民随从王旨潮流，反衬出三位勇士逆流坚守的伟岸。",
+      "modern_en": "Calvin notes the herald's thunderous decree terrified diverse peoples into conforming blindly to royal will and majority custom."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 6,
+      "summary_zh": "加尔文借此狠击妥协派（尼哥底母主义者）：王并不强求口头认信金像，只要外在俯伏一拜即可；可见纵使内心暗自保留，凡因惧怕而在外在假装拜偶像者皆犯大罪，因我们须以身心全然归主。",
+      "key_quote_zh": "纵使心怀保留仅作外在俯伏，假意拜偶像仍是大罪，因身心皆当归主。",
+      "modern_en": "Calvin condemns outward conformity to idols even with inward reservation, stressing God demands both body and soul wholly devoted to him."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 7,
+      "summary_zh": "加尔文感叹乐声一响万族齐齐伏地，显出世人对人间君王何等奴颜婢膝：只要不致立时丧命，百姓宁愿忍受暴君最沉重的压迫与荒谬法令，却偏偏唯独对至高上帝的律法百般抗拒推诿。",
+      "key_quote_zh": "世人对暴君荒谬法令尚且齐声跪服，却唯独对上帝圣洁律法百般抗拒。",
+      "modern_en": "Calvin remarks how eagerly entire nations bowed at the music's cue, showing how readily mortals obey tyrants while resisting God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 8,
+      "summary_zh": "加尔文指出，嫉妒的迦勒底人蓄意盯梢告发三友，恰借君王的虚荣心理借刀杀人：世上君王内心虽傲慢轻视真上帝，却总爱披上宗教外衣来巩固王权，因此控告“不拜王像”最易点燃暴君怒火。",
+      "key_quote_zh": "君王内心纵轻视上帝却常借宗教巩固私权，奸佞遂借此毒计陷害忠良。",
+      "modern_en": "Calvin notes jealous accusers deliberately watched the three Jews, exploiting how proud monarchs wield religion as a prop for power."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 13,
+      "summary_zh": "加尔文一针见血地揭露尼布甲尼撒夸口无任何神明能救其脱手的狂妄悖论：他公然羞辱天上一切权能，证明他平日敬拜假神根本无关敬虔，不过是把宗教当作驾驭百姓的缰绳。",
+      "key_quote_zh": "暴君狂傲夸口无神明能救，彻底戳穿其平时敬拜不过是驾驭百姓的缰绳。",
+      "modern_en": "Calvin exposes the king's blatant blasphemy—'What god can rescue you?'—proving he used religion solely as a curb to boost his own grandeur."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 16,
+      "summary_zh": "加尔文热烈歌颂三勇士面对眼前死刑毫无动摇的浩然正气：他们看重上帝荣耀远胜一己性命，纵有百条性命亦甘愿倾倒；凡为真理作见证而甘冒危难者必得平安，双耳紧闭不受撒但一切诱惑。",
+      "key_quote_zh": "三勇士珍视上帝荣耀胜过百条性命，双耳紧闭绝不受撒但利诱动摇。",
+      "modern_en": "Calvin extols the three heroes' unbroken courage: prizing God's glory above a hundred lives, they shut their ears to every satanic lure."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 17,
+      "summary_zh": "加尔文阐明三友胜过一切试炼的属灵秘诀：深信我们的生命在上帝眼中极为宝贵、他全能足以搭救，因此世上别无更稳妥的保命之道，唯独将自己毫无保留地投入上帝的护佑怀抱之中。",
+      "key_quote_zh": "世间别无更稳妥的保命良方，唯有将自己全然投入上帝全能的护佑中。",
+      "modern_en": "Calvin teaches that true victory over trials rests on trusting our lives as precious to God, casting ourselves wholly onto his protection."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 18,
+      "summary_zh": "加尔文总结三勇士不动摇的两大柱石：其一笃信上帝掌管生命、若有益便必施救；其二更立定心志，即便上帝不救，也愿毫无惧色地为主献上性命作祭；这两大原则是所有基督徒普遍当持守的准则。",
+      "key_quote_zh": "既笃信上帝全能搭救，亦预备好即便不救仍坦然赴死，此乃众圣徒铁律。",
+      "modern_en": "Calvin distills their constancy into two universal pillars: trusting God's power to save, yet resolving fearlessly to die if he wills it."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 19,
+      "summary_zh": "加尔文指出，烈窑烧旺、三友被捆投入火中时天上似乎毫无援手，乍看上帝竟撇弃了忠仆；但这恰是检验真信心最具活力的熔炉，显明他们的勇敢并非赌上帝立时显神迹，而是真已预备为主赴死。",
+      "key_quote_zh": "入窑瞬间看似天上毫无援手，正最鲜活地检验出三友早已预备殉道。",
+      "modern_en": "Calvin notes God's seeming silence as they entered the flames vividly proved their boldness rested on readiness to die, not assured rescue."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 21,
+      "summary_zh": "加尔文指出此神迹包含两重奇妙对比：烈火吞噬了投人入窑的壮士，却丝毫不伤火中行走的三圣徒；先知详述王命急迫烧旺火炉等细节，正为反衬并铁证上帝超越自然法则的惊人全能。",
+      "key_quote_zh": "同一烈焰立时焚毙行刑壮士，却容三圣徒安然游行，尽显上帝全能。",
+      "modern_en": "Calvin highlights the twofold miracle—consuming the guards while leaving the three untouched—as every detail magnifies God's power."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 24,
+      "summary_zh": "加尔文指出，上帝不仅拯救忠仆，更把这奇功赤裸裸地展现在合谋杀害圣徒的暴君与群臣眼前，叫尼布甲尼撒惊惶战栗；不敬虔者纵然麻木刚硬百般自欺，上帝仍常迫使他们不由自主感受他的威能。",
+      "key_quote_zh": "恶人纵然百般麻木自欺，上帝仍常以奇功迫使他们战栗承认他的大能。",
+      "modern_en": "Calvin observes that God forced the king and courtiers to tremble at the miracle, compelling even hardened sinners to feel his power."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 26,
+      "summary_zh": "加尔文指出，前一刻暴跳如雷的骄傲暴君转瞬变得谦和恭顺，呼唤三友为“至高上帝的仆人”；但他随即警醒我们，暴君的本性与性情并未真正彻底更新，这骤变不过是外力震慑下的一时折服。",
+      "key_quote_zh": "暴君的狂傲虽在神迹前转瞬折服，却不可误认一时震撼便是本性更新。",
+      "modern_en": "Calvin notes how swiftly the king's fury melted into humility, yet cautions that shock subdued his mood without truly transforming his heart."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 27,
+      "summary_zh": "加尔文指出，全国总督、钦差、巡抚与谋士齐聚亲眼察看发无焦、衣不变、无火燎气味，且全无异议一致确证，使神迹成为无可抵赖的公共铁证；众人虽极震惊却头脑清醒，足以作历史见证。",
+      "key_quote_zh": "满朝重臣亲眼验明无损无烟且众口一词，使火窑神迹成为铁证如山。",
+      "modern_en": "Calvin stresses that the assembled nobles inspected the unharmed men in full agreement, providing unimpeachable public proof of the miracle."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 28,
+      "summary_zh": "加尔文评析王此番赞美非同寻常，却由后事证实只是冲动所致、内心缺乏敬畏上帝的活根；他借保罗名言再三教训：真悔改绝不在一两桩善行或激情宣告，而在于圣灵中持之以恒的一生顺服。",
+      "key_quote_zh": "真悔改不在一两回激情宣告，而在拥有敬畏活根并一生恒久靠圣灵行事。",
+      "modern_en": "Calvin notes this grand praise sprang from passing impulse without a living root, teaching that true repentance is proven by perseverance."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 29,
+      "summary_zh": "加尔文形容尼布甲尼撒颁布禁谤上帝的诏书仿佛被上帝强力推着向前：他并未发自内心弃绝偶像归向独一真上帝，只是受盲目激越冲动驱使；诏书本身固然敬虔可赞，却非源于真信心。",
+      "key_quote_zh": "暴君颁布尊荣上帝的诏书看似敬虔，实则是在无根冲动下被上帝强力驱动。",
+      "modern_en": "Calvin sees the king as driven forcibly by a blind impulse: the decree itself was laudable, yet sprang not from true heartfelt conversion."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 3,
+      "verse": 30,
+      "summary_zh": "加尔文指出，结尾一笔高升三友绝非闲文：迦勒底全境皆知三人曾被投入烈窑，如今竟安然复职掌权，宛如上帝在巴比伦各省立起三位活生生的宣道使者，叫全地无人能装作不知上帝的大能。",
+      "key_quote_zh": "三友死里逃生并复居高位，宛如上帝向巴比伦全境差派的三位活见证。",
+      "modern_en": "Calvin notes restoring the three men to high office confirmed the miracle nationwide, turning them into three living heralds of God's power."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文指出，此三节确属第四章诏书开篇而非第三章结尾，乃但以理借君王口吻发布公开布告；这启示身居高位者真正的本分，在于废除一切迷信、单单高举圣道所命定的纯全敬拜。",
+      "key_quote_zh": "第四章开篇诏书彰显君王当尽之责：废除一切迷信，高举纯全敬拜。",
+      "modern_en": "Calvin places these verses at chapter 4's head as a royal edict, noting rulers' duty to abolish superstition and promote pure worship."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 3,
+      "summary_zh": "加尔文感叹，这位仍身陷诸多错谬的异邦君王竟被上帝大能深深折服，言语难尽而惊呼“他的神迹何其大、他的国是永远的”；这足以激动我们反思，亲蒙真光的信徒更当何等热烈颂赞主。",
+      "key_quote_zh": "尚陷错谬的君王竟因神迹惊叹主国永存，更当激发蒙恩信徒热烈颂赞。",
+      "modern_en": "Calvin observes how deeply it should move us to hear an error-laden king burst into awe at God's mighty signs and everlasting kingdom."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 4,
+      "summary_zh": "加尔文指出，王在安逸享乐中忽遭恶梦惊醒，直待这最后一番沉重打击才彻底折服傲气；他在回忆此梦时必也痛悔先前忘恩负义，竟把上帝多次借神迹所显大能与恩惠抛诸脑后。",
+      "key_quote_zh": "安逸享乐中突降恶梦彻底折服傲气，叫人痛悔往日忘恩轻忽主大能。",
+      "modern_en": "Calvin notes this final dream humbled the king's pride at ease, making him condemn his past ingratitude in forgetting earlier wonders."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 7,
+      "summary_zh": "加尔文直斥巴比伦术士以“哲士”等冠冕堂皇头衔掩盖厚颜无耻的骗术：他们根本毫无真学问，平日只靠荒谬占卜愚弄世人，一旦面对上帝的真实启示，便再次集体哑口无言、原形毕露。",
+      "key_quote_zh": "术士以学问美名掩盖虚妄骗术，一遇上帝真启示便立刻哑口无言。",
+      "modern_en": "Calvin exposes Babylon's magi as shameless impostors hiding behind learned titles, again struck dumb when faced with a true divine dream."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 8,
+      "summary_zh": "加尔文敏锐追问：但以理明明近在宫中，为何王起初仍遍召外邦术士却把他晾在一旁，直待全数碰壁才来亲切求助？由此可见，世人非到山穷水尽逼不得已之时，绝不肯主动归向真上帝。",
+      "key_quote_zh": "但以理近在宫中却最后才被召见，证明世人非到绝境绝不肯寻求真上帝。",
+      "modern_en": "Calvin notes the king ignored Daniel in his own palace until all magi failed, proving no one turns to the true God unless driven by need."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 9,
+      "summary_zh": "加尔文指出，走投无路的巴比伦王此时不得不低声下气恳求但以理，亲口承认在他里面有圣洁之灵、无奥秘能难倒他；世俗权贵平日轻视上帝仆人，唯在绝境中才被迫尊崇圣道使者。",
+      "key_quote_zh": "平日轻视先知的骄王，唯在穷途末路之际才被迫谦卑恳求主仆指津。",
+      "modern_en": "Calvin notes the proud king became a humble suppliant to Daniel only in extremity, forced at last to revere God's servant."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 10,
+      "summary_zh": "加尔文解析参天大树之喻：大树不仅指尼布甲尼撒个人，更表征上帝设立地上政权的美意原为庇荫万民、供给生计；无论何种职分，只要忠心尽责，人人都必经历上帝丰足的赐福。",
+      "key_quote_zh": "参天大树象征上帝设立政权庇荫万民的本意，忠心尽责必得主丰厚赐福。",
+      "modern_en": "Calvin reads the great tree as symbolizing God's ordinance of civil government to shelter and nourish all, blessing faithful duty."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 12,
+      "summary_zh": "加尔文指出，大树高及于天、显于地极，专指当时冠绝天下的巴比伦霸权：列国无可匹敌其威势，万民皆仰赖其庇护供给，借此极力烘托尼布甲尼撒昔日位极人臣的鼎盛荣华。",
+      "key_quote_zh": "大树高及于天庇荫万民，极力烘托巴比伦帝国昔日无与伦比的威荣。",
+      "modern_en": "Calvin restricts the sky-high tree to Babylon's unmatched supremacy, emphasizing how vast and dazzling Nebuchadnezzar's royal glory was."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 13,
+      "summary_zh": "加尔文指出梦境陡然急转直下：正值大树枝繁叶茂之际，竟有一位守望圣者从天降下宣判砍伐；尼布甲尼撒单凭己力原看不透此意，乃蒙上帝亲自教导，叫他认清大树倾覆绝非人力，乃全能主亲手所为。",
+      "key_quote_zh": "守望圣者自天降临宣判伐树，叫骄王明白兴衰倾覆绝非人力乃出全能主。",
+      "modern_en": "Calvin notes the heavenly watcher descending to fell the flourishing tree taught the king his ruin came from the Almighty, not men."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 14,
+      "summary_zh": "加尔文阐明砍树削枝、赶散走兽飞鸟的惊人比喻，乃宣告不可一世的君王将暂时沦落如野兽般凄惨；他曾妄自尊大以为高出全人类之上，上帝便公义地将他狠狠摔落到比最卑微凡人更低的深渊。",
+      "key_quote_zh": "妄自尊大以为超乎人类之上者，终被上帝摔落至比最卑微凡人更低之处。",
+      "modern_en": "Calvin explains the stripped tree foretold the king's beastlike abasement: having vaulted above mankind, he had to fall beneath the lowest."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 16,
+      "summary_zh": "加尔文指出，被逐出人群、心变兽心历经七期固然严酷骇人，但上帝下令“树墩却要留在地内”、不连根拔起，恰显出审判中依然保留一丝怜悯与复原盼望，显明主刑罚常含恩慈节制。",
+      "key_quote_zh": "严酷管教中仍存留树墩不连根拔除，显明上帝审判里犹怀恢复的怜悯。",
+      "modern_en": "Calvin observes that though seven years with wild beasts was dreadful, leaving the root stump intact displayed sparing mercy amid judgment."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 17,
+      "summary_zh": "加尔文指出，经文宣告此事乃“守望者所发之命、圣者所出之言”，意在确证尼布甲尼撒绝无可能逃脱天庭既定的宣判，叫普天之下活人皆彻底明白：至高者在人的国中掌权，要将国赐与谁就赐与谁。",
+      "key_quote_zh": "天庭既定宣判无可逃脱，叫世人彻悟至高者在列国中拥有绝对主权。",
+      "modern_en": "Calvin stresses this heavenly decree sealed the king's unavoidable judgment so all living might learn the Most High rules human kingdoms."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 18,
+      "summary_zh": "加尔文指出，尼布甲尼撒虽看懂梦的画面，却辨不明上帝的心意以及这灾祸正指向自己；他恳切重申全国哲士无一能解、唯但以理可解，借此托付全部信任，催促先知倾力吐露真相。",
+      "key_quote_zh": "君王纵看清异梦表象，若无圣灵启示的先知指明，仍识不透上帝对己心意。",
+      "modern_en": "Calvin notes the king saw the dream's imagery yet missed its personal warning, pleading earnestly with Daniel after all wise men failed."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 19,
+      "summary_zh": "加尔文解释但以理惊讶片时并愿恶梦归给仇敌，实乃出于对君王惨祸的真挚哀痛：即便尼布甲尼撒是曾残害教会的暴君，但以理既身居其治下，仍怀忠厚仁爱之心为君王悲叹，绝不幸灾乐祸。",
+      "key_quote_zh": "纵使君王曾残害教会，身居其治下的忠仆仍怀仁爱悲痛，绝不幸灾乐祸。",
+      "modern_en": "Calvin attributes Daniel's stunned pause to genuine sorrow for his ruler's doom, showing godly loyalty even toward a harsh earthly king."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 20,
+      "summary_zh": "加尔文极力推崇但以理所持守的牧者中道：一方面对君王礼敬仁厚，另一方面又毫不含糊地忠实传达上帝严厉裁决；圣道仆人最难把握此平衡，切忌假借热心之名暴躁雷鸣、丧失对人的基本温厚。",
+      "key_quote_zh": "对人礼敬仁厚而对主毫不妥协地传讲严命，正是圣道仆人最难得的中道。",
+      "modern_en": "Calvin praises Daniel's rare ministerial balance: treating the king respectfully while faithfully delivering God's command without harsh bravado."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 23,
+      "summary_zh": "加尔文指出，但以理虽诚挚尊称王为“我主”，却牢记自己是至高万王之王的钦差使节，毫不犹豫地将上帝宣判高举在君王权威之上，正如耶利米奉命拔出拆毁列邦，显出先知大无畏的属天威严。",
+      "key_quote_zh": "口称地上君王为我主，身为至高之王使节却勇敢将主宣判高举于王权之上。",
+      "modern_en": "Calvin notes Daniel called him 'my lord' warmly yet spoke as heaven's ambassador, elevating God's decree high above earthly royal power."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 25,
+      "summary_zh": "加尔文指出，向君王当面宣读这般苦涩羞辱的裁决何等艰难：世俗兴旺连平民都能陶醉昏头，何况惯于发号施令的帝王？被押上上帝审判台蒙羞受罚令君王最为恼怒，但以理却丝毫不减分毫直陈实情。",
+      "key_quote_zh": "兴旺最易陶醉帝王心智，但先知仍毫不回避地把骄王传唤到上帝审判台前。",
+      "modern_en": "Calvin notes how bitterly proud kings resent being summoned to God's bar of shame, admiring Daniel for speaking this harsh verdict plainly."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 26,
+      "summary_zh": "加尔文指出，但以理借“留存树墩、国必仍归你”展现上帝在严厉管教中预留的宽容怜悯：主故意减轻毁灭的极端程度，好让尼布甲尼撒怀着蒙赦盼望而求告上帝、悔改归正，为下句劝诫铺路。",
+      "key_quote_zh": "审判中保留复国之望，乃上帝故意留出恩慈空间，好催促罪人悔改求告。",
+      "modern_en": "Calvin sees the promise of a restored kingdom as God tempering severity with mercy to kindle hope of pardon and invite repentance."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 27,
+      "summary_zh": "加尔文考订词义确证此处应译“愿我的谏言蒙王悦纳”，阐明但以理劝王以公义断绝罪过、以怜悯穷人除掉罪孽，并非宣扬靠施舍换取功德赎罪，而是呼吁暴君以真实改过与仁政果子显明诚心悔改。",
+      "key_quote_zh": "先知劝王施行公义、怜悯穷人，乃呼吁暴君结出真实悔改的仁政善果。",
+      "modern_en": "Calvin confirms 'my counsel' as the right sense, showing Daniel urged concrete fruits of justice and mercy to evidence genuine repentance."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 28,
+      "summary_zh": "加尔文指出，经文自此处按希伯来与迦勒底叙事惯例转用第三人称概述实情，呈现尼布甲尼撒在警告后整整十二个月依旧沉溺于王宫的安逸、奢华与显赫之中，对天上警讯充耳不闻。",
+      "key_quote_zh": "整整十二个月的宽容期限里，骄王竟仍沉醉奢华安逸，置天上警讯于脑后。",
+      "modern_en": "Calvin notes the shift to third-person summary showing the king basking carelessly in palace luxury and splendor for a full twelve months."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 30,
+      "summary_zh": "加尔文驳斥王曾悔改故获延期之说，指出上帝收回惩罚之手足足宽容一年，恰使王的骄傲更加无可推诿；先知之言本该如天雷震慑其心，他却竟夸耀独力建造大巴比伦，如同凡骄傲者总妄图篡夺上帝之位。",
+      "key_quote_zh": "上帝一年的宽容反使骄傲无可推诿，凡狂傲者总妄图以自己取代上帝。",
+      "modern_en": "Calvin rejects claims the king repented: a year's patience left his boast inexcusable, exposing how every proud heart seeks to replace God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 31,
+      "summary_zh": "加尔文指出，骄傲狂言尚未落音，天上忽降雷霆之声宣告王位离去：上帝不再借夜间异梦或先知之口提醒，而是亲发天音震慑玩弄宽容的暴君，叫他猛然惊觉宽限已满、刑罚刻不容缓。",
+      "key_quote_zh": "狂言犹在口边而天音骤降夺位，警示世人切莫轻慢玩弄上帝的宽容。",
+      "modern_en": "Calvin notes God bypassed dreams and prophets to thunder directly from heaven, proving patience had expired for a king who mocked grace."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 32,
+      "summary_zh": "加尔文驳斥尼布甲尼撒肉身真正变成野兽的荒诞臆说，指出无需幻想物种改变：他依然保有人的形体，却因心智失常被逐出人间社交，赤身露宿与牛同吃青草，在尊严与举止上沦落得与禽兽无异。",
+      "key_quote_zh": "王并非肉身变形为兽，乃心智狂乱被逐出人群，沦落得与荒野禽兽无异。",
+      "modern_en": "Calvin rejects literal bodily transformation as absurd: retaining human form, the king lost his reason and lived exiled like a brute."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 33,
+      "summary_zh": "加尔文谨守圣经边界，对王究竟因何具体契机被逐出宫不作无据揣测，只点出极深的讽刺：前一刻还夸口以自身大能建造巴比伦的帝王，转瞬便头发如鹰毛、指甲如鸟爪，彻底尝尽狂傲的苦果。",
+      "key_quote_zh": "圣灵未曾启示的细节切忌妄测，前刻夸功转瞬沦兽本身已足令骄者警醒。",
+      "modern_en": "Calvin leaves unrevealed details aside, stressing the irony that moments after boasting of building Babylon, the king was driven into the fields."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 34,
+      "summary_zh": "加尔文指出，历经漫长七年王才终于举目望天恢复理性并颂赞至高者，深刻显明骄傲这致命顽疾何等难治：正如脏腑腐坏的沉疴须经漫长苦疗，深植人心的傲慢也唯有借长期严酷管教方能医治。",
+      "key_quote_zh": "历经七年方始举目望天，显明深植人心的骄傲沉疴何等顽固难治。",
+      "modern_en": "Calvin notes it took seven long years before the king lifted his eyes to heaven, proving how deeply rooted and hard to cure pride is."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 35,
+      "summary_zh": "加尔文盛赞本节极其深刻的对比：人人嘴上都承认上帝永恒全能，却鲜有人沉下心省察自身虚幻脆弱，因而常忘却受造本分、狂妄抵挡上帝；唯有看清世人在主面前全算虚无，方真正敬畏主宰万有的上帝。",
+      "key_quote_zh": "世人虽口称上帝永恒，却唯有省察自身脆弱虚无方不敢狂妄抵挡主。",
+      "modern_en": "Calvin observes most confess God's eternity in words yet forget their own frailty, urging us to weigh human nothingness before God's will."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 36,
+      "summary_zh": "加尔文指出，尼布甲尼撒恢复理智重登宝座、尊荣更胜从前，正借此称颂上帝的深恩怜悯：主只施以有节制的暂时管教，随后便伸手把这沦落如同野兽的傲慢君王重新塑造还原为人。",
+      "key_quote_zh": "上帝施以有节制的暂时管教后伸手复原，把沦落如兽的骄王重塑为人。",
+      "modern_en": "Calvin notes the king's restored reason and greater glory magnify God's mercy in tempering chastisement and remaking a humbled man."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 4,
+      "verse": 37,
+      "summary_zh": "加尔文赞许尼布甲尼撒在诏书结尾将坦诚认罪与赞美天上之王融为一体：他称主“能降卑那行动骄傲的”，实乃以自身作醒目丰碑，向普世万代公开宣示自己曾因傲慢受惩，愿后人以己为鉴。",
+      "key_quote_zh": "尼布甲尼撒以自身作降卑骄傲的活丰碑，坦诚认罪并高举天上之王。",
+      "modern_en": "Calvin praises the king's closing blend of candid confession and praise, offering his own humbling as a public monument to warn the proud."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 1,
+      "summary_zh": "加尔文指出，但以理改用平实史笔追述巴比伦陷落之夜，留待读者细思历代先知早于被掳前所宣告的上帝审判如何分毫不差地应验，叫世人在荒宴沉醉中警醒天命威严。",
+      "key_quote_zh": "先知以平实史笔记述巴比伦陷落之夜，让读者默思旧约预言的严正应验。",
+      "modern_en": "Calvin notes Daniel adopts plain history here, inviting readers to ponder how ancient prophecies of Babylon's fall came literally true."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 2,
+      "summary_zh": "加尔文指出，伯沙撒命取圣殿器皿豪饮宛如嫌上帝久未降罚而自寻灭亡，正应箴言所言家道将倾者自拆门柱；每逢上帝定意行审，常任凭恶人受盲目狂妄驱使，亲手加速自身毁灭。",
+      "key_quote_zh": "上帝定意行审之时，常任凭恶人肆意狂妄，亲手招来并加速自身灭亡。",
+      "modern_en": "Calvin sees Belshazzar courting his own ruin: when judgment ripens, God lets the reprobate recklessly provoke wrath against themselves."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 3,
+      "summary_zh": "加尔文指出，经文单提“金器”乃举最贵重炫目者而言，且说“他们从耶路撒冷殿中所掠的”而非独提尼布甲尼撒，表明掳掠圣殿本是巴比伦全民共犯的骄傲罪行。",
+      "key_quote_zh": "圣殿金器被众贵胄与嫔妃肆意亵渎，显明掠夺圣所原是巴比伦全民共罪。",
+      "modern_en": "Calvin notes 'golden vessels' highlights the finest spoil, while the plural verb implicates all Babylonians in plundering God's temple."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 4,
+      "summary_zh": "加尔文指出，用圣殿器皿饮酒并赞美金银铜铁木石偶像，乃是有意公然羞辱独一真上帝，如同哈巴谷书所言向假神献感谢赞美，在狂欢放纵中将亵渎神圣推向顶峰。",
+      "key_quote_zh": "举圣殿金杯颂赞金木偶像，是以最赤裸的轻蔑公然挑衅独一真上帝。",
+      "modern_en": "Calvin observes that drinking from sacred cups while praising gold and stone idols openly defied the true God in reckless blasphemy."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 5,
+      "summary_zh": "加尔文指出，就在君臣放荡狂欢之际，忽现人手指在粉墙上书写，宛如骤降灾祸凶兆令王顿时惊觉变故迫近；上帝亲显惊人奇兆打断狂宴，警告放纵无忌的恶人审判已临眼前。",
+      "key_quote_zh": "狂欢放纵之际粉墙忽现人指书字，宣告上帝审判已骤然打断恶人美梦。",
+      "modern_en": "Calvin notes the writing fingers interrupted mad revelry as a sudden divine omen, alerting the king that calamity stood at his door."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 6,
+      "summary_zh": "加尔文指出，但以理详绘王变色、腰骨松脱、双膝相碰的惨状，旨在显明王的惊骇绝非空穴来风：上帝正坐在至高宝座上将这傲慢暴君如阶下囚般传唤受审，彻底击碎其虚妄威严。",
+      "key_quote_zh": "傲慢帝王顿时腰松膝碰，显明上帝已坐审判宝座传唤他如罪犯受审。",
+      "modern_en": "Calvin explains these vivid physical signs of terror prove God sat on his throne summoning the proud king like a trembling criminal."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 7,
+      "summary_zh": "加尔文指出，伯沙撒在宴席间失态大声呼喊召术士，全失帝王体统，足见其良心瞬间深受重创，深感自己已难逃上帝大能之手，急于在惊恐绝望中抓紧任何一丝解救的稻草。",
+      "key_quote_zh": "帝王在宴席间失态大喊急召术士，显出良心受创、难逃主手的极度惊惶。",
+      "modern_en": "Calvin infers from the king's undignified shouting at table that conscience struck him at once, sensing he could not escape God's hand."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 8,
+      "summary_zh": "加尔文指出，全部巴比伦哲士竟连字也读不出，王正为自己忘恩负义付出代价：他明知但以理曾准确向先祖预言、智慧超群却故意将其搁置，迫使他无论甘心与否终须面对真上帝。",
+      "key_quote_zh": "众术士无一能识墙上文字，正报应伯沙撒忘恩冷落上帝先知的罪过。",
+      "modern_en": "Calvin sees the magi's failure as punishment for Belshazzar's ingratitude in neglecting Daniel despite knowing his famed record."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 9,
+      "summary_zh": "加尔文指出，上帝有绝对自由单向某人发声或令众人如盲人般读不出墙上文字；况且“弥尼、提客勒、乌法珥新”本具隐语奥秘，术士与众贵胄束手惊骇实在不足为奇。",
+      "key_quote_zh": "上帝自由掌管启示明暗，使骄傲哲士面对墙上隐语文字皆如盲人莫辨。",
+      "modern_en": "Calvin affirms God's sovereign freedom to blind all the magi to the enigmatic wall script while leaving Belshazzar deeply shaken."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 10,
+      "summary_zh": "加尔文探讨进殿荐举但以理的“太后”究竟是伯沙撒之妻抑或祖母，指出因她追忆尼布甲尼撒往事多半为年长太后，但圣经既未明言，慎思悬置胜于草率武断，重点在于上帝借她引出先知。",
+      "key_quote_zh": "经文未明言太后具体辈分时当审慎悬置，重在看见上帝借她引出忠仆。",
+      "modern_en": "Calvin suspends judgment on whether the queen was Belshazzar's wife or grandmother, stressing how God used her to summon Daniel."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 12,
+      "summary_zh": "加尔文指出，太后列举但以理超群的三重恩赐——圆梦、释谜、解惑——说明他当年何以被立为全巴比伦哲士领袖，远远凌驾于素以虚妄学问自吹自擂的众术士之上。",
+      "key_quote_zh": "圆梦、释谜、解惑三重非凡恩赐，使但以理远远超越一切夸口术士。",
+      "modern_en": "Calvin notes the queen's three listed gifts—dreams, riddles, and hard knots—proved Daniel towered far above every boastful magus."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 13,
+      "summary_zh": "加尔文指出，伯沙撒毫无谦卑悔意，竟仍居高临下呼称“你是被掳犹大人中的但以理么”，企图以俘虏身分压制他；但他脱口承认早有所闻却一直冷落，恰被上帝逼出自我定罪的供词。",
+      "key_quote_zh": "暴君轻蔑称俘虏却自承早闻其名，上帝常迫使恶人亲口吐出定己之词。",
+      "modern_en": "Calvin observes the king's haughty tone toward a 'captive,' noting God forced him to condemn himself by admitting he knew of Daniel."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 15,
+      "summary_zh": "加尔文指出，王亲口承认召遍哲士法术师却皆无能为力，正是上帝借破灭其虚假倚靠来管教他，使他在危机极处不得不直面往日深信不疑的迦勒底术士全然无益的残酷现实。",
+      "key_quote_zh": "危难极处所倚靠的众术士皆束手无策，正是上帝破除恶人虚妄信赖之法。",
+      "modern_en": "Calvin notes God chastised the king by making his trusted Chaldeans utterly useless in crisis, forcing him to own his deception."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 17,
+      "summary_zh": "加尔文对比但以理昔日接受尼布甲尼撒厚赏、今日却断然辞谢伯沙撒紫袍金链，指出先知心志始终如一：面对行将覆灭且顽梗亵渎的昏君，拒收赏赐更能显明先知清廉独立、无畏宣告严厉审判。",
+      "key_quote_zh": "但以理断然辞谢末路昏君的厚禄重赏，以清廉独立之姿无畏宣读主判。",
+      "modern_en": "Calvin contrasts Daniel's earlier acceptance under Nebuchadnezzar with his refusal here, keeping prophetic independence before a doomed king."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 18,
+      "summary_zh": "加尔文指出，但以理并未贸然直读墙字，因突兀宣判难以触动昏君良心，乃先追述先祖蒙主赐尊荣又因傲慢被逐下宝座的前史，使伯沙撒明白今日粉墙现指绝非偶然，而是公义上帝亲自出手。",
+      "key_quote_zh": "先知不急于直读判词，而先追述先祖前车之鉴，叫昏君看清主手何以伸出。",
+      "modern_en": "Calvin explains Daniel prefaced the reading with Nebuchadnezzar's fall so Belshazzar would see why God's hand now appeared in judgment."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 21,
+      "summary_zh": "加尔文考订“他的心变得与兽相同”原文词法，指出既可解作上帝使他心如野兽，亦可解作他自甘沉沦如同禽兽，核心都在借先祖吃草蒙露的惨痛教训重申至高者在人国中掌权的主权。",
+      "key_quote_zh": "骄王自甘失却理性沦为兽类，直待彻悟至高者在列国中拥有绝对主权。",
+      "modern_en": "Calvin examines the phrasing of Nebuchadnezzar's beastlike mind, stressing the lesson that the Most High rules over human kingdoms."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 22,
+      "summary_zh": "加尔文点明但以理追述家族旧事的锋芒所在：伯沙撒手握如此触目惊心的家门鉴戒却偏不自卑，明知一切仍肆意践踏敬虔、挑衅曾宽容其先人的上帝，其罪行因此加倍无可原谅。",
+      "key_quote_zh": "手握近在家门的惨痛鉴戒却仍硬心不肯自卑，使伯沙撒的罪行加倍深重。",
+      "modern_en": "Calvin shows Daniel drove home this family precedent to expose Belshazzar's inexcusable pride: he knew everything yet refused to humble himself."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 23,
+      "summary_zh": "加尔文指出，但以理把王的罪状推至极处：若仅向凡人狂妄已当受罚，他却故意向掌管自己气息与道路的天上主自高，反赞美无视无听的木石偶像，如此蓄意挑衅至高者绝不可容忍。",
+      "key_quote_zh": "向掌管自己生命气息的天上主自高，反颂无知木石，乃是无可宽容大罪。",
+      "modern_en": "Calvin stresses Belshazzar's supreme guilt: deliberately exalting himself against the Lord who held his very breath while praising blind idols."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 24,
+      "summary_zh": "加尔文着重强调“因此从上帝那里显出指头来”的时间副词，显明上帝对伯沙撒极其忍耐、久未动怒，直待其狂傲彻底无可救药、亵渎忍无可忍之际，至高审判主才正式升座颁布死刑。",
+      "key_quote_zh": "上帝久怀忍耐未即刻降罚，直待狂傲亵渎满盈之时方升座颁布严判。",
+      "modern_en": "Calvin stresses 'then' to show God's long patience: only when Belshazzar's insolence became wholly intolerable did God ascend his judgment seat."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 25,
+      "summary_zh": "加尔文指出，君王与众术士皆因上帝蒙蔽其感官而如瞎眼般读不出墙上四字；“弥尼、弥尼”宣告上帝早已算定巴比伦国祚年数，纵容恶主一时滥用所赐权柄，只因公义报应的时辰尚未届满。",
+      "key_quote_zh": "上帝早已精准算定暴君国祚终期，暂容其放纵绝非遗忘公义审判。",
+      "modern_en": "Calvin notes God blinded king and magi alike, explaining 'Mene' as God numbering the exact bounds of every tyrant's borrowed reign."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 27,
+      "summary_zh": "加尔文释“提客勒”（称在天平里显出亏欠），指出上帝手执精准天平按轻重尺寸行审，绝无混乱偏私；暴君竟未当场暴起杀害直言宣判的但以理，显明上帝暗中勒住了暴君的凶暴兽性。",
+      "key_quote_zh": "上帝手执精准天平衡量万民绝无偏私，且暗中勒住暴君不致加害忠仆。",
+      "modern_en": "Calvin explains 'Tekel' shows God judges by exact weight and measure, noting God restrained the king's fury from harming Daniel."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 28,
+      "summary_zh": "加尔文解析“毗勒斯/乌法珥新”的双关妙意：既宣告庞大巴比伦帝国转瞬分崩离析、彻底倾覆，又精准切合帝国被玛代与波斯两族瓜分承接的历史结局，显明上帝言语精妙无误。",
+      "key_quote_zh": "毗勒斯一词双关精妙，既判巴比伦崩裂覆灭，又明指玛代波斯承接其国。",
+      "modern_en": "Calvin highlights the apt wordplay in 'Peres,' signifying both the sudden shattering of Babylon and its transfer to the Medes and Persians."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 29,
+      "summary_zh": "加尔文指出，遭严词痛斥、魂飞魄散的伯沙撒本恨不得千刀万剐先知，竟反命赐紫袍金链封其位列第三，实乃上帝震慑其心，使他在灭亡前夕仍被迫履约尊荣先知，为预言当夜应验作证。",
+      "key_quote_zh": "暴君遭严斥后反被迫颁赐紫袍金链，显明上帝威严彻底制伏其凶焰。",
+      "modern_en": "Calvin marvels that a stung, trembling tyrant honored Daniel with purple and gold instead of slaying him, restrained by awe of God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 30,
+      "summary_zh": "加尔文对照色诺芬史载说明巴比伦恰在年度狂欢节夜遭内应献城、伯沙撒当夜伏诛，同时批评拉比在此妄造无稽臆测；更勉励信徒从此惊人应验学会将一切忧虑卸给忠信看顾生命的上帝。",
+      "key_quote_zh": "判词当夜应验、昏君即刻丧命，催促圣徒全然敬拜并将一切忧虑交托主。",
+      "modern_en": "Calvin cites Xenophon on Babylon's festival-night fall, rebukes rabbinic fables, and urges believers to cast every care on God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 5,
+      "verse": 31,
+      "summary_zh": "加尔文考据历史，将经文中的“玛代人大流士”与色诺芬笔下居鲁士的岳父基亚克萨雷斯对应，解释攻城虽主赖英武居鲁士之功，但因岳父年高德尊居首位，故经文名义上归王位于大流士。",
+      "key_quote_zh": "玛代人大流士承接巴比伦大权，正见证上帝废王立王之言毫厘不爽。",
+      "modern_en": "Calvin identifies Darius the Mede with Xenophon's Cyaxares, explaining why Cyrus's aged father-in-law held titular honor after the conquest."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 1,
+      "summary_zh": "加尔文精审字义，将“免得王受亏损”释为免受财税政事损失而非贪图安逸，指出年迈的大流士仍亲理朝政、设三总长督察百二十总督，并重用但以理，显出其治国谨严精明。",
+      "key_quote_zh": "年迈大流士设三总长防止国政受损，显明重用但以理乃看重其忠信干练。",
+      "modern_en": "Calvin reads 'suffer loss' rather than 'trouble,' noting aged Darius stayed diligent and set Daniel among three chiefs to guard state revenue."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 3,
+      "summary_zh": "加尔文指出，但以理因美好灵性超群而惹祸，这试炼不仅危及他个人性命，更关乎全体被掳选民的安危——若他未能蒙救，恶人必肆意凌辱选民；今日世道缺乏上帝亲手治理之福亦正显天怒。",
+      "key_quote_zh": "但以理受嫉险招大祸关乎全族安危，因恶人总趁圣徒受苦时肆意凌辱。",
+      "modern_en": "Calvin notes this plot endangered all Israel alongside Daniel, since the wicked always trample God's people when their protectors fall."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 4,
+      "summary_zh": "加尔文痛斥野心乃世间最毒瘟疫：凡贪图权位、内怀污秽者最容不得纯全美德在侧，骄傲的波斯重臣尤难容忍一名犹大俘虏凌驾其上；嫉妒源自野心，继而滋生背信奸诈与冷血残忍。",
+      "key_quote_zh": "野心是最致命的瘟疫，由它滋生嫉妒，继而衍生一切背信与残忍。",
+      "modern_en": "Calvin diagnoses ambition as a deadly plague breeding envy, treachery, and cruelty among corrupt nobles who cannot bear genuine virtue."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 5,
+      "summary_zh": "加尔文勉励信徒效法但以理的清正无瑕：抵挡嫉妒与谗言最坚固的盾牌，莫过于行事公义纯全，使奸人查遍政务仍寻不着半点把柄，只能转而从他忠贞不渝顺服上帝律法的敬虔上设网罗。",
+      "key_quote_zh": "抵挡嫉妒与谗言最坚固的盾牌，在于行事清正无瑕使恶人无隙可乘。",
+      "modern_en": "Calvin urges believers to imitate Daniel's integrity, calling a blameless life the strongest shield forcing enemies to attack only piety itself."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 6,
+      "summary_zh": "加尔文揭穿群臣的阴险双杀毒计：要么借禁祷诏书逼迫但以理放弃公开敬拜，要么逼他宁死不屈落入狮坑；他们深知但以理敬虔真挚绝不肯以背道苟活，却未料上帝暗中出手护卫忠仆。",
+      "key_quote_zh": "奸臣深知忠仆宁死不肯以背道换生，遂借禁祷毒计设下必死网罗。",
+      "modern_en": "Calvin exposes the nobles' crafty trap—knowing Daniel would never buy life by apostasy—yet God intervened to answer their cunning."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 7,
+      "summary_zh": "加尔文痛斥群臣起草“三十日内不可向任何神明或人祈求”的禁令实属令人发指的亵渎，竟公然剥夺一切神圣尊荣；而大流士签字批准，实欲借此检验刚被征服的巴比伦百姓是否绝对顺从新君。",
+      "key_quote_zh": "禁祷令乃公然剥夺上帝尊荣的滔天亵渎，新君却借此试探百姓驯服。",
+      "modern_en": "Calvin condemns this decree banning prayer as intolerable sacrilege, noting Darius signed it to test the submission of newly conquered subjects."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 8,
+      "summary_zh": "加尔文洞察君王何等容易跌入阿谀陷阱：只要听闻能抬高自身尊严威望，大流士便不加思索痛快签署荒谬御旨，满心盘算若连否认一切神明百姓都肯照办，自己与后嗣的宝座便从此固若金汤。",
+      "key_quote_zh": "君王每逢听闻能抬高私威便极易受骗，竟不加思索签署亵渎荒谬禁令。",
+      "modern_en": "Calvin observes how easily flattery blinds monarchs: eager to bolster his throne, Darius signed the impious decree without hesitation."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 10,
+      "summary_zh": "加尔文盛赞但以理披戴圣灵大勇，明知诏书已签、连王也遭法规捆绑无法赦免，却仍照素常一日三次面向耶路撒冷开窗祷告感恩；面对眼前死刑，他宁可坦然献上性命作祭，也绝不中断敬拜。",
+      "key_quote_zh": "明知禁令难改且死刑在即，但以理仍照常开窗祷告，宁献性命不辍敬拜。",
+      "modern_en": "Calvin extols Daniel's Spirit-clad boldness in praying openly three times daily despite certain death, choosing martyrdom over halting worship."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 11,
+      "summary_zh": "加尔文指出，群臣结伙窥探直扑但以理住处，彻底暴露禁令本就专为置他于死地；倘若但以理稍稍暗中隐蔽祈祷原可避开圈套，他却不愿为了保命妥协公开见证，从容面对死亡威胁。",
+      "key_quote_zh": "但以理本可暗中祈祷避险，却宁愿直面死亡也不妥协公开敬拜的见证。",
+      "modern_en": "Calvin notes Daniel could have dodged their trap by praying secretly, yet refused to hide his devotion even at the cost of his life."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 12,
+      "summary_zh": "加尔文揭穿群臣诡诈进言的步步紧逼：明知王素爱但以理，他们先绝口不提其名，只诱使王亲口重申“玛代波斯例不可更改”，预先把君王牢牢钉死在自己的法令上，断绝一切回旋余地。",
+      "key_quote_zh": "奸臣先不提忠良姓名，诱使君王重申禁令不可更改，步步断绝赦免生路。",
+      "modern_en": "Calvin exposes the nobles' sly tactic: withholding Daniel's name until Darius reconfirmed the unchangeable law, boxing the king in completely."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 13,
+      "summary_zh": "加尔文指出，奸臣待王亲口堵死后路后才猛然亮出底牌，刻意搬出“被掳犹大人”名号贬低但以理并诬其藐视君王；如此先设套再告发，使纵然宠信但以理的大流士顿时陷入百口莫辩的死局。",
+      "key_quote_zh": "待君王亲口锁定法令后才亮出底牌诬告忠良，奸佞权谋可谓阴险透顶。",
+      "modern_en": "Calvin notes the accusers sprung Daniel's name only after Darius bound himself, slandering his piety as contempt for royal authority."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 14,
+      "summary_zh": "加尔文指出，大流士骤然醒悟中了奸臣圈套才万分愁烦、设法搭救，此事向天下君王敲响警钟：统治者四面皆被唯图私利的奸佞阿谀之徒包围，倘若不极度警觉提防恶谋，必沦为小人手中玩物。",
+      "key_quote_zh": "大流士醒悟受骗才焦灼愁烦，警醒掌权者四面受奸佞包围切忌轻信恶谋。",
+      "modern_en": "Calvin draws a sober lesson from Darius's distress: besieged by self-seeking flatterers, rulers must guard cautiously against wicked counsel."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 16,
+      "summary_zh": "加尔文指出，大流士在群臣威逼下被迫将忠臣投入狮坑，正尝尽傲慢自大的应得苦果：妄想借亵渎禁令高举绝对王权的君王，转眼反沦为向谄媚者卑躬屈膝、连忠良也保不住的傀儡奴仆。",
+      "key_quote_zh": "妄想借亵渎禁令独揽威权的君王，反沦为向谄媚群臣屈膝的无能奴仆。",
+      "modern_en": "Calvin sees Darius's forced condemnation of Daniel as pride's just reward: craving absolute sway, he became a helpless slave to flatterers."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 17,
+      "summary_zh": "加尔文指出，群臣竟连同君王一起以私印封住坑口大石，实乃上帝奇妙护理：次日王印与大臣封印皆完好无损，彻底杜绝任何人为暗中营救的猜疑，使天上上帝施行神迹的光辉格外璀璨。",
+      "key_quote_zh": "王与群臣同印封石原为绝其生路，反成次日铁证天上神迹的无懈凭据。",
+      "modern_en": "Calvin credits God's providence for the nobles' intact seals on the stone, ruling out human rescue and making the miracle undeniable."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 18,
+      "summary_zh": "加尔文评述大流士彻夜禁食无眠、屏退丝竹的迟来懊悔：世上许多尚未彻底刚硬之人也常如此——虽为自身过犯痛悔不满，却终因受人牵制而不肯果断改正，空留毫无果效的忧伤悲叹。",
+      "key_quote_zh": "痛悔过失却受制于人而不肯果断改正，乃是世间司空见惯的迟来懊悔。",
+      "modern_en": "Calvin notes Darius's sleepless fasting shows tardy remorse: many lament faults they still commit under others' sway without true amendment."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 19,
+      "summary_zh": "加尔文指出，大流士黎明拂晓急奔狮坑，终于开始展现一丝可贵担当：昨日还吓得弃王尊如奴仆般屈从群臣，此刻已顾不得大臣嫉恨与闲言，满怀急切亲往察看忠仆生死。",
+      "key_quote_zh": "大流士拂晓亲奔狮坑、不再顾忌奸臣嫉恨，终显出一丝回转的担当。",
+      "modern_en": "Calvin notes Darius gained steadier resolve at dawn, hurrying to the lions' den without dreading his jealous nobles' resentment."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 20,
+      "summary_zh": "加尔文抓住大流士哀呼“永生上帝的仆人但以理”一语，指出宣告以色列的上帝为“永生”之主，逻辑上即彻底排除了世人凭空虚构的一切死偶像与假神，承认唯独他拥有永恒鲜活的大能。",
+      "key_quote_zh": "宣告以色列的上帝是永生上帝，便从根本上否定了世人虚构的一切偶像。",
+      "modern_en": "Calvin stresses that calling Israel's God 'the living God' logically sweeps away every lifeless deity invented by human imagination."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 21,
+      "summary_zh": "加尔文赞叹但以理在坑中温和恭敬回应“愿王万岁”的非凡雅量：他本满有理由怒斥大流士薄情忘恩、轻弃忠仆，却毫无怨毒，反而以真诚宽厚祝福君王长寿安康，显出圣徒极高修养。",
+      "key_quote_zh": "遭君王出卖入坑却仍温言祝愿王万岁，显出但以理毫无怨毒的圣徒雅量。",
+      "modern_en": "Calvin admires Daniel's gentle, heartfelt 'O king, live forever' despite Darius's cowardly betrayal, showing rare meekness free of bitterness."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 22,
+      "summary_zh": "加尔文精析“我的上帝差遣使者封住狮子的口”：但以理既坦然承认天使服役搭救之职，更清晰指明天使只是听差仆役，全部拯救大能与创始荣耀唯独归在差遣天使的上帝手里。",
+      "key_quote_zh": "天使虽奉差封住狮口，却只是服役器皿，全部拯救大能唯独归于上帝。",
+      "modern_en": "Calvin notes Daniel credits the angel as God's helpful agent while reserving all saving power and authorship strictly to God himself."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 23,
+      "summary_zh": "加尔文指出，大流士闻声大喜、立刻命人拉出毫发无损的但以理，既印证他彻夜焦虑的真挚牵挂，更将“身上毫无伤损”的奇功归结于“因为他信靠他的上帝”，彰显纯全信心所蒙的护佑。",
+      "key_quote_zh": "从狮坑拉出而毫发无损，圣经归功于一句铁律：因为他信靠他的上帝。",
+      "modern_en": "Calvin notes Darius's joy matched his sleepless grief, highlighting that Daniel emerged totally unharmed solely because he trusted in his God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 24,
+      "summary_zh": "加尔文指出，恶谋控告者连同家眷甫一入坑尚未到底便遭狮子咬碎骨头，这残酷反差彻底堵死“狮子当时吃饱了”等一切不信借口，反衬出上帝在昨夜保护但以理时所施行的超自然大能何等真实。",
+      "key_quote_zh": "诬告者尚未落底便被猛狮咬碎，彻底堵死不信者对昨夜神迹的一切借口。",
+      "modern_en": "Calvin argues the lions' instant ferocity against the accusers refuted any claim they were full, making God's restraint overnight unmistakable."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 25,
+      "summary_zh": "加尔文审慎评价大流士通谕全国敬畏但以理的上帝：切莫如某些注家般盲目吹捧大流士已真正悔改归入摩西纯正敬拜；不过，即便出于震撼，诏书仍极其清晰地宣告了上帝的国永不败坏、权柄永存。",
+      "key_quote_zh": "不可过度夸大诏书为真悔改，但它仍清晰宣扬了上帝永不败坏的永恒主权。",
+      "modern_en": "Calvin resists overpraising Darius as truly converted, yet values his edict's clear witness that God's dominion is incorruptible and eternal."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 27,
+      "summary_zh": "加尔文进一步分辨大流士称颂上帝“护庇人、搭救人”的局限：他只是就眼前狮坑神迹而感叹，并未真正领悟圣经所启示上帝以父爱怜悯、慈悲救赎并牧养选民的整全福音真理。",
+      "key_quote_zh": "大流士仅凭狮坑奇事颂主护庇，尚未真切领悟圣经所启示的父爱救恩。",
+      "modern_en": "Calvin clarifies Darius praised God's rescue solely from the lions' den without truly grasping Scripture's full gospel of fatherly mercy."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 6,
+      "verse": 28,
+      "summary_zh": "加尔文指出，经文结尾总结但以理在大流士与波斯王居鲁士年间大享亨通，暗含与巴比伦末期受冷落处境的鲜明对比，见证上帝忠心抬举经受烈火与狮坑考验的仆人，使他得以长期造福选民。",
+      "key_quote_zh": "历经烈火狮坑考验后在波斯新朝大享亨通，见证上帝永不亏待忠贞之仆。",
+      "modern_en": "Calvin notes Daniel's prosperity under Darius and Cyrus contrasts with his earlier obscurity, showing God faithfully honors tested servants."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 1,
+      "summary_zh": "加尔文标出全书重大转折：前六章上帝立但以理作外邦君王的解梦导师，自第七章起则专任他作教会内部的教师，直接在信仰大家庭怀抱中教导上帝儿女，激励一切敬虔者专心聆听圣言。",
+      "key_quote_zh": "自第七章起但以理转任教会专属导师，在信仰怀抱中直接教导上帝儿女。",
+      "modern_en": "Calvin marks chapter 7 as a major pivot: formerly a teacher to pagan kings, Daniel now instructs God's children directly inside the Church."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 2,
+      "summary_zh": "加尔文指出，但以理再三强调这是“夜间的异象”，为确证自己所传绝非人的私意臆梦：教会中一切人间传统皆属虚谎，信徒唯独应当聆听上帝亲口授权颁布的真实启示。",
+      "key_quote_zh": "教会中一切人间传统皆属虚妄，信徒唯独当聆听上帝亲口颁布的真道。",
+      "modern_en": "Calvin notes Daniel repeats 'night vision' to prove he brought God's authoritative Word, not vain human dreams or worthless traditions."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 3,
+      "summary_zh": "加尔文指出，上帝先让先知看见天风陡起、大海沸腾，再现四个迥异大兽，意在预先装备人心：世俗四大帝国的兴替必将伴随翻江倒海的剧烈动荡，圣徒因此不致在时代狂澜中惊慌失措。",
+      "key_quote_zh": "天风激荡大海引出四兽，预先装备圣徒在世俗帝国狂澜中镇定自若。",
+      "modern_en": "Calvin sees the storm-tossed sea preparing Daniel for four turbulent empires so believers would not panic amid earth-shaking upheavals."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 4,
+      "summary_zh": "加尔文指出，各家虽对后两兽归属偶有争论，但公认第一兽有鹰翅的狮子象征兼并亚述尼尼微、正威震当世的巴比伦迦勒底帝国，其拔翅得人心正勾勒巴比伦由盛转衰、傲气受挫的轨迹。",
+      "key_quote_zh": "长鹰翅的狮子象征威震当世的巴比伦帝国，由迅猛扩张终归受挫衰微。",
+      "modern_en": "Calvin notes universal agreement that the winged lion portrays the Chaldean-Babylonian empire, swift in conquest before its pride was humbled."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 5,
+      "summary_zh": "加尔文按历史实况判定第二兽如熊象征玛代波斯帝国（特以主导者波斯为代表）：熊虽笨重粗鄙却贪婪残暴，口衔三根肋骨、闻声起来多吃肉，生动刻画波斯帝国冷酷吞并列邦的凶猛威势。",
+      "key_quote_zh": "粗鄙残暴、多吞血肉的巨熊，生动刻画玛代波斯帝国吞并列邦的凶威。",
+      "modern_en": "Calvin identifies the bear with the Medo-Persian empire, noting the bear's sluggish yet savage greed mirrors Persia's cruel conquests."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 6,
+      "summary_zh": "加尔文指出，众注家一致公认背生四翅、长有四头的豹象征希腊马其顿帝国：亚历山大虽非庞然巨兽，却凭风驰电掣般的惊人速度席卷整个东方，四头则预示帝国迅即分裂为四大继承国。",
+      "key_quote_zh": "四翅四头之豹贴切描绘亚历山大迅疾横扫东方、死后一分为四的格局。",
+      "modern_en": "Calvin notes consensus identifying the four-winged, four-headed leopard with Alexander's lightning Macedonian conquest and fourfold split."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 7,
+      "summary_zh": "加尔文指出，凡持平稳判断者皆认第四大铁牙怪兽乃罗马帝国，但针对其中长出的“小角”后世意见分歧——有人归诸教皇，有人兼指奥斯曼土耳其，犹太人则另有附会，因此此兽尤需审慎辨明。",
+      "key_quote_zh": "第四铁牙怪兽公认指罗马帝国，而小角奥秘则需立足经文审慎辨析。",
+      "modern_en": "Calvin identifies the terrifying fourth beast with Rome, noting divergent readings of its little horn—papal or Turkish—demand careful study."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 8,
+      "summary_zh": "加尔文指出，先知特意言明“我正观看这些角”，意在唤醒我们也沉下心严肃默想：上帝亲自以惊异震撼先知的心，说明第四兽及其中拔掉三根、口说夸大话的小角蕴含着关乎教会命运的重大警示。",
+      "key_quote_zh": "先知定睛注视小角，正唤醒教会严肃默想其中关乎圣徒命运的重大警示。",
+      "modern_en": "Calvin stresses Daniel's intense focus on the boastful little horn summons believers to serious meditation on its weighty warning."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 9,
+      "summary_zh": "加尔文指出，亘古常在者坐上烈火宝座乃显明上帝以审判主身分临格；他特别提醒许多解经家错将此异象单单推迟到基督末日再来，实则它紧扣基督首次降临建立天国、施行审判的历史大转折。",
+      "key_quote_zh": "亘古常在者升座行审不仅指向末日，更紧扣基督首次降临时的历史大审。",
+      "modern_en": "Calvin sees the Ancient of Days enthroned as Judge, correcting those who defer this vision solely to Christ's final return rather than his first."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 10,
+      "summary_zh": "加尔文考辨希伯来词义兼含“流动”与“照耀”，采“火河从他面前流出”之译，既吞没又焚烧全地，配以亿万天使侍立与案卷展开，旨在叫先知与教会深怀敬畏，看见至高审判何等威严公明。",
+      "key_quote_zh": "烈火成河涌出、案卷公开展开，彰显上帝宝座前无可逃避的威严审判。",
+      "modern_en": "Calvin reads the fiery stream flowing before millions of angels and open books as inspiring deep awe at God's searching judgment."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 11,
+      "summary_zh": "加尔文指出，小角狂妄大言令先知惊骇，随即见那兽被杀焚毁，正指罗马帝国最终的衰败终结：自外族日耳曼人等掌权之后，昔日威赫的罗马早已名存实亡，徒留讽刺性的帝国空名。",
+      "key_quote_zh": "狂傲第四兽终被杀灭焚毁，正应验罗马帝国由外族主宰而名存实亡的结局。",
+      "modern_en": "Calvin links the slain, burned beast to Rome's real downfall once foreign rulers took mastery, leaving only a hollow mockery of its old name."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 12,
+      "summary_zh": "加尔文指出，经文按希伯来人回溯补叙的习惯应采过去完成时理解：前三个帝国（巴比伦、波斯、希腊）早已在罗马之前被夺去权柄，只是上帝曾按预定限期容许其残余国祚延续至指定时候。",
+      "key_quote_zh": "前三兽早已被夺权柄而仅按限期存留，显明列邦寿数尽握上帝手中。",
+      "modern_en": "Calvin reads these verbs as pluperfects: the earlier three empires had already lost dominion, surviving only for God's allotted span."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 13,
+      "summary_zh": "加尔文指出，继上帝升座显明世事主权后，驾云而来的“人子”来到亘古常在者面前，毫无疑问唯独指向基督——连顽梗的犹太人在此点上也羞于否认，因为此异象直指基督升天领受万有主权。",
+      "key_quote_zh": "驾云来到亘古常在者面前的人子唯独指基督，连顽梗犹太人亦羞于否认。",
+      "modern_en": "Calvin affirms 'one like a son of man' unmistakably denotes Christ ascending to the Father, a point even stubborn Jews cannot deny."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 14,
+      "summary_zh": "加尔文指出，此节阐明人子来到亘古常在者面前的宏伟目的——领受天上地下所有权柄与永不败坏的国度，正应基督升天前所宣“天上地下所有的权柄都赐给我了”，叫万民各族永远事奉他。",
+      "key_quote_zh": "基督升天来到父前领受天上地下一切权柄，建立永不败坏的万民之国。",
+      "modern_en": "Calvin links this verse to Matthew 28:18: Christ ascended to the Ancient of Days specifically to receive supreme, everlasting dominion."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 15,
+      "summary_zh": "加尔文指出，但以理灵里愁烦惊惶几近昏厥，是上帝刻意叫仆人深感异象的分量，同时也激发我们怀着敬畏而非冷漠轻率之心查考圣经，明白唯靠上帝借使者与仆人开启，人方能领悟天上奥秘。",
+      "key_quote_zh": "先知因异象分量深感惊惶，警戒读者切不可用冷漠轻慢之心对待圣言奥秘。",
+      "modern_en": "Calvin notes Daniel's deep distress impressed the vision's gravity on him and warns us never to treat God's revealed mysteries casually."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 17,
+      "summary_zh": "加尔文说明天使口中“四王”是指四大连贯帝国而非四个单个君王，如同波斯历代诸王皆统于一兽；历史明证在这四大帝国相继兴衰的漫长岁月中，上帝儿女始终身负重轭，屡遭残酷与羞辱压迫。",
+      "key_quote_zh": "四兽代表四大连贯帝国，其间上帝儿女屡负重轭，更显最终归主之宝贵。",
+      "modern_en": "Calvin explains 'four kings' means four successive empires, noting God's children endured heavy, shameful yokes throughout all four eras."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 18,
+      "summary_zh": "加尔文精解“至高者的圣民必得国享受直到永永远远”：四兽曾一度窃夺本属上帝选民的治理权，然而这些身居地上却仰望天上的圣徒终必在基督里承受永恒不朽的国度，此解自然平顺、毫无牵强。",
+      "key_quote_zh": "身居地上而仰望天上的上帝选民，终必胜过四兽僭越而承受永恒国度。",
+      "modern_en": "Calvin explains that though four beasts usurped rule, God's heaven-bound elect will ultimately inherit and keep the kingdom forever."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 19,
+      "summary_zh": "加尔文指出，第四兽极其可怕，甚至寻不到任何世间野兽名号足以形容；上帝特借此惊人异象唤醒先知迫切求问，叫但以理成为这一伟大奥秘的忠实传译者，所留书卷至今对教会裨益无穷。",
+      "key_quote_zh": "无可名状的第四怪兽唤醒先知迫切求问，所传奥秘至今使教会大得益处。",
+      "modern_en": "Calvin notes the nameless terror of the fourth beast stirred Daniel to ask deeper, making him a herald whose record still profits the Church."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 20,
+      "summary_zh": "加尔文指出，但以理紧接着细问十角、拔除三角的小角及其夸大之口；“十角”象征罗马帝国的众多行省与共和体制，凸显罗马异于东方单一君主专制帝国的独特结构，直到凯撒崛起独揽大权。",
+      "key_quote_zh": "十角象征罗马迥异于东方专制王朝的多省体制，小角则预示其剧烈变局。",
+      "modern_en": "Calvin interprets the ten horns as Rome's provinces, contrasting its multi-centered rule with eastern monarchies until a single ruler arose."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 21,
+      "summary_zh": "加尔文指出，先知在此补叙前文略过之惊心一幕——小角与圣民争战并且得胜；暴君虽历代皆攻打教会，但小角一时仿佛占尽上风，竟令教会的安全在世人眼中几乎陷入绝望之境。",
+      "key_quote_zh": "小角与圣民争战竟看似得胜，令教会安危在世人眼中一度濒临绝望。",
+      "modern_en": "Calvin notes Daniel adds a striking detail here: the little horn seemed to prevail so fiercely that the Church's safety looked almost hopeless."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 22,
+      "summary_zh": "加尔文指出，“直到亘古常在者来给至高者的圣民伸冤”与前文呼应，指上帝在基督位格里竖起公义审判台、公开以世间审判主身分显现，扭转圣徒受压迫的局面，使国度归于上帝儿女。",
+      "key_quote_zh": "亘古常在者在基督里公开升座伸冤，扭转危局并把永恒国度赐给圣民。",
+      "modern_en": "Calvin links the Ancient of Days' coming with God appearing as Judge in Christ's person to vindicate his saints and grant them the kingdom."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 23,
+      "summary_zh": "加尔文指出，天使的答复虽仍带奥秘色彩，却已足够安抚信徒之心：天翻地覆的动荡与试炼既早已在主预料之中，圣徒便能借此装备坚毅忍耐；罗马蹂躏欧亚全地正印证第四兽吞吃践踏全地之象。",
+      "key_quote_zh": "预知天翻地覆的动荡早已在主掌握中，便足以安抚圣徒并装备坚毅忍耐。",
+      "modern_en": "Calvin notes the angel's brief reply suffices to calm believers and brace them for endurance as Rome trampled Europe and Asia."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 24,
+      "summary_zh": "加尔文强调十角所代表的“十王”统摄于同一个罗马帝国内部，正如波斯历代诸王同归第二兽，绝非指十个彼此独立的王国依次更替，而是勾勒罗马多元执政体系中随后兴起一位与众不同的独裁权势。",
+      "key_quote_zh": "十王统摄于同一罗马帝国之内，刻画其独特政制中兴起一位迥异的专横权势。",
+      "modern_en": "Calvin explains the ten kings belong inside the single Roman Empire—not ten separate realms—before a different power arose among them."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 25,
+      "summary_zh": "加尔文指出，天使进一步点明这末后之王将是教会公开昭彰的死敌，不仅向至高者说夸大话、折磨圣民，更妄图改变节期律法；比较历代暴君，基督降临之后教会所受的逼迫打击其实更为惨烈深重。",
+      "key_quote_zh": "末后狂傲暴君公开敌挡教会、折磨圣民，基督降临后教会的试炼更显深重。",
+      "modern_en": "Calvin notes this power acts as an open enemy of the Church, observing that afflictions against believers grew even fiercer after Christ came."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 26,
+      "summary_zh": "加尔文解释第四兽权柄被彻底夺去毁灭的历史节点：虽然凯撒独裁已掏空元老院与公民元气，但罗马帝国名号犹存，直到外族耻辱地夺取罗马主权、帝国彻底瓦解，第四兽才算真正伏诛灭绝。",
+      "key_quote_zh": "直待外族主宰罗马、帝国威权彻底瓦解，第四怪兽的权柄方告终结毁灭。",
+      "modern_en": "Calvin notes that though the Caesars weakened Rome's senate, the fourth beast perished only when foreign invaders utterly stripped its rule."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 27,
+      "summary_zh": "加尔文点出整章预言的牧养真谛：一切关于四大帝国兴亡与怪兽覆灭的宣示，全为关切教会的安全与安慰；若非连结到上帝始终看顾圣民、终将天下大国赐给他们，空谈世界帝国史便毫无属灵益处。",
+      "key_quote_zh": "一切关于列国兴亡的预言全为护卫与安慰教会，叫圣民深信主始终看顾。",
+      "modern_en": "Calvin stresses all four-empire prophecies serve the Church's comfort, assuring saints every historical turn guards their eternal safety."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 7,
+      "verse": 28,
+      "summary_zh": "加尔文借“那事至此完毕”痛斥人类躁动不安、贪求无厌的虚妄好奇心：上帝深知什么对我们有益，已按我们的领受度量赐下足够启示，信徒当怀敬畏把圣言存记在心，切莫越界强问主所隐藏之事。",
+      "key_quote_zh": "上帝已按我们的益处赐下足够启示，信徒当敬畏存记而弃绝无厌好奇。",
+      "modern_en": "Calvin uses 'here is the end of the matter' to rebuke restless curiosity, urging believers to rest content with what God wisely chose to reveal."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 1,
+      "summary_zh": "加尔文指出，第八章异象与前章如部分与整体之别，聚焦于基督降临前选民所将经历的剧变：上帝把出巴比伦归回故土称为教会的“第二次诞生”，先知借此预告回归之后等待选民的真实路程。",
+      "key_quote_zh": "回归故土宛如教会的第二次诞生，此异象细绘基督降临前选民的曲折征程。",
+      "modern_en": "Calvin treats chapter 8 as zooming in on events before Christ, preparing the Church reborn from exile for the upheavals lying ahead."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 2,
+      "summary_zh": "加尔文指出，但以理在异象中望见书珊城与乌莱河畔新帝国崛起，便深知压迫选民的残暴巴比伦帝国必将倾覆为奴，这对苦难中的敬虔人是大安慰；他“举目观看”亦见证自己唯按上帝呼召察验未来。",
+      "key_quote_zh": "望见新帝国崛起即预示巴比伦暴政将亡，给受压迫的敬虔人极大安慰。",
+      "modern_en": "Calvin notes Daniel foresaw Babylon's overthrow in this new power, comforting oppressed saints as he lifted his eyes at God's call."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 3,
+      "summary_zh": "加尔文指出，上帝此前用熊喻波斯、此处改用双角公绵羊喻玛代波斯并无矛盾：为了教导迟钝百姓、造就全体会众，上帝乐意以多元贴切的比喻反复显明历史真意，后起更高的角正指后来居上的波斯。",
+      "key_quote_zh": "上帝以多元比喻反复教导迟钝百姓，双角公绵羊生动描绘玛代波斯联合。",
+      "modern_en": "Calvin explains God rightly varied metaphors—first a bear, now a two-horned ram—to instruct a slow people clearly for their common profit."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 4,
+      "summary_zh": "加尔文指出，公绵羊向西、北、南三方顶撞、无人能救，精准对应居于东方的波斯帝国向巴比伦、埃及、叙利亚、小亚细亚与希腊全面扩张；这不仅指居鲁士本人，更涵盖其后震动天下的历代波斯君王。",
+      "key_quote_zh": "双角公绵羊向西北南所向披靡，精准勾勒波斯帝国历代君王的横扫之势。",
+      "modern_en": "Calvin notes the ram's westward, northward, and southward thrusts trace the conquests of Cyrus and his successors who shook the whole world."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 5,
+      "summary_zh": "加尔文指出，从西而来脚不沾尘的公山羊预告亚历山大东征推翻波斯霸权；但以理特意提及“我正思想的时候”，以自己聆听异象时的端庄敬畏劝勉读者存谦卑专注之心追求真敬虔。",
+      "key_quote_zh": "脚不沾尘的公山羊预告亚历山大东征，先知专注默想更劝勉读者敬虔受教。",
+      "modern_en": "Calvin identifies the swift goat with Alexander's eastern conquest, noting Daniel's attentive reverence teaches us humble focus on Scripture."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 7,
+      "summary_zh": "加尔文指出，虽然亚历山大南征北战甚至远抵印度，但因波斯帝国声望冠绝天下，击溃大流士三世便等同夺取整个东方；公山羊折断双角将绵羊踩在脚下，生动刻画亚历山大克敌之迅猛轻易。",
+      "key_quote_zh": "公山羊轻折双角践踏公绵羊，生动展现亚历山大摧枯拉朽倾覆波斯之速。",
+      "modern_en": "Calvin notes conquering famed Persia won the East, with the goat trampling the ram depicting the sheer speed and ease of Alexander's victory."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 8,
+      "summary_zh": "加尔文指出，正值公山羊极度强盛之时大角骤折，分出四个显赫之角，准确预言亚历山大年华鼎盛之际骤然暴毙、庞大马其顿帝国随之一分为四的历史结局，显明人间盛极必衰的定数。",
+      "key_quote_zh": "正值盛极之时大角骤折一分为四，精准预言亚历山大早逝与帝国分裂。",
+      "modern_en": "Calvin links the snapped great horn at peak strength to Alexander's sudden death and the fourfold division of his sprawling empire."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 9,
+      "summary_zh": "加尔文指出，从四角之一长出的小角直指关乎教会存亡的剧变——叙利亚暴君安条克肆虐荣美圣地；上帝预先告警犹太人，因世间最折磨人心的莫过于误以为世界受盲目运气摆布而忘却上帝护理与审判。",
+      "key_quote_zh": "预先预告圣地大难，免得圣徒误认世界沦为偶然戏弄而忘却上帝护理。",
+      "modern_en": "Calvin notes God forewarned Israel of Antiochus's fury so they would trust divine providence rather than think history ruled by blind chance."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 10,
+      "summary_zh": "加尔文指出，小角渐大高及天象、把星宿抛落践踏，正象征安条克残酷屠戮践踏上帝的子民；先知详述惨状乃忠于职守，好叫信徒早有心理预备，在风暴袭来时不觉意外，能以忍耐平心承受。",
+      "key_quote_zh": "预知重难临头绝非为叫圣徒绝望，乃为装备忍耐使患难来时不致猝然惊溃。",
+      "modern_en": "Calvin notes Daniel detailed Antiochus trampling God's stars to prepare believers beforehand so nothing sudden would break their patience."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 11,
+      "summary_zh": "加尔文驳斥将“天象之君”狭隘解为大祭司之说，指出此处揭露安条克狂妄愚蠢到了极点——不仅逼迫教会，更公然向天军之元帅上帝宣战，胆敢除掉常献之祭、毁坏玷污耶和华的圣所。",
+      "key_quote_zh": "安条克狂妄除掉常献祭并玷污圣所，实乃丧心病狂地向天军元帅上帝宣战。",
+      "modern_en": "Calvin rejects reading 'Prince of the host' as the high priest: Antiochus madly waged war against God himself by abolishing temple worship."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 12,
+      "summary_zh": "加尔文敏锐指出此节隐藏的极大安慰：乍看上帝竟容忍暴君践踏真理、捣毁圣殿，令人疑心主已无力制敌；但经文特言“因罪过的缘故有军旅和常献的祭交付他”，表明暴君嚣张全受上帝预定限度辖制。",
+      "key_quote_zh": "暴君践踏真理并非上帝无能，乃是因百姓罪过而在主限定的权柄内受容许。",
+      "modern_en": "Calvin explains Antiochus's temporary triumph did not mean God was weak; his license was strictly granted by God on account of Israel's sins."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 13,
+      "summary_zh": "加尔文指出，圣者发问“这除掉常献祭和施行毁坏的罪过要到几时呢”，正是上帝安排来安抚悲痛信徒的良方：当奥林匹斯宙斯偶像公然矗立圣殿、敬虔人濒临崩溃之际，天使关切发问也激励我们切慕真知。",
+      "key_quote_zh": "天使代受苦圣民发问大难到几时，既安抚濒临崩溃的心，亦激励渴慕圣言。",
+      "modern_en": "Calvin sees the angel's urgent question as God's balm for grieving saints watching pagan idols defile the temple, stirring eager zeal for truth."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 14,
+      "summary_zh": "加尔文指出，回答“到二千三百日圣所就必洁净”的奇妙圣者很可能是上帝的儿子基督，天使为此代求绝非出于私奇，乃全为受苦圣民的公共益处，明确宣告暴君践踏圣所必有确切止境。",
+      "key_quote_zh": "奇妙圣者定下二千三百日洁净圣所之限，确证暴君肆虐绝非漫无止境。",
+      "modern_en": "Calvin inclines to see the answering Wonderful One as God's Son, fixing an exact limit to temple desecration for the comfort of the godly."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 15,
+      "summary_zh": "加尔文指出，但以理在展开详细讲解前先郑重交代求问异象与人状使者显现的经过，绝非玩弄修辞技巧，而是上帝借此确立神谕的确凿信实，激励先知与众圣徒专心默想这极具实用价值的预言。",
+      "key_quote_zh": "先知郑重述明求问与使者显现，为确证神谕信实并催促教会专心默想。",
+      "modern_en": "Calvin explains Daniel's preface is no rhetorical flourish, but establishes the oracle's certainty so the Church will embrace and ponder it."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 16,
+      "summary_zh": "加尔文指出，此处直接听见“人的声音”吩咐加百列讲解异象，乃基督以人的形貌显现发令；圣经屡次按显现外观称天使或基督为“人”，而加百列奉命向先知宣讲，正见证基督是掌管众天使的主。",
+      "key_quote_zh": "基督以人声吩咐天使加百列讲解异象，彰显中保乃统领天军的至高主宰。",
+      "modern_en": "Calvin identifies the commanding human voice over Ulai as Christ appearing in human form, directing Gabriel to explain the vision."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 17,
+      "summary_zh": "加尔文指出，连但以理这样的大先知若无天使讲解也无法参透异象，显明人何等需要上帝亲自光照；他见使者临近便惊慌俯伏，显出圣徒在领受上帝启示时内心常存深沉敬畏。",
+      "key_quote_zh": "大先知亦须仰赖天上使者讲解，其惊慌俯伏正显出领受启示当有的敬畏。",
+      "modern_en": "Calvin notes even Daniel needed an interpreter to grasp God's revelation, while his terrified prostration modeled deep reverence before God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 18,
+      "summary_zh": "加尔文标出本节相辅相成的两面：起初先知因异象宏大震慑而沉睡仆倒，正叫他放下浮躁专注倾听；随即天使伸手摸他使他重新站起，免得他瘫软失神，显明上帝既以威严降卑仆人，又以恩手扶立他。",
+      "key_quote_zh": "主先借威严令仆人伏地静心，再以恩手抚摸扶立，使其得以承接圣言。",
+      "modern_en": "Calvin notes two balanced acts: awe first stunned Daniel into solemn attention, then the angel's gentle touch raised him upright to listen."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 19,
+      "summary_zh": "加尔文细辨原文中“所定的末期”含义，指出这绝非累赘重复，而是确切宣告上帝忿怒的管教已设定不容更改的截止期限与最终结局，叫受苦百姓确信一切灾祸皆受主精确计时掌管。",
+      "key_quote_zh": "上帝的忿怒管教已有预先划定的终期，一切苦难皆在主精确掌管之内。",
+      "modern_en": "Calvin reads 'appointed time of the end' as declaring a fixed, unalterable finish line to God's chastising wrath against his people."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 20,
+      "summary_zh": "加尔文指出，天使亲口点破双角公绵羊即玛代与波斯诸王，彻底消除一切猜测疑虑；历史发展与预言吻合得宛如事后写史一般精准，读者务必留心思想，好叫圣经在我们心中赢得应有的绝对信靠。",
+      "key_quote_zh": "预言与日后史实吻合如事后追记，理当赢得我们对圣经毫无保留的信靠。",
+      "modern_en": "Calvin highlights the angel's plain naming of Medo-Persia: prophecy matched later history so closely it demands full trust in Scripture."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 21,
+      "summary_zh": "加尔文简明释义希伯来文“雅完”不仅狭指希腊本土，还涵括马其顿以及自赫勒斯滂海峡西抵伊利里亚的整个希腊世界，因此双目间大角毫无疑义专指希腊马其顿第一位霸主亚历山大。",
+      "key_quote_zh": "希伯来语雅完涵括希腊与马其顿全境，大角明指首位霸主亚历山大。",
+      "modern_en": "Calvin notes Hebrew 'Javan' encompasses Macedonia and all Greek lands, making the great horn unmistakably Alexander the Great."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 22,
+      "summary_zh": "加尔文追述亚历山大年仅三十岁便在巅峰骤逝（无论死于毒害抑或疾病），帝国旋即裂为四国，且四人皆因威势不及、彼此掣肘而“权势都不及他”，历史丝毫不差地兑现了天使所宣告的每一字句。",
+      "key_quote_zh": "亚历山大三十岁骤逝、四国权势皆不及前，分毫不差地应验了天使预言。",
+      "modern_en": "Calvin traces Alexander's death around age thirty and the rise of four lesser successor realms, matching the angel's words to the letter."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 23,
+      "summary_zh": "加尔文澄清“四国末时”并非指四国已经彻底灭绝——叙利亚在安条克之后仍存续近百年——而是指其由盛转衰、罪恶满盈的末叶，上帝允许那凶恶暴君兴起作鞭策选民与审判恶贯的工具。",
+      "key_quote_zh": "四国末叶罪恶满盈之时暴君兴起，正应上帝按时施审与炼净教会的定旨。",
+      "modern_en": "Calvin clarifies 'latter time' marks the declining phase of the four realms when transgression peaked, not their total political extinction."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 24,
+      "summary_zh": "加尔文以“面貌凶恶、能用双关诈语”精准画像安条克伊皮法尼：他毫无君王大度，唯凭卑鄙狡诈与厚颜无耻无所忌惮，又凭阴谋诡计连连得逞、毁灭圣民，成为历史上最恶名昭彰的诡诈暴君。",
+      "key_quote_zh": "面貌凶恶、工于诈术精准刻画安条克毫无大度却厚颜无耻的暴君本色。",
+      "modern_en": "Calvin reads 'fierce countenance' as Antiochus's shameless, low cunning—void of nobility yet prospering through craft to crush many."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 25,
+      "summary_zh": "加尔文指出，天使在此区分安条克两重恶质——阴险权谋与内心狂傲：他竟因屡屡得手而“心里自高”、趁人坦然无备施毁灭，甚至敢攻击万君之君，却终将“非因人手而灭亡”，毙命于上帝亲手击打。",
+      "key_quote_zh": "阴谋得逞便心里自高攻打万君之君，却终必非因人手而毙于上帝击打。",
+      "modern_en": "Calvin distinguishes Antiochus's craft from his inner pride, noting his arrogance against the Prince of princes ended by God's hand alone."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 26,
+      "summary_zh": "加尔文指出，天使再三保证“所说二千三百日的异象是真的”，正体恤人性软弱——即便真理显明，我们若无上帝反复重申印证，仍难安心信靠；而命“封住异象”则是妥善保存以造福后世漫长岁月。",
+      "key_quote_zh": "天使反复重申异象真实无妄，正为体恤人心软弱、坚固历代信徒信靠。",
+      "modern_en": "Calvin notes the angel's repeated assurance of truth meets our slowness to trust God's Word, sealing the vision safely for distant days."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 8,
+      "verse": 27,
+      "summary_zh": "加尔文指出，但以理因异象震撼而昏迷病卧数日，既印证此启示确出上帝隐秘大能，又警醒我们常以漫不经心对待圣道——若无敬畏震动唤醒人心，我们便难以以应有的庄重领受上帝的宝贵话语。",
+      "key_quote_zh": "先知受异象震撼病卧数日，警醒我们须借敬畏之心方能庄重领受圣言。",
+      "modern_en": "Calvin sees Daniel's days of stunned illness as proving divine impact, warning we seldom heed God's Word duly unless awe first wakes us."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 1,
+      "summary_zh": "加尔文将第九章分为两大主段：先述但以理从书卷得知耶利米七十年救赎之期将近而迫切祷告，次述上帝如何回应他的恳求；上帝赐下应许绝非叫人懈怠，反催促圣徒殷勤求告。",
+      "key_quote_zh": "得知七十年救赎之期将近，反激发但以理以倍增的热忱俯伏恳切祈祷。",
+      "modern_en": "Calvin divides chapter 9 into Daniel's fervent prayer as Jeremiah's seventy years neared completion and God's gracious reply."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 2,
+      "summary_zh": "加尔文指出，信徒绝不因笃信上帝应许必成而变得麻木懒散，反倒因此被极大地激发起来祷告；祷告正是真信心的试金石，确信上帝必履行他对锡安永为安息之所的信实应许。",
+      "key_quote_zh": "笃信上帝应许绝不使人懒散，反倒化为激发圣徒切切祈祷的真信心明证。",
+      "modern_en": "Calvin teaches that confidence in God's promises never breeds sloth; rather, earnest prayer is the true proof of faith."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 3,
+      "summary_zh": "加尔文指出，选民分散列邦时仿佛上帝之约已彻底废弃、先祖血脉毫无益处，上帝遂早先定下七十年期限以抵御此试探；但以理于是定睛仰望主，披麻蒙灰禁食，凭主应许祈求救赎。",
+      "key_quote_zh": "面对仿佛圣约废弃的流亡困境，上帝既定的年限成为但以理禁食祈祷的根基。",
+      "modern_en": "Calvin notes God fixed exile's span to counter despair over a seemingly broken covenant, moving Daniel to fast and seek the Lord."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 4,
+      "summary_zh": "加尔文指出，但以理此篇祷文主体是为百姓恳求赦免，且以认罪开篇，因为每逢求赦都须先有真诚悔改的见证；唯有诚心痛悔认罪，方合乎上帝所立容易受祈求、欣然施怜悯的法则。",
+      "key_quote_zh": "每逢向上帝恳求赦免，真诚痛悔与坦白认罪必先作为蒙恩的前奏。",
+      "modern_en": "Calvin observes Daniel's plea for pardon opens with confession, since genuine repentance must always precede asking God's mercy."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 5,
+      "summary_zh": "加尔文强调，人若不以有罪之身来到上帝面前、把全部盼望单单安放在他的怜悯上，祷告绝不能蒙悦纳；先知特以禁食麻衣炉灰郑重放大全族罪孽，意在唤醒自己与众人同存真实敬畏。",
+      "key_quote_zh": "人唯有以罪人身分俯伏并单单倚靠主怜悯，祷告方能在上帝面前蒙悦纳。",
+      "modern_en": "Calvin insists no prayer pleases God unless we approach as guilty sinners resting wholly on his mercy, roused to sober awe."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 6,
+      "summary_zh": "加尔文指出，选民早已领受清晰律法却仍背叛偏离，便毫无无知可作借口，犹如白昼大光中故意闭眼绊跌之人；凡不肯聆听众先知——实即不听借先知发声的上帝——全族同罪当受公义定罪。",
+      "key_quote_zh": "已蒙律法光照却拒听先知圣言，犹如白昼闭眼自绊，罪无可诿。",
+      "modern_en": "Calvin stresses Israel had no excuse of ignorance: rejecting prophets who spoke for God was like stumbling willfully in broad daylight."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 7,
+      "summary_zh": "加尔文着重玩味“主啊，你是公义的，我们是脸上蒙羞的”这一鲜明对比：上帝倾倒在选民身上的忿怒全然公义，百姓除了满面羞愧伏地认罪外别无他途，因唯有人彻底归羞于己方能高举上帝的公义。",
+      "key_quote_zh": "唯有人满面羞愧承认自己当受定罪，方真正归公义与荣耀于上帝。",
+      "modern_en": "Calvin highlights the sharp contrast: God's wrath is utterly righteous, leaving Israel nothing to do but bow in candid shame."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 8,
+      "summary_zh": "加尔文指出，但以理把君王、首领、列祖与平民尽数纳入同一认罪行列，毫不豁免高位权贵：世上君王素常自诩超然免责，在上帝公义宝座前却与万民同样身负重罪，必须一同谦卑求赦。",
+      "key_quote_zh": "君王常企图自居法外，但在上帝公义宝座前与万民同样有罪、当同蒙羞认罪。",
+      "modern_en": "Calvin notes Daniel included kings and princes alongside commoners, refusing to let rulers excuse themselves from shared guilt before God."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 9,
+      "summary_zh": "加尔文赞叹但以理随即投奔上帝的怜悯犹如神圣避难所：单单认罪远远不够，若无确信上帝必因慈悲赦免的信心托住，许多人虽滔滔不绝承认自己罪该万死，终究只会被绝望吞噬沉入深渊。",
+      "key_quote_zh": "单单认罪若无投奔主怜悯的信心托住，只会叫人被绝望吞噬沉入深渊。",
+      "modern_en": "Calvin calls God's mercy a sacred refuge: mere confession without trusting in forgiveness only plunges souls into abysses of despair."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 10,
+      "summary_zh": "加尔文指出，但以理特别聚焦以色列招惹主怒的核心罪状——公然轻蔑上帝借众先知亲口颁布并反复阐明的圣道；虽无人能借无知脱罪，但抗拒已然显明、亲耳听见的真理则罪加一等。",
+      "key_quote_zh": "轻慢上帝借仆人反复阐明的清晰圣道，是激起公义天怒的最深重罪孽。",
+      "modern_en": "Calvin notes Daniel pinpoints Israel's gravest offense: willfully despising clear divine teaching repeatedly expounded through his prophets."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 12,
+      "summary_zh": "加尔文指出，耶路撒冷空前大祸既完全照摩西与先知早已宣告的咒诅应验，以色列人便丝毫无理由向上帝埋怨喊冤或疑惑灾祸来由；灾祸本身正铁证上帝圣言的信实可靠，人唯有停止争辩顺服主。",
+      "key_quote_zh": "灾祸既分毫不差照圣言应验，选民便无可与主争辩，唯见上帝信实。",
+      "modern_en": "Calvin shows the exact fulfillment of warned calamities silenced complaints, proving God's truthfulness rather than giving cause to quarrel."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 13,
+      "summary_zh": "加尔文指出，此节绝非多余重复，乃表明摩西律法早已把百姓所遭全部刑罚载明于册；既见律法与亲身经历丝丝入扣，百姓若仍冥顽不灵、四处找借口推诿而不肯回头归向主，岂非徒劳愚妄！",
+      "key_quote_zh": "律法警告与所遭灾祸丝丝入扣，人却仍不回头恳求主面，实属冥顽徒劳。",
+      "modern_en": "Calvin notes the exact match between Moses' Law and Israel's suffering left no room for evasion, exposing their stubborn refusal to repent."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 14,
+      "summary_zh": "加尔文细释希伯来词“留意”原如守城更夫昼夜警醒看守，表明选民所遭大难绝非偶然巧合，乃公义上帝持续警醒、按时施行确凿审判的明证，显明耶和华在一切所行之事上全然公义。",
+      "key_quote_zh": "上帝留意降灾如守城更夫昼夜不倦，证明灾祸绝非偶然乃公义审判。",
+      "modern_en": "Calvin notes 'watched' evokes a sleepless city sentinel, confirming Israel's calamity was no accident but God's deliberate, righteous judgment."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 15,
+      "summary_zh": "加尔文指出，但以理既充分认清审判公义便重回求赦，特意搬出领民出埃及的大能救赎来坚固众圣徒直到末世的信心：上帝昔日施恩绝非半途而废，先知藉此吁请主只顾念自己的怜悯与永恒圣约。",
+      "key_quote_zh": "高举出埃及救赎大能作为永恒凭据，吁请主单因己约与怜悯再施拯救。",
+      "modern_en": "Calvin observes Daniel cites the Exodus to steady faith for all ages, pleading God's own pity and unbreakable covenant fidelity."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 16,
+      "summary_zh": "加尔文指出，但以理求主“按你大仁大义”转消烈怒、怜恤圣山耶路撒冷，彻底排除百姓身上任何丝毫功德：百姓与列祖罪孽深重本无一善可陈，全靠上帝不愿令自己昔日的荣耀救赎归于徒然。",
+      "key_quote_zh": "恳求主按己义转消怒气，彻底排除百姓一切功德，唯靠主自己的信实。",
+      "modern_en": "Calvin stresses Daniel appeals to God's own righteousness—excluding every shred of human merit—so God's past redemption will not fail."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 17,
+      "summary_zh": "加尔文指出，但以理恳求主垂听并使脸光照荒凉圣所，并非仅为一己私情，而是替整个教会示范如何与祷告中不断涌起的不信疑惑摔跤：唯有凭靠“为主的缘故”不断呼求，才能克服软弱冷淡。",
+      "key_quote_zh": "为教会示范在祷告中胜过疑惑软弱之道，乃单凭主的缘故求主脸光照。",
+      "modern_en": "Calvin sees Daniel wrestling against doubt for the whole Church, modeling how to conquer coldness in prayer by pleading 'for the Lord's sake.'"
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 18,
+      "summary_zh": "加尔文赞叹这句急切呼求洋溢着仿佛忘我的炽热激情：上帝儿女迫切祷告时常辗转哀叹、反复呼求而不自足，迥异于假冒为善者辞藻华丽却无诚心；先知明言不靠己义、单靠主大怜悯，立下祷告铁律。",
+      "key_quote_zh": "恳求绝不倚靠自己的义，乃单凭上帝的大怜悯，以忘我热忱反复呼求。",
+      "modern_en": "Calvin admires the fervent, self-forgetting ardor of Daniel's pleading, grounded solely in God's great mercies rather than human righteousness."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 19,
+      "summary_zh": "加尔文指出，一连串“求你垂听、赦免、应允而行、不要迟延”绝非假冒为善者卖弄口才，乃圣灵借先知超凡热忱为全体教会谱写的公祷典范，引导众圣徒以“为你自己的缘故”作为最有力的祈祷根基。",
+      "key_quote_zh": "连声急切祈求非为卖弄口才，乃圣灵借先知为普世教会立下的公祷典范。",
+      "modern_en": "Calvin notes these urgent petitions display no hypocritical rhetoric, but serve by the Spirit as a shared model of fervent prayer for the Church."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 20,
+      "summary_zh": "加尔文考辨加百列“迅速飞来”原文涵义，强调此处开启上帝垂听的荣耀见证：但以理话音未落、尚在献晚祭之时恳切认罪祈求，天上使者已奉差飞抵，证明敬虔祈祷绝不落空。",
+      "key_quote_zh": "祷告话音未落而加百列已奉差飞至，铁证敬虔迫切的祈求绝不徒然。",
+      "modern_en": "Calvin weighs the phrasing of Gabriel's swift flight, noting his arrival mid-prayer proves earnest, penitent intercession is never in vain."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 21,
+      "summary_zh": "加尔文指出，当耶利米所定的七十年将满而百姓仍滞留巴比伦、但以理忧苦恳求之时，上帝立刻差派加百列在献晚祭时刻抚摸慰藉他，不仅舒缓仆人重压，更即将揭开远超归回故土的弥赛亚救赎蓝图。",
+      "key_quote_zh": "当选民满期犹滞异邦之际，上帝急差加百列慰藉仆人并赐更宏伟救赎应许。",
+      "modern_en": "Calvin notes God dispatched Gabriel at evening sacrifice to soothe Daniel's grief over delayed deliverance and unveil a far grander redemption."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 22,
+      "summary_zh": "加尔文指出，加百列开言“我现在出来要使你有智慧有聪明”，意在先预备先知领受教导的心：上帝既如此尊荣仆人、特派天上使者作其导师，人若不倾心领受便实在忘恩负义。",
+      "key_quote_zh": "上帝特派天上使者作仆人导师，领受此殊荣者当以谦卑受教之心回应。",
+      "modern_en": "Calvin observes Gabriel opened by stating his teaching mission so Daniel would honor this singular heavenly favor with eager attentiveness."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 23,
+      "summary_zh": "加尔文指出，天使既安慰“你初恳求时就发出命令，因你大蒙眷爱”，更严格要求但以理加倍留心思想这非凡奥秘：面对关乎救赎核心的重大启示，信徒不仅须怀信心顺服，更须竭力专心钻研。",
+      "key_quote_zh": "面对关乎救赎核心的重大启示，既须怀信心顺服，更当加倍潜心思悟。",
+      "modern_en": "Calvin notes Gabriel assured Daniel his prayer was answered at once, urging uncommon focus to grasp this extraordinary mystery of faith."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 24,
+      "summary_zh": "加尔文指出，“七十个七”虽被历代注家争辩得几乎支离破碎、晦暗难明，但上帝绝不颁布无益预言；只要效法天使劝勉与先知谦卑受教之心，我们便能明晰看见此预言直指基督除罪、显义并受膏。",
+      "key_quote_zh": "上帝绝不颁布无益晦涩的预言，谦卑受教者必在七十个七中看见基督。",
+      "modern_en": "Calvin insists no prophecy is useless despite rival debates: teachable hearts clearly see Christ's full atonement in the seventy weeks."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 25,
+      "summary_zh": "加尔文解释天使为何将七十个七细分为七个七、六十二个七以及后文单列的一个七：先历经七个七艰难重建圣城街垣，再经六十二个七直抵受膏君基督显现，精妙勾勒救赎历史的清晰阶段。",
+      "key_quote_zh": "将七十个七划为七、六十二与一之段，精妙刻画圣城重建直抵基督显现。",
+      "modern_en": "Calvin explains the deliberate division into seven and sixty-two weeks, charting Jerusalem's troubled rebuilding straight to Messiah the Prince."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 26,
+      "summary_zh": "加尔文将七个七对应波斯建国至大流士六年再颁复建诏书的艰难时期，把六十二个七连接至基督受洗开传福音之际，随后受膏者被剪除、罗马大军毁城灭殿，每一节点皆精准锁向基督救赎与圣城结局。",
+      "key_quote_zh": "六十二个七直抵基督受洗传道与受死，继而宣告拒主圣城必遭毁灭。",
+      "modern_en": "Calvin spans the sixty-two weeks from Darius's decree to Christ's baptism, followed by Messiah's cutting off and Jerusalem's eventual ruin."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 9,
+      "verse": 27,
+      "summary_zh": "加尔文指出，天使重回基督坚定圣约、借十字架献祭使旧约祭祀止息的荣耀之工，并穿插圣殿荒凉之判：既免得忠心信徒拘泥已废旧邦，也警醒不信的犹太人莫因顽梗弃绝基督而自满于覆灭。",
+      "key_quote_zh": "基督一献永远止息旧约祭祀，穿插圣城荒凉正为叫信徒脱离顽梗旧邦。",
+      "modern_en": "Calvin shows the final week centers on Christ ending sacrifice and confirming the covenant, warning saints not to cling to a doomed nation."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 1,
+      "summary_zh": "加尔文指出，但以理郑重标明“波斯王居鲁士第三年”并盛赞启示真实关乎大争战，绝非寻常开场：当时刚获准重建圣殿的犹太人突遭新令禁阻，先知遂借此激发敬虔百姓专心领受即将展开的重大预言。",
+      "key_quote_zh": "建殿突遭禁阻之际天降真言，先知郑重标明岁月以唤醒圣徒专心聆听。",
+      "modern_en": "Calvin notes Daniel dates this weighty oracle to Cyrus's third year—when temple work was halted—to rouse urgent attention among the godly."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 2,
+      "summary_zh": "加尔文考明但以理整整三周悲伤禁食、不食美味的缘由：彼时居鲁士远征小亚细亚与西古提人，留守摄政的太子冈比西斯受奸臣贿赂下令停建圣殿圣城，老先知遂为上帝圣工受挫痛心疾首、哀恸代求。",
+      "key_quote_zh": "圣殿重建遭奸臣阻挠停工，年迈但以理悲伤三周禁食代求，尽显忠贞。",
+      "modern_en": "Calvin ties Daniel's three-week mourning fast to Cambyses halting temple rebuilding while Cyrus warred abroad, showing his deep grief for Zion."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 4,
+      "summary_zh": "加尔文指出，在希底结大河边天使显现解答未来教会境遇，正证明先前三周禁食乃专为预备迫切祷告，正如基督所言有些试炼非用祷告禁食不能胜过，显明上帝悦纳了仆人的刻苦祈求。",
+      "key_quote_zh": "三周禁食专为预备迫切祈祷，大河边天使显现正印证上帝悦纳了哀求。",
+      "modern_en": "Calvin notes Daniel's fast prepared him for urgent prayer—echoing Christ's word—now visibly answered by the angel along the great Tigris."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 5,
+      "summary_zh": "加尔文考订“乌法精金”如耶利米书所载应指地名精金，并指出经文详绘使者细麻衣、火把目、光铜手足与大众雷声般威荣，旨在这位尊贵使者（基督显现）的庄严形象中确立下文预言的无上权威。",
+      "key_quote_zh": "精金束腰、面如闪电、声若众水，以无上威荣印证下文预言的神圣权威。",
+      "modern_en": "Calvin takes Uphaz as a place name for pure gold, noting this dazzling angelic majesty seals the supreme authority of the coming prophecy."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 7,
+      "summary_zh": "加尔文指出，但以理详述唯独自己见异象、同行人虽未见却惊恐逃藏，并非繁琐拖沓，而是为给第十一章预言提供万无一失的确证；虽那些史事如今已应验，对今日教会仍彰显上帝永不止息的看顾。",
+      "key_quote_zh": "同行者惊恐逃藏而唯独先知得见异象，赋予历代教会确信主看顾的铁证。",
+      "modern_en": "Calvin explains this detailed witness authenticates chapter 11 for all ages, showing God's constant care for his Church even after fulfillment."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 8,
+      "summary_zh": "加尔文指出，但以理反复交代自己浑身无力、面容失色几近崩毁，同为一心确证以下书卷绝非个人轻率杜撰，而是蒙天上使者真实清晰亲授，叫读者毫无迟疑地领受上帝忠实传译者的见证。",
+      "key_quote_zh": "浑身气力尽失的亲历确证预言绝非杜撰，叫教会毫无迟疑信靠忠实见证。",
+      "modern_en": "Calvin notes Daniel's total physical collapse proves he wrote no rash private thoughts, faithfully relaying what heaven solemnly taught him."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 9,
+      "summary_zh": "加尔文指出，先知听见威严声音便因极度惊畏昏仆于地、感官瘫痪，直到一只恩手抚摸使他得以勉强跪起支撑；凡人在天上荣光面前原不堪一击，唯靠主亲自扶持方能承接圣言。",
+      "key_quote_zh": "凡人在天上荣光前不堪一击而昏仆，唯有恩手亲抚方能支撑承接圣言。",
+      "modern_en": "Calvin notes awe paralyzed Daniel face down in a swoon until a gracious hand lifted him onto his knees and palms to bear the message."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 11,
+      "summary_zh": "加尔文指出，天使以温言“大蒙眷爱的但以理”鼓舞他抖擞站立，先知虽仍战兢却已重拾力气；称他为“大蒙眷爱之人”，既体现上帝对仆人的深爱，也赞许他为教会共同福祉怀抱的炽热忠诚。",
+      "key_quote_zh": "天使呼唤大蒙眷爱的仆人站立受教，以天上慈爱托起战兢疲弱的心灵。",
+      "modern_en": "Calvin observes that calling Daniel 'greatly beloved' revived his drooping spirit, lifting him up trembling yet ready to heed heaven's word."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 12,
+      "summary_zh": "加尔文指出，天使抚慰他“不要惧怕”显明惊恐未消，但这种战兢恰增进了先知的谦卑受教之心——上帝借适度敬畏预备仆人专注聆听，又借“从你第一日专心刻苦己心，你的言语已蒙应允”赐下莫大安慰。",
+      "key_quote_zh": "适度战兢增进谦卑受教，而首日祈求即蒙垂听更带给苦待己心者极大安慰。",
+      "modern_en": "Calvin notes trembling fostered teachability, while hearing his prayer was answered from day one calmed Daniel's lingering terror."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 13,
+      "summary_zh": "加尔文指出，天使特作解释何以首日蒙听却迟至二十一日才显现，免得哀恸三周的先知埋怨上帝坐视不管：原来在看不见的属灵争战中，天使正与波斯国魔君及敌对势力苦战，且得大君米迦勒相助。",
+      "key_quote_zh": "祷告延迟显现并非上帝漠视哀苦，而是天上使者正在幕后为教会争战护航。",
+      "modern_en": "Calvin notes the angel explained the twenty-one-day delay—battling Persia's prince with Michael's help—so Daniel would not feel neglected."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 14,
+      "summary_zh": "加尔文指出，天使接着宣告自己特来显明本国之民日后漫长岁月的遭遇，双重证明但以理的祷告绝非徒然：既已撼动波斯父子君王局势，更蒙主装备以长远眼光和恒久忍耐等候遥远应许成就。",
+      "key_quote_zh": "祷告既在波斯朝局结出果效，更蒙主赐下长远异象操练圣徒恒久忍耐。",
+      "modern_en": "Calvin observes the angel's mission proved Daniel's prayers fruitful—shaping Persian affairs and training him to wait patiently for distant days."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 15,
+      "summary_zh": "加尔文指出，但以理再度因深沉敬畏低头哑口无言，正为向历代读者郑重推荐第十一章预言，彻底消除一切猜疑，叫人深信下文所述并非寻常言语，乃经天使以无比威严郑重托付的神圣启示。",
+      "key_quote_zh": "先知敬畏垂首、哑口无言，为下文详尽历史预言立下不容置疑的威严背书。",
+      "modern_en": "Calvin notes Daniel's speechless awe before the angel serves to commend chapter 11's coming prophecy and banish every trace of doubt."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 16,
+      "summary_zh": "加尔文指出，击伤先知使其仆倒的同一位使者亲自带来医治，借触摸嘴唇与身体重新加添力量；抚摸本身并无魔力，乃上帝乐意借可见记号俯就体恤我们软弱，可见此异象分量之重非借恩手无法承受。",
+      "key_quote_zh": "以威严使仆人仆倒的同一位主，必亲伸恩手借温和记号医治加添力量。",
+      "modern_en": "Calvin observes the same angel who overwhelmed Daniel brought the remedy, using a gentle touch as God's condescending symbol to strengthen him."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 19,
+      "summary_zh": "加尔文指出，天使连声柔情抚慰“大蒙眷爱的人哪，不要惧怕，愿你平安，你总要刚强”，方叫被威荣压倒的但以理渐渐恢复元气、开口请主发声；上帝的恩言本身便蕴藏使软弱仆人立刻刚强的大能。",
+      "key_quote_zh": "大蒙眷爱者无须惧怕，天上平安与刚强的恩言本身便能扶起瘫软心灵。",
+      "modern_en": "Calvin notes the angel's tender greeting—'peace to you, be strong'—soothed Daniel's dread and immediately restored strength to hear his Lord."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 20,
+      "summary_zh": "加尔文解释天使看似迂回多问“你知道我为何来见你吗”，并非徒费唇舌，而是体恤先知方才惊魂未定、思绪尚未完全平复，故意徐徐引导他定下心来，好清晰记下与波斯希腊魔君争战的宏大启示。",
+      "key_quote_zh": "天使缓言发问并非迂回多言，乃体恤惊魂未定的仆人，徐徐引其凝心静听。",
+      "modern_en": "Calvin explains the angel's seemingly winding question patiently recalled Daniel's shaken mind to full composure before unveiling future wars."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 10,
+      "verse": 21,
+      "summary_zh": "加尔文指出，天使郑重宣告必将“录在真确书上”之事全盘托出，并明言唯有选民的大君米迦勒（基督）与他一同奋勇护卫教会，借此赢得信徒对第十一章每一细节的绝对信靠与感恩。",
+      "key_quote_zh": "唯大君米迦勒与天使并肩护卫教会，真确书上的启示足令圣徒全然信靠。",
+      "modern_en": "Calvin notes the angel wins our confidence by citing the 'book of truth' and affirming Michael's faithful defense of God's people."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 1,
+      "summary_zh": "加尔文评析各家意见，拒绝冷淡牵强之说，指出天使重申自己早在玛代王大流士元年便已站立扶助坚固政局以利选民，旨在向教会保证上帝对选民的隐秘护佑从被掳终结伊始便从未间断。",
+      "key_quote_zh": "早自玛代元年天使便已站立扶助大局，证明上帝对选民的护佑从未间断。",
+      "modern_en": "Calvin rejects strained views, reading the angel's stand since Darius's first year as proving God's unbroken defense of his elect."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 2,
+      "summary_zh": "加尔文阐明上帝赐下这章宛如史书般详尽预言的牧养深意：绝非为满足虚妄好奇，而是挑选关乎教会存亡的波斯四王（终至富极兴兵攻希腊的薛西斯）大事，叫先知既自得安慰又能劝勉圣民坚守信心。",
+      "key_quote_zh": "第十一章宛如史书的详尽预言绝非迎合好奇，乃为坚固教会在动荡中持守信心。",
+      "modern_en": "Calvin stresses chapter 11 reads like history not to feed vain curiosity, but to display God's care and fortify believers for perseverance."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 3,
+      "summary_zh": "加尔文指出，天使跳过薛西斯之后未与犹太人交锋的诸波斯王，直指如闪电般横扫亚洲的大能君王亚历山大：他任意而行、势不可挡，其骤临令犹太人与列邦同感震恐，正揭开希腊化时代剧变。",
+      "key_quote_zh": "跳过无关诸王直指如闪电袭来的亚历山大，显明预言唯紧扣教会安危。",
+      "modern_en": "Calvin explains the angel skips later Persian kings to highlight Alexander, whose lightning invasion of Asia deeply alarmed the Jews."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 4,
+      "summary_zh": "加尔文指出，亚历山大在各国使节云集巴比伦、极尽荣华陶醉之际突染急病或遭毒手骤逝，庞大帝国立刻向天四风破裂、不归其子孙后裔而落入将领外人之手，精准印证人间强权转瞬如烟。",
+      "key_quote_zh": "盛极陶醉之际骤逝于巴比伦、帝国裂而不归后嗣，铁证人间霸权转瞬成空。",
+      "modern_en": "Calvin traces Alexander's sudden death at Babylon's peak and his empire's fourfold split away from his heirs, proving earthly glory fragile."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 5,
+      "summary_zh": "加尔文指出，天使此后聚焦紧邻犹大南北两端的埃及王（南方王托勒密）与叙利亚王（北方王塞琉古系），因选民夹处两大强权厮杀的战火走廊中，预言其消长正是为装备犹大应对切身苦难。",
+      "key_quote_zh": "预言专叙紧邻犹大的南方埃及与北方叙利亚，因选民正夹处两强战火之间。",
+      "modern_en": "Calvin notes the angel turns to Egypt (South) and Syria (North)—the two neighboring powers whose rivalry directly battered Israel."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 6,
+      "summary_zh": "加尔文以精深史学解开此节联姻悲剧：埃及王托勒密将女儿百妮基嫁与叙利亚王安条克二世以求和约，不料政治联姻非但未能维系权力，她与随从及幼子反遭毒手惨死，显明世俗权谋和约何其脆弱。",
+      "key_quote_zh": "以王女联姻换取的政治和约反成血腥陷阱，显明世俗权谋毫无稳固保障。",
+      "modern_en": "Calvin explains Berenice's failed dynastic marriage between Egypt and Syria, showing how fragile political treaties collapse in betrayal."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 7,
+      "summary_zh": "加尔文指出，“她本家的支子”正是百妮基的兄弟埃及王托勒密三世（欧厄尔革忒斯）：他继位后大举兴兵为姐雪耻，长驱直入叙利亚王塞琉古二世的坚固堡垒并大获全胜，精准应验天使预言。",
+      "key_quote_zh": "王后同根兄弟大举兴兵直捣北方坚城雪耻，分毫不差地兑现天使之言。",
+      "modern_en": "Calvin identifies this 'shoot from her roots' with Ptolemy Euergetes avenging his sister Berenice by storming Seleucus Callinicus's strongholds."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 8,
+      "summary_zh": "加尔文引证世俗史家记载：托勒密三世横扫叙利亚，掳回无数金银宝器以及埃及早年失落的大量铸像假神并安然维系统治多年；连异教史册也不自觉为天使预言的惊人准确性作出了铁证。",
+      "key_quote_zh": "连世俗史家记述埃及掳回金银偶像的史实，也成了印证预言无误的铁证。",
+      "modern_en": "Calvin cites secular historians recording Ptolemy's vast plunder of Syrian treasures and idols, confirming the angel's prophecy as exact truth."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 9,
+      "summary_zh": "加尔文指出，此节紧接前文，强调托勒密大掠叙利亚之后丝毫未遭反扑追击，安安稳稳凯旋返回本国；“进入”与“回到”的强调词组正刻画他此役全胜而退、毫无忧惧危难之虞。",
+      "key_quote_zh": "北方王无力反扑、埃及王从容满载凯旋，精确呈现此役悬殊的胜负结局。",
+      "modern_en": "Calvin links this verse closely to verse 8, noting the emphatic wording depicts Ptolemy returning triumphantly to Egypt without threat or loss."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 10,
+      "summary_zh": "加尔文梳理第三次南北大战：塞琉古二世之二子发兵试图收复叙利亚失地，长兄早亡后由幼弟安条克大帝挑起重担，激起埃及王托勒密四世盛怒迎战，拉菲亚一役将叙利亚大军交入南方王手中。",
+      "key_quote_zh": "北方二子兴兵复仇却在大战中被交敌手，再次展现战局起伏尽由主定。",
+      "modern_en": "Calvin traces the third war led by Callinicus's sons—culminating in Antiochus the Great's clash with Ptolemy Philopator—just as foretold."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 12,
+      "summary_zh": "加尔文指出战局收尾的深刻反讽：托勒密四世击溃数万大军后本可乘胜吞并叙利亚全境，却因狂傲自满、沉溺荒淫私欲，不仅轻易与敌议和，归国后更弑妻作恶，正如天使所言虽胜“却不得常胜”。",
+      "key_quote_zh": "胜敌之后反因狂傲沉溺荒淫而自毁良机，诚如预言所断虽胜却不得稳固。",
+      "modern_en": "Calvin notes Philopator threw away total conquest through pride and lust—even slaying his wife—fulfilling 'yet he shall not prevail.'"
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 13,
+      "summary_zh": "加尔文指出，托勒密四世死后幼子继位，安条克大帝见埃及主少国弱便大军再犯；危急中埃及遣使求援罗马，而野心勃勃的罗马正乐于借机东扩，唯狂傲的安条克却因罗马远隔重洋而盲目轻敌。",
+      "key_quote_zh": "安条克趁埃及幼主无力而大举再犯，却因盲目轻敌埋下日后败于罗马之祸。",
+      "modern_en": "Calvin describes Antiochus invading boy-king Epiphanes's Egypt, blindly scorning distant Rome even as Egypt invited Roman intervention."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 14,
+      "summary_zh": "加尔文引述史实印证“必有许多人起来攻击南方王”：安条克大帝不仅独自兴兵，更与马其顿王腓力结盟，撬动整个小亚细亚势力群起合攻埃及，同时连犹太本族中的暴徒也妄图借乱起事却终致倾覆。",
+      "key_quote_zh": "安条克联手马其顿合攻埃及，连犹大暴徒亦妄图趁乱图谋却终自取倾覆。",
+      "modern_en": "Calvin links 'many shall stand against the South' to Antiochus's pact with Philip of Macedon, rallying wide forces against Egypt."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 15,
+      "summary_zh": "加尔文指出，经文用单数“坚固城”实泛指众多坚固城邑：安条克大帝猛攻推进直至拉菲亚，接连收复失城，埃及精锐军队与精兵毫无招架之力，尽数崩溃瓦解，历史丝毫不差应验天使所言。",
+      "key_quote_zh": "安条克连拔坚城直逼拉菲亚，埃及精锐尽皆溃散无力站立，丝毫不爽。",
+      "modern_en": "Calvin notes 'fortified city' stands collectively for strongholds falling to Antiochus down to Raphia as Egypt's best troops collapsed."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 16,
+      "summary_zh": "加尔文指出，安条克大帝所向披靡、威慑四方以致无人敢挡，继而率得胜大军踏入“荣美之地”犹大；夹在两大强权之间的选民圣地惨遭蹂躏消耗，正提醒教会不可把安危寄托于变幻无常的列强。",
+      "key_quote_zh": "北方大军任意而行并践踏荣美圣地，令夹处强邻间的选民备尝惨痛煎熬。",
+      "modern_en": "Calvin explains Antiochus marched unopposed into the 'desirable land' of Judea, bringing heavy devastation upon God's afflicted people."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 17,
+      "summary_zh": "加尔文述及安条克大帝以女克利奥帕特拉嫁埃及王企图暗中操控毁灭埃及的诡计，却出现戏剧反转：女儿恪守妇道忠于夫婿，反站到丈夫一边对抗生父，彻底粉碎了阴谋家以婚姻谋国的算盘。",
+      "key_quote_zh": "妄图借嫁女内应吞并埃及，不料女儿忠于夫婿反抗生父，诡计终归落空。",
+      "modern_en": "Calvin recounts Antiochus marrying Cleopatra to Egypt to subvert it, only for her conjugal loyalty to defeat her father's crafty scheme."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 18,
+      "summary_zh": "加尔文说明希伯来人素不善航海，惯称小亚细亚沿海、希腊、塞浦路斯及地中海诸海外地区为“海岛”：安条克大帝转攻海岛夺占多城，却终遇罗马统帅反击，将其狂傲凌辱尽数反加于他自己头上。",
+      "key_quote_zh": "犹太人泛称海外诸邦为海岛，安条克西侵希腊海岛反遭罗马统帅重挫蒙羞。",
+      "modern_en": "Calvin notes Hebrews called all overseas lands 'islands': invading Greece and Asia Minor, Antiochus met a Roman commander who repaid his scorn."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 19,
+      "summary_zh": "加尔文指出，此节既可指安条克败于罗马大将西庇阿兄弟后的彻底失势，更对应他败退本国后因企图抢掠比勒庙财宝而在民变中惨死的卑劣结局——昔日威震天下之王竟如此绊跌仆倒、归于无有。",
+      "key_quote_zh": "败于罗马退回本国、掠庙毙于民变，威震一时的霸主竟如此耻辱消亡。",
+      "modern_en": "Calvin connects Antiochus's stumbling fall to his Roman defeat under Scipio and his ignoble death while looting a temple back home."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 20,
+      "summary_zh": "加尔文指出，继位的塞琉古四世派搜括财税之官筹款纳贡罗马，却未久即非因忿怒也非阵亡，乃是遭毒杀或近臣谋害暴毙，其弟安条克四世（伊皮法尼）深陷嫌疑，为最凶恶的暴君登台铺平道路。",
+      "key_quote_zh": "专事横征暴敛的继位者未及多日便离奇暴毙，为更残暴的篡位者敞开大门。",
+      "modern_en": "Calvin identifies this short-lived tax-raiser with Seleucus IV, quietly felled by poison or court intrigue rather than open war."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 21,
+      "summary_zh": "加尔文引证众史家一致评价：安条克四世本系留质罗马的卑鄙之徒，既无合法王位尊荣，趁兄长暴死从罗马返国后，专凭虚伪和平姿态与谄媚伎俩窃取王位，完全契合天使口中“卑鄙的人”之画象。",
+      "key_quote_zh": "毫无合法尊荣的卑鄙者凭谄媚诡诈窃国登基，正是安条克四世的真实写照。",
+      "modern_en": "Calvin notes historians agree Antiochus Epiphanes was a crafty hostage who lacked royal right yet stole Syria's throne through smooth flatteries."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 22,
+      "summary_zh": "加尔文指出，篡位之初叙利亚朝野动荡，不少重臣支持合法幼主，埃及幼王托勒密六世的辅臣也蠢蠢欲动；但安条克以雷霆洪流之势迅速冲垮并剪除一切政敌，甚至连圣约的君（大祭司）也惨遭击杀。",
+      "key_quote_zh": "篡位暴君如洪流冲毁一切政敌，甚至连圣约之君也惨遭毒手剪除。",
+      "modern_en": "Calvin describes how Antiochus swept away rival factions in Syria and Egypt like a flood, crushing even the prince of the covenant."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 23,
+      "summary_zh": "加尔文指出，此节揭示战火暂歇之际的阴险诡诈：国内久战民穷财尽，安条克表面与外甥结盟暂安于叙利亚，实则暗行欺骗、仅率区区少数兵众便步步渗透扩张，渐成尾大不掉的强横恶势。",
+      "key_quote_zh": "表面结盟休战却暗施诡诈，仅凭区区小股兵力便借欺骗日渐坐大逞强。",
+      "modern_en": "Calvin notes Antiochus paused open war amid exhaustion, using a deceitful alliance and a small force to build strength stealthily."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 24,
+      "summary_zh": "加尔文指出，安条克趁埃及人安枕无忧之际“平静来到肥美之处”，不靠正面宣战而凭偷袭诡计巧夺多城，又史无前例地大肆挥霍掠物收买党羽，并暗中盘算攻占坚固堡垒，一切恶行却仍限于“暂时”。",
+      "key_quote_zh": "趁敌沉睡安逸时以诡诈夺城、挥霍掠物买心，但暴君算计终受主限期约束。",
+      "modern_en": "Calvin explains Antiochus seized rich Egyptian cities by stealth while they slept in peace, bribing followers with plunder only for a set time."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 25,
+      "summary_zh": "加尔文指出，靠欺诈屡屡得手的安条克胆气骤涨，不再伪装躲藏，索性撕破假面具公然兴大军正面攻打埃及；虽然南方王亦率庞大精锐仓促应战，却因身边近臣密谋背叛而站立不住。",
+      "key_quote_zh": "诡诈得逞便撕下面具公然兴兵，而埃及王虽拥雄师却败于内奸密谋。",
+      "modern_en": "Calvin notes fraud emboldened Antiochus to launch open war, while Egypt's huge army failed because traitors plotted against their king."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 26,
+      "summary_zh": "加尔文点出本节鲜明对照：毁灭埃及王的并非沙场敌兵，而是平日“吃王膳的”心腹大臣与谋士背信通敌；反倒是普通士兵奋不顾身浴血尽忠、大批阵亡，深刻暴露宫廷高层的腐败与冷血出卖。",
+      "key_quote_zh": "普通士卒浴血奋战倒毙沙场，吃王膳的亲信重臣却在暗中背信毁君。",
+      "modern_en": "Calvin contrasts loyal common soldiers dying bravely in battle with Ptolemy's own table-companions and counselors who treacherously ruined him."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 27,
+      "summary_zh": "加尔文指出，埃及惨败后安条克本可穷追到底，却因天性阴险畏怯而宁愿签订虚假和约：舅甥二王同坐一席互相撒谎、各怀害人鬼胎，然而双方阴谋终皆不能如愿，因为历史的结局单单取决于上帝所定的时刻。",
+      "key_quote_zh": "二王同席说谎各怀鬼胎却终皆落空，因万事终局唯由上帝所定时候掌管。",
+      "modern_en": "Calvin notes both kings lied at one table in hollow peace, yet neither scheme prospered because the end rests strictly on God's set time."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 28,
+      "summary_zh": "加尔文指出，那场虚伪和平对上帝子民而言却是滔天大祸的起点：安条克虽未彻底吞并埃及，却满载丰厚战利品撤回本国，顺道将满腔敌意倾泻于圣约之民与耶路撒冷圣殿，肆意劫掠杀戮后方归。",
+      "key_quote_zh": "外邦二王虚假议和却成选民大祸，安条克怀恨归途大肆残害圣约子民。",
+      "modern_en": "Calvin notes this sham peace brought disaster on God's people, as Antiochus returned home loaded with spoil and vented fury on Jerusalem."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 29,
+      "summary_zh": "加尔文指出，同席说谎的虚伪友谊转瞬破裂，安条克不久再度南侵围攻托勒密六世，但此番结果截然不同——正当他眼看就要吞下整个埃及王国之际，罗马特使波皮利乌斯突然驾到，彻底扭转战局。",
+      "key_quote_zh": "虚假和约迅即撕毁再度南侵，却在志得意满之际遭罗马使节骤然阻截。",
+      "modern_en": "Calvin shows the treacherous truce soon snapped, bringing Antiochus back against Egypt until Roman envoy Popilius abruptly halted him."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 30,
+      "summary_zh": "加尔文考明圣经中“基提战船”泛指自马其顿、希腊延至意大利的西方地中海力量（此处明指威慑安条克狼狈撤军的罗马舰队）：暴君在罗马人面前受尽屈辱、丧胆撤回，便迁怒圣约并勾结犹大叛徒发泄毒恨。",
+      "key_quote_zh": "基提罗马战船令暴君丧胆蒙羞，他便将满腔毒恨迁怒圣约并拉拢叛徒。",
+      "modern_en": "Calvin identifies 'ships of Kittim' with Rome's fleet humiliating Antiochus, driving him to vent rage on God's covenant with apostates' aid."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 31,
+      "summary_zh": "加尔文将“兴兵”敏锐地解为教会内部背弃律法的犹太叛徒势力，而非仅指外邦驻军：安条克并非单靠外军强攻，更借内部叛教者助纣为虐，亵渎圣殿堡垒、废除常献祭并立起行毁坏可憎之像。",
+      "key_quote_zh": "暴君亵渎圣所不仅靠外兵强攻，更借教会内部背约叛徒的推波助澜。",
+      "modern_en": "Calvin sees 'forces from him' as Jewish apostates aiding Antiochus from within to profane the temple, halt sacrifices, and set up abominations."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 32,
+      "summary_zh": "加尔文指出，上帝容许安条克肆意玷污圣殿、废除敬拜并竖起骇人可憎之像，乃对选民信心极其严酷的大考验：唯独假冒作恶者被巧言诱惑背道，真正认识上帝的子民却在绝境中刚强行事、屹立不摇。",
+      "key_quote_zh": "圣所遭玷污乃选民信心至暗大考，唯独真认识上帝的子民能刚强站稳。",
+      "modern_en": "Calvin stresses this temple horror fiercely tested Israel: flatteries seduced hypocrites, yet those who truly knew God stood firm and acted."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 33,
+      "summary_zh": "加尔文细审文法确证本节意为“民间的智慧人必训诲多人”，赞叹他们在刀剑、火烧、掳掠与抢夺的漫长煎熬中展现百折不挠的恒心：面对日复一日、年复一年的新冲突，他们不断汲取新勇气绝不衰竭。",
+      "key_quote_zh": "民间智慧人在刀火掳掠中仍教导众人，面对连绵逼迫日日重得不屈勇气。",
+      "modern_en": "Calvin reads this as wise believers instructing many through sword and flame, drawing fresh, unconquerable constancy for every new trial."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 34,
+      "summary_zh": "加尔文确指“仆倒之时必得稍微扶助”毫无悬念地应验在马加比家族身上：他们招聚忠心余民与出卖圣殿的叛徒彻底划清界限；称之为“稍微扶助”极准确，因马加比军力微小，且很快混入虚伪谄媚投机者。",
+      "key_quote_zh": "马加比兴起虽属微小扶助，却在至暗时刻分别出忠心余民与背道叛徒。",
+      "modern_en": "Calvin identifies this 'little help' with the Maccabees rallying faithful remnants against Antiochus despite small numbers and false allies."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 35,
+      "summary_zh": "加尔文指出，连热心护卫纯正敬拜的智慧人也要接连倒在刀火之下，显明灾难绝非一朝一夕；上帝容许这般严酷试炼直抵所定期限，旨在借烈火熬炼、洁净并使他的子民变得纯白无瑕。",
+      "key_quote_zh": "智慧人虽接连殉道于刀火，主却借连绵逼迫熬炼、洁净并漂白他的选民。",
+      "modern_en": "Calvin explains that even godly teachers fell under prolonged persecution so God might test, refine, and whiten his saints until the fixed end."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 36,
+      "summary_zh": "加尔文坦承此段颇具晦暗且众说纷纭，遂不陷入无休止的各家综述，而直探天使本意：自第36节起预言重心已超越安条克，转向后继而起、任意自高并公然向至高上帝说狂傲大话的罗马帝国权势。",
+      "key_quote_zh": "面对晦暗经文当舍弃繁琐争辩、直探圣言本意，见狂傲帝国终受主忿怒限期。",
+      "modern_en": "Calvin bypasses endless conflicting theories on this obscure passage, looking straight to the angel's intent as prophecy pivots to Rome."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 37,
+      "summary_zh": "加尔文有力驳斥把此节强套在安条克身上的解经：安条克从未离弃列祖假神或轻蔑一切神明，也与“妇女所羡慕的”毫不相干；这正反证第36节以下描绘的实乃藐视一切真伪敬拜、唯有自高扩张的罗马帝国。",
+      "key_quote_zh": "安条克并未离弃列祖诸假神，足证此段预言已越过叙利亚而另指罗马霸权。",
+      "modern_en": "Calvin argues Antiochus never ignored his fathers' gods or all deities, confirming these verses no longer fit him but point beyond to Rome."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 38,
+      "summary_zh": "加尔文化解既轻视众神明却又重金敬奉“保障假神”的看似矛盾：这恰精准刻画罗马人的宗教实态——他们毫无真实敬畏，把祭祀纯当政治利益交易，整个罗马宗教不过是纵欲与傲慢轻慢上帝的虚饰。",
+      "key_quote_zh": "把宗教纯当逐利筹码却毫无真实敬畏，精准揭露罗马异教轻慢上帝的本质。",
+      "modern_en": "Calvin resolves the paradox in Rome's character: treating deities purely as state business, Romans scorned true piety while worshipping force."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 39,
+      "summary_zh": "加尔文将“大加荣耀”解作罗马人不断扩张疆域、疯狂积聚惊人财富与帝国威势，凭借强权与金钱分封土地、委派附庸统治多民，勾勒出罗马霸权借武力与财势席卷环宇的傲慢图景。",
+      "key_quote_zh": "罗马凭借强权与巨富大肆兼并分封领土，尽显世俗霸权贪婪自大的嘴脸。",
+      "modern_en": "Calvin reads 'multiply glory' as Rome amassing vast wealth, new provinces, and client rulers through military power and lucrative patronage."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 40,
+      "summary_zh": "加尔文剖析“到末了”即上帝预先命定之时，字面解构“顶撞”与“如旋风冲来”两词的猛烈意象：面对南北埃及与叙利亚的冲突交锋，罗马以战车马兵众船席卷如狂涛洪水，凭连番大胜吞并东方列国。",
+      "key_quote_zh": "所定之期一到，强权如旋风洪涛席卷南北列国，全按上帝早已命定的进程。",
+      "modern_en": "Calvin unpacks the vivid storm imagery at God's set time, predicting overwhelming conquests sweeping like a whirlwind over Egypt and Syria."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 41,
+      "summary_zh": "加尔文指出，犹大地被称为“荣美之地”只因上帝特加恩宠，拣选它作自己的居所与安息之处，倾注独有祝福；在预告罗马战火席卷此地及周边地区之后，经文续告埃及也绝不能逃脱其掌心。",
+      "key_quote_zh": "犹大被称为荣美之地，全因上帝特选它作居所安息之处并倾注独有祝福。",
+      "modern_en": "Calvin notes Judea is called 'desirable' solely for God's special favor and dwelling, as coming Roman wars swept across it and trapped Egypt."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 43,
+      "summary_zh": "加尔文指出，虽经文用单数“他”表述，实则统指整个罗马帝国：虽有列邦奋起抵抗，罗马仍势如破竹大获全胜，彻底把持埃及、利比亚与古实的金银宝库与珍奇财富，显露其惊人无厌的贪婪。",
+      "key_quote_zh": "虽以单王之称述之实指罗马帝国，连克非洲诸邦夺尽金银，贪婪令人咋舌。",
+      "modern_en": "Calvin confirms the singular king represents Rome seizing the gold, silver, and treasures of Egypt, Libya, and Ethiopia in vast greed."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 44,
+      "summary_zh": "加尔文指出此节陡现转折：罗马虽短短数年几近轻取整个东方，却未能一路毫无阻滞——“从东方和北方必有风声扰乱他”，恰如克拉苏远征帕提亚惨败丧命等逆境，迫使暴怒的罗马大兴杀戮。",
+      "key_quote_zh": "纵然数年横扫东方，来自东北的凶讯与惨败仍屡屡打断罗马傲慢的凯歌。",
+      "modern_en": "Calvin notes Rome's swift eastern sweep still hit fierce setbacks—like Crassus's ruin—leaving it startled by northern and eastern rumors."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 11,
+      "verse": 45,
+      "summary_zh": "加尔文指出，天使以罗马在两海之间荣美圣山支搭宫殿帐幕作结，勾勒其稳固统治小亚细亚、叙利亚、犹大直至波斯边缘的鼎盛局势，而一切世俗史书皆印证无误，最后仍难逃“到了结局必无人帮助”的定数。",
+      "key_quote_zh": "纵在两海之间圣山之畔筑起霸业宫帐，世俗帝国终到末日仍无人能施援手。",
+      "modern_en": "Calvin notes the angel closes with Rome's settled grip from the coasts to Judea—fully attested by history—before reaching its helpless end."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 1,
+      "summary_zh": "加尔文指出，天使不再细述个别战史，转而宣告宏大总纲：纵然空前绝后的无尽灾祸与死亡幽暗将笼罩全地，大君米迦勒（基督）必挺身护卫，使凡名录册上的上帝子民在惊涛骇浪中蒙奇妙保守。",
+      "key_quote_zh": "纵使空前灾祸与死亡幽暗袭来，上帝仍必保守凡名录生命册上的教会子民。",
+      "modern_en": "Calvin notes the angel shifts to a grand pledge: amid unparalleled calamities and dark distress, God will wondrously preserve his written elect."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 2,
+      "summary_zh": "加尔文考辨“睡在尘埃中”即归于尘土的死人，指出天使由福音传开直抵末日大复活的庄严跨越，旨在把在重压中受苦的信徒眼光从短暂尘世举向永恒——有人复起得永生，恶人却归于永远羞辱憎恶。",
+      "key_quote_zh": "天使将受苦圣徒的眼光从今生患难直引向末日复活：义人永生，恶人永辱。",
+      "modern_en": "Calvin notes the angel lifts suffering believers straight from gospel beginnings to the final resurrection of eternal life and eternal shame."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 3,
+      "summary_zh": "加尔文释“智慧人”指蒙上帝赐悟性并殷勤领多人归义的忠心教师与圣徒：今生他们虽遭暴君践踏貌似卑微黯淡，在末日复活的荣耀中却必发光如同天上穹苍与永恒星宿，以此极大鼓舞持守真道者。",
+      "key_quote_zh": "今生忠心领人归义的智慧圣徒，在末日复活中必如天际星宿永放光芒。",
+      "modern_en": "Calvin confirms this resurrection promise: wise believers who turn many to righteousness will shine like stars forever despite earthly suffering."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 4,
+      "summary_zh": "加尔文指出，“末时”指上帝早先定下的恰当时期，“切心研究”则涵括勤勉查考探寻而非贬义；天使命但以理封闭书卷并非叫真理永埋黑暗，乃说明圣言须妥善珍藏，待时候一到便借勤学者使真知大增。",
+      "key_quote_zh": "封闭书卷乃为妥善珍藏直待主所定期，届时殷勤查考者必使真知大大加增。",
+      "modern_en": "Calvin explains sealing the book until God's set 'time of the end' preserves truth for eager seekers, through whom knowledge will multiply."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 5,
+      "summary_zh": "加尔文指出，底格里斯河两岸侍立两位天使彼此问答“这奇事到几时才应验”，其中一位向永生上帝举手起誓，庄严确证所言无一字虚空、必按定时应验；显现于河面之上更令先知明辨他们乃奉差天使而非凡人。",
+      "key_quote_zh": "天使凌驾河面向永生上帝起誓，确证预言无一字虚空，唯有耐心等候主期。",
+      "modern_en": "Calvin notes the river angels' solemn oath by the living God guarantees not one word is vain, calling believers to wait for God's set time."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 7,
+      "summary_zh": "加尔文纠正把举手误解为权力象征之说，指出圣经向来以举右手向天起誓，而此处天使罕见地举起双手向永生主起誓，意在倍增誓言的庄严分量，叫饱经忧患的教会确信大难终期与拯救绝不落空。",
+      "key_quote_zh": "天使罕见地高举双手向永生主起誓，以加倍庄严确证圣徒拯救绝不落空。",
+      "modern_en": "Calvin explains lifting both hands was an extraordinary gesture of oath-taking, doubling the solemnity of God's pledge to weary saints."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 8,
+      "summary_zh": "加尔文指出，但以理效法天使鼓起勇气追问结局，并坦白“我听见这话却不明白”；他说“听见”表明绝非疏忽懒惰或轻慢圣言（常人往往左耳进右耳出），而是虽竭诚聆听仍谦卑承认尚待更多光照。",
+      "key_quote_zh": "先知坦承听见却不明白，显出绝非轻慢敷衍，乃恳切留心后的谦卑求问。",
+      "modern_en": "Calvin notes Daniel's 'I heard, but did not understand' proves attentive reverence—not sloth—as he humbly asked for fuller light."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 9,
+      "summary_zh": "加尔文指出，但以理的求问原出于敬虔赤诚而非愚妄好奇，天使却仍答“你只管去吧，因这话已经隐藏封闭直到末时”；因为上帝定意某些预言在完全启示的时刻来到前只先显明一二，人当甘心顺服主所划边界。",
+      "key_quote_zh": "即便求问出于敬虔，上帝仍保留部分奥秘直到末时，圣徒当甘心安守界限。",
+      "modern_en": "Calvin notes Daniel's pious inquiry was still gently declined: God chose to keep parts sealed until fulfillment, teaching humble restraint."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 10,
+      "summary_zh": "加尔文指出，天使临别再次预告逼迫，意在装备我们生性脆弱胆怯的心灵——常人往往未遭刀剑便先因风声吓瘫，故急需反复激励坚忍；烈火熬炼必使义人洁净漂白且明白真道，恶人却愈发昏昧行恶。",
+      "key_quote_zh": "人性脆弱闻风易怯，故主再三以熬炼洁净与智慧悟道激励圣徒忍耐争战。",
+      "modern_en": "Calvin explains this renewed warning arms our naturally timid hearts for trials that purify and enlighten the wise while blinding the wicked."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 11,
+      "summary_zh": "加尔文指出此节晦暗易遭曲解，重申九章末的论证：一千二百九十日与一千三百三十五日绝非仅指安条克一时玷污圣殿，乃指向基督受死废除旧祭后圣殿彻底无望修复的毁灭，唯恒久忍耐等候者终蒙大福。",
+      "key_quote_zh": "经文指向圣殿彻底倾覆的无望荒凉，而凡忍耐等候直到终局者必蒙大福。",
+      "modern_en": "Calvin argues these obscure day counts point beyond Antiochus to the temple's final ruin after Christ, blessing all who endure to the end."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 12,
+      "verse": 13,
+      "summary_zh": "加尔文以温厚牧养笔调收束全书：天使叮嘱老先知安息等候、末日必在福分中站起，提醒完全真光的时刻要待基督显现才到来；圣徒应当安于上帝此刻量给自己的分，把尚未揭晓的终局全然交托全知之主。",
+      "key_quote_zh": "安于上帝今日量给的福分并安息等候末日站立，把完全真光全然交托主。",
+      "modern_en": "Calvin closes with warm counsel: until Christ brings full light, believers must rest content in their allotted lot and trust God's timing."
+    }
+  ]
+}
