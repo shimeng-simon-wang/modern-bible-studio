@@ -400,13 +400,13 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.chapters, 801);
   assert.ok(health.calvinCommentary.digests >= 11725, `Expected >=11725 Calvin digests (100% of all 48 Calvin books: 48 book lenses + 801 chapters + 10,876 multi-entry verses), got ${health.calvinCommentary.digests}`);
   assert.equal(health.calvinCommentary.bookLenses, 48, 'Expected 48 Calvin book-level lens cards');
-  for (const bk of ['ROM', 'PSA', 'EPH', 'GAL', 'PHP', 'COL']) {
+  for (const bk of ['JHN', 'ROM', 'PSA', 'EPH', 'GAL', 'PHP', 'COL']) {
     assert.ok(
       health.calvinCommentary.zhTranslatedBooks.includes(bk),
       `Expected ${bk} in calvinCommentary.zhTranslatedBooks, got ${JSON.stringify(health.calvinCommentary.zhTranslatedBooks)}`,
     );
   }
-  assert.ok(health.calvinCommentary.zhTranslatedChapters >= 186, `Expected >=186 full-ZH commentary chapters, got ${health.calvinCommentary.zhTranslatedChapters}`);
+  assert.ok(health.calvinCommentary.zhTranslatedChapters >= 207, `Expected >=207 full-ZH commentary chapters (all 7 Flagship books), got ${health.calvinCommentary.zhTranslatedChapters}`);
   assert.equal(health.calvinCommentary.ftsReady, true, 'Expected Calvin FTS5 search index ready');
 
   // /api/books reports per-book calvinCoverage tiers (100% of all 48 Calvin books at verse-level)
@@ -450,8 +450,13 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.ok(romCalvin.entries[0].lemma && romCalvin.entries[0].lemma.includes('There is then'));
   assert.ok(romCalvin.entries[2].paragraphs.length >= 10, 'Long Romans 8:3 entry should split cleanly into paragraphs');
 
-  // John 3:16 verse-level digest
+  // John 3:16 verse-level digest + unabridged 1-to-1 ZH commentary
   const jhn3 = await (await fetch(`${baseUrl}/api/commentary/calvin/JHN/3`)).json();
+  assert.equal(jhn3.hasZhTranslation, true, 'Expected JHN 3 hasZhTranslation=true');
+  assert.ok(
+    jhn3.entries.every((e) => Array.isArray(e.paragraphsZh) && e.paragraphsZh.length === e.paragraphs.length),
+    'Expected exact 1-to-1 paragraphsZh parity on all JHN 3 commentary entries',
+  );
   const jhn316 = jhn3.entries.find((e) => e.verseStart === 16);
   assert.ok(jhn316?.digest?.summary_zh && jhn316.digest.summary_zh.length >= 40, 'Expected JHN 3:16 verse-level Chinese digest');
 

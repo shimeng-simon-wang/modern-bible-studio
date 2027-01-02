@@ -411,7 +411,14 @@ async function main() {
     await page.waitForSelector('[data-testid="calvin-chapter-digest"]');
     assert.equal(await page.getAttribute('[data-testid="calvin-mode-digest"]', 'aria-pressed'), 'true');
     await page.waitForSelector('[data-testid="calvin-original-1"]');
-    // Toggle to Full Bilingual mode cleanly
+    // Toggle to Full-ZH, Bilingual, and Original modes cleanly on John 1
+    await page.waitForSelector('[data-testid="calvin-mode-zh"]');
+    await page.click('[data-testid="calvin-mode-zh"]');
+    assert.equal(await page.getAttribute('[data-testid="calvin-mode-zh"]', 'aria-pressed'), 'true');
+    await page.waitForSelector('[data-testid="calvin-zh-prose-1"]');
+    await page.click('[data-testid="calvin-mode-bilingual"]');
+    assert.equal(await page.getAttribute('[data-testid="calvin-mode-bilingual"]', 'aria-pressed'), 'true');
+    await page.waitForSelector('[data-testid="calvin-bilingual-prose-1"]');
     await page.click('[data-testid="calvin-mode-full"]');
     assert.equal(await page.getAttribute('[data-testid="calvin-mode-full"]', 'aria-pressed'), 'true');
     await page.click('[data-testid="calvin-mode-digest"]');
