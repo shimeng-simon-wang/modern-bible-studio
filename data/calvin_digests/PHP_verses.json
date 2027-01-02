@@ -1,0 +1,758 @@
+{
+  "bookId": "PHP",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出，保罗致腓立比人无需高抬使徒头衔自辩，因他们早已凭经历笃信其权柄并坚守蒙召；并释“执事”乃专责收发周济款项的管家，“监督”则泛指治理教会的众长老。",
+      "key_quote_zh": "腓立比人既早已坚定承认保罗使徒权柄，他便无需高抬尊号，只谦称基督仆人。",
+      "modern_en": "Calvin notes Paul omits his apostolic title because loyal Philippians already owned his office, defining deacons here as stewards of alms."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 3,
+      "summary_zh": "加尔文指出，保罗以感恩开篇一举两得：既表达深爱并借称赞往昔勉励将来恒忍，更显出凡遇喜乐之事立即归功于上帝恩典的敬虔习惯；“每逢想念你们”即每次思及便心生谢恩。",
+      "key_quote_zh": "保罗每遇喜乐之事即刻归功上帝恩典，既表深切之爱，亦借称赞往昔激励圣徒恒忍。",
+      "modern_en": "Calvin observes Paul begins with thanksgiving to show love, spur perseverance, and immediately credit every joyful blessing to God's grace."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 4,
+      "summary_zh": "加尔文妙解“欢欢喜喜祈求”中的时间维度：“欢喜”回望他们蒙恩的美好开端，“祈求”展望尚未完满的未来；教导信徒恒常为已领受的主恩欢欣，同时不忘向主祈求眼前仍欠缺的恩典。",
+      "key_quote_zh": "欢喜回望已蒙的主恩，祈求仰望仍需的扶持，信徒当把感恩之乐与切求之心永相联结。",
+      "modern_en": "Calvin distinguishes joy (looking back at blessings received) from prayer (looking forward), urging gratitude paired with ongoing petition."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "加尔文解释“在福音上同心合意（团契）”指凭信心实际领受福音——离了信心，福音于我们形同虚无；保罗尤称赞他们“从头一天直到如今”恒久不渝，因世人多迟钝顺服且易半途变节。",
+      "key_quote_zh": "离了信心领受，福音于人便形同虚无；唯从头一天直到如今坚定不移的团契最堪赞叹。",
+      "modern_en": "Calvin explains fellowship in the Gospel comes by faith—without which the Gospel profits nothing—praising their rare constancy from day one."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 6,
+      "summary_zh": "加尔文剖析保罗何以在人性如此软弱、险阻遍布之下竟敢对明日满怀确信：他的把握绝非建基于人的刚强优秀，唯独仰赖上帝既已显明恩工，便必亲手成全到底直至基督的日子。",
+      "key_quote_zh": "圣徒对明日的确信绝非基于自身刚强，唯独仰赖那动了善工的上帝必亲手成全到底。",
+      "modern_en": "Calvin stresses Paul's confidence for tomorrow rests never on human steadfastness amid perils, but solely on God completing the work He began."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 7,
+      "summary_zh": "加尔文指出，若见人身上显出圣灵收养的真敬虔记号却不肯认其为上帝儿女，便是嫉妒小看主恩；并借保罗与腓立比人同享捆锁与辩明福音之恩，盛赞圣徒宝血正如教会滋长的种子。",
+      "key_quote_zh": "凡显圣灵收养真记号者皆当视为上帝儿女，忠仆为主所流圣血正是教会种子。",
+      "modern_en": "Calvin notes charity requires owning as God's children all who show true marks of adoption, echoing that sacred martyr blood seeds the Church."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 8,
+      "summary_zh": "加尔文认为保罗为表达深爱而郑重起誓完全合宜，因教会得造就极为宝贵，且信徒若深知牧者真挚爱护，必更易信服其真道；“在基督耶稣的心肠里”如策马之刺，显明基督敞开心怀滋养圣徒相爱。",
+      "key_quote_zh": "信徒深知牧者真爱便更易信服真道，而基督仿佛敞开慈爱肺腑以滋养我们彼此的深情。",
+      "modern_en": "Calvin defends Paul's oath of love as serving church edification, noting that Christ opens His own heart to nourish mutual pastoral affection."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 9,
+      "summary_zh": "加尔文阐明保罗借代祷榜样指明圣徒当追求在知识与各样见识上增长的爱心——并非空泛通晓万事，而是随纯全真知日渐深厚的爱，免得信徒沦于盲目无知的浅薄情感。",
+      "key_quote_zh": "真爱心须按纯全真知不断增长，保罗借代祷引导信徒追求有根有基的成熟之爱。",
+      "modern_en": "Calvin explains Paul prays for love growing in proportion to full, solid spiritual knowledge, giving believers a model for pursuing maturity."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 10,
+      "summary_zh": "加尔文借“能分别是非（喜爱美好）”界定基督徒真智慧：在于明辨有益救恩之事，绝非在空洞玄辩中折磨心智——由此一针见血痛斥巴黎索邦学院式耗时毕生却毫无造就的经院神学。",
+      "key_quote_zh": "基督徒真智慧在于明辨有益灵命之事，绝非像索邦经院神学般在无益玄辩中虚耗一生。",
+      "modern_en": "Calvin defines Christian wisdom as discerning what truly profits—not tormenting minds with futile Sorbonnic subtleties—to walk without stumbling."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 11,
+      "summary_zh": "加尔文指出本节转向外在生活，因清洁良心必借善行结果归荣耀给上帝；此仁义果子“靠着耶稣基督”，正因一切行善的开端皆源于圣灵成圣之工，我们都是从基督的丰满里领受恩典。",
+      "key_quote_zh": "行善开端皆出基督圣灵成圣之工，清洁良心必靠主恩结满荣耀上帝的义果。",
+      "modern_en": "Calvin connects a good conscience to outward works glorifying God, stressing righteous fruits flow solely from Christ's sanctifying Spirit."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 12,
+      "summary_zh": "加尔文体察人性极易因十字架的屈辱跌倒：人虽口头听讲钉十架的基督，一旦基督连同十架临到自己或传道人身上便惊骇逃避；故保罗详述捆锁反兴旺福音，免得腓立比人被逼迫吓退。",
+      "key_quote_zh": "世人虽许传讲钉十架基督，一旦十架临身便惊骇退避，保罗遂借锁链壮其胆。",
+      "modern_en": "Calvin observes how quickly flesh recoils when the real cross appears, so Paul details his chains' fruit lest persecution deter them."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 13,
+      "summary_zh": "加尔文主张将“显明”译作“声名显赫”：撒但企图借锁链羞辱使徒，保罗“为基督的缘故”所受捆锁反而在凯撒宫廷御营内外为福音赢得辉煌声誉，并考释“御营”可指皇宫或法官公堂。",
+      "key_quote_zh": "撒但企图借监禁羞辱福音，保罗为基督所受锁链反在凯撒宫廷内外使真道声名显赫。",
+      "modern_en": "Calvin prefers 'illustrious' for Paul's chains in Christ's cause: far from shaming the Gospel as Satan hoped, they ennobled it in Caesar's court."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 14,
+      "summary_zh": "加尔文指出，若单看逼迫者的残暴本足以令圣徒丧胆，但既在弟兄软弱受苦中亲眼看见上帝使人不可征服的大能，圣徒受刑反成我们得胜的凭据，驱散畏惧使众人敢在险境中放胆传道。",
+      "key_quote_zh": "圣徒软弱受刑中彰显上帝不可征服的大能，正是得胜凭据，激励众人危中放胆。",
+      "modern_en": "Calvin notes seeing God's unconquerable hand uphold suffering saints turns persecution into a pledge of victory that emboldens others to speak."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 15,
+      "summary_zh": "加尔文指出保罗捆锁结出另一奇妙果子：不仅敬虔弟兄受其榜样鼓舞坚守阵地、热切教导，竟然连心怀恶意妒忌保罗的人也在另一种动机驱使下奋起宣扬福音。",
+      "key_quote_zh": "保罗捆锁不仅激励敬虔同工更趋勇毅，竟连恶意嫉妒者也被促动广传福音。",
+      "modern_en": "Calvin notes a second fruit of Paul's bonds: they emboldened faithful brethren while even envious rivals were stirred to preach the Gospel."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 16,
+      "summary_zh": "加尔文对比两类因锁链兴起的传道人：一类出于嫉妒结党与个人野心，企图借此加增保罗苦楚；另一类出于真诚敬虔与爱护真道——纵然野心者动机败坏，我们仍当赞美上帝化恶为善的奇恩。",
+      "key_quote_zh": "纵结党者出于野心与败坏动机传基督，我们仍当赞美上帝化恶兴旺福音的奇恩。",
+      "modern_en": "Calvin contrasts contentious, ambitious preachers with loving defenders of truth, admiring God's goodness in turning corrupt motives to good."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 17,
+      "summary_zh": "加尔文称赞真心爱基督的弟兄以与受困的保罗并肩同行、共同辩明福音为荣，羞于袖手旁观；由此教导信徒：每当基督忠仆陷入困境时，我们务必竭尽所能伸出援手、一同护卫真道。",
+      "key_quote_zh": "真爱基督者必以与受困忠仆并肩护道为荣，绝不旁观，当竭力向患难主仆伸手。",
+      "modern_en": "Calvin praises loving believers who stood beside imprisoned Paul to defend the Gospel, urging us always to aid Christ's servants in trouble."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 18,
+      "summary_zh": "加尔文平衡剖析保罗的喜乐：上帝有时确实借邪恶不纯的器皿成就推广福音的美工，故保罗为结果欢喜；但他同时严正提醒教会，绝不可因此便将恶人立为牧者或视为基督合法仆人。",
+      "key_quote_zh": "上帝虽偶借不纯器皿推广福音令保罗欢喜，教会却绝不可立恶人为合法牧者。",
+      "modern_en": "Calvin explains Paul rejoices as God overrules wicked tools for the Gospel, yet warns churches never to ordain wicked men as lawful pastors."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 19,
+      "summary_zh": "加尔文指出，嫉妒者传道原欲挑动仇敌杀害保罗，保罗却确信主必借弟兄代祷与耶稣基督之灵的丰盛供应使阴谋反成自己得救与主得荣耀之途——圣灵既丰满浇灌基督，便按需分赐众肢体。",
+      "key_quote_zh": "纵恶人密谋陷害，主必借代祷与基督之灵供应反转诡计，叫基督在保罗身显大。",
+      "modern_en": "Calvin notes God overturns rivals' plots through prayer and the abundant supply of Christ's Spirit, poured on the Head to nourish every member."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 20,
+      "summary_zh": "加尔文强调“照着我所切慕所盼望的”一语：上帝既绝不叫信靠祂的人落空，我们的盼望便当坚定不移而非摇摆不定；保罗更加上“照常”，借过往经历主恩的实证坚固今日信心（参罗五4）。",
+      "key_quote_zh": "上帝绝不叫信靠祂的盼望落空；过往主恩铁证使圣徒今日在生死间放胆无愧。",
+      "modern_en": "Calvin stresses 'according to my expectation': since God never frustrates hope, past experience of grace anchors unshakable boldness now."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 21,
+      "summary_zh": "加尔文提出独到释经，修正传统将两句割裂的译法，指出两句主语同是基督：对保罗而言，无论活着或死去，基督都是他唯一的“益处（得着）”，故生死在他眼中皆能叫基督显大。",
+      "key_quote_zh": "无论活着还是死去，基督皆是信徒唯一的益处与至宝，故生死在主里皆无亏损。",
+      "modern_en": "Calvin proposes a distinctive reading making Christ the subject of both clauses: whether in life or in death, Christ alone is Paul's gain."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 22,
+      "summary_zh": "加尔文对比绝望者厌世两难与保罗的知足两难：信徒无论生或死皆蒙福，故保罗坦然预备、反倒不知如何拣选；而称今生为“在肉身活着”，正是在与天上更美生命对照下流露的轻看。",
+      "key_quote_zh": "信徒无论生死皆蒙福，故保罗绝非厌世绝望，而是在知足中坦然面对生死抉择。",
+      "modern_en": "Calvin contrasts despair with Paul's contented perplexity: believers are blessed in both life and death, making fleshly life light beside glory."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 23,
+      "summary_zh": "加尔文赞叹保罗毫无私念：就己而言离世与基督同在好得无比，唯因深爱弟兄甘愿留世服事；更借此一举粉碎“灵魂沉睡论”荒谬幻想——保罗明言脱离肉身便即刻与基督同在享主同在。",
+      "key_quote_zh": "保罗明言离世即与基督同在，粉碎灵魂沉睡幻想；甘留世上显他对教会炽爱。",
+      "modern_en": "Calvin admires Paul's selfless love for brethren and uses 'with Christ' to refute soul-sleep, proving departed souls enjoy Christ at once."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 25,
+      "summary_zh": "加尔文化解“保罗后来未必真获释岂非失算”之忧：圣徒的期盼总是受上帝圣言节制，既无明文应许便存顺服态度，随时让步于比我们看得更清晰的上帝护理；“仍要存留”指暂留，“且与你们同住”指长留。",
+      "key_quote_zh": "圣徒的期盼总服在上帝护理之下，若无明确应许便谦卑顺服，因主看得远比我们清晰。",
+      "modern_en": "Calvin notes saints hold personal hopes conditionally under God's clearer providence, distinguishing 'remain' (briefly) from 'continue' (long)."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 26,
+      "summary_zh": "加尔文精细辨析两次出现的希腊介词：将“因我”译作“关乎我”，而将“在基督耶稣里”解作“按着基督之道、合乎基督徒样式的夸口”，准确还原保罗盼借重逢激发圣洁喜乐的本意。",
+      "key_quote_zh": "保罗盼望重逢激起的喜乐并非世俗夸耀，乃“按着基督之道”而发的圣洁赞美与夸口。",
+      "modern_en": "Calvin distinguishes the two uses of the Greek preposition, reading 'in Christ' as Christianly glorying over Paul's anticipated return."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 27,
+      "summary_zh": "加尔文指出保罗转入劝勉：无论我命运如何，你们务必活出与福音相称的纯洁品行，免得玷污真道；恶人尚会狼狈为奸彼此勾结，信徒更当在信心旗帜下同心合意、并肩争战。",
+      "key_quote_zh": "恶人尚知狼狈为奸，信徒更当活出与福音相称品行，在信心旗帜下同心争战。",
+      "modern_en": "Calvin urges a life worthy of the Gospel whatever befalls Paul, challenging believers to unite under faith's banner as firmly as evil foes."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 28,
+      "summary_zh": "加尔文指出，当时撒但因见圣灵大能兴旺福音而到处掀起残酷逼迫，故保罗勉励刚强无惧；并痛叹世人极其愚顽——面对上帝赐下背负十架的尊贵恩赐，竟多半宁愿请上帝把此恩收回去！",
+      "key_quote_zh": "面对撒但逼迫当刚强无惧，惜世人愚顽，常宁愿推辞上帝赐下背十架的尊荣！",
+      "modern_en": "Calvin urges courage amid Satan's fierce persecution and laments human stupidity in preferring God withdraw the cross rather than embrace it."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 29,
+      "summary_zh": "加尔文指出，保罗将信心与十字架牢不可分地绑定——蒙收养与受苦不可分割，犹如基督不可被撕裂；且明言“信服基督”与“为主受苦”同是上帝白白恩赐，彻底排除与基督功劳对立的人为功德论。",
+      "key_quote_zh": "信心与为主受苦不可分割，二者皆是上帝白白恩赐，绝不容人为功德与之争荣。",
+      "modern_en": "Calvin notes Paul binds faith inseparably to the cross and calls both believing and suffering free gifts, leaving no room for human merit."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 1,
+      "verse": 30,
+      "summary_zh": "加尔文指出，保罗以自己亲身经历的争战榜样印证教训，大大增添真道分量，同时安慰腓立比人既已看见主在保罗捆锁中所结的美好果效，便毫无理由因他的锁链惊惶忧虑。",
+      "key_quote_zh": "保罗以亲身争战的得胜见证增添教训分量，叫信徒既见捆锁的美果便不再因逼迫惊惶。",
+      "modern_en": "Calvin notes Paul's own example strengthens his doctrine and assures Philippians not to dread his chains once they see their victorious fruit."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "加尔文盛赞本节极其温柔的恳求：教会一旦内部分裂，必向撒但敞开散播异端之门；保罗对受教顺服的腓立比人柔声劝勉，正教导牧者须为教会益处因人制宜，随时展现不同牧养面貌。",
+      "key_quote_zh": "教会内部分裂便为撒但散播异端开门；良牧当为教会益处因人制宜柔声劝勉。",
+      "modern_en": "Calvin praises Paul's tender plea for unity—since internal strife opens the door to Satan's errors—showing pastors adapt tone to docile flocks."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 2,
+      "summary_zh": "加尔文惊叹保罗丝毫不顾己身安危：身陷囹圄锁链、死刑苦刑与刽子手迫在眉睫，却只要闻听众教会光景美好便享纯粹无瑕的喜乐，显明牧者唯以基督教会的兴盛为至大满足。",
+      "key_quote_zh": "纵锁链酷刑与刽子手迫在眉睫，只要基督教会安好，保罗内心仍洋溢纯粹喜乐。",
+      "modern_en": "Calvin marvels that chains, torture, and the executioner could not dim Paul's unmingled joy so long as Christ's churches prospered in unity."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 3,
+      "summary_zh": "加尔文直斥“结党（争竞）”与“贪图虚浮荣耀”乃搅乱教会平安的两大剧毒瘟疫：前者因人人固执己见酿成恶斗，后者借自鸣得意挑动私意，唯有真谦卑顾念他人方能防患未然。",
+      "key_quote_zh": "固执己见的争竞与自鸣得意的虚荣是搅乱教会平安的两大瘟疫，唯谦卑顾人方能防患。",
+      "modern_en": "Calvin labels strife and vainglory the two deadliest pests disturbing church peace, cured only by humility that esteems and serves others."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 5,
+      "summary_zh": "加尔文指出保罗以基督作谦卑榜样涵盖两面：一方面邀请我们效法祂作为生活准则，另一方面以基督受尊荣之路吸引我们甘心谦卑；并保留原文被动语态好让读者领略保罗原汁表达。",
+      "key_quote_zh": "基督的谦卑既是信徒当效法的生活准则，更是吸引人降卑通往真荣耀的路径。",
+      "modern_en": "Calvin notes Paul presents Christ's humility both as our rule of life and as the alluring path to true glory, keeping the Greek passive nuance."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 6,
+      "summary_zh": "加尔文以由大及小法震撼人心：基督乃是从荣耀极巅自甘降为极辱，我们不过是不妄自尊大罢了！更力辩“上帝的形像”乃基督永恒神性的铁证——在上帝里，荣耀与本体永不可分割。",
+      "key_quote_zh": "基督从荣耀极巅甘愿舍权降卑，我们仅需不妄自尊大；在上帝里荣耀与本体永不可分。",
+      "modern_en": "Calvin contrasts Christ's descent from supreme glory with our mere duty not to boast, arguing from God's glory to His inseparable divine essence."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 7,
+      "summary_zh": "加尔文精妙阐明“虚己（倒空自己）”的真义：基督断不可能抛弃神性，而是甘心将神性荣光暂时隐藏在软弱肉身帕子之下，在世人眼前不显荣威、取奴仆卑微形像，且此降卑完全出于自愿。",
+      "key_quote_zh": "基督虚己绝非抛弃神性，乃自愿将荣光暂藏于软弱肉身之下，毫不减损本质。",
+      "modern_en": "Calvin clarifies Christ never divested Himself of deity, but voluntarily veiled His glory under weak human flesh without diminishing it."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 8,
+      "summary_zh": "加尔文层层推高基督降卑之深：由万主之主降作奴仆已属极难，而掌握生死大权的不朽之主竟顺服天父至于死，且死在最羞辱的十字架上——这等谦卑榜样远非人类言辞所能道尽。",
+      "key_quote_zh": "掌握生死大权的主竟顺服至于羞辱的十架之死，这等谦卑榜样理当令全人类惊叹注视。",
+      "modern_en": "Calvin traces Christ's astonishing descent from Lord of life to cross-obedience, calling this pattern of humility beyond all human words."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 9,
+      "summary_zh": "加尔文指出，保罗以“上帝将祂升为至高”安慰并激励厌恶降卑的人心，显明效法基督谦卑何等蒙福；并痛斥迷信妄将“超乎万名之上的名”当作音节符咒，保罗指的乃归于圣子的至高尊荣。",
+      "key_quote_zh": "保罗所言超乎万名之上的名，指归于圣子的至高尊荣，绝非世人迷信崇拜的字面音节。",
+      "modern_en": "Calvin notes God's exaltation of Christ encourages cheerful humility, stressing the supreme 'name' means royal honor—not magical syllables."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 10,
+      "summary_zh": "加尔文释“无不屈膝”乃专归上帝的独一敬拜，教导敬拜须兼备内心敬虔与外在表白；并痛批罗马天主教逢人念“耶稣”二字便机械屈膝的儿戏迷信——此经文指向末日审判普世归服基督。",
+      "key_quote_zh": "无不屈膝指末日普世归服基督的敬拜，痛斥逢念耶稣音节便机械屈膝的儿戏。",
+      "modern_en": "Calvin reads bowing every knee as supreme worship fulfilled at final judgment, mocking superstitious ritual bowing at the mere sound of 'Jesus.'"
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "加尔文保留“归于父上帝的荣耀”之本义，呼应约翰福音五章指出：正如上帝威严唯借基督向世人显明，这荣光亦在基督里面辉煌照耀，因此全地口称耶稣为主便正是天父在圣子里面得着荣耀。",
+      "key_quote_zh": "上帝威严既唯借基督向世人显明，全地口称耶稣为主，正是天父在圣子里面得着荣耀。",
+      "modern_en": "Calvin keeps 'to the glory of God the Father,' showing that since God's majesty shines in Christ, confessing Jesus as Lord glorifies the Father."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 12,
+      "summary_zh": "加尔文总结谦卑劝勉的根本路径：唯独人先在全能上帝手下谦卑战兢、不再躲在暗处自高自满，方能真正放下傲气、温和宽容待人；并指出十二节的劝勉逻辑实建基于十三节的恩典教义之上。",
+      "key_quote_zh": "人唯先在上帝手下战兢谦卑、不再自满，方能真正放下傲气、温和宽容待人。",
+      "modern_en": "Calvin explains humbling ourselves before God is the only way to learn gentleness toward men, noting v.12's command flows from v.13's doctrine."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 13,
+      "summary_zh": "加尔文盛赞本节为斩断一切骄傲的利剑：这并非仅指普遍的生存护理（徒十七28），乃指圣灵重生的超自然恩典——离了主恩我们毫无能力；然而上帝动工绝非叫人闲懒，反借暗中激发使我们殷勤操练。",
+      "key_quote_zh": "上帝借超自然重生恩典运行立志行事，既是斩断骄傲的利剑，也促人殷勤操练。",
+      "modern_en": "Calvin calls this the sword slaying pride: supernatural regenerating grace works will and deed, stirring believers to diligence, not sloth."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "加尔文视“不发怨言、不起争论”为谦卑的实果：人若自高自满必滋生毁谤与争竞，而不知足发牢骚正是几乎一切口角纷争的祸根；唯有被真理洁净的纯正心灵，方不再吐出这些污秽。",
+      "key_quote_zh": "不知足的牢骚抱怨几乎是一切争吵毁谤的祸根，唯有被洁净谦卑的心灵方显诚实无伪。",
+      "modern_en": "Calvin calls murmuring the seed of nearly all quarrels and slanders, noting that hearts purified by humility produce peace instead of strife."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 15,
+      "summary_zh": "加尔文译作“因你们是上帝儿女，故当无可指摘”：蒙收养的尊荣理当激励我们效法天父；虽然今世无人达绝对完美，但凡全心竭力朝此标竿奔跑者即称无可指摘，并以圣洁榜样与真道照耀世代。",
+      "key_quote_zh": "今世虽无绝对完美，凡蒙收养为儿女、全心追求圣洁者，即被称为无可指摘。",
+      "modern_en": "Calvin stresses adoption motivates blameless life: though none attains sinless perfection now, those wholeheartedly aiming for it shine bright."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 16,
+      "summary_zh": "加尔文精妙解开“将生命的道表明出来”的意象：信徒犹如灯盏或灯台，上帝的圣言则是发光的灯芯；我们既先蒙圣言光照，便当高举真道去照亮世人，好叫保罗的奔跑劳苦在基督日子不致落空。",
+      "key_quote_zh": "信徒如灯台，上帝圣言是发光灯芯；既蒙主道照亮，便当高举真道照耀世人。",
+      "modern_en": "Calvin pictures believers as lamps or candlesticks holding God's word as the burning wick, shining out life's word to vindicate Paul's labor."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 17,
+      "summary_zh": "加尔文考据希腊词原指古时缔结盟约时浇奠宰牲之礼，说明保罗甘将殉道之死视作坚固腓立比人信心的盟约印记，甚至乐意为此与他们一同欢喜，使他们明白他的死实为造就教会。",
+      "key_quote_zh": "保罗甘以殉道之死作坚固信徒信心的盟约奠祭，叫教会深知忠仆的受死实为造就圣徒。",
+      "modern_en": "Calvin notes the Greek verb evokes covenant-sealing libations: Paul welcomes martyrdom as confirming the Philippians' faith for their profit."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 18,
+      "summary_zh": "加尔文指出保罗以勇赴死亡的坦然激起腓立比人的壮志，使他们深知死亡丝毫伤不到信徒，绝不因保罗可能殉道而惊慌悲伤；并驳斥伊拉斯谟把祈使句错译成陈述句的做法。",
+      "key_quote_zh": "保罗坦然迎死激励信徒刚强无惧，显明死亡无害于圣徒，反当成为同喜的缘由。",
+      "modern_en": "Calvin rejects Erasmus's indicative rendering: Paul commands them to rejoice so his possible death will inspire courage rather than dismay."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 19,
+      "summary_zh": "加尔文以战场上期盼援军振奋士气为喻，说明保罗应许速派提摩太正为鼓舞教会坚守阵地抵挡假师傅；而他急盼得知教会近况方能安心，更流露出牧者对群羊安危深沉的牵挂。",
+      "key_quote_zh": "盼提摩太到来如战场得援振奋士气，保罗唯闻教会安好方得安心，显牧者深情。",
+      "modern_en": "Calvin compares promising Timothy to reinforcing troops in battle, noting Paul could not rest until he heard the church was thriving."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 20,
+      "summary_zh": "加尔文提出简明读法：保罗在此是将提摩太与其余同工比较而非与自己比较，意指“再没有别人像他那样同样热诚牵挂你们的事”，特意隆重嘉许提摩太的罕见美德，好叫教会倍加敬重他。",
+      "key_quote_zh": "保罗赞叹无人如提摩太般热诚牵挂教会，刻意高举其罕见忠贞，好使圣徒倍加敬重他。",
+      "modern_en": "Calvin reads Paul as comparing Timothy with other associates rather than himself, praising his rare devotion so the Philippians will honor him."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 21,
+      "summary_zh": "加尔文沉痛点出，此处遭责并非公然背道者，而是保罗身边亲近的弟兄同工——他们热衷私利竟至冷淡主工；并提炼出高贵定义：专心建造教会、耕耘主葡萄园，正是“求耶稣基督的事”。",
+      "key_quote_zh": "亲近同工尚易求私利冷淡主工；唯有殷勤建造教会耕耘主园，才真求基督的事。",
+      "modern_en": "Calvin notes Paul faults close brethren for putting self-interest over Christ's work, defining 'the things of Christ' as edifying His Church."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 22,
+      "summary_zh": "加尔文指出，保罗为提摩太出具忠心与谦卑双重明证——如儿子随父共负福音重轭；教会敬爱推重此类经得起考验的忠心牧者，绝非出于私情偏爱，乃关乎全教会的莫大益处。",
+      "key_quote_zh": "提摩太如子随父兴旺福音尽显忠贞谦卑，教会理当厚敬此类忠仆，因这关乎全群益处。",
+      "modern_en": "Calvin notes Paul certifies Timothy's tested fidelity and modesty, urging churches to esteem such faithful ministers for the whole body's good."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 23,
+      "summary_zh": "加尔文指出，保罗虽重申打算尽快亲访免令教会怀疑变卦，却始终加上“靠着主”的条件限制——因未蒙明确启示，他的期盼始终悬系于上帝护理之下，绝不越过主旨擅作保证。",
+      "key_quote_zh": "保罗虽切盼重访，因未获明文启示而始终将行程悬系于“主若许可”的顺服中。",
+      "modern_en": "Calvin observes Paul reaffirms his travel hope always conditionally 'in the Lord,' holding his expectation suspended on divine providence."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 25,
+      "summary_zh": "加尔文说明保罗在等候己案结局前先遣以巴弗提回去，以免教会一时缺乏牧者照管；并以弟兄、同工、同当兵及狱中供给者等崇高美誉隆重举荐他，确保教会以合宜敬重迎接忠心牧人。",
+      "key_quote_zh": "保罗先遣以巴弗提回任以免群羊无牧，更叠用尊称举荐他在狱中舍身服事的忠心。",
+      "modern_en": "Calvin notes Paul sends Epaphroditus ahead so the church won't lack pastoral care, piling up honorable titles to commend his prison service."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 26,
+      "summary_zh": "加尔文以以巴弗提为真牧者典范：纵然远在异地并投身敬虔圣工，心头仍时刻牵挂本堂群羊，听闻羊群为己病忧心反更为他们焦急；而腓立比人亦同样挂念牧者，显出牧群互爱的佳美见证。",
+      "key_quote_zh": "真牧者纵远在异地仍心系群羊，闻群羊为己忧心反更焦急，尽显牧群互爱。",
+      "modern_en": "Calvin sees a true pastor's heart in Epaphroditus grieving over his flock's distress for him, mirrored by the Philippians' anxious love."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 27,
+      "summary_zh": "加尔文化解保罗既慕离世却称以巴弗提病愈延寿为“上帝怜恤”之张力：保罗绝非无情铁石心肠，他也具人性软弱须经悲痛试炼，故上帝怜恤未让他忧上加忧，使神恩在绝症康复中更显辉煌。",
+      "key_quote_zh": "保罗并非冷酷无情，他同样具人性软弱与悲痛，故上帝医治以巴弗提以免他忧上加忧。",
+      "modern_en": "Calvin reconciles Paul's joy at Epaphroditus's recovery with his desire to depart: Paul felt real human grief, needing trials and mercy alike."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 28,
+      "summary_zh": "加尔文高度赞扬保罗舍己爱教会的胸襟：以巴弗提在狱中陪伴原是莫大安慰，保罗却把腓立比人的灵命益处远置于个人便利之上，宁可放手成全他们的喜乐，也不愿因私需令群羊蒙受亏损。",
+      "key_quote_zh": "保罗宁可放弃狱中挚友陪伴也要顾全群羊益处，以弟兄的喜乐为自己最大的满足。",
+      "modern_en": "Calvin praises Paul for putting the church's welfare above his own prison comfort, refusing to keep Epaphroditus at the flock's expense."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 29,
+      "summary_zh": "加尔文盛赞保罗不厌其烦呼吁诚心厚待以巴弗提与一切忠心牧者：良牧乃上帝宝库中极其稀罕的珍珠，越稀少便越当珍视敬重；唯因撒但爪牙无时无刻不在千方百计拆毁牧者威信。",
+      "key_quote_zh": "忠心牧者是上帝宝库中珍稀珍珠，越稀罕越当敬重，以抵挡撒但拆毁圣职之计。",
+      "modern_en": "Calvin calls faithful pastors rare pearls from God's treasuries who deserve the highest esteem, especially as Satan labors to undermine them."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 2,
+      "verse": 30,
+      "summary_zh": "加尔文认为以巴弗提重病实由马不停蹄的劳累所致，故保罗将其生病视作非凡美德的荣徽：生病本身并非美德，但为了服事基督甘冒生命危险而不顾惜己身，正是炽热忠心的崇高明证。",
+      "key_quote_zh": "生病固非美德，但为了服事基督甘冒危难而不顾己身，正是炽热忠心的荣徽。",
+      "modern_en": "Calvin attributes Epaphroditus's illness to tireless zeal: sickness itself is no virtue, but sparing not one's health to serve Christ truly is."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文指出，面对撒但借谣言日日搅扰，保罗以“靠主喜乐”劝勉他们卸去忧虑、恒常刚强，切勿退离所领受的真道，恰如主羊认得牧人声音便紧紧跟随、躲避陌生假师傅（约十5、27）。",
+      "key_quote_zh": "面对撒但日日搅扰，唯靠主喜乐能卸去忧虑，如主羊认得真声躲避陌生假师傅。",
+      "modern_en": "Calvin notes 'rejoice in the Lord' steadies saints against Satan's daily rumors, urging Christ's sheep to know His voice and flee strangers."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 3,
+      "summary_zh": "加尔文阐明，唯有心受割礼者才是亚伯拉罕真后裔；福音所要求的“借圣灵敬拜”包含信靠、呼求、舍己与清洁良心，与假师傅死守的律法仪文截然相对；且“夸口”与“倚靠”原是互为表里。",
+      "key_quote_zh": "真割礼在乎内心而非字句，福音属灵敬拜唯在信靠呼求、舍己与清白良心。",
+      "modern_en": "Calvin defines true spiritual worship as trust, prayer, self-denial, and a pure conscience, contrasting it with legalism and fleshly boasting."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 4,
+      "summary_zh": "加尔文指出，保罗并非炫耀自己有倚靠肉体之心，乃表明若要效法对手愚妄夸口，自己资本丝毫不缺；由此示范驳斥离了基督自夸者的绝佳方法：手握对方自傲的一切筹码却毅然摒弃。",
+      "key_quote_zh": "驳斥离基督自夸者的最佳方式，如保罗手握肉体筹码却毫不倚靠而单夸基督。",
+      "modern_en": "Calvin notes Paul claims fleshly credentials not to trust them, showing the best way to humble fleshly boasters is matching and renouncing them."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "加尔文解释“第八天受割礼”显明保罗生为纯正以色列人而非半路入教的外邦人，完全合乎律法正统；面对假使徒借热心律法调和摩西与基督，保罗直陈自己当年热心到甚至逼迫教会。",
+      "key_quote_zh": "保罗生为纯正犹太人、第八天受割礼，昔日热心逼迫教会，足令假使徒哑口。",
+      "modern_en": "Calvin notes eighth-day circumcision proved native Jewish pedigree, while Paul's past zeal in persecuting the Church outmatched every Judaizer."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 6,
+      "summary_zh": "加尔文驳斥将“律法上的义”缩减为单纯礼仪的狭隘解法，指此处涵盖全律法所要求的端正生活品行——保罗在人眼中确实无可指摘，下文却将这整套属人义行一并弃若敝屣。",
+      "key_quote_zh": "保罗所言律法上的义绝不仅限于礼仪，乃涵盖全律法下人眼可见的端正生活品行。",
+      "modern_en": "Calvin rejects narrowing 'righteousness in the law' to ceremonies alone: it covers Paul's entire blameless life under the Law before conversion."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 7,
+      "summary_zh": "加尔文一针见血剖析自义之害：凡见人高估自己、傲慢自夸之处，必是不认识基督之地；基督真光一照，昔日眩目虚荣立归无有，保罗更痛悟世上最害自己的莫过于拦阻他归向基督的“自身之义”。",
+      "key_quote_zh": "凡傲慢自夸之处必无基督真光；保罗痛悟最害自己的莫过于拦阻归主的自义。",
+      "modern_en": "Calvin warns that self-esteem proves ignorance of Christ: once Christ shines, Paul owns nothing harmed him more than his own righteousness."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 8,
+      "summary_zh": "加尔文指出保罗重申“不但如此，我也将万事当作有损”，破除人一时起兴抛弃旧物日后又后悔的常情；更借保罗弃尽美德如粪土，痛斥当代满身罪污的罗马教廷竟恬不知耻地拿己功对抗基督。",
+      "key_quote_zh": "保罗恒久视万事如粪土唯求得基督，痛斥满身罪污却高举己功对抗基督的虚妄。",
+      "modern_en": "Calvin notes Paul reaffirms his lasting resolve to count all loss for knowing Christ, shaming wicked men who still flaunt merits against Christ."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 9,
+      "summary_zh": "加尔文精妙发挥被动语态“得以在祂里面”：犹如富商满载财货反濒沉船，唯抛货入海才算“被寻回得救”——正应“不失丧便失丧”名言；“从上帝来的义”乃上帝白白赐下、凭信领受之义。",
+      "key_quote_zh": "如富商抛货免沉船，保罗弃绝自义方在基督里被寻回，领受上帝白赐的信心之义。",
+      "modern_en": "Calvin likens being 'found in Him' to a merchant saved by jettisoning cargo, defining God's righteousness as His free gift received by faith."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 10,
+      "summary_zh": "加尔文阐明信心的本质与功效：真信绝非空洞模糊的理智概念，而是亲身经历基督复活大能（复活总括十架受死与完备救赎）——单在头脑中知道主死与复活远远不够，必须亲身在生命中体会其大能。",
+      "key_quote_zh": "真信绝非空洞概念，乃亲身经历基督十架与复活大能、效法主死的活泼真知。",
+      "modern_en": "Calvin stresses saving faith is no bare notion, but an experiential knowledge that actually feels the power of Christ's death and resurrection."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 12,
+      "summary_zh": "加尔文指出，保罗宣告自己尚未得着，既显明他心中除基督外别无他念、绝不满足于现状，更谦卑指出连自己弃尽阻碍仍须竭力追求，且一切行动皆在“已被基督得着”的主权引领之下。",
+      "key_quote_zh": "保罗专一唯思基督绝不自满，一切竭力追求皆在基督先得着并引领他的主权下。",
+      "modern_en": "Calvin notes Paul's single-minded focus on Christ shows he has not yet reached the goal, pursuing earnestly only under Christ's gripping lead."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 13,
+      "summary_zh": "加尔文澄清保罗并非怀疑自己得救确据，而是将人生比作赛跑：既未抵达蒙召终点便不容半途歇脚，须忘记背后专一奔向前方奖赏；并特加“在基督耶稣里”，防止人将奔跑之功归于己力。",
+      "key_quote_zh": "保罗毫不怀疑救恩确据，乃以赛跑喻促人永不歇脚，将恩召奖赏全归基督耶稣。",
+      "modern_en": "Calvin clarifies Paul never doubts salvation, but compares life to a race pressing toward the prize while crediting everything to Christ Jesus."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 15,
+      "summary_zh": "加尔文指出，保罗特称“凡完全人”皆须守此准则，免得有人轻看唯独夸基督之义仅属婴孩初阶功课；若有人暂时心怀别念，上帝终必在将来（拒绝拉丁译本过去式）以圣灵逐步启示光照。",
+      "key_quote_zh": "弃绝一切自恃而单夸基督之义并非初阶浅理，乃一切成熟圣徒终身当守的至高准则。",
+      "modern_en": "Calvin stresses renouncing all self-trust for Christ's righteousness is the rule for mature saints, reading God's revealing as future progress."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 16,
+      "summary_zh": "加尔文审视希腊抄本断句差异，取保罗劝勉腓立比人照着既得真道齐步前行、同守一规直至共抵标竿之解，强调使徒特意把纯正教义的合一与共守的准绳置于圣徒合一的首位。",
+      "key_quote_zh": "保罗将纯正教义合一与共同准绳置于首位，劝信徒照既得亮光齐步共奔标竿。",
+      "modern_en": "Calvin weighs Greek punctuation and notes Paul places doctrinal harmony and walking by the same rule first on the road to the common goal."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 17,
+      "summary_zh": "加尔文赞叹保罗毫无私心嫉妒：只要所效法之人符合纯正榜样，他毫不介意教会向他人学习，彻底洗清野心嫌疑；同时警醒信徒切忌盲目不加分辨地效法众人，因教会中混杂诸多恶例。",
+      "key_quote_zh": "保罗乐见信徒效法一切合乎纯正榜样者，毫无嫉贤私心，亦警醒切忌盲从恶例。",
+      "modern_en": "Calvin notes Paul welcomes imitating anyone matching his pure pattern—disproving ambition—while warning not to copy others indiscriminately."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 18,
+      "summary_zh": "加尔文直解“专以地上的事为念”指匍匐尘土、全无体验天国大能之人，涵盖死守外在世俗礼仪的假教师；而“基督十字架的仇敌”中的十字架即指整全的福音宣讲，凡拒绝在基督里成新造者皆敌对十架。",
+      "key_quote_zh": "专念地上事者匍匐尘土不识天国大能，拒新造生命败坏福音者即主十架的仇敌。",
+      "modern_en": "Calvin describes earthly-minded teachers as creeping on the ground without feeling God's kingdom, calling the cross here the whole Gospel."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 19,
+      "summary_zh": "加尔文指出，保罗直宣“结局就是沉沦”旨在警醒单纯信徒，免被放荡假教师一时的炫目花招迷眼甚至捧得高过忠心主仆；这班人为了自身安逸私利不惜掺杂错谬以讨好仇敌、躲避逼迫烈焰。",
+      "key_quote_zh": "假教师凭花招炫耀一时压过忠仆，实唯图私利安逸、掺错避祸，结局唯是沉沦。",
+      "modern_en": "Calvin notes Paul names their doom to guard simple souls dazzled by showy impostors who mix errors to secure personal ease and dodge persecution."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 20,
+      "summary_zh": "加尔文赞叹“我们却是天上的国民”一举推翻假牧者一切尘世虚荣，宣告唯上帝属灵国度方具价值；更发出改革宗名句：妄想凭肉体意念把基督从天拉回地上寻找实属狂妄，信徒当举心向上与主同在！",
+      "key_quote_zh": "妄凭肉体将基督从天拉回地上寻找实属狂妄；我们既为天上国民当举心向上！",
+      "modern_en": "Calvin overturns worldly show with heavenly citizenship, calling it madness to drag Christ down carnally to earth—lift up our hearts to heaven!"
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 3,
+      "verse": 21,
+      "summary_zh": "加尔文指出，保罗借“改变卑贱身体”进一步催促信徒举心向天、专一依附基督：因我们今世所负躯壳不过脆弱必朽的帐棚，充满诸般苦楚与羞辱软弱，唯独等候基督按万有归服之大能彻底荣耀更新。",
+      "key_quote_zh": "今世肉身不过充满软弱苦楚的脆弱帐棚，信徒当举心向天专候基督更新成荣体。",
+      "modern_en": "Calvin notes Paul lifts our minds heavenward by calling this body a frail, ignominious tent awaiting Christ's transforming, almighty power."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文赞许保罗以真挚而非阿谀的亲昵称呼（“我的喜乐、我的冠冕”）温暖人心：他盼在主日借腓立比人恒忍得赏赐冠冕；尽管他们素来坚定，保罗深知人性软弱，仍殷切劝勉站立得稳。",
+      "key_quote_zh": "保罗称信徒为喜乐冠冕全出真情，纵他们素来坚定，仍因深知人性软弱而坚固。",
+      "modern_en": "Calvin notes Paul's warm titles spring from sincere love, not flattery, reminding steadfast saints that human frailty still needs confirming."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 2,
+      "summary_zh": "加尔文不轻信关于二女系保罗妻或女执事的猜测，但肯定保罗称她们为“福音同战者”显明其杰出德行，故其失和极具危害；并立下合一铁律：离了主的一切联合必受咒诅，在基督里一切隔阂皆当复和。",
+      "key_quote_zh": "离了主的一切联合皆必受咒诅，而在基督里再深的隔阂也理当重新归于同心合意。",
+      "modern_en": "Calvin notes these worthy women's rift posed real danger: every union outside the Lord is cursed, while every division must heal in Christ."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 3,
+      "summary_zh": "加尔文不纠结“同负一轭的”究竟指男或女，却顺手批驳伊拉斯谟仅因前文提二女便断定此人必是女子的薄弱推论——紧接其后保罗不是立刻又提到了男子革利免吗？",
+      "key_quote_zh": "解经当谨守明文忌穿凿臆测，保罗只托付同工协助昔日并肩争战的姊妹复和。",
+      "modern_en": "Calvin leaves the 'yokefellow's' gender open, rejecting Erasmus's weak guess that it must be a woman since Clement is named right beside."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 4,
+      "summary_zh": "加尔文体察当时圣徒四面险象环生、极易被忧伤急躁击垮，故保罗叮嘱“靠主常常喜乐”：离了上帝的世俗欢愉转瞬即逝且遭主咒诅（路六25），唯独扎根上帝里的属灵喜乐永不被夺去。",
+      "key_quote_zh": "离了上帝的世俗欢愉转瞬即逝且受主咒诅，唯有扎根在主里面的喜乐永不被世事夺去。",
+      "modern_en": "Calvin contrasts fleeting worldly mirth—cursed in Luke 6:25—with settled spiritual joy in God that no hostile danger can ever take away."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 5,
+      "summary_zh": "加尔文较倾向将“谦让（节制）”解作凡事平和忍耐的宽大心怀（亦可指甘愿退让权益不苛刻），并界定随后所禁的“挂虑”专指因不信上帝大能与扶持而生出的焦虑不安。",
+      "key_quote_zh": "基督徒谦让乃凡事平和忍耐的胸怀，而被禁止的挂虑正源于对上帝扶持的不信。",
+      "modern_en": "Calvin prefers reading 'moderation' as calm equanimity in all trials, defining forbidden anxiety as worry springing from distrust of God's power."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 6,
+      "summary_zh": "加尔文充满牧心指出，我们并非铁打之躯，遇事岂能毫无震动？故圣经如诗五十五22与彼前五7教我们把一切事卸给主；尤须“带着感谢”祈求，因感恩之心必使上帝的旨意成为我们愿望的总归。",
+      "key_quote_zh": "我们非铁石之躯岂无忧虑，当凡事感恩祷告卸给主，叫主旨成我们心愿的总归。",
+      "modern_en": "Calvin notes we are not made of iron, urging us to cast every care on God with thanksgiving so His will becomes the sum of our desires."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 7,
+      "summary_zh": "加尔文坚持本节乃将来式的确定应许（非祝愿）：信靠呼求主者必蒙上帝平安保守整全灵魂——含理智（心怀）与情感意向（意念）；这份借圣言与圣灵印证的平安，使人在匮乏中仍安息。",
+      "key_quote_zh": "上帝平安乃确切应许，借圣言与圣灵保守理智情感，使人在匮乏中仍享安息。",
+      "modern_en": "Calvin reads this as a sure promise: God's peace—known via Word and Spirit—guards both understanding and affections even in utter want."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 8,
+      "summary_zh": "加尔文逐一阐释统摄全人生的美德：真实即清白良心的正直与果子，可敬即合乎蒙召、远离污秽的庄重圣洁，公义即人际往来不损人利己；并特别指出“思念”居前——必先内心深入默想，方能结出外在行动。",
+      "key_quote_zh": "美德操练必以深入默想居先，唯当真实、庄重与公义深植内心方结圣洁行动。",
+      "modern_en": "Calvin unpacks each virtue—truthful integrity, holy gravity, social justice—and notes meditation comes first so right action may follow."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 9,
+      "summary_zh": "加尔文指出保罗叠用“学习、领受、听见、看见”反衬专谈礼仪的假冒为善者，责备离弃深植心田的圣洁教导实属可耻；更确立传道铁律：讲员最要紧的不止口头宣讲，更须以自身品行赋予真道权威。",
+      "key_quote_zh": "传道人最要紧的不止用口宣讲，更须以圣洁品行说话，为真道赢得实在权威。",
+      "modern_en": "Calvin contrasts Paul's rich teaching with ritualistic hypocrites, stressing a preacher's main duty is speaking by his life as well as his mouth."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 10,
+      "summary_zh": "加尔文欣赏保罗及时表达诚挚谢意，免得腓立比人误以为心意被轻看而懊悔行善；他以植物重焕生机喻指他们再度思念供应，并精辩希腊语结构指代保罗本人，贴合全段脉络。",
+      "key_quote_zh": "保罗诚挚谢恩免施惠者以为被轻看，喜见教会思念圣仆的关怀如春木再发新芽。",
+      "modern_en": "Calvin notes Paul expresses warm gratitude so donors never regret kindness, rejoicing that their care for him flourished anew like fresh shoots."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 11,
+      "summary_zh": "加尔文赞叹保罗随即补充更正，以免人误解他被贫困压垮心志，好向效法他的教会示范刚毅知足；真信徒的知足绝不系于外境丰歉，乃凭上帝护理与美意衡量际遇，深信万事皆由主妥善掌管。",
+      "key_quote_zh": "信徒的知足绝非取决于境遇丰歉，乃因深信万事皆由上帝护理与美意妥善掌管。",
+      "modern_en": "Calvin praises Paul's poised balance: glad for their gift yet unbroken by want, believers measure life by God's providence, not circumstance."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 12,
+      "summary_zh": "加尔文指出，顺境极易使人心骄傲膨胀，逆境则易使人沮丧崩溃，保罗却宣告自己借操练免于这双面陷阱——既能忍耐卑微贫乏，亦不因丰裕傲慢；并劝信徒平日便当习于节俭耐贫，免得失财时痛苦难当。",
+      "key_quote_zh": "顺境易令人膨胀，逆境易叫人崩溃，信徒当如保罗操练坦然处卑贱亦善处丰裕。",
+      "modern_en": "Calvin notes prosperity inflates while adversity depresses, praising Paul's freedom from both and advising believers to practice bearing want."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 13,
+      "summary_zh": "加尔文强调保罗绝非自傲夸口：所有刚强全在基督里而非凭己力，只要我们承认自身软弱、单单仰赖主能，基督同样必在我们里面大显刚强；同时审慎界定，“凡事”专指关乎个人蒙召本分之事。",
+      "key_quote_zh": "靠主凡事都能专指关乎蒙召本分之事；只要认清己弱单靠主能，主必坚固我们。",
+      "modern_en": "Calvin guards against proud boasting: Christ strengthens all who own their weakness, and 'all things' specifically covers one's calling."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 14,
+      "summary_zh": "加尔文盛赞保罗左右顾盼、恰到好处的牧者分寸：前文高扬自身刚毅知足以免教会误认他软弱贪求，此刻随即称赞“你们和我同受患难原是美事”，免得高调自述反显得轻视了弟兄姊妹的深情厚谊。",
+      "key_quote_zh": "保罗既显刚毅知足不贪求，又即刻肯定弟兄爱心免显轻慢，尽显牧者圆融分寸。",
+      "modern_en": "Calvin admires Paul's careful balance: having shown he was unbroken by want, he promptly praises their kindness lest he seem to despise it."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 15,
+      "summary_zh": "加尔文解本节为保罗的温和自辩：若他邦教会皆尽本分，屡受腓立比馈赠或显贪心，故他在称赞腓立比人独具爱心时顺带洗清自己，更令人动容的是他忍受其余教会冷酷忽视却未发一句尖刻指责！",
+      "key_quote_zh": "保罗受其余教会冷漠忽视却未发一句苛责，唯赞腓立比人独具爱心，宽厚非凡。",
+      "modern_en": "Calvin notes Paul clears himself of greed by praising Philippi's lone support while bearing other churches' cold neglect without one bitter word."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 17,
+      "summary_zh": "加尔文指出，保罗再次辟谣以免显得贪心或变相催捐，宣告自己所求的不是礼物本身，而是记在腓立比人账上的属灵果子；恰如商贾往来记账之喻，施惠者所收获的永恒福分实则远远丰厚于受惠者。",
+      "key_quote_zh": "保罗所求绝非礼物本身，乃记在施惠者账上的属灵硕果，乐善者所获远超所付。",
+      "modern_en": "Calvin notes Paul clears any hint of greed by adopting a bookkeeping metaphor: their gifts credit abundant spiritual fruit to their own account."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 18,
+      "summary_zh": "加尔文感动于保罗领受区区微薄馈赠竟称“样样都有并且有余”，更尊之为蒙上帝悦纳的馨香祭物；反观世人却忽略周济圣徒的圣祭，反把资财挥霍于口腹奢靡、轻浮华服与豪宅虚荣之上。",
+      "key_quote_zh": "保罗视微薄馈赠为丰足馨香之祭，痛责世人忽略慈惠圣祭反将财物挥霍于奢华。",
+      "modern_en": "Calvin praises Paul for calling a modest gift 'full' and a fragrant sacrifice, shaming those who neglect charity to splurge on luxury and homes."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 19,
+      "summary_zh": "加尔文采用陈述式“我的上帝必照祂荣耀的丰富使你们充足”：保罗特称“我的上帝”，因主把人待祂忠仆的仁爱算作待自己，故他们实是在主田里撒种必收丰硕赏赐，且一切皆因基督之名蒙悦纳。",
+      "key_quote_zh": "主把待忠仆的慈惠算作待自己，在主田里撒种必在基督里蒙祂照荣耀丰富丰盛报答。",
+      "modern_en": "Calvin prefers the promise 'will supply': calling God 'my God' means God owns kindness to His servants as done to Himself and richly rewards it."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 20,
+      "summary_zh": "加尔文指出，卷末颂赞既可作全信总感恩，亦紧扣前文周济之事：保罗固然深感亏欠腓立比弟兄的慷慨援助，却同时清醒承认，就连弟兄有力量与心志施惠本身，归根结底亦全出于天父上帝的怜悯。",
+      "key_quote_zh": "保罗深铭弟兄慷慨援助，更清醒归荣天父，因连行善施惠的心力亦全出主怜悯。",
+      "modern_en": "Calvin links this closing doxology to their gift: while deeply indebted to the Philippians, Paul owns that God's mercy supplied their very aid."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 4,
+      "verse": 22,
+      "summary_zh": "加尔文赞叹本节惊人奇恩：保罗问安从亲近同工延及全罗马教会，竟特提“凯撒（尼禄）家里的人”——福音竟然穿透了万恶汇集的暴君巢穴结出圣徒，这实乃上帝慈爱与圣言不可阻挡大能的非凡明证！",
+      "key_quote_zh": "福音竟穿透暴君尼禄万恶巢穴结出圣徒，实乃上帝怜悯与真道大能的非凡奇迹！",
+      "modern_en": "Calvin marvels that the Gospel penetrated even Nero's wicked palace—that sink of all crimes—as a dazzling token of God's unstoppable mercy."
+    }
+  ]
+}

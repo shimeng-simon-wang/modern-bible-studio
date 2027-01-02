@@ -1,0 +1,1830 @@
+{
+  "bookId": "2CO",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出，使徒权威须具备两项条件：上帝的呼召与受召者的忠心；末句兼致亚该亚众圣徒，显明逼迫肆虐之时，许多信徒流散各处，难以照常举行圣会。",
+      "key_quote_zh": "真牧者之权威必须建立在两根柱石上：上帝的呼召与受召者的忠心。",
+      "modern_en": "Calvin notes that true apostolic authority requires both God's call and fidelity, and sees the wider Achaia greeting reflecting scattered saints."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 3,
+      "summary_zh": "加尔文阐释保罗以感恩开篇的三重用意：颂扬主恩、激励教会坚忍受苦，并以敬虔自夸击破假使徒毁谤；上帝如父的慈爱正是万般怜悯与安慰涌流的泉源。",
+      "key_quote_zh": "上帝父般的慈爱是一切怜悯与安慰涌流的泉源，足以坚固受苦圣徒。",
+      "modern_en": "Calvin sees Paul's opening praise magnifying God's fatherly love—the fountain of all mercy—to embolden sufferers and answer slanderers."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 4,
+      "summary_zh": "加尔文指出，保罗洗清自身患难的污名后，进而指明自己靠属天安慰胜过苦难全为造就哥林多人，劝他们切勿傲慢轻看他的争战，反要投入同受苦难的团契。",
+      "key_quote_zh": "上帝按各人度量借属天安慰托住保罗，好使他能转而安慰受苦的众弟兄。",
+      "modern_en": "Calvin explains that God comforted Paul so he could comfort others, inviting the Corinthians into fellowship of suffering instead of scorn."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "加尔文权衡本节主被动两解后，倾向被动义：苦难越多，上帝所加增的安慰也按比例愈发丰盈，正如大卫见证多忧多疑之时，上帝的安慰便叫他心里欢乐。",
+      "key_quote_zh": "信徒所受的患难如何增多，上帝所赐的属天安慰也必按比例加倍丰盈。",
+      "modern_en": "Calvin prefers the passive sense: God multiplies heavenly consolation in direct proportion to a believer's trials, just as David experienced."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 6,
+      "summary_zh": "加尔文不同意伊拉斯谟的补词法，主张连接词意为“同样如此”，并指出保罗将“安慰”与“救恩”并列，乃为阐明信徒唯有借坚固忍耐方能走上成全救恩之路。",
+      "key_quote_zh": "保罗将安慰与救恩紧密相连，指明受苦中的坚固正是通往救恩的途径。",
+      "modern_en": "Calvin rejects Erasmus's supplement and notes that Paul pairs consolation with salvation to show how steadfast endurance works out salvation."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 7,
+      "summary_zh": "加尔文赞叹保罗牧养的温婉智慧：虽有哥林多人听信假使徒谗言而轻视饱受凌辱的保罗，他却未严词申斥，反将他们与自己同列受苦与安慰之份，借此柔化纠正其偏见。",
+      "key_quote_zh": "保罗以患难与安慰的团契联结教会，不事苛责便温和纠正了他们的偏见。",
+      "modern_en": "Calvin admires Paul's tact in uniting the Corinthians with himself in suffering and comfort, gently correcting slander without harsh rebuke."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 8,
+      "summary_zh": "加尔文推断此亚西亚极重危难多指使徒行传十九章以弗所暴乱；他并指正译文用“绝望”不妥，保罗不过是四面受困、断绝人所能见的求生之途，绝非放弃仰望上帝。",
+      "key_quote_zh": "保罗并非丧失信靠而绝望，只是陷入毫无人的生路可寻的绝境。",
+      "modern_en": "Calvin links this peril to the Ephesus riot and corrects \"despair,\" explaining Paul merely ran out of all human means to preserve life."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 9,
+      "summary_zh": "加尔文阐释“心里断定是必死的”如同死囚自知行刑将至；人因灵性迟钝常被今生光亮炫目，故上帝须借死亡阴影摆在眼前，迫使我们放下自恃、单单归向上帝。",
+      "key_quote_zh": "人常因迟钝而被今生虚光炫目，故必须借死亡临近的警醒归向上帝。",
+      "modern_en": "Calvin explains that because life's glare dulls our senses, God places the sentence of death before us to drive us wholly to rely on him."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 10,
+      "summary_zh": "加尔文指出，保罗以圣经常见夸张法称“极大死亡”以高举上帝奇异搭救；他更借下文代祷指出经文仅限于活人彼此代求，斥责天主教借此曲解向死人祈祷的迷信。",
+      "key_quote_zh": "经文论彼此代祷唯独限于活人之间，借此附会向亡者祈祷纯属幼稚迷信。",
+      "modern_en": "Calvin reads \"so great a death\" as hyperbole magnifying rescue, refuting papal prayers to the dead since intercession is for the living."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 11,
+      "summary_zh": "加尔文指出，众信徒为保罗祈祷不仅助他蒙救，更带来另一重宝贵果效：既因多人代求得恩，便必借众口感谢将更高荣耀归于上帝。",
+      "key_quote_zh": "借众圣徒代求所领受的恩典，必借众人的感谢使上帝的荣耀愈发彰显。",
+      "modern_en": "Calvin highlights a second fruit of mutual intercession: blessings granted through many prayers multiply thanksgiving to God's higher glory."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 12,
+      "summary_zh": "加尔文指出，保罗阐明自己一生在世为人端正清洁，正为说明教会理当关切主忠仆的安危；他不诉诸遥远证据，而是直接呼召哥林多人作最知情的见证人。",
+      "key_quote_zh": "忠心仆人凭清洁诚实行事，无需远求佐证，教会本身便是最确凿的见证。",
+      "modern_en": "Calvin explains that Paul cites his godly sincerity to show why his safety mattered to the Church, calling the Corinthians as his best witnesses."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 13,
+      "summary_zh": "加尔文指出，保罗在此暗责毫无实据却大肆自夸的假使徒，同时堵住诽谤之口：他所写的皆有实绩可验，而哥林多人虽一度被流言蒙蔽，如今已开始恢复清明认知。",
+      "key_quote_zh": "保罗不作毫无实据的空洞自夸，他笔下所言无一不能以自身行迹印证。",
+      "modern_en": "Calvin notes Paul subtly rebukes boastful rivals by backing every word with deeds, welcoming the Corinthians' partial return to sound judgment."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 14,
+      "summary_zh": "加尔文界定圣徒正当夸口的准则：唯有单单安息于上帝并专求祂的荣耀时方可夸口；保罗因领教会顺服基督而欣慰，教会亦因蒙此忠仆牧养而得尊荣。",
+      "key_quote_zh": "圣徒唯独安息在上帝里面、不求别样目标时，方能彼此怀着敬虔的喜乐夸口。",
+      "modern_en": "Calvin defines godly boasting as resting solely in God, showing how pastor and flock rightly rejoice in Christ's work through each other."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 15,
+      "summary_zh": "加尔文指出，保罗因更改行程遭人诽谤，遂以“深信”二字委婉把责任推回哥林多人，暗示正是他们的忘恩拦阻了探访；对于“恩惠”一词，他认为照字面解比屈梭多模解作“喜乐”更简明。",
+      "key_quote_zh": "保罗以深信立意探访却被迫改期，委婉点出正是教会的忘恩拦阻了此行。",
+      "modern_en": "Calvin notes Paul subtly blames the Corinthians' ingratitude for delaying his visit and prefers the simpler reading \"benefit\" over \"joy.\""
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 17,
+      "summary_zh": "加尔文剖析人失信的两大弊病：一是朝令夕改、轻易反悔的反复无常，二是草率定计、思虑不周；保罗断然否认自己存此轻浮，凡事绝不凭肉体私意筹划。",
+      "key_quote_zh": "轻易反悔的反复无常与草率筹划，正是人屡屡失信的两大病根。",
+      "modern_en": "Calvin identifies hourly fickleness and rash planning as the twin causes of broken promises, both of which Paul firmly denies in his ministry."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 18,
+      "summary_zh": "加尔文指出“话”即所传真道，保罗以真道一贯不变印证为人诚信；并勉励凡登讲台奉基督之名传道者，皆当确信所宣讲的真理犹如上帝本身一般永不可动摇。",
+      "key_quote_zh": "凡登讲台奉基督之名传道者，皆当确信其真道如上帝本身般不可倾覆。",
+      "modern_en": "Calvin reads \"word\" as doctrine, urging every preacher who mounts the pulpit to trust that Christ's truth can no more be overthrown than God."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 19,
+      "summary_zh": "加尔文强调“我们所传的”极具分量：世人常借人为臆造扭曲伪装基督，保罗却与同工纯正无伪地高举那位始终如一、唯独是“是的”真基督。",
+      "key_quote_zh": "唯有那始终如一、永不摇摆的“是的”基督，才是未经人为伪装的真基督。",
+      "modern_en": "Calvin stresses \"preached by us\" against human distortions, declaring that only the uniform, unvarying \"Yea\" reveals the true Christ."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 20,
+      "summary_zh": "加尔文指出，既然上帝一切应许都在基督里立定，宣称基督摇摆不定便荒谬绝伦；这虽是普世真理，保罗在此却特用以坚固他所传福音绝对可靠、归荣耀予上帝。",
+      "key_quote_zh": "上帝一切应许既皆立定在基督里，祂的真道便绝无丝毫反复摇摆之可能。",
+      "modern_en": "Calvin applies this universal truth directly to Paul's gospel: since all God's promises stand firm in Christ, his preaching cannot waver."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 21,
+      "summary_zh": "加尔文阐释，上帝的应许永恒真实、自带“阿们”，但人类本性虚浮，唯有圣灵借圣道在心里印证并赐下凭据，我们方能向着上帝永不后悔的呼召发出诚心回应。",
+      "key_quote_zh": "上帝的应许永含阿们，唯靠圣灵在心里印证作凭据，人才能回应阿们。",
+      "modern_en": "Calvin teaches that God's promises always carry his Amen, yet our frail hearts can echo Amen only when his Spirit seals them within us."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 23,
+      "summary_zh": "加尔文指出，保罗坦言延迟是为宽容他们，实将过错推回哥林多人身上，叫他们看清附和毁谤何等不公；呼求上帝作证更表明上帝必不姑息妄称圣名起誓之罪。",
+      "key_quote_zh": "上帝本性信实绝不背乎自己，因此祂必不放过任何亵渎圣名起誓的罪。",
+      "modern_en": "Calvin notes Paul shifts blame onto the Corinthians' fault for delaying his trip and warns that faithful God punishes profaning his name."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 1,
+      "verse": 24,
+      "summary_zh": "加尔文指出，保罗借此挡回“如暴君般威吓教会”的指控：严厉乃出父爱，牧者绝无辖制信徒信心之权，因信心唯独降服上帝，牧者仅是帮助教会喜乐的同工。",
+      "key_quote_zh": "信心绝不屈服于凡人的辖制，真牧者不是暴君，乃是帮助教会喜乐的同工。",
+      "modern_en": "Calvin explains Paul refutes tyranny by affirming faith is never subject to humans; pastors serve as helpers of joy, not lords over faith."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "加尔文直言此处分章愚蠢，因本节正承接上文解释如何宽容他们；动词应译作过去完成时，说明保罗前信已叫他们忧愁，故在他们未悔改前决意不再带着严厉亲临。",
+      "key_quote_zh": "保罗前信已令他们忧伤，因此在他们悔改前决意暂缓亲临，以免再添愁苦。",
+      "modern_en": "Calvin faults the chapter break and reads \"determined\" as pluperfect: having pained them by letter, Paul delayed coming in severity again."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 2,
+      "summary_zh": "加尔文指出，无人愿自寻忧愁，保罗与教会同悲同喜，视他们的喜乐为己乐；牧者若怀此心肠，便是最好的约束，绝不至于肆意惊吓原本需要柔和抚慰的良心。",
+      "key_quote_zh": "牧者若以教会的喜乐为己乐，便是最好的约束，不致以严厉威吓群羊。",
+      "modern_en": "Calvin notes Paul's shared joy with his flock models the best pastoral restraint against needlessly terrifying sensitive consciences."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 3,
+      "summary_zh": "加尔文阐释，保罗先前借书信施行严厉管教，正是为避免见面时动怒，好让彼此在重逢中共享喜乐；他们因此毫无抱怨理由，若不领这份慈爱便实在辜负保罗深情。",
+      "key_quote_zh": "保罗宁可先在书信中流露严厉，只为日后相见时彼此都能满怀喜乐。",
+      "modern_en": "Calvin explains Paul sent a painful letter beforehand solely to spare them severity in person, making any resentment against his love shameful."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 4,
+      "summary_zh": "加尔文痛斥那些幸灾乐祸、以见人落泪为乐的残酷之徒，反衬保罗字字皆由极其沉痛的慈爱逼出；深挚的爱意足以化解言辞中的一切刺耳严厉，赢得众人谅解。",
+      "key_quote_zh": "以见人落泪为乐乃残酷之举，保罗的严词却尽出慈爱深痛，足以柔化人心。",
+      "modern_en": "Calvin contrasts cruel scoffers who enjoy others' tears with Paul's tearful love, whose sincere affection softens every harsh rebuke."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 5,
+      "summary_zh": "加尔文指出，保罗再添第三层缓和：伤痛由那犯罪者引起且为使徒与教会共同承担，连提及罪人也温和称“若有人”，不愿过重苛责全教会。",
+      "key_quote_zh": "保罗以温和措辞将伤痛归咎于个别罪人，不愿让全教会背负过重责备。",
+      "modern_en": "Calvin observes Paul eases offense further by sharing common grief with the church and referring mildly to the offender without blaming all."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 6,
+      "summary_zh": "加尔文指出，保罗竟为那曾惹动大怒的重罪犯求情，足见他何等厌恶过度苛刻；凡拒绝接纳真悔改者的严苛做法，因公然违背圣灵在此所定准则，本身即应受定罪。",
+      "key_quote_zh": "凡违背圣灵宽容准则、拒绝接纳悔改罪人的严苛管教，本身即应受定罪。",
+      "modern_en": "Calvin notes Paul's clemency toward a grave offender proves his hatred of harshness and condemns any discipline violating the Spirit's rule."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 7,
+      "summary_zh": "加尔文阐明逐出教会的目的是叫罪人因痛恨己罪而谦卑认错；既已诚心忧伤，便更需安慰而非苛责，若仍紧逼不放即沦为残忍专横，等于亲手为撒但递上致人绝望的兵器。",
+      "key_quote_zh": "对已诚心悔罪者若仍拒不安慰，纪律便沦为专横，反把兵器交予撒但。",
+      "modern_en": "Calvin teaches excommunication aims at humble repentance; withholding comfort from the contrite turns discipline into cruelty and arms Satan."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 9,
+      "summary_zh": "针对“先前严厉指责、如今转作辩护是否反复”的质疑，加尔文指出保罗前信既已纠偏教会姑息纵容之弊，如今以慈爱扶起俯伏痛悔之人便毫无矛盾。",
+      "key_quote_zh": "教会既已改正姑息之过，保罗转而以慈爱扶起痛悔跌倒者便前后一贯。",
+      "modern_en": "Calvin answers charges of inconsistency: once the church corrected its negligence, lifting up the humbled offender naturally followed."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 10,
+      "summary_zh": "加尔文指出，保罗预先签署赞同教会的赦免决议，以安抚人心并显出诚恳；他特意“在基督面前”行此赦免，因世上没有任何动机比基督更能催逼我们施行怜悯。",
+      "key_quote_zh": "保罗在基督面前签署赦免，因为世上再无动机比基督更能催逼人施怜悯。",
+      "modern_en": "Calvin notes Paul readily confirms their pardon for their sake in Christ's presence, since nothing moves believers to mercy more than Christ."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "加尔文提及屈梭多模将撒但诡计单解作吞灭罪人的绝望，自己却倾向涵括保罗与哥林多教会面临的双重危机，防备撒但趁过度严厉或彼此嫌隙攫取可乘之机。",
+      "key_quote_zh": "撒但惯以绝望吞灭悔罪者并借嫌隙分裂教会，故信徒须识破其双重诡计。",
+      "modern_en": "Calvin respects Chrysostom's view on despair but widens Satan's devices to threaten both Paul and the Corinthian church through harshness."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 12,
+      "summary_zh": "加尔文指出，保罗细述特罗亚之行与改往马其顿的路线，进一步印证他关怀哥林多人的诚意；但保罗绝不可能轻弃福音敞开之门，离开前必已托付同工跟进牧养。",
+      "key_quote_zh": "保罗虽急切牵挂哥林多而离特罗亚，离开前必已妥善托付同工照管主门。",
+      "modern_en": "Calvin notes Paul's itinerary confirms his sincere care for Corinth while inferring he left a helper in Troas to tend the open gospel door."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "加尔文指出，保罗以感恩述说福音凯旋，既非虚荣扬名也非敷衍客套，乃是诚实归荣耀予上帝，向哥林多人证明他在各处撒种始终如一、从不懈怠。",
+      "key_quote_zh": "保罗借诚心感恩述说事奉果效，既非虚荣扬名，亦证各地耕耘前后如一。",
+      "modern_en": "Calvin observes that Paul frames his missionary success in genuine thanksgiving—free from ambition—showing his later work matched his first."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 15,
+      "summary_zh": "加尔文指出，传道人被称为“馨香之气”并非自身发香，而是所传真道散发芬芳；福音本具救生之效，其令灭亡者致死仅是人类败坏所致的附带后果，绝非福音本性之过。",
+      "key_quote_zh": "福音本性旨在赐人生命，其在不信者身上变为死味全归咎于人类的败坏。",
+      "modern_en": "Calvin explains ministers carry Christ's fragrance via the gospel, whose proper effect is life while human depravity turns it into death."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 16,
+      "summary_zh": "加尔文指出，保罗感叹“这事谁能当得起”不仅谦卑归功于上帝，更暗含鲜明对比：口头自诩传道者比比皆是，唯有亲历圣灵大能者才迥异于毫无果效的庸碌之辈。",
+      "key_quote_zh": "自称传道者俯拾皆是，唯有蒙圣灵大能装备者方能胜任基督使徒之重任。",
+      "modern_en": "Calvin sees an implied contrast here: many claim the ministry, yet Paul sets himself apart from the crowd untouched by the Spirit's power."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 2,
+      "verse": 17,
+      "summary_zh": "加尔文指出，保罗至此公开与兜售掺假真道的假使徒划清界线：他盛赞己职毫不惧怕查验，反观众多冒牌之辈妄窃美名，一经检验便原形毕露。",
+      "key_quote_zh": "保罗坦然以诚实传道面对上帝与世人查验，彻底揭露掺假谋利之假使徒。",
+      "modern_en": "Calvin notes Paul openly contrasts his verifiable integrity before God with the many fraudulent teachers who peddle and corrupt God's Word."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文指出，嫉妒保罗卓越声望的对手攻讦他爱自吹自擂，甚至挑剔前信；保罗并非为个人虚荣辩护，乃是为防毁谤拦阻基督国度的推进。",
+      "key_quote_zh": "保罗为己辩白并非贪图虚名，唯恐恶人的毁谤拦阻基督国度的拓展。",
+      "modern_en": "Calvin explains Paul answers jealous critics who accused him of self-praise, defending his office solely to advance Christ's kingdom."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 2,
+      "summary_zh": "加尔文赞叹保罗巧妙地将自身荣辱与哥林多人的信仰稳固相连：只要他们仍是基督徒，他们的信心便是使徒职分最真实、远胜一切伪造荐信的活印记。",
+      "key_quote_zh": "只要哥林多人仍持守真道，他们的信心本身便是保罗使徒职分的活荐信。",
+      "modern_en": "Calvin admires Paul hinging his own praise on the Corinthians' faith—Christ's genuine letter far surpassing forged commendations."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 3,
+      "summary_zh": "加尔文阐明，基督是这封活信的作者，保罗仅是祂手下的笔墨器皿；毁谤者若继续恶意攻讦保罗，实则是直接与基督为敌，且此节已巧妙引入律法与福音的对比。",
+      "key_quote_zh": "基督是活信的作者而保罗只是笔墨，攻讦忠仆的人其实是在与基督为敌。",
+      "modern_en": "Calvin notes Christ is the letter's author and Paul merely pen and ink, warning slanderers they fight Christ while introducing Law versus Gospel."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 4,
+      "summary_zh": "加尔文指出，保罗刚为使徒职分作出宏大宣告，随即把一切荣耀完全归给上帝，表明所夸的乃是恩典而非己力；特意加上“借着基督”，因基督正是一切恩典流向我们的管道。",
+      "key_quote_zh": "保罗将使徒职分的一切确信归荣耀于上帝，并尊基督为万福流向我们的管道。",
+      "modern_en": "Calvin shows Paul transfers all confidence from himself to God through Christ, the sole channel through which every divine blessing flows."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "加尔文强调，保罗绝非虚伪客套，而是彻底剥夺人一切自夸功德：连善工最微小的起念（尚不及立志）也不属人自己，足见主张自由意志靠己行善者何等愚昧。",
+      "key_quote_zh": "保罗连起一个善念的能力也不归予凡人，彻底剥除了人性一切自义的功德。",
+      "modern_en": "Calvin insists Paul sincerely strips humanity of all merit—denying we can even form a good thought, let alone claim fitness before God."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 6,
+      "summary_zh": "加尔文指出，既然无用之人唯靠上帝装配方能胜任福音圣职，足见此职极其崇高艰巨；此外“字句与精意”并非指字面与寓意解经法，而是论真道止于耳际抑或深入人心的果效。",
+      "key_quote_zh": "字句与精意之别并非解经方法之争，而是真道仅触耳际抑或深入人心的区别。",
+      "modern_en": "Calvin stresses God alone qualifies ministers for so weighty a call, explaining \"letter and Spirit\" as the Word's inward efficacy, not allegory."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 7,
+      "summary_zh": "加尔文以小见大阐释保罗论证：旧约律法虽属定罪致死的职事，上帝尚且借摩西面容放光赐其令众人难以直视的荣光；照基督远胜摩西的比例，新约福音的荣光何等无可比拟。",
+      "key_quote_zh": "定罪的律法尚且荣耀夺目，照基督远胜摩西的比例，福音的尊荣何等浩大。",
+      "modern_en": "Calvin highlights Paul's lesser-to-greater proof: if Moses' dazzling Law was a ministry of death, the gospel excels it as Christ excels Moses."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 10,
+      "summary_zh": "加尔文指出此句不是修正前文，乃是强化：正如日月星辰本身虽皆明亮，在烈日光辉前却黯然隐退，律法本身虽具荣耀，在超越万有的福音荣光面前也仿佛不再有荣光。",
+      "key_quote_zh": "正如星月在烈日升起时黯然隐退，律法的荣光在超越的福音面前也相形失色。",
+      "modern_en": "Calvin confirms that just as moon and stars fade before the sun, the Law's real glory disappears beside the gospel's surpassing splendor."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 12,
+      "summary_zh": "加尔文指出，保罗由此更进一步对比律法被帕子遮蔽、令人惊惧的幽暗，与新约福音在基督公然显现下所赋予传道人的放胆明言和坦然无惧。",
+      "key_quote_zh": "相对于律法帕子下的幽暗惊惧，基督的公开显现赋予福音放胆明言的坦然。",
+      "modern_en": "Calvin contrasts the veiled obscurity and terror of the Law with the bold, open proclamation that springs from Christ's full manifestation."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 13,
+      "summary_zh": "加尔文为摩西辩护：摩西绝非蓄意晦涩藏道，过错全在百姓刚硬未更新的心；帕子仅遮蔽不信者，因为律法虽寓于预表之中，仍叫心存信心的小子得着智慧。",
+      "key_quote_zh": "摩西从未蓄意晦涩掩道，帕子唯独遮蔽不信者的心，真信徒仍在律法中得智慧。",
+      "modern_en": "Calvin clears Moses of hiding truth: the fault lay in unbelieving hearts, whereas the Law still gave true wisdom to humble believers."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 14,
+      "summary_zh": "加尔文指出，摩西脸上的帕子预表犹太民族绵延不绝的灵性盲目，全部咎责在于他们自己；由此我们当铭记：若离了公义的太阳基督，即便在律法与整本圣经中也寻不见真光。",
+      "key_quote_zh": "离了公义的太阳基督，即便在律法乃至整本圣经之中，人也寻不见丝毫真光。",
+      "modern_en": "Calvin notes the veil foreshadowed Israel's ongoing blindness and warns that without Christ, the Sun of righteousness, even Scripture stays dark."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 16,
+      "summary_zh": "加尔文独到指正古今译者之误：本节主语不是以色列，而是摩西（即律法）！凡读律法乃至整本圣经，若不以基督为唯一归向，必将圣言强解扭曲，唯归向主方除帕子。",
+      "key_quote_zh": "读整本圣经若不以基督为唯一归向，便必曲解圣言；惟归向基督，帕子方除。",
+      "modern_en": "Calvin corrects earlier translators by making Moses—the Law—the subject: any Scripture not read toward Christ as its goal is twisted."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 17,
+      "summary_zh": "加尔文辨正此句并非论基督属灵本质（如约翰福音四章），而是紧扣上下文阐明基督的职分：律法字句僵死定罪，基督却借重生之圣灵赋予真道使人得自由与救恩的大能。",
+      "key_quote_zh": "主就是那灵旨在阐明基督赐生命的职分，叫一切蒙重生者亲历圣灵的拯救大能。",
+      "modern_en": "Calvin clarifies this describes Christ's life-giving office, not his essence, pointing to the regenerating Spirit's saving efficacy."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 3,
+      "verse": 18,
+      "summary_zh": "加尔文驳斥伊拉斯谟把本节局限于牧师，强调敞着脸如镜返照主荣乃全体信徒共享之福；译词采“从镜中瞻仰”更贴合文意，指我们在福音镜中瞻仰主荣而渐被更新。",
+      "key_quote_zh": "在福音明镜中敞着脸瞻仰主荣并渐被改变，并非牧者专利，乃全体信徒共享之福。",
+      "modern_en": "Calvin faults Erasmus for restricting this verse to ministers, affirming that all believers behold the Lord's glory in the gospel's mirror."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文指出，保罗论完福音尊荣后转回印证自身忠心，刻意把使徒职分归功于上帝怜悯，以此堵住自夸口实；“不丧胆”即绝不因艰难而怠惰失职。",
+      "key_quote_zh": "保罗将圣职完全归功于上帝的怜悯，因此虽历艰难仍忠心履职、绝不丧胆。",
+      "modern_en": "Calvin notes Paul shifts from gospel dignity to personal fidelity, rooting his endurance solely in God's mercy so he never slackens."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 2,
+      "summary_zh": "加尔文指出，保罗宣告弃绝暗昧可耻之事，暗斥贪图虚荣而败坏福音的假使徒；忠心传道人但求在上帝面前向人良心印证清白，绝不迎合世俗私欲或讨好群众掌声。",
+      "key_quote_zh": "忠心牧者唯求在上帝面前向人良心印证诚实，绝不迎合私欲或贪图世人掌声。",
+      "modern_en": "Calvin sees an indirect rebuke of ambitious rivals, teaching faithful pastors to commend themselves to consciences before God, not applause."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 3,
+      "summary_zh": "加尔文指出，保罗以庄严权威回击“福音晦暗”的诽谤：清白宣讲在明眼人前显而易见，拒不见光反成灭亡之兆；忠心牧者可坦然将真道敌手传唤至上帝审判台前。",
+      "key_quote_zh": "福音的明晰向明眼人昭然若揭，拒不领受者反显露出自己沦亡的可怕记号。",
+      "modern_en": "Calvin notes Paul boldly turns the charge of obscurity into a mark of ruin, letting faithful preachers summon foes to God's judgment-seat."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 4,
+      "summary_zh": "加尔文断言此处“这世界的假神”必指撒但，批评希拉里为反击亚流派而曲解此句；不信者如正午不见烈日皆因魔鬼弄瞎心眼，并主张保留抄本中“不能看见的”一词。",
+      "key_quote_zh": "不信者如正午不见烈日，全因撒但弄瞎其心眼，绝非基督福音的光辉不够明亮。",
+      "modern_en": "Calvin identifies \"the god of this world\" plainly as Satan—correcting Hilary's anti-Arian twist—since only diabolical blindness hides noon sun."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 5,
+      "summary_zh": "加尔文倾向广泛理解“不传自己”，认为传道人无论以何种方式高抬自己皆属越位，唯独高举基督为主；信徒同时亦当因牧者受主托付的尊贵职分而敬重他们。",
+      "key_quote_zh": "传道人当彻底弃绝传扬自己，单单高举独一主基督，并以仆人之心服事教会。",
+      "modern_en": "Calvin favors the broad sense of \"not preaching ourselves,\" exalting Christ as sole Lord while affirming due respect for ministers' office."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 6,
+      "summary_zh": "加尔文梳理本节四种可取解说：既指上帝借本性幽暗的凡人发出福音亮光，又指以福音真光取代律法阴影，终究在基督荣面上照亮人心，显明认识上帝荣耀的真光。",
+      "key_quote_zh": "吩咐光从黑暗里照出来的上帝，借福音照亮人心，在基督面上显明祂的荣耀。",
+      "modern_en": "Calvin outlines four senses of God commanding light from darkness, culminating in gospel illumination that reveals God's glory in Christ's face."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 7,
+      "summary_zh": "加尔文指出，保罗盛赞圣职却形貌卑微，常遭恶人嘲笑为狂妄幼稚；以“瓦器”自喻恰恰反客为主，显明无价宝贝放在卑微器皿中，正为彰显莫大能力唯独出于上帝。",
+      "key_quote_zh": "上帝将无价福音珍宝置于卑微瓦器之中，正为叫人看明莫大能力唯独出于祂。",
+      "modern_en": "Calvin notes Paul answers contempt for his lowly exterior by calling ministers earthen vessels holding priceless treasure so God gets all glory."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 8,
+      "summary_zh": "加尔文赞叹保罗巧妙化敌人的每一项指控为得胜证据：四面受敌却有出路、困苦却蒙助佑、直至最严峻的被打倒却不致灭亡，卑微境遇非但无损上帝荣耀，反使其愈发灿烂。",
+      "key_quote_zh": "忠仆虽四面受敌乃至被打倒仍不致灭亡，卑微困苦反成为彰显上帝荣耀的舞台。",
+      "modern_en": "Calvin admires Paul turning every slander into proof of divine rescue, rising to the severest test—cast down yet never destroyed."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 10,
+      "summary_zh": "加尔文指出，保罗更进一步宣告：假使徒借以轻视福音的苦难与卑微，正是“耶稣的死”，反令福音更显荣耀；并主张译作“我们活着的时候”，因信徒在世常如死人一般。",
+      "key_quote_zh": "假使徒借以轻看保罗的卑微苦难，正是身上带着耶稣的死，反令基督生命荣耀彰显。",
+      "modern_en": "Calvin shows Paul turns what rivals despised into the glory of Jesus' dying, noting believers resemble the dead throughout earthly life."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 12,
+      "summary_zh": "加尔文点出此句极具反讽意味：保罗终日与艰难搏斗，哥林多人却妄想舒舒服服、毫无挂虑地坐享其成；保罗借此严正责备他们幻想一种安逸无苦福音的愚妄。",
+      "key_quote_zh": "保罗以反讽责备哥林多人的愚妄：岂有使徒历尽死难而教会独享安逸无苦之理。",
+      "modern_en": "Calvin detects sharp irony rebuking the Corinthians' folly in expecting an easy, care-free Christian life while Paul battles daily hardships."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 13,
+      "summary_zh": "加尔文指出，保罗随即柔化前节反讽，仍将哥林多人与自己归于同一信心之灵；并痛斥那些把信心深埋心底、终生不肯吐露一句公开告白却自诩明智的怯懦之徒。",
+      "key_quote_zh": "真信心绝不深埋心底保持缄默，自诩明智而终生不肯公开认信者实属怯懦。",
+      "modern_en": "Calvin sees Paul softening his irony by uniting them in one Spirit of faith, while rebuking cowardly believers who keep faith silent."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 15,
+      "summary_zh": "加尔文指出，保罗将自己所受患难归结为造就哥林多人，使他们不再置身事外；同时严肃警戒：若我们怠惰不及时献上感恩，上帝所赐的一切福分便会因我们的疏忽而白白失落。",
+      "key_quote_zh": "上帝赐予我们的每一份福分，若不以敏捷殷勤的感恩回应，便会因疏忽而荒废。",
+      "modern_en": "Calvin notes Paul links his afflictions to the church's benefit and warns that God's blessings perish through our neglect unless we give thanks."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 16,
+      "summary_zh": "加尔文指出，保罗借十字架荣美结局激励众人坚强，同时挫败哥林多人受野心驱使的傲慢；他深情祈愿此真理深植人心，叫我们在外体渐毁之际内心仍日日不断长进。",
+      "key_quote_zh": "但愿这真理深植人心，叫我们在外体日渐衰残之际，内心仍能毫不间断地长进。",
+      "modern_en": "Calvin observes Paul models fortitude against ambition and prays we keep progressing inwardly amid the steady decay of the outward man."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 17,
+      "summary_zh": "加尔文指出，血肉常因眼前苦痛而退缩，故保罗借无穷永恒荣耀反衬至暂至轻的苦楚；但他严正驳斥以此支持行为功德论，重申荣耀乃是基督所购基业，详见《基督教要义》。",
+      "key_quote_zh": "与无穷永恒的荣耀相比，敬虔人今生一切苦楚皆至暂至轻，但这荣耀绝非行为功德。",
+      "modern_en": "Calvin contrasts brief trials with boundless glory to brace weak flesh, rejecting merit since glory is Christ's purchased heritage."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 4,
+      "verse": 18,
+      "summary_zh": "加尔文指出忍受世苦的秘诀在于举目仰望永恒天国：左顾右盼时片刻亦觉漫长，心升天际则千年恍若一瞬；圣言更警醒我们，眼前的可见之物极易欺哄并蒙蔽人心。",
+      "key_quote_zh": "左顾右盼时片刻亦觉漫长，一旦举心仰望永恒天国，千年便仿佛转瞬之间。",
+      "modern_en": "Calvin teaches that looking toward eternity makes a thousand years feel like a moment, exposing how easily visible temporal things deceive us."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 1,
+      "summary_zh": "加尔文指出，保罗在此扩展前论，旨在以轻看世界、仰望天国医治我们的急躁、惧怕十字架、骄傲与软弱；经文叠用诸般形容词，正是为了确证天上房屋永恒长存。",
+      "key_quote_zh": "唯有借轻看世界而举心仰望天国，方能医治人对十字架的畏惧与骄傲。",
+      "modern_en": "Calvin notes Paul urges contempt for the world to cure dread of the cross and pride, assuring the heavenly dwelling's permanence."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 3,
+      "summary_zh": "加尔文不同意屈梭多模之解，指出保罗将荣美新衣限于真信徒：恶人脱去肉身只露羞耻赤身，惟有今生已披戴基督并饰以祂形像的信徒，死后方领受不朽荣耀之袍。",
+      "key_quote_zh": "惟有今生已披戴基督并饰以主形像的信徒，离世后方得领受不朽荣耀之袍。",
+      "modern_en": "Calvin limits immortality's robe to believers already clothed with Christ in this life, contrasting them with the wicked's shameful nakedness."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 4,
+      "summary_zh": "加尔文对比两种叹息：恶人虽厌烦现状却贪恋今生、惧怕死亡；信徒叹息却因深知自己客旅流寓于肉身牢笼，切慕彻底更新进入完全，而非单求消极脱离肉体。",
+      "key_quote_zh": "恶人叹息仍贪生惧死，信徒叹息却因深知在世流寓，切慕脱离牢笼得彻底更新。",
+      "modern_en": "Calvin contrasts wicked discontent that clings to life with believers' exile groaning, longing for full renewal beyond this bodily prison."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 5,
+      "summary_zh": "加尔文指出，天然肉体绝无此盼望，参不透一粒麦子落土结百倍子粒之奥秘，故这心志纯属超自然恩典；上帝今生已赐圣灵作凭据，借恩典将选民与世人分别出来。",
+      "key_quote_zh": "盼望离世得荣纯属超自然心志，上帝今生已赐圣灵作凭据将选民分别出来。",
+      "modern_en": "Calvin stresses this longing is supernatural beyond human feeling, wrought by God who already marks believers out by the earnest of his Spirit."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 6,
+      "summary_zh": "加尔文指出，信徒常存坦然无惧完全仰赖圣灵作凭据，离此便必时常战兢摇摆；所谓“与主相离”仅就现今尚未面对面直视的认识而言，并非失去主灵同在。",
+      "key_quote_zh": "离了圣灵作凭据的扶持，人心便摇摆惊惶；与主相离仅指现今尚未亲眼直见。",
+      "modern_en": "Calvin notes steady courage relies wholly on the Spirit's earnest, and explains \"absent from the Lord\" strictly in terms of sight and knowledge."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 7,
+      "summary_zh": "加尔文主张将希腊词译作“眼见”，阐明我们如今尚未面对面见上帝，乃是如同对镜观看模糊不清，以笃信圣言取代亲眼目睹，故说在世凭信心而不凭眼见行事。",
+      "key_quote_zh": "我们在世凭信心行事，就是在尚未面对面见主之前，单单安息于上帝的话语。",
+      "modern_en": "Calvin prefers \"sight\" for eidos, showing believers are absent only in not seeing face to face, resting on God's Word instead."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 8,
+      "summary_zh": "加尔文指出，保罗再次高举敬虔人的无畏勇气：他们非但不被十字架压垮，反愈发刚强，甚至连世间最可怕的死亡也成为他们切慕的起点，因为那是完全福乐的开端。",
+      "key_quote_zh": "死亡本是世间最可怖的灾祸，信徒却切慕它作为进入完全福乐的开端。",
+      "modern_en": "Calvin highlights believers' bold courage under the cross: even death, the worst of evils, becomes desired as the start of perfect blessedness."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 9,
+      "summary_zh": "加尔文指出，复活盼望与天国默想必催生立志讨主喜悦之心；而保罗指明“无论在身内身外”皆存此心志，恰恰有力确证灵魂在离世之后依然存留不朽。",
+      "key_quote_zh": "无论在身内身外皆立志讨主喜悦，既显复活盼望之果，亦确证灵魂不朽。",
+      "modern_en": "Calvin notes resurrection hope drives believers above all to please God, seeing this desire after death as confirming soul immortality."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 10,
+      "summary_zh": "加尔文指出，保罗时刻将自己置于基督审判台前，正暗责那些唯求世人喝彩的野心教师；所谓“本身所行的”不限外在举动，而是涵盖今生肉身年日中所行的一切善恶。",
+      "key_quote_zh": "保罗时刻立于基督审判台前行事，由此有力羞辱那些只图世人喝彩的野心教师。",
+      "modern_en": "Calvin notes Paul sets himself constantly before Christ's bar to rebuke applause-seeking teachers, reading \"in the body\" as all mortal deeds."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 11,
+      "summary_zh": "加尔文阐释，“既知道主是可畏的”指深知终须在基督台前交账而满怀敬畏；保罗盼在哥林多人“良心里显明”，因良心的鉴察远比世俗肤浅的肉眼评断深沉确凿。",
+      "key_quote_zh": "知道主的可畏在于时刻铭记终须交账，而良心的印证远胜肉眼的肤浅评断。",
+      "modern_en": "Calvin defines knowing the Lord's terror as minding Christ's final bar, noting conscience testimony goes deeper than carnal judgment."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 12,
+      "summary_zh": "加尔文指出，保罗预料恶人会攻讦他喋喋不休自我吹嘘，遂先堵住毁谤：他述说忠心并非自荐，而是把实据交与教会，好叫他们有力回击只凭外貌不凭内心夸口之辈。",
+      "key_quote_zh": "保罗绝非自我吹嘘，乃是将实据交与教会，助他们抵挡只凭外貌夸口的假师傅。",
+      "modern_en": "Calvin observes Paul preempts charges of self-praise by arming the Corinthians with solid grounds against rivals who boast in outward show."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 13,
+      "summary_zh": "加尔文称保罗之夸乃“极其清醒明智的癫狂”，显明他全然忘己、单求服事上帝与教会，且无惧人言评判；牧者若不常以此自勉，微小冒犯便会使其偏离职守。",
+      "key_quote_zh": "牧者当常忘己以服事上帝与教会且无惧人言，免得微小冒犯就叫自己偏离本分。",
+      "modern_en": "Calvin calls Paul's zeal a \"sober madness\" forgetting self to serve God and the Church, urging pastors not to let petty slights derail duty."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 14,
+      "summary_zh": "加尔文倾向主动义“基督向我们所施的爱”：除非心比铁硬，人一思及基督代死大爱便不能不向己死、完全归祂活，甘愿看自己如无有，将生死尽都献给那买赎我们的主。",
+      "key_quote_zh": "除非人心比铁石更硬，思及基督代死大爱便必甘愿向己死，将生死完全献给祂。",
+      "modern_en": "Calvin favors Christ's active love for us: unless harder than iron, meditating on his death for us binds our whole life to him."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 16,
+      "summary_zh": "加尔文指出，“认”即评价器重，“凭外貌”涵括一切未蒙重生的外在才干与伪装；今日不再凭肉体认基督，并非说祂脱去身体成了虚灵，而是指祂借圣灵重生并治理子民。",
+      "key_quote_zh": "凭外貌认人是以未重生之虚华论高低，而今我们借圣灵的重生与治理认识基督。",
+      "modern_en": "Calvin reads \"flesh\" as outward gifts apart from rebirth, noting we know Christ spiritually as governing us by his Spirit, not bodiless."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 17,
+      "summary_zh": "加尔文补足句意：“凡欲在基督国度里占有一席之地者，必当成为新造的人。”凡缺乏内心更新之处，纵使世俗极看重的学识与口才也尽皆虚空，不值一提。",
+      "key_quote_zh": "在基督的国度里，若没有内心的彻底更新，一切世人推崇的学识口才皆无价值。",
+      "modern_en": "Calvin supplies \"let him be a new creature\" for all in Christ's kingdom, showing learning and eloquence count for nothing without heart renewal."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 18,
+      "summary_zh": "加尔文指出“一切”专指基督国度里的重生恩典，此处尊上帝为教会的新造主，而非泛论万物创造；传道人既是奉差遣的公职大使，信徒便当凭其合法权威听从和好之道。",
+      "key_quote_zh": "上帝作为教会的新造主赐下重生恩典，传道人则奉差作大使公然宣扬和好之道。",
+      "modern_en": "Calvin reads \"all things\" as regeneration by God as the Church's New Creator, sending ministers as accredited ambassadors of peace."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 19,
+      "summary_zh": "加尔文指出，本节论父上帝在基督里并借基督的代求叫世人与己和好；至于使徒和牧师充当和好大使，唯有一项绝对前提——必须忠实依循福音真道，如同查阅官方敕令一般。",
+      "key_quote_zh": "牧师唯有忠实按福音真道宣讲，如同宣读官方敕令，才配作基督和好的大使。",
+      "modern_en": "Calvin explains the Father reconciles the world via Christ, stressing ministers act as ambassadors only when speaking from the Gospel."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 20,
+      "summary_zh": "加尔文强调此事攸关永恒救恩：无人敢将灵魂托付凡人空言，唯有确知是上帝亲自借所立使者劝勉，信心方有根基；并借此驳斥天主教脱离福音空谈“天国钥匙”的谬说。",
+      "key_quote_zh": "灵魂永生大事绝不可托付凡人，唯确知上帝借使者宣讲福音，信心方有稳固根基。",
+      "modern_en": "Calvin stresses salvation cannot rest on human words unless God speaks via ministers, refuting papal keys detached from the Gospel."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 5,
+      "verse": 21,
+      "summary_zh": "加尔文呼吁读者切记：人重获上帝恩宠绝无他途，唯独建立在基督代赎之祭上；我们在上帝面前蒙悦纳与在基督里被算为上帝的义，二者完全等同，离此绝无免罪之道。",
+      "key_quote_zh": "人重获上帝恩宠唯独建立在基督赎罪祭上，蒙上帝悦纳即在祂里面被算为义。",
+      "modern_en": "Calvin stresses no return to God's favor exists outside Christ's sacrifice, equating acceptance with being counted righteous in him."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 1,
+      "summary_zh": "加尔文借“同工”阐明福音执事的双重本分：首先忠实向世人宣讲并呈献上帝的恩典，其次竭尽全力不断劝勉督促，免得人徒然领受主恩、叫使者的劳苦归于落空。",
+      "key_quote_zh": "传道人负有双重本分：先忠实呈献上帝恩典，再竭力劝勉使人不致徒受恩典。",
+      "modern_en": "Calvin defines ministers' twofold duty as fellow-workers: first offering God's grace faithfully, then striving that it not be in vain."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 2,
+      "summary_zh": "加尔文指出，以赛亚书四十九章原指父上帝立圣子招聚教会；保罗引用此语切切催促听众趁恩门敞开及时进入，因为凡轻慢真道错失良机者，不久必见恩门关闭受报。",
+      "key_quote_zh": "趁上帝悦纳的良机须立刻进入恩门，因为轻慢真道者不久必面对恩门关闭之报。",
+      "modern_en": "Calvin reads Isaiah 49:8 as Christ gathering the Church and warns that despising the Word soon shuts the door against those who delay."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 3,
+      "summary_zh": "加尔文指出，保罗借自身勾勒忠心使徒的活画像，令哥林多人看清自己偏爱浮夸软弱之辈何等不公；唯有丝毫不容卑劣行径玷污圣职的牧者，才真正配受敬重。",
+      "key_quote_zh": "唯有在言行上绝不容许丝毫不配圣职之污点的牧者，才真正配得教会的敬重。",
+      "modern_en": "Calvin sees Paul sketching a faithful apostle to shame Corinth's praise of empty boasters, urging ministers to keep blameless lives."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 4,
+      "summary_zh": "加尔文指出，保罗历数所经一切严峻考验，证明自己经受住上帝试炼仆人的全部熔炉；他并区分诸般美德：有些是圣仆须恒常具备的常德，有些则是视处境而临的际遇考验。",
+      "key_quote_zh": "保罗经受住上帝试炼忠仆的全部考验，其中既含恒常美德，亦含随境而至的熬炼。",
+      "modern_en": "Calvin notes Paul's catalog proves he passed every divine test, separating constant ministerial virtues from occasional hardships."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 5,
+      "summary_zh": "加尔文赞叹保罗生性温和厌恶纷扰，却能在动乱中临危不惧，这远比好勇斗狠者强作镇定可贵得多；并说明此处“禁食”非指断粮挨饿，乃是甘心操练的节制功夫。",
+      "key_quote_zh": "温和厌乱者却能在动荡危难中挺身不屈，其勇毅远胜生性好斗之徒的强硬。",
+      "modern_en": "Calvin praises gentle Paul standing brave in tumults he abhorred—far nobler than rioters' nerve—and reads \"fastings\" as voluntary abstinence."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 6,
+      "summary_zh": "加尔文认为此处“知识”偏指合宜行事的属灵智慧，“圣灵”借代一切属灵恩赐；他并驳斥屈梭多模借单提圣灵而贬损其余美德仅属保罗个人所长的穿凿强解。",
+      "key_quote_zh": "属灵智慧与圣灵恩赐彰显在牧者的宽宏大度、卫道大能及胜过敌手的果效之中。",
+      "modern_en": "Calvin reads \"knowledge\" as practical wisdom and \"Spirit\" as spiritual graces, refuting Chrysostom's split of other virtues from grace."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 7,
+      "summary_zh": "加尔文将“仁义”解作清洁正直的良心，并指出凡事奉上帝者必投身争战，因撒但时刻窥伺、从前后左右轮番猛攻；唯独左右皆持公义兵器、全副武装，方能屹立不倒。",
+      "key_quote_zh": "撒但时刻从前后左右轮番袭击主仆，唯有凭正直良心全副武装方能站立得稳。",
+      "modern_en": "Calvin reads \"righteousness\" as upright conscience, warning God's servants need full armor right and left against Satan's attacks."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 8,
+      "summary_zh": "加尔文感叹，古今豪杰多因受辱激怒而半途退缩，故能历经羞辱恶名仍坚守正道不移，乃极其罕见却为上帝仆人必备的真美德；我们当顾惜美名，却不可为虚名牺牲真理。",
+      "key_quote_zh": "历经羞辱恶名仍坚守正道毫不动摇，乃世间罕见却为上帝忠仆必备的真品格。",
+      "modern_en": "Calvin notes few heroes bear insults without quitting, making steadiness through dishonor a rare virtue vital to God's servants."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 11,
+      "summary_zh": "加尔文指出，正直清白的良心与喜乐的爱心使保罗张口坦荡、言语流畅，不像心怀芥蒂者吞吞吐吐；哥林多人对他心存偏见并非使徒有亏，乃是他们自己评断失公。",
+      "key_quote_zh": "清白良心与欢喜爱心令使徒畅所欲言，教会心生嫌隙全因其自身评断不公。",
+      "modern_en": "Calvin observes an upright conscience and glad love open Paul's mouth freely, showing the Corinthians' cool view was their own fault."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 12,
+      "summary_zh": "加尔文阐释保罗的坦诚表白：他已敞开心扉、倾囊相授，毫无狭窄闭塞之处；哥林多人未能甘甜领受他的教导，病根全在于他们自己因偏见紧闭心肠。",
+      "key_quote_zh": "保罗已向教会全然敞开心扉，他们领受不进真理，全因偏见阻塞了自己的心肠。",
+      "modern_en": "Calvin explains Paul's heart pours forth openly; any narrowness hindering them from relishing his words lay in their own biased hearts."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 13,
+      "summary_zh": "加尔文指出，保罗亲切称他们为“儿女”以柔化责备，要求合乎公义的“反哺之爱”——如同父母养育教导儿女、儿女理当以爱回报；并赞同屈梭多模此解自然贴切。",
+      "key_quote_zh": "保罗如慈父般柔化责备，恳求教会以儿女反哺之爱回应他毫无保留的牧养深情。",
+      "modern_en": "Calvin notes Paul softens reproof by addressing them as children and asking reciprocal filial affection, favoring Chrysostom's unforced reading."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 14,
+      "summary_zh": "加尔文指出，保罗重拾父权严责哥林多人滥用自由、随意赴外邦偶像筵席的弊端；并严正警戒：纵使内心并不认同迷信，若不公开坦然远离，单凭虚伪敷衍便已玷污自己。",
+      "key_quote_zh": "纵使心里不赞同迷信，若不公开坦然远离异教污秽，单凭虚伪附和便已沾染玷污。",
+      "modern_en": "Calvin sees Paul rebuking pagan banquet participation, warning even those inwardly rejecting superstition are defiled by dissimulation."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 15,
+      "summary_zh": "加尔文指出彼列指众恶之首魔鬼，阐明信徒与不信者的分别并非禁绝阳光、空气、衣食田产等日常世俗共处，而是严禁沾染不信者特有且主已将我们分别出来的罪恶迷信。",
+      "key_quote_zh": "信徒分别并非割断衣食日用的常世往来，而是严拒沾染不信者特有的罪恶迷信。",
+      "modern_en": "Calvin identifies Belial as the devil and clarifies separation forbids sharing unbelievers' peculiar impieties, not common life like sun and air."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 16,
+      "summary_zh": "加尔文指出，保罗直击哥林多人的症结——仍有不少人未把参与外邦偶像仪式当成大罪；上帝与凡人不同，凡祂屈尊同在之处，祂必同时使之分别为圣作祂圣殿，容不得偶像。",
+      "key_quote_zh": "凡上帝以同在尊荣之处，祂必同时使之成圣为殿，故信徒绝不可容偶像玷污此身。",
+      "modern_en": "Calvin exposes failing to treat outward idolatry as sin, noting God's presence uniquely sanctifies whatever place he inhabits as his temple."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 17,
+      "summary_zh": "加尔文指出，以赛亚书五十二章原告诫扛抬主器的祭司，保罗借此勉励全体蒙赎信徒：我们既诚心渴慕救赎之福，便须谨防被世俗不洁玷污，毅然从污秽中分别出来。",
+      "key_quote_zh": "若我们诚心渴慕救赎之福，就必警醒防备，绝不沾染世俗偶像与罪恶的任何污秽。",
+      "modern_en": "Calvin notes Paul applies Isaiah 52:11's priestly call to all saints: whoever truly seeks redemption must stay clear of worldly pollution."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 6,
+      "verse": 18,
+      "summary_zh": "加尔文指出，保罗引上帝作父、收纳我们为儿女的尊贵应许，旨在借这份崇高荣耀激起信徒追求圣洁的炽热心志，因从世俗蒙赎归回教会必结出上帝儿女的圣洁果子。",
+      "key_quote_zh": "认清上帝收纳我们作儿女的至高尊荣，正是最能激发信徒炽热追求圣洁的动力。",
+      "modern_en": "Calvin explains Paul cites God's promise of fatherly adoption so realizing our lofty dignity as his children sparks ardent desire for holiness."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 1,
+      "summary_zh": "加尔文指出，上帝固然先以白白恩宠赐下应许，随即却要求我们以感恩与圣洁相报，正如祂先向亚伯拉罕宣告“我作你的上帝”，紧接着便吩咐“你当在我面前作完全人”。",
+      "key_quote_zh": "上帝先以白白恩宠赐下应许，随即要求蒙恩儿女存敬畏之心洁净身心以感恩相报。",
+      "modern_en": "Calvin stresses that while God's promises precede us by pure grace, they immediately require grateful holiness in return, as with Abraham."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 2,
+      "summary_zh": "加尔文指出，保罗重提“请你们心地宽大收纳我们”以避免劝勉落空，并简明概括他严守清白的三宗牧职大忌：借权傲慢欺凌、教导失实不忠、以及贪图钱财私利。",
+      "key_quote_zh": "忠心牧者必须彻底远避三宗大忌：滥权傲慢欺人、教导失实败坏与贪恋钱财。",
+      "modern_en": "Calvin links \"make room\" to 6:13 and sums up three ministerial vices Paul disavows: insolent abuse of power, unfaithful teaching, and greed."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 3,
+      "summary_zh": "加尔文赞叹保罗为己申辩时仍处处顾全哥林多人的颜面，不愿因洗清自己而羞辱他们，甚至宣称甘愿同生同死、宁忍万苦也不弃情谊——这正是全体教会牧者应具之心肠。",
+      "key_quote_zh": "宁忍一切苦楚也不弃群羊情谊、甘愿同生同死，这正是全体牧者应当效法的心肠。",
+      "modern_en": "Calvin admires Paul clearing himself without shaming Corinth and pledging to live and die with them—a true pattern of pastoral love."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 4,
+      "summary_zh": "加尔文指出，保罗仿佛已得着哥林多人的宽大胸怀，于是放下埋怨、欢然敞开心扉；提多带回的佳音不仅彻底平息他先前焦灼难安的疑虑，更赋予他满怀欣慰与夸口的缘由。",
+      "key_quote_zh": "提多带回的佳音一扫使徒心中积郁的焦灼，使他止息抱怨、满怀欣慰地敞开心扉。",
+      "modern_en": "Calvin notes Paul drops all complaint once Titus's good news removes his racking anxiety, turning past grief into warm boldness and joy."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 5,
+      "summary_zh": "加尔文指出，保罗特意述说马其顿内外患难深重，反衬哥林多佳音带来的喜乐何等压倒一切；“肉体不得安宁”指人间毫无慰藉，但属灵安慰仍在多重争战与恐惧中托住他。",
+      "key_quote_zh": "保罗虽在世面临多重外患内惧、肉体全无安息，属灵安慰与教会佳音仍使喜乐满溢。",
+      "modern_en": "Calvin reads \"no rest in flesh\" as no human relief amid fightings and fears, magnifying how spiritual comfort and Corinth's joy prevailed."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 6,
+      "summary_zh": "加尔文指出，“安慰丧气之人的上帝”蕴含极宝贵的应许：上帝特有之工正是扶助忧伤倒卧尘埃的卑微人，因此我们所受患难越深，上帝为我们预备的安慰就越加丰盛。",
+      "key_quote_zh": "安慰丧气卑微之人乃上帝特有之工，我们所受患难越深，主预备的安慰就越丰盛。",
+      "modern_en": "Calvin draws a choice promise from God's title as Comforter of the downcast: the deeper our affliction, the greater the comfort God prepares."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 7,
+      "summary_zh": "加尔文指出，为防哥林多人以为保罗不过因见好友提多才高兴，他明确宣告：真正令他欢喜的并非一人重逢，而是提多报回哥林多人敬虔悔改、满有热心的兴旺光景。",
+      "key_quote_zh": "令保罗喜乐满溢的并非单见同工提多，而是听闻教会回转兴旺、切慕真道的好消息。",
+      "modern_en": "Calvin notes Paul assures Corinth his joy sprang not merely from seeing Titus, but chiefly from hearing of their thriving repentance."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 8,
+      "summary_zh": "加尔文指出，保罗语气屡有变化，乃因面对教会中态度各异的信徒；他坦言前信虽一时刺痛他们，最终却结出有益果效，因此他所欢喜的绝非令他们难过，乃是他们由此获益。",
+      "key_quote_zh": "前信的严厉虽一时刺痛人心，却终究带来属灵益处，这才是保罗深感欣慰的缘由。",
+      "modern_en": "Calvin explains Paul's shifting tone addresses a mixed church, noting he rejoices not in hurting them, but in his letter's lasting fruit."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 9,
+      "summary_zh": "加尔文阐释，保罗并非以见人受苦为乐，若能两全必愿在欢喜中造就他们；如同良医宁愿无痛治病，唯因无他法可救，才为这引致悔改的忧愁深感欢喜。",
+      "key_quote_zh": "保罗如忠心良医绝不乐见人受苦，唯因忧愁引致真实悔改与救恩，他才由衷欢喜。",
+      "modern_en": "Calvin likens Paul to a faithful physician who takes no joy in causing pain, rejoicing solely because their sorrow brought saving repentance."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 10,
+      "summary_zh": "加尔文借对比阐明“依着上帝的意思忧愁”：世俗之乐醉心虚浮而不敬畏主，世俗之愁则招致死亡；唯敬虔忧愁生出悔改。然圣经同时显明，赦罪之根基唯独在于上帝怜悯，而非悔改功德。",
+      "key_quote_zh": "敬虔的忧愁结出悔改之果，然赦罪的唯一根基始终唯独在于上帝白白的怜悯。",
+      "modern_en": "Calvin contrasts godly and worldly sorrow—and worldly vanity's joy—noting pardon accompanies repentance yet rests solely on God's mercy."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 11,
+      "summary_zh": "加尔文不陷于繁琐之争（不必强分殷勤、自诉、愤恨等项究竟属悔改前奏抑或结果），直指保罗意在借这些活泼明证印证哥林多人已真切悔改，而这一切皆源于依着上帝意思的忧愁。",
+      "key_quote_zh": "保罗借殷勤、愤恨与热心诸般明证证实真悔改，而这一切皆涌流自敬虔的忧愁。",
+      "modern_en": "Calvin skips scholastic quibbles over these marks, noting Paul simply proves true repentance from the lively fruits of godly sorrow."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 12,
+      "summary_zh": "加尔文主张译作“显明自己是洁净的”，指哥林多人以实际悔改证明自己不再与先前姑息的罪行有份；各人仿佛置身于上帝面前彻底省察自己，从而比从前更深认识本相。",
+      "key_quote_zh": "哥林多人仿佛站立在上帝面前彻底省察己心，以实际行动显明自己与罪恶划清界线。",
+      "modern_en": "Calvin translates \"approved yourselves clear,\" showing the Corinthians proved they were no longer complicit by searching themselves before God."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 13,
+      "summary_zh": "加尔文指出，责备虽苦，人一旦尝到其中的属灵益处，苦味便立时化甘；保罗的柔和绝非虚伪奉承，因他虽与他们同乐，心中最看重欢喜的始终是他们真诚的悔改。",
+      "key_quote_zh": "一旦尝到管教带来的属灵益处，责备的苦味便化为甘甜，保罗所乐者唯独真悔改。",
+      "modern_en": "Calvin notes reproof's bitterness sweetens once its gain is tasted, proving Paul's warmth was no flattery since repentance was his joy."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 14,
+      "summary_zh": "加尔文盛赞保罗展露出坦荡仁厚之心的明证：当面严词责备所爱之人，背地里却对他们心怀美好盼望并向同工说好话；如今哥林多人不负所望，亦印证了保罗言语真诚不虚。",
+      "key_quote_zh": "当面直责所爱之人，背后却心怀美善盼望并称赞他们，正是坦荡仁厚之心的明证。",
+      "modern_en": "Calvin praises Paul's candid love: rebuking friends face-to-face while hoping well and praising them to others, now proven truthful."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 7,
+      "verse": 15,
+      "summary_zh": "加尔文解释“心肠”指内心最深挚的怜爱之情：提多素来爱哥林多人，见他们恐惧战兢顺服接待后，深情更被炽热燃起；保罗特言此事，正是为了将提多深深举荐进哥林多人的心怀。",
+      "key_quote_zh": "教会恐惧战兢的顺服炽热点燃了提多心肠深处的挚爱，也更紧系牧者与群羊的情谊。",
+      "modern_en": "Calvin notes Paul stresses how Corinth's reverent obedience inflamed Titus's deepest affections, warmly endearing Titus to the church's heart."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 1,
+      "summary_zh": "加尔文指出，保罗先前竭力化解前信嫌隙、重得信任，至此方转入为耶路撒冷穷圣徒募捐；人心深处根深蒂固的不信与疑惧常阻挠爱心，唯靠圣灵的恩典方能征服此吝啬本性。",
+      "key_quote_zh": "深植人心的疑惧常拦阻一切爱心善工，唯有圣灵的恩典方能胜过本性的吝啬。",
+      "modern_en": "Calvin notes Paul first healed past offense before urging charity, teaching that only the Spirit's grace subdues the deep distrust blocking love."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 2,
+      "summary_zh": "加尔文指出，马其顿人凭属灵喜乐吞灭患难忧愁，打破困苦束缚而乐捐；若身处极贫与试炼的马其顿人尚且如此慷慨，富足丰裕的哥林多人若反缩手不前，还有何辞可推诿？",
+      "key_quote_zh": "属灵喜乐吞灭了马其顿人的患难愁苦并释放其心胸，令富足却退缩者无可推诿。",
+      "modern_en": "Calvin shows spiritual joy swallowed Macedonian hardship to free generous hearts, leaving richer Corinthians no excuse if they hold back."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 3,
+      "summary_zh": "加尔文赞叹马其顿人无需劝勉便自发尽力奉献，甚至在自身窘迫中从微薄家资里慷慨周济他人，这超越常人量力行善常规的“过了力量”之举，显出极其罕见可佩的属灵品格。",
+      "key_quote_zh": "在窘迫之中仍甘心从微薄家资里周济弟兄，此等超越力量的慷慨实属罕见美德。",
+      "modern_en": "Calvin admires the Macedonians' spontaneous zeal: giving out of slender means exceeds ordinary prudence and displays rare Christian excellence."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 4,
+      "summary_zh": "加尔文指出保罗再以小见大激励哥林多人：马其顿人非但不等人催促，反抢在众人之先再三恳求保罗接手管理他们的捐款，好能在这供给圣徒的恩典服事上有份。",
+      "key_quote_zh": "马其顿人不等催促反恳求有份于供给圣徒，令受劝勉的哥林多人更当踊跃效法。",
+      "modern_en": "Calvin stresses the lesser-to-greater spur: the Macedonians waited for no urging, but begged Paul to let them share in aiding the saints."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 5,
+      "summary_zh": "加尔文指出，马其顿人远超保罗预期，不仅献上财物，更先将自己献给上帝，又照上帝旨意降服于保罗的职事，因其深信保罗乃是代上帝发声，故甘心受其教导与调度。",
+      "key_quote_zh": "马其顿人先将自己全然献给上帝，遂视保罗如上帝之口而甘心顺服其牧养调度。",
+      "modern_en": "Calvin notes they exceeded hopes by giving themselves first to God, then submitting to Paul's counsel as hearing God speak through him."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 6,
+      "summary_zh": "加尔文指出，保罗特意为提多开脱，免得哥林多人误以为提多催逼过急、不信任他们：提多此行原是受马其顿人恳请、代表他们邀请哥林多人同作慈善伙伴，绝非出于私意施压。",
+      "key_quote_zh": "保罗善意为提多说明缘由，显明其催促乃应马其顿人恳托，邀教会共襄善举。",
+      "modern_en": "Calvin observes Paul shields Titus from seeming pushy, clarifying that Titus came at the Macedonians' urging to make Corinth partners in charity."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 7,
+      "summary_zh": "加尔文指出，保罗既小心避嫌，随即更进一步借称赞哥林多人在信心、知识、热心与爱心上的丰盛，温和催逼他们不要坐等马其顿人传话，当主动在这慈惠善工上同样显出富足。",
+      "key_quote_zh": "保罗借称赞哥林多人在诸般恩赐上的富足，温和激励他们在慈善捐输上同样显出丰盛。",
+      "modern_en": "Calvin notes Paul builds on Corinth's rich faith, knowledge, and zeal to urge them not to wait for prompting, but to abound equally in charity."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 8,
+      "summary_zh": "加尔文指出，保罗声明“不是吩咐”并非无权传主命，而是不愿以硬性条文强迫奉献，意在保全甘心乐意的真爱，使哥林多人借回应他人热忱显出诚恳心志。",
+      "key_quote_zh": "保罗不以硬性命令强迫奉献，正是为了保全乐捐出自甘心真爱的可贵本质。",
+      "modern_en": "Calvin explains Paul refrains from imposing a strict command so their giving remains a free, sincere proof of love rather than forced duty."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 9,
+      "summary_zh": "加尔文指出，保罗高举基督舍弃万有、甘为贫穷以叫我们富足的至高典范，无需多言便直击人心：主既为使我们富足而不惜成为贫穷，我们岂忍吝惜从富余中分惠弟兄？",
+      "key_quote_zh": "基督甘以自己的贫穷使我们富足，正为叫我们不致吝惜从富余中周济匮乏的弟兄。",
+      "modern_en": "Calvin holds up Christ's self-impoverishment as love's supreme pattern, moving us not to grudge sharing from our abundance with brethren."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 10,
+      "summary_zh": "加尔文指出，肉体眼目绝看不透“舍己助人反于己有益”；保罗以“意见”温和劝导，并高度珍视哥林多人一年前便主动起意的甘心热忱，因自发悦纳之心甚至比外在行动更可贵。",
+      "key_quote_zh": "肉体眼目难明舍己助人乃真有益，而甘心乐意抢先起意之心更胜于外在善行本身。",
+      "modern_en": "Calvin notes flesh cannot see how giving aids the giver, praising Corinth's prior voluntary eagerness as finer than the outward deed."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 11,
+      "summary_zh": "加尔文揣测哥林多人起初热忱已渐冷却，保罗却不加责备，温和劝其照已有力量善始善终；强调“按着所有的”，正堵住肉体常借养家糊口等巧妙借口推诿行善的退路。",
+      "key_quote_zh": "肉体总擅长编造推诿借口，保罗温和敦促教会按已有力量将起初的美善愿望做成。",
+      "modern_en": "Calvin gently notes their cooled zeal needs completion \"from what you have,\" cutting off the flesh's clever excuses for evading generosity."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 13,
+      "summary_zh": "加尔文指出，我们虽全身万有皆欠于上帝，但主以仁慈体恤我们，无论贫富唯看甘心，绝非要我们自陷窘迫而叫别人轻省；行善当讲均平公义，按眼前实际需要合宜周济。",
+      "key_quote_zh": "上帝并不强求我们自陷窘迫而使人轻省，唯按均平公义察看贫富中甘心助人的诚意。",
+      "modern_en": "Calvin notes God kindly spares us from ruin while expecting proportional equity, pleasing him in wealth or poverty by meeting present needs."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 14,
+      "summary_zh": "加尔文不赞同将耶路撒冷的“富余”狭解为昔日传出福音的属灵财富，主张指圣徒相通中的彼此补足：虽各人恩赐与财力不均，但凡服事一个肢体皆造就全身，成就合宜均平。",
+      "key_quote_zh": "圣徒相通使各人虽财力恩赐不均，仍借彼此补足造就全身，显出基督身体的均平之美。",
+      "modern_en": "Calvin rejects limiting Jerusalem's surplus to gospel origins, reading it as the communion of saints creating symmetry across unequal means."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 15,
+      "summary_zh": "加尔文借保罗所引吗哪旧事阐明：人活着不单靠食物，全赖上帝隐秘旨意托住；上帝容许富足者按景况享用较多，却严嘱他们当节制度日，绝不可任凭弟兄陷于匮乏。",
+      "key_quote_zh": "吗哪旧事永证世人靠上帝护理存活，富足者须节制自守，绝不可冷眼旁观弟兄匮乏。",
+      "modern_en": "Calvin draws from the manna rule that God secretly sustains all life, urging the wealthy to live temperately and never neglect others' lack."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 16,
+      "summary_zh": "加尔文指出，保罗为上帝感动提多热心关切哥林多而献上感谢，由此叫教会看出提多乃奉上帝激动而来，同时显明兴起忠心牧者照料群羊属灵需要，纯属上帝独特之工。",
+      "key_quote_zh": "上帝连在日常周济上尚且兴起热心同工，何况兴起牧者喂养群羊，更纯属祂独特之工。",
+      "modern_en": "Calvin notes thanking God for Titus's zeal shows raising up faithful pastors and active helpers to care for his flock is God's special work."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 17,
+      "summary_zh": "加尔文指出，保罗先说提多听从劝勉，旋即补充更正：提多此行并非仅因顺从保罗叮嘱，更是因他素来热心殷勤、出于自身甘心情愿主动奔赴哥林多。",
+      "key_quote_zh": "提多奔赴哥林多并非被动听从吩咐，而是出于自身殷勤热心的甘心自发之举。",
+      "modern_en": "Calvin notes Paul refines his praise: Titus came to Corinth not merely at Paul's urging, but eagerly of his own accord out of active devotion."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 18,
+      "summary_zh": "加尔文指出，差遣三人同行显明众教会对哥林多寄望甚殷；他讨论无名弟兄或为巴拿巴或路加，并由“众教会所挑选”考证初代选举乃由领袖主领筹划、全会众举手赞同。",
+      "key_quote_zh": "众教会挑选使者之举显出初代教会的合宜秩序：由领袖引导筹划，由会众公开赞同。",
+      "modern_en": "Calvin sees three envoys signaling high expectations and notes church elections combined leaders' guidance with the congregation's open approval."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 19,
+      "summary_zh": "加尔文指出，保罗将“主的荣耀”与“哥林多人的乐意”紧紧相连：若教会缩手放弃慷慨行善，上帝的荣耀也必同受亏损，且会辜负这些受人敬重同工的辛劳奔波。",
+      "key_quote_zh": "上帝的荣耀与教会的慷慨乐捐紧密相连，怠慢行善必令主的荣耀与同工劳苦同受亏损。",
+      "modern_en": "Calvin notes Paul ties God's glory to Corinth's liberality, showing dropping charity dims God's honor and wastes eminent men's toil."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 20,
+      "summary_zh": "加尔文指出，保罗主动提议由同工共同经手巨额捐款，绝非教会猜忌他，而是明智防患于未然，杜绝恶人任何诽谤把柄；毕竟世上再无一事比掌管公款更容易招致恶毒猜疑。",
+      "key_quote_zh": "世上再无一事比经管公款更易招致猜疑，保罗主动邀同工共理正是明智防备毁谤。",
+      "modern_en": "Calvin observes Paul himself sought co-stewards to preempt slander, since nothing breeds malicious suspicion faster than public funds."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 21,
+      "summary_zh": "加尔文指出，保罗不仅求在上帝面前良心无愧，也极力在世人面前留心行光明之事；信徒与牧者皆当顾惜好名声，谨防撒但差役借口毁谤，致使上帝受辱、善人跌倒。",
+      "key_quote_zh": "唯求在上帝前良心无愧尚不足，更当在人前光明磊落，绝不给撒但差役留毁谤把柄。",
+      "modern_en": "Calvin teaches ministers must pair a good conscience before God with an honest name before men so Satan's servants get no handle."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 22,
+      "summary_zh": "加尔文指出，保罗确信此番差遣必有美满果效，因那位未具名的弟兄素经考验、极其热心，又因保罗对哥林多的信任及提多的鼓舞而愈发踊跃，如今只待哥林多人不负所望。",
+      "key_quote_zh": "众位经受考验的同工既同心踊跃前来，如今唯愿哥林多人自己不负这份深厚信赖。",
+      "modern_en": "Calvin notes Paul's confidence in the unnamed brother's tested zeal and united team, leaving only the Corinthians to fulfill their part."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 23,
+      "summary_zh": "加尔文指出，“众教会的使者”重在指由众教会委派执行此务的代表；称他们为“基督的荣耀”，乃因正如基督是信徒独一的荣耀，一切敬虔圣洁的信徒全靠基督所赐而反照主荣。",
+      "key_quote_zh": "凡敬虔圣洁出众的信徒皆是基督的荣耀，因他们拥有的一切全出基督恩赐。",
+      "modern_en": "Calvin reads \"messengers of churches\" as commissioned envoys, calling holy saints \"Christ's glory\" since all virtue flows from his gift."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 8,
+      "verse": 24,
+      "summary_zh": "加尔文指出，保罗结尾叮嘱两件事：在所差使者面前切实显明爱心，并叫保罗替他们夸口不至落空；这些使者不仅亲眼见证，更必将他们的善行传扬于众教会面前。",
+      "key_quote_zh": "教会当在使者前显明爱心，使使徒夸口不落空，并在众教会前作美见证。",
+      "modern_en": "Calvin explains Paul urges proving love directly before the envoys, whose report will stand as a public testimony before all the churches."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 1,
+      "summary_zh": "加尔文指出，本节并非另起新题，而是延续上文表明保罗劝捐并非不信任哥林多人；对陷入匮乏的圣徒袖手旁观实属惨无人道，等同于侵吞他们理应得着的关爱。",
+      "key_quote_zh": "在圣徒需要帮扶之时袖手旁观实属不仁，等于亏负了弟兄理当领受之份。",
+      "modern_en": "Calvin notes Paul continues the same theme without distrust, warning that neglecting needy saints is worse than inhuman and defrauds their due."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 2,
+      "summary_zh": "针对保罗夸口亚该亚人一年前便已预备是否草率夸大的疑虑，加尔文辩护道，保罗只是如实转述他们一年前已议定的乐捐意愿，既非轻率失言，也无丝毫反复。",
+      "key_quote_zh": "保罗夸口亚该亚早已预备并非夸大失实，只是如实述说他们先前议定的意愿。",
+      "modern_en": "Calvin clears Paul of rash exaggeration in boasting of Corinth's year-old readiness, explaining he simply reported their settled resolve."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 3,
+      "summary_zh": "加尔文阐释保罗既信任他们又差弟兄先行催办的苦心：保罗替他们作了担保，若言行不符必使双方同蒙羞辱，故哥林多人理当善意领会他这番审慎忧虑。",
+      "key_quote_zh": "保罗既替教会作了善意担保，便借提前差遣弟兄防备言行不符，保全双方美名。",
+      "modern_en": "Calvin explains Paul sent the brethren ahead to protect both his and Corinth's good name, lest deeds fail to match his proud promise."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 4,
+      "summary_zh": "加尔文引述布代乌斯与波利比乌斯的希腊文用例，指正古译作“实体”与伊拉斯谟译作“题材”均失之疏漏，此词在此意为“确信的胆量”，与保罗行文脉络浑然契合。",
+      "key_quote_zh": "此处希腊词并非指实体或题材，而是确信与胆量，正与保罗的语境严丝合缝。",
+      "modern_en": "Calvin cites Budaeus and Polybius to correct earlier versions of hypostasis, proving it means confident boldness matching Paul's flow."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 5,
+      "summary_zh": "加尔文坚持直译“祝福”而非泛译“捐款”，因希腊词承接希伯来文兼含赐福与慷慨施舍之义：正如上帝一颔首便沛然赐福，施舍在人间也当如宽宏祝福而非吝啬勉强。",
+      "key_quote_zh": "周济圣徒当如上帝慷慨赐福般宽宏乐意，绝不可沦为出于吝啬的勉强敷衍。",
+      "modern_en": "Calvin retains \"blessing\" to echo Hebrew beracah, comparing generous human almsgiving with God's bountiful blessing rather than stingy giving."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 6,
+      "summary_zh": "加尔文赞叹播种比喻精妙绝伦：撒种落地腐烂看似损失，终必迎来丰收；周济穷人亦复如此，主必记念回报，故此处“祝福”正与吝啬相对，意指宽宏丰厚的施舍。",
+      "key_quote_zh": "周济穷人恰如撒种落地，眼前看似减损，却必在上帝所定的收割之季迎来丰收。",
+      "modern_en": "Calvin admires the sowing simile: alms seem lost like buried seed yet yield a rich harvest, contrasting generous \"blessing\" with sparing."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 7,
+      "summary_zh": "加尔文指出，上帝衡量慷慨不在数额多寡，重在内心甘愿；上帝并非如暴君般强逼勒索，乃是如慈父般喜悦儿女出于甘心乐意的顺服，故保罗绝不勉强人违心捐输。",
+      "key_quote_zh": "上帝并非强逼勒索的暴君，乃如慈父般看重儿女甘心乐意的心志胜过数额多寡。",
+      "modern_en": "Calvin teaches God weighs cheerful disposition over sum, requiring willing filial obedience as a Father rather than extorting like a tyrant."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 8,
+      "summary_zh": "加尔文指出，不信常怂恿我们自私守财、唯恐施舍后自己短缺；保罗借上帝必加倍充足的美妙应许驱散此疑惧，教导财富本为彼此周济而赐，绝非供人私自囤积。",
+      "key_quote_zh": "不信常滋生守财吝啬，保罗以主必供应的应许教导财富原为彼此分享而非私藏。",
+      "modern_en": "Calvin notes Paul counters stingy distrust with God's promise of sufficiency, reminding us wealth is given for sharing, not hoarding."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 9,
+      "summary_zh": "加尔文指出，保罗引诗篇一一二篇证明敬虔人的仁义绝非昙花一现，乃如长流不息的泉源持续涌出慷慨周济，借此劝勉信徒行善切不可灰心丧志。",
+      "key_quote_zh": "敬虔人的慷慨仁义如常涌不息的活泉，激励信徒在周济善工上恒久不懈。",
+      "modern_en": "Calvin explains Paul quotes Psalm 112:9 to picture godly charity flowing like a perennial fountain, urging believers never to tire of doing good."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 10,
+      "summary_zh": "加尔文赞叹“赐种给撒种的”是对上帝满含安慰的婉称：农夫看似凭己劳作收获，实则连种子与食粮皆出上帝恩手；而救济邻舍匮乏正是公义不可或缺的重要部分，忽略即不义。",
+      "key_quote_zh": "连撒种农夫的种子与食粮皆出自上帝恩赐，而周济邻舍匮乏正是真公义的要项。",
+      "modern_en": "Calvin calls this phrase a consoling title for God—who supplies farmers both seed and bread—noting neglect of needy neighbors is unrighteous."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 11,
+      "summary_zh": "加尔文阐明信徒的真富足：把一切忧虑卸给上帝、深信祂的护理供应，从而不被疑惧束缚、甘心按主旨意施予；这份慷慨不仅助人，更必借众人向哥林多全盘敬虔献上感恩。",
+      "key_quote_zh": "信徒的真富足在于深信上帝护理供应，不受疑惧拦阻而甘心施舍，叫众口归荣。",
+      "modern_en": "Calvin defines true Christian wealth as trusting God's providence enough to give freely, multiplying thanks to God for all of Corinth's piety."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 12,
+      "summary_zh": "加尔文解析“供给的事”所用希腊词兼含“献祭”与“公职服事”两重含义，二者在此均极为贴切：周济圣徒既像蒙主悦纳的属灵祭物，也是教会共同分担的尊贵事奉。",
+      "key_quote_zh": "周济穷圣徒既如蒙上帝悦纳的属灵献祭，亦是众教会共同承接的尊贵服事。",
+      "modern_en": "Calvin notes Greek leitourgia fits both senses well—calling charitable relief a spiritual sacrifice and a shared public ministry."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 13,
+      "summary_zh": "加尔文指出，“凭据”意即切实考验：向千里之外的弟兄慷慨解囊足以检验哥林多人的真爱，更借众圣徒同心合意的乐捐，公开印证他们真心顺服基督的福音真道。",
+      "key_quote_zh": "同心合意慷慨周济远方圣徒，正是向世人证实自己真心顺服基督福音的有力凭据。",
+      "modern_en": "Calvin reads \"experiment\" as a genuine test: generous, unanimous relief for distant brethren proves heartfelt obedience to the gospel of Christ."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 9,
+      "verse": 14,
+      "summary_zh": "加尔文指出，保罗不遗余力列举激励乐捐的诸般果效：既安慰圣徒、归荣上帝、公开认信，更赢得耶路撒冷众圣徒发自感恩的挚爱与恳切代祷，终以赞美上帝难言恩赐作结。",
+      "key_quote_zh": "慷慨乐捐不仅荣耀上帝、印证真信，更必收获众圣徒满怀感恩的挚爱与恳切代祷。",
+      "modern_en": "Calvin sums up Paul's motives: generous giving comforts saints, glorifies God, confesses faith, and reaps grateful goodwill and earnest prayers."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 1,
+      "summary_zh": "加尔文指出，保罗至此转入驳斥假使徒毁谤并压制桀骜恶人：对手诬蔑他只在信中雷霆发威、见面便胆怯如“色厉内荏”；保罗字面上顺其讽语，实质却寸步不让。",
+      "key_quote_zh": "假使徒诬蔑保罗信中严厉、见面怯懦，保罗借基督温柔劝勉，字面承接实则寸步不让。",
+      "modern_en": "Calvin notes Paul confronts slanderers calling his bold letters mere bravado, ironically echoing their words while yielding nothing."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 2,
+      "summary_zh": "加尔文认为本节补全上文祈求：好牧者总愿温和吸引群羊受教，免被迫施严厉；而诬蔑保罗凭血气行事者，纯属只看外貌、盲视内在属灵实底的野心之徒。",
+      "key_quote_zh": "好牧者宁愿柔和吸引群羊归顺，唯有被野心蒙蔽者才只看外貌而轻视保罗。",
+      "modern_en": "Calvin sees Paul gently pleading for teachability lest severity be forced, noting only ambitious critics judged him by surface appearances."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 3,
+      "summary_zh": "加尔文阐释“在血气中行事”仅指活在今生肉身牢笼中，但这毫不拦阻圣灵大能在软弱中灿烂彰显；正如宝贝放在瓦器中，使徒纵带肉体软弱，仍凭属灵大能争战。",
+      "key_quote_zh": "使徒虽活在肉身软弱之中，却绝不凭血气争战，上帝属灵大能反在软弱中灿然彰显。",
+      "modern_en": "Calvin explains \"walking in the flesh\" simply means mortal life, which never stops God's spiritual power from shining brightly in weakness."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 4,
+      "summary_zh": "加尔文盛赞保罗以争战喻福音圣职极为贴切：基督徒一生皆属灵争战，撒但绝不休战；为叫独一上帝在世间放光，必须借属灵兵器彻底攻破并消散一切世俗骄傲荣华。",
+      "key_quote_zh": "基督徒一生皆是与撒但无休战之期的属灵争战，唯攻破世俗骄傲，上帝荣耀方得独显。",
+      "modern_en": "Calvin calls warfare an apt image for Christian life and ministry, where spiritual weapons demolish worldly pride so God alone shines forth."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 5,
+      "summary_zh": "加尔文指出，保罗在此论述归顺基督的必经预备：人若仍自恃判断、自以为聪明，便离基督尚远；唯有借圣灵引导将一切高傲心意夺回，甘心作基督的俘虏，方能真顺服祂。",
+      "key_quote_zh": "人若仍自恃聪明便远离基督，唯有借圣灵引导将心意夺回，甘心作主俘虏方得顺服。",
+      "modern_en": "Calvin teaches that self-reliant reason bars us from Christ until the Spirit leads our thoughts into willing captivity under Christ's obedience."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 6,
+      "summary_zh": "加尔文指出，保罗此言旨在震慑狂妄反对圣职者，叫他们明白使徒警告绝非虚张声势的空话：基督所赐权柄不仅引甘心者顺服，更随时备妥严惩顽梗不化的悖逆之徒。",
+      "key_quote_zh": "使徒的警戒绝非虚张声势的空话，主所赐权柄随时备妥严惩顽梗悖逆之辈。",
+      "modern_en": "Calvin notes Paul warns insolent foes that his threats are no empty bugbears, since apostolic authority stands ready to punish hardened rebels."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 7,
+      "summary_zh": "加尔文主张此句为责备语气，斥责哥林多人被虚浮外貌假象蒙蔽；同时揭露假使徒以“属基督”作幌子为自己攫取声望与权势，而保罗绝不输于任何真属基督之人。",
+      "key_quote_zh": "保罗责备哥林多人只看欺人的外貌假象，揭穿假使徒借属基督之名谋取私利威望。",
+      "modern_en": "Calvin reads verse 7 as chiding Corinth for judging by outward masks, exposing rivals who used \"belonging to Christ\" to claim personal prestige."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 8,
+      "summary_zh": "加尔文指出，保罗虽谦卑自列于众人之中，却绝不损及超群的使徒权柄；他提醒教会：主赐权柄绝非用来伤害毁灭灵魂，而是专一为了他们得救与属灵造就，故夸口并不羞愧。",
+      "key_quote_zh": "使徒固然谦卑却绝不轻弃主赐权柄，这权柄绝非伤害灵魂，乃是专一为了教会造就。",
+      "modern_en": "Calvin notes Paul retains his full apostolic dignity while reminding Corinth that his God-given authority serves solely to build up souls."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 9,
+      "summary_zh": "加尔文指出，保罗再次正面击碎“书信威严吓人、见面怯懦不敢出声”的流言，郑重警告造谣者：他不在场时在信中所言如何，亲临哥林多时在行动上也必同样言出必行。",
+      "key_quote_zh": "保罗郑重堵住“信中威严、当面怯懦”的谗言，宣告亲临之时必以实干印证所写之言。",
+      "modern_en": "Calvin notes Paul refutes once more the slander that his letters merely bluff from afar, promising his deeds in person will match his words."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 12,
+      "summary_zh": "加尔文指出，保罗以辛辣反讽同时刺痛自吹自擂的假使徒与盲目喝彩的哥林多人：那些以己为尺、互相吹捧的野心之徒，本欲拼命博取荣耀，结果反招致最怕承受的耻笑羞辱。",
+      "key_quote_zh": "以己为尺自我吹捧的假使徒本欲狂热追逐荣耀，最终却只落得自取羞辱与耻笑。",
+      "modern_en": "Calvin hears biting irony striking both self-measuring boasters and applauding Corinthians, noting greedy pursuit of glory ends in ridicule."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 13,
+      "summary_zh": "加尔文指出，保罗以自身节制反衬假使徒的狂妄，确立正当夸口的准绳：安守上帝所划定的工场界限，唯求上帝印证而不妄贪分外之功，与毫无上帝认证的假使徒泾渭分明。",
+      "key_quote_zh": "正当夸口的唯一准绳在于安守上帝划定的界限与托付，绝不贪求分外的虚荣。",
+      "modern_en": "Calvin defines true moderation as staying within God's allotted bounds and approval, contrasting Paul with unaccredited false apostles."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 14,
+      "summary_zh": "加尔文解析“过于自己的界限”恰如贪名者奋力伸长手臂、踮脚抢夺够不着的东西，极其丑陋；保罗却名正言顺率先将宝贵基督福音带到哥林多，绝无丝毫越界抢功之举。",
+      "key_quote_zh": "贪求虚名者常如踮脚伸臂强夺不属己之物，保罗却率先携宝贵福音合法抵达哥林多。",
+      "modern_en": "Calvin unpacks the overstretching metaphor as ugly greed for glory, noting Paul legitimately reached Corinth first bearing the precious gospel."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 15,
+      "summary_zh": "加尔文指出，保罗至此放胆痛斥掠夺他人劳苦的假使徒：保罗历尽艰辛开辟哥林多教会，他们却在现成坦途上坐收别人庄稼、抢占凯旋之功，竟还厚颜无耻反过来毁谤开荒者。",
+      "key_quote_zh": "保罗浴血争战开辟教会，假使徒却坐享现成凯旋、收割他人庄稼，竟还反噬开荒忠仆。",
+      "modern_en": "Calvin notes Paul openly rebukes intruders who reaped his hard-won harvest and enjoyed a triumph where he fought the battle, while reviling him."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 17,
+      "summary_zh": "加尔文细辨本节“指着主夸口”与哥林多前书一章不同：前书重在归一切恩惠于上帝，此处则将己与他人一同传唤至上帝审判台前，宣告惟独上帝有权评判我们，人绝不可自断是非。",
+      "key_quote_zh": "我们绝无资格在自身之事上充当裁判，唯有将评判之权完全交予上帝方配在主里夸口。",
+      "modern_en": "Calvin distinguishes this from 1 Corinthians 1:31: here \"glory in the Lord\" submits all claims to God alone as the only competent Judge."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 10,
+      "verse": 18,
+      "summary_zh": "加尔文指出，借虚伪表象哄骗世人司空见惯，因此信徒与牧者应当放下一切别样计较，专一追求蒙上帝悦纳——单单得着主的称许，其价值远胜过全世界的掌声与喝彩。",
+      "key_quote_zh": "以假象哄骗世人屡见不鲜，唯独蒙上帝称许的价值远胜过全世界的掌声与赞誉。",
+      "modern_en": "Calvin warns deceiving humans with false show happens daily, urging us to prize God's sole approval above all the applause of the world."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 1,
+      "summary_zh": "加尔文洞察保罗的修辞策略：见哥林多人耳根仍被偏见占据，先婉转表露盼望，旋即鼓起胆量直接命令他们宽容自己迫不得已如“愚妄”般的自陈，显出他实非好夸之人。",
+      "key_quote_zh": "面对仍被偏见占据的听众，保罗先婉转祈愿继而坦然要求宽容其迫不得已的自陈。",
+      "modern_en": "Calvin traces Paul's rhetorical shift from hesitant wish to confident request as he reluctantly enters his \"folly\" of self-defense."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 2,
+      "summary_zh": "加尔文区分两种愤恨：一出自败坏自爱，一出自为上帝荣耀的圣洁热心；保罗炽烈如火的嫉妒驱使他无法安坐，务要将教会如贞洁童女献给基督，加尔文并认为此译胜过伊拉斯谟。",
+      "key_quote_zh": "为上帝荣耀而燃起的圣洁愤恨令牧者坐立难安，唯愿将教会如贞洁童女献给基督。",
+      "modern_en": "Calvin contrasts selfish jealousy with godly zeal to present the Church as a pure virgin to Christ, improving on Erasmus's rendering."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 3,
+      "summary_zh": "加尔文阐明教会的属灵贞洁在于持守向基督纯一清洁之心；撒但极少公然亮明敌意，往往效法诱惑夏娃的故技，披着似是而非的敬虔借口暗暗潜入，借诡计诱人偏离纯正真道。",
+      "key_quote_zh": "撒但诱惑教会正如欺骗夏娃，从不公然自称仇敌，乃披着似是而非的借口暗中潜入。",
+      "modern_en": "Calvin defines spiritual virginity as pure devotion to Christ, warning that Satan creeps in under plausible pretexts just as he beguiled Eve."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 4,
+      "summary_zh": "加尔文指出，保罗直责哥林多人极其荒谬的双重标准：对生养他们的真使徒动辄挑剔恼怒，反倒对骄横傲慢、从未起初传给他们真福音的假使徒百般容忍、甘之如饴。",
+      "key_quote_zh": "对真牧者的些微责备动辄恼怒，却对傲慢假使徒百般容忍，显出教会何等糊涂偏颇。",
+      "modern_en": "Calvin exposes Corinth's double standard: touchy at Paul's mildest rebuke yet meekly bearing proud rivals who brought no true gospel."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 5,
+      "summary_zh": "加尔文指出，保罗宣告自己绝不逊于最大的使徒，以此定哥林多人忘恩之罪：他们亲历过保罗卓越的职事，竟将他应得的权威拱手让与毫无价值之徒，违背当按所领恩赐敬重人之理。",
+      "key_quote_zh": "人既领受了上帝借忠仆所施的恩赐与益处，却将当归的敬重转予无用之辈，实属忘恩。",
+      "modern_en": "Calvin notes Paul convicts Corinth of ingratitude by ranking equal to the chief apostles, teaching honor is due wherever God's graces profit us."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 6,
+      "summary_zh": "加尔文借灵魂与身体之喻精解“言语”与“知识”：言语是外在辞藻修饰，知识乃真道核心实质；保罗坦承不尚浮华词藻，却在真道实质上处处显明，绝不亏欠教会。",
+      "key_quote_zh": "辞藻之于真道犹如身体之于灵魂，保罗虽不尚浮华口才，却在真道实质上毫无亏欠。",
+      "modern_en": "Calvin likens rhetorical polish to a body and doctrinal substance to a soul: Paul may be plain in speech, yet never lacking in solid knowledge."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 7,
+      "summary_zh": "加尔文指出，保罗为造就教会并防备假使徒借口而甘心“自居卑微”、白白传道，本是极当称颂的美德，哥林多人反以此轻看他，将其忘恩无理暴露无遗。",
+      "key_quote_zh": "保罗为造就教会、堵住敌口而甘心自居卑微，这崇高美德竟反遭哥林多人轻视。",
+      "modern_en": "Calvin notes Paul's voluntary self-abasement to edify Corinth and block rivals' pretexts deserved high praise, yet was unfairly held against him."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 8,
+      "summary_zh": "加尔文指出，保罗故意选用刺耳的军旅隐喻“亏负（抢夺）别的教会”，借此凸显哥林多人恩将仇报何等荒谬；别处教会甘心供给乃属灵争战合宜军饷，保罗绝非强取豪夺。",
+      "key_quote_zh": "保罗借别处教会甘心供给的属灵军饷来体恤哥林多，反遭轻慢，实属极不公允。",
+      "modern_en": "Calvin notes the blunt word \"robbed\" spotlights Corinth's ingratitude, clarifying other churches freely gave spiritual warfare wages."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 9,
+      "summary_zh": "加尔文指出，保罗虽亲手作工，但手艺收入尚不足糊口，才在真实缺乏中接受清贫马其顿弟兄补足，免累富足的哥林多；加尔文不禁慨叹：今日世上马其顿人何其少，哥林多人何其多！",
+      "key_quote_zh": "贫寒的马其顿人反倒替富足的哥林多补足使徒缺乏，今日世间马其顿人实在寥寥无几。",
+      "modern_en": "Calvin notes hand labor fell short in want so poorer Macedonians helped Paul, lamenting how few Macedonians and how many Corinthians exist."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 10,
+      "summary_zh": "加尔文指出，为消除哥林多人怀疑他是在拐弯抹角讨要日后供给，保罗以“基督的诚实”郑重起誓，表明自己在亚该亚全境决不接受馈赠，务要守住这白白传道的夸口。",
+      "key_quote_zh": "保罗以基督的诚实庄严起誓绝不索取亚该亚的供给，彻底打消人疑其变相募财之念。",
+      "modern_en": "Calvin calls \"the truth of Christ is in me\" a solemn oath sealing Paul's refusal of pay in Achaia against suspicion of seeking gifts."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 11,
+      "summary_zh": "加尔文指出，保罗预料对方会以“拒收资助岂非不爱我们”发难，遂直接呼求上帝鉴察心肠；加尔文借此驳斥不分青红皂白一律禁止一切合法起誓的狂热分子。",
+      "key_quote_zh": "遇有正当缘由而呼求上帝作证完全合法，不分黑白一律禁止起誓实乃狂热之举。",
+      "modern_en": "Calvin notes Paul preempts doubts about his love by calling God to witness, rebuking fanatics who indiscriminately condemn every lawful oath."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 12,
+      "summary_zh": "加尔文点破假使徒的伎俩：他们刻意免费服事，借看似超凡热心拉拢无知信徒；保罗若行使受供之权便正中其下怀，故他同样坚持白白传道，彻底斩断对手自诩高人一等的把柄。",
+      "key_quote_zh": "假使徒借免费服事装点虚伪热心以拉拢无知者，保罗遂坚持白白传道斩断其夸口机会。",
+      "modern_en": "Calvin exposes rivals' tactic of preaching unpaid for showy zeal, showing Paul likewise preached free to strip away their boast of superiority."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 13,
+      "summary_zh": "加尔文指出，保罗不仅打平对手筹码，更彻底撕去其伪善面具：假使徒轻看钱财实为骗人幌子，犹如淫妇伪装端庄，假冒比众圣仆更炽热的热心正是对美德最危险的亵渎。",
+      "key_quote_zh": "假使徒以不贪钱财作行骗伪装，犹如淫妇假扮端庄，乃是对圣洁美德最危险的亵渎。",
+      "modern_en": "Calvin notes Paul strips rivals of all praise: despising money as bait is like a harlot faking modesty, a dangerous profanation of virtue."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 14,
+      "summary_zh": "加尔文以大推小阐释：若众恶之首撒但尚且从不以狰狞真面目示人，总披光明天使外衣诱人入网，其差役伪装仁义执事何足为奇？基督仆人切莫被假面具蒙蔽，当察究真理实质。",
+      "key_quote_zh": "撒但从不以真面目害人，总披光明外衣设套，故信徒绝不可迷信面具而须察验实质。",
+      "modern_en": "Calvin argues from greater to less: since Satan always masks himself in light to ensnare us, believers must look past disguises to solid truth."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 15,
+      "summary_zh": "加尔文指出，本节赐给敬虔人莫大安慰，展现保罗刚毅无畏之风骨：他轻看世人愚妄的评断，怀着无惧上帝审判的清洁良心，坦然忍耐等候主日显明各人按行为所受的结局。",
+      "key_quote_zh": "怀着无惧上帝审判的清洁良心，敬虔人便能轻看世人愚妄评断，坦然等候主日公判。",
+      "modern_en": "Calvin sees courageous comfort here: Paul despises foolish human verdicts with a clear conscience, calmly waiting for God's final reckoning."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 16,
+      "summary_zh": "加尔文指出保罗此言具有双重用意：既揭露假使徒厚颜无耻大肆吹嘘的丑态，又责备哥林多人硬逼素不自夸的保罗走上这违心之路；明智者轻看旁枝末节，唯愚妄人沉溺其中。",
+      "key_quote_zh": "保罗违心自夸实为哥林多人所逼，意在照出厚颜无耻大肆自我吹捧之辈的丑态。",
+      "modern_en": "Calvin notes Paul's twofold aim: shaming self-trumpeting rivals and reproving Corinth for forcing him reluctantly into side matters fools love."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 17,
+      "summary_zh": "加尔文指出，保罗心目虽始终仰望上帝，却故意套用假使徒的狂傲腔调反照并降卑他们，好打开哥林多人的眼睛；并重申此处希腊词仍意为“夸口的胆量”，非“实体”。",
+      "key_quote_zh": "保罗并非真心自捧，乃借套用假使徒的狂傲腔调反照并降卑他们，以开启教会的眼睛。",
+      "modern_en": "Calvin explains Paul adopts rivals' foolish posture solely to mirror and humble them, reiterating that hypostasis here means \"boldness.\""
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 18,
+      "summary_zh": "加尔文指出，保罗毫不贪恋虚名，宁可自己承受“凭肉体夸口”的责难，也要借此揭穿假使徒的虚妄——若众人凭世俗外貌自夸竟受称赞，凭何单单归咎于被迫回应的保罗？",
+      "key_quote_zh": "保罗宁愿担受自夸之责，也要戳破那些凭世俗外貌受人追捧之假使徒的虚浮画皮。",
+      "modern_en": "Calvin observes Paul gladly risks blame for \"carnal boasting\" if doing so exposes the hollowness of rivals applauded for worldly show."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 19,
+      "summary_zh": "加尔文指出“你们既是精明人”满带反讽：若非骄傲自大，他们绝不至轻看保罗；既自诩聪明，不妨也宽容他们眼中如愚妄人的保罗。由此亦可见此话主针对部分薄情傲慢分子。",
+      "key_quote_zh": "保罗以“精明人”反讽傲慢自大的批评者，显明此番责备主要针对部分轻慢他的分子。",
+      "modern_en": "Calvin hears sharp irony calling arrogant critics \"wise\" so they might bear with him as a fool, noting this targets specific unkind members."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 20,
+      "summary_zh": "加尔文剖析此节三解后深切感叹世人自古以来的怪诞悖逆：多少听众耳朵娇嫩、听不得半句真理劝戒，宁肯忍受假师傅奴役践踏如受酷刑，也不愿顺服基督温柔轻省的轭。",
+      "key_quote_zh": "耳根娇嫩厌弃真理者，竟宁忍假师傅酷刑般奴役，却拒受基督温柔之轭。",
+      "modern_en": "Calvin weighs three readings and laments how tender-eared hearers gladly endure tyrants' rack while recoiling from Christ's gentle sway."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 21,
+      "summary_zh": "加尔文指出，保罗直问哥林多人凭何厚彼薄此，并郑重宣告自己绝非软弱可轻之辈；一旦被迫展开较量，无论在任何荣耀的领域，他都不逊色于任何对手。",
+      "key_quote_zh": "保罗绝非软弱可轻之辈，一旦被迫较量，无论何等荣耀资历他皆不逊色于任何对手。",
+      "modern_en": "Calvin notes Paul counters contempt for his supposed weakness by asserting that in every genuine point of honor he stands inferior to none."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 22,
+      "summary_zh": "加尔文指出，保罗先逐项回击对手最爱炫耀的显赫家世：虽不过是空洞愚蠢的血统夸口，保罗仍连用希伯来人、以色列人、亚伯拉罕后裔三重名分与之对等抗衡，令其无辞可夸。",
+      "key_quote_zh": "血统本是空洞夸口，保罗仍连列三重显赫家世，令炫耀身世者无辞可逞。",
+      "modern_en": "Calvin observes Paul matches rivals' empty pedigree boasts across three lineage titles—Hebrew, Israelite, seed of Abraham—leaving them nothing."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 23,
+      "summary_zh": "加尔文指出，保罗像吹散轻烟般吹散对手肉体夸口后，一涉及真正配受称赞的“基督仆人”实绩，便不再满足于平起平坐，乃以屡次劳苦与濒死明证将虚浮假使徒远远甩在身后。",
+      "key_quote_zh": "保罗吹散肉体夸口，在真作基督仆人的劳苦死难上把假使徒远远抛在身后。",
+      "modern_en": "Calvin notes that after blowing away carnal boasts like smoke, Paul rises far above rivals in true apostolic proofs—labors and frequent deaths."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 24,
+      "summary_zh": "加尔文考证犹太人当时虽无死刑司法权，仍获准依申命记二十五章施行不过四十下的“适度鞭刑”以防伤残；保罗特言“四十减去一下”，正凸显犹太人每次皆施以极刑般的顶格严酷。",
+      "key_quote_zh": "特书四十减去一下正凸显每次皆受律法顶格之刑，见证保罗所忍受的极度残酷迫害。",
+      "modern_en": "Calvin links the thirty-nine stripes to Deuteronomy 25's forty-stripe cap, noting the exact count shows utmost severity against Paul."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 25,
+      "summary_zh": "加尔文指出，路加在使徒行传仅记载一次石击、一次鞭打与一次船坏，由此可见保罗一生所受苦难远多于史书所录；圣经叙事本不求事无巨细，唯择要记载关键史迹。",
+      "key_quote_zh": "保罗三次被棍打足见他所受苦难远超行传所录，因路加只择要记述最具代表性的事迹。",
+      "modern_en": "Calvin observes Paul's three beatings prove he suffered far more than Acts records, since Luke selectively narrates only the chief events."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 26,
+      "summary_zh": "加尔文指出，保罗同时面对本族犹太人的仇恨、外邦人的敌视，以及假弟兄暗中设下的网罗，三重危难交加，正应验主基督预言门徒必为祂的名被众人恨恶。",
+      "key_quote_zh": "同族仇恨、外邦敌视与假弟兄网罗齐至，使保罗切身应验了为主名被众人恨恶之言。",
+      "modern_en": "Calvin notes perils from countrymen, Gentiles, and false brethren converged on Paul, fulfilling Christ's word that his servants are hated by all."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 27,
+      "summary_zh": "加尔文将此处“多次不得食”解作自愿禁食，借这无数苦难凭证反衬毫无奉献受苦的软弱浮夸之徒；同时叮嘱：若无清洁良心事奉基督，纵使一切外在劳苦也会被玷污失色。",
+      "key_quote_zh": "无数劳苦患难固然印证基督真仆，但以清洁良心事奉基督始终是压倒一切的根本。",
+      "modern_en": "Calvin reads \"fastings\" as voluntary abstinence distinguishing true servants from soft boasters, while stressing a pure conscience remains chief."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 28,
+      "summary_zh": "加尔文指出，除四面涌来的非常苦难外，还有日日压身的“日常重担”——为众教会挂心；因为撒但时刻竭尽所能骚扰教会、无所不用其极，使牧者一刻不得松懈。",
+      "key_quote_zh": "除非常患难之外，为众教会日日挂心乃牧者的日常重担，因撒但从未停止骚扰教会。",
+      "modern_en": "Calvin renders epistasis as Paul's \"ordinary burden\"—daily care for all churches—since Satan leaves no stone unturned to trouble believers."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 29,
+      "summary_zh": "加尔文痛斥那些对弟兄软弱漠不关心甚至恣意践踏之辈，指出其病根在于心中根本不顾念教会；真牧者的关切必生发深沉同情，叫他感同身受、设身处地体贴每一个肢体。",
+      "key_quote_zh": "真牧者对教会的深切挂念必生发感同身受的同情，使他置身众人处境体贴一切软弱者。",
+      "modern_en": "Calvin rebukes uncaring leaders who trample weak brethren, teaching genuine church concern breeds deep sympathy entering everyone's feelings."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 30,
+      "summary_zh": "加尔文总结前文脉络：保罗宁愿单单夸耀与自己软弱相连之事——饥渴、监禁、石击、鞭打等世人避之唯恐不及、视作莫大奇耻大辱的遭遇，借此彻底颠覆世俗荣耀观。",
+      "key_quote_zh": "保罗偏偏夸耀饥渴、监禁与鞭打等世人引以为耻的软弱，彻底颠覆了世俗的荣耀标准。",
+      "modern_en": "Calvin concludes Paul deliberately boasts only in infirmities—hunger, chains, stripes—the very hardships the world considers shameful."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 11,
+      "verse": 31,
+      "summary_zh": "加尔文指出，保罗为证实非凡经历而敬畏呼求上帝作证，立下敬虔起誓的楷模；大马士革缒筐脱险乃是保罗初入主军时的“新兵操练”，尚为新兵便历此险阻，何况日后久经沙场！",
+      "key_quote_zh": "大马士革缒筐脱险乃保罗新兵操练，为明真情敬畏呼求上帝作证亦属敬虔。",
+      "modern_en": "Calvin notes Paul models a pious oath and calls the Damascus escape his raw-recruit apprenticeship—foreshadowing a veteran soldier's courage."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 1,
+      "summary_zh": "加尔文指出，保罗仿佛奔至中途突然勒马自制，以此犀利羞辱四处乞讨称赞的对手，并表明自己极不情愿卷入此争；同时辨明“异象”重在眼见呈象，“启示”则指主解明其真意。",
+      "key_quote_zh": "保罗中途勒马停夸羞辱乞赞对手，并辨明异象在呈象、启示在主解明真意。",
+      "modern_en": "Calvin sees Paul halting mid-course to shame praise-begging foes, separating a vision shown to the eye from revelation giving its sense."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 2,
+      "summary_zh": "加尔文指出，保罗恪守节制仅举一例，且以第三人称述说，宛如坦言自己本宁愿缄默深藏心底；关于“第三层天”，指极少数蒙主特恩者所达至的至高属天奥秘境界。",
+      "key_quote_zh": "保罗以第三人称述说被提经历，显明他本愿缄默深藏，只为节制自守而仅举此一例。",
+      "modern_en": "Calvin notes Paul's third-person restraint shows he preferred silence, reading \"third heaven\" as the rare pinnacle of divine revelation."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 4,
+      "summary_zh": "加尔文考证“乐园”原指上帝极美之园，引申为天上荣耀；保罗听见“隐秘的言语不可说”，正好为人类求知立下清醒界限：切莫好高骛远，唯当寻求上帝乐意向教会启示的真理。",
+      "key_quote_zh": "乐园隐秘之言为人类求知划下界限：除了上帝乐意向教会启示的真理，切莫妄求探究。",
+      "modern_en": "Calvin traces \"paradise\" to heavenly glory and draws a firm limit from unspeakable words: seek to know only what God reveals to his Church."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 5,
+      "summary_zh": "加尔文阐释保罗的言外之意：他手握充分夸口实据却宁愿只夸软弱；然若恶意敌手执意步步紧逼，他们必将领教自己招惹的乃是上帝亲自高举、足能揭穿他们愚妄的忠仆。",
+      "key_quote_zh": "保罗虽握实据却宁单夸软弱，若恶人紧逼，方显上帝高举忠仆以揭其愚妄。",
+      "modern_en": "Calvin explains Paul prefers boasting in weakness yet warns persistent foes they face a servant exalted by God to expose their folly."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 6,
+      "summary_zh": "加尔文指出，保罗预堵恶人嘲讽他“不敢夸是因无货可夸”，明言自己有真凭实据却刻意节制，免得人高看他过于亲眼所见所闻——这恰暗刺虚张声势、实无建树的假使徒。",
+      "key_quote_zh": "保罗手握真凭实据却刻意克制自夸，免人高看过于实见，反照虚张声势的假使徒。",
+      "modern_en": "Calvin notes Paul refutes claims he lacked credentials yet restrains himself so people judge by real deeds, shaming empty false apostles."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 7,
+      "summary_zh": "加尔文将“刺”解作驱牛的刺棒，驳斥种种荒诞臆测，指出这是上帝用来压制保罗因大启示生发骄傲的管教之杖；撒但本将毒刺蘸满致命毒药，主却施奇恩将剧毒转化为医治良药。",
+      "key_quote_zh": "撒但的刺本蘸满致命毒药，上帝却以奇异慈爱将本性致死的毒刺转化为谦卑良药。",
+      "modern_en": "Calvin reads the thorn as a goad curbing pride, marveling at God's special mercy in turning Satan's deadly poisoned sting into healing medicine."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 8,
+      "summary_zh": "加尔文指出，“三次”指屡次恳切祷告，显明此刺极其痛苦难熬；主竟未应允撤去，既显保罗何等需要谦卑操练，更教导上帝常在烈怒中应允恶人所求，却因深知何为有益而婉拒爱子。",
+      "key_quote_zh": "上帝常因深知何为真正有益而婉拒圣徒所求，反倒在烈怒中任凭恶人如愿以偿。",
+      "modern_en": "Calvin reads \"thrice\" as repeated prayer, noting God denies saints what he grants the wicked in wrath because he knows what profits us."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 9,
+      "summary_zh": "加尔文指出，无论借特别声音抑或圣灵内心坚固，上帝既以安慰托住我们不致绝望，便是已垂听应允；我们纵受长久苦难亦当以主恩为足、甘心领受管教，绝不可窃取上帝荣耀。",
+      "key_quote_zh": "上帝借圣灵在内坚固安慰使人不绝望，便是垂听祷告，叫人以主恩为足。",
+      "modern_en": "Calvin notes God answers as his Spirit sustains inward patience, urging us to rest in sufficient grace and accept humbling discipline."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 10,
+      "summary_zh": "加尔文细辨保罗对“软弱”一词的语意转换：前文指肉体中受刺的煎熬，此处则扩大并回到那些招致世人轻蔑的外在凌辱、急难与逼迫，宣告主的能力恰在这些软弱中显为刚强。",
+      "key_quote_zh": "保罗从肉体受刺的软弱延伸至一切遭世人轻蔑的凌辱急难，在其中欢喜见证主大能。",
+      "modern_en": "Calvin sees \"weakness\" shift from the inward thorn to outward reproaches and hardships that drew worldly scorn yet show Christ's strength."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 11,
+      "summary_zh": "加尔文指出，保罗先前一再为被迫自夸致歉，如今转而直责哥林多人失职：当假使徒肆意毁谤保罗时，本该由教会挺身维护使徒声誉，正是他们的失职逼得保罗成了“愚妄人”。",
+      "key_quote_zh": "当假使徒恶意毁谤之时，教会本应主动为保罗申辩，正是他们的失职逼使他被迫自陈。",
+      "modern_en": "Calvin observes Paul turns from apology to rebuke: Corinth should have defended him against slanderers instead of forcing him into \"folly.\""
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 12,
+      "summary_zh": "加尔文将“使徒的凭据”解作印证圣职的印记，并深思为何首列“忍耐”：保罗在撒但与敌人百般攻击下屹立不屈、默默忍受无数冤屈，再加上神迹奇事，已足以确证其使徒职分。",
+      "key_quote_zh": "使徒职分的首要印记乃是百折不挠的忍耐，继而佐以神迹奇事，无需再另寻佐证。",
+      "modern_en": "Calvin calls apostolic signs divine seals, placing invincible patience first alongside miracles as ample confirmation of Paul's ministry."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 13,
+      "summary_zh": "加尔文指出，保罗以尖锐反讽加重哥林多人忘恩之罪：他们既饱享保罗使徒职分的一切印证与益处，竟仍附和毁谤；所谓“不累着你们的亏欠”，实乃恩上加恩，绝非真需致歉。",
+      "key_quote_zh": "未曾累着你们的亏欠满含辛辣反讽，直刺饱享主恩却附和毁谤的忘恩行径。",
+      "modern_en": "Calvin reads \"forgive me this wrong\" as sharp irony aggravating Corinth's ingratitude after enjoying every benefit of his unpaid ministry."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 14,
+      "summary_zh": "加尔文指出，保罗拒收供养出于两大崇高动机——单求得着他们本人而非财物，并怀慈父之心体恤儿女；同时说明此为保罗的父爱特例，不可反转用来剥夺其他牧者当得供养。",
+      "key_quote_zh": "真牧者绝非图谋从羊群身上牟利，乃怀慈父心肠单求得着群羊灵魂而非他们的财物。",
+      "modern_en": "Calvin notes Paul's two pure motives—seeking their souls, not wealth, like a father—without turning voluntary refusal into a rigid law."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 15,
+      "summary_zh": "加尔文惊叹保罗展露出超越世间父爱的挚情：不仅甘愿献上全部心力，更愿为他们灵魂耗尽性命，甚至在遭冷落回报时仍爱意不减；如此炽热之爱，纵是铁石心肠又岂能不被融化！",
+      "key_quote_zh": "纵然越发爱他们反越发少得爱，仍甘愿为灵魂耗尽性命，此等挚爱足以融化铁石心肠。",
+      "modern_en": "Calvin marvels at love surpassing even a father's—ready to spend life itself despite cold return—capable of melting a heart as hard as iron."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 16,
+      "summary_zh": "加尔文指出，恶人惯于“以己度人”，竟污蔑保罗表面拒收却借提多等暗中牟利；保罗坦然以同工清白反击，也借此教导教会挑选同工切不可草率敷衍，因同工清廉攸关牧者声誉。",
+      "key_quote_zh": "恶人惯于以己私心揣度忠仆，故挑选清廉可靠的同工切不可草率敷衍，务须极其审慎。",
+      "modern_en": "Calvin notes wicked critics measure others by their own greed, urging great care in choosing spotless coworkers to safeguard ministry."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 19,
+      "summary_zh": "加尔文指出，恶人甚至反咬保罗屡次申辩是心虚贪名；保罗郑重声明自己在上帝面前凭基督说话，维护清白全非为私利虚荣，唯恐圣职遭轻蔑而妨碍哥林多人的属灵造就。",
+      "key_quote_zh": "保罗维护声誉绝非贪恋个人虚名，唯恐圣职沦为笑柄而妨碍教会领受真道的造就。",
+      "modern_en": "Calvin shows Paul defends his integrity before God not from vanity or guilt, but solely so contempt will not hinder Corinth's edification."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 20,
+      "summary_zh": "加尔文指出，保罗深怕自己受轻视导致教会脱缰放纵、无视劝戒，这份忧惧纯出自深挚爱心；并总括首列诸罪（分争、嫉妒、毁谤等）的共同病根，正是自爱与野心摧毁了弟兄之爱。",
+      "key_quote_zh": "使徒的忧惧全出自深爱，而分争、嫉妒与毁谤等诸般乱象，总根源皆在于自爱与野心。",
+      "modern_en": "Calvin sees Paul's loving fear that disrespect loosed vice, summing up his first vice list as self-love and ambition killing charity."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 12,
+      "verse": 21,
+      "summary_zh": "加尔文指出，对手拿保罗的卑微羞辱作把柄，保罗却反将责难归回哥林多少数顽梗行淫未悔改者：教会的长进本是牧者的荣耀，反之信徒沉沦罪恶便使忠仆在上帝面前蒙羞哀恸。",
+      "key_quote_zh": "教会的长进本是牧者的荣耀，信徒顽梗犯罪不悔改则叫忠心牧者在上帝面前蒙羞哀哭。",
+      "modern_en": "Calvin turns the taunt of humiliation back on impenitent sinners: a flock's growth honors its pastor, while lingering vice brings shame."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 1,
+      "summary_zh": "加尔文澄清保罗严词并非针对全教会，而是指向其中少数沉溺淫乱纷争、溃烂顽梗的肢体；三次不倦劝戒与亲临考验之恒心，犹如律法所要求的三位见证人，足令顽梗者无可推诿。",
+      "key_quote_zh": "保罗的严厉专指教会中少数溃烂顽梗的肢体，三次不倦的忍耐考验犹如三重确凿见证。",
+      "modern_en": "Calvin notes this sternness targets only diseased, impenitent members—not the whole church—with Paul's three trials equaling three witnesses."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 2,
+      "summary_zh": "加尔文指出，素以温和忍耐著称的保罗既被迫动用严厉良药，足证这批罪人何等桀骜顽梗；“必不宽容”即严正警告他们若仍不悔改，便必被逐出基督身体与上帝国度。",
+      "key_quote_zh": "温和的保罗被迫施以严厉管教，足见执迷不悟者必被逐出基督的身体。",
+      "modern_en": "Calvin notes gentle Paul turning to severity proves shocking obstinacy, warning impenitent sinners of excommunication from Christ's body."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 3,
+      "summary_zh": "加尔文评述屈梭多模之解后更倾向于认为：蔑视保罗警戒并非挑衅保罗个人，而是试探借他说话的基督之忍耐；因此保罗理直气壮将罪名反掷回去，定他们为背叛基督的叛徒。",
+      "key_quote_zh": "既然是基督借使徒发言，藐视警戒并索求凭据者并非冒犯凡人，乃直接背叛基督。",
+      "modern_en": "Calvin prefers reading this as testing Christ's own patience when Paul is scorned, rightly indicting resistant hearers as rebels against Christ."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 4,
+      "summary_zh": "加尔文指出，保罗特意提及基督因软弱被钉十字架，暗指哥林多人轻看保罗的卑微其实连主自己也敢轻看；殊不知十字架的降卑正与无可比拟的上帝复活大能紧密相连，绝不可蔑视。",
+      "key_quote_zh": "基督在十字架上的卑微软弱与无可比拟的上帝复活大能相连，轻看忠仆软弱实属荒谬。",
+      "modern_en": "Calvin notes Paul hints their scorn for his lowliness would despise the crucified Christ, whose cross-weakness joins resurrection power."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 5,
+      "summary_zh": "加尔文指出，保罗请哥林多人省察己心自任裁判，印证基督大能在他职事中昭然若揭：基督既独一无二、同住于牧者与信徒心中，他们便绝不可能既享救恩又抹杀传福音给他们的使徒。",
+      "key_quote_zh": "独一基督同住牧者与信徒里面，教会绝不可在享救恩时否认传道者职分。",
+      "modern_en": "Calvin notes Paul lets Corinth judge via self-test: the one Christ in them cannot deny himself in the apostle who brought their faith."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 6,
+      "summary_zh": "加尔文指出，保罗以“我却盼望”柔化严厉推论，却将他们置于二选一的境地：要么尊保罗为真使徒，要么自承不信并非真教会；他甚至以教会的救恩为赌注，催逼他们不负厚望。",
+      "key_quote_zh": "保罗将教会推向无可回避的抉择，却以“我盼望”的温情督促他们莫辜负使徒的信任。",
+      "modern_en": "Calvin observes Paul frames a stark dilemma—honor his office or deny their own church—softened by \"I hope\" to stir their sense of duty."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 7,
+      "summary_zh": "加尔文指出，保罗毫不计较个人荣辱，甘愿被人看作“被弃绝的”，只求教会不犯罪得罪上帝；由此立下牧者黄金准则：唯在有益公共造就时捍卫声誉，无损大局时便当看淡毁誉。",
+      "key_quote_zh": "牧者唯在有益公共造就时护惜声誉，无损大局便当置个人荣辱于度外。",
+      "modern_en": "Calvin draws a pastoral rule from Paul's selflessness: guard reputation only when public edification needs it, staying indifferent else."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 8,
+      "summary_zh": "加尔文指出，保罗维护圣职权威绝非像假使徒般唯图权势，而是完全附属于促进上帝真理；这句掷地有声的宣告彻底击碎一切教权狂妄，证明所有教会领袖皆须降服在真理之下。",
+      "key_quote_zh": "此宣告粉碎一切教权狂妄：教会众领袖毫无例外，皆须降服上帝真理之下。",
+      "modern_en": "Calvin stresses Paul ties ministry strictly to serving God's truth, refuting tyrannical claims since every leader submits to truth."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 9,
+      "summary_zh": "加尔文指出，保罗愿在表面上显得“软弱”（不必施展严厉惩戒），只要哥林多人在主里刚强完全便满心欢喜；这正是忘我牧者的最高心愿——唯求群羊稳固成长、臻于纯全。",
+      "key_quote_zh": "只要群羊刚强完全，忠心牧者宁愿显得软弱无须动怒，反以此为最大喜乐。",
+      "modern_en": "Calvin notes Paul gladly accepts looking \"weak\" if the Corinthians stand strong in Christ, making their spiritual perfection his supreme joy."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 10,
+      "summary_zh": "加尔文指出，保罗先以上帝权柄武装警戒，免其沦为“干打雷不下雨”，随即表明自己宁愿动用权柄来造就而非拆毁；他以此亲身警诫历代牧者，务必严格约束并善用圣职权柄。",
+      "key_quote_zh": "保罗既以上帝权柄坚固警戒，又以身作则教导历代牧者：圣职权柄专为造就而非毁坏。",
+      "modern_en": "Calvin notes Paul backs his warning with divine power so it isn't empty thunder, yet reminds pastors church power exists to build up."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 11,
+      "summary_zh": "加尔文指出，保罗在结尾以温和抚慰中和全信的严厉，免得听者心怀怨怼——责备唯有以柔和甘蜜调和方能收效；他同时从少数溃烂分子转向全教会，以慈爱平安的上帝坚固众人。",
+      "key_quote_zh": "以柔和甘蜜调和的责备方能造就人心，保罗遂以慈爱平安的上帝抚慰全会。",
+      "modern_en": "Calvin notes reproofs profit most when seasoned with honey, observing Paul softens the letter's edge by turning warmly to the whole church."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 13,
+      "verse": 14,
+      "summary_zh": "加尔文指出，保罗以总括救恩全貌的三一祝祷作结：基督的“恩惠”借代救赎全部福分，父上帝的慈爱是其源头，圣灵的感动交通则使我们切实有分于基督一切救赎鸿恩。",
+      "key_quote_zh": "基督的恩惠、父上帝的慈爱与圣灵的交通，这三一祝祷囊括了我们全部救恩的总纲。",
+      "modern_en": "Calvin notes this trinitarian benediction sums up all salvation—reading Christ's \"grace\" by metonymy as the full benefit of redemption."
+    }
+  ]
+}
