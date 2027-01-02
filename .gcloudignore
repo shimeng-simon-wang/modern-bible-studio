@@ -10,3 +10,7 @@ coverage/
 *.tsbuildinfo
 data/raw/
 data/audio_cache/
+data/calvin_digests/
+data/calvin_zh/
+data/institutes_digests/
+data/institutes_zh/
