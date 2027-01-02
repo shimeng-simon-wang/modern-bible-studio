@@ -1,0 +1,614 @@
+{
+  "bookId": "MRK",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出马可以施洗约翰传道作福音起头大有深意，因律法先知到此为止、天国由此宣扬；不同于强调亚伯拉罕大卫后裔，马可直指救赎唯独来自上帝的儿子。",
+      "key_quote_zh": "马可以施洗约翰为福音起头，显明救赎唯独出于上帝的儿子。",
+      "modern_en": "Calvin notes Mark starts the Gospel with John because the Law ended there, directing our hope solely to God's Son."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 14,
+      "summary_zh": "加尔文调和马太与马可、路加的时序差异，解释马太“从那时候”涵盖整个服事阶段，并强调上帝唯独借福音在人间建立国度，足见离了福音世人光景何等可怜。",
+      "key_quote_zh": "上帝唯独借福音在人间作王，世人离了福音便陷入极深愁苦。",
+      "modern_en": "Calvin harmonizes the preaching timeline and stresses God reigns among men solely through the Gospel, without which we are wretched."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 22,
+      "summary_zh": "加尔文指出马可与路加补叙被鬼附者的细节颇具教益：魔鬼狡黠承认基督是上帝圣者，企图叫人怀疑二者勾结；而众人惊叹的权柄正是圣灵赋予主教导的威严。",
+      "key_quote_zh": "魔鬼狡猾称主为圣者企图惑众，众人惊叹的权柄则源于圣灵威严。",
+      "modern_en": "Calvin warns Satan slyly called Christ God's Holy One to sow suspicion, while crowds marveled at the Spirit's majesty in His teaching."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 26,
+      "summary_zh": "加尔文调和马可“抽风”与路加较温和的“摔倒”二语：二者皆描写邪灵被迫离去时的狂暴挣扎，而“毫无伤害”并非全无痛楚，乃指那人终获彻底医治复原。",
+      "key_quote_zh": "邪灵离去虽极尽狂暴挣扎，却终归徒劳，患者蒙主救拔全然复原。",
+      "modern_en": "Calvin harmonizes Mark's convulsions with Luke's milder throw: the demon raged on exiting yet failed, leaving the man wholly restored."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 27,
+      "summary_zh": "加尔文分辨众人惊呼“新道理”并非轻蔑贬损，而是惊叹其超凡罕见、远非寻常教训；他们唯一的过错在于止步于惊奇犹疑，未曾进一步归信顺服主道。",
+      "key_quote_zh": "称主道为新乃惊叹其超凡，可惜众人止步犹疑而未进一步信从。",
+      "modern_en": "Calvin notes calling Christ's doctrine \"new\" voiced admiration for its rare majesty; their sole fault was lingering in hesitation."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 29,
+      "summary_zh": "加尔文由马可细记四门徒随主出犹太会堂直赴彼得家，推论马太并未严守时间顺叙；主按手或拉手施医皆随合宜时机自由运用外在记号，流露对人的深切慈爱。",
+      "key_quote_zh": "马可细记时序显明马太不拘编年，主按时机自由使用外在记号施恩。",
+      "modern_en": "Calvin infers from Mark's exact sequence that Matthew grouped topically, noting Christ freely used outward signs as fitting tokens of love."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 34,
+      "summary_zh": "加尔文指出主禁止鬼说话有两重缘由：既因全面彰显的时刻未到，更因主拒绝让死亡之君的爪牙作祂神性的见证人——仇敌的称赞只会玷污损毁主的圣名。",
+      "key_quote_zh": "死亡之君与生命之主势不两立，基督绝不容许邪灵作自己神性的见证。",
+      "modern_en": "Calvin notes Christ silenced demons not only for timing, but because praise from agents of death can only soil the Author of life."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 38,
+      "summary_zh": "加尔文赞赏此语彰显基督尽忠职分的火热心志，并由此引发牧养思考：传道人当如何在广泛巡回撒种与长留一地彻底牧养之间，按呼召辨明最合宜的忠心事奉。",
+      "key_quote_zh": "我为此而出彰显主忠于使命的热忱，亦教导牧者善衡广传与深耕。",
+      "modern_en": "Calvin highlights Christ's zeal to fulfill His mission, weighing when gospel ministers should travel widely versus stay to instruct thoroughly."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 44,
+      "summary_zh": "加尔文反对将“作证据”解作泛指律法条例，认为“对他们”专指众祭司：这神迹既可引领愿受教的祭司归向基督，若他们硬心不信，也足以成为定其罪的庄严铁证。",
+      "key_quote_zh": "麻风得洁的证据专为祭司而设：信者借此归主，顽梗不信者则无从推诿。",
+      "modern_en": "Calvin applies \"for a testimony to them\" specifically to the priests, either leading them to Christ or condemning stubborn unbelief."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 1,
+      "verse": 45,
+      "summary_zh": "加尔文阐明耶稣退入旷野并非畏惧仇敌堵口，而是因百姓过于热衷求看神迹，竟挤占了静心听道的空间；主宁愿避开喧闹人潮，也要叫人重真道胜过重神迹。",
+      "key_quote_zh": "主避开人潮退入旷野，因众人狂热求看神迹反挤占了聆听真道的空间。",
+      "modern_en": "Calvin explains Christ withdrew to desert places not from foes, but because miracle-seeking crowds left no room to attend to His word."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 2,
+      "verse": 24,
+      "summary_zh": "加尔文法利赛人并非控告门徒偷窃麦穗，而是吹毛求疵指责干犯安息日，仿佛饥饿者宁死不可充饥；其实上帝设安息日原为叫人分别归主敬拜，绝非害命枷锁。",
+      "key_quote_zh": "上帝设立安息日原为叫人专心敬拜，绝非要求饥饿之人宁死不得充饥。",
+      "modern_en": "Calvin notes Pharisees charged Sabbath-breaking, not theft, twisting a day set apart for spiritual worship into a deadly yoke."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 2,
+      "verse": 27,
+      "summary_zh": "加尔文指出马可独录这第五重论证：凡将上帝原为造福人类而设的安息日扭曲成毁害人的工具者，皆属大错特错，岂能责怪为主圣工奔波饥饿的门徒掐穗充饥？",
+      "key_quote_zh": "安息日原为造福人类而设，将其扭曲成残害人的苛条便背离上帝原意。",
+      "modern_en": "Calvin highlights Mark's unique fifth argument: turning the Sabbath appointed for human good into harm perverts God's design."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "加尔文借马可记述“忧愁”证实基督的怒目发怒纯属公义圣洁：主先为熟读律法者竟如此愚昧刚硬深感悲痛，又因这盲目源于恶意而伴随义怒，堪称情感节制典范。",
+      "key_quote_zh": "基督先因人心刚硬悲痛、再因恶意发义怒，显明圣洁愤怒的真正节度。",
+      "modern_en": "Calvin notes Mark pairs Christ's anger with grief over malicious blindness to prove His indignation was holy and rightly tempered."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 3,
+      "verse": 6,
+      "summary_zh": "加尔文指出法利赛人素以卫护民权自居、极恨希律党人，却在仇恨基督的狂怒下竟与死敌握手勾结；由此可见，抵挡上帝真理的恶意足以叫一切宿敌瞬间合流。",
+      "key_quote_zh": "抵挡上帝真理的共同恶意，竟叫素来势不两立的法利赛人与希律党合流。",
+      "modern_en": "Calvin marvels that hatred of Christ united bitter rivals—Pharisees and Herodians—since opposing God's truth dissolves human enmities."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 3,
+      "verse": 13,
+      "summary_zh": "加尔文纠正把此处与马太十章混为一谈的常见误解：基督登山选召十二人并非立刻差派履职，乃先召入身旁领受私下培植，预备将来正式托付使徒使命。",
+      "key_quote_zh": "主登山选召十二人先领受身旁培育，为将来正式托付使徒重任作预备。",
+      "modern_en": "Calvin distinguishes this call from Matthew 10: Christ first drew the twelve into private training to prepare them for future apostleship."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 3,
+      "verse": 16,
+      "summary_zh": "加尔文指出虽众信徒皆为灵宫活石，主仍按将赐恩典特称西门为彼得，指向他至死不屈的坚贞，丝毫不与一时跌倒矛盾；但教廷妄借此名虚构教皇权柄实属荒谬。",
+      "key_quote_zh": "赐名彼得彰显主将赐他至死不屈的坚贞，教廷借此虚构权柄则纯属荒谬。",
+      "modern_en": "Calvin notes \"Peter\" marked Christ's sustaining grace unto death despite temporary failure, refuting absurd papal claims built on the name."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 3,
+      "verse": 20,
+      "summary_zh": "加尔文指出马可将较长时段的史事浓缩于此，连主亲属竟密谋把祂当疯子捆绑；他由此阐明真正的属灵亲属唯独系于圣灵重生，正如保罗所言在基督里作新造之人。",
+      "key_quote_zh": "连血肉亲属也曾妄图捆绑基督，可见唯独圣灵重生方构就真属灵亲属。",
+      "modern_en": "Calvin notes Mark spans a wider period to show even relatives thought Christ mad, proving true kinship rests solely on Spirit-wrought renewal."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 4,
+      "verse": 12,
+      "summary_zh": "加尔文重申真道本身绝非致盲之因，犹如阳光叫弱眼更觉昏花错在眼疾而非太阳；上帝的道使顽梗者刚硬纯属附带果效，根源在他们内心固执不悔改，遂不得怜悯。",
+      "key_quote_zh": "阳光叫病眼昏花错在眼而非日，真道使恶人刚硬过在人心顽梗而非圣言。",
+      "modern_en": "Calvin likens hardening by God's word to sunlight dimming weak eyes: the fault lies not in the doctrine, but in reprobates' stubbornness."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 4,
+      "verse": 26,
+      "summary_zh": "加尔文指出此比喻专为勉励真道执事莫因一时不见果效而灰心冷淡：传道人当效法农夫撒种后安然仰望收成，即便圣言暂时隐没受阻，亦当鼓足勇气绝不因疑虑松懈。",
+      "key_quote_zh": "传道人当效法农夫撒种静候收成，纵使真道暂受阻隔也不可因疑虑懈怠。",
+      "modern_en": "Calvin applies the growing seed to gospel ministers: like farmers sowing in hope, pastors must stay diligent even when fruit stays hidden."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 3,
+      "summary_zh": "加尔文指出常人绝无力挣断铁链，可见上帝有时容许撒但施展超乎常理的怪力，正如狂癫者常显异常气力；此事令人警醒撒但暴政何等可畏，心灵折磨不亚于肉身剧痛。",
+      "key_quote_zh": "铁链难缚显出撒但暴政可畏，而受邪灵折磨的心灵痛苦毫不亚于肉身剧痛。",
+      "modern_en": "Calvin infers God sometimes lets Satan exert unnatural strength, warning how dreadful his tyranny is and that mental torment rivals bodily agony."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 6,
+      "summary_zh": "加尔文理顺叙事次序：乃基督先下令污鬼离开，邪灵才惊恐俯伏求饶；可见他们绝非甘心敬拜基督，其叛逆哀号恰证明邪灵的认信是受主权能逼迫而不得已发出的。",
+      "key_quote_zh": "邪灵的俯伏认信绝非出于甘心，乃是受基督权能逼迫而发出的被迫屈服。",
+      "modern_en": "Calvin orders the scene: Christ first commanded the demons out, so their bowing and confession were forced by His authority, never voluntary."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 9,
+      "summary_zh": "加尔文说明主逼魔鬼自报“群”名，旨在更显祂救恩的宏大慈悲：竟将身陷千般毁灭、被整支魔军盘踞的人彻底救拔；由此亦警醒我们仇敌众多，唯靠天军护卫当时刻警醒。",
+      "key_quote_zh": "基督逼魔鬼自报群名，既凸显救拔千重绝境的大怜悯，也警醒我们时刻防备。",
+      "modern_en": "Calvin notes Christ forced the demon to name \"Legion\" to magnify His mercy in rescuing one utterly ruined and warn us to watch against many foes."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 10,
+      "summary_zh": "加尔文结合路加“无底坑”与马可“不离开那地方”二语指出，邪灵哀求实出于害人的狂性：他们如吼叫狮子专寻可吞吃之人，若被投入深渊便断绝了在人间作恶害人之机。",
+      "key_quote_zh": "邪灵哀求留在该地正暴露其害人本性，唯恐被逐入深渊失去毁害世人之机。",
+      "modern_en": "Calvin interprets the demons' plea not to leave the region as sheer malice, grieving to be sent to the abyss where they can no longer harm men."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 15,
+      "summary_zh": "加尔文痛惜加大拉人虽见神迹心生敬畏，却竟把张开双臂救拔他们的好牧人逐出境界；宁因损失猪群惊恐而不为灵魂得救欢喜，实乃世人麻木不仁的可耻明证。",
+      "key_quote_zh": "加大拉人惜猪群胜过灵魂得救而驱逐救主，显出世人极其可耻的麻木不仁。",
+      "modern_en": "Calvin laments the Gadarenes' insensibility: fearing God's majesty yet expelling their Shepherd because lost swine outweighed saved souls."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 34,
+      "summary_zh": "加尔文指出患血漏妇人虽已亲历痊愈，但唯独亲耳听见基督恩言的印证，这恩惠才算完全稳固；因为信徒唯独在主的应许宝库中领受恩典，良心才得享真正踏实的平安。",
+      "key_quote_zh": "唯独把亲历的恩典安放在主应许的宝库中领受，信徒良心方享真正平安。",
+      "modern_en": "Calvin notes Christ's word ratified the cure, teaching that we safely enjoy God's benefits only within His treasury of promises."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 36,
+      "summary_zh": "加尔文阐明死讯叫睚鲁绝望，主遂以“不要怕，只要信”勉励他敞开心胸，莫因不信把连死亡也不能拦阻的恩典拒之门外；人的信心再宏大，也绝不会越界，连上帝美善的百分之一尚且不及。",
+      "key_quote_zh": "信心绝无过分越界之虞，因人信心再大，也难囊括上帝美善的百分之一。",
+      "modern_en": "Calvin explains \"only believe\" widens Jairus's heart against despair, noting faith can never exceed bounds since it barely grasps God's goodness."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 37,
+      "summary_zh": "加尔文认为主不许众人跟入，或因喧闹闲众不配作见证，或恐人潮淹没神迹；让方才众人目睹断气的少女焕然复生走出更显震撼，且指出马可、路加细记三门徒与父母同入，马太则从简略去。",
+      "key_quote_zh": "主屏退喧闹人群而独留三门徒与父母，叫少女复生走出更显神迹确凿震撼。",
+      "modern_en": "Calvin notes Christ barred noisy crowds—admitting only three disciples and the parents—so the raised girl's recovery would shine clearly."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 39,
+      "summary_zh": "加尔文指出圣经虽常以“睡”喻死指向末日复活，但此处基督刻意将睡与死区分以燃起即时复生之望；无知众人嗤笑反倒成了神迹绝佳佐证，因他们对少女确实断气毫无疑问。",
+      "key_quote_zh": "无知众人的嗤笑反成神迹铁证，因他们亲眼确信少女确已断气毫无存疑。",
+      "modern_en": "Calvin notes Christ distinguished sleep from death to raise instant hope, while the crowd's scorn doubly proved the girl was truly dead."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 41,
+      "summary_zh": "加尔文指出对死人呼喊按常理原无作用，但基督刻意彰显祂话语的宏大权能，叫人更专心听从祂的教导——主的呼声竟能穿透死亡使死人复生，灵魂一闻主命便立刻顺服归回。",
+      "key_quote_zh": "基督呼唤死去少女彰显其话语大能，祂的声音穿透死亡，一呼便使灵魂归回。",
+      "modern_en": "Calvin observes Christ cried aloud to display His voice's life-giving power over death itself, training hearers to obey His word."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 5,
+      "verse": 43,
+      "summary_zh": "加尔文推论神迹大能原不该永久埋没，主叮嘱父母切莫张扬，多半是暂时遮掩施救细节以等候更合宜的公开时机，正如祂在其他场合多次按天父所定节奏审慎行事。",
+      "key_quote_zh": "主叮嘱父母暂勿声张并非欲永埋大能，乃审慎等候最合宜的公开见证时机。",
+      "modern_en": "Calvin suggests Christ enjoined temporary silence on the parents regarding the manner of the miracle until a fitter season for publication."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 6,
+      "verse": 12,
+      "summary_zh": "加尔文指出马太未记门徒外出实况，马可与路加则补充说明他们遍历城乡履行使命，由此更清楚显明十二使徒此次领受的仅是历时数日的短期演练差遣，不久便即归回。",
+      "key_quote_zh": "马可与路加补叙门徒遍历城乡传道，显明此次差遣乃短期演练的暂行使命。",
+      "modern_en": "Calvin notes Mark and Luke supply what Matthew omits, proving this initial preaching tour through towns was a brief, temporary trial."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 6,
+      "verse": 24,
+      "summary_zh": "加尔文反驳希罗底纯出于报复之说，认为她更因深恐遭希律遗弃而焦虑难安，妄图借杀害约翰的血洗刷乱伦丑闻以捆牢君王；足见上帝圣言威力惊人，即便先知身陷囹圄仍深刺恶妇良心。",
+      "key_quote_zh": "先知纵被囚禁，上帝圣言仍如利剑刺痛恶妇良心，足见真理之声无可捆绑。",
+      "modern_en": "Calvin attributes Herodias's plot less to revenge than fear of losing Herod, marveling how God's word pierced her conscience even from prison."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 6,
+      "verse": 26,
+      "summary_zh": "加尔文剖析希律忧愁并非出于敬虔，而是畏惧恶名与祸患，悔恨自己轻率起誓却又懦弱到不敢拒绝舞女，竟以为收回蠢誓比谋杀无辜更丢脸；此例告诫人切忌轻诺，更不可错上加错固执到底。",
+      "key_quote_zh": "收回轻率蠢誓绝不比谋杀无辜更丢脸；人当谨防轻诺，更不可轻浮后再添顽固。",
+      "modern_en": "Calvin notes Herod feared infamy, not God, yet lacked courage to retract a rash oath, warning us against both hasty vows and stubborn pride."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 6,
+      "verse": 28,
+      "summary_zh": "加尔文痛斥暴君竟把圣徒首级当作筵席玩物更添滔天罪行，但主有时暂容恶人肆虐，终必显明圣民之血在祂眼中极为宝贵；此幕亦揭露放纵淫奢的王宫宴乐往往暗藏各样罪恶。",
+      "key_quote_zh": "主虽暂容暴君戏辱圣徒遗首，终必为圣民伸冤，显明其血在主眼中极为宝贵。",
+      "modern_en": "Calvin notes making John's head a banquet trophy deepened Herod's guilt, showing God briefly lets malice triumph before avenging blood."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 6,
+      "verse": 29,
+      "summary_zh": "加尔文推测暴君侍从多半抛尸弃野以极尽残忍，故约翰门徒前来收殓安葬；虽厚葬本身对死者已无实际益处，但上帝仍喜悦我们遵守安葬之礼，将其视作末日复活的庄严记号。",
+      "key_quote_zh": "安葬之礼虽不增死者本身之益，却蒙上帝悦纳，作指向末日复活的庄严记号。",
+      "modern_en": "Calvin infers Herod's men cast out John's corpse, praising his disciples' burial as a God-pleasing rite that serves as a token of resurrection."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 7,
+      "verse": 24,
+      "summary_zh": "加尔文指出马可按常人眼光记述基督入推罗境内愿隐居如平民、不竖大旗，因祂作为天父的使者本恪守先向以色列人传道的界限；岂料一位原在约外的迦南妇人竟主动慕名而来。",
+      "key_quote_zh": "基督按受差界限愿在推罗暂隐不露，却仍吸引约外迦南妇人主动凭信前来。",
+      "modern_en": "Calvin notes Christ sought privacy in Tyre as the Father's minister to Israel, highlighting the wonder of a Gentile woman seeking Him unbidden."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 7,
+      "verse": 32,
+      "summary_zh": "加尔文说明众人求主按手乃因按手是祝圣与赐下圣灵恩赐的庄严礼仪，且主素常行之；由此亦领受属灵教导：唯独借祷告仰望基督以指开耳、赋能于舌，我们才得真听真言。",
+      "key_quote_zh": "按手乃主素常施恩之礼，亦预表唯借基督开启心耳、赋能舌头，人方能听道赞美。",
+      "modern_en": "Calvin notes laying on hands was Christ's familiar sign of blessing, teaching that in answer to prayer He alone opens our ears and tongues."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 7,
+      "verse": 33,
+      "summary_zh": "加尔文认为主领聋哑人离开人群，既让未预备好的群众远观神性荣光，也便于专心祈祷；主望天叹息彰显祂对人类疾苦的深切慈爱，并严斥后世借此效颦将主奥秘沦为荒诞闹剧。",
+      "key_quote_zh": "基督望天叹息流露体恤人类疾苦的深切大爱，后世擅仿其动作则亵渎圣洁奥秘。",
+      "modern_en": "Calvin sees Christ's sigh toward heaven as deep compassion for human misery, condemning later ritualists who mimic His gestures as buffoonery."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 7,
+      "verse": 36,
+      "summary_zh": "加尔文反对把主的禁声令强解为反话激将，认为主确是要延迟宣扬以待合宜之时；众人违命急于传扬固然热心失度，但主仍借此叫神迹传开，令轻慢恩主的全地无可推诿。",
+      "key_quote_zh": "众人不顾主命急于宣扬虽热心失度，上帝仍借此高举主荣，叫不信者无可推诿。",
+      "modern_en": "Calvin rejects reading Christ's ban as reverse psychology: their zeal was untimely, yet God overruled it to spread His glory."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 7,
+      "verse": 37,
+      "summary_zh": "加尔文对比马太与马可，指出“众人”惊叹“祂所做的事都好”隐含鲜明反差：普通民众坦然归荣于上帝，唯有怀恨嫉妒的恶徒才恩将仇报，把施恩善举当作招惹怨毒的由头。",
+      "key_quote_zh": "普通民众见主诸事美善便归荣上帝，唯独心怀嫉妒的恶徒竟以施恩为怨毒之由。",
+      "modern_en": "Calvin sees an implied contrast in the crowd's praise: ordinary people applauded Christ's goodness, exposing the injustice of envious foes."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 8,
+      "verse": 12,
+      "summary_zh": "加尔文指出基督心里深深叹息绝非虚情表露，乃受圣灵热心驱动的真切悲痛：凡关切上帝荣耀与人灵魂得救者，见不信者故意自堵信主之路而刚硬抗主，必感钻心之痛。",
+      "key_quote_zh": "基督灵里深叹乃真切悲痛，凡爱慕主荣与灵魂者，见人顽梗自绝必感痛心疾首。",
+      "modern_en": "Calvin observes Christ's deep sigh expressed real, Spirit-led grief, teaching that nothing wounds godly hearts more than willful unbelief."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 8,
+      "verse": 22,
+      "summary_zh": "加尔文指出马可独录伯赛大盲人分步得医治，旨在彰显基督施恩享有完全主权自由、不受单一模式束缚：祂既可瞬间沛降大恩，亦可如点滴滋润般循序渐进开启人的眼睛。",
+      "key_quote_zh": "主分步医治盲人显明祂施恩全然自由，或瞬间倾注或如滴渐施，皆由主权定夺。",
+      "modern_en": "Calvin explains Mark records this gradual healing to prove Christ's sovereign freedom—pouring grace suddenly on some, yet by drops on others."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 8,
+      "verse": 24,
+      "summary_zh": "加尔文指出主发问乃为叫门徒察觉医治才刚开始：盲人说看见人好像树木行走，实则是凭借“直立行走”这一特征作模糊揣测，坦承视力尚未清晰到能将人与树彻底分辨。",
+      "key_quote_zh": "盲人见人如树行走乃模糊揣测，正借主发问显明恩典初萌尚待主手继续成全。",
+      "modern_en": "Calvin notes Christ questioned the blind man for the disciples' sake; seeing men like trees walking showed a partial, conjectural start."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 8,
+      "verse": 26,
+      "summary_zh": "加尔文提及有人猜测主禁其回伯赛大是为惩罚当地不信，但更强调核心原则：基督所行神迹绝非要永远埋没无闻，此处的禁声与多处一样，仅是在合宜时机到来前的暂时隐藏。",
+      "key_quote_zh": "基督行奇事从非为永远埋没，嘱咐暂勿入村不过是在合宜时机前的审慎隐藏。",
+      "modern_en": "Calvin notes that whatever Bethsaida's fault, Christ never worked miracles to stay buried forever, only concealing them until their proper time."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 14,
+      "summary_zh": "加尔文沿用马可详尽叙事，阐明一贯温柔的主何以罕见地严词斥责这不信世代：乃因文士恶意刁难令众人陷入悖逆，但基督一现身便威严震慑文士，质问之下他们顿时哑口无言。",
+      "key_quote_zh": "主罕见严责乃针对文士悖逆恶意，而主一现身发问便叫傲慢文士顿时哑口无言。",
+      "modern_en": "Calvin follows Mark's fuller order to explain Christ's sternness against perverse malice, noting His arrival instantly silenced the scribes."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 17,
+      "summary_zh": "加尔文指出马太称“癫痫（月病）”与马可记哑巴鬼间歇发狂并无矛盾，并驳斥屈梭多模指月病乃魔鬼假造之说；若非上帝惊人美善暗中约束，人罪早已给撒但递上肆虐的利箭。",
+      "key_quote_zh": "癫痫与邪灵肆虐并无冲突，若非上帝美善暗中约束，仇敌必借我们的罪肆意伤人。",
+      "modern_en": "Calvin harmonizes epilepsy with demon possession, rejecting Chrysostom's notion while crediting God's goodness for curbing Satan's rage."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 20,
+      "summary_zh": "加尔文精辟指出，基督的恩典越临近、动工越强盛，撒但的狂怒便越被激起，犹如主临在吹响号角令它拼死掀起风暴；而邪灵剧烈发作反而使紧接着彰显的基督大能更加夺目。",
+      "key_quote_zh": "基督恩典越临近，撒但的狂怒便如闻号角越激烈，却反衬主随后大能更加辉煌。",
+      "modern_en": "Calvin warns Christ's nearness acts like a trumpet provoking Satan's fiercest rage, yet that storm makes Christ's power shine brighter."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 21,
+      "summary_zh": "加尔文指出孩童自幼受苦并非因个人恶行，而是上帝隐秘的审判与顺服试炼；虽婴孩出母腹亦非无罪，但我们若不怀敬畏谦卑顺服上帝隐藏的旨意，便未将当得的尊荣归给主。",
+      "key_quote_zh": "自幼受苦系上帝隐秘旨意与试炼，唯有怀着敬畏谦卑顺服，方将尊荣归给上帝。",
+      "modern_en": "Calvin notes childhood affliction stems not from specific personal sins but God's secret judgment testing obedience, demanding humble reverence."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 22,
+      "summary_zh": "加尔文指出父亲说“你若能做什么”显明他仅把耶稣看作能力有限的普通先知，违背了信心当仰望上帝无限大能的根基；而主未直接斥责，反委婉点破其病根并指引医治良方。",
+      "key_quote_zh": "信心的首要根基是信靠上帝无限大能；主未严斥疑惑父亲，乃委婉点破并赐良方。",
+      "modern_en": "Calvin notes \"if thou canst\" wrongly limited Christ's boundless power—faith's true ground—yet Christ gently exposed and cured the fault."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 23,
+      "summary_zh": "加尔文借“你若能信”提炼普世教导：绝非主吝啬拦阻洪恩丰沛倾注，实乃我们信心的器皿过于狭窄，才使主恩仿佛只能点滴流入；唯独放胆笃信主无穷权能，方能充分领受。",
+      "key_quote_zh": "拦阻洪恩丰沛涌流的从不是主，乃是我们狭窄的小信使恩典仿佛只能点滴流入。",
+      "modern_en": "Calvin draws a universal lesson: God never restricts His inexhaustible power; only the narrowness of our faith makes His benefits flow by drops."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 24,
+      "summary_zh": "加尔文深刻剖析“我信，但我信不足”这看似矛盾却人人亲历的实况：今生信心永不完全，故我们常半带不信，但慈悲的上帝赦免并宽容我们，竟凭那一丁点信心便算我们为信徒。",
+      "key_quote_zh": "今生信心永不完全故常掺杂不信，慈悲上帝却宽容赦免，凭微弱信心便算我们为信徒。",
+      "modern_en": "Calvin notes every saint feels faith and unbelief together, yet God mercifully pardons our flaws and counts us believers for small faith."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 38,
+      "summary_zh": "加尔文指出门徒见圈外人奉主名赶鬼便加拦阻，反映出基督圣名当时已极负盛名，同时暴露门徒狭隘的嫉妒心理——他既非我们亲近同伴，凭什么竟享有与我们同等的尊荣？",
+      "key_quote_zh": "门徒因那人不同行便拦阻他奉主名赶鬼，正暴露狭隘嫉妒、独占尊荣的私心。",
+      "modern_en": "Calvin notes Christ's fame had spread widely, exposing the disciples' jealous sectarianism in begrudging honor outside their own circle."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 39,
+      "summary_zh": "加尔文辨明主说“不要禁止他”并非认可其未经授权之举，而是正如保罗在腓立比书所言，凡使上帝得荣耀、基督名声被高举之事我们皆当包容欢喜，且当视非公开仇敌者为友。",
+      "key_quote_zh": "主命勿禁并非赞同越权，乃教导凡能高举上帝荣耀之事皆当欢喜包容，视非敌为友。",
+      "modern_en": "Calvin clarifies Christ never licensed disorder, yet like Paul in Philippians rejoiced whenever God was glorified and treated allies kindly."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 40,
+      "summary_zh": "加尔文审慎平衡：此语绝非放任鲁莽之徒胡作非为搅乱教会秩序，而是斥责人不合时宜地阻挠天国推进；这句谚语提醒我们，在被迫出手前切莫无故挑起争端，只要无害反有益处便当宽容。",
+      "key_quote_zh": "不敌挡我们的就是帮助我们，既非放任混乱，乃提醒人非到必要切莫无端挑起争端。",
+      "modern_en": "Calvin balances order with charity: this proverb never excuses chaos, yet forbids rashly hindering God's kingdom or sparking quarrels."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 49,
+      "summary_zh": "加尔文将本节与马太盐喻对照阐明，主刚论及永火后即勉励选民当借真理与试炼之火蒙洁净调味；而那些践踏上帝恩典、归于败坏失味的人，反比不信者更不堪，连土地粪堆都糟蹋。",
+      "key_quote_zh": "主勉励信徒甘受圣言与试炼调和，因辜负主恩而失味败坏者反比不信者更不堪。",
+      "modern_en": "Calvin pairs \"salted with fire\" with Matthew's salt saying: believers must be purified, since corrupted professors turn worse than pagans."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 9,
+      "verse": 50,
+      "summary_zh": "加尔文将“里头有盐”解作圣灵赐下的智慧与敬虔调味（呼应歌罗西书四章六节），净除一切世俗愚妄；又因盐带辛辣刺痛，主紧接叮嘱“彼此和睦”，提醒人节制锋芒以维系和平。",
+      "key_quote_zh": "心里有盐乃指圣灵的纯正智慧，然因盐性辛辣，故须紧守彼此和睦加以调和节制。",
+      "modern_en": "Calvin reads \"salt in yourselves\" as Spirit-given wisdom purifying life, noting Christ adds \"have peace\" to temper sharpness with love."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 10,
+      "verse": 21,
+      "summary_zh": "加尔文指出富少所缺“一件”并非律法以外的额外功德，恰恰是律法本身的精髓——戒除贪恋、甘背十架；上帝虽喜爱某些人天性中的良善种子，却仍可因内心败坏弃绝其人与作为。",
+      "key_quote_zh": "富少所缺并非律法之外的额外功德，恰是律法所求的脱去贪婪与甘背十架之心。",
+      "modern_en": "Calvin stresses the ruler lacked a core Law duty—renouncing greed—noting God may love natural good seeds yet reject corrupt hearts."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 10,
+      "verse": 52,
+      "summary_zh": "加尔文指出巴底买所具“信心”远不止盼望复明，更是源于律法先知、明确认出耶稣为应许弥赛亚的崇高确信；上帝既因他的信心垂顾赐恩，便进一步确证人乃是因信称义。",
+      "key_quote_zh": "盲人称主为大卫之子系源于圣经的真信，主因信施恩更确证人唯独因信称义。",
+      "modern_en": "Calvin sees Bartimaeus's faith not as vague hope for sight, but scriptural recognition of the Messiah, confirming justification by faith."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 12,
+      "verse": 32,
+      "summary_zh": "加尔文指出唯独马可记述这文士态度软化，虽起初怀恶意试探，却不仅默然折服更坦然赞同主言；可见他并非顽梗不可救药之辈，因心中尚存律法埋下的真知种子，便易脱离恶习。",
+      "key_quote_zh": "文士虽怀恶意发难却能坦然服膺真理，显明他心中尚存律法真知种子，迥异于顽敌。",
+      "modern_en": "Calvin notes Mark alone records the scribe's candid assent after a hostile test, showing choked law-knowledge could still yield to truth."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 12,
+      "verse": 33,
+      "summary_zh": "加尔文化解“爱人胜过一切燔祭”的看似矛盾：敬拜上帝固然至高，但外在祭祀仪文绝不可高抬到吞噬弟兄仁爱的地步；若缺乏属灵真实与爱心，宰杀牲畜献祭丝毫不能讨上帝喜悦。",
+      "key_quote_zh": "外在献祭仪文绝不可吞噬弟兄仁爱，离了属灵真实与爱心，牲祭绝不能平息主怒。",
+      "modern_en": "Calvin resolves the paradox: worship is supreme, yet outward sacrifices never override brotherly love, as hollow rituals never please God."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 12,
+      "verse": 34,
+      "summary_zh": "加尔文虽不妄断该文士后来是否归主，却借主向这谦卑受教者伸手鼓励，教导我们凡见人初现受教或明白真理之萌芽便当竭力扶助，因他易弃恶习、明辨主次，确已离天国不远。",
+      "key_quote_zh": "见人初现受教与明理之萌芽便当伸手扶助，正如基督热情勉励离天国不远的文士。",
+      "modern_en": "Calvin notes Christ stretched out a hand to a docile scribe, teaching us to encourage every promising beginning of teachability and right grasp."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 12,
+      "verse": 43,
+      "summary_zh": "加尔文提炼穷寡妇献小钱的宝贵教义：上帝衡量奉献从不看表面数额，单看人心真情；穷人倾其微薄所有的敬虔热忱，远胜富人从丰盈中拿出百倍之数，既大慰穷人又抑富人自夸。",
+      "key_quote_zh": "上帝衡量奉献不看表面数额而单看心意，穷人倾力所献微物远胜富人丰盈中的百倍。",
+      "modern_en": "Calvin teaches God weighs gifts solely by heart affection, valuing a widow's mites above rich surplus to comfort the poor and curb pride."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 14,
+      "verse": 24,
+      "summary_zh": "加尔文指出“为流血赦罪所立之约”直指基督十架的赎罪牺牲：若离了记念主死，圣餐绝不可能守得合宜；唯独确信上帝因十架已与我们和好，信徒灵魂才得满足，且我们比古人享更全备实体。",
+      "key_quote_zh": "离了记念基督十架的赎罪牺牲便无法正确守圣餐，唯借主宝血我们才享完备实体。",
+      "modern_en": "Calvin ties the Supper directly to Christ's atoning death, noting believers' souls rest only in reconciliation secured on the cross."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 14,
+      "verse": 26,
+      "summary_zh": "加尔文指出前三卷福音书略去约翰所记临别讲论，因他们侧重叙述主的行事历略，借“唱了诗出去”简明表明基督完全主动掌管时间、坦然迎向犹大前来的受难之路。",
+      "key_quote_zh": "对观福音略去临别长谈而记主唱诗赴客西马尼，显明基督主动掌管时辰、甘愿受难。",
+      "modern_en": "Calvin notes the Synoptics omit John's farewell talks to focus on deeds, showing Christ calmly ordered His hour and went freely to meet Judas."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 14,
+      "verse": 51,
+      "summary_zh": "加尔文认为揣测赤身逃跑少年是约翰毫无根据亦无必要，马可记述此事的核心用意在于揭露暴徒乌合之众何等肆无忌惮、毫无羞耻，竟连素不相识、毫无嫌疑的路人也疯狂抓捕。",
+      "key_quote_zh": "马可记述无辜少年遭乱抓逃脱，无关揣测其人身份，乃揭露暴徒丧失理智、毫无羞耻。",
+      "modern_en": "Calvin dismisses guessing the fleeing youth was John, reading the episode as proof of the mob's shameless frenzy in seizing an unknown bystander."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 15,
+      "verse": 25,
+      "summary_zh": "加尔文巧解马可“巳初（第三时）”与约翰“约午正（第六时）”之看似出入：古人将白昼划作四大时段并以首时统称，故马可指第三时段的尾声，由此推知基督挂在十架约三小时。",
+      "key_quote_zh": "古人以四时段首时统称整段，马可所指实为第三时段之末，与约翰所记完全契合。",
+      "modern_en": "Calvin harmonizes Mark's third hour with John's sixth via four three-hour day quarters, concluding Christ hung on the cross roughly three hours."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 15,
+      "verse": 36,
+      "summary_zh": "加尔文调和马可记递醋兵丁嘲弄与马太记众人同声讥讽：多半由一人起头嘲笑，随即被狂躁群众争相附和；“且等着”并非劝阻旁人，而是如“嘘，看吧”般的戏谑嘲弄之语。",
+      "key_quote_zh": "兵丁递醋时起头戏谑嘲弄，随即引发群众争相附和，两卷福音记述实则互相补充。",
+      "modern_en": "Calvin harmonizes the mocking soldier with Matthew's crowd—one started the jeer and many joined—reading \"let alone\" as a derisive exclamation."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 15,
+      "verse": 43,
+      "summary_zh": "加尔文称赞亚利马太约瑟最高的美誉就是“盼望上帝的国”——他公义品行的真正源头正是热切仰望基督带来的应许更新，正如提多书教导信徒借仰望荣耀盼望在今世敬虔度日。",
+      "key_quote_zh": "亚利马太约瑟公义品行的真正源头，正是他热切仰望借基督成就的上帝国度更新。",
+      "modern_en": "Calvin calls \"waiting for God's kingdom\" Joseph's highest praise and the very root of his righteousness, anticipating Christ's promised renewal."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 1,
+      "summary_zh": "加尔文指出三卷福音对安息日后清早的时间表述一致，因犹太人自前夜起算一日；而妇女携香膏膏尸虽显爱心，却也流露她们的无知，因基督圣躯绝不朽坏，根本无需香膏防腐。",
+      "key_quote_zh": "妇女携香膏赴墓虽出于敬爱，却显露她们尚未明晓基督身体绝不见朽坏、无需香膏。",
+      "modern_en": "Calvin aligns all three accounts of the post-Sabbath dawn, noting the spices showed the women's loving ignorance since Christ saw no corruption."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 3,
+      "summary_zh": "加尔文由马可独记妇女途中忧虑谁来滚开大石指出，她们被炽热圣爱冲昏了冷静思量，竟忘了石块早封墓口；但正因这糊涂出于圣洁热忱，慈悲的上帝不仅不加责备，更早派天使移石开路。",
+      "key_quote_zh": "妇女因圣洁热忱忘却墓石之阻，虽欠周详却蒙上帝体恤不责，更早借天使挪石开路。",
+      "modern_en": "Calvin observes holy zeal made the women rush to the tomb forgetting the sealed stone, yet God excused their lapse and rolled it away beforehand."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 11,
+      "summary_zh": "加尔文说明马可独提抹大拉马利亚并不与他卷冲突，因众妇女一同传报而她最为突出；然而门徒听见竟全然不信视如胡言，显明他们屈服于试探太深，心中几已尽失对主话的滋味。",
+      "key_quote_zh": "门徒闻复活喜讯竟视同胡言不信，显明试探使他们心中几乎尽失对基督话语的领悟。",
+      "modern_en": "Calvin harmonizes Mary's prominence with the other women, lamenting that temptation left the disciples dull to Christ's own resurrection words."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 14,
+      "summary_zh": "加尔文主张将希腊文分词平实译作“坐着”而非“坐席”，因若此为复活夜首次显现，半夜设宴既不合时宜，也与路加所记随后才拿烤鱼给主吃不符，以此精细调和两卷福音细节。",
+      "key_quote_zh": "将原词译作坐着而非坐席既合深夜情理，也与路加随后献鱼细节严丝合缝。",
+      "modern_en": "Calvin renders the Greek simply \"sitting\" rather than \"at table,\" harmonizing this late-night first appearance cleanly with Luke's narrative."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 16,
+      "summary_zh": "加尔文指出本节以得救应许温柔吸引万民归信，同时以可畏沉沦警告震慑不信者：信基督即享儿女名分与白白称义，拒绝赐予的救恩者不仅陷在普世沉沦中，更自背忘恩重罪。",
+      "key_quote_zh": "信主即享儿女名分与白白称义；弃绝救恩者除普世灭亡外，更自负忘恩的更重刑罚。",
+      "modern_en": "Calvin notes Christ pairs a sweet promise of free justification with solemn warning, since spurning grace adds ingratitude to ruin."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 17,
+      "summary_zh": "加尔文指出主应许神迹伴随，旨在叫门徒确知祂离世后大能依然同在并以此印证初传福音；如今主道早已获得丰足印证，故信徒当安息于已印证的真道，不再盲目强求外在奇事。",
+      "key_quote_zh": "神迹随行旨在印证初传福音并证主离世仍施大能，而主道既已丰足印证便无需重求。",
+      "modern_en": "Calvin notes promised signs proved Christ's power continued after His departure to seal the early gospel, now amply confirmed once for all."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 19,
+      "summary_zh": "加尔文对比马太未记升天、马可从简、路加详记橄榄山伯大尼：基督特从昔日走下受十架羞辱之山荣升天上宝座，且仅选少数目击者，因上帝命定升天奥秘乃借传道宣讲而非肉眼共睹来领受。",
+      "key_quote_zh": "基督从走下受辱的橄榄山荣升天庭，主定意叫升天奥秘借传扬真道而非肉眼共见领受。",
+      "modern_en": "Calvin notes Christ ascended from Olivet before few witnesses, willing this mystery to be received through preaching rather than sight."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 16,
+      "verse": 20,
+      "summary_zh": "加尔文阐释“坐在上帝右边”绝非局限某处空间坐位，而是象征基督被高举超乎天使万物、作天父治理宇宙的全权代表，使万膝无不向祂跪拜，彰显神圣权柄遍及万有。",
+      "key_quote_zh": "坐在上帝右边绝非拘泥某处空间，乃指基督作天父治理全宇宙的全权代表受万膝敬拜。",
+      "modern_en": "Calvin reads sitting at God's right hand not as a physical spot, but as Christ's supreme exaltation as God's Deputy governing all creation."
+    }
+  ]
+}
