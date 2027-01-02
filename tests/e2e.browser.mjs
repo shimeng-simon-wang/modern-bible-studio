@@ -412,15 +412,12 @@ async function main() {
     assert.ok(jhnCalvinChapterText.includes('加尔文'), 'Expected Chinese Calvin chapter digest in InsightSheet');
     await page.keyboard.press('Escape');
 
-    // Verse-level Calvin tab inside VerseSheet (surfaces verse or chapter digest) + full-chapter transition
+    // Verse-level Calvin tab inside VerseSheet (displays JHN 1:1 dedicated verse-level Chinese digest!) + full-chapter transition
     await page.click('[data-testid="verse-row-1"]');
     await page.waitForSelector('[data-testid="sheet-calvin"]');
     await page.click('[data-testid="sheet-calvin"]');
     await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-entry-1"]');
-    assert.ok(
-      (await page.locator('[data-testid="sheet-calvin-drawer"] .calvin-digest-box').count()) >= 1,
-      'Expected Chinese Calvin digest card inside VerseSheet',
-    );
+    await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-digest-1"]');
     await page.click('[data-testid="sheet-open-full-calvin"]');
     await page.waitForSelector('[data-testid="insight-calvin-content"]');
     await page.keyboard.press('Escape');
