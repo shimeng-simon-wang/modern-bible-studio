@@ -400,6 +400,13 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.chapters, 801);
   assert.ok(health.calvinCommentary.digests >= 11725, `Expected >=11725 Calvin digests (100% of all 48 Calvin books: 48 book lenses + 801 chapters + 10,876 multi-entry verses), got ${health.calvinCommentary.digests}`);
   assert.equal(health.calvinCommentary.bookLenses, 48, 'Expected 48 Calvin book-level lens cards');
+  for (const bk of ['ROM', 'PSA', 'EPH', 'GAL', 'PHP', 'COL']) {
+    assert.ok(
+      health.calvinCommentary.zhTranslatedBooks.includes(bk),
+      `Expected ${bk} in calvinCommentary.zhTranslatedBooks, got ${JSON.stringify(health.calvinCommentary.zhTranslatedBooks)}`,
+    );
+  }
+  assert.ok(health.calvinCommentary.zhTranslatedChapters >= 186, `Expected >=186 full-ZH commentary chapters, got ${health.calvinCommentary.zhTranslatedChapters}`);
   assert.equal(health.calvinCommentary.ftsReady, true, 'Expected Calvin FTS5 search index ready');
 
   // /api/books reports per-book calvinCoverage tiers (100% of all 48 Calvin books at verse-level)
@@ -419,7 +426,7 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const rutCalvin = await fetch(`${baseUrl}/api/commentary/calvin/RUT/1`);
   assert.equal(rutCalvin.status, 404);
 
-  // Romans 8: 39 verse-level entries + chapter, book lens, & verse-level bilingual Chinese digests
+  // Romans 8: 39 verse-level entries + chapter, book lens, & verse-level bilingual Chinese digests + 1-to-1 unabridged ZH
   const romCh = await (await fetch(`${baseUrl}/api/chapters/ROM/8`)).json();
   assert.equal(romCh.hasCalvinCommentary, true);
   assert.ok(romCh.calvinBookLens?.summary_zh?.includes('罗马书'), 'Expected ROM book-level Calvin lens');
@@ -430,6 +437,11 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const romCalvin = await romRes.json();
   assert.equal(romCalvin.source, 'offline-db');
   assert.equal(romCalvin.entryCount, 39);
+  assert.equal(romCalvin.hasZhTranslation, true, 'Expected ROM 8 hasZhTranslation=true');
+  assert.ok(
+    romCalvin.entries.every((e) => Array.isArray(e.paragraphsZh) && e.paragraphsZh.length === e.paragraphs.length),
+    'Expected exact 1-to-1 paragraphsZh parity on all 39 ROM 8 commentary entries',
+  );
   assert.ok(romCalvin.chapterDigest?.summary_zh && romCalvin.chapterDigest.summary_zh.length >= 60);
   assert.ok(romCalvin.chapterDigest?.key_quote_zh && romCalvin.chapterDigest.key_quote_zh.length >= 15);
   assert.ok(romCalvin.chapterDigest?.modern_en && romCalvin.chapterDigest.modern_en.length >= 40);

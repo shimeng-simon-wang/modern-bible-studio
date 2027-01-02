@@ -442,6 +442,10 @@ async function main() {
     await page.waitForSelector('[data-testid="calvin-search-hit-ROM-3-28"]');
     await page.click('[data-testid="calvin-search-hit-ROM-3-28"]');
     await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-digest-28"]');
+    await page.waitForSelector('[data-testid="sheet-calvin-mode-zh"]');
+    await page.click('[data-testid="sheet-calvin-mode-zh"]');
+    await page.waitForSelector('[data-testid="calvin-zh-prose-28"]');
+    await page.click('[data-testid="sheet-calvin-mode-digest"]');
     await page.keyboard.press('Escape');
     // SearchModal -> topicResults hit is visible in prior search, clearing input restores featured Topics shelf, and clicking opens hydrated Topic detail!
     await page.click('[data-testid="search-btn"]');
