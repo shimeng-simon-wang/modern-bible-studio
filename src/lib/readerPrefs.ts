@@ -67,7 +67,7 @@ const VALID_ZH_FONTS = new Set<ZhFontId>(['serif', 'sans', 'kai']);
 const VALID_EN_FONTS = new Set<EnFontId>(['serif', 'literata', 'roboto', 'inter']);
 const VALID_MODES = new Set<ReadingMode>(['scroll', 'flip']);
 const VALID_TEXT_FLOWS = new Set<TextFlowMode>(['paragraph', 'verse']);
-const VALID_CALVIN_VIEWS = new Set<CalvinViewPref>(['auto', 'digest', 'full']);
+const VALID_CALVIN_VIEWS = new Set<CalvinViewPref>(['auto', 'digest', 'zh', 'bilingual', 'full']);
 const VALID_VOICES = new Set<string>(ZH_VOICE_IDS);
 
 interface StorageLike {

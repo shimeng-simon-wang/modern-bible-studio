@@ -456,9 +456,18 @@ async function main() {
     await page.waitForSelector('[data-testid="topics-browser-view"]');
     await page.waitForSelector('[data-testid="topic-card-anxiety-and-peace"]');
 
-    // Calvin's Institutes 4th tab: 4-Book catalog -> Book III Ch 11 reader -> mode switch -> Scripture cross-link jump!
+    // Calvin's Institutes 4th tab: Book I Ch 1 unabridged Chinese full-text -> Book III Ch 11 reader -> mode switch!
     await page.click('[data-testid="plans-view-institutes"]');
     await page.waitForSelector('[data-testid="institutes-catalog-view"]');
+    await page.waitForSelector('[data-testid="inst-chapter-card-1-1"]');
+    await page.click('[data-testid="inst-chapter-card-1-1"]');
+    await page.waitForSelector('[data-testid="institutes-detail-view"]');
+    await page.waitForSelector('[data-testid="inst-mode-zh"]');
+    await page.click('[data-testid="inst-mode-zh"]');
+    assert.equal(await page.getAttribute('[data-testid="inst-mode-zh"]', 'aria-pressed'), 'true');
+    const inst11Text = (await page.textContent('[data-testid="inst-section-1"]')) || '';
+    assert.ok(inst11Text.includes('上帝') && inst11Text.length >= 200, 'Expected unabridged Chinese prose on Institutes 1.1.1');
+    await page.click('[data-testid="institutes-back-btn"]');
     await page.click('[data-testid="inst-book-tab-3"]');
     await page.waitForSelector('[data-testid="inst-chapter-card-3-11"]');
     await page.click('[data-testid="inst-chapter-card-3-11"]');

@@ -51,8 +51,8 @@ export interface StudioAudioTrack {
 }
 
 export type CalvinCoverageTier = 'verse' | 'chapter' | 'english';
-export type CalvinViewPref = 'auto' | 'digest' | 'full';
-export type CalvinDisplayMode = 'digest' | 'full';
+export type CalvinViewPref = 'auto' | 'digest' | 'zh' | 'bilingual' | 'full';
+export type CalvinDisplayMode = 'digest' | 'zh' | 'bilingual' | 'full';
 
 export interface BookListItem {
   id: string;
@@ -510,7 +510,9 @@ export interface CalvinVerseEntry {
   verseStart: number;
   verseEnd: number;
   lemma: string | null;
+  lemmaZh?: string | null;
   paragraphs: string[];
+  paragraphsZh?: string[] | null;
   charCount: number;
   digest?: CalvinDigest | null;
 }
@@ -523,6 +525,7 @@ export interface CalvinChapterResponse {
   edition: string;
   source: 'offline-db' | 'helloao-live';
   entryCount: number;
+  hasZhTranslation?: boolean;
   bookLens?: CalvinDigest | null;
   chapterDigest?: CalvinDigest | null;
   entries: CalvinVerseEntry[];

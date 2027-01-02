@@ -585,8 +585,18 @@ test('Offline John Calvin Institutes DB: 4 books, 80 chapters, 1,277 sections, r
   assert.equal(health.institutes.chapters, 80);
   assert.equal(health.institutes.sections, 1277);
   assert.equal(health.institutes.digests, 1361, `Expected 1361 Institutes digests (4 books + 80 chapters + 1277 sections), got ${health.institutes.digests}`);
+  assert.ok(health.institutes.zhTranslatedChapters >= 35, `Expected >=35 unabridged ZH Institutes chapters (Books I-II+), got ${health.institutes.zhTranslatedChapters}`);
   assert.ok(health.institutes.scriptureRefs >= 3000, `Expected >=3000 Scripture cross-refs, got ${health.institutes.scriptureRefs}`);
   assert.equal(health.institutes.ftsReady, true);
+
+  // Verify unabridged 1-to-1 Chinese translation on Book I Ch 1 and Book II Ch 8 (Ten Commandments)
+  const b1c1 = await (await fetch(`${baseUrl}/api/institutes/1/1`)).json();
+  assert.equal(b1c1.hasZhTranslation, true);
+  assert.ok(b1c1.sections.every((s) => Array.isArray(s.paragraphsZh) && s.paragraphsZh.length === s.paragraphsEn.length));
+  const b2c8 = await (await fetch(`${baseUrl}/api/institutes/2/8`)).json();
+  assert.equal(b2c8.hasZhTranslation, true);
+  assert.equal(b2c8.sections.length, 59);
+  assert.ok(b2c8.sections.every((s) => Array.isArray(s.paragraphsZh) && s.paragraphsZh.length === s.paragraphsEn.length));
 
   const listRes = await fetch(`${baseUrl}/api/institutes`);
   assert.equal(listRes.status, 200);

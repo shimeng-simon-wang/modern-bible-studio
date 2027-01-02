@@ -374,27 +374,52 @@ export function VerseStudyPanel({
       !calvinLoading && !calvinError && calvinCommentary?.chapterDigest && !resolved?.entry.digest,
     );
     const hasAnyDigest = Boolean(resolved?.entry.digest || calvinCommentary?.chapterDigest);
+    const hasZhTranslation = Boolean(
+      resolved?.entry.paragraphsZh && resolved.entry.paragraphsZh.length === resolved.entry.paragraphs.length,
+    );
+    const effectiveCalvinMode =
+      !hasZhTranslation && (calvinViewMode === 'zh' || calvinViewMode === 'bilingual') ? 'digest' : calvinViewMode;
     return (
       <div className="verse-drawer calvin-verse-drawer" data-testid="sheet-calvin-drawer">
         <div className="verse-drawer-label">{uiCopy.calvinSourceNote}</div>
-        {!calvinLoading && !calvinError && hasAnyDigest && (
+        {!calvinLoading && !calvinError && (hasAnyDigest || hasZhTranslation) && (
           <div className="calvin-mode-bar" data-testid="sheet-calvin-mode-toggle">
             <div className="segmented calvin-mode-segmented" role="group" aria-label={uiCopy.calvinSheetTitle}>
               <button
                 type="button"
-                aria-pressed={calvinViewMode === 'digest'}
+                aria-pressed={effectiveCalvinMode === 'digest'}
                 onClick={() => onChangeCalvinViewMode('digest')}
                 data-testid="sheet-calvin-mode-digest"
               >
                 {uiCopy.calvinModeDigest}
               </button>
+              {hasZhTranslation && (
+                <button
+                  type="button"
+                  aria-pressed={effectiveCalvinMode === 'zh'}
+                  onClick={() => onChangeCalvinViewMode('zh')}
+                  data-testid="sheet-calvin-mode-zh"
+                >
+                  中文全译
+                </button>
+              )}
+              {hasZhTranslation && (
+                <button
+                  type="button"
+                  aria-pressed={effectiveCalvinMode === 'bilingual'}
+                  onClick={() => onChangeCalvinViewMode('bilingual')}
+                  data-testid="sheet-calvin-mode-bilingual"
+                >
+                  双语对照
+                </button>
+              )}
               <button
                 type="button"
-                aria-pressed={calvinViewMode === 'full'}
+                aria-pressed={effectiveCalvinMode === 'full'}
                 onClick={() => onChangeCalvinViewMode('full')}
                 data-testid="sheet-calvin-mode-full"
               >
-                {uiCopy.calvinModeFull}
+                {hasZhTranslation ? '英文原文' : uiCopy.calvinModeFull}
               </button>
             </div>
           </div>

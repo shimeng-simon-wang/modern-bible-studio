@@ -147,6 +147,10 @@ export class CalvinCommentaryStore {
   }
 
   getStats() {
+    const zhBooks = String(this.meta.zh_translated_books || '')
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
     return {
       offlineReady: Boolean(this.db),
       books: this.db ? this.coveredBooks.size : CALVIN_COVERED_BOOKS.size,
@@ -155,6 +159,9 @@ export class CalvinCommentaryStore {
       bookLenses: this.bookLensCount,
       chapterDigests: this.chapterDigestCount,
       verseDigests: this.verseDigestCount,
+      zhTranslatedBooks: zhBooks,
+      zhTranslatedChapters: Number(this.meta.zh_translated_chapters || 0),
+      zhTranslatedEntries: Number(this.meta.zh_translated_entries || 0),
       ftsReady: this.ftsReady,
       edition: this.meta.edition,
     };
@@ -297,6 +304,11 @@ export class CalvinCommentaryStore {
         digest: digestsByVerse.get(e.verseStart) || null,
       }));
 
+      const hasZhTranslation = Boolean(
+        parsed.hasZhTranslation ||
+          entries.some((e) => Array.isArray(e.paragraphsZh) && e.paragraphsZh.length === e.paragraphs.length),
+      );
+
       const payload = {
         bookId: id,
         chapter: ch,
@@ -305,6 +317,7 @@ export class CalvinCommentaryStore {
         edition: this.meta.edition,
         source: 'offline-db',
         entryCount: entries.length,
+        hasZhTranslation,
         bookLens: this.getBookLens(id),
         chapterDigest,
         entries,

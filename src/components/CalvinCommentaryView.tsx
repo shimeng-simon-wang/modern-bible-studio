@@ -46,10 +46,17 @@ export function CalvinEntryCard({
     return parseTskReferences(joined, 10);
   }, [entry.paragraphs]);
 
-  const tuckOriginalBehindDetails = viewMode === 'digest' && (Boolean(entry.digest) || hideInlineDigest);
+  const hasZhParas = Boolean(entry.paragraphsZh && entry.paragraphsZh.length === entry.paragraphs.length);
+  const effectiveMode: CalvinDisplayMode =
+    !hasZhParas && (viewMode === 'zh' || viewMode === 'bilingual') ? 'digest' : viewMode;
+
+  const tuckOriginalBehindDetails = effectiveMode === 'digest' && (Boolean(entry.digest) || hideInlineDigest);
   const shouldCollapse = Boolean(!tuckOriginalBehindDetails && collapseAfter && entry.paragraphs.length > collapseAfter + 1);
-  const headParagraphs = shouldCollapse ? entry.paragraphs.slice(0, collapseAfter) : entry.paragraphs;
-  const tailParagraphs = shouldCollapse ? entry.paragraphs.slice(collapseAfter) : [];
+  const headCount = shouldCollapse ? collapseAfter : entry.paragraphs.length;
+  const headParagraphs = entry.paragraphs.slice(0, headCount);
+  const tailParagraphs = shouldCollapse ? entry.paragraphs.slice(headCount) : [];
+  const headParagraphsZh = hasZhParas ? entry.paragraphsZh!.slice(0, headCount) : [];
+  const tailParagraphsZh = hasZhParas && shouldCollapse ? entry.paragraphsZh!.slice(headCount) : [];
 
   const renderCitedRefs = () =>
     citedRefs.length > 0 && onJumpToRef ? (
@@ -93,7 +100,7 @@ export function CalvinEntryCard({
         <span className="calvin-read-meta">{uiCopy.calvinReadMinutes(readMins)}</span>
       </div>
 
-      {entry.digest && !hideInlineDigest && (
+      {entry.digest && !hideInlineDigest && effectiveMode !== 'zh' && (
         <div className="calvin-digest-box" data-testid={`calvin-digest-${entry.verseStart}`}>
           <div className="calvin-digest-label">{uiCopy.calvinDigestBadge}</div>
           <p className="sheet-clarity-zh">{entry.digest.summary_zh}</p>
@@ -107,9 +114,19 @@ export function CalvinEntryCard({
       {tuckOriginalBehindDetails ? (
         <details className="calvin-more-details calvin-original-details">
           <summary className="calvin-more-summary" data-testid={`calvin-original-${entry.verseStart}`}>
-            {uiCopy.calvinShowOriginal(readMins)}
+            {hasZhParas ? `展开中文全译与英文原文（${entry.paragraphs.length} 段）` : uiCopy.calvinShowOriginal(readMins)}
           </summary>
           <div className="calvin-more-body">
+            {hasZhParas && (
+              <div className="inst-prose-stack" lang="zh-Hans" style={{ marginBottom: '0.75rem' }}>
+                {entry.lemmaZh && <p className="calvin-lemma">{entry.lemmaZh}</p>}
+                {entry.paragraphsZh!.map((para, idx) => (
+                  <p key={`dz-${idx}`} className="inst-para-zh">
+                    {para}
+                  </p>
+                ))}
+              </div>
+            )}
             {entry.lemma && (
               <p className="calvin-lemma" lang="en">
                 {entry.lemma}
@@ -125,6 +142,78 @@ export function CalvinEntryCard({
             {renderCitedRefs()}
           </div>
         </details>
+      ) : effectiveMode === 'zh' && hasZhParas ? (
+        <>
+          {entry.lemmaZh && (
+            <p className="calvin-lemma" lang="zh-Hans">
+              {entry.lemmaZh}
+            </p>
+          )}
+          <div className="inst-prose-stack" lang="zh-Hans" data-testid={`calvin-zh-prose-${entry.verseStart}`}>
+            {headParagraphsZh.map((para, idx) => (
+              <p key={idx} className="inst-para-zh">
+                {para}
+              </p>
+            ))}
+            {tailParagraphsZh.length > 0 && (
+              <details className="calvin-more-details">
+                <summary className="calvin-more-summary" data-testid={`calvin-expand-${entry.verseStart}`}>
+                  {uiCopy.calvinExpandMore(tailParagraphsZh.length)}
+                </summary>
+                <div className="calvin-more-body inst-prose-stack">
+                  {tailParagraphsZh.map((para, idx) => (
+                    <p key={idx} className="inst-para-zh">
+                      {para}
+                    </p>
+                  ))}
+                </div>
+              </details>
+            )}
+          </div>
+          {renderCitedRefs()}
+        </>
+      ) : effectiveMode === 'bilingual' && hasZhParas ? (
+        <>
+          {(entry.lemmaZh || entry.lemma) && (
+            <p className="calvin-lemma">
+              {entry.lemmaZh ? <span lang="zh-Hans">{entry.lemmaZh}</span> : null}
+              {entry.lemmaZh && entry.lemma ? ' · ' : null}
+              {entry.lemma ? <span lang="en">{entry.lemma}</span> : null}
+            </p>
+          )}
+          <div className="inst-prose-stack" data-testid={`calvin-bilingual-prose-${entry.verseStart}`}>
+            {headParagraphs.map((paraEn, idx) => (
+              <div key={idx} className="inst-bilingual-pair">
+                <p className="inst-para-zh" lang="zh-Hans">
+                  {headParagraphsZh[idx]}
+                </p>
+                <p className="inst-para-en" lang="en">
+                  {paraEn}
+                </p>
+              </div>
+            ))}
+            {tailParagraphs.length > 0 && (
+              <details className="calvin-more-details">
+                <summary className="calvin-more-summary" data-testid={`calvin-expand-${entry.verseStart}`}>
+                  {uiCopy.calvinExpandMore(tailParagraphs.length)}
+                </summary>
+                <div className="calvin-more-body inst-prose-stack">
+                  {tailParagraphs.map((paraEn, idx) => (
+                    <div key={idx} className="inst-bilingual-pair">
+                      <p className="inst-para-zh" lang="zh-Hans">
+                        {tailParagraphsZh[idx]}
+                      </p>
+                      <p className="inst-para-en" lang="en">
+                        {paraEn}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </details>
+            )}
+          </div>
+          {renderCitedRefs()}
+        </>
       ) : (
         <>
           {entry.lemma && (
@@ -178,7 +267,7 @@ interface CalvinChapterViewProps {
 
 /**
  * Chapter-level Calvin commentary browser inside InsightSheet:
- * persistent Digest-First / Full Bilingual toggle, chapter digest, single-row verse-jump bar,
+ * persistent Digest / Full-ZH / Bilingual / Original switcher, chapter digest, single-row verse-jump bar,
  * and deferred off-screen verse cards.
  */
 export function CalvinChapterView({
@@ -217,32 +306,60 @@ export function CalvinChapterView({
   const hasAnyDigest = Boolean(
     commentary.chapterDigest || commentary.entries.some((e) => Boolean(e.digest)),
   );
+  const hasZhTranslation = Boolean(
+    commentary.hasZhTranslation ||
+      commentary.entries.some((e) => Array.isArray(e.paragraphsZh) && e.paragraphsZh.length === e.paragraphs.length),
+  );
+  const effectiveMode: CalvinDisplayMode =
+    !hasZhTranslation && (viewMode === 'zh' || viewMode === 'bilingual') ? 'digest' : viewMode;
 
   return (
     <div className="insight-sheet-section calvin-chapter-view" data-testid="insight-calvin-content">
       <div className="calvin-source-banner">
         <span>{uiCopy.calvinSourceNote}</span>
-        <span className="calvin-entry-count">{commentary.entries.length}</span>
+        <span className="calvin-entry-count">
+          {hasZhTranslation ? `中文全译 · ${commentary.entries.length}` : commentary.entries.length}
+        </span>
       </div>
 
-      {hasAnyDigest && (
+      {(hasAnyDigest || hasZhTranslation) && (
         <div className="calvin-mode-bar" data-testid="calvin-mode-toggle">
           <div className="segmented calvin-mode-segmented" role="group" aria-label={uiCopy.calvinSheetTitle}>
             <button
               type="button"
-              aria-pressed={viewMode === 'digest'}
+              aria-pressed={effectiveMode === 'digest'}
               onClick={() => onChangeViewMode('digest')}
               data-testid="calvin-mode-digest"
             >
               {uiCopy.calvinModeDigest}
             </button>
+            {hasZhTranslation && (
+              <button
+                type="button"
+                aria-pressed={effectiveMode === 'zh'}
+                onClick={() => onChangeViewMode('zh')}
+                data-testid="calvin-mode-zh"
+              >
+                中文全译
+              </button>
+            )}
+            {hasZhTranslation && (
+              <button
+                type="button"
+                aria-pressed={effectiveMode === 'bilingual'}
+                onClick={() => onChangeViewMode('bilingual')}
+                data-testid="calvin-mode-bilingual"
+              >
+                双语对照
+              </button>
+            )}
             <button
               type="button"
-              aria-pressed={viewMode === 'full'}
+              aria-pressed={effectiveMode === 'full'}
               onClick={() => onChangeViewMode('full')}
               data-testid="calvin-mode-full"
             >
-              {uiCopy.calvinModeFull}
+              {hasZhTranslation ? '英文原文' : uiCopy.calvinModeFull}
             </button>
           </div>
         </div>

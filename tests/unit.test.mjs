@@ -975,6 +975,10 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
   assert.equal(loadReaderPrefs(mockStorage).uiLang, 'auto');
   assert.equal(loadReaderPrefs(mockStorage).playbackRate, 1);
   assert.deepEqual(loadReaderPrefs(mockStorage).preferredTrackByLang, {});
+  mem.set('mbs-reader-prefs-v2', JSON.stringify({ calvinView: 'zh' }));
+  assert.equal(loadReaderPrefs(mockStorage).calvinView, 'zh');
+  mem.set('mbs-reader-prefs-v2', JSON.stringify({ calvinView: 'bilingual' }));
+  assert.equal(loadReaderPrefs(mockStorage).calvinView, 'bilingual');
 
   // Flowing paragraph & poetry block grouping uses per-translation paragraphBreaks & poetryFlags
   const sampleVerses = [

@@ -23,6 +23,7 @@ const ROOT = path.resolve(__dirname, '..');
 const RAW_FILE = path.join(ROOT, 'data', 'raw', 'calvincommentaries_complete.json');
 const BIBLE_DB = path.join(ROOT, 'data', 'bible.db');
 const DIGESTS_DIR = path.join(ROOT, 'data', 'calvin_digests');
+const ZH_DIR = path.join(ROOT, 'data', 'calvin_zh');
 const OUT_DB = path.join(ROOT, 'data', 'calvin.db');
 
 function loadChapterMaxVerses() {
@@ -71,6 +72,38 @@ function loadOptionalDigests() {
   return rows;
 }
 
+function loadOptionalZhTranslations() {
+  const map = new Map(); // "BOOK:CH" -> Array<{ idx, verseStart, lemmaZh, paragraphsZh }>
+  if (!fs.existsSync(ZH_DIR)) return map;
+  const files = fs.readdirSync(ZH_DIR).filter((f) => f.endsWith('.json')).sort();
+  for (const file of files) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(path.join(ZH_DIR, file), 'utf8'));
+      const topBook = parsed?.bookId ? String(parsed.bookId).toUpperCase() : null;
+      const chapters = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.chapters) ? parsed.chapters : [];
+      for (const ch of chapters) {
+        const bookId = String(ch?.bookId || topBook || '').toUpperCase();
+        const chNum = Number(ch?.chapter);
+        if (!bookId || !Number.isFinite(chNum) || chNum <= 0) continue;
+        const entries = (ch.entries || []).map((e, i) => ({
+          idx: Number.isFinite(Number(e?.idx)) ? Number(e.idx) : i,
+          verseStart: Number(e?.verseStart || 0),
+          lemmaZh: e?.lemma_zh || e?.lemmaZh ? String(e.lemma_zh || e.lemmaZh).trim() : null,
+          paragraphsZh: Array.isArray(e?.paragraphs_zh || e?.paragraphsZh)
+            ? (e.paragraphs_zh || e.paragraphsZh).map((p) => String(p || '').trim()).filter(Boolean)
+            : [],
+        }));
+        if (entries.length > 0) {
+          map.set(`${bookId}:${chNum}`, entries);
+        }
+      }
+    } catch (err) {
+      console.warn(`[calvin-zh] Skipping invalid JSON ${file}: ${err.message}`);
+    }
+  }
+  return map;
+}
+
 function main() {
   if (!fs.existsSync(RAW_FILE)) {
     throw new Error(
@@ -82,6 +115,7 @@ function main() {
   const raw = JSON.parse(fs.readFileSync(RAW_FILE, 'utf8'));
   const maxVerseMap = loadChapterMaxVerses();
   const digests = loadOptionalDigests();
+  const zhMap = loadOptionalZhTranslations();
 
   const tmpDbPath = `${OUT_DB}.tmp`;
   for (const p of [tmpDbPath, `${tmpDbPath}-wal`, `${tmpDbPath}-shm`]) {
@@ -152,6 +186,9 @@ function main() {
   let totalEntries = 0;
   let totalRawBytes = 0;
   let totalGzBytes = 0;
+  let zhTranslatedChapters = 0;
+  let zhTranslatedEntries = 0;
+  const zhTranslatedBooks = [];
 
   db.exec('BEGIN');
   try {
@@ -159,6 +196,8 @@ function main() {
       const bookId = String(book.id || '').toUpperCase();
       if (!bookId) continue;
       let bookHadChapter = false;
+      let bookChapterCount = 0;
+      let bookZhChapterCount = 0;
 
       for (const chWrapper of book.chapters || []) {
         const chNum = Number(chWrapper?.chapter?.number || 0);
@@ -167,7 +206,31 @@ function main() {
         const entries = buildCalvinChapterEntries(chWrapper.chapter.content || [], maxVerse);
         if (entries.length === 0) continue;
 
-        const payloadJson = JSON.stringify({ entries });
+        const zhEntries = zhMap.get(`${bookId}:${chNum}`) || null;
+        let chZhMatched = 0;
+        if (zhEntries && zhEntries.length > 0) {
+          for (let ei = 0; ei < entries.length; ei++) {
+            const entry = entries[ei];
+            const match =
+              (zhEntries[ei] && zhEntries[ei].verseStart === entry.verseStart ? zhEntries[ei] : null) ||
+              zhEntries.find((z) => z.idx === ei) ||
+              zhEntries.find((z) => z.verseStart === entry.verseStart) ||
+              null;
+            if (match && match.paragraphsZh.length === entry.paragraphs.length) {
+              if (match.lemmaZh) entry.lemmaZh = match.lemmaZh;
+              entry.paragraphsZh = match.paragraphsZh;
+              chZhMatched++;
+              zhTranslatedEntries++;
+            }
+          }
+        }
+        const hasZhTranslation = chZhMatched === entries.length && entries.length > 0;
+        if (hasZhTranslation) {
+          zhTranslatedChapters++;
+          bookZhChapterCount++;
+        }
+
+        const payloadJson = JSON.stringify({ hasZhTranslation, entries });
         const payloadBuf = Buffer.from(payloadJson, 'utf8');
         const gz = zlib.gzipSync(payloadBuf, { level: 9 });
 
@@ -181,13 +244,19 @@ function main() {
         );
 
         bookHadChapter = true;
+        bookChapterCount++;
         totalChapters++;
         totalEntries += entries.length;
         totalRawBytes += payloadBuf.length;
         totalGzBytes += gz.length;
       }
 
-      if (bookHadChapter) totalBooks++;
+      if (bookHadChapter) {
+        totalBooks++;
+        if (bookZhChapterCount === bookChapterCount && bookChapterCount > 0) {
+          zhTranslatedBooks.push(bookId);
+        }
+      }
     }
 
     // Deduplicate by (bookId, chapter, verse) before FTS indexing so re-definitions never double-index
@@ -221,6 +290,9 @@ function main() {
     insertMeta.run('book_lenses', String(bookLensCount));
     insertMeta.run('chapter_digests', String(chapterDigestCount));
     insertMeta.run('verse_digests', String(verseDigestCount));
+    insertMeta.run('zh_translated_books', zhTranslatedBooks.join(','));
+    insertMeta.run('zh_translated_chapters', String(zhTranslatedChapters));
+    insertMeta.run('zh_translated_entries', String(zhTranslatedEntries));
     insertMeta.run('fts_ready', '1');
     insertMeta.run('built_at', new Date().toISOString());
 
@@ -243,7 +315,7 @@ function main() {
   const rawMb = (totalRawBytes / 1024 / 1024).toFixed(2);
   const gzMb = (totalGzBytes / 1024 / 1024).toFixed(2);
   console.log(
-    `[calvin 3/3] Built ${OUT_DB} (${finalMb} MB; JSON ${rawMb} MB -> gzip ${gzMb} MB): ${totalBooks} books, ${totalChapters} chapters, ${totalEntries} entries, ${digests.length} digests (with FTS5).`,
+    `[calvin 3/3] Built ${OUT_DB} (${finalMb} MB; JSON ${rawMb} MB -> gzip ${gzMb} MB): ${totalBooks} books, ${totalChapters} chapters, ${totalEntries} entries, ${digests.length} digests, ${zhTranslatedBooks.length} full-ZH books (${zhTranslatedChapters} ch / ${zhTranslatedEntries} entries, with FTS5).`,
   );
 }
 
