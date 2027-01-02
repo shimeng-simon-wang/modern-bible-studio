@@ -10,6 +10,7 @@ import {
 import type {
   AlignedVerse,
   CalvinChapterResponse,
+  CalvinDisplayMode,
   ClarityNote,
   InterlinearWord,
 } from '../lib/types';
@@ -32,6 +33,9 @@ interface VerseStudyPanelProps {
   calvinCommentary?: CalvinChapterResponse | null;
   calvinLoading?: boolean;
   calvinError?: string | null;
+  calvinViewMode: CalvinDisplayMode;
+  onChangeCalvinViewMode: (mode: CalvinDisplayMode) => void;
+  onSelectCalvinTab?: () => void;
   onOpenFullCalvin?: () => void;
   onUpdateStudy?: (
     verse: AlignedVerse,
@@ -60,6 +64,9 @@ export function VerseStudyPanel({
   calvinCommentary,
   calvinLoading,
   calvinError,
+  calvinViewMode,
+  onChangeCalvinViewMode,
+  onSelectCalvinTab,
   onOpenFullCalvin,
   onUpdateStudy,
   onJumpToRef,
@@ -124,12 +131,41 @@ export function VerseStudyPanel({
     flashTimerRef.current = setTimeout(() => setNoteSavedFlash(false), 1800);
   };
 
+  const resolvedCalvin = useMemo(
+    () => resolveCalvinEntryForVerse(calvinCommentary?.entries, verse.verseStart),
+    [calvinCommentary?.entries, verse.verseStart],
+  );
+
   if (activeTab === 'none') {
-    if (!studyEntry?.note) return null;
+    const previewDigest = resolvedCalvin?.entry.digest || calvinCommentary?.chapterDigest || null;
+    const isVerseLevelPreview = Boolean(resolvedCalvin?.entry.digest);
+    if (!studyEntry?.note && !previewDigest) return null;
     return (
-      <div className="sheet-saved-note-preview" data-testid="sheet-note-preview">
-        <div className="verse-drawer-label">我的笔记</div>
-        <p className="sheet-note-preview-text">{studyEntry.note}</p>
+      <div className="sheet-preview-stack">
+        {studyEntry?.note && (
+          <div className="sheet-saved-note-preview" data-testid="sheet-note-preview">
+            <div className="verse-drawer-label">我的笔记</div>
+            <p className="sheet-note-preview-text">{studyEntry.note}</p>
+          </div>
+        )}
+        {previewDigest && onSelectCalvinTab && (
+          <button
+            type="button"
+            className="sheet-calvin-preview-card"
+            onClick={onSelectCalvinTab}
+            data-testid="sheet-calvin-preview"
+          >
+            <div className="sheet-calvin-preview-head">
+              <span className="calvin-digest-label">
+                📜 {isVerseLevelPreview ? `${uiCopy.calvinTabBtn} · ${chapter}:${verse.verseStart}` : `${uiCopy.calvinTabBtn} · ${uiCopy.calvinChapterLevelTag}`}
+              </span>
+              <span className="sheet-calvin-preview-cta">{uiCopy.calvinVersePreviewAction}</span>
+            </div>
+            <p className="sheet-calvin-preview-text">
+              {previewDigest.key_quote_zh ? `“${previewDigest.key_quote_zh}”` : previewDigest.summary_zh}
+            </p>
+          </button>
+        )}
       </div>
     );
   }
@@ -327,13 +363,36 @@ export function VerseStudyPanel({
   }
 
   if (activeTab === 'calvin') {
-    const resolved = resolveCalvinEntryForVerse(calvinCommentary?.entries, verse.verseStart);
+    const resolved = resolvedCalvin;
     const showChapterDigestFallback = Boolean(
       !calvinLoading && !calvinError && calvinCommentary?.chapterDigest && !resolved?.entry.digest,
     );
+    const hasAnyDigest = Boolean(resolved?.entry.digest || calvinCommentary?.chapterDigest);
     return (
       <div className="verse-drawer calvin-verse-drawer" data-testid="sheet-calvin-drawer">
         <div className="verse-drawer-label">{uiCopy.calvinSourceNote}</div>
+        {!calvinLoading && !calvinError && hasAnyDigest && (
+          <div className="calvin-mode-bar" data-testid="sheet-calvin-mode-toggle">
+            <div className="segmented calvin-mode-segmented" role="group" aria-label={uiCopy.calvinSheetTitle}>
+              <button
+                type="button"
+                aria-pressed={calvinViewMode === 'digest'}
+                onClick={() => onChangeCalvinViewMode('digest')}
+                data-testid="sheet-calvin-mode-digest"
+              >
+                {uiCopy.calvinModeDigest}
+              </button>
+              <button
+                type="button"
+                aria-pressed={calvinViewMode === 'full'}
+                onClick={() => onChangeCalvinViewMode('full')}
+                data-testid="sheet-calvin-mode-full"
+              >
+                {uiCopy.calvinModeFull}
+              </button>
+            </div>
+          </div>
+        )}
         {calvinLoading && <span className="sheet-muted-note">{uiCopy.calvinLoading}</span>}
         {!calvinLoading && calvinError && <span className="sheet-muted-note">{calvinError}</span>}
         {showChapterDigestFallback && calvinCommentary?.chapterDigest && (
@@ -354,6 +413,8 @@ export function VerseStudyPanel({
             chapter={chapter}
             uiLocale={uiLocale}
             uiCopy={uiCopy}
+            viewMode={calvinViewMode}
+            hideInlineDigest={showChapterDigestFallback}
             collapseAfter={4}
             onJumpToRef={onJumpToRef}
           />

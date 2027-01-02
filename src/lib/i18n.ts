@@ -104,6 +104,21 @@ export interface UiCopy {
   calvinSourceNote: string;
   calvinCitedRefs: string;
   calvinDigestBadge: string;
+  calvinModeDigest: string;
+  calvinModeFull: string;
+  calvinShowOriginal: (min: number) => string;
+  calvinBookLensTitle: (book: string) => string;
+  calvinGuideTeaserLabel: string;
+  calvinReadChapterDigest: string;
+  calvinVersePreviewAction: string;
+  calvinPrevVerse: string;
+  calvinNextVerse: string;
+  calvinCoverageVerse: string;
+  calvinCoverageChapter: string;
+  calvinSearchMode: string;
+  calvinBookLevelTag: string;
+  calvinChapterLevelTag: string;
+  calvinVerseLevelTag: string;
   calvinExpandMore: (remaining: number) => string;
   calvinReadMinutes: (min: number) => string;
   shareChapter: string;
@@ -244,6 +259,21 @@ const ZH_HANS: UiCopy = {
   calvinSourceNote: '约翰·加尔文圣经注释（1844–1856 公版英译）',
   calvinCitedRefs: '引用经文（点击直达）',
   calvinDigestBadge: '中文精要 · 基于加尔文公版原文',
+  calvinModeDigest: '中文精要',
+  calvinModeFull: '精要 + 原文',
+  calvinShowOriginal: (m) => `展开 1844 英文原文（约 ${m} 分钟）`,
+  calvinBookLensTitle: (b) => `加尔文谈《${b}》`,
+  calvinGuideTeaserLabel: '📜 加尔文视角',
+  calvinReadChapterDigest: '阅读加尔文全章精要 →',
+  calvinVersePreviewAction: '展开详解 →',
+  calvinPrevVerse: '上一节',
+  calvinNextVerse: '下一节',
+  calvinCoverageVerse: '📜 含加尔文逐节中文精要',
+  calvinCoverageChapter: '📜 含加尔文逐章中文精要',
+  calvinSearchMode: '加尔文注释',
+  calvinBookLevelTag: '整卷视角',
+  calvinChapterLevelTag: '全章精要',
+  calvinVerseLevelTag: '逐节精要',
   calvinExpandMore: (n) => `展开其余 ${n} 段原文`,
   calvinReadMinutes: (m) => `约 ${m} 分钟`,
   shareChapter: '分享本章',
@@ -379,6 +409,21 @@ const ZH_HANT: UiCopy = {
   calvinSourceNote: '約翰·加爾文聖經注釋（1844–1856 公版英譯）',
   calvinCitedRefs: '引用經文（點擊直達）',
   calvinDigestBadge: '中文精要 · 基於加爾文公版原文',
+  calvinModeDigest: '中文精要',
+  calvinModeFull: '精要 + 原文',
+  calvinShowOriginal: (m) => `展開 1844 英文原文（約 ${m} 分鐘）`,
+  calvinBookLensTitle: (b) => `加爾文談《${b}》`,
+  calvinGuideTeaserLabel: '📜 加爾文視角',
+  calvinReadChapterDigest: '閱讀加爾文全章精要 →',
+  calvinVersePreviewAction: '展開詳解 →',
+  calvinPrevVerse: '上一節',
+  calvinNextVerse: '下一節',
+  calvinCoverageVerse: '📜 含加爾文逐節中文精要',
+  calvinCoverageChapter: '📜 含加爾文逐章中文精要',
+  calvinSearchMode: '加爾文注釋',
+  calvinBookLevelTag: '整卷視角',
+  calvinChapterLevelTag: '全章精要',
+  calvinVerseLevelTag: '逐節精要',
   calvinExpandMore: (n) => `展開其餘 ${n} 段原文`,
   calvinReadMinutes: (m) => `約 ${m} 分鐘`,
   shareChapter: '分享本章',
@@ -514,6 +559,21 @@ const EN: UiCopy = {
   calvinSourceNote: "John Calvin's Commentaries (CTS 1844–1856, Public Domain)",
   calvinCitedRefs: 'Cited Scripture (tap to jump)',
   calvinDigestBadge: 'Bilingual Digest · Based on Calvin',
+  calvinModeDigest: 'Digest first',
+  calvinModeFull: 'Full text',
+  calvinShowOriginal: (m) => `Read full 1844 commentary (~${m} min)`,
+  calvinBookLensTitle: (b) => `Calvin's Lens on ${b}`,
+  calvinGuideTeaserLabel: "📜 Calvin's Take",
+  calvinReadChapterDigest: "Open Calvin's chapter commentary →",
+  calvinVersePreviewAction: 'Read full note →',
+  calvinPrevVerse: 'Previous verse',
+  calvinNextVerse: 'Next verse',
+  calvinCoverageVerse: '📜 Calvin verse-by-verse digest',
+  calvinCoverageChapter: '📜 Calvin chapter digest',
+  calvinSearchMode: 'Calvin',
+  calvinBookLevelTag: 'Book lens',
+  calvinChapterLevelTag: 'Chapter digest',
+  calvinVerseLevelTag: 'Verse digest',
   calvinExpandMore: (n) => `Read ${n} more paragraphs`,
   calvinReadMinutes: (m) => `~${m} min read`,
   shareChapter: 'Share chapter',

@@ -50,6 +50,10 @@ export interface StudioAudioTrack {
   verses: StudioAudioVerseTiming[];
 }
 
+export type CalvinCoverageTier = 'verse' | 'chapter' | 'english';
+export type CalvinViewPref = 'auto' | 'digest' | 'full';
+export type CalvinDisplayMode = 'digest' | 'full';
+
 export interface BookListItem {
   id: string;
   book_order: number;
@@ -67,6 +71,7 @@ export interface BookListItem {
   has_curated_intro: boolean;
   studioChapters?: number[];
   hasCachedZhAudio?: boolean;
+  calvinCoverage?: CalvinCoverageTier | null;
 }
 
 export interface BookCuratedIntro {
@@ -180,6 +185,8 @@ export interface ChapterResponse {
   cachedZhVoices?: CachedZhVoice[];
   mirroredBsbNarrators?: string[];
   hasCalvinCommentary?: boolean;
+  calvinBookLens?: CalvinDigest | null;
+  calvinChapterPreview?: CalvinDigest | null;
   curatedSummary: ChapterCuratedSummary | null;
   clarityNotes: ClarityNote[];
   studyNotes: {
@@ -258,6 +265,19 @@ export interface SemanticHit {
   score: number;
 }
 
+export interface CalvinSearchHit {
+  bookId: string;
+  bookNameZhHans: string;
+  bookNameZhHant: string;
+  bookNameEn: string;
+  chapter: number;
+  verse: number;
+  level: 'book' | 'chapter' | 'verse';
+  summary_zh: string;
+  key_quote_zh?: string;
+  modern_en?: string;
+}
+
 export interface SearchResponse {
   query: string;
   mode: string;
@@ -276,6 +296,7 @@ export interface SearchResponse {
   } | null;
   results: SearchHit[];
   semantic: SemanticHit[];
+  calvinResults?: CalvinSearchHit[];
 }
 
 export interface InterlinearWord {
@@ -316,6 +337,7 @@ export interface CalvinChapterResponse {
   edition: string;
   source: 'offline-db' | 'helloao-live';
   entryCount: number;
+  bookLens?: CalvinDigest | null;
   chapterDigest?: CalvinDigest | null;
   entries: CalvinVerseEntry[];
 }

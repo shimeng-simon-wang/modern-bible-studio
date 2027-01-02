@@ -398,17 +398,33 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
   assert.equal(health.calvinCommentary.books, 48);
   assert.equal(health.calvinCommentary.chapters, 801);
-  assert.ok(health.calvinCommentary.digests >= 2706, `Expected >=2706 Calvin digests (all 801 chapters + ROM/JHN/GEN verses), got ${health.calvinCommentary.digests}`);
+  assert.ok(health.calvinCommentary.digests >= 2754, `Expected >=2754 Calvin digests (48 book lenses + 801 chapters + ROM/JHN/GEN verses), got ${health.calvinCommentary.digests}`);
+  assert.equal(health.calvinCommentary.bookLenses, 48, 'Expected 48 Calvin book-level lens cards');
+  assert.equal(health.calvinCommentary.ftsReady, true, 'Expected Calvin FTS5 search index ready');
+
+  // /api/books reports per-book calvinCoverage tiers
+  const booksPayload = await (await fetch(`${baseUrl}/api/books`)).json();
+  const bookById = Object.fromEntries(booksPayload.books.map((b) => [b.id, b]));
+  assert.equal(bookById.ROM.calvinCoverage, 'verse');
+  assert.equal(bookById.JHN.calvinCoverage, 'verse');
+  assert.equal(bookById.GEN.calvinCoverage, 'verse');
+  assert.equal(bookById['1TI'].calvinCoverage, 'verse');
+  assert.equal(bookById.PSA.calvinCoverage, 'chapter');
+  assert.equal(bookById.RUT.calvinCoverage, null);
 
   // Ruth is one of the 18 books Calvin did not write a commentary on
   const rutCh = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
   assert.equal(rutCh.hasCalvinCommentary, false);
+  assert.equal(rutCh.calvinBookLens, null);
+  assert.equal(rutCh.calvinChapterPreview, null);
   const rutCalvin = await fetch(`${baseUrl}/api/commentary/calvin/RUT/1`);
   assert.equal(rutCalvin.status, 404);
 
-  // Romans 8: 39 verse-level entries + chapter & verse-level bilingual Chinese digests
+  // Romans 8: 39 verse-level entries + chapter, book lens, & verse-level bilingual Chinese digests
   const romCh = await (await fetch(`${baseUrl}/api/chapters/ROM/8`)).json();
   assert.equal(romCh.hasCalvinCommentary, true);
+  assert.ok(romCh.calvinBookLens?.summary_zh?.includes('罗马书'), 'Expected ROM book-level Calvin lens');
+  assert.ok(romCh.calvinChapterPreview?.key_quote_zh, 'Expected ROM 8 chapter preview key quote');
   const romRes = await fetch(`${baseUrl}/api/commentary/calvin/ROM/8`);
   assert.equal(romRes.status, 200);
   assert.ok((romRes.headers.get('cache-control') || '').includes('max-age=86400'));
@@ -437,7 +453,9 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const gen315 = gen3.entries.find((e) => e.verseStart === 15);
   assert.ok(gen315?.digest?.summary_zh && gen315.digest.summary_zh.length >= 40, 'Expected GEN 3:15 verse-level Chinese digest');
 
-  // Psalm 23: single whole-psalm entry spans verses 1..6 + OT chapter digest
+  // Psalm 23: single whole-psalm entry spans verses 1..6 + OT chapter digest + book lens ("灵魂百态的解剖图")
+  const psaCh = await (await fetch(`${baseUrl}/api/chapters/PSA/23`)).json();
+  assert.ok(psaCh.calvinBookLens?.key_quote_zh?.includes('灵魂百态'), 'Expected Calvin Psalms book lens quote');
   const psaRes = await fetch(`${baseUrl}/api/commentary/calvin/PSA/23`);
   assert.equal(psaRes.status, 200);
   const psaCalvin = await psaRes.json();
@@ -446,6 +464,17 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(psaCalvin.entries[0].verseEnd, 6);
   assert.equal(psaCalvin.entries[0].lemma, 'PSALM 23');
   assert.ok(psaCalvin.chapterDigest?.summary_zh && psaCalvin.chapterDigest.summary_zh.length >= 60, 'Expected PSA 23 Chinese chapter digest');
+
+  // Calvin FTS5 bilingual search endpoints
+  const calvinSearch = await (await fetch(`${baseUrl}/api/search?mode=calvin&q=${encodeURIComponent('因信称义')}`)).json();
+  assert.equal(calvinSearch.mode, 'calvin');
+  assert.ok(calvinSearch.calvinResults.length >= 3, 'Expected >=3 Calvin FTS5 hits for 因信称义');
+  assert.ok(
+    calvinSearch.calvinResults.some((h) => h.bookId === 'ROM' || h.bookId === 'GEN'),
+    'Expected Romans or Genesis in top Calvin hits for 因信称义',
+  );
+  const calvinDirect = await (await fetch(`${baseUrl}/api/commentary/calvin/search?q=${encodeURIComponent('灵魂百态')}`)).json();
+  assert.ok(calvinDirect.results.some((h) => h.bookId === 'PSA' && h.level === 'book'), 'Expected PSA book lens hit for 灵魂百态');
 });
 
 

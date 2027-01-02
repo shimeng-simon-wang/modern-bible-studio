@@ -397,30 +397,55 @@ async function main() {
     assert.equal(await page.locator('[data-testid="audio-studio-bar"]').count(), 0);
     assert.equal(await page.evaluate(() => 'mediaSession' in navigator), true);
 
-    // John 1: Calvin commentary chip + InsightSheet chapter tab + VerseSheet per-verse drawer,
-    // zh-only paragraphs, Settings 5 rows, Book-Flip non-reflow verse selection,
-    // sheet-play live cursor + Book-Flip auto-turn + anchor-preserving ZH->EN switch
+    // John 1: Chapter Guide Calvin teaser + Book Intro Calvin Lens + Digest-First toggle + VerseSheet preview & sticky stepper
     await page.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="verse-row-1"]');
-    // Chapter-level Calvin chip opens InsightSheet on Calvin tab (with Chinese digest!)
-    await page.waitForSelector('[data-testid="chapter-chip-calvin"]');
-    await page.click('[data-testid="chapter-chip-calvin"]');
+    // Chapter Guide shows Calvin chapter teaser & Book Intro shows 48-book Calvin Lens card
+    await page.click('[data-testid="chapter-chip-guide"]');
+    await page.waitForSelector('[data-testid="guide-calvin-teaser"]');
+    await page.click('[data-testid="insight-tab-intro"]');
+    await page.waitForSelector('[data-testid="intro-calvin-lens"]');
+    // Switch to Calvin tab from Book Intro -> Digest-First mode active by default in Chinese UI!
+    await page.click('[data-testid="intro-open-calvin-btn"]');
     await page.waitForSelector('[data-testid="insight-calvin-content"]');
     await page.waitForSelector('[data-testid="calvin-chapter-digest"]');
+    assert.equal(await page.getAttribute('[data-testid="calvin-mode-digest"]', 'aria-pressed'), 'true');
+    await page.waitForSelector('[data-testid="calvin-original-1"]');
+    // Toggle to Full Bilingual mode cleanly
+    await page.click('[data-testid="calvin-mode-full"]');
+    assert.equal(await page.getAttribute('[data-testid="calvin-mode-full"]', 'aria-pressed'), 'true');
+    await page.click('[data-testid="calvin-mode-digest"]');
     const jhnCalvinChapterText = (await page.textContent('[data-testid="insight-calvin-content"]')) || '';
     assert.ok(jhnCalvinChapterText.includes('In the beginning'), 'Expected Calvin John 1 exposition in InsightSheet');
     assert.ok(jhnCalvinChapterText.includes('加尔文'), 'Expected Chinese Calvin chapter digest in InsightSheet');
     await page.keyboard.press('Escape');
 
-    // Verse-level Calvin tab inside VerseSheet (displays JHN 1:1 dedicated verse-level Chinese digest!) + full-chapter transition
+    // VerseSheet shows immediate 1-card Calvin verse preview, opens Calvin tab, and keeps it sticky across next-verse stepping!
     await page.click('[data-testid="verse-row-1"]');
-    await page.waitForSelector('[data-testid="sheet-calvin"]');
-    await page.click('[data-testid="sheet-calvin"]');
+    await page.waitForSelector('[data-testid="sheet-calvin-preview"]');
+    await page.click('[data-testid="sheet-calvin-preview"]');
     await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-entry-1"]');
     await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-digest-1"]');
+    await page.click('[data-testid="sheet-next-verse"]');
+    assert.equal((await page.textContent('[data-testid="verse-sheet-title"]'))?.trim(), '约翰福音 1:2');
+    await page.waitForSelector('[data-testid="sheet-calvin-drawer"]', { timeout: 3000 });
     await page.click('[data-testid="sheet-open-full-calvin"]');
     await page.waitForSelector('[data-testid="insight-calvin-content"]');
     await page.keyboard.press('Escape');
+
+    // SearchModal -> Calvin FTS5 search finds 因信称义 and deep-jumps directly into VerseSheet Calvin drawer!
+    await page.click('[data-testid="search-btn"]');
+    await page.waitForSelector('[data-testid="search-mode-calvin"]');
+    await page.click('[data-testid="search-mode-calvin"]');
+    await page.fill('[data-testid="search-input"]', '因信称义');
+    await page.click('[data-testid="search-submit-btn"]');
+    await page.waitForSelector('[data-testid="calvin-search-hit-ROM-3-28"]');
+    await page.click('[data-testid="calvin-search-hit-ROM-3-28"]');
+    await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-digest-28"]');
+    await page.keyboard.press('Escape');
+    // Return to John 1 for the zh-only paragraph & Book-Flip checks below
+    await page.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('[data-testid="verse-row-1"]');
 
     await page.click('[data-testid="lang-menu-btn"]');
     await page.click('[data-testid="lang-option-zh-only"]');

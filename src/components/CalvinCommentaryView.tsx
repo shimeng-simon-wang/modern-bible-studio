@@ -2,14 +2,18 @@ import { useMemo } from 'react';
 import { estimateCalvinReadMinutes, formatCalvinRangeLabel } from '../lib/calvin';
 import type { UiCopy, UiLocale } from '../lib/i18n';
 import { parseTskReferences } from '../lib/refJump';
-import type { CalvinChapterResponse, CalvinVerseEntry } from '../lib/types';
+import type { CalvinChapterResponse, CalvinDisplayMode, CalvinVerseEntry } from '../lib/types';
 
 interface CalvinEntryCardProps {
   entry: CalvinVerseEntry;
   chapter: number;
   uiLocale: UiLocale;
   uiCopy: UiCopy;
-  /** Compact verse-sheet mode collapses extra paragraphs beyond `collapseAfter` behind <details>. */
+  /** 'digest' hides 1844 Victorian prose behind a 1-tap <details> when a Chinese digest is shown; 'full' shows prose upfront. */
+  viewMode?: CalvinDisplayMode;
+  /** Avoids rendering a second digest box when a single-entry chapter already displays chapterDigest above. */
+  hideInlineDigest?: boolean;
+  /** Compact mode collapses extra paragraphs beyond `collapseAfter` behind <details>. */
   collapseAfter?: number;
   /** Apply `content-visibility: auto` to trailing cards in long chapter lists (Modern Web Guidance). */
   deferred?: boolean;
@@ -18,16 +22,18 @@ interface CalvinEntryCardProps {
 }
 
 /**
- * Heirloom editorial card rendering a single John Calvin commentary entry
- * (optional Phase 3 Chinese digest, verse lemma, well-paced serif paragraphs,
- * progressive disclosure for very long entries, and clickable cited Scripture pills).
+ * Heirloom editorial card rendering a single John Calvin commentary entry:
+ * bilingual Chinese digest upfront, native <details> disclosure for 1844 English prose
+ * in Digest-First mode, progressive disclosure for long entries, and clickable cited Scripture pills.
  */
 export function CalvinEntryCard({
   entry,
   chapter,
   uiLocale,
   uiCopy,
-  collapseAfter,
+  viewMode = 'full',
+  hideInlineDigest = false,
+  collapseAfter = 3,
   deferred = false,
   onJumpToVerse,
   onJumpToRef,
@@ -40,14 +46,34 @@ export function CalvinEntryCard({
     return parseTskReferences(joined, 10);
   }, [entry.paragraphs]);
 
-  const shouldCollapse = Boolean(collapseAfter && entry.paragraphs.length > collapseAfter + 1);
+  const tuckOriginalBehindDetails = viewMode === 'digest' && (Boolean(entry.digest) || hideInlineDigest);
+  const shouldCollapse = Boolean(!tuckOriginalBehindDetails && collapseAfter && entry.paragraphs.length > collapseAfter + 1);
   const headParagraphs = shouldCollapse ? entry.paragraphs.slice(0, collapseAfter) : entry.paragraphs;
   const tailParagraphs = shouldCollapse ? entry.paragraphs.slice(collapseAfter) : [];
+
+  const renderCitedRefs = () =>
+    citedRefs.length > 0 && onJumpToRef ? (
+      <div className="calvin-cited-block">
+        <div className="verse-drawer-label">{uiCopy.calvinCitedRefs}</div>
+        <div className="tsk-pills-row">
+          {citedRefs.map((ref, idx) => (
+            <button
+              key={`${ref.bookId}-${ref.chapter}-${ref.verseStart}-${idx}`}
+              type="button"
+              className="tsk-ref-pill"
+              onClick={() => onJumpToRef(ref.bookId, ref.chapter, ref.verseStart)}
+            >
+              {ref.label} ↗
+            </button>
+          ))}
+        </div>
+      </div>
+    ) : null;
 
   return (
     <article
       id={`calvin-v-${entry.verseStart}`}
-      className={`calvin-entry-card ${deferred ? 'calvin-card-deferred' : ''}`}
+      className={`calvin-entry-card ${deferred ? 'calvin-card-deferred' : ''} ${tuckOriginalBehindDetails ? 'is-digest-compact' : ''}`}
       data-testid={`calvin-entry-${entry.verseStart}`}
     >
       <div className="calvin-entry-head">
@@ -67,7 +93,7 @@ export function CalvinEntryCard({
         <span className="calvin-read-meta">{uiCopy.calvinReadMinutes(readMins)}</span>
       </div>
 
-      {entry.digest && (
+      {entry.digest && !hideInlineDigest && (
         <div className="calvin-digest-box" data-testid={`calvin-digest-${entry.verseStart}`}>
           <div className="calvin-digest-label">{uiCopy.calvinDigestBadge}</div>
           <p className="sheet-clarity-zh">{entry.digest.summary_zh}</p>
@@ -78,51 +104,60 @@ export function CalvinEntryCard({
         </div>
       )}
 
-      {entry.lemma && (
-        <p className="calvin-lemma" lang="en">
-          {entry.lemma}
-        </p>
-      )}
-
-      <div className="calvin-prose" lang="en">
-        {headParagraphs.map((para, idx) => (
-          <p key={idx} className="calvin-para">
-            {para}
-          </p>
-        ))}
-
-        {tailParagraphs.length > 0 && (
-          <details className="calvin-more-details">
-            <summary className="calvin-more-summary" data-testid={`calvin-expand-${entry.verseStart}`}>
-              {uiCopy.calvinExpandMore(tailParagraphs.length)}
-            </summary>
-            <div className="calvin-more-body">
-              {tailParagraphs.map((para, idx) => (
+      {tuckOriginalBehindDetails ? (
+        <details className="calvin-more-details calvin-original-details">
+          <summary className="calvin-more-summary" data-testid={`calvin-original-${entry.verseStart}`}>
+            {uiCopy.calvinShowOriginal(readMins)}
+          </summary>
+          <div className="calvin-more-body">
+            {entry.lemma && (
+              <p className="calvin-lemma" lang="en">
+                {entry.lemma}
+              </p>
+            )}
+            <div className="calvin-prose" lang="en">
+              {entry.paragraphs.map((para, idx) => (
                 <p key={idx} className="calvin-para">
                   {para}
                 </p>
               ))}
             </div>
-          </details>
-        )}
-      </div>
-
-      {citedRefs.length > 0 && onJumpToRef && (
-        <div className="calvin-cited-block">
-          <div className="verse-drawer-label">{uiCopy.calvinCitedRefs}</div>
-          <div className="tsk-pills-row">
-            {citedRefs.map((ref, idx) => (
-              <button
-                key={`${ref.bookId}-${ref.chapter}-${ref.verseStart}-${idx}`}
-                type="button"
-                className="tsk-ref-pill"
-                onClick={() => onJumpToRef(ref.bookId, ref.chapter, ref.verseStart)}
-              >
-                {ref.label} ↗
-              </button>
-            ))}
+            {renderCitedRefs()}
           </div>
-        </div>
+        </details>
+      ) : (
+        <>
+          {entry.lemma && (
+            <p className="calvin-lemma" lang="en">
+              {entry.lemma}
+            </p>
+          )}
+
+          <div className="calvin-prose" lang="en">
+            {headParagraphs.map((para, idx) => (
+              <p key={idx} className="calvin-para">
+                {para}
+              </p>
+            ))}
+
+            {tailParagraphs.length > 0 && (
+              <details className="calvin-more-details">
+                <summary className="calvin-more-summary" data-testid={`calvin-expand-${entry.verseStart}`}>
+                  {uiCopy.calvinExpandMore(tailParagraphs.length)}
+                </summary>
+                <div className="calvin-more-body">
+                  {tailParagraphs.map((para, idx) => (
+                    <p key={idx} className="calvin-para">
+                      {para}
+                    </p>
+                  ))}
+                </div>
+              </details>
+            )}
+          </div>
+
+          {renderCitedRefs()}
+        </>
       )}
     </article>
   );
@@ -135,13 +170,16 @@ interface CalvinChapterViewProps {
   chapter: number;
   uiLocale: UiLocale;
   uiCopy: UiCopy;
+  viewMode: CalvinDisplayMode;
+  onChangeViewMode: (mode: CalvinDisplayMode) => void;
   onJumpToVerse: (verseStart: number) => void;
   onJumpToRef?: (bookId: string, chapter: number, verseStart: number) => void;
 }
 
 /**
  * Chapter-level Calvin commentary browser inside InsightSheet:
- * single-row horizontally scrollable verse-jump bar + deferred off-screen verse cards.
+ * persistent Digest-First / Full Bilingual toggle, chapter digest, single-row verse-jump bar,
+ * and deferred off-screen verse cards.
  */
 export function CalvinChapterView({
   commentary,
@@ -150,6 +188,8 @@ export function CalvinChapterView({
   chapter,
   uiLocale,
   uiCopy,
+  viewMode,
+  onChangeViewMode,
   onJumpToVerse,
   onJumpToRef,
 }: CalvinChapterViewProps) {
@@ -173,12 +213,40 @@ export function CalvinChapterView({
     return null;
   }
 
+  const isSingleEntryChapter = commentary.entries.length === 1 && Boolean(commentary.chapterDigest);
+  const hasAnyDigest = Boolean(
+    commentary.chapterDigest || commentary.entries.some((e) => Boolean(e.digest)),
+  );
+
   return (
     <div className="insight-sheet-section calvin-chapter-view" data-testid="insight-calvin-content">
       <div className="calvin-source-banner">
         <span>{uiCopy.calvinSourceNote}</span>
         <span className="calvin-entry-count">{commentary.entries.length}</span>
       </div>
+
+      {hasAnyDigest && (
+        <div className="calvin-mode-bar" data-testid="calvin-mode-toggle">
+          <div className="segmented calvin-mode-segmented" role="group" aria-label={uiCopy.calvinSheetTitle}>
+            <button
+              type="button"
+              aria-pressed={viewMode === 'digest'}
+              onClick={() => onChangeViewMode('digest')}
+              data-testid="calvin-mode-digest"
+            >
+              {uiCopy.calvinModeDigest}
+            </button>
+            <button
+              type="button"
+              aria-pressed={viewMode === 'full'}
+              onClick={() => onChangeViewMode('full')}
+              data-testid="calvin-mode-full"
+            >
+              {uiCopy.calvinModeFull}
+            </button>
+          </div>
+        </div>
+      )}
 
       {commentary.chapterDigest && (
         <div className="calvin-digest-box" data-testid="calvin-chapter-digest">
@@ -199,7 +267,7 @@ export function CalvinChapterView({
             <button
               key={entry.verseStart}
               type="button"
-              className="calvin-verse-pill"
+              className={`calvin-verse-pill ${entry.digest ? 'has-digest' : ''}`}
               onClick={() => {
                 document
                   .getElementById(`calvin-v-${entry.verseStart}`)
@@ -221,6 +289,9 @@ export function CalvinChapterView({
             chapter={chapter}
             uiLocale={uiLocale}
             uiCopy={uiCopy}
+            viewMode={viewMode}
+            hideInlineDigest={isSingleEntryChapter}
+            collapseAfter={3}
             deferred={idx >= 2}
             onJumpToVerse={onJumpToVerse}
             onJumpToRef={onJumpToRef}

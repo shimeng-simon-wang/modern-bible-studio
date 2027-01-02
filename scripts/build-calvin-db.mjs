@@ -16,6 +16,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
 import zlib from 'node:zlib';
 import { buildCalvinChapterEntries } from '../server/calvin-format.mjs';
+import { tokenizeForIndex } from './cjk-tokenizer.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -50,10 +51,12 @@ function loadOptionalDigests() {
       const parsed = JSON.parse(fs.readFileSync(path.join(DIGESTS_DIR, file), 'utf8'));
       const list = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.digests) ? parsed.digests : [];
       for (const item of list) {
-        if (!item?.bookId || !item?.chapter || !item?.summary_zh) continue;
+        if (!item?.bookId || item?.chapter == null || !item?.summary_zh) continue;
+        const ch = Number(item.chapter);
+        if (!Number.isFinite(ch) || ch < 0) continue;
         rows.push({
           bookId: String(item.bookId).toUpperCase(),
-          chapter: Number(item.chapter),
+          chapter: ch,
           verse: Number(item.verse || 0),
           summary_zh: String(item.summary_zh).trim(),
           key_quote_zh: item.key_quote_zh ? String(item.key_quote_zh).trim() : null,
@@ -116,6 +119,14 @@ function main() {
       updated_at TEXT NOT NULL,
       PRIMARY KEY (book_id, chapter, verse)
     );
+
+    CREATE VIRTUAL TABLE calvin_digests_fts USING fts5(
+      summary_tokens,
+      quote_tokens,
+      en_tokens,
+      content='',
+      tokenize = 'unicode61'
+    );
   `);
 
   const insertChapter = db.prepare(`
@@ -126,6 +137,11 @@ function main() {
   const insertDigest = db.prepare(`
     INSERT OR REPLACE INTO calvin_digests (book_id, chapter, verse, summary_zh, key_quote_zh, modern_en, updated_at)
     VALUES (?, ?, ?, ?, ?, ?, ?)
+  `);
+
+  const insertDigestFts = db.prepare(`
+    INSERT INTO calvin_digests_fts (rowid, summary_tokens, quote_tokens, en_tokens)
+    VALUES (?, ?, ?, ?)
   `);
 
   const insertMeta = db.prepare(`INSERT OR REPLACE INTO calvin_meta (key, value) VALUES (?, ?)`);
@@ -174,8 +190,26 @@ function main() {
       if (bookHadChapter) totalBooks++;
     }
 
+    // Deduplicate by (bookId, chapter, verse) before FTS indexing so re-definitions never double-index
+    const dedupedDigests = new Map();
     for (const d of digests) {
-      insertDigest.run(d.bookId, d.chapter, d.verse, d.summary_zh, d.key_quote_zh, d.modern_en, d.updated_at);
+      dedupedDigests.set(`${d.bookId}:${d.chapter}:${d.verse}`, d);
+    }
+
+    let bookLensCount = 0;
+    let chapterDigestCount = 0;
+    let verseDigestCount = 0;
+    for (const d of dedupedDigests.values()) {
+      const info = insertDigest.run(d.bookId, d.chapter, d.verse, d.summary_zh, d.key_quote_zh, d.modern_en, d.updated_at);
+      insertDigestFts.run(
+        info.lastInsertRowid,
+        tokenizeForIndex(d.summary_zh),
+        tokenizeForIndex(d.key_quote_zh || ''),
+        tokenizeForIndex(d.modern_en || ''),
+      );
+      if (d.chapter === 0) bookLensCount++;
+      else if (d.verse === 0) chapterDigestCount++;
+      else verseDigestCount++;
     }
 
     insertMeta.run('source', 'CrossWire / Free Use Bible API (calvincommentaries)');
@@ -183,7 +217,11 @@ function main() {
     insertMeta.run('books', String(totalBooks));
     insertMeta.run('chapters', String(totalChapters));
     insertMeta.run('entries', String(totalEntries));
-    insertMeta.run('digests', String(digests.length));
+    insertMeta.run('digests', String(dedupedDigests.size));
+    insertMeta.run('book_lenses', String(bookLensCount));
+    insertMeta.run('chapter_digests', String(chapterDigestCount));
+    insertMeta.run('verse_digests', String(verseDigestCount));
+    insertMeta.run('fts_ready', '1');
     insertMeta.run('built_at', new Date().toISOString());
 
     db.exec('COMMIT');
@@ -205,7 +243,7 @@ function main() {
   const rawMb = (totalRawBytes / 1024 / 1024).toFixed(2);
   const gzMb = (totalGzBytes / 1024 / 1024).toFixed(2);
   console.log(
-    `[calvin 3/3] Built ${OUT_DB} (${finalMb} MB; JSON ${rawMb} MB -> gzip ${gzMb} MB): ${totalBooks} books, ${totalChapters} chapters, ${totalEntries} entries, ${digests.length} digests.`,
+    `[calvin 3/3] Built ${OUT_DB} (${finalMb} MB; JSON ${rawMb} MB -> gzip ${gzMb} MB): ${totalBooks} books, ${totalChapters} chapters, ${totalEntries} entries, ${digests.length} digests (with FTS5).`,
   );
 }
 

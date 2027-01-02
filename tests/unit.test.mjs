@@ -936,6 +936,7 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
     textFlow: 'paragraph',
     showVerseNumbers: true,
     showHeadings: true,
+    calvinView: 'auto',
     ...AUDIO_DEFAULTS,
   });
 
@@ -949,6 +950,7 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
   assert.equal(migrated.fontScale, 1.3);
   assert.equal(migrated.showVerseNumbers, true);
   assert.equal(migrated.showHeadings, true);
+  assert.equal(migrated.calvinView, 'auto');
   assert.equal(migrated.preferredZhVoice, 'voice_lce9ffuevaxv');
   assert.equal(migrated.autoAdvance, true);
   mem.set('mbs-voice-id', 'evil-voice');
@@ -956,7 +958,7 @@ test('Reader prefs persistence (focusMode + legacy appMode migration), language 
 
   const saved = {
     focusMode: true, layout: 'zh-only', zhScript: 'cmncbt', uiLang: 'en', fontScale: 1.15, zhFont: 'sans', enFont: 'roboto', readingMode: 'flip', textFlow: 'verse',
-    showVerseNumbers: false, showHeadings: false,
+    showVerseNumbers: false, showHeadings: false, calvinView: 'digest',
     playbackRate: 1.15, preferredZhVoice: 'voice_lce9ffuevaxv', autoAdvance: true,
     preferredTrackByLang: { zh: 'studio-zh', en: 'bsb:souer' },
   };

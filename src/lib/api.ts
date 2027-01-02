@@ -50,7 +50,7 @@ export async function fetchDramaticScript(
 
 export async function searchBible(
   q: string,
-  mode: 'fts' | 'hybrid' | 'semantic' = 'fts',
+  mode: 'fts' | 'hybrid' | 'semantic' | 'calvin' = 'fts',
 ): Promise<SearchResponse> {
   const params = new URLSearchParams({ q, mode });
   return getJson<SearchResponse>(`/api/search?${params.toString()}`);

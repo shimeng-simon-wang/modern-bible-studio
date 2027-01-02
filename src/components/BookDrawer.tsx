@@ -209,6 +209,11 @@ export function BookDrawer({
 
         {isExpandedMobile && (
           <div className="book-inline-chapters" data-testid={`inline-chapters-${b.id}`}>
+            {b.calvinCoverage && b.calvinCoverage !== 'english' && (
+              <div className="book-calvin-note" data-testid={`mobile-calvin-coverage-${b.id}`}>
+                {b.calvinCoverage === 'verse' ? '📜 含加尔文逐节中文精要' : '📜 含加尔文逐章中文精要'}
+              </div>
+            )}
             {renderChapterGrid(b)}
           </div>
         )}
@@ -342,16 +347,25 @@ export function BookDrawer({
                 </h3>
                 <span className="book-chapters-count">共 {activeBook.chapter_count} 章 · 小圆点表示已读过</span>
               </div>
-              {(activeBook.studioChapters?.length || 0) > 0 && (
-                <span className="studio-pill-mini" data-testid="chapter-studio-legend">
-                  ♪ = 原声广播剧 ({activeBook.studioChapters!.length} 章)
-                </span>
-              )}
-              {!(activeBook.studioChapters?.length || 0) && activeBook.hasCachedZhAudio && (
-                <span className="studio-pill-mini" data-testid="chapter-zh-audio-legend">
-                  🎙 全本男女双声中文朗读
-                </span>
-              )}
+              <div className="book-chapters-badges">
+                {(activeBook.studioChapters?.length || 0) > 0 && (
+                  <span className="studio-pill-mini" data-testid="chapter-studio-legend">
+                    ♪ = 原声广播剧 ({activeBook.studioChapters!.length} 章)
+                  </span>
+                )}
+                {!(activeBook.studioChapters?.length || 0) && activeBook.hasCachedZhAudio && (
+                  <span className="studio-pill-mini" data-testid="chapter-zh-audio-legend">
+                    🎙 全本男女双声中文朗读
+                  </span>
+                )}
+                {activeBook.calvinCoverage && activeBook.calvinCoverage !== 'english' && (
+                  <span className="studio-pill-mini calvin-coverage-pill" data-testid="chapter-calvin-legend">
+                    {activeBook.calvinCoverage === 'verse'
+                      ? '📜 含加尔文逐节中文精要'
+                      : '📜 含加尔文逐章中文精要'}
+                  </span>
+                )}
+              </div>
             </div>
 
             <div

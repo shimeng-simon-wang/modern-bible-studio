@@ -1,5 +1,5 @@
 import type { UiCopy, UiLocale } from '../lib/i18n';
-import type { CalvinChapterResponse, ChapterResponse } from '../lib/types';
+import type { CalvinChapterResponse, CalvinDisplayMode, ChapterResponse } from '../lib/types';
 import { CalvinChapterView } from './CalvinCommentaryView';
 import type { InsightSheetTab } from './ChapterChips';
 import { SheetShell } from './SheetShell';
@@ -13,6 +13,8 @@ interface InsightSheetProps {
   calvinCommentary: CalvinChapterResponse | null;
   calvinLoading: boolean;
   calvinError?: string | null;
+  calvinViewMode: CalvinDisplayMode;
+  onChangeCalvinViewMode: (mode: CalvinDisplayMode) => void;
   onChangeTab: (tab: InsightSheetTab) => void;
   onJumpToVerse: (verseStart: number) => void;
   onJumpToRef?: (bookId: string, chapter: number, verseStart: number) => void;
@@ -32,6 +34,8 @@ export function InsightSheet({
   calvinCommentary,
   calvinLoading,
   calvinError,
+  calvinViewMode,
+  onChangeCalvinViewMode,
   onChangeTab,
   onJumpToVerse,
   onJumpToRef,
@@ -45,6 +49,8 @@ export function InsightSheet({
   const hasGuide = Boolean(curatedSummary);
   const hasIntro = Boolean(bookIntro || book?.tyndale_intro);
   const hasCalvin = Boolean(data?.hasCalvinCommentary);
+  const calvinBookLens = data?.calvinBookLens || null;
+  const calvinChapterPreview = data?.calvinChapterPreview || null;
   const availableTabCount = Number(hasGuide) + Number(hasIntro) + Number(hasCalvin);
 
   const title =
@@ -141,6 +147,27 @@ export function InsightSheet({
                 ★ 核心经文 v.{curatedSummary.key_verse_ref}：{curatedSummary.key_verse_note_zh}
               </button>
 
+              {hasCalvin && calvinChapterPreview && (
+                <div className="calvin-digest-box calvin-guide-teaser" data-testid="guide-calvin-teaser">
+                  <div className="calvin-digest-label">{uiCopy.calvinGuideTeaserLabel}</div>
+                  {calvinChapterPreview.key_quote_zh ? (
+                    <blockquote className="calvin-digest-quote">“{calvinChapterPreview.key_quote_zh}”</blockquote>
+                  ) : (
+                    <p className="sheet-clarity-zh">{calvinChapterPreview.summary_zh}</p>
+                  )}
+                  <div className="calvin-teaser-action-row">
+                    <button
+                      type="button"
+                      className="clarity-ref-btn"
+                      onClick={() => onChangeTab('calvin')}
+                      data-testid="guide-open-calvin-btn"
+                    >
+                      {uiCopy.calvinReadChapterDigest}
+                    </button>
+                  </div>
+                </div>
+              )}
+
               {clarityNotes.length > 0 && (
                 <div className="clarity-section-flat">
                   <div className="popover-label insight-clarity-heading">
@@ -200,6 +227,33 @@ export function InsightSheet({
                     </p>
                   </div>
 
+                  {calvinBookLens && (
+                    <div className="calvin-digest-box calvin-book-lens-card" data-testid="intro-calvin-lens">
+                      <div className="calvin-digest-label">
+                        📜 {uiCopy.calvinBookLensTitle(uiLocale === 'en' ? book.name_en : bookTitleZh)}
+                      </div>
+                      <p className="sheet-clarity-zh">{calvinBookLens.summary_zh}</p>
+                      {calvinBookLens.key_quote_zh && (
+                        <blockquote className="calvin-digest-quote">“{calvinBookLens.key_quote_zh}”</blockquote>
+                      )}
+                      {calvinBookLens.modern_en && (
+                        <p className="sheet-clarity-en">{calvinBookLens.modern_en}</p>
+                      )}
+                      {hasCalvin && (
+                        <div className="calvin-teaser-action-row">
+                          <button
+                            type="button"
+                            className="clarity-ref-btn"
+                            onClick={() => onChangeTab('calvin')}
+                            data-testid="intro-open-calvin-btn"
+                          >
+                            {uiCopy.calvinReadChapterDigest}
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  )}
+
                   <div className="insight-sheet-en-block">
                     <div className="popover-label">Big Idea &amp; Reading Guide</div>
                     <p className="insight-en insight-sheet-big-idea">{bookIntro.big_idea_en}</p>
@@ -258,6 +312,8 @@ export function InsightSheet({
               chapter={data.chapter}
               uiLocale={uiLocale}
               uiCopy={uiCopy}
+              viewMode={calvinViewMode}
+              onChangeViewMode={onChangeCalvinViewMode}
               onJumpToVerse={onJumpToVerse}
               onJumpToRef={onJumpToRef}
             />

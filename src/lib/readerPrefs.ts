@@ -7,7 +7,7 @@
  * playback rate and per-language track choice. `color-scheme` intentionally keeps its own key
  * because the pre-paint inline script in index.html reads it before React loads.
  */
-import type { LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
+import type { CalvinViewPref, LayoutMode, ReadingMode, TextFlowMode, ZhScript } from './types';
 import type { UiLangPref } from './i18n';
 import type { EnFontId, ZhFontId } from './fonts';
 
@@ -23,6 +23,7 @@ export interface ReaderPrefs {
   textFlow: TextFlowMode;
   showVerseNumbers: boolean;
   showHeadings: boolean;
+  calvinView: CalvinViewPref;
   playbackRate: number;
   preferredZhVoice: string;
   autoAdvance: boolean;
@@ -51,6 +52,7 @@ export const DEFAULT_READER_PREFS: ReaderPrefs = {
   textFlow: 'paragraph',
   showVerseNumbers: true,
   showHeadings: true,
+  calvinView: 'auto',
   playbackRate: 1,
   preferredZhVoice: ZH_VOICE_IDS[0],
   autoAdvance: false,
@@ -65,6 +67,7 @@ const VALID_ZH_FONTS = new Set<ZhFontId>(['serif', 'sans', 'kai']);
 const VALID_EN_FONTS = new Set<EnFontId>(['serif', 'literata', 'roboto', 'inter']);
 const VALID_MODES = new Set<ReadingMode>(['scroll', 'flip']);
 const VALID_TEXT_FLOWS = new Set<TextFlowMode>(['paragraph', 'verse']);
+const VALID_CALVIN_VIEWS = new Set<CalvinViewPref>(['auto', 'digest', 'full']);
 const VALID_VOICES = new Set<string>(ZH_VOICE_IDS);
 
 interface StorageLike {
@@ -121,6 +124,7 @@ export function sanitizeReaderPrefs(parsed: Record<string, unknown> | null): Rea
       typeof p.showVerseNumbers === 'boolean' ? p.showVerseNumbers : DEFAULT_PREFS.showVerseNumbers,
     showHeadings:
       typeof p.showHeadings === 'boolean' ? p.showHeadings : DEFAULT_PREFS.showHeadings,
+    calvinView: VALID_CALVIN_VIEWS.has(p.calvinView) ? p.calvinView : DEFAULT_PREFS.calvinView,
     playbackRate:
       typeof p.playbackRate === 'number' && p.playbackRate >= 0.5 && p.playbackRate <= 2
         ? p.playbackRate

@@ -1,10 +1,12 @@
-import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { resolveCalvinEntryForVerse } from '../lib/calvin';
 import type { UiCopy, UiLocale } from '../lib/i18n';
 import { buildShareUrl } from '../lib/routing';
 import type { HighlightColor, VerseStudyEntry } from '../lib/studyStorage';
 import type {
   AlignedVerse,
   CalvinChapterResponse,
+  CalvinDisplayMode,
   ClarityNote,
   InterlinearWord,
   LayoutMode,
@@ -32,6 +34,14 @@ interface VerseSheetProps {
   calvinCommentary?: CalvinChapterResponse | null;
   calvinLoading?: boolean;
   calvinError?: string | null;
+  calvinViewMode: CalvinDisplayMode;
+  onChangeCalvinViewMode: (mode: CalvinDisplayMode) => void;
+  preferredOpenTab?: SheetTab | null;
+  onConsumePreferredTab?: () => void;
+  canPrevVerse?: boolean;
+  canNextVerse?: boolean;
+  onPrevVerse?: () => void;
+  onNextVerse?: () => void;
   uiCopy: UiCopy;
   onRequestInterlinear: () => void;
   onRequestCalvin?: () => void;
@@ -48,7 +58,8 @@ interface VerseSheetProps {
 
 /**
  * Single app-level verse detail sheet (bottom sheet on < 880 px, 360 px right dock on >= 880 px).
- * Replaces per-verse inline toolbars and the 3-mode Read / Listen / Study gate.
+ * Keeps the active study tab sticky as readers step verse-to-verse, and prefetches Calvin digests
+ * on covered chapters so a 1-card verse digest preview appears immediately on tap.
  */
 export function VerseSheet({
   bookId,
@@ -69,6 +80,14 @@ export function VerseSheet({
   calvinCommentary,
   calvinLoading,
   calvinError,
+  calvinViewMode,
+  onChangeCalvinViewMode,
+  preferredOpenTab,
+  onConsumePreferredTab,
+  canPrevVerse,
+  canNextVerse,
+  onPrevVerse,
+  onNextVerse,
   uiCopy,
   onRequestInterlinear,
   onRequestCalvin,
@@ -90,12 +109,53 @@ export function VerseSheet({
     lastVerseStartRef.current = verse.verseStart;
   }
 
-  // Collapse drawer cleanly when switching to a different verse or closing the sheet
+  const hasNotes = Boolean(
+    verse &&
+      (tyndaleNote || tskNote || verse.footnotes.cmncbs.length > 0 || verse.footnotes.bsb.length > 0),
+  );
+
+  // Reset activeTab only when closing the sheet or changing chapter; keep it sticky while stepping verses!
+  useEffect(() => {
+    if (!verse) {
+      setActiveTab('none');
+      setRovingIndex(0);
+      setCopied(false);
+    }
+  }, [verse]);
+
   useEffect(() => {
     setActiveTab('none');
     setRovingIndex(0);
     setCopied(false);
-  }, [verse?.verseStart]);
+  }, [bookId, chapter]);
+
+  useEffect(() => {
+    setCopied(false);
+    if (verse && activeTab === 'notes' && !hasNotes) {
+      setActiveTab('none');
+    }
+    if (verse && activeTab === 'calvin' && !hasCalvinCommentary) {
+      setActiveTab('none');
+    }
+  }, [verse?.verseStart, hasNotes, hasCalvinCommentary, activeTab]);
+
+  // Honor deep-jump requests (e.g. clicking a Calvin digest search hit opens the Calvin tab directly)
+  useEffect(() => {
+    if (!verse || !preferredOpenTab) return;
+    if (preferredOpenTab === 'calvin' && !hasCalvinCommentary) return;
+    setActiveTab(preferredOpenTab);
+    if (preferredOpenTab === 'calvin') onRequestCalvin?.();
+    if (preferredOpenTab === 'interlinear') onRequestInterlinear();
+    onConsumePreferredTab?.();
+  }, [verse, preferredOpenTab, hasCalvinCommentary, onRequestCalvin, onRequestInterlinear, onConsumePreferredTab]);
+
+  // Auto-prefetch offline Calvin commentary when VerseSheet opens on a covered chapter
+  // so the 1-card verse digest preview and ✦ badge appear immediately with zero extra click.
+  useEffect(() => {
+    if (verse && hasCalvinCommentary) {
+      onRequestCalvin?.();
+    }
+  }, [verse?.verseStart, hasCalvinCommentary, onRequestCalvin]);
 
   useEffect(
     () => () => {
@@ -103,6 +163,12 @@ export function VerseSheet({
     },
     [],
   );
+
+  const resolvedCalvinEntry = useMemo(
+    () => (verse ? resolveCalvinEntryForVerse(calvinCommentary?.entries, verse.verseStart) : null),
+    [calvinCommentary?.entries, verse?.verseStart],
+  );
+  const hasVerseCalvinDigest = Boolean(resolvedCalvinEntry?.entry.digest);
 
   const handleCopyVerse = async () => {
     if (!verse) return;
@@ -205,11 +271,6 @@ export function VerseSheet({
     }
   };
 
-  const hasNotes = Boolean(
-    verse &&
-      (tyndaleNote || tskNote || verse.footnotes.cmncbs.length > 0 || verse.footnotes.bsb.length > 0),
-  );
-
   return (
     <SheetShell
       open={Boolean(verse)}
@@ -224,6 +285,32 @@ export function VerseSheet({
       headerActions={
         verse ? (
           <div className="sheet-header-action-group">
+            {(onPrevVerse || onNextVerse) && (
+              <div className="sheet-verse-stepper" role="group" aria-label="切换经节">
+                <button
+                  type="button"
+                  className="icon-btn sheet-step-btn"
+                  disabled={!canPrevVerse}
+                  onClick={onPrevVerse}
+                  title={uiCopy.calvinPrevVerse}
+                  aria-label={uiCopy.calvinPrevVerse}
+                  data-testid="sheet-prev-verse"
+                >
+                  ‹
+                </button>
+                <button
+                  type="button"
+                  className="icon-btn sheet-step-btn"
+                  disabled={!canNextVerse}
+                  onClick={onNextVerse}
+                  title={uiCopy.calvinNextVerse}
+                  aria-label={uiCopy.calvinNextVerse}
+                  data-testid="sheet-next-verse"
+                >
+                  ›
+                </button>
+              </div>
+            )}
             <button
               type="button"
               className="nav-pill sheet-copy-btn"
@@ -334,12 +421,17 @@ export function VerseSheet({
               {hasCalvinCommentary && (
                 <button
                   type="button"
-                  className={`nav-pill sheet-secondary-btn ${activeTab === 'calvin' ? 'active-pill' : ''}`}
+                  className={`nav-pill sheet-secondary-btn ${activeTab === 'calvin' ? 'active-pill' : ''} ${hasVerseCalvinDigest ? 'has-clarity' : ''}`}
                   aria-pressed={activeTab === 'calvin'}
                   onClick={() => toggleTab('calvin')}
                   data-testid="sheet-calvin"
                 >
-                  {uiCopy.calvinTabBtn}
+                  <span>{uiCopy.calvinTabBtn}</span>
+                  {hasVerseCalvinDigest && (
+                    <span className="sheet-clarity-badge" aria-label="含逐节中文精要" title="含逐节中文精要">
+                      ✦
+                    </span>
+                  )}
                 </button>
               )}
             </div>
@@ -360,6 +452,9 @@ export function VerseSheet({
             calvinCommentary={calvinCommentary}
             calvinLoading={calvinLoading}
             calvinError={calvinError}
+            calvinViewMode={calvinViewMode}
+            onChangeCalvinViewMode={onChangeCalvinViewMode}
+            onSelectCalvinTab={() => toggleTab('calvin')}
             onOpenFullCalvin={onOpenFullCalvin}
             onUpdateStudy={onUpdateStudy}
             onJumpToRef={onJumpToRef}

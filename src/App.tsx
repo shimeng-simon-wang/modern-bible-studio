@@ -39,6 +39,7 @@ import type {
   AlignedVerse,
   BookListItem,
   CalvinChapterResponse,
+  CalvinDisplayMode,
   ChapterResponse,
   InterlinearResponse,
   LayoutMode,
@@ -50,7 +51,7 @@ import { HeaderBar, type ColorSchemePref } from './components/HeaderBar';
 import { BookDrawer } from './components/BookDrawer';
 import { BookFlipStage } from './components/BookFlipStage';
 import { ChapterView, type ChapterDirection } from './components/ChapterView';
-import { SearchModal } from './components/SearchModal';
+import { SearchModal, type SearchJumpOptions } from './components/SearchModal';
 import { AudioStudioBar } from './components/AudioStudioBar';
 import { PronunciationModal } from './components/PronunciationModal';
 import { ShareCardModal } from './components/ShareCardModal';
@@ -60,6 +61,7 @@ import { ShortcutsDialog } from './components/ShortcutsDialog';
 import { AboutModal } from './components/AboutModal';
 import { InstallBanner } from './components/InstallBanner';
 import { VerseSheet } from './components/VerseSheet';
+import type { SheetTab } from './components/VerseStudyPanel';
 import { InsightSheet } from './components/InsightSheet';
 import type { InsightSheetTab } from './components/ChapterChips';
 import { MobileTabBar, type MobileActiveTab } from './components/MobileTabBar';
@@ -201,6 +203,7 @@ export function App() {
     textFlow,
     showVerseNumbers,
     showHeadings,
+    calvinView,
     playbackRate,
     preferredZhVoice,
     preferredTrackByLang,
@@ -227,17 +230,26 @@ export function App() {
   const [flipAnchor, setFlipAnchor] = useState<{ verse: number } | null>(null);
   const [shareVerse, setShareVerse] = useState<AlignedVerse | null>(null);
   const [insightSheetTab, setInsightSheetTab] = useState<InsightSheetTab | null>(null);
+  const [preferredVerseTab, setPreferredVerseTab] = useState<SheetTab | null>(null);
   const [dramaBannerDismissed, setDramaBannerDismissed] = useState<boolean>(readDramaDismissed);
   const [showDeepLinkPlayCta, setShowDeepLinkPlayCta] = useState<boolean>(initial.playRequested);
   const [chapterShareCopied, setChapterShareCopied] = useState(false);
   const chapterShareTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const historyActionRef = useRef<'initial' | 'push' | 'pop'>('initial');
+  const pendingCalvinJumpRef = useRef<{
+    bookId: string;
+    chapter: number;
+    verse?: number;
+    level: 'book' | 'chapter' | 'verse';
+  } | null>(null);
 
   const uiLocale = useMemo(
     () => resolveUiLocale({ uiLang, layout, zhScript }),
     [layout, uiLang, zhScript],
   );
   const uiCopy = useMemo(() => getUiCopy(uiLocale), [uiLocale]);
+  const calvinViewMode: CalvinDisplayMode =
+    calvinView === 'auto' ? (uiLocale === 'en' ? 'full' : 'digest') : calvinView;
 
   useEffect(() => {
     ensureReadingFontsLoaded(zhFont, enFont);
@@ -461,6 +473,25 @@ export function App() {
         if (cancelled) return;
         setChapterData(data);
         setLoading(false);
+        const pending = pendingCalvinJumpRef.current;
+        if (pending && pending.bookId === data.book.id && pending.chapter === data.chapter) {
+          pendingCalvinJumpRef.current = null;
+          if (pending.level === 'book') {
+            setInsightSheetTab('intro');
+          } else if (pending.level === 'chapter') {
+            setInsightSheetTab('calvin');
+          } else if (pending.level === 'verse' && pending.verse != null) {
+            const match = data.verses.find(
+              (v) => pending.verse! >= v.verseStart && pending.verse! <= v.verseEnd,
+            );
+            if (match) {
+              setSelectedVerse(match.verseStart);
+              setPreferredVerseTab('calvin');
+            } else {
+              setInsightSheetTab('calvin');
+            }
+          }
+        }
         if (readingModeRef.current !== 'flip') {
           window.scrollTo({ top: 0 });
         }
@@ -842,6 +873,62 @@ export function App() {
     if (verseStart != null) setInsightSheetTab(null);
   }, []);
 
+  const canPrevVerse = selectedVerseIndex > 0;
+  const canNextVerse =
+    selectedVerseIndex >= 0 && chapterData ? selectedVerseIndex < chapterData.verses.length - 1 : false;
+
+  const handleStepVerse = useCallback(
+    (delta: -1 | 1) => {
+      if (!chapterData || selectedVerseIndex < 0) return;
+      const next = chapterData.verses[selectedVerseIndex + delta];
+      if (!next) return;
+      setSelectedVerse(next.verseStart);
+      if (readingModeRef.current !== 'flip') {
+        document.getElementById(`v-${next.verseStart}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    },
+    [chapterData, selectedVerseIndex],
+  );
+
+  const handleSearchJump = useCallback(
+    (nextBookId: string, nextChapter: number, nextVerse?: number, opts?: SearchJumpOptions) => {
+      const sameChapter = nextBookId === bookId && nextChapter === chapter && Boolean(chapterDataRef.current);
+      if (opts?.openCalvin) {
+        if (sameChapter) {
+          const data = chapterDataRef.current!;
+          if (opts.openCalvin === 'book') {
+            setSelectedVerse(null);
+            setInsightSheetTab('intro');
+          } else if (opts.openCalvin === 'chapter') {
+            setSelectedVerse(null);
+            setInsightSheetTab('calvin');
+          } else if (opts.openCalvin === 'verse' && nextVerse != null) {
+            setInsightSheetTab(null);
+            const match = data.verses.find((v) => nextVerse >= v.verseStart && nextVerse <= v.verseEnd);
+            if (match) {
+              setHighlightVerse(match.verseStart);
+              setSelectedVerse(match.verseStart);
+              setPreferredVerseTab('calvin');
+            } else {
+              setInsightSheetTab('calvin');
+            }
+          }
+          return;
+        }
+        pendingCalvinJumpRef.current = {
+          bookId: nextBookId,
+          chapter: nextChapter,
+          verse: nextVerse,
+          level: opts.openCalvin,
+        };
+      } else {
+        pendingCalvinJumpRef.current = null;
+      }
+      navigate(nextBookId, nextChapter, nextVerse);
+    },
+    [bookId, chapter, navigate],
+  );
+
   const handleOpenInsightSheet = useCallback((tab: InsightSheetTab) => {
     setSelectedVerse(null);
     setInsightSheetTab((prev) => (prev === tab ? null : tab));
@@ -1221,6 +1308,8 @@ export function App() {
         calvinCommentary={calvinCommentary}
         calvinLoading={calvinLoading}
         calvinError={calvinError}
+        calvinViewMode={calvinViewMode}
+        onChangeCalvinViewMode={(mode) => setPref('calvinView', mode)}
         onChangeTab={setInsightSheetTab}
         onJumpToVerse={(v) => {
           setInsightSheetTab(null);
@@ -1260,6 +1349,14 @@ export function App() {
         calvinCommentary={calvinCommentary}
         calvinLoading={calvinLoading}
         calvinError={calvinError}
+        calvinViewMode={calvinViewMode}
+        onChangeCalvinViewMode={(mode) => setPref('calvinView', mode)}
+        preferredOpenTab={preferredVerseTab}
+        onConsumePreferredTab={() => setPreferredVerseTab(null)}
+        canPrevVerse={canPrevVerse}
+        canNextVerse={canNextVerse}
+        onPrevVerse={() => handleStepVerse(-1)}
+        onNextVerse={() => handleStepVerse(1)}
         uiCopy={uiCopy}
         onRequestInterlinear={handleRequestInterlinear}
         onRequestCalvin={handleRequestCalvin}
@@ -1354,7 +1451,8 @@ export function App() {
       <SearchModal
         open={searchOpen}
         zhScript={zhScript}
-        onJump={(b, c, v) => navigate(b, c, v)}
+        uiCopy={uiCopy}
+        onJump={handleSearchJump}
         onClose={() => setSearchOpen(false)}
       />
 

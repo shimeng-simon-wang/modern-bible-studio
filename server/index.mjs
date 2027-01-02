@@ -84,7 +84,9 @@ export function createApp({
       origStoreClose();
     }
   };
-  const bookSlugMap = buildBookSlugIndex(store.listBooks());
+  const allBooksList = store.listBooks();
+  const bookById = new Map(allBooksList.map((b) => [b.id, b]));
+  const bookSlugMap = buildBookSlugIndex(allBooksList);
   const embeddingCache = createLruCache(500);
   const semanticLimiter = createRateLimiter({ windowMs: 60_000, max: semanticRateLimitMax });
   const interlinearLimiter = createRateLimiter({ windowMs: 60_000, max: interlinearRateLimitMax });
@@ -162,6 +164,7 @@ export function createApp({
       ...b,
       studioChapters: studioByBook[b.id] || [],
       hasCachedZhAudio: cachedZhSet.has(b.id),
+      calvinCoverage: calvinStore.getBookCoverage(b.id),
     }));
     res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
     res.json({ books });
@@ -192,6 +195,8 @@ export function createApp({
       cachedZhVoices: getCachedZhVoicesForChapter(data.book.id, data.chapter),
       mirroredBsbNarrators,
       hasCalvinCommentary: calvinStore.hasChapter(data.book.id, data.chapter),
+      calvinBookLens: calvinStore.getBookLens(data.book.id),
+      calvinChapterPreview: calvinStore.getChapterPreview(data.book.id, data.chapter),
     });
   });
 
@@ -239,6 +244,21 @@ export function createApp({
     }
   });
 
+  app.get('/api/commentary/calvin/search', (req, res) => {
+    const q = String(req.query.q || '').trim().slice(0, 160);
+    const rawLimit = Math.floor(Number(req.query.limit || 20));
+    const limit = Number.isFinite(rawLimit) ? Math.min(40, Math.max(1, rawLimit)) : 20;
+    if (!q) return res.json({ query: '', results: [] });
+    const rl = commentaryLimiter.check(req.ip);
+    if (!rl.allowed) {
+      res.setHeader('Retry-After', String(rl.retryAfterSec));
+      return res.status(429).json({ error: '请求过于频繁，请稍后再试 · Too many commentary requests.' });
+    }
+    const results = calvinStore.searchDigests(q, bookById, limit);
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+    return res.json({ query: q, results });
+  });
+
   app.get('/api/commentary/calvin/:bookId/:chapter', async (req, res) => {
     const chapterData = store.getChapter(req.params.bookId, req.params.chapter);
     if (!chapterData) return res.status(404).json({ error: 'Chapter not found' });
@@ -265,12 +285,25 @@ export function createApp({
   app.get('/api/search', async (req, res) => {
     const q = String(req.query.q || '').trim().slice(0, 160);
     const rawMode = String(req.query.mode || 'fts');
-    const mode = rawMode === 'semantic' || rawMode === 'hybrid' ? rawMode : 'fts';
+    const mode =
+      rawMode === 'semantic' || rawMode === 'hybrid' || rawMode === 'calvin' ? rawMode : 'fts';
     const rawLimit = Math.floor(Number(req.query.limit || 25));
     const limit = Number.isFinite(rawLimit) ? Math.min(50, Math.max(1, rawLimit)) : 25;
 
     if (!q) {
-      return res.json({ query: '', mode, reference: null, results: [], semantic: [] });
+      return res.json({ query: '', mode, reference: null, results: [], semantic: [], calvinResults: [] });
+    }
+
+    if (mode === 'calvin') {
+      const calvinResults = calvinStore.searchDigests(q, bookById, limit);
+      return res.json({
+        query: q,
+        mode,
+        reference: null,
+        results: [],
+        semantic: [],
+        calvinResults,
+      });
     }
 
     const fts = store.searchFullText(q, limit);
@@ -313,6 +346,7 @@ export function createApp({
       reference: fts.reference,
       results: fts.results,
       semantic,
+      calvinResults: [],
       ...(semanticRateLimited ? { semanticRateLimited: true } : {}),
     });
   });

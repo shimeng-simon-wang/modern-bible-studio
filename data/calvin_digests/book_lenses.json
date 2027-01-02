@@ -1,0 +1,390 @@
+{
+  "bookId": "ALL",
+  "level": "book",
+  "digests": [
+    {
+      "bookId": "GEN",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文将创世记视为“上帝荣耀的剧场”，指出摩西并非在写天文学论文，而是俯就人智阐明万有受造于上帝白白的恩典，并追溯从始祖堕落、挪亚洪流到亚伯拉罕之约的救赎脉络，显明教会在历代试炼中皆凭应许与主权护理存立。",
+      "key_quote_zh": "天地万物原是上帝荣耀的剧场，摩西俯就人智记述创世与立约，为领人心归向赐恩的造物主。",
+      "modern_en": "Calvin reads Genesis as the theater of God's glory, where Moses accommodates human perception to reveal creation, fall, covenant promise, and sovereign providence."
+    },
+    {
+      "bookId": "EXO",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文将出埃及记至申命记合编为《摩西四书合参》，强调出埃及不仅是民族解放，更是上帝记念亚伯拉罕之约、借逾越节羔羊与十诫塑造圣洁选民的救赎典范；他拒绝流于随意的灵意强解，坚持从律法与礼仪中指明基督的实体。",
+      "key_quote_zh": "出埃及记展现上帝怜悯与暴君顽梗的较量，一切律法礼仪皆如影儿指向中保基督的实体。",
+      "modern_en": "Grouping Exodus through Deuteronomy in his Harmony of the Law, Calvin reads the deliverance, Passover, and Sinai law as covenant grace pointing soberly to Christ."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "在《摩西四书合参》中，加尔文将利未记的献祭、洁净条例与祭司职分归类在十诫各条之下阐释，指出繁复礼仪绝非上帝喜悦虚空仪文，而是旧约时代的属灵小学，用以教导选民认识自身污秽、远离迷信，并单单仰望基督唯一的挽回祭。",
+      "key_quote_zh": "利未记的礼仪绝非空洞仪文，而是上帝赐予旧约教会的属灵小学，引人离弃迷信而仰望基督。",
+      "modern_en": "Organizing Leviticus under the Decalogue, Calvin explains its sacrifices and purity laws as God's ancient pedagogy exposing human guilt and pointing to Christ's sacrifice."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文透过民数记的旷野行程，深刻剖析选民在领受莫大神迹后仍反复发怨言、试探上帝的顽梗本性，同时高举上帝不因百姓背信而废弃圣约的信实护理，提醒历代教会把以色列人的跌倒当作警惕自省的明镜。",
+      "key_quote_zh": "旷野行程既是人性忘恩顽梗的写照，更是上帝纵然管教却绝不废弃圣约信实的明证。",
+      "modern_en": "Calvin reads Israel's wilderness wanderings in Numbers as a sobering mirror of human ingratitude contrasted with God's unfailing covenant faithfulness."
+    },
+    {
+      "bookId": "DEU",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文视申命记为摩西临终前对西奈律法的牧养重申与精义阐发，特别看重其中“尽心尽性爱主”的内在敬虔要求，指出律法不仅规范外在行为，更借祝福与咒诅的庄严圣约呼召百姓从心归正、忠心听命。",
+      "key_quote_zh": "申命记是摩西对律法精义的临终牧养阐发，显明上帝所要的绝非外貌顺从，而是诚实爱主之心。",
+      "modern_en": "Calvin treats Deuteronomy as Moses's pastoral exposition of the Law, pressing beyond outward conformity to wholehearted love, obedience, and covenant reverence."
+    },
+    {
+      "bookId": "JOS",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "约书亚记是加尔文生前完成的最后一部完整圣经注释（1564年临终前夕）。他借以色列人进占迦南的战役与分地，见证上帝向亚伯拉罕所立应许的必然兑现，劝勉受逼迫的宗教改革教会刚强壮胆、昼夜默想主道，确信教会争战的胜败全在于主。",
+      "key_quote_zh": "加尔文临终前完成的这部注释见证上帝应许必不落空，激励历代教会凭圣言刚强前行。",
+      "modern_en": "Completed shortly before his death in 1564, Calvin's Joshua celebrates God's faithful fulfillment of promise and steadies the embattled Church to live by the Word."
+    },
+    {
+      "bookId": "PSA",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在著名的《诗篇注释》序言中，称诗篇为“灵魂百态的解剖图”，并罕见地敞开自己逃亡与牧会的心路历程，指出大卫在忧伤、惧怕、悔罪与欢欣中毫无掩饰地向上帝倾诉，正是圣灵亲自为教会垂范的真祷告学校。",
+      "key_quote_zh": "我常称诗篇为“灵魂百态的解剖图”——人心一切悲喜挣扎，皆如明镜般映照于此，教我们如何真挚祷告。",
+      "modern_en": "In his most personal commentary, Calvin famously calls the Psalms 'An Anatomy of all the Parts of the Soul,' God's own school for honest prayer amid joy and trial."
+    },
+    {
+      "bookId": "ISA",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文尊称以赛亚为“旧约的福音书作者”，因其对弥赛亚国度、受苦仆人与万邦归主的预言清晰如亲眼目睹。加尔文结合犹大王朝的历史处境逐章解经（本公版收录第1–48章），阐明上帝严厉审判虚伪宗教，却始终为谦卑余民存留基督里的复兴盼望。",
+      "key_quote_zh": "以赛亚堪比旧约福音书作者，在严责虚伪敬拜的同时，将基督受苦救赎与万邦归主的荣光清晰展开。",
+      "modern_en": "Honoring Isaiah as an Old Testament evangelist, Calvin grounds its prophecies (chs. 1–48 in this edition) in Judah's history while unveiling Christ's suffering and kingdom."
+    },
+    {
+      "bookId": "JER",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文借耶利米在犹大亡国前夕孤身力挽狂澜的宣讲（本公版收录第1–51章），深刻刻画忠心先知面对强权与假先知阿谀时的孤勇与泪水，指出当外在圣殿沦为迷信护身符时，上帝必借严厉管教拆毁虚妄倚靠，并借新约应许将律法刻在选民心版上。",
+      "key_quote_zh": "当百姓把圣殿当作纵恶的护身符，上帝便兴起坚城铁柱般的先知宣告拆毁，为要在废墟上立定新约。",
+      "modern_en": "Tracing Jeremiah's lonely courage before Jerusalem's fall (chs. 1–51 here), Calvin exposes counterfeit temple trust and highlights God's promise of the inward New Covenant."
+    },
+    {
+      "bookId": "LAM",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文解耶利米哀歌时格外体恤流亡选民的深重创伤，指出先知流泪哀哭绝非软弱抱怨，更不止于叹息家国沦丧，而是为圣洁敬拜遭践踏而心碎；他借此教导信徒在最深灾祸中省察认罪，并单单倚靠耶和华每早晨崭新的慈爱。",
+      "key_quote_zh": "敬虔之心在灾祸中最深的悲哀乃真敬拜受损，而哀歌正引我们在认罪俯伏中抓住主永不断绝的怜悯。",
+      "modern_en": "Calvin reads Lamentations not as hopeless grief but as godly sorrow over ruined worship that turns judgment into humble confession and daily hope in God's mercies."
+    },
+    {
+      "bookId": "EZK",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "以西结书是加尔文在病榻上最后讲授的旧约书卷（仅讲至第20章与第21章残篇便安息主怀）。他以极为克制严谨的解经纪律处理复杂异象，拒绝浮夸臆测，直指全书核心：唯有看见宝座上统管万有的上帝，被掳教会才能在绝望中坚守纯正敬拜与悔改盼望。",
+      "key_quote_zh": "加尔文临终讲坛上的绝唱：拒绝浮夸异象臆测，单单引导被掳教会仰望坐宝座统管万有的上帝。",
+      "modern_en": "Calvin's final lectures before his death (chs. 1–20, with ch. 21 fragment) resist wild speculation, focusing exiled believers on the enthroned God who governs all."
+    },
+    {
+      "bookId": "DAN",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文将《但以理书讲义》献给正遭严酷逼迫的法国改教信徒，借但以理在巴比伦宫廷与狮子坑中的忠贞，以及四大帝国终必倾覆于基督永恒国度的异象，坚固受苦教会：世上君王的暴政不过片时，惟有上帝主权掌管历史终局。",
+      "key_quote_zh": "世上帝国的骄傲暴政皆受限于上帝主权，唯独基督那非人手凿成的国度在试炼中永不动摇。",
+      "modern_en": "Dedicated to persecuted French Protestants, Calvin's Daniel shows earthly empires rising and falling under God's hand until Christ's indestructible kingdom endures forever."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在十二小先知书首卷何西阿书中，以婚约比喻剖析以色列拜偶像的属灵背叛，敏锐揭示罪人常企图以虚伪献祭贿赂上帝，却不肯真挚认识主；同时反复高举上帝在震怒中仍不舍弃选民的奇妙慈爱与召回之恩。",
+      "key_quote_zh": "何西阿书以婚约拆穿一切虚伪献祭的属灵背叛，显明上帝在严厉审判中仍以不可测的怜悯挽回背道选民。",
+      "modern_en": "Opening the Minor Prophets, Calvin reads Hosea's marriage imagery as an indictment of spiritual adultery paired with astonishing covenant mercy that restores the wayward."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文借约珥书中蝗灾与旱荒的天灾警告，提醒世人不可把灾难归咎于偶然天时，而当认出这是上帝唤起迟钝人心撕裂心肠、真实悔改的号角；并在全书高潮指出圣灵浇灌凡有血气者，正是五旬节福音普传万邦的辉煌预言。",
+      "key_quote_zh": "先知借蝗灾唤醒麻木人心撕裂心肠而非仅撕裂衣服，更以圣灵浇灌之应许开启五旬节万邦蒙恩的盼望。",
+      "modern_en": "Calvin warns against treating Joel's locust plague as mere luck, calling for inward repentance while celebrating the promised outpouring of the Spirit fulfilled at Pentecost."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文盛赞牧人阿摩司毫无畏惧地奉差谴责列国与奢靡的北国权贵，显明先知权柄不靠出身声望而唯独在于上帝呼召；他特别强调上帝既厚待以色列赐下圣言特权，便必更严厉追讨他们欺压穷人、将敬拜变为傲慢仪式的罪愆。",
+      "key_quote_zh": "蒙恩愈多则责任愈重；阿摩司驳斥奢靡与欺压，见证上帝绝不容许不义之人借热闹献祭敷衍公义。",
+      "modern_en": "Calvin admires the shepherd Amos's fearless call, stressing that Israel's greater privilege brings stricter accountability against oppression and empty religious display."
+    },
+    {
+      "bookId": "OBA",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "在全旧约最短的俄巴底亚书中，加尔文直击以东幸灾乐祸、仗势恃险的致命骄傲，指出自以为聪明的瞎眼最为可悲；同时以锡安必获拯救安慰受欺凌的教会，确信上帝必为自己的百姓伸冤并执掌永恒王权。",
+      "key_quote_zh": "自以为稳固聪明的骄傲乃世人最深的瞎眼；欺凌弟兄的强权必遭倾覆，而国度终必归于耶和华。",
+      "modern_en": "In Obadiah's brief oracle, Calvin exposes pride and gloating cruelty as fatal blindness, assuring the afflicted Church that God will vindicate Zion and reign supreme."
+    },
+    {
+      "bookId": "JON",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文极为欣赏约拿毫无保留地自揭逃亡、沉睡与发怒的丑态，认为这正反衬出异教水手与尼尼微人闻道即悔的鲜明对比，既彰显上帝普世怜悯超越狭隘民族偏见，也警醒主的仆人切勿以自私情绪抵挡上帝救人的宏旨。",
+      "key_quote_zh": "约拿坦率记录自身悖逆与狭隘，反衬出惊涛无法熄灭的救赎之恩，以及上帝乐意怜悯悔改外邦的宽广慈心。",
+      "modern_en": "Calvin praises Jonah's candid self-portrait of flight and resentment, contrasting the prophet's narrowness with God's relentless mercy toward repentant Nineveh."
+    },
+    {
+      "bookId": "MIC",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文指出弥迦与以赛亚同代发声，如闭目秉公的法官绝不因故乡亲族而徇私，痛斥贪婪权贵与专说阿谀之言的假先知；同时将全书焦点引向伯利恒将出的永恒君王与“行公义、好怜悯、存谦卑与主同行”的真敬虔精义。",
+      "key_quote_zh": "弥迦痛斥专说顺耳虚言的假先知，将真敬虔归结于谦卑同行，并指明伯利恒必兴起执掌和平的弥赛亚。",
+      "modern_en": "Calvin highlights Micah's impartial rebuke of corrupt rulers and flattering prophets, centering the book on humble faithfulness and the promised Ruler from Bethlehem."
+    },
+    {
+      "bookId": "NAM",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文读那鸿书对强盛尼尼微的倾覆宣告时，精辟阐明上帝对顽梗恶人的烈怒与对敬虔余民的慈爱绝非矛盾，而是同一公义圣约的两面；世上暴虐帝国纵然貌似固若金汤，在上帝护卫教会的威严面前终如流水溃散。",
+      "key_quote_zh": "上帝对恶人的公义烈怒与对选民的庇护慈爱本为一体，纵使尼尼微坚不可摧，也必在主护卫教会时倾覆。",
+      "modern_en": "Calvin reconciles God's fierce wrath against Nineveh with his tenderness toward believers as two sides of one righteous covenant that shields the Church from tyranny."
+    },
+    {
+      "bookId": "HAB",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "面对哈巴谷“公义的上帝何以兴起更残暴的迦勒底人管教选民”的千古诘问，加尔文温和引导读者走出理智焦躁，强调上帝虽使用恶人作刑杖却绝不纵容其狂傲，唯有“义人必因信得生”能叫心灵在万事迷惘中安息于上帝恩典。",
+      "key_quote_zh": "当世局看似颠倒无路，唯有安息于上帝应许、凭信而活，方能在试炼风暴中享有不可夺去的宁静。",
+      "modern_en": "Addressing Habakkuk's agonizing question over Chaldean cruelty, Calvin teaches that God wields yet judges wicked empires, calling believers to quiet rest through living faith."
+    },
+    {
+      "bookId": "ZEP",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在西番雅书中力斥当时百姓沉溺“耶和华既不降福也不降祸”的冷漠无神心态，警告耶和华大日必亲自作主帅审断一切麻木与骄傲，并鼓励谦卑寻求公义的余民持守盼望，因上帝必在他们中间欢欣默然施爱。",
+      "key_quote_zh": "西番雅刺破人以为上帝不理世事的冷漠幻想，宣告主必亲自审断骄傲，并使谦卑余民在祂爱中得安息。",
+      "modern_en": "Calvin targets complacent apathy toward God's providence in Zephaniah, warning of the sovereign Day of the Lord while consoling the humble remnant with God's rejoicing love."
+    },
+    {
+      "bookId": "HAG",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文借哈该书归回百姓只顾修葺自己天花板房屋、却任凭圣殿荒凉的拖延借口，一针见血地指出人心纵然曾有热忱，若无圣言反复激励仍会迅速冷淡；并指出第二圣殿日后更大的荣耀，乃是借基督亲临教会而成就。",
+      "key_quote_zh": "人心热忱若无圣言不断唤醒极易冷却；哈该催促先建主殿，并以基督的降临成就远超所罗门的荣耀。",
+      "modern_en": "Exposing how easily spiritual zeal cools into self-serving delay, Calvin reads Haggai's call to rebuild as pointing beyond stone walls to Christ's greater glory."
+    },
+    {
+      "bookId": "ZEC",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文解撒迦利亚书连番异象时指出，上帝如慈父体恤软弱孩童，特意借异象与同工哈该彼此印证，坚固归回百姓脆弱的信心；同时清醒辨明预言指向基督兼任祭司与君王、谦卑骑驴进城并被扎流血洁净罪污的永恒救恩。",
+      "key_quote_zh": "上帝如慈父俯就脆弱信心赐下连番异象，借撒迦利亚清晰预言基督作受苦牧人与和平君王的永恒国度。",
+      "modern_en": "Calvin sees Zechariah's rich visions as fatherly condescension strengthening weak faith, culminating in Christ as priest-king, humble rider, and pierced Shepherd."
+    },
+    {
+      "bookId": "MAL",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "在旧约收官之卷玛拉基书中，加尔文严肃剖析归回余民与失职祭司敷衍献祭、轻慢婚约与质疑主爱的冷漠症结，直指教会败坏首责在于妥协的牧者；并高举先知结尾关于先锋施洗约翰与“公义日头”基督显现的荣美盼望。",
+      "key_quote_zh": "玛拉基书如旧约最后的警钟，严责敷衍敬拜与失职祭司，引领余民仰望“公义日头”基督的显现。",
+      "modern_en": "Closing the Old Testament, Calvin stresses Malachi's indictment of halfhearted worship and negligent priests while looking eagerly to John the Baptist and Christ the Sun of Righteousness."
+    },
+    {
+      "bookId": "MAT",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文将马太、马可、路加三卷福音并列编为《符类福音合参》，以马太福音为叙事主干，既详尽阐明基督如何应验旧约律法与先知、颁布天国登山宝训，又以精微的牧养洞见反驳中世纪对福音戒命的律法主义误读，显明恩典与顺服的和谐。",
+      "key_quote_zh": "在《符类福音合参》中，加尔文以马太为骨架构通旧约应许与天国教训，阐明基督是律法与先知的成全。",
+      "modern_en": "Using Matthew as the backbone of his Harmony of the Gospels, Calvin connects Jesus's fulfillment of prophecy and Sermon on the Mount to grace-rooted kingdom obedience."
+    },
+    {
+      "bookId": "MRK",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在《符类福音合参》中将马可福音的精炼笔触与马太、路加互参（故独有条目较少而紧凑），特别珍视马可所保留的生动动作与情感细节，借以显明基督既拥有统管风浪污鬼的神性权柄，又以仆人般的怜悯体恤软弱罪人。",
+      "key_quote_zh": "马可虽行文精炼并与马太互参，却以生动细节刻画基督威严权柄与谦卑服事交织的救主风范。",
+      "modern_en": "Woven tightly into his Synoptic Harmony (making its standalone entries concise), Calvin prizes Mark's vivid details revealing Christ's servant compassion and divine authority."
+    },
+    {
+      "bookId": "LUK",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文高度赞赏路加作为严谨史家的条理叙述，在《符类福音合参》中尤其深耕路加独有的圣诗赞美（马利亚尊主颂、撒迦利亚颂）与浪子、好撒玛利亚人等比喻，着力显明救恩绝非出于人的功德，乃是上帝至深怜悯向卑微者与外邦人的白白倾注。",
+      "key_quote_zh": "路加的独有圣诗与比喻如清泉涌流，显明救恩全出于上帝至深的怜悯，白白赐给贫穷悔改的罪人。",
+      "modern_en": "In his Harmony, Calvin treasures Luke's orderly history, canticles, and unique parables as luminous testimony that salvation flows solely from God's mercy to the lowly."
+    },
+    {
+      "bookId": "JHN",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在《约翰福音注释》开篇留下千古名论：前三卷福音展现基督的“身体”，而约翰福音则向我们敞开基督的“灵魂”，故堪称打开全部福音书之门的钥匙。他逐节深掘道成肉身、基督神性、神迹意义与临别祷告，反复指明一切生命与公义尽在基督丰满之中。",
+      "key_quote_zh": "符类福音展现基督的“身体”，约翰福音则敞开基督的“灵魂”——它是读懂全部福音书的钥匙。",
+      "modern_en": "Calvin famously calls John the key to the other Gospels: while the Synoptics show Christ's body, John unveils his soul—the sole fountain of life, light, and grace."
+    },
+    {
+      "bookId": "ACT",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文称使徒行传为“无价珍宝”，因它忠实记录复活升天的基督如何借圣灵降临与使徒宣讲在万邦中建立国度。他从中提炼初代教会治理、宣道勇气与受苦得胜的永恒原则，提醒读者在教会历史风暴中看见主亲自掌舵。",
+      "key_quote_zh": "使徒行传是教会的无价珍宝，见证升天之主如何借圣灵与圣道，在逼迫与软弱中建立普世教会。",
+      "modern_en": "Calling Acts an immense treasure, Calvin traces the risen Christ reigning through Spirit and Word, forging apostolic preaching, church order, and courage under persecution."
+    },
+    {
+      "bookId": "ROM",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "罗马书是加尔文发表的第一部圣经注释（1540年），他在序言中宣告：“若有人真明白这卷书，通往全本圣经最深宝藏的大门便向他敞开了。”他以清晰精炼的笔法贯通罪的普遍性、唯独因信称义、与基督联合、圣灵确据与上帝主权拣选，奠定改教解经的典范。",
+      "key_quote_zh": "若有人真正明白罗马书，通往全本圣经最深邃宝藏的大门便已向他敞开。",
+      "modern_en": "Calvin's very first commentary (1540), famously declaring that whoever truly understands Romans has an open door to all the most profound treasures of Scripture."
+    },
+    {
+      "bookId": "1CO",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "面对结党纷争、纵容败德、滥用恩赐且受世俗智慧诱惑的哥林多教会，加尔文以敏锐牧者的眼光逐章施诊，高举十字架的“愚拙”摧毁一切人的自夸，并借圣餐、爱的颂歌与身体复活的教义，教导教会在真爱与秩序中合而为一。",
+      "key_quote_zh": "上帝借十字架剥去人一切虚妄自夸，不是要叫教会赤身露体，乃要以基督的荣耀与真爱重塑合一。",
+      "modern_en": "Addressing faction, pride, and disorder in Corinth, Calvin exalts the cross to humble human boasting and rebuild church unity around love, order, and resurrection hope."
+    },
+    {
+      "bookId": "2CO",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文深切共鸣保罗在哥林多后书为使徒职分所作的含泪辩护，揭示真牧者的荣耀恰恰藏在“瓦器里的宝贝”与软弱受苦之中；他借此狠批贪图虚荣的假使徒，阐明新约圣灵职事的荣光、与上帝和好的福音，以及甘心乐意的教会捐输。",
+      "key_quote_zh": "福音的莫大能力特意盛放在软弱受苦的瓦器里，好叫一切荣耀单单归于信实守约的上帝。",
+      "modern_en": "Deeply resonating with Paul's defense of ministry, Calvin finds true apostolic glory in suffering weakness—treasure in clay jars proclaiming the ministry of reconciliation."
+    },
+    {
+      "bookId": "GAL",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文把加拉太书视作保卫福音核心的激战前线，犀利剖析任何企图在基督恩典之外增添行为功德的妥协，实质上都是废掉基督的死；同时以极富深度的神学平衡阐明“向律法死、借圣灵活”的基督徒真自由，既反律法主义也反放纵。",
+      "key_quote_zh": "在基督白白的恩典之外增添丝毫人的功德，便是废掉十字架；唯有接枝在基督里方能结出圣灵自由之果。",
+      "modern_en": "Treating Galatians as the front line of the gospel, Calvin shows that adding human merit nullifies Christ, while union with Christ yields true Spirit-led Christian liberty."
+    },
+    {
+      "bookId": "EPH",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "以弗所书据传是加尔文最钟爱的保罗书信之一。他以崇敬惊叹的笔调描绘从创世以前在基督里的永恒拣选、拆毁犹太人与外邦人中间隔断之墙的和平福音，以及教会作为基督身体与新妇的至高尊荣，并将宏大教义落脚于家庭伦理与属灵军装的日常争战。",
+      "key_quote_zh": "教会至高的尊荣在于，上帝的儿子视与我们联合为祂的丰满，使我们在永恒拣选的恩典中活出合一与圣洁。",
+      "modern_en": "One of Calvin's most cherished epistles, celebrating eternal election in Christ, the reconciliation of Jew and Gentile, the Church's dignity, and daily spiritual armor."
+    },
+    {
+      "bookId": "PHP",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在保罗铁窗下的喜乐书信中，看见为主受苦与承受儿女名分原不可分割；他将基督虚己降卑的颂歌视为摧毁教会骄傲纷争的利剑，并借“丢弃万事看作粪土、唯独得着基督的义”的告白，鲜明对比自义与因信称义的真喜乐。",
+      "key_quote_zh": "在主里的喜乐不受锁链辖制；唯有仰望基督虚己的典范并单单以祂为义，教会方能胜过骄傲与怨言。",
+      "modern_en": "Reading Paul's prison letter of joy, Calvin wields Christ's self-emptying humility against church rivalry and contrasts self-righteousness with the surpassing worth of Christ."
+    },
+    {
+      "bookId": "COL",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "针对混杂天使敬拜、苦修规条与世俗哲学的异端侵蚀，加尔文借歌罗西书铿锵宣告基督的绝对丰满与充足性——上帝本性一切丰盛都有形有体居住在基督里，因此凡不持定元首基督而另辟敬拜捷径的人为规条，看似敬虔实则全无属灵价值。",
+      "key_quote_zh": "一切救恩与智慧的宝藏尽都藏在基督里；人若得着元首基督便一无所缺，绝不可再向人为规条求补足。",
+      "modern_en": "Countering angelic speculation and man-made ascetic rules, Calvin proclaims Christ's absolute sufficiency: holding fast to the Head leaves nothing lacking for salvation."
+    },
+    {
+      "bookId": "1TH",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文赞叹帖撒罗尼迦前书兼具慈母温柔与严父恳切的牧养典范，指出真牧者传道绝不讨好人耳，乃叫听众把福音诚然领受为上帝的道；并以基督复活与荣耀再来的稳固盼望，安慰在逼迫与离世哀伤中的年轻教会坚守圣洁。",
+      "key_quote_zh": "在死亡与逼迫环伺的世间，唯有紧握基督复活与再来的盼望，信徒的心灵才不致步步溃败。",
+      "modern_en": "Calvin admires Paul's tender yet courageous pastoral care in 1 Thessalonians, anchoring persecuted believers in holy living and the unshakable hope of Christ's return."
+    },
+    {
+      "bookId": "2TH",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在帖撒罗尼迦后书中以双重视角牧养受苦信徒：一方面以公义审判的明镜安慰受冤屈者，另一方面清醒剖析“不法之人”必在教会内部离道反教的预言，确信敌基督的黑暗权势终必在基督真道口气的黎明照耀下消散，同时劝勉信徒切勿借末世猜测怠惰度日。",
+      "key_quote_zh": "敌基督只能在黑暗虚谎中掌权，一旦基督真道的黎明照耀，其浓重权势必随之消散，信徒当殷勤守望。",
+      "modern_en": "Calvin consoles suffering believers with God's final justice, interprets the 'man of lawlessness' against corruption within the Church, and rebukes idle end-time speculation."
+    },
+    {
+      "bookId": "1TI",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文视提摩太前书为教会秩序、纯正教义与长执资格的永恒准则（本公版为每章完整长篇合注）。他强调真信仰绝不流于虚浮争辩，而当生出清洁之心、无亏良心与真诚代祷，并明确守护福音真道作为教会真理的柱石和根基。",
+      "key_quote_zh": "教会的根基在于忠心持守纯正福音，拒绝无益争辩，以清洁良心、恳切代祷与圣洁品格见证基督。",
+      "modern_en": "Calvin reads 1 Timothy as an enduring blueprint for church order, sound doctrine, qualified pastors, and fervent prayer anchored in the gospel of Christ our sole Mediator."
+    },
+    {
+      "bookId": "2TI",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "在保罗殉道前的临终嘱托中，加尔文以深切共鸣激励所有传道人与信徒刚强壮胆、不以福音和受苦为耻，并特别借“圣经都是上帝所默示的”确立圣经至高权威与完备性，指出上帝在圣道中所要求的，也必借圣灵亲自赐下力量成就。",
+      "key_quote_zh": "保罗临终遗嘱高举圣经的默示权威与完备性，激励主的仆人不以十字架受苦为耻，务要按正意分解真道。",
+      "modern_en": "Echoing Paul's final charge before martyrdom, Calvin upholds the inspiration and sufficiency of Scripture and calls ministers to endure hardship while rightly handling the Word."
+    },
+    {
+      "bookId": "TIT",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文极为推崇提多书将宏伟救恩论与朴实日常敬虔紧密相连的典范，提出脍炙人口的准则：唯有以敬畏上帝之心造就人良心的，才配称为真神学家；恩典绝不是放纵的借口，正是救主白白的显现教导我们除去不敬虔，热心为善。",
+      "key_quote_zh": "纯正教义既高举基督里的白白救恩，又规范日常敬虔本分——能造就人良心的，才配称为真正的神学家。",
+      "modern_en": "Calvin prizes Titus for uniting sovereign grace with everyday godliness, insisting that true theology always builds up the conscience rather than feeding idle curiosity."
+    },
+    {
+      "bookId": "PHM",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "尽管腓利门书仅有一章，加尔文却视之为基督徒谦卑仁爱与圣灵改变人心的绝佳缩影：保罗虽具使徒权柄，却为卑微逃奴阿尼西母甘心屈尊代求，展现福音如何借着上帝奇妙护理将人的恶意与裂痕转化为弟兄相爱的喜乐和好。",
+      "key_quote_zh": "保罗虽握使徒权柄却为逃奴谦卑代求，见证上帝的美意如何将昔日恶意与裂痕化作弟兄和好的喜乐。",
+      "modern_en": "In this brief letter, Calvin marvels at Paul's humble intercession for the runaway slave Onesimus, showing how God's providence turns past wrongs into brotherly reconciliation."
+    },
+    {
+      "bookId": "HEB",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文虽坦言希伯来书作者未必是保罗，却坚定捍卫其无可动摇的使徒正典权威，盛赞它最透彻地揭示基督作为唯一永恒大祭司与一次献上赎罪祭的超越性，一举终结一切重复献祭的仪文；同时以慈父般的牧养关怀，借信心伟人云彩坚固动摇中的信徒。",
+      "key_quote_zh": "希伯来书以无可匹敌的清晰度高举基督唯一大祭司与一次献祭的完备救恩，引领软弱信徒坦然进到施恩座前。",
+      "modern_en": "Defending Hebrews' full apostolic authority, Calvin exalts Christ's once-for-all priesthood that fulfills every shadow of the Law and steadies wavering believers in faith."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文以卓越的解经洞见彻底消解“雅各书与保罗对立”的千古误解，清晰指出保罗论人在上帝面前称义的唯一根由（唯独信心），雅各则驳斥徒有口号、毫无生命果子的死信心；全书在试炼忍耐、勒住舌头、怜恤贫弱与谦卑倚靠主旨上充满犀利的实际牧养。",
+      "key_quote_zh": "保罗论称义的根由唯独凭信，雅各则论真信心的明证必显于行——绝不可颠倒因果将二者对立。",
+      "modern_en": "Calvin deftly harmonizes James with Paul—Paul defines faith as justification's sole ground, while James exposes dead lip-service—and mines the letter for practical godliness."
+    },
+    {
+      "bookId": "1PE",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文紧扣“寄居客旅”的身份，阐明彼得前书如何以天上永不衰残的基业、基督宝血的赎价与君尊祭司的尊荣，托住分散在苦难试炼中的教会；他特别强调基督受死绝不仅是冷静的忍耐榜样，更是挽回罪孽、使迷羊归回灵魂牧人的救赎大能。",
+      "key_quote_zh": "基督之死不仅是受苦忍耐的榜样，更借宝血赎罪使我们归回灵魂的大牧人，在寄居试炼中持守圣洁盼望。",
+      "modern_en": "Addressing exiled pilgrims under fire, Calvin shows that Christ's death is far more than an example of patience—it is the redeeming sacrifice sustaining holy hope."
+    },
+    {
+      "bookId": "2PE",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文在彼得后书中以高度警醒剖析两大支柱：其一是以确凿无误的先知圣言作为信仰唯一稳固明灯，其二是无情揭露假师傅如“无水的井”般以贪婪和放纵诱捕不坚固的灵魂；同时以主看千年如一日的宽容忍耐，坚固信徒盼望新天新地的圣洁警醒。",
+      "key_quote_zh": "正当知识的起点在于单单信靠圣灵默示的圣言，拆穿假师傅华而不实的诱惑，在主的忍耐中警醒等候新天新地。",
+      "modern_en": "Calvin centers 2 Peter on the sure light of Spirit-inspired Scripture, unmasking greedy false teachers while calling believers to holy watchfulness as they await the new creation."
+    },
+    {
+      "bookId": "1JN",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文敏锐辨明约翰一书循环递进的笔法，以“光、义、爱”三重明证检验真信心与上帝相交的真实性：圣洁生活与弟兄相爱虽非换取救恩的功德，却是重生生命必然流露的果子；而信徒每逢自知软弱亏欠，更可安息于中保基督挽回祭与圣灵内在的稳固确据。",
+      "key_quote_zh": "圣洁与弟兄相爱并非换取救恩的功德，而是真与光明之上帝相交的明证，叫我们在基督挽回祭中享有确据。",
+      "modern_en": "Tracing John's spiral of light, righteousness, and love, Calvin shows holy living as the fruit—not the merit—of fellowship with God, resting assured in Christ our Advocate."
+    },
+    {
+      "bookId": "JUD",
+      "chapter": 0,
+      "verse": 0,
+      "summary_zh": "加尔文借犹大书简短而雷霆万钧的劝勉，教导历代忠心牧者必须敏锐审察时代危机，为一次交付圣徒的真道竭力争辩，抵挡将恩典变作放纵情欲的暗中谬妄；并在结尾颂赞中提醒众人，一切警戒与牧养劳苦若无上帝大能亲自保守，便终归徒然。",
+      "key_quote_zh": "忠心牧者必当为一次交付的真道竭力争辩，同时也谦卑确信：唯独上帝的大能能保守我们不致失脚。",
+      "modern_en": "Calvin reads Jude's urgent call to contend for the faith against grace-abusing error as timeless pastoral vigilance resting wholly on God's power to keep us from stumbling."
+    }
+  ]
+}
