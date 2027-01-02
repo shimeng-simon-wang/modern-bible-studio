@@ -398,7 +398,7 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
   assert.equal(health.calvinCommentary.books, 48);
   assert.equal(health.calvinCommentary.chapters, 801);
-  assert.ok(health.calvinCommentary.digests >= 1373, `Expected >=1373 Calvin digests (NT chapters + ROM/JHN verses), got ${health.calvinCommentary.digests}`);
+  assert.ok(health.calvinCommentary.digests >= 1938, `Expected >=1938 Calvin digests (all 801 chapters + ROM/JHN verses), got ${health.calvinCommentary.digests}`);
 
   // Ruth is one of the 18 books Calvin did not write a commentary on
   const rutCh = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
@@ -428,7 +428,7 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const jhn316 = jhn3.entries.find((e) => e.verseStart === 16);
   assert.ok(jhn316?.digest?.summary_zh && jhn316.digest.summary_zh.length >= 40, 'Expected JHN 3:16 verse-level Chinese digest');
 
-  // Psalm 23: single whole-psalm entry spans verses 1..6
+  // Psalm 23: single whole-psalm entry spans verses 1..6 + OT chapter digest
   const psaRes = await fetch(`${baseUrl}/api/commentary/calvin/PSA/23`);
   assert.equal(psaRes.status, 200);
   const psaCalvin = await psaRes.json();
@@ -436,6 +436,7 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(psaCalvin.entries[0].verseStart, 1);
   assert.equal(psaCalvin.entries[0].verseEnd, 6);
   assert.equal(psaCalvin.entries[0].lemma, 'PSALM 23');
+  assert.ok(psaCalvin.chapterDigest?.summary_zh && psaCalvin.chapterDigest.summary_zh.length >= 60, 'Expected PSA 23 Chinese chapter digest');
 });
 
 
