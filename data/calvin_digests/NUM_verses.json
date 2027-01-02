@@ -1,0 +1,2542 @@
+{
+  "bookId": "NUM",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "NUM",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出，连同先前人头税统计，此次实为第二次普查，因以色列即将拔营离开西奈；按宗族精准登记分组，是为消除世人对如此庞大人口能否无误核计的疑虑。",
+      "key_quote_zh": "按宗族严密登记分组，使庞大选民总数的真实性无可置疑",
+      "modern_en": "Noting this was Israel's second census before leaving Sinai, Calvin says strict tribal grouping proves the vast count accurate."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 1,
+      "verse": 20,
+      "summary_zh": "加尔文驳斥好辩者以自然常理质疑一族二百五十年岂能如此繁衍，强调此乃上帝大能作为，绝不可用常轨衡量；犹大支派人数遥遥领先，已隐然应验雅各赋予长子权与尊荣的预言。",
+      "key_quote_zh": "以自然常理衡量上帝大能的繁衍作为，乃世上最荒谬之事",
+      "modern_en": "Measuring Israel's miraculous 250-year growth by ordinary nature is absurd, and Judah's size already hints at its promised supremacy."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 1,
+      "verse": 47,
+      "summary_zh": "加尔文说明，利未人并非永不数点，而是不编入以色列普通军民普查，因上帝已将他们分别出来归自己为产业，使他们不与众民混同，并宣告耶和华自己就是利未人的产业。",
+      "key_quote_zh": "利未人不编入普通民数，因上帝亲自将他们分别归己作产业",
+      "modern_en": "Levites were omitted from the general census because God severed them from the multitude as his special property and inheritance."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文指出，摩西另行点算利未人前，先简述亚伦二子拿答与亚比户因轻忽玷污祭祀受死、仅余二子，并顺笔交代各族职守，使人人各知本位、维系圣所敬拜秩序不被败坏。",
+      "key_quote_zh": "重提拿答亚比户轻忽受死并定各族职守，使人人各安其位",
+      "modern_en": "Before counting Levites, Moses recalls Nadab and Abihu's fatal negligence and outlines family duties so each knows his station."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "加尔文提炼本段两大要点：其一，利未支派蒙上帝拣选分别出来专事圣所与祭坛；其二，他们须绝对顺服亚伦家大祭司的权柄与吩咐，使百姓晓得圣职绝非人可擅自妄取。",
+      "key_quote_zh": "利未人分别事奉圣所并顺服亚伦权柄，显明圣职全出上帝定规",
+      "modern_en": "Two points emerge: Levites are set apart for sanctuary service, yet must obey Aaron's priestly command in everything they do."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 3,
+      "verse": 12,
+      "summary_zh": "加尔文阐明上帝宣称利未人归己的法理依据：击杀埃及长子时，以色列长子蒙殊恩免于毁灭，性命乃上帝白白救赎买来；既奇迹般保全他们，便有权将整个利未支派收归自己服事。",
+      "key_quote_zh": "以色列长子蒙恩免于埃及大杀戮，故主理当收取利未人归己服事",
+      "modern_en": "God rightfully claims Levi because he miraculously spared Israel's firstborn in Egypt, purchasing their rescued lives for himself."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 3,
+      "verse": 15,
+      "summary_zh": "加尔文敏锐指出，他支派只数二十岁以上能打仗者，利未人却连满月婴孩一并入册，显明此普查并非征兵备战，而是将整个支派分别为圣归主，由其余支派承担争战之责。",
+      "key_quote_zh": "利未人连满月婴孩皆数点，显明此册为圣别奉献而非征兵备战",
+      "modern_en": "Counting Levites from infancy—unlike warriors over twenty—proves this enrollment dedicated them to God rather than military war."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 3,
+      "verse": 17,
+      "summary_zh": "加尔文赞叹利未从三子九孙短短几代便繁衍数万，尽显上帝大能；尤为可贵的是，上帝刻意使摩西的众子留在普通利未人行列，好彻底杜绝野心之嫌，不给恶人丝毫毁谤口实。",
+      "key_quote_zh": "上帝令摩西众子留居普通利未人位分，杜绝野心与恶人毁谤口实",
+      "modern_en": "Levi's rapid growth displays God's power, while keeping Moses's own sons in ordinary Levite rank silenced charges of ambition."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 3,
+      "verse": 45,
+      "summary_zh": "加尔文解释抵赎之法：利未支派连婴孩在内仍比十二支派长子少二百七十三人，既缺上帝应得的全份，便须另行补足，故命按人头每名缴纳圣所五舍客勒，严谨保全圣物归属。",
+      "key_quote_zh": "利未人数不及长子总数，遂按人头缴五舍客勒补足上帝应得之份",
+      "modern_en": "Since Levites numbered 273 fewer than Israel's firstborn, God required five sanctuary shekels per head to complete his portion."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文指出此次点算三十至五十岁利未人旨在按人数均分劳役；正因圣所事奉比一切世俗事务都更加宝贵，上帝格外严选壮年精锐，严防执事因懒散倦怠致使圣工沦落受轻慢。",
+      "key_quote_zh": "圣工远比世务尊贵，须选壮年均分职责以防怠惰令圣职受轻慢",
+      "modern_en": "This adult census distributed sanctuary duties evenly, guarding sacred ministry from falling into contempt through idleness or fatigue."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 4,
+      "verse": 4,
+      "summary_zh": "加尔文指出，上帝为哥辖子孙细定分工有二重美意：一防杂乱无章的盲目奔忙，二防野心滋生无谓攀比争竞；又严命亚伦务必妥善遮盖圣物，免得祭司疏忽害弟兄触圣而死。",
+      "key_quote_zh": "细定分工既防杂乱盲动与争竞野心，祭司亦须慎防疏忽殃及弟兄",
+      "modern_en": "Assigning distinct Kohathite tasks curbed confusion and rivalry, while Aaron's covering of holy objects shielded brethren from death."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 4,
+      "verse": 24,
+      "summary_zh": "加尔文指出，革顺与米拉利子孙搬运幔子、罩盖、木板、门闩与柱子，看似粗重卑贱如苦役；由此可见，在上帝的事奉中毫无可轻看之事，凡主托付的每一分本分皆当欣然尽忠。",
+      "key_quote_zh": "在上帝的事奉中绝无卑微可轻之事，粗重劳役亦当欣然甘心尽忠",
+      "modern_en": "Carrying curtains, boards, and pillars looked servile, yet teaches that nothing in God's service is beneath cheerful performance."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 4,
+      "verse": 34,
+      "summary_zh": "加尔文指出，凡瞎眼、瘸腿或肢体残缺者不得入列会幕服事，一方面免得外貌残缺引起众人轻慢圣职，另一方面借此可见记号警戒执事在生命品行上保守完全无瑕的属灵纯洁。",
+      "key_quote_zh": "排除肢体残缺者不仅免圣职受轻，更借外在记号警戒执事内心纯全",
+      "modern_en": "Excluding bodily defects from tabernacle service prevented contempt and visibly admonished ministers to keep spiritual purity."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 5,
+      "verse": 2,
+      "summary_zh": "加尔文辨明，上帝命大麻风者出营绝非单像医生般顾念卫生健康，而是将大麻风与漏症、摸死尸并列，借外在洁净礼仪严格操练以色列人远离一切污秽，恒切追求在主面前的圣洁。",
+      "key_quote_zh": "命大麻风者出营非单为医理卫生，乃借礼仪操练选民远离一切污秽",
+      "modern_en": "Putting lepers with those defiled by death shows God acted not merely as a physician, but trained Israel to shun all impurity."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 5,
+      "verse": 5,
+      "summary_zh": "加尔文联系上下文指出，此条例虽开篇似泛指一切罪过，实则专指不易闹上公堂的隐秘偷窃与欺诈：凡良心自知亏负邻舍者，必主动认罪并加五分之一赔偿，不容借隐蔽逃避公义。",
+      "key_quote_zh": "此律专指法庭难究的隐秘偷窃欺诈，要求亏负者主动认罪赔偿",
+      "modern_en": "Context restricts this law to secret thefts rarely reaching court, compelling guilty consciences to confess and make full restitution."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 5,
+      "verse": 8,
+      "summary_zh": "加尔文指出，若受害人无近亲可领赔款，则随赎愆祭归给祭司；上帝绝非有意借他人罪行令祭司发财，而是将此事归入祭司合法权利与赎罪礼仪之中，免得偷窃之罪因无人索赔而不了了之。",
+      "key_quote_zh": "无亲可赔则归祭司，非为借罪敛财，乃免罪债落空并明祭司权责",
+      "modern_en": "Paying unclaimed restitution to the priest did not enrich clergy from crime, but upheld justice and the priest's lawful rights."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 5,
+      "verse": 9,
+      "summary_zh": "加尔文说明，摩西论完祭司职责后转向祭司权利，记述上帝以尊荣与圣物供养祭司，好叫他们甘心乐意、满怀热忱地履行顺服；此项供养条例立为永恒的盐约，保障圣职体面无虞。",
+      "key_quote_zh": "上帝赐祭司尊荣与圣物供养，好使他们甘心乐意且满怀热忱顺服",
+      "modern_en": "Turning from priestly duties to rights, God honors priests with sacred offerings under a lasting covenant to keep them cheerful."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 5,
+      "verse": 11,
+      "summary_zh": "加尔文将疑妻行淫之礼归入第七诫之下，阐明其双重护卫之旨：既震慑妇人莫存侥幸而陷不贞，又化解丈夫无端猜忌，免得怀疑撕裂夫妻纯洁情爱，连清白之妇也可借此得蒙昭雪。",
+      "key_quote_zh": "疑妻之礼既震慑隐秘不贞，亦化解无端猜忌以保全夫妻纯洁情爱",
+      "modern_en": "Placed under the Seventh Commandment, this ordeal deters secret unchastity while preventing groundless jealousy from ruining marriage."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 5,
+      "verse": 15,
+      "summary_zh": "加尔文分析此素祭异于常祭之处：它是令妇人自承咒诅的起誓之礼，故不浇油、不加乳香，因赎罪喜悦之物与咒诅不相称；披散头发站立上帝面前，更令她心生敬畏而不敢起假誓。",
+      "key_quote_zh": "不加乳香与油正合咒诅起誓之义，蓬头立于主前以震慑伪誓",
+      "modern_en": "Plain meal without oil or incense suits an oath of curse rather than expiation, and uncovering her head heightens dread of perjury."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 2,
+      "summary_zh": "加尔文指出，除普遍人头税将以色列老少皆归上帝外，拿细耳人更自愿限时分别归主，以严守纯洁与节制显出独特尊荣；正如整个律法祭司职分皆为基督影像，拿细耳人亦预表主。",
+      "key_quote_zh": "拿细耳人自愿严守纯洁节制归主，与律法祭司一样皆是基督影像",
+      "modern_en": "Beyond Israel's common tribute, Nazirites voluntarily set themselves apart, their purity picturing Christ like the legal priesthood."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 3,
+      "summary_zh": "加尔文指出，禁酒之例细及葡萄与葡萄皮，正因人心狡猾善寻钻空借口，故须堵死规避律法之路；同时严斥后世借单一戒食自夸敬虔者，指出徒然拘泥饮食戒律无异于愚弄上帝。",
+      "key_quote_zh": "禁令细及葡萄为堵人心诡辩借口，徒借饮食戒律自夸乃愚弄上帝",
+      "modern_en": "Banning even grapes blocked crafty loopholes against the wine ban, yet boasting of mere dietary abstinence is sheer mockery of God."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 5,
+      "summary_zh": "加尔文认为留长发旨在以随身可见记号时刻提醒拿细耳人谨守誓愿；他痛斥罗马教士以剃圆形发顶自比拿细耳荒唐可笑，警戒我们提防撒但诡计，免因拙劣效颦反成古人的模仿猿猴。",
+      "key_quote_zh": "长发为时刻提醒许愿的记号，教士借剃发自比拿细耳乃拙劣效颦",
+      "modern_en": "Uncut hair reminded Nazirites of their vow; mocking Papal tonsure, Calvin warns against misguided zeal that apes rather than imitates."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 6,
+      "summary_zh": "加尔文指出，拿细耳人与大祭司一样连至亲丧事亦不可近尸，并非否定埋葬逝者的人伦本分，而是上帝要求特别奉献者超脱尘世情感缠累，在分别为圣的操练上比常人更进一步。",
+      "key_quote_zh": "拿细耳人连至亲丧事亦远避死尸，教导献身者当超脱尘世情感缠累",
+      "modern_en": "Like the high priest, Nazirites avoided even family corpses—not scorning humanity, but rising above earthly ties in consecration."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 9,
+      "summary_zh": "加尔文分辨蓄意违愿与猝死沾染：猝遇死尸虽无从防范而情有可原，上帝仍命献祭洁净并重计愿期；又批评犹太人把文中二词硬分作流血凶杀与猝死实属幼稚，实为强调死之突发。",
+      "key_quote_zh": "猝遇死尸虽属无心之染仍须献祭洁净，显明圣洁许愿不容轻忽",
+      "modern_en": "Unforeseen corpse contact was excusable yet still required expiation; Calvin calls Jewish distinctions of murder versus sudden death puerile."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 13,
+      "summary_zh": "加尔文详述拿细耳人愿满回归常人生活的礼仪：须立于会幕门口，并献无残疾公羊羔作燔祭、母羊羔作赎罪祭、公绵羊作平安祭及素祭奠祭，显明一切奉献的圆满皆须倚赖赎罪祭。",
+      "key_quote_zh": "愿满归常须在会幕门前备献诸祭，显明一切奉献圆满皆须倚赖赎罪",
+      "modern_en": "Ending the vow required burnt, sin, peace, grain, and drink offerings at the tabernacle door before returning to common life."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 22,
+      "summary_zh": "加尔文指出，上帝命祭司高声朗诵祝词而非含糊低语，实乃宣讲上帝的恩典好叫百姓凭信领受；此教义极具牧养益处，使信徒确信上帝既立祭司祝福，便是已与他们和好的明证。",
+      "key_quote_zh": "祭司高声祝福并非含糊咒语，乃宣讲上帝恩典使信徒凭信领受和好",
+      "modern_en": "Priests pronounced blessing audibly—not in obscure whispers—preaching God's grace so believers could confidently grasp reconciliation."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 24,
+      "summary_zh": "加尔文逐句剖析祭司祝祷：赐福源于上帝纯全慷慨，保护显明祂是教会独一捍卫者，“仰脸光照”则因恩典最大福益在于我们亲身感受祂的慈颜，最终带出安宁与全面昌盛的平安。",
+      "key_quote_zh": "上帝恩典最大的福益在于我们亲身感受祂慈颜光照，得享全备平安",
+      "modern_en": "Blessing flows from God's liberality, 'keep' marks him the Church's defender, and his shining face brings felt favor and full peace."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 6,
+      "verse": 27,
+      "summary_zh": "加尔文坚持保留希伯来原文极具分量的“将我的名放在他们身上”（胜过耶柔米译作“求告”）：上帝将己名托付祭司每日作祂美意与救恩的凭据，末句应许更确证此绝非空洞形式。",
+      "key_quote_zh": "上帝将己名托付祭司作每日救恩凭据，亲口应许确保祝福绝非空文",
+      "modern_en": "Preferring the emphatic 'put my name' over Jerome, Calvin notes God deposits his name as a daily pledge proving blessing is no empty rite."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 7,
+      "verse": 1,
+      "summary_zh": "加尔文指出，会幕既成，虽只提各支派首领献礼，实系各支派全员募捐后由首领代表呈献，因当时无人私产丰厚至此；又驳斥谓这些首领仅为协助人口普查的牵强附会之说。",
+      "key_quote_zh": "十二首领呈献丰厚金银乃代表全支派同心奉献，非一己私产所能及",
+      "modern_en": "Since no private man owned so much gold and silver, each prince presented his entire tribe's gift—rejecting far-fetched census glosses."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 7,
+      "verse": 3,
+      "summary_zh": "加尔文说明，六辆由成对牛拉的篷车是为保护无法肩扛的会幕柱板等重物免遭雨淋，绝非虚构的轿舆；篷车数量也绝非偶然凑数，而是按实际需运圣物分量精准测算而定。",
+      "key_quote_zh": "六辆篷车按搬运圣物实需精准配备，护卫会幕重器行旅免受雨淋",
+      "modern_en": "Six covered ox-wagons protected heavy tabernacle pillars and timbers from rain—not litters—calculated precisely for their cargo."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 7,
+      "verse": 10,
+      "summary_zh": "加尔文详释银盘盛圣饼、银碗盛奠酒、金盂作香炉，并指出上帝命各支派逐日分呈器皿，既防止混杂紊乱，更借长达十二日的连续奉献操练，激发连最疏忽之人的虔诚热忱。",
+      "key_quote_zh": "十二支派分日有序呈献圣器，既避紊乱更借持久操练激发虔诚热忱",
+      "modern_en": "Each tribe offered silver dishes, bowls, and golden censers over twelve ordered days to avoid confusion and stir careless hearts."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 7,
+      "verse": 12,
+      "summary_zh": "加尔文指出，雅各“圭必不离犹大”的预言虽尚未完全应验，上帝奇妙旨意却借安排犹大首日献礼，早已在犹大支派显出尊荣记号，提醒迟钝百姓时刻留意祂所赐的弥赛亚应许。",
+      "key_quote_zh": "安排犹大首日献礼乃上帝奇妙伏笔，唤起迟钝百姓留心王权应许",
+      "modern_en": "Assigning Judah the first day subtly confirmed Jacob's scepter prophecy (Gen 49:10), prodding sluggish minds to heed God's promise."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 7,
+      "verse": 89,
+      "summary_zh": "加尔文化解本节与出埃及记浓云拦阻摩西进会幕的表面矛盾：纵然浓云阻塞或仅发生一次，更合宜的解释是摩西在亚伦正式执行祭司职分前，均进到施恩座前直接领受上帝谕言。",
+      "key_quote_zh": "在亚伦正式就职以前，摩西常进会幕在施恩座前直接领受上帝谕言",
+      "modern_en": "Resolving the clash with Exodus's thick cloud, Calvin judges Moses sought God's replies at the mercy-seat until Aaron began his priesthood."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 2,
+      "summary_zh": "加尔文指出本诫命如许多律例般并非按时序编排，旨在重申金灯台之用与点灯方位：命灯光正对灯台照耀，使柔和亮光遍洒圣所，并借精金辉映将圣所映照得灿烂明朗。",
+      "key_quote_zh": "灯盏正对灯台点亮，使圣所遍洒光明并借精金辉映彰显庄严",
+      "modern_en": "Inserted out of sequence, this rule positions the lamps opposite the lampstand so light spreads across the sanctuary and reflects its gold."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 5,
+      "summary_zh": "加尔文指出，利未人虽不得进入圣所、多司搬运清灰等卑微杂务，上帝仍以庄严礼仪将他们分别为圣；同时此礼仅行洁净献祭而不加膏油，借外在差异提醒他们尊荣位分低于祭司。",
+      "key_quote_zh": "利未人虽司卑微杂务仍蒙庄严圣别，不施膏油则明示其位次低于祭司",
+      "modern_en": "Though Levites served in humble tasks outside the sanctuary, God solemnly consecrated them—omitting anointing to mark their lower rank."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 6,
+      "summary_zh": "加尔文指出，将利未人从以色列中分别出来是为专心服事圣所；他严斥罗马教士妄以此为借口自称豁免世俗法权，强调圣职托付于人绝不妨碍上帝白白施政的主权美意。",
+      "key_quote_zh": "分别利未人乃为专心服事圣所，罗马教士借此妄求法外特权实属谬误",
+      "modern_en": "Separating Levites dedicated them to sanctuary work; Calvin rejects Papal clergy twisting this text to claim civil immunity."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 7,
+      "summary_zh": "加尔文逐一阐释洁净利未人之礼：洒除罪水、洗净衣服以防毫末污秽，剃尽全身毛发象征脱去旧肉体成为新人，继而献祭；并提醒利未人按手与个人献祭按手各有不同含义。",
+      "key_quote_zh": "洒水洗衣与剃除全身毛发，象征脱去败坏肉体、更新成为事主新人",
+      "modern_en": "Purifying water, washed clothes, shaving the skin to put off the flesh, and sacrifice inaugurated Levites as renewed ministers."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 16,
+      "summary_zh": "加尔文解释，为免他支派抱怨人口减损，上帝申明利未人早在击杀埃及长子那日就已归祂名下：因以色列人与牲畜头生者蒙殊恩脱离灾祸，上帝按既有救赎主权取利未支派顶替。",
+      "key_quote_zh": "上帝取利未人顶替头生者，乃依昔日埃及逾越救赎之既定主权行事",
+      "modern_en": "Lest other tribes complain of lost numbers, God notes he already acquired Levi in exchange for Egypt's miraculously spared firstborn."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 19,
+      "summary_zh": "加尔文指出，上帝将利未人“赏给”亚伦并非放弃自身主权，而是命他们服从亚伦统筹引领；末句更显上帝慈爱：立利未人看守圣所，正是为防百姓鲁莽挨近而自招灭亡灾祸。",
+      "key_quote_zh": "立利未人听命亚伦看守圣所，原为护卫百姓免因鲁莽挨近自招灭亡",
+      "modern_en": "'Giving' Levites to Aaron placed them under his oversight, guarding the sanctuary so rash Israelites would not bring death on themselves."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 20,
+      "summary_zh": "加尔文特别提醒，连摩西的后裔也按次序归入卑微的利未人行列，绝无祭司职分之望；当日众人既一致拥护此神圣定旨，后来利未人与全会众竟反叛推翻之，其忘恩羞耻便愈发难逃。",
+      "key_quote_zh": "连摩西后裔也甘居利未人卑位，令日后违逆此定旨的反叛愈显忘恩",
+      "modern_en": "Even Moses's sons accepted inferior Levite rank, making Israel's and Levi's later revolt against God's approved decree doubly shameful."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 21,
+      "summary_zh": "加尔文指出，凡常人尚须洁净，何况执掌圣物的利未人；亚伦亲手将他们献给耶和华正是基督的预表：世人若非借独一大祭司基督分别为圣并伴以赎罪之祭，绝无一人能蒙上帝悦纳。",
+      "key_quote_zh": "亚伦将利未人献主预表基督：无人能蒙悦纳，除非经独一祭司圣别赎罪",
+      "modern_en": "Aaron's offering of purified Levites shadowed Christ: none are accepted by God unless sanctified and atoned for by the one Priest."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 22,
+      "summary_zh": "加尔文指出，摩西借此表明合法事奉上帝的古旧预表中无一缺漏，其核心要义便是顺服以及由顺服生发的纯洁；利未人在亚伦面前供职，正是因他们谦卑负轭、甘心受其管束。",
+      "key_quote_zh": "合法事奉上帝的核心首在谦卑顺服，纯洁乃是由顺服生发之果",
+      "modern_en": "Moses shows nothing vital was omitted in the type: true worship centers on humble obedience under Aaron's yoke, from which purity flows."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 8,
+      "verse": 24,
+      "summary_zh": "加尔文赞叹上帝限定利未人二十五岁入职、五十岁退任极具智慧：若准年少轻狂者过早服事，其轻浮必损及圣物应有的庄严敬畏，而五十岁准予退任则体恤年迈精力渐衰之实情。",
+      "key_quote_zh": "定二十五岁入职防年少轻浮损圣威，五十岁退任则显体恤年迈之智",
+      "modern_en": "Setting Levite service from ages 25 to 50 wisely guarded sacred things from youthful levity while granting honorable relief in age."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 9,
+      "verse": 1,
+      "summary_zh": "加尔文痛叹出埃及未满一年竟需上帝重提守逾越节，足见百姓何等疏忽忘恩——一年尚易遗忘，五十年后更堪忧；然经文终究赞许他们本次忠心顺服，对主命不增一字亦不减丝毫。",
+      "key_quote_zh": "未满一年即需主重提逾越节显百姓健忘，然不增不减遵命终获嘉许",
+      "modern_en": "Needing a Passover reminder within a year exposes Israel's forgetfulness, yet Moses praises their exact obedience adding or cutting nothing."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 9,
+      "verse": 6,
+      "summary_zh": "加尔文说明，突发沾染死尸拦阻守节的个案，引出补守逾越节的恒久法则：既见上帝何等严厉看重救赎纪念之礼（无故不守必遭剪除），亦显祂恩慈为无心受阻者预备合宜洁净出路。",
+      "key_quote_zh": "突发受污个案引出补守逾越节恒例，既严守救赎纪念亦显恩慈体恤",
+      "modern_en": "An accidental corpse-defilement occasions a lasting rule on pure Passover observance, upholding redemption's memorial with mercy."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 9,
+      "verse": 17,
+      "summary_zh": "加尔文澄清，上帝借云彩显明住在会幕并非离开天庭屈居地屋，而是借大能与恩典亲近回应求告；云彩收起作拔营奇兆，虽自始便引导行军，但自会幕升起更灿烂彰显圣所荣耀。",
+      "key_quote_zh": "云彩驻会幕非限上帝于地屋，乃以恩能亲近子民并由圣所发号引领",
+      "modern_en": "The cloud showed God's gracious nearness without leaving heaven, and rising from the tabernacle to lead marches magnified its glory."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 9,
+      "verse": 18,
+      "summary_zh": "加尔文解释“耶和华的口”乃借代吩咐，将云彩起落直接称为上帝之言，正印证奥古斯丁所言圣礼与记号须视为“可见的圣道”方具意义；经文屡屡重复此语，足见此事极值深思。",
+      "key_quote_zh": "云彩起落皆称耶和华的口，印证圣礼记号惟作可见圣道方具意义",
+      "modern_en": "Calling the cloud's movement 'the mouth of the Lord' echoes Augustine's 'visible doctrine,' showing signs carry weight only by God's Word."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 9,
+      "verse": 19,
+      "summary_zh": "加尔文不赞同将“守耶和华所吩咐的”过度引申为停留期间另行礼拜，主张紧扣上下文专指百姓极其警醒专注地仰望顺从上帝旨意——云彩停留多久，他们便耐心静候丝毫不妄动。",
+      "key_quote_zh": "守耶和华所吩咐的，正指专心致志仰望顺从主旨、云止则止毫不妄动",
+      "modern_en": "Rather than stretching 'kept the charge' to extra rituals, Calvin restricts it to earnest, watchful obedience whenever the cloud paused."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 2,
+      "summary_zh": "加尔文将两枝银号归入第一诫，指出上帝借号声调动选民，使他们无论战时或平时非奉主权柄引导不敢轻举妄动，并引诗篇三十三篇教导：得胜不在兵多力大，唯在敬畏仰望主怜悯。",
+      "key_quote_zh": "银号声归属第一诫，令选民战和皆惟听主命，不倚兵力单仰主怜悯",
+      "modern_en": "Silver trumpets belong under the First Commandment: Israel dared not stir in war or peace without God's call, trusting mercy over armies."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 10,
+      "summary_zh": "加尔文指出，节期与月朔吹号表明若非上帝的命令先行，任何节庆与祭祀皆不蒙悦纳；百姓无权随己意自选圣日，宣告节期的权柄专归圣职人员，严防人为擅改上帝原定的神圣节律。",
+      "key_quote_zh": "若非上帝命令先行，任何节期与祭祀皆不蒙悦纳，百姓无权自选圣日",
+      "modern_en": "Trumpets at feasts proved God approves no festival or sacrifice without his prior command, keeping sacred scheduling in priestly hands."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 11,
+      "summary_zh": "加尔文指出，离开西奈往巴兰旷野虽仅三天路程，跋涉劳顿却已足以令百姓疲惫，故经文特意称许他们照主吩咐迅捷起行；并考释希伯来词指驻跸驿站，犹如法语中的行军站程。",
+      "key_quote_zh": "三天拔涉虽已疲惫，百姓照上帝吩咐迅捷起行的顺服仍蒙经文嘉许",
+      "modern_en": "Leaving Sinai for Paran took a tiring three-day march; Moses praises their prompt obedience and notes the Hebrew word means halting-stations."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 14,
+      "summary_zh": "加尔文梳理行军严整阵型：除利未人外，十二支派分为四大军营，各以一首领支派统率二支派；扎营时四面大纛环护圣所与约柜，起行时利未人则按规定次序抬着会幕安稳居中行进。",
+      "key_quote_zh": "四大军营驻扎则四面环护约柜，起行则秩序井然护送会幕前行",
+      "modern_en": "Twelve tribes formed four divisions under four standards, encircling the Ark when camped and shielding Levites carrying the tabernacle on march."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 29,
+      "summary_zh": "加尔文援引士师记四章与摩西八十高龄，驳斥将何巴误作年迈岳父叶忒罗的粗疏谬说；又借何巴执意回乡指出世人通病——人人贪恋今生故土，宁可轻弃上帝应许也不舍乡梓私情。",
+      "key_quote_zh": "何巴并非年迈岳父叶忒罗，其恋乡拒行正映照世人轻弃主许贪恋今生",
+      "modern_en": "Refuting confusing Hobab with aged Jethro (Judges 4), Calvin notes Hobab's refusal mirrors humanity clinging to home over God's promise."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 31,
+      "summary_zh": "加尔文纠正译者把摩西说得像依赖何巴引路，阐明原文意为“为此你既熟知我们在旷野安营之处”，并非哀求何巴继续充当眼目，而是提醒他劳苦奖赏近在眼前，劝其同行共享主恩。",
+      "key_quote_zh": "摩西非求何巴继续充当眼目，乃提醒他劳苦赏赐近在眼前劝共蒙福",
+      "modern_en": "Correcting translators, Calvin says Moses was not begging Hobab for help, but reminding him that reward for past desert labors was now near."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 33,
+      "summary_zh": "加尔文指出，称西奈为“耶和华的山”虽系追述，旨在激发后世对律法永恒的敬畏；选民连续急行三日不停，“寻找安歇之处”并非盲目寻觅，而是随约柜前行直待云彩停住定出营站。",
+      "key_quote_zh": "称西奈为耶和华的山为生永恒敬畏，约柜前引云止处即是主定安歇站",
+      "modern_en": "Calling Sinai 'mount of the Lord' inspires lasting reverence for the Law, and the Ark sought rest simply by moving until the cloud halted."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 35,
+      "summary_zh": "加尔文指出，前路强敌环伺，摩西启程祷告求主如备战般开路并坚固民心，免得恐惧令百姓懈怠；他绝非愚妄地向木柜祷告，而是祈求上帝切实显明约柜乃是祂大能与荣耀的生动表征。",
+      "key_quote_zh": "摩西绝非愚妄向木柜呼求，乃求上帝亲证约柜是祂大能与荣耀的明征",
+      "modern_en": "Facing constant foes, Moses braced Israel's courage—never addressing wood, but praying God prove the Ark a living pledge of his power."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 10,
+      "verse": 36,
+      "summary_zh": "加尔文分析，约柜停住时摩西祈求主回归安歇，意在劝勉百姓忍耐，化解路途拖延所生的厌烦与恼怒：选民常觉行进迟缓仿佛落空，此祷正教导他们在主驻留同在中平息急躁心绪。",
+      "key_quote_zh": "约柜停驻时的祷告旨在平息急躁怨气，教导百姓在主同在中学会忍耐",
+      "modern_en": "Praying 'Return, O Lord' when the Ark halted curbed Israel's angry impatience over delays, teaching weary travelers to rest in God's presence."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 1,
+      "summary_zh": "加尔文考释希伯来词根兼含劳苦、困倦与罪孽之义，指出百姓无端发怨言惹动主怒降火惩治；摩西特将该地命名为“他备拉”（焚烧之意），留作后世铭记这罪行与严惩的永恒警戒碑。",
+      "key_quote_zh": "将降火之地命名为他备拉，令后世永记无端怨言的罪孽与严厉惩治",
+      "modern_en": "Weighing the ambiguous Hebrew root, Calvin notes Israel's groundless murmuring provoked fire, memorialized as 'Taberah' (burning) for posterity."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 4,
+      "summary_zh": "加尔文辨明此事是紧接他备拉之火的另一场叛乱，见恶生恶、急躁酿出更毒的怨恨：才遭烈火严惩竟仍丧心病狂，厌弃上帝所赐吗哪，如烈性顽兽挣扎，妄图把上帝变成满足私欲的仆役。",
+      "key_quote_zh": "刚遭烈火惩治竟又厌弃吗哪，宛如顽兽挣扎妄图使上帝沦为私欲仆役",
+      "modern_en": "In this fresh revolt soon after Taberah's fire, impatience bred monstrous madness as they fought like stubborn beasts to make God serve lust."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 5,
+      "summary_zh": "加尔文分析，百姓拿旧日埃及生活贬低眼前天恩，口中所念不过韭菜、葱、蒜与尼罗河廉价鱼蔬，毫无珍馐美味，足见这些卑微惯食粗蔬之人竟恋慕昔日奴役时的低贱口腹而忘大恩。",
+      "key_quote_zh": "恋慕埃及廉价葱蒜粗蔬以贬低眼前天恩，尽显忘恩卑微之态",
+      "modern_en": "Nostalgia for Egypt's cheap leeks, garlic, and Nile fish shows humble folk belittling heavenly grace by craving the coarse fare they knew."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 6,
+      "summary_zh": "加尔文讽刺百姓的悖逆：上帝白白赐下极易烹制、丰足无比的美食，他们却哀嚎“心血枯竭”仿佛濒临饥荒，只因厌倦这一样上好天粮，便把白白恩典曲解成缺衣少食的惨状。",
+      "key_quote_zh": "白享上好丰足天粮却喊饥荒枯竭，全因厌倦恩典生出悖逆错觉",
+      "modern_en": "Claiming their soul dried away while effortlessly fed by God's bounty shows how perverse disgust paints abundant grace as sheer famine."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 7,
+      "summary_zh": "加尔文指出，摩西重提吗哪状如珍珠、甘甜可口（参诗78篇称“大能者的食物”），旨在更严厉地定罪百姓的邪恶贪欲：连赏心悦目又甜美丰沛的天上佳肴都嫌弃，其忘恩何等卑劣。",
+      "key_quote_zh": "连色美甘甜的“天上佳肴”亦加嫌弃，愈发显出百姓忘恩何等卑劣",
+      "modern_en": "Repeating manna's pleasing look and sweet taste from Exodus 16 intensifies Israel's guilt for loathing 'angels' food' and God's liberality."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 10,
+      "summary_zh": "加尔文惊叹百姓在丰足中竟哭号如陷绝境，正证明放纵私欲使人在顺境中自寻凄苦；但摩西亦有失当：他既奉主命作百姓之父，就不该单凭自然血缘推诿，而当顾念神圣职分的本分。",
+      "key_quote_zh": "放纵私欲令世人在顺境中自寻凄苦，摩西亦当顾念职分胜于自然情理",
+      "modern_en": "Weeping amid plenty proves lust makes men wretched in prosperity, yet Moses erred by weighing natural paternity over the duty of his office."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 13,
+      "summary_zh": "加尔文评析摩西责备百姓虽有理，但埋怨上帝加负过重实属不该——上帝明知他力不能胜，一向以圣灵托住他；最后竟求主杀了自己更是大罪，警醒我们务须及早遏制急躁怨怼之病。",
+      "key_quote_zh": "连忠仆摩西一旦任急躁掌权竟至求死，提醒我们务须及早遏制此病",
+      "modern_en": "Moses rightly blamed Israel yet sinned in protesting God's Spirit-supported load and begging for death—warning us to check impatience early."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 16,
+      "summary_zh": "加尔文指出，上帝赐七十长老分担重任却略带责备之意——从摩西身上取下部分灵分赐众人，正施予他应得的轻微贬抑；又审慎表示，单凭此节论证主教必由全会众选举恐依据不足。",
+      "key_quote_zh": "上帝赐七十长老助摩西亦略带责备，分取其灵施予合宜的谦卑管教",
+      "modern_en": "Granting seventy elders relieved Moses with a slight rebuke as God shared his Spirit, though Calvin doubts this proves popular bishop elections."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 18,
+      "summary_zh": "加尔文保留希伯来原文“自洁”的字面反讽意味：摩西并非劝百姓洗净污秽，而是讽刺他们预备满足贪婪；他们吵嚷吃肉实乃与上帝争闹，怨恨祂当年垂听哀声救他们脱离悲惨绝境。",
+      "key_quote_zh": "自洁一词带有尖锐反讽，揭露百姓竟怨恨上帝垂听哀声救其脱离绝境",
+      "modern_en": "Keeping 'sanctify' ironically, Calvin notes Moses mocked their greed—for quarreling over meat blamed God for answering their cries."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 21,
+      "summary_zh": "加尔文分析，摩西出于维护上帝圣名的敬虔焦虑，生怕应许落空招致讥诮，却在门槛处跌入不信，觉得喂饱六十万人难以置信；主遂反问祂的膀臂岂比往常软弱、不能再显熟知的大能。",
+      "key_quote_zh": "纵因顾念主名生发焦虑仍属不信，上帝反问其大能之手岂比昔日软弱",
+      "modern_en": "Even pious concern for God's honor led Moses into unbelief, prompting God to ask whether his known mighty hand had grown weaker."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 24,
+      "summary_zh": "加尔文赞叹摩西受短暂责备即刻获益、敏捷遵命：不信使人瘫痪怠惰，信心却使身心焕发活力尽忠职守；七十长老短暂受感说话乃异常奇兆，旨在醒目印证他们确蒙上帝呼召立职。",
+      "key_quote_zh": "不信令人瘫痪怠惰，信心却使身心焕发活力以敏捷顺服回应主命",
+      "modern_en": "Rebuked, Moses obeyed promptly—showing unbelief paralyzes while faith invigorates—and brief prophesying visibly sealed the elders' call."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 26,
+      "summary_zh": "加尔文推断伊利达与米达留在营中绝非因懒散轻慢，否则不会同蒙圣灵恩典，极可能是未及收到通知；上帝既宽容其缺席又倾降圣灵，令少年急奔报信，借这罕见奇事震撼全营注目。",
+      "key_quote_zh": "二人留营非因轻慢乃未及闻召，上帝降灵使奇事传遍营中激发敬畏",
+      "modern_en": "Eldad and Medad likely missed the summons rather than scorning it, and the Spirit resting on them in camp stirred awe at God's miracle."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 28,
+      "summary_zh": "加尔文剖析约书亚愚昧失当的嫉妒原出于敬爱摩西、担忧变动动摇大局的好意；然而保罗在以弗所书四章明言，恩赐本按基督的度量分给各人，绝不使任何单个人包揽一切恩典。",
+      "key_quote_zh": "约书亚的嫉妒虽出于忠心护主，然基督按度量分赐恩赐不令一人独揽",
+      "modern_en": "Joshua's misplaced jealousy sprang from loyal fear of upheaval, yet Christ distributes gifts proportionally so no single person holds all."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 29,
+      "summary_zh": "加尔文取最简明之解，赞美摩西截然不同于约书亚的宽广胸怀：他不但丝毫不为个人威望被分而懊恼嫉妒，反倒殷切盼望上帝将先知之灵遍浇全体百姓，从至小到至大皆同享此恩。",
+      "key_quote_zh": "摩西毫不在意个人尊荣被分，反切望上帝将先知之灵遍浇全体子民",
+      "modern_en": "Far from guarding his rank, Moses contrasts his heart with Joshua's, longing for God to pour the prophetic Spirit on all from least to great."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 30,
+      "summary_zh": "加尔文指出，经文称“有风从耶和华那里刮起”吹来鹌鹑，旨在公开彰显天地万物皆服从上帝调遣；至于将鹌鹑摆在营的四围，他推测或是关入笼舍围栏或晾晒贮存，以供日日取食。",
+      "key_quote_zh": "称风从耶和华而来刮至鹌鹑，公开显明天地万象尽在上帝掌管之下",
+      "modern_en": "Calling it 'a wind of the Lord' proves all creation obeys God's command; spreading the quails likely meant keeping or curing them for daily use."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 33,
+      "summary_zh": "加尔文指出，上帝容许百姓连日暴饮暴食，暴露其永不知足的贪饕本性，却不等他们腻烦便在“肉在牙齿之间”骤施重灾，抓现行般令公义惩治彰明较著，实乃最醒目的审判时机。",
+      "key_quote_zh": "上帝不等他们腻烦便趁肉在齿间降灾，使公义惩治在贪饕现行中彰明",
+      "modern_en": "Letting them gorge exposed insatiable greed, and striking them with meat still between their teeth made God's vengeance unmistakable."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 11,
+      "verse": 34,
+      "summary_zh": "加尔文指出，摩西受圣灵感动命名此地为“基博罗哈他瓦”（贪欲之人的坟墓），是为竖立永恒警戒碑：百姓原本享用甘美天粮，却贪求非法口腹而自取毒害，后世子孙当深恶痛绝。",
+      "key_quote_zh": "贪求非法之食令百姓自成毒害己命者，贪欲之墓乃警醒后世的永恒碑",
+      "modern_en": "Named by the Spirit, Kibroth-hattaavah memorialized how craving unlawful fare made ungrateful fathers their own poisoners, warning their sons."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 1,
+      "summary_zh": "加尔文赞叹上帝奇妙护理：若亚伦米利暗始终与摩西同心无间，恶人反会诬为私相串通的阴谋，而这场嫉妒内讧恰洗清此嫌；又摒弃琐碎臆说，指摩西坦承自己未娶亚伯拉罕族类之妻。",
+      "key_quote_zh": "上帝奇妙借亚伦米利暗嫉妒内讧，反洗清摩西一家私相串通之嫌",
+      "modern_en": "Providentially, Miriam and Aaron's jealous attack refuted suspicions of family collusion, while Moses candidly owned his foreign marriage."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 2,
+      "summary_zh": "加尔文剖析人性堕落之深：先知恩赐原为教导谦卑并彰显上帝恩典，亚伦与米利暗却反借之自夸轻慢弟兄、遮蔽赐恩者荣耀；故当常思自身亏欠与主赐他人的丰盛，甘心看别人比自己强。",
+      "key_quote_zh": "恩赐原为引人谦卑显主荣，然人常反借所蒙之恩傲慢轻慢弟兄",
+      "modern_en": "Prophetic gifts meant to breed humility instead inflated Miriam and Aaron, warning us to weigh our lack and honor those whom God prefers."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 3,
+      "summary_zh": "加尔文指出，插入“摩西为人极其谦和”这一说明，旨在显明上帝并非因摩西告状才发怒，而是以公义审判官身分主动传讯罪人，正如沉默的亚伯之血昔日向主呼喊伸冤一样（创4:10）。",
+      "key_quote_zh": "摩西极谦和并未告状，耶和华乃主动以审判官身分替静默忠仆伸冤",
+      "modern_en": "Noting Moses's supreme meekness shows God acted spontaneously as Judge without any complaint from Moses, just as Abel's blood cried out."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 4,
+      "summary_zh": "加尔文指出，亚伦与米利暗在人前狂妄皆源于忘却上帝，故主召三人赴会幕，借圣所威严折服其傲气；又特意将二人与摩西隔开呼出，迫使他们自认位次低下，为妄自攀比而深感羞愧。",
+      "key_quote_zh": "狂妄皆因忘却上帝，主召至会幕并将其与摩西分开，使之羞认位次之别",
+      "modern_en": "Summoning them to the tabernacle punctured arrogance born of forgetting God, while separating them from Moses exposed their lower rank."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 6,
+      "summary_zh": "加尔文辨析原文异象一词特指诉诸眼目感官以印证圣言的可见显现，指出常例先知皆借异象与梦受启示，唯摩西独享面对面清晰启示的殊荣，并引耶利米书麦糠之别强调真道权威。",
+      "key_quote_zh": "常例先知借异象与梦受启，唯摩西独蒙面对面清晰明言的殊荣",
+      "modern_en": "Noting the Hebrew term for sensory vision, God sets Moses's clear face-to-face intimacy far above prophets taught by dreams (cf. Jer 23:28)."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 9,
+      "summary_zh": "加尔文指出，上帝定罪后骤然离去标志着立时宣判、毋庸多辩；至于亚伦幸免大麻风，乃是因大祭司职分刚在他身上开启，上帝极力保全圣职尊严，免得他染污受辱而损及百姓对敬拜的敬畏。",
+      "key_quote_zh": "上帝赦免亚伦不染大麻风，为保全初立祭司职分的尊严与敬拜敬畏",
+      "modern_en": "God's sudden departure sealed immediate judgment, yet sparing Aaron from leprosy protected the newly founded priesthood from public disgrace."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 11,
+      "summary_zh": "加尔文称赞亚伦虽蒙宽容免罚，见姐姐罹患如死胎溃烂般的惨烈大麻风便惊惧认罪，未等灾祸落到己身才省悟；教导我们每见上帝管教他人时，便当及时反躬自省、趁早悔改获益。",
+      "key_quote_zh": "切莫等上帝击打己身才醒悟，见主管教他人便当及时反躬自省悔改",
+      "modern_en": "Though spared, Aaron repented at Miriam's corpse-like leprosy—teaching us not to wait for personal blows, but profit when God chastises others."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 13,
+      "summary_zh": "加尔文指出，摩西立刻饶恕并切切代祷，以事实印证其非凡谦和，也最有力地折服米利暗的骄傲——她如今唯一的救命盼望竟系于她先前嫉恨的摩西尊荣；而隔离七日仍显管教不容轻忽。",
+      "key_quote_zh": "米利暗唯一的救恩盼望竟系于她所嫉恨的摩西尊荣，尤显骄傲可笑",
+      "modern_en": "Moses's instant intercession proved his meekness and humbled Miriam's pride, since her sole hope now hung on the rank she had resented."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 12,
+      "verse": 16,
+      "summary_zh": "加尔文轻松调和本处“上帝命派探子”与申命记一章“百姓主动请求”的差异：上帝原不需要侦查攻城路径，只是体恤百姓软弱多疑而准其所请；又注巴兰与西奈旷野地名在经中常交错泛称。",
+      "key_quote_zh": "上帝准派探子并非需要侦查战路，乃俯就体恤百姓软弱多疑的心性",
+      "modern_en": "Reconciling Numbers with Deuteronomy 1:22, Calvin says God granted the people's request for spies out of condescension to their distrust."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 13,
+      "verse": 2,
+      "summary_zh": "加尔文指出，上帝命每支派各选一名首领同行，旨在让各族均有本族见证人而深信报告无伪，同时杜绝落选支派心生嫉妒推诿；并注约书亚早因作摩西帮手兼忠心仆人而获此尊荣。",
+      "key_quote_zh": "每支派各派首领同行，既确保见证无可置疑，亦杜绝支派猜忌嫉妒",
+      "modern_en": "Choosing one chief per tribe ensured every tribe trusted its own witness and removed jealousy; Joshua was already distinguished as Moses's aide."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 13,
+      "verse": 18,
+      "summary_zh": "加尔文说明，摩西详询地土肥瘠与物产，首要目的是叫百姓看见迦南何等丰美佳美，借此吸引激励他们奋勇得地；同时预先了解强敌与坚城，免得他们猝然遇敌惊慌丧胆。",
+      "key_quote_zh": "摩西细询地土肥美与物产，首在以应许之地的丰美激励百姓奋勇得地",
+      "modern_en": "Moses focused on the land's fertility to allure Israel onward with its beauty, while forewarning them of strong foes lest sudden fear break them."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 13,
+      "verse": 22,
+      "summary_zh": "加尔文理清探子路线乃沿南界越山北上至利合与哈马，并特提亚伯拉罕曾寄居、时为巨人亚衲三子盘踞的希伯仑；而“以实各谷”则是以色列人为纪念那串非凡大葡萄而起的永志地名。",
+      "key_quote_zh": "探子途经先祖寄居的希伯仑并带回巨葡萄，以实各谷成为丰美明证",
+      "modern_en": "Tracing their border route past Abraham's Hebron held by Anak's giant sons, Calvin notes Israel named Eshcol after the famed grape cluster."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 13,
+      "verse": 25,
+      "summary_zh": "加尔文先肯定十二探子在酷暑葡萄初熟之季短短四十日走遍全境的勤勉忠职，及其初报实情尚属诚实；然而一提及亚衲族巨人与四面强敌，十人便转向夸大战事艰难，动摇军心。",
+      "key_quote_zh": "十二探子酷暑侦察本属勤勉，然十人转眼放大亚衲强敌便动摇全军",
+      "modern_en": "Calvin commends the spies' hot-season diligence and initial honesty before ten of them magnified Anak's sons to declare the war hopeless."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 13,
+      "verse": 30,
+      "summary_zh": "加尔文从迦勒“安抚百姓”推知现场曾爆发激烈争吵，因十名奸诈探子已煽动反叛；并赞叹摩西下笔何等公允诚实——竟把首席荣光归给迦勒，甘愿略去对自己贴身帮手约书亚的偏袒赞誉。",
+      "key_quote_zh": "摩西竟将首功归给迦勒而略过亲信约书亚，足见其执笔何等公允无私",
+      "modern_en": "Caleb's quieting a tumult shows heated strife broke out, while Moses displays rare candor by spotlighting Caleb ahead of his own aide Joshua."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 13,
+      "verse": 32,
+      "summary_zh": "加尔文指出本段如明镜照出不虔如何步步猖狂：叛乱主谋起初只含糊暗讽，此刻竟撕破廉耻、公然刻薄反驳迦勒，实质上无异于公然质疑上帝的信实话语，并把全能上帝的大能视若无物。",
+      "key_quote_zh": "不虔之心总步步猖狂，从含糊暗讽终至撕破廉耻公然蔑视上帝大能",
+      "modern_en": "This mirrors how impiety grows bold: starting with sly hints, the spies dropped all shame to attack Caleb—discrediting God's word and power."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 1,
+      "summary_zh": "加尔文叹息无良谋引导的群众犹如风浪翻腾的大海，寥寥数人煽动即可掀起暴乱，且人性败坏常使谎言压倒真理；十名支派精英的恶报虽看似有据，百姓却因惧怕进迦南而绝望哀哭。",
+      "key_quote_zh": "失控群众如风浪大海易被煽动，人性败坏常使谎言轻易压倒真理",
+      "modern_en": "An unguided crowd is like a stormy sea where lies outweigh truth; ten chosen chiefs gave a pretext as the people wept over entering Canaan."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 3,
+      "summary_zh": "加尔文剖析百姓狂傲不虔达到顶点，竟指控上帝诡诈残忍、故意将妻儿诱入迦南屠场，借此拒不顺命；这显明不信何等癫狂：不信者遭上帝公义任凭陷入迷惑，反亲手招致最大灾祸。",
+      "key_quote_zh": "不信癫狂至极竟诬上帝诡诈残忍，遭主公义任凭迷惑反自招大祸",
+      "modern_en": "Unbelief's madness peaks in accusing God of cruel deceit—showing God's vengeance infatuates unbelievers into inflicting ruin on themselves."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 5,
+      "summary_zh": "加尔文认为摩西与亚伦俯伏于地更可能是向主祷告而非向民屈膝：面对顽梗绝境别无他法，惟有仰望呼求上帝；同时让蒙主高举超乎众人的摩西为百姓伏地哀求，也意在震撼顽民之心。",
+      "key_quote_zh": "面对绝境顽梗惟有俯伏呼求上帝，领袖伏地哀祷亦足震撼铁石人心",
+      "modern_en": "Moses and Aaron fell down likely in prayer—rebuking obduracy by turning to God and hoping their exalted leader's prostration might move them."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 6,
+      "summary_zh": "加尔文指出此处彰显约书亚与迦勒共同的恢弘胆魄：二人撕裂衣服，依东方古俗表达极度哀痛与对叛逆大罪的深恶痛绝（后世伪善者常妄效此礼），力劝百姓切莫背叛日夜引导他们的主。",
+      "key_quote_zh": "约书亚与迦勒撕裂衣裳表极度痛恨罪恶，与伪善者做作仿效截然不同",
+      "modern_en": "Joshua joins Caleb in tearing garments—a solemn Eastern sign of horror at sin, later aped by hypocrites—urging Israel to trust God's guidance."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 10,
+      "summary_zh": "加尔文指出，既已公然怨谤上帝，恶人转而狂怒残害主仆便不足为奇，因骄傲受阻必生残暴；迦勒约书亚未持刀威吓却遭喊打，唯上帝荣光骤现才镇住失控暴徒——主威严虽只真折服信徒，有时亦足令恶人丧胆。",
+      "key_quote_zh": "骄傲受阻必生残暴，上帝威严虽只真折服信徒，有时亦足震慑恶人",
+      "modern_en": "Reproved pride breeds fury, so the mob cried to stone peaceful witnesses until God's appearing glory stunned their ferocity."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 11,
+      "summary_zh": "加尔文赞同耶柔米将原文动词译为“藐视毁谤”：百姓亲历无数大能明证仍敢公然凌辱弃绝上帝，故主严词责问；主扬言另立摩西为大国，实如出埃及记三十二章，旨在试验摩西代求的热忱与信心。",
+      "key_quote_zh": "百姓亲历无数明证仍公然藐视主，上帝严言灭族亦借此试验摩西代祷热忱",
+      "modern_en": "Preferring Jerome's 'detract' for their insolent contempt after miracles, Calvin notes God's threat also tested Moses's intercessory zeal."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 13,
+      "summary_zh": "加尔文引诗篇一〇六篇赞叹摩西惯常“站在破口”挡住主怒，使烈火骤熄、全族免遭灭绝；他陈情的唯一论据便是捍卫上帝圣名，免得埃及人耻笑耶和华无力成全祂所应许的救赎大工。",
+      "key_quote_zh": "摩西站在破口挡住烈怒，独以捍卫上帝圣名免遭外邦耻笑为代祷根基",
+      "modern_en": "Standing in the breach (Ps 106:23), Moses quenches wrath by pleading solely for God's holy name lest Egypt mock him as unable to finish."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 17,
+      "summary_zh": "加尔文从中提炼祷告至高秘诀：摩西借昔日西奈启示上帝本性之异象为确据，教导我们祷告最有功效之道，便是将上帝自己的话语和应许摆在祂面前；上帝向我们说话，正为赐我们向祂祈求的凭据。",
+      "key_quote_zh": "祷告最有功效之道，是将上帝自己的圣言与应许摆在祂面前凭之祈求",
+      "modern_en": "Prayer is most effective when we set God's own word and promises before him, for he speaks precisely to give us grounds to address him."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 18,
+      "summary_zh": "加尔文说明自己已在出埃及记三十四章详尽阐释过耶和华“不轻易发怒、大有慈爱又万不以有罪的为无罪”这一节圣名宣告，提醒读者参阅前文，由此把握摩西代祷的神学根基。",
+      "key_quote_zh": "摩西援引西奈圣名启示作代祷根基，当参出埃及记详释以全盘领会",
+      "modern_en": "Calvin refers readers to his earlier full exposition of this Exodus 34 declaration of God's mercy and justice anchoring Moses's plea."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 19,
+      "summary_zh": "加尔文指出，摩西借上帝丰盛怜悯与出埃及以来屡次赦罪的过往明证鼓起盼望；纵使我们罪上加罪、深重可畏，上帝丰沛恩典仍不断招手邀人和好，且历数往日蒙恩实为恳切祈祷最有力之道。",
+      "key_quote_zh": "历数往日已亲尝的上帝慈爱求祂永不停止施恩，乃最有力恳求之道",
+      "modern_en": "Even when heaped-up sins terrify us, pleading God's abundant mercy and past proofs of pardon is our strongest importunity in prayer."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 20,
+      "summary_zh": "加尔文指出，上帝照摩西之言赦免百姓，犹如把原定灭亡之民赏给忠仆，显明敬虔祷告在上帝面前何等大有功效（诗145:19）；此宽赦虽未使悖逆恶人进迦南，却保全了圣约应许信实成就之路。",
+      "key_quote_zh": "上帝因摩西代求免除灭族之祸，显明敬虔祷告功效并保全圣约应许",
+      "modern_en": "Pardoning for Moses's sake shows how godly prayers prevail (Ps 145:19): rebels still missed Canaan, yet God kept his covenant promise intact."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 21,
+      "summary_zh": "加尔文主张以将来时理解“遍地要被荣耀充满”，指上帝指着永生与荣耀起誓绝不许叛民得地；经文点明“试探上帝”即拒不听从主声，因世上惟有作为谦卑之师的顺服，方能约束人心狂妄。",
+      "key_quote_zh": "拒听主声即是试探上帝，惟有作为谦卑之师的顺服方能约束人心狂妄",
+      "modern_en": "Taking 'all the earth shall be filled' as future, God swears to bar rebels whose 'tempting God' lay in refusing obedience, humility's mistress."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 24,
+      "summary_zh": "加尔文指出，此处以部分代整体单提迦勒（其实约书亚同享此恩），因迦勒率先举起忠心旗帜激励约书亚；迦勒“另有一个心志”乃借代圣灵的神圣感动，使他全心全意专一跟从上帝到底。",
+      "key_quote_zh": "迦勒率先高举忠心旗帜，其“另有一个心志”正显圣灵驱动专一跟从主",
+      "modern_en": "Caleb is named by synecdoche (with Joshua) for raising the banner first, and his 'other spirit' signifies divine inspiration to follow wholly."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 25,
+      "summary_zh": "加尔文认为提及亚玛力人与迦南人住在谷中并非单纯预警伏兵，而是带着责备与讽刺：选民既已抵达迦南边境却怯懦背叛，如今别无选择，只能羞愧转回，重新退入荒凉旷野漂流。",
+      "key_quote_zh": "既抵边境却怯懦背叛，主提及谷中仇敌乃严厉责备并迫其羞愧退回旷野",
+      "modern_en": "Reading the note on valley foes as reproach, Calvin says Israel's cowardice at Canaan's border left nothing but shameful retreat into the desert."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 26,
+      "summary_zh": "加尔文说明此处承接前文重申宣判，上帝痛斥这群终日怨怼的顽劣之民怎堪再忍；尤为讽刺的是，百姓曾亵渎说妻儿必成仇敌掳物，上帝偏应许正是这些儿女将承受迦南，以此痛击恶言。",
+      "key_quote_zh": "百姓曾亵渎称儿女必成掳物，上帝偏赐儿女承受美地以粉碎恶言",
+      "modern_en": "Repeating the sentence, God rebukes the murmuring mob and reverses their blasphemy by giving Canaan to the children they called 'prey.'"
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 33,
+      "summary_zh": "加尔文解释儿女在旷野“飘流”（原文如牧人）指居无定所的寄居生涯（参赛38:12），分担父辈的管教；由此警戒我们，恩典纵已临到，若不甘心受其引导走完今世客旅，仍无从进入天上安息。",
+      "key_quote_zh": "恩典纵已临及，惟甘心受其引导走完尘世客旅方能进入天上安息",
+      "modern_en": "Calling children 'shepherds' means unsettled desert wandering (Isa 38:12), warning that grace fails unless it guides us to heavenly rest."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 36,
+      "summary_zh": "加尔文反对将十探子遭瘟疫暴毙解作倒叙或预述，坚称上帝在宣告全族四十年漂流之余，立刻先拿这十名奸诈祸首开刀施以瘟疫惨死，借此公开显明对造谣叛乱主谋的严厉示范审判。",
+      "key_quote_zh": "十名奸诈探子即刻遭瘟疫暴毙，显明上帝先向叛乱祸首施行公开示范审判",
+      "modern_en": "Rejecting reading this as an aside, Calvin insists God struck the ten perfidious spies first by plague to make their doom a conspicuous example."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 39,
+      "summary_zh": "加尔文指出百姓听闻宣判便痛哭，正呈示保罗所谓“世俗的忧愁叫人死”（林后7:10）：恶人哀号却仍如桀骜野兽死咬嚼环，主命退回旷野，他们偏佯装顺服硬要前进，妄图拿口头认罪搪塞。",
+      "key_quote_zh": "恶人哀哭仍拒退回旷野，正是世俗的忧愁叫人死之写照",
+      "modern_en": "Their weeping shows 'worldly sorrow producing death' (2 Cor 7:10): ordered to retreat, they feign obedience by advancing with lip confession."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 41,
+      "summary_zh": "加尔文指出，摩西一口戳穿这种东躲西藏、唯独不肯真正顺服上帝命令的假悔改（参耶4:1）；真归回首重察明上帝所要的究竟是什么，并严告他们因离弃主且误了时机，主已收回同在与祝福。",
+      "key_quote_zh": "真悔改首重察明并顺服上帝实际吩咐，离弃主而妄进必失神圣祝福",
+      "modern_en": "Moses rejects fake repentance that dodges real submission (Jer 4:1), warning their tardy advance fails because God has withdrawn his presence."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 14,
+      "verse": 44,
+      "summary_zh": "加尔文剖析他们擅登高地并非公然向主宣战，而是自欺地想借冒死出击作赎罪祭，好弥补先前的怯懦怠惰；恶人的热忱往往如此，凡与上帝旨意背道而驰之时，他们的狂热反倒格外高涨。",
+      "key_quote_zh": "恶人的热忱往往如此，凡违逆上帝旨意之时反倒冒死逞强、格外狂热",
+      "modern_en": "They marched up in self-deceived zeal hoping risked lives would atone for past sloth—for wicked zeal burns hottest when opposing God's will."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 1,
+      "summary_zh": "加尔文说明，摩西在此将利未记已详述或散见各处的献祭条例汇总补充，首次为素祭与奠祭的油酒配比确立普遍通行之定规，使法定常祭与甘心祭皆按统一比例有序献呈。",
+      "key_quote_zh": "汇总利未记诸例并定油酒配比常规，使法定祭与甘心祭皆有序可循",
+      "modern_en": "Gathering scattered Leviticus precepts and fixing oil-and-wine proportions, Moses sets one rule for statutory and freewill offerings."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 14,
+      "summary_zh": "加尔文辨明此处“寄居的外人”专指已归信真上帝、受割礼并入教会的外邦归化者，而非未受割礼的不洁外邦人；上帝命本地人与归化者同守一例，既鼓励新归信者欣然融入，又防异邦习俗混杂敬拜。",
+      "key_quote_zh": "外邦归化者与本地选民同守一例，既鼓舞欣然融入又守纯粹敬拜",
+      "modern_en": "'Strangers' means circumcised proselytes in the Church; one uniform rule cheered new converts while guarding worship from foreign error."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 20,
+      "summary_zh": "加尔文指出，除田间谷穗与初熟果子外，上帝再命从初熟麦面中献饼，因烤成的饼比生谷更鲜活地提醒饮食之恩：感恩标记须从谷仓延伸至磨坊与烤炉，好叫选民吃饼时常将赐恩之主摆在眼前。",
+      "key_quote_zh": "初熟感恩从谷仓延至磨坊与烤炉，叫选民日常吃饼时常将上帝摆在眼前",
+      "modern_en": "Offering a cake of first dough brought gratitude from barn to mill and oven, keeping God vividly before Israel's eyes even as they ate bread."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 22,
+      "summary_zh": "加尔文指出，摩西虽只举出利未记四类误犯罪中的全会众与个人两类（略去祭司与官长特例），亦未详述宰祭细则，目的只是顺便唤起百姓记忆，提醒无论公私误犯皆须借赎罪祭蒙赦。",
+      "key_quote_zh": "此处简列公私误犯之祭，旨在顺便唤醒百姓牢记利未记所立的赎罪之道",
+      "modern_en": "Listing only two of Leviticus's four classes of inadvertent sins, Moses briefly refreshes Israel's memory on public and private expiation."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 30,
+      "summary_zh": "加尔文取连贯句法释“擅敢行事”：指高举悖逆之手公然亵渎顶撞上帝的蓄意反叛，此类罪人无论本地人或归化者均无献祭赦免余地，必从民中剪除，显明公然蔑视上帝权威绝不容姑息。",
+      "key_quote_zh": "高举悖逆之手公然亵渎上帝者绝无献祭余地，不论本族外人皆必剪除",
+      "modern_en": "Reading the clauses together, sinning 'with a high hand' is defiant contempt reproaching God, barring pardon for native and proselyte."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 32,
+      "summary_zh": "加尔文虽记此事年月无考，却指出百姓拘押安息日拾柴者并求问主旨，显明他们并非时时刻刻陷入疯狂叛逆，此时倒显出克制与敬虔热忱；然一燕不成春，切莫仅凭一例便误判民性。",
+      "key_quote_zh": "拿获犯安息日者显百姓一时克制热忱，然一燕不成春未可高估其常性",
+      "modern_en": "The Sabbath-breaker's arrest shows Israel displayed rare moderation and zeal at times, though 'one swallow does not make a spring.'"
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 38,
+      "summary_zh": "加尔文阐明衣边繸子本身毫无神圣宗教功效，只因人心怠惰健忘，上帝遂设此外在记号促人常默想律法；凡随己心与己眼（即人的辨别力）自创所谓至圣敬拜者，上帝亲口定之为属灵行淫。",
+      "key_quote_zh": "繸子本身毫无魔力只助健忘人心念律，随己心眼自创敬拜乃属灵行淫",
+      "modern_en": "Tassels held no intrinsic holiness but jogged forgetful minds; self-willed devotion following one's own heart and eyes God calls whoredom."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 15,
+      "verse": 41,
+      "summary_zh": "加尔文指出，摩西以救赎恩典印证圣洁之命：上帝救以色列人出埃及，唯一目的便是作他们的上帝、受他们庄严敬奉；若蒙救赎者不全然委身事奉祂，那伟大的拯救恩惠便成了虚置落空。",
+      "key_quote_zh": "上帝施救恩即立主权，若蒙赎者不委身敬奉祂，拯救大恩便成落空",
+      "modern_en": "Grounding holiness in the Exodus, Moses asserts God's ownership from redemption—deliverance would be wasted unless Israel devoted itself to him."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 1,
+      "summary_zh": "加尔文指出，可拉等高位叛党蓄意推翻上帝亲立的祭司制度，却拿摩西当靶子诬他专权不公，皆因他们误以为摩西是祭司制的始作俑者；并顺考希伯来二词分辨法定集会与定期召唤的细微语意。",
+      "key_quote_zh": "高位叛党蓄意倾覆神圣祭司制，竟盲目诬指摩西擅权为其始作俑者",
+      "modern_en": "Korah's elite conspiracy sought to topple the divinely ordained priesthood while blaming Moses as if he invented it, twisting resentment."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 3,
+      "summary_zh": "加尔文认为“你们擅自专权”乃诬蔑摩西亚伦僭越篡权、劫夺上帝至高主权并奴役主的产业；叛逆者惯于如此颠倒黑白，恶毒地将上帝托付忠仆牧养百姓的职守污蔑为暴政专制。",
+      "key_quote_zh": "叛逆者惯于颠倒黑白，恶毒将忠仆受托牧养百姓之职污蔑为暴政专权",
+      "modern_en": "Accusing Moses and Aaron of sacrilegious tyranny, rebels routinely slander God-entrusted pastoral care as oppression, turning light dark."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 4,
+      "summary_zh": "加尔文盛赞摩西困境中立刻伏地祷告，凸显信徒刚强与不信者豪勇的天壤之别：不信者虽也能为义举浴血奋战，但摩西深知救法惟在上帝手中而谦卑哀求，这一俯伏远胜世间一切英雄豪气。",
+      "key_quote_zh": "摩西伏地仰望上帝施救，这一谦卑哀祷远胜世间不信者一切英雄豪气",
+      "modern_en": "Falling in prayer separates godly firmness from pagan courage: Moses's humble plea to God outshines every heroic virtue of unbelievers."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 5,
+      "summary_zh": "加尔文澄清摩西并非轻率以烧香作占卜，乃是奉圣灵默示诉诸上帝确凿裁决，以明证亚伦祭司职分；定于次日早晨不仅为平息眼下骚动，更留给叛党一夜静思醒悟，使众人专心聆听主判。",
+      "key_quote_zh": "摩西非轻率占卜，乃奉圣灵默示诉诸上帝裁决，并留一夜促叛党省悟",
+      "modern_en": "Proposing the censer test by the Spirit's dictation—not rash divination—Moses set it for morning to calm tumult and let rebels reflect overnight."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 8,
+      "summary_zh": "加尔文指出，摩西点名可拉意在传讯被他败坏的全体利未同党，痛斥他们极大忘恩：上帝已赏赐他们亲近圣所的尊荣职分，他们却不知足，反鄙视本份妄求更高祭司位次，实为最大不感恩。",
+      "key_quote_zh": "凡鄙视上帝所赐已然尊荣之本分、贪求更高位次者，实乃最大忘恩",
+      "modern_en": "Summoning ringleader Korah for all corrupt Levites, Moses indicts their ingratitude—for none are baser than those scorning an honorable lot."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 11,
+      "summary_zh": "加尔文指出，叛党厚颜披着敬虔热忱的外衣，摩西一言便吹散迷雾，直斥他们出于骄傲嫉妒“攻击耶和华”；由此确立恒久原则：凡搅扰合法蒙召、忠心尽职的主仆者，实质就是在向主宣战。",
+      "key_quote_zh": "凡搅扰合法蒙召且忠心尽职的主仆者，实质就是在公然向主宣战",
+      "modern_en": "Stripping away their mask of pious zeal, Moses establishes a lasting rule: molesting lawfully called, faithful ministers wages war against God."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 12,
+      "summary_zh": "加尔文赞叹摩西虽明知大坍亚比兰已近绝望，仍遣人相召劝诫，宛如上帝慈爱的写照——不经听审绝不轻判，竭力挽救堕入灭亡之人；同时上帝亦借此暴露遗弃者的顽梗，使之愈发无可推诿。",
+      "key_quote_zh": "摩西明知恶人绝望仍召之劝诫，既显上帝慈爱，亦令顽梗者无可推诿",
+      "modern_en": "Summoning Dathan and Abiram mirrored God's kindness—refusing to condemn unheard—while exposing hardened rebels wholly without excuse."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 13,
+      "summary_zh": "加尔文剖析恶人不仅抗拒传唤，更倒打一耙：他们狡猾隐去“埃及”之名以免露馅，却浮夸盛赞昔日肥沃物产以贬低出埃及救恩；由此可见，上帝忠仆纵然尽心益民，一生仍难免行在毁谤之中。",
+      "key_quote_zh": "叛徒狡猾隐去埃及之名反赞其肥沃，尽显上帝忠仆行正道仍难免毁谤",
+      "modern_en": "Slyly hiding Egypt's name while praising its wealth to eclipse God's rescue, the rebels prove faithful servants must walk through reproaches."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 15,
+      "summary_zh": "加尔文辩护摩西盛怒并非放纵私情，乃作为合法执事受圣灵驱动发出圣洁义愤；且摩西坦荡自证清白廉洁：全族一切恩惠皆经他手而来，他却从未向百姓索取过哪怕一头驴作为劳苦报酬。",
+      "key_quote_zh": "摩西盛怒乃圣灵驱动之义愤，更以从未取民一驴自证廉洁无私",
+      "modern_en": "Moses's hot anger was holy zeal dictated by the Spirit, backed by spotless integrity: though Israel owed him all, he never took even an ass."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 16,
+      "summary_zh": "加尔文指出，摩西并非在疑案中冒险试探，而是凭先知之灵早已确知结局，公开传讯可拉到上帝台前领受公判；他并非设局诱杀，反盼庄严献香能震醒其疯狂，同时使主公义裁决举世瞩目。",
+      "key_quote_zh": "摩西凭先知之灵早知结局，公开邀战既盼惊醒疯狂更令主判彰明",
+      "modern_en": "Assured of the outcome by the Spirit, Moses called an open contest before God—hoping the solemn censer rite might cure Korah's madness."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 18,
+      "summary_zh": "加尔文惊叹骄傲何等蒙蔽人心：面对摩西笃定从容与前车之鉴，可拉竟毫无敬畏、执意端炉向前，且弹指间煽动全会众随从——显出人性行善何等迟钝，而恶徒一招手便瞬间蜂拥趋恶。",
+      "key_quote_zh": "人性行善何等迟钝，而恶徒一抬手煽动，众人便瞬间蜂拥趋恶",
+      "modern_en": "Blinded by pride, Korah shed all fear and rallied the crowd—showing human nature is slow to good yet rushes to evil at a villain's beck."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 21,
+      "summary_zh": "加尔文比照上帝领罗得离开所多玛，指出主命摩西亚伦离开会众彰显对忠仆的殊爱，仿佛他们不去便难降怒；然而危急反燃起敬虔热忱，摩西始终牵挂百姓福祉，不顾自保立刻投入迫切代祷。",
+      "key_quote_zh": "上帝待忠仆如护罗得撤离，危急却更燃起摩西舍己为民代祷的热忱",
+      "modern_en": "Like pulling Lot from Sodom, ordering Moses and Aaron aside showed rare favor, yet crisis only inflamed Moses's selfless intercession for Israel."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 22,
+      "summary_zh": "加尔文考释“上帝、万人之灵的上帝”重复圣名意在加重语气，并析希伯来介词表“一切血肉中之灵”，强调虽上帝亦赐气息予畜类，但人灵与兽魂品级悬殊，此处专指照管世人灵魂的主。",
+      "key_quote_zh": "重复圣名诉求万人之灵的上帝，乃呼求造化并掌管世人灵魂的慈父",
+      "modern_en": "Taking the repeated divine name as emphatic and 'lamed' as 'in all flesh,' Calvin restricts 'spirits' here to human souls over beasts."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 24,
+      "summary_zh": "加尔文指出，上帝垂听摩西保全会众是以离开叛党帐棚显出悔改之证为条件，暗示若仍混杂其间必同遭毁灭；反观恶党面对临头大祸虽呆立失措，恐惧之中竟丝毫不动念平息上帝怒气。",
+      "key_quote_zh": "上帝赦免会众必以远离叛党显出悔改为凭，恶人惊呆却毫不求饶",
+      "modern_en": "God spared the crowd only if they proved repentance by leaving the rebels, while hardened leaders stood stunned without seeking pardon."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 28,
+      "summary_zh": "加尔文赞叹摩西敢以“地开口活吞恶人”这空前奇兆作赌注，若不成就便甘认败诉，足见非同寻常的先知笃信；此惊心动魄的报应此后更成了后世传诵上帝震怒的经典警戒范例。",
+      "key_quote_zh": "摩西敢以地裂活吞叛党作明证，显出非凡笃信并立主怒永恒警钟",
+      "modern_en": "Staking his entire authority on the earth swallowing rebels alive displayed rare confidence, turning their doom into a proverbial warning."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 34,
+      "summary_zh": "加尔文指出，先前退避观望的百姓此刻惊惶奔逃，恰暴露恶人内里不安的亏欠良心：主雷霆临近便如死人般吓倒，然而正如次日再次叛乱所示，这种盲目惊恐对他们归正实无多大益处。",
+      "key_quote_zh": "百姓闻呼惊惶奔逃显出亏欠良心，然盲目恐惧终究无益于真诚归正",
+      "modern_en": "The watching crowd's panicked flight revealed guilty consciences struck like dead men by terror—blind dread that profited them little."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 35,
+      "summary_zh": "加尔文指出，以地裂与天火两种不同刑罚严惩首恶与二百五十人，比一律处死更令百姓震撼，显明上帝按罪孽轻重精准量刑；称“火从耶和华而出”乃排除自然起火，或系上帝自天降雷火。",
+      "key_quote_zh": "地裂与天火分惩首恶同党，显明上帝按各人罪孽轻重施行精准报应",
+      "modern_en": "Varying punishments—earth swallowing leaders and divine fire consuming the 250—heightened awe and matched judgment to each rebel's guilt."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 37,
+      "summary_zh": "加尔文指出，世人愚钝健忘，连最醒目的神圣震怒也极易淡忘，故上帝命将叛党铜香炉锤片包坛作后世纪念碑，仿佛将他们自害己命的惨重刑罚铭刻在铜板上，永远震慑妄闯祭坛之人。",
+      "key_quote_zh": "将叛党铜炉锤片包坛，宛如将严惩铭刻铜板以防后世健忘妄闯圣坛",
+      "modern_en": "Because human dullness swiftly forgets even loud judgments, hammering the rebels' censers onto the altar engraved lasting dread of intrusion."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 40,
+      "summary_zh": "加尔文重申，历代本该牢记的上帝审判若无纪念辅助便立刻从人心抹去，而这与其说是出于无知，不如说是源于疏忽怠慢；因此我们理当格外珍视并善用一切提醒记忆、保守本分的媒介。",
+      "key_quote_zh": "上帝审判易被遗忘多因疏忽而非无知，故当格外珍视一切铭记辅助",
+      "modern_en": "God's judgments fade from memory less through ignorance than neglect, urging us to prize every appointed aid that keeps us on duty's path."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 41,
+      "summary_zh": "加尔文痛斥次日全会众再起叛乱何等荒诞疯狂：天火尚在冒烟、地裂犹在眼前、铜片才刚熔铸，他们竟诬摩西“杀了耶和华的百姓”，厚颜无耻地拿上帝的尊贵名号作叛逆恶行的遮羞面具。",
+      "key_quote_zh": "天火尚冒烟竟又发怨言，恶人惯于盗用上帝尊贵名号作罪恶面具",
+      "modern_en": "Monstrous madness: with fire still smoking and the chasm open, they blamed Moses—masking rebellion under God's own sacred titles."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 42,
+      "summary_zh": "加尔文指出，云彩荣光遮盖会幕正反衬百姓狂暴何等失控：摩西亚伦奔向圣所避难却仍处乱石风险中，幸蒙神圣荣光炫目震慑疯狂群众，阻止进一步暴行——尽管亮光对瞎眼之人徒然照耀。",
+      "key_quote_zh": "圣所云光炫目阻挡疯狂暴徒投石，纵使真光对瞎眼恶人徒然照耀",
+      "modern_en": "The dazzling cloud over the tabernacle proves the mob's fury, shielding Moses and Aaron from stoning though light shone in vain on them."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 45,
+      "summary_zh": "加尔文指出，上帝再次命摩西亚伦退避，显明祂恒常珍爱属己之人，直待忠仆安妥方倾降烈怒；而摩西亚伦竟不为自保抛弃忘恩百姓，反不顾一切俯伏哀求，其宽广慈爱令人难以置信。",
+      "key_quote_zh": "上帝常待忠仆安妥方降烈怒，而摩西亚伦竟舍私安为忘恩之民恳求",
+      "modern_en": "God again delays wrath until his servants withdraw, yet Moses and Aaron display astonishing love by refusing private safety to intercede."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 46,
+      "summary_zh": "加尔文强调，赎此大罪绝非靠乳香气味讨好上帝，而是将庄严香炉摆在这群心地迟钝之民眼前，借祭司尊荣唤醒他们的悔改与信心；希伯来原词对百姓而言正意指洁净除污，止息灾祸。",
+      "key_quote_zh": "上帝非受香烟香气平息，乃借祭司香炉圣兆唤醒迟钝之心悔改归信",
+      "modern_en": "Incense aroma did not magically appease God; rather the priestly censer set a visible sign before dull hearts to rouse repentance and faith."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 48,
+      "summary_zh": "加尔文指出，亚伦站在活人与死人中间，表明瘟疫并非不分青红皂白扫平全营，而是精准击杀首恶并于亚伦代求之处止步；此景预表即使灭亡贴近身旁，只要基督为我们代求，我们便安然无恙。",
+      "key_quote_zh": "纵使恶人灭亡近在咫尺，只要有中保基督为我们代求，信徒便安然无恙",
+      "modern_en": "Standing between living and dead showed God targeted chief offenders and halted judgment—assuring safety whenever Christ intercedes for us."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 16,
+      "verse": 49,
+      "summary_zh": "加尔文统计，可拉叛乱已丧约三百人，如今又添一万四千七百亡魂，印证顽梗叛逆的苦果正是惹动上帝加倍重罚（参利26:18七倍管教），劝勉我们一经管教便当速速悔改免遭更烈刑罚。",
+      "key_quote_zh": "顽梗叛逆的苦果正是惹动上帝加倍重罚，故当闻责即改免遭七倍击打",
+      "modern_en": "Adding 14,700 dead to Korah's ~300 proves what stubbornness reaps as God multiplies blows sevenfold (Lev 26:18) unless sinners repent."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 17,
+      "verse": 1,
+      "summary_zh": "加尔文说明，上帝独委亚伦一家在一处圣坛献祭有二重深意：一防随处筑坛败坏纯正敬拜，二为将选民单单引向中保基督；如今更借约柜前枯杖独发芽开花结果，无可争辩地印证此祭司职分。",
+      "key_quote_zh": "独委一祭司于一坛献祭既护敬拜纯洁，亦借枯杖开花将人单引向中保",
+      "modern_en": "Restricting sacrifice to one priestly line guarded pure worship and pointed to the sole Mediator, now sealed by Aaron's dead rod blooming."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 17,
+      "verse": 2,
+      "summary_zh": "加尔文纠正谓利未支派另加第十三根杖的误解：此处既不涉分地产业，便无需将约瑟分作二支派，十二根杖正已包含利未；上帝在十二支派中独选亚伦一人，彻底杜绝各支派攀比纷争。",
+      "key_quote_zh": "不涉分地则约瑟不分二支，十二根杖含利未独选亚伦，杜绝支派争端",
+      "modern_en": "Correcting the thirteen-rod view, Calvin notes Joseph stayed one tribe here—twelve rods included Levi, proving God singled out Aaron alone."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 17,
+      "verse": 4,
+      "summary_zh": "加尔文强调将众杖放在约柜前极富分量，确凿证明神迹出于上帝、教会治理完全取决于祂的旨意而非人意喧嚣；且上帝赐尊荣予亚伦一家原为造福全会众，他支派非但不该嫉妒，反当感恩受惠。",
+      "key_quote_zh": "教会治理全凭上帝定旨不容人意干预，一族蒙选原为造福全会众",
+      "modern_en": "Placing rods before the Ark proved God governs the Church without human interference, honoring one family for the welfare of all—not envy."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 17,
+      "verse": 5,
+      "summary_zh": "加尔文指出，亚伦早已在隐秘旨意中蒙选，此处所谓“我所拣选”是指公开显明与再度印证：每逢上帝借新凭据在众人眼前高举祂的选召，便称再次拣选；纵未根治人心悖逆，至少遏止了狂妄争闹。",
+      "key_quote_zh": "上帝借新神迹公开显明隐秘拣选，虽未根治顽梗却有力遏止狂妄争端",
+      "modern_en": "Already secretly chosen, Aaron is 'chosen' anew as God publicly confirms him with fresh signs, curbing insolent disputes over his office."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 17,
+      "verse": 8,
+      "summary_zh": "加尔文阐明，圣所禁令同样约束已归信的外邦人，以免特例酿成败坏；尤为重要的是，祭司中保之尊荣独一不可分割，由此显明罗马教廷妄造无数圣徒中保，实乃撕裂基督尊荣的亵渎大罪。",
+      "key_quote_zh": "中保尊荣独一不可分割，教廷另造无数中保实乃撕裂基督荣耀的亵渎",
+      "modern_en": "Extending sanctuary rules to proselytes kept worship pure, while undivided priestly honor exposes the Papacy's sacrilege of extra mediators."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 17,
+      "verse": 10,
+      "summary_zh": "加尔文指出，上帝命将发芽之杖如同铜香炉般珍藏永作见证，斥责世人不仅健忘迟钝，更常蓄意埋葬对主大能的记忆；而上帝降卑责打百姓非单为刑罚，更顾念他们长远益处，免其丧命。",
+      "key_quote_zh": "珍藏发芽之杖既是斥责世人蓄意忘恩，更显上帝借降卑护民免死的慈爱",
+      "modern_en": "Preserving Aaron's rod rebuked humanity's willful amnesia toward God's works, showing his humbling discipline aims to save rebels from death."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 17,
+      "verse": 12,
+      "summary_zh": "加尔文评析百姓惊呼“我们要死了”虽略胜粗鄙麻木的轻慢，却偏入绝望惊慌的极端：真正敬虔者固然因深知上帝震怒而敬畏战兢，然此圣洁畏惧使他们谦卑寻求怜悯，而非陷于绝望逃避。",
+      "key_quote_zh": "真敬虔在麻木与绝望之间取中道：战兢敬畏主怒却依然谦卑寻求怜悯",
+      "modern_en": "Panic beats brutal stupor yet falls short of true piety: mature believers tremble at God's wrath in a humbling fear that still seeks mercy."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 1,
+      "summary_zh": "加尔文指出，上帝以“担当干犯圣所的罪孽”庄严激励祭司尽忠职守：凡因牧者失职导致敬拜败坏、纯正真道受损或百姓福祉危殆，执掌圣职者皆须在上帝面前承担罪责与刑罚，丝毫容不得懈怠。",
+      "key_quote_zh": "敬拜败坏或纯正真道受损，受托守望的牧者皆须在上帝面前担当罪责",
+      "modern_en": "Charging priests to bear the sanctuary's iniquity rouses pastoral fidelity: ministers answer to God if worship, doctrine, or flock suffer."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 2,
+      "summary_zh": "加尔文指出，上帝命利未人归于亚伦手下协助理务、却严禁擅近祭坛与圣所，使他们居于祭司与平民之间的中间位次；此处所谓“外人”并非指异邦人，而是泛指利未支派以外的一切以色列百姓。",
+      "key_quote_zh": "利未人居祭司与平民之间听命协理，禁令所称外人乃指非利未选民",
+      "modern_en": "Subordinating Levites under Aaron barred them from altar and inner sanctuary, setting them between priests and lay Israelites ('strangers')."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 5,
+      "summary_zh": "加尔文指出，上帝严戒祭司若怠惰失职必连累全会众遭怒，绝未减轻祭司责任——若无辜百姓尚且因圣所受污受罚，失职祭司罪责岂不更重；并赞称祭司职分为“赏赐之职”，显明全出白白恩典。",
+      "key_quote_zh": "圣所受污若连累百姓受罚，失职祭司罪责更重，圣职原是白白赏赐之恩",
+      "modern_en": "Threatening wrath on Israel never lightens priestly guilt—if innocent people suffer for sanctuary pollution, negligent priests face far worse."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 8,
+      "summary_zh": "加尔文提醒读者紧扣亚伦家祭司与普通利未人的尊卑对比：上帝特意将诸般圣物举祭单独赏赐给亚伦一家，声明此为祂亲口所赐的永恒定例，旨在彻底平息世人觊觎，不许任何人就此与祭司争执。",
+      "key_quote_zh": "上帝明言圣物举祭乃亲赐亚伦家之定份，彻底杜绝世人与祭司争执",
+      "modern_en": "Contrasting honored priests with lower Levites, God awards sacred offerings as his direct gift to silence every dispute over priestly rights."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 9,
+      "summary_zh": "加尔文细梳祭司所得各祭之份：除素祭、赎罪祭与赎愆祭归男丁在圣处食用外，上帝亦恩许祭司家中妇女儿女在居所同享举祭与初熟果物，惟须严守条件——凡礼仪不洁之人一概不得触碰圣物。",
+      "key_quote_zh": "至圣之祭限男丁圣处食用，举祭初熟果则许洁净家眷在私宅同享",
+      "modern_en": "Detailing priestly portions, Calvin notes holy sacrifices stayed in sacred bounds while heave offerings and firstfruits fed clean households."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 15,
+      "summary_zh": "加尔文指出，头生条例同样确立祭司收益，同时清晰区分人之头生必须赎回、不洁牲畜则听凭主人赎回或宰杀；此处仅简要宣告凡头生合法归主之利均赏赐祭司，保障其生活体面充裕。",
+      "key_quote_zh": "头生之利悉数赏赐祭司，同时明辨人之头生必赎与不洁牲畜处置之别",
+      "modern_en": "Firstborn revenues likewise go to priests, distinguishing human firstborn (always redeemed) from unclean beasts (redeemed or slain)."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 20,
+      "summary_zh": "加尔文清晰梳理以色列三重什一奉献：此处为全民缴纳养活无地利未支派的普通什一，随后则是利未人转缴祭司的什一，另有每三年一次周济穷人的第三类什一，显明上帝妥善供应圣职生计。",
+      "key_quote_zh": "全民纳什一供养无地利未支派，显明上帝妥善周全供应圣职人员生计",
+      "modern_en": "Introducing the general tithe supporting landless Levites—distinct from the priests' tithe and poor tithe—God cares well for his ministers."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 22,
+      "summary_zh": "加尔文重申，赐律法前众人尚可各自献祭，此后上帝却专拣利未人照管圣物，严禁百姓混杂挨近；同时更严厉督促利未人兢兢业业恪守本分，因在圣所供职一旦轻慢犯罪，必招致命严惩。",
+      "key_quote_zh": "赐律法后圣物专归利未人照管，职分尊贵且责任重大，违命必招死罪",
+      "modern_en": "Unlike pre-Law times when others offered sacrifice, God restricts sanctuary care to Levites and warns that negligent duty brings fatal guilt."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 25,
+      "summary_zh": "加尔文解析利未人从什一中再取十分之一（即全地出产百分之一）献给祭司，否定同年征收双倍什一之说；并考释希伯来词“脂油”隐喻精华至美之物，既表祭司尊荣，亦顾念其家族人数较少。",
+      "key_quote_zh": "利未人献什一中的精华至美归祭司，既显位分尊荣亦合比例公允",
+      "modern_en": "Levites gave a tenth of their tithe—1% of produce—to priests, rejecting double-tithe theories and honoring priests with the metaphorical 'fat.'"
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 18,
+      "verse": 31,
+      "summary_zh": "加尔文解答疑问：既称什一为圣物，利未人是否只准在圣所内食用？上帝明示，只要先分别出归祭司的“二次什一”，余下谷粮便归回普通食物性质，利未人可在任何地方如享用自家出产般自由食用。",
+      "key_quote_zh": "只要先分别出归祭司的二次什一，余下谷物便成常食可在各处自由享用",
+      "modern_en": "Once Levites separated the priests' 'second tithe,' the remainder became ordinary food they could eat freely anywhere like their own harvest."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 19,
+      "verse": 2,
+      "summary_zh": "加尔文指出，信徒行在世间难免日日沾染污秽，故上帝立红母牛灰除污之水作洁净预表；今日我们绝非借外在祭礼，而是单单借着信心与祷告的属灵献祭，将基督受死的功劳与果效切实归到自己身上。",
+      "key_quote_zh": "信徒在世难免沾染污秽，唯借信心与祷告方能领受基督受死的洁净功效",
+      "modern_en": "Because believers daily meet worldly impurity, the red heifer's water prefigures applying Christ's death to ourselves solely by faith and prayer."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 19,
+      "verse": 3,
+      "summary_zh": "加尔文指出，百姓牵来红母牛却由祭司以利亚撒宰杀，清晰区分献礼与祭司专职：正如昔日百姓借祭司之手代献，今日我们虽凭信将基督呈于上帝面前，仍必赖基督亲自作大祭司并献馨香活祭（来9:11）。",
+      "key_quote_zh": "百姓须经祭司之手代献红母牛，预表今日仍须基督亲自作中保献祭",
+      "modern_en": "Assigning slaughter to Eleazar shows Israel offered through a priest, picturing how Christ himself must interpose as our Priest and sacrifice."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 19,
+      "verse": 6,
+      "summary_zh": "加尔文阐释，将素来用于洒血的香柏木、牛膝草与朱红色线一同投入火中，是为借可见记号教导以色列人晓得洁净兼具水与血的赎罪功效——此礼正完全应验于约翰所证“借水和血而来”的基督（约壹5:6）。",
+      "key_quote_zh": "香柏木与牛膝草同焚使水血相连，正应验基督借水和血而来的全备洁净",
+      "modern_en": "Casting blood-sprinkling tools into the fire joined water and blood visibly, prefiguring Christ who 'came by water and blood' (1 John 5:6)."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 19,
+      "verse": 7,
+      "summary_zh": "加尔文化解表面矛盾：红母牛本属圣洁，经手祭司与焚烧者却不洁直到晚上，恰以强烈震撼教导选民深恶痛绝罪的玷染；又强调归化外人与本族同守一例，免得接入教会身体的肢体遭撕裂。",
+      "key_quote_zh": "经手圣祭者反不洁至晚，借此震撼警醒选民深恶痛绝罪恶的深重污染",
+      "modern_en": "A pure heifer making its handlers unclean till evening vividly taught horror of sin, while one rule for proselytes kept the Church undivided."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 19,
+      "verse": 11,
+      "summary_zh": "加尔文指出，无论横死或善终，凡摸尸骨坟墓一概成污，显明死亡正是上帝咒诅罪恶的明镜；思及死亡源于罪的败坏，礼仪原为促人恒常思想悔改，一旦跌倒失洁便急切借献祭与洗濯寻求与主和好。",
+      "key_quote_zh": "摸尸成污显明死亡是上帝咒诅之明镜，催人恒常悔改借献祭洗濯与主和好",
+      "modern_en": "Treating any corpse or grave as defiling makes death a mirror of God's curse, urging continual repentance and reconciliation by sacrifice."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 19,
+      "verse": 13,
+      "summary_zh": "加尔文指出，严厉死刑彰显上帝何等喜悦圣洁：若人忘在第三或第七日洒水，尚可顺延补救疏忽；但带污秽闯入圣所必致死罪，因那无异于将圣洁与世俗混为一谈、公然亵渎耶和华的祭坛。",
+      "key_quote_zh": "忘洒除污之水尚可顺延补救，带污秽擅闯圣所亵渎祭坛却必遭严厉死刑",
+      "modern_en": "Capital penalty proves how God prizes purity: missed sprinkling days could be extended, but entering the sanctuary unclean profaned the altar."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 19,
+      "verse": 22,
+      "summary_zh": "加尔文考析希伯来文无中性导致语法歧义，但依下句脉络断定此处重在显明不洁之人具有传染力，凡所摸之人、衣裳与器皿皆染污秽，以此严促以色列人在营中保持圣洁，免得上帝见污掩面。",
+      "key_quote_zh": "不洁之人所摸皆染污秽，严促以色列人在营中竭力持守圣洁免主掩面",
+      "modern_en": "Weighing Hebrew gender ambiguity, Calvin concludes the second clause stresses an unclean person's contagion—demanding holiness throughout camp."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 1,
+      "summary_zh": "加尔文解释，摩西此处略去三十三章所记长达三十年原地迂回的诸多驿站，直接续写自巴兰转入寻的旷野重启征程；又推算昔日曾为婴孩摩西奔走觅母乳养的米利暗，逝世时高寿约一百三十岁，实属罕见。",
+      "key_quote_zh": "摩西略去三十年绕行驿站直续重启征程，米利暗卒年百三十岁实属罕见",
+      "modern_en": "Skipping thirty years of circular wandering (listed in ch. 33), Moses resumes the march as Miriam dies at an unusual age near 130."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 2,
+      "summary_zh": "加尔文将此事与三十八年前利非订缺水叛乱对照，痛叹百姓历经近四十年天粮喂养，在加低斯一遇缺水竟故态复萌，尽显根深蒂固的顽梗；并警戒凡甘心与反叛派同流合污者，皆虚冒上帝教会之名。",
+      "key_quote_zh": "近四十年后遇缺水又生叛乱显顽梗未改，与叛党为伍者皆虚冒教会之名",
+      "modern_en": "Thirty-eight years after Rephidim, a new Kadesh water revolt exposes lingering depravity, warning rebellious factions not to claim God's Church."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 6,
+      "summary_zh": "加尔文指出，摩西亚伦逃往会幕固然为躲避暴民，然俯伏于地更出于牵挂这群不配百姓的安危；并引腓立比书二章阐明，正因立志行事都是上帝在我们心里运行，我们才当存恐惧战兢做成得救工夫。",
+      "key_quote_zh": "摩西亚伦逃赴会幕俯伏仍系念顽民安危，正合恐惧战兢仰望主工之道",
+      "modern_en": "Fleeing to the tabernacle, Moses and Aaron fell down for the unworthy crowd—echoing Paul's call to work out salvation in fear and trembling."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 8,
+      "summary_zh": "加尔文细察摩西虽信心开始动摇却未彻底熄灭，敏捷赴磐石遵命正显圣徒踉跄如孩童却仍迈步尽职；上帝命他“吩咐磐石”尤具讽刺：无知顽石尚且听从主声，蒙赐律法的百姓反倒耳聋愚顽。",
+      "key_quote_zh": "无知磐石尚且顺服主声出水，蒙赐律法的百姓反倒耳聋顽梗令人羞愧",
+      "modern_en": "Prompt obedience shows Moses's wavering faith still lived, while commanding a lifeless rock shamed Law-taught men who stayed deaf to God's voice."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 10,
+      "summary_zh": "加尔文剖析摩西夹在盼望与疑惑之间的挣扎：若全无信心他绝不敢刚逃躲完又挺身遵此奇命，然他在恼怒百姓悖逆时反被另一重试探乘虚而入；教导我们因他人之罪发怒时，务必谨防自己落入失控。",
+      "key_quote_zh": "每逢因他人的罪恶动怒之时，务须警醒提防相反的试探乘虚攻占心房",
+      "modern_en": "Torn between hope and anxiety, Moses yielded to angry exasperation—warning us to guard against opposite temptations when others sin."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 12,
+      "summary_zh": "加尔文指出，不信本已可憎，上帝更加重摩西亚伦之罪，因他们本该昂然宣告神迹以尊主为圣，却因羞愧迟疑亏缺了主荣；可叹即使摩西此次未及代求，上帝仍一如既往慈爱赐水给不配的顽民。",
+      "key_quote_zh": "摩西亚伦犹疑羞惭亏缺了上帝荣耀，然主仍在摩西未代求时慈爱赐水",
+      "modern_en": "God aggravates Moses and Aaron's unbelief because their hesitation defrauded him of glory, yet he still kindly gave water to the unworthy crowd."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 13,
+      "summary_zh": "加尔文说明，将该处命名“米利巴水”（争闹之水），是为叫后代子孙深恶先祖忘恩悖逆（参诗78:6–8），避免重蹈硬心覆辙，同时借先祖顽梗反衬上帝屡施怜悯的救恩愈发璀璨夺目。",
+      "key_quote_zh": "米利巴之名使后世深恶先祖忘恩，更借其顽梗反衬上帝怜悯璀璨夺目",
+      "modern_en": "Naming the waters Meribah kept the fathers' ingratitude detestable to posterity (Ps 78), making God's undeserved mercy shine all the brighter."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 14,
+      "summary_zh": "加尔文对照申命记阐明，向上帝所命的弟兄以东求借道乃神圣战和法则，禁戒选民轻率攻打虽缺仁爱却非仇敌之亲族；并指领民出埃及、彰显上帝完全威严的“使者”，正如保罗所教导正是基督（林前10:4）。",
+      "key_quote_zh": "上帝定下战和准则禁轻攻弟兄以东，领民出埃及的使者正是基督自己",
+      "modern_en": "Deuteronomy shows God commanded peace with brother Edom, and the Angel bearing full divine majesty who led Israel out Paul identifies as Christ."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 19,
+      "summary_zh": "加尔文认为经文所记极可能是同一轮使节反复竭诚陈情，以显明以色列人尽了一切善意而以东的拒绝何等冷酷无情；以东本应即遭公义灭绝，上帝却暂且宽容，并非白白赦免，乃延迟刑罚直待其时。",
+      "key_quote_zh": "上帝暂且宽容残酷拒道的以东，并非白白赦免，乃延迟刑罚直待其时",
+      "modern_en": "Israel tried every peaceful plea to expose Edom's cruelty; God spared Edom for a season—not pardoning freely, merely deferring due punishment."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 23,
+      "summary_zh": "加尔文指出，预告亚伦之死证明米利巴宣判绝非哄吓孩童的空话——否则亚伦百二十三高龄逝世，百姓只会当作自然寿终；且百姓罪责实重十倍，正因他们顽梗激怒圣徒，险些令忠仆跌离信心。",
+      "key_quote_zh": "预告亚伦之死证明主判绝非空言，而激怒忠仆的顽民实负十倍罪责",
+      "modern_en": "Aaron's foretold death proved God's sentence was no idle threat (not mere age), while the obstinate crowd bore tenfold guilt for provoking him."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 25,
+      "summary_zh": "加尔文分析亚伦生前立以利亚撒继任之深意：既确保祭司职分绵延不断，又防百姓擅自篡夺唯属上帝主权的选举权；亚伦在众目睽睽下从容脱袍移交圣职，既显超脱死惧，亦堵住日后对新任大祭司的怨言。",
+      "key_quote_zh": "生前当众脱袍传职予以利亚撒，既保圣职绵延超脱死惧，亦堵民众怨言",
+      "modern_en": "Investing Eleazar before Aaron's death secured priestly continuity, barred popular meddling, showed calm over death, and silenced future murmurs."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 20,
+      "verse": 29,
+      "summary_zh": "加尔文痛叹古今万邦通病——在以色列尤为显著：圣徒在世时众人屡欲拿石打死、百般兴风作浪企图拉他下台，等他离世反倒忘却昔日恶意嫉妒，痛哭哀悼、追献生前吝于给予的尊荣。",
+      "key_quote_zh": "生前屡欲投石驱逐、死后反痛哭哀悼，乃世人轻慢忠仆的古今通病",
+      "modern_en": "A universal error glaring in Israel: honoring God's servants only after death, weeping for Aaron whom they had often tried to stone while alive."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 1,
+      "summary_zh": "加尔文驳斥将亚拉得王视作亚玛力人的谬说（因亚玛力人早已惨败且疆域未受侵扰），明确其为南地迦南王；他之所以先发制人，乃因以色列按常例先派侦察兵探路，使他提前获知大军将临边境。",
+      "key_quote_zh": "亚拉得王乃南地迦南人而非亚玛力人，因察觉选民探子行踪而先发袭扰",
+      "modern_en": "Refuting calling King Arad an Amalekite, Calvin identifies him as a southern Canaanite alerted by Israel's advance scouts mapping the march."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 2,
+      "summary_zh": "加尔文称赞选民吃败仗后未绝望发怨言，反祈求主助并起誓毁灭仇敌城邑，足见上帝管教曾一时折服其心（尽管顺服未能持久）；此誓乍看奇异，实乃凭信心把敌城全然归作圣物献给主。",
+      "key_quote_zh": "受挫不绝望抱怨反起誓仰望主助，显明管教一时结出谦卑顺服之果",
+      "modern_en": "Humbled by loss, Israel showed genuine if brief piety by refusing despair, entreating God's aid, and vowing enemy cities solely to the Lord."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 4,
+      "summary_zh": "加尔文先赞百姓漂流四十年已极疲惫，仍遵主禁令绕道避开以东，紧接着却叹他们毫无新缘故便卑劣反叛，竟用希伯来贬词斥吗哪为“轻贱无用之淡食”，将天粮贬作毫无滋养的虚空废物。",
+      "key_quote_zh": "才刚顺命绕道以东便无故背叛，竟斥丰美天粮为轻贱无用之物",
+      "modern_en": "Praised for detouring around Edom, Israel promptly rebelled without cause, insulting manna with a Hebrew term for 'vile and worthless.'"
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 5,
+      "summary_zh": "加尔文紧扣原文复数指控指出，百姓不仅辱骂执事摩西，更公然向上帝自己口吐亵渎，仿佛主救他们出埃及反倒加害他们；因摩西与上帝密不可分，凡向摩西开战者无一不是直接与上帝为敌。",
+      "key_quote_zh": "摩西既与上帝密不可分，凡毁谤摩西者无一不是公然吐秽亵渎上帝",
+      "modern_en": "Using the plural shows Israel vomited blasphemy against God as well as Moses—as if rescue injured them—since attacking Moses fights God."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 6,
+      "summary_zh": "加尔文指出，上帝或许特地新造火蛇降临惩治，叫选民切身明白历来能安然穿越剧毒荒漠全赖天父庇护，且主握有百般惩恶刑具；而摩西宽宏代求竟获垂听医治，更力证义人祈祷大有功效。",
+      "key_quote_zh": "火蛇之灾令选民醒悟历来免害全赖父爱护佑，义人代祷更证大有功效",
+      "modern_en": "Fiery serpents practically taught Israel that fatherly care alone had shielded them from desert perils, while Moses's prayer proved effective."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 8,
+      "summary_zh": "加尔文指出，仰望铜蛇解毒看似最不合常理，正因毫无自然药理可循，才无可推诿地彰显上帝纯粹恩典（若蛇立退反易被当巧合）；可悲的是人类极易迷信，后世竟将铜蛇当作偶像敬拜，直至希西家打碎。",
+      "key_quote_zh": "铜蛇解毒看似荒诞正为单显主恩，然人类偏善迷信竟至把它拜作偶像",
+      "modern_en": "Curing venom by looking at bronze seemed absurd to spotlight pure grace over chance—yet human superstition later turned it into an idol."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 10,
+      "summary_zh": "加尔文说明，摩西在此略过次要营站（三十三章再逐一详补），只略记绕过以东那段颇具分量的艰苦迂回，随即急切推进至亚嫩河谷，着力颂赞上帝在强敌环伺之际扶持救拔子民的浩大能力。",
+      "key_quote_zh": "摩西略过次要驿站直奔亚嫩河谷，专心颂赞上帝扶助子民的浩大能力",
+      "modern_en": "Passing over minor camps (listed in ch. 33) while noting the hard detour around Edom, Moses hurries to Arnon to magnify God's saving power."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 13,
+      "summary_zh": "加尔文指出，大军抵亚摩利边界标志着旷野漂流告终，从此唯借争战方能进入迦南，征服亚摩利便开启得地之门；并析所引古歌运用诗歌复叠修辞，描绘亚嫩众溪流倾泻汇聚于摩押边界的险峻地势。",
+      "key_quote_zh": "抵亚摩利边界终结旷野漂流，古歌叠韵见证选民跨入争战得地新程",
+      "modern_en": "Reaching Amorite borders ended desert wandering and opened necessary war to enter Canaan, with poetic repetition depicting Arnon's torrents."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 16,
+      "summary_zh": "加尔文不认为比珥井歌系从未记述的新奇事件，而从摩西沿用熟知口吻推断，此乃为纪念上帝昔日聚集百姓赐水的大恩而命名的地名与赞歌，让神圣慈爱与选民感恩借水井之名代代流传。",
+      "key_quote_zh": "比珥井歌回响上帝赐水之恩，借地名与赞歌使神圣美善流传后世",
+      "modern_en": "Rather than an unmentioned miracle, the Beer Well-Song echoes God's famous water gift, immortalizing his goodness in name and praise."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 21,
+      "summary_zh": "加尔文援引申命记更详尽的平行记述，化解“上帝既命灭西宏为何仍遣使求和”的疑问：借道求和平的善意邀请使狂傲顽硬的西宏无可推诿，同时在历史进程中公义地成全了上帝既定的灭敌旨意。",
+      "key_quote_zh": "遣使向西宏借道求和并不违背主旨，反使顽硬之王无可推诿并成全定旨",
+      "modern_en": "Explained via Deuteronomy, offering peace to Sihon did not clash with God's war decree but left the hardened Amorite king without excuse."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 25,
+      "summary_zh": "加尔文指出摩西用指示代词“这些城”宛若指给读者亲眼观看，希伯来文称附属乡村为母城的“女儿”；又洞见彻底摧毁亚摩利城邑能清除贪图安逸的网罗，驱策素来懒散的选民继续迈向主所召之地。",
+      "key_quote_zh": "扫荡城邑既是公义审判，更清除安逸网罗以催促懒散选民奔赴应许之地",
+      "modern_en": "Calling satellite villages 'daughters' of mother-cities, Calvin notes their desolation removed snares of ease so sluggish Israel pressed onward."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 26,
+      "summary_zh": "加尔文点破摩西特意交代希实本原被亚摩利夺自摩押的政治远见：数百年后耶弗他时代，亚扪人果真借此挑起战端声索旧土，而摩西这段铁证早已预先粉碎其借口，证明以色列是合法夺取亚摩利领土。",
+      "key_quote_zh": "摩西详记希实本易手史实，预先粉碎耶弗他时代亚扪人寻衅索土的借口",
+      "modern_en": "Moses documented Heshbon's Amorite conquest specifically to refute future Ammonite pretexts under Jephthah, proving Israel's lawful title."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 27,
+      "summary_zh": "加尔文阐释所引古谚诗歌乃战前互相壮胆的军歌——呼唤众人奔赴西宏王都希实本的旌旗之下，以反讽口吻高喊“建造修立”；摩西引述异邦曾自夸得胜的歌谣，正为反衬上帝彻底倾覆了亚摩利的傲慢。",
+      "key_quote_zh": "引述西宏昔日自夸得胜的军歌，正以鲜明反讽衬托上帝彻底倾覆狂傲",
+      "modern_en": "Reading the old proverb-song as warriors rallying to Sihon's banner in ironic boast, Moses shows how thoroughly God overturned Amorite pride."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 33,
+      "summary_zh": "加尔文指出，攻克以丰美牧场闻名的巴珊及其六十座坚城，再次向选民印证上帝持续不断的恩宠，激发他们昂扬抖擞、勇敢进军，确信只要有耶和华亲自作元帅，前路一切征战必无往不利。",
+      "key_quote_zh": "再克肥沃巴珊六十坚城，印证上帝持续恩宠并激励选民勇敢进军",
+      "modern_en": "Conquering rich, pasture-famed Bashan and its sixty cities gave fresh proof of God's favor, firing Israel's courage under his leadership."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 21,
+      "verse": 35,
+      "summary_zh": "加尔文指出，上帝先励信心、后命灭尽巴珊人畜以外的战敌，虽只对摩西说话，实则面向全体百姓——摩西早已足够刚强，更需受激励的是其余众人；此举亦着眼未来，免得残敌诱惑祸害后世。",
+      "key_quote_zh": "主虽单向已够刚强的摩西发令，实为鼓舞全军信心并除净祸及后世之患",
+      "modern_en": "Though spoken to already resolute Moses, God's charge braced the whole nation and guarded future generations by clearing deadly snares."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 1,
+      "summary_zh": "加尔文概括巴兰叙事的核心教训：撒但为毁灭教会无所不用其极，明刀明枪挫败后便转向诡计与隐秘咒诅，驱使恶人妄图倾覆上帝不可更改的圣约；其实以色列绕道前行早显无意侵犯摩押疆土。",
+      "key_quote_zh": "撒但明攻教会不成便转施暗箭诡计，妄图倾覆上帝不可更改的应许",
+      "modern_en": "Satan leaves no stone unturned against the Church: foiled in arms, he tries curses—though Israel's detour proved they meant Moab no harm."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 5,
+      "summary_zh": "加尔文指出，撒但缠累不信者的错谬往往脱胎于良好原则：巴勒自知弱小不倚人力、转求天助的谦卑本似可嘉，却沦为花重金收买假先知兜售咒诅的迷信交易，正如以西结斥责为薄利出卖自己的假先知。",
+      "key_quote_zh": "巴勒不倚人力转求天助看似谦卑，却因迷信沦为重金收买咒诅的邪行",
+      "modern_en": "Satan twists sound principles: Balak's humble distrust of human aid slid into hiring a diviner who sold curses for gain (cf. Ezekiel)."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 8,
+      "summary_zh": "加尔文指出，巴兰等候真上帝启示，可见他并非只凭邪术算命的寻常术士，确曾获赐先知恩赐（尽管杂以欺诈，亦不属上帝真先知之列）；但他全不顾公义合法，只求开口咒诅而不遭报应。",
+      "key_quote_zh": "巴兰虽获先知恩赐却非真先知，全不顾公义只妄求咒诅免遭报应",
+      "modern_en": "Waiting for the true God shows Balaam had a real prophetic gift yet wasn't a true prophet—caring nothing for right, only cursing safely."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 12,
+      "summary_zh": "加尔文指出，上帝斩钉截铁禁止巴兰同行，因先知不过是宣扬主凭美意白白施恩的使者与见证人，绝无权咒诅上帝所恩宠赐福之人；此理正揭露狂暴亵渎者企图毁灭教会与敬虔的癫狂。",
+      "key_quote_zh": "先知只是宣扬上帝白白恩宠的使者，绝无权咒诅上帝所赐福之人",
+      "modern_en": "God peremptorily barred Balaam: prophets are only ambassadors of God's free favor and never free to curse those whom he embraces."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 15,
+      "summary_zh": "加尔文剖析不敬虔者纵使哀求天恩也绝不放下骄傲：巴勒派更尊贵使臣摆排场，以为华丽威仪能晃花上帝眼目；凡屡次试探上帝宽容、企图讨得祂早已拒绝之事的，全都是巴兰的门徒。",
+      "key_quote_zh": "凡一再试探上帝宽容、企图讨得主早已禁止之事者，皆是巴兰门徒",
+      "modern_en": "Even begging heaven, ungodly pride parades grandeur to dazzle God; anyone nagging God to permit what he forbade is Balaam's disciple."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 20,
+      "summary_zh": "加尔文辨明上帝绝不诡诈，然狡猾伪善者求上帝自打嘴巴、推翻既有信实启示，正活该被自身诡计反噬；质疑上帝已经决断的话语，无异于凭死缠烂打逼迫上帝屈从我们的私欲。",
+      "key_quote_zh": "质疑上帝早已决断的圣言，无异于妄图逼迫上帝屈从人的贪婪私欲",
+      "modern_en": "God is never deceitful, yet crafty hypocrites asking him to contradict his own truth deserve delusion for trying to bend him to their will."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 22,
+      "summary_zh": "加尔文化解上帝先准去又发怒的张力：上帝常在表面上容许许多祂并不喜悦之事（如吃肉、休妻、多妻）；而巴兰殴打毛驴的狂怒，正显他已被贪婪彻底夺去常识，面对显赫神迹仍浑然不觉。",
+      "key_quote_zh": "上帝常任凭容许许多祂不喜悦之事，贪婪使巴兰面对显赫神迹浑然失智",
+      "modern_en": "God permissively allows much he does not approve (as divorce or quails), while Balaam's rage shows greed blinding him to an open miracle."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 28,
+      "summary_zh": "加尔文斥责怀疑论者讥笑驴开口说话为荒诞寓言，预告轻慢者终必亲尝不可亵玩上帝奇工的严厉教训；这骤然而至的奇异变故正猛然震醒麻木的巴兰，使他从此专注倾听天使随后的训言。",
+      "key_quote_zh": "怀疑论者纵讥笑驴言为寓言，这奇事却震醒麻木巴兰使之专注听主言",
+      "modern_en": "Dismissing skeptics who scoff at the speaking donkey as fable, Calvin notes this sudden wonder jolted Balaam awake to heed the Angel."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 31,
+      "summary_zh": "加尔文指出，上帝开巴兰的眼表明人类感官的敏锐不仅源于造物主，更全赖祂隐秘的托住或遮蔽：上帝随时可令自诩精明者迟钝失察；甚至蠢驴的灵巧仿佛替不配怜悯的主人赎回一命。",
+      "key_quote_zh": "人类眼目感官的敏锐原是上帝特赐之礼，主可随己意开启或遮蔽",
+      "modern_en": "Opening Balaam's eyes proves human perception is God's special gift to sustain or veil at will, as even a beast saved her unworthy master."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 35,
+      "summary_zh": "加尔文指出天使再以反讽准其同行，实是巴兰明知自己贪婪仍蓄意自欺；正合保罗所谓上帝“百般的智慧”（弗3:10），主借看似曲折的引导更耀眼地彰显护民荣耀，巴兰却如猎犬循利嗅腥犯罪。",
+      "key_quote_zh": "上帝以百般智慧借此彰显护民荣耀，巴兰却如猎犬嗅财出售咒诅犯罪",
+      "modern_en": "God's manifold wisdom (Eph 3:10) turned the journey to his glory, yet Balaam willfully deceived himself, chasing bribes like a hound on a scent."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 36,
+      "summary_zh": "加尔文活画一切缺乏真敬畏的迷信之徒众生相：他们对假先知卑躬屈膝、阿谀奉承几近膜拜，内里却暗藏随时爆发的傲慢；而巴兰所答亦道出真先知铁律——轻看世人喜恶，唯独顺服上帝吩咐。",
+      "key_quote_zh": "迷信者外显卑躬阿谀假先知、内藏随时爆发的傲慢，真先知唯顺服主",
+      "modern_en": "Superstitious souls fawn before false prophets while hiding proud rage; Balaam's reply admits a prophet must ignore human favor to obey God."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 22,
+      "verse": 39,
+      "summary_zh": "加尔文说明摩西记巴勒迎巴兰至街巷宽广的基烈胡琐大城，并大宰牛羊设盛宴款待宾客，正是为呈现巴勒如何极尽尊荣铺张厚待术士，企图借隆重礼遇撬开他的嘴，登高坛咒诅以色列。",
+      "key_quote_zh": "巴勒设盛筵于宽广街市大城厚待术士，企图借尊荣礼遇撬动咒诅",
+      "modern_en": "Receiving Balaam in broad Kiriath-huzoth with lavish sacrificial feasts shows Balak sparing no honor to pry a curse from the seer."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 1,
+      "summary_zh": "加尔文指出，筑七座祭坛铁证堕落的巴兰平日行占卜实混杂巫术邪念与欺诈，虽偶尔仍被圣灵驱使发出真预言；又不忘鞭策信徒：见不信者如此殷勤疾奔灭亡，我们明知正道岂容懒散懈怠。",
+      "key_quote_zh": "不信者尚且如此急切奔赴灭亡，信徒既明正道岂可反陷可耻的懒散",
+      "modern_en": "Seven pagan altars prove Balaam mixed magic with occasional true prophecy, shaming believers' laziness when unbelievers rush so eagerly to ruin."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 3,
+      "summary_zh": "加尔文刻画巴兰如何模仿摩西等真仆人避开人群独处求启示，甚至叮嘱巴勒静立坛旁恒切祷告，自己则登净光高处，装作与上帝亲密交通，好下山时以更具威望的先知姿态发声。",
+      "key_quote_zh": "巴兰效法真仆人避众登高并嘱王静祷，刻意营造亲近上帝的假象",
+      "modern_en": "Mimicking true servants like Moses, Balaam bids Balak pray still by the altars while retiring to a height to look like God's intimate confidant."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 4,
+      "summary_zh": "加尔文解释上帝临到巴兰绝非嘉许他的七座秽坛，因光明与黑暗本无相通，主只是出于特殊旨意临时征用这不虔器皿：主先洁净真先知的心意再领其口，对巴兰则是其心仍疏离，唯舌头受主强行支配。",
+      "key_quote_zh": "上帝临到巴兰绝非悦纳其七座秽坛，乃在其心疏离时强行支配其舌",
+      "modern_en": "Meeting Balaam never approved his polluted altars: unlike purified true prophets, Balaam's mind stayed estranged while God ruled his tongue."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 7,
+      "summary_zh": "加尔文考释希伯来词“诗歌/箴言”指崇高庄严的宏伟谕辞：上帝暗中感召巴兰以超凡雄辩起兴，震撼悲惨的巴勒，叫他不得不承认自东方群山召来的巴兰此刻所言绝非凡俗人声，乃具属天威严。",
+      "key_quote_zh": "上帝暗中赋予巴兰崇高雄辩的言辞，迫使巴勒承认此声绝非凡俗人语",
+      "modern_en": "Noting Hebrew 'mashal' means exalted speech, Calvin says God inspired grand eloquence so Balak would sense a superhuman voice speaking."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 9,
+      "summary_zh": "加尔文倾向更简明的释义：纵使登峰远眺未能近察虚实，以色列在远观中已显出宏大可畏之象；虽有释者将“独居的民”解作以色列敬拜与世俗异教分别、纯洁不混，但他仍以本义最为平实。",
+      "key_quote_zh": "远自峰巅遥望以色列已显宏大可畏，其独居蒙保亦与万邦迥然有别",
+      "modern_en": "Even from distant crags Israel looked formidable; Calvin notes the religious-separation sense of 'dwelling alone' yet prefers the plain one."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 10,
+      "summary_zh": "加尔文指出，巴兰直引上帝给亚伯拉罕“后裔如尘沙”的庄严应许，足证其辞出自上帝默示；即便百姓屡因犯罪人数受创，余民终必繁茂；而经文称以色列为“义人”，绝非因其自义，唯赖主美意分别。",
+      "key_quote_zh": "以色列被称为义人绝非凭自身功德，唯赖上帝按美意将其分别归己",
+      "modern_en": "Echoing Abraham's dust-like seed proves God gave Balaam these words, calling Israel 'righteous' not by merit but by God's separating favor."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 11,
+      "summary_zh": "加尔文指出傲慢的巴勒责问巴兰，宛若自己花钱买断了先知预言权，显出遗弃者寻求上帝唯求主屈服于自己邪念；巴兰被迫搬出主命回怼，显明他嘴上虽充当真先知，内心情意却全然背道而驰。",
+      "key_quote_zh": "遗弃者循歪道求告上帝，只想逼主顺从私欲；巴兰口传真言心却背离",
+      "modern_en": "Proud Balak acted as if he had bought prophecy outright; forced to cite God's command, Balaam spoke as a true prophet while his heart opposed it."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 13,
+      "summary_zh": "加尔文剖析迷信者因心中毫无确据，只能东试西探、不断变换花样；巴勒换到毗斯迦山“守望之田”只看一角，正反映古代异邦普遍迷信“视线所及关乎咒术灵验”的荒谬执念。",
+      "key_quote_zh": "迷信者心中无所笃定便东试西探，妄信改变视线方位即可左右咒术",
+      "modern_en": "Lacking certainty, superstitious Balak shifts hills, sharing the ancient pagan notion that sight itself somehow aids the force of incantations."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 17,
+      "summary_zh": "加尔文揭穿巴勒明拒前次启示却又假惺惺追问主言：伪善者表面煞有介事渴求上帝旨意，内心却容不下真知；他舍近求远寻觅占卜，其实上帝旨意早已刻在心前，他只肯听阿谀欺哄的顺耳之言。",
+      "key_quote_zh": "伪善者煞有介事求问主旨却容不下真理，只愿上帝顺从己意说谄媚话",
+      "modern_en": "Asking God's word after rejecting it exposes hypocrisy: Balak feigns earnest inquiry yet cannot bear listening unless God flatters his wishes."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 18,
+      "summary_zh": "加尔文指出，巴兰用庄严开场白唤醒巴勒，直斥“上帝非人必不致说谎”；既连受雇的假先知都被迫吐出上帝永不反悔的铁证，我们若还像上帝善变一般摇摆怀疑祂的圣言，其愚钝便毫无借口。",
+      "key_quote_zh": "连受雇假先知都被迫宣告上帝绝不反悔，信徒若仍怀疑圣言实无可恕",
+      "modern_en": "If even a hireling seer was forced to confess that God never lies or changes, how inexcusable is our wavering doubt before God's word!"
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 20,
+      "summary_zh": "加尔文指出，巴兰在此承认自己身不由己、受主定规约束，毫无权柄篡改受托宣讲的启示；由此确立教会圣职铁律：真道执事除忠实传扬从上帝所领受的话语之外，绝无任何另行捆绑或释放的权柄。",
+      "key_quote_zh": "真道执事除忠实宣扬从上帝所领受的圣言外，别无其他捆绑释放权柄",
+      "modern_en": "Bound against his will to speak what God sealed, Balaam proves ministers hold no binding power beyond faithfully declaring God's word."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 21,
+      "summary_zh": "加尔文驳斥将“未见雅各中有罪孽”解作以色列毫无偶像之罪（他们才刚铸过金牛犊！），阐明上帝凭慈爱遮盖罪愆、与民同在如君王吹响进军号角，使选民奋勇直前、令一切仇敌望风丧胆。",
+      "key_quote_zh": "以色列并非毫无过犯，乃因上帝同在如王吹号使选民令仇敌望风丧胆",
+      "modern_en": "Israel was hardly free of idolatry (having made the calf!), yet God pardons them and leads them so boldly into battle that foes tremble."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 22,
+      "summary_zh": "加尔文提炼本节神学论证：上帝既曾领以色列人出埃及，就绝不半途放弃祂亲手开启的圣工——因祂恩典源自永不枯竭的泉源，必护卫教会抵达圆满；“野牛之力”正喻上帝所赐无敌防卫大能。",
+      "key_quote_zh": "上帝既开启救赎圣工便绝不半途而废，祂以野牛般无敌大能护卫教会",
+      "modern_en": "Having redeemed Israel, God never forsakes his work: grace flows from an endless fountain, defending the Church with invincible strength."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 23,
+      "summary_zh": "加尔文权衡常见两解（赞以色列不沾巫术，或因有乌陵土明与先知而不需占卜），指出核心主旨乃是宣告一切邪术咒诅在以色列身上全无功效，且上帝为选民施行的奇事必成为历代史册传诵的佳话。",
+      "key_quote_zh": "一切邪术占卜在选民身上全归徒然，上帝护民奇事必成历代史册佳话",
+      "modern_en": "Weighing traditional glosses, Calvin notes the main thrust: no sorcery harms Israel, and God's deeds for them will fill memorable history."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 24,
+      "summary_zh": "加尔文澄清以猛狮作比绝非赞美残暴贪婪，而是形容以色列刚毅勇武、遇敌挑衅必迅猛还击；巴兰将雅各独给犹大的狮喻（创49:9）推广至全族，表明选民克敌制胜的防御力原是上帝所赐之恩。",
+      "key_quote_zh": "猛狮之喻非指残暴贪掠，乃显选民蒙主恩护、刚毅勇武足以克敌制胜",
+      "modern_en": "The lion simile denotes bold defense when provoked, not cruelty, applying Jacob's Judah blessing to all Israel as God's own protective gift."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 25,
+      "summary_zh": "加尔文以巴勒哀求“既不要咒诅也不要祝福”为明镜，照出不信者在虚幻希望与恐惧间左右颠簸、盲目激情牵着他们在迷宫中团团打转的凄惨光景——内心的惶惑不安正是顽梗冒进的公义报应。",
+      "key_quote_zh": "不信者在虚望与惊惧的迷宫中反复打转，内心惶惑正是狂妄的报应",
+      "modern_en": "Balak's plea mirrors unbelievers tossed through a labyrinth of vain hopes and fears, where restless doubt justly repays reckless schemes."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 23,
+      "verse": 26,
+      "summary_zh": "加尔文剖析贪财术士既承认自己连闭口不言亦无能为力，又奴颜婢膝地向傲慢国王辩白自己全系被上帝圣灵强行裹挟、身不由己，企图替自己脱罪，同时顺手把招来祝福的责任推回给巴勒本人。",
+      "key_quote_zh": "贪财术士奴颜婢膝辩称身不由己受主裹挟，借此推责并反咎巴勒本人",
+      "modern_en": "Confessing he has no power even to stay silent, the mercenary seer servilely pleads divine compulsion to dodge blame and shift it onto Balak."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 1,
+      "summary_zh": "加尔文指出，巴兰为讨好恶王谋赏不断变换邪术花招，宛如恶人妄图哄骗孩童般敷衍上帝；上帝暂容他沉迷虚妄后陡然收紧缰绳、截断拖延，不再任他求法术，径直以恢弘耀眼的雄词口授神圣预言。",
+      "key_quote_zh": "恶人妄图如哄孩童般敷衍上帝，主却截断邪术直接口授恢弘神圣预言",
+      "modern_en": "After letting Balaam try tricks to coax God like a child, God tightens his grip, halts divination, and dictates an oracle of dazzling grandeur."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 3,
+      "summary_zh": "加尔文指出，巴兰自称“眼目睁开之人”虽可能掺杂野心自夸，极可能仍出圣灵感动以增强祝福权威；而仆倒受启示之状正教导我们：上帝常倒空仆人血气之力，好叫他们超脱尘世、满得属天大能。",
+      "key_quote_zh": "上帝常倒空仆人的血气之力，好将他们提拔超脱尘世并充满属天大能",
+      "modern_en": "Though pride tinged Balaam's boast of 'open eyes,' the Spirit used it to ratify his oracle—God empties fleshly strength to fill with heaven."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 5,
+      "summary_zh": "加尔文指出，巴兰连用延绵山谷（或溪流）、河旁沃园、饱含汁液的香树与饱浸甘泉的丰沃田畴等相近意象，层层渲染上帝丰沛祝福如何使以色列内里兴盛富足、充满生机与万般美物。",
+      "key_quote_zh": "河旁沃园与饱水香树层层映衬，描绘上帝丰沛祝福所赐的内在兴盛",
+      "modern_en": "Spreading valleys, watered gardens, lush trees, and moist fields pile up kindred images depicting Israel's inner prosperity under God's blessing."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 7,
+      "summary_zh": "加尔文指出，预言由此转入外在武德强盛（否定了“亚甲”单指扫罗所擒之王的牵强猜测），因若无御敌之力，内里丰裕便难保全；重提出埃及更宣告：救赎子民的上帝必能护卫他们永享安稳昌盛。",
+      "key_quote_zh": "预言由内富转入外强御敌，重提出埃及证主既施救亦能保民永享安稳",
+      "modern_en": "Turning from inner wealth to martial strength (doubting 'Agag' means only Saul's foe), Balaam affirms Israel's Redeemer can guard it forever."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 9,
+      "summary_zh": "加尔文阐明，上帝拣选以色列时立下铁约：凡加诸教会的伤害或恩惠，上帝皆算作加诸祂自己身上，宣称与教会之敌为敌、与教会之友为友；由此确证凡忠心效力造福教会者，必稳获所应许的祝福。",
+      "key_quote_zh": "上帝将施予教会的善恶尽算在己身，凡忠心造福教会者必稳获祝福",
+      "modern_en": "God elected Israel on terms counting every kindness or injury to his Church as done to himself, assuring faithful helpers of certain blessing."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 10,
+      "summary_zh": "加尔文分析，恶人的顽梗既不肯服在上帝约束情欲的轭下，一旦再受阻拦必化作狂怒爆发：巴勒先怨后怒，竟当众斥逐昔日极力巴结的巴兰，甚至狂妄亵渎地把巴兰失赏之过归咎于上帝拦阻。",
+      "key_quote_zh": "恶人顽梗遇阻必化作狂怒爆发，巴勒竟亵渎地将失赏之过归咎于上帝",
+      "modern_en": "When wicked obstinacy refuses God's yoke, restraint sparks fury: Balak dismisses Balaam with insults and impiously blames God for his lost prize."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 12,
+      "summary_zh": "加尔文拆穿巴兰虽说真话却怀卑劣心肠：他痛惜赏金落空，奴颜婢膝向巴勒表白自己迫于上帝拦阻才未能从命；然“不敢随己心说话”一语，恰反证假教师盗用上帝名号包装己意何等狂妄，先知惟作圣灵仆役。",
+      "key_quote_zh": "巴兰虽怀贪心奴颜辩白，然“不随己心说话”仍力证先知惟作圣灵仆役",
+      "modern_en": "Balaam spoke truth in a servile spirit mourning lost wages, yet 'not of my own heart' exposes false teachers who mask inventions in God's name."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 14,
+      "summary_zh": "加尔文评述两派理解（或暗指稍后怂恿摩押女子引诱行淫的毒计，或劝巴勒安分勿惹以色列），指出巴勒顽固与上帝对抗的报应何等惨烈——不仅被迫听见以色列屡蒙祝福，更不得不亲耳听闻本国毁灭。",
+      "key_quote_zh": "与上帝顽固对抗的报应，不仅是见选民蒙福，更是亲耳听闻自身毁灭",
+      "modern_en": "Weighing whether this hints at the Peor plot, Calvin notes fighting God earned Balak not just hearing Israel blessed, but hearing Moab's ruin."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 15,
+      "summary_zh": "加尔文说明，巴兰临宣最重大预言前重申显赫头衔，虽带个人野心，却蒙上帝借以确立话语权威——正因他本人卑劣无德，更需庄严宣告此乃清晰先知异象而非连他自己都糊涂难解的含混臆测。",
+      "key_quote_zh": "正因巴兰本人卑劣，上帝更借庄严开场印证此乃清晰确凿的先知异象",
+      "modern_en": "Renewing lofty titles before his weightiest oracle ratified God's word through a worthless vessel, certifying clear vision over guesswork."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 17,
+      "summary_zh": "加尔文考析希伯来将来时态表当下真切洞见，而未明言先行词的代词“他”乃希伯来尊称用法，指向以色列及其必兴起的弥赛亚王权之星与杖，宣告主必彻底摧毁一切冥顽不化、敌挡祂的列邦城邑。",
+      "key_quote_zh": "星与杖的预言借希伯来尊称指向王权，必彻底摧毁一切冥顽敌对列邦",
+      "modern_en": "Using future verbs for present sight and the emphatic 'him' for Israel's royal Star, Balaam foretells dominion crushing all incorrigible foes."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 20,
+      "summary_zh": "加尔文指出，亚玛力早被上帝定旨灭绝，摩西借此重申确认；虽然主怒潜伏数代直至扫罗才执行（且尚存余孽），历史终究证实上帝警戒绝不落空——自诩古老“诸国之首”的显赫出身与终遭杀戮形成尖锐反讽。",
+      "key_quote_zh": "上帝定罪亚玛力虽蛰伏数代终不落空，显赫起源反衬灭亡结局之凄惨",
+      "modern_en": "Confirming God's ancient doom on Amalek—dormant for ages until Saul struck—Balaam contrasts its proud 'first of nations' origin with utter ruin."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 21,
+      "summary_zh": "加尔文不赞同将“观看基尼人”解作玄秘异象，而按历史实情解释为巴兰转脸望向他们聚居的险峻山岩方向；虽凭岩穴自恃稳固，这族势力终必折断——极可能与基甸三百勇士大破米甸联军一役相关（赛9:4）。",
+      "key_quote_zh": "巴兰按实转望基尼人所居险岩方向，宣告险固巢穴终难逃势折之运",
+      "modern_en": "Reading 'looked' geographically rather than as mystical trance, Calvin links the Kenites' eventual decline to Midian's rout under Gideon."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 22,
+      "summary_zh": "加尔文反对硬将“亚述掳去”套在基尼人头上，赞同多数释者归于以色列，并取急促反问语气（“亚述还要掳掠多久呢？”），阐明以色列虽蒙上帝祝福，却绝不意味着教会在世便免于经历各样患难。",
+      "key_quote_zh": "教会在世虽蒙上帝永恒祝福，却绝非从此免遭亚述般各样严峻患难",
+      "modern_en": "Applying Asshur's captivity to Israel in an abrupt question, Calvin notes God's blessing never exempts the Church from severe calamities."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 24,
+      "verse": 24,
+      "summary_zh": "加尔文考释“基提”不仅指马其顿，而广指整个希腊，又因犹太人对海外诸邦区辨不细，圣经（如但以理书十一章）有时亦以此泛指意大利罗马，借海上舰队西来宣告地上霸权兴衰交替终归主手。",
+      "key_quote_zh": "基提广指希腊亦延及罗马，借海上舰队宣告地上霸权兴衰终归上帝掌管",
+      "modern_en": "Identifying Chittim broadly with Greece and later Italy/Rome (as in Daniel 11), Balaam announces the rise and fall of distant empires."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 1,
+      "summary_zh": "加尔文痛叹以色列人既经不住逆境也受不起顺境：先前在荒漠因饥乏屡次叛逆，如今甫入丰饶可居的什亭便受安逸享乐撩动，竟丢尽廉耻纵欲行淫，更沦落到把独归真上帝的尊荣献给虚妄假神。",
+      "key_quote_zh": "选民既经不住逆境亦受不起顺境，安逸纵欲瞬间滑向可耻的偶像崇拜",
+      "modern_en": "Israel bore prosperity no better than desert hardship: resting in fertile Shittim stirred carnal lust that led straight into shameless idolatry."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 3,
+      "summary_zh": "加尔文指出，“与巴力毗珥连合”呼应上帝与选民的神圣婚约，定罪他们背约叛教；他们虽受女色诱惑并非真心迷信，仍招大怒；并讽刺以地名“毗珥”冠名巴力，恰如教皇制按各地显赫雕像给马利亚冠以地名。",
+      "key_quote_zh": "与巴力毗珥连合乃背弃神圣婚约，按地名冠偶像恰如教皇制各地马利亚",
+      "modern_en": "'Yoked to Baal-peor' indicts broken covenant faith through lust, while naming Baal after Peor mirrors Popery naming local shrine Marys."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 4,
+      "summary_zh": "加尔文指出，上帝此前屡亲手自天降罚，此次却将执法重任托付摩西并连同众审判官协同办理；又说明全会众受惩者虽众，但“对着日头悬挂”的严酷公开死刑应系针对定罪首领的特殊刑罚，并非处决全部群众。",
+      "key_quote_zh": "主将审判重任交托摩西与众审判官，公开悬挂极刑乃专惩定罪之首恶",
+      "modern_en": "Here God delegates judgment to Moses and associate judges, with public hanging reserved as the special penalty of convicted ringleaders."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 6,
+      "summary_zh": "加尔文指出，尽管全营放纵成风，此人竟在全会众哭泣哀悼之际公然领米甸女子招摇过市，肆无忌惮地凌辱上帝与众人，其猖狂恶劣登峰造极；此景力证面对如此绝望之恶，惟有迅猛严厉惩处方能挽救危局。",
+      "key_quote_zh": "众民哀哭之际竟公然领异邦女子侮辱主与人，显明绝望之恶必施猛药",
+      "modern_en": "Parading a Midianite woman right before weeping elders insulted both God and man, proving swift, stern punishment was the only timely remedy."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 7,
+      "summary_zh": "加尔文盛赞非尼哈在众人悲泣发呆之际奋起除恶的英勇，暗责其余人徒有泪水却犹豫不决；同时郑重警醒后人：并非人人可妄效此非常之举，蒙主悦纳的热忱必须受属灵审慎节制，并由圣灵亲自引领发令。",
+      "key_quote_zh": "非尼哈奋起除恶远胜众人呆立悲泣，然真热忱必受圣灵引领与审慎节制",
+      "modern_en": "Phinehas's courage outshines tearful paralysis, yet Calvin warns such zeal is right only when tempered by prudence and led by the Spirit."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 9,
+      "summary_zh": "加尔文化解保罗记二万三千与摩西记二万四千之微差：圣经未必拘泥尾数，保罗取略小约数；惨重瘟疫严厉警戒我们远避淫乱，因情欲正是驱使选民滑向拜偶像的祸首。",
+      "key_quote_zh": "保罗取二万三千系略去一千的约数，惨重瘟疫严戒淫乱如何引向拜偶像",
+      "modern_en": "Harmonizing Paul's 23,000 with Moses's 24,000 as a round figure, Calvin warns against fornication, since carnal lust drove Israel to idols."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 10,
+      "summary_zh": "加尔文指出，上帝称非尼哈的忌邪为“我的忌邪”，明确宣告自己正是处决这对奸徒的真正作者，无论解作维护主荣或领受主心皆极贴切；所赐“平安的约”则应许非尼哈及其后裔长久兴盛地执掌祭司职分。",
+      "key_quote_zh": "上帝认非尼哈之怒为自己的忌邪，并赐平安之约保其后裔祭司职分兴盛",
+      "modern_en": "Calling Phinehas's zeal his own proves God authored the execution, rewarding him with a 'covenant of peace'—prosperous, lasting priesthood."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 14,
+      "summary_zh": "加尔文指出，正如义人纪念永蒙称颂，公然揭露心利与哥斯比的姓名家世乃是公义地将其钉在永恒耻辱柱上；连西缅全支派也蒙受羞辱印记，显明主何等憎恶此恶行；至于哥斯比出生地则无关宏旨不必强考。",
+      "key_quote_zh": "义人流芳而恶首遗臭，记下心利与哥斯比之名将其钉于永恒耻辱柱上",
+      "modern_en": "Just as the righteous are blessed in memory, naming Zimri and Cozbi brands them—and brings disgrace on Simeon—for a crime hateful to God."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 25,
+      "verse": 17,
+      "summary_zh": "加尔文回应“上帝素禁私人报复，何以命攻米甸”的困惑：上帝作为一切罪恶的公义伸冤者，常合法委任世人作执行神圣刑罚的器皿；故奉主明命施行公义讨伐，与人凭私怨复仇截然不同，绝不可混为一谈。",
+      "key_quote_zh": "上帝虽禁私人报复，却常合法委任子民充当执行神圣公义审判的器皿",
+      "modern_en": "Though God forbids private revenge, as just Avenger of evil he lawfully deputizes human agents here as public ministers of his righteous wrath."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 1,
+      "summary_zh": "加尔文对照出埃及记三十八章指出，瘟疫后的点算实为至少第三次普查；特意在惨失二万四千人之后重新统计，旨在让全族惊叹地看见：纵遭如此重创，上帝奇妙护理仍保全选民总数毫不减损。",
+      "key_quote_zh": "瘟疫夺命逾两万后重查民数，彰显上帝奇妙护理令选民总数毫无减损",
+      "modern_en": "At least the third census (counting Exodus 38), counting right after the plague displayed God's marvel keeping Israel's strength undiminished."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 8,
+      "summary_zh": "加尔文认为重提大坍亚比兰覆灭有二层意图：既赞叹流便支派遭此重创后依然人丁兴旺，又解释长子支派何以人口落于他支派之后；并注希伯来词“鉴戒”（原指旌旗）喻指震撼感官、令人心生敬畏的惊人异象。",
+      "key_quote_zh": "重提大坍亚比兰作惊人鉴戒，既解流便减员之由，亦显主恩保其仍盛",
+      "modern_en": "Recalling Dathan and Abiram either magnifies grace keeping Reuben populous or explains its smaller rank; 'sign' means a striking portent of awe."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 19,
+      "summary_zh": "加尔文指出，摩西重提犹大二子珥和俄南死于迦南，正为高举上帝的宏大恩典：犹大原似濒临绝嗣之危，更令人惊叹的是，无与伦比的主恩竟使他出自乱伦所生的二子繁衍成十二支派中最庞大的族类。",
+      "key_quote_zh": "犹大痛失二子又历丑闻却繁衍最盛，彰显上帝无与伦比的奇妙怜悯",
+      "modern_en": "Recalling Er and Onan's deaths magnifies God's unmatched mercy: despite seeming sterility and an incestuous birth, Judah grew mighty."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 28,
+      "summary_zh": "加尔文对比约瑟二子指出，玛拿西仅一子已初显以法莲胜长子之预言，然主祝福仍使其人口超越流便；但支派亦仅一子却繁衍逾六万四千，应验“但必判断他的民”。",
+      "key_quote_zh": "玛拿西与但皆由独子繁衍数万，既显祝福宽广亦初应雅各昔日预言",
+      "modern_en": "Manasseh's single son foreshadowed Jacob's blessing on Ephraim yet still outgrew Reuben, just as Dan's sole son multiplied past 64,000."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 51,
+      "summary_zh": "加尔文指出，六十万有余的总数印证亚伯拉罕后裔历经无数灾祸与近来严厉击打，竟蒙上帝超乎常理的保守，免得应许只落于寥寥残民；同时对照申命记提醒，劫后余生者深得警戒，切莫再堕入迷信。",
+      "key_quote_zh": "历尽重灾仍保六十万大军，免得应许落空并震撼警戒余生者远离迷信",
+      "modern_en": "The grand total proves Abraham's seed was incredibly preserved through plagues so the promise reached a full nation, while warning survivors."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 53,
+      "summary_zh": "加尔文指出，“要按人名把地分给这些人”中指示代词极富激励力量：选民在上帝面前报名登记自承为应许之地后嗣，宛如美地已稳握掌中，消除再次拖延的疑虑，极大鼓舞他们奋起承受基业。",
+      "key_quote_zh": "登记册名即如同将应许之地稳握掌中，激励信徒奋勇起来承受基业",
+      "modern_en": "The emphatic 'unto these' gave enrolled believers a tangible pledge that Canaan was finally in grasp, rousing them to take possession."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 57,
+      "summary_zh": "加尔文由祭司之祖哥辖列于利未诸子之末推知，上帝拣选祭司全不拘泥长子次序；又解释约基别嫁给侄儿暗兰虽不合后来律法，但在上帝尚未明令禁止之前，先祖依循列邦通行习俗实不足为奇。",
+      "key_quote_zh": "哥辖居末却出祭司显拣选不拘长幼，暗兰婚俗系律法明禁前之古风",
+      "modern_en": "Listing Kohath last shows God ignored primogeniture in choosing priests, while Amram's marriage reflects common custom before the Law's ban."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 60,
+      "summary_zh": "加尔文指出，摩西重提拿答亚比户暴毙，旨在显明维系全教会安危的大祭司圣职原仅悬于余下二子之命，全赖上帝奇妙护理得以存续；同时也反复敲响警钟，警戒祭司既防蓄意亵渎，亦防疏忽失误。",
+      "key_quote_zh": "重提拿答亚比户之死既显护理保全圣职，更戒祭司兼防亵渎与疏忽",
+      "modern_en": "Repeating Nadab and Abihu's death highlights God's providence keeping the Church's priesthood alive, warning priests against sacrilege and error."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 26,
+      "verse": 63,
+      "summary_zh": "加尔文指出，摩西刻意将新旧两次普查并置对比，旨在令后世深思那永志难忘的公义审判：昔日西奈点算的六十万壮丁竟唯独迦勒与约书亚二人存活，绝非自然老死所能解释，纯系上帝严厉宣判的铁证。",
+      "key_quote_zh": "六十万壮丁唯余二人存活绝非自然老死，乃上帝公义宣判的铁证",
+      "modern_en": "Comparing the two censuses commemorates an awe-inspiring judgment: only two of 600,000 survived—far beyond natural mortality over forty years."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 27,
+      "verse": 1,
+      "summary_zh": "加尔文指出，律法分地既未点算女子之名，西罗非哈五女请求承受父业本是一桩棘手疑案，全赖上帝亲自裁决方息众疑；她们在全会众面前坦然公开陈情，亦鼓励众人勇于效法、循正道寻求公义。",
+      "key_quote_zh": "西罗非哈众女在会众前坦然申诉疑案，蒙上帝亲裁并鼓舞众人循正求公",
+      "modern_en": "Zelophehad's daughters raised a tough question since women went unlisted in land registers, and their open plea encouraged all to seek justice."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 27,
+      "verse": 3,
+      "summary_zh": "加尔文赞许五女陈词有理有据：既限定父亲死于分地之召既发后、并非追讨陈年旧账，又申明父亲未参与可拉叛党被除名；同时她们坚守敬虔常识——承认父亲因己罪而死，正印证死亡乃是罪的工价与咒诅。",
+      "key_quote_zh": "五女申明父非可拉同党却坦承其因己罪而死，持守死亡即罪工价的真理",
+      "modern_en": "Their shrewd plea cleared their father of Korah's revolt while affirming a basic truth of piety: death itself is God's curse and sin's wages."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 27,
+      "verse": 5,
+      "summary_zh": "加尔文推想众审判官对此疑难意见不一或心中存疑，故摩西径直呈到耶和华面前，免得人的裁断难以服众而埋下日后争端；由此激励后世审判官与信徒：遇难题只管向主求智慧，主必如垂听摩西般乐意赐下。",
+      "key_quote_zh": "摩西遇疑难径直呈主裁决以绝后患，凡向主求智慧者必如摩西蒙垂听",
+      "modern_en": "Bringing an unclear case straight to God prevented endless human quarrels, assuring judges who ask wisdom that God answers just as readily."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 27,
+      "verse": 8,
+      "summary_zh": "加尔文指出，此案促成以色列恒久通用的遗产继承通例：无子时女子优先于一切旁系亲属承受产业，免得亡者亲生后裔竟遭无理剥夺；同时在第一亲等之外仍维持男系继承的常例秩序，兼顾公平与宗族格局。",
+      "key_quote_zh": "无子则女承父业免亲嗣被夺，第一亲等外仍守男系常例，兼顾公允秩序",
+      "modern_en": "This case set a perpetual inheritance statute: daughters inherit when no sons exist lest natural heirs suffer, while further lines stay male."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 27,
+      "verse": 15,
+      "summary_zh": "加尔文盛赞摩西如慈父般炽热的牧者情怀：他不仅终生不辞劳苦忠心服事百姓至死方休，临终更深谋远虑为百姓祈求合宜接班人，甚至把百姓比作无牧之羊，借此打动上帝的怜悯为会众立好牧人。",
+      "key_quote_zh": "摩西临终仍系念百姓未来，喻民为无牧之羊以恳求上帝赐下忠心牧人",
+      "modern_en": "Moses shows fatherly care beyond death, calling Israel shepherdless sheep to move God's compassion and secure a faithful successor."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 27,
+      "verse": 18,
+      "summary_zh": "加尔文指出本处独记约书亚乃回应摩西祷告所赐；经文称“他里面有灵”绝非泛指有魂，而是赞誉他满有智谋、判断、胆略与兵法等卓越领袖恩赐；当众按手授职既压制百姓轻率喧闹，也大大鼓舞约书亚笃信勤勉。",
+      "key_quote_zh": "约书亚蒙赐乃回应摩西祷告，其内有灵指满有治民与争战之卓越恩赐",
+      "modern_en": "Given in answer to Moses's prayer, Joshua's 'Spirit' means rich gifts of wisdom, judgment, and courage, while public ordination steadied all."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 27,
+      "verse": 21,
+      "summary_zh": "加尔文指出，约书亚唯在一事上居祭司以利亚撒之下，即须借大祭司圣袍以弗得上的乌陵和土明求问上帝；此制极大高举祭司尊荣，叫最高执政领袖亦须经上帝代言人之口领受神圣指引。",
+      "key_quote_zh": "执政领袖须借祭司乌陵土明求问主旨，由此高举神圣圣言的至高权威",
+      "modern_en": "Joshua is subordinated to Eleazar on one point: seeking God's will via Urim and Thummim so even supreme rulers consult God through his priest."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 28,
+      "verse": 1,
+      "summary_zh": "加尔文指出，重申常献燔祭前，“谨守”一词兼具勤勉与严格顺服；上帝将祭物称为“我的食物”，一方面使百姓确信纯正献祭悦主心意如食物悦人，另一方面督促他们更加纯洁贞洁地献祭。",
+      "key_quote_zh": "主称祭物为我的食物，既证纯正敬拜悦主心意，亦促民纯洁献祭",
+      "modern_en": "'Observe' demands both diligence and obedience, and calling offerings 'my bread' assures Israel pure worship pleases God and urges chastity."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 28,
+      "verse": 3,
+      "summary_zh": "加尔文指出，摩西重提早晚常献二羊羔，补足细面与奠酒配比（外邦虽亦行奠酒，唯主命方圣），并引西奈古老渊源推崇此“馨香之祭”，提醒百姓在日常饮食中常将上帝摆在眼前、操练圣洁。",
+      "key_quote_zh": "早晚常献之祭配以面酒，提醒选民在日常饮食中常念上帝、操练圣洁",
+      "modern_en": "Repeating morning and evening lambs with flour and wine from Sinai reminds Israel to keep God before their eyes in daily food and holiness."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 28,
+      "verse": 9,
+      "summary_zh": "加尔文补注此前略去之例：安息日将常献羊羔加倍为两只，因第七日既特别分别归主，理当借独特加增之祭高举于平日之上；月朔亦另加公牛等重祭，使岁时节序尽皆归荣耀与主。",
+      "key_quote_zh": "安息日加倍献羔、月朔增献重祭，以独特记号高举分别归主之圣日",
+      "modern_en": "Doubling daily lambs on the Sabbath set the seventh day above ordinary days, while new moons added larger offerings to honor God's calendar."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 28,
+      "verse": 16,
+      "summary_zh": "加尔文说明此处仅论逾越节附带献祭，故将之与常献祭并述，略过其余仪节；连日加献赎罪祭旨在教导百姓恒常仰望上帝求赦免，并深知与上帝和好唯有一途——借流血献祭平息神圣公义。",
+      "key_quote_zh": "逾越节连日加献赎罪祭，教导选民深知与主和好唯赖献祭赎罪一途",
+      "modern_en": "Focusing strictly on Passover's added offerings teaches Israel to ask pardon constantly and know reconciliation comes solely through sacrifice."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 28,
+      "verse": 26,
+      "summary_zh": "加尔文指出，初熟七七节同样在常献祭之外加献二公牛、一公绵羊、七羊羔与赎罪公山羊及素祭奠祭，目的与前相同；他亦坦诚指出此处二公牛与利未记二十三章记一公牛之间的棘手差异有待详辨。",
+      "key_quote_zh": "初熟节加增诸祭皆同归赎罪感恩之旨，并诚实面对与利未记细目差异",
+      "modern_en": "On Firstfruits Moses adds two bullocks, a ram, seven lambs, and a sin goat to daily offerings—candidly noting the tension with Leviticus 23."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 29,
+      "verse": 1,
+      "summary_zh": "加尔文指出，七月初一吹角纪念日虽属次要节期仅另献一头公牛，却仍须同时照献月朔原定诸祭；由此显明上帝绝不因新增条例而废除既有律命，两项神圣定规并行不悖、同时谨守。",
+      "key_quote_zh": "吹角节与月朔之祭并行兼守，显明上帝不因新令废除既有神圣定规",
+      "modern_en": "Keeping both new-moon sacrifices and the trumpet feast simultaneously proves God did not abrogate an earlier ordinance by adding another."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 29,
+      "verse": 7,
+      "summary_zh": "加尔文阐明赎罪日深意：百姓本就次次求赦，但此日特设严厉禁食刻苦己心以庄严认罪（利23:29），并即刻配以赎罪祭；因人若单见罪责而无与主和好之盼望，良心必陷于极其可怖的煎熬。",
+      "key_quote_zh": "赎罪日禁食认罪必配献祭，因无和好盼望的认罪只会令良心备受煎熬",
+      "modern_en": "On the Day of Atonement fasting confessed guilt while sacrifice brought reconciliation—for raw guilt without hope would only torment consciences."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 29,
+      "verse": 12,
+      "summary_zh": "加尔文称住棚节在诸节期中居首：逾越节只纪念出埃及那一夜免灾获释，住棚七日却囊括先祖在旷野整整四十年所亲历上帝持续不断、全备丰盛的恩慈，同时借庄严大会坚固全民圣约感恩。",
+      "key_quote_zh": "逾越节忆一夜获释，住棚节则囊括旷野四十年上帝无间断的丰盛恩慈",
+      "modern_en": "Chief among feasts, Tabernacles recalled not just one Passover night, but forty whole years of God's unceasing bounty in the desert."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 30,
+      "verse": 1,
+      "summary_zh": "加尔文概括本章要旨：无自主权者的许愿在上帝面前不具约束力，虽经文未提儿子，但依相同处境以部分代整体理当涵盖，而自主寡妇则可独立许愿——可见主旨乃严密维护父亲对子女与丈夫对妻子的权柄。",
+      "key_quote_zh": "非自主者的许愿在上帝前不生效，旨在严密维护父权与夫权秩序",
+      "modern_en": "Vows of dependents fail before God (including sons by synecdoche while free women stay bound), keeping fatherly and marital authority intact."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 30,
+      "verse": 2,
+      "summary_zh": "加尔文指出，摩西欲修订通则之例外前，先重申“许愿必偿”的普遍律法免滋误会，说明此律依然有效，唯专适用于能自主之人；对某些两可存疑的细枝末节，加尔文主张明智存疑而不固执争辩。",
+      "key_quote_zh": "重申许愿必偿通则以界定例外范围，于两可疑义则宁可存疑不固争",
+      "modern_en": "Before stating exceptions, Moses reaffirms that independent persons must pay every vow, while Calvin wisely leaves doubtful sub-points open."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 30,
+      "verse": 3,
+      "summary_zh": "加尔文梳理两条核心例外：居于父家的女儿或已婚妻子若未经父夫同意擅自许愿，一经反对即告无效，但父夫闻讯静默则算认可；全章结尾证实本章专聚焦此两项修订通则的特例。",
+      "key_quote_zh": "未得父夫首肯之愿一经反对即废，闻而静默则视作认可并须履约",
+      "modern_en": "Two specific exceptions govern dependents: a father's or husband's immediate veto voids a secret vow, whereas silence legally ratifies it."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 30,
+      "verse": 5,
+      "summary_zh": "加尔文敏锐指出“耶和华必赦免她”一语温柔责备女儿或妻子的轻率：忘却自身位分、擅自挣脱权柄贸然许愿本有过失，主既点出其错又赐赦免免其良心受苦；且父夫一旦静默认可便不得反悔作废。",
+      "key_quote_zh": "耶和华必赦免她既温柔责备轻率许愿，又释其良心重负",
+      "modern_en": "'The Lord shall forgive her' gently rebukes rash haste while easing guilt once annulled; silence signals consent that cannot later be reversed."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 30,
+      "verse": 9,
+      "summary_zh": "加尔文指出特提寡妇与被休之妇，旨在堵死世人借再婚重回夫权之下逃避旧愿的狡猾借口；同时驳斥将本章末尾误解作泛指家主与仆役关系的粗疏谬误，强调全章始终专论父女与夫妻许愿规范。",
+      "key_quote_zh": "明定寡妇旧愿不可借再婚逃避，堵死世人巧借借口推卸誓愿之路",
+      "modern_en": "Naming widows blocks crafty attempts to escape vows by remarrying, and Calvin rejects extending this husband-wife rule to household servants."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 1,
+      "summary_zh": "加尔文援引诗篇一四九篇指出，武装圣徒向恶邦施行所记审判乃教会殊荣之一，征讨米甸正是古今典范；又注“归到你列祖那里”一语确证来生盼望，因无永生之畜类死亡即是彻底终结，绝不能如此措辞。",
+      "key_quote_zh": "归到列祖那里确证来生盼望，因无来生之走兽死即终结",
+      "modern_en": "God's vengeance on Midian exemplifies Psalm 149, while 'gathered to thy people' confirms afterlife hope—unlike brutes whose death ends all."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 3,
+      "summary_zh": "加尔文指出，仅派一万二千轻兵攻打强盛米甸，若非上帝亲定兵额与战法，摩西实属极其鲁莽；随军派遣祭司非尼哈携带圣所器皿（学者合宜地认包括约柜）与吹号，确证此战乃奉天命权柄而行。",
+      "key_quote_zh": "仅遣一万二千兵并携圣器约柜出征，证明此战全凭天命权柄而非蛮勇",
+      "modern_en": "Sending only 12,000 men would be reckless without God's exact order, and carrying holy instruments (likely the Ark) proved heaven's mandate."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 7,
+      "summary_zh": "加尔文盛赞一万二千勇士堪称非凡顺服典范：大军安坐营中、自己却被派赴险境厮杀，按理尽可推诿，他们竟毫无怨言慨然应战；唯独在一事上失足——因贪婪或情欲竟留下了米甸妇人的性命。",
+      "key_quote_zh": "万余精兵不顾大军安坐营中慨然赴险，唯独贪恋私欲留妇人成为一失",
+      "modern_en": "Twelve thousand soldiers marching into danger while camp sat idle showed rare piety, marred only by sparing Midianite women from greed or lust."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 11,
+      "summary_zh": "加尔文赞许战士将血战所获全部掳物带到摩西与以利亚撒面前，绝非炫耀私藏的虚伪作态，而是大公无私、谦逊顺服摩西公允分配——纵然随后一半战利品分给了留在营中安享平安的百姓，他们仍毫无怨言。",
+      "key_quote_zh": "血战归来将掳物全呈领袖公允分配，显出无私谦逊远胜出征之勇",
+      "modern_en": "Bringing all spoil to Moses and Eleazar showed sincere modesty rather than boastful show, willingly submitting even when half went to civilians."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 14,
+      "summary_zh": "加尔文指出，凯旋常令人对过失睁一只眼闭一只眼，但摩西虽庆大捷却绝不姑息军官唯一大错，教导我们称赞善行时切不可宽纵罪恶；至于如何分辨处女，他摒弃犹太荒诞寓言，指出无非凭年龄判断。",
+      "key_quote_zh": "大捷绝不能掩盖过犯，称赞善行时切不可随之纵容丝毫罪恶",
+      "modern_en": "Victory often excuses faults, yet Moses sternly rebuked the officers' one sin—and Calvin rejects Jewish fables on identifying virgins beyond age."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 19,
+      "summary_zh": "加尔文阐明，摩西将摸尸洁净礼延伸至合法战阵杀敌，教导我们深怀敬畏远避流人血，因人杀人在本性上仍违背受造常序；让以利亚撒宣示洁净律例，亦显摩西刻意将解经教导之职移交给祭司之口。",
+      "key_quote_zh": "连合法战阵杀敌亦须行七日洁净礼，显明人命尊贵、流血违背常序",
+      "modern_en": "Extending corpse-cleansing to lawful battle teaches horror of bloodshed, while Moses deliberately hands law-teaching to priest Eleazar."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 25,
+      "summary_zh": "加尔文赞赏战利品对半平分的卓越公义：出征的一万二千人与留营的六十万人各得一半，既使以全族名义进行的战争惠及全体公民，按人头计算更让亲临前线冒死的勇士获得远胜留守家室者的丰厚报赏。",
+      "key_quote_zh": "出征万余人与留营六十万对半分掳，既顾全民共享更厚赏前线勇士",
+      "modern_en": "Splitting spoil evenly between 12,000 fighters and 600,000 civilians achieved rare equity: honoring the nation while richly rewarding soldiers."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 28,
+      "summary_zh": "加尔文解释百姓纳贡比率为战士十倍（五十分之一对五百分之一），既保专司圣工的利未人不致空手受亏，又印证公允秩序；并附深刻社会洞见：贫富差等出于上帝定规，若无私有财产便无从检验公义与廉正。",
+      "key_quote_zh": "既保利未人同享胜果，亦显财产有别乃上帝定规以试炼公义廉正",
+      "modern_en": "Taxing civilians ten times more gave Levites fair support, and Calvin notes unequal property rests on God's order as a test of justice."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 37,
+      "summary_zh": "加尔文从惊人牲畜数量推知米甸并非五谷丰饶之乡，却以广袤牧场富甲一方，可见此役胜利何等辉煌；同时联系米甸后来再度肆虐的史实警醒我们，恶人宛如毒草，纵经屡次斩除仍极易死灰复燃遍满地面。",
+      "key_quote_zh": "米甸日后再度复苏警醒世人，恶人如毒草纵屡遭斩除仍易死灰复燃",
+      "modern_en": "Vast herds prove Midian's pasture wealth and Israel's triumph, yet Midian's later revival warns that the wicked sprout back like noxious weeds."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 48,
+      "summary_zh": "加尔文盛赞军官点兵发现竟无一兵折损，在已依法缴纳法定贡物之外仍甘心乐意将金银器饰全献给主，堪称超凡感恩楷模；同时勉励凡居高位掌权者当谨记：蒙召位分越高，所显德行理当越发卓著。",
+      "key_quote_zh": "大捷不折一兵遂主动加献金饰感恩，提醒位高权贵者德行当更卓著",
+      "modern_en": "Finding not one soldier lost, commanders freely offered gold beyond the levy—a model of gratitude reminding higher officers to excel in virtue."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 31,
+      "verse": 51,
+      "summary_zh": "加尔文指出，经文特记摩西与以利亚撒将全部金饰忠实存入会幕，正是为堵住流言，免人猜疑以利亚撒中饱私囊；所谓“在耶和华面前作纪念”，既可解作选民感恩的永恒丰碑，亦祈愿此礼长蒙上帝悦纳赐福。",
+      "key_quote_zh": "将所献金饰悉数存入会幕免起私利猜疑，永作选民感恩的纪念丰碑",
+      "modern_en": "Recording that Moses and Eleazar stored all gold in the tabernacle cleared Eleazar of profiteering and made it a lasting memorial of gratitude."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 1,
+      "summary_zh": "加尔文以此事作明镜，揭露人一旦过度钻营私利便必忘却公义，总难免多占多求、损人利己，违背“不求自己益处”的爱心法则；并推想流便与迦得庞大牛羊群应承自先祖家业，而非行军途中骤积。",
+      "key_quote_zh": "过度钻营私利必忘却公义与爱心，人总难免不知不觉损人利己",
+      "modern_en": "Reuben and Gad mirror how chasing private profit blinds men to equity and love; their vast herds were likely inherited, not gained on march."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 2,
+      "summary_zh": "加尔文公允指出，二支派请求表面合情合理且颇显克制——并未擅自割据强占空旷沃土，反谦卑呈请领袖核准；然而骨子里却暗藏自私盘算：妄图在十支派浴血征战之际，自己先安享太平居所。",
+      "key_quote_zh": "请愿外表克制谦恭却暗藏自私，竟图在弟兄浴血之际抢先安享太平",
+      "modern_en": "Though modestly asking approval rather than seizing empty pastures by force, their plea hid selfish craving for ease while ten tribes fought."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 6,
+      "summary_zh": "加尔文指出，摩西如此雷霆震怒足见此事罪责之重——他既非一时冲动亦未误解原意，而是洞悉二支派妄图借自私分裂撕裂教会身体、摧毁以色列弟兄响应上帝呼召的勇气，故严词痛斥绝不留情。",
+      "key_quote_zh": "摩西雷霆痛斥非因误解冲动，乃因二支派企图撕裂教会并挫伤弟兄心志",
+      "modern_en": "Moses's blistering rebuke proves their sin's gravity: he saw clearly they would tear the Church's body and break their brethren's hearts."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 8,
+      "summary_zh": "加尔文指出，摩西重提加低斯惨痛先例以加重其罪：效法不虔父辈绝非开脱借口，反使罪责加倍（恰如司提反斥犹太人为“坏鸟下的坏蛋”）；当年随众尚遭重怒，何况如今充当动摇军心的祸首。",
+      "key_quote_zh": "效法不虔父辈绝非开脱之词反令罪责加倍，动摇军心祸首更难逃主怒",
+      "modern_en": "Imitating ungodly fathers doubles guilt rather than excusing it (like Stephen's charge): if the Kadesh crowd fell, instigators fare worse."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 14,
+      "summary_zh": "加尔文考释希伯来词“增添/高潮”（纠错译作养子或后代），指出其义恰如耶稣斥犹太人“充满你们祖宗的恶贯”：二支派的悖逆不仅延续先祖之恶，更是添薪加柴，再次点燃焚烧全族的耶和华烈怒。",
+      "key_quote_zh": "你们接续先祖充盈恶贯，无异于添薪加柴再次点燃焚烧全族的主怒",
+      "modern_en": "Translating Hebrew as an 'increase' or climax (like 'filling up the measure'), Moses warns they add fresh fuel to God's wrath on Israel."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 16,
+      "summary_zh": "加尔文指出，二支派退下商议后郑重承诺武装作先锋，充分证明摩西严厉责备何等奏效——若当初一味温和姑息反会助长自私，严词痛击却唤醒其责；同时安置妇孺于安稳后方也有利于照管家计。",
+      "key_quote_zh": "二支派闻严责后醒悟愿作先锋，证明严厉管教远胜一味姑息纵容",
+      "modern_en": "Consulting and pledging to march as vanguard proves Moses's severity worked—mildness would have failed, whereas sternness woke their duty."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 20,
+      "summary_zh": "加尔文审视摩西看似过于宽厚、竟擅自拓展上帝原定迦南地界的疑问，指出摩西绝无权擅改神圣定旨；他在此反复郑重呼喊耶和华之名，恰恰表明这项变通安排全出圣灵指引与上帝本人的默许。",
+      "key_quote_zh": "摩西屡屡郑重呼唤耶和华之名，表明拓展约旦河东疆界全出圣灵指引",
+      "modern_en": "Lest Moses seem to alter God's Canaan borders at whim, his repeated appeal to God's name proves he acted strictly under the Spirit's lead."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 23,
+      "summary_zh": "加尔文指出，摩西宛如将二支派传讯到上帝审判台前，由这桩誓约引申出普世真理：凡违背诺言者必遭上帝追讨，“你们的罪必追上你们”；世人常因上帝暂时宽容装作不见而胆大妄为，殊不知逃不过终审。",
+      "key_quote_zh": "违背誓约者必遭主追讨，切莫因上帝暂时宽容而妄存侥幸胆大妄为",
+      "modern_en": "Summoning them before God's tribunal sets a universal rule: broken promises always find us out, though forbearance emboldens careless hearts."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 28,
+      "summary_zh": "加尔文指出，摩西向以利亚撒和约书亚立下明文条款极具周全远见：既防止二支派忠心参战后遭他支派诬告企图再抢新地，又杜绝他们若怯懦毁约仍能占得便宜；且以笃定口吻鼓舞他们欣然过河夺取既定胜果。",
+      "key_quote_zh": "立下明文条款既保忠勇履约者不受诬告，亦绝怯懦毁约者投机之路",
+      "modern_en": "Charging Eleazar and Joshua with clear terms shielded loyal fighters from slander while blocking deceit, cheering them toward sure victory."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 32,
+      "verse": 33,
+      "summary_zh": "加尔文指出，经文虽未明写上帝亲自批准或具列以利亚撒与长老之名，但上帝随后的认可足证摩西乃是倚靠神圣权柄颁布不可违犯的成法，且绝非独断专行，而是与祭司和众长老同心合意定下河东产业。",
+      "key_quote_zh": "摩西颁授河东产业乃倚靠神圣权柄立不可违之成法，亦合祭司长老共议",
+      "modern_en": "God's subsequent approval proves Moses enacted an inviolable law by divine authority, acting together with Eleazar and the tribal elders."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 1,
+      "summary_zh": "加尔文指出，摩西先前只记重大事件发生的营站，如今逐一详录从红海开出生命之路以来的全部行踪，宛如将亲眼可见的地理明证摆在选民面前，显明上帝亲自从天伸手，一步步保守并引领他们在旷野存留。",
+      "key_quote_zh": "详录旷野每处安营路程，宛如显明上帝从天伸手一步步引领保守选民",
+      "modern_en": "Listing every desert camp sets God's care before Israel's eyes—as if God stretched his hand from heaven to direct every wilderness step."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 3,
+      "summary_zh": "加尔文驳斥将“兰塞”泛指整个歌珊地之说（否则难以解释众人整队齐发），指出选民系在此集结成军有序启程；上帝在埃及施行大能审判其假神，旨在彻底揭穿异邦虚妄，扫清曾迷惑以色列的一切迷信。",
+      "key_quote_zh": "上帝审判埃及诸假神，彻底揭穿异邦虚妄并扫清曾迷惑选民的迷信",
+      "modern_en": "Rejecting Rameses as all Goshen since they marched in orderly muster, Calvin notes God judged Egypt's gods to shatter pagan superstitions."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 8,
+      "summary_zh": "加尔文指出，记过红海后无水急行三日并非夸耀百姓耐力，而是颂赞上帝大能托住庞大群众，反更显他们在玛拉因苦水叛逆何等可憎；又赞叹即使在四十年旷野流放管教中，主仍奇妙保守他们免受外敌侵扰。",
+      "key_quote_zh": "无水三日不垮显上帝大能托住，即在旷野管教中主仍护民免受外敌侵扰",
+      "modern_en": "Three waterless days praise God's sustaining power rather than Israel's grit—making Marah worse—yet God kept their desert exile free of attack."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 39,
+      "summary_zh": "加尔文指出，经文特意点明亚伦享年一百二十三岁大有深意：百岁早已超乎常人寿数，上帝却以非凡祝福延其寿元，直陪伴百姓临近应许之地以造福全族；由此更反衬百姓漠视这般慈父看顾何等忘恩卑劣。",
+      "key_quote_zh": "上帝延亚伦高寿至百二十三岁陪伴百姓临近美地，反衬选民忘恩卑劣",
+      "modern_en": "Noting Aaron's exceptional 123 years—prolonged far beyond normal age for Israel's good until Canaan's border—exposes Israel's base ingratitude."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 40,
+      "summary_zh": "加尔文说明，此处摩西虽未复述战况细节，但简短重提迦南亚拉得王，旨在标明整段旷野行旅的关键转折点：以色列终于抵达应许之地的门槛，与迦南列邦交锋，由此正式开启凭争战承受基业的征程。",
+      "key_quote_zh": "重提亚拉得王标明历史转折：旷野漂流告终，争战承受基业由此开启",
+      "modern_en": "Briefly recalling King Arad marks the turning point where peaceful desert marches ended and active warfare to claim Canaan's inheritance began."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 50,
+      "summary_zh": "加尔文指出，驱逐迦南居民除防其偶像习俗败坏纯正敬拜与玷污圣地外，摩西临论分地更强调清出居民与承受美地密不可分——上帝既赐土地为业，将驱逐旧民与定居承受二命割裂开来实属荒谬。",
+      "key_quote_zh": "驱逐迦南居民既护圣地纯正敬拜，亦与承受应许美地紧密不可分割",
+      "modern_en": "Beyond guarding pure worship from pagan corruption, driving out inhabitants stood indivisibly linked to God's promise of possessing the land."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 54,
+      "summary_zh": "加尔文称赞以拈阄分地堪称至善之法：各支派绝不肯任由凡人随意指派居处，即便交由众审判官表决也只会争吵不休；他又警戒读者切莫在拈阄中穿凿附会奇巧玄想，免得最终羞愧发觉自己不过捕风捉影。",
+      "key_quote_zh": "以拈阄分地免除各支派人意纷争，读经切忌穿凿奇想而捕风捉影",
+      "modern_en": "Dividing Canaan by lot prevented tribal quarrels human judges could never settle, and Calvin warns readers against chasing fanciful allegories."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 33,
+      "verse": 55,
+      "summary_zh": "加尔文回溯亚伯拉罕时代“亚摩利人的罪孽还没有满盈”的圣言，指出迦南列邦肆意滥用上帝长达四百年的宽容忍耐，如今遭灭绝实乃完全公义应得之报；以色列若心慈手软留存余孽，必自招眼中刺、肋下荆棘。",
+      "key_quote_zh": "迦南列邦滥用上帝四百年宽容终致罪恶满盈，灭绝实属公义应得之报",
+      "modern_en": "After abusing God's patience for 400 years since Abraham, Canaan's doom was wholly just, warning Israel that spared foes become thorns."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 34,
+      "verse": 1,
+      "summary_zh": "加尔文赞叹上帝宛如精明周全的家主，四面逐一清晰划定应许之地疆界（并将渡约旦河前所得的巴珊纳入其中以示神圣认可），从南境直达东边基尼烈海面对阿拉伯与波斯方向，使选民地权永无可争议。",
+      "key_quote_zh": "上帝如周全慈父四面明划美地疆界，使以色列合法地权永无可争议",
+      "modern_en": "Acting like a careful family father, God maps Canaan's exact borders—approving eastern Bashan as well—so Israel's title stands unquestioned."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 34,
+      "verse": 13,
+      "summary_zh": "加尔文说明此重申绝非多余，乃区分九半支派新拈之地与河东二支派半既得产业：河东三族绝非被放逐界外，其地同属主定疆界，唯余下之地归九半支派拈阄分受。",
+      "key_quote_zh": "河东二支派半绝非被放逐界外，其地同属主定应许产业，余地归九半支派",
+      "modern_en": "Not redundant repetition: excluding Transjordan tribes from the lot never disinherited them, since their grant lay inside God's approved bounds."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 34,
+      "verse": 16,
+      "summary_zh": "加尔文解答“既已拈阄分地，何须另委十支派首领与祭司约书亚主理”之疑：因土地广狭仍须兼顾各支派人口多寡作公允微调，故上帝定旨与公义公正的行政监督相辅相成，确保分地毫无偏颇怨言。",
+      "key_quote_zh": "拈阄定方位而首领按人口调幅员，使上帝定旨与公允行政相辅相成",
+      "modern_en": "Princes worked alongside lots because land size still had to match tribal numbers, uniting God's sovereign decree with fair administration."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 1,
+      "summary_zh": "加尔文指出，无地利未支派虽靠什一足以维生，仍需定居城邑；上帝刻意将利未城散置各支派之中极具属灵远见——好使天上纯正真道之光、生命之种与圣洁端正的榜样，借利未人源源不断地遍洒以色列全境。",
+      "key_quote_zh": "利未城散置各支派之中，使天上真道之光与圣洁榜样遍洒以色列全境",
+      "modern_en": "Dispersing Levite cities across every tribe ensured heavenly doctrine's light, the seed of life, and holy examples spread through all Israel."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 4,
+      "summary_zh": "加尔文直面城郊宽“一千肘”与“两千肘”表面出入的诠释难题，对前人硬将内圈千肘划作田园茅舍、外圈千肘划作牧场的牵强臆说持审慎态度，同时肯定上帝细定清晰郊野地界以保障利未人牧畜与居所宽裕。",
+      "key_quote_zh": "郊野千肘与两千肘出入不必牵强附会，主旨乃明界保障利未人宽裕生计",
+      "modern_en": "Addressing the 1,000- vs 2,000-cubit pasture puzzle, Calvin critiques artificial glosses while noting God secured clear bounds for flocks."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 10,
+      "summary_zh": "加尔文阐明逃城制度双旨：既严辨恶意谋杀与无心过失，又防止无辜之血被一时冲动错流；将逃城设在利未人城中更是深谋远虑，因利未人素具较深审慎与敬虔，足以明察是非，使庇护无辜之地绝不致包庇真凶。",
+      "key_quote_zh": "设逃城于利未城中，既明辨误杀与谋杀护无辜之血，亦防审断不严包庇真凶",
+      "modern_en": "Cities of refuge protected innocent blood by separating accidents from malice, and Levites ensured wise oversight against shielding killers."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 16,
+      "summary_zh": "加尔文化解本节与下文豁免铁石误杀的表面矛盾：上帝既赦免无心过失，唯恐恶徒钻空子推脱，故严申凡怀恶念持木石铁器蓄意伤人致死者，无论所用是刀剑、木槌或石块，一概必按故意杀人罪处死。",
+      "key_quote_zh": "免误杀之罪绝不容恶徒钻空，凡怀恶念持器蓄意害命者皆必论死",
+      "modern_en": "No clash with unintentional blows: once evil intent and actual assault unite, killing with sword, mallet, or stone alike incurs certain death."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 19,
+      "summary_zh": "加尔文坦承容许报血仇的亲属动手看似略带蛮荒，因把刀剑私权交给当事亲属极易开恶劣先例；但上帝在严密法度之内有限容许此俗，绝非在上帝面前宽恕私怨报复，只为约束人性剧烈复仇冲动免失控。",
+      "key_quote_zh": "容报血仇者实非宽恕私怨，乃因人性复仇之烈而设严限以防私刑失控",
+      "modern_en": "Giving a kinsman avenging power looks harsh since private swords set bad precedents, yet God tightly bounded it to curb fierce human vengeance."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 28,
+      "summary_zh": "加尔文赞叹流放“直等到大祭司死了”满载仁慈与神学深意：永绝归望有违人道，而新大祭司继任使民与上帝和好，恩典更新恰涂抹过失，合宜恢复误杀者完全自由。",
+      "key_quote_zh": "新大祭司继任象征恩典更新与和好，合宜恢复误杀流放者的完全自由",
+      "modern_en": "Ending exile at the high priest's death showed humanity: as a new priest rose to reconcile Israel, renewed grace restored inadvertent exiles."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 30,
+      "summary_zh": "加尔文梳理简略希伯来句法，申明严惩故意杀人必以合法定罪为前提，凭单一见证人绝不可定人死罪；同时严禁收赎价免死或买通出逃城，直到清白彻底查明，免得本为扶助无辜的怜悯沦为贿赂温床。",
+      "key_quote_zh": "定死罪须凭法定多证不可单证轻断，禁收赎价免怜悯沦为贿赂温床",
+      "modern_en": "Willful killers require lawful conviction by multiple witnesses—never one—and banning ransom stops bribery corrupting mercy for the innocent."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 35,
+      "verse": 33,
+      "summary_zh": "加尔文重申本段结语之严厉：若不对谋杀者施行严明公义，便是直接得罪上帝——流人血的土地必被玷污且陷于咒诅之下，非经公义流血补赎不能洁净，更亵渎了选择定居以色列中间的圣洁耶和华。",
+      "key_quote_zh": "纵容凶杀必玷污上帝亲居的圣地招致咒诅，唯有严明公义方能洁净",
+      "modern_en": "Neglecting stern justice against murder sins against God, polluting the land under a curse and profaning the holy Lord dwelling in Israel."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 36,
+      "verse": 1,
+      "summary_zh": "加尔文化解起初继承法似有疏漏之疑，借玛拿西族长请命勉励信徒：只要我们像玛拿西子孙操心世上产业那样热切关切属灵天国事务，所当守的准则必向我们明朗。",
+      "key_quote_zh": "只要我们如玛拿西人操心世产般关切属灵大事，主必向我们显明准则",
+      "modern_en": "Far from showing an imperfect law, this sequel assures us God will clarify our spiritual path whenever we care as earnestly as Manasseh did."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 36,
+      "verse": 2,
+      "summary_zh": "加尔文分析玛拿西族长申诉的严谨逻辑：既守支派地界不可混杂，又恐女子外嫁产业易主，遂立足“上帝绝不自相矛盾”之铁律，合理求权威裁决调和两项律法。",
+      "key_quote_zh": "上帝绝不可能自相矛盾，玛拿西族长据此铁律合理求裁以调和二律",
+      "modern_en": "Assuming God cannot contradict himself, Manasseh's elders reasonably sought a decree harmonizing tribal lots with daughters' inheritance."
+    },
+    {
+      "bookId": "NUM",
+      "chapter": 36,
+      "verse": 5,
+      "summary_zh": "加尔文指出，经文虽未如前次详写摩西入幕求问，但“照耶和华的话”已简明证出摩西确曾求问上帝；上帝不仅裁定玛拿西人有理，更嘉许他们知足守份、甘心保全主所分定支派产业的敬虔态度。",
+      "key_quote_zh": "上帝不仅裁决维护玛拿西族产，更嘉许他们知足持守主所定疆界之心",
+      "modern_en": "Answering 'by the mouth of God' confirms Moses consulted him, and God commended Manasseh's humble contentment in preserving their allotted share."
+    }
+  ]
+}

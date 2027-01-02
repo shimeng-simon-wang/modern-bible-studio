@@ -1,0 +1,1390 @@
+{
+  "bookId": "LEV",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "LEV",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出，前七章总论献祭礼仪，虽其外在功用已废、部分细节难考，只要不陷于好奇穿凿，今日研读仍大有益处；一切献祭表号原为操练信心与悔改，引罪人敬畏主怒并在基督里求赦。",
+      "key_quote_zh": "一切旧约献祭表号唯有作操练信心悔改、引罪人投靠基督之用时才有益处。",
+      "modern_en": "Calvin notes that though ceremonial sacrifices have passed, studying them without idle curiosity still trains faith and repentance toward Christ."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "加尔文阐明，私民不得亲手宰杀祭牲，唯须由祭司代为预备并洒血坛上，归算于献祭者名下；此礼深具意义——百姓虽自带和好凭据，却必须仰赖上帝另立的赎罪执事（预表基督）方能成全。",
+      "key_quote_zh": "百姓虽自带祭牲，却须借祭司代宰洒血，显明赎罪中保唯由上帝另行设立。",
+      "modern_en": "Calvin notes private worshipers could not slay victims themselves, showing reconciliation required God-appointed priestly mediators."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "加尔文指出，本章专论无血的素祭（minha），需选不含麸皮的细面并调油加乳香，立下事奉上帝的通则——不可献上粗劣污损之物；摩西细辨炉烤、铁鏊与煎盘之饼，皆教人感恩承认上帝赐福。",
+      "key_quote_zh": "素祭严选细面调油乳香，确立事奉上帝不可敷衍凑合、当怀感恩敬虔的准则。",
+      "modern_en": "Calvin explains grain offerings of fine flour, oil, and incense teach that God's service rejects sloppy gifts and honors his blessing."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "加尔文指出，上帝禁在素祭中加酵，正教导古民不可将任何陌生的人为杜撰混入敬拜（基督亦借“法利赛人的酵”斥责篡改信仰之虚构）；今日礼仪虽废，信徒仍须谨守主所立规范，绝不参杂己意。",
+      "key_quote_zh": "素祭禁酵警诫信徒切莫将私意杜撰混入敬拜，唯当顺服遵行上帝亲立之规。",
+      "modern_en": "Calvin connects banning leaven in offerings to Christ's warning against Pharisaic inventions, urging pure obedience to God's rule."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 2,
+      "verse": 13,
+      "summary_zh": "加尔文阐明，祭物加盐意在使敬拜不致淡而无味，而赋予敬拜真滋味的唯独是上帝圣言，故一切人造迷信纵然自诩精妙皆属淡鄙遭弃；称其为“立约的盐”更印证持守圣约永远居敬拜首位。",
+      "key_quote_zh": "赋予敬拜真滋味的盐唯独是上帝圣言，一切人造迷信纵自诩高明皆无味遭弃。",
+      "modern_en": "Calvin teaches that God's Word is the true salt seasoning worship—making human superstitions insipid—and places his covenant first."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "加尔文辨析，此新熟禾穗素祭有别于律法定规的初熟果子，乃出于甘心乐意的额外奉献；若有人愿在新收成中加添奉献，须先用火烘烤谷穗以便轧碎，再调和油与乳香在坛上焚烧献给上帝。",
+      "key_quote_zh": "初熟禾穗的甘心素祭须烘烤轧碎并调油乳香，显明甘心奉献亦须合乎主规。",
+      "modern_en": "Calvin distinguishes this voluntary offering of roasted, crushed new grain from mandatory firstfruits, noting even free gifts follow God's rule."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文转向论及感恩庆贺主恩之祭（一部分焚烧、一部分归祭司、余归献祭者），直言传统译作“平安祭”欠妥（宜含兴盛感恩之义）；全章细致礼仪提醒我们称谢主恩绝不可敷衍草率，须倾注极高热忱。",
+      "key_quote_zh": "称谢上帝厚恩乃是头等大事，绝不可草率敷衍，当以非凡热忱与专注献上。",
+      "modern_en": "Calvin critiques 'peace-offerings' as imprecise for thanksgiving sacrifices, stressing we must celebrate God's blessings with zeal."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 3,
+      "verse": 16,
+      "summary_zh": "加尔文指出，洒血烧脂两项核心赎罪之责唯归祭司，因唯祭司具赎罪职分；经文称火祭为上帝的“食物”，比喻虽显得质朴甚至生硬，却生动刻画合法敬拜蒙主悦纳及上帝俯就选民的亲密情谊。",
+      "key_quote_zh": "经文以“食物”比喻火祭，生动显明纯正敬拜蒙主悦纳以及上帝俯就选民的亲密。",
+      "modern_en": "Calvin notes only priests could sprinkle blood and burn fat for atonement, reading the bold metaphor 'food' as showing God's gracious pleasure."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文指出，赎罪祭居诸祭之首——因人类天性败坏触怒主，若无赎罪和好便绝无人与上帝相交之可能；他并平实释“误犯诫命”即偏离或违背上帝诫命，无需强限于疏忽。",
+      "key_quote_zh": "人既天性败坏，若无赎罪祭成就和好，世人与圣洁上帝之间便绝无相交可能。",
+      "modern_en": "Calvin places the sin-offering first among sacrifices since fallen humanity cannot commune with God without atonement, reading 'sin' broadly."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 4,
+      "verse": 3,
+      "summary_zh": "加尔文指出，经文按身分分级而首重受膏大祭司：位份越尊荣，越须以身作则活出圣洁典范；一般平民尚可宽容的软弱，落在大祭司身上便因职分之重成为更严重罪过，理当承受更重责罚与赎罪要求。",
+      "key_quote_zh": "位份越尊荣越须作圣洁榜样，祭司寻常过犯亦因其圣职份量而招致更重罪责。",
+      "modern_en": "Calvin notes the sin-offering begins with the anointed high priest because high office magnifies even ordinary failings into weightier guilt."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 4,
+      "verse": 5,
+      "summary_zh": "加尔文解答“有罪祭司何以仍能主持赎罪”的难题，指出祭司并非凭己功而是奉上帝任命代行中保；并阐明其余祭血必倒在祭坛脚下，因祭血既已成圣，绝不可如同凡俗污物随意倾弃他处。",
+      "key_quote_zh": "祭血既已归圣，余血必倾倒在祭坛脚下，绝不可如同凡俗之物随意亵渎丢弃。",
+      "modern_en": "Calvin explains the guilty priest still officiated by God's mandate, noting leftover blood was poured at the altar base as sacred, not profane."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 4,
+      "verse": 13,
+      "summary_zh": "加尔文指出，全会众误犯所需祭牲与大祭司相同，正因大祭司进入圣所本就代表全体支派；“隐而未现”涵括人一时蒙蔽的软弱，然一旦醒悟认罪就必须献祭挽回，免得百姓借口“无心之失”遮掩罪过。",
+      "key_quote_zh": "百姓纵然一时蒙蔽误犯，醒悟后仍必借祭赎罪，绝不容拿无知作遮罪的借口。",
+      "modern_en": "Calvin notes the congregation owes the same offering as the priest representing them, barring Israel from excusing blind errors."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 4,
+      "verse": 22,
+      "summary_zh": "加尔文指出，此时律法尚未设立独一君王，故单数“官长”泛指一切审判官与首领；官长须献特设赎罪祭，正因为身居高位者的恶劣榜样对群体造成的毒害，远比寻常私人过犯深重得多。",
+      "key_quote_zh": "官长须献特设赎罪祭，正因高位者的恶劣榜样对百姓造成的毒害远甚寻常平民。",
+      "modern_en": "Calvin reads 'ruler' broadly for all judges and governors, noting God required a distinct offering because leaders' bad examples harm far more."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 5,
+      "verse": 1,
+      "summary_zh": "加尔文将本节隐匿实情纳入“误犯”范畴，指证人受询时因羞耻或畏惧而姑息隐瞒罪案；摩西宣告“他必担当他的罪孽”，明示凡被传作证却缄口掩盖恶行之人，在上帝面前同样难逃同谋之罪责。",
+      "key_quote_zh": "受询作证却因畏惧或羞耻缄口掩盖恶行，在上帝公义审判前同样难逃担当罪孽。",
+      "modern_en": "Calvin groups concealing known testimony under weakness from fear or shame, stressing that withholding witness incurs genuine guilt before God."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 5,
+      "verse": 2,
+      "summary_zh": "面对“触碰不洁原已有简便洁净之法，此处何以反重罚误触者”的疑问，加尔文指出：此例专指人疏忽忘却自己沾染兽尸或人之污秽（如经期不洁），提醒信徒在圣洁之事上切不可粗心麻木。",
+      "key_quote_zh": "误触不洁却疏忽忘却仍须献祭赎罪，警醒信徒在圣洁之事上绝不可粗心麻木。",
+      "modern_en": "Calvin resolves the repetition: the heavier sacrifice punishes carelessness in forgetting defilement from carcasses or people."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 5,
+      "verse": 4,
+      "summary_zh": "加尔文指出，轻率起誓（如节俭克己或戒绝某物之私愿）又因漫不经心而违背，虽非蓄意伪誓大罪，却暴露缺乏敬虔谨守之心——因真敬虔必叫人时刻铭记所许之愿，绝不至轻浮遗忘。",
+      "key_quote_zh": "真正敬虔必使人时刻铭记所许之愿，轻率起誓又漫不经心违背正暴露缺乏诚心。",
+      "modern_en": "Calvin notes careless breach of rash personal vows stems from lacking serious piety, since true religion keeps our promises freshly in mind."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 5,
+      "verse": 6,
+      "summary_zh": "加尔文指出，摩西在此虽看似打断行文次序、插入富人与穷人按财力献祭的区分（此宽容原则实则通用于前文），但其核心教义清晰不变：凡因误犯跌倒者，无论贫富皆须凭献祭得除罪责。",
+      "key_quote_zh": "律法按贫富体恤调整祭物却绝不免除赎罪，明示无论贫富皆须借祭物除净误犯。",
+      "modern_en": "Calvin notes Moses's flexible order introduces mercy for the poor across all error cases while upholding that every sinner needs atonement."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 5,
+      "verse": 14,
+      "summary_zh": "加尔文指出，上帝在此要求改献价值更高的公绵羊（估价圣所二舍客勒，折合当时法国货币约廿八索尔），正因罪责性质加重——冒犯的不仅是凡人，更是直接亏缺了上帝的圣物主权。",
+      "key_quote_zh": "赎愆祭改献更贵重的公绵羊，正因亏缺上帝圣物之罪远重于寻常冒犯凡人之过。",
+      "modern_en": "Calvin observes requiring a costlier ram—valued at two sanctuary shekels—signals heavier guilt because the wrong touches God's holy things."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 5,
+      "verse": 16,
+      "summary_zh": "加尔文清晰界定“在圣物上误犯”的对象：并非蓄意盗窃圣物的巨贪，而是那些找虚妄借口自我安慰、因疏忽未曾足额偿付所许愿物或奉献之人，须如数赔偿并加罚五分之一方蒙赦免。",
+      "key_quote_zh": "疏忽克扣应献圣物者须足额偿还并加罚五分之一，绝不容拿虚妄借口自我开脱。",
+      "modern_en": "Calvin clarifies restitution plus a fifth targets not brazen embezzlers, but careless worshipers who excused themselves from paying vows in full."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 5,
+      "verse": 17,
+      "summary_zh": "加尔文主张本节紧承前句重申申诫，绝非多余重复，乃是彻底堵死悖逆之人一切推诿遁词；即便无知误犯仍属确实有罪，借此令百姓认清一切违背主命之举皆必依律赎愆。",
+      "key_quote_zh": "摩西重申无知误犯亦属有罪，旨在彻底堵死悖逆之人一切狡辩推诿的遁词。",
+      "modern_en": "Calvin links this summary to the preceding cases, noting Moses repeats the rule specifically to cut off every subterfuge from the disobedient."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 6,
+      "verse": 1,
+      "summary_zh": "加尔文强调本章重大转折：摩西不再仅论无心误犯，而颁布蓄意犯罪者的和好之道，免得故意犯罪者在悔改时绝望疑惧——只要归向独一中保基督流血献祭，一切罪债刑罚皆可得赦并重蒙上帝悦纳。",
+      "key_quote_zh": "律法亦为蓄意犯罪后真诚悔改者预备赎罪之路，指向独一中保基督宝血的全备赦免。",
+      "modern_en": "Calvin highlights that Moses now covers willful sins so repentant sinners never despair of pardon through our one Mediator's shed blood."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 6,
+      "verse": 7,
+      "summary_zh": "加尔文借“祭司要为他赎罪”戳穿圣礼功德论：祭牲本身并非赎价，赎罪果效全系于上帝所立祭司职分；世人妄想靠自己在圣礼中行出功劳实属愚谬，献祭者相对于赎罪大功本质上乃被动领受。",
+      "key_quote_zh": "祭牲本身并非赎价，赎罪功效全系于祭司职分，彻底驳倒世人靠圣礼积功的妄想。",
+      "modern_en": "Calvin stresses atonement rested on the priesthood, not the animal's intrinsic value, refuting claims that humans merit grace in sacraments."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 6,
+      "verse": 9,
+      "summary_zh": "加尔文指出，上帝既喜悦顺服胜过祭祀，便不厌其烦详述琐碎礼仪，免留一丝含糊，教导百姓精准遵行主命、不可擅增私意；而坛上永不熄灭的圣火正是明证，坚固信徒确信所献祭物蒙主悦纳。",
+      "key_quote_zh": "上帝详定繁复礼规意在操练精准顺服，而坛上常燃圣火则坚固信徒蒙悦纳的确据。",
+      "modern_en": "Calvin explains God detailed minor rites to train exact obedience, using the perpetual altar fire as a pledge that sacrifices pleased him."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 6,
+      "verse": 14,
+      "summary_zh": "加尔文指出，祭司仅取一把细面在坛上焚烧，此律正叫信徒笃信按规献上一把已蒙上帝悦纳，不致埋怨其余归祭司所有；而祭司自身素祭却须全数烧尽，防备他们借过度献祭滋生虚荣与贪心。",
+      "key_quote_zh": "百姓素祭仅烧一把便蒙悦纳，祭司素祭却须全数烧尽以防借献祭滋生虚荣与贪婪。",
+      "modern_en": "Calvin notes burning a handful assured lay worshipers of God's acceptance, whereas priests' offerings were wholly burned to check avarice."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 6,
+      "verse": 16,
+      "summary_zh": "加尔文指出，至圣素祭余剩虽归祭司享用，却严限必须在圣处食用且不可烤成有酵饼——否则便把已分别归上帝的圣面混同于寻常凡俗食物，借此时刻维系圣物与凡物之间的庄严界限。",
+      "key_quote_zh": "归祭司的圣饼禁加酵且限在圣处食用，免得把分别归主的圣物混同于寻常凡食。",
+      "modern_en": "Calvin notes priests had to eat leftover grain unleavened inside the sanctuary lest flour dedicated to God be turned into common food."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 6,
+      "verse": 25,
+      "summary_zh": "加尔文赞叹上帝处处消除信徒疑虑，因真宗教与人造臆想的根本分水岭正在于上帝亲口规定敬拜，唯有主口所出之言能生出信仰确据；同时坦诚承认赎罪祭与赎愆祭某些细微之别实难确考，不作穿凿猜想。",
+      "key_quote_zh": "真宗教与虚假臆想的分水岭在于上帝亲口立规，唯有主口圣言能带来信仰确据。",
+      "modern_en": "Calvin remarks true religion rests solely on God's own prescription for certainty, candidly admitting some fine distinctions remain unknown."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 6,
+      "verse": 30,
+      "summary_zh": "加尔文阐明，个人寻常赎罪祭仅将血洒在院内大坛，而大祭司为自己或全会众带血进圣所代求的庄严大祭，其肉绝不可吃而须全数焚烧，借此凸显全民大赎罪的独特尊严与神圣份量。",
+      "key_quote_zh": "带血进圣所为全民赎罪的祭牲绝不可食而须全烧，凸显大祭司代求的至高庄严。",
+      "modern_en": "Calvin explains that unlike cheaper private offerings sprinkled outside, sin-offerings brought inside the sanctuary had to be wholly burned."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 7,
+      "verse": 6,
+      "summary_zh": "加尔文指出，摩西重申至圣祭物余肉唯归亚伦祭司支系、有别于其他利未人，由此极佳地显明摩西毫无徇私自肥之心——他奉上帝之命，连自己的亲生儿子亦排除在祭司尊荣与特权之外。",
+      "key_quote_zh": "摩西奉主命连自己亲生儿子也排除在祭司特权外，显出忠信仆人毫无私心的高洁。",
+      "modern_en": "Calvin admires Moses's total lack of self-seeking in restricting holy priestly portions to Aaron's line, depriving even his own sons."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 7,
+      "verse": 11,
+      "summary_zh": "加尔文重申将平安祭译作“兴盛感恩之祭”，因百姓无论为奇恩谢恩或遇险求援献此祭，皆在公开承认上帝是一切美善之源；并警示今日切莫浪费心神追问古礼为何时宽时严等无益敬虔的未知琐事。",
+      "key_quote_zh": "感恩祭公开承认上帝乃万福之源，追问无益敬虔的未知琐事殊非所宜。",
+      "modern_en": "Calvin calls peace-offerings 'sacrifices of prosperity' honoring God as source of all good, warning against idle inquiries into lost details."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 7,
+      "verse": 16,
+      "summary_zh": "加尔文精准区分两类许愿祭：因得恩还愿本属感恩祭范畴，此处与甘心祭并列的乃指无附带条件、出于纯然敬虔的单纯许愿，如此分类方合逻辑而不致把同类之祭强加割裂。",
+      "key_quote_zh": "与甘心祭并列者乃无条件单纯许愿，有别于受恩还愿的感恩祭，显明律法条理严谨。",
+      "modern_en": "Calvin distinguishes simple gratuitous vows—grouped here with freewill offerings—from conditional vows repaid as acts of thanksgiving."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 7,
+      "verse": 19,
+      "summary_zh": "加尔文指出，沾污之祭肉必焚烧、不洁者擅食圣肉必遭剪除，看似严酷，实因亵渎圣祭涉及渎神重罪；同时辨明此极刑绝非针对无心误犯者，唯独惩治公然亵渎圣物、显露藐视上帝的狂妄之徒。",
+      "key_quote_zh": "擅食圣肉遭剪除并非惩治无心误犯，乃是严惩公然亵渎圣物、藐视上帝的狂妄之徒。",
+      "modern_en": "Calvin clarifies that being cut off for eating consecrated meat while unclean punished brazen sacrilege and contempt of God, not errors."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 7,
+      "verse": 23,
+      "summary_zh": "加尔文阐明，因祭牲脂油在坛上归给上帝，主连在日常家居饮食中也禁食可献牲畜的脂油，旨在教导远离圣殿的百姓于每日餐桌间操练敬虔；他虽知晓诸家寓意解经，却更重此朴实敬虔操练之旨。",
+      "key_quote_zh": "主禁百姓在日常饮食中吃祭牲脂油，正为教导远离圣殿者于每日餐桌间操练敬虔。",
+      "modern_en": "Calvin explains banning sacrificeable animal fat even in home meals trained Israelites far from the temple to practice daily piety."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 7,
+      "verse": 37,
+      "summary_zh": "加尔文指出，本段结语宣告上帝在西奈山已将全部献祭规条完备颁布、毫无遗漏，正是为杜绝后人胆敢添入任何人为杜撰来玷污圣祭；凡主既周全设定之敬拜，人唯当安分恪守，不容擅增分毫。",
+      "key_quote_zh": "上帝在西奈山颁布献祭规条周全无遗，正为杜绝世人胆敢掺入人为杜撰玷污敬拜。",
+      "modern_en": "Calvin stresses Moses's summary shows God left nothing out at Sinai so no human inventions could ever creep in to corrupt his sacrifices."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 8,
+      "verse": 1,
+      "summary_zh": "加尔文指出，素祭（minha）既常伴随血祭，亦可单独以面饼调油献上；摩西在承接圣职之祭外再特命祭司就职时备此素祭，显明祭司圣职的设立必须具备全备而庄严的奉献仪节。",
+      "key_quote_zh": "祭司就职除献承接圣职血祭外仍须备献素祭，显明圣职按立须具全备庄严之仪。",
+      "modern_en": "Calvin notes that alongside the consecration sacrifice, a separate grain offering (minha) was required to complete priestly inauguration."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 8,
+      "verse": 2,
+      "summary_zh": "加尔文阐明，上帝特意命摩西招聚全会众在会幕门口见证亚伦众子受膏就职，目的在于借公开庄严的按立宣告他们乃奉上帝权柄设立，从而叫全体百姓一致承认并顺服他们是上帝合法任命的祭司。",
+      "key_quote_zh": "祭司须在全会众面前公开受膏按立，好叫全民同认其圣职全出上帝权柄而非私揽。",
+      "modern_en": "Calvin explains assembling the whole congregation at Aaron's inauguration ensured all Israel acknowledged the priests as God-ordained."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 8,
+      "verse": 4,
+      "summary_zh": "加尔文说明编排脉络：祭司权柄本质虽已归入第二诫阐释，但因本章属历史实录，移至此处更能帮助初读律法者把握历史时序；摩西为亚伦众子沐浴正象征洗净污秽，圣衣细目则从略以免赘述。",
+      "key_quote_zh": "祭司受职前先须沐浴洁净，象征人唯有洗去罪污方配承当侍奉圣洁上帝的圣职。",
+      "modern_en": "Calvin notes he placed this narrative historically for readers' clarity, explaining the priests' washing symbolized cleansing from impurity."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 8,
+      "verse": 10,
+      "summary_zh": "加尔文阐明，祭司与器皿皆须抹膏油成圣，因离了圣灵运行一切献祭皆淡而无味；正如基督借同一圣灵膏抹成全中保之尊，亚伦受膏正预表基督受死使天父与人和好。",
+      "key_quote_zh": "若无圣灵恩膏运行，一切献祭皆淡而无味；亚伦受膏正预表基督借圣灵成全和好。",
+      "modern_en": "Calvin teaches anointing oil shows sacrifices are flavorless without the Spirit, pointing to Christ anointed by the Spirit as Peacemaker."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 8,
+      "verse": 31,
+      "summary_zh": "加尔文指出，上帝命亚伦众子留守会幕七日，意在教导他们将一切家务世事降服于圣职之下；圣经以“七”象征完全，这七日静守正是提醒祭司：从今往后终生不再属于自己，唯独全然归主使用。",
+      "key_quote_zh": "留守会幕七日象征完全委身，提醒祭司终生不再作自己的主人，将世务服于圣职下。",
+      "modern_en": "Calvin sees the seven-day stay—seven denoting perfection—teaching priests to subordinate worldly cares and belong wholly to God for life."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 9,
+      "verse": 1,
+      "summary_zh": "加尔文点出深意：摩西本人并未经庄严礼仪按立为祭司，却奉命祝圣亚伦众子，正为叫人认明外在记号的权柄与功效唯独归于上帝自己；亚伦须先作兄长门生习练全套献祭，方能成为合乎主规的合法祭司。",
+      "key_quote_zh": "未受祭司礼的摩西却祝圣亚伦，显明一切外在礼仪的权柄与功效唯独归于上帝。",
+      "modern_en": "Calvin notes Moses consecrated Aaron without being a formal priest himself so the authority and efficacy of outward signs rest in God alone."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 9,
+      "verse": 6,
+      "summary_zh": "加尔文指出，摩西虽向全民宣示应许，却特嘱亚伦众子遵命行礼，并预告上帝荣耀必显现以印证其祭司职分；得见主亲自为圣职盖印，正是坚固信心、使他们欢然履职的非凡激励。",
+      "key_quote_zh": "上帝预告以荣光显现印证祭司圣职，赐给事奉者极大信心确据，使之欢然履职。",
+      "modern_en": "Calvin observes Moses promises God's glory will seal Aaron's priesthood, giving the priests no small boost of assurance to serve cheerfully."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 9,
+      "verse": 7,
+      "summary_zh": "加尔文援引希伯来书五章一节指出，亚伦身为罪人必先为己献赎罪祭方能替百姓代求，恰铁证利未祭司制度软弱而仅属预表；唯有凭完全无罪之身站在上帝面前的基督，才是那位真正的和平中保。",
+      "key_quote_zh": "亚伦须先为己赎罪方能替民代求，铁证旧约祭司仅属软弱预表，指向无罪真中保基督。",
+      "modern_en": "Calvin cites Hebrews 5:1: because Aaron had to atone for himself first, the legal priesthood was weak and typical, pointing to sinless Christ."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 9,
+      "verse": 22,
+      "summary_zh": "加尔文指出，亚伦举手祝福乃是把献祭功效实际应用到百姓身上，借中保保证上帝已与他们和好；祭司按主命举手宣告天父恩宠绝非空言，恰如基督应许门徒在地上捆绑释放必在天上蒙印证（太十八18）。",
+      "key_quote_zh": "祭司举手祝福乃将献祭和好之恩切实宣告于民，其奉命所传天父恩宠必在天上蒙印证。",
+      "modern_en": "Calvin calls Aaron's lifted-hand blessing an application of the sacrifice ratified in heaven, paralleling Christ's promise in Matthew 18:18."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 9,
+      "verse": 23,
+      "summary_zh": "加尔文分辨摩西与亚伦同出祝福的职分之别：摩西是以先知身分同贺，按圣职权柄作中保的仍唯独亚伦一人；紧接“耶和华的荣光向众民显现”既显明上帝威严临格，更以天火悦纳祭物印证全套圣工。",
+      "key_quote_zh": "摩西虽为先知同颁祝福，然按圣职权柄作中保的唯独亚伦，终蒙主降荣光天火印证。",
+      "modern_en": "Calvin distinguishes Moses blessing as prophet from Aaron's unique priestly mediation, crowned by the manifest majesty of God's glory."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 10,
+      "verse": 1,
+      "summary_zh": "加尔文借拿答与亚比户献凡火惨死警世：即便看似轻微、出于一时疏忽而非蓄意亵渎的敬拜篡改，上帝仍极度憎恶并立降天火；若一时失察尚遭如此严罚，执迷捍卫无数粗鄙腐化的罗马教廷更当受何等惨烈刑罚！",
+      "key_quote_zh": "拿答亚比户因疏忽献凡火尚遭天火立毙，顽梗篡改纯洁敬拜者更难逃何等可畏刑罚！",
+      "modern_en": "Calvin sees Nadab and Abihu's swift doom proving God abhors every worship corruption—warning how much worse awaits obstinate Papists."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 10,
+      "verse": 3,
+      "summary_zh": "加尔文体察亚伦初享喜乐便同日痛失二子的剧创，指出摩西及时以主言拦阻他过度哀恸甚至埋怨上帝，劝勉信徒效法大卫“因你所行我便默然不语”（诗三十九9），在上帝大能手下谦卑降服静默。",
+      "key_quote_zh": "面对丧子剧痛，亚伦遵主言默然降服，正如大卫教导信徒在主大能手下静默。",
+      "modern_en": "Calvin notes Moses curbs Aaron's grief lest he murmur against God, pointing believers to David's silent submission beneath God's mighty hand."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 10,
+      "verse": 4,
+      "summary_zh": "加尔文分析，摩西禁亚伦父子举哀（虽一般祭司本可为兄弟举哀），既因众人震慑，更防私情哀恸冲淡这捍卫敬拜圣洁的震世鉴戒；然而主仍准全民哀哭，禁令仅防祭司沾染污秽而中断圣职，并非逐其离家。",
+      "key_quote_zh": "禁止亚伦父子举哀乃免私情冲淡捍卫敬拜圣洁的严峻鉴戒，并保守祭司不中断圣职。",
+      "modern_en": "Calvin explains forbidding Aaron's sons to mourn preserved this stark lesson in pure worship and kept them undefiled for uninterrupted duty."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 10,
+      "verse": 9,
+      "summary_zh": "加尔文指出，祭司供职禁饮清酒浓酒乃第二重圣洁操守；他认可耶柔米称“浓酒”含一切致醉之饮，但进一步精解此词尤指东方以枣子等果类压榨酿造、甜美诱人程度堪比葡萄酒的各类发酵果酒。",
+      "key_quote_zh": "祭司入幕禁饮一切葡萄酒与致醉果酒，显明侍立上帝前必须常保清明节制与警醒。",
+      "modern_en": "Calvin agrees with Jerome that strong drink covers all intoxicants, adding it specifically denotes sweet fermented fruit liquors like date wine."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 10,
+      "verse": 12,
+      "summary_zh": "加尔文指出，亚伦二子初任祭司尚不熟稔礼节，又因兄长惨死惊魂未定，故摩西及时提点素祭与平安祭细则以免再因无知触法；他更搬出上帝的至高权柄促其顺服，因祭司圣职本就完全建基于主命。",
+      "key_quote_zh": "摩西趁众祭司惊悸之际及时重申礼规并高举主权柄，因祭司职分完全建基于上帝命令。",
+      "modern_en": "Calvin observes Moses reminds stunned, inexperienced priests of their exact duties under God's authority, on which the priesthood rests."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 10,
+      "verse": 16,
+      "summary_zh": "加尔文指出，摩西不仅曾详尽教导赎罪祭公山羊的处置，更亲身示范作可见榜样（连孩童皆能效法），故见亚伦余子竟将祭肉焚毁时，摩西满怀敬虔焦急追查，显明在侍奉上帝的重大圣事上丝毫不容疏忽懈怠。",
+      "key_quote_zh": "摩西既言传又身教示范赎罪祭礼，面对亚伦余子失误厉声追查，圣事不容疏忽。",
+      "modern_en": "Calvin stresses Moses gave clear verbal and visible instruction on the sin-offering goat, explaining his earnest concern over Aaron's sons' slip."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 11,
+      "verse": 2,
+      "summary_zh": "加尔文指出，摩西之前古圣（如挪亚带七对洁净牲畜入方舟献祭）借圣灵默示或先祖传承早已知晓洁净与不洁之分；摩西颁布饮食律法的真正核心目的，在于竖起界墙，防止圣洁选民与外邦人任意混杂同化。",
+      "key_quote_zh": "旧约饮食洁净律首要旨意乃竖起圣俗界墙，防上帝圣洁选民与外邦混杂同化。",
+      "modern_en": "Calvin notes Noah already knew clean beasts, explaining Moses's dietary wall existed primarily to keep God's holy people separate from Gentiles."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 11,
+      "verse": 3,
+      "summary_zh": "加尔文虽对热衷寓意解经持保留态度，却不排斥古教父以“分蹄”喻明辨圣经奥秘、以“倒嚼”喻深沉默想天道；但他旋即援引歌罗西书二章十四节明确宣告：基督既将律例字据钉在十架上，新约信徒已得彻底自由。",
+      "key_quote_zh": "分蹄倒嚼虽可喻明辨默想圣道，然基督既废律法字据，新约信徒饮食已得自由。",
+      "modern_en": "Calvin cautiously allows ancient allegories on parted hoof and cud-chewing, yet affirms Christ nailed dietary ordinances to his cross (Col 2:14)."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 11,
+      "verse": 4,
+      "summary_zh": "加尔文阐明，单倒嚼不分蹄或单分蹄不倒嚼皆算不洁，借此教导人绝不可把残缺不全、半吊子的圣洁强塞给上帝；又务实指出禁摸不洁兽尸并不适用于合法供食的牛羊肉，免得将律法曲解至违背常理。",
+      "key_quote_zh": "分蹄与倒嚼缺一不可，摩西正借此教导世人绝不可拿残缺半吊子的圣洁敷衍上帝。",
+      "modern_en": "Calvin notes requiring both cloven hoof and rumination teaches we must not offer God partial purity, while exempting lawful meat from touch bans."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 11,
+      "verse": 9,
+      "summary_zh": "加尔文犀利驳斥不谙真道者将饮食律法矮化为“上帝扮作医生区分健康食物”的俗见（此说连医家也驳倒），指明上帝旨意远超肉体养生，乃在借有翅有鳞之规操练敬虔顺服，且体恤地兼顾犹大地江河稀少的实情。",
+      "key_quote_zh": "上帝颁布水产洁净之律绝非充当保健医生，乃为在日常饮食间操练选民的圣洁顺服。",
+      "modern_en": "Calvin rejects reducing dietary laws to medical hygiene—refuted even by physicians—noting God aimed at spiritual obedience, not mere health."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 11,
+      "verse": 13,
+      "summary_zh": "加尔文指出，律法所禁飞禽爬虫多是常人本能厌恶之物，显出上帝宽厚体恤、不加重担；然因人类贪欲有时竟嗜好怪诞奇食，故主在细微饮食与器皿上勒住缰绳，防人效法外邦纵欲，日日渴慕真洁净。",
+      "key_quote_zh": "主禁奇禽怪虫显出宽厚体恤，更在微末饮食上勒住贪欲缰绳，叫人日日追求真洁净。",
+      "modern_en": "Calvin notes God kindly banned mostly naturally loathed creatures, reining in human greed for exotic foods to keep true purity before Israel."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 11,
+      "verse": 43,
+      "summary_zh": "加尔文指出，本段结语彻底印证前论：摩西并非叮嘱保养身体防病，而是以“我是圣洁的，所以你们要成为圣洁”直指属灵洁净，免得百姓误以为宗教精髓仅停留在外在礼仪，忽视内心效法圣洁上帝。",
+      "key_quote_zh": "洁净之律绝非养生防病指南，乃借上帝的圣洁呼召选民超越外仪、追求圣洁。",
+      "modern_en": "Calvin stresses God cites his own holiness—not health—to warn Israel that religion rests in inward purity, not bare outward rites."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 12,
+      "verse": 2,
+      "summary_zh": "加尔文阐明，产妇洁净礼指向两大神学要义：首先提醒犹太人亚当全族皆陷天性败坏污秽，连怀胎生产亦带原罪染污；其次预表除罪救法——如今基督已废除旧礼，无须带婴孩献祭，一切洁净唯在基督里寻得。",
+      "key_quote_zh": "产妇洁净礼既见证亚当后裔生来带着败坏污秽，更指引新约信徒单在基督里寻得洁净。",
+      "modern_en": "Calvin says childbirth purification taught Adam's universal corruption and pointed to Christ, who ended the rite as our sole purity."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 12,
+      "verse": 4,
+      "summary_zh": "加尔文指出，生男七日、生女十四日的不洁关乎产后出血，其余洁净期内禁止进入圣所（外院）参与敬拜，不仅使产妇深思自身败坏光景而哀痛自省，更叫作丈夫的同受提醒，共同谦卑渴慕上帝洁净之恩。",
+      "key_quote_zh": "产妇暂离圣所外院不仅促使自己自省原罪光景，更叫夫妻同心谦卑渴慕上帝洁净之恩。",
+      "modern_en": "Calvin notes excluding new mothers from the sanctuary court during recovery humbled both wife and husband to lament human frailty and seek grace."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 13,
+      "verse": 2,
+      "summary_zh": "加尔文指出，并非一切皮疹皆属麻风，故上帝立祭司为察验官并赐明确征候以区分可愈之疹与血脉彻底腐坏的不治麻风；而在短短七日察验间便能断定真伪，端赖上帝借圣灵格外引导祭司眼目显明实情。",
+      "key_quote_zh": "上帝设立详明征候并借圣灵引导祭司眼目察验麻风，彰显圣洁分辨非凭人意乃靠主光。",
+      "modern_en": "Calvin notes God gave clear diagnostic signs separating ordinary rashes from incurable leprosy, trusting his Spirit to guide priests' eyes."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 13,
+      "verse": 29,
+      "summary_zh": "加尔文作简明医学与律法辨析：此处所论绝非老年寻常秃顶或普通病症引发的无害脱发，而是专指由麻风侵蚀引起的脱发；正因某些斑秃初看似与麻风难分，律法才必须详加区分，免冤枉洁净之人。",
+      "key_quote_zh": "律法严谨区分寻常秃发与麻风蚀发，既守圣洁界限，亦保护洁净之人免遭误判蒙冤。",
+      "modern_en": "Calvin notes Moses separates leprosy hair loss from ordinary aging or benign alopecia so clean people are never wrongly condemned."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 13,
+      "verse": 44,
+      "summary_zh": "加尔文阐明，“灾病在他头上”意即祭司公开宣判其承受当得耻辱，免得污秽蔓延会众，显明摩西将麻风视作上帝公开加羞的惩戒记号；耶利米哀歌四章十五节呼喊“不洁净的，躲开吧”正是化用此律。",
+      "key_quote_zh": "祭司公开宣判麻风者不洁并隔离营外，既护会众免受玷污，亦作罪恶招致羞辱的警钟。",
+      "modern_en": "Calvin reads 'his plague is in his head' as public sentence of ignominy protecting the camp, noting Lamentations 4:15 echoes the leper's cry."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 13,
+      "verse": 58,
+      "summary_zh": "加尔文感念上帝无限慈悯使我们今日不再遭遇神秘的“衣服大麻风”，却同时提醒：上帝容虫蛀衣裘、铁锈蚀器、令衰败环绕人类，正是要叫我们举目之处皆看见罪恶所招致的刑罚记号。",
+      "key_quote_zh": "上帝虽免去衣服麻风，仍借虫蛀铁锈环绕世人，叫我们举目即见罪恶的刑罚。",
+      "modern_en": "Calvin thanks God's clemency that garment leprosy is unknown today, yet notes moths and rust still keep sin's curse before our eyes."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 14,
+      "verse": 2,
+      "summary_zh": "加尔文阐明，麻风痊愈后仍须行庄严赎罪礼，意在教导百姓深切体认上帝何等憎恶污秽；而上帝将察验接纳之权赋予祭司，不仅因祭司预表基督，也预映新约教会牧者共同承担的属灵分辨职分。",
+      "key_quote_zh": "大麻风得愈仍须行庄严赎罪礼，既显上帝深恶污秽，亦印证教会辨别接纳的圣职。",
+      "modern_en": "Calvin notes solemn expiation after leprosy taught God's hatred of impurity and gave priests a discerning ministry shared by pastors today."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 14,
+      "verse": 3,
+      "summary_zh": "加尔文指出，祭司出营察验时命利未人协办预备祭物，自己专司核心圣职；整套洁净礼仪旨在操练蒙恩者常存两项认真觉悟：一是痛切憎恶自身的罪污败坏，二是配得地珍视上帝搭救自己的宏恩。",
+      "key_quote_zh": "整套洁净礼旨在培养两大觉悟：痛恨自身罪污，并配得地珍视上帝搭救的宏恩。",
+      "modern_en": "Calvin sees Levites assisting the priest's exam, noting the cleansing rite trained healed sinners to loathe vice and rightly prize God's grace."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 14,
+      "verse": 10,
+      "summary_zh": "加尔文指出，正如婴孩第八日受割礼接入教会，麻风被逐等同死人者亦在第八日蒙献祭接纳，宛如重获新生；末后按贫富酌减祭牲更教导：上帝衡量奉献不看物资本身价值，乃看人按所赐甘心乐意的敬虔之心。",
+      "key_quote_zh": "上帝衡量奉献绝不看祭物本身价码，乃看人按所赐甘心乐意献上的敬虔之心。",
+      "modern_en": "Calvin compares the leper's eighth-day renewal to infant rebirth, noting God weighs offerings by pious willingness rather than intrinsic value."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 14,
+      "verse": 34,
+      "summary_zh": "加尔文同样庆幸今日不再见“房屋大麻风”，并揭示其公义缘由：上帝既赐给以色列人超乎万邦的非凡特权，他们若玷污所蒙厚恩便理当承受更严厉奇特的惩戒，令后世读来惊叹敬畏。",
+      "key_quote_zh": "上帝既赋予以色列超群特权，其忘恩玷污恩赐便理当招致房屋麻风等奇特严惩。",
+      "modern_en": "Calvin rejoices house leprosy is unknown now, noting Israel's rare privileges rightly brought unusually severe penalties for ingratitude."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 15,
+      "verse": 2,
+      "summary_zh": "加尔文将男子梦遗与漏症（淋病）的洁净规条归入第七诫补编，指出这些看似私密的身体不洁礼仪最终同指一大属灵实情：污秽的世人无法自洁，必须向外寻觅洁净之源，即我们在基督献祭里终得享的真洁净。",
+      "key_quote_zh": "身体漏症的洁净律归根结底指明人无法自洁，唯有借基督献祭方能得着真洁净。",
+      "modern_en": "Calvin links male bodily discharge rules to the Seventh Commandment, pointing unclean humanity beyond itself to cleansing in Christ's sacrifice."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 15,
+      "verse": 19,
+      "summary_zh": "加尔文简明区分妇女两类血漏——寻常行经与持久不止的血漏——指出律法在经期内定立分居期、禁止同房，而经期之外的异常血漏则须行洁净献祭，借此在日常伦常间操练节制与敬畏圣洁之心。",
+      "key_quote_zh": "律法严谨区分寻常经期与异常血漏并定分居洁净之规，于日常伦常中操练圣洁节制。",
+      "modern_en": "Calvin distinguishes regular menstruation from prolonged hemorrhage, noting both required separation and purification to train bodily restraint."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 1,
+      "summary_zh": "加尔文指出，本章详述摩西先前在其他节期中一笔带过的七月年度赎罪大日；经文特意标明此律颁布于拿答与亚比户因疏忽冒犯祭坛遭击杀之后，正是借这惨烈鉴戒令亚伦格外战兢持守赎罪圣礼。",
+      "key_quote_zh": "年度赎罪大日之律特在拿答亚比户遇毙后颁布，正借惨烈鉴戒促祭司战兢守礼。",
+      "modern_en": "Calvin notes Moses details the annual Day of Atonement right after Nadab and Abihu's death to instill solemn care around God's altar."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 2,
+      "summary_zh": "加尔文阐明，大祭司一年唯独一次在赎罪日进入至圣所，旨在防止频繁出入滋生轻慢麻木、折损应有的敬畏（平常外坛洒血已足）；此事教导信徒切忌因疏忽显出轻蔑，唯当以谦卑节制之心亲近上帝。",
+      "key_quote_zh": "大祭司一年仅入至圣所一次以防熟而生慢，教导信徒当存谦卑节制敬畏亲近上帝。",
+      "modern_en": "Calvin explains restricting inner-sanctuary entry to once yearly prevented casual familiarity, teaching humble modesty before God."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 3,
+      "summary_zh": "加尔文概述大祭司沐浴穿圣衣、先为己献公牛公羊、再取百姓两只公山羊的庄严仪程，重申祭司身穿殊异圣衣正预表圣洁中保；由此可见，欲求与上帝和好切莫东张西望，基督以外绝无能满足上帝公义的纯全无瑕。",
+      "key_quote_zh": "欲求与上帝和好切莫东张西望，基督以外绝无任何纯全无瑕能满足上帝的公义。",
+      "modern_en": "Calvin summarizes Aaron's vesting and offerings, stressing that outside Christ no purity exists anywhere capable of satisfying God's justice."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 7,
+      "summary_zh": "加尔文阐明，两只山羊展现双重赎罪预表——一只宰杀流血，一只放逐旷野作弃绝之物，二者皆应验于基督：祂既作涂抹世罪的羔羊，又甘愿作替我们担负咒诅的被弃者。",
+      "key_quote_zh": "两只山羊的宰杀与放逐皆应验于基督：祂既是赎罪羔羊，又甘作担负咒诅的被弃者。",
+      "modern_en": "Calvin shows both goats—the slain victim and banished scapegoat—were fulfilled in Christ, who both blotted out sin and bore away our curse."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 12,
+      "summary_zh": "加尔文指出，大祭司带血入至圣所前须先烧香使烟云遮掩施恩座免得死亡，此神圣记号向人宣告：罪人唯独借中保馨香的代求遮蔽，方能在威严圣洁的上帝面前存活；至于细部叙述略非严格按时序，则无需拘泥。",
+      "key_quote_zh": "香烟云彩遮掩施恩座免祭司死亡，显明唯借中保馨香代求遮蔽，人方能在主前存活。",
+      "modern_en": "Calvin notes the incense cloud veiling the mercy-seat lest Aaron die proves sinners survive before God's majesty only through mediation."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 16,
+      "summary_zh": "面对“人岂能玷污上帝祝圣之圣所”的疑问，加尔文辨明：上帝的圣洁本身虽永不受世人罪污改变，但圣所既设在罪人中间，人的不洁便必然波及一切圣物与祭坛，足证世人连敬拜中都无法不带进罪污，亟需洁净。",
+      "key_quote_zh": "连至圣所与祭坛尚须因会众之罪行洁净礼，铁证罪人一切作为都无法不搀杂污秽。",
+      "modern_en": "Calvin resolves the paradox of cleansing the sanctuary: God's holiness stays untouched, yet sinful worshipers inevitably taint sacred things."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 17,
+      "summary_zh": "加尔文指出，赎罪期间将一切民众驱离会幕恰如一场暂时放逐，叫人触目惊心地体认：因自身罪孽玷污圣所，自己本被隔绝在上帝面光之外，甚至若无新赦免临到，连亲近和好救法的资格都已彻底丧失。",
+      "key_quote_zh": "赎罪时人人须远离会幕犹如暂时被逐，警醒世人因罪本已彻底丧失亲近上帝之资格。",
+      "modern_en": "Calvin reads excluding everyone from the tabernacle as temporary banishment reminding Israel their sins barred them from God's presence."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 20,
+      "summary_zh": "加尔文指出，归与阿撒泻勒的活羊虽是律法中唯一无血祭，仍凭联结前一只被杀之羊才具赎罪效力；祭司按手羊头公开认罪、将咒诅转嫁其上，宛如圣灵亲授范本，教导信徒在私下亦当主动自责并恳求赦免。",
+      "key_quote_zh": "祭司按手活羊公开认罪犹如圣灵亲授范本，教导各信徒当诚心自责并恳求主赦。",
+      "modern_en": "Calvin calls the scapegoat the sole bloodless offering—linked to the slain goat—modeling voluntary self-condemnation and prayer for pardon."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 26,
+      "summary_zh": "加尔文指出，放走担罪山羊者竟须洗衣沐浴方准回营，借此触目惊心的记号令信徒越发憎恶己罪的骇人污秽；由此更灿然映照出基督的浩大慈爱——祂甘愿出到城外作我们的被弃之物，亲身承当一切咒诅。",
+      "key_quote_zh": "放羊者沾污须浴越发显出罪之可憎，更反衬基督甘愿出城外替我们作被弃者的宏恩。",
+      "modern_en": "Calvin notes washing after releasing the accursed goat deepened horror at sin and magnified Christ going outside the city as our outcast."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 16,
+      "verse": 29,
+      "summary_zh": "加尔文指出，设立永恒的公众赎罪日并命百姓刻苦己心，意在借严肃悔改默想坚固信心，叫他们凭圣礼性的确凿明证深信自己真在上帝面前得洁净，直指日后日期满足时基督所成就的终极赎罪。",
+      "key_quote_zh": "赎罪日刻苦己心的外在圣礼，正是叫信徒借严肃悔改笃信上帝借基督赐下的真洁净。",
+      "modern_en": "Calvin explains the permanent Day of Atonement trained serious penitence as a sacramental pledge of full cleansing fulfilled in Christ."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 1,
+      "summary_zh": "加尔文指出，此番开场宣告虽字面与其他导言相似，实则专指一事：因埃及与迦南异邦已败坏到彻底践踏自然律的地步，上帝才不得不逐一列举本该令人齿冷而无须多言的乱伦恶行，严防选民沾染。",
+      "key_quote_zh": "唯因异邦恶俗已彻底践踏自然之律，上帝才不得不逐一明令禁止令人齿冷的乱伦恶行。",
+      "modern_en": "Calvin notes this preface specifically guards Israel against Egyptian and Canaanite abominations that trampled even basic laws of nature."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 4,
+      "summary_zh": "加尔文指出，积习难改犹如沉疴难医，人尤易顽固效法恶例，故上帝高举圣言律例将百姓拉回正道：盯住世人行径而不单仰望上帝圣言何等荒谬！“我是耶和华”更在选民与异邦间立起截然隔断的围墙。",
+      "key_quote_zh": "盯住世俗恶例而不单仰望上帝圣言何其荒谬，主颁律例正要在选民与异邦间筑起界墙。",
+      "modern_en": "Calvin notes ingrained habits die hard like chronic disease, so God sets his Word above human customs as a partition wall from heathen ways."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 5,
+      "summary_zh": "加尔文指出，摩西虽在劝戒婚姻贞洁的语境中道出“人若遵行就必因此活着”，此语却具普世重磅教义分量——保罗在罗马书十章五节正是据此界定律法之义，以生命应许庄严印证整部律法。",
+      "key_quote_zh": "律法“行这些事的必因此活着”虽出于婚戒语境，却是保罗界定律法之义的纲领。",
+      "modern_en": "Calvin notes that though set amid marriage laws, 'do them and live' is a broad axiom grounding Paul's view of legal righteousness."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 6,
+      "summary_zh": "加尔文务实界定“骨肉之亲”的范围：此开篇总则并非禁绝一切亲戚（如表亲堂亲间通婚仍获准许），而是专指下文逐条列明的乱伦亲等，明确禁止与同父或同母姊妹等近亲结合。",
+      "key_quote_zh": "禁娶骨肉之亲专指下文逐条列明的乱伦亲等，清晰划定婚姻圣洁而不滥禁远亲。",
+      "modern_en": "Calvin limits 'near of kin' strictly to the prohibited incestuous degrees listed below—allowing cousins while barring half-sisters."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 16,
+      "summary_zh": "加尔文斥责那些将本节歪曲为“仅禁在兄长生前夺嫂”的劣等解经家：同一语境、相同措辞岂可随意割裂曲解？摩西律法毫不含糊地将娶亲兄弟遗孀与娶父妻、叔母一并定为乱伦并永远禁止。",
+      "key_quote_zh": "岂可割裂同一语境的相同禁令？摩西律法毫无疑义地禁止迎娶亲兄弟的遗孀。",
+      "modern_en": "Calvin rejects readings limiting this ban to a brother's life, holding it unquestionable that Moses forbids marrying a brother's widow."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 18,
+      "summary_zh": "加尔文反驳顽梗之人借“在妻子还活着的时候”妄称丧妻后便可续娶妻妹的诡辩：解经必须体察立法者整段明言的本意——此处既已明禁妻姐妹乱伦，附带之语更斥责同时娶姐妹酿成姐妹相争的残忍，绝非放宽禁令。",
+      "key_quote_zh": "岂可断章取义妄称丧妻后可娶妻妹？解经须察立法者本意，此节重申乱伦与争风之禁。",
+      "modern_en": "Calvin refutes claims that 'in her lifetime' permits marrying a deceased wife's sister, urging readers to weigh the Lawgiver's plain intent."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 20,
+      "summary_zh": "加尔文指出，虽然一切淫乱皆玷污人，奸淫邻舍之妻的罪污更为深重——既践踏婚姻的神圣盟约，又混淆血脉生出非法后裔，因此上帝公义地将奸淫列为必遭严审的外邦可憎恶行之一。",
+      "key_quote_zh": "奸淫邻舍之妻既践踏婚姻圣约又混淆血脉，其罪污远甚寻常淫乱，列为外邦可憎恶行。",
+      "modern_en": "Calvin stresses adultery carries grosser impurity than other fornication by violating marriage's sanctity and confounding lawful lineage."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 21,
+      "summary_zh": "加尔文联系申命记更详尽的论述指出，摩西在此简明痛斥亵渎性假敬拜——尤其是将亲生儿女经火献给摩洛这一极端污秽可憎的拜偶像暴行，随后并及交鬼行巫等邪术，严守真敬拜不容增减。",
+      "key_quote_zh": "将儿女经火献与摩洛乃极端可憎的亵渎邪祭，摩西借此严禁一切外邦迷信与巫术。",
+      "modern_en": "Calvin links this brief ban to Deuteronomy's fuller indictment of sacrificing children to Moloch alongside spiritism and magical arts."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 22,
+      "summary_zh": "加尔文指出，律法不仅禁绝奸淫，更严斥一切违逆自然羞耻之心的逆性邪欲；上帝特举两类悖逆天性之恶，暴露世人一旦放纵情欲便堕落至比禽兽更卑劣的疯狂，连按上帝形像所造之人竟沦落与兽行淫，令人战栗。",
+      "key_quote_zh": "世人一旦放纵逆性邪欲便堕落至比禽兽更疯狂的境地，令人对罪性深渊生出极大敬畏。",
+      "modern_en": "Calvin observes banning unnatural lusts and bestiality exposes how unchecked human depravity sinks below brute beasts to inspire horror."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 24,
+      "summary_zh": "加尔文援引古谚“良法源于恶俗”解释：这些骇人听闻的污秽丑行原该永远埋没于沉默之中，唯因迦南列邦放纵堕落至极点、彻底触怒上帝，主才不得不将其公之于众并作为毁灭迦南人的重要缘由以警醒选民。",
+      "key_quote_zh": "良法每每源于遏制恶俗，主公开迦南骇人丑行正为警醒选民切勿重蹈被地吐出的覆辙。",
+      "modern_en": "Calvin cites the proverb 'good laws spring from evil habits,' noting Canaan's extreme depravity forced God to name these sins as a warning."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 18,
+      "verse": 26,
+      "summary_zh": "加尔文指出，上帝不仅借迦南毁灭的严威警戒百姓，更将明朗圣律与异邦丑行形成对比：缺乏真光的外邦人四处迷失尚不足奇，唯独蒙赐律法正道的以色列若仍偏离上帝，便毫无推诿之辞。",
+      "key_quote_zh": "缺乏真光的外邦人迷失尚不足奇，蒙赐律法明路却仍偏离的选民便更加无可推诿。",
+      "modern_en": "Calvin contrasts God's clear Law with heathen darkness: Gentiles straying without light is unsurprising, leaving Israel inexcusable."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 1,
+      "summary_zh": "加尔文点出全章劝勉的双重旨意：不可凭己意衡量事奉上帝之道而当效法上帝本性，并须从立志圣洁起步；世人最难脱去肉体私情效法主，反爱沉睡于自身污秽中，妄图借宗教外貌遮掩丑恶。",
+      "key_quote_zh": "事奉上帝当效法主本性而非凭己意，切莫沉睡污秽中却拿外在宗教仪表作遮羞布。",
+      "modern_en": "Calvin says this call teaches Israel to measure worship by God's holy nature rather than self-conceit or hiding filth behind outward piety."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 3,
+      "summary_zh": "加尔文将本节归入第五诫阐释，指出上帝命人“孝敬（敬畏）父母”绝非仅停留在口头礼节，而是必然包含顺服与遵从——唯有发自内心的敬重方能使儿女温顺听命，切实活出孝道真义。",
+      "key_quote_zh": "上帝所命孝敬父母绝非仅停留在礼貌敬重，而是必然生发出温顺听命的实际顺服。",
+      "modern_en": "Calvin ties this to the Fifth Commandment, showing that true reverence for parents goes beyond polite respect to embrace willing obedience."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 11,
+      "summary_zh": "加尔文阐明，上帝将一切欺骗、谎言与克扣皆归入偷盗范畴，禁止无论以诡计或暴力侵害邻舍；摩西所用的希伯来动词兼含欺瞒与落空人望之意，可见主旨在于约束百姓摒绝一切狡诈，彼此诚实以待。",
+      "key_quote_zh": "上帝将一切诡计欺骗与暴力剥夺同列偷盗，旨在遏制狡诈、促选民彼此诚实相待。",
+      "modern_en": "Calvin notes God classifies both deceit and violence as theft, restraining all craft and broken faith so his people deal honestly."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 14,
+      "summary_zh": "加尔文指出，律法在“不可杀人”下涵括一切不义伤害，尤严斥欺凌盲聋等本该唤起人怜悯的困苦弱者；凡心中尚存一丝人性者，遇盲人必唯恐其跌倒、见其迷路必伸手搀扶，岂忍心置绊脚石坑害！",
+      "key_quote_zh": "凡心存一丝人性者见盲人必忧其跌倒并伸手搀扶，虐待弱势困苦者实属极其残忍。",
+      "modern_en": "Calvin places harming the deaf and blind under the Sixth Commandment, condemning cruelty toward the afflicted whose misery demands pity."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 16,
+      "summary_zh": "加尔文解析“往来搬弄是非（racil）”隐喻商贩四处搜罗兜售流言，指出造谣毁谤实乃挥舞恶舌流无辜人之血；凡借毒舌使弟兄陷入危难困窘者，在上帝面前皆被定罪为作假见证陷害人的恶徒。",
+      "key_quote_zh": "搬弄是非者如商贩兜售谣言，实乃以毒舌流无辜之血，在主前同列作假见证之罪。",
+      "modern_en": "Calvin links 'talebearer' (racil) to peddling false rumors like a merchant, warning venomous tongues shed blood as false witnesses."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 17,
+      "summary_zh": "加尔文提醒不可盲从后人分节与强加转折词，指出摩西全部生活律例皆根植于十诫；“不可心里恨你的弟兄”独立有力地证明，第六诫不仅禁手行凶，更直指人心深处隐藏的怨恨。",
+      "key_quote_zh": "摩西一切生活律例皆根植于十诫，禁心怀恨意正显明上帝律法直审人心隐秘之恶。",
+      "modern_en": "Calvin reads the opening clause independently without 'but,' noting Moses's rules all rest on the Decalogue and ban hidden hatred."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 18,
+      "summary_zh": "加尔文指出，上帝旨意远超禁止互杀，乃要求心灵洁净脱离一切仇恨与报复——因复仇欲乃一切敌意之源，故“不可杀人”下凡与弟兄相爱相悖者悉数受禁，而“爱人如己”正借鲜明对比印证此真义。",
+      "key_quote_zh": "复仇欲乃一切仇恨之源，上帝借爱邻舍如己的对比明示：凡违背弟兄相爱者皆属受禁。",
+      "modern_en": "Calvin explains vengeance breeds enmity, so banning murder forbids all hostility to love and commands loving neighbors as ourselves."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 20,
+      "summary_zh": "加尔文阐明，虽在上帝眼中为奴与自主并无分别，但在地上法庭境遇不同、玷污许配婢女引发的后果有别于自由妇人；故此罪按本性虽当处死，上帝体恤百姓软弱而在民法上酌情减刑并令献赎愆祭。",
+      "key_quote_zh": "虽在主前奴隶与自由人无别，地上民法仍体恤软弱酌情调整刑罚，却绝不轻纵罪责。",
+      "modern_en": "Calvin separates equal standing before God from civil courts, noting God eased the penalty for a betrothed maid out of forbearance."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 23,
+      "summary_zh": "加尔文认为果树“受割礼”同样归属第一诫：既叫犹太人在树木间也看见自己蒙收纳的记号，更显明大地一切出产未经圣化前皆如凡俗不洁，惟上帝儿女方配享用；而顺服禁食三年者更蒙应许收获丰厚倍增的祝福。",
+      "key_quote_zh": "果树禁食三年犹如受割礼，表明大地出产唯经上帝圣化方洁，顺服者更必蒙丰收厚报。",
+      "modern_en": "Calvin ties tree 'circumcision' to the First Commandment: earth's fruit is profane until sanctified, while obedience wins richer crops."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 27,
+      "summary_zh": "加尔文指出，禁剃头角与胡须并无神秘玄机，唯一目的即是设立界障将选民与异邦隔开——因人性最易随波逐流效法他人习俗、彼此传染恶习，故主特意严防以色列人因柔顺盲从外邦仪风而滑向败坏。",
+      "key_quote_zh": "人性最易效法外俗、互染恶习，主禁剃头角与胡须正为立起界障，防选民盲从异邦。",
+      "modern_en": "Calvin sees banning heathen grooming customs purely as a protective barrier, since humans are deeply prone to adopt foreign habits and vices."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 29,
+      "summary_zh": "加尔文驳斥将“不可辱没女儿使她为娼”牵强转解为属灵行淫的平庸说辞，亦斥责仅限于禁设公娼的狭隘读法，指明此律明证一切婚外性关系在主前永属非法，普遍要求父母以圣洁贞洁的教养守护儿女。",
+      "key_quote_zh": "禁令绝非单指公娼或牵强寓意，乃明令父母以圣洁教养守护儿女，禁绝一切非法淫行。",
+      "modern_en": "Calvin rejects weak allegories or narrowing this to brothels, reading a general command for parents to guard daughters in chastity."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 30,
+      "summary_zh": "加尔文对照利廿六2指出，“守安息日”与“敬畏圣所”密不可分地系为一体：停工歇息绝非无所事事的虚伪敷衍，而是直接服务于会幕敬拜与献祭——离了敬拜上帝这一终极目标，单单闲歇便沦为儿戏。",
+      "key_quote_zh": "停工守安息日与敬畏圣所密不可分，脱离敬拜上帝这一终极目的的单纯歇息不过儿戏。",
+      "modern_en": "Calvin notes coupling Sabbath rest with sanctuary reverence proves resting from work serves worship; idle rest without worship would be mockery."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 32,
+      "summary_zh": "加尔文指出，上帝在白发老人身上映照出几分尊严荣光，使其近乎父母般配受敬重；敬老本是自然律所刻的常识——正如雅典剧场中市民冷漠不让座、唯有知礼者起立礼敬老翁的古事所彰显的普世良知。",
+      "key_quote_zh": "上帝威严荣光映照在白发长者身上，起身敬老既出圣律明命，亦合自然良知。",
+      "modern_en": "Calvin notes sparks of God's majesty shine in the aged like parents, citing the Athens theater story to show nature teaches respect."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 33,
+      "summary_zh": "加尔文指出，若律法未特提寄居外人，以色列人便易误以为不害同胞即尽全责；上帝特意将孤弱客旅托付给选民如同亲人，并提醒他们昔日在埃及作客的经历，命他们毫无例外地向一切人施行公道与仁爱。",
+      "key_quote_zh": "主命选民如待亲人善待寄居客旅，打破狭隘族界，促人无例外向万民行公义。",
+      "modern_en": "Calvin notes Moses adds precepts for strangers lest Israel restrict justice to compatriots, commanding universal equity rooted in Egypt's memory."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 35,
+      "summary_zh": "加尔文辨明“审判（mishpat）”既可狭义指法官秉公断案、不徇私情好恶，亦可广义指一切正直公道——总括谴责一切违背诚信正直的不义行为，继而自然过渡到下文精准公平的度量衡与田界规条。",
+      "key_quote_zh": "审判一词既命法官秉公断案不偏袒，更总括禁止商贸度量与日常交往一切不义。",
+      "modern_en": "Calvin notes 'judgment' (mishpat) both charges judges with impartial justice and broadly condemns every breach of integrity in weights and trade."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 19,
+      "verse": 36,
+      "summary_zh": "加尔文呼应十诫序言阐明双重顺服根基：一方面本于创造天地之主的至高权柄，理当心存敬畏绝对顺服；另一方面本于出埃及救赎鸿恩，叫蒙救得安的百姓怀感恩之心甘心乐意降服在赐恩之主的律法之下。",
+      "key_quote_zh": "顺服律法基于双重根基：创造主至高权柄唤起敬畏，救赎主宏恩激发甘心。",
+      "modern_en": "Calvin echoes the Decalogue's preface: God claims obedience both by supreme authority as Creator and by gratitude as Redeemer from Egypt."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 20,
+      "verse": 1,
+      "summary_zh": "加尔文痛斥献儿女给摩洛乃极度可憎的渎神罪：亚伯拉罕后裔本蒙上帝收纳为己有，将上帝所生之子交予偶像作奴，不仅是赤裸裸地劫夺上帝主权，更企图竭尽所能涂抹消灭上帝的圣约恩典，故必处极刑。",
+      "key_quote_zh": "将蒙上帝收纳的圣约儿女献与偶像，实乃劫夺主权、企图涂抹圣约恩典的滔天亵渎。",
+      "modern_en": "Calvin condemns offering children to Moloch as detestable sacrilege—robbing God of his covenant offspring and trying to blot out his grace."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 20,
+      "verse": 11,
+      "summary_zh": "加尔文指出，本章借明文刑罚印证前文乱伦禁令：前章传召百姓到主前叫良心厌罪，本章以刑罚震慑侥幸放纵者——企图以奸淫之种玷污亚伯拉罕圣裔者，绝后遭剪除纯属公义。",
+      "key_quote_zh": "前章以良心厌罪，本章以严刑慑侥幸，绝不容奸淫败坏亚伯拉罕的圣洁族裔。",
+      "modern_en": "Calvin notes Moses backs chapter 18's conscience warnings with civil penalties, judging barren extinction just for those tainting Abraham's line."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 20,
+      "verse": 13,
+      "summary_zh": "加尔文指出，因并非人人甘心顺服教诲，律法遂以严刑惩治毫无敬虔之心的藐视者；他并深表震惊：几乎所有异邦竟愚昧残暴到近乎纵容令人闻之色变的逆性大罪，虽最恶劣者也羞于公然辩护，却仍纵容其横行。",
+      "key_quote_zh": "异邦竟愚昧堕落到近乎纵容逆性大罪，故上帝立严刑遏制毫无敬虔之心的顽梗藐视者。",
+      "modern_en": "Calvin marvels that Gentile nations tolerated disgraceful unnatural crimes almost with impunity, explaining why God ordained severe penalties."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 20,
+      "verse": 18,
+      "summary_zh": "加尔文指出，经期同房竟判如此严厉之罚，正足显此罪之深重——男女竟堕落至此，明证其心中毫无一丝羞耻节操；上帝不仅定罪外在恶行，更审断那驱使人彻底丧失自然廉耻之心的兽性情欲冲动。",
+      "key_quote_zh": "上帝不仅审断外在污行，更严厉审断那驱使人丧失自然羞耻节操的失控兽性情欲。",
+      "modern_en": "Calvin sees the severe penalty exposing total loss of modesty, stressing God judges not only the act but brutal lust degrading natural feeling."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 20,
+      "verse": 22,
+      "summary_zh": "加尔文指出，摩西在此三度叮嘱选民切勿效法外邦恶俗、当谨守律法界限，绝非多此一举，因为人心极易滑入认同世俗败坏；继宣告迦南列邦因此遭逐后，主再三督责免得以色列挣脱上帝圣洁之轭。",
+      "key_quote_zh": "人心极易认同世俗败坏，摩西三度以迦南遭逐为鉴，戒选民莫挣脱律法之轭。",
+      "modern_en": "Calvin notes Moses repeats his warning a third time because human hearts easily slip into foreign vices unless restrained by Canaan's doom."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 20,
+      "verse": 25,
+      "summary_zh": "加尔文紧扣上节指出，此句巧妙联结道德洁净与饮食洁净两大主题：上帝既借禁绝乱伦显明圣洁旨意，亦同样借分辨洁净与不洁牲畜将选民从万邦分别出来，叫百姓在生活一切层面见证自己归属圣洁上帝。",
+      "key_quote_zh": "上帝将婚姻贞洁与饮食分别紧密相连，旨在使选民于生活各层面见证自己归属圣洁主。",
+      "modern_en": "Calvin links this conclusion to the previous verse, showing God unites bans on incest and unclean foods to separate Israel wholly as his own."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 21,
+      "verse": 1,
+      "summary_zh": "加尔文指出，祭司在丧礼等事上的严苛禁令皆为一旨：使代表基督位格的祭司借显著标记有别于常人、彰显独特圣洁；这些律例看似微末琐细，实则是旧约阶梯，逐步引导以色列人拾级而上认识属灵圣洁。",
+      "key_quote_zh": "代表基督位格的祭司须具独特圣洁记号，微末礼规乃引导以色列步向属灵圣洁的阶梯。",
+      "modern_en": "Calvin explains priests' strict mourning limits set apart those representing Christ, serving as legal steps lifting Israel to spiritual purity."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 21,
+      "verse": 7,
+      "summary_zh": "加尔文指出，律法要求祭司婚姻贞洁端庄、杜绝家门羞辱，正与新约保罗在提前三2及多一6对牧师治家严明、妻儿端庄的要求一脉相承，免得教会治理者遭轻视；而“我使他成圣”更显选民收纳之恩系于祭司中保。",
+      "key_quote_zh": "律法要求祭司婚姻圣洁正如新约牧者治家之规，既免圣职蒙羞，亦凸显中保成圣之恩。",
+      "modern_en": "Calvin links priestly marriage purity to Paul's pastoral household rules (1 Tim 3:2), noting adoption rested on a sanctified priesthood."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 21,
+      "verse": 9,
+      "summary_zh": "加尔文阐明，祭司的端庄贞洁延及女儿，是以部分代全体（提喻）囊括敬虔家教之全貌——儿女皆须受美德与贞洁陶冶；祭司之女行淫竟遭火焚重刑，正因她的放荡与亵渎圣职的渎神重罪交织在一起。",
+      "key_quote_zh": "祭司之女行淫遭严惩既要求圣职严守敬虔家教，更因放荡兼具亵渎圣职之罪。",
+      "modern_en": "Calvin reads the rule for a priest's daughter by synecdoche as requiring godly family discipline, explaining the harsh penalty as sacrilege."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 21,
+      "verse": 13,
+      "summary_zh": "加尔文指出，大祭司标准更高，须娶本民中处女而不娶寡妇；他辨明复数“本民”即本族百姓，并敏锐观察到若高龄大祭司丧妻，限娶处女之规反更近似劝其守独身，免得暮年再娶反招无数困扰与世人讥笑。",
+      "key_quote_zh": "大祭司须娶本民处女彰显极高圣洁标准，亦防年老圣职人员轻率续弦招致困扰与嘲笑。",
+      "modern_en": "Calvin reads 'his peoples' as compatriots, noting requiring a virgin practically urged older widowed high priests to remain single."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 21,
+      "verse": 17,
+      "summary_zh": "加尔文不作猎奇细究各类残障，而直指核心神学：禁有残疾祭司近坛恰如禁献残疾祭牲，教导以色列人唯有毫无瑕疵的完全中保方能赎罪——世人自以为是硬塞给上帝的残缺功德不仅不能讨主喜悦，反被定为污秽。",
+      "key_quote_zh": "禁残疾祭司近坛显明唯独无瑕基督能赎罪，世人自恃残缺功德在主前皆污秽。",
+      "modern_en": "Calvin skips curious anatomical detail to stress the main point: rejecting blemished priests proved no defective human merit can appease God."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 21,
+      "verse": 22,
+      "summary_zh": "加尔文指出，残疾祭司虽仍准吃圣物（因天生残疾不算不洁），却唯独禁任献祭中保，由此恰暴露出利未旧礼的内在残缺——在堕落凡人中根本寻不见足以完满呈明真理的中保，唯有仰望基督补全一切缺欠。",
+      "key_quote_zh": "残疾祭司可食圣物却禁作中保，恰暴露利未旧礼残缺，引信徒仰望完全基督。",
+      "modern_en": "Calvin notes permitting blemished priests to eat holy food while barring mediation exposes the old priesthood's built-in imperfection."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 1,
+      "summary_zh": "加尔文指出，摩西由天生残疾转向外在偶然沾污：健康祭司一旦染污亦须暂停圣职直至洁净；摩西更向祭司严正宣告，尊贵的祭司特权绝不能减轻其渎职罪责，反而使他们承担比常人更重的守法义务。",
+      "key_quote_zh": "尊贵祭司特权绝非开脱罪责的护符，反令祭司承担比常人更重的守法圣洁责。",
+      "modern_en": "Calvin notes temporary uncleanness barred even sound priests from duty, stressing that sacerdotal privilege increases rather than lessens guilt."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 10,
+      "summary_zh": "加尔文指出，严禁外人（非祭司家眷）擅吃圣物具备双重用意：既维护圣物威严免遭混同于寻常饭食，又预先遏制祭司贪婪贩卖圣物摆设俗宴的陋习；此饮食圣俗之别，正为叫人时刻品味基督的圣洁尊严。",
+      "key_quote_zh": "严禁外人擅食圣物既护圣礼威严、遏祭司贪婪，更叫选民于饮食间品味基督的圣洁。",
+      "modern_en": "Calvin explains barring outsiders from sacred food guarded holy majesty, curbed priestly greed, and kept a taste of Christ's sanctity alive."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 14,
+      "summary_zh": "针对“祭司若纵容圣物遭滥吃岂该反获赔偿”的疑问，加尔文澄清：此处乃指百姓无意间误食本应按上帝规定拨归祭司的那份圣物，因此责令误食者照数偿还并加赔五分之一，以维护上帝为祭司设立的供养权。",
+      "key_quote_zh": "误食应归祭司之圣物者须加五分之一偿还，旨在维护上帝为事奉者所立的合法供养权。",
+      "modern_en": "Calvin clarifies this law addresses laypeople unwittingly eating the portion God reserved for priests, requiring restitution plus one-fifth."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 17,
+      "summary_zh": "加尔文阐明，摩西反复强调祭牲绝不可有残疾瘦弱，外在健全正是警戒古民不可半心半意敷衍事奉——上帝憎恶心怀二意者（箴十一20）；更借此指引百姓仰望独一无瑕祭物基督，在祂以外绝无纯全能满足上帝。",
+      "key_quote_zh": "严禁献残疾祭牲既斥责半心半意的敷衍事奉，更指引信徒单仰望完全无瑕的真祭基督。",
+      "modern_en": "Calvin explains banning blemished animals warned against half-hearted worship (Prov 11:20) and pointed solely to Christ's flawless perfection."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 19,
+      "summary_zh": "加尔文纠正将希伯来词“蒙悦纳（ratson）”误译为“照你们己意”的错解，指此词专指上帝的恩宠美意；并以此安慰新约信徒：只要我们的奉献源于真重生，基督必用自己的宝血洗净其中的一切残缺瑕疵。",
+      "key_quote_zh": "只要奉献出于真正重生之心，基督必用宝血洗净我们事奉中一切欠缺与瑕疵。",
+      "modern_en": "Calvin corrects 'at your will' to God's 'good pleasure' (ratson), assuring saints Christ's blood washes blemishes from renewed service."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 22,
+      "summary_zh": "加尔文指出，对并非因许愿或律法强制所献的甘心祭，上帝宽容允许体型瘦小或肢体稍有盈亏之牲，显明无强制义务时容有更大余地；然底线依然清晰：凡带有显著残障的祭牲绝不蒙上帝悦纳。",
+      "key_quote_zh": "甘心祭虽容更大宽容，但任何带显著残障的祭牲仍绝不蒙圣洁上帝悦纳。",
+      "modern_en": "Calvin notes God granted wider latitude for voluntary freewill offerings than vowed ones, while still rejecting any notable deformity."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 25,
+      "summary_zh": "加尔文驳斥犹太拉比对此节的牵强杜撰（因律法原本即禁不洁外邦人献圣祭），指明摩西乃严禁以色列人从外邦人手中买来残疾牲畜充作上帝的食物，免得选民贪图廉价而拿外邦劣畜搪塞主。",
+      "key_quote_zh": "严禁从外邦人手中买残疾牲畜献祭，防备选民贪图廉价而拿劣物搪塞上帝。",
+      "modern_en": "Calvin rejects rabbinic guesses—since Gentiles were already barred from sacrificing—reading a ban on buying defective animals from foreigners."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 27,
+      "summary_zh": "加尔文指出，禁献未满八天的初生幼畜既是防止以寒酸幼胎行骗敷衍（祭物既称上帝的食物，便当慷慨献上），也是仿效割礼顾及适当成长与成熟期，既防虐幼恶习蔓延至日常饮食，更护献祭庄重。",
+      "key_quote_zh": "禁将初生未满八日幼畜献坛，既防吝啬敷衍，亦如割礼般顾及生命的适当成熟。",
+      "modern_en": "Calvin notes barring newborn animals until the eighth day prevented stingy, fraudulent offerings and respected maturity just as in circumcision."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 28,
+      "summary_zh": "加尔文指出，禁同日宰杀母畜与幼崽虽兼责残忍，但紧扣全章献祭脉络与下节“尊我圣名”的结语，此律首先针对献祭礼仪，严防上帝的圣坛沦为毫无怜悯与节度的野蛮屠宰场（如独眼巨人窟）。",
+      "key_quote_zh": "禁同日献杀母畜与幼崽旨在维护圣坛仁慈节度，绝不容圣所沦为野蛮屠宰场。",
+      "modern_en": "Calvin notes that while cruelty is condemned, the context primarily guards God's altar from becoming a savage, Cyclopean slaughterhouse."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 22,
+      "verse": 32,
+      "summary_zh": "加尔文阐明，“不可亵渎我的圣名”与“尊我为圣”互为表里，旨在保护纯洁敬拜不受丝毫败坏：唯独不偏离主命、诚实敬拜者方为尊主名为圣，凡世人擅自臆造的敬拜花样，无一不是对圣名的公然亵渎。",
+      "key_quote_zh": "不偏离主命的纯洁敬拜才是尊主名为圣，世人一切擅自臆造的敬拜花样皆属亵渎。",
+      "modern_en": "Calvin teaches we hallow God's name strictly by pure, prescribed worship, warning that every human fancy devised in religion profanes it."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 4,
+      "summary_zh": "加尔文指出，摩西列举的诸节期皆与安息日密切相关，并首置逾越节（其奥秘归入第一诫）：该礼仪原将百姓分别为圣归上帝，防范其随从外邦假神迷信，而岁岁守节更是帮助以色列永志出埃及救赎之恩。",
+      "key_quote_zh": "岁岁守逾越节既防选民滑向异邦假神迷信，更助以色列世世代代永志救赎奇恩。",
+      "modern_en": "Calvin links all annual feasts to the Sabbath, noting Passover guarded Israel from heathen idols and kept their redemption perpetually fresh."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 10,
+      "summary_zh": "加尔文辨明“俄梅珥（Omer）”兼指量器与“一捆（一把）”，在此译作“一把”初熟庄稼最为贴切生动——它鲜活展现秋收起首将头生之果献于祭司摇祭，并为五十日后献新麦饼的五旬节作预备。",
+      "key_quote_zh": "献上一把初熟麦穗既生动象征将收成之首归给上帝，亦为五旬节献新麦饼作预备。",
+      "modern_en": "Calvin prefers 'handful' over the dry measure 'omer' as a vivid symbol of harvest's beginning preparing the way for Pentecost's new loaves."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 24,
+      "summary_zh": "加尔文直斥犹太拉比妄称吹角节乃记念以撒获救、以羊代献之说为毫无根据的胆大杜撰；他更赞同合理解释：七月初一吹角正因其紧邻七月初十，意在以号声预先唤醒预备人心迎接庄严的赎罪日。",
+      "key_quote_zh": "吹角节绝非拉比杜撰的记念以撒，乃在七月初一以角声预先唤醒人心迎接赎罪日。",
+      "modern_en": "Calvin dismisses the baseless rabbinic claim linking Trumpets to Isaac's ram, viewing it instead as a solemn preparation for Atonement."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 27,
+      "summary_zh": "加尔文考证希伯来复数“赎罪（kippurim）”意指平息主怒、涂抹罪债：之所以用复数，正因人所犯之罪繁多各异，需多重和好挽回；禁食刻苦是百姓公开认罪伏法，然唯借献祭方能真正满足公义赎罪。",
+      "key_quote_zh": "赎罪日复数词根见证人罪繁多，禁食乃公开认罪伏法，唯献祭能成就真正的赎罪。",
+      "modern_en": "Calvin notes plural 'atonements' (kippurim) reflects our manifold sins: fasting confessed guilt, while sacrifice alone made satisfaction."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 29,
+      "summary_zh": "加尔文借此严厉刑罚指出上帝何等喜悦谦卑痛悔之心：当上帝唤醒人对烈怒的敬畏、召人哀哭悔改之际，若有人仍贪享安逸奢华，便暴露出极度粗鄙的麻木与藐视，遭从民中剪除绝非过苛。",
+      "key_quote_zh": "当上帝召人流泪痛悔之际仍贪图安逸奢华，实属极度麻木藐视，遭严惩毫不足奇。",
+      "modern_en": "Calvin stresses God prizes an afflicted, humbled heart—making ease and luxury during a call to tears gross contempt worthy of cutting off."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 34,
+      "summary_zh": "加尔文对比逾越节与住棚节：逾越节记念主手奇迹救人脱离即刻死亡，住棚节则颂扬主在旷野流离无定时日日不绝的持续护理——百姓日后安居美宅时追忆昔日贫乏旷野，便更深感恩赞美主手引领。",
+      "key_quote_zh": "逾越节记念瞬息脱死，住棚节颂赞旷野日日护理，叫安居美宅者永志昔日主恩。",
+      "modern_en": "Calvin contrasts Passover's swift rescue with Tabernacles' celebration of daily wilderness care so settled Israelites remember God's hand."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 36,
+      "summary_zh": "加尔文说明住棚节唯首尾两日停工守圣会，中间七日住棚献祭；他考证“严肃会”词根并指出上帝体恤百姓农闲便利，特意择在收藏庄稼之后设节，彻底消除百姓借口农忙怠慢敬拜的托辞。",
+      "key_quote_zh": "上帝特意在收割农闲时设住棚严肃会，体恤民便同时彻底消除怠慢敬拜的借口。",
+      "modern_en": "Calvin notes God scheduled Tabernacles after harvest for Israel's convenience, removing every excuse for neglecting the seven-day feast."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 23,
+      "verse": 40,
+      "summary_zh": "加尔文指出，手持美好树枝欢庆，教导以色列人须以喜乐欢欣守住棚节：既记念主在风餐露宿的旷野如老鹰展翅覆翼眷顾列祖，更献上真挚感恩，颂赞上帝在应许之地为他们预备如此安舒的家园。",
+      "key_quote_zh": "持枝欢庆住棚节既记念主如鹰覆翼守护旷野列祖，更感恩主在应许之地赐下安居。",
+      "modern_en": "Calvin reads the festive branches as summoning joy—recalling God shielding wilderness Israel like an eagle and giving a comfortable homeland."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 5,
+      "summary_zh": "加尔文在此总结第二诫外在敬拜的最后部分，先论与灯台相对的陈设饼；其核心教训在于提醒百姓，连我们献给上帝的感恩之礼也唯独借中保的献祭方蒙悦纳——世人所出一切若未经宝血洁净皆无纯洁可言。",
+      "key_quote_zh": "世人连感恩之礼亦唯借中保献祭方蒙悦纳，凡人所出一切若未经宝血洁净皆非纯全。",
+      "modern_en": "Calvin closes Second Commandment rites with showbread, teaching even gratitude pleases God only when purged by the Mediator's blood."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 10,
+      "summary_zh": "加尔文说明此亵渎圣名案与犯安息日案虽发生年代未详、前后相隔，合并叙述最利串联历史；并赞许希伯来词“咒诅（刺穿）”的精妙隐喻——出言侮慢滥用上帝圣名，恰如持利刃刺穿主名般令人战栗。",
+      "key_quote_zh": "侮慢滥用上帝圣名在希伯来语中喻如利刃刺穿圣名，彰显亵渎之罪何等可憎可畏。",
+      "modern_en": "Calvin pairs this blasphemy case with Sabbath-breaking for order, admiring the Hebrew image of insulting God's name as 'transfixing.'"
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 13,
+      "summary_zh": "加尔文强调，用石头打死亵渎者绝非出自民意冲动或血气狂热，乃是摩西求问上帝后凭明确神圣启示宣判；听见亵渎的见证人须按手犯人头上并率先动手，象征将流血的罪责尽数归回罪犯本人头上。",
+      "key_quote_zh": "处决亵渎者绝非暴民私意狂热，乃出上帝明示，见证人按手其头象征罪责尽归罪犯。",
+      "modern_en": "Calvin stresses the blasphemer died by divine verdict—not mob zeal—with witnesses laying hands on his head to place blame on him."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 15,
+      "summary_zh": "加尔文指出，侮慢圣名判处死刑正铁证第三诫旨在维护上帝圣名当得的尊荣敬畏；“咒诅”涵括一切亵渎不洁、玷污主荣之言——诸如诬控上帝不公或残忍、妄言攻击主性情与作为，无论本地人或外人皆必受审。",
+      "key_quote_zh": "第三诫旨在护卫圣名尊荣，凡诬控上帝不公残忍的亵渎污言皆同列咒诅圣名之重罪。",
+      "modern_en": "Calvin notes capital punishment guards Third Commandment reverence, defining 'cursing' as profane speech accusing God of injustice."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 17,
+      "summary_zh": "加尔文由此转入印证第六诫的民刑律例：首定杀人者必由法庭依法宣判处死（“打死人”即致命重伤致死），摩西以立法者简明笔法将此条置于首位，正为与十诫第六诫直接呼应并印证上帝对诫命的庄严捍卫。",
+      "key_quote_zh": "司法律例首定杀人偿命并须经法官依法判决，直接呼应并庄严捍卫十诫第六诫。",
+      "modern_en": "Calvin opens Judicial Law confirmations of the Sixth Commandment here, noting Moses requires formal judicial death sentences for mortal violence."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 18,
+      "summary_zh": "加尔文指出，凡打死他人牲畜者即便并未从中图利，亦须照数赔还——因为衡量损人过失绝不只看侵占获利，更看伤人意图或一时暴怒冲动所造成的实际损失，律法要求切实赔偿以维系人际公道。",
+      "key_quote_zh": "损人牲畜即便未牟私利仍须照赔，因律法既审伤人意图亦追讨暴怒冲动所酿实损。",
+      "modern_en": "Calvin observes that killing another's beast demands restitution even without profit, since guilt rests on injury or reckless passion, not gain."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 19,
+      "summary_zh": "加尔文阐明“以伤还伤、以眼还眼”的防暴必要：若无对等严惩，精通伤人之术的恶徒必肆意打断穷人手脚，既嘲弄受害者更藐视上帝律法；同时清晰区分财产与人命——牲畜之损可赔偿，人命绝非金钱可抵。",
+      "key_quote_zh": "以伤还伤的严律遏制恶徒肆意伤残贫弱，并划明界线：牲畜可赔，人命绝非金钱可抵。",
+      "modern_en": "Calvin defends proportionate penalties to deter villains from maiming the poor, noting animals may be repaid while human life cannot be bought."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 24,
+      "verse": 22,
+      "summary_zh": "加尔文赞叹“同归于一例”打破以色列人的民族傲慢：尽管上帝在圣约上赐给选民诸多特权，但在公义刑律上却将寄居外人一视同仁纳入保护，彰显创造全人类的上帝眷顾远方万民，绝不容恶徒肆意欺凌弱势外人。",
+      "key_quote_zh": "同归于一例打破选民傲慢，彰显创造万民的上帝护卫全人类公义，不容欺凌寄居外人。",
+      "modern_en": "Calvin praises applying equal law to foreigners against Israelite pride, showing the Creator protects all humanity from lawless violence."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 8,
+      "summary_zh": "加尔文称七个安息年后的禧年为最显赫的第三重安息：每逢第五十年人身、房屋与产业全面归回更新；此制既照顾公众福祉、救助贫民免致永失自由，更维系上帝亲手奠定的社会秩序，同时深藏基督释放的属灵预表。",
+      "key_quote_zh": "禧年使人身与产业全面更新，既济助贫弱、维系上帝秩序，更遥指基督的属灵释放。",
+      "modern_en": "Calvin calls the fiftieth-year Jubilee the grandest Sabbath, restoring persons and property to relieve the poor and uphold God's social order."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 20,
+      "summary_zh": "加尔文指出，人心若不先除掉对上帝的不信，便永远找得到狡黠借口违背主命；第七年不种不收直至第八年秋方有新粮，确似绝佳推诿，故上帝预先应许第六年赐三倍丰收，彻底治服世人忧虑饥荒的不信之心。",
+      "key_quote_zh": "若不先治服对上帝的不信，世人总能编造貌似合理的饥荒借口，拒绝顺服主的诫命。",
+      "modern_en": "Calvin warns men never obey God until distrust is cured, noting God met Israel's plausible fear of famine with a promised triple harvest."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 23,
+      "summary_zh": "加尔文指出，“地不可永卖”乃以色列特例、难照搬他国：约书亚拈阄分地犹如主亲手安顿，更根本是上帝保有全地永久产权，使选民永记自己是蒙恩寄居的客旅佃户。",
+      "key_quote_zh": "上帝宣告全地永久产权唯独归祂自己，使选民永记自身不过是承蒙恩典寄居的客旅。",
+      "modern_en": "Calvin notes banning permanent land sales was unique to Israel's lot-divided inheritance, as God kept the freehold so they remembered his gift."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 24,
+      "summary_zh": "加尔文指出，禧年到来前不仅至近亲属可赎回贫民所卖田地，连原卖主若力有余亦可自行赎回——此宽容远超外邦仅靠契约条款方准赎回的惯例；及至第五十年禧年，一切买卖作废，犹如上帝重新分地归还原主。",
+      "key_quote_zh": "容许贫民亲赎并在禧年废除田地买卖，犹如每五十年上帝亲手更新地业归还贫弱原主。",
+      "modern_en": "Calvin contrasts God's generous redemption right—even for sellers—with heathen laws, noting Jubilee reset every land grant every fifty years."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 29,
+      "summary_zh": "加尔文剖析城内房屋与乡间房舍之别：城屋买卖满一年未赎即成永业、禧年不归还，而无城墙村庄的房屋因与农田唇齿相依、缺之则无从耕作，故上帝公义定规其同属田产，每逢禧年一并归还原主。",
+      "key_quote_zh": "城屋逾年永售而乡村农舍随田在禧年归还，显出上帝律法体恤农耕实情的精湛公义。",
+      "modern_en": "Calvin notes why walled city houses could be permanently sold after a year while village homes reverted at Jubilee: rural life needs fields."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 32,
+      "summary_zh": "加尔文指出，特许利未人随时赎回城邑房屋且禧年必免费归还，并永禁出卖郊野牧场，并非偏私利未人，乃关乎全民福祉——唯有保障生计，这群受主委派如哨兵般驻守各地的宗教导师方能稳守岗哨教导百姓。",
+      "key_quote_zh": "保障利未人城邑与郊野永不失落非为偏私，乃使信仰哨兵安于职守造福全民。",
+      "modern_en": "Calvin notes protecting Levitical cities and pastures served the whole nation, keeping God's spiritual sentries stably posted at their stations."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 39,
+      "summary_zh": "加尔文体察人性现实：奴隶劳作常被估作雇工两倍，因世俗主人的仁慈绝难真正宽待奴仆如同雇工，故上帝设律约束主权，命待卖身同胞如雇工且在禧年连同儿女一并释放（较第七年更为宽厚彻底）。",
+      "key_quote_zh": "世俗主人罕能自发仁慈待奴如雇工，故上帝立律约束权势并在禧年连其儿女一并释放。",
+      "modern_en": "Calvin notes masters rarely spare slaves like hired men, so God curbed harsh rule and freed impoverished Hebrews with their children."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 42,
+      "summary_zh": "加尔文指出，上帝宣告“他们是我的仆人”，明示任何人霸占希伯来人为永久奴隶即是公然侵犯上帝因出埃及救赎而取得的主权；虽暂许短期雇役，此恩典原则正呼应保罗在弗六9戒勉主人切记天上同有一主。",
+      "key_quote_zh": "选民既蒙主赎出埃及成为上帝的仆人，霸占同胞作永奴便是公然侵犯上帝的独有主权。",
+      "modern_en": "Calvin notes God claims redeemed Israelites as his property—forbidding perpetual bondage—echoed in Paul's warning to masters (Eph 6:9)."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 44,
+      "summary_zh": "加尔文指出，律法准许对外邦奴仆行使可传子孙的永久所有权，原与当时列邦通例一致；上帝之所以唯独将亚伯拉罕后裔从寻常奴役命运中豁免出来，正是为了以显明特权彰显祂作为以色列唯一解放者的救赎大恩。",
+      "key_quote_zh": "律法沿用列邦外奴通例而特豁免希伯来同胞，正为以显明特权见证上帝救赎解放之恩。",
+      "modern_en": "Calvin notes allowing hereditary foreign slavery followed ancient custom, highlighting God's special mercy exempting Abraham's freed race."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 25,
+      "verse": 47,
+      "summary_zh": "加尔文澄清此处“寄居的外人”专指住在迦南地境内的外族（若被卖往海外，此律便无从施行）；无论亲属代赎抑或本人积财自赎，皆可随时按距禧年剩余年数公平折价赎身，严防寄居强豪苛待落难同胞。",
+      "key_quote_zh": "准许卖身给境内富豪外人的希伯来人随时按年折价赎身，严护落难选民免受苛刻奴役。",
+      "modern_en": "Calvin clarifies 'stranger' means resident aliens inside Canaan, granting impoverished Hebrews and their kin a fair prorated right of redemption."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 3,
+      "summary_zh": "加尔文指出，若主按严苛公义审察人行则律法应许尽落空，唯借恩约悦纳信徒微弱顺服方生效；旧约借现世赏罚显明父爱与公义，远比福音时代更显豁直观。",
+      "key_quote_zh": "若上帝严苛查察人功则应许尽落空，唯借恩约悦纳顺服，旧约方显父爱。",
+      "modern_en": "Calvin stresses conditional promises fail without grace, noting God displayed fatherly rewards and rods more openly before the gospel."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 4,
+      "summary_zh": "加尔文赞叹上帝本可如昔日降吗哪般一言赐饱，却刻意借按时降雨、五谷丰登的自然节令施恩，好叫祂慈父般的眷顾常活现于眼前；上帝既与子和好，便白白厚赐人所不配之福，同时也慈爱赏赐信徒虽微弱的顺服。",
+      "key_quote_zh": "上帝刻意借按时降雨与节令丰收施恩，好叫慈父般的眷顾常活现在信徒日常眼前。",
+      "modern_en": "Calvin notes God could rain manna yet uses seasonal rain to display daily fatherly care, liberally rewarding imperfect obedience once reconciled."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 9,
+      "summary_zh": "加尔文释明，“眷顾（转向）你们”与离弃悖逆者时“转脸不顾”相对，呼应众先知“你们转向我，我就转向你们”的恒常呼召；而“吃陈粮又挪出陈粮腾地放新粮”则刻画连年丰稔，绝无荒年仓空断粮之虞。",
+      "key_quote_zh": "上帝转向眷顾选民则仓廪陈新相接、永无断粮之虞，印证先知转向主必蒙眷顾的应许。",
+      "modern_en": "Calvin explains God 'turning' to cherish Israel echoes the prophets' call to return, promising successive harvests so storehouses never go bare."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 11,
+      "summary_zh": "加尔文阐明，“在你们中间立我的帐幕”固然指向可见圣所，深意却在于确证圣所绝非空洞虚设的招牌——上帝必以实在的扶助与护卫大能印证祂真住在选民中间，使属灵实体与外在记号完全表里相符。",
+      "key_quote_zh": "圣所绝非空洞虚设的外在记号，上帝必以实在护卫大能证明祂真实住在选民中间。",
+      "modern_en": "Calvin emphasizes God's promise to set his tabernacle among them guarantees the sanctuary is no empty sign, but backed by real saving power."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 14,
+      "summary_zh": "加尔文指出，前文柔声应许意在使人甘心乐意顺服（因唯甘心顺服方蒙悦纳），然因我们肉体极其怠惰，上帝不得不续加可畏威吓作为鞭策——连尚存罪性残余、未彻底更新的真信徒，亦极需此警策驱除懒散。",
+      "key_quote_zh": "上帝先以应许吸引甘心顺服，又加威吓作鞭策，连仍存罪性残余的信徒也亟需此警醒。",
+      "modern_en": "Calvin notes God prefers willing obedience lured by promises, yet adds terrifying threats as a spur needed even by half-renewed believers' sloth."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 15,
+      "summary_zh": "加尔文细致辨析，“厌弃律例、背弃盟约”绝非指一时软弱疏忽的偶发过犯，而是直指蓄意叛离上帝敬拜的顽恶背道者——上帝特意描绘无法拿“无心之失”遮掩的公然叛逆，继以强敌入侵劫掠之祸作为公义报应。",
+      "key_quote_zh": "经文严斥厌弃律例乃指蓄意背道而非偶发软弱，彻底堵死拿误犯开脱的借口。",
+      "modern_en": "Calvin clarifies 'despising statutes' targets deliberate apostasy rather than frail stumbles, leaving gross rebellion no cover under error."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 18,
+      "summary_zh": "加尔文指出，逐级递增的“七倍惩罚”彰显上帝的慈悲节度：起初主仅轻责试探，唯当百姓叠加顽梗不肯悔改、公然与上帝宣战时，刑罚方层层加重；主越温和待人，人越当警醒，免得安逸滋生骄傲、与主鞭较劲。",
+      "key_quote_zh": "刑罚逐级递增正显主原存慈悲轻责，唯当人因安逸生骄、公然与主抗衡时重罚方临。",
+      "modern_en": "Calvin notes escalating sevenfold penalties show God's mild start: severity mounts only when obstinate pride wages war against his gentle rod."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 21,
+      "summary_zh": "加尔文考证希伯来词“keri”，别出机杼地取“漫不经心、视灾为偶然”之义：凡对上帝审判麻木忽视、归诸运气者，必遭主以难测烈怒回击，怒手永不收回（赛九12）。",
+      "key_quote_zh": "视上帝审判为偶然巧合而漫不经心行事者，必见主怒永不转消、刑罚之手依然伸出。",
+      "modern_en": "Calvin reads keri as walking 'at adventures'—treating God's judgments as mere chance—warning that his outstretched hand will never turn away."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 25,
+      "summary_zh": "加尔文阐明，“使刀剑临到你们”指一切外邦敌军都是上帝公义报应的合法行刑官——正如众先知反复宣告，亚述与迦勒底皆在主帅上帝麾下作祂的斧斤与怒杖；以色列连战连败正彰显主言真实及其悖逆何等深重。",
+      "key_quote_zh": "亚述与迦勒底外敌皆是上帝麾下的斧斤与行刑官，选民连败正显明上帝圣言真实无误。",
+      "modern_en": "Calvin explains hostile foreign swords act as executioners under God's command—like Assyria his axe—proving both God's truth and Israel's guilt."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 26,
+      "summary_zh": "加尔文指出，上帝不仅能借天地旱荒闭锁出产降灾，更可“断绝粮杖”——哪怕手中有粮、按秤分饼果腹，吃后仍永不得饱足，彰显天时丰歉与食物滋养之力全然操在上帝主权手中，离主赐福便丰衣仍饥。",
+      "key_quote_zh": "纵使手中有粮、按秤分食仍吃不饱足，彰显食物的滋养效力全系于上帝的赐福主权。",
+      "modern_en": "Calvin explains breaking 'the staff of bread' shows God can starve sinners even amid plenty—denying nourishment so full hands stay unsatisfied."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 29,
+      "summary_zh": "加尔文痛叹“吃儿女的肉”这令人难以置信的惨剧竟在以色列史上屡次应验（如耶利米哀歌所记慈心妇人亲煮己子），借此发出振聋发聩的警诫：人若罪上加罪不断激怒上帝，落入永生上帝审判之手何等可畏！",
+      "key_quote_zh": "围城食子惨剧在史上屡验，震撼警世：人若罪上加罪激怒主，落入上帝手中何等可畏！",
+      "modern_en": "Calvin cites Lamentations on mothers boiling their own children to show how horrifying it is to fall into God's hands after piling up sin."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 34,
+      "summary_zh": "加尔文指出，上帝连土地亦纳入第七年安息之律，旨在唤起百姓对安息日更深敬畏；以色列既自干渎圣日又贪婪剥夺土地安息，上帝遂以荒凉流放“强行替地讨回安息”，用被迫荒废取代本该甘心守的安息年。",
+      "key_quote_zh": "以色列贪婪剥夺土地的安息年，主遂以荒凉被掳强行替地讨回本该甘心守的安息。",
+      "modern_en": "Calvin notes God tied land rest to the Sabbath to deepen reverence, punishing Israel's greed with forced desolation to repay lost rest."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 39,
+      "summary_zh": "加尔文指出，为防未死于刀剑饥荒的幸存者自夸脱险，上帝宣告另一种更惨的报应——在罪孽中慢慢消瘦枯竭；藐视上帝者终必软弱到连风吹草动与自己影子都惊骇战栗，此生不如死之境远比一刀毙命更悲惨。",
+      "key_quote_zh": "藐视上帝的幸存者终必软弱到惊惧自身影子，此慢慢枯竭的煎熬远比一刀毙命更凄惨。",
+      "modern_en": "Calvin warns survivors not to boast: wasting away in terror at their own shadow is a far more wretched curse than falling at a single blow."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 40,
+      "summary_zh": "加尔文盛赞严厉咒诅中突放的恩典曙光：即便是最顽梗狂悖、因长久犯罪亲手断绝一切赦免指望的罪人，只要真正认罪谦卑、诚心转回寻求主面，上帝必因记念自己信实的圣约而回心转意、重新施恩和好。",
+      "key_quote_zh": "纵然顽梗罪人亲手断绝一切盼望，只要诚心认罪转回，上帝必因记念圣约而再施恩宠。",
+      "modern_en": "Calvin marvels that amid awful curses Moses opens mercy to obstinate sinners: whenever they truly confess and humble themselves, God relents."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 26,
+      "verse": 43,
+      "summary_zh": "加尔文指出，逐出圣地无异剥夺继承权，因圣地必先经净化除去污秽方能恢复纯洁敬拜；然上帝旋即缓和严酷之语，借完成时态确凿宣告：即便在看似最严厉的管教流放中，祂也绝不将选民彻底厌弃灭绝。",
+      "key_quote_zh": "即便逐出圣地犹如剥夺产业，上帝在最严厉的管教中仍恪守圣约，绝不彻底弃绝选民。",
+      "modern_en": "Calvin notes exile stripped Israel's inheritance until the land was purged, yet God swiftly tempers rigor by vowing never to cast them off."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 27,
+      "verse": 1,
+      "summary_zh": "加尔文梳理古代两类奉献——永献毁灭（cherem）与圣殿实用许愿——指出本章定立不便实履之愿的折价赎回规矩；并解释“按许愿人的力量（手所能及）”正是摩西体恤贫穷匮乏者、量力估价的慈爱惯用语。",
+      "key_quote_zh": "律法定立许愿赎回之规并按贫民力量估价，显明主律法兼具严明与体恤。",
+      "modern_en": "Calvin distinguishes irredeemable anathema (cherem) from redeemable vows, noting Moses adjusts valuations for the poor according to their means."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 27,
+      "verse": 11,
+      "summary_zh": "面对“不洁之畜何以许愿”之问，加尔文释明：合祭之畜须如实献上不得擅换，不洁之畜则非登坛献祭，乃由祭司定公价变现供圣殿用，原主赎回须加罚五分之一以儆轻率。",
+      "key_quote_zh": "不洁之畜许愿并非登坛献祭，乃估价归圣殿用，原主赎回加罚五分之一以儆轻率许愿。",
+      "modern_en": "Calvin explains unclean vowed beasts were never sacrificed but priced for temple use, adding a one-fifth fine on redemption to curb rash vows."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 27,
+      "verse": 14,
+      "summary_zh": "加尔文指出，房地分别归圣的赎回规矩体现精妙平衡：既维护敬虔誓愿不受轻慢，又防止合法屋主被逐离家或良田荒废失耕；百姓许愿献屋原是向上帝祈求合家安康稳居，借赎金礼敬主而不毁生计。",
+      "key_quote_zh": "房地许愿的折价赎回之律既护敬虔威严，又不致驱民离家荒废良田，尽显神圣智慧。",
+      "modern_en": "Calvin notes redeeming dedicated houses and fields balanced reverence for vows with civic good, neither evicting owners nor idling land."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 27,
+      "verse": 26,
+      "summary_zh": "加尔文援引古谚“一罐灰刷两面墙”辛辣讽刺世人虚荣好炫：因头生牲畜依法早已归属上帝，故严禁将其再拿来许愿炫耀敬虔——拿主原有之物再献给主，无异献上偷来的赃物、企图一物两用讨巧邀功。",
+      "key_quote_zh": "头生牲畜既已归上帝，再拿来许愿无异一罐灰刷两墙，乃献偷来之物邀功。",
+      "modern_en": "Calvin mocks human vanity—whitewashing two walls from one pot—noting God barred vowing firstlings already his as offering stolen goods."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 27,
+      "verse": 30,
+      "summary_zh": "加尔文阐明，上帝将本属自己君王岁入般的什一奉献转拨给利未人，正彻底堵住其余支派埋怨负担过重之口：祭司不过是奉上帝之名代收的司库，拒交什一便是公然欺瞒主、犯下亵渎抢夺圣物的重罪。",
+      "key_quote_zh": "什一奉献本属上帝王权岁入，主转拨供养利未人，拒交便是公然亵渎抢夺上帝之物。",
+      "modern_en": "Calvin calls tithes God's royal revenue ceded to Levites as his receivers, barring complaints and making refusal sacrilegious fraud."
+    },
+    {
+      "bookId": "LEV",
+      "chapter": 27,
+      "verse": 34,
+      "summary_zh": "加尔文以卷末结语总括全书权威：上帝不仅在西奈山颁布两块法版十诫，更亲附详明释义阐明圣心；摩西由此双重坚立全书信实——既因其直接出自上帝的至高权威，亦因忠信仆人已按主命毫无私添地传授给选民。",
+      "key_quote_zh": "上帝不仅颁布十诫更亲附律例阐明圣心，借至高神圣权威与摩西忠信传授坚立全书。",
+      "modern_en": "Calvin notes Moses's closing seals the entire Law—the Decalogue plus God's own exposition—with divine authority and faithful apostolic delivery."
+    }
+  ]
+}
