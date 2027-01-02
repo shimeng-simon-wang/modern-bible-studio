@@ -1,0 +1,1126 @@
+{
+  "bookId": "AMO",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "阿摩司称“阿摩司的话”，绝非自夸凭己意立言，而是紧接指明出于“默示”；上帝亲自兴起先知并以圣灵引导他们，确保他们丝毫不参私意，只忠实传达从上帝领受的圣言。",
+      "key_quote_zh": "阿摩司虽称自己的话，却随即标明出于默示，显明先知唯忠实传达上帝圣言。",
+      "modern_en": "Calling these 'the words of Amos' is no boast: adding 'which he saw' proves he spoke solely as God's Spirit-guided minister."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 2,
+      "summary_zh": "阿摩司借用约珥“耶和华必从锡安吼叫”之语却另有侧重：约珥旨在反击恶人轻慢主静默、宣告主大能护卫教会，阿摩司则借此如雷震响唤醒麻木的以色列，预示严厉审判将临。",
+      "key_quote_zh": "耶和华从锡安吼叫在约珥显主大能护民，在阿摩司则如雷惊醒沉睡悖逆的以色列。",
+      "modern_en": "Echoing Joel's roaring Lord from Zion for a fresh purpose, Amos announces the sovereign power ready to strike both foes and complacent Israel."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 3,
+      "summary_zh": "阿摩司奉差面向以色列，开篇却先审判大马士革与亚兰，看似偏题实具深意：既以周边列邦顽梗招灾作鉴戒，更显明亚兰长久试探上帝忍耐、罪恶满盈已无可救药，终必受罚。",
+      "key_quote_zh": "先知奉差向以色列却先宣判亚兰，显明列邦长久试探主忍耐、罪恶满盈终无可赦。",
+      "modern_en": "Opening an oracle to Israel by judging Damascus is strategic, showing Syria's long obstinacy exhausted God's patience and warns Israel."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 4,
+      "summary_zh": "加尔文指出耶柔米误以为便哈达继承哈薛，实则圣史明载便哈达病卧时哈薛曾见以利沙；主降火吞灭二王宫殿，意在宣告亚兰纵有雄厚财富、军力与坚固堡垒，终难阻挡上帝倾覆。",
+      "key_quote_zh": "主降火吞灭亚兰王宫，宣告一切财富、武力与坚城堡垒皆难阻挡上帝公义倾覆。",
+      "modern_en": "Correcting Jerome's sequence of Ben-hadad and Hazael, Calvin reads fire on their palaces as proving no wealth or fortress halts judgment."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "大马士革城防坚固看似牢不可破，“折断门闩”系以偏概全泛指摧毁一切防御工事；敌人之所以必能长驱直入夺取坚城，并掳掠亚兰民往吉珥，全因耶和华亲手拆毁其屏障。",
+      "key_quote_zh": "门闩象征坚城一切防卫，耶和华一旦亲手折断其屏障，再牢不可破的都城亦必失守。",
+      "modern_en": "Using 'bar' by synecdoche for every stronghold, Amos proves fortified Damascus will fall wide open once the Lord breaks its defenses."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 6,
+      "summary_zh": "非利士人占据犹大沿海的迦萨，近在咫尺伺机侵害选民；他们残忍掳掠犹大男女老幼全无怜悯，竟悉数卖交宿敌以东监禁，如此毫无人性的彻底掳掠，必然招致上帝严酷追讨。",
+      "key_quote_zh": "非利士人掳掠犹大老幼毫无怜悯并尽交以东，这等残酷绝情必招致上帝严酷报应。",
+      "modern_en": "Holding coastal Gaza near Judah, the Philistines carried off whole captive bands without pity for age or sex to hand them over to Edom."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 7,
+      "summary_zh": "先知提及迦萨华美宫殿，足见其繁华富庶，并连带宣判亚实基伦、以革伦及非利士余民尽皆灭绝：上帝定意叫这族连名号也从世上彻底涂抹，再宏伟的财力与城防亦无力自保。",
+      "key_quote_zh": "迦萨宫殿再华美、城防再坚固，亦无法阻挡上帝将非利士余民连名号一同剪除。",
+      "modern_en": "Foretelling fire on Gaza's sumptuous palaces and Philistia's remnant shows neither wealth nor walls can shield a nation doomed to vanish."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 8,
+      "summary_zh": "先知在宣判非利士灭亡后特加重言“这是主耶和华说的”，旨在确立神圣印证：非利士人彼时仗着坚固城防放肆嘲笑先知警告，故阿摩司高举至高主名，叫一切轻慢者无从抵赖。",
+      "key_quote_zh": "非利士人仗着坚防嘲笑先知警告，阿摩司遂以主耶和华圣名印证审判必定如期应验。",
+      "modern_en": "Because well-fortified Philistines laughed at prophetic threats, Amos seals their doom with the solemn authority of the Lord Jehovah's name."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 9,
+      "summary_zh": "推罗所犯之罪与迦萨如出一辙，不但长久轻慢上帝忍耐、罪恶深重，更忘却弟兄盟约，明知以东一心要彻底毁灭犹大弟兄，竟仍将流亡逃难的犹大人全数卖交以东，罪责无可宽贷。",
+      "key_quote_zh": "推罗背弃弟兄盟约，明知以东蓄意灭绝犹大仍将逃难者交予仇敌，罪重难容轻惩。",
+      "modern_en": "Charging Tyre like Gaza with long-abused patience, Amos condemns breaking brotherly covenants to hand fugitive Jews to merciless Edom."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 10,
+      "summary_zh": "主降火吞灭推罗城墙与宫殿，虽史难确考具体年代，但加尔文推论绝非迟至亚历山大大帝毁城才应验，早在马其顿兴起以前，亚述大军蹂躏并攻占该地时，这严厉预言便已先行成就。",
+      "key_quote_zh": "降火焚灭推罗宫殿的预言早在亚历山大之前，便已借亚述大军蹂躏该地率先应验。",
+      "modern_en": "While Alexander later razed Tyre, Calvin notes God's fiery judgment on its palaces likely began much earlier under Assyrian invasions."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 11,
+      "summary_zh": "先知继而直指以东本身：连未受割礼的外邦卖犹大予以东尚遭毁灭，同出于以撒、共戴圣约割礼记号的以东竟泯灭骨肉亲情、永怀忿怒拿刀追杀弟兄，其罪何等惨烈，理当受更重刑罚。",
+      "key_quote_zh": "以东与以色列同出以撒且共戴割礼记号，竟泯灭亲情永怀怒火追杀弟兄，罪加一等。",
+      "modern_en": "Sharing Isaac's bloodline and circumcision with Israel made Edom's relentless, merciless sword against its own kin far graver than pagan guilt."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 12,
+      "summary_zh": "先知以熊熊烈火比喻上帝的报应与各种毁灭：烈火一旦吞噬房屋乃至全城便无药可救，上帝向提幔与波斯拉宫殿降下的可畏怒火同样势不可挡，必将以东胸中蓄积的毒恨烧灭净尽。",
+      "key_quote_zh": "烈火一旦延烧全城便无可挽救，上帝降于提幔波斯拉的怒火必将仇敌一切毒恨焚尽。",
+      "modern_en": "Using uncontrollable fire as a picture of divine vengeance, Amos warns that God's burning wrath will devour Teman and Bozrah beyond remedy."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 13,
+      "summary_zh": "亚扪人乃罗得后裔，而罗得蒙亚伯拉罕抚育视同亲子，本与犹大源出一脉；他们竟罔顾宗亲之谊，为贪婪扩张疆界而剖开基列孕妇，犯下令人发指的暴行，难逃上帝严惩。",
+      "key_quote_zh": "亚扪人罔顾同出亚伯拉罕之脉，为贪扩疆界竟剖开基列孕妇，其贪残暴行天理难容。",
+      "modern_en": "Related to Israel through Lot, the Ammonites cast aside kinship and ripped open pregnant women simply out of greedy lust to expand borders."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 14,
+      "summary_zh": "在争战呐喊与狂风暴雨之日，烈火骤然点燃拉巴城墙并吞灭宫殿；先知借急火遇干柴及暴风旋风的鲜明比喻，宣告仇敌攻袭将如闪电般猝不及防，顷刻令亚扪王国化作荒凉废墟。",
+      "key_quote_zh": "争战呐喊与狂风暴雨喻指灾祸猝不及防，如急火遇柴般顷刻将亚扪王国化作废墟。",
+      "modern_en": "Tumult, battle cries, and tempestuous whirlwinds portray sudden, unstoppable catastrophe catching Ammon like dry wood hit by swift fire."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 1,
+      "verse": 15,
+      "summary_zh": "虽有人将原词误认作亚扪偶像“米勒公”，但下文紧接“他和他的首领一同被掳”，足证此语实指“他们的王”；君王与满朝首领齐遭掳去，宣告亚扪整个王国的彻底倾覆。",
+      "key_quote_zh": "经文并非指偶像米勒公，乃指亚扪君王与首领一同被掳，宣告整个王国的彻底倾覆。",
+      "modern_en": "Since 'he and his princes' follows, Calvin reads 'their king' rather than the idol Milcom, foretelling total collapse of Ammon's throne."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "摩押同样“三番四次”罪恶满盈（七表极致）、顽梗毫无悔意；他们竟将以东王骸骨焚烧成灰，如此连死人也不放过的残虐行径，暴露其已彻底丧失人性与公义，必招上帝报应。",
+      "key_quote_zh": "摩押竟将仇敌君王骸骨焚烧成灰，暴露其丧失一切人性与公义，罪恶满盈必受报应。",
+      "modern_en": "Like other hardened nations, Moab reached peak wickedness by burning Edom's king's bones to lime, proving it had lost all humanity."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 2,
+      "summary_zh": "烈火吞灭加略宫殿再次证明，骄傲倚恃华厦坚城绝无法挡住上帝炽烈刑罚；摩押必在喧嚷角声中灭亡——连通常能平息敌军杀意的财物掠夺也挡不住屠戮，敌军不仅夺其财，更取其命。",
+      "key_quote_zh": "骄傲坚城挡不住主烈怒，摩押必在战火喧嚷中连财物带性命一并遭敌军彻底夺去。",
+      "modern_en": "Proud palaces cannot shield Moab from fiery vengeance, and battlefield uproar shows enemies will take not only their wealth but their lives."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 3,
+      "summary_zh": "主宣告“剪除摩押中的审判官并杀尽一切首领”，意即摩押作为国家与民族将彻底消亡；人群离开政权与官长治理便无从维系一体，故毁去其执政首领便意味着王国永归覆灭。",
+      "key_quote_zh": "群体离了政权首领便无以存立，剪除摩押审判官与众首领即宣告该国彻底消亡。",
+      "modern_en": "Because no society can survive as a body without civil rulers, cutting off Moab's judge and princes signals the total end of its nationhood."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 4,
+      "summary_zh": "审判完外邦列国后，阿摩司笔锋转向大卫家执掌的犹大：无知犯罪的外邦尚且不蒙宽宥，何况明知律法却厌弃耶和华训诲、盲从背道祖先虚谎的选民，岂不如明知主意却违命的仆人受罚更重。",
+      "key_quote_zh": "无知外邦尚不蒙宽宥，明知律法却厌弃圣言、随从背道祖先虚谎的犹大岂能免罚。",
+      "modern_en": "Judging heathen nations was only the prelude: if ignorant outsiders faced wrath, Judah deserves far worse for despising God's known Law."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 5,
+      "summary_zh": "既然揭明犹大厌弃律法、随从虚谎偶像的滔天之罪，先知遂落槌宣判“我必降火在犹大，烧灭耶路撒冷的宫殿”，与前文列国同遭烈火报应，随即转向本卷首要对象北国以色列。",
+      "key_quote_zh": "犹大既厌弃主律法便与外邦同遭烈火焚宫之判，由此顺势将审判焦点直指以色列。",
+      "modern_en": "Having exposed Judah's contempt for the Law, Amos seals Jerusalem's palaces to the same devouring fire before turning squarely to Israel."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 6,
+      "summary_zh": "至此阿摩司直击所奉差专责教导的以色列：先前借列邦与犹大立下重重明镜，正为彻底惊醒北国选民；他们竟为银子卖义人、为一对鞋卖穷人，把无辜人当市井贱货肆意交易，罪恶昭彰。",
+      "key_quote_zh": "前文列国与犹大皆为照醒以色列的明镜，他们竟为区区银钱鞋履肆意贱卖无辜义人。",
+      "modern_en": "Using surrounding nations and Judah as mirrors to wake Israel, Amos indicts them for trading innocent and needy people like cheap merchandise."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 7,
+      "summary_zh": "先知先斥以色列永不知足的贪婪——原词“喘息切慕”描绘他们贪婪渴望践踏穷人头颅于尘土、屈枉困苦人正路；紧接更揭露父子同与一女子行淫，公然亵渎上帝的圣名。",
+      "key_quote_zh": "既贪婪喘息践踏穷人屈枉正道，又父子同污一女公然亵渎圣名，败坏已无底线。",
+      "modern_en": "Amos condemns insatiable greed that longs to crush the poor into dust, alongside shameless immorality profaning God's holy name."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 8,
+      "summary_zh": "本节直指权贵首领的奢靡掠夺——寻常百姓绝无力借司法勒索设宴欢饮；权贵竟公然卧在穷人典当的衣服上祭拜偶像，在假神殿中痛饮罚金买来的酒，将不义剥削与偶像崇拜融为一体。",
+      "key_quote_zh": "权贵卧在穷人典当衣服上、在假神殿中痛饮冤罚之酒，将贪腐掠夺与拜偶像合而为一。",
+      "modern_en": "Targeting wealthy magistrates who feasted on judicial plunder, Amos exposes their luxury on pledged garments and fined wine at idol shrines."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 9,
+      "summary_zh": "上帝继而追数过往奇恩以责备以色列忘恩负义：主为他们灭绝高大如香柏树、坚固如橡树的亚摩利强敌，赐下无双收纳之福，他们却闭目漠视天父慈爱明证，骄傲轻主如外邦无异。",
+      "key_quote_zh": "上帝灭绝强如香柏橡树的亚摩利人赐福选民，他们却闭目忘恩，骄傲藐视天父慈爱。",
+      "modern_en": "Recalling how he destroyed towering Amorites for Israel, God indicts their gross ingratitude in closing their eyes to his paternal love."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 10,
+      "summary_zh": "世人天性极易淡化贬低上帝恩惠，故上帝详述领他们出埃及、旷野引导四十年并承受亚摩利地等铁证，迫使忘恩的以色列回念漫长四十年间连绵不绝的奇迹护理与圣约厚恩。",
+      "key_quote_zh": "世人天性惯于淡化主恩，故上帝详数出埃及与旷野四十年奇恩以唤醒选民感恩之心。",
+      "modern_en": "Because humans naturally downplay divine favors, God cites the Exodus and forty desert years to show how deeply Israel owes him."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "上帝不仅赐地土温饱，更从以色列子弟中兴起先知与拿细耳人作属灵明灯与敬虔榜样；主反问“这岂不是真的吗”，旨在尖锐唤醒沉睡良心，叫他们面对铁证无可推诿地承认己罪。",
+      "key_quote_zh": "上帝在选民中兴起先知与拿细耳人并反问岂非实情，尖锐叩问良心叫他们无可推诿。",
+      "modern_en": "Raising prophets and Nazarites from their own youth crowned God's gifts; asking 'Is it not so?' sharply forces Israel to own its guilt."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 12,
+      "summary_zh": "表面看叫拿细耳人喝酒似属饮食小节（虽上帝的国不在乎吃喝），实则是蓄意破坏上帝亲手设立的分别为圣之制；更且严禁先知讲预言，公然封堵上帝圣言，显明他们公然背叛真道。",
+      "key_quote_zh": "逼拿细耳人饮酒并禁先知传道绝非小事，乃蓄意破坏主所立圣职并封堵上帝圣言。",
+      "modern_en": "Making Nazarites drink wine and gagging prophets was no small offense; it willfully overturned God's appointed order and silenced his Word."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 13,
+      "summary_zh": "原词兼具及物与不及物两义，加尔文首推呼应以赛亚书“你们的罪恶使我疲乏”之义：上帝被以色列深重罪孽压得如同装满禾捆嘎吱作响的车子般不堪重负，忍耐业已抵达极限。",
+      "key_quote_zh": "上帝被选民罪恶压得如满载禾捆的车子不堪重负，显明主忍耐已达极限、刑罚必临。",
+      "modern_en": "Echoing Isaiah 1:14, Calvin prefers seeing God weighed down under Israel's sins like an overloaded cart, showing patience is gone."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "继前节重担比喻（拒绝把同一动词勉强拆解为两义），先知宣告主审判临到时，快跑的、有力的、射箭的、骑马的与勇敢的壮士尽皆失力赤身逃命，一切人为勇力在主怒前归于无有。",
+      "key_quote_zh": "上帝审判骤临时，快跑壮士与弓手骑兵皆赤身奔逃，显明世俗勇力在主怒前全无用处。",
+      "modern_en": "When God's judgment strikes, swift runners, archers, horsemen, and brave warriors alike will flee naked, proving human strength utterly vain."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "面对满怀傲气轻视先知信息的百姓，阿摩司以“当听耶和华攻击你们的话”反复确立神圣权威，借此击碎其狂妄自信：纵使他们是蒙拣选、出埃及的圣约之民，仍必被上帝传唤至审判台前。",
+      "key_quote_zh": "纵使是蒙拣选出埃及的圣约之民，一旦傲慢轻慢圣言仍必被上帝传唤站立审判台前。",
+      "modern_en": "Summoning Israel to hear God's word breaks their haughty confidence, proving even the redeemed, elect nation must answer at God's bar."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 2,
+      "summary_zh": "“在地上万族中，我只认识你们，因此我必追讨你们的一切罪孽”；加尔文认为此语并非附和以色列自夸特权，而是严厉责备：蒙赐独一无二收纳深恩却忘恩悖逆，理当受比外邦更严厉的追讨。",
+      "key_quote_zh": "上帝在万族中独独收纳认识以色列，反使他们忘恩悖逆之罪更重、受追讨更严。",
+      "modern_en": "Far from flattering Israel's boast of election, 'You only have I known' is a sharp rebuke: unique covenant favor brings stricter accountability."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 3,
+      "summary_zh": "先知自本节起连用五组简明类比，首先确立自己并非空口乱嚷，而是奉上帝权威作见证与同行者；同时表明上帝借先知预告刑罚绝非无故发声，乃有深意地警醒罪人及早悔改。",
+      "key_quote_zh": "先知连用五组类比印证自己绝非空口虚言，乃奉上帝权威预先发声以促罪人及早悔改。",
+      "modern_en": "Launching five vivid analogies, Amos shows he speaks not empty words but by God's authority, warning sinners purposefully to prompt repentance."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 4,
+      "summary_zh": "狮子若无猎物岂会在林中咆哮？不敬虔人听见先知严厉警告却轻蔑讪笑“不过是空洞言辞”，先知遂斥责他们极其麻木愚昧：上帝借仆人发出雷鸣怒吼，正因审判早已锁定猎物绝不落空。",
+      "key_quote_zh": "恶人讥讽先知警告不过空响，却不知狮子咆哮正因猎物在握，上帝威严之言绝不落空。",
+      "modern_en": "A lion roars only over prey; scoffers who dismiss prophetic warnings as empty noise blindly ignore that God's judgment is already poised."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "若无捕鸟人设网，雀鸟岂会无故落网？灾祸突降时世人总妄归偶然运气，先知却警醒道，一切隐秘刑罚皆出上帝预知与布网；主绝非拿警告开玩笑，未捕到猎物前断不会轻易收起网罗。",
+      "key_quote_zh": "世人常把突发灾祸归咎偶然运气，却不知上帝早已张开公义网罗，未获猎物绝不收网。",
+      "modern_en": "No bird drops into a snare by chance; calamities are not fortune, and God will not lift his hidden nets until he catches defiant sinners."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 6,
+      "summary_zh": "城中吹角示警百姓尚且惊惶失措，何况上帝亲自发声宣告灾祸无不出自耶和华，选民竟拿警告当儿戏！先知严斥百姓灵性麻木，竟不肯因上帝烈怒的记号惊醒认罪、奔逃求主怜悯。",
+      "key_quote_zh": "城中吹角尚且令民惊惶，上帝发声预告灾祸，麻木选民竟视作儿戏不肯求怜。",
+      "modern_en": "War trumpets terrify any city, yet Israel treated God's far louder warnings as a joke instead of trembling, confessing sin, and seeking mercy."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 7,
+      "summary_zh": "上帝不仅用灾祸鞭策，更先借仆人众先知显明隐秘奥秘、预先吹响圣言号角，由此彻底剥夺以色列一切借口：凡听见上帝预先启示的警告仍拒不悔改者，其顽梗罪责必然双倍加重。",
+      "key_quote_zh": "上帝行事必先借先知显明奥秘，预先赐下警告剥夺一切借口，令不悔改者罪责倍增。",
+      "modern_en": "By revealing his secret counsel through prophets before striking, God strips Israel of every excuse and doubles the guilt of impenitence."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 8,
+      "summary_zh": "每逢先知严词斥责罪恶，世人便喧哗敌对、怪罪先知过于严苛，却忘了先知乃奉天差遣、身负神圣重托；“主耶和华发命，谁能不说预言呢”正堵住顽梗之口，宣告先知出于神圣必然不敢缄默。",
+      "key_quote_zh": "世人常怪先知严厉却忘其奉天差遣，主既如狮吼发命，忠心仆人岂敢违命缄默不言。",
+      "modern_en": "When the world resents sharp rebukes, Amos reminds them prophets do not invent their message: once the Lord speaks like a lion, they must preach."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 9,
+      "summary_zh": "以色列既不肯谦卑伏在上帝审判台前，阿摩司遂传唤外邦埃及人与亚实突人登上撒玛利亚群山充当裁判，亲眼见证城中充斥的强暴欺压；此举虽必激怒顽民，却对无可救药的叛逆极具羞辱警醒之力。",
+      "key_quote_zh": "选民既拒服上帝审判，先知遂召外邦登上撒玛利亚山作裁判，以此极大羞辱警醒顽民。",
+      "modern_en": "Because rebellious Israel rejected God's tribunal, Amos provokes and shames them by summoning pagan Egypt and Ashdod to judge Samaria's violence."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 10,
+      "summary_zh": "“他们不知道行正直的事”绝非为他们开脱为无知犯错，恰恰相反，是斥责他们早已把一切公义抛诸脑后，毫无是非羞耻地肆意在宫殿积蓄强暴抢夺之财，沦落得如同毫无理性的禽兽一般。",
+      "key_quote_zh": "不知行正直绝非无知可恕，乃斥权贵抛弃公义羞耻，在宫中肆意积蓄抢夺之财。",
+      "modern_en": "Not knowing how to do right offers no plea of ignorance; it brands Samaria's rulers as shameless brutes hoarding robbery in their palaces."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 11,
+      "summary_zh": "恶人总惯于寻觅脱身缝隙，稍见一丝空隙便幻想侥幸逃脱；阿摩司宣告敌人必四面围困以色列全地，且这仇敌乃上帝亲手武装派来，必彻底剥去以色列引以为傲的权势并抢掠其华美宫殿。",
+      "key_quote_zh": "恶人总幻想寻隙逃脱，然上帝武装的强敌必四面合围，夺尽以色列权势并掠空宫殿。",
+      "modern_en": "Wicked hearts always hunt for a loophole, so Amos declares a God-armed enemy will surround Israel on every side and strip its palaces."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 12,
+      "summary_zh": "牧人从狮口仅抢回两条羊腿或半只耳朵，看似隐约存留微末余民之望，实则绝非淡化严厉审判：先知借此残碎景象宣告，纵有极少数侥幸残存，也绝非凭己力抗衡，而是尽显全族惨遭吞噬的凄惨。",
+      "key_quote_zh": "从狮口夺回双腿半耳绝非淡化审判，乃显纵有微末残存亦无自卫之力，全族终遭吞灭。",
+      "modern_en": "Snatching two legs or an ear piece from a lion's mouth barely softens doom; any tiny remnant saved will survive purely by mercy, not defense."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 14,
+      "summary_zh": "以色列一闻上帝动怒，便妄想躲在伯特利祭坛与各样迷信献祭的盾牌背后求庇护；阿摩司特加宣告主必折断伯特利祭坛四角坠落于地，戳穿他们虚妄倚靠——那些偶像祭坛非但救不了人，反更惹主怒火。",
+      "key_quote_zh": "以色列妄拿伯特利迷信祭坛作避难盾牌，主却必折断坛角，显明偶像敬拜反加速灭亡。",
+      "modern_en": "Destroying Bethel's altar horns shatters Israel's false hope: far from shielding them, their superstitious shrines only provoked heavier wrath."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 3,
+      "verse": 15,
+      "summary_zh": "富贵权贵常被丰裕财富与高大豪宅蒙蔽双眼，自以为高居云端、任何灾祸皆鞭长莫及；先知宣告主必击毁冬宫夏宫、象牙房屋与高大华厦，叫他们认清世间豪宅绝拦不住上帝公义报应的长驱直入。",
+      "key_quote_zh": "富足豪宅极易蒙蔽人心生出虚妄安全感，主必拆毁冬夏象牙华厦显明无人能避主审判。",
+      "modern_en": "Wealth blinds elites into feeling untouchable inside grand palaces, so God promises to smash winter, summer, and ivory houses alike."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文点评此处分章欠妥，因先知实乃延续前章继续痛斥权贵富豪的凶暴傲慢：称撒玛利亚山上的豪强贵妇为“巴珊母牛”，辛辣嘲讽他们倚势欺压贫寒、终日呼酒纵乐的傲慢粗鄙之态。",
+      "key_quote_zh": "先知延续斥责富豪的脉络，以巴珊母牛辛辣嘲讽欺压穷人、终日呼酒纵欲的狂傲权贵。",
+      "modern_en": "Noting an awkward chapter break, Calvin reads 'cows of Bashan' as biting mockery of arrogant, pampered elites who crush the poor for drink."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 2,
+      "summary_zh": "脑满肠肥、在安逸中麻木藐视上帝的权贵，必如鱼被钩钩去、连同财富后裔一并被掳；上帝的话原本一句便足可信，主竟指着自己圣洁起誓，正是为以最强威严打破他们顽梗轻蔑的耳膜。",
+      "key_quote_zh": "主竟指着自己圣洁起誓宣告如钩捕鱼之灾，以此极重威严击碎肥硕权贵的麻木轻蔑。",
+      "modern_en": "Though God's bare word should suffice, he swears by his holiness to shatter the complacency of fat elites destined to be hauled off by hooks."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 3,
+      "summary_zh": "先知换言描绘豪门贵胄被迫从城墙破口仓皇出逃、从高处宫殿摔落狼狈流亡；虽未逐一点名寻常百姓，然上帝向手握大权的官长权贵降下雷霆震怒，平民百姓亦当由此心生敬畏警醒。",
+      "key_quote_zh": "上帝向权贵官长降下出破口被逐的雷霆宣判，既惩首恶亦足以震慑全城百姓同生敬畏。",
+      "modern_en": "Targeting rulers cast out through breached walls also warns commoners, since thunder striking the highest ranks should terrify all below."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 4,
+      "summary_zh": "以色列人以为在伯特利、吉甲殷勤献祭便必得上帝欢心，先知反用辛辣反语“往伯特利去犯罪，到吉甲加增罪过”痛加讥讽：脱离真道的宗教忙碌愈勤奋，非但不能讨主喜悦，反愈发激怒上帝招致重罚。",
+      "key_quote_zh": "脱离上帝正道的宗教礼仪愈殷勤忙碌，非但徒劳无功，反愈发加增罪孽、激起主烈怒。",
+      "modern_en": "Mocking busy shrine rites, Amos exposes perverse piety: the harder Israel toils in corrupt Bethel and Gilgal worship, the more God burns."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 5,
+      "summary_zh": "按律法平安感恩祭本可献上有酵饼，故表面看以色列人似乎颇守礼仪细则且高调宣扬甘心祭；然而因他们早已背离纯正敬拜与真诚敬虔，一切繁复外在仪文皆遭上帝弃绝，唯当以心灵诚实敬拜主。",
+      "key_quote_zh": "纵使照样献上有酵感恩祭并高调宣扬，一旦背离纯正敬拜，一切繁复仪文皆蒙主厌弃。",
+      "modern_en": "Even offering leavened thank-offerings allowed in peace-sacrifices availed nothing once Israel abandoned pure, spiritual worship of God."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 6,
+      "summary_zh": "上帝责备以色列顽梗难医：主不仅借圣言劝勉，更降下“牙齿干净、全境缺粮”的饥荒管教，企图领他们归回正道，他们却丝毫不受折服，“仍不归向我”的顽抗使他们的罪责双倍加重。",
+      "key_quote_zh": "上帝既用圣言又用饥荒缺粮屡屡管教，百姓却仍不归向主，顽梗刚硬使其罪责倍增。",
+      "modern_en": "Sending hunger ('cleanness of teeth') alongside prophetic words failed to bend Israel, doubling their guilt by refusing to return to God."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 7,
+      "summary_zh": "收割前三月闭天停雨、一城降雨一城干旱，并非前节饥荒的冗余重复，而是上帝借极反常的局部旱涝公开印证：这绝非自然偶发天灾，而是上帝特意掌管天象施行精准管教的明证。",
+      "key_quote_zh": "一城降雨一城枯干的反常旱象绝非自然巧合，乃上帝特意显明灾祸出自祂亲手管教。",
+      "modern_en": "Raining on one city while parching the next proved drought was no random weather, displaying God's deliberate hand to wake dull consciences."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 8,
+      "summary_zh": "两三城居民蹒跚奔赴一城寻水却仍不得解渴，足见旱情酷烈至极——原可供本城饮用的泉源因四方蜂拥求水瞬间枯竭；然而即便承受如此煎熬，以色列竟依旧“不归向我”，冥顽至此令人震骇。",
+      "key_quote_zh": "两三城涌向一城寻水以致泉源枯竭仍不得饱，惨重干渴之下选民竟仍不肯悔改归主。",
+      "modern_en": "Crowds from multiple towns draining another city's springs without relief highlights extreme drought—yet even thirst failed to turn Israel back."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 9,
+      "summary_zh": "纵然单一刑罚已足以定人有罪，上帝却接连更换旱风、霉烂与剪虫吞尽园圃葡萄无花果橄榄树；百般管教手段反复施用却仍如石沉大海、百姓照旧麻木不悟，彻底坐实其无可救药的刚硬。",
+      "key_quote_zh": "上帝屡换旱风霉烂与剪虫百般管教仍毫无果效，彻底暴露顽梗人心已麻木至无可救药。",
+      "modern_en": "Trying blight, mildew, and caterpillars after drought with zero effect proved Israel was utterly incorrigible under every call to repent."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 10,
+      "summary_zh": "此前诸灾止于田产歉收与粮食匮乏，如今上帝进一步升级管教——降下如埃及般的瘟疫，用刀剑击杀壮丁、掳掠马匹并使营中死尸臭气扑鼻；然而酷刑加码至此，百姓依旧顽固“不归向我”。",
+      "key_quote_zh": "管教从田产歉收升级至瘟疫刀剑与尸臭扑鼻，选民却依旧心硬不悔、不肯归向上帝。",
+      "modern_en": "Escalating from crop loss to Egyptian-like plague, slain youths, and stinking camps still left Israel's stubborn perverseness unbroken."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 11,
+      "summary_zh": "上帝向选民倾覆部分城邑，犹如昔日毁灭所多玛蛾摩拉那警醒万代的烈怒明证，使劫后余生者恰似从火中抽出的半截柴薪；连如此骇人险境也未能唤醒敬畏之心，实属极度麻木。",
+      "key_quote_zh": "历经宛如所多玛般的惨烈倾覆、侥幸如火中抽柴存留，竟仍不肯归主，麻木令人震骇。",
+      "modern_en": "Overthrowing cities like Sodom left Israel barely snatched as a burning brand from fire—yet even that dread warning failed to move them."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 12,
+      "summary_zh": "历尽诸般管教仍毫无悔意，以色列妄想宽宥或减轻刑罚已全成泡影；上帝宣告“我必向你如此行，你当预备迎见你的上帝”，呼召顽民面对不可逃避的终极审判，求主借圣灵治服人心归荣基督。",
+      "key_quote_zh": "诸般轻重管教既尽落空，宽缓之望已绝，顽梗百姓唯有面对不可逃避的迎见上帝之日。",
+      "modern_en": "After every scourge failed, hope of abatement vanished; God summons hardened Israel to prepare to meet him in inescapable final judgment."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 4,
+      "verse": 13,
+      "summary_zh": "先知紧接铺陈上帝的宏伟威荣——造山创风、向人显明人心意念、使晨光变幽暗、脚踏地之高处、名为万军之上帝耶和华；如此堆叠绝非赘言，而是迫使轻看审判的选民认清自己将迎见何等全能可畏之主。",
+      "key_quote_zh": "铺陈造山创风、洞悉人心与掌管昼夜的威荣，叫轻慢者认清将迎见何等全能主。",
+      "modern_en": "Piling up God's majesty as Creator of mountains, wind, dawn, and human thoughts is no excess—it shows Israel how awesome a Judge they face."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 1,
+      "summary_zh": "阿摩司向以色列家举起哀歌宣判当受之罚：彼时表面风平浪静、尚未见倾覆征兆，骄狂百姓必放肆轻蔑这番预告，然先知已提前为活生生的王国唱响挽歌，宣告灭亡如已成定局。",
+      "key_quote_zh": "眼下尚风平浪静，先知却已为骄狂以色列举起哀歌，宣告公义灭亡如同既定事实。",
+      "modern_en": "Raising a funeral dirge over an intact, scoffing nation proves Israel's deserved ruin was already sealed despite outward calm."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 2,
+      "summary_zh": "“以色列民（处女）跌倒不得再起”宣告迫近的毁灭，打碎百姓安逸轻蔑的美梦；加尔文提醒勿将“处女”一词过度灵意穿凿为属灵贞洁的婚约隐喻，它原是希伯来诗语中对城邦或民族的惯常称呼。",
+      "key_quote_zh": "以色列跌倒不得再起击碎安逸美梦，而处女之称实为希伯来诗语惯例，不必过度穿凿。",
+      "modern_en": "Avoiding clever allegories on 'virgin Israel,' Calvin reads this stark dirge as proclaiming irreversible collapse amid smug security."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 3,
+      "summary_zh": "出千余百、出百余十，清晰阐明前节倾覆实情：就整体王国而言以色列确已彻底倒塌，但主仍会存留极微小的十中之一余民；先知由此在向全国宣判毁灭的同时，向蒙拣选余民微露怜悯盼望。",
+      "key_quote_zh": "出千余百、出百余十宣告王国整体倾覆，却同时为蒙主存留的微小余民留一线望。",
+      "modern_en": "Reducing thousands to hundreds and hundreds to ten declares the kingdom's total ruin while still leaving a small remnant hope for God's elect."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 4,
+      "summary_zh": "虽然多数百姓已无可救药，只要他们尚未被彻底废黜、仍居圣约选民之列，先知便仍向众人发出“寻求我就必存活”的悔改呼召——既为吸引余民归主，也叫顽梗者亲认灭亡纯属咎由自取、无可推诿。",
+      "key_quote_zh": "寻求我就必存活既吸引选民归回，更叫顽梗者明认毁灭纯属咎由自取无可推诿。",
+      "modern_en": "Calling all Israel to 'seek me and live' both invites the elect to return and leaves the incurable fully responsible for their own ruin."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 5,
+      "summary_zh": "阿摩司随即界定真悔改的实质：“不要往伯特利寻求，不要进入吉甲，不要过到别是巴”；假冒为善者听见主呼召总寻迂回伪装而不肯真心归主，然所有偶像圣所皆必彻底倾覆，只留上帝报应的可畏印记。",
+      "key_quote_zh": "真悔改必弃绝一切偶像圣所的虚伪掩饰，因伯特利与吉甲终必倾覆，只留主报应之迹。",
+      "modern_en": "Defining true repentance, Amos bans hypocritical detours to Bethel, Gilgal, and Beersheba—idol shrines doomed to utter demolition."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 6,
+      "summary_zh": "再次重复“要寻求耶和华就必存活”绝非冗余，乃重申纯正敬拜与偶像迷信势不两立：以色列只要继续死守败坏偶像，无论口头如何夸耀、礼仪如何繁盛，实质上都与真上帝毫无瓜葛，终必遭烈火吞灭。",
+      "key_quote_zh": "纯正敬拜与偶像迷信势不两立，死守败坏礼仪者无论口头如何标榜皆与真上帝无干。",
+      "modern_en": "Repeating 'Seek the Lord and live' proves true worship and idolatry cannot coexist; clinging to corrupt rites severs Israel from God."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 7,
+      "summary_zh": "痛斥背离第一法版的偶像迷信后，先知转入第二法版直指社会不公：“使公平变为茵陈，将公义丢弃于地”；先知同时定以色列双重重罪——既败坏上帝纯正敬拜，又彻底践踏人间公义诚实。",
+      "key_quote_zh": "从第一法版迷信转斥第二法版不公，揭示背弃纯正敬拜者必同时抛弃人间公义。",
+      "modern_en": "Moving from First Table idolatry to Second Table injustice, Amos condemns turning judgment into bitter wormwood and casting justice down."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 8,
+      "summary_zh": "加尔文驳斥将本节与前节硬连的错解，指出先知在控诉以色列既背弃上帝纯正敬拜又欺压邻舍之后，转而高举创造昴星参星、扭转死荫晨光并呼唤海水倾倒全地的耶和华，叫顽民在造物主威严前战栗。",
+      "key_quote_zh": "高举造星辰、转昼夜并掌海水的全能耶和华，旨在叫背约欺人的顽民在造物主前战栗。",
+      "modern_en": "Rejecting strained links to verse 7, Calvin shows Amos magnifies the Creator of stars, day, night, and sea to awe covenant-breakers."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 9,
+      "summary_zh": "先知由赞美造物主寻常威荣转为直刺以色列刚硬顽梗的心窝：你们自恃强盛城坚，但上帝能瞬间加添毁灭者的力量临到坚固保障，使一切高傲城防在主兴起的强敌面前顷刻沦陷。",
+      "key_quote_zh": "勿夸耀城坚国强，上帝能瞬间兴起并坚固毁灭者临到一切高傲保障，令顽梗者崩溃。",
+      "modern_en": "Turning from general majesty to Israel's stubborn pride, Amos warns God will empower destroyers to storm their strongest fortresses."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 10,
+      "summary_zh": "虽然恶风蔓延全族，但本段火力集中于城门口掌权的审判官：他们肆无忌惮纵容私欲，竟丝毫容不下任何正义劝戒，反倒切齿怨恨在城门口责备不公之人，憎恶一切秉直直言之士。",
+      "key_quote_zh": "掌权审判官纵容私欲竟容不下丝毫忠告，切齿恨恶城门口责备不公、秉直直言的义人。",
+      "modern_en": "Directing his fire mainly at corrupt judges at the gate, Amos exposes their hatred of anyone who dares reprove injustice or speak uprightly."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 11,
+      "summary_zh": "先知正面抨击祸源所出的权贵首领：他们践踏贫民、勒索麦子建造凿石豪厦并栽种美好葡萄园，然上帝必不许他们享用不义之赃，终必叫他们建屋不得居住、种园不得饮酒，尽失抢掠所得。",
+      "key_quote_zh": "权贵借掠夺穷人筑石厦种佳园，主却必夺其不义之赃，叫他们建屋难居种园难饮。",
+      "modern_en": "Attacking rulers as the source of national rot, Amos warns God will strip their plundered stone mansions and vineyards before they enjoy them."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 12,
+      "summary_zh": "傲慢权贵素来轻看先知，阿摩司遂直接请出上帝亲口宣告“我知道你们的罪过何等多、罪恶何等大”；主亲自临阵点破他们苦待义人、收受贿赂、在城门口屈枉穷人的恶行，叫一切狂妄者再无可推诿。",
+      "key_quote_zh": "上帝亲口宣告明知一切收贿苦待义人之恶，以至高权威叫轻慢先知的权贵无辞。",
+      "modern_en": "Introducing God himself as speaker strips arrogant magistrates of excuses, declaring he knows every bribe and every wrong done to the poor."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 13,
+      "summary_zh": "虽有解经者把“通达人见这样的时势必静默不言”解作上帝夺去先知教导的严厉刑罚（丧失真道亮光确乃最可畏之灾），加尔文却更倾向按语境视作描绘时局何等败坏险恶，令明智义人开口反遭毒害。",
+      "key_quote_zh": "通达人在邪恶时势下被迫静默，深刻折射出公义彻底颠倒、直言便招横祸的败坏世风。",
+      "modern_en": "Though losing sound teachers is dreadful, Calvin reads the prudent staying silent as picturing an evil age where truth invites harm."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 14,
+      "summary_zh": "假冒为善者素来将灾祸推卸于上帝不公，阿摩司却重申以色列遭难纯属自讨苦吃：上帝原本乐意赐福同在，唯因他们蓄意弃善从恶、亲手招来咒诅；若真寻求良善，万军之上帝便必照他们口中所夸的与他们同在。",
+      "key_quote_zh": "上帝原乐意赐福，选民遭祸纯因蓄意寻恶自招咒诅；唯真寻求良善方能享有主真同在。",
+      "modern_en": "Exposing hypocrites who blame God for their troubles, Amos insists God is ready to bless—Israel brought ruin on itself by choosing evil."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 15,
+      "summary_zh": "先知不厌其烦再次敦促“恶恶好善，在城门口秉公行义”，全因深知唤醒既天生悖逆又久陷恶习之人何等艰难——撒但逐步窃据人心直至使人彻底麻木不辨是非；唯有真心悔改，“或者”主必向约瑟余民施恩。",
+      "key_quote_zh": "撒但借久习罪恶渐渐麻木人心至不辨是非，故先知力劝恶恶好善以求余民蒙怜。",
+      "modern_en": "Because Satan gradually dulls hardened hearts until they cannot tell right from wrong, Amos repeats his plea to love good and establish justice."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 16,
+      "summary_zh": "“所以”一词彻底斩断假冒为善者无穷无尽的狡辩托辞：以色列明明身处绝境却仍自我吹捧，上帝遂宣告定旨既已落槌，任凭百般辩解皆徒劳无益，各宽阔处与街市必遍满哀号，连农夫亦被召来哭泣。",
+      "key_quote_zh": "主以所以一词斩断假冒者一切虚妄托辞，宣告既定审判必叫全城街市与农夫尽陷哀哭。",
+      "modern_en": "Cutting off endless hypocritical excuses with 'therefore,' God decrees unavoidable judgment turning every street and field into loud lament."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 17,
+      "summary_zh": "本节阐明全境连欢庆葡萄园亦满布哀号的缘由：“因我必从你中间经过”；原本上帝眷顾巡行己地乃最可渴慕的福分，但此处主宣告祂将如强敌长驱直入、所过之处尽成荒凉般巡行审判。",
+      "key_quote_zh": "主巡行己地原当是最美福分，如今却宣告如敌军过境施行审判，令葡萄园哀号。",
+      "modern_en": "God's visit ought to be Israel's joy, yet 'I will pass through you' warns he will march like a devastating foe through every vineyard."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 18,
+      "summary_zh": "先知明晰挑破前节深意：以色列人一面悖逆犯罪，一面却荒唐地拿上帝圣名作护身符，妄盼“耶和华的日子”来临替自己解围；阿摩司直斥这等虚妄指望有祸了，因那日对顽民而言唯是黑暗而非光明。",
+      "key_quote_zh": "悖逆之民竟拿上帝圣名作护身符盼主日，却不知那日对顽民唯是黑暗无光。",
+      "modern_en": "Exposing vain trust in God's name, Amos warns sinners that longing for the Lord's day is folly—for them it brings darkness, not light."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 19,
+      "summary_zh": "避狮遇熊、入屋手靠墙反遭蛇咬的生动譬喻，彻底粉碎假冒为善者寄望时局改观便可侥幸喘息的幻梦：纵使逃过这一重灾祸，主所派的饥荒、匮乏或瘟疫必在下一拐角迎头吞噬，绝无逃脱之机。",
+      "key_quote_zh": "避狮遇熊、扶墙遭蛇彻底粉碎假冒者侥幸苟安的幻梦，主公义追讨连环紧逼无处可逃。",
+      "modern_en": "Fleeing a lion only to meet a bear and a house serpent shatters hypocritical hopes of relief—escaping one scourge only runs into the next."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 20,
+      "summary_zh": "以色列既公然与上帝为敌，耶和华降临时必全副武装施行报应，岂能带来半缕恩典亮光？唯一闪现的火光不过是击碎他们的雷霆霹雳，呈现在他们面前的唯有幽暗漆黑、毫无光辉的恐怖审判。",
+      "key_quote_zh": "与上帝为敌者休想在主日寻得丝毫亮光，主全副武装临到唯有雷霆霹雳与无边幽暗。",
+      "modern_en": "Because Israel acts hostilely toward God, Jehovah comes armed—bringing no comforting light, only thunderbolts and pitch-black judgment."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 21,
+      "summary_zh": "以色列自欺以为借节期献祭便可安抚上帝息怒，先知却掷地有声宣告主“厌恶、憎恨”他们的节期与严肃会：不仅因献祭者本身心灵污秽，更因他们所行的一切背道礼仪本质上全是公然亵渎。",
+      "key_quote_zh": "上帝不仅不悦纳伪善者污秽的节期献祭，更严词宣告憎恶一切背离真道的亵渎礼仪。",
+      "modern_en": "Shattering Israel's illusion that feasts appease God, Amos declares God hates and abhors their festivals as impure, profane travesties."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 22,
+      "summary_zh": "无论以色列堆积多少燔祭、素祭与肥畜平安祭，丝毫不能平息上帝怒火：一则他们连外在礼仪也违背律法规定、妄立祭坛，二则内心早已败坏不洁、彻底背离献祭原意，一切供物必然尽遭污染弃绝。",
+      "key_quote_zh": "外违律法明文、内怀败坏私心，纵堆砌无数燔祭素祭与肥畜，亦难平上帝烈怒。",
+      "modern_en": "Piling up burnt, grain, and fat peace offerings could never pacify God when Israel broke the Law's rules and brought corrupt, impure hearts."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 23,
+      "summary_zh": "“使你歌唱的声音（繁多）远离我”直刺假冒为善者没完没了发明繁复仪文的狂热；加尔文犀利类比当时教皇体制下日夜不休、层出不穷的人为礼仪与吟唱，纵然疲于奔命却因离了真道全遭主厌烦拒听。",
+      "key_quote_zh": "假冒为善者日夜堆砌繁复乐歌与人为仪文，正如教皇制虚文般令主厌烦并严令远离。",
+      "modern_en": "Banishing Israel's noisy songs targets hypocrites—like papal ritualists in Calvin's day—who multiply endless ceremonies yet disgust God."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 24,
+      "summary_zh": "“唯愿公平如大水滚滚，使公义如江河滔滔”；加尔文评析诸家解说，指出上帝厌弃虚伪牲祭仪文，唯独喜悦并严正要求发自清洁真诚内心的生命更新，使公正与仁义如奔腾江河般川流不息地彰显。",
+      "key_quote_zh": "上帝厌弃徒有其表的牲祭繁文，唯独喜悦清洁真诚之心并愿公平公义如滔滔江河奔涌。",
+      "modern_en": "Rejecting empty animal rites, God demands sincere inward purity and renewed life where justice and righteousness roll on like a mighty stream."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 25,
+      "summary_zh": "先知不仅责备虚伪礼仪，更定罪以色列背离律法准则且指明此病由来已久：远在出埃及旷野四十年蒙受无数主恩捆锁之际，列祖便已掺入偶像酵面败坏敬拜，显明顽疾深重。",
+      "key_quote_zh": "早在旷野四十年蒙主百般恩典系念之际，列祖便搀入败坏之酵，悖逆由来已久。",
+      "modern_en": "Recalling forty desert years proves Israel's apostasy was no new lapse: even bound by daily miracles, their fathers corrupted worship early on."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 26,
+      "summary_zh": "司提反在使徒行传七章引用本节沿用了希腊文译本，该译者将偶像名“西古”误读作“帐幕”；然无论字面细异，先知核心皆在痛斥以色列明目张胆抬着自造星辰偶像公然行淫。",
+      "key_quote_zh": "司提反引此节沿用希腊译本将偶像误作帐幕，然核心皆痛斥选民高抬自造偶像。",
+      "modern_en": "Noting Stephen in Acts 7 used the Septuagint slip reading 'tabernacle' for the idol Sicuth, Calvin highlights Israel's star-idolatry."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 5,
+      "verse": 27,
+      "summary_zh": "迦南圣地原是上帝以“单单承认祂为独一真上帝”为条件所赐产业；上帝既已长久容忍以色列以迷信玷污圣地，至此定意彻底洁净地土，宣告必将他们掳到大马士革以外（亚述）远方流放。",
+      "key_quote_zh": "圣地原以专一敬拜真上帝为条件，选民既久以迷信玷污，主必将其掳逐洁净全地。",
+      "modern_en": "Having patiently endured Israel polluting the Holy Land with idolatry, God finally cleanses his heritage by exiling them beyond Damascus."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 1,
+      "summary_zh": "阿摩司在此不仅面向北国以色列，更兼责犹大锡安，且专指两国中安逸自满、沉溺享乐的显贵首领——并非泛泛谴责奢华骄傲，而是痛斥他们在国难当头、百姓受苦之际仍自以为超然豁免而安枕无忧。",
+      "key_quote_zh": "锡安与撒玛利亚安逸权贵有祸了，因他们自以为超然豁免于国难之外而沉溺骄傲享乐。",
+      "modern_en": "Addressing elites in both Zion and Samaria, Amos condemns not mere luxury, but careless security acting exempt from the nation's looming misery."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 2,
+      "summary_zh": "叫选民去观看甲尼、哈马与迦特的倾覆，证明犹大与以色列在罪中沉睡毫无借口；加尔文深赞上帝借他人惨痛教训警醒我们乃非凡恩慈——主本可即刻刑罚我们，却暂且宽容并把列邦败亡摆作明镜。",
+      "key_quote_zh": "上帝暂缓施罚而借外邦倾覆的惨痛代价警醒我们，正是极其宝贵的恩慈与醒世明镜。",
+      "modern_en": "Pointing to fallen Calneh, Hamath, and Gath leaves Israel no excuse for apathy—it is God's special mercy to teach us at others' expense."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 3,
+      "summary_zh": "先知继续斥责两国权贵的顽梗恶行：他们一面不断以罪孽激怒上帝、催逼新的刑罚临近，一面却凭傲慢刚硬将灾祸之日推得远远的，轻蔑主警告为虚言，反而愈发迫近并稳固强暴欺压的宝座。",
+      "key_quote_zh": "权贵一面傲慢将降祸之日推于远方，一面却不断作恶催逼强暴宝座与主烈怒加速临近。",
+      "modern_en": "Amos rebukes arrogant rulers who dismiss God's coming day of judgment as distant while aggressively establishing seats of violence."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 4,
+      "summary_zh": "权贵躺卧象牙床、大啖精选羊羔肥犊，加尔文再次提醒不可肤浅读成单纯反奢华之论：先知真正痛斥的，是全境正陷于凄惨患难与上帝警告之中，首领们却抛却一切忧国之心，麻木纵情于口腹享乐。",
+      "key_quote_zh": "先知非泛斥奢华，乃痛责权贵在全境凄惨困苦之际抛却忧患、麻木纵情享乐。",
+      "modern_en": "Not condemning luxury in isolation, Amos denounces leaders who lounge on ivory couches and feast carelessly while the whole country suffers."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 5,
+      "summary_zh": "权贵随琴弦婉转分声歌唱，还以大卫为借口自造乐器极尽声色之娱；加尔文阐释原词“分段谱音”喻乐音高低节奏，斥责他们把原本大卫用于圣殿敬拜的音乐才艺堕落为宴乐麻痹良心的工具。",
+      "key_quote_zh": "权贵仿效大卫自创乐器却非为敬拜，反将弦歌堕落为宴乐荒淫、麻痹良心之具。",
+      "modern_en": "Explaining the musical verb for dividing notes, Calvin rebukes elites who twisted David's sacred musical legacy into careless banquet amusement."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 6,
+      "summary_zh": "用大碗痛饮美酒、拿上等香膏抹身，却毫不为“约瑟的苦难”担忧！在上帝可畏的审判征兆已清晰摆在眼前之时，两国首领仍沉醉纵欲不改，加尔文痛斥这是彻头彻尾丧心病狂的禽兽般麻木。",
+      "key_quote_zh": "大碗饮酒抹上等油却漠视约瑟苦难，在主审判征兆眼前仍纵欲乃丧心病狂。",
+      "modern_en": "Drinking from bowls while ignoring Joseph's ruin amid clear tokens of divine wrath exposes brutish, insane stupidity in both kingdoms."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 7,
+      "summary_zh": "“所以现在他们必在被掳的人中首先被掳，舒身之人的宴乐必消灭了”；上帝宣告宽容既遭滥用，严厉审判便必从这群领头作恶的奢靡权贵开刀，叫昔日高居众人之首享乐者如今率先踏上流放苦路。",
+      "key_quote_zh": "主宽容既遭滥用，严厉审判便必从领头奢靡的权贵开刀，叫昔日居首享乐者率先被掳。",
+      "modern_en": "Because elites abused God's forbearance, judgment begins with them: leaders who sat first at banquets will march first into captivity."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 8,
+      "summary_zh": "假冒为善者总以为蒙赐的尊荣地位永固不失，因而愈发向主狂傲；上帝遂指着自己起誓“我憎恶雅各的荣华、厌弃他的宫殿”，明言昔日丰恩绝不束缚主手，主必将城池连一切所有尽交仇敌。",
+      "key_quote_zh": "假冒者妄恃往日尊荣永固而狂傲，主却起誓憎恶雅各荣华并尽交仇敌以破幻想。",
+      "modern_en": "Lest hypocrites think past honors guarantee perpetual safety, God swears by himself that he abhors Jacob's pride and will surrender the city."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 9,
+      "summary_zh": "温和管教既对这群被弃绝的顽民全无果效，上帝便不再轻惩，而是降下毁灭性的终极报应：“一房之内若剩下十人，也都必死”，连十口之家无一幸免，宣告全族将被彻底剪除归于无有。",
+      "key_quote_zh": "温和管教既告徒劳，极重报应便随之临头，一屋十人无一幸免宣告顽民将归彻底毁灭。",
+      "modern_en": "Since mild discipline achieved nothing, ten dying in a single house pictures total, unsparing vengeance reducing the reprobate nation to nothing."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 10,
+      "summary_zh": "瘟疫惨烈至灭绝满门，竟需远亲伯叔前来焚烧搬尸，否则尸首便无人安葬——唯在举城惨绝的浩劫中方见此景；幸存者在惊恐中低语“噤声，不可提耶和华的名”，显出绝望麻木已压垮人心。",
+      "key_quote_zh": "全家灭绝唯靠远亲搬尸掩埋，且惊惶噤声不敢提主名，尽显灭顶瘟疫的惨绝荒凉。",
+      "modern_en": "Only total devastation leaves distant uncles to haul out corpses when no household member survives, gripping survivors with stunned dread."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 11,
+      "summary_zh": "不仅高居华屋的权贵，连居于陋室的寻常百姓亦休想安然无事：“耶和华出令，大房就被攻破，小屋就被打裂”，宣告从至高者到至微者全无幸免，且主一发令便有无可抵挡的万般缘由与力量成就。",
+      "key_quote_zh": "耶和华一声令下大房攻破、小屋打裂，破除权贵与平民一切偷安幻想，上下无一幸免。",
+      "modern_en": "God's command shatters great houses and small cottages alike, warning both elites and commoners that no rank escapes his righteous decree."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 12,
+      "summary_zh": "马岂能在崖石奔跑、牛岂能在磐石耕种？加尔文评析他解，指出先知正借自然常理的荒谬反衬以色列人将公平化为苦胆、把公义果子变作茵陈的逆天狂妄，一切背逆正道之举终如石上耕田般荒唐败亡。",
+      "key_quote_zh": "将公平化作苦胆、公义变作茵陈犹如崖石跑马耕田，逆天狂妄之举终必荒唐落空。",
+      "modern_en": "Correcting narrow glosses, Calvin reads horses running and oxen plowing on bare rock as exposing the absurdity of turning justice to poison."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 13,
+      "summary_zh": "先知紧扣前文斥责以色列人满怀麻木轻慢：“你们喜爱虚浮的事（无有之物）”，又狂傲夸口“我们岂不是凭自己的力量取了角（权势）吗”；假冒者既编织谎言欺人，最终更深陷自欺妄想而不知醒悟。",
+      "key_quote_zh": "沉醉虚浮之物并狂夸凭己力得权势，显出假冒为善者不仅骗人更深陷自我欺骗。",
+      "modern_en": "Rejoicing in 'a thing of nought' and boasting of horns won by human strength exposes hypocrites who delude themselves as well as others."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 6,
+      "verse": 14,
+      "summary_zh": "本章在严厉宣判中作结：揭尽诸般罪恶后，上帝明确指出刑罚的载体——必兴起一国（亚述）攻击以色列家，从北境哈马口直至南端亚拉巴河全境欺压困迫，使先前宣告的灾祸具体落到实处。",
+      "key_quote_zh": "上帝宣告必兴起强邦从哈马口至亚拉巴河全境困迫以色列，使先前警告具体落于实处。",
+      "modern_en": "Closing the chapter, God names the concrete instrument of judgment: a foreign nation raised up to oppress Israel from border to border."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 1,
+      "summary_zh": "本章借蝗虫异象揭示上帝此前屡屡推迟早已定夺的刑罚，以温柔恩慈吸引以色列甘心悔改归正；然选民竟久久滥用上帝的宽容忍耐、毫不回转，而蝗灾意象也暗指先前已令国力大损的屡次灾殃。",
+      "key_quote_zh": "上帝屡次暂缓刑罚原为以恩慈吸引选民回转，然百姓长久滥用宽容反令悖逆愈发显明。",
+      "modern_en": "The locust vision recalls past calamities and shows God repeatedly delayed full judgment to draw Israel back—a patience they obstinately abused."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 2,
+      "summary_zh": "加尔文将本异象精准置于历史脉络：耶罗波安二世登基之初，以色列曾因外敌入侵与旱灾几近覆灭（“雅各微弱”），先知代求蒙主回心转意暂免毁灭，换来随后的繁盛时期，百姓却转眼忘恩不悟。",
+      "key_quote_zh": "昔日雅各微弱垂危之际因先知代求蒙主回意保全，换来兴盛却仍不思悔改，忘恩已极。",
+      "modern_en": "Placing the vision before Jeroboam II's prosperity, Calvin notes God relented at Amos's plea when Israel was weak, yet prosperity bred amnesia."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 4,
+      "summary_zh": "上帝不仅饶恕一次，当主再度预备降下比蝗虫更酷烈的烈火旱灾（连深渊与田地尽遭吞噬，宛如盛夏烈日焦灼大地）时，仍乐意延缓刑罚盼其醒悟；然顽梗选民无可救药，上帝再三宽容竟全无果效。",
+      "key_quote_zh": "主再度暂缓远甚于蝗灾的烈火酷旱以候悔改，然无可救药的百姓使恩慈宽容尽成徒劳。",
+      "modern_en": "Even when preparing a harsher plague of scorching fire and drought, God deferred judgment again—yet incurable Israel wasted his forbearance."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 6,
+      "summary_zh": "每逢上帝未即刻降罚，不敬虔者便讥讽先知说谎；阿摩司记下“耶和华又后悔说这灾也可免”，正是提醒他们：上帝延迟施罚绝非威胁落空，而是在等候人悔改，若继续践踏忍耐，终必亲尝可畏报应。",
+      "key_quote_zh": "主暂缓刑罚绝非先知虚言，乃恩慈候悔；凡继续践踏主忍耐者必尝可畏烈怒。",
+      "modern_en": "God's delay never makes prophets liars; he waits patiently for repentance, warning that those who abuse his mercy will face dreadful wrath."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 7,
+      "summary_zh": "准绳异象彻底挑明前文宗旨：以色列靠顽梗换来的唯一结果，就是令向来宽容的上帝不再容忍宽宥；加尔文驳斥称主弃绝泥瓦匠职分的轻浮之论，强调经文明指上帝亲手执掌准绳施行精准拆毁。",
+      "key_quote_zh": "以色列顽梗所换来的唯一结局，就是上帝手持准绳不再宽容，按公义精确量度拆毁。",
+      "modern_en": "Holding a plumbline in his own hand, God announces that Israel's obstinacy has exhausted mercy—he will spare them no longer."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 8,
+      "summary_zh": "蝗虫与烈火异象含义一目了然，但上帝立于墙上紧握准绳却令先知惊愕莫名，故主亲问“阿摩司，你看见什么”并亲自阐释：面对无可挽回的顽梗，我必立准绳于民中，“必不再宽恕他们”。",
+      "key_quote_zh": "主亲问并解开准绳奥秘：面对无可挽回的顽梗悖逆，宽恕之期已尽，审判将毫不留情。",
+      "modern_en": "Because the plumbline vision was harder to grasp than locusts or fire, God explains it plainly: irreclaimable obstinacy ends all further pardon."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 9,
+      "summary_zh": "先知明言“以撒的邱坛必然凄凉，以色列的圣所必然荒废，我必兴起用刀攻击耶罗波安的家”；百姓妄想倚靠偶像圣所与迷信祭礼求安稳，实则恰恰是这些邱坛圣所愈发燃起上帝毁灭王室的烈怒。",
+      "key_quote_zh": "选民妄倚邱坛圣所求安，主却必使之荒废并动刀攻耶罗波安家，迷信反招烈怒。",
+      "modern_en": "Threatening Isaac's high places, Israel's shrines, and Jeroboam's house with the sword exposes how superstitious temples only kindle God's wrath."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 10,
+      "summary_zh": "本段揭示撒但企图打击先知心志的毒计：伯特利祭司亚玛谢向耶罗波安王密报，诬指阿摩司散布叛乱煽动之词、扰乱国政民心，企图借世俗王权铁腕彻底堵住上帝先知的口。",
+      "key_quote_zh": "亚玛谢诬指阿摩司煽动叛乱扰民，正显撒但惯借世俗王权打压上帝先知的毒计。",
+      "modern_en": "Amaziah's slander accusing Amos of sedition before Jeroboam reveals Satan's tactic of using royal power to silence faithful prophets."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 11,
+      "summary_zh": "经文未录王的答复，加尔文推测耶罗波安或未动怒、或忌惮阿摩司在民间的先知威望而不敢公然加害；亚玛谢借王权除害的第一计落空后，遂转而亲自出面施展第二重诡计企图赶走先知。",
+      "key_quote_zh": "王因忌惮先知威望而未公然加害，亚玛谢一计落空后旋即亲出阴谋企图驱逐阿摩司。",
+      "modern_en": "Since the king stayed quiet—likely wary of Amos's popular standing—Amaziah's first plot failed, driving him to try personal intimidation next."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 12,
+      "summary_zh": "亚玛谢故作善意劝告“你这先见哪，快逃往犹大地糊口说预言吧”，实则威逼利诱兼施：仿佛好心放他一条生路，只要不在以色列境内碍事，随便去犹大怎样谈宗教皆可，尽显撒但狡猾伎俩。",
+      "key_quote_zh": "亚玛谢假作好心劝先知逃往犹大糊口说预言，威逼利诱兼施，尽显撒但狡猾诡计。",
+      "modern_en": "Urging Amos to flee to Judah to earn his bread mixed fake concern with threat—classic satanic cunning willing to tolerate truth anywhere else."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 13,
+      "summary_zh": "“不要在伯特利再说预言，因这里有王的圣所和王的宫殿”至此彻底暴露亚玛谢的真实企图：他在真理辩论中绝非阿摩司对手，唯独贪恋保住自身祭司禄位，遂拿王权宫殿作挡箭牌强行赶人。",
+      "key_quote_zh": "亚玛谢无力以真理辩驳，唯贪恋自身祭司禄位，遂搬出王的圣所与宫殿强行逐客。",
+      "modern_en": "Invoking 'the king's sanctuary' unmasks Amaziah's real aim: unable to answer Amos with truth, he drove him out just to guard his post."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 14,
+      "summary_zh": "阿摩司谦卑自陈原非职业先知或先知门徒，乃是牧羊修桑树之人，绝非自我贬低，而是借此铁证自己绝无权依亚玛谢劝告擅自离职——既蒙耶和华亲手从羊群后呼召差遣，便必须忠于主命向以色列传道。",
+      "key_quote_zh": "阿摩司自陈原为牧人绝非自贬，乃证自己身负上帝神圣呼召，绝无权擅自离弃使命。",
+      "modern_en": "Saying 'I was no prophet' was not self-deprecation; it proved God personally called him from the flock, leaving him no right to desert Israel."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 16,
+      "summary_zh": "表明必须听命于上帝后，阿摩司直斥亚玛谢胆大妄为、近乎疯狂地禁止天上上帝的使者宣讲主命，遂威严宣告“你现在要听耶和华的话”，并针锋相对沿用对方提过的“以撒家”之称予以反击。",
+      "key_quote_zh": "亚玛谢竟疯狂禁止天上使者传讲主命，阿摩司遂以耶和华之言针锋相对予以严正反击。",
+      "modern_en": "Turning on Amaziah's mad insolence in gagging heaven's ambassador, Amos confronts him directly with 'Hear now the word of the Lord.'"
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 7,
+      "verse": 17,
+      "summary_zh": "“所以耶和华如此说”点明亚玛谢招致妻女蒙羞、儿女丧刀、田产被分且身死不洁外邦之极刑，不仅因他败坏敬拜、借宗教敛财欺民，更因他傲慢抗拒上帝主权，软硬兼施企图阻挠先知履职。",
+      "key_quote_zh": "亚玛谢惨遭家破身死外邦之刑，不仅因败坏敬拜敛财，更因公然阻挠上帝先知履职。",
+      "modern_en": "Amaziah's dreadful sentence—family ruin and death on unclean soil—punished both corrupt religion and his brazen attempt to silence God's prophet."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 1,
+      "summary_zh": "一筐夏天果子的异象再次印证前文严峻宣告：上帝昔日纵在极重灾祸中仍以慈父之心手下留情、屡屡宽容，然历经反复试炼后选民仍冥顽不灵，如今慈父管教之期已尽，异象重提绝非冗余，乃为惊醒人心。",
+      "key_quote_zh": "夏果异象印证主昔日慈父留情之期已尽，经百般管教仍顽梗，终极审判已成熟。",
+      "modern_en": "The basket of ripe summer fruit confirms God's restrained fatherly chastisements have ended after Israel proved utterly unteachable."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 2,
+      "summary_zh": "主亲自阐明异象：“我民以色列的结局到了，我必不再宽恕他们”；此前温和警告既令选民愈发刚硬，终极报应便已近在咫尺，上帝不再扮演宽容慈父或温和医师，而要彻底毁灭这长久容忍的顽民。",
+      "key_quote_zh": "温和管教反使顽民愈发刚硬，主宣告结局已到，不再扮演温和医师而要施行彻底毁灭。",
+      "modern_en": "Explaining 'the end has come,' God declares he will no longer act as a lenient Father or physician, but bring final ruin on hardened rebels."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 3,
+      "summary_zh": "“殿中的诗歌变为哀号”暗讽以色列沉醉于迷信与一时兴盛，以为繁华便是主喜悦的明证；加尔文犀利指出，不信者——如当代奥斯曼人或教皇派——总凭眼前顺境自夸上帝站己一边，却不知尸横遍野之灾已临。",
+      "key_quote_zh": "不信者总凭眼前顺境错夸上帝眷顾，却不知殿中欢歌转瞬便将化作尸横遍野的哀号。",
+      "modern_en": "Turning temple songs into wailing rebukes unbelievers—like Turks and Papists—who misread brief prosperity as God's favor right before ruin."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 4,
+      "summary_zh": "阿摩司点名喝斥“吞吃穷乏人、使困苦人衰败的”权贵首领；虽全族上下皆已堕落败坏、无人清白，先知仍专攻掌权显贵，因社会一切欺压败坏皆自高位权贵带头蔓延开来。",
+      "key_quote_zh": "虽全族皆已败坏，先知仍点名痛斥吞吃穷人的权贵，因败坏之风实自高位蔓延。",
+      "modern_en": "Though corruption infected all ranks, Amos targets ruling elites who devour the needy because prevailing oppression flowed down from the top."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 5,
+      "summary_zh": "本节直指囤积居奇的富商掠夺者：一遇荒年便垄断粮食、恨不得月朔与安息日快过以便卖粮牟利，更用小升斗、大法码和诡诈天平盘剥贫民，宛如借人为制造饥荒谋害困苦百姓的性命。",
+      "key_quote_zh": "贪婪富商厌烦安息日耽误暴利，借囤粮与诡诈升斗天平盘剥贫民，形同谋害穷人性命。",
+      "modern_en": "Exposing grain hoarders impatient for Sabbaths to end, Amos condemns rigged measures and deceitful scales that starve the poor to death."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 6,
+      "summary_zh": "荒年饥馑逼得贫民为求活命不得不甘愿沦为奴仆；贪婪富豪除了破坏安息日与操纵诡诈天平外，更以糠秕糟粕麦子充作好粮出售，乘人之危用区区银钱或一双鞋便把绝望穷人买作奴隶。",
+      "key_quote_zh": "富豪借饥荒出售糟粕麦子，趁人之危以一双鞋的贱价便将绝望贫民收买沦为奴隶。",
+      "modern_en": "Adding another fraud, greedy elites sold grain sweepings during famine to buy desperate poor people into slavery for silver or a pair of shoes."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 7,
+      "summary_zh": "贪婪掠夺者正如贺拉斯笔下放债人般毫不在乎众人唾骂，纵使全城呼喊、上天打雷仍肆意嘲笑；故上帝指着“雅各的荣耀”庄严起誓“他们的一切行为，我必永远不忘”，宣告主必亲自作审判与报应者。",
+      "key_quote_zh": "贪婪掠夺者无视众人唾骂与天雷警告，上帝遂庄严起誓永不忘其恶行并必亲自施报。",
+      "modern_en": "Like Horace's shameless usurer who ignores public hissing, rich oppressors mocked reproof—so God swears never to forget a single wicked deed."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 8,
+      "summary_zh": "“地岂不因这事震动，其上的居民不也悲哀吗”以极具力量的反问表达双重肯定：凡彻底颠倒公义、践踏人伦怜悯之徒，岂可能长享平安？全地必如尼罗河涨落般剧烈翻腾沉没，无一幸免。",
+      "key_quote_zh": "彻底颠倒公义、泯灭人伦者岂能安享太平，全地必如尼罗河涨落般剧烈震荡并悲哀。",
+      "modern_en": "Using an emphatic rhetorical question, God confirms that violators of equity cannot stay safe—the whole land will heave and mourn like the Nile."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 9,
+      "summary_zh": "繁盛顺遂蒙蔽了以色列双眼，令他们沉溺财富自以为平安永固；先知遂以“使日头在午间落下，使地在白昼黑暗”的强烈比喻破除幻想：上帝能在顷刻间将耀眼正午化作漆黑绝境，叫骄傲者措手不及。",
+      "key_quote_zh": "繁盛顺境极易自欺，主却能使正午日落、白昼化黑，顷刻翻转骄傲者的虚妄平安。",
+      "modern_en": "Shattering illusions bred by wealth, warning to make the sun set at noon proves God can instantly turn bright prosperity into darkness."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 10,
+      "summary_zh": "先知放下比喻直白宣判：上帝必使他们的节期变为悲哀、歌曲变为哀歌，腰束麻布、头上光秃如丧独生子；选民原靠虚伪节期自鸣得意，主偏在他们最自以为荣之处降下至苦结局。",
+      "key_quote_zh": "主必使虚伪节期化为悲哀、欢歌转为哀歌，叫沉溺仪文的百姓痛如丧失独生子。",
+      "modern_en": "Dropping metaphor, Amos declares God will turn Israel's self-flattering feasts and songs into bitter mourning as for an only son."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 11,
+      "summary_zh": "先知至此降下最可畏的雷霆宣判——非仅今生皮肉灾祸，而是被弃绝的终极印记：不是无饼无水，而是“不听耶和华的话”的属灵饥荒！人本为今生肉体过度焦虑，更当借此对比深畏丧失真道亮光之惨祸。",
+      "key_quote_zh": "最可畏审判非断粮缺水，乃主收回真道亮光、叫人陷于听不见主言的属灵饥荒。",
+      "modern_en": "Surpassing temporal plagues, a famine of hearing the Lord's word marks final reprobation—far more dreadful than any lack of bread or water."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 12,
+      "summary_zh": "既然渴慕真道本似敬虔之兆，为何漂流四海寻求耶和华的话却寻不着反成可怕刑罚？因这并非出于归信的热诚，而是饱受灾祸折磨后仓皇无助的四处瞎撞，为时已晚，终在黑暗中一无所获。",
+      "key_quote_zh": "从这海到那海奔跑寻主言却寻不着，非因敬虔渴慕，乃临灾仓皇求救却已错失恩期。",
+      "modern_en": "Wandering from sea to sea without finding God's word reflects not pious zeal, but frantic, belated searching after grace's door has closed."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 13,
+      "summary_zh": "预告属灵饥荒后，先知转言身体与物资的全面枯竭：此处“干渴”不再指属灵饥渴，而是指连最健壮蓬勃的童女与少年人也在极度缺水干渴中昏厥倒毙，宣告万般丰足断绝、再强壮者亦无路可逃。",
+      "key_quote_zh": "属灵饥荒之后更有全面物质枯竭，连最健壮的少男少女亦因极度干渴昏厥，无一幸免。",
+      "modern_en": "Adding literal scarcity after spiritual famine, Amos warns that extreme thirst will fell even the strongest youths and maidens without escape."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 8,
+      "verse": 14,
+      "summary_zh": "本节指明招致上述惨烈审判的罪因：百姓将自己卖给邪恶偶像迷信，指着“撒玛利亚的罪（偶像祭坛）”、但的偶像与别是巴的朝圣之道起誓，亵渎独一真上帝，因此必彻底跌倒、永不再兴起。",
+      "key_quote_zh": "百姓指着撒玛利亚偶像与但、别是巴邪道起誓，公然投身迷信，终必跌倒永不再起。",
+      "modern_en": "Swearing by Samaria's idolatrous shrines, Dan, and Beersheba reveals the superstitious apostasy that doomed Israel to fall and never rise."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 1,
+      "summary_zh": "加尔文指出先知看见主站立的祭坛并非耶罗波安在但和伯特利所建的偶像邪坛，而是耶路撒冷合法圣殿之坛——上帝绝不屑在污秽偶像坛上向仆人显现；主击打柱顶震撼门槛并刀杀余众，宣告逃脱之路彻底断绝。",
+      "key_quote_zh": "主立于真圣殿祭坛击柱震门、刀杀逃众，宣告毫无悔改之望的百姓已彻底断绝生路。",
+      "modern_en": "God appeared by Jerusalem's lawful altar—never Jeroboam's idol shrines—shaking the pillars to seal inescapable ruin on an unrepentant nation."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 2,
+      "summary_zh": "以色列自恃是天下独一无二的蒙拣选民族，陶醉于特权之中竟极度麻木自安；正因人心极易缠绕在虚妄自信的罗网里，先知才连番铺陈“挖透阴间、爬上天去”皆难逃脱的严厉词句以击碎幻想。",
+      "key_quote_zh": "选民陶醉于独一无二的特权而陷入麻木，故先知力言上天入地皆难逃主手以粉碎虚妄。",
+      "modern_en": "Intoxicated with unique privileges, complacent Israel needed vivid warnings that digging to hell or climbing to heaven cannot evade God."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 3,
+      "summary_zh": "无论藏匿迦密山顶或躲入海底深处，主必命“蛇”（可指海兽鲸鱼或利维坦）咬伤他们；上帝借此宣告祂在宇宙每一角落皆全副武装，天海陆地万般受造元素随时听命，足以捉拿任何企图逃脱的恶人。",
+      "key_quote_zh": "天地海渊万物皆听候上帝调遣，藏身山顶海底的恶人终难逃主全副武装之手。",
+      "modern_en": "Commanding the sea serpent—or marine monster—to bite fugitives proves God is armed in every element of creation to seize fleeing sinners."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 4,
+      "summary_zh": "“虽被仇敌掳去，我必在那里命刀剑杀戮他们，我必向他们定住眼目，降祸不降福”；虽有解经者将其局限于部分人违命逃往埃及的下场，实则广指上帝烈怒追随到底，连流亡异邦亦无安全庇护。",
+      "key_quote_zh": "上帝定睛降祸不降福，连沦落异邦被掳之地亦命刀剑追杀，显明离了主恩普天无安处。",
+      "modern_en": "Even exile brings no safety when God fixes his eyes for harm; his sword reaches captives everywhere, not merely fugitives who fled to Egypt."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 5,
+      "summary_zh": "主万军之耶和华一摸大地，地就消化震颤、居民尽皆悲哀，全地如埃及尼罗河般涨起沉落；先知重提前章大水淹没的意象，借上帝震慑宇内的威能宣告这审判绝非泛泛虚论，而是必然成就的威严事实。",
+      "key_quote_zh": "主一摸大地便消化震颤、如尼罗河涨落，借全能威严印证针对选民的审判必然成就。",
+      "modern_en": "Repeating the Nile flood image, Amos declares that one touch from the Lord of hosts melts the earth, making his threats unmistakably real."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 6,
+      "summary_zh": "既然麻木百姓对前节具体灾祸充耳不闻、以为上帝在戏弄他们，先知遂紧接铺陈上帝在天建造楼阁、于地立定穹苍、召聚海水倾倒全地的普遍创世大能，以宏伟威严迫使听众收起轻慢之心。",
+      "key_quote_zh": "世人既对具体警告充耳不闻，先知遂高举主建天穹倾海水的创世大能破除轻慢。",
+      "modern_en": "Because deaf hearers treated specific threats as idle talk, Amos invokes God's universal power over heaven and sea to command sober awe."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 7,
+      "summary_zh": "以色列忘却自己原一无所有、一切尊荣皆出主白白恩赐，竟愚妄夸口自己是圣洁之邦足作挡箭牌；上帝遂直击其骄傲：在我眼中你们与古实人何异？领以色列、非利士与亚兰迁徙皆在我手，特权绝不豁免罪责。",
+      "key_quote_zh": "以色列一切尊荣原出白白恩典，若凭特权骄傲自保，在主眼中便与古实外邦毫无分别。",
+      "modern_en": "Puncturing Israel's foolish pride, God equates them to Ethiopians and compares their Exodus to other migrations—past favors never shield sin."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 8,
+      "summary_zh": "以色列身负双倍忘恩之罪、公然亵渎圣名，却荒唐地拿往日蒙恩作盾牌企图捆住上帝施罚之手；上帝遂断然宣告必将这有罪之国从地上灭绝，绝不因外在圣约名分而纵容如此可耻的忘恩悖逆。",
+      "key_quote_zh": "拿主昔日恩惠当挡箭牌以求纵容悖逆乃极端盲目，上帝绝不因此缩手不惩有罪之国。",
+      "modern_en": "Blindly using past favors as a shield cannot tie God's hands; he will judge Israel's sinful kingdom without favoritism for shameful ingratitude."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 9,
+      "summary_zh": "主下令在万国中筛以色列家如用筛子筛谷，连一粒也不落于地；加尔文据本节严正审判的脉络推断，前节“却不将雅各家灭绝净尽”含讽刺或严格筛选之意——最终事实必显明上帝公义筛选毫不偏差。",
+      "key_quote_zh": "上帝命在万国中如筛谷般精细筛选以色列，一粒不漏，显明公义审判精准而无可侥幸。",
+      "modern_en": "Sifting Israel among all nations like grain in a sieve confirms God's strict, unerring judgment—leaving no sinner overlooked."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 10,
+      "summary_zh": "“我民中的一切罪人说‘灾祸必追不上我们’的，都必死在刀下”；虽隐含蒙拣选余民混于其中得蒙保守，先知此言直指整个放肆麻木、傲慢否认审判临头的背道群体必遭毫无妥协的严厉刀剑报应。",
+      "key_quote_zh": "凡傲慢自安声称灾祸必不临头的民中罪人皆必亡于刀下，彻底粉碎侥幸自欺的幻想。",
+      "modern_en": "All the wicked of Israel who smugly boast 'evil shall not overtake us' will perish by the sword, while any elect remnant is quietly spared."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 11,
+      "summary_zh": "若全书止于严厉威吓，连最刚强的信徒亦必在惨烈亡国现实中彻底绝望；阿摩司遂在此翻开恩典安慰新篇：上帝虽严惩罪恶，却仍记念圣约应许，必在基督里重新建立倒塌的大卫帐幕、堵住破口、复兴如昔。",
+      "key_quote_zh": "严厉惩罚中上帝仍铭记圣约，必重新建立倒塌的大卫帐幕，赐下唯一托住圣徒的安慰。",
+      "modern_en": "Lest threats crush even strong saints in despair, Amos promises God will remember his covenant and rebuild David's fallen tabernacle in Christ."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 12,
+      "summary_zh": "先知宣告弥赛亚基督的国度将比大卫巅峰时期更加荣耀辽阔：疆界大幅拓展，以色列与犹大联合后不仅承受以东余民，更得着所有称为上帝名下的外邦万民，显明福音国度普世扩展的宏伟蓝图。",
+      "key_quote_zh": "基督的国度比大卫鼎盛之时更为荣耀辽阔，终将招聚以东余民与凡归主名的外邦万国。",
+      "modern_en": "Christ's kingdom will surpass David's golden age in splendor and reach, expanding to gather Edom's remnant and all Gentiles called by God's name."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 13,
+      "summary_zh": "耕种的接续收割的、踹葡萄的接续撒种的、大山滴下甜酒、小山流奶流蜜，先知遵循众先知惯例，借大地极度丰饶的生动意象迁就当代人心，描绘基督作王治理下选民所享无穷丰盛的属灵福乐。",
+      "key_quote_zh": "耕收相接、群山滴酒的丰饶图景迁就人心，生动预表基督掌权下丰盛无比的属灵福乐。",
+      "modern_en": "Using metaphors of nonstop harvest and sweet wine dripping from hills, Amos accommodates human minds to picture rich blessings in Christ."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 14,
+      "summary_zh": "对身陷流放、尊荣尽失的选民而言，前节复兴预言似乎与眼前惨境截然矛盾、极难置信；先知特扶助他们的小信，宣告被掳绝非上帝大能的拦阻，主必领他们归回重修荒城、栽种葡萄园与果园安享其果。",
+      "key_quote_zh": "流放惨境虽看似与复兴应许截然相悖，却绝难拦阻上帝领被掳百姓归回重修荒城享福。",
+      "modern_en": "Aiding weak faith during miserable exile, Amos assures Israel that captivity cannot hinder God from bringing them home to rebuild ruined cities."
+    },
+    {
+      "bookId": "AMO",
+      "chapter": 9,
+      "verse": 15,
+      "summary_zh": "仅把百姓带回故土尚不够——倘若旋即又遭仇敌征服赶逐，犹如被戏弄一场，反不如久困异乡；因此先知以“将他们栽于本地，不再从我所赐之地拔出”作终极应许，确保教会蒙主赐下永恒安稳的居所。",
+      "key_quote_zh": "主不仅领选民归回，更亲手将他们稳固栽于应许之地永不拔出，赐下永恒安稳的归宿。",
+      "modern_en": "A brief return soon undone would feel like mockery, so God crowns Amos with a promise to plant Israel securely in their land forever."
+    }
+  ]
+}

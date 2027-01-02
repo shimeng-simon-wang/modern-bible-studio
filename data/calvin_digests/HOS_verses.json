@@ -1,0 +1,1574 @@
+{
+  "bookId": "HOS",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文先考订何西阿作先知的历史跨度，涵盖犹大四位君王乌西雅（即亚撒利雅，在位五十二年因麻风退隐）、约坦（约十六年）、亚哈斯（文中偶笔作Ahab，约十六年）与希西家，确立全书时代背景。",
+      "key_quote_zh": "卷首列举乌西雅至希西家四代犹大君王，为全书漫长宣道确立确凿历史坐标。",
+      "modern_en": "Calvin dates Hosea's long ministry across four Judean kings—Uzziah, Jotham, Ahaz, and Hezekiah—anchoring the prophecy in history."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 2,
+      "summary_zh": "加尔文指出，上帝从一开始便赋予何西阿向以色列公开宣战的重任：他并未以温言婉语或迂回劝勉软化严词，而是奉差如震怒宣战的使者，直截了当地向行邪淫离弃耶和华的全地宣告毁灭。",
+      "key_quote_zh": "何西阿奉差开篇即代表上帝公开宣战，毫不以圆滑婉词软化对背道之地的审判。",
+      "modern_en": "Calvin notes Hosea's opening charge is open war, not soft persuasion: sent as God's angry herald, he bluntly denounces a faithless land."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 3,
+      "summary_zh": "加尔文坚定主张何西阿娶淫妇歌篾并非现实婚姻，而是异象与象征演示——若真娶娼妓必令先知受万民藐视、权威尽失；上帝只借此象征向以色列显明他们毫无可夸之处，本如腐朽葡萄饼般污秽败坏。",
+      "key_quote_zh": "娶淫妇乃象征异象而非实婚，免损先知权威，旨在揭露以色列毫无可夸的污秽本质。",
+      "modern_en": "Calvin holds Hosea's marriage to a harlot was visionary, not literal—lest it ruin his authority—picturing Israel's sheer corruption."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 4,
+      "summary_zh": "加尔文承接异象之妻生子耶斯列，评述诸家按亚兰译本将“耶斯列”解为“分散”，并借词根“种子”双关讽刺百姓虚妄夸口亚伯拉罕后裔，实则将因耶户家在耶斯列所流的血而遭倾覆亡国。",
+      "key_quote_zh": "耶斯列兼含“分散”与“种子”双关，既讽百姓虚夸血统，更宣判耶户家与北国灭亡。",
+      "modern_en": "Calvin views the visionary son Jezreel as a pun on 'seed' and 'scattering,' mocking Israel's boast while announcing Jehu's house will fall."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "加尔文解释上帝特意补充“折断以色列的弓”之由：北国百姓因眼前兵精粮足、财力雄厚而沾沾自喜，竟嘲笑审判警告，自以为固若金汤；先知宣告一切傲慢武力都绝拦不住上帝在耶斯列谷施行惩罚。",
+      "key_quote_zh": "以色列因兵精粮足嘲笑审判警告，先知宣告上帝必折断其弓，傲慢武力绝难抵挡主罚。",
+      "modern_en": "Calvin explains this verse targets Israel's military arrogance: boasting in troops and wealth cannot stop God from breaking their bow."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 6,
+      "summary_zh": "加尔文指出，生女“罗路哈玛（不蒙怜悯）”显明北国罪恶步步升级、毫无底线地冲向极端不敬虔；前称他们为“耶斯列人”已撕破他们夸耀显赫出身的假面，此刻更宣告上帝必彻底挪去怜悯。",
+      "key_quote_zh": "由耶斯列至不蒙怜悯，显明以色列犯罪毫无底线，虚夸血统终挡不住主彻底弃绝。",
+      "modern_en": "Calvin notes Lo-ruhamah marks Israel's slide into boundless impiety, stripping away their pride in ancestry as God withdraws mercy."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 7,
+      "summary_zh": "加尔文由此印证何西阿专奉差针对北国以色列：虽犹大同样罪孽深重且受以赛亚等先知严厉斥责，此处却作相对恩待之语，显明上帝不靠弓刀战马、唯独靠耶和华大能拯救犹大，反衬北国被弃。",
+      "key_quote_zh": "此处独许犹大不靠刀马唯靠耶和华蒙救，正证明何西阿专责北国，并以对比加重其罪。",
+      "modern_en": "Calvin notes this favorable contrast for Judah confirms Hosea's primary focus on northern Israel, highlighting salvation by God alone."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 8,
+      "summary_zh": "加尔文驳斥将“断奶”穿凿为暂夺先知与祭司恩赐的冷僻寓言解经，指出此细节旨在彰显上帝的宽容忍耐——主在彻底弃绝以色列之前，先耐心等待他们悔改，暂缓重刑，直至恶疾无可救药才命生第三子。",
+      "key_quote_zh": "断奶之期非牵强寓言，乃显上帝在彻底弃绝以色列前仍宽容忍耐、静候悔改。",
+      "modern_en": "Calvin rejects allegorizing the weaning as frigid, reading it simply as God's patient delay waiting for repentance before final rejection."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 9,
+      "summary_zh": "加尔文指出第三子“罗阿米（非我民）”是最终彻底的断绝宣告：由耶斯列到不蒙怜悯，至此更直斥“你们不是我的子民，我也不作你们的上帝”，宛如废除与列祖所立圣约，叫悖逆者再无选民之分。",
+      "key_quote_zh": "称非我民乃步步升级的最终断绝宣告，上帝宛如向悖逆北国废除圣约名分。",
+      "modern_en": "Calvin calls Lo-ammi ('Not My People') the final disowning, severing Israel's boasted covenant status after escalating warnings failed."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 10,
+      "summary_zh": "加尔文指出本节转为安慰，预先堵住假冒为善者的惯常反驳：每逢先知宣告毁灭，假冒者便以教会自居、诬告上帝违背“永存教会”的应许；主遂宣告审判不废恩约，必仍使后裔如海沙，复称永生上帝的儿子。",
+      "key_quote_zh": "审判悖逆者绝不使上帝失信，他必另在恩约中兴起如海沙般众多的永生上帝儿女。",
+      "modern_en": "Calvin notes this promise refutes hypocrites who called God unfaithful if they perished: judgment never voids His vow to preserve a vast Church."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 1,
+      "verse": 11,
+      "summary_zh": "加尔文阐释本节专就亚伯拉罕肉身后裔而言：尽管在基督降临后外邦同蒙恩召，上帝仍因信守圣约而赋予以色列在教会中“长子名分”的优先尊荣，呼召犹大与以色列一同归回、共立一位元首（基督）。",
+      "key_quote_zh": "亚伯拉罕后裔仍蒙恩约长子优先之荣，犹大与以色列终将聚集，共立基督为唯一元首。",
+      "modern_en": "Calvin explains God honors Abraham's children with covenant primogeniture, calling Judah and Israel to unite under one Head, Christ."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "加尔文指出，既然上帝前节已借公开宣告白白重纳曾被弃绝的选民为儿女（人断无力自封为上帝儿女），本节便勉励信徒彼此称呼“我民、蒙怜悯”，互相激励欢喜领受上帝白白赐下的复和奇恩。",
+      "key_quote_zh": "人无力自封为上帝儿女，既蒙主白白重纳，信徒当彼此呼唤激励、同领复和奇恩。",
+      "modern_en": "Calvin notes no one can make themselves God's child; having announced free adoption, Hosea urges believers to encourage one another in grace."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 2,
+      "summary_zh": "加尔文化解表面矛盾：前刚应许复和，此处何以又宣告休妻断绝婚约？细察先知用意便豁然开朗——上帝先以恩约盼望扶持敬虔余民，此刻则严斥冥顽不灵的民族整体，唯有彻底除掉脸上胸间淫行方能免离弃。",
+      "key_quote_zh": "复和应许与休妻斥责毫不矛盾：前慰忠心余民，今逼顽梗大众彻底除掉偶像淫行。",
+      "modern_en": "Calvin resolves the tension between reconciliation and divorce: Hosea moves from comforting the elect to confronting stubborn sin."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 3,
+      "summary_zh": "加尔文通览全段指出，这番剥衣赤身、使之干渴而死的严厉威吓实暗含缓和与赦免余地：上帝特意阐明若不及时悔改便将临头的酷刑，正显明只要以色列悬崖勒马，赦罪复和之门仍未彻底关闭。",
+      "key_quote_zh": "严厉宣告若不悔改便将剥衣渴死的酷刑，实为及时回转者保留着一线赦免盼望。",
+      "modern_en": "Calvin sees hidden mercy in this severe threat: warning what vengeance hangs over them unless they repent still leaves a door of pardon open."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 4,
+      "summary_zh": "加尔文指出，上帝从整体民族转向逼近每一个具体个人，印证前文绝非教导已悔改的敬虔人定自己母亲的罪，而是为了遏制百姓怙恶不悛的放肆；面对一切劝戒都拒不悔改的顽徒，严酷审判纯属公义。",
+      "key_quote_zh": "经文绝非教敬虔人控诉生母，乃向一切劝戒都拒不悔改的顽梗个人宣告公义严判。",
+      "modern_en": "Calvin notes God moves from the nation to individuals, pronouncing just doom on incorrigible rebels untouched by any admonition."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 5,
+      "summary_zh": "加尔文细辨希伯来动词“蒙羞/行羞耻之事”，指出此处绝非说以色列知耻痛悔（那与上下文冲突），而是形容他们宛如不知廉耻的荡妇，肆意行丑却毫无羞愧，竟把日用饼水麻油归功于所随情夫偶像。",
+      "key_quote_zh": "以色列如毫无廉耻的荡妇，公然把上帝所赐饼水麻油归功给虚妄情夫而不以为耻。",
+      "modern_en": "Calvin explains 'acted shamefully' means Israel behaved like an unabashed harlot without feeling shame, crediting lovers for daily bread."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 6,
+      "summary_zh": "加尔文指出，当罪人在恶行中沾沾自喜且拒不认罪时，管教便成为唯一良药；上帝在此宛如在审判官前为自己申辩，表明百姓顽固透顶已无他法可治，主遂不得不用荆棘堵塞道路、筑墙阻挡，逼其无路可寻。",
+      "key_quote_zh": "罪人沾沾自喜拒不认罪时，上帝不得不筑墙设棘堵塞其邪路，以管教作最后良药。",
+      "modern_en": "Calvin notes God pleads His own case like a litigant: hedging Israel's way with thorns was the sole remedy left for brazen obstinacy."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 7,
+      "summary_zh": "加尔文剖析顽梗人心在重罚下的真实光景：悖逆死死黏附在他们心里，虽遭屡次重击，仍不会立刻清醒回转，反先徒劳追寻情夫直至彻底走投无路，才终于不得不说“我要归回前夫，因那时比如今还好”。",
+      "key_quote_zh": "顽民虽受重罚仍先徒劳追寻假情夫，直至彻底山穷水尽才肯想起归回前夫之好。",
+      "modern_en": "Calvin observes stubborn hearts cling to idols even under repeated blows, chasing lovers in vain until total failure forces them back to God."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 8,
+      "summary_zh": "加尔文一针见血剖析迷信者的双重罪恶：既把唯属上帝的恩赐归功偶像，又剥夺上帝作万有唯一赐予者的荣耀，妄以为五谷新酒全凭己劳或巴力；更直指天主教各路主保圣徒无异于巴力假神。",
+      "key_quote_zh": "迷信者双重犯罪：既将主恩归功偶像，又剥夺上帝作万有唯一赐予者的荣耀。",
+      "modern_en": "Calvin exposes superstition's double sin—crediting idols while robbing God of His honor as sole Giver—likening papal patron saints to Baalim."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 9,
+      "summary_zh": "加尔文指出，“因此我必按时收回我的五谷新酒”显明上帝是被百姓极度冥顽逼至万不得已才动刑：既然这忘恩恶民不知恩典从何而来，除彻底收回他们妄作己有的恩赐之外，上帝还能作何处置？",
+      "key_quote_zh": "忘恩顽民既不知五谷新酒出自上帝，主万不得已唯有按时收回一切恩赐以显公义。",
+      "modern_en": "Calvin notes God acts out of sheer necessity against hardened ingratitude: what else remained but stripping unthankful rebels of His gifts?"
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 10,
+      "summary_zh": "加尔文精妙阐释“在她所爱的眼前显露她的丑态”：假冒为善者素来借上帝所赐丰裕作掩体，犹如窃贼躲藏洞穴自鸣得意；上帝宣告必扯去一切遮掩，叫他们在众偶像眼前彻底败亡，且无一偶像能从主手中施救。",
+      "key_quote_zh": "假冒为善者借主恩遮丑如贼藏洞穴，上帝必撤去遮蔽，显明众偶像绝无力相救。",
+      "modern_en": "Calvin explains hypocrites hide behind God's gifts like thieves in caves; stripping that cover proves no idol can rescue them from God's hand."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "加尔文指出先知自此将“显露赤身”具体展开为两层剥夺：首层便是彻底止息以色列一切节期、月朔与献祭等徒具宗教外壳的浮华排场——史实证明，他们直到亡国被掳异乡才终于被迫丢弃这些迷信虚仪。",
+      "key_quote_zh": "首层赤身之罚即剥夺一切徒具外壳的节期排场，选民直待被掳异乡才被迫止息迷信。",
+      "modern_en": "Calvin details the first nakedness: stripping away Israel's festivals and hollow ritual pomp, since only exile cured their superstitions."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 12,
+      "summary_zh": "加尔文剖析第二层剥夺：毁坏他们妄称“情夫赏赐”的葡萄树与无花果树、使其化为荒林任野兽啃食；这批昔日挥霍无度、不知感恩的以色列人，终将因彻底剥夺而跌入极度贫乏困顿之中。",
+      "key_quote_zh": "昔日妄将葡萄无花果归功情夫偶像者，必遭毁尽成荒林，由奢华跌入惨痛匮乏。",
+      "modern_en": "Calvin identifies the second spoiling as material ruin: reducing prized vines and figs to wild forest plunges ungrateful Israel into dire want."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 13,
+      "summary_zh": "加尔文指出先知重申“我必追讨她素日给诸巴力烧香的罪”极为必要：世人每遭上帝严厉管教时，虽隐约知道出于主手，却鲜少深挖自省己罪；故主明确宣告这刑罚纯属公义追讨其佩戴妆饰忘主追随情夫之过。",
+      "key_quote_zh": "人遭管教时往往不肯深省己罪，先知遂明言此罚纯乃追讨其妆饰忘主追随巴力之罪。",
+      "modern_en": "Calvin stresses this reminder is vital because afflicted people rarely examine themselves deeply, so God links their stripes squarely to Baal."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "加尔文赞叹本节揭示上帝管教的慈爱终极：主不仅在连番苦难后最终回心施恩，更将一切刑罚化作医治属灵顽疾的良药；经文词序倒装，“劝导她、领她到旷野、对她说安慰的话”正彰显主借旷野剥夺温柔挽回民心。",
+      "key_quote_zh": "上帝使一切苦难刑罚化作医治属灵顽疾的良药，领入旷野只为向悔改之心说安慰之语。",
+      "modern_en": "Calvin admires how God turns afflictions into healing medicine, leading Israel into the desert to speak kindly to her heart."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 15,
+      "summary_zh": "加尔文指出，上帝复和之爱绝不徒托空言，一旦百姓回转顺服，主必以实实在在的恩惠凭据印证——昔日拆毁葡萄园，如今亲手赐回并使亚割谷化作指望之门，叫他们如出埃及幼年时般重唱欢歌。",
+      "key_quote_zh": "上帝复和之爱绝非空言，百姓一旦回转，主必赐回葡萄园并使亚割谷化作指望之门。",
+      "modern_en": "Calvin notes God backs tender words with tangible proof of pardon, restoring the vines He ruined and turning Achor's valley into hope's door."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 16,
+      "summary_zh": "加尔文阐释真悔改必结出公开果子——即彻底清除迷信、纯正敬拜上帝；百姓改称主为“我夫”而非“我巴力”，不仅彰显归正后重新珍视圣约婚盟，更绝口弃绝曾因偶像玷污的称谓，以示与异端决裂。",
+      "key_quote_zh": "真悔改必显为清除迷信的纯正敬拜，称主为夫而弃巴力之号乃珍视圣约婚盟的明证。",
+      "modern_en": "Calvin explains calling God 'my Husband' instead of 'my Baal' proves genuine repentance, restoring covenant devotion and banishing tainted terms."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 17,
+      "summary_zh": "加尔文指出本节更清晰展露人心更新与信仰归正：连外邦异教当初设立诸巴力也未必明言要废黜天上至高真上帝，却借无数次等假神玷污信仰；上帝宣告必从百姓口中彻底除掉诸巴力名号，使真宗教重归纯全。",
+      "key_quote_zh": "上帝除掉口中诸巴力名号，赐下更新心志，使曾陷迷信纠葛的纯正宗教彻底归回本源。",
+      "modern_en": "Calvin notes even pagans mixed subordinate Baalim alongside the supreme God; erasing their very names restores Israel's worship to pure truth."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 18,
+      "summary_zh": "加尔文阐明与走兽飞鸟立约、折断弓刀止息争战的普遍神学真理：世间万祸皆源于人惹动上帝震怒，万物握在主手，主怒时可调动一切受造物为敌报应我们；反之主一旦施恩和好，便使天地万有尽成赐福护佑之友。",
+      "key_quote_zh": "万有皆在主掌中：主怒时万物成仇，主悦时走兽飞鸟亦立约使选民安卧。",
+      "modern_en": "Calvin teaches all evils spring from God's wrath: He holds all creatures to arm against us when angry, or bind in peace once reconciled."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 19,
+      "summary_zh": "加尔文盛赞“永远聘你归我”无比宏大的白白恩典：以色列本已背约受休，上帝却宛如新郎迎娶贞洁处女般不计前嫌、以仁义公平慈爱怜悯重新迎娶，显明在这场复和中，上帝唯独顾念自身良善而不看选民功过。",
+      "key_quote_zh": "上帝宛如迎娶贞洁处女般重新聘娶曾背约的选民，全凭自身良善怜悯而不计人的功过。",
+      "modern_en": "Calvin marvels that God re-weds a divorced people like a pure virgin, resting reconciliation solely on His own goodness rather than human merit."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 20,
+      "summary_zh": "加尔文阐明第三重聘礼“以诚实/信实聘你”确立这段神圣婚约永固不变；他也评述前节“仁义与公平”常被精微解作上帝白白算为义的恩典与抗敌护卫，诸恩合流最终归结于叫蒙恩选民真正“认识耶和华”。",
+      "key_quote_zh": "以诚实信实相聘确立圣约婚盟永固不移，诸般恩典终归结于使选民真正认识耶和华。",
+      "modern_en": "Calvin notes 'in faithfulness' guarantees this marriage's permanence, citing readings of imputed grace leading to knowing Jehovah."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 21,
+      "summary_zh": "加尔文借天应地、地应五谷新酒油的连锁回应提出深刻人生准则：世人若只贪求富足安乐却毫不关心是否蒙上帝喜悦，实乃极度愚妄；人类一切真幸福的起点，唯在于蒙上帝赦罪收纳、重新聘归自己。",
+      "key_quote_zh": "世人不求上帝悦纳却妄想安乐实极愚妄，一切真幸福皆始于蒙主赦罪收纳。",
+      "modern_en": "Calvin calls it sheer folly to chase earthly comfort while ignoring God's favor: true happiness begins only when God reconciles us to Himself."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 22,
+      "summary_zh": "加尔文留意先知此处妙转“耶斯列”的含意：前文曾用这贬称讽刺夸口亚伯拉罕血统的以色列人实为遭分散者；此刻或仍微微提醒他们原本配受何等审判，却更宏大宣告——他们的不配绝阻挡不了上帝大施恩惠。",
+      "key_quote_zh": "昔日作斥责之用的“耶斯列”今蒙天地五谷应和，显明百姓的不配绝阻不住上帝施恩。",
+      "modern_en": "Calvin notes Hosea turns the earlier reproach 'Jezreel' into blessing, proving Israel's unworthiness cannot block God's sovereign mercy."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 2,
+      "verse": 23,
+      "summary_zh": "加尔文指出本节顺理成章承接前文丰收应许：纵然五谷新酒丰盛，若地旷人稀又有何用？故上帝借“耶斯列（播撒）”的正面双关宣告必在地上重新撒种繁衍子民，以全新慈爱逆转旧日刑罚，使非我民重称我民。",
+      "key_quote_zh": "既赐丰饶物产更亲手播撒繁衍子民，上帝以全新怜悯逆转旧判，使非我民重称我上帝。",
+      "modern_en": "Calvin links 'I will sow her' to harvests needing people, setting God's new favor against past wrath as Lo-ammi becomes His own."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文总括第三章牧养宗旨：旨在流亡漫长黑夜中用坚定盼望托住忠心信徒的心志，免其被绝望压垮彻底丧胆；上帝借先知再去爱那恋慕假神与葡萄饼的淫妇，凸显主对选民坚忍不弃的奇异圣约之爱。",
+      "key_quote_zh": "第三章旨在流亡漫漫长夜中坚固忠心信徒的盼望，以再去爱淫妇凸显上帝不弃之爱。",
+      "modern_en": "Calvin sums up chapter 3 as sustaining the faithful with steady hope in exile, mirroring God's persistent love toward a straying people."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 3,
+      "verse": 2,
+      "summary_zh": "加尔文重申此处亦是先知借异象象征教导民众：以微薄的十五舍客勒银子与一贺梅珥半大麦买回淫妇，象征选民在被掳中受剥夺匮乏的卑微境遇——上帝虽暂不立时恢复昔日荣宠，却仍留她作妻未彻底抛弃。",
+      "key_quote_zh": "以微薄银两与大麦买回淫妇乃异象象征：流亡中虽受匮乏管教，上帝仍留她作妻不弃。",
+      "modern_en": "Calvin reads the meager price of silver and barley as a visionary sign: God keeps His unfaithful wife on humble rations without casting her off."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 3,
+      "verse": 3,
+      "summary_zh": "加尔文剖析“独居多日不可行淫”的管教深意：上帝留她犹如守寡静候，免因过于纵容宠坏她，乃借漫长克制试验真悔改；主亦守约等候不另择他族彻底弃绝，此预言终将兼及外邦。",
+      "key_quote_zh": "上帝令选民独居守候多日，既防宽纵宠坏，又借长期克制试验真悔改，并终兼及外邦。",
+      "modern_en": "Calvin explains the long widowhood tests sincere repentance without spoiling her by indulgence, noting the promise finally includes Gentiles."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 3,
+      "verse": 4,
+      "summary_zh": "加尔文阐释“多日无王无祭无以弗得”的双重意义：既劝百姓预备忍耐漫长流亡、莫因迟未获释灰心（因其屡次假悔须长期熬炼），又宣告北国昔日仿造祭坛以弗得的伪敬拜必尽除。",
+      "key_quote_zh": "流亡多日无王无祭既操练选民长久忍耐盼望，亦彻底清除北国仿造以弗得的虚伪敬拜。",
+      "modern_en": "Calvin notes 'many days' prepares exiles for long endurance to test past fake repentance, stripping away Jeroboam's counterfeit altars and ephod."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "加尔文从管教的美好结局驳斥以色列人怨主过苛的牢骚：若上帝当初立时伸手施救，百姓必毫无真悔改；唯有经漫长炼净彻底洁净后，以色列终在末后之日归回寻求耶和华与他们的王大卫（即基督），战兢仰望主恩。",
+      "key_quote_zh": "未历漫长炼净便立时施救必无真悔改，洁净后以色列终必寻求主与大卫王。",
+      "modern_en": "Calvin notes this happy fruit silences complaints of harshness: only long purging leads Israel at last to seek Jehovah and David their King."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文指出第四章开启全新一篇讲章，并精辟阐明先知书编纂体例：我们所读乃先知平日反复宣讲的要点总纲而非逐字记录；同时指出人心只要尚存一丝认识上帝的微光，便绝不致如以色列般堕入兽般麻木。",
+      "key_quote_zh": "先知书乃宣道要点总纲，人若尚存一丝真认识上帝之光，断不致沦为兽般麻木。",
+      "modern_en": "Calvin notes prophetic books condense repeated sermons, adding that even a spark of knowing God keeps people from brutal folly."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 2,
+      "summary_zh": "加尔文考释希伯来词“起誓/咒诅”的多种译解（有人合译“起假誓欺骗”），但他确信此处先知直斥当时泛滥成灾的恶毒咒骂，连同撒谎、杀害、偷盗、奸淫决堤横流、流血接连不断，全面印证前节无诚实无良善。",
+      "key_quote_zh": "咒骂、撒谎、杀害与奸淫如洪水决堤，流血接连不断，全面印证以色列背信残暴。",
+      "modern_en": "Calvin weighs 'forswear' versus 'curse,' preferring the latter as cursing, lying, murder, and adultery burst all bounds in endless bloodshed."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 3,
+      "summary_zh": "加尔文指出本节揭明首节“争辩”绝非口舌官司：上帝早已屡次用言语警告责备，百姓却顽抗到底毫无收效；如今上帝定意不再空言理论，而要付诸实刑，使全地悲哀、连走兽飞鸟海鱼亦同遭灾祸剪除。",
+      "key_quote_zh": "言语警戒既已徒劳，上帝遂不再口舌争辩，乃付诸严厉实刑使全地与受造万物同哀。",
+      "modern_en": "Calvin explains God's 'controversy' is no longer verbal debate: having warned rebels in vain, God executes real judgment across creation."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 4,
+      "summary_zh": "加尔文哀叹百姓恶贯满盈至拒绝一切规劝，宛如无药可救的绝症病人驱逐良医、厌恶一切良方；人若塞耳硬心抗拒有益忠告（连与祭司争辩抗拒责备），正是彻底无可救药的铁证，再无需徒劳彼此指责。",
+      "key_quote_zh": "如绝症病人厌恶良医般塞耳硬心拒一切忠告，正是罪人堕落至彻底无可救药的铁证。",
+      "modern_en": "Calvin likens Israel to hopeless patients driving away doctors: closing one's ears to all wholesome reproof proves incorrigible wickedness."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 5,
+      "summary_zh": "加尔文将句首连词解作因果转折“因此你必日间跌倒”：上帝历来先借圣言严厉规劝试验人能否悔改，既见顽民彻底蔑视圣道权柄，主便不再以言语相待，而必亲自降罚追讨轻慢圣言之罪，连假先知与母国同归倾覆。",
+      "key_quote_zh": "上帝历来先借圣言规劝，待顽民彻底轻慢其权柄后，便不再言语理论而立降倾覆实罚。",
+      "modern_en": "Calvin reads this as a causal verdict: once rebels scorn God's verbal warnings, He stops pleading in words and visits their contempt with ruin."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 6,
+      "summary_zh": "加尔文指出先知锋芒直指失职懒惰的祭司——虽祭司失职绝不能替百姓开脱罪责，但受托教导选民者弃绝真知识、遗忘上帝律法，理当受严厉斥责并遭废去祭司职分，同时上帝也借此一并责备因无知识灭亡的百姓。",
+      "key_quote_zh": "祭司懒惰失职虽不能替百姓开脱，然弃绝真知识者必遭主废去祭司职分，连及后代。",
+      "modern_en": "Calvin notes priestly sloth never excuses the people, yet Hosea justly indicts idle priests who reject knowledge and forfeit their office."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 7,
+      "summary_zh": "加尔文指出先知借鲜明反差放大百姓的不敬虔：上帝越是丰厚倾倒财富恩泽、使他们繁衍兴盛，他们反倒越狂妄肆意地顶撞犯罪；众先知之所以屡屡重提同类控诉，正因轻慢上帝之风顽固不绝，终使荣耀变为羞辱。",
+      "key_quote_zh": "上帝越丰厚倾倒恩泽财富，悖逆者反而越狂妄犯罪，终招主将其荣耀彻底变为羞辱。",
+      "modern_en": "Calvin stresses Israel grew more brazen the richer God made them, forcing prophets to repeat the charge as God turns their glory into shame."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 8,
+      "summary_zh": "加尔文反驳将整段都局限在祭司身上的狭隘看法：先知常在百姓与祭司间灵活切换，只因祭司身负重责、罪加一等，故此处严厉抨击他们“吃我民的赎罪祭”、贪婪巴望百姓多多犯罪以借祭物饱私囊的卑劣行径。",
+      "key_quote_zh": "先知常在百姓与祭司间切换控诉，尤痛斥祭司贪食赎罪祭、巴望民众犯罪以肥私囊。",
+      "modern_en": "Calvin notes Hosea shifts freely between people and priests, singling out greedy priests profiting from sin offerings as doubly guilty."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 9,
+      "summary_zh": "加尔文阐释“民如何，祭司也必如何”宣告共同审判：祭司滥用护持敬虔的圣职、践踏正道，百姓亦同样败坏，二者皆逃不过惩罚；凡弃纯正敬拜却仍假托亚伯拉罕之上帝者，主必揭其假面。",
+      "key_quote_zh": "民与祭司同罪同罚无一幸免，上帝绝不容弃绝纯正敬拜者继续躲在敬虔假面之后。",
+      "modern_en": "Calvin explains neither priest nor people escape: abusing sacred office or masking corrupt worship behind Abraham's God fails in judgment."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 10,
+      "summary_zh": "加尔文指出，“吃却不得饱，行淫却不得立后”正指贪利吞噬祭物的祭司与淫乱百姓：既离弃敬畏遵行耶和华，纵拼命贪食放纵，上帝必使一切徒劳落空，临近的审判必令其永无满足。",
+      "key_quote_zh": "离弃耶和华而贪财纵欲者，纵拼命吞噬放纵亦必吃不饱、行淫无果，一切徒劳落空。",
+      "modern_en": "Calvin ties 'eat and not be satisfied' to greedy priests from verse 8: forsaking Jehovah ensures every appetite ends in frustration and judgment."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 11,
+      "summary_zh": "加尔文辨明希伯来动词宜简译为“夺去人心”，并指出多数人把此句当泛论酒色伤智的俗语实未切中要害：先知此处特指以色列民——他们因沉溺属灵淫乱（拜偶像）与宴乐酗酒，已彻底丧失清醒理智与悟性。",
+      "key_quote_zh": "此句非泛论酒色害智的常谚，乃特指以色列因沉溺拜偶像与酗酒宴乐已彻底丧失理智。",
+      "modern_en": "Calvin reads this not as a general proverb on wine and lust, but specifically against Israel whose idolatry and excess robbed them of sense."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 12,
+      "summary_zh": "加尔文洞察“我的民”极富反讽：上帝如此称呼绝非嘉许，乃加重背叛罪责——与万邦相较，这正是上帝白白拣选、归己为圣的亚伯拉罕后裔，如今竟求问木偶拐杖、背弃天父，何等可耻！",
+      "key_quote_zh": "称拜木偶者为我的民绝非嘉许，乃以蒙选殊荣反衬背弃天父之罪何等深重。",
+      "modern_en": "Calvin notes God calls them 'My people' not in honor but to heighten their treachery: His chosen seed now consults wood instead of their Father."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 13,
+      "summary_zh": "加尔文指出本节明晰定义前文所谓“行淫”——即在山顶浓荫树下筑坛献祭的非法敬拜；此界定极必要，因世人犯罪总善找体面借口，揭明实质后更显明：当人背弃真上帝，家庭沦陷奸淫放荡正是上帝公义报应。",
+      "key_quote_zh": "将山顶树下献祭定性为行淫以堵借口，家庭奸淫横行正是背弃真主的报应。",
+      "modern_en": "Calvin notes defining harlotry as hilltop shrines strips away excuses, warning that spreading household adultery repays idolatry justly."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 14,
+      "summary_zh": "加尔文阐释“不惩罚你们的女儿行淫”的骇人深意：绝非宽容放纵，而是上帝最可怕的任凭报应——既然父夫自己背离真主并与娼妓同宿献祭，主便任凭其家中妻女媳妇淫乱以反惩其身。",
+      "key_quote_zh": "主不罚其妻女行淫乃最可怕的任凭报应，叫离弃真上帝的父夫在家中亲尝淫乱羞辱。",
+      "modern_en": "Calvin explains refusing to punish their daughters' vice is dreadful vengeance: men who betray God suffer adulterous wives and daughters at home."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 15,
+      "summary_zh": "加尔文指出先知转而哀叹连蒙上帝奇妙保守免受污染的犹大也开始沾染迷信：北国以色列早已挣脱圣轭、背道久矣，犹大岂可步其后尘去吉甲与伯亚文（戏称伯特利为罪恶之家）起假誓？此乃绝不可容忍的堕落。",
+      "key_quote_zh": "以色列早挣脱圣轭背道，犹大既蒙主保守，岂可再去吉甲伯亚文效法迷信？",
+      "modern_en": "Calvin notes Hosea warns Judah not to catch northern Israel's contagion at Gilgal and Beth-aven, after God had wonderfully kept Judah purer."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 16,
+      "summary_zh": "加尔文偏爱译作“倔强放肆的母牛犊”（胜于“退后的母牛”）：以色列狂野拒不受驯，上帝遂反讽宣告将其放牧如宽阔旷野里的嫩羊羔——看似纵其自由，实则任其无蔽暴露于灾祸。",
+      "key_quote_zh": "以色列如倔强放肆的母牛拒不受驯，上帝遂放其如宽阔荒野嫩羊，使其暴露无依。",
+      "modern_en": "Calvin prefers 'wanton heifer' over 'backsliding,' explaining God's 'wide pasture' irony exposes rebellious Israel like unguarded lambs."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 17,
+      "summary_zh": "加尔文体味上帝宛如疲惫发出“以法莲亲近偶像，任凭他吧”的叹息：何西阿原奉派领罪人归回纯正信心，主今命先知歇手，宣告与偶像紧缚的顽民已无可挽回，遭主彻底任凭乃最重刑罚。",
+      "key_quote_zh": "主命先知歇手任凭他吧，宣告与偶像捆绑的顽民无可挽回，乃最可畏的弃绝。",
+      "modern_en": "Calvin hears God wearying of fruitless calls: bidding Hosea leave idol-bound Ephraim alone is the dread sentence of total abandonment."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 18,
+      "summary_zh": "加尔文阐释“他们所喝的已经发酸”的生动比喻：恰似嗜酒如命的醉汉喝到呕吐发臭仍不肯罢休，以色列各阶层已毫无节制地沉溺在腐臭恶行与淫乱之中，连官长都可耻地贪爱索贿“拿来吧”，上下一片腐败。",
+      "key_quote_zh": "酒已发酸喻指百姓如烂醉呕吐仍贪杯的醉汉，连官长都无耻索贿，全国恶臭败坏。",
+      "modern_en": "Calvin explains 'their drink is sour' like beasts drinking to vomit: Israel's boundless vice turns all fetid while rulers crave bribes."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 4,
+      "verse": 19,
+      "summary_zh": "加尔文讨论“风把她裹在翅膀里”的时态解读：无论把过去时视作预言必然实现的将来时——突如其来的风暴必将选民席卷而去，使他们因迷信祭祀彻底蒙羞；或看作宣告祸已铸定，皆显明倾覆近在眉睫、无可挽回。",
+      "key_quote_zh": "风已将其裹在翅膀里，宣告突如其来的风暴必将选民席卷掳去，使其因虚假祭祀蒙羞。",
+      "modern_en": "Calvin reads the past tense 'the wind has bound her' as prophetic certainty: a sudden storm will sweep Israel away in shame over her shrines."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 1,
+      "summary_zh": "加尔文指出，先知虽面向全民宣道，此处却重点直击祭司与王室首领——因为他们正是全地诸恶的祸水根源：祭司贪图私利荒废敬拜，首领全方位腐化，竟成了米斯巴的网罗与他泊山上铺张的罗网来陷害百姓。",
+      "key_quote_zh": "祭司贪利废弛敬拜、官长全方位腐化，正是全民诸恶的祸源，宛如设下陷民的罗网。",
+      "modern_en": "Calvin notes Hosea targets priests and princes directly as the fountain of Israel's evils, snaring the people like nets on Mizpah and Tabor."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 2,
+      "summary_zh": "加尔文剖析“悖逆的人肆行杀戮，罪孽极深”一语极富蔑视锋芒：希伯来词兼指宰杀与献祭，先知故意把他们引以为傲的圣殿献祭蔑称为“屠宰场宰杀”，斥其深陷败坏，故上帝宣告必作他们众人的严厉惩戒者。",
+      "key_quote_zh": "先知故意将背道者的献祭蔑称为屠场宰杀，揭露其深陷罪恶，主必亲自严厉惩治众人。",
+      "modern_en": "Calvin notes Hosea scornfully calls their corrupt sacrifices mere 'slaughter'—as if turning temples into butcheries—provoking God's rebuke."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 3,
+      "summary_zh": "加尔文指出，“以法莲为我所知，以色列不能向我隐藏”粉碎假冒者虚空借口：世人每遭责备便愚钝编造轻浮托词妄图躲避审判，殊不知一切淫乱污秽早在上帝全知眼中一览无余。",
+      "key_quote_zh": "假冒者妄凭轻浮借口躲避上帝责备，殊不知一切污秽早在上帝全知眼前敞露。",
+      "modern_en": "Calvin observes God silences hypocrites' flimsy excuses: their folly thinks vain pretexts can restrain Him, yet Ephraim's guilt lies wide open."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 4,
+      "summary_zh": "加尔文评述两解，赞许“他们所行的不容他们归向自己的上帝”颇切合实情：百姓已被自己魔鬼般的迷信杜撰彻底奴役，丧失了回转正道的自由心志，皆因邪淫的灵盘踞他们中间，以致全然不认识耶和华。",
+      "key_quote_zh": "百姓已被自创迷信奴役而无心归主，因邪淫之灵盘踞其间、全然不识耶和华。",
+      "modern_en": "Calvin favors the sense that Israel's own superstitions enslaved them beyond turning back, possessed by a spirit of harlotry ignorant of Jehovah."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 5,
+      "summary_zh": "加尔文指出，先知定罪以色列背离真主且顽梗抗拒一切教诲后，宣告报应近在眼前：“以色列的骄傲当面见证自己”正指他们狂妄膨胀、蔑视先知教训，届时必亲身尝到抗拒上帝与圣言的苦果，连犹大也必一同跌倒。",
+      "key_quote_zh": "以色列的骄傲即狂妄蔑视先知教训，此傲慢必当面定其罪，使南北同归跌倒。",
+      "modern_en": "Calvin explains Israel's 'pride' is arrogant contempt for prophetic instruction, which will soon testify to their face as Ephraim and Judah fall."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 6,
+      "summary_zh": "加尔文指出先知在此无情嘲笑百姓的虚伪盘算：他们以为随时牵着牛群羊群堆砌燔祭就能轻易平息主怒、买通上帝；主却宣告必抽身离开使其寻不见，清楚教导上帝唯独要求真诚悔改，绝不受外在祭牲贿赂。",
+      "key_quote_zh": "堆砌牛羊燔祭绝不能买通上帝，主必抽身离开，显明他唯独悦纳发自内心的真诚悔改。",
+      "modern_en": "Calvin notes Hosea mocks their ritual bargaining: piling up flocks and herds cannot appease God, who withdraws until genuine repentance appears."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 7,
+      "summary_zh": "加尔文重申圣约双向忠信：上帝立约作天父与丈夫，便要求儿女顺服与妻子贞洁；以色列竟生出“私子（外邦习俗之子）”，公然背信毁约，故转瞬一月之内必连同地业尽被吞灭。",
+      "key_quote_zh": "上帝作天父与丈夫便要求儿女顺服与妻子贞洁，背约生出私子者必连同产业迅遭吞灭。",
+      "modern_en": "Calvin recalls mutual covenant fidelity: as Father and Husband God requires filial obedience and marital chastity, judging Israel's bastard ways."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 8,
+      "summary_zh": "加尔文欣赏此节生动有力的传令修辞：按理真理本身就该比一切号角更猛烈地震撼耳目人心，怎奈世人极度麻木漠然，主遂不得不让先知化身吹角宣战的传令官，在基比亚、拉玛与伯亚文高声警报强敌压境。",
+      "key_quote_zh": "真理本该比战号更震撼人心，因世人太过麻木，主遂命先知吹角疾呼战祸。",
+      "modern_en": "Calvin notes truth alone should storm our hearts louder than trumpets, yet our apathy forces God to clothe Hosea as a herald sounding war alarms."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 9,
+      "summary_zh": "加尔文指出先知卸下比喻、直截宣告：这次刑罚绝非轻缓的慈父小惩——平时上帝常以适度管教宽容警醒世人、温柔呼唤悔改；但对执迷不悟的以法莲，上帝必按其罪恶在责罚之日彻底倾覆使其归于荒凉。",
+      "key_quote_zh": "平时适度管教旨在呼唤悔改，然面对顽梗以法莲，主卸去比喻宣告彻底倾覆。",
+      "modern_en": "Calvin notes Hosea drops all figures: unlike mild daily warnings meant to invite repentance, God will now desolate Ephraim utterly as deserved."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 10,
+      "summary_zh": "加尔文指出先知将犹大一切堕落归咎于其首领，并盛赞“挪移地界”的比喻极其贴切：世间产业若无固定地界便荡然无存，犹大首领正是肆意推倒上帝律法与公义的神圣界碑，必招致主如洪水般倾倒忿怒。",
+      "key_quote_zh": "犹大首领如挪移田间地界般肆意拆毁上帝律法与公义界碑，必招主怒如大水倾倒其上。",
+      "modern_en": "Calvin praises the landmark simile blaming Judah's princes: like moving field borders, shifting God's boundaries invites flood-like wrath."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 11,
+      "summary_zh": "加尔文驳斥百姓推脱“皆因耶罗波安强逼改教”的借口：诚然立金牛犊始于君王狡诈私心而非全民公投，但经文明指百姓是“乐意随从人的命令”；甘心盲从暴君背道谕令者毫无豁免。",
+      "key_quote_zh": "耶罗波安虽强立牛犊，百姓却乐意随从不义王命，甘心盲从者绝无推诿借口。",
+      "modern_en": "Calvin notes Israel cannot blame Jeroboam's tyranny alone: because they 'willingly' obeyed impious royal edicts, God's crushing judgment is just."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 12,
+      "summary_zh": "加尔文留意上帝更换比喻的微妙用意：此处不复说如洪水瞬间淹没，而自比啃噬衣物的蛀虫与侵蚀木料的朽烂（考证希伯来词根正指腐朽），宣告上帝将如暗中蚕食般逐步耗尽南北二国根基，使其由内溃败。",
+      "key_quote_zh": "上帝不只如洪水骤临，亦如蛀虫木朽暗中蚕食，使背道南北二国由内溃败。",
+      "modern_en": "Calvin contrasts the flood with a moth and wood-rot: God will also consume both Ephraim and Judah slowly from within until their strength decays."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 13,
+      "summary_zh": "加尔文剖析世人面对温和管教的常见盲点：主轻手惩治时，人看不见主手反视作偶然，置上帝于不顾去求亚述耶雷布王，终发现一切世俗假医生皆无力医治上帝亲手所击之伤。",
+      "key_quote_zh": "主轻手管教时世人反视作偶然，置主不顾去求亚述假医生，殊不知无人能医上帝所伤。",
+      "modern_en": "Calvin notes mild chastening often goes unrecognized as God's hand, driving fools to seek vain human remedies like Assyria that cannot heal."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 14,
+      "summary_zh": "加尔文阐明主自比猛狮与少壮狮子撕裂掳去、无人能救的铁律：纵使全世界联合起来偏袒助我们，一旦上帝定意敌对、伸手施罚，区区亚述岂能胜过全能者？离弃上帝而奔投世俗假医生，注定全盘落空。",
+      "key_quote_zh": "纵普世联合亦绝敌不过上帝旨意，主如猛狮撕裂掳去时，亚述假医生绝无力救。",
+      "modern_en": "Calvin stresses all worldly help is useless when God opposes us: when He tears like a lion, neither Assyria nor the whole world can rescue."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 5,
+      "verse": 15,
+      "summary_zh": "加尔文考释“切切寻求”字根源自“清晨”，表殷勤或单纯寻求，指出主宣告在如猛狮严厉击打之后将退回原处掩面不顾，直到受重创的南北二国在极度急难中终于醒悟认罪、谦卑回转寻求主面。",
+      "key_quote_zh": "上帝猛烈击打后暂退回原处掩面静候，直待选民在急难中认罪、切切寻主。",
+      "modern_en": "Calvin notes God withdraws after fierce strokes, waiting until heavy affliction drives Israel and Judah to confess guilt and seek Him."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 1,
+      "summary_zh": "加尔文剖析第五章末与第六章首的牧养衔接：虽苦难折服顽心促其回转，然过度惊恐却会驱人远离上帝、坠入绝望；故先知特将合宜祷词置入悔改者口中，确信那亲手撕裂击打的主必亲手医治缠裹，激发归主笃信。",
+      "key_quote_zh": "单纯惊恐只会驱人远离主，确信亲手击打的上帝必亲手医治缠裹，方能鼓舞罪人归回。",
+      "modern_en": "Calvin notes terror alone drives sinners away in despair, so Hosea inspires confidence that the very God who tore and smote will also heal."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 2,
+      "summary_zh": "加尔文驳斥拉比将“过两天、第三天”曲解为出埃及、巴比伦归回及未来弥赛亚三次复兴的牵强解经，指出此乃希伯来习惯表达“不久之后”——确信受苦并非无止境，上帝必迅速使悔改选民在他面前苏醒复活。",
+      "key_quote_zh": "两天与第三天并非拉比附会的三次历史纪元，乃确信上帝必迅速复兴选民。",
+      "modern_en": "Calvin rejects rabbinic schemes tying 'two days and the third' to three eras, reading it simply as assurance that God will swiftly revive them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 3,
+      "summary_zh": "加尔文深谙人心软弱，故赞叹先知不厌其烦坚固救恩确据：人在见上帝震怒记号时最易心生疑惑，世间最难之事莫过于在感觉主追讨己罪之际，仍笃信他作我们的良医，如必定升起的黎明与滋润大地的春雨般来临。",
+      "key_quote_zh": "见主震怒记号时最难坚信他是良医，先知遂以必至黎明与春雨坚固救恩确据。",
+      "modern_en": "Calvin sympathizes with doubting hearts: nothing is harder under wrath than trusting God as our Physician, sure as dawn and seasonal rain."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 4,
+      "summary_zh": "加尔文驳斥将此节解为上帝应许恩典绝非短暂的牵强看法，还原主哀叹的本意：上帝反问“我可向你怎样行呢”，痛惜以法莲与犹大偶有一点良善悔意却如朝露晨雾转瞬消散，毫无恒久真实果效，令主束手叹息。",
+      "key_quote_zh": "选民偶发的良善如朝露晨雾转瞬消散，令慈爱上帝不禁哀叹可向你怎样行。",
+      "modern_en": "Calvin rejects reading this as lasting grace: God laments Israel and Judah's fleeting goodness, vanishing like morning mist without root."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 5,
+      "summary_zh": "加尔文动容指出，上帝本性最喜悦温柔恩待儿女，世上无一慈父能及他万分之一；只因我们顽梗悖逆不容他顺着本性温柔相待，主才万不得已改换严厉面貌，借众先知如斧砍伐、以口中圣言击杀，且其公义昭明如光。",
+      "key_quote_zh": "上帝本性最乐温柔待人，唯因世人顽梗迫使他改换严容，借先知圣言砍伐。",
+      "modern_en": "Calvin notes God delights to treat us tenderly beyond any earthly father, yet our perversity forces Him to hew us sharply through His prophets."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 6,
+      "summary_zh": "加尔文阐释“我喜爱良善，不喜爱祭祀；喜爱认识上帝，胜于燔祭”旨在预先堵死假冒为善者凭献祭自义的托词；并严正指出，若无真认识上帝，一切宗教便尽数消亡、敬虔熄灭、信心荡然无存，徒剩愚妄空壳。",
+      "key_quote_zh": "若无真认识上帝，一切献祭仪式皆成愚妄空壳，真宗教必随之消亡、敬虔与信心尽灭。",
+      "modern_en": "Calvin notes this preempts ritual excuses: without true knowledge of God and mercy, sacrifices are folly, religion dies, and faith vanishes."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 7,
+      "summary_zh": "加尔文指出本节直截驳倒以色列夸耀献祭与外在浮华排场的自欺：上帝设立祭祀原非贪爱外在礼仪本身，而是借以操练信徒的属灵敬拜；百姓却像轻诺寡信的世人般背约行事诡诈，纵然祭物如山亦毫无价值。",
+      "key_quote_zh": "上帝设祭原为操练属灵敬拜，背约诡诈者纵排场盛大，夸耀祭物亦全属虚空。",
+      "modern_en": "Calvin notes God ordained sacrifices to train spiritual worship, making Israel's ritual boast hollow when they break covenant like faithless men."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 8,
+      "summary_zh": "加尔文考据历史背景指出，基列原是利未人所居的逃城之一，专供误杀者避难蒙护、免遭报血仇者私杀；如今这座本该彰显公义庇护的圣邑竟沦为作孽之城、沾满流血诡迹，虽具体史事已佚，罪恶之触目却显而易见。",
+      "key_quote_zh": "基列本为利未人看守的公义逃城，竟沦为满布血迹的作孽城，败坏侵蚀圣职。",
+      "modern_en": "Calvin notes Gilead was a Levitical refuge city meant to guard the innocent, making its bloodstained iniquity a deeply shocking reversal."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 9,
+      "summary_zh": "加尔文指出先知将矛头明确转向祭司团伙：他们结党营私、恰如埋伏道旁的强盗专杀路人；先知所指固非字面持刀公开行凶，而是揭露祭司们合谋行恶、以邪僻迷信与暴敛在通往示剑的朝圣途中残害无辜百姓灵魂。",
+      "key_quote_zh": "祭司结党营私宛如道旁埋伏强盗，虽非持刀明抢，却以合谋行恶与邪教残害百姓灵魂。",
+      "modern_en": "Calvin notes Hosea indicts the priestly faction: not literal highwaymen, yet conspiring like bandits to destroy souls in their charge."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 10,
+      "summary_zh": "加尔文指出上帝亲作审判者宣告以色列满布可憎淫行，彻底斩断假冒者强辩；更借今鉴古斥天主教徒闻微词触及迷信便暴怒，正与耶罗波安自夸伪殿却被主斥为妓院如出一辙。",
+      "key_quote_zh": "耶罗波安自诩伪殿为佳祭却被主斥为妓院，恰似迷信者不容微词指摘其污秽。",
+      "modern_en": "Calvin notes God's verdict ends pretexts, comparing papal fury over critiqued rites to Jeroboam's prized temple exposed as a brothel."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 6,
+      "verse": 11,
+      "summary_zh": "加尔文严守希伯来第三人称文法，驳斥改作第二人称的译法，主张直译“犹大也为你定下收割”，联系后句“我使我民被掳归回之时”，兼顾对犹大警示与归回盼望收束全章。",
+      "key_quote_zh": "严守第三人称直译犹大亦为你定下收割，既警犹大勿效北国，亦遥指归回盼望。",
+      "modern_en": "Calvin insists on the Hebrew third-person verb ('Judah also has set a harvest'), rejecting forced readings while ending on restoration."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 1,
+      "summary_zh": "加尔文阐明上帝在此自比良医，为显明以色列病入膏肓的彻底败坏：正如医生着手施治新疾时，往往赫然发觉病人多年潜伏着更致命的隐疾，每当主意欲医治以色列，以法莲与撒马利亚的诡诈盗掠便尽数暴露。",
+      "key_quote_zh": "主如良医一欲施治便发觉潜伏多年的隐疾，以色列越蒙医治，深藏诡诈反而尽数暴露。",
+      "modern_en": "Calvin notes God acts like a physician trying remedies only to uncover deeper, long-hidden diseases of fraud and robbery in Ephraim."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 2,
+      "summary_zh": "加尔文剖析以色列堕落到极致的根源：他们心里压根不思想上帝记念一切恶行，仿佛以为上帝在天上沉睡歇工、永不追究；世人嘴上虽不敢否认上帝存在，实则剥夺其作审判官的神性特权，这正是轻慢上帝的毒根。",
+      "key_quote_zh": "妄想上帝在天沉睡不问世事，虽口不否认存在，实则剥夺其审判权能。",
+      "modern_en": "Calvin traces Israel's peak depravity to picturing God asleep in heaven—not denying Him aloud, yet stripping Him of His divine role as Judge."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 3,
+      "summary_zh": "加尔文指出先知转而控告撒马利亚全体民众：第五章已责其盲从背道王命，此处更揭露他们明知良心定罪，却仍刻意借恶行与谎言谄媚取悦君王与首领；顺服政权本似美德，但迎合邪恶王命实为同流合污。",
+      "key_quote_zh": "百姓明知良心定罪却以恶行谎言谄媚取悦君王首领，迎合邪政绝非美德乃同流合污。",
+      "modern_en": "Calvin indicts Samaria's citizens for flattering rulers with evil and lies against their own conscience, turning civil compliance into guilt."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 4,
+      "summary_zh": "加尔文指出先知称他们“都是行奸淫的”非指寻常肉欲，乃控诉撕毁圣约忠信、沉溺污秽迷信——纯正信心与诚实心灵方为属灵贞洁；他们内里邪火如烤饼火炉，不待煽风便自燃沸腾。",
+      "key_quote_zh": "信心与诚实之心方为属灵贞洁，背约者邪情炽烈如烤饼火炉，无需煽风便自燃沸腾。",
+      "modern_en": "Calvin reads 'adulterers' spiritually as covenant-breakers: sincere faith is spiritual chastity, whereas Israel burns like a hot oven."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 5,
+      "summary_zh": "加尔文指出先知紧接着把笔锋聚焦君王与朝臣的荒唐统治：在王的节庆之日，众首领纵饮作乐竟灌病君王，王更亲昵地向亵慢嘲笑圣道之徒伸手结交，显明朝廷上下沉溺狂欢放纵、毫无治国庄重体统。",
+      "key_quote_zh": "王日狂欢竟以烈酒灌病君王，王更伸手结交亵慢之徒，显出朝廷荒淫失度。",
+      "modern_en": "Calvin notes Hosea turns to royal misrule: courtiers drink the king sick on his festival while he warmly joins hands with profane mockers."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 6,
+      "summary_zh": "加尔文指出先知巧借略微变调的火炉比喻，揭露以色列人暗藏诡计、蓄谋行恶的阴险：正如烤饼师夜间往炉中添火后安然入睡，清晨炉火已烈焰熊熊随时可烤，恶人内心整夜闷烧阴谋，伺机一朝迸发残害。",
+      "key_quote_zh": "如烤饼炉整夜闷火待旦迸发烈焰，以色列人在暗中蓄谋诡计，一朝爆发伤人。",
+      "modern_en": "Calvin explains this shifted oven simile: like a baker banking fire overnight to blaze at dawn, Israel secretly nurses treachery until it erupts."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 7,
+      "summary_zh": "加尔文指出先知借“众民都热如火炉”堵死平民推诿少数权贵的借口：这场迷信与作恶的狂热肆虐全民，以致他们接连吞灭审判官、弑杀倾覆众君王，却在接踵政变浩劫中无一人懂得回转呼求上帝。",
+      "key_quote_zh": "作恶狂热席卷全民以致频弑官长君王，灾祸连连却无人呼求上帝，难推责少数。",
+      "modern_en": "Calvin notes this frenzied heat engulfed the whole nation, not just a few elites: they devoured judges and kings yet not one cried out to God."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 8,
+      "summary_zh": "加尔文阐释“以法莲与列邦搀杂，是没有翻过的饼”：上帝收纳亚伯拉罕后裔原为使其分别归圣、迥异外邦，以法莲却混同外邦且如一面焦黑一面生冷的未翻之饼，半熟不堪用。",
+      "key_quote_zh": "蒙选呼召必带圣洁分别，以法莲竟与列邦搀杂，沦为一面焦黑一面生冷的未翻废饼。",
+      "modern_en": "Calvin explains God called Abraham's seed to holiness apart from nations, yet Ephraim mixed with pagans and grew useless like an unturned cake."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 9,
+      "summary_zh": "加尔文哀叹以色列既拒听圣言又在鞭打下毫无悔悟：不听教导已显悖逆，连外邦人吞吃其力量、衰老白发斑斑散布头上却仍麻木不知觉，正显明其败坏已无可救药——连严厉管教都无法唤回清醒。",
+      "key_quote_zh": "外邦吞噬国力、衰亡白发已生却仍浑然不觉，连圣言与鞭打皆无功，实乃绝望顽梗。",
+      "modern_en": "Calvin laments incurable dullness: deaf to God's word and numb to His stripes, Ephraim ignores foreign drain and grey hairs of coming decay."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 10,
+      "summary_zh": "加尔文参照第五章解析希伯来动词兼含“作证”与“降卑/苦待”两义，指出无论取哪一译，先知总旨如一：以色列虽饱经诸多灾祸打击，骄傲却依然当面定其罪，仍旧不肯归向耶和华自己的上帝，也不寻求他。",
+      "key_quote_zh": "历经诸多灾祸打击却依然傲慢不肯寻求耶和华，以色列的骄傲必当面见证并降卑自己。",
+      "modern_en": "Calvin notes the Hebrew verb means both 'testify' and 'humble,' stressing Israel's pride kept them from returning to God despite every blow."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 11,
+      "summary_zh": "加尔文精辟辨析鸽子比喻：单纯若与智慧并存原是美德，但失去正直判断而轻信盲从便沦为愚蠢；以法莲如无知蠢鸽在埃及与亚述间来回求助，犯下双重罪过——既熄灭圣言明光，又在主愿施救时执意自寻死路。",
+      "key_quote_zh": "缺乏智慧的轻信绝非美德乃愚蠢，奔走埃及亚述间既蔑视圣言之光，又执意自寻死路。",
+      "modern_en": "Calvin notes simplicity without judgment is folly: fluttering to Egypt and Assyria like a silly dove quenches God's word and courts willful ruin."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 12,
+      "summary_zh": "加尔文延续飞鸟比喻阐明上帝的审判宣告：以法莲纵然像受本能驱使的蠢鸽四处乱飞投靠强邻，上帝早已在他们所往之处撒下天罗地网，必将他们如空中飞鸟般猛然拉落地面，照会众所听见的圣言施以惩戒。",
+      "key_quote_zh": "任凭以法莲如蠢鸽四处投奔强邻，上帝天网早已高张，必将其如飞鸟拉落照圣言惩治。",
+      "modern_en": "Calvin follows the dove image: wherever Ephraim flutters for alliances, God spreads His net to pull them down and chastise them as foretold."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 13,
+      "summary_zh": "加尔文指出，假冒为善者总妄恃上帝乐意赦免的普遍应许而轻慢警告、肆意顶撞主；故先知在此彻底收回虚假赦免幻想，宣告上帝已定意毁灭他们——尽管主曾屡次施恩救赎，他们却仍口出谎言背叛主。",
+      "key_quote_zh": "假冒者妄恃主乐赦免轻慢警告，先知遂粉碎幻想：主施救赎却换谎言，必毁灭。",
+      "modern_en": "Calvin notes Hosea strips away hypocrites' false security in easy pardon: though God redeemed them, their lies and treachery seal their ruin."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 14,
+      "summary_zh": "加尔文特别突出“他们并不诚心哀求我，乃在床上呼号”的精准剖析：主一切管教原为医治罪病、引人诚心呼求，这群人却只是像野兽因缺五谷新酒而哀嚎发泄，全无半点发自内心归向主、痛恨己罪的真悔改。",
+      "key_quote_zh": "为五谷新酒在床上哀嚎绝非向主诚心呼求，缺乏发自内心的痛悔归主便算不得真悔改。",
+      "modern_en": "Calvin highlights 'not with their heart': howling on beds over grain and wine is selfish grief, not the sincere cry proving repentance."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 15,
+      "summary_zh": "加尔文斟酌希伯来动词“管教/束缚”，在此偏爱“捆绑坚固其膀臂”的生动比喻：上帝本以慈爱宽容亲手扶持坚固以色列的臂膀使之刚强，他们却忘恩负义、反倒图谋恶计顶撞恩主，卑劣滥用上帝的良善忍耐。",
+      "key_quote_zh": "上帝亲手扶持坚固以色列的膀臂，他们反图谋恶计顶撞恩主，卑劣滥用宽容。",
+      "modern_en": "Calvin prefers 'bound and strengthened' over 'chastised,' stressing Israel basely abused God's empowering goodness by plotting evil against Him."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 7,
+      "verse": 16,
+      "summary_zh": "加尔文剖析“他们归向，却不归向至上者”揭露以色列伪善欺诈：他们虽装模作样做出回转姿态，却如翻背弯曲的弓偏离靶心、根本未归向真上帝；其首领必因狂傲之舌倒在刀下，反沦为昔日倚靠的埃及人的笑柄。",
+      "key_quote_zh": "假装悔改却不归向至上者宛如翻背弯弓，狂傲首领必毙刀下，沦为埃及笑柄。",
+      "modern_en": "Calvin exposes their counterfeit return: like a treacherous bow missing the mark, they never turned to God, making proud princes Egypt's mockery."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 1,
+      "summary_zh": "加尔文评析众注家多因“耶和华的家”一词将本节指为犹大圣殿，他承认全书确曾两度顺带警诫犹大，但同时提醒读者辨明何西阿区分南北二国的脉络——违背圣约、干犯律法必招如鹰猛扑而下的严厉战祸。",
+      "key_quote_zh": "违背圣约干犯律法者，必招敌军如猛鹰俯冲扑向耶和华之家，吹角警报刻不容缓。",
+      "modern_en": "Calvin notes most refer 'the house of Jehovah' here to Judah's temple, cautioning readers to track Hosea's distinct warnings to both kingdoms."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 2,
+      "summary_zh": "加尔文不赞同将“他们必呼叫我说：我的上帝，我们认识你”解作劝勉或责备，而依字面揭露以色列临难装蒜：大难临头才急忙口称认识上帝套近乎，然而铁一般的败坏事实立时戳穿假冒。",
+      "key_quote_zh": "临难急呼我的上帝我们认识你纯属虚伪套近乎，败坏恶行立时戳穿假冒。",
+      "modern_en": "Calvin reads Israel's cry 'We know Thee' straightforwardly as crisis-time hypocrisy, immediately exposed and refuted by their own wicked deeds."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 3,
+      "summary_zh": "加尔文紧扣希伯来动词“远远抛弃/厌弃”，点出前后两句鲜明的因果对照：以色列先自行将良善（不必强解作上帝代称，乃指一切正道福分）远远赶走抛弃，因此仇敌奉命紧追不舍便成了无可逃避的公义回响。",
+      "key_quote_zh": "以色列先自行将良善远远抛弃，招致仇敌在后紧追不舍正是自作自受的鲜明因果对照。",
+      "modern_en": "Calvin highlights the sharp contrast: because Israel cast away all that is good far from themselves, the avenging enemy justly pursues them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 4,
+      "summary_zh": "加尔文精准提炼北国两大根本叛逆：擅立未经批准的新王权，与私造偶像另立伪宗教；以色列救恩本奠基于主立合法王位与圣殿祭司职分，此二者乃圣约凭据，擅改即自绝救恩。",
+      "key_quote_zh": "救恩原奠基于主立王权与合法敬拜，擅立君王与私造偶像乃毁灭根基的双叛。",
+      "modern_en": "Calvin pinpoints Israel's twin treasons: forging an unlawful monarchy and idols destroyed the kingdom and priesthood anchoring their covenant."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 5,
+      "summary_zh": "加尔文说明无论将“撒马利亚的牛犊”作何主宾格理解，要旨完全一致：以色列灭亡纯属咎由自取，绝无权推诿他人，所倚靠的金牛犊不仅救不了他们，反激起主烈怒久难洁净。",
+      "key_quote_zh": "撒马利亚的灭亡纯属咎由自取，所拜金牛犊非但不能庇护，反惹主烈怒致其久难洁净。",
+      "modern_en": "Calvin notes that however the calf's syntax is read, the thrust stays clear: Israel perished by its own fault, provoking wrath through its idol."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 6,
+      "summary_zh": "加尔文强调句首指示代词的重音“这牛犊也是出于以色列”，指出先知直揭北国恶习源远流长——正如先祖早在旷野起初便自铸金牛犊一样，这不过是匠人手造的死物、绝非真上帝，最终必被打成碎片化为乌有。",
+      "key_quote_zh": "这牛犊正如旷野先祖所造皆出人手匠作、绝非上帝，最终必被打成碎片彻底破灭。",
+      "modern_en": "Calvin stresses the emphatic 'even this is from Israel,' tracing Samaria's craftsman-made calf back to Sinai's sin and its doom to be smashed."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 7,
+      "summary_zh": "加尔文指出“种风收暴风”喻邪僻敬拜徒劳反招巨祸，且今世犹然：假冒者纵百次被真理驳倒、连良心定己罪仍绝不认输，继续吵嚷替迷信强辩，终致所结全被外人吞吃。",
+      "key_quote_zh": "假冒为善者纵百次被驳倒仍硬撑强辩，其实拜偶像不过是种风收暴风，徒劳反招倾覆。",
+      "modern_en": "Calvin applies 'sowing wind and reaping whirlwind' to stubborn hypocrites who keep defending superstition even when conscience convicts them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 8,
+      "summary_zh": "加尔文留意先知沿用“吞吃”一词，宣告被吞吃的不仅止粮食，连以色列民族本身也将被吞灭、沦为列邦厌弃的卑贱器皿；历数惨状唯一盼望，是刺醒他们谦卑祈求主赦免。",
+      "key_quote_zh": "不仅粮产被吞，以色列亦必沦为列邦厌弃的卑贱器皿，旨刺醒顽心谦卑求赦。",
+      "modern_en": "Calvin notes 'swallowed up' escalates from grain to the nation itself as a despised vessel, meant to make Israel feel their ruin and beg pardon."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 9,
+      "summary_zh": "加尔文指出先知无情嘲笑以色列企图逃避审判的徒劳奔波：假冒者不敢公然与上帝宣战，便像顽固独行的野驴奔投亚述、如以西结书十六章所责般花钱“贿买情人”，殊不知一切钻营逃避主判的诡计纯属疯癫愚妄。",
+      "key_quote_zh": "不敢明抗上帝却奔投亚述、花钱贿买外邦情夫以图逃避审判，实乃最可笑的疯癫徒劳。",
+      "modern_en": "Calvin notes Hosea mocks Israel's frantic flight to Assyria like a wild ass hiring lovers—as in Ezekiel 16—vainly dodging God's judgment."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 10,
+      "summary_zh": "加尔文更倾向将“现在我要聚集他们”指代以色列本身而非外邦联军，指出双重深意皆佳：以色列四面花钱网罗的庞大外援丝毫拦不住上帝毁灭他们，反倒叫他们在君王与首领的苛重重担压迫下渐趋衰微悲叹。",
+      "key_quote_zh": "四面花钱买来的庞大外援绝拦不住主审，主必聚集他们，使其在君王重担下衰微。",
+      "modern_en": "Calvin refers 'I will gather them' to Israel itself: buying foreign allies cannot block God's ruin as royal burdens begin to crush them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 11,
+      "summary_zh": "加尔文洞察宗教谬误借时光固化之危：百姓早把背离正道的虚构祭祀当作最虔诚宗教！谬误一旦盛行久远便根深蒂固，故以法莲自以为虔敬的众多祭坛反成了定他们死罪的铁证。",
+      "key_quote_zh": "谬误流传日久便被奉为至佳宗教，以法莲所增添的众多祭坛非但无功反成罪证。",
+      "modern_en": "Calvin observes how long-standing error hardens into cherished 'religion': Ephraim's multiplied altars, deemed devout, only deepened their sin."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 12,
+      "summary_zh": "加尔文借“我为他写了律法万条，他却以为与己无关”高举敬拜准则：评判敬拜真伪唯有上帝亲笔圣律，绝非人的私意杜撰；世人傲慢要上帝悦纳私造礼仪，反把圣言大宝视作陌生外物。",
+      "key_quote_zh": "评判真敬拜唯以圣经律法对抗人为杜撰，世人竟将上帝亲书宝贵圣律视作无关外物。",
+      "modern_en": "Calvin sets God's written Law squarely against human inventions as worship's sole judge, rebuking pride that treats Scripture as a strange thing."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 13,
+      "summary_zh": "加尔文考证希伯来罕见四字母词（指烧烤或馈赠祭物），指先知不仅嘲讽以色列倚仗外在礼仪把祭牲沦为普通吃肉，更宣告主丝毫不悦纳，反必追念罪孽，令其重返埃及般奴役悲境。",
+      "key_quote_zh": "背道者献祭在主眼中不过徒然吃肉，上帝必不悦纳反追讨罪孽，使之重沦奴境。",
+      "modern_en": "Calvin examines the rare Hebrew term for offerings: ritual meat-eating never pleases God, who recalls sins and sends them back to bondage."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 8,
+      "verse": 14,
+      "summary_zh": "加尔文指出本节收束前文多篇讲道精华，提醒读者何西阿书实为先知日复一日斥责偶像、迷信与诸般腐败的讲章要点汇编；以色列忘造物主大建庙宇、犹大多建坚城，终究抵挡不住上帝亲降烈火吞灭其宏伟宫殿。",
+      "key_quote_zh": "以色列忘主多造庙宇、犹大仗恃坚固城邑，皆抵挡不住上帝亲降烈火吞灭其一切宫殿。",
+      "modern_en": "Calvin sees verse 14 closing a summary of repeated sermons: neither Israel's temples nor Judah's fortified cities can survive God's fire."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 1,
+      "summary_zh": "加尔文指出本篇虽难定年份，却痛击以色列无可辩驳的顽固背道：上帝既震怒，他们绝无理由如外邦欢庆；假冒者一见主暂宽容便自满作乐，故须惊醒其因行淫贪爱谷场酬赏已惹大祸。",
+      "key_quote_zh": "背道行淫贪爱谷场偶像酬赏，上帝既大怒，切莫如外邦在暂宽容中盲目欢庆。",
+      "modern_en": "Calvin notes Hosea checks Israel's careless mirth under forbearance: having played the harlot for threshing-floor pay, joy is out of place."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 2,
+      "summary_zh": "加尔文指出禾场酒醡不喂养、新酒失信，正呼应第二章的公义报应：百姓受私利诱惑背离纯正敬拜、妄指望偶像赐丰收，故主剥夺五谷新酒——此乃使迷途者醒悟或彻底无词的唯一良方。",
+      "key_quote_zh": "妄图借迷信换丰收，上帝遂使禾场酒醡落空，此乃唤醒昏沉或使之无词之良方。",
+      "modern_en": "Calvin links barren floors and presses to chapter 2: because Israel sought profit in idolatry, stripping wine and grain is God's cure or verdict."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 3,
+      "summary_zh": "加尔文阐释被逐出迦南流亡埃及与亚述是远比饥荒更可畏的弃绝：按诗篇一三二篇，迦南乃耶和华的安息之所，安居其中仿佛住在上帝家宅、握有慈父眷顾的确据；一旦被逐在亚述吃不洁之物，便象征圣约庇护尽失。",
+      "key_quote_zh": "迦南乃耶和华安息之所，被逐出主地并在亚述吃不洁之物，乃可畏的休弃。",
+      "modern_en": "Calvin stresses exile from Canaan—God's resting place—was a dreadful divorce stripping the visible pledge of living in their Father's home."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 4,
+      "summary_zh": "加尔文认为本节兼可指当下献祭徒劳无益（如俗语“白费心血与灯油”）或流亡异邦后的惨景，且尤贴合被掳光景：届时一切奠酒献祭尽成如居丧者之饼般不洁，只堪充饥维生而永不得进入耶和华殿蒙悦纳。",
+      "key_quote_zh": "被掳之后奠酒祭物尽成居丧不洁之饼，只堪勉强充饥，永无分进入耶和华圣殿蒙悦纳。",
+      "modern_en": "Calvin finds the exile reading apt: banished from God's house, their offerings turn impure like mourners' bread—mere food never accepted by God."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 5,
+      "summary_zh": "加尔文指出反问“在耶和华的节期你们怎样行”凸显流亡剥夺礼仪的凄凉：诚然自耶罗波安篡改圣殿以来，北国实向鬼魔献祭早已蒙主厌弃，但被掳连他们自欺的节期外壳也一并剥去。",
+      "key_quote_zh": "北国自篡改圣礼起祭祀已归鬼魔，流亡更彻底剥夺其自欺的节期外壳，尽显凄凉。",
+      "modern_en": "Calvin notes Jeroboam's spurious rites had already forfeited God's favor, yet exile strips away even the hollow festival shell they clung to."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 6,
+      "summary_zh": "加尔文留意先知用“看哪，他们逃避灾难去了”的完成时态描绘迫在眉睫的流亡，仿佛灾祸已成既定事实：纵然以色列此刻尚安居故土、漫不经心轻视审判，终将亲见先知警告绝非虚言，故园华屋唯余荆棘蒺藜遍生。",
+      "key_quote_zh": "先知以已然之笔预言逃亡埃及葬身挪弗、华宅生满荆棘，宣告审判既定绝非虚言恐吓。",
+      "modern_en": "Calvin notes Hosea speaks of near exile in the past tense as already done: Egypt will bury them while nettles and thorns inherit their tents."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 7,
+      "summary_zh": "加尔文说明先知大声宣告“降罚的日子临近、报应的时候来到”，旨在狠狠震碎假冒为善者耽溺私欲而结成的厚重硬壳；顽民平时竟嘲笑真先知为愚昧狂妄，非借雷霆般严峻宣判绝难打破他们沉睡的顽固麻木。",
+      "key_quote_zh": "百姓沉溺私欲结成硬壳、反讥真先知为愚妄，唯以报应临头方能震碎其顽固。",
+      "modern_en": "Calvin explains announcing 'days of visitation' aims to shatter hypocrites' hard shell, as stubborn lust made them mock true prophets as fools."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 8,
+      "summary_zh": "加尔文不赞同强行添字改读“以法莲的守望者”，主张平实顺读原词，对比忠心古先知与谄媚假先知：假先知假托主名沦为撒但仆役，在百姓道上如捕鸟罗网、在上帝殿中成可憎恶物。",
+      "key_quote_zh": "顺读原文可见真假先知之别：假先知妄托主名沦为捕鸟罗网，在主殿成可憎恶物。",
+      "modern_en": "Calvin keeps the plain Hebrew wording without extra verbs, contrasting faithful watchmen of old with flattering impostors acting as snares."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 9,
+      "summary_zh": "加尔文以坠入深渊与海难沉没的生动比喻阐释“深深败坏，如基比亚的日子一样”：寻常跌倒尚可借人伸手拉起，陷入泥泞若有援手仍可重踏实地，唯独彻底沉入罪恶无底深渊者已无救拔希望，唯有等候主追讨罪孽。",
+      "key_quote_zh": "寻常跌倒尚可借手扶起，以色列却如基比亚深沉无底罪渊，唯候主追讨罪孽。",
+      "modern_en": "Calvin likens Israel's deep corruption to sinking in a shipwrecked gulf beyond any helping hand, matching Gibeah's infamous depravity."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 10,
+      "summary_zh": "加尔文指出上帝追忆最初如在旷野喜见葡萄与初熟无花果般以白白恩爱悦纳选民，正反衬以色列人何等忘恩无耻——他们竟宁愿抛弃起初慈爱庇护，主动奔赴巴力毗珥自甘羞耻，随所爱偶像沦为可憎之物。",
+      "key_quote_zh": "上帝初如旷野见初熟果般白白眷爱选民，他们却赴巴力毗珥自甘羞耻，极度忘恩。",
+      "modern_en": "Calvin notes God's delight in Israel like wilderness grapes sharpens their shame in forsaking His early free love to join Baal-peor."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 11,
+      "summary_zh": "加尔文赏析希伯来骤断叹句“以法莲哪！他们的荣耀必如鸟飞去”的震撼语气：此处荣耀尤指曾夸耀的子孙兴旺，上帝以层层递进的严酷宣告警示——若不悔改，不仅断绝生育，甚至在母胎怀妊之时便使其子嗣绝灭。",
+      "key_quote_zh": "骤断惊叹以法莲哪凸显荣耀如鸟飞逝，若不悔改，子嗣之荣必从怀胎起断绝。",
+      "modern_en": "Calvin notes the abrupt Hebrew cry 'Ephraim!' shows their boasted glory—especially offspring—vanishing from birth and even conception."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 12,
+      "summary_zh": "加尔文紧承前节指出，纵然他们侥幸将儿女养大成人，上帝仍必施展彻底毁灭使其不留一人，以打破以法莲自以为受过一轮轻罚便可侥幸过关的幻想；末句“我离开他们，他们就有祸了”更点明失主同在即万祸之极。",
+      "key_quote_zh": "莫幻想受过一罚便无事，纵把儿女养大主仍剪除，而上帝离去乃万祸之极。",
+      "modern_en": "Calvin warns against thinking one stroke ends wrath: even grown children face death, crowned by the supreme woe of God's departure."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 13,
+      "summary_zh": "加尔文借“以法莲如泰尔栽于美地”警告切莫倚靠眼前兴盛：顺遂享乐恰如醇酒使人陶醉发狂、在罪中愈硬（如所多玛）；上帝随时瞬间逆转繁华，叫昔日得意者反亲领儿女赴杀戮刀下。",
+      "key_quote_zh": "顺境享乐如烈酒使人陶醉狂妄，上帝随时逆转繁华，叫自得者亲领儿女赴屠刀。",
+      "modern_en": "Calvin likens prosperity to intoxicating wine hardening fools like Sodom: God can reverse Tyre-like beauty so Israel leads sons to slaughter."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 14,
+      "summary_zh": "加尔文驳斥他家平淡译法，精准捕捉先知惊惶挣扎的祷告心境：何西阿急欲为同胞代求却深知大难已定、求无可求，百般纠结下竟哀求主“赐他们堕胎的胎和干瘪的乳”——宁可不生，免得生出儿女惨死屠刀之下。",
+      "key_quote_zh": "先知欲代求却见亡国已定，焦虑中宁求主赐干瘪之乳，免生出儿女惨死刀下。",
+      "modern_en": "Calvin sees a perplexed intercessor here: longing to pray for Israel yet seeing doom fixed, Hosea begs for barrenness rather than slaughter."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 15,
+      "summary_zh": "加尔文指出“一切恶事都在吉甲”揭穿最体面的宗教遮羞布：吉甲原为古圣地，百姓以为在此献祭最尊荣主；主却宣告正是在此恨恶他们、不再疼爱，并赏析“首领”与“悖逆者”的谐音双关。",
+      "key_quote_zh": "百姓仗吉甲古圣地肆行私祭，主却宣告正是在此恨恶这群全是悖逆者的首领。",
+      "modern_en": "Calvin notes Israel cloaked sin behind ancient Gilgal's sanctity, yet God hated their corrupt worship there—punning on 'princes' and 'rebels.'"
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 16,
+      "summary_zh": "加尔文解释何以先知一次次反复宣告枯根绝果、击杀所爱子嗣的极端报应：只因假冒为善者极其自欺迟钝，纵然最可畏的警语也极难撼动他们；故先知不得不一次次尖锐刺痛其良心，好迫使他们从麻木昏睡中惊醒。",
+      "key_quote_zh": "假冒为善者极度麻木自欺，先知唯有反复以尖锐酷刑警语刺痛其心方能唤醒。",
+      "modern_en": "Calvin justifies repeated threats of dried roots and slain children: dull hypocrites need sharp, relentless pricking to wake from torpor."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 9,
+      "verse": 17,
+      "summary_zh": "加尔文指出本节为上帝严厉弃绝、使以色列飘流列国申明公义理由：“因为他们不听从他”；众先知一贯在严厉宣判后堵住不敬虔者埋怨主残酷过苛的恶口，显明他们遭彻底弃绝纯因自身难以言喻的顽固悖逆。",
+      "key_quote_zh": "先知宣告因他们不听从而遭弃绝飘流，旨在堵死不敬虔者诬告上帝过苛的恶口。",
+      "modern_en": "Calvin notes Hosea vindicates God's severity against ungodly complaints: Israel's rejection as wanderers stems solely from refusing to obey."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 1,
+      "summary_zh": "加尔文考证希伯来词本义为“劫掠/剥空”，驳斥译作“空虚葡萄树”，指出以色列如丰盈却终遭摘掠的茂盛葡萄树——上帝越使地土肥美、果实累累，他们竟越发广造祭坛与偶像柱像惹怒主。",
+      "key_quote_zh": "以色列本如丰茂葡萄树，却将丰产尽用于广造偶像柱像，终注定沦为被掠之树。",
+      "modern_en": "Calvin rejects 'empty vine,' preferring a plundered luxuriant vine: the richer Israel's harvest grew, the more lavishly they adorned idols."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 2,
+      "summary_zh": "加尔文阐释“他们心怀二意，现今要定为有罪”：上帝借圣约将我们与他神圣联合，首要要求便是全心专靠耶和华；正如不贞之妇将爱意分给外人，百姓离心背主便是万恶之极，故主必亲自拆毁他们一切祭坛柱像。",
+      "key_quote_zh": "圣约首要要求乃是全心专靠上帝，心怀二意背离主爱恰如不贞之妇，乃万恶之顶点。",
+      "modern_en": "Calvin explains a divided heart breaks the holy union requiring wholehearted devotion—like an unfaithful wife—dooming their altars to ruin."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 3,
+      "summary_zh": "加尔文点明此节与以色列平日狂妄夸口鲜明对照：定罪临头时，连他们也不得不亲口招认“我们没有王，因不敬畏耶和华，王能为我们做什么”——承认丧王亡国罪有应得且君王无力施救。",
+      "key_quote_zh": "大难临头时百姓被迫自认：不敬畏耶和华便配丧王亡国，且世上君王全无力救。",
+      "modern_en": "Calvin contrasts past boasting with this forced confession: stripped of their throne, Israel admits kings avail nothing without fearing Jehovah."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 4,
+      "summary_zh": "加尔文剖析“他们说空话，起假誓立约”的虚伪行径：他不采“狂妄自决私计”的旁解，而认此指百姓嘴上大方宣称忠贞守约、实则起假誓欺世盗名，以致本该公义的审判宛如毒苦茵陈般在田间犁沟里疯长害民。",
+      "key_quote_zh": "口吐空话起假誓立约以虚伪充忠信，终使公义审判异化为遍布田间犁沟的剧毒苦菜。",
+      "modern_en": "Calvin reads 'speaking words' as empty vows and lying covenants, turning justice into bitter hemlock springing across plowed furrows."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 5,
+      "summary_zh": "加尔文辨析希伯来两词，拒译作“被掳流亡”而从上下文确解为“惊恐战栗”：撒马利亚居民必为伯亚文的牛犊偶像惊恐哀哭，连昔日因牛犊虚荣而欢呼雀跃的百姓与祭司也必为其荣耀消逝而痛号悲伤。",
+      "key_quote_zh": "撒马利亚百姓与祭司昔日为伯亚文牛犊欢欣自豪，届时却必因其虚荣消逝而惊恐哀哭。",
+      "modern_en": "Calvin rejects translating 'banished,' reading this plainly as Samaria's citizens and priests trembling in grief as their calf's glory leaves."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 6,
+      "summary_zh": "加尔文贴合历史推测这悲痛根源：危难逼近、国库枯竭之际，以色列王恐怕不得不把所拜金牛犊熔铸改形或拆解成块，当作进贡礼物献给亚述耶雷布王以苟且换和；以法莲倚靠偶像与私谋，终换来彻底蒙羞。",
+      "key_quote_zh": "危难之际竟将金牛犊拆解作贡礼献给亚述王求苟安，倚靠私谋终换彻底羞辱。",
+      "modern_en": "Calvin suggests desperate kings broke or recast the golden calf as tribute to Assyria to buy peace, leaving Israel deeply ashamed of its plots."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 7,
+      "summary_zh": "加尔文再度为先知不厌其烦的反复警告辩护：面对谦卑顺从者本只需片言点醒，但以色列在悖逆中早已彻底麻木，唯有不断以“撒马利亚王必如水面泡沫消逝”等震撼宣判震响其耳，好叫他们在上帝面前无可推诿。",
+      "key_quote_zh": "顽民若肯顺从本只需片言点醒，唯因其麻木，先知不断宣告其王必如泡沫消散。",
+      "modern_en": "Calvin defends Hosea's persistence: obedient minds need one word, but stubborn dullness must hear its king will vanish like foam on water."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 8,
+      "summary_zh": "加尔文以锻铁作喻阐释先知何以连篇累牍宣告亚文丘坛毁灭、荆棘满坛、百姓哀求大山遮盖：因为以色列人心硬如铁、甚至坚如精钢，唯有借强力重锤接连猛击，方能撼动这等刚硬至极的麻木心肠。",
+      "key_quote_zh": "以色列人心硬如铁坚如精钢，唯有借连番猛烈审判警语如重锤击打方能撼动。",
+      "modern_en": "Calvin likens Israel's hearts to iron and steel needing heavy hammer blows: only vivid images of ruined altars and falling hills strike home."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 9,
+      "summary_zh": "加尔文衔接前章重申“从基比亚的日子以来”的主旨：以色列绝非近期偶失，乃积习难改、久陷败坏；当年基比亚人弃绝敬畏如未闻律法，如今以色列沿袭其恶，公义战祸必追上罪恶之子。",
+      "key_quote_zh": "以色列绝非一时失足，乃自基比亚起便积恶如未闻圣律，战祸终必追上恶子。",
+      "modern_en": "Calvin notes citing Gibeah proves Israel's sin is ancient, not recent—living as if they never heard the Law until righteous war overtakes them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 10,
+      "summary_zh": "加尔文主张不必删改原文连词，直截领会“我必随意惩罚他们”的庄严宣示：上帝仿佛如人切慕成全心愿般定意执行公义管教，必招聚万民攻击这在双重罪孽（或两道犁沟）中自缚的顽民，使其无可逃脱。",
+      "key_quote_zh": "上帝定意按公义心愿惩罚自缚双重罪孽的顽民，必招聚列邦施行无可逃脱管教。",
+      "modern_en": "Calvin keeps the literal Hebrew text: God resolves with settled purpose to summon nations and chastise Israel bound in its double transgression."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 11,
+      "summary_zh": "加尔文剖析“以法莲是驯良喜爱踹谷的母牛犊”：上帝自幼悉心训育，以法莲却只贪踹谷不笼嘴的轻松美差而拒负重耕犁，愈显骄纵；主必将重轭套上其肥美颈项，使以法莲犹大皆受苦役。",
+      "key_quote_zh": "以法莲只贪轻松踹谷的美差却拒负顺服之轭，上帝遂套上重轭使其在苦役中学会屈服。",
+      "modern_en": "Calvin reads the trained heifer loving easy threshing as pampered Israel refusing God's yoke, now forced under heavy labor alongside Judah."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 12,
+      "summary_zh": "加尔文敏锐指出“要为自己栽种公义、开垦荒地、寻求耶和华”虽形似劝勉悔改，结合下节实更近乎庄严抗议——宣告上帝历来早已不倦指示蒙福正道，唯因以色列始终冥顽不灵，才使主多年良苦教诲看似徒劳。",
+      "key_quote_zh": "栽种公义、开垦荒地寻求主不仅为劝勉，更见证主早指示正道，唯百姓冥顽。",
+      "modern_en": "Calvin reads this call to sow righteousness and break fallow ground not only as exhortation, but as God's protest against stubborn deafness."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 13,
+      "summary_zh": "加尔文印证前节判断：上帝此前日复一日教导他们按慈爱比例收割、开垦心田等候公义之雨，他们却反其道而行，耕种奸恶、收割罪孽、吞吃谎言之果，只因他们倚靠自己的道路与众多勇士而不倚靠耶和华。",
+      "key_quote_zh": "主屡教栽种公义，百姓却倚仗己道与勇士耕种奸恶、收割罪孽，终自食虚谎苦果。",
+      "modern_en": "Calvin confirms verse 12's protest here: despite constant calls to sow righteousness, Israel trusted warriors and plowed wickedness to eat lies."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 14,
+      "summary_zh": "加尔文指出，先知彻底揭露罪证、堵死百般推诿后，正式宣告公义报应：以色列向来沉醉于自我勇力与虚妄智谋的谎言之中，主却必骤然兴起战乱轰响，倾覆一切坚城保障，正如沙勒幔当年在伯亚比勒惨烈屠戮母子。",
+      "key_quote_zh": "沉醉于己勇与假智的谎言终破灭，上帝骤兴战祸拆毁坚城，如伯亚比勒惨剧。",
+      "modern_en": "Calvin notes that after proving Israel's guilt, God shatters their drunken pride in valor and forts with sudden war matching Beth-arbel's ruin."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 10,
+      "verse": 15,
+      "summary_zh": "加尔文延续前节指出，约旦河东的伯亚比勒战役惨烈至极，正预表伯特利偶像中心因其极恶将为以色列招致的毁灭——清晨黎明之际，以色列王必被彻底剪除灭绝，彻底印证背离真上帝的王权终归覆亡。",
+      "key_quote_zh": "伯特利偶像极恶必招如伯亚比勒般的惨烈毁灭，黎明之际以色列王将被彻底剪除灭绝。",
+      "modern_en": "Calvin links Beth-arbel's remembered atrocity beyond Jordan directly to Bethel's great wickedness, dooming Israel's king to utter ruin at dawn."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 1,
+      "summary_zh": "加尔文指出上帝斥责以色列忘恩具有双重分量：以色列自幼蒙主白白拥抱，毫无自身功德可言；出埃及前他们受苦役折磨宛如半死腐尸、毫无生机，上帝却偏在此时怜爱呼召他们作儿子，此深恩岂容轻易忘却！",
+      "key_quote_zh": "以色列在埃及原如半死腐尸毫无功德，上帝却自幼白白怜爱召其为子，此恩何等浩大。",
+      "modern_en": "Calvin stresses Israel's twofold debt: half-dead in Egyptian bondage with zero merit, they were freely embraced and called out as God's son."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 2,
+      "summary_zh": "加尔文精准区分两节“呼召”：上节呼召爱子出埃及指大能拯救的“有效呼召”，本节先知呼召则是外在圣道宣讲；然而先知越殷勤呼唤，忘恩百姓反越背身离去，向巴力和偶像烧香献祭。",
+      "key_quote_zh": "出埃及乃大能拯救的有效呼召，本节则指先知外在宣召，百姓却越闻越向巴力远离。",
+      "modern_en": "Calvin distinguishes God's effectual Exodus call (v. 1) from outward prophetic calls here, which ungrateful Israel answered by turning to Baal."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 3,
+      "summary_zh": "加尔文指出本节加重以色列罪责：从死荫坟墓蒙救却弃绝教诲已罪大恶极，更可悲的是上帝长久如慈父教导学步、双臂怀抱医治，如此绵绵柔恩竟丝毫未能感化他们，反不知谁医治了自己。",
+      "key_quote_zh": "主如慈父教导学步、双臂怀抱医治，长久柔恩竟丝毫唤不回以色列一颗感恩之心。",
+      "modern_en": "Calvin intensifies Israel's guilt: beyond scorning Exodus rescue, they ignored long fatherly care—teaching them to walk and healing them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 4,
+      "summary_zh": "加尔文指出，前虽将以色列比作踢跳拒轭的母牛犊，主却宣告从未像驱使奴隶牛驴般残酷待他们，反倒用“慈绳爱索”温柔牵引，宛如松开双腮重轭、安安静静摆上饮食喂养，愈发显出百姓抗拒如此慈父是何等冷酷。",
+      "key_quote_zh": "上帝从未如驱牛驴般严酷待民，反以慈绳爱索温柔喂养，愈反衬选民悖逆冷酷。",
+      "modern_en": "Calvin contrasts harsh animal driving with God's tender cords of love—lifting the yoke and feeding quietly—making Israel's rebellion inexcusable."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 5,
+      "summary_zh": "加尔文剖析此节粉碎以色列外交侥幸：他们暗自盘算万一亚述势不可挡，尚可逃往已结盟的埃及避难苟安；先知严辞打破此幻想——因他们拒不悔改，必不得逃回埃及作庇护所，唯独被上帝押交亚述作王辖制。",
+      "key_quote_zh": "以色列妄想危急时投奔埃及盟友避难，因拒不悔改，必失此避风港而归亚述。",
+      "modern_en": "Calvin exposes Israel's backup plan of fleeing to allied Egypt against Assyria: refusing repentance, they lose Egypt and fall to Assyria."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 6,
+      "summary_zh": "加尔文阐明本节承接上节流亡宣告的针对性：傲慢的百姓见自己城高池深、防御齐备，极难相信亡国将临，故先知明言刀剑必临到各城、毁坏门闩（或枝条），且一切惨祸尽因他们自己背离上帝的狂妄计谋所致。",
+      "key_quote_zh": "坚城门闩绝拦不住审判刀剑，傲慢百姓终将因自己背离上帝的狂妄计谋招致全地覆灭。",
+      "modern_en": "Calvin links this to proud trust in defenses: fortified cities and bars cannot block the sword brought on by Israel's own perverse counsels."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 7,
+      "summary_zh": "加尔文探讨希伯来词“悬疑/动摇”的不同译解，指出百姓偏行背道必招致焦虑惶惑、四顾无援的公义报应；尽管众先知呼唤他们仰望至高者，却竟无一人肯挺身尊崇上帝，显出其彻底陷于背道泥潭难以自拔。",
+      "key_quote_zh": "背道偏行必招焦虑惶惑四顾无援，先知虽呼唤仰望至高者，竟无一人肯挺身尊崇上帝。",
+      "modern_en": "Calvin notes 'hanging in suspense' depicts anxious perplexity as apostasy's reward: though called to the Most High, none will lift Him up."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 8,
+      "summary_zh": "加尔文解读上帝“我怎能舍弃你”的拟人踌躇：上帝并非真的摇摆或冲动发怒，而是借慈父虽极痛恨逆子却终因怜悯回心转意、不忍如待押玛洗扁般尽毁的深情，显明公义绝非草率轻发。",
+      "key_quote_zh": "上帝拟作慈父斟酌不忍彻底毁灭，既证其从不草率发怒，更显慈爱最终抑制毁灭烈焰。",
+      "modern_en": "Calvin reads God's deliberation anthropopathically: like an angry father relenting toward his son, God never strikes rashly and spares a remnant."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 9,
+      "summary_zh": "加尔文严谨阐明“我是上帝，并非世人”的纯正上帝论：主本性绝不受人类情绪波动摆布，“猛烈怒气”乃拟人表达圣洁与罪恶的必然冲突；不按人暴躁彻底毁灭，正凸显超凡圣洁怜悯。",
+      "key_quote_zh": "上帝绝无凡人情绪冲动，不发尽猛烈怒气正彰显“我是上帝、并非世人”的圣洁宽容。",
+      "modern_en": "Calvin upholds divine impassibility: 'fierce wrath' figures holiness facing sin, while 'God and not man' proves mercy outlasts human fury."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 10,
+      "summary_zh": "加尔文指出本节比前节节制怒气更进一步，正式宣告复兴归回宏恩：主不仅约束烈怒存留余民，更将如狮吼施展大能震慑仇敌、亲自引导流散儿女从西方颤抖归回紧跟主，全赖基督里收纳。",
+      "key_quote_zh": "上帝不仅克制烈怒免致尽毁，更必如狮吼施展大能招聚流散儿女重新紧紧跟随耶和华。",
+      "modern_en": "Calvin notes Hosea advances from restrained wrath to promised restoration: God will roar with power to lead His scattered children home again."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 11,
+      "summary_zh": "加尔文接续前讲阐明：待流亡期满，上帝必亲作向导领选民安然返乡，届时连昔日嚣张的埃及与亚述也将战栗退缩，被掳儿女必如敏捷飞鸟与鸽子从埃及、亚述疾速飞回，在耶和华亲手安置的故园房屋中安然居住。",
+      "key_quote_zh": "流亡期满主必亲作向导，令儿女如飞鸟鸽子从埃及亚述疾返，重享安稳居所。",
+      "modern_en": "Calvin explains when exile ends God Himself leads Israel home swift as doves and birds from Egypt and Assyria, settling them safely again."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 11,
+      "verse": 12,
+      "summary_zh": "加尔文秉持朴实解经原则，婉拒将前节主吼叫穿凿为福音传扬的过度引申，主张把握先知简明原意；在此以法莲与以色列家以谎言诡诈围绕上帝，唯独犹大（相对而言）尚靠上帝掌权、与圣徒持守几分忠信。",
+      "key_quote_zh": "解经当守先知简明原意忌穿凿附会；北国以谎言诡诈绕主，唯犹大相对尚存几分忠信。",
+      "modern_en": "Calvin declines forced refinements on verse 10's roaring, reading verse 12 plainly as contrasting lying Ephraim with relatively steadier Judah."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 1,
+      "summary_zh": "加尔文阐释“以法莲吃风且追赶东风”：恰如张口吞风者看似鼓胀满腹实无营养；北国因虚妄盼望骄傲膨胀、藐视劝告，日日倍增虚谎强暴，一边与亚述立约、一边运油贿埃及，尽属吞风。",
+      "key_quote_zh": "吞风看似鼓腹实无营养，以法莲脚踩亚述埃及两船并蔑视圣言，尽是虚妄吞风。",
+      "modern_en": "Calvin unpacks 'feeding on wind': like gulping air that fills without feeding, Ephraim's pride in Assyrian pacts and Egyptian oil is hollow."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 2,
+      "summary_zh": "加尔文化解此处“与犹大争辩”与前章末赞犹大的表面冲突：前章只把犹大与更早背道的北国作相对比较，其实犹大本身同样满怀罪孽，绝不能借相对较佳自夸，主必照行为公义报应雅各。",
+      "key_quote_zh": "前赞犹大只是相对北国而言，其实犹大亦罪孽深重，主必照各人行为公义报应。",
+      "modern_en": "Calvin resolves the tension with 11:12: Judah was praised only comparatively against Israel, yet still faces God's lawsuit for its own sins."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 3,
+      "summary_zh": "加尔文提炼本段主旨：先知借雅各生平定以色列忘恩之罪，揭露他们傲慢夸口雅各名号却背离先祖榜样——雅各在母腹抓脚跟显明选民出生前便蒙白白先恩，且靠主赐无敌大能方才得胜。",
+      "key_quote_zh": "虚夸雅各名号却背离先祖榜样，忘却母腹中已蒙白白先恩且唯靠主赐大能得胜。",
+      "modern_en": "Calvin notes Jacob's story indicts Israel: boasting in his name, they forgot prevenient grace in the womb and divine strength in conflict."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 4,
+      "summary_zh": "加尔文借雅各与天使摔跤得胜发出经典灵修洞见：雅各得胜绝非凭己力，乃是上帝巧妙分配大能、将更强力量赐在雅各身上——上帝常如左手试炼我们、右手扶助我们，借每日属灵争战操练敬虔人终成得胜者。",
+      "key_quote_zh": "雅各与天使摔跤得胜非凭己力，乃上帝将更大力量赐他，借每日试炼领人得胜。",
+      "modern_en": "Calvin famously explains Jacob prevailed not by native strength, but because God imparted greater power—testing us while upholding us."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 6,
+      "summary_zh": "加尔文指出先知举完先祖典范紧逼劝诫：后裔与雅各判若云泥，上帝屡兴先知引导却无果！真悔改必有切实凭证——不仅口称等候上帝，更须在实际生活中秉行仁爱公义，绝一切欺诈强暴。",
+      "key_quote_zh": "谨守仁爱公平、绝一切欺诈强暴并常常等候上帝，才是真悔改无可伪装的切实明证。",
+      "modern_en": "Calvin presses the contrast with Jacob: true repentance proves itself by practicing kindness and justice toward neighbors while waiting on God."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 7,
+      "summary_zh": "加尔文力主将“迦南”独立成叹，拒柔化为“像迦南人”：先知一字定罪，宣告手握诡诈天平、喜爱欺压掠夺的以色列人已彻底沦为外邦异族，全不配再挂亚伯拉罕与雅各子孙的圣洁名号。",
+      "key_quote_zh": "先知直呼以法莲为迦南，一字定罪手握诡诈天平者沦为外邦，不配再称雅各后裔。",
+      "modern_en": "Calvin reads 'Canaan!' as a blunt one-word indictment: deceitful scales and oppression make Israel aliens wholly unworthy of Jacob's name."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 8,
+      "summary_zh": "加尔文痛揭世人通病：只要世俗命运顺遂、腰缠万贯，恶人便沾沾自喜以为上帝正偏爱自己，进而傲慢蔑视众先知的一切责备；以法莲狂言“我成了富户，人必查不出我有什么罪孽”，正是财富蒙蔽良心的丑恶写照。",
+      "key_quote_zh": "恶人一见致富顺遂便自以为蒙主眷顾，狂妄轻视先知责备，妄称无人能查出己罪。",
+      "modern_en": "Calvin exposes a common vice: when wealth smiles, sinners flatter themselves that God approves them and scorn prophetic rebukes as baseless."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 9,
+      "summary_zh": "加尔文指出，上帝首句以“自从你出埃及地以来，我就是耶和华你的上帝”责备他们竟把本该时刻铭记眼前的救赎奇恩忘得一干二净；继而宣告必再使他们如昔日大会之日般重居帐棚，借剥夺奢华醒悟其忘本之罪。",
+      "key_quote_zh": "出埃及救赎本该时刻铭记眼前，百姓却忘得一干二净，主必使之重居帐棚醒悟。",
+      "modern_en": "Calvin notes God rebukes Israel's strange amnesia over the Exodus, vowing to return them to tents so stripped pride remembers their Redeemer."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 10,
+      "summary_zh": "加尔文阐明本节彻底剥夺以色列借口“无知或疏忽”逃避审判的退路：世人每逢受审总百般推脱不知情，但上帝早已借众先知反复晓谕、加增异象并多设比喻；在如此丰沛清晰的教导下仍顽固抵挡，罪责再无可推诿。",
+      "key_quote_zh": "上帝借众先知反复晓谕、广赐异象比喻，彻底剥夺以色列借口无知逃避审判退路。",
+      "modern_en": "Calvin stresses God left Israel no pretext of ignorance: multiplying visions and parables through prophets proves their rebellion was willful."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 11,
+      "summary_zh": "加尔文指出“基列人没有罪孽吗”是锋芒反讽：先知嗤笑他们沉醉显而易见的伪敬拜浑然不醒，明知背律却傲慢拒劝；在吉甲献牛祭祀的众多祭坛，终必倾覆如田间乱石堆般荒凉。",
+      "key_quote_zh": "基列岂无罪孽乃尖锐反讽，明知伪敬拜却傲慢拒劝，吉甲祭坛终必沦为乱石堆。",
+      "modern_en": "Calvin reads 'Is there iniquity in Gilead?' as biting irony mocking brazen delusions, dooming Gilgal's altars to rubble heaps in fields."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 12,
+      "summary_zh": "加尔文揭穿以色列如雅典人自矜般视万民如牲畜的狂傲血统论：先知专提始祖雅各逃往亚兰、卑微如奴替人牧羊换妻的穷苦出身，彻底打掉后裔虚妄自夸，迫其正视自己原本微末的根源。",
+      "key_quote_zh": "始祖雅各曾逃荒亚兰卑微牧羊换妻，专提微末出身彻底击碎后裔傲慢血统自夸。",
+      "modern_en": "Calvin notes Hosea punctures Jewish pride—like Athenians scorning outsiders—by recalling Jacob's humble start as a fugitive shepherd."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 13,
+      "summary_zh": "加尔文把出埃及喻为以色列的“第二次诞生”：虽有注家仅作卑微出身与恩宠对比，他更强调高举先知职分（摩西）——昔日领出埃及与一路蒙保守既皆借先知之手，今藐视众先知岂非忘本！",
+      "key_quote_zh": "出埃及如以色列第二次诞生，既借先知摩西蒙救得保，今轻慢众先知实属忘本。",
+      "modern_en": "Calvin calls the Exodus Israel's second birth through Moses, sharpening their guilt for now despising the very prophetic office that saved them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 12,
+      "verse": 14,
+      "summary_zh": "加尔文考据希伯来词（参耶利米书三十一章），相较“惹动苦怒”更支持直指“丘坛”，与全篇痛击北国邪祭一脉相承：以法莲借丘坛激怒主，其流血罪孽必归己身，加给主的羞辱必受报还。",
+      "key_quote_zh": "以法莲以丘坛邪祭激怒主，流血之罪必归己头，所加给上帝的羞辱主必悉数报还。",
+      "modern_en": "Calvin prefers 'high places' over 'bitterness' (citing Jeremiah 31), affirming Ephraim's shrines bring blood and reproach back on his head."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 1,
+      "summary_zh": "加尔文评述首句分歧：有解指耶罗波安一发声倡拜牛犊举国盲从；无论此解或指以法莲昔日敬畏蒙高举、一旦在巴力事上犯罪便立刻属灵死亡并走向败亡，皆警示敬畏兴国、偶像致死。",
+      "key_quote_zh": "以法莲昔日尊荣显赫，一旦屈膝巴力事上犯罪便立刻沦于死亡，偶像必招死祸。",
+      "modern_en": "Calvin weighs readings of 'trembling,' highlighting the stark lesson that Ephraim's greatness turned to death the moment it sinned through Baal."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 2,
+      "summary_zh": "加尔文指出先知在此揭露北国绝非一时失足，而是罪上加罪、在败坏中越陷越深：他们按自己私意聪明拿银子铸造偶像、全出匠人手艺，甚至荒诞到献人祭者反去亲吻死物牛犊，显出顽固迷信何等痴狂。",
+      "key_quote_zh": "百姓绝非偶犯一过，乃罪上加罪按私意铸造偶像，荒诞到献祭者亲吻死物牛犊。",
+      "modern_en": "Calvin stresses Israel persisted and added sin to sin, crafting silver idols by human cleverness until worshipers absurdly kissed molten calves."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 3,
+      "summary_zh": "加尔文串联四个生动比喻宣告北国虚浮荣华转瞬即逝：无论他们眼前如何自矜兴旺，在主审判前皆不过如清晨消散的薄云、毫无根基的朝露、狂风吹离禾场的糠秕与烟囱飘散的轻烟，顷刻化乌有。",
+      "key_quote_zh": "北国眼前无论何等兴旺傲慢，在主审判前终如朝云早露、飞糠炉烟般顷刻消散。",
+      "modern_en": "Calvin unpacks the four fleeting similes—morning cloud, dew, chaff, and chimney smoke—showing Israel's proud prosperity lacks substance."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 4,
+      "summary_zh": "加尔文指出先知重申“自从你出埃及地以来我就是耶和华你的上帝”旨在加重罪责：若从未受过律法教导尚有几分无知可原，既蒙启示便毫无借口；且“除我以外并没有救主”彻底戳穿他们另造假神何等荒谬可耻。",
+      "key_quote_zh": "既自出埃及便蒙真道启示便毫无无知借口，除独一真主外绝无救主，造假神极荒谬。",
+      "modern_en": "Calvin notes God repeats this to erase any plea of ignorance: since no Savior exists beside the one true God, forging rivals is absurd."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 5,
+      "summary_zh": "加尔文精妙区分“人的认识”与“上帝的认识”：上帝说“我曾在旷野干旱之地认识你”，意指在绝境之中以慈父无微不至的眷顾看守照料他们；既然如此亲切蒙主记念保守，日后竟转去追随别国假神实在荒唐透顶。",
+      "key_quote_zh": "上帝在干旱旷野认识以色列即以慈父心肠无微不至照料，转拜假神实极荒唐。",
+      "modern_en": "Calvin explains God's 'knowing' Israel in the parched desert means active paternal care, showing how senseless turning to other gods was."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 6,
+      "summary_zh": "加尔文指出本节非多余重复，乃揭露百姓无论穷通皆刚硬难驯：昔在干旱旷野若非主超然供应早饿毙绝境，及至进入丰美草场吃得饱足，非但不知感恩，反倒心高气傲、把恩主抛诸脑后，显出人性饱暖思叛的顽劣。",
+      "key_quote_zh": "旷野绝境赖主奇恩存活，一入丰美草场饱足便心高气傲忘主，显顽民穷通皆难驯。",
+      "modern_en": "Calvin notes this repetition proves Israel wholly untamable: saved from desert starvation, they grew proud as soon as rich pastures filled them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 7,
+      "summary_zh": "加尔文说明先知何以接连用狮子、道旁伏豹与丧子母熊等骇人猛兽形容上帝报应：只因百姓沉溺自我谄媚已彻底麻木，非用惊心动魄的烈怒图景，绝难击醒顽民正视所面对的可畏上帝。",
+      "key_quote_zh": "百姓沉溺谄媚已麻木，先知遂借狮子、伏豹与丧子母熊的可畏意象击醒其敬畏。",
+      "modern_en": "Calvin explains the fierce images of lion, lurking leopard, and bereaved bear aim to jolt flattering, torpid sinners into dreading God's power."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 8,
+      "summary_zh": "加尔文婉拒将“撕裂心膜”过度属灵化地解作破除刚硬心壳，主张顺从丧子母熊撕碎猎物胸膛的直白比喻：既然他们如野兽般顽抗，上帝便宣告必亲手撕裂吞灭，毫无留情地降下毁灭报应。",
+      "key_quote_zh": "撕裂心膜不必过度引申，乃顺承丧子母熊撕碎猎物意象，宣告毫无留情的毁灭。",
+      "modern_en": "Calvin rejects over-subtle readings of 'caul of the heart' as hardness, keeping the stark image of a bereaved bear tearing victims apart."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 9,
+      "summary_zh": "加尔文高度推崇“以色列啊，你自取败坏，但在我这里有帮助”的精深教训：人绝不可把沉沦归咎上帝，因主的良善永不枯竭、乐意施助；一切毁灭根源全在我们顽固拒恩，救恩唯在于主。",
+      "key_quote_zh": "上帝良善救助永不枯竭，毁灭根源全在人顽固抗拒，唯独上帝是唯一帮助之源。",
+      "modern_en": "Calvin prizes this rich doctrine: God's bounty never dries up, so all ruin belongs solely to our own rebellion while all help lies in Him."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 10,
+      "summary_zh": "加尔文细察原文首词“我在”呼应雅各书一章主永无改变：上帝绝未改变施恩常态，乃是以色列擅求另立新王、撕裂神圣教会合一制造分裂，如今大难临头，所倚仗的众王首领在哪能救你？",
+      "key_quote_zh": "上帝施恩永不改变，乃以色列另立新王撕裂教会合一，临难方惊觉众王全无力救。",
+      "modern_en": "Calvin cites James 1:17 on God's constancy: Israel tore the Church's sacred unity by demanding new kings who now stand powerless to save them."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 11,
+      "summary_zh": "加尔文指出“在怒气中赐王、在烈怒中废王”宣告北国王朝自始至终皆在咒诅下：当年拥立耶罗波安背叛大卫家绝非合法选举，纯出不敬虔任性叛逆；如此不祥开端注定毫无善果，终遭废亡。",
+      "key_quote_zh": "拥立耶罗波安叛离大卫家纯出不敬虔任性，既始于主怒咒诅，终必在烈怒中覆灭。",
+      "modern_en": "Calvin explains Jeroboam's revolt from David's house was an unlawful, cursed beginning granted in anger—doomed to end equally under God's fury."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 12,
+      "summary_zh": "加尔文剖析“以法莲的罪孽包裹收藏”彻底击碎假冒者侥幸心理：上帝暂缓施罚绝非昏睡眼盲，更非宽纵遗忘；既然他们辜负主忍耐，主便把罪状严密封存归档，直待合宜时机一并清算。",
+      "key_quote_zh": "上帝暂缓刑罚绝非昏睡眼盲，乃将辜负宽容者的罪状严密封存，静候定时清算。",
+      "modern_en": "Calvin warns hypocrites not to abuse delayed judgment: God never sleeps or forgets, but seals up their sins until the day of reckoning."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 13,
+      "summary_zh": "加尔文阐释圣经惯用的产妇阵痛意象，指向骤然临到麻木自安者的突袭毁灭：以色列沉溺虚妄平安幻想，及至生死关头竟像愚昧胎儿到了产期却不知冲出产门自救，宁肯滞留死地错失最后生机，实乃愚顽透顶。",
+      "key_quote_zh": "产妇骤痛喻毁灭突袭自满顽民，以色列如愚昧胎儿临产滞留死地，自绝生机。",
+      "modern_en": "Calvin reads labor pains as sudden ruin striking smug sinners: like an unwise infant stalling at birth, Israel misses its chance to escape death."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 14,
+      "summary_zh": "加尔文结合前后语脉指出，“我必救赎他们脱离阴间……死亡啊你的灾害在哪里”对悖逆以色列整体实含反讽与条件深意（异于常规安慰）——主本有大能胜过死阴，唯因拒恩，怜悯隐藏。",
+      "key_quote_zh": "上帝本有大能胜过死亡阴间，然以色列顽固拒恩，反使主转回怜悯之意隐藏。",
+      "modern_en": "Calvin weighs the context carefully: though God holds power over death and the grave, obstinate Israel forfeited offered mercy until pity hid."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 15,
+      "summary_zh": "加尔文察觉“他在弟兄中虽然茂盛”暗指创世记四十八章雅各对以法莲“昌盛多果”的祝福；然而百姓毫无节制地犯罪已令旧日祝福无法作护身符，耶和华的东风必从旷野劲吹而来，吹干泉源、掠尽一切华美宝器。",
+      "key_quote_zh": "虽蒙雅各祝福在弟兄中茂盛，无度犯罪却招主旷野东风吹干泉源、掠尽宝器。",
+      "modern_en": "Calvin links Ephraim's fruitfulness to Genesis 48's blessing, noting boundless sin forfeits it as God's east wind dries their spring."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 13,
+      "verse": 16,
+      "summary_zh": "加尔文指出本节原属第十三章严厉结语，后人分章不当（希伯来圣经归为十四章首节）：先知并非另起新题，而是为撒马利亚及全北国背叛上帝的终极覆亡盖棺定论——既然屡次不信警告，如今惨烈屠戮已迫在眉睫。",
+      "key_quote_zh": "本节乃十三章终极审判结语而非新篇，撒马利亚屡拒警告终将亲历兵燹荒凉。",
+      "modern_en": "Calvin notes this verse belongs to chapter 13's close rather than a new topic, sealing Samaria's utter devastation for rebelling against her God."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 1,
+      "summary_zh": "加尔文化解此处呼召悔改、重燃怜悯盼望与前章绝望宣判之间看似的矛盾：前章严判毁灭是面向业已腐败透顶的民族整体，本节则转向其中蒙拣选的敬虔余民——纵曾一时跌倒，只要归向主，仁慈的上帝仍必悦纳。",
+      "key_quote_zh": "前章宣判针对顽梗民族整体，此节转向选民余民：纵曾跌倒，归向主必再蒙悦纳。",
+      "modern_en": "Calvin resolves the apparent tension with chapter 13: total doom addressed the nation as a whole, while mercy still welcomes returning elect."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 2,
+      "summary_zh": "加尔文盛赞本节揭示真悔改的正途，并痛斥世人与罗马天主教把悔改矮化为儿戏仪式的谬误：天主教徒以为按日守斋、喃喃短祷便能买通上帝，先知却教导唯凭真诚言语认罪祈求主白白除罪施恩，献上嘴唇感恩的祭。",
+      "key_quote_zh": "真悔改绝非守斋念经等儿戏仪式，乃诚实求主除罪、献上感恩赞美的嘴唇之祭。",
+      "modern_en": "Calvin contrasts real repentance with papal trifles like fasts and muttered prayers: returning means humbly begging pardon with grateful lips."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 3,
+      "summary_zh": "加尔文紧连上节指出，以色列宣告“亚述不能救我们，不骑埃及马，不再称手所造为上帝”，既是具体招供昔日触怒主的虚妄倚靠，更是真悔改弃绝假救主、如孤儿单单仰望主怜悯的明证。",
+      "key_quote_zh": "弃绝亚述、战马与人手偶像，既真诚招认昔罪，更是如孤儿单靠主怜悯的明证。",
+      "modern_en": "Calvin joins this to verse 2: renouncing Assyria, warhorses, and idols confesses past sins and casts Israel like orphans on God's mercy."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 4,
+      "summary_zh": "加尔文阐明重申“医治背道、甘心爱他们”并非多余：人性既好贪恋虚妄假盼望，在白白赦罪应许前又因肉体软弱极易怀疑不安；唯独上帝无条件白白之爱与怒气转消，方能真正平息良心。",
+      "key_quote_zh": "肉体在白白赦罪应许前常易疑惑不安，唯主医治背道、无条件之爱能平息良心。",
+      "modern_en": "Calvin notes this repetition is vital since our flesh doubts free pardon; only God's healing grace and spontaneous love quiet anxious hearts."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 5,
+      "summary_zh": "加尔文指出，上帝应许如甘露降临使之如百合绽放、如黎巴嫩香柏深扎根，旨在以丰沛赐福印证复和之实——百姓曾愚钝视灾祸为偶然，如今必借截然相反的繁茂荣景认清上帝主权。",
+      "key_quote_zh": "上帝必如甘露使选民如百合绽放、深扎香柏根基，以繁茂赐福印证与主和好。",
+      "modern_en": "Calvin explains God promises dew-fed blossoms and Lebanon roots so clear blessings prove reconciliation where fools once saw mere chance."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 6,
+      "summary_zh": "加尔文衔接前节扎根意象，说明“他的枝条必延长”比喻蒙恩教会向四方远播伸展，荣华如常青橄榄树、香气如黎巴嫩佳酿远扬；讲末祈求主使我们日日借白白赦免从死中苏醒，直等到救赎主基督从天降临。",
+      "key_quote_zh": "深扎恩典根基后枝条远展、香气远播，显明教会借白白赦免日日苏醒候基督。",
+      "modern_en": "Calvin links spreading branches and Lebanon's fragrance to the Church's wide flourishing under free pardon until Christ our Redeemer appears."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 7,
+      "summary_zh": "加尔文指出本节续写复和后的丰厚恩泽：凡归回安居上帝荫下者必如五谷重获生机、如葡萄树发旺、名声馨香如黎巴嫩美酒；借着昔日荒凉受刑与今日百废俱兴的鲜明反差，使众人彻底认清往昔受罚纯属公义。",
+      "key_quote_zh": "安居主荫下者如五谷复苏、葡萄发旺，借今昔反差显明往罚公义、今恩丰厚。",
+      "modern_en": "Calvin notes reviving like grain and wine under God's shadow proves His renewed bounty and confirms past afflictions were justly deserved."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 8,
+      "summary_zh": "加尔文剖析以法莲宣告“我与偶像还有何关涉”正是真悔改标志：因罪羞愧厌恶自己，痛恨昔日错谬生涯，转而事奉上帝；主遂回应如常青松树，“你的果子从我而得”，一切善果全出主恩。",
+      "key_quote_zh": "厌恶昔日错谬与偶像绝交乃真悔改铁证，主如青松应许一切善果唯从上帝得。",
+      "modern_en": "Calvin sees Ephraim's renouncing idols as true shame over sin, answered by God's promise as a green cypress that all good fruit comes from Him."
+    },
+    {
+      "bookId": "HOS",
+      "chapter": 14,
+      "verse": 9,
+      "summary_zh": "加尔文以切身牧养体悟解读结语：何西阿一生与极度顽固百姓搏斗，圣道常遭轻蔑或当神话笑谈；先知必屡以此警言收束——耶和华的道完全正直，义人行于其中蒙福，罪人却在正道上绊跌。",
+      "key_quote_zh": "耶和华的道始终正直无偏：义人行于其中稳步蒙福，顽梗罪人却必在其上绊跌。",
+      "modern_en": "Calvin notes Hosea likely repeated this closing warning through a hard ministry: God's straight ways guide the just while stumbling the wicked."
+    }
+  ]
+}

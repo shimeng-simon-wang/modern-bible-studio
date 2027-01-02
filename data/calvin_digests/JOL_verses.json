@@ -1,0 +1,582 @@
+{
+  "bookId": "JOL",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出卷首注明“毗土珥的儿子约珥”显明其父当时或颇具声望，只是今日已无从考证；他并批评犹太拉比臆测“凡先知书中提其父名者其父必亦为先知”的通例纯属轻浮穿凿，无据之说切莫妄断。",
+      "key_quote_zh": "经文记先知之父仅存史实线索，拉比妄称“凡提名其父皆为先知”纯属轻浮穿凿。",
+      "modern_en": "Calvin dismisses the rabbinic rule that naming a prophet's father makes the father a prophet too, rejecting baseless speculation."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 2,
+      "summary_zh": "加尔文指出先知唤来老年人与全地居民追问“在你们或列祖日子曾有过这事吗”，正凸显这场史无前例的罕见浩劫：连见多识广的长者都前所未闻，犹太人面对如此奇异审判却仍麻木沉睡，其迟钝实在骇人听闻。",
+      "key_quote_zh": "连历尽沧桑的老年人亦前所未闻此等浩劫，百姓竟对这罕见审判麻木不仁，实在骇人。",
+      "modern_en": "Calvin notes Joel appeals to elders' long memory to expose Judah's extreme torpor in ignoring a judgment so rare it should have shocked them."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 3,
+      "summary_zh": "加尔文驳斥将此节解为预告未来灾祸的幼稚读法，认为先知乃责备百姓漠视眼前已然发生的罕见奇灾：这场惨烈审判重大到必须父传子、子传孙直传四代，世世代代铭记不忘，绝不容后世轻忽淡忘。",
+      "key_quote_zh": "此节非泛泛预言未来，乃痛责百姓轻忽眼前奇灾，命其代代相传至第四代永铭于心。",
+      "modern_en": "Calvin rejects reading this as future threat: Joel reproves Judah over a fallen plague so memorable it must be retold across four generations."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 4,
+      "summary_zh": "加尔文指出，田间偶遭蝗虫或蝻子啃食庄稼原属寻常天灾；但剪虫、蝗虫、蝻子、蚂蚱接踵吞噬、连年不绝以致连续四年颗粒无收、食粮盼望彻底落空，便绝非偶然自然现象，而是上帝亲手降下的昭然大审判。",
+      "key_quote_zh": "偶有虫灾尚属寻常，四种害虫接踵致连年颗粒无收，明证绝非偶然乃主审判。",
+      "modern_en": "Calvin explains isolated locusts happen normally, but four waves bringing successive barren years unmistakably proved God's avenging hand."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "加尔文指出先知转而嘲讽“酒醉的人哪，要清醒哭泣，因新酒从你们口中断绝了”：每当世人轻慢嘲笑或漠视上帝审判，主便以辛辣反讽刺痛他们；犹太人蓄意闭眼沉溺麻木，连纵酒享乐之徒此刻也不得不痛嚎。",
+      "key_quote_zh": "世人蓄意闭眼无视审判时，先知嘲讽醉汉清醒哭号，新酒断绝正戳碎其麻木。",
+      "modern_en": "Calvin sees sharp irony in rousing drunkards to weep: when people willfully shut their eyes to clear judgment, losing new wine shatters torpor."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 6,
+      "summary_zh": "加尔文再次反对将“有一队强盛蝗民上来侵犯我地”看作尚未发生的预言，指出先知是在追述上帝另一次业已降下的惩戒：上帝已试尽各种方法唤醒犹太人悔改，因他们配不得主手护佑，遂沦落暴露于仇敌肆虐之中。",
+      "key_quote_zh": "追述接踵灾祸证明上帝已试尽法门挽回百姓，唯因顽梗不配蒙护才暴露强敌。",
+      "modern_en": "Calvin reads this too as an already-inflicted stroke: God tried every means to reform Judah, yet unworthiness left them exposed to foes."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 7,
+      "summary_zh": "加尔文辨明上帝称“我的葡萄树、我的无花果树”此处并非如他处喻指教会，而是以天地万有主宰的身份申明一切果木与亚伯拉罕子孙皆属自己，借此严责犹太人纯因己罪自招剥皮枯白、满目荒凉的惨境。",
+      "key_quote_zh": "上帝称果树为“我的”乃显万有主权，严责百姓纯因己罪令肥美葡萄无花果剥皮荒凉。",
+      "modern_en": "Calvin notes 'My vine' here means earthly possessions owned by God rather than the Church, blaming Judah's own sin for stripped, bare branches."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 8,
+      "summary_zh": "加尔文体察先知唤全地“如腰束麻布的处女为幼年丈夫哀号”的深切笔法：青年男女初婚之爱远比暮年再婚更加柔情炽热，幼年丧夫痛彻心扉；先知借此人间至痛呼唤全国切莫泛泛叹息，乃当发自肺腑沉痛哀恸。",
+      "key_quote_zh": "青年初婚之爱最为炽热，先知以年轻寡妇束麻之痛，呼唤全国发自肺腑举哀。",
+      "modern_en": "Calvin notes young bridal love is tenderest, so Joel calls the whole land to mourn with a young widow's deepest grief, not casual regret."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 9,
+      "summary_zh": "加尔文洞察人性极度迟钝、难以察觉上帝审判，故先知不断换用不同尖刺催醒麻木的犹太人：你们纵然对口腹断粮、连醉汉哀号都无动于衷，如今连耶和华殿中的素祭与奠祭都彻底断绝、祭司悲哀，岂还能装睡不醒？",
+      "key_quote_zh": "若连断粮之苦尚唤不醒麻木民心，耶和华殿中素祭奠祭断绝、祭司悲哀岂容再装睡？",
+      "modern_en": "Calvin notes Joel uses sharper goads for slow hearts: if famine leaves them cold, halted temple offerings and mourning priests must wake them."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 10,
+      "summary_zh": "加尔文为先知连番铺陈田荒地悲、五谷毁坏、新酒干竭、油也缺乏辩护：并非辞藻冗赘，只因先知深知面对的是一群积习难改、如聋人般刚硬的听众，唯有不厌其烦用多重惨状强力敲击，方能撼动其顽石之心。",
+      "key_quote_zh": "反复铺陈田荒粮毁酒竭油衰并非冗赘，乃因听众刚硬如聋，非多重惨状敲击难撼顽心。",
+      "modern_en": "Calvin defends Joel's lush repetition of wasted fields, grain, wine, and oil: speaking to hardened, deaf hearers demanded relentless emphasis."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 11,
+      "summary_zh": "加尔文阐发圣道宣讲的深层法则：上帝的话不仅包含理智教义，更涵盖打动人心的劝勉与警诫，旨在穿透灵魂生发果效；故约珥呼唤农夫惭愧、修理葡萄园者哀号，并非增添新知，乃是借情感冲击催逼百姓归正。",
+      "key_quote_zh": "圣道不仅求理智明白，更借劝勉警诫穿透人心生发果效，疾呼农夫园丁痛哭。",
+      "modern_en": "Calvin stresses Scripture's double goal: God's word seeks not just understanding but heart impact via vivid appeals to farmers and dressers."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 12,
+      "summary_zh": "加尔文指出本节收束全章荒凉惨景：葡萄树、无花果、石榴、棕树、苹果树以至田野百树尽皆枯干，人间欢喜彻底干竭；这全面荒芜原是上帝震怒无可置疑的明证，百姓沦至如此绝境竟犹麻木发呆，实在令人惊诧。",
+      "key_quote_zh": "百果枯干、喜乐尽竭乃上帝震怒明证，百姓沦此绝境竟仍麻木发呆实在惊人。",
+      "modern_en": "Calvin wraps up the barrenness of vines, figs, and trees: wide sterility clearly signaled God's wrath, making Judah's stupor astonishing."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 13,
+      "summary_zh": "加尔文指出本节转入呼召悔改：既描摹主手击打，便指明求恩良方并预告后灾更重；警示祭司与百姓，在因敬畏审判奔向上帝怜悯之前，他们所做一切外在礼仪尽遭上帝弃绝。",
+      "key_quote_zh": "未因敬畏审判奔向上帝怜悯之前，一切宗教劳作尽遭主弃，唯真诚悔改方是解困良方。",
+      "modern_en": "Calvin notes Joel turns to repentance: until dread of judgment drives priests and people to God's mercy, all their ritual activity is rejected."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 14,
+      "summary_zh": "加尔文坚持保留希伯来词本义“分定/分别为圣的禁食”：宣召禁食与严肃会、招聚长老及全国居民的真正目的在于自洁除污，在耶和华殿中谦卑俯伏认罪，坦承自己本该灭亡，唯独仰望上帝白白怜悯别无他望。",
+      "key_quote_zh": "分定禁食召开严肃会旨在自洁除污，当众俯伏认罪配死、唯独仰望上帝白白怜悯。",
+      "modern_en": "Calvin keeps the literal 'sanctify a fast': the solemn assembly aimed at purging sin and prostrating humbly before God's free mercy alone."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 15,
+      "summary_zh": "加尔文指出“哀哉那日！耶和华的日子临近”预告比眼下灾荒更可畏的将临重罚：切莫以为已经受够惩罚，若不趁早回转归主，如全能者降毁灭般的终极灾日迫在眼前，先知惊呼如亲睹。",
+      "key_quote_zh": "切莫以为灾罚已尽，若不趁时回转，更可畏的耶和华大日必如毁灭骤然临到。",
+      "modern_en": "Calvin notes Joel warns of far worse ahead than past plagues: unless Judah turns in time, Jehovah's dreadful day comes like swift destruction."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 16,
+      "summary_zh": "加尔文剖析责问“粮食与圣殿欢喜岂非在我们眼前断绝”：斥责犹太人置身明光却瞎眼不见近在眼前的上帝之手，并点明欢喜快乐与圣殿献祭相连，因献祭原是感恩喜乐的记号。",
+      "key_quote_zh": "置身明光却对眼前断粮与圣殿停祭视若无睹实属盲目，献祭原为感恩喜乐记号。",
+      "modern_en": "Calvin rebukes Judah's blindness amid daylight: losing food and temple joy—since sacrifices were signs of thanksgiving—plainly showed God's hand."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 17,
+      "summary_zh": "加尔文考释希伯来词“谷种”源于“撒播”之义，描绘撒在犁沟土块下本该发芽的种子竟尽数腐烂，以致仓房荒凉、廪房拆毁无用，彻底印证干旱荒凉已非一时小患，而是蔓延全地、断绝一切丰收指望的惨重灾荒。",
+      "key_quote_zh": "撒在土中的谷种尽数腐烂、仓房无用倒塌，彻底印证荒凉灾祸已蔓延全地断绝人望。",
+      "modern_en": "Calvin notes 'seed' comes from scattering: grain rotting under clods and ruined empty barns prove total sterility had overtaken the whole land."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 18,
+      "summary_zh": "加尔文点明此处尖锐的“人兽对比”：连毫无理性的牛群羊群因缺草场都懂得哀鸣困苦、感知上帝审判，惟独领受圣言的百姓反而木然麻木；先知借此羞辱犹太人——莫非无知牲畜竟比你们更有灵性与悟性不成？",
+      "key_quote_zh": "无理性牛羊尚因草枯哀鸣感知审判，受教百姓反木然麻木，莫非牲畜竟比人更有悟性？",
+      "modern_en": "Calvin highlights the shaming contrast: even unreasoning cattle and flocks groan under God's judgment, proving duller insensibility in Judah."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 19,
+      "summary_zh": "加尔文体会先知见劝勉收效甚微后转向亲自呼求“耶和华啊，我向你求告”的孤勇与悲悯：犹太人既充耳不闻、无羞无惧，先知便以身作则仰望主；且炎热连素来丰润多水的草场林木皆烧焦，绝非偶然天象可解释。",
+      "key_quote_zh": "百姓对劝勉充耳不闻，先知遂亲自呼求作表率；湿润林木尽焚绝非偶然乃主怒。",
+      "modern_en": "Calvin notes Joel turns to pray himself when deaf hearers ignore him, pointing out that scorched watered pastures cannot be dismissed as chance."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 1,
+      "verse": 20,
+      "summary_zh": "加尔文衔接前文指出“田野的走兽也向你发喘/呼求”加重羞辱效果：无理性的野兽在溪水干涸、旷野草场焚尽之时竟向造物主仰望哀鸣（如同诗篇所写），其本能哀呼宛如当众责备不知羞愧求告上帝的顽梗世人。",
+      "key_quote_zh": "无理性走兽在溪干草焚时犹仰望哀求上帝，以此羞辱面对重灾拒不求告的世人。",
+      "modern_en": "Calvin notes Joel sharpens the rebuke: brute beasts crying to God when streams dry up stand as a living reproach to shameless, prayerless people."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "加尔文总括第二章前十一节的牧养布局：先知虽频发令人胆寒的警报与威吓，却绝非无端吓唬百姓，而是因犹太人对审判极其迟钝冷漠，非借“耶和华大而可畏之日”的雷霆惊怖，绝难摇醒麻木冷淡的人心。",
+      "key_quote_zh": "先知大吹角声详绘耶和华可畏大日，唯一用意乃借敬畏惊醒百姓极其迟钝冷漠之心。",
+      "modern_en": "Calvin summarizes verses 1–11 as a purposeful alarm: Joel paints the dreadful day of Jehovah solely to rouse deeply apathetic minds by fear."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 2,
+      "summary_zh": "加尔文指出圣经惯以光明象征欢欣与解救盼望，故先知连称“黑暗幽冥密云乌黑之日”，旨在彻底掐灭顽民一切侥幸逃生的幻想；正因犹太人屡屡编造自我安慰借口拒受震动，先知才如此铺陈铺天盖地的大军压境。",
+      "key_quote_zh": "圣经以光明喻解救，连称幽暗密云之日旨在彻底掐灭顽民不断编造的侥幸逃生幻想。",
+      "modern_en": "Calvin notes Scripture uses light for hope of rescue, so piling up darkness kills every flattering pretext Israel used to shrug off threats."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 3,
+      "summary_zh": "加尔文将“他们前面如火烧灭，后面如火焰烧尽”落脚于亚述入侵的终极惨劫：上帝先前温和管教毫无果效，如今奉差前来的亚述大军犹如带着彻底毁灭命令的烈火，使昔日如伊甸园般美地沦为荒凉旷野，无一逃脱。",
+      "key_quote_zh": "先前轻惩既无果效，奉主命而来的亚述大军必如烈火前后吞灭，使伊甸美地尽化荒野。",
+      "modern_en": "Calvin reads the devouring fire as the final stroke by Assyrian armies armed with God's decree to turn Eden-like Judea into utter wasteland."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 4,
+      "summary_zh": "加尔文说明“形状如马、奔跑如马兵”等一连串浅显比喻意在粉碎犹太人倚仗路途遥远、侥幸以为灾祸还很遥远的虚妄自安：路远绝非屏障，亚述铁骑必疾如奔马瞬间席卷犹大，毫无长期喘息拖延的余地。",
+      "key_quote_zh": "形状如马、疾奔如骑兵打破路远拖延的虚妄幻想，亚述铁骑必疾速压境不留喘息。",
+      "modern_en": "Calvin notes the horse and horseman simile strips away false comfort in distance: Assyria will strike Judea swiftly without any long respite."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 5,
+      "summary_zh": "加尔文考证希伯来词虽有拉比解作马具鞍鞯，却坚持译为“战车”方与“在山顶蹦跳轰鸣”的雷霆声势相配；同时点明先知把亚述大军比作吞噬一切的烈火，而把自恃坚城强兵的犹太人比作一烧即尽的碎秸。",
+      "key_quote_zh": "战车轰鸣跃过山顶凸显雷霆声势，强敌如烈火而自恃坚城的犹大不过一烧即尽的碎秸。",
+      "modern_en": "Calvin prefers 'chariots' over harnesses for thunderous mountain leaps, comparing invading Assyrians to flame and fortified Jews to stubble."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 6,
+      "summary_zh": "加尔文指出，亚述大军声威赫赫，单靠风声便令列邦面容失色惊惶；既然万民在其面前皆无力招架，犹太人岂能抗衡？又勇士般直行不偏、熟悉路径，再次强调上帝报应势不可挡、迅雷不及掩耳，宛如近在咫尺。",
+      "key_quote_zh": "亚述军威令列邦闻风丧胆，如勇士直行不偏凸显主判迅疾无阻，犹大绝无力抵挡。",
+      "modern_en": "Calvin notes Assyria's dread renown paralyzes nations and its swift, unbroken march forces Judah to feel God's vengeance as right at hand."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 8,
+      "summary_zh": "加尔文赞叹“彼此不拥挤、各按其路”刻画铁军严整纪法：大军行进向来易乱（百骑同行便常掣肘），这支奉差之师却严整如一人，甚至无视刀剑奋勇直前、锐不可当。",
+      "key_quote_zh": "大军行进井然不乱、无视刀剑奋勇直前，凸显上帝惩罚之师铁纪不可阻挡。",
+      "modern_en": "Calvin admires the discipline imagery: unlike chaotic armies, these troops march in flawless order, rushing headlong onto swords undeterred."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 9,
+      "summary_zh": "加尔文阐释“蹦上城、爬上墙、如贼进窗户”彻底击碎犹太人倚靠高墙坚城的虚妄安全感：仇敌进城如入无门之境，无论你们如何顽抗闭户，他们必如窃贼般无孔不入地翻窗入室，一切人工防御皆成虚设。",
+      "key_quote_zh": "强敌入城如无门、翻窗如窃贼，彻底粉碎犹太人倚仗高墙坚城作护盾的虚妄安全感。",
+      "modern_en": "Calvin notes enemies swarming walls and entering windows like thieves shatter Judah's vain trust in fortifications—no barrier can keep them out."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 10,
+      "summary_zh": "加尔文指出地震天摇、日月昏暗、星宿无光固属宏大夸张修辞，却是唤醒极度麻木之民所必需：对冥顽不灵者平淡劝说毫无果效，故先知借天地日月齐显审判异象，表明上帝不仅震动大地，连穹苍亦同为主怒作证。",
+      "key_quote_zh": "日月昏暗、天地战栗的宏大修辞旨在震醒麻木者，表明穹苍大地齐为公义作证。",
+      "modern_en": "Calvin explains cosmic hyperbole of darkened sun and shaking skies was vital to jolt dull minds, proving heaven and earth attest God's wrath."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "加尔文洞察“耶和华在军旅前发声”预先驳倒百姓强辩：世人必嘟囔亚述人不过凡夫、我们岂无勇士？先知直破迷梦——领军发号的元帅乃是全能耶和华，成就主命者强盛，谁能抵挡？",
+      "key_quote_zh": "强敌虽是凡人，在军旅前发号施令的元帅却是全能耶和华，谁能抵挡这大而可畏之日？",
+      "modern_en": "Calvin notes verse 11 answers proud boasts that Assyrians are mere mortals: Jehovah Himself commands the host, making His day unbearable."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 12,
+      "summary_zh": "加尔文指出宣判后旋即呼召“禁食哭泣一心归向我”，显明惊吓绝非无端折磨，而是为领人悔改——全本圣经皆明示，离了怜悯盼望人绝难回转；且罪孽深重者非敷衍浅悔可足。",
+      "key_quote_zh": "全本圣经皆显明：唯有赐下怜悯盼望方能引罪人悔改，然罪孽深重者绝不可敷衍浅悔。",
+      "modern_en": "Calvin stresses terrifying warnings always serve repentance, which requires hope of mercy—yet Judah's heavy guilt demands wholehearted sorrow."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 13,
+      "summary_zh": "加尔文阐发“要撕裂心肠，不撕裂衣服”的敬拜真义：倘若没有纯洁真诚悔改之心先行，人自以为尽本分的一切外在宗教仪式纯属戏弄上帝；主早厌烦虚浮表演，唯有痛悔真心蒙悦。",
+      "key_quote_zh": "无纯洁痛悔真心先行，撕裂衣服等外在礼仪尽属戏弄上帝，唯撕裂心肠蒙悦。",
+      "modern_en": "Calvin stresses outward rites without a sincere heart are mere mockeries: God rejects torn garments and demands a truly broken, returning heart."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "加尔文直面“或者他转意后悔、留下余福”看似摇摆之语：前节既明许怜悯，何以说“或者”？因先知绝非怀疑上帝赦罪信实，而是警醒重罪者切莫傲慢把免灾视作当然，唯谦卑仰望主恩。",
+      "key_quote_zh": "或者转意留下余福非疑主赦罪信实，乃防罪人傲慢视免灾为当然，唯谦卑仰主。",
+      "modern_en": "Calvin reconciles 'who knows if He will turn' with verse 13's sure mercy: Joel never doubts pardon, but curbs presumption over temporal relief."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 15,
+      "summary_zh": "加尔文指出，既非个别百姓犯罪而是全民族累犯重罪，先知遂召在锡安吹角、分定禁食举行公开全民悔改礼；并确立核心原则：一切禁食绝不可脱离属灵目的孤立推行，否则必成混乱。",
+      "key_quote_zh": "全民族既同陷重罪便须公开认罪，一切禁食礼仪若脱离悔改目的必沦为混乱。",
+      "modern_en": "Calvin notes national guilt called for public repentance, setting a vital rule that fasting must always stay tied to its spiritual purpose."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 16,
+      "summary_zh": "加尔文考释“严肃会”本指庄严聚集的行动本身，“使会众自洁”则指洁净除污以赴圣事；连老人、吃奶孩童乃至新郎新妇都奉命离开洞房同穿哀容，旨在彻底震散全民上下的漫不经心，因上帝已显出震怒记号。",
+      "key_quote_zh": "连新郎新妇皆奉命离洞房同悲，旨在彻底震散全民麻木轻忽，共迎主怒记号。",
+      "modern_en": "Calvin notes summoning even infants, bridegrooms, and brides from their chambers aimed to shake off all carelessness under clear tokens of wrath."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 17,
+      "summary_zh": "加尔文阐明祭司在廊子与祭坛之间哭泣代求的预表深意：向上帝祈求赦免固非祭司专利，但他们奉派代表全民代祷，正是借律法预表教导犹太人——罪人离了中保（最终指向基督）便无路进到圣洁上帝面前。",
+      "key_quote_zh": "祭司在廊坛间代全民哭泣祷告乃律法预表，教导罪人离了中保无路进圣洁主前。",
+      "modern_en": "Calvin explains the priests weeping between porch and altar typified mediation, teaching Israel that sinners need a mediator to approach God."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 18,
+      "summary_zh": "加尔文重申只要犹太人真心谦卑自卑，祷告绝不徒然；“耶和华为己地发热心怜惜百姓”全凭白白拣选的恩约名分，而借用人类情感语言仅俯就我们有限悟性，绝非上帝情绪波动。",
+      "key_quote_zh": "上帝为己地发热心怜惜百姓全凭白白拣选之约，借拟人情感语言乃俯就人类有限悟性。",
+      "modern_en": "Calvin affirms humble prayer never fails because Israel is God's covenanted heritage, noting 'jealousy' accommodates mercy to human speech."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 19,
+      "summary_zh": "加尔文指出“我必赐给你们五谷新酒和油”非追述往事，乃向回转者宣告将来和好的和平信息——先知宣告昔日虽作吹战号的传令官，此刻转作宣报复和与止息外邦羞辱的和平使者。",
+      "key_quote_zh": "先知昔作吹战号的传令官，今向回转者转作宣报五谷丰足、羞辱止息的和平使者。",
+      "modern_en": "Calvin notes Joel shifts from herald of war to messenger of peace: if Judah turns back, God pledges grain, wine, oil, and freedom from scorn."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 20,
+      "summary_zh": "加尔文体察大敌当前的现实恐慌：纵闻不再受讥笑的应许，见武装北方亚述大军逼近仍难安；故主具体应许将其远远赶入荒漠东海西海，使其恶臭上腾彻底败亡，彻底安抚民心。",
+      "key_quote_zh": "强敌武装在前犹民难免惊恐，主遂具体应许远驱北方大军使其臭气上腾败亡。",
+      "modern_en": "Calvin notes concrete assurance calmed real fear of armed Assyrians: God vows to drive the northern army into deserts and seas until it rots."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 21,
+      "summary_zh": "加尔文妙论“耶和华行了大事”与前节敌军狂傲的鲜明反衬：上帝有时看似静默不动、任凭敌对教会的仇敌陷入撒但般狂妄阴谋，但隐忍过后必轮到主亲兴大能，叫地土欢喜无惧。",
+      "key_quote_zh": "上帝虽暂静默任仇敌狂妄自大，终必亲自兴起行更大奇事压倒敌谋，令全地欢喜无惧。",
+      "modern_en": "Calvin contrasts Assyria's boasts with God's turn to act: after waiting through foes' madness, Jehovah rises to do far greater wonders."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 22,
+      "summary_zh": "加尔文阐明先知转向对田野走兽说话的修辞力量：并非给牲畜讲道，而是借邀约无理性走兽同享青草发生、果树结实之乐，使百姓深刻体认——昔日上帝震怒连带牵连草木走兽，今日施恩复和同样恩泽满溢整个大地。",
+      "key_quote_zh": "呼唤田野走兽因草木复茂欢喜无惧，以生动修辞印证主复和恩泽满溢大地万物。",
+      "modern_en": "Calvin notes addressing beasts heightens comfort: just as God's wrath struck creation, His restored grace revives pastures, vines, and figs."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 23,
+      "summary_zh": "加尔文精妙区分人与牲畜之乐的本质差异：牛羊走兽欢喜仅止步于眼前的草料食物，心志绝无法超升其上；而先知呼召锡安之民“要因耶和华你们的上帝欢喜”，高举赐下合宜秋雨春雨的赐福之主本身为喜乐源头。",
+      "key_quote_zh": "走兽之乐止于眼前草料，选民之乐却超乎丰收，乃单单以赐春雨秋雨的上帝为乐。",
+      "modern_en": "Calvin contrasts human joy with beasts' joy: animals rejoice only in food, whereas Zion is called to lift its heart and rejoice in God Himself."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 24,
+      "summary_zh": "加尔文指出本节直承前节应许，展陈合宜时雨的丰硕果效：上帝既降雨滋润大地，绝不使雨水徒然白落，必使禾场满堆麦子、酒醡与油醡满溢新酒和油，以丰盈物产兑现主和好后的充沛赐福。",
+      "key_quote_zh": "上帝降下时雨绝不徒然落空，必使禾场满堆五谷、酒醡油醡溢流，丰盈印证主恩实效。",
+      "modern_en": "Calvin notes this verse shows rain's sure fruit: God makes His showers effectual until threshing floors overflow with grain, new wine, and oil."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 25,
+      "summary_zh": "加尔文指出本节以鲜明逆转确立上帝主权：主昔既能遣蝗虫等充当“我的大军队”使全地荒芜，今亦能轻而易举补还所失年岁丰收；特称害虫为“我的军队”，教导百姓祸福尽在主手。",
+      "key_quote_zh": "主既能遣蝗虫作大军使地荒凉，亦能轻易补还所失年岁，显明祸福尽握主手。",
+      "modern_en": "Calvin notes calling locusts 'My great army' proves all ruin and renewal rest in God's hand: He restores plenty as easily as He sent barrenness."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 26,
+      "summary_zh": "加尔文总结上帝赐福应许的两端：昔日触怒主时百姓饱受饥荒，今日复和则必“多吃而得饱足”；同时先知特别加上“赞美耶和华你们上帝的名”，因为唯有认出丰足源头而诚心颂赞主奇妙作为，方为真悔改的凭证。",
+      "key_quote_zh": "吃得饱足后诚心赞美赐丰足的奇妙之主，乃是百姓彻底离弃忘恩、真心悔改的明证。",
+      "modern_en": "Calvin concludes the harvest promises with gratitude: praising Jehovah for His wondrous plenty is the sure evidence of genuine repentance."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 27,
+      "summary_zh": "加尔文解释“你们必知道我是在以色列中间，绝不至羞愧”：如此非凡丰收绝非寻常自然循环，乃因上帝早已预先宣告且明言全因记念圣约而行，这等显赫奇迹必叫选民心悦诚服颂赞独一真上帝、深信主亲临同在。",
+      "key_quote_zh": "预先宣告并凭圣约兑现的非凡复兴，必使选民确知独一真主亲在中间永不蒙羞。",
+      "modern_en": "Calvin notes this foretold, covenant-based miracle leaves Israel no choice but to praise the sole true God dwelling safely in their midst."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 28,
+      "summary_zh": "加尔文解开顺序之谜：按马太六章本该先求天国，约珥何以先讲五谷丰收、再宣告“将我的灵浇灌凡有血气的”？原来先知刻意由易见的地上恩典循序引幼弱民心升向宏大五旬节圣灵奇恩。",
+      "key_quote_zh": "先知先借有形丰收印证复和，再循序引民升向圣灵普遍浇灌凡有血气者的奇恩。",
+      "modern_en": "Calvin explains why earthly harvests precede the Spirit's pouring: Joel starts with tangible pledges of favor to lift hearts to higher grace."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 29,
+      "summary_zh": "加尔文细察希伯来加强助词“也/甚至”：前节已说浇灌“凡有血气的”，此节复加“甚至仆人和使女”，绝非缩小范围，而是惊叹凸显新约属灵恩赐毫无贵贱之分，连卑微奴仆皆同得圣灵。",
+      "key_quote_zh": "圣灵浇灌甚至临到卑微仆婢，以加强语气惊叹凸显新约恩典毫无世俗贵贱之分。",
+      "modern_en": "Calvin notes the intensifying 'also' never narrows 'all flesh,' marveling that God's Spirit pours out freely even on lowly servants and maids."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 30,
+      "summary_zh": "加尔文直面本节看似的突兀转折：前文一路洋溢安慰喜乐，百姓尚在困苦未获喘息，何以忽宣血火烟柱与日月变色？实乃预告基督显现与末世震荡并行，警醒信徒在动荡中单仰望主。",
+      "key_quote_zh": "于困厄安慰后忽宣血火烟柱奇事并非矛盾，乃预警世局震荡催人专心投靠主。",
+      "modern_en": "Calvin addresses the abrupt shift from joy to blood, fire, and darkened skies, preparing afflicted believers for fearful upheavals ahead."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 31,
+      "summary_zh": "加尔文化解慈爱与威严的和谐统一：上帝一面借基督显现见证慈父之爱，一面亦展露令普世惊惶不安的震怒记号；“日头变为黑暗、月亮变为血”乃比喻用语，描绘剧烈灾祸与天翻地覆的混乱世局，以此筛炼人心。",
+      "key_quote_zh": "基督显现的慈父之爱与震动普世的灾祸比喻并存，日月变色正喻天翻地覆动荡。",
+      "modern_en": "Calvin harmonizes mercy and awe: blood and darkened skies figuratively depict world-shaking trials unfolding alongside Christ's advent."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 2,
+      "verse": 32,
+      "summary_zh": "加尔文归结前两节灾祸的牧养归宿：人性迟钝，非主不断借苦难刺鞭催促便不寻主；故先知预告重重患难迫临，显明凡不奔主者皆陷绝境，唯独“凡求告耶和华名的就必得救”，成余民唯一安慰。",
+      "key_quote_zh": "重重患难迫迟钝世人醒悟：不投靠主皆陷绝境，唯求告耶和华名与余民必得救。",
+      "modern_en": "Calvin notes future trials goad sluggish hearts to seek God, leaving one sure refuge: whoever calls on Jehovah's name among the remnant lives."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文体察选民面对断壁残垣时的深切怀疑：民族支离、名号涂抹、王权政体尽废、圣殿倾覆，谁敢信教会能复兴？故上帝庄严重申必使被掳归回，且持续动工直至教会臻于全备福乐。",
+      "key_quote_zh": "纵圣殿倾覆、政体尽废、民族支离，上帝必持续动工复兴教会直至全备福乐。",
+      "modern_en": "Calvin notes when temple, throne, and nation lay ruined, revival seemed impossible—yet God vows to work until His Church is wholly perfected."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 2,
+      "summary_zh": "加尔文联系哈该书第二圣殿更大荣耀与以西结异象指出，复兴预言绝非仅限于归回后四五代，而是延展至基督全备国度；主更必在约沙法谷聚集列国，追讨分散并瓜分主产业之罪。",
+      "key_quote_zh": "第二圣殿复兴预言横跨世代直指基督国度，主必在约沙法谷追讨瓜分主地列国。",
+      "modern_en": "Calvin links Haggai and Ezekiel's temple glory across ages to Christ, while God summons nations to Jehoshaphat's valley for dividing His land."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 3,
+      "summary_zh": "加尔文痛斥列国对选民施加更骇人的凌辱：世间贩奴尚留几分起码人性，仇敌却拈阄分派上帝子民、拿童男换妓女、卖童女换酒喝，践踏尊严至极，故上帝亲自出面为这恶行讨债。",
+      "key_quote_zh": "仇敌拈阄分派选民、拿童男换妓女、卖童女换酒，极践人性尊严，必招主讨债。",
+      "modern_en": "Calvin notes even slave-trading kept some humanity, making enemies' trading Jewish boys for harlots and girls for wine an extreme outrage."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 4,
+      "summary_zh": "加尔文剖析质问推罗、西顿与非利士“你们与我何干”：他们从未受挑衅却主动兴兵欺压选民，罪加一等；更令信徒大得安慰的是，上帝竟视害教会如直攻自己，必速速起来为受欺子民伸冤。",
+      "key_quote_zh": "仇敌无端欺压选民，上帝视如直接冒犯自己，纵暂容试炼，主必速为教会伸冤。",
+      "modern_en": "Calvin notes Tyre and Sidon struck Israel unprovoked, doubling guilt, while God takes His people's injury as His own and vows swift payback."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "加尔文洞察邻邦趁火打劫的丑恶嘴脸：推罗与西顿素怀恶意，一见犹大遭难便贪婪垂涎战利品、趁机露骨为敌，竟把上帝圣殿里奉主命分别为圣的华美金银宝物掳入异教偶像庙宇，犯下极其大胆的亵渎圣物大罪。",
+      "key_quote_zh": "邻邦趁犹大遭难贪图掠夺，竟将圣殿分别为圣的金银掳入假庙，罪犯亵渎圣物。",
+      "modern_en": "Calvin notes hostile neighbors turned open foes for plunder, sacrilegiously hauling God's consecrated temple treasures into idol shrines."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 6,
+      "summary_zh": "加尔文指出本节在亵渎圣物罪外再添残害主民重罪：推罗与西顿不仅将窃自圣殿的金银献偶像，更残忍将犹大与耶路撒冷儿女贩卖给远方希腊人，蓄意使他们远离故土疆界、断其归路。",
+      "key_quote_zh": "既亵渎掠夺圣殿金银，更将犹大儿女远卖希腊断其归路，残害主民之罪难逃。",
+      "modern_en": "Calvin pairs sacrilege with cruelty: after prostituting temple gold to idols, Tyre and Sidon sold Judean captives far away to the Greeks."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 7,
+      "summary_zh": "加尔文指出先知向被掳受苦信徒注入确凿盼望：上帝掩面离弃绝非永别，只是暂时管教；信徒须紧抓应许——上帝必按时伸手将选民从远方被卖之地激动召回，并把恶报归到仇敌头上。",
+      "key_quote_zh": "上帝离弃仅是暂时管教，信徒当抓紧确据：主必召回远卖子民，恶报归仇敌头。",
+      "modern_en": "Calvin stresses God's desertion was only temporary: believers must trust His vow to raise them from afar and repay foes on their own heads."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 8,
+      "summary_zh": "加尔文惊叹本节宣告的戏剧性逆转：昔日推罗西顿擅自贩卖犹太人，如今充当“卖主”的竟是上帝自己——将其儿女卖在犹大人手中转卖远方示巴人；因出主公义授命，故与仇敌非法掠卖迥异。",
+      "key_quote_zh": "昔日仇敌非法贩卖选民，今上帝亲将其儿女卖交犹大处置，公义逆转绝非私掠。",
+      "modern_en": "Calvin marvels at the reversal: God Himself now sells Tyre and Sidon's children into Judah's hand, making their subjection lawful divine justice."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 9,
+      "summary_zh": "加尔文评述召列国备战齐聚的牧养深意：尽管上帝容选民暂经诸多困苦，主召聚万邦看似可畏，实为教会益处与拯救余民——叫信徒纵见强敌四面兴起，仍稳立盼望确信主必护卫教会。",
+      "key_quote_zh": "主召列邦齐聚看似可畏，实为护卫教会与救余民，叫信徒纵见强敌四起仍安稳。",
+      "modern_en": "Calvin notes God summons hostile nations for His Church's sake, fortifying believers to trust Him as Defender even when the whole world rises."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 10,
+      "summary_zh": "加尔文对比以赛亚与弥迦“打刀为犁头”的和平异象与约珥反用“打犁为刀剑”：先知以讽刺战书激发仇敌倾力赴战，唯叫其自投罗网领受严厉报应，借惩治仇敌彰显主对教会的慈父厚爱。",
+      "key_quote_zh": "约珥反用和平名言讽刺仇敌倾力打犁为刀，唯使其齐赴公义报应，显主父爱。",
+      "modern_en": "Calvin notes Joel ironically inverts Isaiah and Micah's peace vision, bidding foes arm fully only to meet God's loving defense of His Church."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 11,
+      "summary_zh": "加尔文指出“使你的大能者倾覆”中单数“你的”统括普天下一切仇敌：无论何等强悍敌国联手逼迫主民，上帝必将其勇士尽数击倒；全段宗旨即显明，即便在教会最重苦难中，主仍时刻看顾。",
+      "key_quote_zh": "无论普世何等强悍仇敌齐攻选民，耶和华必倾覆其勇士，显明主重难中常护教会。",
+      "modern_en": "Calvin reads the singular 'thy mighty ones' as addressing all earth's foes, proving God guards His Church's safety even in its heaviest trials."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 12,
+      "summary_zh": "加尔文体贴信徒受欺压时的困惑：上帝平时看似静默不立即施援，实乃操练仆人忍耐；直待定时来临，主必亲自坐堂约沙法谷公开审判四围列国，显明主从未遗忘选民所受任何冤屈。",
+      "key_quote_zh": "上帝暂不立即施援乃操练信徒忍耐，定时一到必坐堂约沙法谷审判列国雪冤。",
+      "modern_en": "Calvin notes God delays rescue to test believers' patience, then sits in Jehoshaphat's valley proving He noticed every wrong done to them."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 13,
+      "summary_zh": "加尔文妙解“庄稼熟了、酒醡满了”中等待与迅疾的统一：受苦人每觉审判迟缓，先知却展露主急切发令收割——主一面耐心等候恶人罪恶熟透，一旦满盈便雷霆加速倾覆，二者并行不悖。",
+      "key_quote_zh": "上帝静候恶人罪恶如庄稼熟透，定时一到便急切挥镰践踏酒醡，忍耐迅判并行。",
+      "modern_en": "Calvin harmonizes divine patience and haste: God waits for enemies' sin to ripen like harvest, then swiftly drives the sickle without delay."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 14,
+      "summary_zh": "加尔文体谅先知不厌其烦重呼“许多许多的人在断定谷，耶和华的日子临近了”的牧养苦心：当教会荒凉支离、以色列几近亡名绝迹、政教荡然无存时，忠仆极易希望尽灭，唯反复高宣大审判临近方能托住垂危信心。",
+      "key_quote_zh": "教会惨遭摧残几近亡名之际，先知反复疾呼断定谷审判临近，以托住垂危信心。",
+      "modern_en": "Calvin explains Joel multiplies words because Israel's scattered, nameless ruin could kill hope unless God's near day of decision rang loud."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 15,
+      "summary_zh": "加尔文呼应第二章重申“日月昏暗、星宿无光”的属灵功用：世人天性极其麻木，非上帝雷霆震撼人心总轻蔑一切警告；先知再借天地失色唤醒不敬虔者，使其醒悟主宣审判绝非儿戏。",
+      "key_quote_zh": "日月昏暗星宿失色旨在雷霆震撼麻木人心，唤醒世人认清上帝审判绝非儿戏。",
+      "modern_en": "Calvin echoes chapter 2: darkened sun, moon, and stars serve as vivid figures to shatter apathy and make scoffers take God's judgment seriously."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 16,
+      "summary_zh": "加尔文揭示全章连篇恐怖审判宣告的温柔目的：先前雷霆震动看似恐吓，至此赫然明朗——上帝如雄狮从锡安吼叫震动天地，实为安慰受苦忠信者并纾解忧伤，因耶和华必作百姓避难所与保障。",
+      "key_quote_zh": "耶和华如狮从锡安吼叫震动天地，真正目的非惊信徒，乃亲自作受苦百姓保障。",
+      "modern_en": "Calvin reveals the comforting goal behind all the terror: Jehovah roars from Zion to shake foes while becoming His people's sure refuge."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 17,
+      "summary_zh": "加尔文指出，选民深陷苦难时主恩仿佛隐藏，几以为遭遗弃；固然在至暗深渊中圣言照耀已足安慰，但主更应许救拔圣城免外邦再践踏，使百姓亲身验证“我是耶和华你们的上帝”。",
+      "key_quote_zh": "纵在至暗深渊圣言已足安慰，主更借救拔圣城免外邦践踏，使选民亲验主同在。",
+      "modern_en": "Calvin notes hidden favor in trial felt like abandonment; though God's word suffices in deep gulfs, holy Jerusalem's rescue confirms His care."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 18,
+      "summary_zh": "加尔文阐释“大山滴甜酒、小山流奶子、耶和华殿必有泉源流出滋润什亭谷”的丰盛图景：当上帝复兴教会时，万般丰富美善无一匮乏，恩典活水将从圣所浩荡广布，甚至流溢滋润向来干旱荒凉的旷野河谷。",
+      "key_quote_zh": "大山滴酒、圣殿涌泉滋润什亭旱谷，宣告主复兴教会时丰盛恩典广布荒凉之地。",
+      "modern_en": "Calvin reads dripping mountains and a temple spring watering dry Shittim as boundless, varied blessings overflowing from God's restored Church."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 19,
+      "summary_zh": "加尔文对比出恩典与审判的鲜明界限：当犹大全境遍受活水浇灌、满溢奶蜜新酒之时，公开敌对教会且在境内流无辜人血的埃及与以东却必沦为干旱荒凉的旷野，彻底无分于上帝倾倒在教会中的丰厚恩惠。",
+      "key_quote_zh": "犹大遍享奶蜜新酒滋润之际，公开敌对教会流无辜血的埃及与以东必沦为荒凉。",
+      "modern_en": "Calvin marks the sharp contrast: amid Judea's overflowing milk and wine, sworn foes Egypt and Edom turn barren for shedding innocent blood."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 20,
+      "summary_zh": "加尔文指出本节为救赎加上不可或缺的第二重保障——永恒保守：单救拔教会却不以大能长久护卫尚不够；恶人纵偶兴一时终转瞬消逝，唯有主应许犹大永远存留、耶路撒冷世世代代稳固。",
+      "key_quote_zh": "单救赎尚不足，主更以永恒大能保守犹大与耶路撒冷世代长存，胜过恶人瞬荣。",
+      "modern_en": "Calvin stresses redemption needs lasting preservation: unlike the wicked's brief bloom, God vows Judah and Jerusalem will abide safely forever."
+    },
+    {
+      "bookId": "JOL",
+      "chapter": 3,
+      "verse": 21,
+      "summary_zh": "加尔文评述首句“洁净先前未洁净之血”的诸般断句（有解指他罪尚可宽赦、唯杀害选民之血绝不赦免），凸显上帝绝不姑息仇敌流教会无辜之血，终必为锡安伸冤，因耶和华长居锡安。",
+      "key_quote_zh": "他罪尚或宽忍，仇敌流选民无辜之血却绝不姑息，因耶和华长居锡安必伸冤。",
+      "modern_en": "Calvin weighs readings of cleansing blood, stressing that while God might bear other wrongs, He never leaves His people's blood unavenged."
+    }
+  ]
+}

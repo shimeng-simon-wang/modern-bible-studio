@@ -398,21 +398,17 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
   assert.equal(health.calvinCommentary.books, 48);
   assert.equal(health.calvinCommentary.chapters, 801);
-  assert.ok(health.calvinCommentary.digests >= 9743, `Expected >=9743 Calvin digests (37/48 books at verse-level including ISA/LAM/EZK/DAN), got ${health.calvinCommentary.digests}`);
+  assert.ok(health.calvinCommentary.digests >= 11725, `Expected >=11725 Calvin digests (100% of all 48 Calvin books: 48 book lenses + 801 chapters + 10,876 multi-entry verses), got ${health.calvinCommentary.digests}`);
   assert.equal(health.calvinCommentary.bookLenses, 48, 'Expected 48 Calvin book-level lens cards');
   assert.equal(health.calvinCommentary.ftsReady, true, 'Expected Calvin FTS5 search index ready');
 
-  // /api/books reports per-book calvinCoverage tiers (37/48 books at verse-level)
+  // /api/books reports per-book calvinCoverage tiers (100% of all 48 Calvin books at verse-level)
   const booksPayload = await (await fetch(`${baseUrl}/api/books`)).json();
   const bookById = Object.fromEntries(booksPayload.books.map((b) => [b.id, b]));
-  for (const id of [
-    'GEN', 'EXO', 'LEV', 'NUM', 'DEU', 'JOS', 'PSA', 'ISA', 'LAM', 'EZK', 'DAN', 'ZEC', 'MAL',
-    'MAT', 'MRK', 'LUK', 'JHN', 'ACT',
-    'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM',
-    'HEB', 'JAS', '1PE', '2PE', '1JN', 'JUD',
-  ]) {
-    assert.equal(bookById[id].calvinCoverage, 'verse', `Expected ${id} to have verse-level Calvin coverage`);
-  }
+  const verseBooks = booksPayload.books.filter((b) => b.calvinCoverage === 'verse');
+  const chapterOnlyBooks = booksPayload.books.filter((b) => b.calvinCoverage === 'chapter');
+  assert.equal(verseBooks.length, 48, `Expected all 48 Calvin books at verse-level coverage, got ${verseBooks.length}`);
+  assert.equal(chapterOnlyBooks.length, 0, `Expected 0 chapter-only Calvin books remaining, got ${chapterOnlyBooks.map((b) => b.id).join(', ')}`);
   assert.equal(bookById.RUT.calvinCoverage, null);
 
   // Ruth is one of the 18 books Calvin did not write a commentary on
@@ -506,6 +502,20 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const dan7 = await (await fetch(`${baseUrl}/api/commentary/calvin/DAN/7`)).json();
   const dan713 = dan7.entries.find((e) => e.verseStart === 13);
   assert.ok(dan713?.digest?.summary_zh && dan713.digest.summary_zh.length >= 40, 'Expected DAN 7:13 verse-level Chinese digest');
+
+  // Wave 10 Jeremiah + Minor Prophets verse-level spot checks (JER 31:31, HOS 6:6, MIC 6:8, HAB 2:4)
+  const jer31 = await (await fetch(`${baseUrl}/api/commentary/calvin/JER/31`)).json();
+  const jer3131 = jer31.entries.find((e) => e.verseStart === 31);
+  assert.ok(jer3131?.digest?.summary_zh && jer3131.digest.summary_zh.length >= 40, 'Expected JER 31:31 verse-level Chinese digest');
+  const hos6 = await (await fetch(`${baseUrl}/api/commentary/calvin/HOS/6`)).json();
+  const hos66 = hos6.entries.find((e) => e.verseStart === 6);
+  assert.ok(hos66?.digest?.summary_zh && hos66.digest.summary_zh.length >= 40, 'Expected HOS 6:6 verse-level Chinese digest');
+  const mic6 = await (await fetch(`${baseUrl}/api/commentary/calvin/MIC/6`)).json();
+  const mic68 = mic6.entries.find((e) => e.verseStart === 8);
+  assert.ok(mic68?.digest?.summary_zh && mic68.digest.summary_zh.length >= 40, 'Expected MIC 6:8 verse-level Chinese digest');
+  const hab2 = await (await fetch(`${baseUrl}/api/commentary/calvin/HAB/2`)).json();
+  const hab24 = hab2.entries.find((e) => e.verseStart === 4);
+  assert.ok(hab24?.digest?.summary_zh && hab24.digest.summary_zh.length >= 40, 'Expected HAB 2:4 verse-level Chinese digest');
 
   // Psalm 23: single whole-psalm entry spans verses 1..6 + OT chapter digest + book lens ("灵魂百态的解剖图")
   const psaCh = await (await fetch(`${baseUrl}/api/chapters/PSA/23`)).json();
