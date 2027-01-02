@@ -41,6 +41,7 @@ import {
 import { createLruCache, createRateLimiter } from './rate-limit.mjs';
 import { buildBookSlugIndex, buildPageMeta, injectHtmlMeta } from './html-meta.mjs';
 import { CalvinCommentaryStore } from './calvin.mjs';
+import { InstitutesStore } from './institutes.mjs';
 import { TopicsStore } from './topics.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -67,6 +68,7 @@ const CSP_POLICY = [
 export function createApp({
   dbPath,
   calvinDbPath,
+  institutesDbPath,
   topicsPath,
   readOnlyDb,
   semanticRateLimitMax = Number(process.env.SEMANTIC_RATE_LIMIT_MAX || 15),
@@ -78,13 +80,18 @@ export function createApp({
 
   const store = new BibleStore(dbPath, readOnlyDb !== undefined ? { readOnly: readOnlyDb } : undefined);
   const calvinStore = new CalvinCommentaryStore(calvinDbPath);
+  const institutesStore = new InstitutesStore(institutesDbPath);
   const topicsStore = new TopicsStore(store, calvinStore, topicsPath);
   const origStoreClose = store.close.bind(store);
   store.close = () => {
     try {
-      calvinStore.close();
+      institutesStore.close();
     } finally {
-      origStoreClose();
+      try {
+        calvinStore.close();
+      } finally {
+        origStoreClose();
+      }
     }
   };
   const allBooksList = store.listBooks();
@@ -147,6 +154,7 @@ export function createApp({
       ok: true,
       stats: store.getStats(),
       calvinCommentary: calvinStore.getStats(),
+      institutes: institutesStore.getStats(),
       topics: topicsStore.getStats(),
       studioAudio: getStudioAudioStats(),
       cachedZhBooks: getCachedZhBookIds(),
@@ -159,6 +167,20 @@ export function createApp({
         cache: getCacheStats(),
       },
     });
+  });
+
+  app.get('/api/institutes', (_req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+    res.json(institutesStore.listBooks());
+  });
+
+  app.get('/api/institutes/:book/:chapter', (req, res) => {
+    const data = institutesStore.getChapter(req.params.book, req.params.chapter);
+    if (!data) {
+      return res.status(404).json({ error: '未找到该章《基督教要义》 · Institutes chapter not found.' });
+    }
+    res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
+    return res.json(data);
   });
 
   app.get('/api/topics', (_req, res) => {
@@ -215,6 +237,7 @@ export function createApp({
       hasCalvinCommentary: calvinStore.hasChapter(data.book.id, data.chapter),
       calvinBookLens: calvinStore.getBookLens(data.book.id),
       calvinChapterPreview: calvinStore.getChapterPreview(data.book.id, data.chapter),
+      institutesRefs: institutesStore.getRefsForBibleChapter(data.book.id, data.chapter, 30),
     });
   });
 
@@ -309,10 +332,11 @@ export function createApp({
     const limit = Number.isFinite(rawLimit) ? Math.min(50, Math.max(1, rawLimit)) : 25;
 
     if (!q) {
-      return res.json({ query: '', mode, reference: null, results: [], semantic: [], calvinResults: [], topicResults: [] });
+      return res.json({ query: '', mode, reference: null, results: [], semantic: [], calvinResults: [], topicResults: [], institutesResults: [] });
     }
 
     const topicResults = topicsStore.searchTopics(q, 5);
+    const institutesResults = institutesStore.search(q, mode === 'calvin' ? 12 : 6);
 
     if (mode === 'calvin') {
       const calvinResults = calvinStore.searchDigests(q, bookById, limit);
@@ -324,6 +348,7 @@ export function createApp({
         semantic: [],
         calvinResults,
         topicResults,
+        institutesResults,
       });
     }
 
@@ -369,6 +394,7 @@ export function createApp({
       semantic,
       calvinResults: [],
       topicResults,
+      institutesResults,
       ...(semanticRateLimited ? { semanticRateLimited: true } : {}),
     });
   });
@@ -468,7 +494,7 @@ export function createApp({
       if (!template) {
         return res.status(404).type('text/plain').send('Not found');
       }
-      const meta = buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio, topicsStore });
+      const meta = buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio, topicsStore, institutesStore });
       const html = injectHtmlMeta(template, meta);
       res.setHeader('Content-Security-Policy', CSP_POLICY);
       res.setHeader('Cache-Control', 'no-cache');

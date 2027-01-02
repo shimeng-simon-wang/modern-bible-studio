@@ -8,6 +8,8 @@ import type {
   CalvinChapterResponse,
   CalvinDisplayMode,
   ClarityNote,
+  InstitutesBibleRef,
+  InstitutesRefTarget,
   InterlinearWord,
   LayoutMode,
   ZhScript,
@@ -36,6 +38,8 @@ interface VerseSheetProps {
   calvinError?: string | null;
   calvinViewMode: CalvinDisplayMode;
   onChangeCalvinViewMode: (mode: CalvinDisplayMode) => void;
+  institutesRefs?: InstitutesBibleRef[];
+  onOpenInstitutes?: (ref: InstitutesRefTarget) => void;
   preferredOpenTab?: SheetTab | null;
   onConsumePreferredTab?: () => void;
   canPrevVerse?: boolean;
@@ -82,6 +86,8 @@ export function VerseSheet({
   calvinError,
   calvinViewMode,
   onChangeCalvinViewMode,
+  institutesRefs,
+  onOpenInstitutes,
   preferredOpenTab,
   onConsumePreferredTab,
   canPrevVerse,
@@ -454,6 +460,12 @@ export function VerseSheet({
             calvinError={calvinError}
             calvinViewMode={calvinViewMode}
             onChangeCalvinViewMode={onChangeCalvinViewMode}
+            institutesRefs={
+              institutesRefs?.filter(
+                (r) => r.verse >= verse.verseStart && r.verse <= verse.verseEnd,
+              ) || []
+            }
+            onOpenInstitutes={onOpenInstitutes}
             onSelectCalvinTab={() => toggleTab('calvin')}
             onOpenFullCalvin={onOpenFullCalvin}
             onUpdateStudy={onUpdateStudy}

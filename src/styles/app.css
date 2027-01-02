@@ -6466,3 +6466,290 @@ input[type='checkbox'].ui-switch:focus-visible {
   gap: 0.22rem;
 }
 
+/* ── John Calvin's Institutes of the Christian Religion (基督教要义) ─────────── */
+
+dialog.is-institutes-modal {
+  width: min(56rem, 96vw);
+  max-width: min(56rem, 96vw);
+}
+
+.inst-catalog-wrap,
+.inst-reader-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.inst-catalog-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.inst-catalog-intro strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--ink-primary);
+  text-wrap: balance;
+}
+
+.inst-catalog-meta {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.inst-book-overview {
+  margin: 0;
+}
+
+.inst-chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 0.65rem;
+}
+
+.inst-chapter-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.32rem;
+  padding: 0.78rem 0.88rem;
+  min-block-size: 4.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease, transform 140ms ease;
+}
+
+.inst-chapter-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-subtle);
+}
+
+.inst-chapter-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.inst-chapter-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.inst-chapter-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  flex-wrap: wrap;
+}
+
+.inst-zh-ready-tag {
+  background: var(--bg-accent-soft);
+  color: var(--accent-strong);
+  border-color: var(--accent);
+}
+
+.inst-card-title-zh {
+  font-size: 0.94rem;
+  line-height: 1.4;
+  color: var(--ink-primary);
+  text-wrap: balance;
+}
+
+.inst-card-title-en {
+  font-size: 0.77rem;
+  line-height: 1.4;
+  color: var(--ink-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.inst-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.inst-hero-card {
+  padding: 0.95rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+}
+
+.inst-chapter-title {
+  margin: 0;
+  font-size: 1.18rem;
+  line-height: 1.38;
+  color: var(--ink-primary);
+  text-wrap: balance;
+}
+
+.inst-chapter-title-en {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  text-wrap: balance;
+}
+
+.inst-chapter-digest {
+  margin-top: 0.2rem;
+}
+
+.inst-mode-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.25rem;
+}
+
+.inst-mode-segmented {
+  max-width: 100%;
+}
+
+.inst-sec-jump-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.25rem;
+}
+
+.inst-sec-chip {
+  min-inline-size: 2.35rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.inst-sections-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.inst-section-card {
+  padding: 0.92rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.58rem;
+  scroll-margin-top: 1rem;
+}
+
+.inst-section-card.is-target-section {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--bg-accent-soft);
+}
+
+.inst-section-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.inst-section-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  min-width: 0;
+}
+
+.inst-sec-heading-zh {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.42;
+  color: var(--ink-primary);
+  text-wrap: balance;
+}
+
+.inst-sec-heading-en {
+  margin: 0;
+  font-size: 0.81rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+.inst-sec-digest {
+  margin: 0;
+}
+
+.inst-prose-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+}
+
+.inst-bilingual-pair {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed var(--border);
+}
+
+.inst-bilingual-pair:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.inst-para-zh {
+  margin: 0;
+  font-family: var(--font-serif-zh);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink-primary);
+  max-width: 65ch;
+  text-wrap: pretty;
+}
+
+.inst-para-en {
+  margin: 0;
+  font-family: var(--font-serif-en);
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+  max-width: 65ch;
+  text-wrap: pretty;
+}
+
+.inst-guide-refs-box {
+  margin-top: 0.15rem;
+}
+
+.inst-ref-pill {
+  text-align: left;
+  line-height: 1.35;
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .verse-sheet .inst-ref-pill,
+  .insight-sheet .inst-ref-pill,
+  .inst-reader-wrap .tsk-ref-pill,
+  .inst-sec-chip {
+    min-block-size: var(--tap-min);
+    padding: 0.45rem 0.72rem;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+

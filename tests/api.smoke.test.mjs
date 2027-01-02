@@ -578,6 +578,63 @@ test('Curated Bible + Calvin Topical Digests: 32 topics across 4 clusters, live 
   }
 });
 
+test('Offline John Calvin Institutes DB: 4 books, 80 chapters, 1,277 sections, reverse Bible cross-links, search, and OG metadata', async () => {
+  const health = await (await fetch(`${baseUrl}/api/health`)).json();
+  assert.equal(health.institutes.offlineReady, true, 'Expected offline data/institutes.db ready');
+  assert.equal(health.institutes.books, 4);
+  assert.equal(health.institutes.chapters, 80);
+  assert.equal(health.institutes.sections, 1277);
+  assert.equal(health.institutes.digests, 1361, `Expected 1361 Institutes digests (4 books + 80 chapters + 1277 sections), got ${health.institutes.digests}`);
+  assert.ok(health.institutes.scriptureRefs >= 3000, `Expected >=3000 Scripture cross-refs, got ${health.institutes.scriptureRefs}`);
+  assert.equal(health.institutes.ftsReady, true);
 
+  const listRes = await fetch(`${baseUrl}/api/institutes`);
+  assert.equal(listRes.status, 200);
+  const list = await listRes.json();
+  assert.equal(list.books.length, 4);
+  assert.ok(list.books.every((b) => b.summaryZh && b.summaryZh.length >= 40), 'All 4 Institutes books must have Chinese intros');
+  assert.equal(
+    list.books.reduce((sum, b) => sum + b.chapters.length, 0),
+    80,
+    'Expected 80 total chapters across 4 books',
+  );
 
+  const chRes = await fetch(`${baseUrl}/api/institutes/3/11`);
+  assert.equal(chRes.status, 200);
+  assert.ok((chRes.headers.get('cache-control') || '').includes('max-age=86400'));
+  const ch = await chRes.json();
+  assert.equal(ch.book, 3);
+  assert.equal(ch.chapter, 11);
+  assert.equal(ch.roman, 'III');
+  assert.equal(ch.sections.length, 23);
+  assert.ok(ch.chapterDigest?.summary_zh && ch.chapterDigest.summary_zh.length >= 50, 'Expected Institutes 3.11 Chinese chapter digest');
+  assert.ok(ch.sections[0].digest?.summary_zh && ch.sections[0].digest.summary_zh.length >= 40, 'Expected Institutes 3.11.1 Chinese section digest');
+  assert.ok(ch.sections[0].paragraphsEn.length >= 1);
+  assert.ok(ch.prev && ch.prev.book === 3 && ch.prev.chapter === 10);
+  assert.ok(ch.next && ch.next.book === 3 && ch.next.chapter === 12);
 
+  const badCh = await fetch(`${baseUrl}/api/institutes/5/1`);
+  assert.equal(badCh.status, 404);
+
+  // Reverse Bible -> Institutes cross-links on Romans 8
+  const rom8 = await (await fetch(`${baseUrl}/api/chapters/ROM/8`)).json();
+  assert.ok(Array.isArray(rom8.institutesRefs) && rom8.institutesRefs.length >= 10, `Expected >=10 Institutes refs on ROM 8, got ${rom8.institutesRefs?.length}`);
+
+  // Direct Institutes reference search (`3.11`) & Chinese FTS5 search (`因信称义`)
+  const refSearch = await (await fetch(`${baseUrl}/api/search?mode=calvin&q=${encodeURIComponent('3.11')}`)).json();
+  assert.ok(
+    refSearch.institutesResults.some((h) => h.book === 3 && h.chapter === 11),
+    'Expected Institutes 3.11 direct ref hit in search',
+  );
+  const ftsSearch = await (await fetch(`${baseUrl}/api/search?mode=calvin&q=${encodeURIComponent('因信称义')}`)).json();
+  assert.ok(
+    ftsSearch.institutesResults.some((h) => h.book === 3 && h.chapter === 11),
+    'Expected Institutes 3.11 FTS5 hit for 因信称义',
+  );
+
+  const distDir = path.resolve(process.cwd(), 'dist');
+  if (fs.existsSync(distDir)) {
+    const instHtml = await (await fetch(`${baseUrl}/institutes/3/11`)).text();
+    assert.ok(instHtml.includes('基督教要义') && instHtml.includes('III.11'), 'Institutes URL must inject dynamic OG title');
+  }
+});

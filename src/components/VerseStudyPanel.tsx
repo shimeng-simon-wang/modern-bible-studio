@@ -12,6 +12,8 @@ import type {
   CalvinChapterResponse,
   CalvinDisplayMode,
   ClarityNote,
+  InstitutesBibleRef,
+  InstitutesRefTarget,
   InterlinearWord,
 } from '../lib/types';
 import { CalvinEntryCard } from './CalvinCommentaryView';
@@ -35,6 +37,8 @@ interface VerseStudyPanelProps {
   calvinError?: string | null;
   calvinViewMode: CalvinDisplayMode;
   onChangeCalvinViewMode: (mode: CalvinDisplayMode) => void;
+  institutesRefs?: InstitutesBibleRef[];
+  onOpenInstitutes?: (ref: InstitutesRefTarget) => void;
   onSelectCalvinTab?: () => void;
   onOpenFullCalvin?: () => void;
   onUpdateStudy?: (
@@ -66,6 +70,8 @@ export function VerseStudyPanel({
   calvinError,
   calvinViewMode,
   onChangeCalvinViewMode,
+  institutesRefs,
+  onOpenInstitutes,
   onSelectCalvinTab,
   onOpenFullCalvin,
   onUpdateStudy,
@@ -421,6 +427,26 @@ export function VerseStudyPanel({
         )}
         {!calvinLoading && !calvinError && !resolved && (
           <p className="sheet-muted-note">{uiCopy.calvinNoVerseEntry}</p>
+        )}
+        {institutesRefs && institutesRefs.length > 0 && onOpenInstitutes && (
+          <div className="calvin-cited-block inst-verse-refs-block" data-testid="sheet-institutes-refs">
+            <div className="verse-drawer-label">
+              📘 {uiLocale === 'en' ? 'Cited in Calvin’s Institutes' : '《基督教要义》引用本节'}
+            </div>
+            <div className="tsk-pills-row">
+              {institutesRefs.slice(0, 6).map((ref) => (
+                <button
+                  key={`${ref.book}-${ref.chapter}-${ref.section}`}
+                  type="button"
+                  className="tsk-ref-pill inst-ref-pill"
+                  onClick={() => onOpenInstitutes({ book: ref.book, chapter: ref.chapter, section: ref.section })}
+                  data-testid={`sheet-inst-ref-${ref.book}-${ref.chapter}-${ref.section}`}
+                >
+                  要义 {ref.roman}.{ref.chapter}.{ref.section} · {(ref.chapterTitleZh || ref.chapterTitleEn).slice(0, 14)} ↗
+                </button>
+              ))}
+            </div>
+          </div>
         )}
         {onOpenFullCalvin && (
           <div className="calvin-sheet-footer-action">

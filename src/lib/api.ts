@@ -3,6 +3,8 @@ import type {
   CalvinChapterResponse,
   ChapterResponse,
   DramaticScriptResponse,
+  InstitutesChapterDetail,
+  InstitutesListResponse,
   InterlinearResponse,
   LexiconEntry,
   SearchResponse,
@@ -67,6 +69,14 @@ export async function fetchCalvinCommentary(
   chapter: number,
 ): Promise<CalvinChapterResponse> {
   return getJson<CalvinChapterResponse>(`/api/commentary/calvin/${encodeURIComponent(bookId)}/${chapter}`);
+}
+
+export async function fetchInstitutesList(): Promise<InstitutesListResponse> {
+  return getJson<InstitutesListResponse>('/api/institutes');
+}
+
+export async function fetchInstitutesChapter(book: number, chapter: number): Promise<InstitutesChapterDetail> {
+  return getJson<InstitutesChapterDetail>(`/api/institutes/${book}/${chapter}`);
 }
 
 export async function fetchTopics(): Promise<TopicsListResponse> {

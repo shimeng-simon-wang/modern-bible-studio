@@ -1,0 +1,1689 @@
+{
+  "work": "institutes",
+  "chunk": "sec_b3b",
+  "digests": [
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 1,
+      "title_zh": "世人四类划分与偶像崇拜者的全然无义",
+      "summary_zh": "加尔文将世人在上帝面前的义划分为四类：偶像崇拜者、挂名亵慢者、假冒为善者与重生者；并指出评判行为须察其内心动机，不认识上帝的偶像崇拜者毫无真义，全然败坏可怜。",
+      "key_quote_zh": "行为善恶不凭外表评定，而须察其发自何等心意；离了上帝者全然无义。",
+      "modern_en": "Calvin divides humanity into four moral classes, judging works by inward affection and showing idolaters wholly destitute of righteousness."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 2,
+      "title_zh": "不信者中德行差异亦皆出于上帝恩赐",
+      "summary_zh": "加尔文并不违背常识抹杀提多、图拉真等贤君与尼禄暴君间的道德差异，坦承不信者身上的公义节制虽仅是美德影像，凡有丝毫可赞之处皆属上帝在今生护理中的普遍恩赐。",
+      "key_quote_zh": "不信者身上的美德影像虽非救恩之义，凡有丝毫可赞之处亦全出于上帝恩赐。",
+      "modern_en": "Calvin affirms real moral differences among unbelievers, crediting even imperfect civic virtues like Titus's justice to God's common gifts."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 3,
+      "title_zh": "人心污秽与缺乏真目标玷污一切俗世美德",
+      "summary_zh": "加尔文援引奥古斯丁指出，离了真上帝之人纵有惊人美德，仍因内心污秽沾染上帝纯洁恩赐、缺乏信心与荣耀上帝的正当目的而配受刑罚；因本分善恶取决于动机而非外在行为。",
+      "key_quote_zh": "职责善恶取决于动机而非外行，不信者因内心污秽与缺乏信心反玷污了主恩。",
+      "modern_en": "Calvin cites Augustine that unbelievers' virtues merit judgment, since impure hearts lacking faith taint God's gifts and miss their true end."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 4,
+      "title_zh": "离了基督与信心便绝无生命且不能悦上帝",
+      "summary_zh": "加尔文援引约翰一书与希伯来书指出，人若没有上帝的儿子便没有生命；凡与基督无分者，无论作何事、怀何志，毕生都在奔向永死审判，因圣经早已定论“人非有信就不能得上帝喜悦”。",
+      "key_quote_zh": "离了上帝的儿子便无生命，无信之人无论行何善举皆无法得上帝的喜悦。",
+      "modern_en": "Calvin cites John and Hebrews to prove that apart from Christ and faith, every human endeavor moves only toward death and cannot please God."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 5,
+      "title_zh": "重生前世人皆死在罪中唯靠白白恩典得生",
+      "summary_zh": "加尔文对比上帝恩典与人的自然光景：上帝在人身上找不到丝毫配得怜悯之处，全凭白白恩惠先临到我们；死人岂能自取生命？基督明言单召罪人悔改，人何必妄凭虚构之义求进天国。",
+      "key_quote_zh": "死人岂能自取生命？基督既只召罪人悔改，人何必妄借虚构自义求见上帝。",
+      "modern_en": "Calvin contrasts free grace with spiritual death: since a corpse cannot earn life and Christ calls sinners, fictional righteousness is vain."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 6,
+      "title_zh": "反驳混淆善行之义与基督救赎的世俗谬误",
+      "summary_zh": "加尔文感叹世人总顽固不肯把救恩荣耀全归上帝，逼得他反复辩明白白怜悯；唯有当上帝为基督的缘故赐下信心使我们信靠祂，我们才真正开始从死里复活进入永生，绝非靠行为救赎。",
+      "key_quote_zh": "唯有蒙恩为基督的缘故得着信心之时，我们才真正开始出死入生、脱离永死。",
+      "modern_en": "Calvin laments human reluctance to yield all glory to mercy, stressing we pass from death to life only when faith in Christ is freely given."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 7,
+      "title_zh": "挂名信徒与假冒为善者一切善行皆遭玷污",
+      "summary_zh": "加尔文将第二、三类人（挂名基督徒与假冒为善者）归于未重生、无信心者，故尚未和好称义；正如哈该书所喻，不洁之手触摸圣物反令圣物受污，恶人纵守律法礼仪也唯招定罪。",
+      "key_quote_zh": "良心未洁即未重生、未具真信，不洁之手触摸神圣律法礼仪反将其玷污定罪。",
+      "modern_en": "Calvin classes nominal and hypocritical believers as unregenerate, citing Haggai to show impure hands defile even sacred works before God."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 8,
+      "title_zh": "以赛亚书与使徒见证唯借信心洁净人心",
+      "summary_zh": "加尔文引证以赛亚书主憎恶虚妄祭物与圣会，以及奥古斯丁、贵格利和彼得“借着信洁净了他们的心”的见证，断定一切善行与敬拜的首要根基必立于真实活泼的信心之上。",
+      "key_quote_zh": "唯借信心洁净人心，一切真实敬拜与善行皆必以真实活泼的信心为首要根基。",
+      "modern_en": "Calvin joins Isaiah's rejection of vain feasts with Peter's word that faith alone purifies the heart, making living faith the sole foundation."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 9,
+      "title_zh": "重生圣徒的行为仍沾染败坏难经上帝严审",
+      "summary_zh": "加尔文剖析第四类重生者：虽因基督之义得白白赦罪并受圣灵引导，但肉体残余败坏仍沾染其一切作为；在连星辰也不洁净的上帝审判台前，连圣徒也拿不出一件单凭本身不遭定罪的善工。",
+      "key_quote_zh": "连圣徒也拿不出一件单凭自身价值经得起上帝严审而不招定罪的完全善工。",
+      "modern_en": "Calvin explains that corruption still clings to regenerate saints' works, so not one deed can escape condemnation if judged on its own merit."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 10,
+      "title_zh": "一罪足以抹除前义故圣徒绝不能靠行为称义",
+      "summary_zh": "加尔文引以西结书与雅各书指出，纵使人偶能行出全美善工，只要在一条律法上跌倒，一罪便足以抹消往日一切善行；在必死今生中，若按自身配得受审，人一切思虑劳碌唯配受死灭。",
+      "key_quote_zh": "只要违犯一条便众条皆犯，按自身配得受审，人一切劳碌谋算唯配死亡灭亡。",
+      "modern_en": "Calvin cites Ezekiel and James that a single sin erases past righteousness, proving that weighed by personal worth we merit only death."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 11,
+      "title_zh": "重生者唯靠信心与白白归算基督之义得称义",
+      "summary_zh": "加尔文坚守两重铁律：信徒既从未行出毫无瑕疵之工，即使能行亦因行者本身仍带罪污而被玷污；故正如保罗在以弗所书所言，整个救恩非止开端、乃是始终全凭恩典、不靠行为免得自夸。",
+      "key_quote_zh": "保罗非仅称救恩开端靠恩典，乃宣告整个救恩始终全凭恩典，绝非出于行为。",
+      "modern_en": "Calvin presses against Sophists that believers' works remain flawed, citing Ephesians 2:8–9 that all salvation—not just its start—is by grace."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 12,
+      "title_zh": "驳斥经院学者“悦纳恩典”补足善工的诡辩",
+      "summary_zh": "加尔文揭穿经院学者企图借“悦纳恩典”为善工称义开脱的遁词：善工既自身不足称义，人唯当在“新亚当”基督里披戴祂的完全之义，并在祂里面稳妥等候主日穿上不朽荣耀之体。",
+      "key_quote_zh": "经院派悦纳恩典的遁词无从自救，信徒唯在新亚当基督里等候不朽天国荣耀。",
+      "modern_en": "Calvin dismantles the Schoolmen's 'accepting grace' loophole, directing believers to rest in the new Adam until clothed with heavenly glory."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 13,
+      "title_zh": "驳斥部分称义与额外功德（余功）的虚构",
+      "summary_zh": "加尔文指出，我们的行为本身绝不能叫我们蒙主悦纳，唯有在基督之义遮盖下才蒙喜悦得赦；上帝从未应许按零碎善工赐永生，故“部分称义”与“额外功德”皆随补赎谬说彻底倒塌。",
+      "key_quote_zh": "善工唯有在基督之义遮盖下才蒙悦纳，部分称义与额外功德的虚构全盘破产。",
+      "modern_en": "Calvin shows works please God only when covered by Christ's righteousness, collapsing the fictions of partial justification and supererogation."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 14,
+      "title_zh": "引主语“我们是无用的仆人”粉碎余功吹嘘",
+      "summary_zh": "加尔文援引路加福音“做完一切所吩咐的仍当说我们是无用的仆人”，指出在主面前发言绝非假谦虚而是实情；一切可想到的善行皆早已包涵在律法本分之内，岂容把应尽义务吹嘘为额外施舍。",
+      "key_quote_zh": "凡一切善行皆本属律法应尽义务，在主前自称无用仆人，岂容夸口额外功德。",
+      "modern_en": "Calvin cites Luke 17:10 ('unprofitable servants') to crush supererogation, since every conceivable good deed already falls under law's duty."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 15,
+      "title_zh": "辨析保罗放弃受供权利并非鼓吹额外功德",
+      "summary_zh": "加尔文反驳对手曲解林前九章保罗放弃受供养权利作“余功”依据：保罗此举乃为福音益处尽爱德本分，绝非凭此在上帝审判台前邀功；真正要紧的是在天庭有何辩护根基，而非学派空谈。",
+      "key_quote_zh": "真正要紧的不是学派角落里的空谈，而是我们在上帝审判台前能呈上的辩护根基。",
+      "modern_en": "Calvin refutes citing Paul's waived pay (1 Cor. 9:15) for supererogation, insisting the real issue is our defense at God's judgment-seat."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 16,
+      "title_zh": "圣经彻底禁绝倚靠行为与借善工自夸二毒",
+      "summary_zh": "加尔文警示教会须严防两大毒害教义：一是倚靠行为之义，二是将荣耀归于行为；圣经一贯打消人对行为的一切自信，直指离了基督遮盖我们的义不过可厌污秽，妄想靠行为得救徒增虚妄自大。",
+      "key_quote_zh": "教会须严防两大毒害：倚靠善行之义与借善行自夸，因救恩之因绝不在行为中。",
+      "modern_en": "Calvin guards against two deadly errors—trusting works and glorying in them—since Scripture strips all boasting from human deeds."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 17,
+      "title_zh": "以四因说证明善工绝非救恩的任何原因",
+      "summary_zh": "加尔文借哲学“四因说”精准定位救恩：动力因是天父白白慈爱，质料因是基督顺服成就之义，工具因是信心，目的因是彰显上帝公义与恩慈颂赞——四因皆将人的行为彻底排除在外。",
+      "key_quote_zh": "救恩的动力因是父爱、质料因是基督、工具因是信心、目的因是主荣，善工无一席。",
+      "modern_en": "Calvin uses the four philosophical causes—Father's love, Christ's merit, faith, and God's glory—to show works have zero causal role in salvation."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 18,
+      "title_zh": "解析圣徒述说自身清白乃为印证蒙收养恩典",
+      "summary_zh": "加尔文解释诗篇等处圣徒为何常以清白正直自慰：或是与恶人邪恶案情对比而信主必伸冤，或是将善行视作领受儿子名分之灵的明证，借主所赐良善果子更清晰看见上帝慈爱荣光，而非夸己功德。",
+      "key_quote_zh": "圣徒因善行欢欣并非自夸功德，乃是借此认出已领受儿子名分的圣灵并见主恩光。",
+      "modern_en": "Calvin explains saints' appeals to integrity as either vindicating a just cause against foes or tracing good works to the Spirit of adoption."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 19,
+      "title_zh": "信徒良心确据建基于蒙召果子与基督之爱",
+      "summary_zh": "加尔文指出，当信徒因诚实敬畏而信心坚固，乃因蒙召的果子印证天父已收纳自己为儿女；但一切夸胜的终极根基正如保罗在罗马书所宣告，全是“靠着爱我们的主”，绝不离弃基督根基。",
+      "key_quote_zh": "善行果子虽可印证蒙召作儿女，一切夸胜的根基却单单在于那爱我们的基督。",
+      "modern_en": "Calvin notes good works strengthen assurance as fruits confirming adoption, while believers' triumph rests solely in Christ who loved us."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 20,
+      "title_zh": "圣徒视善工为恩赐记号且丝毫不损基督白白之义",
+      "summary_zh": "加尔文总结并引奥古斯丁证实：信徒绝不把丝毫功德归于善行，只将其看作上帝良善的恩赐与蒙拣选的记号；信徒求主鉴察所行善事的唯一盼望，是求主看见祂自己呼召的恩典并成全祂所动之工。",
+      "key_quote_zh": "圣徒视善工为上帝良善恩赐与蒙召记号，毫无功德自恃，唯求主成全祂所动之工。",
+      "modern_en": "Calvin concludes with Augustine that saints treat works as divine gifts and signs of calling, never detracting from Christ's free righteousness."
+    },
+    {
+      "book": 3,
+      "chapter": 14,
+      "section": 21,
+      "title_zh": "圣经以善工为蒙福之因乃指次级秩序而非根本之因",
+      "summary_zh": "加尔文回应“圣经似将善工作为蒙福原因”的质疑：这仅是顺服与赏赐之间的次级先后秩序，全然依附于白白称义这一唯一根本之因；唯有把圣灵随后的恩赐连于首要之因，才不致亏损主恩。",
+      "key_quote_zh": "圣经称善工引来祝福乃言次序而非根因，一切赏赐皆依附于白白称义的首要之因。",
+      "modern_en": "Calvin reads links between good works and blessing as a chain of inferior causes resting wholly on free justification as primary cause."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 1,
+      "title_zh": "重申唯独因信称义并引出善工功德之辨",
+      "summary_zh": "加尔文重申核心要义：既然靠行为绝不能在上帝面前站立，称义必单靠上帝怜悯、与基督联合并唯独借着信心；随即转入另一关键辨析——善工虽不能称义，究竟能否在上帝面前赚取恩宠功德？",
+      "key_quote_zh": "称义必单靠主怜悯、与基督联合与唯独信心，继而当细辨善工究竟能否赚取功德。",
+      "modern_en": "Calvin recaps justification by faith alone in Christ, then frames the distinct question of whether good works can still merit God's favor."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 2,
+      "title_zh": "审慎辨析“功德”一词的滥用与古教父的真意",
+      "summary_zh": "加尔文指出，最先将“功德”套用于天庭审判前人类善行者实大损真道纯洁；并引奥古斯丁、屈梭多模与伯尔纳名言“明白功德不足便已足够作功德”，力证古教父绝未用此词贬损上帝白白恩典。",
+      "key_quote_zh": "以伯尔纳名言为鉴：明白自己的功德毫无足恃之处，这认知本身便已足够。",
+      "modern_en": "Calvin regrets applying 'merit' to works before God, citing Augustine and Bernard that knowing merits do not suffice is merit enough."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 3,
+      "title_zh": "善工蒙悦纳全属主恩且妄求功德乃极度忘恩",
+      "summary_zh": "加尔文阐明，圣经宣告我们的行为满带污秽、纵全守律法仍不过是无用仆人；善工之所以蒙喜悦并造益行者，全出主慈爱怜悯；正如受人重恩反以恩主之物邀功买赏是忘恩，人在上帝前争功更甚。",
+      "key_quote_zh": "善工能蒙喜悦全赖主恩，人拿上帝所赐恩典反向主邀功买赏，实属至深忘恩。",
+      "modern_en": "Calvin argues impure works earn nothing, and claiming merit from God's own gifts is extreme ingratitude unworthy even toward earthly benefactors."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 4,
+      "title_zh": "反驳强引次经与希伯来书为功德辩护的诡辩",
+      "summary_zh": "加尔文驳斥诡辩派曲解便西拉智训与希伯来书十三章“这样的祭是上帝所喜悦的”来硬套功德：上帝顾念并重赏信徒微薄善工，绝非承认行为有何配得，乃是借尊荣祂自己所赐的恩赐来彰显对我们的浩大慈爱。",
+      "key_quote_zh": "上帝看重信徒善工绝非承认其功德，乃借尊荣祂自己所赐恩赐来彰显浩大慈爱。",
+      "modern_en": "Calvin refutes Sophist appeals to Ecclesiasticus and Hebrews 13:16: God honors our works solely to magnify his love and his own gifts in us."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 5,
+      "title_zh": "归回唯一根基基督：我们在祂里面一无所缺",
+      "summary_zh": "加尔文引保罗“那已经立好的根基就是耶稣基督”，指出历代教义纷争皆因偏离此基；唯有建造在基督上，我们才看见祂的一切皆归我们，我们在祂里面拥有万有，祂在我们里面却无所取，方长成主圣殿。",
+      "key_quote_zh": "基督是唯一根基：祂的一切尽归我们，我们在祂里面有万有，祂在我们里面无所取。",
+      "modern_en": "Calvin calls us back to Paul's one foundation, Jesus Christ, in whom we possess everything while he finds nothing of worth in us."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 6,
+      "title_zh": "痛斥以世俗道德善工取代基督功德的亵渎谬说",
+      "summary_zh": "加尔文斥责中世纪杜撰所谓未嫁接于基督前即可讨主喜悦的“道德善工”，直指此说公然与约翰一书“无子即无生命”作对；信徒在基督里得到的不是“自己赚功德的机会”，而是基督一切功德的完全分赐。",
+      "key_quote_zh": "信徒在基督里得到的绝非自赚功德的机会，而是基督一切完全功德的白白分赐。",
+      "modern_en": "Calvin condemns claims that moral works before union with Christ please God, stressing Christ gives us not a chance to merit, but all his merits."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 7,
+      "title_zh": "揭露索邦学派“成形之信”掏空因信称义的异端",
+      "summary_zh": "加尔文抨击巴黎索邦学派借伦巴第曲解“成形之信”，嘴上承认因信称义、暗里却将称义偷换为信心所生善工的功德，彻底拔除敬虔之根；并强调若无确信行为必蒙主悦纳的信心，人连一件善工也不可轻率着手。",
+      "key_quote_zh": "索邦学派以成形之信偷换因信称义，拔除敬虔之根；离了信心便绝无讨主喜悦之工。",
+      "modern_en": "Calvin exposes Sorbonne's 'formed faith' as gutting justification by faith, insisting no work can begin without faith's prior assurance."
+    },
+    {
+      "book": 3,
+      "chapter": 15,
+      "section": 8,
+      "title_zh": "持守唯独基督根基以兼顾教义劝勉与圣洁果子",
+      "summary_zh": "加尔文总结全章劝勉教会绝不可偏离基督这唯一根基一毫一发：在此根基上建造既能传明纯正教义、慰藉良心，亦能借基督显现除灭魔鬼作为有力劝善，叫信徒脱离罪国进入义国，借善果显明蒙召确据。",
+      "key_quote_zh": "绝不可偏离基督根基一毫一发，唯有立于其上，真道劝勉与圣洁果子方能并茂。",
+      "modern_en": "Calvin urges staying within a nail's breadth of Christ alone—the foundation yielding sound doctrine, comfort, and holy fruits of calling."
+    },
+    {
+      "book": 3,
+      "chapter": 16,
+      "section": 1,
+      "title_zh": "反驳因信称义毁坏善工之诬：成圣与称义不可分",
+      "summary_zh": "加尔文痛驳教皇派诬称因信称义败坏善工、纵容犯罪的毁谤：我们虽宣告人不靠行为称义，却绝非离了行为称义；因为与基督联合使我们称义之时，这同一联合必然同时包含成圣与称义两大恩典。",
+      "key_quote_zh": "我们称义虽不靠行为，却绝非离了行为，因与基督联合同时包含称义与成圣。",
+      "modern_en": "Calvin refutes claims that justification ruins good works: we are justified not by works yet never without them, as Christ brings both."
+    },
+    {
+      "book": 3,
+      "chapter": 16,
+      "section": 2,
+      "title_zh": "废除功德说绝不削弱行善热忱反而坚固真顺服",
+      "summary_zh": "加尔文指出，对手错把上帝的赏赐等同功德，不知主赐赏同样是白白恩惠；废除虚妄功德非但不令人怠惰行善，反倒叫信徒因敬畏上帝慈爱应许、效法救主榜样而发自内心甘心洁净身心、殷勤行善。",
+      "key_quote_zh": "废除功德绝不冷落行善热忱，因赏赐同属主白白恩典，基督榜样更能激发真顺服。",
+      "modern_en": "Calvin counters that denying merit never dampens zeal, since God's promises and Christ's example inspire far deeper holiness than hired reward."
+    },
+    {
+      "book": 3,
+      "chapter": 16,
+      "section": 3,
+      "title_zh": "使徒劝善从不提功德而单以主怜悯赦罪为动力",
+      "summary_zh": "加尔文举证众使徒满篇劝勉装备信徒行各样善事，却从未只字提及功德，反而处处把劝善建立在上帝白白怜悯之上；连对手视为功德的“敬畏上帝”，实则也建基于诗篇所言“在你那里有赦免之恩”。",
+      "key_quote_zh": "使徒满篇劝善只字不提功德，单以主怜悯为基；连敬畏上帝亦生发于白白赦罪之恩。",
+      "modern_en": "Calvin observes the Apostles urge every good work solely from God's mercy without once citing merit, rooting even godly fear in free pardon."
+    },
+    {
+      "book": 3,
+      "chapter": 16,
+      "section": 4,
+      "title_zh": "反驳白白赦罪使称义过于轻易并助长犯罪的谬论",
+      "summary_zh": "加尔文直斥“白白赦罪太轻易会纵容犯罪”最为荒谬：恰恰相反，称义价值高贵到人类任何善德皆无法与之相称，唯独白白赐下才可能获得；良心一旦因罪破裂，除全然投靠上帝怜悯外绝无恢复平安之途。",
+      "key_quote_zh": "称义尊贵到人类任何美德皆难相称，唯有白白赐予方能得着，绝非廉价纵容罪恶。",
+      "modern_en": "Calvin dismisses claims that free pardon encourages sin: justification is too precious for human merit to buy, resting solely on mercy for peace."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 1,
+      "title_zh": "化解律法应许之难：唯借脱离律法权势方得称义",
+      "summary_zh": "加尔文回应撒但爪牙借“律法应许行者必活”攻打因信称义的诡计：我们否定行为称义绝非反对行善，乃因凡欲在上帝面前称义者必须先脱离律法苛刻控告之权，借信心支取基督里的怜悯得享赦罪确据。",
+      "key_quote_zh": "凡要在主前称义者须先脱离律法控告权势，唯借信支取基督怜悯方得赦罪确据。",
+      "modern_en": "Calvin answers legal-promise claims: denying works justify never opposes goodness, but frees tortured consciences from the Law's curse."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 2,
+      "title_zh": "因无人能全守律法故律法应许非赖福音相助便归徒然",
+      "summary_zh": "加尔文由“绝无可能全守”印证前论：律法所赐恩宠皆附带完全遵行的严苛条件，而堕落人类永难达成；若非仁慈上帝差遣福音前来援救，律法一切应许必沦为空谈，人永无法靠自身配得触及主恩。",
+      "key_quote_zh": "律法应许以完全遵行为前提，若非福音前来援救，人类永无法靠自身配得触及主恩。",
+      "modern_en": "Calvin proves from human inability that the Law's conditional promises remain dead letters without the gospel, since no one ever fulfills them."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 3,
+      "title_zh": "律法应许绝非徒设并驳斥对手遗漏主恩首要诸因",
+      "summary_zh": "加尔文澄清并非认为律法应许毫无果效，而是当其绑定行为功德时便对罪人失效，唯在基督里方显实效；并驳斥诡辩派仅盯着善工本身所谓价值，刻意掩盖上帝白白接纳与赦免这两大首要恩典之因。",
+      "key_quote_zh": "律法应许若系于功德便成虚设，诡辩派只谈善工却掩盖了上帝白白悦纳的首要之因。",
+      "modern_en": "Calvin notes legal promises fail only while tied to merit, exposing opponents who suppress the two primary gracious causes behind accepted works."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 4,
+      "title_zh": "辨析哥尼流蒙悦纳：区分称义前的白白接纳",
+      "summary_zh": "加尔文回应对手引彼得论哥尼流“敬畏主行义都为主所悦纳”来主张功德称义：必须严格区分两种悦纳——首先乃上帝向全然不配的可怜罪人施展白白恩慈、不看其任何善义便将其收纳归己。",
+      "key_quote_zh": "解哥尼流蒙悦纳须先明首要接纳：上帝不看罪人任何善行，纯以白白恩慈收纳不配者。",
+      "modern_en": "Calvin answers the Cornelius objection (Acts 10:35) with two acceptances, beginning with God's free grace toward undeserving sinners."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 5,
+      "title_zh": "第二种悦纳乃针对已重生蒙收养儿女的圣灵果子",
+      "summary_zh": "加尔文继而阐明第二种悦纳：当主借白白收养把罪人从灭亡深渊救出并重生更新为新造之人后，便喜悦接纳其身上圣灵结出的善果；彼得所言哥尼流蒙悦纳正属此类，丝毫不减损那居先的白白怜悯。",
+      "key_quote_zh": "主先借白白收养重生罪人，继而才喜悦其新生命之果，白白怜悯永居一切恩赐之先。",
+      "modern_en": "Calvin explains Peter meant the second acceptance—God welcoming regenerate children and their Spirit-given fruit—after prior free mercy."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 6,
+      "title_zh": "明辨律法应许（靠行）与福音应许（靠信）之别",
+      "summary_zh": "加尔文教导读经关键法则：摩西五经中虽也散落诸多福音应许，但凡属律法体系的应许总以“遵行”为条件，而福音应许则以“信靠”为条件；若问蒙收纳根源唯靠白白拣选，若问蒙恩样式方及重生果子。",
+      "key_quote_zh": "读经必辨二约应许之别：律法应许以“行”为条件，福音应许则单以“信”为条件。",
+      "modern_en": "Calvin draws a vital line: legal promises depend on doing, evangelical promises on believing, separating grace's ground from its fruit."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 7,
+      "title_zh": "为何圣经称圣徒遵行诫命为“义”却非靠此称义",
+      "summary_zh": "加尔文回答圣经常把遵行诫命称为“义”的难题：圣徒之工被称为义行是因契合律法方向，但绝不等于凭一两件仍沾染瑕疵不完全的行为就能配得义人美名或在上帝前称义。",
+      "key_quote_zh": "圣经虽称圣徒顺服为义行，但人绝不能凭一两件仍带瑕疵的行为赚取全备义人之名。",
+      "modern_en": "Calvin explains why Scripture calls godly deeds 'righteousness,' yet denies any single imperfect act earns righteousness before God."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 8,
+      "title_zh": "信徒善工之所以算为义全赖因信称义掩盖其瑕疵",
+      "summary_zh": "加尔文剖析非尼哈义行“算为他的义”等经文：既然连圣徒最美善工也沾染肉体污渍，善工本身毫无称义之效；唯有在人先因信称义、主借基督赦罪将行为瑕疵深埋之后，信徒善工才蒙算为义。",
+      "key_quote_zh": "唯有在人先因信称义、主赦免掩盖善工瑕疵之后，信徒所行善工才蒙恩算为义。",
+      "modern_en": "Calvin explains how deeds like Phinehas's are counted righteous: once faith justifies the person, God buries the flaws staining their good works."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 9,
+      "title_zh": "以两难诘问彻底堵死借善工反驳因信称义的论调",
+      "summary_zh": "加尔文设下两难诘问击溃对手：试问人岂会因一两件善行算作义人，却对其余毕生违犯视而不见？又岂能单凭有残缺的善工自身配得义名？足证不仅人单靠信心称义，连善工获称义名亦远超自身所配。",
+      "key_quote_zh": "不仅人唯独因信称义，连其善工所蒙归算之义亦远远超越行为自身所配得的分量。",
+      "modern_en": "Calvin corners foes with a dilemma: no one is judged just for one act amid lifelong sin, so even accepted works exceed their own worth."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 10,
+      "title_zh": "不完全善工唯借慈父宽宥与因信称义方蒙悦纳",
+      "summary_zh": "加尔文指出，只要认清根基，不仅可承认善工含部分义性，更见上帝仿佛视其十全十美般悦纳：因主是以慈父宽宥而非严酷审判接纳儿女之工；善工任何义分皆依附于因信称义，唯赖此方成其所是。",
+      "key_quote_zh": "上帝如慈父借宽宥悦纳儿女不完全之工，善工一切义分皆全然依附于因信称义。",
+      "modern_en": "Calvin concludes God approves believers' flawed works as though perfect only through fatherly pardon rooted in justification by faith."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 11,
+      "title_zh": "调和雅各书与保罗书信之一：明辨“信心”二义",
+      "summary_zh": "加尔文斥责对手企图挑拨雅各与保罗对立，指出须破除“信心”词义混淆：雅各所斥责“不能救人”的信心只是口头空想与魔鬼般的冰冷认知，而保罗所论称义之信则是真心投靠主怜悯、支取基督之义的器皿。",
+      "key_quote_zh": "雅各所斥乃空洞无果的冰冷认知，保罗所论则是真心投靠主怜悯、支取基督的活信。",
+      "modern_en": "Calvin harmonizes James and Paul on faith: James rejects empty opinion, while Paul means living trust embracing Christ's saving mercy."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 12,
+      "title_zh": "调和雅各书与保罗书信之二：明辨“称义”因果",
+      "summary_zh": "加尔文继而破除“称义”一词的双重误解：保罗谈论我们在上帝面前得称义的根本原因（唯靠信心），雅各则谈论真信心借善行向人显明证实的果效——空幻假信绝不称义，真信徒必以善工显明自己已经称义。",
+      "key_quote_zh": "保罗论称义之因唯在信心，雅各论称义之果显于善行；真信徒必借善工印证称义。",
+      "modern_en": "Calvin resolves the second wordplay: Paul uses 'justify' for righteousness's cause before God, James for manifesting faith by works."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 13,
+      "title_zh": "正解罗马书“行律法的称义”乃反证无人能靠律法称义",
+      "summary_zh": "加尔文不取安波罗修回避难题的解释，直指保罗在罗二13说“行律法的乃得称义”正是反证法：律法之义要求毫无瑕疵地全守律法，而世上无一人能夸口靠行为全守律法，故此语恰恰宣告无人能靠律法称义。",
+      "key_quote_zh": "保罗言行律法者称义实为反证：既无一人能全守律法，便铁定无人能靠律法称义。",
+      "modern_en": "Calvin rejects evasive readings of Romans 2:13: Paul states the Law's standard precisely to prove that since none keep it, none earn life."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 14,
+      "title_zh": "解析诗篇圣徒求主按公义审判唯限于特定讼案",
+      "summary_zh": "加尔文指出，大卫等圣徒求主按自己公义纯正审判，仅针对特定屈冤案情并与恶人奸诈相对照；一旦面对上帝终极审判台，同一群圣徒便战兢呼求“切莫审问仆人，在你面前凡活着的人无一是义”，单靠主慈爱。",
+      "key_quote_zh": "圣徒诉诸清白仅限对比恶人的特定案情，直面主审判台时则唯呼求慈爱免受审问。",
+      "modern_en": "Calvin notes David's appeals to integrity concern specific disputes with foes; before God's bar, saints plead mercy since no one is just."
+    },
+    {
+      "book": 3,
+      "chapter": 17,
+      "section": 15,
+      "title_zh": "圣经称义人行在纯全之中乃出慈父恩待与谦卑自省",
+      "summary_zh": "加尔文解释箴言与以西结书赞誉义人行在纯全必得生命，皆源于上帝慈父般的宽容接纳，而非苛求无瑕功德；并引奥古斯丁金句阐明：圣徒在今生的所谓完全，其中极重要一环正是诚实谦卑地承认自己的不完全。",
+      "key_quote_zh": "依奥古斯丁所言，圣徒今生的完全之中，正包含诚实谦卑地承认自己的不完全。",
+      "modern_en": "Calvin credits praise of upright paths to fatherly grace, citing Augustine that saints' perfection includes humbly owning imperfection."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 1,
+      "title_zh": "正解“照各人行为报应”与善工在基督里的成全",
+      "summary_zh": "加尔文回应“上帝照各人行为报应”的经文难题：主在信徒身上动了善工，必借圣灵引导他们在公义圣洁上日渐肖似天父、证明非败坏之子，直到基督的日子成全；这绝非以行为作为称义交换的筹码。",
+      "key_quote_zh": "主照行为报应并非功德交易，乃成全祂在信徒身上所动善工，显明其肖似天父。",
+      "modern_en": "Calvin reads judgment 'by deeds' not as merited wages, but as God perfecting his own work in believers growing to resemble their Father."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 2,
+      "title_zh": "天国乃儿女基业非雇工工价，赏赐全凭白白应许",
+      "summary_zh": "加尔文确立铁律：天国绝非雇工赚取的工价，而是主白白收养儿女承受的基业；上帝常以早已在人行善之前便白白应许的恩福来“赏赐”信徒善工，证明一切祝福的唯一源头始终是上帝白白的怜悯。",
+      "key_quote_zh": "天国绝非雇工凭劳赚取的工价，而是主白白收养儿女所承受的基业，源头唯在怜悯。",
+      "modern_en": "Calvin insists heaven is a son's inheritance, not a servant's wage—God rewards believers with gifts already freely promised beforehand."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 3,
+      "title_zh": "永生被称为善工赏赐乃为勉励奔跑实属信心之果",
+      "summary_zh": "加尔文指出，主将原已白白赐下之福称为行为赏赐绝非欺哄，乃为操练信徒在善工中翘首奔向应许成全；若对手仍咬住“赏赐”二字不放，彼得前书一章九节早已直白宣告永生是“信心的果效（赏赐）”。",
+      "key_quote_zh": "主借赏赐应许勉励信徒在善工中奔向天家，而彼得早已明言永生实乃信心的赏赐。",
+      "modern_en": "Calvin explains calling free life a reward spurs believers in holiness, answering merit-hunters with Peter: salvation is faith's reward."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 4,
+      "title_zh": "圣洁乃通往天国之路而非赚取天国之因",
+      "summary_zh": "加尔文强调，圣灵赐下赏赐应许旨在扶持软弱、绝非抬举人类行为尊严叫人自夸，圣经全篇皆在粉碎人的骄傲；圣洁诚然是通向天国的必由之路，却绝非得国之因，凡由赏赐反推功德者皆大谬于主旨。",
+      "key_quote_zh": "圣洁是通往天国的道路，却绝非赚取天国的原因；凡由赏赐反推功德者大悖主旨。",
+      "modern_en": "Calvin stresses holiness is the road to the kingdom, not the cause of winning it—so weighing works against reward misses God's intent."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 5,
+      "title_zh": "上帝为信徒加冕“公义冠冕”实乃冠冕祂自己的恩典",
+      "summary_zh": "加尔文引奥古斯丁回应“公义审判主赐下公义冠冕”：若非慈悲天父先白白施恩，公义审判主岂有冠冕可赐？上帝奖赏圣徒善工实乃以恩典冠冕祂自己的恩典，且善工之义全赖上帝借赦罪宽宥而接纳。",
+      "key_quote_zh": "若非慈父先白白施恩便无义可言，主赐公义冠冕实乃借宽宥赦罪来冠冕祂自己的恩典。",
+      "modern_en": "Calvin cites Augustine on the 'crown of righteousness': God crowns his own prior grace, approving believers' works only through pardoning mercy."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 6,
+      "title_zh": "积财于天乃上帝宽宏激励行善而非买卖功德",
+      "summary_zh": "加尔文阐释主劝富足者借施舍结交永存之友、积攒财宝在天：这绝非教人拿银钱行贿换取天国功德，乃显明上帝极其宽厚仁慈——为激励我们殷勤行善，祂绝不叫任何哪怕极微不足道的顺服落空无报。",
+      "key_quote_zh": "积财于天显出上帝宽厚勉善之心，祂绝不叫儿女哪怕极微小的顺服之举落空无报。",
+      "modern_en": "Calvin reads laying up heavenly treasure not as buying merit, but as God's kindness refusing to let even tiny obedience go unrewarded."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 7,
+      "title_zh": "受苦算配得上帝之国乃因主信实履行白白应许",
+      "summary_zh": "加尔文回应帖后“算配得上帝的国”：此“公义”非指受苦赚得天国价码，乃指主按信实应许施报抚慰；正如奥古斯丁名言，信实的主成为我们的“债主”，非因领受什么，乃因白白应许万有。",
+      "key_quote_zh": "依奥古斯丁名言，信实的主成为我们债主非因从我们得什么，乃因祂白白应许了万有。",
+      "modern_en": "Calvin reads 'counted worthy' (2 Thess. 1:5) via Augustine: God makes himself our debtor not by receiving merit, but by freely promising."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 8,
+      "title_zh": "正解保罗颂赞爱心最大绝不否定唯独因信称义",
+      "summary_zh": "加尔文回应对手引林前十三章“最大的是爱”攻打因信称义：爱在永恒效用与造就邻舍上诚然最大，称义职分却单归信心；若真按完美之爱受审，世人皆远不达标，反断绝一切自义指望。",
+      "key_quote_zh": "爱心在永恒效用上诚然最大，称义之职却单归信心；若按完美之爱受审无人能站立。",
+      "modern_en": "Calvin answers appeals to 1 Corinthians 13: love excels in service, yet only faith justifies—for none reach the perfect love life demands."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 9,
+      "title_zh": "正解基督答少年官遵守诫命得永生之真意",
+      "summary_zh": "加尔文不屑逐一纠缠索邦学派琐碎曲解，精辟剖析基督对少年官说“要进入永生就当遵守诫命”：主正以律法严苛标准击碎其自以为义的骄傲，好引他知罪绝望，继而投奔那呼唤劳苦重担者来享安息的救主。",
+      "key_quote_zh": "主向少年官提诫命正为击碎其自义骄傲，引他知罪绝望而投奔赐安息的温柔救主。",
+      "modern_en": "Calvin reads Christ's 'keep the commandments' as exposing self-righteous pride so burdened sinners flee to Christ's gentle yoke for rest."
+    },
+    {
+      "book": 3,
+      "chapter": 18,
+      "section": 10,
+      "title_zh": "信心虽被称为“上帝的工”却绝非凭行为功德称义",
+      "summary_zh": "加尔文击碎对手最后狡辩——抓住约六29“信上帝所差来的这就是作上帝的工”把信心混同功德行为：信心使人称义绝非因其作为顺服行为配得酬赏，乃因它空手领受基督；正如一罪招怒，却绝非一善能抵消众罪。",
+      "key_quote_zh": "信心被称为上帝的工却绝非凭自身功德称义，正如一罪足招怒，一善却难抵众罪。",
+      "modern_en": "Calvin refutes calling faith a meritorious work (John 6:29): faith justifies not as a rewarded act of obedience, but by receiving Christ."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 1,
+      "title_zh": "基督徒自由乃是福音要义不可或缺的核心附属",
+      "summary_zh": "加尔文引入“基督徒自由”指出，这是福音总纲绝不可略的头等要道：离了它，良心便处处迟疑恐惧、无所适从；它既洁净良心、遏制放纵、护卫基督功德与心灵平安，教会绝不可因遭人曲解便讳言此真理。",
+      "key_quote_zh": "离了基督徒自由的真知，良心便步步惊疑迟疑；绝不可因惧怕误用而遮蔽此福音要道。",
+      "modern_en": "Calvin presents Christian liberty as vital to the gospel: without it consciences waver in fear, so we must teach it while refuting abuse."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 2,
+      "title_zh": "基督徒自由第一部分：良心称义时超脱律法单望基督",
+      "summary_zh": "加尔文将基督徒自由分为三部，首要在于：信徒良心寻求在上帝面前称义确据时，必须高升超越律法、彻底忘却靠律法称义之念；因律法不留一人为义，唯独那远超律法一切完全的基督才是我们唯一的义。",
+      "key_quote_zh": "基督徒自由第一部：良心寻求称义确据时当超越律法，唯独高举远胜律法全备的基督。",
+      "modern_en": "Calvin defines liberty's first part: in seeking assurance of justification before God, consciences rise above the Law to look solely to Christ."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 3,
+      "title_zh": "加拉太书全卷力证良心脱离律法咒诅非止仪文",
+      "summary_zh": "加尔文驳斥将加拉太书狭隘解作仅论脱离旧约礼仪的荒谬之说：保罗明言基督为我们受咒诅、赎出我们脱离律法咒诅，坚立信徒的良心自由；此自由关乎整个律法的奴役之轭，绝不容人无故加以束缚。",
+      "key_quote_zh": "加拉太书绝非仅论脱离仪文，乃捍卫基督赎出良心脱离律法咒诅的不可侵犯自由。",
+      "modern_en": "Calvin proves Galatians defends far more than ceremonial freedom: Christ redeemed believers from the Law's whole curse to free conscience."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 4,
+      "title_zh": "基督徒自由第二部分：脱去律法重轭而甘心乐意顺服",
+      "summary_zh": "加尔文阐明自由第二部紧承第一部：良心既脱离律法奴役强迫之轭，便不再在时刻惊惧中受逼行事，而是甘心乐意顺服上帝旨意；人只要还处律法严苛管辖下，稍有不完全便成违犯，绝生不出欢欣顺服。",
+      "key_quote_zh": "良心唯在脱离律法恐吓强迫的重轭后，方能不再战兢被迫，而是甘心乐意顺服上帝。",
+      "modern_en": "Calvin defines liberty's second part: freed from the Law's terrifying coercion, consciences obey God's will voluntarily rather than under threat."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 5,
+      "title_zh": "脱离律法苛求后儿女方能坦然欢欣回应天父呼召",
+      "summary_zh": "加尔文指出，若按律法严标受审，善工只能换来咒诅，苦恼灵魂岂能欢欣行善？唯有卸下律法严苛索求，听见慈父温声宽宥，儿女方能满怀热忱欣然效劳；若心存惊惧怀疑主是否动怒，便绝无甘心事奉。",
+      "key_quote_zh": "若行善换来的只有律法咒诅，灵魂岂能欢欣效劳？唯脱严苛索求方生热忱甘心顺服。",
+      "modern_en": "Calvin asks how souls can serve eagerly if the Law's rigor brings only curses, showing fatherly mercy frees us to obey God with joyful alacrity."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 6,
+      "title_zh": "使徒印证自由之旨在于激励行善而非放纵犯罪",
+      "summary_zh": "加尔文引希伯来书十一章全以信心评定列祖善工，并引保罗“罪必不能作你们的主，因你们不在律法之下乃在恩典之下”，严正宣告凡借不在律法之下为由纵容犯罪者，根本与这旨在勉人行善的真自由无分。",
+      "key_quote_zh": "基督徒自由的宗旨在于激励人脱离罪辖、殷勤行善，绝非叫人借恩典之名放纵犯罪。",
+      "modern_en": "Calvin cites Hebrews 11 and Romans 6:14 to show true liberty frees us from sin for good works, excluding all who twist grace into license."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 7,
+      "title_zh": "基督徒自由第三部分：对无关紧要外物享有自由使用权",
+      "summary_zh": "加尔文阐明自由第三部：凡本质上无关紧要的外在事物（adiafora），信徒在上帝面前不受拘束，可自由使用或不用；若不明此真理，良心必陷无休止的迷信罗网与绝望焦虑，举目所见皆成良心绊脚石。",
+      "key_quote_zh": "若不明在外在无所谓之事上享有自由，良心必陷无尽迷信罗网，举目所见皆成羁绊。",
+      "modern_en": "Calvin defines liberty's third part as freedom over indifferent external things, without which superstition traps consciences in endless anxiety."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 8,
+      "title_zh": "罗马书证外物本洁净且其自由使用须服务于造就",
+      "summary_zh": "加尔文援引保罗“凡物本来没有不洁净的，唯独人以为不洁净的在他就不洁净”，指出外物虽全归信徒自由支配，但必须心安理得行于主前，且牢记上帝慈爱赐下这些外物原是为了造就教会而非肆意炫耀。",
+      "key_quote_zh": "一切外在受造物皆归信徒自由享用，但良心无愧之外，更当谨记其使用须服事于造就。",
+      "modern_en": "Calvin cites Romans 14:14 to show all external things are clean to free consciences, yet God's kindness intends their use to serve edification."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 9,
+      "title_zh": "斥伊壁鸠鲁派纵欲曲解：基督徒自由乃属灵真知足",
+      "summary_zh": "加尔文驳斥放荡享乐派假借自由纵欲：基督徒自由彻头彻尾是属灵之事，全在安抚因罪与不完全善工而战兢的良心；至于享用外物，保罗早已立下典范——无论卑贱丰富、饱足饥饿，在任何景况中皆学会知足。",
+      "key_quote_zh": "基督徒自由纯属安抚战兢良心的属灵恩典，绝非纵欲借口，乃学保罗无论丰缺皆知足。",
+      "modern_en": "Calvin rebukes Epicurean license: Christian liberty is a spiritual gift calming anxious consciences, teaching contentment in plenty or want."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 10,
+      "title_zh": "不可鲁莽炫耀自由而绊倒上帝所托付的软弱弟兄",
+      "summary_zh": "加尔文责备仿佛不吃肉炫耀便显不出自由的鲁莽之人，指出他们不顾场合放肆行事、频伤软弱弟兄；纵然有时需在人前见证自由，仍须极度谨慎，绝不可抛弃主托付照顾的软弱者。",
+      "key_quote_zh": "莫把鲁莽炫耀当作自由，纵需在人前持守真自由，仍须谨慎顾念主托付的软弱弟兄。",
+      "modern_en": "Calvin rebukes reckless displays of liberty wounding weak brothers, urging restraint so defending freedom never neglects care for the weak."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 11,
+      "title_zh": "明辨两种绊倒：避给予之绊而轻法利赛之绊",
+      "summary_zh": "加尔文采纳圣经支持的经典区分，将绊倒分为两类：因失德伤害无知软弱者的“给予之绊”，与法利赛人恶意找茬的“自取之绊”；前者当竭力避忌，后者则当如基督所教“任凭他们吧”。",
+      "key_quote_zh": "当竭力避开伤害软弱者的给予之绊，至于法利赛人恶意找茬的自取之绊则当置之不理。",
+      "modern_en": "Calvin distinguishes offense given (to be avoided for weak brothers) from Pharisaical offense taken (which Christ bids us disregard)."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 12,
+      "title_zh": "依保罗榜样精准分辨软弱弟兄与顽固法利赛人",
+      "summary_zh": "加尔文以保罗为提摩太行割礼却坚决拒绝为提多行割礼为例，明辨软弱者与伪善法利赛人：对伪善者绝不妥协让步，以免葬送福音自由；对软弱邻舍则甘愿收束外在自由，因敬虔者深知外在自由原为更热忱行爱德。",
+      "key_quote_zh": "敬虔者深知主赐外在自由原为勤行爱德：对法利赛伪善不妥协，对软弱弟兄甘迁就。",
+      "modern_en": "Calvin cites Paul's practice to tell weak brethren from hypocrites, noting pious believers use external freedom to serve charity readily."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 13,
+      "title_zh": "避免绊倒仅限无关紧要之事，不可因怕绊倒违背主命",
+      "summary_zh": "加尔文划清爱德与真道的先后界限：避开绊倒仅适用于无关紧要的外物；正如自由须服从爱德，爱德更须服从纯正信仰；凡上帝明令当行之必要职责，纵面临百般危险与冒犯，绝不可偏离主命一毫一发。",
+      "key_quote_zh": "自由服从爱德，爱德更服从真道纯洁；凡主明命当行之事绝不因惧冒犯而妥协。",
+      "modern_en": "Calvin limits avoiding offense to indifferent things: as liberty serves charity, charity serves pure faith, never bending God's commands."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 14,
+      "title_zh": "敬虔良心在无所谓之事上绝不受人的传统权威捆绑",
+      "summary_zh": "加尔文由此得出重磅结论：基督既赐信徒在外在无所谓之事上的自由特权，敬虔良心便超脱一切人的传统权威辖制；纵然叛乱者与毁谤者借此兴风作浪、诬称我们废除一切顺服，也绝不可出卖基督重价买来的自由。",
+      "key_quote_zh": "信徒良心在基督赐自由之事上超脱一切人类传统，绝不出卖基督重价买来的自由。",
+      "modern_en": "Calvin concludes believers' consciences stand free from human traditions in indifferent matters, never surrendering Christ's gift to slander."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 15,
+      "title_zh": "严分属灵国度与世俗政权两重治理及良心定义",
+      "summary_zh": "加尔文为免混淆而确立“两重治理”名论：属灵国度借主道训练良心敬虔事奉上帝，世俗政权则规约公民人间本分，二者万不可混为一谈；良心乃人面对上帝审判的内在见证，在基督里既已脱罪控告便享自由。",
+      "key_quote_zh": "人受属灵与世俗两重治理，万不可混淆；良心乃直面上帝的内在见证，唯主有权辖管。",
+      "modern_en": "Calvin separates spiritual government (training conscience before God) from civil government (guiding civic duty), keeping conscience free."
+    },
+    {
+      "book": 3,
+      "chapter": 19,
+      "section": 16,
+      "title_zh": "良心直面上帝而行为面向世人：国法束缚外行不缚良心",
+      "summary_zh": "加尔文精准厘清良心与外在顺服之关系：行为面向世人，良心单单面向主（即内心清洁正直）；信徒纵因敬畏上帝而按秩序遵守合宜的人间法度，良心本身却不受外物规条奴役——国法约束外行，却仍留良心自由。",
+      "key_quote_zh": "行为面向世人、良心直面上帝；合宜国法虽约束外行，却永不捆绑信徒良心自由。",
+      "modern_en": "Calvin notes works look to people while conscience looks to God: civil laws bind outward conduct yet leave the believer's conscience free."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 1,
+      "title_zh": "从因信称义过渡到祷告：信心的恒常操练",
+      "summary_zh": "加尔文承接前文指出，人既毫无良善且无力自救，就必须走出自己向那主动施恩的上帝求援；圣灵在信徒心中发出说不出来的叹息，引导我们呼叫“阿爸，父”，故须详论祷告这一信心的核心操练。",
+      "key_quote_zh": "人既毫无良善无力自救，唯有借圣灵引导向天父祷告，方能走出自我支取救恩。",
+      "modern_en": "Calvin bridges faith to prayer: wholly destitute of good, we must look outside ourselves as the Spirit moves us to cry 'Abba, Father.'"
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 2,
+      "title_zh": "祷告的定义与功用：掘出天父宝库的钥匙",
+      "summary_zh": "加尔文定义祷告是人与上帝的亲密交通：借着祷告我们进入天上圣所，在主前诉说祂的应许，从而在急难中亲身掘出并经历天父为我们储藏的丰盛恩典，确信主全知我们的苦情且既大能又乐意供应。",
+      "key_quote_zh": "祷告是人与上帝的亲密交通，借此掘出天父为我们储藏的丰盛恩典并亲历主信实。",
+      "modern_en": "Calvin defines prayer as intimate converse entering heaven's sanctuary to tap our Father's promised riches, assured he knows and cares."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 3,
+      "title_zh": "回应“上帝既全知为何仍需祷告”之问",
+      "summary_zh": "加尔文反驳“祷告多余、仿佛唤醒沉睡上帝”的质疑：主设立祷告绝非为祂自己，乃为我们的益处——激起渴慕、操练信心、默想护理；保护以色列的主虽不打盹，但见我们哑口麻木时便仿佛退隐。",
+      "key_quote_zh": "上帝设立祷告非因祂需要提醒，乃为挑旺我们渴慕与信靠；人若哑口麻木主便退隐。",
+      "modern_en": "Calvin answers why we pray to an all-knowing God: prayer is ordained for our own good to stir faith, though God withdraws from dull silence."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 4,
+      "title_zh": "正确祷告第一法则：存敬畏之心专心朝见主",
+      "summary_zh": "加尔文确立祷告第一法则：心思意念须端庄敬畏，配得与至高上帝交谈；为此必须撇下一切妨碍纯洁默想的世俗挂虑与肉体妄念，跳出狭隘愚昧的自我理性，高举心志达于配得上帝的纯洁境地。",
+      "key_quote_zh": "祷告第一法则是撇下俗虑妄念，以配得与至高上帝交谈的敬畏纯洁之心专一朝见主。",
+      "modern_en": "Calvin's first rule of prayer demands composed reverence, shedding worldly cares and vain human fancies to converse purely with God."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 5,
+      "title_zh": "排除轻浮分心、顺从主旨并仰赖圣灵引导",
+      "summary_zh": "加尔文指出，祷告时分心轻浮最冒犯主威严，举手之礼正提醒我们专心倾情、且单按主允许祈求；上帝赐圣灵扶助软弱引导祷告，却绝非叫人懈怠，而是借此试验信心如何在我们心中竭力运作。",
+      "key_quote_zh": "祷告分心轻浮最失敬畏；圣灵虽亲自引导祷告，仍要试验信心在我们心中如何殷勤。",
+      "modern_en": "Calvin condemns wandering levity in prayer, noting the Spirit guides our weakness without excusing laziness, testing how actively faith works."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 6,
+      "title_zh": "正确祷告第二法则：深感自身匮乏并切慕渴求",
+      "summary_zh": "加尔文提出祷告第二法则：祈求时必真切体认自身缺乏，怀着诚挚热切之渴慕向主呼求，绝不可如完成差事般照本宣科敷衍念诵；即便是祈求“愿人都尊你的名为圣”，亦须如饥似渴般切切渴慕。",
+      "key_quote_zh": "真祷告须发自深切的匮乏感与如饥似渴的切慕，绝非照本宣科、敷衍交差的仪式。",
+      "modern_en": "Calvin's second rule requires felt need and ardent desire—hungering and thirsting that God's name be hallowed, not reciting hollow forms."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 7,
+      "title_zh": "为何须不住祷告：危机四伏与悔改的迫切",
+      "summary_zh": "加尔文回应“急迫需要并非时刻相同”：雅各诚然区分受苦祷告与喜乐歌颂，但我们灵肉生命时时刻刻危机四伏且本性迟钝，故须不住祷告；况且真祷告离不开悔改，人必先对自身罪恶不满如贫穷乞求者。",
+      "key_quote_zh": "灵肉危机时刻环伺且人心迟钝，故须不住祷告，并以真悔改存贫穷乞求者之心朝见主。",
+      "modern_en": "Calvin urges constant prayer amid unending spiritual dangers, stressing none rightly pray without repentance and a poor suppliant's heart."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 8,
+      "title_zh": "正确祷告第三法则：彻底摒弃骄傲与自恃功德",
+      "summary_zh": "加尔文提出祷告第三法则：来到主前祷告必须彻底剥去一切自夸、配得感与自信，将全部荣耀谦卑归予上帝，免得一丝骄傲叫主转脸不顾；但以理、大卫、以赛亚、耶利米等圣徒无一不如此谦卑俯伏。",
+      "key_quote_zh": "朝见上帝祷告须剥尽一切自恃与配得感，唯恐一丝虚荣骄傲便令主转脸不顾。",
+      "modern_en": "Calvin's third rule strips away all pride and self-trust before God, citing Daniel, David, and the prophets who gave God all the glory."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 9,
+      "title_zh": "谦卑认罪求赦乃一切合宜祷告的预备与开端",
+      "summary_zh": "加尔文指出，谦卑坦诚认罪并祈求赦免，是一切合宜祷告的预备与开端：连世上最圣洁的人，在借白白饶恕与主和好之前亦毫无指望蒙听；唯有先蒙洁净污秽，祷告确据才得以全然建基于上帝怜悯之上。",
+      "key_quote_zh": "谦卑认罪求赦是一切真祷告的起点，连最圣洁之人唯先蒙白白赦免方能指望蒙听。",
+      "modern_en": "Calvin stresses humble confession and seeking pardon must open right prayer, since even the holiest saint relies solely on God's forgiving mercy."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 10,
+      "title_zh": "正解大卫与希西家祷告中自陈正直并非夸功",
+      "summary_zh": "加尔文回应诗八六与赛三八中大卫、希西家似诉诸自身虔诚纯全之问：圣徒此言绝非向主邀功，只是自证属于主所应许扶持的真诚敬拜者；一切祷告蒙允的把握仍须彻底撇弃己功，单单建立在主怜悯上。",
+      "key_quote_zh": "大卫与希西家自陈纯全乃证自己属真诚敬拜者，祷告蒙听确据始终单单系于主怜悯。",
+      "modern_en": "Calvin explains David and Hezekiah appealed to integrity merely as marks of true worshipers, still grounding confidence in mercy, never merit."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 11,
+      "title_zh": "正确祷告第四法则：在谦卑中怀着必蒙垂听的笃定盼望",
+      "summary_zh": "加尔文确立祷告第四法则：虽深深自卑认罪，仍须怀着必蒙垂听的坚定信心祈求；深感罪责与确信蒙恩看似矛盾却完美相融，因唯独听闻福音明讲上帝慈悲乐意垂听的人，方能以真挚信心呼求上帝。",
+      "key_quote_zh": "深感罪责与笃信蒙听看似矛盾却完美相融，唯有借福音明知主恩慈者方能真诚求告。",
+      "modern_en": "Calvin's fourth rule joins deep humility with sure hope of being heard, impossible apart from the gospel proclaiming God's ready mercy."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 12,
+      "title_zh": "驳斥对手轻看祷告确据：唯有确信主慈爱方能真祈求",
+      "summary_zh": "加尔文批评反对者把信徒祷告中的坚定把握视作荒谬，直指他们毫无真祷告体验；唯有深切体认天父良善慈爱，方能正确呼求主名；上帝更借圣言温柔安慰、扫除疑虑障碍，亲自铺平我们亲近祂的大道。",
+      "key_quote_zh": "反对者视祷告确据为荒谬乃因未曾真祷告；上帝亲扫疑虑障碍，以慈爱引我们亲近祂。",
+      "modern_en": "Calvin rebukes foes who mock assurance in prayer, noting God himself clears away doubts and gently allures us through his known kindness."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 13,
+      "title_zh": "以主命与应许克服自卑怯懦，效法大卫激励己心",
+      "summary_zh": "加尔文指出，面对自身不配，我们当高举上帝的命令与应许来克服退缩：主既明令“在患难之日求告我”，拒不祷告便是悖逆抗命；故我们当效法大卫，在祷告中不断以主应许激励自己软弱疲惫的心志。",
+      "key_quote_zh": "以主命与应许抵挡不配之感，拒不祷告乃违命悖逆，当效法大卫以应许鼓舞己心。",
+      "modern_en": "Calvin urges answering unworthiness with God's command and promise to pray, imitating David in stirring sluggish hearts with Scripture."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 14,
+      "title_zh": "攀登应许之梯仍存谦卑：急难不求告上帝无异偶像崇拜",
+      "summary_zh": "加尔文叹息世人竟对甘美应许冷漠，宁弃活水泉源另凿破裂池子；危难时不求告上帝者与拜偶像无异；而真正信徒借应许阶梯攀登朝见上帝时，绝不生傲慢放肆，反而始终保持谦卑俯伏的乞求姿态。",
+      "key_quote_zh": "信徒攀登上帝应许的阶梯朝见主，绝不生狂傲安逸，反始终保持谦卑俯伏的祈求心志。",
+      "modern_en": "Calvin laments cold neglect of promises as akin to idolatry, noting believers climb the ladder of promises yet remain humble suppliants."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 15,
+      "title_zh": "辨析不合规祷告蒙允之特例与信徒祷告似未应允之谜",
+      "summary_zh": "加尔文解答两大疑问：约坦等情绪激动之祷蒙应允乃上帝特例护理，绝非供人效法；至于敬虔人祈求似未立即按意成就，引奥古斯丁指出上帝总按最有益于我们救恩的方式垂听，大卫求今生祝福亦出于特别启示。",
+      "key_quote_zh": "圣经中情绪激荡却蒙应允乃特例非榜样；主总按最有益于救恩之道垂听忠仆祈求。",
+      "modern_en": "Calvin notes irregular prayers answered like Jotham's are no models to copy, and citing Augustine shows God always answers for our true good."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 16,
+      "title_zh": "上帝慈悲宽容祷告中的软弱而不苛求完美无瑕",
+      "summary_zh": "加尔文温柔宽慰软弱信徒：上述祷告四法则绝非严苛铁律，好像信心悔改稍欠完美便遭主弃绝；只要信徒真心竭力挣脱阻挠、定睛朝向正确标竿不断努力，纵然尚未登峰造极，他们的微弱呼求仍蒙上帝喜悦接纳。",
+      "key_quote_zh": "祷告四法绝非拒人门外的苛律，只要定睛正标奋力前行，软弱微声仍蒙慈父喜悦接纳。",
+      "modern_en": "Calvin comforts weak believers that God does not reject imperfect prayer, welcoming sincere strivings that press toward the right aim."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 17,
+      "title_zh": "唯有奉独一中保耶稣基督之名方能坦然向父祈求",
+      "summary_zh": "加尔文指出，无人配凭己名站立至高上帝面前，故天父为解除我们的恐惧羞惭，特赐圣子耶稣基督作中保与辩护者；上帝一切应许在基督里皆是“是的、阿们”，唯有奉祂圣名祈求方有稳妥进路与蒙听确据。",
+      "key_quote_zh": "无人配凭己名朝见上帝，唯有奉独一中保耶稣基督之名，方能解除恐惧坦然蒙父垂听。",
+      "modern_en": "Calvin stresses none dare approach God in their own name, so the Father gave Christ our Mediator in whom all promises are 'yes and amen.'"
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 18,
+      "title_zh": "旧约历代圣徒亦靠中保蒙听而基督升天后进路更显明",
+      "summary_zh": "加尔文细辨基督说“到那日你们要奉我的名祈求”的时间节点：自创世以来一切蒙听祷告皆早已因中保缘故蒙允，但唯独在基督升天、借肉身开通又新又活之路后，这无价恩赐才全然向我们敞开，岂容轻忽。",
+      "key_quote_zh": "古今一切祷告皆因中保蒙听，基督升天后更开通又新又活之路，我们当双手紧紧领受。",
+      "modern_en": "Calvin notes saints were always heard through the Mediator, yet after Christ's ascension this new and living way shines openly for us to embrace."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 19,
+      "title_zh": "弃绝基督中保唯见主怒，且地上圣徒互代绝不损主荣",
+      "summary_zh": "加尔文宣告基督是通往上帝唯一道路，离此道者在主宝座前唯见忿怒惊恐；这绝不排斥地上活着的圣徒彼此代祷，但若滥用主所恩准的肢体互代来遮蔽独一中保基督的尊荣，则是极其狂妄的僭越。",
+      "key_quote_zh": "离了基督中保唯见主怒；地上圣徒互代全属主恩，绝不可滥用来遮蔽基督尊荣。",
+      "modern_en": "Calvin warns turning from Christ leaves only wrath, adding earthly saints' mutual prayer honors God only when it never dims Christ's sole glory."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 20,
+      "title_zh": "驳斥“基督为救赎中保、圣徒为代求中保”的诡辩",
+      "summary_zh": "加尔文怒斥经院诡辩派将基督贬为仅担临时任务的“救赎中保”，却把永恒“代求中保”让给圣徒的荒谬分裂；并引圣经与奥古斯丁力证基督已进入天上圣所，唯独祂直到世界末了常将远站外院子民的祷告呈献父前。",
+      "key_quote_zh": "绝不可把基督割裂为仅作救赎中保，唯有进入天上圣所的祂永恒替外院子民献上祷告。",
+      "modern_en": "Calvin demolishes splitting Christ's 'redemption' from saints' 'intercession,' proving Christ alone continually presents our prayers in heaven."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 21,
+      "title_zh": "驳斥教皇派向已故圣徒祈求代祷的四重荒谬与亵渎",
+      "summary_zh": "加尔文指出，即使天上已故圣徒祷告也必单靠基督之名，圣经从未教导向死去圣徒祈求；教皇派礼仪连篇累牍祈求亡圣、反将基督撇在一旁，既荒谬无据、违背圣言、扰乱良心，更是公然亵渎独一中保基督。",
+      "key_quote_zh": "向亡圣祈求毫无圣经依据，礼仪赞美连篇歌颂亡圣却绝口不提基督，实乃公然亵渎。",
+      "modern_en": "Calvin refutes praying to dead saints as unscriptural blasphemy, noting papal litanies pile honors on deceased saints while omitting Christ."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 22,
+      "title_zh": "向亡圣祈祷必滋生分工管事与篡夺主权的迷信狂乱",
+      "summary_zh": "加尔文揭示迷信一旦脱缰便无休止泛滥：世人既转向圣徒代祷，便按不同事务给各圣徒划分专责管辖，最终甚至狂妄把唯独归上帝与基督的属性权能套在死人头上，堕入不折不扣的魔鬼式狂乱迷信。",
+      "key_quote_zh": "迷信一旦脱缰便无止境泛滥，竟给亡圣划分专责甚至窃取上帝属性，堕为魔鬼式狂乱。",
+      "modern_en": "Calvin traces superstition's decay: assigning special domains to saints ends in devilishly transferring God's own attributes to the dead."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 23,
+      "title_zh": "驳斥强引天使服事、摩西撒母耳与大卫经文证亡圣代求",
+      "summary_zh": "加尔文逐一拆解对手强扯的圣经依据：天使本具奉差服事之职，亡圣则已歇工安息；耶利米书提及摩西撒母耳乃假设修辞而非亡灵代求；保罗论大卫更明言他只“服事了他那一世的人”，并未在死后代求后代。",
+      "key_quote_zh": "亡圣不同于奉差天使，圣经明言大卫只服事他那一世的人，绝无死后替后世代求之说。",
+      "modern_en": "Calvin refutes papal proof-texts from angels, Moses, and Samuel, citing Acts 13:36 that David served his own generation, not after death."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 24,
+      "title_zh": "反驳借“天上圣徒爱心更全备”妄测亡圣代祷的理智狂妄",
+      "summary_zh": "加尔文回应“天上圣徒爱心既已完全岂会不为地上代求”：我们无意好奇窥探天上奥秘，亡圣极可能一心仰望主旨成就而非牵挂世间琐事；肉体智慧本与上帝为敌，唯当降服理性虚妄、单单仰望上帝显明之旨意。",
+      "key_quote_zh": "切莫凭肉体理性好奇窥探天上亡圣心思，唯有谦卑降服、单按上帝显明旨意祈求。",
+      "modern_en": "Calvin rejects speculating on heavenly saints' charity: curbing curiosity, believers must humble reason and look solely to God's revealed will."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 25,
+      "title_zh": "驳斥曲解雅各祝福“归我名下”与因大卫缘故施恩之经文",
+      "summary_zh": "加尔文指出对手强扭创四八16与大卫经文极为拙劣：雅各说“愿他们归在我的名下”乃收养约瑟二子承继圣约家谱，而非叫人向死人祈祷；至于上帝屡言“为我仆人大卫的缘故”，乃因大卫预表独一中保基督。",
+      "key_quote_zh": "雅各留名乃延续圣约家谱，上帝为大卫缘故施恩乃因大卫预表基督，绝不可套于常人。",
+      "modern_en": "Calvin shows Jacob's blessing merely adopted Joseph's sons into the covenant, while pleas 'for David's sake' pointed solely to Christ."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 26,
+      "title_zh": "圣经记载圣徒祷告蒙听乃为勉励我们效法祈求而非求告圣徒",
+      "summary_zh": "加尔文指出，诗篇记载列祖呼求蒙救，目的正是激励我们效法他们直接向主呼求，从而同样蒙主垂听；上帝每次施援都在印证祂的良善与信实，叫我们确信亲自倚靠祂的盼望绝不羞愧落空，何需转求亡圣？",
+      "key_quote_zh": "圣经记圣徒蒙听乃激励我们效法他们直接呼求上帝，而非转去祈求圣徒作代祷中介。",
+      "modern_en": "Calvin explains biblical records of heard saints urge us to imitate their direct prayers to God, trusting his goodness without shame."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 27,
+      "title_zh": "总结求告圣徒乃六重亵渎，夺上帝荣耀并拆毁基督中保",
+      "summary_zh": "加尔文综述求告圣徒六大罪状：求告上帝乃胜过祭物的首要敬拜，转求他者便是明目张胆亵圣；它掠夺主荣、架空基督中保、违背圣言、缺乏先例、源于不信，更沦为求助虚幻圣徒。",
+      "key_quote_zh": "求告上帝乃胜过祭物的首要敬拜，转向圣徒祈祷便是亵圣，将基督中保化为乌有。",
+      "modern_en": "Calvin concludes invoking saints is sacrilege: prayer is chief worship due to God alone, and adding patron phantoms empties Christ's work."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 28,
+      "title_zh": "祷告的两大基本类别：祈求与感恩密不可分",
+      "summary_zh": "加尔文按保罗在提前二1的列举将祷告归为“祈求”与“感恩”两大不可分割的范畴：借祈求恳求我们向主倾吐需要、仰望万恩皆出于祂；一旦蒙恩领受，便立刻归荣耀与赞美给祂，使祈求与感恩永续循环。",
+      "key_quote_zh": "祈求与感恩密不可分：凡所求皆单仰望上帝，凡所得皆归荣耀给祂，形成永续循环。",
+      "modern_en": "Calvin pairs petition with thanksgiving, urging believers to seek every need from God and return every received gift back to him in praise."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 29,
+      "title_zh": "私祷与公祷、不住祷告的真义及反驳絮叨念经",
+      "summary_zh": "加尔文阐释“不住祷告”既指个人常存仰望之心的私祷，亦延伸至教会按公共秩序同心献上的公祷；并斥责教皇派与假冒为善者徒然絮叨重复的空话，重申基督亲口应许的祷告果效在历代教会中永恒有效。",
+      "key_quote_zh": "不住祷告既含个人私祷亦连教会有序公祷，绝非假冒为善者徒劳絮叨的机械念诵。",
+      "modern_en": "Calvin notes unceasing prayer spans private devotion and orderly public worship, condemning vain babbling while trusting Christ's promise."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 30,
+      "title_zh": "公共礼拜堂的合宜功用与严防迷信局限上帝于殿宇",
+      "summary_zh": "加尔文指出，上帝既命定公共祷告，礼拜堂便为此而设，信徒绝不可借口独自关门内室祷告而拒斥教会公祷；但同时须切记以赛亚与司提反的严厉警诫，绝不可迷信以为至高上帝受限于人手所造的建筑之中。",
+      "key_quote_zh": "信徒不可借口私祷而拒斥教会公祷，却也绝不可迷信以为至高上帝局限于人手殿宇中。",
+      "modern_en": "Calvin affirms churches as appointed places for common prayer—warning against skipping assembly—yet rebukes thinking buildings contain God."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 31,
+      "title_zh": "出声祷告与歌唱若非发自肺腑则毫无益处反惹主怒",
+      "summary_zh": "加尔文郑重指出，无论言辞或歌唱，若非发自心灵深处真情，在上帝面前毫无半分价值，单从唇喉发出反倒亵渎圣名、招致主怒；出声祷告在公祷中尤为合宜，使众弟兄同心一口公开见证信心、彼此激励效法。",
+      "key_quote_zh": "言辞歌唱若非发自肺腑反招主怒；公祷出声则令众肢体同心见证信心、彼此激励。",
+      "modern_en": "Calvin warns words and singing without heart provoke wrath, while audible public prayer unites believers to spur one another's faith."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 32,
+      "title_zh": "教会圣诗歌唱的古老传统与庄重造就原则",
+      "summary_zh": "加尔文援引哥林多前书与歌罗西书证明，教会歌唱圣诗源远流长且为使徒所行，务须“用灵歌唱、也用悟性歌唱”彼此教导劝戒；凡纯为迎合耳目娱乐而作的轻浮曲调，既失教会庄严，更必极大冒犯上帝。",
+      "key_quote_zh": "教会圣诗须用灵与悟性歌唱以造就教导，纯为取悦耳目的轻浮曲调失庄严且惹主厌。",
+      "modern_en": "Calvin defends ancient apostolic church singing with spirit and understanding, rejecting ear-tickling melodies unworthy of the Church's majesty."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 33,
+      "title_zh": "公祷必用会众通晓的本地语言及屈膝免冠之礼的意义",
+      "summary_zh": "加尔文据教会本质与使徒权威断言，公祷绝不可沿袭令人听不懂的拉丁文等外语，必用本地通用语言，使全会众明白并得造就；至于屈膝与脱帽等合宜外在仪态，则是帮助我们心志升向更高敬畏的敬虔操练。",
+      "key_quote_zh": "公祷必用会众听懂的本地语言方能造就全教会，而屈膝等外在仪态旨在提振内心敬畏。",
+      "modern_en": "Calvin insists public prayer use the vernacular for church edification rather than Latin, noting kneeling and bare heads aid reverence."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 34,
+      "title_zh": "主祷文彰显天父无限俯就慈爱并扫除一切疑虑",
+      "summary_zh": "加尔文转入详释主祷文，盛赞天父借爱子赐下此祷告典范彰显何等无限良善与俯就：上帝不仅劝勉我们凡事求告，更由独生圣子亲自将合宜言辞放在我们嘴里，彻底扫除我们不知当如何祈求的一切迟疑，何等宝贵。",
+      "key_quote_zh": "上帝独生子亲将合宜祷词放于我们唇边，扫除一切迟疑，显明天父无限俯就慈爱。",
+      "modern_en": "Calvin marvels at the Father's condescension in the Lord's Prayer, where God's Son puts right words on our lips to remove all hesitation."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 35,
+      "title_zh": "主祷文六祈求结构：前三求主荣耀、后三求己救恩",
+      "summary_zh": "加尔文认为主祷文由六项祈求构成（不采七分法，因第六求中“不叫遇见试探、救脱离凶恶”乃转折合为一体），分为两大主部：前三求专仰上帝荣耀，后三求关乎自身需要——即便为己求，终极旨归仍归上帝荣耀。",
+      "key_quote_zh": "主祷文六求分两大部：前三单求上帝荣耀，后三虽涉己需，终极旨归仍归上帝荣耀。",
+      "modern_en": "Calvin groups the Lord's Prayer into six petitions in two halves—three for God's glory, three for our needs—all aimed at glorifying God."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 36,
+      "title_zh": "称呼“我们在天上的父”蕴含奉主名、除疑虑与单仰靠",
+      "summary_zh": "加尔文指出，开口称上帝为“父”即暗含三重深意：唯有奉基督之名方敢称父；既面对慈父便当抛弃一切猜疑胆怯；天父既丰盛仁厚，除祂以外另寻他助便是污蔑天父贫乏无力或冷酷严苛。",
+      "key_quote_zh": "称上帝为父即奉基督名抛弃猜疑；另寻他助便是污蔑丰盛仁厚的天父贫乏或冷酷。",
+      "modern_en": "Calvin notes calling God 'Father' pleads Christ's name, banishes distrust, and forbids seeking rival aids that insult his rich kindness."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 37,
+      "title_zh": "罪咎感不阻儿女呼父：浪子归家与圣灵作收养见证",
+      "summary_zh": "加尔文安慰因罪自责不敢称父的软弱良心：正如浪子回转时本身谦卑认罪便是父前最好的中保，我们有基督作凭据、圣灵作收养见证；每逢心存胆怯迟疑，正该求主赐下圣灵宽宏引领，叫我们坦然放胆祈求。",
+      "key_quote_zh": "基督作凭据、圣灵作见证，罪咎拦不住浪子回父怀；胆怯时正求圣灵引我们放胆求。",
+      "modern_en": "Calvin comforts sin-burdened souls with the prodigal son, Christ's pledge, and the Spirit's witness, urging us to ask God to cure our timidity."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 38,
+      "title_zh": "称“我们的父”提醒弟兄相爱与在主家中的团契连结",
+      "summary_zh": "加尔文指出，主不教各人孤立自称“我父”，乃命众人同呼“我们的父”，深刻提醒我们既凭同一白白怜悯同作天父儿女，弟兄间当怀何等炽热爱心；我们一切祈祷皆须顾念主在祂国度与家中所建立的整体团契。",
+      "key_quote_zh": "主命我们同呼我们的父而非我父，提醒一切祷告须怀弟兄之爱顾念上帝家中的团契。",
+      "modern_en": "Calvin notes praying 'Our Father' rather than 'My Father' fosters brotherly love, tying every prayer to the fellowship of God's household."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 39,
+      "title_zh": "为己或特定人专祈仍须心怀整体教会与和睦相爱",
+      "summary_zh": "加尔文补充指出，称“我们的父”绝不妨碍我们为自己或特定对象具体代求，只要心思不脱离整个教会团契并常与之相连，具体祈求仍具公共属性；保罗叮嘱“无忿怒、无争论”举手祷告，正显纷争必拦阻祷告。",
+      "key_quote_zh": "为己或他人专祈只要心系整体教会便不失公共之爱，而保罗警诫纷争忿怒必拦阻祷告。",
+      "modern_en": "Calvin clarifies specific personal prayers remain common when mindful of the whole Church, citing 1 Timothy 2:8 that dissension blocks prayer."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 40,
+      "title_zh": "在天上的三重安慰与警戒：超越受限全能掌权",
+      "summary_zh": "加尔文解释“在天上”绝非把上帝关在苍穹界限之内，因天和天上的天尚不足容祂；此语赐下三重安慰并防备三误——显明主超越世俗有限、全能统管万有、鉴察义人；凡不笃信主眼看顾义人者，祷告必满疑惑动摇。",
+      "key_quote_zh": "在天上绝非局限主空间，乃宣告祂超越有限、全能统管且看顾义人，扫除祷告疑云。",
+      "modern_en": "Calvin explains 'in heaven' never confines God spatially, but lifts us above earthly limits to trust his sovereign reign and watchful eyes."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 41,
+      "title_zh": "第一祈求“愿人都尊你的名为圣”：止息亵渎、显明威严",
+      "summary_zh": "加尔文指出，竟须求上帝之名被尊为圣，本身便暴露人类忘恩狂傲、竭力贬损主荣的深重羞耻；此求虽不能令恶人损主荣耀分毫，却祈求主止息世间一切诽谤亵渎与蒙蔽主荣之恶，使上帝威严越发灿烂显扬。",
+      "key_quote_zh": "第一祈求祈愿止息世间一切亵渎毁谤，使上帝的圣名与至高威严在全地越发灿烂显扬。",
+      "modern_en": "Calvin notes needing to pray 'Hallowed be thy name' exposes human shame, asking God to silence blasphemy and display his majesty ever brighter."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 42,
+      "title_zh": "第二祈求“愿你的国降临”：圣道治民并除灭一切敌挡",
+      "summary_zh": "加尔文指出，虽然本求与第一求相通，因我们对至大之事素来迟钝，故须单独详述：祈求上帝借圣道与圣灵治服管教子民、遏制恶人猖狂，直至基督以口中之气灭绝敌基督，以荣光降临彻底扫清一切不敬虔。",
+      "key_quote_zh": "愿你的国降临乃求主借圣道治服子民、遏制邪恶，直至基督荣临彻底灭绝不敬。",
+      "modern_en": "Calvin explains 'Thy kingdom come' wakes our dullness, praying God rule by Word and Spirit until Christ's coming destroys all ungodliness."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 43,
+      "title_zh": "第三祈求“愿你的旨意行在地上”：顺服主显明圣言之旨",
+      "summary_zh": "加尔文精准辨析此“旨意”并非上帝掌管万有、无人能违的隐秘永旨，而是圣言所显明要求我们甘心顺服的旨意；凡归顺主者如天上天使甘心遵行，而顽梗恶人纵然违愿抗拒，至终也必在羞辱毁灭中不得不服主旨。",
+      "key_quote_zh": "此求所指非隐秘永旨乃圣言显明之旨：求世人甘心顺服，而非如恶人违愿取辱。",
+      "modern_en": "Calvin contrasts God's revealed will in Scripture with his secret decree, praying earth obey willingly rather than unwillingly to ruin."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 44,
+      "title_zh": "第四祈求“日用的饮食”：凡劳碌所得皆赖天父赐福",
+      "summary_zh": "加尔文转入第二部分关乎己需的三求，强调即或饮食仍归主荣：“饮食”涵括今生所需一切，“今日”教导知足不过分忧虑；称其为“我们的”却仍求主“赐给”，因纵是双手辛劳所得，全赖上帝赐福方能成事。",
+      "key_quote_zh": "纵然饮食看似凭己手艺辛劳所得，仍须日日求主赐给，因唯有上帝赐福方叫劳碌成事。",
+      "modern_en": "Calvin explains 'daily bread' covers all earthly needs, teaching that even what our own hands earn succeeds solely through God's daily blessing."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 45,
+      "title_zh": "第五祈求“免我们的债”：斥功德补赎与今生无罪完美论",
+      "summary_zh": "加尔文指出，第五、六求囊括新约核心（赦罪与律法刻心）；称罪为“债”粉碎功德补赎与今生无罪完美狂梦；免人债绝非换取赦免的功劳，乃是证明真儿女资格的印记。",
+      "key_quote_zh": "免我们的债粉碎自救补赎与无罪幻想；饶恕人非买赦之功，乃敢称父的儿女印记。",
+      "modern_en": "Calvin notes 'forgive our debts' refutes merit and perfectionism, while forgiving others marks us as true children without buying pardon."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 46,
+      "title_zh": "第六祈求：不叫遇见试探与求主武装护卫争战",
+      "summary_zh": "加尔文指出，本求对应律法刻心之约，因顺服伴随持续属灵争战，面对私欲与撒但左右诡计唯求主赐军装克胜；非求免除一切试炼，乃求不被胜过、不落入主弃绝的蒙蔽硬心。",
+      "key_quote_zh": "顺服伴随不息争战，第六求祈求主赐军装护卫得胜，不被撒但诡计与私欲吞没。",
+      "modern_en": "Calvin reads the sixth petition as seeking divine armor in spiritual battle—not dodging every test, but staying safe from Satan and ruin."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 47,
+      "title_zh": "后三求的公共胸怀与颂赞结语、“阿们”之深意",
+      "summary_zh": "加尔文指出，后三求皆用复数“我们”，足证基督徒祷告必具公共胸怀，顾念教会造就与属灵相交；颂赞结语与“阿们”表明信徒不靠己配，单凭上帝本性、国度权柄与荣耀仰望。",
+      "key_quote_zh": "后三求用复数彰显教会相交，颂赞与阿们则宣告祷告把握全在主本性而非己配。",
+      "modern_en": "Calvin highlights the plural 'us' as proving prayer's communal scope, while the doxology and 'Amen' anchor confidence solely in God's own nature."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 48,
+      "title_zh": "主祷文乃包罗万象的合法祷告准则，越此者皆属妄求",
+      "summary_zh": "加尔文指出，凡我们应当且能够向上帝祈求的一切，无一不尽数囊括于永恒智慧圣子基督所传授的这道典范之中；故特土良精辟称主祷文为“合法的祷告”，暗指凡背离此纲领准则的祈求皆属越轨妄求。",
+      "key_quote_zh": "主祷文囊括凡合宜可求的一切，正如特土良称之为合法的祷告，越出此规者皆属妄求。",
+      "modern_en": "Calvin calls the Lord's Prayer the complete rule of all we rightly ask, citing Tertullian's title—'Lawful Prayer'—against stray desires."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 49,
+      "title_zh": "不必机械拘泥字句，但一切祷词内容必契合主祷文精义",
+      "summary_zh": "加尔文澄清我们绝非被死板捆绑到一字不许更改，圣经中许多圣灵默示的祷告虽措辞迥异却极有益处；但万变不离其宗，任何祷告的内容旨趣皆必受此天上智慧法则规范——上帝教导了祂所要的，祂所要的尽属必需。",
+      "key_quote_zh": "祷告不必拘泥主祷文字句，精义必契合于此：上帝教导了祂所要，祂所要尽属必需。",
+      "modern_en": "Calvin clarifies we may use different words like biblical saints, provided every petition stays within Christ's rule of heavenly wisdom."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 50,
+      "title_zh": "定时祷告助软弱与将一切祈愿降服于上帝美意",
+      "summary_zh": "加尔文指出，虽当不住祷告，但顾念本性软弱迟钝，宜设定时祷告扶持警醒并防迷信刻板；更要紧是将一切祈愿套上辔头降服主旨，尊主为万愿主宰而非反过来给上帝立法。",
+      "key_quote_zh": "定时祷告扶助软弱迟钝，一切祈愿须套上辔头顺服主旨，绝不可反给上帝立法。",
+      "modern_en": "Calvin advises fixed prayer hours to aid our sluggishness while reining in all desires under God's will instead of dictating terms to him."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 51,
+      "title_zh": "效法圣经恒切忍耐祷告，切忌给上帝限定应允的时间方式",
+      "summary_zh": "加尔文劝勉我们在顺服护理中操练恒切祷告，搁置私心焦躁、耐心等候主按祂至善时刻显明垂听；切忌妄自给上帝限定时辰与方式，免得像民数记中以色列人强求肉食反吞下主烈怒一般，蒙允反不如不允。",
+      "key_quote_zh": "恒切忍耐候主按时施恩，切忌强限主时辰方式，免如以色列人强求肉食反吞下主烈怒。",
+      "modern_en": "Calvin urges patient perseverance under providence without dictating God's timing, warning from Numbers 11 that granted cravings can bring wrath."
+    },
+    {
+      "book": 3,
+      "chapter": 20,
+      "section": 52,
+      "title_zh": "信心的尊荣：即便感官未见果效仍笃信得着至善应允",
+      "summary_zh": "加尔文总结祷告一章高赞信心的尊荣：纵然久候之后肉眼感官仍未察觉果效，真信心仍笃定自己已从信实之主得着最有益之物；且信徒虽盼望稳固如磐，仍绝不停止恒切祈求，因缺乏坚忍的祷告绝无善果。",
+      "key_quote_zh": "纵久候未见肉眼果效，信心仍笃信主已赐至善；盼望虽稳仍须恒切，无坚忍无善果。",
+      "modern_en": "Calvin crowns prayer with faith's dignity: even when senses perceive no answer yet, faith trusts God grants what is best and never quits praying."
+    },
+    {
+      "book": 3,
+      "chapter": 21,
+      "section": 1,
+      "title_zh": "永恒拣选奥秘与当以圣经启示为探究界限",
+      "summary_zh": "加尔文指出，生命之约既未均等传遍万民，听道者回应亦迥异，这莫测深渊皆归源于上帝永恒拣选的美意；探讨此奥秘绝不可越出圣言界限，主已在圣经中显明凡于我们救恩有益的隐秘旨意。",
+      "key_quote_zh": "生命之约回应迥异归源于永恒拣选，探究奥秘唯当止步于圣经所启示的界限之内。",
+      "modern_en": "Calvin traces unequal gospel reception to eternal election, urging humility to stay strictly within what God revealed in Scripture."
+    },
+    {
+      "book": 3,
+      "chapter": 21,
+      "section": 2,
+      "title_zh": "引奥古斯丁与箴言警戒僭越窥探天庭奥秘",
+      "summary_zh": "加尔文引奥古斯丁劝勉信徒紧守信心正道、步入君王内室领受智慧宝藏，同时借基督“你们如今担当不了”与箴言“吃蜜过多是不好的，考究自己的荣耀也是可厌的”，警告狂妄窥探奥秘必自取灭亡。",
+      "key_quote_zh": "紧守信心正道方入智慧宝库，若如贪食过多蜂蜜般狂妄窥探隐秘奥义必自招毁灭。",
+      "modern_en": "Calvin cites Augustine and Proverbs 25:27 to warn that while faith leads into divine wisdom, presumptuous prying beyond Scripture brings ruin."
+    },
+    {
+      "book": 3,
+      "chapter": 21,
+      "section": 3,
+      "title_zh": "反驳讳言预定论的退缩：当照圣言分寸宣讲",
+      "summary_zh": "加尔文评价主张绝口不提预定论、视之如暗礁避之唯恐不及的温和派：他们敬重奥秘的节制固然可嘉，但矫枉过正；按摩西在申命记所立原则，凡主隐秘之事人不可窥探，然凡已启示于圣言者必当宣讲。",
+      "key_quote_zh": "对预定论既不越界窥探隐秘，亦不讳莫如深，凡圣言所启示者皆必当放胆宣讲。",
+      "modern_en": "Calvin faults well-meaning critics who silence predestination: we must neither pry into hidden decrees nor suppress what Scripture teaches."
+    },
+    {
+      "book": 3,
+      "chapter": 21,
+      "section": 4,
+      "title_zh": "驳斥以恶人亵渎或恐拌信徒为由封锁预定真道",
+      "summary_zh": "加尔文驳斥两大反对借口：若因不敬虔者借预定论嘲弄亵渎便闭口不言，那几乎所有基督教基要真理都得隐藏；真理必自辩护；至于借口此道危害信徒而封锁主言，实乃公然指责上帝失察误传害教会之语。",
+      "key_quote_zh": "凡借口危害信徒而封锁预定真道者，实乃狂妄指责上帝失言，竟容有害之语流入教会。",
+      "modern_en": "Calvin rejects hiding predestination over scoffs or fears of harm, since banning God's revealed Word accuses God of harming his Church."
+    },
+    {
+      "book": 3,
+      "chapter": 21,
+      "section": 5,
+      "title_zh": "辨明预知与预定：拣选根源乃上帝美意非预知",
+      "summary_zh": "加尔文界定预定是上帝收纳一些人得永生、判另一些人受永死的永恒旨意；上帝虽兼有预知与预定，但把预知说成预定之因实属荒谬；正如亚伯拉罕后裔白白蒙选而万邦被撇弃，即使受管教流放亦未废除拣选。",
+      "key_quote_zh": "上帝虽兼有预知与预定，但以预知为预定之因实属荒谬；拣选唯出于上帝白白美意。",
+      "modern_en": "Calvin affirms both foreknowledge and predestination yet denies prescience causes election, citing Israel's free choice over all nations."
+    },
+    {
+      "book": 3,
+      "chapter": 21,
+      "section": 6,
+      "title_zh": "亚伯拉罕后裔中的第二层特殊拣选：以撒与雅各",
+      "summary_zh": "加尔文揭示拣选的第二重更狭小精准的显明：同属亚伯拉罕血脉，主却弃以实玛利选以撒、弃长子以扫立次子雅各为承嗣；主借此以双倍恩情责备以色列忘恩，显明恩典拣选远超越肉身血统承袭。",
+      "key_quote_zh": "同为亚伯拉罕后裔却弃以扫选雅各，彰显特殊拣选恩典超越肉身血统，全凭上帝主权。",
+      "modern_en": "Calvin traces a narrower election within Abraham's own house—choosing Isaac over Ishmael and Jacob over Esau—to show grace transcends lineage."
+    },
+    {
+      "book": 3,
+      "chapter": 21,
+      "section": 7,
+      "title_zh": "新约中对具体个人的白白拣选及确凿救恩结局",
+      "summary_zh": "加尔文继而推至新约个人层面的拣选：唯有看见上帝按隐秘旨意不仅向具体个人赐下救恩机会，更稳妥分派救恩使结局确凿无疑，白白拣选才算阐明完备；随后当直面学界争议与不敬虔者的曲解。",
+      "key_quote_zh": "白白拣选最终落实于具体个人，上帝不仅赐下救恩机会，更稳妥分派确凿无疑的救恩。",
+      "modern_en": "Calvin completes election at the individual level: God not merely offers salvation, but securely assigns it to chosen persons with certainty."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 1,
+      "title_zh": "以弗所书力证拣选全凭主美意而非预知人的功德",
+      "summary_zh": "加尔文反驳“上帝按预知功德拣选”之俗见，引以弗所书一4–5“创立世界以前在基督里拣选我们、按己意所喜悦预定我们”：保罗鲜明将上帝美意与一切人类功德对立，圣洁生活乃拣选所结之果而非其因。",
+      "key_quote_zh": "圣洁生活绝非蒙拣选的原因，而是上帝在创世前按己意白白拣选所结出的果子与目的。",
+      "modern_en": "Calvin refutes merit-based foreknowledge from Ephesians 1:4–5: God's good pleasure excludes merit, making holiness election's fruit."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 2,
+      "title_zh": "细析以弗所书各子句：一切救恩皆源于创世前恩典",
+      "summary_zh": "加尔文逐一拆解弗一章关于谁蒙选、何时、在谁里面、为何目的与凭何缘由的紧密关联：既直称信徒为“蒙拣选者”便不容曲解；一切属灵恩典与永生皆涌自同一源头——上帝在人出生前已凭己意预备恩典。",
+      "key_quote_zh": "一切永生与恩典皆涌自同一源头：上帝在人出生前已按己意拣选并预留所要赐的恩典。",
+      "modern_en": "Calvin dissects every clause of Ephesians 1 to show all spiritual blessings flow from one fountain: God's choice before birth to bestow grace."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 3,
+      "title_zh": "上帝美意掌权处丝毫不考虑过去或将来的善工",
+      "summary_zh": "加尔文援引提后一9“不是按我们的行为，乃是按他的旨意和恩典”及基督教训印证：凡上帝美意掌权之处，一切过去或未来的善工皆不入考量；世人全靠上帝先行的良善蒙恩，己身毫无博取主恩之资。",
+      "key_quote_zh": "上帝美意掌权处丝毫不计较过往或未来善工，人类救恩全亏欠于上帝先行的白白良善。",
+      "modern_en": "Calvin cites 2 Timothy 1:9 and Christ to prove God's good pleasure considers neither past nor future works, resting wholly on prior grace."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 4,
+      "title_zh": "罗马书九章力证并非血统以色列皆真以色列",
+      "summary_zh": "加尔文详析罗马书九章：针对犹太人血统骄傲，保罗明言虽同享先祖名分却非人人同承救恩产业；经文刻意使用“旨意”与“拣选”二词，彻底排除了世人在上帝隐秘旨意之外所杜撰的一切外在拣选原因。",
+      "key_quote_zh": "保罗在罗马书九章特用旨意与拣选二词，彻底排除上帝隐秘美意之外的一切原因。",
+      "modern_en": "Calvin expounds Romans 9 against Jewish pride, showing Paul's terms 'purpose' and 'election' exclude every cause outside God's secret counsel."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 5,
+      "title_zh": "驳斥混淆双子之例：长幼易位专为一举剥夺肉体自夸",
+      "summary_zh": "加尔文驳斥妄图把过去或未来善工塞进双子之例的遁词：双子尚未出生、善恶未行便定下大要服事小，全凭召人的主；上帝屡屡打破长子常例（舍以实玛利选以撒、越玛拿西立以法莲），正是专要剥夺肉体一切自夸。",
+      "key_quote_zh": "双子未生善恶未行已定拣选，上帝屡破长子常例，专为一举剥夺肉体一切自夸的资本。",
+      "modern_en": "Calvin rejects smuggling works into Jacob and Esau's choice before birth, noting God bypassed firstborns to strip flesh of all boasting."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 6,
+      "title_zh": "回应“长子名分仅属今生”之难并辨明主动的预知",
+      "summary_zh": "加尔文反驳轻看旧约长子名分仅关今世福泽、甚至指责保罗引经不当的论调：旧约名分正预表天国基业；且圣经所谓“按先见蒙拣选”并非被动旁观的推测，而是上帝主动拣选施恩之举，一切功劳单归上帝。",
+      "key_quote_zh": "圣经所言按先见蒙拣选绝非被动旁观推测，乃是上帝主动施恩拣选，全功单归于上帝。",
+      "modern_en": "Calvin defends Paul's primogeniture typology and defines biblical foreknowledge not as passive viewing, but as God's active, gracious choice."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 7,
+      "title_zh": "基督亲口定案：凡父所赐给我的必到我这里来",
+      "summary_zh": "加尔文请至高审判主基督亲自定案：面对听众刚硬不信的绊脚石，基督宣告“凡父赐给我的必到我这里来，一个也不失落”（并妥善解释犹大并非真在选民之列），证明上帝收养儿女的内在原因全在祂隐秘美意之中。",
+      "key_quote_zh": "基督宣告凡父所赐的必来且永不失落，定案收养儿女的唯一内在原因在主美意。",
+      "modern_en": "Calvin cites Christ in John 6:37—solving the Judas issue—to prove adoption's sole intrinsic cause rests in the Father's good pleasure."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 8,
+      "title_zh": "回应早期教父观点并引晚年奥古斯丁名言力证唯独恩典",
+      "summary_zh": "加尔文坦承俄利根、耶柔米乃至早期奥古斯丁曾误以为上帝按预见回应分赐恩典，但奥古斯丁深研圣经后公开撤回谬见；奥古斯丁名言千古不磨：“上帝的恩典不是寻找配被拣选的人，而是造就配被拣选的人。”",
+      "key_quote_zh": "奥古斯丁晚年撤回旧误留下名言：上帝恩典不是寻找配选之人，而是造就配选之人。",
+      "modern_en": "Calvin notes early fathers erred until mature Augustine retracted it: God's grace does not find people fit to be chosen—it makes them fit."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 9,
+      "title_zh": "驳斥托马斯·阿奎那曲折为预知功德留后门的精细诡辩",
+      "summary_zh": "加尔文拒绝阿奎那的繁琐区分——声称预知功德虽非预定行为之因，却可从受造物估算角度算作预定荣耀之因；并引古教父论外邦蒙召之言警诫：凡将上帝拣选归功于人的功德者，乃是狂妄“越过当有的智慧”。",
+      "key_quote_zh": "阿奎那以繁琐区分替预知功德留后门徒劳无益，凡将拣选归功于功德者皆属越分妄智。",
+      "modern_en": "Calvin dismisses Thomas Aquinas's subtle loophole for foreseen merit, citing ancient wisdom against attributing election to human works."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 10,
+      "title_zh": "调和普世福音邀请与特殊拣选：被召多、选上少与坚忍",
+      "summary_zh": "加尔文回应温和派质疑“普世呼召岂不与特殊拣选矛盾”：外在福音普传绝不废除内在特殊恩典，诚如主言“被召多、选上少”，唯蒙父教导者才来；此等经文亦印证拣选必坚忍到底。",
+      "key_quote_zh": "福音普传绝不废除特殊拣选恩典，唯蒙父内在教导者才归基督，且必蒙保守坚忍到底。",
+      "modern_en": "Calvin reconciles universal gospel calls with special grace—'many called, few chosen'—showing Christ's promises also seal perseverance."
+    },
+    {
+      "book": 3,
+      "chapter": 22,
+      "section": 11,
+      "title_zh": "论遗弃：正如雅各白白蒙爱，以扫被弃唯归上帝公义旨意",
+      "summary_zh": "加尔文转论遗弃：正如雅各未行善即蒙爱，以扫未犯罪已被恶，强塞行为进去便是曲解保罗；上帝要怜悯谁就怜悯谁、要叫谁刚硬就叫谁刚硬，明告世人绝不可在上帝至高公义旨意之外另寻拣选或遗弃的原因。",
+      "key_quote_zh": "上帝要怜悯谁就怜悯谁、要叫谁刚硬就叫谁刚硬，世人绝不可在主旨之外另寻原因。",
+      "modern_en": "Calvin turns to reprobation from Romans 9:13: as Jacob was loved without merit, Esau was rejected solely by God's righteous will."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 1,
+      "title_zh": "驳斥只认拣选不认遗弃的自相矛盾与狂妄质问上帝",
+      "summary_zh": "加尔文指出，人心一闻预定论便如听战号躁动狂怒；不少人承认识选却否认遗弃，实属无知矛盾——离遗弃便无拣选；凡抗拒使徒所传主旨妄与主辩者，实乃藐视天使所敬拜的深谋。",
+      "key_quote_zh": "承认拣选却否认遗弃实属无知矛盾，离了对照的遗弃便无拣选可言，人岂敢与主争辩。",
+      "modern_en": "Calvin notes admitting election while denying reprobation is absurd—one implies the other—rebuking mortals who fight counsels angels adore."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 2,
+      "title_zh": "回应“无罪定灭亡岂非不公”一：上帝旨意即公义最高准则",
+      "summary_zh": "加尔文逐一驳斥狂徒对上帝公义的亵渎：愚昧人妄把上帝押上人类法庭受审，不知上帝的旨意本身便是公义至高准则；企图越界追问主旨背后更高缘由者，当以诗五一4警醒自止。",
+      "key_quote_zh": "上帝旨意本身便是公义至高准则，绝不可妄把造物主押上人类理性的法庭受审。",
+      "modern_en": "Calvin answers charges of divine injustice: God's will itself is the highest rule of righteousness, silencing proud critics with Psalm 51:4."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 3,
+      "title_zh": "回应“岂非不公”二：上帝不亏欠人，被弃者罪证刻于良心",
+      "summary_zh": "加尔文提出第二重圣经武器：上帝本不亏欠任何受造物，且祂对沦陷罪恶污秽之人的恨恶完全公义；无论被弃恶人如何狡辩推诿，他们自己的罪责早已深深镌刻在良心之上，时时在内心向他们作见证、定其有罪。",
+      "key_quote_zh": "上帝不亏欠世人分毫，而被弃恶人自己的罪责早深镌良心，永难借推诿抹去。",
+      "modern_en": "Calvin adds God owes mortals nothing and justly hates sin, while reprobates cannot erase guilt engraved indelibly on their consciences."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 4,
+      "title_zh": "回应预定犯罪之难：在堕落亚当中败坏与弃绝",
+      "summary_zh": "加尔文直面极其尖锐的反诘——人类岂非因主命定亚当堕落而招致定罪？他回护保罗教训指出：选民蒙恩显明上帝美意，而其余人在堕落背叛中自证遭主撇弃，对此除隐藏在上帝隐秘旨意中的遗弃外，别无他因可寻。",
+      "key_quote_zh": "选民归主显明上帝慈爱美意，其余人背叛堕落显其遭弃，此奥秘归于主隐秘旨意。",
+      "modern_en": "Calvin answers the charge of preordained sin via Paul: the fall proves reprobates abandoned, rooting reprobation in God's secret counsel."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 5,
+      "title_zh": "引保罗与奥古斯丁重申人类理性岂能限制无限上帝",
+      "summary_zh": "加尔文面对摩尼派与伯拉纠派控告护理，引保罗与奥古斯丁宣告：上帝筹算深广远超渺小人智，岂能要求全能主受限于浅陋理性？唯当紧随圣灵借保罗所发圣言，离主言便失善言。",
+      "key_quote_zh": "岂能把全能上帝限于渺小人智尺度？人一旦停止随圣言说话，便立刻失了正言。",
+      "modern_en": "Calvin cites Paul and Augustine against providence's critics: God's infinite counsels exceed us, and we lose true speech outside his Word."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 6,
+      "title_zh": "驳斥“既属必然主便不当责罪”并评瓦拉对预知与定旨之辨",
+      "summary_zh": "加尔文剖析恶人借“必然性”替罪开脱之诡辩：表面替罪人脱罪，实则反控公义审判官；评析古说不足后赞同瓦拉洞察——万事必成非单因预知，乃因上帝主权命定，徒争预知无益。",
+      "key_quote_zh": "万事皆出于上帝至高主权命定，徒争预知无益，罪人亦绝不能借必然性开脱罪责。",
+      "modern_en": "Calvin refutes excusing sin by necessity, agreeing with Valla that debating bare foreknowledge fails when all events follow God's decree."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 7,
+      "title_zh": "论证亚当堕落未脱上帝永旨并引奥古斯丁赞颂护理深意",
+      "summary_zh": "加尔文反驳“上帝未命定亚当堕落、仅任自由意志自决”：行作万事的主岂会造人却对其终局全无定旨？引奥古斯丁精辟总结：主在堕落救赎中既显自由意志软弱，更显恩典公义大能。",
+      "key_quote_zh": "行作万事的主岂造人而无定旨？奥古斯丁言此既显自由意志无能，更显恩典公义。",
+      "modern_en": "Calvin argues God did not make Adam without purpose, citing Augustine that the fall displays free will's frailty alongside grace and justice."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 8,
+      "title_zh": "驳割裂旨意与允许并劝甘于无知乃是真学问",
+      "summary_zh": "加尔文戳破“仅出允许、不出旨意”的软弱遁词：上帝为何允许，岂非因祂愿意允许？并劝勉敬虔者安于敬畏节制：对不能知、不许知的上帝奥秘甘于无知乃是真学问，强探反成癫狂。",
+      "key_quote_zh": "对所不能知、不许知的上帝奥秘甘于无知乃是真学问，妄图强行窥探反倒是一种癫狂。",
+      "modern_en": "Calvin rejects splitting permission from will—God permits only because he wills—adding reverent ignorance of forbidden secrets is learning."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 9,
+      "title_zh": "恶人灭亡的近因全出自身堕落败坏而非归咎上帝",
+      "summary_zh": "加尔文指出，虽难堵不敬虔者的嘀咕，但前论已拆穿一切归咎上帝的借口：被弃者妄借永旨开脱，殊不知招致灭亡的实质根源全在于人自己——是他自己从受造纯洁堕入罪恶污秽中。",
+      "key_quote_zh": "恶人灭亡的实质根源全出己身，全因从受造纯洁堕入罪恶污秽，绝不可归咎上帝。",
+      "modern_en": "Calvin strips blasphemous excuses: reprobates draw their own ruin's matter from themselves by degenerating from original purity into vice."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 10,
+      "title_zh": "驳斥预定论令上帝“偏待人”：蒙召者多非世上尊贵有能",
+      "summary_zh": "加尔文驳斥第三重诽谤——诬称主权拣选令上帝“偏待人”：偏待人乃指因受造物外在尊卑徇私；但林前一26明言蒙召者按肉体有智慧、有能力、尊贵的并不多，铁证主绝不偏待人。",
+      "key_quote_zh": "林前一章明言蒙召者按肉体尊贵有能的不多，铁证上帝白白施恩绝非看外貌偏待人。",
+      "modern_en": "Calvin refutes charging predestination with partiality, citing 1 Corinthians 1:26—few wise, mighty, or noble called—to clear God."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 11,
+      "title_zh": "驳不同待遇即不公：上帝不欠债有权白白怜悯",
+      "summary_zh": "加尔文驳斥“既皆有罪便当同罚，否则公义不均”的谬论：反问对手岂把上帝当成欠罪人债的债务人？主圈众人在不顺服中正为怜恤众人，然主不亏欠任何人，正如罗十一35所问“谁先给了祂，使祂后来偿还呢”？",
+      "key_quote_zh": "上帝不亏欠任何罪人半分债务，祂在全有罪的人类中白白怜悯所愿怜悯者，绝无不公。",
+      "modern_en": "Calvin rejects claiming unequal mercy is unjust: since all are guilty and God is debtor to none (Rom. 11:35), sparing some wrongs no one."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 12,
+      "title_zh": "驳斥预定论助长放纵怠惰：纵欲抗主反成被弃明证",
+      "summary_zh": "加尔文驳斥“生死既由永恒定旨敲定，行善便毫无意义”的恶毒推论：凡借口预定论而放纵行恶、放弃追求圣洁者，不仅无法改写上帝旨意，反倒用自己的肆意妄为招致主怒，亲手显明上帝定罪判决已落在自己头上。",
+      "key_quote_zh": "借口预定论放纵作恶者非但难避主旨，反亲手显明上帝定罪的记号已落在自己身上。",
+      "modern_en": "Calvin answers that predestination breeds license: reckless sinners using God's decree to excuse evil merely reveal clear marks of his wrath."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 13,
+      "title_zh": "驳斥预定论废掉敬虔劝勉：当如奥古斯丁公开宣讲此道",
+      "summary_zh": "加尔文驳斥预定论令一切劝善归于无用的恶意中伤，推崇奥古斯丁《论责备与恩典》一书的透彻答辩，并重申牧者绝不可隐瞒预定论：正因宣讲预定论，有耳可听者才懂得因恩典绝不夸耀自己，单单指着上帝夸口。",
+      "key_quote_zh": "预定论非但不废劝勉，更当放胆宣讲，叫蒙白白恩典者绝不自夸、单单夸耀上帝。",
+      "modern_en": "Calvin follows Augustine in denying predestination kills exhortation, urging it be preached so believers glory solely in God, never self."
+    },
+    {
+      "book": 3,
+      "chapter": 23,
+      "section": 14,
+      "title_zh": "效法奥古斯丁以造就、合宜且充满盼望的方式宣讲预定论",
+      "summary_zh": "加尔文引奥古斯丁牧养智慧教导如何宣讲预定论：真话更须讲得合宜造就，绝不可粗暴向人宣判灭亡，而当如良药向人人诚挚劝勉悔改，把使选民蒙恩之效全然交托上帝。",
+      "key_quote_zh": "真道须讲得合宜造就：牧者当向人人施放劝勉良药，把使选民蒙恩之效全然交托上帝。",
+      "modern_en": "Calvin adopts Augustine's pastoral rule: speak truth fitly without harsh offense, offering exhortation as medicine while leaving fruit to God."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 1,
+      "title_zh": "隐秘拣选借有效呼召显明，二者皆全然建基于白白怜悯",
+      "summary_zh": "加尔文开启二十四章，阐明隐秘永恒拣选如何借“有效呼召”显明；驳斥把普世应许解作救恩系于人心的谬说，引奥古斯丁与众先知力证：呼召与拣选的全部实质皆单归主白白怜悯。",
+      "key_quote_zh": "上帝隐秘拣选借有效呼召显明于选民，呼召与拣选的全部实质皆单归主白白怜悯。",
+      "modern_en": "Calvin shows secret election appears through effectual calling, refuting universalist twists with Augustine to credit all salvation to mercy."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 2,
+      "title_zh": "五重明证有效呼召乃出于白白恩典且伴随圣灵内在光照",
+      "summary_zh": "加尔文多方明证呼召纯出白白恩典：有效呼召绝非单靠外在宣道，更在于圣灵内在光照；诚如以赛亚书主向未寻者显现、亚伯拉罕蒙召及徒十三48“凡预定得永生者都信了”。",
+      "key_quote_zh": "有效呼召不仅在于外在宣讲圣言，更在于圣灵内在光照，证明拣选恩典始终掌权到底。",
+      "modern_en": "Calvin proves calling is wholly free: it joins Spirit illumination to the Word, fulfilled in Acts 13:48 where all ordained to life believed."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 3,
+      "title_zh": "戒备两大呼召谬误：高抬人意协力与倒置信心为拣选之因",
+      "summary_zh": "加尔文警示两大呼召谬误：一是把人抬作同工、以为人意投票方使拣选生效，不知信心本身乃主白赐；二是倒置信心为拣选根基；畅饮圣道渠道活水时永不可忘尊荣天上源头。",
+      "key_quote_zh": "主赐我们的不仅是能信的能力更是信心本身，畅饮圣道渠道时永不忘尊荣源头。",
+      "modern_en": "Calvin rejects letting human consent ratify election or basing election on faith, urging us to drink from the Word while honoring its Source."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 4,
+      "title_zh": "抵挡撒但疑惑试探：当从有效呼召而非窥探天庭隐旨寻确据",
+      "summary_zh": "加尔文以牧者心肠教导抵挡撒但疑惑试探：切勿擅闯上帝隐秘审判宝座窥探己名，乃当牢牢紧握主呼召这一后显确据；并引伯尔纳名言“安息的上帝使万事安息，见祂安息即安息”。",
+      "key_quote_zh": "寻拣选确据莫擅闯隐秘宝座，当紧握有效呼召：见安息的上帝，灵魂方得真安息。",
+      "modern_en": "Calvin counters Satan's doubts: never pry into heaven's secret throne, but start and end with God's call, finding true rest in Bernard's God."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 5,
+      "title_zh": "基督是拣选之镜与唯一根基：唯仰望基督方得拣选确据",
+      "summary_zh": "加尔文宣告千古牧养名论：若寻求天父慈爱、永生与蒙拣选确据，唯当举目定睛基督——父单单在祂里面喜悦，祂是生命泉源、救恩锚石与天国承嗣，更是永恒拣选旨意最忠实的阐释者；离基督寻拣选必迷失无凭。",
+      "key_quote_zh": "基督是生命泉源、救恩之锚与永恒旨意的忠实阐释者，唯定睛祂方得拣选确据。",
+      "modern_en": "Calvin directs seekers of election's certainty straight to Christ—the Father's beloved, salvation's anchor, and faithful mirror of the decree."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 6,
+      "title_zh": "大牧者基督的护持与代求保证选民永生安稳与终必坚忍",
+      "summary_zh": "加尔文阐明拣选确据的第二重保障——好牧人基督的护持：凡主光照收纳入教会怀抱者皆是父托付祂严密看顾的羊群；主在约十七章的大祭司代求永不落空，保证属祂者永生安稳。",
+      "key_quote_zh": "父将选民托付好牧人基督护卫，主的大祭司代求永不落空，保证属祂者永生安稳到底。",
+      "modern_en": "Calvin roots perseverance in Christ our Shepherd's guardianship and unfailing prayer, assuring believers that once we are his, life is secure."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 7,
+      "title_zh": "回应“看似信徒者背道跌倒”及正确理解选民当存的敬畏",
+      "summary_zh": "加尔文解释日常可见的背道者（含犹大）：他们从未以真儿女之心真实连于基督；保罗劝勉不可自高、反要惧怕，旨在戒慎骄傲而非制造归宿怀疑——因真盼望穿越死亡、绝不容疑。",
+      "key_quote_zh": "背道者从未真心连于基督；选民当存戒慎骄傲的敬畏，绝不可对未来永生心生疑惑。",
+      "modern_en": "Calvin notes apostates never truly clung to Christ, and Paul's call to fear curbs pride without breeding doubt that kills resurrection hope."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 8,
+      "title_zh": "以普世外召与圣灵内召明解被召多选上少",
+      "summary_zh": "加尔文区分两类呼召化解太二二14之惑：一为外在宣道向众人发出的普召，二为圣灵在选民内心光照使圣道生根的特召；亦勉信徒忍耐教会暂混杂以实玛利之流，终局必撕假面逐出。",
+      "key_quote_zh": "明辨外在普召与圣灵内在特召即解被召多选上少之惑，亦勉信徒忍耐教会暂时混杂。",
+      "modern_en": "Calvin solves 'many called, few chosen' via universal outward versus special inward calling, urging patience with hypocrites inside the Church."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 9,
+      "title_zh": "正解“除了那灭亡之子没有一个灭亡”不损拣选确据",
+      "summary_zh": "加尔文解析约十七12灭亡之子犹大：犹大名列门徒并非因他实质属基督真羊，只因暂时外在占位；正如诗六九28言“从生命册涂抹”，指按人眼观看似居高位者，绝非真选民失落。",
+      "key_quote_zh": "犹大原非基督真羊仅外在占位，故约十七12绝不表示任何真选民会从主手失落。",
+      "modern_en": "Calvin explains John 17:12: Judas stood outwardly among the disciples without ever being a true sheep, so his fall never shakes elect security."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 10,
+      "title_zh": "驳斥“选民自母腹即怀善种”说：蒙召前皆同在荒漠迷失",
+      "summary_zh": "加尔文反驳有人借特例臆测选民自出母腹便带“拣选善种”：选民并非个个自母腹或同时蒙召入羊圈，乃各按主定时蒙恩；蒙大牧人招聚前，选民与世人同在荒漠作罪奴，毫无天然优越。",
+      "key_quote_zh": "选民非自母腹自带善种，蒙召前与世人同在荒漠作罪奴，唯有主特殊怜悯分别。",
+      "modern_en": "Calvin refutes claims of an inborn seed of election from birth: before God's chosen hour, the elect wander enslaved to sin like everyone else."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 11,
+      "title_zh": "以蒙恩前深陷罪污的信徒印证选民全赖主按时救拔",
+      "summary_zh": "加尔文反诘：半生沉溺百般污秽的浪子身上，哪有早先发芽的拣选善种？保罗借罗六章显明他们归主前全然作罪奴；主定意他日搭救的选民，在定时未到前唯蒙保守不陷不可赦亵渎。",
+      "key_quote_zh": "主定意搭救的选民在定时未到前虽陷罪渊，唯蒙保守不坠不可赦亵渎，静候恩召。",
+      "modern_en": "Calvin asks what good seed lived in lifelong sinners, noting God leaves future converts in sin until his hour while barring final blasphemy."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 12,
+      "title_zh": "论被弃者的审判：剥夺听道机会或借圣道使其越发昏盲",
+      "summary_zh": "加尔文转论主如何对被弃者执行永恒旨意：对预定受羞辱灭亡者，主或根本不赐听道之机，或虽令听道却借此使其越发昏盲刚硬；信徒唯当铭记保罗之问“使你与人不同的是谁呢？”",
+      "key_quote_zh": "主对被弃者或撤听道之机或任其更昏盲；选民唯当谦卑铭记使己不同者唯主恩。",
+      "modern_en": "Calvin turns to reprobates—denied the Word or hardened by hearing it—reminding believers via 1 Corinthians 4:7 that grace alone makes us differ."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 13,
+      "title_zh": "被弃者乃预备遭毁灭的器皿，且圣言微光已足定其良心之罪",
+      "summary_zh": "加尔文直问主为何施恩此人却越过彼人：前者因“预定得永生”，后者乃“预备遭毁灭的器皿”，如法老与不信犹太人；引奥古斯丁指出主本能扭转人心却不行使，且圣言微光已足定其罪。",
+      "key_quote_zh": "选民蒙恩因预定得永生，被弃者乃遭毁灭器皿；圣言纵晦亦足令恶人良心伏罪。",
+      "modern_en": "Calvin cites Pharaoh, unbelieving Jews, and Augustine: God saves those ordained to life while the Word gives ample light to convict reprobates."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 14,
+      "title_zh": "探问主为何使人刚硬：罪责与深不可测之智",
+      "summary_zh": "加尔文剖析主使被弃者昏盲刚硬的双重答案：一则出于自身不敬虔、邪恶与忘恩所应得；二则若深究同罪为何殊途，终极缘由在于上帝至纯公义与深不可测的智慧——不明处当谦卑不知。",
+      "key_quote_zh": "恶人受蒙蔽固出罪有应得，至于同罪殊途之终极奥秘，当在至纯主智前甘于不知。",
+      "modern_en": "Calvin gives two reasons God blinds reprobates—their own deserts and his inscrutable justice—urging humble reverence where human sight fails."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 15,
+      "title_zh": "正解以西结书“主不喜悦恶人死亡”：悔改恩典唯主所赐",
+      "summary_zh": "加尔文回应引以西结书“主岂喜悦恶人死亡”质疑遗弃论：此言宣告主随时乐意迎纳真悔改者，旨在劝人归回而非论述隐秘永旨；至于谁蒙赐悔改之心，众先知与以西结自己明言唯出主恩。",
+      "key_quote_zh": "以西结书宣告主乐意迎纳一切悔改者，至于谁蒙赐下悔改之心，圣经明言全出主恩。",
+      "modern_en": "Calvin reconciles Ezekiel 18:23 with reprobation: God always welcomes the penitent, while Ezekiel and Scripture confirm repentance is God's gift."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 16,
+      "title_zh": "正解提前二4愿万人得救与耶利米求主回转",
+      "summary_zh": "加尔文阐释“上帝愿意万人得救、明白真道”：按上下文主将得救与认识真道紧连，意指救恩不限阶层邦族、遍及各类人群而非逐一每人；若非圣灵先作工，耶利米岂会求主使我回转？",
+      "key_quote_zh": "保罗言愿万人得救指不限阶层邦族，而真悔改非出人意，正如耶利米呼求主使我回转。",
+      "modern_en": "Calvin reads 1 Timothy 2:4 in context as willing all classes—not every person—to know truth, citing Jeremiah 31:18 that God turns hearts first."
+    },
+    {
+      "book": 3,
+      "chapter": 24,
+      "section": 17,
+      "title_zh": "化解“上帝岂有两重矛盾旨意”并拒以人义尺度衡量上帝",
+      "summary_zh": "加尔文反驳“福音普世应许与遗弃旨意冲突”：上帝旨意在祂自身绝不分裂，福音应许广传乃为救选民并叫不信者无可推诿；并引罗九20与奥古斯丁结语，切忌以人间公义尺度妄量上帝。",
+      "key_quote_zh": "福音普传与永恒定旨并无矛盾，依奥古斯丁所言，以人间正义尺度量上帝实属悖谬。",
+      "modern_en": "Calvin denies any clash in God's will between universal promises and reprobation, warning via Romans 9:20 never to judge God by human justice."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 1,
+      "title_zh": "恒常默想末日复活荣美盼望乃在福音中扎实长进的标志",
+      "summary_zh": "加尔文开启第三卷压轴终章论末日复活：虽基督公义日头已借福音使我们出死入生、成天国子民，今生仍须以救主降临的有福盼望激励坚忍；唯有恒常默想复活者才算在福音中扎实长进。",
+      "key_quote_zh": "唯有养成恒常默想末日有福复活习惯的人，才算在基督的福音真道中取得了扎实长进。",
+      "modern_en": "Calvin opens Book 3's climax on resurrection: only those who habitually meditate on the blessed resurrection make solid progress in the gospel."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 2,
+      "title_zh": "古代哲人不知至善在于借基督与上帝联合及末日赎身",
+      "summary_zh": "加尔文指出，古哲人争论至善唯柏拉图隐约认出在于与上帝联合，却仍因不知基督这一圣约纽带而懵懂无解；唯基督徒知晓末日复活成全完全救赎，故无论今生受何重压，当以此盼望托底。",
+      "key_quote_zh": "连柏拉图亦不知借基督与主联合之圣约，信徒当以末日救赎盼望托住今生一切患难。",
+      "modern_en": "Calvin notes even Plato glimpsed union with God without knowing Christ its bond, urging believers to let final redemption sustain every cross."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 3,
+      "title_zh": "基督复活为初熟凭据与肢体必效法天上元首复活作王",
+      "summary_zh": "加尔文引林前十五章指出，若无复活全福音归于虚妄、信徒最为可怜；确证复活全赖两大磐石——基督复活的凭据与上帝全能；选民身体既连于天上复活元首，必复生与主同王，拒信乃愚顽。",
+      "key_quote_zh": "基督复活是我们的确切凭据，元首既已升天，选民之体亦必复活并与主同享天国荣耀。",
+      "modern_en": "Calvin grounds resurrection in Christ's risen body and God's omnipotence: united to our heavenly Head, our bodies must rise to conquer death."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 4,
+      "title_zh": "仰望上帝叫万有归服的全能并借枯骨复生印证身体改变",
+      "summary_zh": "加尔文指出，确信死人复活必仰望上帝无限全能：基督必按叫万有归服的大能，将卑贱之体改变肖似祂荣耀身体；正如自然更生与以西结枯骨复生异象所喻，主来必在圣徒身上大得荣耀。",
+      "key_quote_zh": "基督必按叫万有归服的全能，将卑贱之体改变肖似祂荣耀之体，并在圣徒身上得荣。",
+      "modern_en": "Calvin points faith to God's omnipotence (Phil. 3:21) and Ezekiel's dry bones: Christ will transform our lowly bodies to be glorified in saints."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 5,
+      "title_zh": "驳斥无神论、撒都该派、千禧年妄想与普救论四大谬说",
+      "summary_zh": "加尔文驳斥否定或扭曲复活的四类异端：视死亡为彻底熄灭的无神论与撒都该人，把基督国度局限一千年的千禧年派，以及幻想恶人终皆得救的普救论狂梦，直斥此辈妄诞不值一哂。",
+      "key_quote_zh": "加尔文痛斥无神论、撒都该派、有限千禧年妄想与恶人皆得救的普救狂梦，护卫真道。",
+      "modern_en": "Calvin refutes atheists, Sadducees, Chiliasts limiting Christ's reign to a millennium, and Universalist dreams that all the wicked will be saved."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 6,
+      "title_zh": "驳斥灵魂随体消亡说并阐明死后至末日灵魂的居所光景",
+      "summary_zh": "加尔文驳斥“灵魂随体消亡”及“另披新体”二妄说，据圣经阐明死后居间光景：义人灵魂在亚伯拉罕怀中享安息喜乐、翘首待复活圆满，恶人灵魂则如犹大书所言被幽暗永链拘留候审。",
+      "key_quote_zh": "义人灵魂离世在主安息中静候复活，恶人灵魂则如堕落天使被幽暗永链拘留候审。",
+      "modern_en": "Calvin refutes soul-extinction and new-body dreams: until judgment day, godly souls rest joyfully while wicked souls stay bound in dark chains."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 7,
+      "title_zh": "驳斥摩尼派“另赐全新身体”谬论：复活乃原身得洁净更新",
+      "summary_zh": "加尔文斥责摩尼派以“污秽肉体不宜复活”为由臆造末日另换新躯的荒谬——仿佛灵魂就不曾染污似的；以诺与以利亚连身带灵未经朽坏被主接去（特土良称其为复活候补），有力证明上帝必叫这同一肉身复活更新。",
+      "key_quote_zh": "摩尼派以肉身污秽臆造另换新躯纯属荒谬，以诺与以利亚被提足证原身必复活更新。",
+      "modern_en": "Calvin refutes Manichees claiming souls get wholly new bodies, citing Enoch and Elijah taken up whole to prove this same flesh rises renewed."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 8,
+      "title_zh": "续驳“新躯虚构”并阐释末日尚存圣徒霎时改变之奥秘",
+      "summary_zh": "加尔文为护卫单纯信徒免受狂妄臆说迷惑，续驳“末日重造新身”幻想；并解林前十五章指出，末日尚存信徒必霎时改变、脱必朽穿不朽，其剧变犹如死而复生而无需灵肉分离。",
+      "key_quote_zh": "末日存活的信徒将在眨眼间脱必朽更新如死而复生，证明复活是原身更新非另造新躯。",
+      "modern_en": "Calvin guards simple believers from new-body fancies, noting living saints at Christ's return are renewed instantly without soul-body parting."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 9,
+      "title_zh": "恶人亦必复活受审，而使徒信经唯颂选民有福永生",
+      "summary_zh": "加尔文解答难题：复活既是基督赐选民的特恩，为何不敬虔恶人亦必复活？因亚当里众人都死，末日恶人亦须复活站在审判台前承受公义永刑；而基督本为拯救世人而来，故使徒信经唯独宣告那属于选民的有福永生。",
+      "key_quote_zh": "恶人末日虽同样复活受审，然基督本为拯救而来，故使徒信经唯宣认选民有福永生。",
+      "modern_en": "Calvin explains the wicked also rise to judgment, yet because Christ comes properly to save, the Creed mentions only the elect's blessed life."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 10,
+      "title_zh": "永恒福乐远超世人言辞，且天国圣徒所享荣耀各有等次",
+      "summary_zh": "加尔文赞叹末日复活终极目标——永恒福乐——其荣美高超非世人唇舌能述万一；且正如基督今生借多样恩赐开启并增添身体荣耀，来世天国众圣徒虽皆圆满喜乐，荣耀仍按主恩各有等次。",
+      "key_quote_zh": "永恒福乐荣美非唇舌能述万一，基督今生分赐多样恩赐，来世亦必于天国圆满成全。",
+      "modern_en": "Calvin extols eternal bliss beyond all speech, noting that just as Christ varies gifts on earth, he will complete varied glory in heaven."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 11,
+      "title_zh": "摒弃无益好奇窥探天庭琐事，唯当专心竭力奔跑天路争战",
+      "summary_zh": "加尔文劝勉敬虔者安守圣言界限、避开徒增烦扰的琐碎天国玄想：世人踏上属灵赛场常懒惰迟缓，却急于空想天上凯旋细节；与其虚探天庭内情，不如趁今生奋力争战直等面见主荣。",
+      "key_quote_zh": "世人踏上争战常怠惰，却急于虚探天国琐事；敬虔者当守圣言界限、竭力奔跑天路。",
+      "modern_en": "Calvin rejects idle speculation on heaven's details, reproving sluggish believers who picture imaginary triumphs before entering the race."
+    },
+    {
+      "book": 3,
+      "chapter": 25,
+      "section": 12,
+      "title_zh": "恶人永刑的无尽可畏与圣徒背负十架直奔上帝在万物之上",
+      "summary_zh": "加尔文以庄严警示结束第三卷：正如选民福乐无穷无尽，圣经借幽暗、哀哭切齿、不灭之火与不死之虫喻示被弃者无尽酷刑；主如此催逼激励圣徒甘背十架前行，直等上帝为万物之主。",
+      "key_quote_zh": "不灭之火与不死之虫喻示无尽永刑，激励圣徒今世甘背十架，直等上帝为万物之主。",
+      "modern_en": "Calvin closes Book 3 contrasting endless bliss with vivid emblems of eternal torment, spurring cross-bearing saints until God is all in all."
+    }
+  ]
+}

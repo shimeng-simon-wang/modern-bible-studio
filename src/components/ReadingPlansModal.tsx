@@ -8,15 +8,19 @@ import {
   type PlanProgressMap,
 } from '../lib/readingPlans';
 import { computeBibleProgress } from '../lib/studyStorage';
-import type { BookListItem, ZhScript } from '../lib/types';
+import type { BookListItem, InstitutesRefTarget, ZhScript } from '../lib/types';
 import { BibleProgressMap } from './BibleProgressMap';
+import { InstitutesView } from './InstitutesView';
 import { TopicsView } from './TopicsView';
+
+export type PlansModalView = 'plans' | 'topics' | 'institutes' | 'progress';
 
 interface ReadingPlansModalProps {
   open: boolean;
   initialPlanId?: string | null;
   initialTopicSlug?: string | null;
-  initialView?: 'plans' | 'topics' | 'progress' | null;
+  initialInstitutesRef?: InstitutesRefTarget | null;
+  initialView?: PlansModalView | null;
   books: BookListItem[];
   visitedChapters: Set<string>;
   zhScript: ZhScript;
@@ -38,6 +42,7 @@ export function ReadingPlansModal({
   open,
   initialPlanId,
   initialTopicSlug,
+  initialInstitutesRef,
   initialView,
   books,
   visitedChapters,
@@ -51,15 +56,23 @@ export function ReadingPlansModal({
   onClose,
 }: ReadingPlansModalProps) {
   const titleId = useId();
-  const [view, setView] = useState<'plans' | 'topics' | 'progress'>(() =>
-    initialTopicSlug || initialView === 'topics' ? 'topics' : initialView === 'progress' ? 'progress' : 'plans',
+  const [view, setView] = useState<PlansModalView>(() =>
+    initialInstitutesRef || initialView === 'institutes'
+      ? 'institutes'
+      : initialTopicSlug || initialView === 'topics'
+        ? 'topics'
+        : initialView === 'progress'
+          ? 'progress'
+          : 'plans',
   );
   const [activePlanId, setActivePlanId] = useState(READING_PLANS[0].id);
   const [inviteCopied, setInviteCopied] = useState(false);
   const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
-    if (initialTopicSlug || initialView === 'topics') {
+    if (initialInstitutesRef || initialView === 'institutes') {
+      setView('institutes');
+    } else if (initialTopicSlug || initialView === 'topics') {
       setView('topics');
     } else if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
       setActivePlanId(initialPlanId);
@@ -67,7 +80,7 @@ export function ReadingPlansModal({
     } else if (initialView) {
       setView(initialView);
     }
-  }, [initialPlanId, initialTopicSlug, initialView]);
+  }, [initialPlanId, initialTopicSlug, initialInstitutesRef, initialView]);
 
   useEffect(
     () => () => {
@@ -79,7 +92,9 @@ export function ReadingPlansModal({
   const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose, {
     onOpen: () => {
       setInviteCopied(false);
-      if (initialTopicSlug || initialView === 'topics') {
+      if (initialInstitutesRef || initialView === 'institutes') {
+        setView('institutes');
+      } else if (initialTopicSlug || initialView === 'topics') {
         setView('topics');
       } else if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
         setActivePlanId(initialPlanId);
@@ -127,14 +142,15 @@ export function ReadingPlansModal({
   return (
     <dialog
       aria-labelledby={titleId}
+      className={view === 'institutes' ? 'is-institutes-modal' : undefined}
       {...dialogProps}
       data-testid="reading-plans-dialog"
     >
       <div className="modal-header">
         <div>
-          <h2 id={titleId}>读经计划 · 主题精要 · 进度</h2>
+          <h2 id={titleId}>读经计划 · 主题精要 · 基督教要义</h2>
           <div style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginTop: '0.15rem' }}>
-            圣经与加尔文主题精要、灵修读经计划与全本阅读足跡（均支持离线）
+            圣经主题精要、加尔文《基督教要义》、读经计划与全本足迹（均支持离线）
           </div>
         </div>
         <form method="dialog">
@@ -146,7 +162,7 @@ export function ReadingPlansModal({
 
       <div className="modal-body">
         <div className="plans-view-switcher">
-          <div className="segmented" role="group" aria-label="Plans, Topics, or Bible Progress">
+          <div className="segmented" role="group" aria-label="Plans, Topics, Institutes, or Bible Progress">
             <button
               type="button"
               aria-pressed={view === 'plans'}
@@ -165,6 +181,14 @@ export function ReadingPlansModal({
             </button>
             <button
               type="button"
+              aria-pressed={view === 'institutes'}
+              onClick={() => setView('institutes')}
+              data-testid="plans-view-institutes"
+            >
+              {uiLocale === 'en' ? '📘 Institutes' : '📘 基督教要义'}
+            </button>
+            <button
+              type="button"
               aria-pressed={view === 'progress'}
               onClick={() => setView('progress')}
               data-testid="plans-view-progress"
@@ -174,7 +198,21 @@ export function ReadingPlansModal({
           </div>
         </div>
 
-        {view === 'topics' ? (
+        {view === 'institutes' ? (
+          <InstitutesView
+            initialRef={initialInstitutesRef}
+            uiLocale={uiLocale}
+            uiCopy={uiCopy}
+            onJumpToScripture={(b, c, v) => {
+              if (onOpenTopicPassage) {
+                onOpenTopicPassage(b, c, v);
+              } else {
+                onOpenChapter(b, c, false);
+              }
+              dialogRef.current?.close();
+            }}
+          />
+        ) : view === 'topics' ? (
           <TopicsView
             initialTopicSlug={initialTopicSlug}
             zhScript={zhScript}

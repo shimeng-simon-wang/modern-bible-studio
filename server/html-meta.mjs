@@ -95,12 +95,24 @@ export function buildBookSlugIndex(books) {
   return map;
 }
 
+function parseInstitutesParam(raw) {
+  const m = /^([1-4])[./-](\d{1,2})(?:[./-](\d{1,2}))?$/.exec(String(raw || '').trim());
+  if (!m) return null;
+  const book = Number(m[1]);
+  const chapter = Number(m[2]);
+  const section = m[3] ? Number(m[3]) : null;
+  if (book < 1 || book > 4 || chapter < 1 || chapter > 25) return null;
+  return { book, chapter, section };
+}
+
 /**
- * Parses either clean paths (`/RUT/1`, `/ruth/1/16`, `/john/3/16-17`) or query params (`?book=RUT&ch=1&v=16&ve=17&plan=...`).
+ * Parses either clean paths (`/RUT/1`, `/ruth/1/16`, `/john/3/16-17`, `/topic/slug`, `/institutes/3/11`)
+ * or query params (`?book=RUT&ch=1&v=16&ve=17&plan=...&topic=...&institutes=3.11`).
  */
 export function parseShareRoute(pathname, searchParams, bookSlugMap) {
   const planId = String(searchParams.get('plan') || '').trim();
   const qTopic = String(searchParams.get('topic') || '').trim();
+  const qInst = parseInstitutesParam(searchParams.get('institutes'));
   const qBook = String(searchParams.get('book') || '').trim();
   const qCh = Number(searchParams.get('ch') || 0);
   const qV = Number(searchParams.get('v') || 0);
@@ -112,7 +124,7 @@ export function parseShareRoute(pathname, searchParams, bookSlugMap) {
       const chapter = Number.isFinite(qCh) && qCh >= 1 ? Math.floor(qCh) : 1;
       const verseStart = Number.isFinite(qV) && qV >= 1 ? Math.floor(qV) : null;
       const verseEnd = verseStart && Number.isFinite(qVe) && qVe >= verseStart ? Math.floor(qVe) : verseStart;
-      return { bookId: resolved, chapter, verseStart, verseEnd, planId: planId || null, topicSlug: qTopic || null };
+      return { bookId: resolved, chapter, verseStart, verseEnd, planId: planId || null, topicSlug: qTopic || null, institutesRef: qInst };
     }
   }
 
@@ -121,10 +133,27 @@ export function parseShareRoute(pathname, searchParams, bookSlugMap) {
     .split('/')
     .filter(Boolean);
 
+  if (segments.length >= 2 && segments[0].toLowerCase() === 'institutes') {
+    const book = Number(segments[1]);
+    const chapter = segments[2] ? Number(segments[2]) : 1;
+    const section = segments[3] ? Number(segments[3]) : null;
+    if (book >= 1 && book <= 4 && chapter >= 1 && chapter <= 25) {
+      return {
+        bookId: null,
+        chapter: null,
+        verseStart: null,
+        verseEnd: null,
+        planId: null,
+        topicSlug: null,
+        institutesRef: { book, chapter, section: section && section >= 1 ? section : null },
+      };
+    }
+  }
+
   if (segments.length === 2 && segments[0].toLowerCase() === 'topic') {
     const slug = decodeURIComponent(segments[1]).trim().toLowerCase();
     if (slug) {
-      return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: slug };
+      return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: slug, institutesRef: null };
     }
   }
 
@@ -142,19 +171,23 @@ export function parseShareRoute(pathname, searchParams, bookSlugMap) {
           verseEnd = rangeMatch[2] ? Math.max(verseStart, Number(rangeMatch[2])) : verseStart;
         }
       }
-      return { bookId: resolved, chapter: chNum, verseStart, verseEnd, planId: planId || null, topicSlug: qTopic || null };
+      return { bookId: resolved, chapter: chNum, verseStart, verseEnd, planId: planId || null, topicSlug: qTopic || null, institutesRef: qInst };
     }
   }
 
+  if (qInst) {
+    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: null, institutesRef: qInst };
+  }
+
   if (qTopic) {
-    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: qTopic.toLowerCase() };
+    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: qTopic.toLowerCase(), institutesRef: null };
   }
 
   if (planId && PLAN_META[planId]) {
-    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId, topicSlug: null };
+    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId, topicSlug: null, institutesRef: null };
   }
 
-  return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: null };
+  return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: null, institutesRef: null };
 }
 
 export function resolvePublicOrigin(req, env = process.env) {
@@ -170,7 +203,7 @@ export function resolvePublicOrigin(req, env = process.env) {
   return 'https://joyful-reader.cloud.run';
 }
 
-export function buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio, topicsStore }) {
+export function buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio, topicsStore, institutesStore }) {
   const origin = resolvePublicOrigin(req);
   const ogImage = `${origin}/og-card.png`;
   const urlObj = new URL(req.originalUrl || '/', origin);
@@ -182,12 +215,31 @@ export function buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio, 
   // Default homepage metadata
   let title = '悦读圣经 · Joyful Reader';
   let description =
-    '中英现代圣经并排精读（当代译本 + Berean Standard Bible），收录全本 66 卷双语导读、现代译文亮点、路得记与路加福音原声音乐剧及离线灵修笔记。';
+    '中英现代圣经并排精读（当代译本 + Berean Standard Bible），收录全本 66 卷双语导读、48 卷加尔文圣经注释、《基督教要义》、路得记与路加福音原声音乐剧及离线灵修笔记。';
   let canonicalUrl = `${origin}/`;
   let ogUrl = `${origin}/`;
 
+  const instMeta =
+    parsed.institutesRef && !parsed.bookId
+      ? institutesStore?.getChapterMeta?.(parsed.institutesRef.book, parsed.institutesRef.chapter)
+      : null;
   const topicMeta = parsed.topicSlug && !parsed.bookId ? topicsStore?.getTopicMeta?.(parsed.topicSlug) : null;
-  if (topicMeta) {
+
+  if (instMeta) {
+    const secSuffix = parsed.institutesRef.section ? `.${parsed.institutesRef.section}` : '';
+    const refTag = `${instMeta.roman}.${instMeta.chapter}${secSuffix}`;
+    title = preferEn
+      ? `Institutes ${refTag}: ${instMeta.titleEn} | Joyful Reader`
+      : `基督教要义 ${refTag} · ${instMeta.titleZh || instMeta.titleEn} | 悦读圣经`;
+    description = preferEn
+      ? truncateText(instMeta.modernEn || instMeta.titleEn, 190)
+      : truncateText(
+          `${instMeta.summaryZh || instMeta.titleEn}${instMeta.keyQuoteZh ? ` ——「${instMeta.keyQuoteZh}」` : ''}`,
+          190,
+        );
+    canonicalUrl = `${origin}/?institutes=${instMeta.book}.${instMeta.chapter}${secSuffix}`;
+    ogUrl = canonicalUrl;
+  } else if (topicMeta) {
     title = preferEn
       ? `${topicMeta.titleEn} · Bible & Calvin Topic Digest | Joyful Reader`
       : `${topicMeta.titleZh} · 圣经与加尔文主题精要 | 悦读圣经`;

@@ -48,6 +48,11 @@ const SOURCES = [
     label: "John Calvin's Collected Commentaries (48 Books, Public Domain)",
     url: 'https://bible.helloao.org/api/c/calvincommentaries/complete.json',
   },
+  {
+    name: 'calvin_institutes.xml',
+    label: "John Calvin's Institutes of the Christian Religion (1559 / Henry Beveridge 1845, Public Domain)",
+    url: 'https://www.ccel.org/ccel/calvin/institutes.xml',
+  },
 ];
 
 fs.mkdirSync(RAW_DIR, { recursive: true });

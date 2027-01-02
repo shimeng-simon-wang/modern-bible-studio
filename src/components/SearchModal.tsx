@@ -2,7 +2,7 @@ import { useId, useRef, useState } from 'react';
 import { useModalDialog } from '../hooks/useModalDialog';
 import { searchBible } from '../lib/api';
 import type { UiCopy } from '../lib/i18n';
-import type { SearchResponse, ZhScript } from '../lib/types';
+import type { InstitutesRefTarget, SearchResponse, ZhScript } from '../lib/types';
 
 export interface SearchJumpOptions {
   openCalvin?: 'book' | 'chapter' | 'verse';
@@ -14,6 +14,7 @@ interface SearchModalProps {
   uiCopy?: UiCopy;
   onJump: (bookId: string, chapter: number, verseStart?: number, opts?: SearchJumpOptions) => void;
   onOpenTopic?: (slug?: string | null) => void;
+  onOpenInstitutes?: (ref?: InstitutesRefTarget | null) => void;
   onClose: () => void;
 }
 
@@ -32,12 +33,12 @@ const EXAMPLE_QUERIES: Array<{ label: string; q: string; mode: SearchMode }> = [
   { label: '和合本记忆：必不致缺乏', q: '必不致缺乏', mode: 'fts' },
   { label: '经文速跳：约3:16', q: '约3:16', mode: 'fts' },
   { label: '加尔文论：因信称义', q: '因信称义', mode: 'calvin' },
-  { label: '加尔文论：灵魂百态', q: '灵魂百态', mode: 'calvin' },
+  { label: '要义速跳：3.11', q: '3.11', mode: 'calvin' },
   { label: 'English: green pastures', q: 'green pastures', mode: 'fts' },
   { label: '按意思找：面对焦虑与忧虑', q: '面对焦虑与忧虑', mode: 'hybrid' },
 ];
 
-export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onClose }: SearchModalProps) {
+export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onOpenInstitutes, onClose }: SearchModalProps) {
   const titleId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
@@ -77,6 +78,7 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onClo
 
   const calvinHits = data?.calvinResults || [];
   const topicHits = data?.topicResults || [];
+  const institutesHits = data?.institutesResults || [];
   const noMatches =
     Boolean(data) &&
     !data!.reference &&
@@ -84,6 +86,7 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onClo
     data!.semantic.length === 0 &&
     calvinHits.length === 0 &&
     topicHits.length === 0 &&
+    institutesHits.length === 0 &&
     !loading;
 
   return (
@@ -236,6 +239,19 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onClo
                       {tp.label}
                     </button>
                   ))}
+                  {onOpenInstitutes && (
+                    <button
+                      type="button"
+                      className="micro-btn clarity-pill"
+                      onClick={() => {
+                        dialogRef.current?.close();
+                        onOpenInstitutes(null);
+                      }}
+                      data-testid="search-open-institutes-btn"
+                    >
+                      📘 《基督教要义》四卷 80 章 →
+                    </button>
+                  )}
                 </div>
               </div>
             )}
@@ -244,7 +260,7 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onClo
 
         {loading && (
           <div style={{ fontSize: '0.88rem', color: 'var(--ink-muted)' }}>
-            {mode === 'calvin' ? '正在检索加尔文双语注释精要…' : '正在检索 66 卷双语经文…'}
+            {mode === 'calvin' ? '正在检索加尔文双语注释精要与《基督教要义》…' : '正在检索 66 卷双语经文…'}
           </div>
         )}
         {error && <div style={{ color: '#c43e2f', fontSize: '0.88rem' }}>{error}</div>}
@@ -275,6 +291,42 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onClo
                   </div>
                   <span style={{ fontSize: '0.86rem' }}>{t.tagline_zh}</span>
                   {t.calvin_quote_zh && <span className="calvin-search-quote">“{t.calvin_quote_zh}”</span>}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {institutesHits.length > 0 && onOpenInstitutes && (
+          <div>
+            <div className="popover-label" style={{ marginBottom: '0.4rem' }}>
+              📘 加尔文《基督教要义》 ({institutesHits.length})
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
+              {institutesHits.map((hit) => (
+                <button
+                  key={`${hit.book}:${hit.chapter}:${hit.section}`}
+                  type="button"
+                  className="search-result-card calvin-search-card"
+                  onClick={() => {
+                    dialogRef.current?.close();
+                    onOpenInstitutes({
+                      book: hit.book,
+                      chapter: hit.chapter,
+                      section: hit.section > 0 ? hit.section : null,
+                    });
+                  }}
+                  data-testid={`search-inst-hit-${hit.book}-${hit.chapter}-${hit.section}`}
+                >
+                  <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.45rem' }}>
+                    <strong style={{ color: 'var(--accent-strong)' }}>
+                      要义 {hit.roman}.{hit.chapter}
+                      {hit.section > 0 ? `.${hit.section}` : ''} · {hit.titleZh || hit.titleEn}
+                    </strong>
+                    {hit.hasZhTranslation && <span className="bridge-tag inst-zh-ready-tag">中文全译</span>}
+                  </div>
+                  {hit.keyQuoteZh && <span className="calvin-search-quote">“{hit.keyQuoteZh}”</span>}
+                  {hit.summaryZh && <span style={{ fontSize: '0.86rem', lineHeight: 1.55 }}>{hit.summaryZh}</span>}
                 </button>
               ))}
             </div>

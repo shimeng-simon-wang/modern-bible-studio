@@ -1,5 +1,5 @@
 import type { UiCopy, UiLocale } from '../lib/i18n';
-import type { CalvinChapterResponse, CalvinDisplayMode, ChapterResponse } from '../lib/types';
+import type { CalvinChapterResponse, CalvinDisplayMode, ChapterResponse, InstitutesRefTarget } from '../lib/types';
 import { CalvinChapterView } from './CalvinCommentaryView';
 import type { InsightSheetTab } from './ChapterChips';
 import { SheetShell } from './SheetShell';
@@ -18,6 +18,7 @@ interface InsightSheetProps {
   onChangeTab: (tab: InsightSheetTab) => void;
   onJumpToVerse: (verseStart: number) => void;
   onJumpToRef?: (bookId: string, chapter: number, verseStart: number) => void;
+  onOpenInstitutes?: (ref: InstitutesRefTarget) => void;
   onClose: () => void;
 }
 
@@ -39,11 +40,16 @@ export function InsightSheet({
   onChangeTab,
   onJumpToVerse,
   onJumpToRef,
+  onOpenInstitutes,
   onClose,
 }: InsightSheetProps) {
   const open = Boolean(tab && data);
   const curatedSummary = data?.curatedSummary || null;
   const clarityNotes = data?.clarityNotes || [];
+  const institutesRefs = data?.institutesRefs || [];
+  const uniqueInstitutesRefs = institutesRefs.filter(
+    (r, idx, arr) => arr.findIndex((x) => x.book === r.book && x.chapter === r.chapter && x.section === r.section) === idx,
+  );
   const book = data?.book;
   const bookIntro = book?.curated_intro || null;
   const hasGuide = Boolean(curatedSummary);
@@ -164,6 +170,27 @@ export function InsightSheet({
                     >
                       {uiCopy.calvinReadChapterDigest}
                     </button>
+                  </div>
+                </div>
+              )}
+
+              {uniqueInstitutesRefs.length > 0 && onOpenInstitutes && (
+                <div className="calvin-digest-box inst-guide-refs-box" data-testid="guide-institutes-refs">
+                  <div className="calvin-digest-label">
+                    📘 {uiLocale === 'en' ? 'Cited in Calvin’s Institutes' : '加尔文《基督教要义》引用本章'}（{uniqueInstitutesRefs.length}）
+                  </div>
+                  <div className="tsk-pills-row">
+                    {uniqueInstitutesRefs.slice(0, 8).map((ref) => (
+                      <button
+                        key={`${ref.book}-${ref.chapter}-${ref.section}`}
+                        type="button"
+                        className="tsk-ref-pill inst-ref-pill"
+                        onClick={() => onOpenInstitutes({ book: ref.book, chapter: ref.chapter, section: ref.section })}
+                        data-testid={`guide-inst-ref-${ref.book}-${ref.chapter}-${ref.section}`}
+                      >
+                        要义 {ref.roman}.{ref.chapter}.{ref.section} · {(ref.chapterTitleZh || ref.chapterTitleEn).slice(0, 14)} ↗
+                      </button>
+                    ))}
                   </div>
                 </div>
               )}

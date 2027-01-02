@@ -89,14 +89,27 @@ export interface ParsedAppRoute {
   verseEnd: number | null;
   planId: string | null;
   topicSlug: string | null;
+  institutesRef: { book: number; chapter: number; section: number | null } | null;
   playRequested: boolean;
   langParam: 'en' | 'zh-Hant' | 'zh-Hans' | null;
+}
+
+function parseInstitutesParam(raw: string | null): ParsedAppRoute['institutesRef'] {
+  if (!raw) return null;
+  const m = /^([1-4])[./-](\d{1,2})(?:[./-](\d{1,2}))?$/.exec(raw.trim());
+  if (!m) return null;
+  const book = Number(m[1]);
+  const chapter = Number(m[2]);
+  const section = m[3] ? Number(m[3]) : null;
+  if (book < 1 || book > 4 || chapter < 1 || chapter > 25) return null;
+  return { book, chapter, section };
 }
 
 export function parseAppUrl(pathname: string, search: string): ParsedAppRoute {
   const params = new URLSearchParams(search || '');
   const planId = params.get('plan')?.trim() || null;
   const qTopic = params.get('topic')?.trim().toLowerCase() || null;
+  const qInst = parseInstitutesParam(params.get('institutes'));
   const playRequested = params.get('play') === '1' || params.get('play') === 'true';
   const rawLang = (params.get('lang') || params.get('ui') || '').trim().toLowerCase();
   const langParam: ParsedAppRoute['langParam'] =
@@ -118,7 +131,7 @@ export function parseAppUrl(pathname: string, search: string): ParsedAppRoute {
     const chapter = Number.isFinite(qCh) && qCh >= 1 ? qCh : 1;
     const verse = Number.isFinite(qV) && qV >= 1 ? qV : null;
     const verseEnd = verse && Number.isFinite(qVe) && qVe >= verse ? qVe : verse;
-    return { bookId, chapter, verse, verseEnd, planId, topicSlug: qTopic, playRequested, langParam };
+    return { bookId, chapter, verse, verseEnd, planId, topicSlug: qTopic, institutesRef: qInst, playRequested, langParam };
   }
 
   const segments = (pathname || '/')
@@ -126,10 +139,29 @@ export function parseAppUrl(pathname: string, search: string): ParsedAppRoute {
     .split('/')
     .filter(Boolean);
 
+  if (segments.length >= 2 && segments[0].toLowerCase() === 'institutes') {
+    const book = Number(segments[1]);
+    const chapter = segments[2] ? Number(segments[2]) : 1;
+    const section = segments[3] ? Number(segments[3]) : null;
+    if (book >= 1 && book <= 4 && chapter >= 1 && chapter <= 25) {
+      return {
+        bookId: null,
+        chapter: null,
+        verse: null,
+        verseEnd: null,
+        planId: null,
+        topicSlug: null,
+        institutesRef: { book, chapter, section: section && section >= 1 ? section : null },
+        playRequested,
+        langParam,
+      };
+    }
+  }
+
   if (segments.length === 2 && segments[0].toLowerCase() === 'topic') {
     const slug = decodeURIComponent(segments[1]).trim().toLowerCase();
     if (slug) {
-      return { bookId: null, chapter: null, verse: null, verseEnd: null, planId: null, topicSlug: slug, playRequested, langParam };
+      return { bookId: null, chapter: null, verse: null, verseEnd: null, planId: null, topicSlug: slug, institutesRef: null, playRequested, langParam };
     }
   }
 
@@ -146,11 +178,11 @@ export function parseAppUrl(pathname: string, search: string): ParsedAppRoute {
           verseEnd = m[2] ? Math.max(verse, Number(m[2])) : verse;
         }
       }
-      return { bookId, chapter: chNum, verse, verseEnd, planId, topicSlug: qTopic, playRequested, langParam };
+      return { bookId, chapter: chNum, verse, verseEnd, planId, topicSlug: qTopic, institutesRef: qInst, playRequested, langParam };
     }
   }
 
-  return { bookId: null, chapter: null, verse: null, verseEnd: null, planId, topicSlug: qTopic, playRequested, langParam };
+  return { bookId: null, chapter: null, verse: null, verseEnd: null, planId, topicSlug: qTopic, institutesRef: qInst, playRequested, langParam };
 }
 
 export function buildChapterPath({

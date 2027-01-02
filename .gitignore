@@ -7,6 +7,8 @@ data/bible.db
 data/bible.db-*
 data/calvin.db
 data/calvin.db-*
+data/institutes.db
+data/institutes.db-*
 data/audio_cache/
 data/interlinear_cache/
 *.log

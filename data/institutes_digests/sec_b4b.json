@@ -1,0 +1,2562 @@
+{
+  "work": "institutes",
+  "chunk": "sec_b4b",
+  "digests": [
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 1,
+      "title_zh": "教会治理权与钥匙权之圣道本质",
+      "summary_zh": "加尔文指出，教会权柄的核心在于维系纪律的治理权，正如城邑不可无政权；然就人而言它非支配权乃服事职分，基督是将钥匙权赐给祂的话语，人不过作圣道的执事。",
+      "key_quote_zh": "基督是将钥匙权赐给祂的话语，人不过是受托传扬圣道的服事执事。",
+      "modern_en": "Church jurisdiction serves spiritual discipline as ministry rather than lordship, since Christ gave the keys properly to his Word."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 2,
+      "title_zh": "纪律中的捆绑释放与教皇制滥权",
+      "summary_zh": "加尔文阐释马太十八章教会借劝诫与逐出执行捆绑释放之权，痛批罗马教廷把属灵钥匙扭曲为自私牟利的锁钥机械，彻底背离基督设立教会纪律的原本旨意。",
+      "key_quote_zh": "教会按圣言借劝诫与惩戒施行捆绑释放，迥异于教廷亵渎钥匙的牟利滥权。",
+      "modern_en": "Matthew 18 applies the keys to disciplinary binding and loosing, exposing how the Papacy distorted them into an abusive monopoly."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 3,
+      "title_zh": "惩戒权永存与政教两权之分界",
+      "summary_zh": "加尔文反驳“既有基督徒官长便不再需教会逐出惩戒”的谬论，明辨教会无刀剑刑罚监禁之权，乃以圣道警醒良心；政教两权各司其职、互助减少罪恶，彼此不相妨碍。",
+      "key_quote_zh": "教会无刀剑监禁之权，政教两权界限分明且彼此相助，绝不互相取代妨碍。",
+      "modern_en": "Excommunication remains permanent even under Christian rulers, for spiritual discipline lacks the sword yet aids civil government."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 4,
+      "title_zh": "基督徒掌权下教会纪律仍须持守",
+      "summary_zh": "加尔文引基督明训与早期教会史实证实，逐出惩戒乃永恒制度而非一时权宜；若以为信主君王能取代教会惩戒，便无异于诬指历代敬虔主教越权篡夺世俗官长之职。",
+      "key_quote_zh": "教会惩戒秩序乃基督设立的永恒制度，纵在基督徒官长治下仍不可废弛。",
+      "modern_en": "Christ's own words and early Christian emperors confirm excommunication is permanent and never usurps the civil magistrate's office."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 5,
+      "title_zh": "初代教会属灵管辖与刀剑分离",
+      "summary_zh": "加尔文呼吁借回顾古教会实况以分辨当废与当复之举：初代教会严格区分属灵管辖与世俗刀剑，以惩戒导正败行，且正如保罗所指，教会内绝无任何信徒可自外于此属灵法庭。",
+      "key_quote_zh": "推翻敌基督后须回归古教会典范，持守与刀剑分离且无人豁免的属灵惩戒。",
+      "modern_en": "Restoring Christ's true kingdom requires reviving primitive spiritual discipline, kept wholly apart from the sword and binding all believers."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 6,
+      "title_zh": "长老会共治与主教专权之演变",
+      "summary_zh": "加尔文考证古教会惩戒权原属犹若市政议会的长老会共治（居普良常言主教与众圣职同议），后来主教独揽大权、废除圣灵设立的长老会，由此为教廷暴政专横敞开大门。",
+      "key_quote_zh": "惩戒权原属长老会共治，主教独揽专权实乃剥夺教会公权并开启暴政之门。",
+      "modern_en": "Early discipline belonged to a consistory of elders rather than one man, until bishops seized sole power and paved the way for tyranny."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 7,
+      "title_zh": "主教委权俗吏致属灵法庭世俗化",
+      "summary_zh": "加尔文揭露恶行相生：主教独断后竟嫌治理繁琐，反将管辖权转包给与世俗法官无异的代理官吏，将属灵劝惩堕落为追逐金钱的世俗法庭，与基督所设古制迥如暗之于光。",
+      "key_quote_zh": "主教委权俗吏使属灵惩戒堕落为世俗法庭，与基督设立之古制截然如暗之于光。",
+      "modern_en": "Bishops later delegated jurisdiction to lay officials acting like civil judges, corrupting spiritual discipline into a profane tribunal."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 8,
+      "title_zh": "基督禁止圣道执事篡夺世俗王权",
+      "summary_zh": "加尔文总结并驳倒教皇吹嘘的属灵特权，痛斥其背逆圣言、残害圣民；并引安波罗修名言“宫殿属皇帝，教堂属祭司”，力证基督禁止圣道执事染指世俗政权与刀剑统治。",
+      "key_quote_zh": "宫殿归君王而圣殿归牧者，教皇自夸之特权实乃违背圣言、欺压百姓的暴政。",
+      "modern_en": "Papal power contradicts Scripture and oppresses believers, violating Christ's ban and Ambrose's maxim that palaces belong to emperors."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 9,
+      "title_zh": "驳教廷辩护主教兼掌刀剑与奢华",
+      "summary_zh": "加尔文驳斥教廷两大借口——妄称外在荣华彰显基督荣耀且不碍牧职；实则主教坐享虚衔厚禄、僭取刀剑大权，终致彻底荒废传道牧养天职，投奔全然迥异的世俗阵营。",
+      "key_quote_zh": "主教贪恋虚荣厚禄而僭掌刀剑，结果必然彻底荒废牧职、投身世俗营垒。",
+      "modern_en": "Defending episcopal pomp and sword-power fails, for bishops pursuing worldly splendor inevitably desert their true spiritual calling."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 10,
+      "title_zh": "教皇暴政渐进扩张之五重诱因",
+      "summary_zh": "加尔文剖析教廷暴政非一日建成，乃从微末发端，借多事好奇、野心贪欲、威逼恐吓、虚伪假冒与不敬虔步步蚕食，忘却保罗“争战兵器非属血气”之训，终致自毁兼毁教会。",
+      "key_quote_zh": "教廷忘却属灵兵器之训，借贪欲诡诈步步扩权，终致自毁且祸害普世教会。",
+      "modern_en": "Papal tyranny grew gradually through craft, ambition, and terror, abandoning Paul's spiritual weapons to ruin both pastors and Church."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 11,
+      "title_zh": "敌基督狂妄僭夺政教两柄刀剑",
+      "summary_zh": "加尔文揭露教皇贪得无厌，从窃据小邑进窥列国帝国，竟时而假托神授、时而伪造君士坦丁赠地，甚至公然在会议中宣称政教“两柄刀剑”至高主权尽归教皇，显露敌基督狂傲。",
+      "key_quote_zh": "教皇靠劫掠伪造攫取帝国，竟公然妄称政教两柄刀剑皆归己手，显露敌基督本相。",
+      "modern_en": "Not content with small districts, the Pope seized kingdoms and shamelessly claimed divine right over both spiritual and temporal swords."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 12,
+      "title_zh": "戳穿所谓君士坦丁赠地之荒诞伪造",
+      "summary_zh": "加尔文指出，稍通史学者皆知“君士坦丁赠地”荒诞虚构；单凭大贵格利处处尊称罗马皇帝为“我主”便足以彻底证伪，唯有收受重贿的御用吹鼓手才肯厚颜为这弥天大谎辩护。",
+      "key_quote_zh": "大贵格利尊称皇帝为主便足以击碎君士坦丁赠地谎言，唯重金雇佣者才敢狡辩。",
+      "modern_en": "History—and Gregory the Great's own deference to emperors—exposes the Donation of Constantine as an absurd fable propped up by hired flattery."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 13,
+      "title_zh": "贵格利七世篡夺帝国主权之史实",
+      "summary_zh": "加尔文考证不足五百年前罗马教皇仍臣服皇帝、选举必经皇权批准；直到希尔德布兰（贵格利七世）趁轻率鲁莽的亨利四世失势之机首开僭越恶例，才一步步拼凑出虚假帝国权威。",
+      "key_quote_zh": "五百年前教皇尚须皇帝核准就职，贵格利七世趁机僭越方始拼凑虚假帝国霸权。",
+      "modern_en": "Until Gregory VII exploited Henry IV's weakness less than five centuries earlier, popes remained subject to emperors, disproving ancient claims."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 14,
+      "title_zh": "教廷以诡诈武力强占罗马与列邦",
+      "summary_zh": "加尔文历数近两百年教皇不断借欺诈、背信与刀兵吞并邻境，甚至在一百三十年前强行剥夺原本自由的罗马城主权；他们为权欲蒙蔽双目，如以西结所斥专靠强暴严厉辖制百姓。",
+      "key_quote_zh": "教廷借欺诈背信与刀兵吞并自由罗马，受权欲蒙蔽竟以强暴严厉辖制上帝羊群。",
+      "modern_en": "Through fraud, treachery, and arms, popes subjugated even free Rome, driven by blind lust to rule God's flock with force and cruelty."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 15,
+      "title_zh": "驳教士民事豁免权并对照古主教谦抑",
+      "summary_zh": "加尔文抨击罗马教士妄称不受普通法庭与民法管辖才是教会尊严；对照早期圣洁主教，他们虽坚决守卫教会职分，却从未把皇帝排除在一般司法管辖外，仅分清特定教务归属。",
+      "key_quote_zh": "古主教并未要求圣职人员豁免一般国法，仅审慎分辨当归教会处理的属灵事务。",
+      "modern_en": "Unlike Romish clergy claiming immunity from civil courts, early bishops honored imperial law while distinguishing strictly ecclesiastical causes."
+    },
+    {
+      "book": 4,
+      "chapter": 11,
+      "section": 16,
+      "title_zh": "古主教抵制世俗越权之真正界限",
+      "summary_zh": "加尔文阐明，古圣贤抵制不敬虔君王横加干涉，纯粹为防暴虐阻挠教会履行使命，从不反对敬虔君王依法维护教会秩序，如贵格利虽按良心回应莫里斯皇帝，仍肯定君王敬虔督责。",
+      "key_quote_zh": "古圣贤抵制暴君越权乃为守护教会使命，却绝不排斥敬虔君王依法维护教会秩序。",
+      "modern_en": "Early bishops resisted impious royal meddling to protect church duties, yet welcomed godly princes whose authority preserved proper order."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 1,
+      "title_zh": "教会纪律系于钥匙权之迫切必要",
+      "summary_zh": "加尔文阐明，教会纪律紧系于钥匙权与属灵治理，涵盖圣职与平信徒两类；若缺纪律维系，教会必涣散混乱，故基督亲手设立并历代圣徒谨守的惩戒制度实乃教会不可或缺的良药。",
+      "key_quote_zh": "教会纪律乃基督亲授且历代圣徒持守的良药，离此维系教会必陷混乱涣散。",
+      "modern_en": "Rooted in the keys and spiritual jurisdiction, church discipline is an indispensable remedy Christ ordained to preserve order among believers."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 2,
+      "title_zh": "教会惩戒三步骤：私劝、证劝与逐出",
+      "summary_zh": "加尔文依马太十八章勾勒纪律三阶：首重弟兄间彼此甘心私下劝诫与谦卑受劝；若不听则邀见证人当面责备；倘仍顽梗轻蔑教会，便须郑重将之逐出信徒团契以儆效尤。",
+      "key_quote_zh": "纪律始于私下彼此劝诫，继以见证人责备，终对顽梗轻蔑教会者施行逐出惩戒。",
+      "modern_en": "Discipline proceeds in Christ's three steps: private brotherly admonition, rebuke before witnesses, and excommunication of the obstinate."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 3,
+      "title_zh": "隐秘过犯与公开丑闻之区别处置",
+      "summary_zh": "加尔文细辨两类罪行处理之法：个人隐秘过失须严格循基督私下劝诫次序逐步挽回；若是众目睽睽且引发公开绊倒的显明大罪，则当依保罗嘱托提摩太之法，由教会径行公开严责。",
+      "key_quote_zh": "隐秘之过当循私下渐进劝诫挽回，公开绊倒之罪则须由教会径行庄严公开责备。",
+      "modern_en": "Secret faults follow Christ's private steps, whereas open sins causing public scandal require immediate solemn reproof before the whole Church."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 4,
+      "title_zh": "轻微失足与恶劣重罪之惩戒轻重",
+      "summary_zh": "加尔文再分一般过错与败坏恶劣重罪：面对如哥林多乱伦者这般滔天大恶，单靠口头劝诫绝不足够，必须动用更严厉的逐出良药；既为主早已预见教会所需，无人可轻忽废弃此制。",
+      "key_quote_zh": "面对败坏恶劣的重罪绝不可止步口头劝诫，必须施行主所设立的逐出惩戒良药。",
+      "modern_en": "Flagrant crimes like the Corinthian incest demand sharper discipline than verbal rebuke, proving no Church can safely discard Christ's remedy."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 5,
+      "title_zh": "教会惩戒与逐出之三大神圣目的",
+      "summary_zh": "加尔文总结纪律三大目标：一防恶人同领圣餐羞辱基督圣名，仿佛教会沦为恶徒巢穴；二防罪恶酵面败坏腐蚀其他肢体；三促犯罪者因羞愧省悟而真心悔改归正，灵魂终得保全。",
+      "key_quote_zh": "惩戒三大目的：维护基督圣名、防止罪恶蔓延腐蚀会众、促使犯罪者羞愧悔改。",
+      "modern_en": "Excommunication serves three goals: protecting Christ's honor at his Table, halting moral contagion, and shaming sinners into saving repentance."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 6,
+      "title_zh": "公开与私下惩戒之执行及会众共识",
+      "summary_zh": "加尔文说明执行细节：须依罪行公开或隐秘、轻重不同分别处置；即如早期教会惯例，每逢惩戒与接纳悔改者复和，虽由主教与圣职长老主持监督，同时仍须征得全体会众认同支持。",
+      "key_quote_zh": "惩戒与接纳悔改者既须分明罪行轻重公开与否，更当在长老主持下获全体会众共识。",
+      "modern_en": "Applying discipline according to the nature of offenses, the early Church had elders lead restoration while requiring the whole congregation's consent."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 7,
+      "title_zh": "君王亦须伏于基督纪律的庄严法庭",
+      "summary_zh": "加尔文援引安波罗修因帖撒罗尼迦屠杀将狄奥多西大帝逐出教会、皇帝脱袍认罪的史实，力证基督纪律前万王权杖皆须低头；施行惩戒当求告上帝、庄严肃穆，显明基督亲自坐堂主审。",
+      "key_quote_zh": "一切王冠权杖皆须降服在基督纪律下，教会施行惩戒当庄严如主亲自临格主审。",
+      "modern_en": "Even emperors like Theodosius bowed to Christ's discipline under Ambrose, which must be executed with solemn prayer as before Christ's own tribunal."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 8,
+      "title_zh": "严厉惩戒当以温柔挽回之心节制",
+      "summary_zh": "加尔文引保罗训诫提醒，教会执行纪律必当怀柔和之心，免得受惩者“忧愁太过反致沉沦”使医治变成毁灭；古教会有时惩戒过严，甚至连奥古斯丁等人也只是迫于旧俗而违心迁就。",
+      "key_quote_zh": "教会施行严厉惩戒必当伴以柔和慈爱，免得受惩者忧愁沉沦使救治反沦为毁灭。",
+      "modern_en": "Discipline must be tempered with Paul's spirit of meekness lest excessive sorrow destroy instead of cure, avoiding the overly rigid customs of antiquity."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 9,
+      "title_zh": "全体会众与个别信徒皆当存怜悯节制",
+      "summary_zh": "加尔文劝勉，不仅教会整体须温和待跌倒者，每位信徒私下亦须怀仁爱宽容，切勿越权妄下永刑定论；上帝常以恩典推翻人草率轻慢的论断，遏制血气篡夺唯有主享有的终极审判权。",
+      "key_quote_zh": "信徒私下对受惩者仍须存仁爱宽容，切莫草率妄断他人永局而篡夺上帝审判权。",
+      "modern_en": "Both the Church and individual believers must show clemency toward the lapsed, never rashly usurping God's exclusive authority to pass final doom."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 10,
+      "title_zh": "明辨逐出惩戒与永久咒诅之迥异",
+      "summary_zh": "加尔文严辨“逐出”与“咒诅/绝罚”：基督所授捆绑权乃借惩戒警告罪人若不悔改便陷永罚，仍视其为弟兄劝勉挽回，绝非将人定死永劫；永久咒诅极罕使用，若失仁爱则纪律沦为毁灭。",
+      "key_quote_zh": "逐出惩戒仍视受惩者为弟兄劝其悔改，迥异于定死永劫的咒诅，失仁爱则纪律成毁灭。",
+      "modern_en": "Excommunication warns sinners to repent and still admonishes them as brothers, unlike anathema, which consigns to ruin and must almost never be used."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 11,
+      "title_zh": "戒除过苛分裂：容忍暂难尽除之弊",
+      "summary_zh": "加尔文引奥古斯丁驳多纳徒派之论：平信徒不可因见长老惩戒未尽完美便贸然分裂教会，牧者也不可因无法尽除稗子便辞职或强行拔除；力所能及则慈爱纠正，力不能及则忍耐哀叹代祷。",
+      "key_quote_zh": "力所能及当存慈爱纠正，力不能及则当凭爱心忍耐哀叹，绝不可因苛求而分裂教会。",
+      "modern_en": "Following Augustine against the Donatists, believers and pastors must not split the Church over imperfect discipline, bearing patiently what cannot yet be cured."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 12,
+      "title_zh": "痛斥多纳徒派与重洗派之骄傲分裂",
+      "summary_zh": "加尔文以奥古斯丁剖析古多纳徒派与今重洗派同病：他们因主教仅口头责备而未贸然逐出罪人便诬其背叛纪律，狂妄自绝于教会；其实撒但最怕合一和平之纽带，唯破坏合一其诡计才得逞。",
+      "key_quote_zh": "多纳徒与重洗派以过苛洁癖撕裂教会，殊不知唯有破坏合一和平纽带才正中撒但诡计。",
+      "modern_en": "Like ancient Donatists, modern Anabaptists proudly fracture church unity over discipline, forgetting that peace and unity are what break Satan's snares."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 13,
+      "title_zh": "大众同陷罪污时尤须兼施怜悯与合一",
+      "summary_zh": "加尔文赞同奥古斯丁名言：当罪恶传染蔓延大多数会众时，活生生的纪律更须与怜悯并行；骄傲轻率的分裂只会惊扰软弱良善者、却校正不了顽傲恶人，我们当彼此宽容竭力保守圣灵合一。",
+      "key_quote_zh": "罪染大众时骄傲分裂徒伤软弱善者，唯有兼施怜悯、彼此宽容方能保守圣灵合一。",
+      "modern_en": "When sin infects the multitude, proud separation harms weak believers without curing rebels; discipline must join mercy to keep the Spirit's unity in peace."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 14,
+      "title_zh": "教会禁食祷告等敬虔操练之常理",
+      "summary_zh": "加尔文转述钥匙权之外另一项公共纪律：牧者可按时局急需号召会众禁食、庄严祷告与谦卑悔改；圣经既未死板限定时刻仪式，人便易走极端——或轻忽废弃，或因不明真义而坠入迷信。",
+      "key_quote_zh": "牧者当按时势号召禁食祷告，既防轻忽废弛，更防不明其正当功用而陷入迷信。",
+      "modern_en": "Pastors may rightly call timely fasts and solemn prayers not rigidly fixed in Scripture, guarding equally against contempt and superstitious abuse."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 15,
+      "title_zh": "合宜圣洁禁食之三大正当目的",
+      "summary_zh": "加尔文归纳合法禁食三目的：一为治死克制肉体私欲（多属个人禁食）；二为预备心志更专心祷告默想；三为在主前公开谦卑认罪、彰显降卑悔意，借此归荣上帝公义并使会众彼此激励。",
+      "key_quote_zh": "合宜禁食有三旨：克制肉体私欲、预备专心祷告默想、公开谦卑认罪归荣上帝公义。",
+      "modern_en": "Lawful fasting serves three ends: subduing the flesh, sharpening prayer and meditation, and humbling ourselves in public confession to God's glory."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 16,
+      "title_zh": "重大危机时牧者当号召公开禁食祷告",
+      "summary_zh": "加尔文说明，作为谦卑记号，禁食在教会遇大事祈求时尤为合宜（如选立牧者或危急关头）；正如保罗容许夫妻为专心祷告暂时分房，所指绝非日常祷告，乃是需倾尽全力的非常恳求。",
+      "key_quote_zh": "教会遇重大关头恳求上帝时，指定公开禁食能使会众倾注非常专注力同心祷告。",
+      "modern_en": "Pastors rightly appoint public fasts on weighty occasions, echoing Paul's call for extraordinary, focused prayer rather than ordinary daily devotions."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 17,
+      "title_zh": "灾荒战乱临头以禁食恳求转回主怒",
+      "summary_zh": "加尔文引旧约与以斯帖记史例指出，每逢瘟疫、饥荒、战祸逼近，牧者当号召教会禁食祈祷、谦卑恳求主收回震怒；基督并未废除禁食，乃特留给“新郎离开”的患难哀恸时期配合哀哭使用。",
+      "key_quote_zh": "瘟疫饥荒战祸逼近显明主怒警讯，基督特留禁食于患难哀恸之时以恳求主回转施怜。",
+      "modern_en": "When plague, famine, or war looms, pastors must call fasts to deprecate God's anger, since Christ reserved fasting for seasons of calamity and mourning."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 18,
+      "title_zh": "禁食之三要素：定时、简食与节量",
+      "summary_zh": "加尔文界定禁食真义，免与终身清淡节俭混为一谈：敬虔人一生固当节制，而特别禁食由三要素构成——严守空腹定时、弃绝珍馐单用粗淡饮食、分量微薄仅够维持所需绝不图口腹享乐。",
+      "key_quote_zh": "特别禁食异于平日节俭，须兼顾定时守空、改食粗淡与节量止于维生绝不贪享。",
+      "modern_en": "Beyond lifelong sobriety, special fasting consists in three marks: fixed abstinence, plain food rather than delicacies, and sparing intake for bare need."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 19,
+      "title_zh": "防备禁食迷信之三项敬虔警戒",
+      "summary_zh": "加尔文疾呼宁可不禁食也绝不可容迷信毒害教会，为此立三警戒：须撕裂心肠而非徒撕外衣；绝不可把禁食当作赚取功德或本身即敬拜的善功；切忌像某些古教父那样过分夸张吹捧禁食为大德。",
+      "key_quote_zh": "宁无禁食绝不可染迷信：须撕裂心肠、绝不视为功德善功，亦莫浮夸神化节食本身。",
+      "modern_en": "Better no fast than a superstitious one: believers must rend their hearts, never treat fasting as meritorious worship, and avoid extravagant praise."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 20,
+      "title_zh": "驳斥大斋期迷信模仿基督禁食之谬",
+      "summary_zh": "加尔文以三证驳倒大斋期迷信：民众误认守斋是崇高侍奉，牧者妄称效法基督四十日禁食，殊不知基督禁食乃开启福音的神迹印证而非效仿范本；连古教会守斋天数与食谱亦各异且本属自由。",
+      "key_quote_zh": "基督四十日禁食乃印证福音之奇工而非人可模仿，大斋期强制规条实属迷信变质。",
+      "modern_en": "Superstitious Lent falsely mimics Christ's miracle—which confirmed his gospel rather than set a rule—while early Christians varied freely in fasting habits."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 21,
+      "title_zh": "教廷禁肉恶法与教会纪律彻底沦丧",
+      "summary_zh": "加尔文痛斥后世主教既愚昧又贪权，竟制定致命枷锁恶法硬性禁食肉类、诬称吃肉污秽人心，亵渎谬说层出不穷；如今教廷内早已不见半分纯正真诚的教会纪律，实毫无可夸之处。",
+      "key_quote_zh": "教廷制法禁肉、以致命枷锁辖制良心，如今其内部纯正教会纪律早已荡然无存。",
+      "modern_en": "Ignorant, power-hungry bishops forged deadly laws forbidding meat as defiling, leaving no genuine or upright church discipline anywhere in the Papacy."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 22,
+      "title_zh": "圣职纪律昔严今废与教廷滑稽效古",
+      "summary_zh": "加尔文转向圣职人员专有纪律：古教规严禁牧者打猎、赌博、宴乐、放高利贷、经商或观淫乐，如今教廷却荡然废弛，只留荒唐空壳与虚伪做派，以此冒充效法圣教父简直滑稽透顶。",
+      "key_quote_zh": "古教规严律圣职远离宴乐贪利，今教廷全面废弛却仅留荒唐虚壳冒充效法古教父。",
+      "modern_en": "Ancient canons strictly barred clergy from gaming, usury, and luxury—discipline now utterly abandoned by papal clerics who only parody the Fathers."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 23,
+      "title_zh": "驳斥教廷强迫神甫独身之残酷暴政",
+      "summary_zh": "加尔文抨击教廷唯独在禁止圣职结婚上严酷无情，纵容私下淫乱泛滥却以此标榜全盘纪律；针对“未禁止众人结婚便非禁止嫁娶”之狡辩，斥其犹如暴君声称恶法只压迫部分国民便算公正。",
+      "key_quote_zh": "强迫教士独身却纵容私下淫乱乃极恶暴政，恶法纵仅压迫部分群体依然是不义违经。",
+      "modern_en": "Papal enforced clerical celibacy breeds rampant immorality, and claiming the ban spares laity is like a tyrant calling partial oppression just."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 24,
+      "title_zh": "驳“独身方显圣职尊荣”之侮辱圣经说",
+      "summary_zh": "加尔文反驳“须借独身区分圣职与平信徒”的借口：保罗描绘完美监督标准时明言可作一妇之夫，教廷岂敢诬告使徒毁坏教会荣美？婚姻既鲜明预表基督属灵恩爱，怎敢公然骂作污秽不洁？",
+      "key_quote_zh": "婚姻既鲜明预表基督与教会的属灵恩爱，教廷岂敢公然诬之为污秽而贬斥使徒明训。",
+      "modern_en": "Paul's portrait of an ideal bishop includes marriage, making it brazen insolence to smear as unclean an ordinance imaging Christ's spiritual grace."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 25,
+      "title_zh": "驳援引利未祭司班次禁欲的错误类比",
+      "summary_zh": "加尔文破解教廷援引旧约利未祭司供职期间暂离妻室的论证：旧约祭司本非终身独身，且新约使徒职分更为圣洁尊崇，保罗却明言众使徒不仅保留妻室更带信主姊妹同行，足证婚姻无损圣职。",
+      "key_quote_zh": "新约使徒职分至圣犹带妻室同行，足证合宜婚姻绝不玷污任何崇高圣职。",
+      "modern_en": "Appealing to Levitical priestly rotations fails, for Paul confirms that apostles retained and traveled with their wives without staining sacred ministry."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 26,
+      "title_zh": "初代教会历史印证圣职婚姻素来圣洁",
+      "summary_zh": "加尔文谴责教廷鼓吹强制独身实乃公然羞辱圣洁博学的初代教会：从使徒直到尼西亚会议（帕夫努提乌斯力排众议），圣职婚姻始终备受尊崇，从未被视为耻辱或玷污牧养圣工之污点。",
+      "key_quote_zh": "强推独身实乃亵渎初代圣洁教会，早期圣职婚姻素来尊荣圣洁且毫无污损牧职之嫌。",
+      "modern_en": "Imposing mandatory celibacy slanders the holy primitive Church, where priestly marriage remained honorable and unstained even through Nicaea."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 27,
+      "title_zh": "后世过度吹捧守童身如何贬损婚姻尊严",
+      "summary_zh": "加尔文追溯流弊之源：后世渐起对独身的迷信崇拜，对童身无度赞誉致使大众误认无德能及，虽未直接定婚姻为污秽却已大幅贬损其尊严；然即便当时严惩淫乱，已婚圣职也仅停职而非定罪。",
+      "key_quote_zh": "后世迷信过度吹捧童身导致婚姻尊严渐损，却仍远不及罗马教廷后来之荒谬严酷。",
+      "modern_en": "Later centuries' superstitious praise of virginity slowly lowered marriage's dignity, yet even then stricter laws targeted fornication, not matrimony."
+    },
+    {
+      "book": 4,
+      "chapter": 12,
+      "section": 28,
+      "title_zh": "结语：忠贞婚姻乃古教父认可的纯全贞洁",
+      "summary_zh": "加尔文结语呼吁：每逢教廷搬出古制维护独身暴政，我们就当要求他们先恢复古代洁净、驱逐奸夫淫妇；并引屈梭多模名言“贞洁分二：纯全童身与忠贞婚姻”，力证圣洁婚姻本即第二等童身。",
+      "key_quote_zh": "贞洁有二：纯全童身与忠贞婚姻，剥夺圣洁婚姻而纵容放荡乃最虚伪的假敬虔。",
+      "modern_en": "Whenever papists cite antiquity for celibacy, we demand ancient purity instead, echoing Chrysostom that faithful marriage is a second virginity."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 1,
+      "title_zh": "基督徒自由遭传统压迫与许愿题旨之重",
+      "summary_zh": "加尔文痛惜基督宝血重价买赎的教会自由惨遭人为传统窒息，更指出个人迷狂妄自许愿也是招致辖制之因；不仅外邦，基督徒亦在许愿上迷信深重，故严谨阐明许愿真道绝非多此一举。",
+      "key_quote_zh": "基督宝血买赎的自由不仅受教廷传统压迫，更常被信徒个人迷狂妄自许愿所捆绑。",
+      "modern_en": "Christ's blood-bought liberty is crushed not only by papal traditions but by private infatuation with rash vows, making sound teaching vital."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 2,
+      "title_zh": "许愿三准则之一：对象乃上帝须合圣言",
+      "summary_zh": "加尔文提出分辨合宜与荒谬许愿的三准则——向谁许、谁来许、怀何意；首论对象是喜悦顺服的上帝，绝不可献上主未吩咐的虚妄之事，唯有让圣言走在前头指明何善何无益，方免轻率冒失。",
+      "key_quote_zh": "许愿首须顾念对象是喜悦顺服的上帝，唯有紧随圣言指引方能免陷轻率虚妄之险。",
+      "modern_en": "Judging vows requires weighing God's will, our own strength, and our intent; first, nothing may be vowed to God unless guided by his Word."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 3,
+      "title_zh": "许愿三准则之二：量力而行并顾念呼召",
+      "summary_zh": "加尔文阐明第二准则：许愿者须审慎衡量自身恩赐能力并顾念上帝所赐呼召与自由，不可妄许力所不能及或违背天职之愿；教廷强立独身愿正是藐视恩赐秩序、偏离基督教会常轨的惨痛谬误。",
+      "key_quote_zh": "许愿必当量力而行并顾念天职自由，妄许力不能及之愿乃轻慢上帝所立恩赐秩序。",
+      "modern_en": "Second, we must weigh our strength and calling without despising God's gift of liberty, avoiding the papal clergy's disastrous vows of celibacy."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 4,
+      "title_zh": "许愿三准则之三：存心端正与感恩许愿",
+      "summary_zh": "加尔文论第三准则：上帝鉴察人心而非外表，存心不同则同一许愿或蒙悦纳或遭厌弃；许愿四大正当目的分为追念过去（感恩铭记主恩）与面向未来两类，合法感恩许愿虽可有益，却仍属自由非强制。",
+      "key_quote_zh": "上帝鉴察人心不看外表，为感恩追念主恩而发的合宜许愿虽属合法却绝非强制束缚。",
+      "modern_en": "Third, God judges the heart's motive: thankful vows commemorating past mercies are lawful when helpful, yet Calvin leaves them entirely free."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 5,
+      "title_zh": "面向未来的许愿：警戒软弱并激励本分",
+      "summary_zh": "加尔文解释面向未来的两类正当许愿：或如易陷某恶者暂借许愿约束警戒己身，或作鞭策履行本分的激励；凡针对外在事务的许愿，只要蒙主认可、契合呼召且合乎所赐恩典度量，便为合法。",
+      "key_quote_zh": "面向未来的合法许愿乃为警戒软弱、激励尽责，且必以蒙主认可与合乎恩典度量为限。",
+      "modern_en": "Future-looking vows that curb specific weaknesses or spur duty are lawful when pleasing to God, suited to our calling, and within our grace."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 6,
+      "title_zh": "洗礼公愿至圣而私愿切莫轻设终身枷锁",
+      "summary_zh": "加尔文总结：所有信徒共享洗礼中所立、借要理问答与圣餐坚固的圣约公愿，圣礼本即主赐恩慈与人矢志效忠的双向契约；至于个人私愿则切忌轻许终身铁誓，免得日后深陷困苦或疲惫违誓。",
+      "key_quote_zh": "全体信徒共享洗礼所立圣约公愿，私下许愿切莫轻设终身束缚免得自困或致背誓。",
+      "modern_en": "Every believer shares the sacred common vow of baptism sealed in the Supper; private vows should avoid perpetual chains that later ensnare or break."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 7,
+      "title_zh": "世俗许愿迷信泛滥与外在仪文自义",
+      "summary_zh": "加尔文痛陈历代许愿迷信泛滥成灾：有人立愿戒酒、有人自定圣日禁食忌肉，竟误以为这些本身即讨主喜悦的功德，将敬虔实质寄托于外在仪文，反倒傲慢轻视不守此类繁文缛节的普通信徒。",
+      "key_quote_zh": "迷信许愿把敬虔实质寄托于戒酒忌肉等外在仪文，反滋生自义并傲慢轻视他人。",
+      "modern_en": "Superstitious vows of abstinence from wine or meat foster pharisaic pride, locating piety in outward rules while despising ordinary believers."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 8,
+      "title_zh": "修道誓愿辨析与古今修道主义之迥异",
+      "summary_zh": "加尔文因修道誓愿颇具声望特加剖析，首先打破“悠久历史即为正当”的迷思：初代修道院仅作朴素勤劳、选拔合适人才预备圣职之所，绝非今日腐败的修道制度，两者实质天壤之别。",
+      "key_quote_zh": "切莫以古老传统为今修道誓愿辩护，初代朴素修道与今日腐化修院实质相去甚远。",
+      "modern_en": "Before judging revered monastic vows, Calvin warns that ancient monasticism—largely humble and preparatory—differs sharply from modern monkery."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 9,
+      "title_zh": "奥古斯丁笔下古代修道士之真实写照",
+      "summary_zh": "加尔文特别援引奥古斯丁《论大公教会风尚》与《论修道士劳作》两部名著，详录古代修道士亲手劳作、简朴互助、纯正敬虔的真实风貌，好以最简明权威的古史见证照出后世堕落。",
+      "key_quote_zh": "奥古斯丁所绘古修道士亲手劳作、朴实敬虔的图景，正是照出后世修院堕落的明镜。",
+      "modern_en": "Calvin cites Augustine's treatises on early monks' humble labor and piety as the clearest, most concise mirror exposing later monastic decay."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 10,
+      "title_zh": "现代修士三大堕落：盲苛、懒惰与夸完美",
+      "summary_zh": "加尔文以古今对比戳穿现代修士借古自抬的无耻：他们不仅陷入盲目严苛与游手好闲，更狂妄轻视基督教导全体门徒的普通敬虔法则，臆造一种高人一等的新派敬虔并自诩比常人更加完美。",
+      "key_quote_zh": "现代修士盲苛懒惰且藐视基督普赐之敬虔，竟臆造特立独行的所谓更完美之道。",
+      "modern_en": "Modern monks betray antiquity through harshness, idleness, and a proud claim to a superior piety beyond the common rule Christ gave all believers."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 11,
+      "title_zh": "驳斥“修道阶级独享完美称号”之傲慢",
+      "summary_zh": "加尔文质问修士何以独揽“完美境界”美誉而剥夺上帝设立的一切正当呼召？即便诡辩称修道乃“最易达致完美之路”，把人为发明凌驾于上帝亲口命令并赞许的所有生活方式之上，本身即极重亵渎。",
+      "key_quote_zh": "把人为发明的修道规制凌驾于上帝亲设的一切正当呼召之上，实乃对主极大侮辱。",
+      "modern_en": "Honoring monasticism alone as the state of perfection insults God by elevating human invention above all divine callings he himself approved."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 12,
+      "title_zh": "驳“守福音劝诫更胜主诫命”之荒谬",
+      "summary_zh": "加尔文指出修士自招其罪：他们妄称自己担负比基督所托更重的担子、谨守所谓“福音劝诫”，公然暗示世间存在比上帝赐予全教会的普世法则更完美的道路；一切建基于此的制度尽皆可憎。",
+      "key_quote_zh": "妄称除上帝赐给全教会的法则外别有更完美之道，一切建基于此的修制皆属可憎。",
+      "modern_en": "Claiming to surpass Christ's commands through 'evangelical counsels' posits a rule higher than God's universal standard, making the whole system abominable."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 13,
+      "title_zh": "驳曲解基督“变卖所有济贫”为修道依据",
+      "summary_zh": "加尔文剖析马太十九章“你若愿意作完全人便去变卖所有分给穷人”：基督意在借此试出少年财主隐秘贪心，绝非要求所有信徒遁入赤贫修院；合理明辨经文本意便足以消除一切疑惑。",
+      "key_quote_zh": "基督命少年财主变卖济贫乃为戳破其贪心，绝非设立人人必须遁入修院的完美法则。",
+      "modern_en": "Christ's call for the rich young ruler to sell all exposed secret greed rather than inventing a monastic path of superior perfection."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 14,
+      "title_zh": "痛斥“修道宣誓等同二次洗礼”之亵渎",
+      "summary_zh": "加尔文怒斥穿兜帽的修士捏造“双层基督教”：古教父绝无此狂想，后世竟发明亵渎谬论将修道宣誓比作“第二次洗礼”，更以多明我会等派名自高、傲慢以此取代全体信徒共有的基督徒身份。",
+      "key_quote_zh": "将修道宣誓吹嘘为第二次洗礼、借派名凌驾基督徒公名，实乃撕裂教会的亵渎谬论。",
+      "modern_en": "The Fathers never imagined a double Christianity; calling monastic vows a second baptism and flaunting order names above 'Christian' is sacrilege."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 15,
+      "title_zh": "修道制度本身之痼疾与修院道德败坏",
+      "summary_zh": "加尔文申明，上述批判针对的绝非个别修士失德，而是深植于修道制度本身、无可剥离的结构恶疾；至于修院风气堕落之甚，连稍有良善者都被同僚排挤虐待，宛如古谚容不得一个好人立足。",
+      "key_quote_zh": "批判所指非个别修士私德，乃修道体制固有之恶疾，其腐化甚至容不下良善之人。",
+      "modern_en": "Calvin indicts not just stray monks but vices inseparable from the monastic system itself, where rare good men face scorn and cruelty from peers."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 16,
+      "title_zh": "古代修道亦有隐弊：开了危险无益先例",
+      "summary_zh": "加尔文总结古今对比——现代修士与古修士之别犹如猿猴之于人类，同时毫不讳言古代修道本身也已潜藏缺陷：纵使当时无更坏流弊，它在教会内开了毫无圣经根据又极其危险的先例，贻害无穷。",
+      "key_quote_zh": "今修士效古犹如沐猴而冠，且即连古代修道本身也因开出无益危例而为教会埋下祸根。",
+      "modern_en": "Modern monks resemble ancient ones no more than apes do men, yet even primitive monasticism introduced a useless, perilous precedent into the Church."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 17,
+      "title_zh": "总驳修道誓愿：虚构敬拜且贬婚纵淫",
+      "summary_zh": "加尔文总评现代修道誓愿：一则企图靠虚构敬拜赚取上帝恩宠，所许全为主所憎恶；二则无视个人恩赐妄立苛誓，甚至无耻宣称以合法婚姻医治情欲之罪竟重于纵情行淫玷污身心，荒谬至极。",
+      "key_quote_zh": "修道誓愿既图凭虚构敬拜邀宠，更荒谬宣称合法结婚比纵欲行淫罪重，全为主所憎恶。",
+      "modern_en": "Monastic vows are abominable both as invented worship to merit favor and for crazily branding lawful marriage a worse sin than fornication."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 18,
+      "title_zh": "驳借提摩太前书寡妇事奉为独身誓辩护",
+      "summary_zh": "加尔文破解修士援引提前五章“废弃当初信誓”之辩：古教会寡妇甘心献身服事教会故守寡专心，但使徒亦限年满六十方予登记；我们反对独身誓，乃因它被当作敬拜功德且被无此恩赐者轻率强许。",
+      "key_quote_zh": "反对独身誓并非否定专心服事，乃因教廷将其神化为敬拜功德并强加给无此恩赐之人。",
+      "modern_en": "Paul's enrolled older widows served public church needs, whereas monastic celibacy fails by posing as worship and binding those who lack the gift."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 19,
+      "title_zh": "古女执事热心济贫绝非闲坐诵经修女",
+      "summary_zh": "加尔文驳斥将保罗所记寡妇牵强套用于修女：古时女执事绝非终日游手好闲、以无人能懂的含糊唱诵取悦上帝，乃担负教会周济贫弱、殷勤行善的公开圣工；两者使命与生活形态风马牛不相及。",
+      "key_quote_zh": "古女执事竭力执行教会济贫慈善公职，与闲居空诵难懂咒文的修女风马牛不相及。",
+      "modern_en": "Paul's deaconesses cannot justify nuns: ancient deaconesses labored earnestly in public charity for the poor, not in idle, unintelligible chanting."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 20,
+      "title_zh": "迷信错谬之誓绝无约束良心之效力",
+      "summary_zh": "加尔文安抚受困怯懦良心：有人明知所立独身誓背道可憎，却仍畏惧背誓而不敢脱离；其实凡出乎错谬迷信、本身违背主旨的誓愿，上帝同样禁止人持守正如禁止起初妄许，在上帝面前毫无约束力。",
+      "key_quote_zh": "凡出于错谬迷信的誓愿，上帝既禁其始亦禁其续，在上帝面前毫无约束良心之效力。",
+      "modern_en": "Timid consciences need not fear breaking unlawful vows: God forbids keeping superstitious pledges as much as making them, rendering them wholly void."
+    },
+    {
+      "book": 4,
+      "chapter": 13,
+      "section": 21,
+      "title_zh": "离修院谋正业结婚绝非背信起假誓",
+      "summary_zh": "加尔文为脱离修院、从事正当生计并依需婚配者伸张公义：恶人诬斥他们背信违誓纯属诽谤；上帝既赐婚姻作医治情欲之良药，人明知己需却不仅轻看主药，反起誓发誓拒药，那才真正是自毁大罪。",
+      "key_quote_zh": "离弃荒谬修道誓愿、领受上帝所赐婚姻良药谋生敬虔，绝非背信乃顺服真道之义举。",
+      "modern_en": "Those leaving monasticism for honest callings and marriage are falsely branded perjurers; the real sin is swearing an oath to despise God's remedy."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 1,
+      "title_zh": "圣礼总论及其精准清晰的神学定义",
+      "summary_zh": "加尔文阐明，圣礼是上帝紧配福音宣讲赐下的另一信心扶助，定义为“主以有形记号印证祂对我们美善旨意、扶助软弱信心，而我们亦借此向主与世人见证敬虔的外在象征”；定义务求明晰防误。",
+      "key_quote_zh": "圣礼是上帝借有形记号印证美善应许、扶助软弱信心，并见证我们敬虔的外在象征。",
+      "modern_en": "As an aid akin to preaching, a sacrament is an outward sign sealing God's goodwill to support weak faith and testifying our piety before God and men."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 2,
+      "title_zh": "“圣礼”一词由希腊文“奥秘”演变之义",
+      "summary_zh": "加尔文溯源词义：拉丁古译本每逢将希腊文“奥秘”（mysterion）关乎神圣之事处皆译为“圣礼”（sacramentum），正如奥古斯丁所言，记号虽繁多，凡指向神圣属天之事者即称为圣礼。",
+      "key_quote_zh": "拉丁古译将神圣奥秘译作圣礼，正如奥古斯丁所言，凡指向神圣之事的记号即称圣礼。",
+      "modern_en": "Latin translators used sacramentum for the Greek 'mystery' of divine things, matching Augustine's rule that signs pointing to sacred realities are sacraments."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 3,
+      "title_zh": "圣礼必附于先在应许以体恤人软弱",
+      "summary_zh": "加尔文指出，绝无脱离先在应许而独存的圣礼，圣礼乃附于应许其后作印鉴确认；上帝体恤人愚钝软弱，借有形之物作属灵印记，其效能绝非物质本身固有，乃全由上帝话语赋予其神圣意义。",
+      "key_quote_zh": "绝无离了先在应许的圣礼，物质本身并无魔力，乃由上帝体恤软弱而赋予印证意义。",
+      "modern_en": "No sacrament exists without a prior promise; God accommodates human dullness by appointing visible elements as seals, not because elements hold native power."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 4,
+      "title_zh": "圣礼须由传讲明晰之圣道与记号构成",
+      "summary_zh": "加尔文厘清“圣道加记号成圣礼”之真谛：圣道绝非神甫对着物件低声念诵如魔法咒语般无义的呢喃，而是向会众响亮宣讲、使人明白记号所指并牵手引领人心归向应许的清晰福音真道。",
+      "key_quote_zh": "圣礼中的圣道绝非祝圣物件的魔法咒语，乃是高声宣讲、牵手引人归向应许的真道。",
+      "modern_en": "The sacramental Word is not a muttered magical incantation over elements, but the preached promise leading believers by the hand to what the sign means."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 5,
+      "title_zh": "驳割裂圣道与圣礼记号之诡辩两难",
+      "summary_zh": "加尔文破除诡辩者“既知圣道便无需记号、不知则记号无益”之假两难：圣礼并非传授新教义，而是借贴切类比印证坚固信心，使敬虔心灵不停留于肉眼奇观，乃循阶梯升至其中隐藏的崇高奥秘。",
+      "key_quote_zh": "圣礼非增添新教义，乃借清晰类比作信心阶梯，引领敬虔心上升领受隐藏的属天奥秘。",
+      "modern_en": "Refuting a specious dilemma, Calvin shows sacraments do not teach new doctrines but lift pious minds by clear analogy to the sublime mysteries sealed."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 6,
+      "title_zh": "圣礼为何称为印证上帝慈爱之圣约记号",
+      "summary_zh": "加尔文借人类立约礼仪阐明圣经何以称圣礼为“圣约记号”：离了先在约言，单杀牲畜毫无奥秘可言；同理，上帝借圣礼体恤我们的迟钝，以比单听话语更加清晰有形的方式向我们印证祂的慈爱。",
+      "key_quote_zh": "离了先在约言则礼仪空洞无义，上帝借圣约记号体恤我们迟钝、更鲜明地印证慈爱。",
+      "modern_en": "Just as human covenant rites mean nothing without spoken pledges, God uses covenant signs to testify his love more vividly to our dull perceptions."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 7,
+      "title_zh": "圣礼对不信者无益却仍为真恩典记号",
+      "summary_zh": "加尔文驳斥“恶人领圣礼反招重罪故非恩典标记”之谬：按此逻辑福音亦非恩典彰显；信徒既仍承认自己是罪人，正说明今生信心尚不完全，恰恰终身需要圣礼持续滋养并印证上帝赦罪恩慈。",
+      "key_quote_zh": "恶人领受招损绝不废圣礼之恩典本性，信徒承认今生信心尚浅正显圣礼终身有益。",
+      "modern_en": "Wicked abuse no more voids sacraments as signs of grace than unbelief voids the gospel, while believers' remaining sin proves their faith still needs sealing."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 8,
+      "title_zh": "驳“既已全心信主便不再需洗礼坚固”",
+      "summary_zh": "加尔文回应援引腓利对太监“若全心信就可受洗”的质疑：谁不觉自己心中仍有大片不信亟待加添？圣道与圣礼若无圣灵开启人心，只会掠过耳目毫无内效，唯有主亲启心门方能借圣礼坚固信心。",
+      "key_quote_zh": "今生无人信心已达圆满，唯有圣灵亲启人心门户，圣道与圣礼方能深入内里坚固信心。",
+      "modern_en": "Even sincere believers feel lingering unbelief needing growth, and only the Spirit opens hearts so Word and sacraments penetrate beyond ears and eyes."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 9,
+      "title_zh": "圣礼本身无隐藏魔力全赖圣灵内里动工",
+      "summary_zh": "加尔文郑重澄清：肯定圣礼能增长坚固信心，绝非说器物本身蕴藏某种自动生效的隐秘魔力；耳目虽具天然视听机能，圣礼发挥属灵果效却全赖基督借圣灵以超乎自然的特殊恩典在人心里动工。",
+      "key_quote_zh": "圣礼器物本身绝无固有魔力，其坚固信心之全盘果效唯独出于基督圣灵内里的特殊恩典。",
+      "modern_en": "Sacraments possess no inherent secret power to produce faith; their whole efficacy flows solely from Christ working above nature by his Spirit within."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 10,
+      "title_zh": "圣礼乃圣灵所用的光照器皿不夺主荣",
+      "summary_zh": "加尔文借日光妙喻消除疑虑：归功圣礼作工具绝不夺取圣灵作为信心唯一作者的荣耀，正如众光之父借太阳光线照亮肉眼，主同样乐意使用圣礼作中介光辉来光照、滋养并坚固信徒心灵。",
+      "key_quote_zh": "上帝借圣礼坚固信心恰如众光之父借日光照明肉眼，善用器皿绝不减损圣灵独一荣耀。",
+      "modern_en": "Using sacraments as instruments never robs the Spirit of honor; just as God lights eyes through sunbeams, he illuminates minds through sacramental signs."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 11,
+      "title_zh": "如传道撒种般明辨人的工具与上帝大能",
+      "summary_zh": "加尔文引基督撒种比喻阐明外在圣道与圣礼同具器皿之性：种子落入荒地则死、落入耕地则百倍结实，同样唯有上帝亲自展开属灵恩典，传道与圣礼方能结实；我们当永记人能做什么与唯有主能做什么之分。",
+      "key_quote_zh": "正如撒种须赖上帝赐下成长，唯分清人的外在器皿与上帝独有大能，方懂圣道圣礼之效。",
+      "modern_en": "Like Christ's parable of seed and soil, preaching and sacraments succeed only as God unfolds grace, keeping human ministry distinct from divine power."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 12,
+      "title_zh": "当越过圣礼记号仰望赐圣礼之独一上帝",
+      "summary_zh": "加尔文以亚当犯罪被逐免摘生命树为例，印证圣礼确是主撤销或确认应许之印记；但切不可将上帝荣耀转归有形记号本身，我们的信心与宣认必须越过一切外在记号，直达圣礼与万有的作者上帝。",
+      "key_quote_zh": "切不可将上帝荣耀停留在有形圣礼记号上，信心必当越过记号直仰万有与圣礼之作者。",
+      "modern_en": "As God barred fallen Adam from the tree of life, sacraments truly seal promises—yet faith must rise beyond visible signs to their divine Author."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 13,
+      "title_zh": "驳“圣礼仅为单向宣誓效忠记号”之偏",
+      "summary_zh": "加尔文驳斥仅凭拉丁语军誓词源便把圣礼缩减为“人向主单方宣誓”的片面论调：圣礼虽也包含宣认归属，但若剥夺其作信心扶助与圣道附证的首要职分，一切奥秘便必沦为冰冷空洞之仪文。",
+      "key_quote_zh": "若仅将圣礼看作人的外在宣誓而抽空其扶助信心的核心职分，一切礼仪必沦为冰冷空壳。",
+      "modern_en": "Reducing sacraments to a mere soldier's oath of allegiance guts their core role, leaving frigid rites stripped of their purpose as aids to faith."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 14,
+      "title_zh": "驳“圣礼自带神奇魔力自动施恩”之谬",
+      "summary_zh": "加尔文再攻另一极端：有人虚构圣礼内含未见于圣经的神秘效能，极易把单纯信徒引入歧途；引奥古斯丁驳多纳徒派名言——外在圣礼善恶皆可领受，惟内在成圣恩典独属敬虔蒙恩之人。",
+      "key_quote_zh": "外在圣礼善恶皆能沾领，唯独内在成圣真恩独属信徒，虚构圣礼自带魔力极易误导人心。",
+      "modern_en": "Opposing the opposite extreme of magical efficacy, Calvin cites Augustine: good and bad alike may take outward signs, but inward holiness belongs only to believers."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 15,
+      "title_zh": "奥古斯丁“圣礼记号”与“圣礼实体”之分",
+      "summary_zh": "加尔文阐明奥古斯丁屡次区分“圣礼”与“圣礼实体”的深意：记号与真理虽相关联却并非不可分离，人必须明辨外在表征与内含真物，唯有凭信心领受其中所指、在基督相交里长进，圣礼方有实益。",
+      "key_quote_zh": "圣礼记号与实体既相关联又可分离，唯有凭信心领受基督相交，领受圣礼方具实益。",
+      "modern_en": "Augustine's distinction between the sign and the reality shows they are separable; sacraments profit us only as faith apprehends communion with Christ."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 16,
+      "title_zh": "基督乃一切圣礼之唯一实质与核心",
+      "summary_zh": "加尔文直截宣告：基督乃所有圣礼的实质与内容，离了基督圣礼一无所许；故痛批彼得伦巴第将圣礼视作“恩典之因”的谬论——唯圣灵使我们有分于基督，外在记号唯在引人归向基督时方显价值。",
+      "key_quote_zh": "基督是一切圣礼的唯一实质与稳固根基，外在记号若不引人归向基督便尽失全部价值。",
+      "modern_en": "Christ is the sole substance of every sacrament; rejecting Peter Lombard's claim that signs cause grace, Calvin notes signs aid only by drawing us to Christ."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 17,
+      "title_zh": "圣礼职分同于圣道：呈献基督须凭信领受",
+      "summary_zh": "加尔文确立铁则：圣礼与上帝话语职分完全一致，都是将基督及天上恩惠宝藏呈献给我们；若不以信心领受，圣礼便如倾倒美酒于塞口瓶外丝毫无益，全盘果效尽在圣灵所赐无形恩典的成圣之工。",
+      "key_quote_zh": "圣礼与圣道同职，皆呈献基督与天恩宝藏，若离了信心与圣灵成圣便如倒酒瓶外无益。",
+      "modern_en": "Sacraments share the Word's exact office—offering Christ and heavenly grace—yet profit nothing unless faith receives the Spirit's invisible sanctification."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 18,
+      "title_zh": "广义圣礼涵盖上帝印证应许之一切兆头",
+      "summary_zh": "加尔文说明，从广义而言，“圣礼”泛指上帝曾命人用以坚固应许信心的所有标记，既包括彩虹、生命树等自然之物，也包括基甸羊毛、希西家日晷倒退十度等超自然神迹，皆为印证圣言而设。",
+      "key_quote_zh": "广义圣礼涵盖上帝曾赐彩虹、羊毛乃至日晷倒退等一切记号，皆专为坚固圣言信心。",
+      "modern_en": "Broadly, sacraments cover every natural sign or miracle—like Hezekiah's sundial—that God ever appointed to establish believers' confidence in his promises."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 19,
+      "title_zh": "教会常设圣礼的必要性与双重功用",
+      "summary_zh": "加尔文聚焦教会常设圣礼，引奥古斯丁指出世间任何真假宗教皆借外在礼仪凝聚群体；上帝亲设常规圣礼训练百姓，一为在内心激发、滋养并坚固信心，二为在世人面前公开见证同归纯正信仰。",
+      "key_quote_zh": "教会常设圣礼肩负双重训练之功：对内激发坚固信心，对外向世人公开见证纯正信仰。",
+      "modern_en": "Ordinary church sacraments fulfill a vital double purpose: training believers to kindle and strengthen faith within while publicly attesting true religion."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 20,
+      "title_zh": "新旧约圣礼异时同旨：皆引人归向基督",
+      "summary_zh": "加尔文比较新旧约圣礼：昔日割礼与律法洁净献祭是旧约圣礼，今日洗礼圣餐是新约圣礼，二者随救赎启示阶段形式虽异、目标却完全一致——旧约预表尚待降临之基督，新约见证业已显现之基督。",
+      "key_quote_zh": "新旧约圣礼形式虽异而终极目的如一：旧约预表将临之基督，新约见证已显现之基督。",
+      "modern_en": "Old and New Testament sacraments share one goal—leading to Christ—differing only as shadows of a promised Christ versus testimonies to Christ manifested."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 21,
+      "title_zh": "旧约割礼与献祭皆指向基督赎罪除污",
+      "summary_zh": "加尔文分述旧约圣礼精意：割礼提醒人类本性全然败坏须受割除，并印证赐予亚伯拉罕的圣约应许；一切洁净礼与献祭则预表基督顺服天父至于死地，以完全顺服涂抹人类悖逆招致的震怒。",
+      "key_quote_zh": "旧约割礼揭露人性败坏并印证恩约，献祭则预表基督顺服至死涂抹世人悖逆之罪。",
+      "modern_en": "Circumcision signified cutting off corrupt human nature and sealing Abraham's promise, while sacrifices pictured Christ's obedience unto death removing wrath."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 22,
+      "title_zh": "新约洗礼与圣餐更清晰呈明已临基督",
+      "summary_zh": "加尔文指出，基督既已照应许真实显现，新约圣礼便更亲切明晰地呈明祂：洗礼以水象征洁净更新，圣餐印证宝血救赎与饱足；明白我们今日领受之丰盛，便不难理解律法旧仪为何随基督来临废去。",
+      "key_quote_zh": "基督既已真实显现，洗礼与圣餐更明晰呈明洁净救赎，旧约律法礼仪遂自然功成废止。",
+      "modern_en": "With Christ manifested, Baptism seals washing and the Supper redemption far more clearly, showing why Mosaic ceremonies naturally ceased at his coming."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 23,
+      "title_zh": "痛斥经院神学割裂新旧约圣礼果效之谬",
+      "summary_zh": "加尔文彻底批驳经院神学谬说——妄称旧约圣礼只能空影预示恩典、新约圣礼方能实际赐下恩典；使徒论新约圣礼从未高过旧约，保罗所说礼仪无益仅指离弃基督之空壳，一切果效唯独系于基督。",
+      "key_quote_zh": "驳斥经院神学贬低旧约圣礼为空影：新旧约一切圣礼之真实果效皆唯独系于基督自己。",
+      "modern_en": "Calvin explodes the Scholastic claim that old sacraments merely shadowed grace while new ones confer it, proving all efficacy depends solely on Christ."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 24,
+      "title_zh": "答经院反驳：按字面离主则洗礼亦同割礼",
+      "summary_zh": "加尔文回应“保罗轻看字面割礼故逊于洗礼”之辩：若抽离基督与内心更新，单论外在洗礼同样一无所益；基督既已设立洗礼取代旧约割礼，强把废止的割礼再加于基督徒身上，便恰是贬损洗礼。",
+      "key_quote_zh": "抽离基督则外在洗礼与字面割礼同样无益，强复旧割礼实乃贬损取代它的新约洗礼。",
+      "modern_en": "Outward baptism separated from Christ is just as empty as literal circumcision; baptism now replaces circumcision and performs its exact covenant office."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 25,
+      "title_zh": "简释歌罗西书“影儿”与希伯来书论旧约礼仪",
+      "summary_zh": "加尔文正视歌罗西书称旧仪为“影儿、形体属基督”及希伯来书论献祭不能洁净良心等难点，简明指出经文旨趣乃凸显一切礼仪若离了实体基督便无果效，并于后文比较洗礼割礼处再作详论。",
+      "key_quote_zh": "新约称旧仪为影儿乃为凸显实体唯独在于基督，一切礼仪唯归向基督方具真实意义。",
+      "modern_en": "Addressing Colossians' 'shadows' and Hebrews on sacrifices, Calvin previews how biblical contrasts exalt Christ's substance before comparing baptism later."
+    },
+    {
+      "book": 4,
+      "chapter": 14,
+      "section": 26,
+      "title_zh": "辨析古教父盛赞新约圣礼的修辞与受恩被动性",
+      "summary_zh": "加尔文指出，经院诡辩家误将奥古斯丁“旧礼应许救主、新礼赐下救恩”等修辞夸张当作字面教义；更强调信徒领受圣礼纯属被动受恩而非立功之举，断不可把领受圣礼视作人配得称赞的善功。",
+      "key_quote_zh": "莫将古教父修辞夸赞误作教义，信徒领受圣礼纯属被动蒙恩绝非自夸功德之善工。",
+      "modern_en": "Sophists misread rhetorical praise in Augustine literally; receiving sacraments is purely passive reception of grace, never a meritorious human work."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 1,
+      "title_zh": "洗礼定义与首要果效：印证罪得赦免",
+      "summary_zh": "加尔文界定洗礼乃接纳我们加入教会团契、连于基督成为上帝儿女的入门记号，兼具坚固信心与向人作证双旨；其首要恩益正是紧扣“信而受洗必然得救”的福音应许，向我们确证一切罪孽尽蒙涂抹。",
+      "key_quote_zh": "洗礼乃接枝基督、归入教会的入门圣礼，首要果效是以福音应许印证罪孽尽得赦免。",
+      "modern_en": "Baptism is the initiatory sign admitting us to the Church and ingrafting us into Christ, chiefly attesting full forgiveness tied to the gospel promise."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 2,
+      "title_zh": "圣经印证洗礼洁净唯独指向基督宝血",
+      "summary_zh": "加尔文援引以弗所书“借着道用水洗净教会”与提多书“重生的洗”等经文，阐明洗礼的真谛绝非叫人盯住肉眼可见的清水或其他人手途径，乃是要彻底引导心灵单单仰望并安息在基督宝血洁净之中。",
+      "key_quote_zh": "洗礼真谛在于将人心从可见之水引开，使我们单单定睛并安息在基督宝血洁净之中。",
+      "modern_en": "Paul's texts on washing by the word and regeneration prove baptism turns our eyes away from bare water and every other means to rest in Christ alone."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 3,
+      "title_zh": "洗礼赦罪贯通终身却绝不纵容放肆犯罪",
+      "summary_zh": "加尔文驳斥“洗礼仅赦过往旧罪、洗后犯罪须另寻补赎圣礼”之谬（此谬曾致古人临终才肯受洗）；洗礼一生有效，唯归给因罪痛悔渴求良医之人，凡借恩典寻求犯罪特权者只必招致上帝公义震怒。",
+      "key_quote_zh": "洗礼赦罪之恩贯通终身却单赐痛悔寻医者，借恩典放肆犯罪者唯自招上帝公义震怒。",
+      "modern_en": "Baptism covers future sins as well as past, requiring no new expiatory rites—offering mercy to aching consciences while condemning license to sin."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 4,
+      "title_zh": "洗后悔改与钥匙权皆植根于洗礼之永效",
+      "summary_zh": "加尔文破除“初信靠洗礼、洗后靠告解补赎”的虚构：其实钥匙权本身即完全依附于洗礼；信徒一生无论何时因软弱犯罪跌倒，都当立刻追念自己的洗礼，借以笃信基督宝血那独一永存的洁净。",
+      "key_quote_zh": "信徒无论何时因罪跌倒都当追念自身洗礼，借以确信基督宝血独一且永存的洁净。",
+      "modern_en": "Penance and the keys never replace baptism but depend on it; whenever believers stumble, recalling their baptism assures them of Christ's perpetual washing."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 5,
+      "title_zh": "洗礼第二恩益：与基督同死同活成新造",
+      "summary_zh": "加尔文引罗马书六章阐明洗礼第二大恩惠：它向我们显明自己在基督里治死旧人并步入新生命；正如提多书所言，洗礼既应许白白赦罪与称义归算，更同时赐下圣灵更新我们活出新生的恩典。",
+      "key_quote_zh": "洗礼不仅印证白白赦罪与称义归算，更显明我们在基督里治死旧人、靠圣灵活出新生。",
+      "modern_en": "Baptism's second benefit seals our mortification and new life in Christ, uniting free pardon and imputed righteousness with the Spirit's renewing grace."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 6,
+      "title_zh": "洗礼第三恩益：与基督联合共享祂一切丰盛",
+      "summary_zh": "加尔文阐明洗礼第三恩益：不仅使我们接入基督死与复活，更使我们与基督本身紧密联合、有分于祂一切福益；主亲以己身分别为圣祝圣洗礼，正如约翰与使徒所施皆含重生悔改与罪得洁净之双义。",
+      "key_quote_zh": "基督亲以己身祝圣洗礼作坚固联合纽带，使我们与主合一并分享祂一切丰盛恩福。",
+      "modern_en": "Christ sanctified baptism in his own body as the firmest bond uniting us to himself, sharing all his blessings—both regeneration and cleansing."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 7,
+      "title_zh": "施洗约翰之洗与使徒洗礼本质完全相同",
+      "summary_zh": "加尔文断定约翰与使徒所施乃同一洗礼：决定洗礼异同的绝非施洗者双手，而是背后的同一真道；二者皆施悔改赦罪之洗，唯一区别仅在于约翰奉将临救主之名施洗，而使徒奉已显现基督之名施洗。",
+      "key_quote_zh": "决定洗礼异同的乃真道而非人手，约翰与使徒所施本质如一，仅分将临与已显之基督。",
+      "modern_en": "Sameness of doctrine makes John's baptism identical to the apostles', differing only in pointing to Christ about to come versus Christ already manifested."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 8,
+      "title_zh": "驳“圣灵丰盛浇灌证明两种不同洗礼”",
+      "summary_zh": "加尔文驳斥以复活后圣灵更丰盛倾降来割裂两种洗礼的论调：基督在世时使徒所施已称主洗，当时圣灵亦未倾降如五旬节；引奥古斯丁驳多纳徒派铁律——无论谁人施洗，唯独基督亲自作主施恩。",
+      "key_quote_zh": "无论何人经手施洗，唯独基督亲自作主主礼，恩赐多寡绝不能把洗礼割裂为二。",
+      "modern_en": "Fuller Pentecostal gifts do not divide baptism into two kinds; as Augustine ruled against the Donatists, whoever administers it, Christ alone presides."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 9,
+      "title_zh": "云柱与过红海早已预表洗礼之治死与洁净",
+      "summary_zh": "加尔文引林前十章“在云里海里受洗”指出，旧约以色列人渡红海脱离法老奴役即预表治死旧人与洁净罪污；因救恩之道古今唯独在于这两重恩典，上帝乐意昔日便将这两种记号赐予所收纳的先祖。",
+      "key_quote_zh": "以色列人在云海受洗早已预表治死与洁净，因古今得救之道唯独在于这两重基督恩典。",
+      "modern_en": "Israel's baptism in cloud and Red Sea typified both mortification and washing, since salvation has always rested on these two graces for God's heirs."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 10,
+      "title_zh": "驳“洗后彻底根除原罪”：今生称义唯靠归算",
+      "summary_zh": "加尔文痛斥“受洗便彻底清除原罪、恢复亚当堕落前纯全本性”的错谬：原罪败坏在受洗者（包括婴孩）内里仍存，选民今生绝非靠内在无罪称义，乃唯独凭上帝慈悲归算而被算为义人、免受定罪。",
+      "key_quote_zh": "受洗绝非顷刻根除原罪，选民今生所享公义唯独出于上帝慈悲归算而非内在全然无罪。",
+      "modern_en": "Refuting claims that baptism erases original depravity, Calvin shows sin's root stays even in the baptized, who stand righteous in this life by imputation alone."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 11,
+      "title_zh": "残存情欲终身试炼信徒并促其警醒治死肉体",
+      "summary_zh": "加尔文指出，内里残存败坏如烈炉常冒火星、泉源涌水般终身滋生情欲私念，直到离世归主方止；但这绝非放纵犯罪的借口，反叫圣徒更加谨慎稳行主道，将始于洗礼的治死肉体之工日日践行到底。",
+      "key_quote_zh": "残存情欲如烈炉火星终身试炼信徒，催促我们日日践行始于洗礼的治死肉体直到归主。",
+      "modern_en": "Remaining concupiscence sparks like a furnace until death, driving believers not to license but to cautious walking and daily mortification begun in baptism."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 12,
+      "title_zh": "保罗罗马书六至七章印证圣徒与残罪挣扎",
+      "summary_zh": "加尔文指出，上述教义完全吻合保罗在罗马书六至七章的明晰教导：使徒既驳斥借白白称义放纵犯罪的恶人，又亲身见证重生信徒在今生仍携残存肉体律挣扎，唯有平实按本义领受方知其真切无奇。",
+      "key_quote_zh": "罗马书六七章既堵死借恩放纵之邪说，又真实见证重生圣徒今生仍须与残罪争战。",
+      "modern_en": "Romans 6–7 confirms this exact teaching: Paul bars wicked abuse of free grace while candidly describing the regenerate believer's lifelong battle with sin."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 13,
+      "title_zh": "洗礼另一功用：在世人前公开宣认效忠基督",
+      "summary_zh": "加尔文阐明洗礼向人作证之功用：它是我们在世人面前公开宣告归入上帝子民、与众基督徒同拜一主一教的鲜明徽记，犹如誓约标志，叫我们从此唯独宣认基督，绝不能再向别主效忠而不背弃洗礼。",
+      "key_quote_zh": "洗礼乃公开宣认归属基督与众圣徒合一同拜一主的徽记，叫我们从此誓死唯独效忠主。",
+      "modern_en": "Baptism also serves as our public badge of allegiance before men, joining us to one worship and binding us to confess Christ alone."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 14,
+      "title_zh": "当视洗礼如出主手并笃信主必成就所象征之恩",
+      "summary_zh": "加尔文转论如何领受使用洗礼：既为主所设用以提升、滋养并坚固信心，我们便当视同直接从创始者上帝手中领受，深信主绝非拿空洞虚景敷衍肉眼，乃必借圣礼大能切实成就其所象征的一切恩典。",
+      "key_quote_zh": "上帝绝非用空洞表象敷衍肉眼，当视洗礼直出主手并笃信祂必切实成就所象征之恩。",
+      "modern_en": "Because baptism nourishes faith, we must receive it as from God's own hand, assured he does not show empty theater but effectually performs what he signifies."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 15,
+      "title_zh": "哥尼流与保罗受洗显明凭据确据与教会合一",
+      "summary_zh": "加尔文引百夫长哥尼流已蒙圣灵仍受洗为例，证明洗礼乃为借凭据更稳固操练信心；保罗受洗亦然，同时还如林前十二章所言，将众信徒由一位圣灵洗入同一身体，激励我们在信爱中彼此和睦合一。",
+      "key_quote_zh": "哥尼流已蒙圣灵仍受洗以坚信心凭据，且众信徒借洗礼同归一体在信爱中和睦合一。",
+      "modern_en": "Cornelius's baptism after receiving the Spirit shows it seals firmer assurance, while uniting all believers by one Spirit into one body of faith and love."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 16,
+      "title_zh": "洗礼效力不系于施洗者贤愚故无需重洗",
+      "summary_zh": "加尔文阐明，圣礼既如直出上帝亲手，其尊严便绝不因施洗者良善或败坏而增减，正如书信价值不因邮差优劣改变；故凡在教廷下受过奉圣名洗礼者绝无须重洗，正如约西亚希西家从未重行割礼。",
+      "key_quote_zh": "圣礼尊严不随施洗者贤愚增减，正如信函不因邮差变质，故在教廷下受洗者绝无须重洗。",
+      "modern_en": "A sacrament's worth rests on God rather than the minister's character, so those baptized under the Papacy need no rebaptism, just as Israel was never recircumcised."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 17,
+      "title_zh": "昔日不信无损主约信实：悔改归主无需重洗",
+      "summary_zh": "加尔文驳斥“受洗后多年盲目不信故洗礼无效须重洗”之辩：人一时不信虽耽误享用，却绝不能废掉上帝在洗礼中所立圣约之信实；正如旧约犹大背道玷污割礼后，上帝召其悔改却从未命其重受割礼。",
+      "key_quote_zh": "人一时盲目不信绝不能废掉上帝在洗礼中所立圣约的信实，悔改归主时无须再次受洗。",
+      "modern_en": "Years of past blindness never nullify God's firm covenant promise in baptism; when calling backsliding Jews to repent, God never ordered a second circumcision."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 18,
+      "title_zh": "驳“保罗曾重洗约翰门徒”之误解使徒行传",
+      "summary_zh": "加尔文破解对方最倚重的王牌——徒十九章并非水洗重洗，而是以更纯正教义补足不完备教导并领受圣灵显著恩赐；若每逢纠正无知错谬便须重行水洗，那我们日日蒙恩更正，天下江河岂够重洗！",
+      "key_quote_zh": "徒十九章绝非以水重洗，若每次纠正无知皆须再行水洗，普天下江河岂够信徒重洗。",
+      "modern_en": "Acts 19 does not prove rebaptism with water but fuller instruction and Spirit gifts; if every corrected error needed rebaptism, no rivers would suffice."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 19,
+      "title_zh": "弃除人为繁琐添饰且浸礼洒水皆可自由",
+      "summary_zh": "加尔文痛惜教廷厌弃基督简朴水洗、私添盐油唾液蜡烛等繁琐亵渎仪文；同时通达指出，虽原词本意为浸入且初代教会多行浸礼，但教会按各地气候宜自由选用浸水或洒水，绝不可拘泥外在细枝。",
+      "key_quote_zh": "当除去人为加添洗礼的繁琐迷信，至于浸水或洒水宜按气候自由选用而不必拘泥形式。",
+      "modern_en": "Stripping away papal theatrical additions, Calvin holds that though early baptism meant immersion, churches stay free to immerse or sprinkle by climate."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 20,
+      "title_zh": "施洗属圣职专责：平信徒与妇人不可私行",
+      "summary_zh": "加尔文指出，施洗与圣餐同属教会按立牧者的圣职专责，基督从未授权平信徒或妇人私下施洗；所谓“危急私洗免婴孩下地狱”乃荒谬贬低福音应许，岂可让新约应许反不如旧约八日前已有效之约！",
+      "key_quote_zh": "施洗专归按立圣职而非私行，危急私洗谬说实乃贬低福音应许本身所具的救恩大能。",
+      "modern_en": "Baptism belongs strictly to ordained ministers, not private men or women; emergency lay baptism falsely degrades God's promise below its own saving power."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 21,
+      "title_zh": "特土良与以彼法纽见证古教会严禁妇人施洗",
+      "summary_zh": "加尔文援引奥古斯丁之前古教父见证：特土良明言妇人不得在教会讲道、施洗或献礼，免得僭越男众与牧职；以彼法纽亦严辞谴责此举无可推诿，甚至明指连基督圣母马利亚也从未获准施行洗礼。",
+      "key_quote_zh": "特土良与以彼法纽力证初代教会严禁妇人施洗，甚至连基督圣母亦未曾获准僭越圣职。",
+      "modern_en": "Early witnesses Tertullian and Epiphanius confirm women were strictly barred from baptizing under any pretext—not even Christ's holy mother was permitted."
+    },
+    {
+      "book": 4,
+      "chapter": 15,
+      "section": 22,
+      "title_zh": "驳西坡拉例并安慰未及受洗早夭婴孩之父母",
+      "summary_zh": "加尔文反驳援引西坡拉割礼为妇人施洗辩护（天使止怒不等于主嘉许其越矩），并极富牧养慈爱地宣告：只要非出于轻慢疏忽，未及受洗而早夭的信徒婴孩绝不致被逐出天国，主恩绝非死绑于外在记号。",
+      "key_quote_zh": "西坡拉之举不足为据，上帝恩典绝非死绑于记号，非因轻慢而未及受洗的婴孩必不失救恩。",
+      "modern_en": "Zipporah's hasty act proves nothing, and God's grace is not bound to signs: infants dying unbaptized without contempt or neglect are not shut out of heaven."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 1,
+      "title_zh": "婴孩洗礼辩护之必要及其神圣起源",
+      "summary_zh": "加尔文面对当代狂热分子因反对婴孩洗礼而在教会掀起滔天骚乱，特撰专章力遏其嚣张；既经圣经确证婴孩洗礼绝非人意发明、乃具上帝确凿权柄，我们就当慎防抛弃神圣制度而冒犯其创立者。",
+      "key_quote_zh": "婴孩洗礼具上帝确凿圣言权柄，切莫受狂热分子搅扰而轻弃神圣制度、冒犯其创立者。",
+      "modern_en": "To quell frenzied attacks on infant baptism, Calvin sets out its firm scriptural authority so believers beware of rejecting a sacred divine ordinance."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 2,
+      "title_zh": "正视记号须立足上帝应许与属灵奥秘",
+      "summary_zh": "加尔文确立敬虔公认前提：正确领会圣礼绝不能只盯外在仪文，乃须紧扣礼仪所预表的圣约应许与属灵奥秘；唯有从赦罪、重生、与基督联合及信仰见证诸大纲着眼，方能彻底明辨婴孩洗礼合法性。",
+      "key_quote_zh": "领会圣礼切莫停留在外在仪式，必先立足圣约应许与属灵奥秘方能明辨婴孩洗礼真义。",
+      "modern_en": "Rightly judging any sacrament requires looking past outward ritual to the underlying promise and spiritual mystery of union with Christ."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 3,
+      "title_zh": "借割礼设立透视洗礼所附圣约应许之同源",
+      "summary_zh": "加尔文将洗礼与其前身割礼细致对照：上帝命亚伯拉罕行割礼前，先应许作他和他后裔的上帝，并在那位应许后裔基督里赐福万族；可见基督同样是割礼的根基，割礼正是印证此恩约的记号。",
+      "key_quote_zh": "基督同为旧约割礼与新约洗礼之根基，割礼正是印证亚伯拉罕后裔恩约的神圣记号。",
+      "modern_en": "Comparing baptism with circumcision shows both rest on Christ, in whom all nations are blessed, as God's seal of the covenant promised to Abraham's seed."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 4,
+      "title_zh": "割礼与洗礼应许实体如一唯外在仪式有别",
+      "summary_zh": "加尔文阐明二礼同异一目了然：两者核心应许（天父恩宠、赦罪与永生）、所表实体（重生）与归入圣民之职分全然一致，唯外在记号由流血割礼变为清水洗礼，足证洗礼已完全取代割礼行其同职。",
+      "key_quote_zh": "割礼与洗礼在恩约应许、重生实体与归主职分上全然如一，唯独外在记号形态有别。",
+      "modern_en": "Circumcision and baptism share one promise, one reality of regeneration, and one covenant office, differing solely in their outward ceremonial form."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 5,
+      "title_zh": "基督徒婴孩受洗如犹太婴孩受割礼般正当",
+      "summary_zh": "加尔文指出，拘泥清水仪文而不仰望属灵奥秘便如痴人说梦：既有同一圣约恩典，基督徒婴孩理当与旧约婴孩一样领受圣约记号；新约未硬性限定第八日恰显主赐自由，丝毫不减主接纳婴孩入约之美意。",
+      "key_quote_zh": "新约既未硬性限定施洗日期反显主恩自由，信徒婴孩领受圣约记号与昔日割礼同等正当。",
+      "modern_en": "Since the spiritual mystery matches circumcision, Christian infants rightly receive baptism; removing the fixed eighth day merely grants gospel liberty."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 6,
+      "title_zh": "亚伯拉罕恩约延及基督徒：基督降临绝未缩减恩典",
+      "summary_zh": "加尔文立下雄辩圣约论证：上帝与亚伯拉罕及其后裔所立之约今日同样有效于基督徒；若声称新约婴孩反被排斥于恩约记号之外，岂非荒唐宣称基督降临反而使天父恩典比旧约律法影儿更加狭隘晦暗！",
+      "key_quote_zh": "基督降临乃大大扩展天父恩典，岂有反令新约圣徒儿女比旧约影儿下更受排斥之理。",
+      "modern_en": "Abraham's covenant applies fully to Christians, for Christ's coming expanded rather than narrowed the Father's grace compared to the law's dim shadows."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 7,
+      "title_zh": "基督怀抱婴孩祝福证实天国本属此类小孩子",
+      "summary_zh": "加尔文援引马太十九章基督怀抱婴孩、严责拦阻门徒并宣告“在天国的正是这样的人”：主亲身示范祂来是为广施而非限缩天父恩典，“这样的人”必然首先涵盖怀中婴孩本身以及像他们般谦卑者。",
+      "key_quote_zh": "基督怀抱婴孩并宣告天国正是这样的人，亲身印证主来为广施天恩绝不将婴孩拒之门外。",
+      "modern_en": "Embracing little children and rebuking disciples who blocked them, Christ proved he came to widen grace, declaring the kingdom belongs to infants themselves."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 8,
+      "title_zh": "驳“使徒未明记为婴孩施洗”与“后世新发明”说",
+      "summary_zh": "加尔文反击两大史实质疑：新约虽未特记单个婴孩受洗，却屡记全家受洗岂能尽皆无童？至于污蔑婴孩洗礼乃基督后数百年才出现的“新发明”，更是无耻谎言，因历代最古教父皆一致溯其源于使徒时代。",
+      "key_quote_zh": "诬称婴孩洗礼系后世发明乃无耻谎言，新约全家受洗与历代最古教父皆溯其源于使徒。",
+      "modern_en": "Scripture's household baptisms and the unanimous witness of the earliest Fathers expose as a shameful lie the claim that infant baptism is a late novelty."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 9,
+      "title_zh": "婴孩洗礼对父母与受洗婴孩之双重宝贵益处",
+      "summary_zh": "加尔文阐明婴孩洗礼绝非无用虚文，乃具双益：既向父母鲜明印证上帝慈爱不止于己更及子孙，激发他们悉心养育儿女归主；又将婴孩接枝教会团契，故轻蔑不为儿女印上圣约记号实乃弃绝主恩。",
+      "key_quote_zh": "婴孩洗礼既坚固父母确信主恩及于后裔，又纳婴孩归入教会，轻蔑拒行实乃弃绝主恩。",
+      "modern_en": "Infant baptism deeply profits both parents—confirming God's mercy extends to their children—and infants, warning that despising the seal rejects offered grace."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 10,
+      "title_zh": "破斥重洗派妄称割礼仅属字面肉体应许之谬",
+      "summary_zh": "加尔文开始逐一拆解反对婴孩洗礼的狂言：对方被洗礼与割礼的惊人一致逼得走投无路，遂硬辩割礼只是属肉体的字面记号、应许亦属肉体，殊不知若旧约先祖果真唯享属世应许，岂非尽皆永亡！",
+      "key_quote_zh": "若如反对者强辩割礼只附属世肉体应许，岂非荒谬宣称旧约历代圣洁先祖尽皆沉沦永亡。",
+      "modern_en": "Pressed by baptism's match with circumcision, Anabaptists dismiss circumcision as merely carnal—a claim that absurdly condemns ancient patriarchs to ruin."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 11,
+      "title_zh": "保罗歌罗西书力证割礼与洗礼同具属灵实质",
+      "summary_zh": "加尔文引歌罗西书二章一举击溃对方：使徒明称我们在基督里领受“不是人手所行的割礼”即脱去肉体情欲并借洗礼同葬，可见保罗丝毫不把洗礼看得比割礼更属灵，两约圣礼在恩典实质上同出一辙。",
+      "key_quote_zh": "歌罗西书将基督里的洗礼直称非人手所行的割礼，力证新旧两约圣礼具同等属灵实质。",
+      "modern_en": "In Colossians 2 Paul equates baptism with Christ's spiritual circumcision made without hands, proving baptism is not a whit more spiritual than circumcision."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 12,
+      "title_zh": "亚伯拉罕之约本向信徒及其后裔普赐属灵后嗣身份",
+      "summary_zh": "加尔文反驳“旧约按血统、新约唯按信心算亚伯拉罕子孙”之割裂论：上帝原将属灵应许同时赐给亚伯拉罕和他的后裔，凡凭信心接受基督为赐福之源者皆为恩约后嗣，连同其儿女同称亚伯拉罕子孙。",
+      "key_quote_zh": "上帝向亚伯拉罕及其后裔所立恩约乃普赐凡凭信接受基督者，其儿女亦同蒙圣约收纳。",
+      "modern_en": "Refuting a split between carnal and spiritual seed, Calvin shows all who embrace Christ by faith become Abraham's heirs with the promise reaching their children."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 13,
+      "title_zh": "犹太与基督徒婴孩同蒙恩约却皆须警惕形式主义",
+      "summary_zh": "加尔文指出，基督复活后天国虽广纳万邦坐席，犹太与基督徒婴孩同被收纳在恩约之内；旧约先知斥责只夸外在割礼而无敬虔之人，正如同今日我们同样须斥责那些在洗礼中只图沾水而不求真信者。",
+      "key_quote_zh": "犹太与基督徒婴孩同在圣约恩典之中，但无论割礼或洗礼皆须警戒单夸外在仪文的虚浮。",
+      "modern_en": "Both Jewish and Christian infants stand in the covenant, yet just as prophets rebuked Jews boasting in bare circumcision, we reject resting in mere water."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 14,
+      "title_zh": "辨析罗马书九章“应许儿女”绝未废除后裔圣约",
+      "summary_zh": "加尔文回应罗马书九章“肉身儿女不是亚伯拉罕真后裔”之问：使徒旨在高举上帝自由拣选，绝未抹杀圣约对信徒后裔的特殊眷顾，正如十一章保罗亲证上帝的恩赐与选召绝不后悔，圣约余惠永不尽绝。",
+      "key_quote_zh": "罗马书高举应许儿女与自由拣选绝未废弃后裔圣约，因上帝的恩赐与选召是没有后悔的。",
+      "modern_en": "Romans 9 exalts free election without erasing covenant privilege for believers' children, for Paul adds that God's gifts and calling are irrevocable."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 15,
+      "title_zh": "自由拣选与后裔圣约并行不悖凸显主恩慷慨",
+      "summary_zh": "加尔文精妙平衡两大真理：分辨真儿女与外人固然全凭上帝自由拣选掌权，但这与上帝特别乐意收纳信徒后裔毫无冲突；相反，这无可争议地彰显上帝何等仁慈慷慨，甘愿将父母特权延展惠及所生儿女。",
+      "key_quote_zh": "上帝自由拣选与收纳信徒后裔并行不悖，反益发凸显主慈爱慷慨、将恩宠延及儿女。",
+      "modern_en": "While free election reigns sovereign, God also generously chooses to extend covenant privilege to believers' children as a rich token of his fatherly favor."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 16,
+      "title_zh": "驳斥重洗派关于第一日与第八日之荒诞强辩",
+      "summary_zh": "加尔文嘲讽重洗派硬扯“洗礼属争战首日、割礼属治死完成的第八日”等自相矛盾的荒唐臆造，劝勉读者弃绝此类支离破碎的文字游戏，牢牢立足洗礼与割礼在职分、应许、功用与果效上的完全契合。",
+      "key_quote_zh": "当摒弃割裂洗礼与割礼的牵强文字游戏，牢牢持守二礼在应许、职分与果效上的完美一致。",
+      "modern_en": "Dismissing absurd Anabaptist hair-splitting over first and eighth days, Calvin anchors us in the complete harmony of baptism and circumcision in promise and use."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 17,
+      "title_zh": "驳“婴孩无知不能重生”：切莫给全能上帝立法",
+      "summary_zh": "加尔文直击对方自诩最强之论——“婴孩年幼无悟性故不能重生”；主既能使施洗约翰在母腹中便被圣灵充满成圣，祂的能力今日何曾衰减？我们断不可狂妄给上帝立法，乃当信主随己意随时使人成圣。",
+      "key_quote_zh": "上帝既能使施洗约翰在母腹成圣，主能永不衰减，世人切莫妄自给全能上帝设定限制。",
+      "modern_en": "Claiming infants are too young for regeneration tries to dictate laws to God, whose unimpaired power sanctified John the Baptist even from the womb."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 18,
+      "title_zh": "基督自婴孩时期成圣以确保各龄选民皆可成圣",
+      "summary_zh": "加尔文阐发深邃基督论：正如基督取了我们肉身在其中代我们成就完全顺服，祂亦自最初婴孩时期便分别为圣，好使自己在各个年龄（包括婴孩）都能使选民成圣；我们绝不敢断言主无法向婴孩启示己知。",
+      "key_quote_zh": "基督自初生婴孩时期便分别为圣，正为确保祂在各个年龄都能按奇妙之道使选民成圣。",
+      "modern_en": "Christ was sanctified from earliest infancy to sanctify his elect of every age, making it perilous to deny God can impart knowledge of himself to infants."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 19,
+      "title_zh": "“信道从听道来”乃指常态安排非捆绑上帝主权",
+      "summary_zh": "加尔文剖析对方援引“信道从听道来”与摩西言婴孩不知善恶：使徒所言仅是上帝施恩的常规次序而非捆死主手的铁律；至于婴孩当下是否已具某种信心种子固可存疑，却绝不容傲慢者随意武断否定主能。",
+      "key_quote_zh": "信道从听道来乃上帝施恩的常规安排而非束缚主手之铁律，傲慢之人切莫随意武断否定。",
+      "modern_en": "'Faith comes by hearing' describes God's ordinary economy, not a limit on his Spirit; Calvin curbs arrogant dogmatism over how God works inside infants."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 20,
+      "title_zh": "若婴孩受洗属荒谬则上帝命八日婴孩受割礼亦然",
+      "summary_zh": "加尔文犀利反击“洗礼乃悔改信心圣礼故施于婴孩徒成空文”之论：这支毒箭射向的其实是上帝自己！因旧约割礼同样是悔改与信心之印，上帝却明命施于八日男婴；旧约既无丝毫荒谬，新约婴孩洗礼亦然。",
+      "key_quote_zh": "指斥婴孩受洗徒成空文实乃射向上帝自己的毒箭，因旧约割礼同为信悔之印却赐八日婴孩。",
+      "modern_en": "Calling baptism of infants an empty sign of faith attacks God himself, who ordered circumcision—equally a seal of faith and repentance—for eight-day-old babes."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 21,
+      "title_zh": "婴孩洗礼之属灵果效随上帝所定之期奇妙展开",
+      "summary_zh": "加尔文化解“荒谬”指控：凡蒙拣选而早夭的受洗婴孩，主必借圣灵测不透的大能亲自更新救赎；凡长成者则借幼年洗礼印证恩约，待上帝所定之日，悔改与信心便借圣灵之工成熟结实，丝毫不落空。",
+      "key_quote_zh": "早夭蒙选婴孩由圣灵奇妙更新，长成者则于主定时机显出悔改信心，洗礼印记绝不落空。",
+      "modern_en": "Elect infants dying young are renewed by the Spirit's hidden energy, while those who grow up realize the repentance and faith sealed earlier in God's own time."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 22,
+      "title_zh": "婴孩生来即带原罪故极需洗礼印证赦罪归入基督",
+      "summary_zh": "加尔文反借对方“洗礼为赦罪而婴孩无罪”之矛攻其盾：这恰恰强力佐证婴孩洗礼！因全人类自母腹生来即是罪人，自最早婴孩期便亟需上帝赦罪怜悯并归入基督身体免遭隔绝；对方之说实乃动摇信仰根基。",
+      "key_quote_zh": "人自母腹生来即是罪人，婴孩自始便极需主赦罪怜悯与洗礼印记，免得与基督身体隔绝。",
+      "modern_en": "Objecting that baptism is for sin's pardon actually proves infant baptism, for being born sinners, infants urgently need Christ's forgiveness and union with his body."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 23,
+      "title_zh": "使徒先宣信后施洗乃因对象为初归信之外邦成人",
+      "summary_zh": "加尔文澄清使徒时代成人归信必先悔改认信后受洗的缘由：当时初听福音的犹大与外邦成人原系圣约之外的异乡人，犹如亚伯拉罕归主时必先信后受割礼，然而既已归入恩约，其所生婴孩随即领受圣约记号。",
+      "key_quote_zh": "使徒对初归信成人必先问信后施洗，正如亚伯拉罕先信后割礼，然其后裔婴孩则随即入约。",
+      "modern_en": "Apostolic adult converts professed faith before baptism only because they began as covenant outsiders—just like Abraham before his infant sons were circumcised."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 24,
+      "title_zh": "亚伯拉罕先信受割而子孙先受割之常例",
+      "summary_zh": "加尔文说明上帝召亚伯拉罕时先宣告恩约、待其信服后赐割礼，而其后裔婴孩则随即受割礼；今日亦然，若有外邦成人如土耳其人求洗，教会必先听其满意信德告白，方予施洗。",
+      "key_quote_zh": "外邦成人归主必先告白信心再受洗，正如亚伯拉罕先信受割而后裔婴孩则随即入约。",
+      "modern_en": "Just as Abraham believed before circumcision while his infant sons followed, today adult outsiders profess faith first before receiving baptism."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 25,
+      "title_zh": "正解“从水和圣灵生”指圣灵如活水更新",
+      "summary_zh": "加尔文驳斥将约翰三章“从水和圣灵生”曲解为必须先行水洗方能重生：基督此处原意简明，乃以活水喻圣灵洁净大能，宣告凡未蒙圣灵活水更新之人断不能进入上帝的国。",
+      "key_quote_zh": "从水和圣灵生乃以活水喻圣灵更新大能，并非宣称外在洗礼水本身决定人能否进天国。",
+      "modern_en": "'Born of water and the Spirit' refers simply to renewal by the living water of the Spirit, not making outward baptism the cause of regeneration."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 26,
+      "title_zh": "驳斥“凡未受洗而终者必永沉沦”之谬说",
+      "summary_zh": "加尔文一举击碎“凡未受洗离世者尽下地狱”的荒谬迷信：按对手逻辑仅准成人受洗，设若一位已蒙敬虔造就、正待受洗的青年猝死岂非永亡？重洗派若推不翻婴孩重生之理便无从借此发难。",
+      "key_quote_zh": "断言凡未受洗离世者皆永亡乃荒谬虚构，甚至自陷于判正待受洗的敬虔青年沉沦之境。",
+      "modern_en": "This also explodes the cruel fiction that all who die unbaptized perish eternally—a view that would even damn a pious youth awaiting baptism."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 27,
+      "title_zh": "拆解“先教导再施洗”次序论证之谬误",
+      "summary_zh": "加尔文直击对手引马太二十八章与马可十六章“先教后洗、信而受洗”的自诩铁证：若死板按词序立铁律，基督在约翰三章岂非说“水和圣灵”而非“圣灵和水”，难道外在之水反先于圣灵重生？",
+      "key_quote_zh": "不可死板拘泥词句先后立律，正如从水和圣灵生绝不意味着外在之水先于圣灵重生。",
+      "modern_en": "Insisting that 'teach then baptize' fixes a rigid universal order fails just as 'water and Spirit' never puts outward water ahead of spiritual rebirth."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 28,
+      "title_zh": "大使命先教后洗单指能听道的万邦成人",
+      "summary_zh": "加尔文不靠纤巧诡辩而直陈真理本貌：基督颁布大使命核心在于向万民广传福音，命令听得懂道的外邦成人受教信主后再受洗；此节既单指有听道能力之人，根本无法用来拦阻信徒婴孩受洗。",
+      "key_quote_zh": "大使命先教后洗乃针对能听道的万邦成人而言，丝毫不能成为拦阻信徒婴孩受洗的障碍。",
+      "modern_en": "Christ's Great Commission deals with preaching to nations capable of hearing and believing first, placing no barrier whatsoever against baptizing infants."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 29,
+      "title_zh": "以“不作工不可吃饭”妙喻戳破滥用经文",
+      "summary_zh": "加尔文举极浅白妙喻使盲者皆明：若有人硬拿保罗“若不肯作工就不可吃饭”去饿死尚无劳动力的婴孩，岂不遭天下人唾弃？同理，岂能把单对能听道成人所说之话强行套在婴孩头上！",
+      "key_quote_zh": "硬拿单对成人所言经文禁绝婴孩受洗，荒谬犹如拿不作工不可吃饭去剥夺婴孩饮食。",
+      "modern_en": "Barring infants from baptism by texts meant for adults is as absurd as starving babies under Paul's rule that whoever refuses to work shall not eat."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 30,
+      "title_zh": "明辨婴孩当受洗却不宜领圣餐之圣经依据",
+      "summary_zh": "加尔文回应“为何给婴孩受洗却不给领圣餐”：圣经对二礼本有明晰区分，圣餐要求省察己心、分辨主身并记念主死，犹如旧约逾越节待孩童长成发问方领，而洗礼如割礼乃接纳入门的起初记号。",
+      "key_quote_zh": "洗礼如割礼乃入门记号故赐婴孩，圣餐如逾越节须省察分辨主身故当留待明理省察之人。",
+      "modern_en": "Unlike baptism's initiatory seal, the Lord's Supper—like Passover—demands self-examination and discernment, clearly explaining why infants take one and not the other."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 31,
+      "title_zh": "逐一驳倒塞维图斯支持重洗派之荒诞臆说",
+      "summary_zh": "加尔文简明拆穿异端塞维图斯为重洗派助阵的荒诞奇谈（如妄称基督象征唯属成熟年岁等），显明上帝任凭骄傲顽梗者陷入昏乱愚昧，塞维图斯之援手丝毫无力维护重洗派谬误。",
+      "key_quote_zh": "塞维图斯为重洗派拼凑的奇谈荒诞无力，显明上帝任凭骄傲顽梗者自陷昏乱愚昧。",
+      "modern_en": "Calvin briefly dismantles Servetus's eccentric arguments for the Anabaptists, noting how God judges proud obstinacy with a spirit of giddiness."
+    },
+    {
+      "book": 4,
+      "chapter": 16,
+      "section": 32,
+      "title_zh": "识破撒但疯狂攻击婴孩洗礼之阴险图谋",
+      "summary_zh": "加尔文总结全章并点破撒但狠毒企图：仇敌之所以借重洗派疯狂搅扰婴孩洗礼，正是妄图夺去信徒由主恩及于后裔所得的极大确据与属灵喜乐、遮蔽上帝慈爱；故我们当欢然献上婴孩归入教会。",
+      "key_quote_zh": "撒但狂攻婴孩洗礼意在夺去信徒的属灵喜乐确据，我们当欢然将儿女献上归入主教会。",
+      "modern_en": "Satan assails infant baptism to rob parents of joy and obscure God's mercy; believers should gladly present their infants whom God welcomes into his family."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 1,
+      "title_zh": "基督设立圣餐如慈父终生供养儿女之凭据",
+      "summary_zh": "加尔文指出，上帝收纳我们为儿女后绝非视同奴仆，乃如慈父终身抚养维生；圣餐正是主借饼杯记号向我们印证祂持续慷慨的属灵喂养，每逢递上圣血宝杯便重新坚固我们对救赎之约的信心。",
+      "key_quote_zh": "上帝收纳我们为儿女后如慈父终身抚养，借圣餐饼杯不断印证祂赐永生的属灵喂养。",
+      "modern_en": "Having adopted us as children, God feeds us lifelong like a tender Father, giving bread and wine in the Supper to seal his continual nourishment."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 2,
+      "title_zh": "圣餐奇妙交换：与基督合一共享祂一切丰盛",
+      "summary_zh": "加尔文赞叹圣餐带给敬虔灵魂极大确据与喜乐：它印证我们与基督合成一身，祂一切所有尽成我们所有——祂取我们贫穷换赐祂富足，背负我们不义重担并以祂完全公义遮盖我们，使永生确凿无误。",
+      "key_quote_zh": "圣餐见证我们与基督合为一体，在奇妙交换中以己贫穷不义换得祂的富足与完全公义。",
+      "modern_en": "The Supper assures believers of a wondrous exchange in union with Christ: taking our poverty and guilt, he clothes us with his riches and righteousness."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 3,
+      "title_zh": "设立圣餐之言绝不欺人且饼杯贴切表征主恩",
+      "summary_zh": "加尔文指出，基督设立圣餐之言“拿着吃、这是我的身体”绝不撒谎欺骗，印证救恩福益及基督自己皆真实赐予我们，宛如主亲临眼前手可触摸；正如饼酒滋养肉身，主身主血完美贴切地喂养灵魂。",
+      "key_quote_zh": "设立圣餐之言永不欺人，正如饼酒维系肉身，基督借此贴切记号真实将己身恩福赐人。",
+      "modern_en": "Christ's unfailing words of institution assure us he truly exhibits himself and redemption, with bread and wine fittingly representing soul-nourishment."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 4,
+      "title_zh": "圣餐核心在于印证基督乃赐永生之生命粮",
+      "summary_zh": "加尔文阐明，圣餐精义不仅在于呈献基督身体，更在于印证祂“我的肉真是可吃的、血真是可喝的”这赐永生应许：主借受死吞灭死亡、借复活将我们必朽肉身提升至不朽荣耀，成为喂养灵魂的生命粮。",
+      "key_quote_zh": "圣餐精义在于印证基督为生命之粮，主借受死吞灭死亡、借复活领我们必朽肉身进荣耀。",
+      "modern_en": "The Supper's core is sealing Christ's promise as Bread of Life, who swallowed death on the cross and raised our mortal flesh to incorruptible glory."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 5,
+      "title_zh": "凭信领受生命之粮使基督生命真实流入我们",
+      "summary_zh": "加尔文指出，唯借信心将一切救恩落实归己：圣餐虽不使基督首次成为生命之粮，却更清晰呈献祂与祂万福；我们凭信领受并与祂真实相交时，祂的生命便真实流入我们成为我们生命，如饼强健身体。",
+      "key_quote_zh": "圣餐凭信心使我们与基督真实相交，让祂的生命流贯我们里面，恰如粮食强健人的身体。",
+      "modern_en": "Through faith in the Supper Christ's life genuinely passes into us by true communion, invigorating our souls just as bread strengthens the body."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 6,
+      "title_zh": "奥古斯丁“凭信吃主”意指借信与元首联合",
+      "summary_zh": "加尔文厘清奥古斯丁名言“信就是吃”之真意：吃主肉确属信心而非肉口咀嚼，但我们绝非遥望远方基督，乃凭信与元首基督紧密联合成为祂肢体；唯有仰望上帝并领受祂所赐，方算善用圣餐。",
+      "key_quote_zh": "吃主肉乃凭信心而非肉口，借此我们非遥望远主，乃与元首基督联合成为祂活泼肢体。",
+      "modern_en": "Eating by faith, as Augustine wrote, means no distant gaze but embracing Christ as Head uniting himself to us as members when we accept what God offers."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 7,
+      "title_zh": "圣餐相交涵盖基督肉血且奥秘远超人心测度",
+      "summary_zh": "加尔文不满仅谈“有分于圣灵”却略去基督肉与血之偏狭论调，仿佛主说“吃我肉喝我血”全属徒言；同时谦卑承认这借圣灵达致的真实相交极为深奥，今生口舌难以尽述，唯谨以精要陈明敬虔真理。",
+      "key_quote_zh": "与基督相交绝不可抹去祂肉与血之实，此奥秘深邃难测却为敬虔心灵所真实领受。",
+      "modern_en": "Calvin rejects views mentioning only the Spirit without Christ's flesh and blood, confessing a real communion far deeper than mortal words can fathom."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 8,
+      "title_zh": "生命唯独在基督里并借道成肉身流向世人",
+      "summary_zh": "加尔文阐明生命根源双义：基督原为太初生命之道，乃万有生命之源；祂更将丰盛生命注入所取人性肉身中，使原本远离上帝的世人无须攀天求生，只要敞开心门拥抱祂，便即刻白白得着这生命。",
+      "key_quote_zh": "基督乃太初生命源头，更将丰盛生命倾注于所取肉身中，凡敞开心门拥抱祂者必得生命。",
+      "modern_en": "Christ is life's eternal fountain as Word and pours that life through his assumed flesh, freely giving it to all who open their hearts to embrace him."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 9,
+      "title_zh": "基督肉身充盈神性生命作赐生命之奇妙导管",
+      "summary_zh": "加尔文援引区利罗说明：基督肉身按受造本性并无自存生命，但因浸透神性充沛生命而成为向我们输送永生的“赐生命之肉”；正如使徒面对教会与主身血联合奥秘时所言，宁可惊叹敬拜而不强作妄解。",
+      "key_quote_zh": "基督肉身浸透丰盛生命成为输送永生之导管，此联合奥秘之大令使徒宁可惊叹而非妄解。",
+      "modern_en": "Not life-giving by nature, Christ's flesh brims with divine life as a conduit to us—a communion so vast Paul chose to marvel at it rather than dissect it."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 10,
+      "title_zh": "空间距离无碍真实喂养：圣餐记号必附真礼",
+      "summary_zh": "加尔文立下圣礼铁律：地理空间绝不拦阻圣灵使基督肉血真实喂养我们灵魂；圣餐绝非空洞象征，主绝不会递上无实之假记号欺骗信徒，既亲眼见饼杯印记，便当笃信基督真实将自己赐予我们享受。",
+      "key_quote_zh": "空间距离绝拦不住圣灵借基督肉血喂养灵魂，上帝所赐有形记号必伴随真实无形恩礼。",
+      "modern_en": "No spatial distance hinders true soul-nourishment; God never gives empty symbols, so the visible bread seals the invisible reality of Christ himself."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 11,
+      "title_zh": "圣餐由有形记号与属灵实体构成以成全联合",
+      "summary_zh": "加尔文总结前半章：圣餐包含两大部分——俯就人软弱的有形饼酒记号，以及借记号同时表征并真实赐予的属灵实体（涵盖意义、实质与果效），使我们既与基督合为一体，又实实在在分享祂一切福益。",
+      "key_quote_zh": "圣餐兼具俯就软弱的有形记号与真实赐下的属灵实体，使我们与基督合一并享祂万福。",
+      "modern_en": "The Supper unites visible signs adapted to our weakness with spiritual truth truly exhibited, making us one body with Christ and sharers in all his gifts."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 12,
+      "title_zh": "驳斥教廷化质说：撒但借地毯式迷信移目离天",
+      "summary_zh": "加尔文展开九大辨正，首斥撒但借迷信诡计把人心从天上拉离、诱人误认基督肉身被绑缚在饼块中；圣经所言基督离世绝不取消肉血相交，反明示唯独借圣灵大能我们才得以完完整整拥有并藏住基督。",
+      "key_quote_zh": "撒但借把基督捆缚于饼中的迷信拉人心离天，实则唯靠圣灵大能我们方能完全拥有基督。",
+      "modern_en": "Satan draws minds away from heaven by binding Christ locally to bread, whereas Scripture shows it is solely by the Spirit that we possess Christ wholly."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 13,
+      "title_zh": "经院化质说徒玩精巧诡辩竟将面饼奉作上帝",
+      "summary_zh": "加尔文揭露经院神学家虽羞于赤裸粗鄙之说，却炮制连自己也说不清的玄虚“非空间临在”自欺欺人，衍生无穷迷信；结果这帮精巧诡辩家绞尽脑汁，到头来不过是荒唐地把一块面饼奉为上帝来敬拜。",
+      "key_quote_zh": "经院学者玩弄连自己都不懂的玄虚诡辩谈化质，结果不过是荒唐地把一块面饼奉作上帝。",
+      "modern_en": "Ashamed of crude localism, Schoolmen devised unintelligible subtleties about transubstantiation whose whole net achievement was turning bread into God."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 14,
+      "title_zh": "化质说违背圣经古制且破坏“同领一饼”之义",
+      "summary_zh": "加尔文指出，“化质”一词在初代教会闻所未闻，纯系局部临在论者遇阻后硬造的虚构；保罗说“我们同分一个饼原是一个身体”，若饼的天然实体早已消逝只剩幻影表象，使徒这番论证岂不彻底落空？",
+      "key_quote_zh": "化质说为古教会所未闻，若面饼实体已化作空壳幻影，保罗同分一饼合一之论便彻底落空。",
+      "modern_en": "Unknown to the early Church, transubstantiation was invented to dodge absurdities yet wrecks Paul's argument that sharing one real bread makes us one body."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 15,
+      "title_zh": "驳将祝圣视同咒语及妄引摩西杖变蛇之谬",
+      "summary_zh": "加尔文剖析化质迷妄根源在于把祝圣曲解为魔法咒语，仿佛面饼自身变成圣礼供人口吞入腹；至于妄引摩西杖变蛇为化质辩护更是风马牛不相及，与其强扭先知原意狡辩，不如诚实认错掩去羞耻。",
+      "key_quote_zh": "把祝圣当魔法咒语使面饼成圣礼纯属迷妄，面饼非为自己作圣礼乃单为凭信领受者而设。",
+      "modern_en": "Treating consecration as magic fostered oral-eating delusions, while citing Moses' rod turned serpent has zero parallel to the Supper's words of institution."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 16,
+      "title_zh": "驳斥合质说与肉身无所不在论之粗鄙局限",
+      "summary_zh": "加尔文转而批判“合质说”：虽承认面饼实体未变以保记号类比，却仍执意把基督肉身塞入饼下，只因他们思想粗鄙狭隘，除了局部空间接触或物理包裹之外，竟想象不出任何属灵真实的身血相交。",
+      "key_quote_zh": "合质论者执意把基督肉身塞入饼中，只因狭隘心智除空间接触外无法理解属灵真实相交。",
+      "modern_en": "Consubstantiation keeps real bread yet traps Christ's body inside it only because its advocates cannot imagine communion without gross local enclosure."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 17,
+      "title_zh": "基督肉身遍在说混淆神人二性荒谬至极",
+      "summary_zh": "加尔文痛斥某些人为硬护合质说竟宣称基督肉身如天地无边无界、诞生受死埋葬仅属某种“安排变通”，这实乃彻底混淆基督神人二性、把无涯肉身塞进一小块饼的怪诞异端，却反恶毒攻击拒绝盲从者。",
+      "key_quote_zh": "妄称基督肉身如天地遍在乃混淆神人二性之怪诞谬论，竟欲将无涯之身硬塞入一小块饼。",
+      "modern_en": "Claiming Christ's flesh is as boundless as heaven and earth confounds his two natures into a monstrous dogma just to squeeze his body into a morsel of bread."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 18,
+      "title_zh": "合质说必割裂主身主血并对比正统圣灵相交论",
+      "summary_zh": "加尔文指出合质说致命悖论：若饼内藏身、杯内藏血而饼杯分领，岂非硬生生将复活基督之血肉拆散分离？唯有正统真道持守基督身居高天却借圣灵将自身相交倾注我们灵魂，真实喂养而不致荒诞割裂。",
+      "key_quote_zh": "将身血分绑饼杯必荒谬割裂主身主血，唯正统真道持守主借圣灵真实以己身喂养信徒。",
+      "modern_en": "Binding body to bread and blood to cup absurdly sunders Christ's body from his blood, unlike the orthodox truth that Christ feeds us spiritually from heaven."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 19,
+      "title_zh": "正统临在观：不降损主天荣亦不剥夺真实人性",
+      "summary_zh": "加尔文精炼确立正统圣餐临在观：既不将基督绑缚封闭于面饼致损其天上荣耀，也不剥夺其真肉身尺寸或在各处分裂其体，同时坚定持守真实实质的身血相交；面对今日狂躁诽谤，必须倾力护卫此真道。",
+      "key_quote_zh": "基督在圣餐中的临在既不囚禁于面饼损其天荣，亦不失真实人性，乃真实实质的属灵相交。",
+      "modern_en": "True presence neither traps Christ in bread to dim his heavenly glory nor strips his flesh of true dimensions, upholding real communion despite fierce calumny."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 20,
+      "title_zh": "从设立圣餐原话辩明正统解释驳斥曲解",
+      "summary_zh": "加尔文正面回应“我们背离基督原话”之最有力指控，逐字对照三卷福音书与保罗记载：设立圣餐原话清晰阐明，基督死所立新约必借奥秘相交使我们与主合一，化质与合质两派的生硬曲解反倒亵渎原话。",
+      "key_quote_zh": "设立圣餐原话非但未支持化质或合质，反印证主借奥秘相交将十字架新约真实连于信徒。",
+      "modern_en": "Examining Christ's words of institution refutes opponents' charge of deserting the text, showing his covenant operates through secret union with him."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 21,
+      "title_zh": "圣经惯以所表实体之名借喻称呼圣礼记号",
+      "summary_zh": "加尔文引圣经惯例与奥古斯丁（称主将身血“象征”递给犹大等）说明：因圣礼记号与所表实体关系极其密切，圣经极自然贴切地用实体之名转喻称呼记号，绝非强词夺理逃避经文的权宜借口。",
+      "key_quote_zh": "因记号与实体关系极其紧密，圣经与古教父皆极自然贴切地以所表实体之名转喻圣礼记号。",
+      "modern_en": "Because signs and realities stand in close affinity, Scripture and Augustine rightly apply the name of Christ's body figuratively to its sacramental symbol."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 22,
+      "title_zh": "破斥死抠“这就是”系动词禁止解经之固执",
+      "summary_zh": "加尔文回应偏执者闭目死抠“这是”二字、声称系动词不容解释之强辩：圣经其他借喻（如“磐石就是基督”）同样用系动词；尊重基督说话绝不等于禁止查考其真意，核心问题只在求索经文正当本义。",
+      "key_quote_zh": "尊重基督说话绝非禁止查考原意，圣经诸多象征语句同用系动词，死抠字面反违圣言真义。",
+      "modern_en": "Insisting the verb 'is' forbids interpretation collapses since other biblical metaphors use it too; reverence for Christ invites seeking his genuine meaning."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 23,
+      "title_zh": "死守字面实乃曲解圣经而按语境解经方为忠实",
+      "summary_zh": "加尔文以圣经称上帝为“战士”为例反诘“字面派大师”：凡懂圣经者皆知此处须按比喻领会免显粗俗；真正疯狂歪曲混乱基督言语的正是死抠字面的对手，而忠实按上下文阐明象征真义者方是真尊重主言。",
+      "key_quote_zh": "正如上帝被称为战士须按比喻领会，忠实按语境阐明圣餐真义方是真正尊重基督圣言。",
+      "modern_en": "Just as calling God a warrior requires figurative reading, it is literalist opponents who distort Christ's words while contextual exegesis keeps them pure."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 24,
+      "title_zh": "澄清争论关乎基督人性真实而非质疑上帝全能",
+      "summary_zh": "加尔文痛斥对方诬蔑我们“受制常理限制上帝全能”：问题绝非上帝“能不能”，而是上帝“愿不愿”违背自己所立真实人性；如奥古斯丁致达达努斯信所言，复活基督虽获荣耀不朽，却绝未毁去真肉身本性。",
+      "key_quote_zh": "圣餐之争绝非质疑上帝全能，乃尊崇主旨：复活基督虽获荣耀却始终保有真实人性肉身。",
+      "modern_en": "Far from limiting God's omnipotence by human reason, Calvin echoes Augustine that Christ's glorified body gained incorruption without losing real fleshly nature."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 25,
+      "title_zh": "异端亦常引字面经文而敬虔人可效马利亚谦卑求问",
+      "summary_zh": "加尔文反击对方自夸“手握圣言”：昔日人形论异端与马吉安亦曾死抱字面排斥教会解经恩赐；在深奥难解之事上，我们效法蒙福童女马利亚谦卑求问“这事怎能成就”，绝非不信而是寻求正统明晰理解。",
+      "key_quote_zh": "古异端亦常死抱字面排斥解经，敬虔人在奥秘中当效马利亚谦卑求问而不盲从谬解。",
+      "modern_en": "Ancient heretics also brandished bare words while banning interpretation; in hard mysteries, believers rightly ask with Mary, 'How shall this be?'"
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 26,
+      "title_zh": "圣灵明证基督真肉身居于天上而以神性常在人间",
+      "summary_zh": "加尔文立足纯正圣经确证正统教义：非亚里士多德而是圣灵明示复活基督具真实可摸之身，且“常与我们同在”乃论神性恩典而非肉身滞留；至于天上具体方位，如奥古斯丁所言乃多余好奇，信祂在天足矣。",
+      "key_quote_zh": "圣灵明示复活基督拥有真实肉身并居于高天，信主在天足矣，无须好奇妄测天上具体方位。",
+      "modern_en": "Not Aristotle but the Holy Spirit proves Christ rose with a true body now in heaven—where, as Augustine advises, faith rests without curious spatial inquiries."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 27,
+      "title_zh": "耶稣可见升天彻底推翻肉身遍在与隐形临在诡辩",
+      "summary_zh": "加尔文以福音书亲眼目睹耶稣被云彩接上升天之史实粉碎“升天仅表主权尊贵”的诡辩：基督确实离开地上进入高天，直至再来审判世界，且主进天绝非独居，乃为将来把我们与众圣徒一同招聚归祂。",
+      "key_quote_zh": "基督肉身可见升天并等候再来审判，彻底推翻遍在诡辩，祂进高天乃为终将圣徒聚归自己。",
+      "modern_en": "Christ's visible ascension into heaven refutes ubiquity's evasions, showing he truly left earth until judgment to prepare heaven for all the godly."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 28,
+      "title_zh": "奥古斯丁与众古教父一致反对肉身局部临在",
+      "summary_zh": "加尔文拆穿对手厚颜拉拢古教父尤其是奥古斯丁为伪教义背书的伎俩：奥古斯丁多处明辨基督肉身已离世与天父同在，唯借神性权能从天差遣圣灵将恩典赐予地上信徒，与遍在论截然相反。",
+      "key_quote_zh": "奥古斯丁明辨基督肉身在天与父同在，乃借神性权能差遣圣灵施恩，绝不支持肉身遍在说。",
+      "modern_en": "Opponents perversely cite Augustine, who clearly distinguishes Christ's localized body in heaven from his divine power sending grace to earth by the Spirit."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 29,
+      "title_zh": "斥“隐形肉身”庇护所实乃将基督肉身变作幽灵",
+      "summary_zh": "加尔文连环攻破“隐形肉身临在”避难所：圣经只字未言基督肉身隐形，特土良与复活主亲言“魂无骨无肉”皆证真身体必有形可见；硬给基督肉身塞入截然相反之灵性属性，实则荒谬地造出双重基督。",
+      "key_quote_zh": "妄称基督肉身隐形藏饼实乃把真肉身变成幽灵，强加矛盾属性更荒谬地割裂出双重基督。",
+      "modern_en": "Scripture never makes Christ's body invisible; assigning contradictory spiritual traits turns his true flesh into a phantom and absurdly invents a twofold Christ."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 30,
+      "title_zh": "基督整个位格临在圣餐却非肉身脱离高天遍在",
+      "summary_zh": "加尔文以精妙基督论破解遍在论：纵姑且让步隐形说，若肉身不能打破空间遍满宇宙仍无法藏于万处面饼下；正统真理宣认整个基督（位格）临在于圣餐，却非祂里面一切属性同在，因肉身仍留高天候再来。",
+      "key_quote_zh": "整个基督的位格借圣灵真实临在圣餐，然其真实肉身仍居高天等候再来，绝非无限遍在。",
+      "modern_en": "Refuting bodily immensity, Calvin clarifies that the whole Christ is present in the Supper, yet not everything in him, since his flesh stays in heaven until judgment."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 31,
+      "title_zh": "圣灵提升人心上达高天而非强拉基督降入面饼",
+      "summary_zh": "加尔文一语道破化质、合质与遍在三派共同盲点：他们以为除非基督肉身降落藏在饼皮底下便不算临在，彻底抹杀圣灵隐秘联合之工；此奥秘本属天上，圣灵提升我们心灵归主，根本无须强拉基督下地。",
+      "key_quote_zh": "圣餐乃属天奥秘，唯借圣灵提升我们心灵与天上基督联合，绝无须强拉主肉身降藏面饼。",
+      "modern_en": "Because the Supper is a heavenly mystery, Christ needs no descent into bread; opponents overlook the Spirit's secret work lifting us up into real union with him."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 32,
+      "title_zh": "谦卑惊叹真临在奥秘并捍卫道成肉身真肉体",
+      "summary_zh": "加尔文流露至深敬虔：若追问临在方式，我毫不羞于承认此奥秘远超心智测度与言辞表达，宁可亲身经历感受而非妄图理智穷究；我唯笃信主言，同时痛斥遍在论者不知不觉剥夺了基督道成肉身的真实肉体。",
+      "key_quote_zh": "圣餐相交奥秘深高难测，我宁可凭信亲身经历而非妄图穷究，同时誓死捍卫基督真实肉体。",
+      "modern_en": "Humbly confessing he rather experiences than comprehends the mode of communion, Calvin rests in God's truth while warning ubiquity robs Christ of real flesh."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 33,
+      "title_zh": "属灵领受仍极真实而不信者绝非口吞基督肉身",
+      "summary_zh": "加尔文驳斥经院“必借口腔咽下主肉”之说：否认圣灵测不透的作为能使我们真实有分于主身血，实乃亵渎圣灵；不信恶人领圣餐定罪，绝非因吞吃基督肉身，乃因亵渎践踏与上帝神圣联合的恩典凭据。",
+      "key_quote_zh": "属灵领受基督身血绝非虚幻乃全赖圣灵实工，恶人定罪非因口吞主肉乃因践踏神圣凭据。",
+      "modern_en": "Denying spiritual communion via the Spirit insults him; the wicked incur guilt not by chewing Christ's flesh, but by profaning the sacred pledge of union with God."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 34,
+      "title_zh": "奥古斯丁与区利罗证恶人不真领主身而不废主恩",
+      "summary_zh": "加尔文援引奥古斯丁与区利罗击碎“恶人亦同吃主肉”之说：正如天降雨露从不失效，顽石却丝毫不吸水泽，人的不信绝不废掉圣礼本身所表之恩，只是不信恶人绝无分于主肉，唯独领受外在记号自招定罪。",
+      "key_quote_zh": "正如天降甘霖不改其润泽本性而顽石却难渗透，不信恶人虽领记号却绝无分于基督真身。",
+      "modern_en": "Citing Augustine and Cyril, Calvin compares God's promises to rain that never fails even when hard rocks cannot absorb it—so the wicked receive only bare signs."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 35,
+      "title_zh": "破斥敬拜圣餐饼杯之肉体崇拜谬误",
+      "summary_zh": "加尔文指出，明了前理便轻易破除教廷强行引入的肉体敬拜饼杯之妄行：他们谬推既藏主身便藏神性故当跪拜圣体；然初代教会唯遵使徒教训凭信掰饼领受，从未见任何将面饼高举供人跪拜的荒唐礼仪。",
+      "key_quote_zh": "教廷妄推饼藏神性而跪拜圣体乃肉体僭妄，使徒从主所领纯正教训绝无拜饼之荒唐礼仪。",
+      "modern_en": "Understanding true presence refutes carnal adoration of sacramental bread—a rash novelty wholly foreign to the apostles' teaching received from the Lord."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 36,
+      "title_zh": "圣经与尼西亚会议皆定拜饼为公然偶像崇拜",
+      "summary_zh": "加尔文以基督榜样、尼西亚会议、古教会常规与圣经四证定罪圣体崇拜纯属偶像崇拜：敬虔灵魂欲领受基督须举心望天，在如此深奥难事上切忌偏离纯正圣言随己幻想，凡圣经未教之事宁可甘心无知。",
+      "key_quote_zh": "跪拜饼杯纯属违背圣经与古制的偶像崇拜，凡圣言未教导之事，敬虔人宁可甘心无知。",
+      "modern_en": "Christ, Nicaea, antiquity, and Scripture condemn bread-adoration as idolatry; lifting souls to heaven, we must gladly remain ignorant of what Scripture never teaches."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 37,
+      "title_zh": "圣体崇拜违背圣餐原意并阐明感恩公开见证之旨",
+      "summary_zh": "加尔文痛陈迷信一旦越界便无止境，竟将上帝独享之敬拜归给有形记号；纵辩称实为敬拜基督亦违背设餐原旨——圣餐设立非为叫人向饼跪拜，乃先坚固信心，次促我们向外公开宣扬“基督之死乃我生命”。",
+      "key_quote_zh": "迷信越界竟以神圣尊荣敬拜记号，圣餐原旨非叫人跪饼，乃为坚固信心并公开传扬主死。",
+      "modern_en": "Once superstition crosses bounds it grants divine honors to signs, subverting the Supper's true ends of confirming faith and publicly proclaiming Christ's death."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 38,
+      "title_zh": "圣餐第三目的：强力激励圣洁生活与弟兄相爱合一",
+      "summary_zh": "加尔文阐明圣餐第三大目的：它是最强有力的伦理劝勉，激励我们追求纯洁圣洁、慈爱和睦；因基督既将同一身体分赐众人使我们与祂完全合一，也必将众肢体联为一体，催促我们效法主彼此舍己相爱。",
+      "key_quote_zh": "基督将独一身体分赐众人，使众肢体在祂里面合而为一，强力激励我们追求圣洁与彼此相爱。",
+      "modern_en": "Third, the Supper powerfully spurs holiness and brotherly concord: sharing Christ's one body binds all believers together to devote themselves mutually in love."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 39,
+      "title_zh": "离了圣道宣讲便无正当圣餐并警惕古俗偏差",
+      "summary_zh": "加尔文再度确证：无论坚固信心、操练告白或激励善行，圣餐一切功用皆离不开圣道宣讲，绝不可如教廷般无声演戏；纵使某些不妥做法在早期教会已有先例，在攸关重大的圣事上唯独紧随真理最为稳妥。",
+      "key_quote_zh": "离了圣道宣讲便绝无正当圣餐，在攸关重大的圣礼事上，唯独紧随圣经真理最为稳妥。",
+      "modern_en": "No right Supper exists without preaching the Word to confirm faith and stir duty; even where ancient custom erred, following biblical truth alone is safe."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 40,
+      "title_zh": "不按理领受之险与诚实省察己心之正道",
+      "summary_zh": "加尔文警示：圣餐对敬虔人乃甘甜救命灵粮，对不信亵渎者反成剧毒祸患；唯借认真省察己心方能避险——此省察并非苛求今生信爱已达完美无瑕，乃察验自己是否全心渴慕、竭力追求日日加增信心与爱心。",
+      "key_quote_zh": "圣餐省察绝非要求今生信爱已臻完美，乃在察验内心是否诚挚竭力追求日日加增信与爱。",
+      "modern_en": "Sweet spiritual food to believers turns to poison for the profane, calling for honest self-examination—not perfection, but sincere striving to grow in faith and love."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 41,
+      "title_zh": "驳斥教廷虚伪严苛省察致折磨良心阻绝圣桌",
+      "summary_zh": "加尔文痛斥教廷的“配得省察”残酷折磨良心却适得其反：他们把“在恩典状态中”曲解为自身毫无罪污的纯全无暇，按此苛刻定义普天之下无人配近主桌，反让“吃喝自己的罪”成为封死救恩的恐怖禁令。",
+      "key_quote_zh": "教廷曲解配领为自身无罪纯洁，无情折磨可怜良心，反叫圣餐恩桌沦为无人能近的禁地。",
+      "modern_en": "Papal definitions demanding sinless purity to eat worthily torture consciences and would bar every mortal from the Supper under dread condemnation."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 42,
+      "title_zh": "圣餐原为软弱欠缺罪人所设之福音甘甜安慰",
+      "summary_zh": "加尔文满怀牧者柔情揭露教廷苛政多么残忍：圣餐集福音一切甘甜安慰于一身，本非为自诩完美者设立，而是专为软弱有病、忧伤战兢的罪人预备的良药，用以激发、操练并补足我们信心与爱心的欠缺。",
+      "key_quote_zh": "圣餐本非为完美无瑕者设立，乃专为软弱有病之罪人预备，以激发补足我们信爱的欠缺。",
+      "modern_en": "Papal austerity robs trembling sinners of gospel comfort, forgetting the Supper was appointed not for the perfect but for the weak to nourish lacking faith and love."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 43,
+      "title_zh": "圣餐外在细仪当存自由而礼仪务求端庄合一",
+      "summary_zh": "加尔文通达界定圣餐外在细节（如用发酵或无酵饼、红或白酒、亲手分递或由执事分发）皆属无关紧要的自由之事；只要辅以圣道宣讲、公祷、劝勉仁爱、唱诗感恩并平安散会，礼仪便庄严合宜。",
+      "key_quote_zh": "圣餐用饼用酒与分递细仪皆属自由，唯须配以圣道、公祷、仁爱劝勉与唱诗感恩平安礼成。",
+      "modern_en": "Details like leavened bread, wine color, or passing the cup are indifferent; true administration joins preaching, prayer, mutual charity, and joyful praise."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 44,
+      "title_zh": "基督徒当频频领受圣餐及古教会之严正典章",
+      "summary_zh": "加尔文力陈圣餐绝非设立让人每年敷衍领一次，乃为叫众基督徒常常领受、频频追念主苦难并坚固信心；早期纯正教会皆频频守餐，古教规更明令听道后屡拒同领圣餐者须受劝诫，执迷不悟者甚至应受惩戒。",
+      "key_quote_zh": "圣餐绝非供人一年敷衍一次，古教会频频领受以坚固信心，甚至惩戒听道却久拒同领者。",
+      "modern_en": "Christ instituted the Supper not for a perfunctory yearly rite but frequent use; early canons even admonished or excluded attendees who habitually abstained."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 45,
+      "title_zh": "奥古斯丁与屈梭多模见证频领圣餐并斥无故退避",
+      "summary_zh": "加尔文援引奥古斯丁见证古人常领合一圣餐，并引屈梭多模振聋发聩之责问痛斥借口“我不配”而退避圣餐者：你若真不配领受圣餐，那你岂不连作预备的共同祷告也不配参与，为何单单避开主桌？",
+      "key_quote_zh": "屈梭多模质问托词不配而拒领圣餐者：若真不配领圣餐，岂不连参与教会公祷也不配。",
+      "modern_en": "Augustine attests frequent apostolic communion, while Chrysostom sharply asks abstainers pleading unworthiness why they dared join prayer if unfit for the Table."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 46,
+      "title_zh": "教廷强定“一年仅领一次圣餐”乃魔鬼恶法",
+      "summary_zh": "加尔文痛斥规定信徒一年仅领一次圣餐的教廷恶习实乃魔鬼发明：纵传始自泽菲里努斯也绝非今貌，连古主教面对空荡祭坛无人同领尚且悲叹“我们站在坛前何其徒劳”，岂会批准此等荒废圣桌的怪制！",
+      "key_quote_zh": "强令一年仅领一次圣餐乃魔鬼发明，连古教父见无人同领主桌尚且悲叹祭坛徒设。",
+      "modern_en": "Mandating communion only once a year is a devilish invention that even ancient pastors lamented whenever congregations stood back and left the altar unshared."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 47,
+      "title_zh": "教廷剥夺平信徒圣杯之“单领饼”实出撒但锻炉",
+      "summary_zh": "加尔文抨击与前弊同出魔鬼锻炉的另一恶法——竟然粗暴剥夺绝大多数上帝子民（被他们轻蔑骂作世俗平信徒）领受圣血之杯的权利，据为剃发教士专享；我们当弃绝狡辩，紧守基督亲赐的饼杯双重凭据。",
+      "key_quote_zh": "剥夺平信徒圣杯、垄断为教士专享乃撒但毒计，信徒必当紧守基督亲授的饼杯双重凭据。",
+      "modern_en": "Robbing laity of the cup to reserve it for priests comes from Satan's forge; believers must reject such subtleties and keep Christ's double pledge."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 48,
+      "title_zh": "驳斥教廷狡辩“赐杯仅属一时事件非永恒律例”",
+      "summary_zh": "加尔文揭穿教廷诡辩：他们谎称基督递杯只是偶发事实而非永恒命令，殊不知主不仅赐杯更明令“你们都喝这个”；并引屈梭多模与奥古斯丁明言“圣餐一切福益乃祭司与会众平等共享”，彻底击碎狡辩。",
+      "key_quote_zh": "基督不仅递杯更明命众人同喝，屈梭多模与奥古斯丁皆证实圣餐一切凭据乃牧者会众共享。",
+      "modern_en": "Christ did not merely hand the cup as a passing fact but commanded all to drink, and Chrysostom confirms every part of the Eucharist is common to priest and people."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 49,
+      "title_zh": "大贵格利与居普良力证初代教会普赐饼杯",
+      "summary_zh": "加尔文遍引希腊拉丁古教父铁证：只要教会尚存一丝纯正，全民同领饼杯便从未中断，连最后一位罗马真主教大贵格利及居普良皆有明载；教会法学者妄图将格拉修斯严禁拆散饼杯的法令限缩于教士，荒唐幼稚至极。",
+      "key_quote_zh": "古希腊拉丁教父直至大贵格利皆证全民同领饼杯，狡辩限令仅涉教士乃幼稚可笑之托词。",
+      "modern_en": "All Greek and Latin Fathers through Gregory and Cyprian prove the cup belonged to all believers, exposing canonists' excuse limiting Gelasius's decree to priests."
+    },
+    {
+      "book": 4,
+      "chapter": 17,
+      "section": 50,
+      "title_zh": "主特嘱“你们都喝”预破魔鬼诡计并尊崇使徒教会",
+      "summary_zh": "加尔文最后二证一锤定音：基督对饼单说“拿着吃”，对杯却特加“你们都喝”，仿佛早已洞见并预先防备撒但日后夺杯诡计；若圣餐真单属祭司，谁敢邀平信徒同领？岂能践踏全盛使徒教会之纯正典范！",
+      "key_quote_zh": "主对圣杯特嘱“你们都喝”乃预先击破撒但夺杯诡计，绝不容教廷践踏使徒教会纯正典范。",
+      "modern_en": "Christ specifically added 'drink ye all' to thwart Satan's future theft of the cup; no later custom can trample Christ's ordinance and the apostolic Church."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 1,
+      "title_zh": "天主教弥撒乃玷污且彻底消灭圣餐之首要可憎物",
+      "summary_zh": "加尔文严正开启全章批判：撒但曾以诸般发明遮蔽圣餐纯正，而其最可憎之祸首莫过于教廷“弥撒”——它不仅扭曲玷污主的圣餐，更将其彻底废除消灭；唯借上帝话语这柄利斧真光，必砍倒揭露一切隐秘罪恶。",
+      "key_quote_zh": "教廷弥撒非仅扭曲玷污圣餐，乃将其彻底废除消灭，唯上帝圣言利斧能彻底斩断此恶根。",
+      "modern_en": "Foremost among Satan's corruptions, the Papal Mass does not merely obscure but annihilates the Lord's Supper—an evil God's Word alone cuts down."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 2,
+      "title_zh": "弥撒第一大罪：以必死神甫取代独一永恒大祭司基督",
+      "summary_zh": "加尔文历数弥撒五大亵渎，首罪即狂妄以世间必死神甫替代基督独一祭司职分：旧约祭司因寿命有限故须代代接替，基督却永远长存作独一永恒大祭司，正如希伯来书明示，必死凡人的献祭祭司权已永远终止。",
+      "key_quote_zh": "基督乃永远长存的独一大祭司，弥撒另立必死神甫献祭乃对基督永恒祭司职分的公然亵渎。",
+      "modern_en": "First, the Mass blasphemes Christ by appointing mortal priests to replace him, whereas Hebrews proves mortal priesthood ended in the one immortal Priest."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 3,
+      "title_zh": "弥撒第二大罪：重筑祭坛等于倾覆并埋葬基督十架",
+      "summary_zh": "加尔文直击弥撒第二大罪：一立人间祭坛献赎罪祭，基督的十字架与受难便立时被推翻埋葬；基督既在十架上一次献己成就永远救赎，十架果效唯有借真信心领受分享而临到我们，绝非靠重演献祭来应用。",
+      "key_quote_zh": "祭坛一立则基督十字架立遭倾覆埋葬，十架救赎果效唯借真信心领受绝非靠重复献祭。",
+      "modern_en": "Second, erecting a sacrificial altar overthrows Christ's cross, whose once-for-all eternal redemption is applied solely through enjoying it by true faith."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 4,
+      "title_zh": "驳斥曲解玛拉基书“洁净供物”为弥撒献祭辩护",
+      "summary_zh": "加尔文拆解教廷强拉玛拉基书“各处必奉我名烧香献洁净供物”充作弥撒根据之谬：先知惯借旧约礼仪词汇预言新约福音敬拜，新约信徒确实时刻向主献上属灵洁净之祭，却绝非教廷虚构的弥撒赎罪祭。",
+      "key_quote_zh": "玛拉基书洁净供物乃旧约笔法预言新约属灵敬拜与感恩之祭，绝非教廷虚构的弥撒献祭。",
+      "modern_en": "Malachi's 'pure offering' uses Old Testament imagery for gospel worship and spiritual sacrifices offered by believers, lending zero support to the Mass."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 5,
+      "title_zh": "弥撒第三大罪：抹杀十架独一受死且无异重钉基督",
+      "summary_zh": "加尔文痛陈弥撒第三大罪：正如遗嘱须凭立嘱人死亡生效，基督遗命赦罪永生全凭十架独一受死确立；弥撒妄称日日行无血献祭竟抹去了人们对主独一受死的记念，违背“不流血罪就不得赦免”铁律，无异重钉主。",
+      "key_quote_zh": "弥撒妄造日日无血献祭抹杀十架独一受死，违背不流血不得赦免之律，实乃重新钉死基督。",
+      "modern_en": "Third, the Mass erases memory of Christ's sole testament-sealing death, violating 'without shedding of blood is no remission' and crucifying Christ afresh."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 6,
+      "title_zh": "弥撒第四大罪：诱人另寻救赎从而夺去十架独一福益",
+      "summary_zh": "加尔文揭露弥撒第四大罪：人既在弥撒中看到“天天重演的新救赎”，又怎会专心笃信自己已借十架受死彻底蒙赎？单承认基督是独一祭牲尚嫌不够，必须同时笃信祂十字架乃独一献祭，信心才能牢牢钉在十架上。",
+      "key_quote_zh": "单认基督是独一祭牲仍不够，更须笃信十架乃独一献祭，免得弥撒诱人另觅救赎而失十架之益。",
+      "modern_en": "Fourth, offering a fresh daily redemption robs believers of Christ's death; faith must rest not only in one Victim but in his one unrepeatable immolation."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 7,
+      "title_zh": "弥撒第五大罪：颠倒施受关系并将公餐堕落为私祭",
+      "summary_zh": "加尔文直指弥撒登峰造极之罪：圣餐本是天父白白赐下基督供全体信徒感恩同领的公餐，弥撒却彻底颠倒，变成区区神甫向天父呈献基督讨价还价的私祭；纵然满堂围观，只要会众不同领圣餐，便皆是私下弥撒。",
+      "key_quote_zh": "圣餐乃天父白白将基督赐全体信徒同领，弥撒却颠倒成神甫独演向父献基督讨价的私祭。",
+      "modern_en": "Fifth, the Mass destroys the Supper: instead of the Father giving Christ to all believers at a shared table, one priest presumes to offer Christ back to God."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 8,
+      "title_zh": "溯源弥撒名称并定罪私人弥撒彻底违背主命",
+      "summary_zh": "加尔文考证“弥撒”一词或源于旧日收集奉献，但不纠缠字源而直击实质：由神甫独自演礼、会众毫无领受的“私人弥撒”与基督设立圣餐之本意截然对立，主命圣餐是为使信徒怀敬虔遵命同享真实领受。",
+      "key_quote_zh": "无论弥撒词源如何，神甫独演、会众无分的私人弥撒与基督设立圣餐之命截然背道而驰。",
+      "modern_en": "Regardless of the word's etymology, private masses flatly contradict Christ's command, which ordained the Supper for believers' actual shared participation."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 9,
+      "title_zh": "纯正古教会绝无私人弥撒且毫无圣经祭司依据",
+      "summary_zh": "加尔文证实，此等颠倒圣餐的畸形私祭在纯正初代教会完全闻所未闻，详读古教父即昭然若揭；更致命的是教廷连圣经一字一句都找不到来支撑其献祭祭司职分——既无合法祭司，所献之祭岂非尽属虚妄！",
+      "key_quote_zh": "纯正古教会绝无弥撒私祭，教廷连圣经一字祭司依据皆无，既无合法祭司则献祭尽成虚空。",
+      "modern_en": "Unknown to the purer ancient Church, private masses lack a single syllable of Scripture authorizing a sacrificing priesthood—making all their offerings vain."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 10,
+      "title_zh": "古教父称圣餐为“祭”乃感恩纪念绝非赎罪弥撒",
+      "summary_zh": "加尔文回应对手断章取义搬出古教父称圣餐为“祭”的片言只语：古教父所指纯系记念感恩之祭，绝非教廷虚构的赎罪弥撒；奥古斯丁甚至痛斥把主教捧成神人之间中保献祭者等同敌基督。",
+      "key_quote_zh": "古教父称圣餐为祭纯指感恩记念而非赎罪，奥古斯丁更斥视主教为献祭中保者等同敌基督。",
+      "modern_en": "Ancient Fathers called the Supper a sacrifice of thanksgiving, never a propitiatory Mass; Augustine even calls making a bishop a mediator equivalent to Antichrist."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 11,
+      "title_zh": "圣餐生动呈明十架却须戒古教父过度仿效旧律影儿",
+      "summary_zh": "加尔文坦承圣餐确把基督十架活画在信徒眼前（正如保罗称加拉太人因传道仿佛亲眼见主钉十架），但也公正批评某些古教父不知足于基督简朴纯正原制，竟用不合宜类比过度倒退回旧约律法献祭影儿。",
+      "key_quote_zh": "圣餐固将十架生动呈明眼前，却须戒绝古教父不知足于简朴原制而倒退效法旧律影儿之弊。",
+      "modern_en": "While the Supper vividly sets the cross before our eyes like preaching, Calvin faults some Fathers for slipping back from Christ's simplicity toward Mosaic shadows."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 12,
+      "title_zh": "明辨摩西献祭与感恩圣餐并回归基督原初设立",
+      "summary_zh": "加尔文辨明圣经对旧约献祭与新约感恩圣餐的根本区分：二者虽同指向基督之死果效，呈现方式却截然不同；正如保罗纠正哥林多圣餐流弊时直截了当召其回归基督原初设立，此原制乃教会永恒不变准则。",
+      "key_quote_zh": "新旧约虽同指向基督十架果效而呈现迥异，纠正圣餐流弊最捷径便是回归基督原初设立。",
+      "modern_en": "Though both point to Christ's death, Mosaic sacrifices and the Eucharist differ in form; like Paul at Corinth, we must restore Christ's own institution as permanent rule."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 13,
+      "title_zh": "区分赎罪祭与感恩祭：唯独基督受死乃赎罪祭",
+      "summary_zh": "加尔文厘清“祭”与“祭司”两词以杜绝无谓争吵，将献祭明分为二：一是平息主怒、买赎称义的赎罪祭，二是赞美感恩之祭；圣经一致宣告唯有基督在十架上一次献己成就全部救赎，再无任何赎罪祭余地。",
+      "key_quote_zh": "献祭明分赎罪与感恩二类，唯独基督十架一次献己成全赎罪救恩，再无任何赎罪祭之余地。",
+      "modern_en": "Distinguishing propitiatory from eucharistic sacrifices, Calvin proves Christ's one death consummated all atonement, leaving no room for any further propitiation."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 14,
+      "title_zh": "重复赎罪乃亵渎基督而呢喃弥撒者绝非永生主祭司",
+      "summary_zh": "加尔文厉声断定：企图借重复献祭买赎赦罪、平息主怒乃对基督十架难以容忍的亵渎；大祭司职分必蒙上帝特召如亚伦，那些按自己逻辑竟天天重杀基督的亵渎之徒，岂敢厚颜自称永生上帝的祭司！",
+      "key_quote_zh": "企图重复献祭买赎赦罪乃亵渎十架，未经上帝呼召而自诩献基督者绝不配称永生上帝祭司。",
+      "modern_en": "Repeating Christ's offering to buy pardon is intolerable blasphemy; uncalled by God, those who claim to immolate Christ anew dare not style themselves his priests."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 15,
+      "title_zh": "连柏拉图亦嘲笑花钱献祭买罪掩恶的愚妄迷信",
+      "summary_zh": "加尔文妙引柏拉图《理想国》嘲讽恶人花钱行赎罪祭以遮掩罪行、妄想与神明交易后继续肆无忌惮作恶之语，犀利反问：今日教廷收钱替最残暴贪婪的暴君恶徒做弥撒以求逃避炼狱之火，岂非比外邦更丑恶荒谬！",
+      "key_quote_zh": "连异教柏拉图皆耻笑花钱行祭掩盖恶行，教廷收钱代暴君做弥撒逃炼狱岂非更加荒唐可憎。",
+      "modern_en": "Even Plato mocked wicked men trying to buy off divine wrath with rituals—exposing how absurdly papal masses sell purgatory-escape to ruthless tyrants."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 16,
+      "title_zh": "感恩之祭涵盖一切爱人善工与颂赞而非平息主怒",
+      "summary_zh": "加尔文阐释第二类“感恩祭”之丰盛内涵：举凡拥抱弟兄荣耀基督肢体的慈爱善行，以及祷告、颂赞、感恩与一切敬拜服事皆属此类；它们全建基于基督那伟大赎罪祭之上，如保罗所言乃蒙主悦纳的馨香属灵之祭。",
+      "key_quote_zh": "慈爱善行、祷告颂赞皆属建基十架之上的感恩灵祭，非为平息主怒乃作蒙主悦纳的馨香供物。",
+      "modern_en": "Eucharistic sacrifice covers charity, prayer, praise, and all pious works—not to appease God, but as sweet spiritual offerings resting on Christ's sole atonement."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 17,
+      "title_zh": "信徒皆在基督里作君尊祭司献上感恩赞美之祭",
+      "summary_zh": "加尔文指出，即使在旧约律法训蒙之下，众先知也早已明言外在献祭背后藏着古今共有的属灵真祭；唯有基督是使我们供物蒙悦纳的祭坛，正是祂在圣餐感恩中“使我们成为国民，作祂父上帝的祭司”。",
+      "key_quote_zh": "唯独基督是使我们一切善工蒙悦纳的祭坛，正是祂使全体信徒成为向天父献感恩祭的祭司。",
+      "modern_en": "Old Testament prophets already pointed to spiritual praise; Christ is our altar making our works acceptable and constituting all believers kings and priests to God."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 18,
+      "title_zh": "结语痛斥金杯迷魂之弥撒通体满布亵渎偶像",
+      "summary_zh": "加尔文痛切收束弥撒批判：弥撒宛如启示录盛在金杯中的迷魂毒酒，灌醉列王万民使其昏沉麻木甚于牲畜；即便剥除一切外围添饰，单看弥撒最核心最精致的形式，仍是从头到脚充斥着不敬虔、亵渎与偶像崇拜。",
+      "key_quote_zh": "弥撒如金杯毒酒灌醉万国，纵剥除一切外在点缀，其最核心形式仍通体充斥亵渎与偶像崇拜。",
+      "modern_en": "Like a golden cup intoxicating kings and nations into stupor, the Mass—even stripped to its finest core—teems from head to foot with blasphemy and idolatry."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 19,
+      "title_zh": "总括洗礼与圣餐二圣礼及何以一唯单行一常重领",
+      "summary_zh": "加尔文精要回顾基督赐给新约教会直至世界末了的两大圣礼：洗礼乃入会归信之入门印记故一生唯行一次，圣餐乃常享灵粮维生之凭据故须频频重领；普世众人合为一处亦无权赐救恩应许，故绝无权私设圣礼。",
+      "key_quote_zh": "洗礼为入门故一生唯一次，圣餐为常粮故频频领受，普世人皆无权赐救恩应许故绝不能设圣礼。",
+      "modern_en": "Baptism is one-time initiation and the Supper continual nourishment; since no mortals can promise salvation, human beings possess zero power to institute sacraments."
+    },
+    {
+      "book": 4,
+      "chapter": 18,
+      "section": 20,
+      "title_zh": "基督徒当知足于二圣礼切防人造圣礼吞灭主礼",
+      "summary_zh": "加尔文劝勉教会终末以前唯当知足于洗礼与圣餐两项主设圣礼，绝不接纳亦不渴慕任何第三圣礼；历史惨痛教训表明，人为私造的所谓圣礼不仅多余，更反客为主把洗礼掩埋，并将圣餐化为一年残缺一见的弥撒。",
+      "key_quote_zh": "教会当知足于基督所立洗礼与圣餐二礼，切防人为私造圣礼反客为主、掩埋吞灭主亲设圣礼。",
+      "modern_en": "Christians must rest content with Baptism and the Supper until the end, for humanly invented sacraments inevitably bury baptism and mutilate the Supper into the Mass."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 1,
+      "title_zh": "驳七圣礼传统并指斥高抬人礼甚于主命之罪",
+      "summary_zh": "加尔文转论所谓“其余五圣礼”，指出谦卑清醒者原当满足于基督亲设二礼，但因七圣礼谬说根深蒂固，必须加以明辨；教廷声称具备记号与言语即成圣礼，殊不知凡欠缺上帝命令与应许者，我们必当坚决抗议。",
+      "key_quote_zh": "凡缺乏上帝亲口命令与应许之人造礼仪，纵具外在记号与言语，亦绝不可妄称为圣礼。",
+      "modern_en": "Because the seven-sacrament tradition is deeply entrenched, Calvin protests against calling any human rite a sacrament where divine command and promise are absent."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 2,
+      "title_zh": "唯独上帝有权设立圣礼并须严辨圣礼与常仪",
+      "summary_zh": "加尔文申明此争绝非咬文嚼字，而是攸关信仰实质：唯独上帝能赐下确凿救恩应许来坚固良心，故唯有上帝有权设立圣礼；若把一切圣徒举止或普通礼仪皆滥称圣礼，必酿成混淆恩约与束缚良心的严重恶果。",
+      "key_quote_zh": "设立圣礼之权唯独属于能赐救恩应许的上帝，绝不可将圣礼与寻常教会礼仪混为一谈。",
+      "modern_en": "This is no verbal quibble: only God can institute a sacrament to seal salvation's promise, requiring a sharp line between sacraments and ordinary ceremonies."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 3,
+      "title_zh": "古教会文献绝无七圣礼说且奥古斯丁只认二礼",
+      "summary_zh": "加尔文揭破教廷借古教会权威虚张声势的伎俩：“七圣礼”之数在古教父著作中杳无踪迹，不知何时方偷渡潜入；古人虽偶广义用“圣礼”指神圣仪节，然奥古斯丁代表众古教父明明白白唯独承认洗礼与圣餐二圣礼。",
+      "key_quote_zh": "七圣礼之数在古教父著作中查无实据，奥古斯丁所代表的初代教会唯独承认洗礼与圣餐二礼。",
+      "modern_en": "The number seven never appears in early Christian writers; Augustine, speaking for antiquity, explicitly recognizes only two sacraments—Baptism and the Supper."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 4,
+      "title_zh": "古代坚振原为少年认信问理与祝福按手之善俗",
+      "summary_zh": "加尔文先溯“坚振礼”纯正古源：初代基督徒孩童长大后，须在主教与会众面前接受信仰要理考问、公开告白受洗信仰，并领受单纯表征祝福的按手；这毫无法律强迫、纯为祝福造就的古俗甚美，今日诚宜恢复。",
+      "key_quote_zh": "古教会坚振原为少年公开认信考理与祝福按手，无律法枷锁且大有益处，诚宜恢复纯正古用。",
+      "modern_en": "Ancient confirmation was simply catechized youth publicly professing their baptismal faith before the church with a blessing by laying on of hands—a practice worth restoring."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 5,
+      "title_zh": "教廷虚构坚振圣礼毫无天上依据纯属人意空文",
+      "summary_zh": "加尔文揭露后世几乎抹杀古俗真义，反捏造所谓“坚振圣礼”，妄称借此向已受洗者赐下圣灵以加增恩典并装备争战；若此礼出于人间便是虚妄无益，若坚称出于天上，教廷便必须拿出圣经明文证据来证明。",
+      "key_quote_zh": "后世虚构的坚振圣礼妄称赐下圣灵增恩，既拿不出圣经天上凭据，便纯属人间虚妄空文。",
+      "modern_en": "Later ages erased catechism to invent a sacramental confirmation supposedly conferring the Spirit for growth; lacking heavenly proof, it stands exposed as human vanity."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 6,
+      "title_zh": "驳斥援引使徒行传八章按手赐神迹恩赐作依据",
+      "summary_zh": "加尔文破除教廷借口效法使徒在撒玛利亚按手之辩：使徒当日按手乃为赐下初代特有的圣灵可见神迹恩赐，如今教廷主教按手既行不出半分神迹奇能，怎敢盗用使徒当时专为全然不同目的所行之按手仪节！",
+      "key_quote_zh": "使徒按手乃为赐下初代特有的可见神迹恩赐，今人毫无此能却妄袭其形乃张冠李戴之僭越。",
+      "modern_en": "The apostles laid hands in Acts 8 to impart temporary visible miraculous gifts; papal bishops who work no such signs falsely claim an apostolic rite for another end."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 7,
+      "title_zh": "主向门徒吹气乃一次性特例而抹油非神圣印记",
+      "summary_zh": "加尔文类比指出，基督向门徒吹气赐圣灵乃一次性特殊作为，从未命后人模仿立为圣礼，使徒按手亦复如是；教廷竟狂妄将凡俗圣油吹嘘为“救恩之油”，殊不知唯借上帝话语分别为圣之物方能属灵教导人心。",
+      "key_quote_zh": "基督吹气与使徒按手皆属特定时期的特例，教廷妄尊未经圣言祝圣之油为救恩之油实属荒唐。",
+      "modern_en": "Like Christ's one-time breathing on the disciples, apostolic laying on of hands set no permanent sacrament, exposing papal 'oil of salvation' as unscriptural folly."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 8,
+      "title_zh": "驳“无坚振则洗礼残缺”并揭其膏油充斥魔鬼谎言",
+      "summary_zh": "加尔文深挖这滩油腻膏油滋生的怪胎谬论：他们妄称洗礼只赐称义重生，须靠坚振方赐圣灵增恩装备争战，如此便把基督亲立之洗礼贬低得残缺不全；此膏油实乃沾染魔鬼谎言、将单纯人心笼罩黑暗的欺骗工具。",
+      "key_quote_zh": "宣称洗礼残缺须靠坚振补足乃公然贬损主礼，那虚妄膏油实系沾染魔鬼谎言的迷魂工具。",
+      "modern_en": "Claiming baptism gives only half the Spirit until confirmation completes it insults Christ's ordinance, revealing papal oil as a devilish lie shrouding simple minds."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 9,
+      "title_zh": "驳“未经主教抹油坚振便非完全基督徒”之自相矛盾",
+      "summary_zh": "加尔文讽刺教廷狂言“非经主教涂油坚振便绝非完全基督徒”：难道基督洗礼所涵盖的一切基督徒福益竟如此残缺？且教廷自己平日放任无数信徒终生未行坚振乃至猝死，已不打自招地承认此礼并无所吹嘘之重。",
+      "key_quote_zh": "教廷口称未受坚振便非完全基督徒，平日却任由众人轻忽未行，实已不打自招暴露其虚伪。",
+      "modern_en": "Boasting that none are complete Christians without episcopal chrism insults baptism—and papists' own casual neglect of it silently betrays their hollow claims."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 10,
+      "title_zh": "斥“因主教专施故坚振尊于洗礼”之荒唐逻辑",
+      "summary_zh": "加尔文嘲笑教廷宣称坚振尊于洗礼只因前者由高阶主教专施、后者则凡神甫皆可行：此等自高自大简直疯癫！况且若按神圣律法果真专属主教，又何以如大贵格利书信所记竟敢转授普通长老代劳，岂非自扇耳光！",
+      "key_quote_zh": "凭施礼者阶品高低妄断坚振尊于上帝亲立的洗礼实乃疯癫，连其自身古例也早已自相矛盾。",
+      "modern_en": "Exalting confirmation over baptism because higher bishops perform it is sheer madness—and contradicted by Gregory's own record allowing ordinary presbyters to do it."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 11,
+      "title_zh": "痛斥“涂油前额胜于洗顶”并斩断连环亵渎乱麻",
+      "summary_zh": "加尔文嘲讽对方另一愚蠢理由——竟称坚振以油涂前额胜过洗礼涂头顶，仿佛洗礼是用油而非用水！凡敬虔者皆一眼看穿，他们唯一用心就是层层堆砌亵渎遮掩罪行，此等乱麻唯有干脆利落一刀斩断。",
+      "key_quote_zh": "妄称前额涂油胜于洗礼乃愚蠢至极，面对层层亵渎纠缠的乱麻，唯有一刀斩断莫耗光阴。",
+      "modern_en": "Preferring oil on the forehead over water in baptism is sheer folly; this tangled Gordian knot of sacrilege is best cut cleanly rather than laboriously untied."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 12,
+      "title_zh": "圣礼出于天而非古俗且奥古斯丁按手纯为代祷祝福",
+      "summary_zh": "加尔文指出，每逢圣言理据尽失，教廷便搬出“自古相传”作挡箭牌；即便果真古老，圣礼源自天上上帝而非世间传统；况且奥古斯丁明言古教会向归正异端按手纯是为其恳求圣灵代祷，绝非创立圣礼。",
+      "key_quote_zh": "圣礼唯独出于天上上帝而非悠久古俗，奥古斯丁所记按手纯系代祷求灵而非另设圣礼。",
+      "modern_en": "Even antiquity could never make a human rite a sacrament, which must come from heaven; Augustine shows early laying on of hands was simple prayer for the Spirit."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 13,
+      "title_zh": "呼吁恢复初代要理问答考信古俗以取代伪坚振",
+      "summary_zh": "加尔文满怀牧养热忱呼吁：我们绝不恢复损辱洗礼的伪坚振面具，却极愿在今日教会恢复初代教会纯正的少年要理问答与公开认信——此举能使全教会系统通晓真道、坚固信仰，使人免遭奇谈异端轻易摇动。",
+      "key_quote_zh": "当废黜损辱洗礼的伪坚振面具，大力恢复初代教会少年要理问答与公开认信以防异端摇动。",
+      "modern_en": "Rejecting the abortive mask of papal confirmation, Calvin urges restoring early catechizing of youth to ground the whole Church systematically against novel errors."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 14,
+      "title_zh": "驳告解补赎圣礼：教廷论说混乱混淆真悔改与外仪",
+      "summary_zh": "加尔文转批“补赎/告解圣礼”，指出教廷博士对此论述混乱无序，令良心无所适从；古代向悔改复和者按手不过是教会外在纪律善仪，虽可尊重却属次要之列，绝不能与上帝圣言亲设之圣礼相提并论。",
+      "key_quote_zh": "教廷论补赎混乱不堪令良心无所适从，古代复和按手纯属次要外仪绝非圣言所设圣礼。",
+      "modern_en": "Papal teaching on penance is so confused it leaves consciences uncertain, falsely elevating ancient external rites of restoration to the rank of divine sacraments."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 15,
+      "title_zh": "罗马学者各执一词足证补赎原无有形记号可成圣礼",
+      "summary_zh": "加尔文讽刺经院学者在无圣礼之处硬觅圣礼，自然众说纷纭、莫衷一是、陷入死胡同；按奥古斯丁圣礼须有可见物质形体表征属灵果效之铁律，教廷虚构的补赎圣礼既无任何有形物质记号，根本不成圣礼。",
+      "key_quote_zh": "教廷学者硬在无圣礼处强寻圣礼以致众说纷纭，补赎既无有形物质记号便根本不成圣礼。",
+      "modern_en": "Romanists contradict each other trying to find a sacrament where none exists, since penance lacks any visible bodily element picturing spiritual fruit as Augustine requires."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 16,
+      "title_zh": "称神甫赦罪宣告为圣礼尚比称补赎为圣礼略似有理",
+      "summary_zh": "加尔文以对手逻辑在对方赛场反将一军：若真硬要在悔改一事中找圣礼，把神甫宣告赦罪本身当作坚固赦罪信心的圣礼岂不比拿内外补赎当圣礼顺理得多？经院博士在青天白日下盲目摸索，简直比孩童更糊涂。",
+      "key_quote_zh": "经院博士在青天白日下竟盲目错把补赎充圣礼，其糊涂迷妄实在比无知孩童更甚。",
+      "modern_en": "Beating Schoolmen on their own ground, Calvin notes priestly absolution would look far more like a sacrament than penance—proving them blind in broad daylight."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 17,
+      "title_zh": "补赎非圣礼而洗礼本身正是唯一“悔改的圣礼”",
+      "summary_zh": "加尔文斩钉截铁否定无论将补赎定于何处皆非圣礼：一因全无上帝特赐应许作根基，二因一切附会仪式纯属人造；至于福音书明载约翰所传“悔改的洗礼，使罪得赦”，早已确证洗礼本身就是唯一悔改圣礼。",
+      "key_quote_zh": "补赎既无上帝特许又纯出人造绝非圣礼，圣经明示洗礼本身正是那唯一悔改赦罪的圣礼。",
+      "modern_en": "Penance lacks both special divine promise and divinely appointed ceremony; Scripture plainly shows that baptism itself is the true sacrament of repentance."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 18,
+      "title_zh": "驳临终涂油圣礼：雅各书抹油纯属初代治病恩赐",
+      "summary_zh": "加尔文批驳第三伪圣礼“临终涂油礼”：教廷用主教圣油于垂死之际涂抹感官妄称赦罪，曲解雅各书五章；实则雅各所言抹油乃使徒时代特有的神迹医治权能之象征，今日既无此神迹恩赐，该礼便与我们无涉。",
+      "key_quote_zh": "雅各书抹油乃使徒时代神迹医治权能之记号，今无此恩赐却伪造临终涂油礼实属荒谬。",
+      "modern_en": "Extreme Unction misuses James 5: apostolic anointing belonged solely to temporary miraculous healing powers, not to us who possess no such gift."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 19,
+      "title_zh": "若将雅各书抹油立为圣礼岂不亦须仿造西罗亚池",
+      "summary_zh": "加尔文反诘：圣经尚记西罗亚池洗目、保罗手巾治病等神迹记号，教廷为何不统统仿造立为圣礼？他们自知那不过徒劳无益，而今日妄行抹油何尝不同样徒劳！因初代神迹恩赐原系暂时，早已随使命完成而止息。",
+      "key_quote_zh": "初代神迹医治恩赐本属暂时业已止息，今日妄行抹油圣礼荒谬无益正如另凿西罗亚池。",
+      "modern_en": "Making James's oil a sacrament makes no more sense than dedicating a new pool of Siloam, since apostolic miracle gifts were temporary and have ceased."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 20,
+      "title_zh": "临终涂油侮辱圣灵大能既无主立又缺应许",
+      "summary_zh": "加尔文指出鲜明反差：使徒昔日抹油乃公开见证医病出自圣灵大能而非人手，教廷如今却把圣灵权能硬塞进毫无实效的污浊油脂里，实乃公然侮辱圣灵；此礼既非基督设立又无应许，唯有医病恩赐者方曾合宜使用。",
+      "key_quote_zh": "把圣灵大能硬塞进毫无实效的油脂里乃公然亵渎圣灵，临终涂油既无主命亦无圣约应许。",
+      "modern_en": "Tying the Spirit's power to powerless oil insults him; Extreme Unction lacks Christ's institution and promise, belonging only to those with healing gifts."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 21,
+      "title_zh": "教廷临终涂油与雅各书原训处处背道而驰",
+      "summary_zh": "加尔文退一步证明：纵使雅各书抹油延续至今，教廷所行也与经文完全相反——雅各命众长老为一切病人抹油求愈，教廷却只派单名神甫专抹半死不活、绝望待毙之人；古史亦载昔日普通信徒亦曾自用油涂抹。",
+      "key_quote_zh": "雅各命众长老为一切病人抹油求愈，教廷却单派神甫涂抹垂死绝望者，与经文处处相悖。",
+      "modern_en": "Even if James's rite still applied, papal unction contradicts it at every turn: James anointed all the sick for recovery, whereas papists oil only the dying."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 22,
+      "title_zh": "驳圣秩圣礼：一礼竟生七小礼使七圣礼变十三",
+      "summary_zh": "加尔文讥讽第四伪圣礼“圣秩/圣品”荒诞可笑：教廷刚宣称共有七圣礼，一数圣秩竟又衍生出七个小圣礼，总共变成十三个！更令罗马学者与教会法彼此自相矛盾，正显出人一旦离弃上帝圣言便必陷入混乱争吵。",
+      "key_quote_zh": "圣秩一礼竟生七小圣礼使七礼变十三且众说纷纭，正显人离弃圣言谈论神事必陷荒谬混乱。",
+      "modern_en": "The sacrament of Orders absurdly spawns seven minor sacraments—turning seven into thirteen—while papists quarrel among themselves apart from God's Word."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 23,
+      "title_zh": "荒诞硬拉基督充当教廷看门读经诸小品同僚",
+      "summary_zh": "加尔文忍俊不禁地揭露教廷最可笑的亵渎：为抬高七品圣秩，竟硬把基督拖来做同僚——称主拿鞭洁净圣殿并自称“我是门”即充当看门司门品，会堂诵经即充当读经品；此类牵强附会轻浮滑稽到连认真反驳都觉可笑。",
+      "key_quote_zh": "硬拉基督洁殿诵经充当教廷看门读经诸品同僚，此等滑稽亵渎荒唐到几乎不值认真反驳。",
+      "modern_en": "Making Christ a colleague in minor orders—claiming he served as Doorkeeper by saying 'I am the door'—is blasphemy too ludicrous for solemn refutation."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 24,
+      "title_zh": "诸小圣品不过装腔作势的空洞虚名与闹剧驱魔",
+      "summary_zh": "加尔文顺手揭穿这些骗过无知妇孺的虚浮派头：教廷大张旗鼓隆重按立读经员、司门、侍从、驱魔师等职，实际杂务却全丢给孩童或平信徒去干；所谓“七重圣品圣礼”除索邦狂儒与教会法家胡言外古今查无此物。",
+      "key_quote_zh": "隆重按立却毫无实职的小圣品纯属虚浮闹剧，七重圣品圣礼不过是经院狂儒杜撰的臆说。",
+      "modern_en": "Solemnly ordaining readers, doorkeepers, and exorcists for tasks left to boys exposes empty pomp—a sevenfold sacrament invented solely by raving Sorbonnists."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 25,
+      "title_zh": "痛斥教士剃发受冠仪虚表圣洁却满身贪淫",
+      "summary_zh": "加尔文剖析教廷入门剃发仪式：他们削去头顶头发象征君王冠冕、号称圣职须如王管己治人，实则却成了世上最贪婪、愚蠢、淫荡的群体；与其借虚伪撒谎的外在记号粉饰圣洁假象，何不真正活出敬虔生命！",
+      "key_quote_zh": "剃发象征君王冠冕却掩不住教士贪婪愚蠢淫荡，与其借虚假记号粉饰圣洁何不活出真敬虔。",
+      "modern_en": "Shaving a clerical tonsure to signify royal holiness mocks truth when clergy prove most rapacious and lewd, parading lying outward badges instead of real piety."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 26,
+      "title_zh": "教士剃发仿效拿细耳人乃倒退重拾犹太旧礼",
+      "summary_zh": "加尔文戳破教廷竟声称教士剃冠源于旧约拿细耳人及保罗许愿剃头：这等于不打自招承认其所谓奥秘纯属退回废弃的犹太仪文；且保罗洁净剃头与教士头顶圆形剃冠毫不相干，连入门礼皆如此荒诞，后续圣品可知。",
+      "key_quote_zh": "攀附旧约拿细耳人与保罗剃头来支撑教士剃冠，实乃倒退重拾犹太旧仪且风马牛不相及。",
+      "modern_en": "Tracing the round clerical tonsure to Nazarite vows or Paul's shaved head exposes Judaizing folly unrelated to Scripture, discrediting all orders built upon it."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 27,
+      "title_zh": "奥古斯丁证古代剪发纯为端庄而圣礼唯上帝可设",
+      "summary_zh": "加尔文援引奥古斯丁还原剃发史实：当年唯独轻浮柔媚之辈才蓄长发炫美，故古教会仅要求圣职剪短头发以保庄重，绝无神秘奥义；继而重申铁则——圣礼因含上帝救恩应许，天使世人皆无权设立，唯独上帝有权。",
+      "key_quote_zh": "奥古斯丁明证古教士剪发纯为仪表端庄而非奥秘，凡含救恩应许之圣礼唯独上帝有权设立。",
+      "modern_en": "Augustine shows early short hair simply avoided effeminate vanity; angels and men cannot invent sacraments, which belong solely to God who gives the promise."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 28,
+      "title_zh": "三大圣品非圣礼而称牧者为赎罪祭司乃羞辱基督",
+      "summary_zh": "加尔文剖析所谓“三大圣品”（神甫、执事、副执事），直指其根本不具圣礼性质：基督赐圣灵应许给门徒并吩咐传道牧羊，乃是为忠心治理教会、宣扬福音，绝非授权人作献祭赎罪的祭司，如此曲解大辱基督。",
+      "key_quote_zh": "基督赐圣灵应许给牧者专为传道牧养治理教会，妄将圣职扭曲为赎罪祭司乃极大羞辱基督。",
+      "modern_en": "The three major orders are no sacrament: Christ promised his Spirit for gospel ministry and church governance, not to create expiatory priests insulting him."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 29,
+      "title_zh": "荒唐模仿基督吹气按立如同从咽喉吐出圣灵",
+      "summary_zh": "加尔文讽刺教廷按立礼与谬论一样滑稽：基督复活后向使徒吹气乃一次性神迹特记，绝非留待后人仿效的常例；教廷主教竟装模作样照搬吹气，仿佛真能从自己喉咙里把圣灵吹出来赐给门徒一般狂妄可笑。",
+      "key_quote_zh": "基督向使徒吹气乃一次性神迹特记，教廷主教装模作样模仿吹气仿佛喉藏圣灵，狂妄可笑。",
+      "modern_en": "Bishops mimicking Christ's miraculous breathing in John 20 act as if they exhale the Holy Spirit from their own throats, turning a unique sign into absurd theater."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 30,
+      "title_zh": "妄效亚伦子孙涂油按立等于背叛基督自绝牧职",
+      "summary_zh": "加尔文驳斥教廷按立涂油竟自夸承袭旧约亚伦子孙：宁可用旧约过时恶例硬撑也不肯认错！新约圣职既已不再借物质膏油领受属灵恩赐，那些执意效法利未祭司涂油自傲之人，无异背叛基督并自绝于牧者圣职。",
+      "key_quote_zh": "新约牧者不再靠物质膏油领受属灵恩赐，执意仿效亚伦利未祭司涂油者实乃背叛基督。",
+      "modern_en": "Defending ordination oil by citing Aaron's sons exposes perverse obstinacy: striving to rival Levitical priests makes them apostates from Christ and true ministry."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 31,
+      "title_zh": "驳圣油印上不可磨灭印记并论合宜按手之本义",
+      "summary_zh": "加尔文嘲讽“圣油印下永不磨灭属灵印记”之奇谈：沙盐肥皂一洗即净之油与灵魂何干？莫忘奥古斯丁所言“记号离了上帝话语不过是普通物质”；至于使徒按手固具美善意义，唯须紧扣圣言应许原意方不为妄用。",
+      "key_quote_zh": "肥皂可洗之油岂能于灵魂印下永存印记，凡记号离了上帝圣言应许便仅是寻常物质。",
+      "modern_en": "Soap washes off oil, which cannot stamp an indelible mark on the soul; as Augustine taught, without God's promise attached, an outward sign remains bare matter."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 32,
+      "title_zh": "教廷虚设执事与使徒济贫执事截然不同",
+      "summary_zh": "加尔文表明，若教廷肯恢复使徒时代纯正的执事职分（专职管理教会慈善周济贫穷），他绝无异议；然教廷虚设的执事却彻底沦为神甫跟班与攀附利未人的空架子，只要别再盗披使徒羽毛便任其自去。",
+      "key_quote_zh": "纯正执事职分原为使徒所立济贫善职，教廷虚设执事沦为攀附利未之跟班，休再冒借使徒羽毛。",
+      "modern_en": "Calvin honors the genuine apostolic diaconate caring for the poor, yet exposes papal deacons as empty caricatures borrowing Levitical pomp in stolen feathers."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 33,
+      "title_zh": "副执事沦为祭坛杂役且绝非上帝所设圣礼",
+      "summary_zh": "加尔文简评副执事：古时原助执事照料穷人，如今教廷却将之降格为端圣杯圣盘、捧水壶手巾供神甫洗手等琐碎祭坛杂役；凡圣经从未记载上帝亲设之仪文，既无主命亦无应许，断无丝毫理由称作圣礼。",
+      "key_quote_zh": "古副执事原助济贫却沦为端杯递巾之琐碎杂役，圣经既未记载上帝设立，便断不可称为圣礼。",
+      "modern_en": "Ancient subdeacons aided the poor, not merely fetching pitchers and napkins at an altar; lacking any divinely appointed ceremony or promise, it is no sacrament."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 34,
+      "title_zh": "婚姻乃上帝美好制度却绝非救恩圣礼",
+      "summary_zh": "加尔文论第五伪圣礼“婚姻”：众人虽公认婚姻是上帝亲立的良善圣洁制度，但在大贵格利前无人视其为圣礼；农耕、建筑、制鞋亦皆上帝所设正当制度，若把圣经中凡作比喻（如好牧人）的制度皆列圣礼，简直疯癫。",
+      "key_quote_zh": "婚姻虽是上帝设立的良善圣洁制度，却如农耕建筑般非救恩圣礼，将比喻当圣礼简直疯癫。",
+      "modern_en": "Marriage is a good, holy divine ordinance like farming or building, yet never a sacrament until Gregory's age; turning every biblical simile into a sacrament is madness."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 35,
+      "title_zh": "以弗所书五章“极大奥秘”直指基督与教会联合",
+      "summary_zh": "加尔文详解教廷强引的以弗所书五章：保罗虽借夫妻一体劝勉丈夫爱妻，却随即明言“这是极大的奥秘，但我是指着基督和教会说的”——真正伟大奥秘在于强壮基督甘愿软弱，使我们与祂合一、靠祂而活。",
+      "key_quote_zh": "以弗所书所称极大奥秘并非婚姻本身，乃直指基督甘愿软弱与教会联合、使我们活在祂里面。",
+      "modern_en": "Paul's 'great mystery' in Ephesians 5 points not to marriage as a sacrament, but to Christ's union with his Church, where he lives in us through his weakness."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 36,
+      "title_zh": "拉丁译本误译“奥秘”酿错且教廷自相矛盾",
+      "summary_zh": "加尔文点出谬误根源：保罗原文用希腊文“奥秘”，拉丁译本译作 sacramentum，教廷博士竟因不懂原文连累全教会！更荒谬的是教廷一面声称圣礼必赐圣灵且把婚姻列作圣礼，另一面却偏偏否认婚姻中有圣灵同在。",
+      "key_quote_zh": "拉丁译本将奥秘译作圣礼酿成大错，教廷既列婚姻为圣礼又否认其中有圣灵，彻底自相矛盾。",
+      "modern_en": "Misled by the Latin rendering sacramentum for 'mystery', Romanists trap themselves in absurdity—calling marriage a grace-conferring sacrament yet denying the Spirit in it."
+    },
+    {
+      "book": 4,
+      "chapter": 19,
+      "section": 37,
+      "title_zh": "教廷借婚姻圣礼垄断婚审牟利并收束伪圣礼批判",
+      "summary_zh": "加尔文揭穿教廷把婚姻封为圣礼的真正算盘：一贴上圣礼标签，教廷便顺理成章独揽全部婚姻司法裁判权、借繁琐禁婚令与卖赦免大肆欺诈敛财；全章虽略长，若已剥下这群蠢驴所披狮皮便大有所获。",
+      "key_quote_zh": "教廷将婚姻封为圣礼实为垄断婚审特权并大肆敛财，揭穿五伪圣礼正剥除其冒充权威的狮皮。",
+      "modern_en": "Turning marriage into a sacrament let papists monopolize marriage courts for profit and fraud; exposing all five false sacraments strips the asses of their lion's skin."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 1,
+      "title_zh": "公民政府与属灵天国并行不悖且须严分界限",
+      "summary_zh": "加尔文开启全书压轴篇论公民政府，旨在驳斥无政府重洗派、防备谄媚暴君者并激发感恩：人受属灵（内心永生）与世俗（外在秩序）双重治理，基督属灵国度绝不废除公民政府，两者性质迥异须严加区分。",
+      "key_quote_zh": "人受属灵与公民双重治理，基督天国绝不废除地上政权，唯有明辨两界方能各守其正。",
+      "modern_en": "Opening the Institutes' final chapter, Calvin distinguishes Christ's inward spiritual kingdom from outward civil government, refuting both Anabaptists and royal flatterers."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 2,
+      "title_zh": "驳斥重洗派视公民政府为污秽与基督徒相悖之狂论",
+      "summary_zh": "加尔文痛斥纵欲狂热分子谬称基督徒既归天国便与世俗政府无干：明辨政教绝非把政府贬为污秽之物！连严刑峻法都尚难彻底遏制恶人肆虐，倘若果真取消公权放任恶行免罚，人间岂不顷刻沦为虎狼炼狱？",
+      "key_quote_zh": "政教分界绝不等于视政府为污秽，若依狂热派废除公权纵容恶人免罚，人间必沦乱世炼狱。",
+      "modern_en": "Distinguishing the two kingdoms never makes civil rule impure; if fanatics abolished laws and magistrates, wickedness barely checked by force would run wholly wild."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 3,
+      "title_zh": "公民政府如水火空气般不可或缺并立全章三大纲",
+      "summary_zh": "加尔文盛赞公民政府对人类之必需绝不亚于食粮、清水、阳光与空气，且尊严尤高——它不仅保民生和平，更护佑纯正敬拜与公共道德；全章遂按官长、法律与百姓顺服三大纲展开清晰论述。",
+      "key_quote_zh": "公民政府对人类如衣食水气般不可或缺，全章循官长职分、公义法律与百姓顺服三纲详论。",
+      "modern_en": "Civil government is as vital to humanity as bread, water, light, and air, and even nobler; Calvin organizes his exposition under magistrates, laws, and citizens."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 4,
+      "title_zh": "圣经称官长为“神”证其为今生最神圣尊荣之天职",
+      "summary_zh": "加尔文引圣经亲口称执政官长为上帝的仆人乃至尊称为代行审判的权柄代表、出自上帝智慧设立并有摩西大卫等敬虔官长为证，力陈公民执政在上帝眼中不仅合法圣洁，更是今生一切职分中最神圣崇高者。",
+      "key_quote_zh": "上帝以尊荣称号与圣言设立印证公民执政，使其成为人在今生一切天职中最神圣尊贵之位。",
+      "modern_en": "Scripture's lofty titles and godly examples prove civil authority is not merely lawful, but in God's sight the most sacred and honorable calling in mortal life."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 5,
+      "title_zh": "驳“福音完美已废旧约政权”：保罗明令为君王祷告",
+      "summary_zh": "加尔文斥责无政府狂徒谬称“君王审判官仅属旧约粗野时代、不配新约福音完美”，直指其既无知又怀魔鬼傲慢；保罗在提前二章明命为君王和一切在位者祷告以享敬虔端正太平生活，正将教会安稳托付其护卫。",
+      "key_quote_zh": "宣称福音废除政权乃无知且具魔鬼傲慢，保罗命为在位君王祷告正显政权护佑教会平安之责。",
+      "modern_en": "Claiming the gospel's perfection abolishes magistrates betrays devilish pride; Paul's command to pray for kings explicitly commends the Church's peace to their protection."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 6,
+      "title_zh": "上帝钦命之尊荣当激励官长廉洁勤政并安慰其重担",
+      "summary_zh": "加尔文殷切劝勉执政者常铭此理：深知自己绝非从事与敬虔格格不入的凡俗差事，乃是至高上帝亲派的神圣大使，既能最强力激发廉洁、明智、温和与节制之志，亦能在繁重政务困境中赐下无比坚固的安慰。",
+      "key_quote_zh": "执政者若常铭自己乃上帝亲派之神圣大使，必生发廉洁明智之热忱并在政务重担中得大安慰。",
+      "modern_en": "Remembering they are God's ambassadors in a sacred calling powerfully spurs magistrates to integrity and prudence while consoling them under heavy public burdens."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 7,
+      "title_zh": "诋毁执政圣职即公然攻击设立政权的至高上帝",
+      "summary_zh": "加尔文严斥无视诸多明文圣经、仍肆意攻击公民政府与敬虔相悖的重洗派：轻辱上帝所立仆人无异直接冒犯上帝自己；为杜绝此等妄断，圣经明确宣告“帝王借上帝智慧掌权”并特命信徒务要“尊敬君王”。",
+      "key_quote_zh": "肆意诋毁执政圣职无异公然冒犯上帝自己，圣经明言君王借主智慧掌权并命信徒尊敬君王。",
+      "modern_en": "Anabaptists who revile civil authority assail God himself, whose Word expressly declares that kings reign by divine wisdom and commands believers to honor the king."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 8,
+      "title_zh": "君主、贵族与民主三政体无绝对最优而当顺服现制",
+      "summary_zh": "加尔文论君主制、贵族制与民主制三种政体，认为平民空谈何种政体绝对最优既无实用且流于轻率，因各国时势民情迥异；无论上帝在各地护理安排的是君主或自由城邦议会，基督徒的本分都是谦卑顺服现行合法政制。",
+      "key_quote_zh": "君主、贵族与民主政体各因时地制宜无绝对最优，信徒当顺服上帝在本地护理所立合法政制。",
+      "modern_en": "Comparing monarchy, aristocracy, and democracy, Calvin warns no single polity fits every place—our duty is to obey whatever lawful form God's providence sets over us."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 9,
+      "title_zh": "官长天职涵盖律法两版：首护真敬拜并伸张公义",
+      "summary_zh": "加尔文勾勒执政者本分：即便异教贤哲亦知政权须关切敬畏上天与公共福祉，圣经更明示官长职责涵盖十诫两版——首重护卫真宗教与纯正敬拜，次以公义卫护伸冤无辜弱者、以公平遏止惩治恶人强暴。",
+      "key_quote_zh": "执政者职责涵盖十诫两版：首须护卫纯正敬拜，继则伸冤护佑无辜弱者并严惩恶人强暴。",
+      "modern_en": "Magistrates' duty spans both tables of the law: upholding true religion and piety first, then defending the innocent while curbing wicked violence with justice."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 10,
+      "title_zh": "驳斥禁止官长施死刑：执法持剑乃代行上帝审判",
+      "summary_zh": "加尔文破解重洗派以“不可杀人”质疑基督徒官长执法的难题：官长施刑绝非凭私愤动杀心，乃奉上帝授权代行公义报应；并引涅尔瓦时代名言——活在百事皆禁的暴君下固然可悲，活在百事放纵无禁的乱世下更惨。",
+      "key_quote_zh": "官长依法惩恶绝非私人行凶乃代行上帝公义，万事放纵无禁之世比严苛暴政更加可悲凶险。",
+      "modern_en": "Christian magistrates may lawfully execute criminals as agents of God's justice; living where everything is forbidden is bad, yet living where nothing is checked is far worse."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 11,
+      "title_zh": "政府为止乱卫民而发之正当防卫战争乃合乎圣经",
+      "summary_zh": "加尔文由此推导出正义战争准则：君王与国家既蒙授权维持民生安宁、镇压叛乱暴动，那么当所托付看守的百姓惨遭外敌武装侵犯时，执政者拿起兵器实行公开伸冤与正当防卫完全合法，且屡获圣灵在圣经中明确肯定。",
+      "key_quote_zh": "执政者为平息叛乱、保卫受托百姓抵御外敌侵略而挥师自卫，乃圣经明文认可的正义之战。",
+      "modern_en": "Because rulers are entrusted to maintain peace and defend subjects from hostile attack, wars waged in public defense and justice are repeatedly sanctioned by Scripture."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 12,
+      "title_zh": "新约未废正义战争且邦国须备军防共抗公敌",
+      "summary_zh": "加尔文驳斥“新约无准战明文”之辩：古今防卫弱民止暴的理据丝毫未变，新约从未剥夺官长保民之责；各国不仅可合法修备一切军事防务，亦当彼此联手守望相助，共同击退危害全人类的凶暴公敌。",
+      "key_quote_zh": "新约从未剥夺官长保民自卫之责，邦国当合法预备军备并彼此联手共同抵御危害人类的公敌。",
+      "modern_en": "The New Testament never stripped rulers of the right to defend citizens; lawful defense includes military preparedness and mutual alliances against common foes."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 13,
+      "title_zh": "征税筹饷乃合法公权而君王当节用、百姓莫轻议",
+      "summary_zh": "加尔文阐明税收课征实属执政者合法公产，首应用于承担公共政务与防卫重担，亦可合宜维持与尊荣职分相称的王室用度；既戒君王挥霍民脂民膏，亦提醒平民百姓切莫轻率苛责超出寻常的公共开支。",
+      "key_quote_zh": "税收乃承办公务与国用的合法公产，执政者当廉洁善用，平民百姓亦切忌轻率苛评国库开支。",
+      "modern_en": "Taxes are legitimate public revenues for civic duties and fitting royal dignity, reminding rulers to spend responsibly and private citizens not to carp rashly."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 14,
+      "title_zh": "法律为国家灵魂筋骨并分摩西律法为道德仪文民事三类",
+      "summary_zh": "加尔文转论次于官长的第二柱石“法律”——它是政体的最强筋骨与灵魂，法律无官长则虚弱、官长无法律则不立；继而将摩西律法明分为道德律、礼仪律与民事律三类，唯道德律永存不变作圣洁生活永恒准则。",
+      "key_quote_zh": "法律乃政体筋骨与灵魂，与官长相辅相成；摩西律法分三类，唯有道德律乃永恒不变之准则。",
+      "modern_en": "Laws are the sinews and soul of government alongside magistrates; among Moses' threefold law, only the moral law remains an immutable rule of righteous living."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 15,
+      "title_zh": "永恒道德律以敬上帝爱人为纲而违背人道者非真法",
+      "summary_zh": "加尔文概括道德律总纲——纯正信虔敬拜上帝与真诚仁爱待人——乃普世万代永存公义铁律；礼仪律与犹太旧民事律则随时代更替，至于违背公义、人道与文明的残暴荒唐恶规，根本不配称作法律。",
+      "key_quote_zh": "敬上帝与爱人乃道德律永恒总纲，凡公然违背公义、人道与文明的暴虐恶规根本不配称作法律。",
+      "modern_en": "The moral law—pure worship of God and sincere love for neighbor—binds all ages, while decrees violating justice and humanity do not even deserve the name of law."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 16,
+      "title_zh": "各国成文法可因地制宜唯须一律以自然衡平为根基",
+      "summary_zh": "加尔文精辟区分一切法律的两要素：“具体条文制定”与作为根基的“公义衡平”；各国因民情时势制定具体法条尽可各异，无须死板照搬摩西专门赐给犹太旧国的民事法，但万国法律皆须以不变的公义衡平为灵魂。",
+      "key_quote_zh": "各国具体法条不必照搬摩西旧民事法而可因地制宜，但万国成文法皆须立足不变的公义衡平。",
+      "modern_en": "Distinguishing specific enactments from underlying equity, Calvin holds nations need not copy Moses' Jewish civil code, provided every law rests on natural equity."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 17,
+      "title_zh": "基督徒合法求助法庭维权却绝不可心怀仇恨报复",
+      "summary_zh": "加尔文转论第三纲“百姓如何使用法律与顺服官长”：首先澄清基督徒能否兴讼之疑——弟兄间在法庭合法维权虽属允许，却绝不意味着可以因此仇恨对方或怀抱疯狂害人之心纠缠不休，爱心永远约束诉讼心志。",
+      "key_quote_zh": "基督徒虽可依法求助法庭维护正当权益，却绝不可心怀怨恨或抱疯狂害人之心纠缠诉讼。",
+      "modern_en": "Turning to citizens' use of courts, Calvin clarifies that while lawful litigation between brothers is permissible, it never justifies hatred or vindictive malice."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 18,
+      "title_zh": "原被告双方皆当无毒心诚实求助上帝所赐司法良器",
+      "summary_zh": "加尔文指明合法诉讼之正途：无论原告或被告，皆当毫无苦毒嫉恨、只为公义护守合法权利而坦然出庭陈词；官长公权援助本是上帝赐予世人的神圣良善恩赐，我们愈知其圣洁，愈须谨慎切莫因私欲恶念玷污它。",
+      "key_quote_zh": "官长司法援助乃上帝所赐神圣美善恩赐，诉讼双方皆当摒弃苦毒私怨、谨防因己过玷污公堂。",
+      "modern_en": "Courts are lawful when plaintiff and defendant plead calmly for justice without bitterness, carefully avoiding tainting God's sacred gift of civil aid with malice."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 19,
+      "title_zh": "驳斥重洗派全面否定司法程序并引保罗公堂自辩为证",
+      "summary_zh": "加尔文反击全面否定法庭诉讼的重洗派：如此无异公然践踏上帝所设圣洁制度，岂非连使徒保罗在公堂驳斥诬告、揭穿阴谋并上诉凯撒也要定罪？官长所施惩治非人的私仇，乃上帝借人手为我们益处施行的公义报应。",
+      "key_quote_zh": "全面否定司法诉讼无异定罪保罗公堂自辩，官长施罚非私仇乃上帝借人手为人益处施公义。",
+      "modern_en": "Anabaptists condemning all courts reject God's ordinance and would even indict Paul's legal defense, forgetting magistrates execute God's vengeance for our good."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 20,
+      "title_zh": "正解“不要与恶人作对”：内心怀忍爱而外行公义益人",
+      "summary_zh": "加尔文化解马太五章“转过左脸、连外衣也给”的误解：基督意在彻底拔除门徒内心报复贪斗之毒，而非禁止善用公堂止恶；如奥古斯丁所言，内心深处常存温柔忍耐与善意，外在则按真正造就人、止息罪恶之道而行。",
+      "key_quote_zh": "基督禁绝内心报复贪斗而非废止公义司法，当如奥古斯丁所言内怀忍爱善意、外行益人公道。",
+      "modern_en": "Christ's call to turn the other cheek forbids inner vengefulness rather than lawful defense, keeping patience in the heart while acting outwardly for true good."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 21,
+      "title_zh": "林前六章斥责哥林多好讼狂热而非一概禁绝诉讼",
+      "summary_zh": "加尔文指出，保罗在林前六章绝非一刀切禁止一切法律诉讼，乃是严斥哥林多教会泛滥成灾的狂热缠讼风气，竟把福音与信仰暴露在异教徒嘲讽中；凡事最佳向导唯有仁爱，一切离了爱心或越过爱心的争讼皆属不义。",
+      "key_quote_zh": "林前六章痛斥离弃爱心的狂热缠讼玷污福音，仁爱乃行事最佳向导，凡离爱心之争讼皆不义。",
+      "modern_en": "Paul did not ban all lawsuits in 1 Corinthians 6, but rebuked Corinth's scandalous mania for litigation; charity is our best guide, condemning any suit without love."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 22,
+      "title_zh": "臣民首责：发自肺腑敬重执政职分为上帝授权大使",
+      "summary_zh": "加尔文阐明百姓对待执政者第一本分：不可仅因畏惧刑罚而敷衍顺从，乃须从心里高度尊崇政权职分本身，认出其系上帝亲授管辖权，因而敬重在位执政者为上帝的仆人与大使，单因职分便当致以诚挚敬意。",
+      "key_quote_zh": "百姓顺服不可仅出于畏惧刑罚，更须因认出执政职分为上帝所授而发自内心敬重在位官长。",
+      "modern_en": "Subjects' first duty is heartfelt esteem for the magistrate's office as delegated by God, honoring rulers sincerely as God's ministers rather than from mere fear."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 23,
+      "title_zh": "甘心守法纳税服公役：官长犹如王之双手执行公务",
+      "summary_zh": "加尔文接着指出顺服的第二层落实：信徒当怀甘心乐意之心遵行合法政令、诚实缴纳赋税、承担国防公职与公共义务；正如古人称谋士乃君王耳目，奉命治理公共事务的各级执政官亦犹君王之双手，皆当顺服。",
+      "key_quote_zh": "信徒当甘心遵行法令、诚实纳税并勇担公共防卫义务，顺服各级权柄犹如顺服上帝所设秩序。",
+      "modern_en": "True respect shows itself in willing obedience to edicts, paying taxes, and bearing civic duties—honoring not only rulers but subordinate officers as their hands."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 24,
+      "title_zh": "引出难题：良君固当爱戴，面对残暴昏君当如何顺服",
+      "summary_zh": "加尔文直面全章最艰难之现实考问：若执政者果真如慈父牧人般护佑和平、主持公义、伸冤无辜，唯有疯子才反对顺服；然古今大多数君王竟贪暴昏庸，按人性常情憎恨咒诅暴君几乎如同爱戴仁君一样自然。",
+      "key_quote_zh": "爱戴公义仁君原合常情，然古今暴君辈出，面对残暴昏庸掌权者如何顺服乃最严峻的信仰考题。",
+      "modern_en": "Everyone gladly honors a just ruler who guards peace and innocence, yet history abounds with tyrants whom natural human instinct hates and execrates."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 25,
+      "title_zh": "圣言教导：纵是失职暴君仍凭上帝威严保有顺服权柄",
+      "summary_zh": "加尔文立足圣言给出超越血气之答：上帝话语引我们更进一步——不仅顺服忠职仁君，也须顺服凡在位掌权者，即便他们极其失职残暴；因任何掌权者身上仍承载上帝主权威严印记，就公共顺服而言须与良君同敬。",
+      "key_quote_zh": "圣言引我们超越血气常情：暴君虽极其失职，就公共顺服而言仍因承载主权威严而须受敬顺。",
+      "modern_en": "God's Word carries us beyond natural instinct, commanding public obedience even to unjust, negligent rulers because God's royal majesty still rests on their office."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 26,
+      "title_zh": "但以理书证上帝护理废立君王而百姓无权私自推翻",
+      "summary_zh": "加尔文援引但以理书“祂改变时候日期，废王立王”呼吁深思上帝隐秘护理：上帝随意赐国予人，甚至为惩治百姓罪恶兴起暴虐君王；既然制止暴君之责并不交在平民手中，百姓唯有按命承受并顺服其合法号令。",
+      "key_quote_zh": "废王立王尽在上帝主权护理之中，有时主藉暴君管教百姓，平民无权私自推翻而当忍耐顺服。",
+      "modern_en": "Daniel proves God's sovereign providence sets up and removes kings—even using tyrants as scourges—leaving private subjects no commission to restrain them by revolt."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 27,
+      "title_zh": "耶利米书命事奉尼布甲尼撒彻底击破“报德对等论”",
+      "summary_zh": "加尔文郑重引述耶利米书上帝亲命犹大降服外邦暴君尼布甲尼撒的经典篇章，一举粉碎“君主须先尽君责、臣民才尽臣责”的世俗对等论，确证臣民顺服之责绝非建立在君主个人德行配得与否之上。",
+      "key_quote_zh": "耶利米书命百姓顺服外邦暴君尼布甲尼撒，彻底粉碎唯贤君才配受顺服的世俗对等谬说。",
+      "modern_en": "Jeremiah's command to serve even pagan conqueror Nebuchadnezzar settles the issue, refuting claims that subjects owe duty only when a king fulfills his own."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 28,
+      "title_zh": "大卫拒害暴君扫罗为顺服上帝受膏者立万世楷模",
+      "summary_zh": "加尔文反驳“降服巴比伦仅属以色列特例”，指出主旨乃“我将国赐谁，人便当服事谁”；并举大卫惨遭疯暴扫罗追杀、两度握其生死却断然拒绝伸手加害“耶和华受膏者”为例，为基督徒顺服立下千古明镜。",
+      "key_quote_zh": "大卫受扫罗追杀犹绝不伸手加害耶和华受膏者，为凡在上帝护理下顺服掌权者立下千古明镜。",
+      "modern_en": "Jeremiah's rule rests on a universal principle—serve whomever God grants dominion—confirmed by David refusing to harm murderous Saul as the Lord's anointed."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 29,
+      "title_zh": "平息暴政下急躁怨愤：仰望上帝公义察看受压穷人",
+      "summary_zh": "加尔文反复勉励我们在暴政下抑制血气躁怒：不可盯住掌权者丑恶私德，唯念上帝在他们职分上所刻不可侵犯的威严；同时安慰受压者——主绝非盲目纵容暴政，祂正察看孤儿寡妇哀哭，必亲自审判定罪恶法暴君。",
+      "key_quote_zh": "莫因掌权者恶行轻慢神圣职分，当抑血气躁怒而仰望察看孤儿寡妇哀哭的公义审判者上帝。",
+      "modern_en": "To curb impatience under tyranny, Calvin urges honoring the divine stamp on the office while trusting God, who hears the oppressed and will surely judge unjust laws."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 30,
+      "title_zh": "上帝主权兴起公开拯救者或借他国暴怒推翻暴政",
+      "summary_zh": "加尔文赞叹上帝在历史中遏制暴政的奇妙大能与慈爱护理：有时主公开呼召亲手差派的仆人（如摩西、俄陀聂）打破残暴奴役搭救受压百姓，有时则暗中借心怀恶念的异邦强敌之怒摧毁暴君，使其不自知地成就主工。",
+      "key_quote_zh": "上帝或公开兴起仆人拯救受压百姓，或暗中借他国强敌之手倾覆暴君，彰显奇妙主权护理。",
+      "modern_en": "God wondrously checks tyranny either by raising commissioned deliverers from among his servants or by using the unwitting fury of foreign powers to break oppressors."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 31,
+      "title_zh": "平民须忍耐顺服而宪制下级官长负有制衡暴君之责",
+      "summary_zh": "加尔文立下深远宪政名论：平民个人绝不可私自叛乱践踏主所设威严，唯有忍耐祈求主手施救；但若一国宪制中本设有制约君王专横的下级官长（如古斯巴达监察官或近代三级议会），他们若坐视暴君欺压百姓不加制止，便犯下背信弃义出卖民权之大罪！",
+      "key_quote_zh": "平民个人不可私自叛乱，然宪制所设制约君王的下级官长若坐视暴政欺民，即犯背信出卖大罪。",
+      "modern_en": "Private citizens must not revolt, yet constitutional lesser magistrates appointed to curb kings commit wicked perfidy if they fail to defend the people's liberty."
+    },
+    {
+      "book": 4,
+      "chapter": 20,
+      "section": 32,
+      "title_zh": "全书压轴铁律：顺服上帝不顺服人乃一切顺服之最高界限",
+      "summary_zh": "加尔文以震古烁今的荣耀强音结束整部《基督教要义》：顺服世间官长永远附带唯一至高例外——绝不可违背顺服万王之王上帝的圣旨！君王权杖皆须伏于主前，基督既以重价买赎我们，我们绝不可奴颜屈服于违逆上帝的邪恶人命。",
+      "key_quote_zh": "顺服地上官长永以顺服万王之王为至高界限，蒙基督重价买赎者绝不可奴颜顺从违背上帝之命。",
+      "modern_en": "Closing the Institutes, Calvin sets one absolute limit on civic duty: obedience to earthly kings must always yield to God, since Christ bought us free from impious commands."
+    }
+  ]
+}

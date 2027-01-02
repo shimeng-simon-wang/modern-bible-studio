@@ -455,6 +455,18 @@ async function main() {
     await page.click('[data-testid="topic-back-btn"]');
     await page.waitForSelector('[data-testid="topics-browser-view"]');
     await page.waitForSelector('[data-testid="topic-card-anxiety-and-peace"]');
+
+    // Calvin's Institutes 4th tab: 4-Book catalog -> Book III Ch 11 reader -> mode switch -> Scripture cross-link jump!
+    await page.click('[data-testid="plans-view-institutes"]');
+    await page.waitForSelector('[data-testid="institutes-catalog-view"]');
+    await page.click('[data-testid="inst-book-tab-3"]');
+    await page.waitForSelector('[data-testid="inst-chapter-card-3-11"]');
+    await page.click('[data-testid="inst-chapter-card-3-11"]');
+    await page.waitForSelector('[data-testid="institutes-detail-view"]');
+    await page.waitForSelector('[data-testid="inst-section-1"]');
+    await page.click('[data-testid="inst-mode-en"]');
+    assert.equal(await page.getAttribute('[data-testid="inst-mode-en"]', 'aria-pressed'), 'true');
+    await page.click('[data-testid="inst-mode-digest"]');
     await page.keyboard.press('Escape');
 
     // Return to John 1 for the zh-only paragraph & Book-Flip checks below

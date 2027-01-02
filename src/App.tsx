@@ -41,6 +41,7 @@ import type {
   CalvinChapterResponse,
   CalvinDisplayMode,
   ChapterResponse,
+  InstitutesRefTarget,
   InterlinearResponse,
   LayoutMode,
   ZhScript,
@@ -55,7 +56,7 @@ import { SearchModal, type SearchJumpOptions } from './components/SearchModal';
 import { AudioStudioBar } from './components/AudioStudioBar';
 import { PronunciationModal } from './components/PronunciationModal';
 import { ShareCardModal } from './components/ShareCardModal';
-import { ReadingPlansModal } from './components/ReadingPlansModal';
+import { ReadingPlansModal, type PlansModalView } from './components/ReadingPlansModal';
 import { StudyNotebookModal } from './components/StudyNotebookModal';
 import { ShortcutsDialog } from './components/ShortcutsDialog';
 import { AboutModal } from './components/AboutModal';
@@ -112,6 +113,7 @@ function readInitialRoute(): {
   verse: number | null;
   planId: string | null;
   topicSlug: string | null;
+  institutesRef: InstitutesRefTarget | null;
   playRequested: boolean;
   langParam: 'en' | 'zh-Hant' | 'zh-Hans' | null;
 } {
@@ -126,6 +128,7 @@ function readInitialRoute(): {
       verse: parsed.verse,
       planId: validPlan,
       topicSlug: parsed.topicSlug,
+      institutesRef: parsed.institutesRef,
       playRequested: parsed.playRequested,
       langParam: parsed.langParam,
     };
@@ -138,6 +141,7 @@ function readInitialRoute(): {
       verse: null,
       planId: validPlan,
       topicSlug: parsed.topicSlug,
+      institutesRef: parsed.institutesRef,
       playRequested: parsed.playRequested,
       langParam: parsed.langParam,
     };
@@ -150,6 +154,7 @@ function readInitialRoute(): {
       verse: null,
       planId: null,
       topicSlug: parsed.topicSlug,
+      institutesRef: parsed.institutesRef,
       playRequested: parsed.playRequested,
       langParam: parsed.langParam,
     };
@@ -160,6 +165,7 @@ function readInitialRoute(): {
     verse: null,
     planId: null,
     topicSlug: parsed.topicSlug,
+    institutesRef: parsed.institutesRef,
     playRequested: parsed.playRequested,
     langParam: parsed.langParam,
   };
@@ -222,11 +228,16 @@ export function App() {
   const [playerOpen, setPlayerOpen] = useState(false);
 
   const [booksOpen, setBooksOpen] = useState(false);
-  const [plansOpen, setPlansOpen] = useState(() => Boolean(initial.planId || initial.topicSlug));
+  const [plansOpen, setPlansOpen] = useState(() =>
+    Boolean(initial.planId || initial.topicSlug || initial.institutesRef),
+  );
   const [initialPlanId, setInitialPlanId] = useState<string | null>(initial.planId);
   const [initialTopicSlug, setInitialTopicSlug] = useState<string | null>(initial.topicSlug);
-  const [plansInitialView, setPlansInitialView] = useState<'plans' | 'topics' | 'progress' | null>(() =>
-    initial.topicSlug ? 'topics' : null,
+  const [initialInstitutesRef, setInitialInstitutesRef] = useState<InstitutesRefTarget | null>(
+    initial.institutesRef,
+  );
+  const [plansInitialView, setPlansInitialView] = useState<PlansModalView | null>(() =>
+    initial.institutesRef ? 'institutes' : initial.topicSlug ? 'topics' : null,
   );
   const [notebookOpen, setNotebookOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -575,7 +586,11 @@ export function App() {
         setChapter(parsed.chapter);
         setHighlightVerse(parsed.verse);
       }
-      if (parsed.planId && READING_PLANS.some((p) => p.id === parsed.planId)) {
+      if (parsed.institutesRef) {
+        setInitialInstitutesRef(parsed.institutesRef);
+        setPlansInitialView('institutes');
+        setPlansOpen(true);
+      } else if (parsed.planId && READING_PLANS.some((p) => p.id === parsed.planId)) {
         setInitialPlanId(parsed.planId);
         setPlansInitialView('plans');
         setPlansOpen(true);
@@ -948,6 +963,15 @@ export function App() {
     setInsightSheetTab((prev) => (prev === tab ? null : tab));
   }, []);
 
+  const handleOpenInstitutes = useCallback((ref?: InstitutesRefTarget | null) => {
+    setSelectedVerse(null);
+    setInsightSheetTab(null);
+    setSearchOpen(false);
+    setInitialInstitutesRef(ref || null);
+    setPlansInitialView('institutes');
+    setPlansOpen(true);
+  }, []);
+
   const handleSelectReadTab = useCallback(() => {
     setSearchOpen(false);
     setPlansOpen(false);
@@ -1297,7 +1321,7 @@ export function App() {
               <a href="https://berean.bible" target="_blank" rel="noopener noreferrer">
                 berean.bible
               </a>
-              ) · <strong>新标点和合本 (CUV 1919)</strong>: Public Domain · <strong>Tyndale Open Study Notes</strong>: CC BY-SA 4.0 · <strong>John Calvin&apos;s Commentaries</strong>: Public Domain.
+              ) · <strong>新标点和合本 (CUV 1919)</strong>: Public Domain · <strong>Tyndale Open Study Notes</strong>: CC BY-SA 4.0 · <strong>John Calvin&apos;s Commentaries &amp; Institutes (1559 / Beveridge 1845)</strong>: Public Domain.
               <div className="attribution-footer-actions">
                 <button
                   type="button"
@@ -1337,6 +1361,7 @@ export function App() {
           setInsightSheetTab(null);
           jumpToRef(b, c, v);
         }}
+        onOpenInstitutes={handleOpenInstitutes}
         onClose={() => setInsightSheetTab(null)}
       />
 
@@ -1365,6 +1390,8 @@ export function App() {
         calvinError={calvinError}
         calvinViewMode={calvinViewMode}
         onChangeCalvinViewMode={(mode) => setPref('calvinView', mode)}
+        institutesRefs={chapterData?.institutesRefs}
+        onOpenInstitutes={handleOpenInstitutes}
         preferredOpenTab={preferredVerseTab}
         onConsumePreferredTab={() => setPreferredVerseTab(null)}
         canPrevVerse={canPrevVerse}
@@ -1439,6 +1466,7 @@ export function App() {
         open={plansOpen}
         initialPlanId={initialPlanId}
         initialTopicSlug={initialTopicSlug}
+        initialInstitutesRef={initialInstitutesRef}
         initialView={plansInitialView}
         books={books}
         visitedChapters={visitedChaptersSet}
@@ -1481,6 +1509,7 @@ export function App() {
           setPlansInitialView('topics');
           setPlansOpen(true);
         }}
+        onOpenInstitutes={handleOpenInstitutes}
         onClose={() => setSearchOpen(false)}
       />
 

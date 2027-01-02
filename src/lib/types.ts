@@ -187,6 +187,7 @@ export interface ChapterResponse {
   hasCalvinCommentary?: boolean;
   calvinBookLens?: CalvinDigest | null;
   calvinChapterPreview?: CalvinDigest | null;
+  institutesRefs?: InstitutesBibleRef[];
   curatedSummary: ChapterCuratedSummary | null;
   clarityNotes: ClarityNote[];
   studyNotes: {
@@ -365,6 +366,123 @@ export interface SearchResponse {
   semantic: SemanticHit[];
   calvinResults?: CalvinSearchHit[];
   topicResults?: TopicSummary[];
+  institutesResults?: InstitutesSearchHit[];
+}
+
+export type InstitutesDisplayMode = 'digest' | 'zh' | 'bilingual' | 'en';
+
+export interface InstitutesRefTarget {
+  book: number;
+  chapter: number;
+  section?: number | null;
+}
+
+export interface InstitutesBibleRef {
+  verse: number;
+  book: number;
+  roman: string;
+  chapter: number;
+  section: number;
+  refLabel: string;
+  chapterTitleZh: string | null;
+  chapterTitleEn: string;
+  sectionTitleZh: string | null;
+  summaryZh: string | null;
+  hasZhTranslation: boolean;
+}
+
+export interface InstitutesChapterSummary {
+  book: number;
+  roman: string;
+  chapter: number;
+  titleEn: string;
+  titleZh: string | null;
+  sectionCount: number;
+  paragraphCount: number;
+  wordCount: number;
+  hasZhTranslation: boolean;
+  summaryZh: string | null;
+  keyQuoteZh: string | null;
+  modernEn: string | null;
+}
+
+export interface InstitutesBookSummary {
+  book: number;
+  roman: string;
+  titleEn: string;
+  titleZh: string;
+  subtitleEn: string;
+  subtitleZh: string;
+  chapterCount: number;
+  sectionCount: number;
+  wordCount: number;
+  summaryZh: string | null;
+  keyQuoteZh: string | null;
+  modernEn: string | null;
+  zhTranslatedChapters: number;
+  chapters: InstitutesChapterSummary[];
+}
+
+export interface InstitutesStats {
+  offlineReady: boolean;
+  books: number;
+  chapters: number;
+  sections: number;
+  paragraphs: number;
+  words: number;
+  scriptureRefs: number;
+  digests: number;
+  bookDigests: number;
+  chapterDigests: number;
+  sectionDigests: number;
+  zhTranslatedChapters: number;
+  ftsReady: boolean;
+  edition: string;
+}
+
+export interface InstitutesListResponse {
+  stats: InstitutesStats;
+  books: InstitutesBookSummary[];
+}
+
+export interface InstitutesSection {
+  section: number;
+  headingEn: string;
+  headingZh: string | null;
+  paragraphsEn: string[];
+  paragraphsZh: string[] | null;
+  scriptureRefs: Array<{ bookId: string; chapter: number; verse: number; label: string }>;
+  digest: CalvinDigest | null;
+}
+
+export interface InstitutesChapterDetail {
+  book: number;
+  roman: string;
+  chapter: number;
+  bookTitleZh: string;
+  bookTitleEn: string;
+  titleEn: string;
+  titleZh: string | null;
+  overviewEn: string[];
+  chapterDigest: (CalvinDigest & { title_zh?: string | null }) | null;
+  hasZhTranslation: boolean;
+  edition: string;
+  sections: InstitutesSection[];
+  prev: { book: number; roman: string; chapter: number; titleZh: string | null; titleEn: string } | null;
+  next: { book: number; roman: string; chapter: number; titleZh: string | null; titleEn: string } | null;
+}
+
+export interface InstitutesSearchHit {
+  book: number;
+  roman: string;
+  chapter: number;
+  section: number;
+  titleZh: string | null;
+  titleEn: string;
+  summaryZh: string | null;
+  keyQuoteZh: string | null;
+  modernEn: string | null;
+  hasZhTranslation: boolean;
 }
 
 export interface InterlinearWord {
