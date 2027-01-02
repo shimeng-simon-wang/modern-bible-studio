@@ -1,0 +1,750 @@
+{
+  "bookId": "JAS",
+  "level": "verse",
+  "digests": [
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 1,
+      "summary_zh": "加尔文指出，自亚述放逐及列国动荡后，犹太人流散世界各地，雅各无法亲身牧养遂借书信广加劝勉；他着重实践警策而非详述基要教义，正因读者早已从他人领受纯正教导，眼下最需策励笃行。",
+      "key_quote_zh": "雅各书侧重警策笃行而非重铺基要，因流散读者早已受教，急需督责践行。",
+      "modern_en": "Calvin notes James writes to dispersed Jewish believers already taught in basics, giving practical goads rather than elementary doctrine."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 2,
+      "summary_zh": "加尔文体察当时犹太基督徒的双重夹击：在外遭列邦轻贱厌弃，在内又被本族视为死敌，几近遭患难淹没；雅各首句即慰勉他们凭圣灵引领超越肉体哀恸，叫上帝儿女在百般试炼中依然喜乐不息。",
+      "key_quote_zh": "犹太信徒内外受敌几被淹没，惟靠圣灵超越肉体悲苦，方能在试炼中喜乐。",
+      "modern_en": "Calvin notes Jewish Christians faced Gentile scorn and kin's fierce hatred, calling them to rise by the Spirit above grief into joy."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 3,
+      "summary_zh": "加尔文解惑“人何以视感官苦楚为甘甜”：患难所以称作试炼，正因它检验信心并结出无比宝贵的忍耐硕果；不过苦难本身绝不自动生出忍耐——法老遭灾反更疯狂，惟独真信徒方能借苦难学成忍耐。",
+      "key_quote_zh": "苦难不会自动生出忍耐，恶人遭灾反如法老狂暴，惟信徒借试炼学成忍耐。",
+      "modern_en": "Calvin explains trials bring joy via patience, noting afflictions harden the ungodly like Pharaoh and train patience only in believers."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 4,
+      "summary_zh": "加尔文指出，人常一时鼓勇却旋即气馁，故雅各要求忍耐“成功”即坚持到底的恒忍——不仅克胜单场争战，乃贯通毕生；而“完全”亦兼指内心赤诚无伪、甘心降服上帝，绝不虚情假意。",
+      "key_quote_zh": "真忍耐绝非一时鼓勇克胜单场争战，而是甘心赤诚降服上帝、贯穿一生的恒久坚忍。",
+      "modern_en": "Calvin stresses true patience means not a brief burst of courage in one battle, but sincere, lifelong perseverance submitted to God."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 5,
+      "summary_zh": "加尔文将此处“智慧”紧扣上下文，指明白何以在患难中欢喜的属灵悟性，既超乎常人理智感受，便须求圣灵光照；世人施惠常吝啬埋怨，上帝却厚赐万人永不斥责，乐意在旧恩上源源添赐新恩无止境。",
+      "key_quote_zh": "在苦难中欢喜超乎理智，故须求上帝厚赐智慧，祂乐意累赐新恩永不斥责。",
+      "modern_en": "Calvin ties 'wisdom' here to grasping joy amid trials by the Spirit, contrasting stingy human givers with God who endlessly adds new blessings."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 6,
+      "summary_zh": "加尔文阐明合宜祈祷之法：祈祷必先有上帝圣言引路，若不笃信应许而求纯属虚伪敷衍；同时生动比喻真信心绝非毫无微震——恰如深扎大地的巨树，狂风吹拂虽令枝叶摇曳，却绝不连根拔起，终仍稳立。",
+      "key_quote_zh": "真信心如深扎大地巨树，遇狂风摇曳却不拔根，无信应许的祈祷纯属虚伪。",
+      "modern_en": "Calvin notes true prayer rests on trusting God's word, comparing genuine faith to a deep-rooted tree that sways in storms yet never uproots."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 8,
+      "summary_zh": "加尔文不将本节视作孤立泛论假冒为善者，而紧接前文作结，凸显鲜明对照：一边是上帝大方伸手、单诚厚赐，另一边却是人心怀二意、游移不定；上帝既坦诚倾注恩惠，我们便当敞开信心怀抱专一领受。",
+      "key_quote_zh": "上帝以纯一慷慨之手厚赐恩惠，人却心怀二意，惟专一敞开心怀方领主恩。",
+      "modern_en": "Calvin links this summary to God's generous simplicity: as God reaches out with an open hand, we must open a single-minded heart of faith."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 9,
+      "summary_zh": "加尔文比照保罗劝勉奴仆之法，指出雅各以最高属天安慰鼓舞寒微弟兄：既然已蒙上帝收养为儿女、在主面前蒙悦纳，单凭这崇高的嗣子名分便足以喜乐夸口，不必再为今生清贫寒微过度哀伤。",
+      "key_quote_zh": "寒微弟兄既蒙上帝收纳为儿女，单凭属天嗣子尊位便足喜乐，勿因清贫忧伤。",
+      "modern_en": "Calvin echoes Paul's counsel to slaves: adoption as God's children gives lowly believers ample exaltation so earthly poverty need not crush them."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 10,
+      "summary_zh": "加尔文指出，雅各以“富足的”代指一切仗势显赫、易因顺境骄矜之人，劝他们因“降卑”欢喜以遏制傲气——因上帝显现的国度必拆毁世俗浮华；特称“弟兄”更表明，惟有进入上帝儿女之列方领悟此真道。",
+      "key_quote_zh": "天国显现必显世俗荣华渺小，惟进入上帝儿女之列的富足弟兄，方懂因降卑喜乐。",
+      "modern_en": "Calvin widens 'the rich' to all proud of status, noting only a brother in God's family can rejoice in being humbled by heaven's kingdom."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 11,
+      "summary_zh": "加尔文在文本考据上赞同伊拉斯谟的校勘，主张将希腊原文改读为“在他的财利之中”（或“连同他的财富一同”）枯萎衰残，借以精准贴合烈日烤枯野草娇花之喻，显明富人与其夸口财富皆瞬息凋零。",
+      "key_quote_zh": "采纳古本优读，富足人如烈日下野草娇花，必连同所倚靠的财富一同凋零。",
+      "modern_en": "Calvin sides with Erasmus's textual reading 'with his riches' over 'in his ways,' underscoring how wealth and its owner wither together."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 12,
+      "summary_zh": "加尔文总结前段安慰与抑傲之旨：凡怀宏大志气忍受百般患难并超越试炼者即为有福；至于末句“爱祂之人”，精辟点出惟独真爱上帝者能胜过一切试探，人临试胆怯溃败全因心中爱世界胜过爱上帝。",
+      "key_quote_zh": "人临试胆怯全因爱世界胜过爱上帝，惟真爱上帝者能忍受试炼赢得生命冠冕。",
+      "modern_en": "Calvin sums up trials as blessed endurance, noting only those who love God overcome testing, whereas fainting stems solely from loving the world."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 13,
+      "summary_zh": "加尔文精细辨析两种“试探”：上帝确曾降外在试炼试验亚伯拉罕与信徒，借机显明人心实情，但引出内心隐情迥异于鼓动行恶；人作恶全因私欲炽燃，上帝既不恋恶，便绝非人心中诱惑犯罪的源头。",
+      "key_quote_zh": "上帝借外在试炼显明人心迥异于引诱行恶，祂既不被恶试探，便绝非罪恶源头。",
+      "modern_en": "Calvin separates God's outward testing—which exposes hearts—from inner enticement to evil, proving God never desires or authors sin."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 14,
+      "summary_zh": "加尔文指出，犯罪的倾向与挑动全发自人自身内部，故罪人妄图将责任推诿于外在刺激纯属徒然；私欲具有双重致命作为——先以甘饵诱陷网罗，继而拖曳人偏离正道，单凭任何一端已足定人有罪。",
+      "key_quote_zh": "犯罪诱因全潜伏于人心内部，私欲以甘饵网罗又拖曳偏离，罪人绝无从推诿。",
+      "modern_en": "Calvin stresses temptation springs from within, leaving sinners no external excuse since lust both baits us with allurements and drags us away."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 15,
+      "summary_zh": "加尔文阐明此处“私欲”指滋生一切恶念的败坏总源头，由其怀胎生出外显罪行终招致死亡；但他同时提醒，按圣经全貌绝不可将“罪”狭隘局限于外在恶行，因败坏私欲本身在上帝眼中已属有罪。",
+      "key_quote_zh": "私欲乃一切恶念源头，怀胎生罪终招死亡，切不可误以为未行出的私欲无罪。",
+      "modern_en": "Calvin defines lust as the fountain breeding outward sins and death, yet warns against narrowing Scripture's view of sin to external deeds."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 16,
+      "summary_zh": "加尔文指出，雅各从反面立论彻底粉碎诬指上帝为恶源之谬：施恩行善乃上帝本性使然，一切美善皆出于祂；况且上帝绝不如世人善变无常，祂既在万事上永恒不变如一，行善施恩便是祂永不停息的作为。",
+      "key_quote_zh": "行善施恩乃上帝永恒不变之本性，祂绝不反复无常，妄指上帝为恶源纯属荒谬。",
+      "modern_en": "Calvin notes James argues from God's immutable nature: since God never fluctuates like mortals, doing good is his constant, perpetual work."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 17,
+      "summary_zh": "加尔文区分雅各与柏拉图之论：柏拉图无知地以善为由否认上帝降灾惩罚，雅各却保全上帝公义施罚之权，只为上帝洗刷行恶之诬；“没有转动的影儿”则延续众光之父的比喻，宣告主荣辉远超日影变幻。",
+      "key_quote_zh": "公义刑罚绝非作恶，众光之父绝无日影变幻，既保公义审判更显其不变之善。",
+      "modern_en": "Calvin contrasts James with Plato: justly punishing crimes is not evil, and 'no shadow of turning' sets God's light above the shifting sun."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 18,
+      "summary_zh": "加尔文指出，雅各举出信徒亲身经历的铁证来印证上帝至善——祂凭自己纯全美意用真道重生我们得永生；“按自己的旨意”宣告上帝并非受人功德催迫，乃是白白甘心施恩，此切身经历足破一切对主的恶念。",
+      "key_quote_zh": "上帝凭己甘心美意借真道重生我们，每位信徒切身所尝重生大恩皆足破恶念。",
+      "modern_en": "Calvin points to rebirth as believers' lived proof of God's goodness, noting 'of his own will' shows God begot us freely without merit."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 19,
+      "summary_zh": "加尔文将本节紧扣前文“用真道生我们”领会，指明领受上帝救恩之道的合宜心境：快快谦卑听道、慢慢急于发言辩驳、更当止息暴躁血气；若不驱散好争斗气的怒火，人心便绝无可能在上帝面前保持静默受教。",
+      "key_quote_zh": "若不除尽争竞暴躁之怒，人心便永无可能在上帝真道面前持守谦卑静默的受教之耳。",
+      "modern_en": "Calvin ties this to receiving the word of truth: without banishing contentious wrath, we never keep the calm silence needed to learn."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 21,
+      "summary_zh": "加尔文精解“领受那所栽种的道”并非道已自然存在人心中，而是“以谦卑柔和之心接纳真道，好叫它真实栽种扎根在我们里面”，正如好土湿润怀抱接纳种子，使生命之道落地生根、拯救灵魂。",
+      "key_quote_zh": "领受所栽种的道意即脱去污秽柔和接纳真道，使它如种子落入好土深深扎根。",
+      "modern_en": "Calvin reads 'receive the implanted word' as welcoming Scripture meekly so it roots like seed in moist soil, able to save our souls."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 22,
+      "summary_zh": "加尔文严谨辨明此处“行道的人”迥异于罗马书二章凭己力完全守全律法者，而是指如主耶稣在路加福音所称发自内心拥抱圣言、借生活果子证实真信之人，勉励人务使主道扎根于心并结出实在生命硕果。",
+      "key_quote_zh": "此处行道者非凭己力守全律法之人，乃真心拥抱主言、借硕果显明真信者。",
+      "modern_en": "Calvin contrasts James's 'doer' with Romans 2:13: not one earning merit by sinless law-keeping, but one embracing the word with fruit."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 23,
+      "summary_zh": "加尔文指出，属天真道原如明镜映照上帝圣容以改变我们成祂形像，但此处专指走马观花般仅凭耳听眼瞥而未借活生生默想透入心坎之人；单单耳闻而不接纳于心的道理转瞬即逝，对生命毫无益处。",
+      "key_quote_zh": "真道本是变人成主形像的明镜，若仅走马观花听道而不入心，便转瞬即逝。",
+      "modern_en": "Calvin contrasts transforming meditation with a quick mirror glance, showing doctrine merely heard without entering the heart soon fades."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 25,
+      "summary_zh": "加尔文指出，雅各面对犹太读者沿用“律法”统称上帝全备真理，称之为“全备使人自由之律法”正是与使人受奴役的字句旧约对比；并强调真福绝不在冷漠空听，乃在深入详察、恒久遵行的实践之中。",
+      "key_quote_zh": "称福音为全备自由之律正与旧约奴役对比，宣告真福唯在笃行而非冷漠空听。",
+      "modern_en": "Calvin notes James sets the Gospel's 'perfect law of liberty' against legal bondage, stressing blessing lies in doing, not cold hearing."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 26,
+      "summary_zh": "加尔文指出，雅各直刺自诩行道却放纵舌头毁谤他人的假冒为善通病（此处管束舌头异于前文听道之静默）；假虔诚者惯于曲意奉承掩饰己过，不知自己需蒙赦免，故才沦为居高临下苛责弟兄的尖刻法官。",
+      "key_quote_zh": "假虔诚者借自我奉承掩饰己罪，不觉需蒙赦免，才纵舌沦为苛责弟兄的法官。",
+      "modern_en": "Calvin exposes slander as hypocrisy's vice: people who flatter themselves over their own sins inevitably turn into harsh censors of kin."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 1,
+      "verse": 27,
+      "summary_zh": "加尔文指出，雅各略过信心敬拜等核心要义，并非在此给“虔诚”下完整神学定义，而是借具体果子立反证——犹如反驳贪杯自夸节制者一般，宣告离了看顾孤寡与保守圣洁不沾世俗，一切自诩虔诚皆归虚无。",
+      "key_quote_zh": "雅各并非给虔诚下全部定义，乃借看顾孤寡与不沾世俗宣告无果之虔诚徒然。",
+      "modern_en": "Calvin clarifies this is not a full definition of religion, but a sharp reminder that piety lacking mercy to the helpless and purity is vain."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 1,
+      "summary_zh": "加尔文化解本节与尊荣君王官长之责的表面张力：雅各绝非推翻合宜礼节与社会等次，而是谴责在教会与真理判断上被财富地位晃瞎双眼、借偏待富人践踏穷人，以致压制了原当独掌权柄的上帝真理。",
+      "key_quote_zh": "尊荣尊长原属合宜礼仪，但若财富尊荣晃瞎双眼压制真理、偏待贫弱便违主信。",
+      "modern_en": "Calvin harmonizes this with lawful civil honor: James forbids not courtesy to rank, but letting dazzle over wealth eclipse church truth."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 4,
+      "summary_zh": "加尔文指出，本节无论读作反问抑或陈述句，皆为加重偏心者的罪责——他们竟以如此恶行为乐而自鸣得意；作反问解则振聋发聩：“岂非你们自己的良心已定你们有罪，根本无须另请他人作审判官么？”",
+      "key_quote_zh": "偏心待人竟引以为乐，无须他人定罪，人自己的良心早已将这偏断定为有罪。",
+      "modern_en": "Calvin notes whether question or statement, this sharpens their guilt: their own consciences convict them without needing another judge."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 5,
+      "summary_zh": "加尔文归纳雅各斥责轻贫重富的双重论据：上帝既拣选高举贫穷人，人反将其贬抑羞辱实乃颠倒上帝秩序；他更严谨辨明“爱祂之人”乃上帝召人得永生之目标归宿，绝非换取蒙召的先决功德起点。",
+      "key_quote_zh": "贬抑上帝所高举的贫穷人实乃颠倒主序；爱上帝是蒙召归宿而非换恩起点。",
+      "modern_en": "Calvin notes despising those God exalts inverts divine order, clarifying 'those who love him' marks calling's goal, not prior merit."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 6,
+      "summary_zh": "加尔文辨明雅各指出富人欺压绝非鼓动以恶报恶，乃揭露阿谀奉承者何等丧失理智——竟出于虚荣讨好逼迫自己的刽子手，反倒伤害主内弟兄；并借此警醒富足信徒格外提防沾染本阶层盛行的骄横恶习。",
+      "key_quote_zh": "虚荣谄媚欺压己身的刽子手却羞辱穷弟兄实属糊涂，富人亦当严防本阶层傲习。",
+      "modern_en": "Calvin notes James is not inciting revenge, but exposing the folly of fawning on oppressors while hurting brethren, warning rich believers."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 7,
+      "summary_zh": "加尔文确认“尊名”指上帝与基督之圣名，且“你们所称的”并非指祷告呼求，乃如父名归儿女、夫名归妻子般指信徒所归属夸耀的基督徒名号——不敬虔富人竟肆意亵渎这尊名，阿谀他们何等荒谬。",
+      "key_quote_zh": "信徒如儿女归父名般归属夸耀基督尊名，竟去谄媚肆意亵渎此圣名者何等荒谬。",
+      "modern_en": "Calvin links the 'worthy name' to God and Christ worn by Christian profession—like a father's name—making flattery of blasphemers absurd."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 8,
+      "summary_zh": "加尔文指出，雅各预先堵住“谦卑顺服不配之人岂有罪”的托词，直指他们讨好富人绝非出于真爱，而是贪图巴结权贵的奴性私欲；称爱邻舍为“至尊的律法”，正反衬诚心服事邻舍反比奴颜婢膝富人更如君王自由。",
+      "key_quote_zh": "巴结权贵不过奴颜婢膝讨好，惟按至尊律法诚心爱服邻舍，方如君王尊贵自由。",
+      "modern_en": "Calvin exposes fawning on the rich as servile self-interest, contrasting it with the 'royal law' of love letting believers live like kings."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 9,
+      "summary_zh": "加尔文阐明此处“律法”依正意指上帝诫命：既然上帝命我们普遍关爱一切世人，凡仅独厚少数权贵而弃绝其余贫弱者，便亲手撕裂了上帝所立的仁爱纽带、颠倒上帝秩序，故按律法实属货真价实的罪犯。",
+      "key_quote_zh": "上帝命人普遍爱惜世人，独厚权贵弃绝余人便撕裂上帝纽带，必被律法定罪。",
+      "modern_en": "Calvin notes God commands love for all people; favoring a few while rejecting the rest breaks God's bond and stands convicted by the Law."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 10,
+      "summary_zh": "加尔文澄清雅各绝非附和斯多亚派“众罪同等”的悖论，而是宣告上帝不容人挑三拣四地残缺顺服；更由此有力驳倒部分公义即可赚取功德的谬说——本节明证离了对律法丝毫不缺的完全顺服，便无律法之义可言。",
+      "key_quote_zh": "雅各绝非主张众罪同等，乃宣告上帝不容挑拣律法，离完全顺服便无律法功德。",
+      "modern_en": "Calvin rejects Stoic equality of sins here, stressing God refuses selective obedience and proving partial works never merit righteousness."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 11,
+      "summary_zh": "加尔文指出，本节将目光从零散条文提升至独一立法者：上帝的公义作为不可分割的整体寓于全律法之中，上帝在每条诫命皆检验人的顺服，故凡故意干犯一条者，便竭尽所能破坏了上帝整全的公义与权威。",
+      "key_quote_zh": "上帝公义作为不可分割整体寓于律法，干犯一条即抵挡立法者整全公义权威。",
+      "modern_en": "Calvin points behind individual commands to the one Lawgiver: since God's justice forms an indivisible whole, breaking one precept hits all."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 12,
+      "summary_zh": "加尔文指出，世人常逃避上帝律法自订标准开脱己罪，故雅各借“使人自由的律法”召人面向公义审判台，同时免人绝望：既然我们终生皆须仰赖上帝的宽容怜悯而非律法严苛，便绝不可因严苛待人而自绝于主怜悯。",
+      "key_quote_zh": "我们至终须仰赖上帝宽容怜悯而非律法严苛，故行事切莫严酷待人免自绝主恩。",
+      "modern_en": "Calvin notes that since we all need God's mercy over strict legal rigor to the end, we must never bar ourselves from mercy by harshness."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 13,
+      "summary_zh": "加尔文指出，本节紧扣前句作出具体应用，极大尊荣仁慈怜悯之美德：既然我们惟独靠上帝怜悯得以站立，便理当向主所托付的弟兄显出怜悯，因为主亲自应许，凡向弟兄施怜悯者必在审判台前蒙主怜悯。",
+      "key_quote_zh": "信徒既惟靠上帝怜悯站立，便当向主托付的弟兄施怜悯，因仁慈必胜过审判。",
+      "modern_en": "Calvin notes this confirms v.12: since we stand by God's mercy alone, showing kindness to brethren brings the pledge of mercy at judgment."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 14,
+      "summary_zh": "加尔文精准界定雅各论战对象：假冒为善者妄称“单有口头信心便足以得救”以推卸怜悯之责，雅各遂戳穿这毫无爱心的虚妄自夸——真信心必与顺服受主治理不可分割，那种死寂的信心赝品绝不能救人。",
+      "key_quote_zh": "雅各所斥非使人称义的活信心，乃假冒者毫无爱心、脱离主治理的死信心赝品。",
+      "modern_en": "Calvin clarifies James condemns not saving faith, but hypocrites' dead caricature of faith devoid of love or submission, unable to save."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 15,
+      "summary_zh": "加尔文赞叹雅各就近取譬极富穿透力：正如仅对饥寒交迫的弟兄口惠祝愿“平平安安去吧、愿你穿暖吃饱”却袖手不助，实乃公然戏弄穷人，那些自创无行为无爱心的空头信心之人，同样是在公然戏弄上帝。",
+      "key_quote_zh": "口祝饥寒者饱暖却不伸援手实乃戏弄穷人，自诩有信却无善行同样戏弄上帝。",
+      "modern_en": "Calvin highlights the vivid analogy: just as empty wishes mock a starving brother without bread, claiming a workless faith mocks God himself."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 17,
+      "summary_zh": "加尔文指出，离了善行的信心既是“死的”，本质上便配不上信心之名；他驳斥诡辩家强辩世上存在脱离行为的孤立信心，指明雅各如保罗般是在用反证法揭穿这种绝无可能的虚妄。",
+      "key_quote_zh": "死的信心名不副实，诡辩家妄称真有脱离行为独存之信，实乃曲解反证逻辑。",
+      "modern_en": "Calvin argues dead faith is no true faith at all, refuting scholastic sophists by showing James reasons from an impossibility like Paul."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 18,
+      "summary_zh": "加尔文否决伊拉斯谟设想两位论敌互辩的牵强解读，点明雅各在此纯然运用锋利反讽（“你有信心”）击破虚伪：正如好树活根必然结出好果，离了善行明证的所谓信心，全属站不住脚的空洞伪装。",
+      "key_quote_zh": "雅各以锋利反讽击破空头信心：好树活根必结佳果，缺善行之信纯属徒然伪装。",
+      "modern_en": "Calvin rejects Erasmus's forced two-speaker view, noting James uses sharp irony to prove that like a good tree's root, faith bears fruit."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 19,
+      "summary_zh": "加尔文一语点破全段实质：雅各所批绝非使人与上帝联合的救赎真信，乃连鬼魔皆具的冰冷头脑常识——单知上帝存在绝不能引人亲近上帝，犹如望日难登苍穹，连鬼魔战惊犹胜假冒者。",
+      "key_quote_zh": "仅知上帝存在却无归顺如望日难登天，雅各所贬连鬼魔皆具，绝非称义真信心。",
+      "modern_en": "Calvin proves James disputes not saving faith but bare intellectual assent—which unites us to God no more than seeing the sun lifts us to heaven."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 20,
+      "summary_zh": "加尔文郑重确立解经大前提：此处论题绝非“人靠什么根基在上帝面前称义”，而是“脱离善行的口头认信究竟有何价值”；凡借此妄图证明人凭行为称义者纯属荒谬，因不把握作者写作主旨便断难正解经文。",
+      "key_quote_zh": "本段论题绝非称义根源，乃论无行口信之虚妄，不察主旨妄推行为称义实荒谬。",
+      "modern_en": "Calvin sets the exegetical key: James treats not justification's cause, but an idle profession's worth, refuting works-justification claims."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 21,
+      "summary_zh": "加尔文斥责诡辩家抓住“称义”妄称行为分担称义，指出此词在雅各笔下意即“被显明证实为义”而非称义之因——正如说人买贵重宝箱“变富了”，实乃将原藏财富公开显露出来。",
+      "key_quote_zh": "雅各所称因行为称义乃指显明证实其义，如宝箱显露原藏财富，绝非功德根源。",
+      "modern_en": "Calvin refutes scholastic boasts over 'justified,' showing James means proved righteous—like a costly chest displaying wealth already owned."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 22,
+      "summary_zh": "加尔文阐明，信心因行为“得以成全”绝非指行为赋予信心救赎效力，乃指亚伯拉罕的信心借非凡顺服硕果显明绝非闲懒虚浮、而是真实健全；此节再证雅各论的是行为伴随真信，而非救恩根因。",
+      "key_quote_zh": "信心借行为成全非由行为赋予效力，乃借顺服硕果证明先祖信心真实绝非闲懒。",
+      "modern_en": "Calvin explains faith was 'perfected' by works not as receiving justifying power from them, but as proving its genuineness through obedience."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 23,
+      "summary_zh": "加尔文以年代学铁证化解保罗与雅各之争：创世记十五章宣告亚伯拉罕因信称义早于献以撒三十余年，果效岂能反作原因？雅各所斥仅是空洞口信，所谓行为称义乃指义借果子显明证实。",
+      "key_quote_zh": "因信称义早于献以撒三十余载，果效岂能作因？行为称义乃指义借果子显明。",
+      "modern_en": "Calvin clinches harmony with Paul by chronology: Genesis 15's imputation preceded offering Isaac by thirty years, proving works show faith."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 2,
+      "verse": 25,
+      "summary_zh": "加尔文剖析雅各刻意将尊贵先祖亚伯拉罕与卑微外邦妓女喇合并列之深意：正是借两位身份品阶天壤之别的人物宣告，无论何种出身、民族与社会阶层，真信心在每一个蒙恩之人身上皆必然结出顺服善行之果。",
+      "key_quote_zh": "雅各刻意将尊贵先祖与卑微妓女并举，宣告无论何阶层，真信心必结顺服善果。",
+      "modern_en": "Calvin notes pairing illustrious Abraham with the harlot Rahab proves that across every rank and nation, living faith bears obedient fruit."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 1,
+      "summary_zh": "加尔文独辟蹊径，不采“劝阻众人谋求教会教导职分”的常解，而将“师傅”解作专好挑剔苛责他人的傲慢审判者；严苛挑剔弟兄之人必为自己招致上帝不留情面的严厉审判，此乃信徒极当警省的严肃真理。",
+      "key_quote_zh": "不要多人作师傅实乃戒除好为人师、苛责弟兄之傲，苛断人者必招上帝严审。",
+      "modern_en": "Calvin departs from the usual view, reading 'masters' as harsh censors who provoke God's strict severity by judging brethren rigidly."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 2,
+      "summary_zh": "加尔文理顺上下文脉络：雅各并非仅泛泛让步，而是以“我们原来在许多事上都有过失”劝人存温柔体谅——既深知自身满身软弱，便断不该苛刻论断他人；更直指那些放纵毒舌却自诩完美者竟连首要美德都已失守。",
+      "key_quote_zh": "既深知自身多有过失，便当温和体谅弟兄，放纵毒舌者实乃最欠缺首要美德。",
+      "modern_en": "Calvin connects v.2 tightly to v.1: knowing our own many failings calls for meekness, exposing slanderous critics as failing in a primary virtue."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 3,
+      "summary_zh": "加尔文借嚼环与船舵双喻阐明舌头对全人生命的支配权：烈马虽凶猛，一经勒环便听命骑手；巨轮虽遇狂风，小小的舵仍掌控航向；舌头虽是微末肢体，却在规范整个人生品行、显出灵命成熟上具有举足轻重的力量。",
+      "key_quote_zh": "舌头虽小却如烈马嚼环与巨轮小舵掌控全生，管束言语乃属灵成熟核心所在。",
+      "modern_en": "Calvin notes that like a bridle turning a fierce horse or a tiny rudder guiding a ship in gales, the small tongue rules a person's life."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 5,
+      "summary_zh": "加尔文细辨希腊词“说大话”在此并非主要谴责虚荣自夸（因嚼环与船舵并不喻空洞自吹），而是紧扣前文两喻总结舌头的“伟大威力”——这小小肢体竟能兴起巨大作为，成就莫大善功，亦能酿成滔天大祸。",
+      "key_quote_zh": "舌头说大话并非单斥吹嘘，乃承接嚼环船舵之喻，指这微小肢体蕴含惊人威力。",
+      "modern_en": "Calvin clarifies 'boasts great things' fits the bridle and rudder by meaning not mere vanity, but that this tiny member wields mighty power."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 6,
+      "summary_zh": "加尔文指出，雅各历数失控之舌的惨烈恶果，使人看清舌头善恶两极之巨：温和节制的舌头能作全人生命的缰绳，暴戾放肆的舌头却如小小星火燎原毁尽万物——其微小体积丝毫不妨碍它借助地狱烈焰造成浩劫。",
+      "key_quote_zh": "节制之舌作全生缰绳，放肆之舌如星火借地狱烈焰焚万物，微小不减毁灭之力。",
+      "modern_en": "Calvin contrasts a modest tongue that bridles all life with an unruly one whose small spark—ignited by hell—wrecks everything in its path."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 7,
+      "summary_zh": "加尔文指出，雅各借人类能制伏猛兽、飞鸟、游鱼与毒蛇却唯独极难驯服舌头，证实撒但借舌头施展最致命的统治；此番夸张修辞意在深刻警醒：欲使人生步入正轨，首要之务便是竭力勒住这最易害人的肢体。",
+      "key_quote_zh": "人能驯猛兽飞禽却最难制伏舌头，因撒但善借它行恶，修身必先竭力勒住舌头。",
+      "modern_en": "Calvin notes humans tame beasts yet fail to tame the tongue, proving Satan rules through it and urging foremost effort to bridle speech."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 9,
+      "summary_zh": "加尔文痛斥双面舌头的剧毒虚伪：上帝既当在一切受造之工上蒙颂赞，尤当在带祂形像的人类身上受尊崇；口称颂赞上帝却转而咒诅弟兄实乃直接咒诅上帝，欲真赞美主必先戒除恶言。",
+      "key_quote_zh": "咒诅带上帝形像之人实乃咒诅上帝，欲真诚颂赞主必先彻底革除毁谤邻舍之恶。",
+      "modern_en": "Calvin exposes gross hypocrisy: cursing humans who mirror God's image curses God himself, making curb of slander vital to true praise."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 10,
+      "summary_zh": "加尔文回应“亚当犯罪岂未涂抹上帝形像”之神学质疑：诚然堕落令此形像惨遭损毁，却并未彻底泯灭，人身上仍存留诸多超越禽兽的宝贵恩赐；因此凡真正敬畏尊荣上帝之人，绝不敢在颂赞之后转口吐毒毁谤弟兄。",
+      "key_quote_zh": "堕落虽损毁上帝形像却未彻底泯灭，凡真敬畏上帝者绝不敢赞美后转口毁谤人。",
+      "modern_en": "Calvin answers Adam's fall deformed but did not erase God's image in humanity, so everyone truly honoring God fears slandering others."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 11,
+      "summary_zh": "加尔文指出，雅各借泉眼与果树之喻揭露既祝福又咒诅的舌头何等反常怪诞：上帝已在自然界为相反事物立下井然秩序，连无生命的泉水与草木都各守本分，岂不更当令善变双舌之人羞愧而远离混乱恶习。",
+      "key_quote_zh": "连无生命泉源果树皆守上帝自然秩序，又祝福又咒诅的双重舌头实乃反常怪物。",
+      "modern_en": "Calvin notes these natural analogies show a double tongue is monstrous: even inanimate springs obey God's order and should shame chaotic speech."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 13,
+      "summary_zh": "加尔文洞悉毁谤之欲多生于骄傲，而骄傲又常源于自诩聪明的虚妄，犹如古时哲人借尖酸攻讦他人抬高自己；雅各借“温柔的智慧”直击虚伪：凡苛酷不容人者纵然兼备诸多长处，仍根本未踏上真智慧的正途。",
+      "key_quote_zh": "假冒者惯借苛责他人标榜聪明，严酷不容人者纵具多德，仍未踏上真智慧正途。",
+      "modern_en": "Calvin traces slander to proud conceit like biting ancient philosophers, insisting harsh, unforgiving critics miss true wisdom entirely."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 14,
+      "summary_zh": "加尔文解剖缺乏温柔的苛严必结恶果：过度严苛势必在人心深处滋生苦毒嫉妒，继而爆发为公开结党纷争；经文将“纷争”置于心中看似措辞特异，实为直指败坏心性乃一切外在争斗与党争的源头活水。",
+      "key_quote_zh": "背离温柔的过度苛严必滋苦毒嫉妒，败坏心性正是一切外在结党争闹的源头。",
+      "modern_en": "Calvin notes extreme austerity breeds bitter envy erupting in strife, placing contention in the heart to expose temper as every quarrel's root."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 15,
+      "summary_zh": "加尔文指出，雅各暂且姑妄沿用假冒者自夸的“智慧”之名，随即以三重递增定性将其剥皮示众——属地、属情欲、属魔鬼；离了从上头来的天启真智，人一旦任凭血气私意作主，便顷刻沦为撒但欺哄的猎物。",
+      "key_quote_zh": "离了上头智慧，人一旦顺随属地血气私情自诩聪明，便迅速沦为撒但欺哄猎物。",
+      "modern_en": "Calvin notes James grants the label 'wisdom' only to expose it as earthly, sensual, and devilish, warning human feeling invites Satan's lies."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 16,
+      "summary_zh": "加尔文以反证析理：真智慧必伴随沉静平和的心境，嫉妒却叫内心翻腾暴躁、肆意攻击他人；希腊词“扰乱”在此不止指摇摆不定，更指骚乱无序，显明怀毒毁谤之人宛若失智狂乱，必酿成各样坏事。",
+      "key_quote_zh": "真智慧必生沉静平和，嫉妒纷争却令人心如失智般骚乱狂沸，催生各样恶事。",
+      "modern_en": "Calvin contrasts wisdom's calm poise with envy's tumult, reading 'confusion' as chaotic disorder driving slanderers into every evil work."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 17,
+      "summary_zh": "加尔文逐一阐释从上头来智慧的荣美果子：“清洁”排斥虚伪野心，“和平”拒绝好争斗气，“温良柔顺”远离苛酷不容人，且绝不似假冒者拿放大镜吹毛求疵、总将弟兄的言行往最坏处恶意揣测。",
+      "key_quote_zh": "属天智慧清洁和平温良柔顺，绝不似假冒者吹毛求疵、总将弟兄往最坏处揣测。",
+      "modern_en": "Calvin unpacks heavenly wisdom—pure, peaceable, gentle—contrasting it with hypocrites who dissect brethren's deeds in the worst light."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 3,
+      "verse": 18,
+      "summary_zh": "加尔文点明本节巧妙堵住毒舌毁谤者的常用借口（“难道姑息纵容便能除恶吗？”）：使人和平者虽温和忍耐邻舍诸般软弱，却绝非纵容罪恶，恰恰相反，惟有在和平氛围中耕耘，方能播下并收获公义的丰硕之果。",
+      "key_quote_zh": "温和促和绝非姑息罪恶，反驳毒舌者借口：惟在和平中耕耘方能收获公义硕果。",
+      "modern_en": "Calvin reads this as answering slanderers' claim that meekness coddles evil: peacemakers bear much patiently yet sow and reap justice."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 1,
+      "summary_zh": "加尔文指出，雅各承接前文和平之道，直揭教会争战斗殴的真正病根：纷争绝非出于捍卫公义的热忱，全源于肢体官能中作乱的贪妒私欲——凡无法在不损人前提下满足的非法欲求，必扰乱安宁、挑起战火。",
+      "key_quote_zh": "教会纷争斗殴绝非出于公义热忱，全源于肢体中不损人便难满足的贪妒私欲彼此交战。",
+      "modern_en": "Calvin traces quarrels not to righteous zeal but to illicit desires warring inside us—appetites that cannot be fed without hurting others."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 2,
+      "summary_zh": "加尔文指出，任凭罪恶私欲称王的人心永无餍足，纵把全世界赐他仍妄求再造新世界，反自招胜过酷吏的煎熬；而他们屡屡求而不得、劳而无功，正因离了上帝单单施恩祝福，人一切贪求筹算必归落空。",
+      "key_quote_zh": "纵欲者纵得全世界仍不知足反自招酷刑，离上帝祝福，一切贪求劳苦必归徒然。",
+      "modern_en": "Calvin observes unchecked lust is insatiable—wanting new worlds even if given this one—and fails because no success comes without God."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 3,
+      "summary_zh": "加尔文指出，他们纵然祈求仍罪有应得地一无所获，因他们竟妄图把至高上帝降格为满足私欲享乐的仆役，毫无节制地祈求连良知都当羞耻之物；正如古人普林尼所讥，世人竟狂妄亵渎祈祷垂听之恩。",
+      "key_quote_zh": "妄求不蒙应允实属咎由自取，狂妄者竟企图把至高上帝降格为私欲享乐的仆役。",
+      "modern_en": "Calvin explains their prayers go deservedly unanswered because they try to turn God into a servant of shameless, unbridled lusts."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 4,
+      "summary_zh": "加尔文将“淫乱的人”承上作属灵隐喻解：圣经屡将上帝与子民之约比作圣洁婚盟，凡沉溺世俗虚荣而偏离上帝者便是背约失贞的属灵淫妇；人向世界倾斜几分，便与上帝疏离几分，故欲事奉上帝必先弃绝世界。",
+      "key_quote_zh": "上帝与子民立圣洁婚盟，人向世俗虚荣倾斜几分便离上帝几分，沦为属灵淫妇。",
+      "modern_en": "Calvin reads 'adulterers' metaphorically against God's spiritual marriage with us: every step toward worldly vanity alienates us from God."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 5,
+      "summary_zh": "加尔文回应注家苦寻本节原出处而不得的困扰：雅各并非逐字抄录单一经文，而是概括整本圣经随处可见的普遍真理——与世俗为友必与上帝为敌，继而高举上帝赐更多恩典、阻挡骄傲赐恩谦卑者的不变法则。",
+      "key_quote_zh": "本节并非逐字摘引单一旧约句，乃总括圣经通义：弃绝世俗傲慢方蒙赐更多恩。",
+      "modern_en": "Calvin resolves the missing verbatim quote: James sums up a truth across all Scripture—worldly enmity against God—while praising grace."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 7,
+      "summary_zh": "加尔文指出，此处“顺服”特指谦卑降服，因上帝的灵单单安息在谦卑温柔者身上，既然主乐意加增恩典，信徒便当弃绝嫉妒俯伏主前；而“魔鬼必离开逃跑”指溃退败逃——纵屡次反扑终必败北。",
+      "key_quote_zh": "上帝的灵安息于谦卑人，惟弃嫉妒谦卑顺服并坚固抵挡，撒但纵屡犯终必溃逃。",
+      "modern_en": "Calvin reads submission as humility resting on God's generous Spirit, promising that though Satan attacks often, firm resistance routs him."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 8,
+      "summary_zh": "加尔文指出，主应许亲近并非教导人凭自由意志先迈第一步，乃阐明人失落主恩全咎于自身远离；同时兼提洁净双手与清洁心灵，显明真悔改必始于内心洁净，亦必显于外在善行光辉。",
+      "key_quote_zh": "真悔改始于内心清洁，亦借洁净善行显果，人失主恩全因远离而非上帝吝助。",
+      "modern_en": "Calvin guards sovereign grace against free-will claims, balancing inward heart-cleansing as repentance's start with clean hands as its fruit."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 9,
+      "summary_zh": "加尔文指出，此处并非如路加福音六章降咒诅于喜笑者，而是呼召沉醉罪乐、麻木忘却上帝审判之人发出引向悔改的救赎性悲痛；经文令喜笑变悲哀，正为惊醒罪人打破自欺自哄的甜蜜迷梦，清醒面对主审。",
+      "key_quote_zh": "此处呼召引向悔改的救赎性悲痛，为惊醒沉醉罪乐、自欺忘却主审的麻木心灵。",
+      "modern_en": "Calvin notes James calls for salutary grief leading to repentance, breaking the stupor of sinners intoxicated by sin's fleeting sweetness."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 10,
+      "summary_zh": "加尔文总结前段教训：人所以嫉妒相争全因贪慕高升，此路却完全南辕北辙，因为高举卑微者、尤其高举甘心俯伏自卑者，乃上帝独有的美工；故凡渴望获得稳固高升之人，必先在上帝面前甘心降卑俯伏。",
+      "key_quote_zh": "嫉妒相争求高升实乃南辕北辙，高举卑微乃上帝独工，欲得高升必先在主前自卑。",
+      "modern_en": "Calvin concludes envious self-promotion backfires: lifting the willingly humble is God's peculiar work, making humility the path to honor."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 11,
+      "summary_zh": "加尔文剖析毁谤弟兄背后两大根深蒂固的人性痼疾：一是天生假冒为善借贬损他人抬高自己，二是妄想强迫众人都按己意生活，竟凌驾律法之上；惟独上帝高过律法，因律法犹如江河自上帝永恒公义源头流出。",
+      "key_quote_zh": "律法如江河发源于上帝永恒公义，妄图按己意苛断弟兄实乃僭越凌驾于上帝律法之上。",
+      "modern_en": "Calvin exposes slander as presuming to rule others by whim above the Law—a throne belonging to God alone, whose justice is the Law's source."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 12,
+      "summary_zh": "加尔文指出，雅各将拯救毁灭之权与独一立法者绑定，宣告凡将自己私意强加于人良心之上者，实乃篡夺上帝全盘威严；他并谨慎区分领域，指明此处所论乃良心属灵领域，绝不否定世俗官长合法颁行民事法典之权。",
+      "key_quote_zh": "将私意当作律法强加良心实乃篡夺上帝威严，但此论绝不否定合法民事法治。",
+      "modern_en": "Calvin notes tying lawgiving to saving and destroying shows imposing whims on conscience usurps God's majesty without abolishing civil law."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 13,
+      "summary_zh": "加尔文斥责另一种傲慢妄为：世人本该全然仰赖上帝护理，竟连下一刻都不在掌握之中，却自诩来日方长、胸有成竹地筹划经年远利，宛如掌管岁月；正如所罗门辛辣嘲讽，人心筹算道路，惟耶和华指引脚步。",
+      "key_quote_zh": "连眼前片刻不能自主却自信筹划经年远利，离上帝护理大言不惭实乃愚妄僭越。",
+      "modern_en": "Calvin condemns presuming on future years and distant gains without providence, echoing Solomon against mortals who do not own one moment."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 14,
+      "summary_zh": "加尔文指出，雅各单用“明天如何你们还不知道”一击即破狂妄：必死凡人连明日性命尚无保障，竟忘乎所以大谈筹划；以转瞬即逝的云雾作比，生动戳破一切单建于今生的筹算皆如烟消散。",
+      "key_quote_zh": "必死之人连明日性命尚无保障，生命既如转瞬云雾，一切单系今生宏图必化烟。",
+      "modern_en": "Calvin notes the vapor image pierces human pride: mortals unsure of tomorrow forget their frailty, building grand plans on vanishing mist."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 15,
+      "summary_zh": "加尔文指出，本节立下双重谦卑前提——“主若愿意，我们就可以活着，也可以做这事或做那事”，因人类对未来全然盲目、变数丛生；且此处“旨意”并非指律法显明之诫命，乃指上帝隐秘治理万有的护理定旨。",
+      "key_quote_zh": "人对未来全然盲目，万事筹划须伏于主若愿意前提，顺服上帝治理万有的定旨。",
+      "modern_en": "Calvin notes this twofold proviso curbs our blindness to tomorrow, defining God's 'will' here not as written law but sovereign providence."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 4,
+      "verse": 16,
+      "summary_zh": "加尔文指出，雅各谴责的绝非随口失言，乃深植内心的虚浮自夸：这些人虽未公然宣称高过上帝，却因陶醉于虚妄自信而暗中剥夺上帝治理之权，轻忽护理；况且既已明知当行之善却不行，便更显明罪无可逃。",
+      "key_quote_zh": "雅各所责绝非一时失言，乃沉醉自信暗夺上帝主权的狂傲，知善不行更显重罪。",
+      "modern_en": "Calvin stresses James rebukes not a passing slip, but vain self-confidence silently robbing God of rule, worsened by omitting known good."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 1,
+      "summary_zh": "加尔文独具慧眼地反对将本段视作劝勉富人悔改：全段措辞毫无宽赦盼望、径直指向绝望覆灭，乃是单纯宣告上帝的公义审判；其真正写作对象实为受苦信徒，叫他们听闻欺压者祸患临近、荣华将尽而得安慰。",
+      "key_quote_zh": "此处非劝恶富悔改，乃宣告上帝审判临近，借以安慰受压信徒暴政荣华将覆灭。",
+      "modern_en": "Calvin rejects reading this as a call to repent; it is a stark sentence of doom comforting oppressed believers that tyranny nears its end."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 2,
+      "summary_zh": "加尔文权衡两解后采纳更切题之义：雅各不仅讥讽财富速朽，更痛斥无底贪婪——世上竟有刻薄之人宁任财宝腐烂、衣裳虫蛀，也吝于周济急需，简直恨不得连普照的阳光空气都吝于分人。",
+      "key_quote_zh": "贪婪者宁任财宝腐烂也不周济急需，刻薄到连阳光空气都想独占，暴露残忍。",
+      "modern_en": "Calvin favors condemning insatiable greed over fleeting wealth: misers hoard goods until they rot rather than share even common sun and air."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 3,
+      "summary_zh": "加尔文指出，上帝造金银衣裳原为服务人生而非闲置生锈喂虫，故囤积至生锈便成毫无怜悯的铁证，必燃起上帝烈怒如火吞噬；而“积攒钱财”他更倾向解作在末日为己积蓄上帝的震怒与咒诅。",
+      "key_quote_zh": "上帝造财物为服务人生非生锈，囤积不济的铜锈将在末日作证，为己积蓄烈怒。",
+      "modern_en": "Calvin argues God gave wealth for use, not rust, reading hoarding as inhumanity piling up divine wrath like fire for the final day."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 4,
+      "summary_zh": "加尔文指出，贪婪必伴残酷，克扣工钱尤最可憎：义人尚顾惜牲畜性命，竟对流汗劳工毫无怜悯实乃骇人野蛮；故雅各特称上帝为“万军之主”，以至高威能衬托上帝为穷人伸冤的恐怖威严。",
+      "key_quote_zh": "义人尚顾惜牲畜，克扣劳工工钱实乃骇人野蛮，万军之主必以威能垂听呼冤。",
+      "modern_en": "Calvin brands withholding laborers' wages monstrous cruelty—worse than neglecting beasts—noting 'Lord of hosts' stresses dread avenging power."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 5,
+      "summary_zh": "加尔文指出，雅各转而斥责富人另一大恶——骄奢淫逸：财大气粗者极少懂得节制，除少数如坦塔罗斯般守财挨饿的吝啬鬼外，多半日日沉湎口腹放纵，浑然不觉自己不过是如待宰肥畜般为审判杀戮之日养肥己心。",
+      "key_quote_zh": "富人沉溺无度享乐日日放纵，殊不知正为上帝审判宰杀之日养肥自己的心。",
+      "modern_en": "Calvin rebukes unchecked luxury alongside greed: wealthy men plunging daily into indulgence unwittingly fatten themselves for slaughter."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 6,
+      "summary_zh": "加尔文以隐喻解读“定义人的罪、杀害他”：暴虐富豪纵然未必亲手行凶或亲任法官，却倚仗权势贿赂腐败司法、百般设局陷害软弱无辜者，实质上等同亲自定罪谋杀，而受害义人毫无还手之力更显其不仁至极。",
+      "key_quote_zh": "权贵倚势腐败司法设局陷害无辜义人，纵未亲手行凶，实质已等同谋杀定罪。",
+      "modern_en": "Calvin reads 'condemned and killed' figuratively: though not slaying by hand, corrupt power twisting courts to crush the helpless commits murder."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 7,
+      "summary_zh": "加尔文指出，“所以”一词彻底印证前六节严斥恶富正是为安慰暂时受冤受压的信徒：既明晓欺压者必遭报应，信徒便当效法农夫同时耐心守候秋雨春雨，不被时光漫长打倒，怀抱希望稳忍等候主降临伸冤。",
+      "key_quote_zh": "前文严判恶富正慰受屈信徒，叫我们效法农夫静候春秋两雨，不为迟延灰心。",
+      "modern_en": "Calvin notes 'therefore' proves vv.1-6 console the oppressed, urging believers to imitate farmers patiently awaiting early and late rains."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 8,
+      "summary_zh": "加尔文指出，雅各以“主来近了”堵住拯救太久之怨，直指等待显得漫长病根在于人心过于娇嫩柔弱；信徒须戒除怯弱、锻炼刚毅心志，而最有效之道莫过于凭活生生的盼望定睛主即将降临。",
+      "key_quote_zh": "等待显得漫长实因心志过于娇嫩软弱，惟凭盼望仰望主近在眼前方能坚固刚毅。",
+      "modern_en": "Calvin traces our sense of long delay to soft hearts, urging us to toughen resolve through a vivid hope of the Lord's near return."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 9,
+      "summary_zh": "加尔文不赞同“勿嫉妒他人际遇较好”的常解，指出本节承接前文受暴政欺压之境，劝勉信徒切莫在苦难烦躁中彼此埋怨叹息、互相转嫁怒气，更不可自相欺压，因为公义审判主已站在门前，凡如此行必受审。",
+      "key_quote_zh": "身处欺压烦躁之际切莫彼此埋怨叹息、自相倾轧，因公义审判主已站在门前。",
+      "modern_en": "Calvin rejects reducing this to envy, seeing an urgent warning against venting affliction by groaning against brethren as the Judge nears."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 10,
+      "summary_zh": "加尔文指出，雅各举先知为榜样绝非世俗“同病相怜”的廉价自慰，乃为信徒摆出无比尊荣的同伴队列——能与上帝众先知同列患难实非凄惨反属殊荣；且经文并提受苦与忍耐，因惟有忍耐方是真顺服的实证。",
+      "key_quote_zh": "举众先知非世俗同病相怜，乃显与先知同列实属尊荣，唯借忍耐证受苦真顺服。",
+      "modern_en": "Calvin notes citing prophets is no cheap misery trope, but honors sufferers with noble peers while joining affliction to obedient patience."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 11,
+      "summary_zh": "加尔文盛赞约伯乃史册中遭逢最惨烈繁杂患难的绝世典范，然他终从极深苦渊安然走出；圣经记录约伯正为激励历代信徒：凡效法约伯忍耐到底者，必经历满心怜悯慈悲的主手同样施行拯救。",
+      "key_quote_zh": "约伯历尽无双苦渊终蒙救拔，凡效法其忍耐者必见满心慈悲的主手今日依旧施救。",
+      "modern_en": "Calvin hails Job as history's supreme sufferer rescued from the deepest gulf, proving those imitating his patience find God's same mercy."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 12,
+      "summary_zh": "加尔文指出，轻率起誓乃历代通病，人常自欺改指天地便不算亵渎上帝圣名；雅各并非废除一切合法誓言，乃铲除日常虚伪猜忌滋生的多余轻誓——若平日言行诚实可信，一切轻率发誓便自然绝迹。",
+      "key_quote_zh": "指天地起誓逃避亵渎纯属自欺，若平日言行诚实可信，一切多余轻誓便自绝迹。",
+      "modern_en": "Calvin notes James curbs rash everyday oaths rather than lawful ones, stressing plain truthfulness removes the deceit driving swearing."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 13,
+      "summary_zh": "加尔文阐明，人生绝无一刻上帝不呼召我们亲近祂：患难理当催逼我们祈祷，顺境则提供歌颂赞美之机；世人却常乖僻失度——一享喜乐便忘却上帝，一遇苦难便灰心绝望，故须守中节制，无论悲喜皆引向敬拜上帝。",
+      "key_quote_zh": "人生无一时不蒙主召亲近：受苦催逼祈祷免绝望，喜乐发为颂赞免忘主。",
+      "modern_en": "Calvin teaches every season invites us to God: trials drive us to prayer against despair, and joy to psalms lest ease make us forget God."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 14,
+      "summary_zh": "加尔文按使徒时代背景辨明，当时医病恩赐尚存，故嘱病人请长老抹油代祷；连昔日亦非人皆得医、抹油绝非滥用，乃由具辨别智慧的长老于有望痊愈时施行，并借临身祈祷激发祷告热忱。",
+      "key_quote_zh": "抹油乃使徒时代伴随临时医病恩赐之记号，绝非滥用仪式，乃借代祷激发信心。",
+      "modern_en": "Calvin links anointing to the temporary apostolic healing gift used wisely, noting praying over the sick stirred ardor as Christ and Paul did."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 15,
+      "summary_zh": "加尔文指出，雅各将应许紧扣“信心的祈祷”，因疑惑者不按正道求告无望蒙允；外在抹油仅是特殊医病恩赐的附属记号，离了信心毫无功效，彻底戳破教廷在恩赐久歇后虚设终傅圣礼的荒谬。",
+      "key_quote_zh": "抹油仅是特殊医病恩赐的附属记号，离了信心与真恩赐徒存仪式，终傅礼属妄设。",
+      "modern_en": "Calvin stresses prayer demands sure faith and oil only accompanied a special healing gift, exposing Rome's extreme unction as baseless."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 16,
+      "summary_zh": "加尔文紧扣前句医治赦罪之脉络，主张“彼此认罪”绝非教廷私下耳语告解，乃信徒坦诚向弟兄敞开软弱困厄，好叫弟兄知情后切切代求而蒙赦免扶助——弟兄若不知我们难处，便无从代祷。",
+      "key_quote_zh": "彼此认罪绝非教廷私下告解，乃向弟兄坦诚困厄软弱，好借知情热切代祷蒙恩。",
+      "modern_en": "Calvin ties mutual confession to v.15's healing prayer: opening struggles to brethren enables informed prayer, refuting auricular confession."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 17,
+      "summary_zh": "加尔文赞叹雅各从浩瀚圣经中精选以利亚这一惊世奇例：与我们同样性情软弱的凡人祈祷，上帝竟仿佛使苍天顺从其愿——三年半闭天止雨、再祷便沛降甘霖，雄辩见证义人恳切祈祷蕴含何等震撼天地的奇妙大能。",
+      "key_quote_zh": "上帝因同具凡人性情的以利亚祈祷而闭天启雨，雄辩印证义人恳祷震撼天地大能。",
+      "modern_en": "Calvin hails Elijah as prayer's supreme model: God seemingly let heaven obey a frail mortal's earnest plea, shutting and opening the rain."
+    },
+    {
+      "bookId": "JAS",
+      "chapter": 5,
+      "verse": 20,
+      "summary_zh": "加尔文指出，雅各以挽回迷途者的辉煌果效作结，极力劝勉信徒殷勤担当彼此规劝挽回之责：世间再无一桩善工比拯救灵魂脱离永死、领迷失弟兄归回正道更崇高宝贵，此大功理当激励每位信徒竭力追求。",
+      "key_quote_zh": "世间善工莫过于领迷失弟兄归回正道、救灵魂免永死，此果效当激发殷勤相劝。",
+      "modern_en": "Calvin notes James urges brotherly correction from its priceless fruit: nothing surpasses turning a sinner back to save a soul from death."
+    }
+  ]
+}

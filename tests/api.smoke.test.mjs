@@ -398,17 +398,16 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
   assert.equal(health.calvinCommentary.books, 48);
   assert.equal(health.calvinCommentary.chapters, 801);
-  assert.ok(health.calvinCommentary.digests >= 3967, `Expected >=3967 Calvin digests (48 book lenses + 801 chapters + ROM/JHN/GEN + Wave 5 Pauline verses), got ${health.calvinCommentary.digests}`);
+  assert.ok(health.calvinCommentary.digests >= 4613, `Expected >=4613 Calvin digests (48 book lenses + 801 chapters + ROM/JHN/GEN + Waves 5-6 Epistles/Psalms), got ${health.calvinCommentary.digests}`);
   assert.equal(health.calvinCommentary.bookLenses, 48, 'Expected 48 Calvin book-level lens cards');
   assert.equal(health.calvinCommentary.ftsReady, true, 'Expected Calvin FTS5 search index ready');
 
-  // /api/books reports per-book calvinCoverage tiers (100% Pauline Epistles at verse-level)
+  // /api/books reports per-book calvinCoverage tiers (100% Epistles + 100% Psalms at verse-level)
   const booksPayload = await (await fetch(`${baseUrl}/api/books`)).json();
   const bookById = Object.fromEntries(booksPayload.books.map((b) => [b.id, b]));
-  for (const id of ['ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'JHN', 'GEN']) {
+  for (const id of ['ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'HEB', 'JAS', '1PE', '2PE', '1JN', 'JUD', 'PSA', 'JHN', 'GEN']) {
     assert.equal(bookById[id].calvinCoverage, 'verse', `Expected ${id} to have verse-level Calvin coverage`);
   }
-  assert.equal(bookById.PSA.calvinCoverage, 'chapter');
   assert.equal(bookById.RUT.calvinCoverage, null);
 
   // Ruth is one of the 18 books Calvin did not write a commentary on
@@ -459,6 +458,16 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const eph2 = await (await fetch(`${baseUrl}/api/commentary/calvin/EPH/2`)).json();
   const eph28 = eph2.entries.find((e) => e.verseStart === 8);
   assert.ok(eph28?.digest?.summary_zh && eph28.digest.summary_zh.length >= 40, 'Expected EPH 2:8 verse-level Chinese digest');
+
+  // Wave 6 General Epistles + Psalms verse-level spot checks (HEB 11:1, 1JN 4:8, PSA 55:1)
+  const heb11 = await (await fetch(`${baseUrl}/api/commentary/calvin/HEB/11`)).json();
+  const heb111 = heb11.entries.find((e) => e.verseStart === 1);
+  assert.ok(heb111?.digest?.summary_zh && heb111.digest.summary_zh.length >= 40, 'Expected HEB 11:1 verse-level Chinese digest');
+  const jn14 = await (await fetch(`${baseUrl}/api/commentary/calvin/1JN/4`)).json();
+  const jn148 = jn14.entries.find((e) => e.verseStart === 8);
+  assert.ok(jn148?.digest?.summary_zh && jn148.digest.summary_zh.length >= 40, 'Expected 1JN 4:8 verse-level Chinese digest');
+  const psa55 = await (await fetch(`${baseUrl}/api/commentary/calvin/PSA/55`)).json();
+  assert.ok(psa55.entries[0]?.digest?.summary_zh && psa55.entries[0].digest.summary_zh.length >= 40, 'Expected PSA 55:1 verse-level Chinese digest');
 
   // Psalm 23: single whole-psalm entry spans verses 1..6 + OT chapter digest + book lens ("灵魂百态的解剖图")
   const psaCh = await (await fetch(`${baseUrl}/api/chapters/PSA/23`)).json();
