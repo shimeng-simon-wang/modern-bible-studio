@@ -398,7 +398,7 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.equal(health.calvinCommentary.offlineReady, true, 'Expected offline data/calvin.db ready');
   assert.equal(health.calvinCommentary.books, 48);
   assert.equal(health.calvinCommentary.chapters, 801);
-  assert.ok(health.calvinCommentary.digests >= 1938, `Expected >=1938 Calvin digests (all 801 chapters + ROM/JHN verses), got ${health.calvinCommentary.digests}`);
+  assert.ok(health.calvinCommentary.digests >= 2706, `Expected >=2706 Calvin digests (all 801 chapters + ROM/JHN/GEN verses), got ${health.calvinCommentary.digests}`);
 
   // Ruth is one of the 18 books Calvin did not write a commentary on
   const rutCh = await (await fetch(`${baseUrl}/api/chapters/RUT/1`)).json();
@@ -427,6 +427,15 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   const jhn3 = await (await fetch(`${baseUrl}/api/commentary/calvin/JHN/3`)).json();
   const jhn316 = jhn3.entries.find((e) => e.verseStart === 16);
   assert.ok(jhn316?.digest?.summary_zh && jhn316.digest.summary_zh.length >= 40, 'Expected JHN 3:16 verse-level Chinese digest');
+
+  // Genesis 1:1 & 3:15 verse-level digests + chapter digest
+  const gen1 = await (await fetch(`${baseUrl}/api/commentary/calvin/GEN/1`)).json();
+  assert.ok(gen1.chapterDigest?.summary_zh && gen1.chapterDigest.summary_zh.length >= 60, 'Expected GEN 1 Chinese chapter digest');
+  const gen11 = gen1.entries.find((e) => e.verseStart === 1);
+  assert.ok(gen11?.digest?.summary_zh && gen11.digest.summary_zh.length >= 40, 'Expected GEN 1:1 verse-level Chinese digest');
+  const gen3 = await (await fetch(`${baseUrl}/api/commentary/calvin/GEN/3`)).json();
+  const gen315 = gen3.entries.find((e) => e.verseStart === 15);
+  assert.ok(gen315?.digest?.summary_zh && gen315.digest.summary_zh.length >= 40, 'Expected GEN 3:15 verse-level Chinese digest');
 
   // Psalm 23: single whole-psalm entry spans verses 1..6 + OT chapter digest
   const psaRes = await fetch(`${baseUrl}/api/commentary/calvin/PSA/23`);
