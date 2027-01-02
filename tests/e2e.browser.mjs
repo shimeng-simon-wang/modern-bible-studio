@@ -443,6 +443,20 @@ async function main() {
     await page.click('[data-testid="calvin-search-hit-ROM-3-28"]');
     await page.waitForSelector('[data-testid="sheet-calvin-drawer"] [data-testid="calvin-digest-28"]');
     await page.keyboard.press('Escape');
+    // SearchModal -> topicResults hit is visible in prior search, clearing input restores featured Topics shelf, and clicking opens hydrated Topic detail!
+    await page.click('[data-testid="search-btn"]');
+    await page.waitForSelector('[data-testid="search-topic-hit-justification-by-faith"]');
+    await page.fill('[data-testid="search-input"]', '');
+    await page.waitForSelector('[data-testid="search-topics-shelf"]');
+    await page.click('[data-testid="search-topic-pill-justification-by-faith"]');
+    await page.waitForSelector('[data-testid="topic-detail-view"]');
+    const topicTitle = (await page.textContent('[data-testid="topic-detail-title"]')) || '';
+    assert.ok(topicTitle.includes('因信称义'), `Expected justification topic title, got: ${topicTitle}`);
+    await page.click('[data-testid="topic-back-btn"]');
+    await page.waitForSelector('[data-testid="topics-browser-view"]');
+    await page.waitForSelector('[data-testid="topic-card-anxiety-and-peace"]');
+    await page.keyboard.press('Escape');
+
     // Return to John 1 for the zh-only paragraph & Book-Flip checks below
     await page.goto(`${baseUrl}/?book=JHN&ch=1`, { waitUntil: 'networkidle' });
     await page.waitForSelector('[data-testid="verse-row-1"]');

@@ -88,6 +88,7 @@ export interface ParsedAppRoute {
   verse: number | null;
   verseEnd: number | null;
   planId: string | null;
+  topicSlug: string | null;
   playRequested: boolean;
   langParam: 'en' | 'zh-Hant' | 'zh-Hans' | null;
 }
@@ -95,6 +96,7 @@ export interface ParsedAppRoute {
 export function parseAppUrl(pathname: string, search: string): ParsedAppRoute {
   const params = new URLSearchParams(search || '');
   const planId = params.get('plan')?.trim() || null;
+  const qTopic = params.get('topic')?.trim().toLowerCase() || null;
   const playRequested = params.get('play') === '1' || params.get('play') === 'true';
   const rawLang = (params.get('lang') || params.get('ui') || '').trim().toLowerCase();
   const langParam: ParsedAppRoute['langParam'] =
@@ -116,13 +118,20 @@ export function parseAppUrl(pathname: string, search: string): ParsedAppRoute {
     const chapter = Number.isFinite(qCh) && qCh >= 1 ? qCh : 1;
     const verse = Number.isFinite(qV) && qV >= 1 ? qV : null;
     const verseEnd = verse && Number.isFinite(qVe) && qVe >= verse ? qVe : verse;
-    return { bookId, chapter, verse, verseEnd, planId, playRequested, langParam };
+    return { bookId, chapter, verse, verseEnd, planId, topicSlug: qTopic, playRequested, langParam };
   }
 
   const segments = (pathname || '/')
     .replace(/^\/+|\/+$/g, '')
     .split('/')
     .filter(Boolean);
+
+  if (segments.length === 2 && segments[0].toLowerCase() === 'topic') {
+    const slug = decodeURIComponent(segments[1]).trim().toLowerCase();
+    if (slug) {
+      return { bookId: null, chapter: null, verse: null, verseEnd: null, planId: null, topicSlug: slug, playRequested, langParam };
+    }
+  }
 
   if (segments.length >= 2) {
     const bookId = resolveBookSlug(segments[0]);
@@ -137,11 +146,11 @@ export function parseAppUrl(pathname: string, search: string): ParsedAppRoute {
           verseEnd = m[2] ? Math.max(verse, Number(m[2])) : verse;
         }
       }
-      return { bookId, chapter: chNum, verse, verseEnd, planId, playRequested, langParam };
+      return { bookId, chapter: chNum, verse, verseEnd, planId, topicSlug: qTopic, playRequested, langParam };
     }
   }
 
-  return { bookId: null, chapter: null, verse: null, verseEnd: null, planId, playRequested, langParam };
+  return { bookId: null, chapter: null, verse: null, verseEnd: null, planId, topicSlug: qTopic, playRequested, langParam };
 }
 
 export function buildChapterPath({

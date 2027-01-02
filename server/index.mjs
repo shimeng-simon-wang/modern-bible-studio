@@ -41,6 +41,7 @@ import {
 import { createLruCache, createRateLimiter } from './rate-limit.mjs';
 import { buildBookSlugIndex, buildPageMeta, injectHtmlMeta } from './html-meta.mjs';
 import { CalvinCommentaryStore } from './calvin.mjs';
+import { TopicsStore } from './topics.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -66,6 +67,7 @@ const CSP_POLICY = [
 export function createApp({
   dbPath,
   calvinDbPath,
+  topicsPath,
   readOnlyDb,
   semanticRateLimitMax = Number(process.env.SEMANTIC_RATE_LIMIT_MAX || 15),
   interlinearRateLimitMax = Number(process.env.INTERLINEAR_RATE_LIMIT_MAX || 60),
@@ -76,6 +78,7 @@ export function createApp({
 
   const store = new BibleStore(dbPath, readOnlyDb !== undefined ? { readOnly: readOnlyDb } : undefined);
   const calvinStore = new CalvinCommentaryStore(calvinDbPath);
+  const topicsStore = new TopicsStore(store, calvinStore, topicsPath);
   const origStoreClose = store.close.bind(store);
   store.close = () => {
     try {
@@ -144,6 +147,7 @@ export function createApp({
       ok: true,
       stats: store.getStats(),
       calvinCommentary: calvinStore.getStats(),
+      topics: topicsStore.getStats(),
       studioAudio: getStudioAudioStats(),
       cachedZhBooks: getCachedZhBookIds(),
       mirroredBsbNarrators: getMirroredBsbNarrators(),
@@ -155,6 +159,20 @@ export function createApp({
         cache: getCacheStats(),
       },
     });
+  });
+
+  app.get('/api/topics', (_req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+    res.json(topicsStore.listTopics());
+  });
+
+  app.get('/api/topics/:slug', (req, res) => {
+    const topic = topicsStore.getTopic(req.params.slug);
+    if (!topic) {
+      return res.status(404).json({ error: '未找到该主题精要 · Topic digest not found.' });
+    }
+    res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
+    return res.json(topic);
   });
 
   app.get('/api/books', (_req, res) => {
@@ -291,8 +309,10 @@ export function createApp({
     const limit = Number.isFinite(rawLimit) ? Math.min(50, Math.max(1, rawLimit)) : 25;
 
     if (!q) {
-      return res.json({ query: '', mode, reference: null, results: [], semantic: [], calvinResults: [] });
+      return res.json({ query: '', mode, reference: null, results: [], semantic: [], calvinResults: [], topicResults: [] });
     }
+
+    const topicResults = topicsStore.searchTopics(q, 5);
 
     if (mode === 'calvin') {
       const calvinResults = calvinStore.searchDigests(q, bookById, limit);
@@ -303,6 +323,7 @@ export function createApp({
         results: [],
         semantic: [],
         calvinResults,
+        topicResults,
       });
     }
 
@@ -347,6 +368,7 @@ export function createApp({
       results: fts.results,
       semantic,
       calvinResults: [],
+      topicResults,
       ...(semanticRateLimited ? { semanticRateLimited: true } : {}),
     });
   });
@@ -446,7 +468,7 @@ export function createApp({
       if (!template) {
         return res.status(404).type('text/plain').send('Not found');
       }
-      const meta = buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio });
+      const meta = buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio, topicsStore });
       const html = injectHtmlMeta(template, meta);
       res.setHeader('Content-Security-Policy', CSP_POLICY);
       res.setHeader('Cache-Control', 'no-cache');

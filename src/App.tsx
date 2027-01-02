@@ -111,6 +111,7 @@ function readInitialRoute(): {
   chapter: number;
   verse: number | null;
   planId: string | null;
+  topicSlug: string | null;
   playRequested: boolean;
   langParam: 'en' | 'zh-Hant' | 'zh-Hans' | null;
 } {
@@ -124,6 +125,7 @@ function readInitialRoute(): {
       chapter: parsed.chapter,
       verse: parsed.verse,
       planId: validPlan,
+      topicSlug: parsed.topicSlug,
       playRequested: parsed.playRequested,
       langParam: parsed.langParam,
     };
@@ -135,6 +137,7 @@ function readInitialRoute(): {
       chapter: plan.days[0]?.chapter || 1,
       verse: null,
       planId: validPlan,
+      topicSlug: parsed.topicSlug,
       playRequested: parsed.playRequested,
       langParam: parsed.langParam,
     };
@@ -146,6 +149,7 @@ function readInitialRoute(): {
       chapter: saved.chapter,
       verse: null,
       planId: null,
+      topicSlug: parsed.topicSlug,
       playRequested: parsed.playRequested,
       langParam: parsed.langParam,
     };
@@ -155,6 +159,7 @@ function readInitialRoute(): {
     chapter: 1,
     verse: null,
     planId: null,
+    topicSlug: parsed.topicSlug,
     playRequested: parsed.playRequested,
     langParam: parsed.langParam,
   };
@@ -217,8 +222,12 @@ export function App() {
   const [playerOpen, setPlayerOpen] = useState(false);
 
   const [booksOpen, setBooksOpen] = useState(false);
-  const [plansOpen, setPlansOpen] = useState(() => Boolean(initial.planId));
+  const [plansOpen, setPlansOpen] = useState(() => Boolean(initial.planId || initial.topicSlug));
   const [initialPlanId, setInitialPlanId] = useState<string | null>(initial.planId);
+  const [initialTopicSlug, setInitialTopicSlug] = useState<string | null>(initial.topicSlug);
+  const [plansInitialView, setPlansInitialView] = useState<'plans' | 'topics' | 'progress' | null>(() =>
+    initial.topicSlug ? 'topics' : null,
+  );
   const [notebookOpen, setNotebookOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [lexiconOpen, setLexiconOpen] = useState(false);
@@ -568,6 +577,11 @@ export function App() {
       }
       if (parsed.planId && READING_PLANS.some((p) => p.id === parsed.planId)) {
         setInitialPlanId(parsed.planId);
+        setPlansInitialView('plans');
+        setPlansOpen(true);
+      } else if (parsed.topicSlug) {
+        setInitialTopicSlug(parsed.topicSlug);
+        setPlansInitialView('topics');
         setPlansOpen(true);
       }
     };
@@ -1424,6 +1438,8 @@ export function App() {
       <ReadingPlansModal
         open={plansOpen}
         initialPlanId={initialPlanId}
+        initialTopicSlug={initialTopicSlug}
+        initialView={plansInitialView}
         books={books}
         visitedChapters={visitedChaptersSet}
         zhScript={zhScript}
@@ -1432,7 +1448,13 @@ export function App() {
         uiCopy={uiCopy}
         onToggleDay={handleTogglePlanDay}
         onOpenChapter={handleOpenPlanChapter}
-        onClose={() => setPlansOpen(false)}
+        onOpenTopicPassage={(b, c, v, openCalvinLevel) => {
+          handleSearchJump(b, c, v, openCalvinLevel ? { openCalvin: openCalvinLevel } : undefined);
+        }}
+        onClose={() => {
+          setPlansOpen(false);
+          setPlansInitialView(null);
+        }}
       />
 
       <StudyNotebookModal
@@ -1453,6 +1475,12 @@ export function App() {
         zhScript={zhScript}
         uiCopy={uiCopy}
         onJump={handleSearchJump}
+        onOpenTopic={(slug) => {
+          setSearchOpen(false);
+          setInitialTopicSlug(slug || null);
+          setPlansInitialView('topics');
+          setPlansOpen(true);
+        }}
         onClose={() => setSearchOpen(false)}
       />
 

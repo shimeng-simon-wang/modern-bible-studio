@@ -477,6 +477,43 @@ test('Offline John Calvin Commentary DB: health stats, 48-book chapter coverage 
   assert.ok(calvinDirect.results.some((h) => h.bookId === 'PSA' && h.level === 'book'), 'Expected PSA book lens hit for 灵魂百态');
 });
 
+test('Curated Bible + Calvin Topical Digests: 32 topics across 4 clusters, live hydration, search topicResults, and OG metadata', async () => {
+  const health = await (await fetch(`${baseUrl}/api/health`)).json();
+  assert.equal(health.topics.count, 32, `Expected 32 curated topics, got ${health.topics.count}`);
+  assert.equal(health.topics.clusters, 4);
+  assert.ok(health.topics.passages >= 190, `Expected >=190 topic passages, got ${health.topics.passages}`);
+
+  const list = await (await fetch(`${baseUrl}/api/topics`)).json();
+  assert.equal(list.clusters.length, 4);
+  assert.equal(list.topics.length, 32);
+
+  const detailRes = await fetch(`${baseUrl}/api/topics/justification-by-faith`);
+  assert.equal(detailRes.status, 200);
+  const detail = await detailRes.json();
+  assert.equal(detail.slug, 'justification-by-faith');
+  assert.ok(detail.bible_synthesis_zh.length >= 60);
+  assert.ok(detail.calvin_synthesis_zh.length >= 60);
+  assert.ok(detail.passages.length >= 6);
+  assert.ok(detail.passages.every((p) => p.cmncbs && p.bsb), 'Every topic passage must live-hydrate cmncbs & bsb from bible.db');
+  assert.ok(detail.passages.some((p) => p.calvinDigest?.summary_zh), 'Topic detail must hydrate real Calvin digests');
+
+  const notFound = await fetch(`${baseUrl}/api/topics/non-existent-topic`);
+  assert.equal(notFound.status, 404);
+
+  const topicSearch = await (await fetch(`${baseUrl}/api/search?q=${encodeURIComponent('因信称义')}`)).json();
+  assert.ok(
+    topicSearch.topicResults.some((t) => t.slug === 'justification-by-faith'),
+    'Expected justification-by-faith in search topicResults',
+  );
+
+  const distDir = path.resolve(process.cwd(), 'dist');
+  if (fs.existsSync(distDir)) {
+    const topicHtml = await (await fetch(`${baseUrl}/?topic=anxiety-and-peace`)).text();
+    assert.ok(topicHtml.includes('焦虑与平安'), 'Topic deep link must inject dynamic Chinese OG title');
+    assert.ok(topicHtml.includes('圣经与加尔文主题精要'), 'Topic deep link must inject topical OG description');
+  }
+});
+
 
 
 

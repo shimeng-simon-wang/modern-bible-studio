@@ -6,6 +6,8 @@ import type {
   InterlinearResponse,
   LexiconEntry,
   SearchResponse,
+  TopicDetail,
+  TopicsListResponse,
   TtsConfigResponse,
   ZhScript,
 } from './types';
@@ -65,6 +67,14 @@ export async function fetchCalvinCommentary(
   chapter: number,
 ): Promise<CalvinChapterResponse> {
   return getJson<CalvinChapterResponse>(`/api/commentary/calvin/${encodeURIComponent(bookId)}/${chapter}`);
+}
+
+export async function fetchTopics(): Promise<TopicsListResponse> {
+  return getJson<TopicsListResponse>('/api/topics');
+}
+
+export async function fetchTopicDetail(slug: string): Promise<TopicDetail> {
+  return getJson<TopicDetail>(`/api/topics/${encodeURIComponent(slug)}`);
 }
 
 export async function fetchTtsConfig(refresh = false): Promise<TtsConfigResponse> {

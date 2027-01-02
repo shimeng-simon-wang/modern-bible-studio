@@ -1555,6 +1555,7 @@ test('Server HTML meta parser, XSS escaping, clean URL routing, i18n, and JSON n
     verseStart: 16,
     verseEnd: 17,
     planId: null,
+    topicSlug: null,
   });
   assert.deepEqual(parseShareRoute('/', new URLSearchParams('?book=JHN&ch=3&v=16'), slugMap), {
     bookId: 'JHN',
@@ -1562,8 +1563,11 @@ test('Server HTML meta parser, XSS escaping, clean URL routing, i18n, and JSON n
     verseStart: 16,
     verseEnd: 16,
     planId: null,
+    topicSlug: null,
   });
   assert.equal(parseShareRoute('/', new URLSearchParams('?plan=ruth-musical'), slugMap).planId, 'ruth-musical');
+  assert.equal(parseShareRoute('/topic/anxiety-and-peace', new URLSearchParams(), slugMap).topicSlug, 'anxiety-and-peace');
+  assert.equal(parseAppUrl('/topic/justification-by-faith', '').topicSlug, 'justification-by-faith');
 
   const injected = injectHtmlMeta(
     '<html><head><title>Old</title><meta property="og:title" content="x" /></head></html>',

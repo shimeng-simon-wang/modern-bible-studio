@@ -1,0 +1,3225 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "slug": "anxiety-and-peace",
+      "cluster": "life",
+      "icon": "🕊",
+      "title_zh": "焦虑与平安",
+      "title_en": "Anxiety & Peace",
+      "tagline_zh": "在动荡忧虑中卸下重担，安息于基督所赐的真平安",
+      "tagline_en": "Cast every care on the Father and rest in Christ's true peace",
+      "keywords": [
+        "焦虑",
+        "忧虑",
+        "平安",
+        "交托",
+        "看顾",
+        "anxiety",
+        "worry",
+        "peace"
+      ],
+      "bible_synthesis_zh": "圣经从不轻描淡写人生的风浪，却始终把人引向牧者上帝的同在。旧约诗篇在死荫幽谷中宣告牧者杖竿的安慰，以赛亚应许专心倚靠磐石者必得全然平安；四福音里耶稣以天父看顾医治为明天忧虑的焦灼，并在临别前赐下世人不能给的平安；书信更将平安扎根于因信称义与和好，呼召信徒借感恩祷告把一切挂虑卸给眷顾我们的上帝。",
+      "bible_synthesis_en": "From the Shepherd Psalm and Isaiah's eternal Rock to Jesus' cure for worry and His farewell peace, Scripture anchors calm in justification by faith, inviting believers to cast every anxiety on God through thankful prayer.",
+      "calvin_synthesis_zh": "加尔文剖析焦虑的深层根源在于忘却上帝的护理与父爱：他在马太福音指出主并非禁止正当勤劳，而是医治不信天父看顾的焦灼；释约翰福音十四章二十七节时对比世俗客套，强调基督的平安伴随圣灵大能；在罗马书五章更直言灵魂若不息肩于基督恩典必永陷战栗，而在腓立比书与彼得前书将平安视为保守理智情感的确切应许。",
+      "calvin_synthesis_en": "Calvin traces anxiety to forgetting God's fatherly providence: Christ cures distrust rather than diligence, imparts Spirit-empowered peace unlike hollow worldly wishes, and quiets trembling souls through justification by faith.",
+      "calvin_quote_zh": "可怜的灵魂若不息肩于基督的恩典，就必永远战栗；深信主眷顾，心方得安息。",
+      "passages": [
+        {
+          "bookId": "PSA",
+          "chapter": 23,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "诗篇牧者",
+          "role_en": "Shepherd Psalm",
+          "note_zh": "大卫单单以上帝为牧者胜过幽谷惧怕；加尔文更警示顺境亦须常存谦卑敬畏，莫因安逸忘主。",
+          "note_en": "David trusts the Shepherd through death's valley; Calvin adds that prosperity itself demands humble watchfulness."
+        },
+        {
+          "bookId": "ISA",
+          "chapter": 26,
+          "verse": 3,
+          "verseEnd": 4,
+          "role_zh": "先知磐石",
+          "role_en": "Prophetic Rock",
+          "note_zh": "专心倚靠永恒磐石者必蒙平安护卫；加尔文指出上帝护庇胜过城墙，劝圣徒在风暴中静候主伸冤。",
+          "note_en": "God guards steadfast minds better than fortress walls; Calvin urges quiet patience in storms until God acts."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 6,
+          "verse": 31,
+          "verseEnd": 34,
+          "role_zh": "福音医治",
+          "role_en": "Gospel Cure",
+          "note_zh": "主呼召门徒先求上帝的国胜过衣食忧虑；加尔文辨明此言非废勤劳，乃医治怀疑天父看顾的焦灼。",
+          "note_en": "Calvin clarifies Jesus forbids anxious distrust of the Father, not lawful work, calling us to seek His kingdom."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 14,
+          "verse": 27,
+          "verseEnd": 27,
+          "role_zh": "基督赐安",
+          "role_en": "Christ's Peace",
+          "note_zh": "耶稣临别赐下迥异世俗的平安；加尔文指出世人祝安多属无力空愿，唯基督之平安伴随圣灵实在大能。",
+          "note_en": "Unlike hollow worldly farewells, Calvin notes Christ's peace carries the real, effective power of His indwelling Spirit."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 5,
+          "verse": 1,
+          "verseEnd": 2,
+          "role_zh": "和好根基",
+          "role_en": "Root of Peace",
+          "note_zh": "因信称义使人与上帝和好而立足恩典；加尔文直言若靠行为求义，灵魂必永陷惊惶，唯在基督里安宁。",
+          "note_en": "Justification brings peace with God; Calvin warns that seeking righteousness by works leaves the soul forever trembling."
+        },
+        {
+          "bookId": "PHP",
+          "chapter": 4,
+          "verse": 6,
+          "verseEnd": 7,
+          "role_zh": "祷告交托",
+          "role_en": "Prayerful Trust",
+          "note_zh": "借感恩祷告把需要告诉上帝，便得超人理解的平安；加尔文强调此乃保守理智与情感的确切应许。",
+          "note_en": "Calvin emphasizes God's peace through thankful prayer is a sure promise guarding both intellect and affections."
+        },
+        {
+          "bookId": "1PE",
+          "chapter": 5,
+          "verse": 6,
+          "verseEnd": 7,
+          "role_zh": "卸下挂虑",
+          "role_en": "Casting Cares",
+          "note_zh": "服在上帝大能手下将忧虑全卸给主；加尔文指出怕谦卑吃亏实乃忘却主护理，深信祂眷顾心便安息。",
+          "note_en": "Calvin observes we fear humility only when forgetting providence; trusting God's care quiets our anxious hearts."
+        }
+      ]
+    },
+    {
+      "slug": "suffering-and-trials",
+      "cluster": "life",
+      "icon": "🔥",
+      "title_zh": "苦难与试炼",
+      "title_en": "Suffering & Trials",
+      "tagline_zh": "在火炼患难中看见上帝护理，借十架迈向永恒荣耀",
+      "tagline_en": "Trace God's providence through fire and walk the cross toward glory",
+      "keywords": [
+        "苦难",
+        "试炼",
+        "患难",
+        "忍耐",
+        "十字架",
+        "suffering",
+        "trials",
+        "endurance"
+      ],
+      "bible_synthesis_zh": "圣经直面义人受苦的深渊却绝不陷入宿命绝望。创世记借约瑟见证上帝能将人意之恶化为拯救美意，诗篇宣告主靠近伤心之人，以赛亚应许穿水过火必有主同在；约翰福音中耶稣预告世上必有苦难却宣告祂已胜过世界；保罗与雅各更阐明患难锤炼信心、生发忍耐品格与盼望，与将来极重无比的荣耀相比，今世苦楚不过至暂至轻。",
+      "bible_synthesis_en": "Scripture faces suffering squarely without despair: from Joseph's providence, Psalms' nearness, and Isaiah's fire to Jesus' triumph over the world, the Epistles show trials forge endurance and prepare incomparable glory.",
+      "calvin_synthesis_zh": "加尔文深邃阐明十架乃上帝引领儿女迈向天国的治理次序，绝非赚取救恩的功德：他在罗马书五章指出唯有圣灵以顺服取代顽梗，患难才生出忍耐与“老练”（亲历主信实的体验）；释约瑟生平时高举主化恶为善的护理；在约翰福音十六章及哥林多后书四章更提醒世界如怒海，唯有将心志高举仰望永恒荣耀，苦难才显轻省可忍。",
+      "calvin_synthesis_en": "Calvin teaches that cross-bearing is God's ordained path to glory—never works-merit. Only the Spirit turns affliction into patience and tested proof of God's fidelity, making earthly trials light when eyes rest on eternity.",
+      "calvin_quote_zh": "与基督同受苦并非赚取救恩的功德，而是上帝引领儿女迈向荣耀的治理次序。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 50,
+          "verse": 19,
+          "verseEnd": 21,
+          "role_zh": "先祖护理",
+          "role_en": "Patriarchal Providence",
+          "note_zh": "约瑟见证上帝化兄弟恶谋为保全性命之美意；加尔文指出他以深邃护理作仁爱律法，厚恩保全教会余种。",
+          "note_en": "Joseph sees God turning brothers' evil to good; Calvin notes providence became his law of forgiving mercy."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 34,
+          "verse": 17,
+          "verseEnd": 19,
+          "role_zh": "诗篇安慰",
+          "role_en": "Psalm of Comfort",
+          "note_zh": "义人虽多苦难，耶和华必亲近破碎心灵并施搭救；加尔文指出大卫将虎口脱险的奇恩化作全教会公有教材。",
+          "note_en": "The Lord draws near the brokenhearted; Calvin notes David turned his surprising rescue into the whole Church's school."
+        },
+        {
+          "bookId": "ISA",
+          "chapter": 43,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "水火同在",
+          "role_en": "Through Water & Fire",
+          "note_zh": "上帝点名救赎选民，应许穿洪涛过烈火必同在；加尔文指出反复说“不要害怕”正体恤人性遇险易生不信。",
+          "note_en": "God pledges presence through flood and fire; Calvin notes repeated 'fear nots' answer our frail tendency to doubt."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 16,
+          "verse": 33,
+          "verseEnd": 33,
+          "role_zh": "胜过世界",
+          "role_en": "World Overcome",
+          "note_zh": "主明言世上有苦难却激励门徒因祂凯旋放心；加尔文称世界如翻腾怒海，真平安唯在基督真道长进中享有。",
+          "note_en": "Calling the world a raging sea, Calvin says true peace is found in Christ alone and enjoyed by growing in His Word."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 5,
+          "verse": 3,
+          "verseEnd": 5,
+          "role_zh": "患难生忍",
+          "role_en": "Affliction to Hope",
+          "note_zh": "患难生忍耐、品格与不落空的盼望；加尔文指出唯圣灵以顺服换顽梗方生忍耐，品格即亲历主信实的体验。",
+          "note_en": "Calvin explains only the Spirit turns trials into patience, producing tested experience of God's reliable protection."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 17,
+          "verseEnd": 18,
+          "role_zh": "十架荣耀",
+          "role_en": "Cross to Glory",
+          "note_zh": "现今苦楚与将来荣耀相比微不足道；加尔文驳斥经院功德论，阐明同受苦乃主领儿女承受基业的次序。",
+          "note_en": "Refuting scholastic merit, Calvin reads suffering with Christ as God's Fatherly order leading heirs to lasting glory."
+        },
+        {
+          "bookId": "2CO",
+          "chapter": 4,
+          "verse": 16,
+          "verseEnd": 18,
+          "role_zh": "仰望永恒",
+          "role_en": "Eyes on Eternity",
+          "note_zh": "外体虽渐朽坏、内心却日日更新；加尔文指出只盯今生片刻也漫长，唯高举心志望天上荣耀，苦楚才轻省。",
+          "note_en": "Calvin notes staring at earthly grief stretches every moment, whereas lifting eyes to unseen glory makes trials light."
+        },
+        {
+          "bookId": "JAS",
+          "chapter": 1,
+          "verse": 2,
+          "verseEnd": 4,
+          "role_zh": "试炼成全",
+          "role_en": "Testing of Faith",
+          "note_zh": "信心受试炼生发忍耐使生命完备；加尔文提醒常理难在苦中喜乐，故须祈求属天智慧，且试探不可归咎上帝。",
+          "note_en": "Since joy in trials defies bare nature, Calvin urges praying for heavenly wisdom while never blaming God for temptation."
+        }
+      ]
+    },
+    {
+      "slug": "prayer-and-seeking-god",
+      "cluster": "life",
+      "icon": "🙏",
+      "title_zh": "祷告与仰望",
+      "title_en": "Prayer & Seeking God",
+      "tagline_zh": "凭应许与中保之名倾心祈求，借圣灵坦然进到施恩座前",
+      "tagline_en": "Draw near the throne of grace through Christ's mediation and the Spirit",
+      "keywords": [
+        "祷告",
+        "祈求",
+        "仰望",
+        "代求",
+        "施恩座",
+        "prayer",
+        "intercession",
+        "seeking"
+      ],
+      "bible_synthesis_zh": "祷告是圣约子民借信心回应上帝应许的呼吸。旧约中雅各在险境紧抓列祖之约恳求搭救，诗篇邀众民向避难所倾心吐意，但以理凭上帝丰盛怜悯而非己义切切代求；新约里耶稣以慈父赐好东西鼓励恒切祈求，并开启奉祂名向父祈祷的新路；保罗与希伯来书更宣告圣灵替软弱圣徒叹息代祷，而大祭司基督敞开了坦然无惧的施恩宝座。",
+      "bible_synthesis_en": "From Jacob pleading covenant promises, Psalms pouring out hearts, and Daniel appealing solely to mercy, to Jesus inviting prayer in His name, the Spirit's intercession, and Hebrews' throne of grace, Scripture roots prayer in grace.",
+      "calvin_synthesis_zh": "加尔文把祷告视为信心最首要的操练，并确立四重根基：先如雅各与但以理弃绝己功、以主怜悯作避难所，击破撒但借“不配”拦阻祷告的诡计；次如马太福音七章凭天父赐好东西节制私欲妄求；再如约翰福音十六章与希伯来书四章唯借中保基督消除威严惊惧；终如罗马书八章深知离了圣灵叩开心门，人连一个祷告音节也吐不出。",
+      "calvin_synthesis_en": "Calvin grounds prayer in four pillars: renouncing self-merit to flee to God's mercy, letting the Father's goodness curb fleshly requests, approaching solely through Christ the Mediator, and relying on the Spirit who prompts every syllable.",
+      "calvin_quote_zh": "除非圣灵隐秘感动先叩开心门，人凭自己连一个祷告音节也无力吐出。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 32,
+          "verse": 9,
+          "verseEnd": 12,
+          "role_zh": "先祖恳求",
+          "role_en": "Covenant Prayer",
+          "note_zh": "雅各承认不配并紧抓上帝应许求救脱离以扫；加尔文指出承认不配反击破撒但诡计，乃倚靠纯恩的起点。",
+          "note_en": "Jacob pleads God's promise while confessing unworthiness; Calvin notes self-abasement defeats Satan's block to prayer."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 62,
+          "verse": 5,
+          "verseEnd": 8,
+          "role_zh": "静默倾心",
+          "role_en": "Quiet Waiting",
+          "note_zh": "大卫召己心默默专候上帝并向避难所倾吐心意；加尔文指出真信心能在内里纷扰中斩断疑虑、归向独一磐石。",
+          "note_en": "Calvin sees David wrestling inner turbulence until true faith silences doubt and rests in God alone as Rock."
+        },
+        {
+          "bookId": "DAN",
+          "chapter": 9,
+          "verse": 18,
+          "verseEnd": 19,
+          "role_zh": "凭怜代求",
+          "role_en": "Plea to Mercy",
+          "note_zh": "但以理不凭义行单凭主大怜悯忘我呼求；加尔文强调唯有以罪犯身份投奔上帝怜悯避难所，祷告方蒙悦纳。",
+          "note_en": "Daniel appeals purely to mercy, not merit; Calvin teaches prayer pleases God only when sinners flee to mercy's asylum."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 7,
+          "verse": 7,
+          "verseEnd": 11,
+          "role_zh": "天父垂听",
+          "role_en": "Fatherly Promise",
+          "note_zh": "主应许祈求必得且天父必赐好东西；加尔文指出此非世俗谚语，乃显天父乐意垂听并以“好东西”节制妄求。",
+          "note_en": "Not a bare proverb, Calvin says this reveals the Father's readiness to hear while 'good things' curbs foolish desires."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 16,
+          "verse": 23,
+          "verseEnd": 24,
+          "role_zh": "奉主名求",
+          "role_en": "In Christ's Name",
+          "note_zh": "耶稣开启奉祂名向父求而喜乐满溢的新路；加尔文指出旧约祭礼本是中保预表，如今实体已临，恩门敞开。",
+          "note_en": "Calvin links OT priestly shadows to Christ's mediation, now granting direct joyful access when praying in His name."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 26,
+          "verseEnd": 27,
+          "role_zh": "圣灵代祷",
+          "role_en": "Spirit's Groans",
+          "note_zh": "圣灵在软弱中用难言叹息照主旨代祷；加尔文指出圣灵如俯身共扛重担，上帝更欣然悦纳自己圣灵的心意。",
+          "note_en": "Calvin explains the Spirit stoops to shoulder our weakness, and God gladly welcomes those Spirit-prompted groans."
+        },
+        {
+          "bookId": "HEB",
+          "chapter": 4,
+          "verse": 15,
+          "verseEnd": 16,
+          "role_zh": "坦然进前",
+          "role_en": "Throne of Grace",
+          "note_zh": "借体恤软弱的大祭司坦然来到施恩座前；加尔文指出单望威严令良心惊惧，唯因基督作中保人方敢无惧亲近。",
+          "note_en": "Bare majesty terrifies conscience; Calvin stresses only Christ our sympathetic Mediator lets us approach God boldly."
+        }
+      ]
+    },
+    {
+      "slug": "forgiveness-and-reconciliation",
+      "cluster": "life",
+      "icon": "🤝",
+      "title_zh": "饶恕与和好",
+      "title_en": "Forgiveness & Reconciliation",
+      "tagline_zh": "因基督十字架与上帝和好，以丰盛怜悯活出彼此饶恕",
+      "tagline_en": "Reconciled to God by Christ's cross, extend true forgiving mercy",
+      "keywords": [
+        "饶恕",
+        "和好",
+        "赦免",
+        "宽恕",
+        "悔改",
+        "forgiveness",
+        "reconciliation",
+        "pardon"
+      ],
+      "bible_synthesis_zh": "圣经中的饶恕始于上帝主动的赦罪之恩，并流溢为人与人之间的真和好。旧约里约瑟在泪水中拥抱曾出卖他的兄长，诗篇三十二篇高歌罪得遮盖的至福；福音书中耶稣以七十个七次打破狭隘算计，并借浪子比喻描绘天父奔跑拥抱归家罪人；使徒书信更揭示上帝借基督受死使仇敌与祂和好，委任教会和好职分，呼召肢体除净苦毒、彼此饶恕。",
+      "bible_synthesis_en": "Biblical forgiveness flows from God's free pardon into human reconciliation: Joseph's embrace, Psalm 32's joy, Jesus' seventy-sevenfold mercy and the Father's run, grounded in Christ's cross reconciling enemies and renewing the Church.",
+      "calvin_synthesis_zh": "加尔文将罪得白白赦免视为人生唯一真幸福，因世上无事比与上帝为敌更可畏（诗三十二篇）。在罗马书五章与哥林多后书五章，他指出上帝并非受人触动，乃先爱败坏仇敌并借基督赎罪祭平息忿怒；论浪子与马太十八章时痛斥自义者限制恩典与肉体算计；而在创世记四十五章强调真饶恕必如约瑟立刻抚慰谦卑认罪者、以善胜恶。",
+      "calvin_synthesis_en": "Calvin locates true happiness solely in free pardon, noting God loved enemies first through Christ's atoning sacrifice. He rebukes proud attempts to limit mercy and insists true forgiveness actively comforts and does good like Joseph.",
+      "calvin_quote_zh": "人生的真幸福唯独在于罪得白白赦免，因为世上再无一事比与上帝为敌更加可畏。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 45,
+          "verse": 4,
+          "verseEnd": 8,
+          "role_zh": "手足和好",
+          "role_en": "Brotherly Embrace",
+          "note_zh": "约瑟拥抱惊惧兄长并将眼目引向上帝拯救护理；加尔文教导对谦卑认罪者当立施安慰，免其被忧伤吞灭。",
+          "note_en": "Joseph comforts terrified brothers with God's providence; Calvin urges prompt pardon lest sorrow swallow the penitent."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 32,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "赦罪之福",
+          "role_en": "Joy of Pardon",
+          "note_zh": "大卫在坦诚认罪中脱去重压、高歌过犯得赦有福；加尔文指出人未确知与主和好，非陷绝望即沦属灵麻木。",
+          "note_en": "Calvin observes that without assured pardon from God, sinners sink either into tormenting despair or deadly numbness."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 18,
+          "verse": 21,
+          "verseEnd": 22,
+          "role_zh": "无限饶恕",
+          "role_en": "Boundless Mercy",
+          "note_zh": "主以“七十个七次”回应彼得七次之问；加尔文剖析彼得发问流露肉体算计，人皆盼己得赦却吝啬宽容他人。",
+          "note_en": "Calvin notes Peter's 'seven times' reveals natural self-interest—eager to receive mercy yet grudging to extend it."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 15,
+          "verse": 20,
+          "verseEnd": 24,
+          "role_zh": "天父远迎",
+          "role_en": "Father's Welcome",
+          "note_zh": "慈父远远看见归回浪子便动慈心奔跑相拥；加尔文指出比喻既显主乐意白白赦罪，更斥自义者嫉妒恩典的傲慢。",
+          "note_en": "Calvin highlights both God's eager free pardon and His sharp rebuke of self-righteous pride that resents grace."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 5,
+          "verse": 8,
+          "verseEnd": 11,
+          "role_zh": "仇敌和好",
+          "role_en": "Reconciled Foes",
+          "note_zh": "我们在作罪人作仇敌时已借基督之死与主和好；加尔文阐明主率先施爱，其复活生命更确保救恩稳固无失。",
+          "note_en": "Calvin stresses God loved enemies first; if Christ's death reconciled foes, His living power surely completes salvation."
+        },
+        {
+          "bookId": "2CO",
+          "chapter": 5,
+          "verse": 18,
+          "verseEnd": 20,
+          "role_zh": "和好职分",
+          "role_en": "Ministry of Peace",
+          "note_zh": "上帝在基督里叫世人与己和好并托付和好之道；加尔文宣告离了基督赎罪祭，人绝无重获恩宠之路。",
+          "note_en": "Calvin declares Christ's atoning sacrifice is the sole path to God's favor, urging ambassadors to plead reconciliation."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 4,
+          "verse": 31,
+          "verseEnd": 32,
+          "role_zh": "彼此宽容",
+          "role_en": "Mutual Pardon",
+          "note_zh": "除掉苦毒恼恨、效法上帝在基督里的饶恕彼此相待；加尔文呼召蒙教导的肢体以温和言行与诚挚同情维系合一。",
+          "note_en": "Grounded in God's forgiving grace in Christ, Calvin calls believers to cast off bitterness for tender unity in the body."
+        }
+      ]
+    },
+    {
+      "slug": "humility-and-weakness",
+      "cluster": "life",
+      "icon": "🌱",
+      "title_zh": "谦卑与软弱",
+      "title_en": "Humility & Weakness",
+      "tagline_zh": "放下自高与虚荣，在软弱中经历基督全备恩典的大能",
+      "tagline_en": "Lay down pride and discover Christ's power perfected in weakness",
+      "keywords": [
+        "谦卑",
+        "软弱",
+        "虚己",
+        "骄傲",
+        "服事",
+        "humility",
+        "weakness",
+        "meekness"
+      ],
+      "bible_synthesis_zh": "圣经彻底颠覆世俗崇尚强权自夸的逻辑，宣告上帝在高天也与心灵痛悔谦卑者同居。旧约里雅各在毗努伊勒带跛获赐以色列新名，诗篇五十一篇明言忧伤痛悔的心主必不轻看；福音书中耶稣以小孩作天国尊大典范，并亲手替门徒洗脚；使徒书信高举基督虚己取奴仆形像的榜样，教导信徒按信心看己合乎中道，在软弱中欢喜夸耀基督的覆庇能力。",
+      "bible_synthesis_en": "Scripture overturns worldly pride: Jacob wins while limping, Psalm 51 prizes a contrite heart, Jesus points to a child and washes feet, and Paul magnifies Christ's kenosis and divine power perfected in human weakness.",
+      "calvin_synthesis_zh": "加尔文深谙人心骄傲之顽固，把谦卑称为整个人生最佳的调节者（罗十二章）。他在创世记三十二章阐明雅各腿跛的烙印正为防肉体得胜后忘却唯靠主能；在马太十八章定义真谦卑是甘心放下虚名而不觉自贬；在约翰十三章指出主洗脚绝非教廷滑稽年礼，乃一生谦卑服事；在腓立比书二章更称上帝心里运行之恩是斩碎骄傲的利剑。",
+      "calvin_synthesis_en": "Calvin calls humility life's best regulator: Jacob's limp guards victorious saints against pride, foot-washing calls for lifelong service rather than empty ritual, and God's inward work in Christ's kenosis is the sword slaying arrogance.",
+      "calvin_quote_zh": "雅各得胜却带腿伤，因若无软弱烙印，肉体立生骄傲并忘却得胜唯独倚靠主能。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 32,
+          "verse": 24,
+          "verseEnd": 28,
+          "role_zh": "带伤得胜",
+          "role_en": "Limping Victory",
+          "note_zh": "雅各角力蒙福却大腿脱臼获名以色列；加尔文指出软弱烙印防备骄傲，使圣徒永记无人能凭己力得胜。",
+          "note_en": "Calvin reads Jacob's dislocated hip as a lifelong mark of weakness guarding victorious saints against pride."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 51,
+          "verse": 16,
+          "verseEnd": 17,
+          "role_zh": "痛悔之祭",
+          "role_en": "Contrite Heart",
+          "note_zh": "上帝喜悦忧伤痛悔的心灵胜过外在祭物；加尔文从大卫逾年昏睡警醒信徒，唯主慈爱能破除麻木唤醒谦卑。",
+          "note_en": "God treasures broken contrition over ritual; Calvin notes David's long stupor shows only mercy wakes true humility."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 18,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "回转如婴",
+          "role_en": "Childlike Lowliness",
+          "note_zh": "耶稣领小孩站在暗争尊大的门徒当中教导谦卑；加尔文定义真谦卑为甘放虚名，不以顺服降卑为自贬。",
+          "note_en": "Calvin defines humility through the child: freely surrendering distinction without imagining obedience degrades us."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 13,
+          "verse": 12,
+          "verseEnd": 15,
+          "role_zh": "洗脚典范",
+          "role_en": "Foot-Washing",
+          "note_zh": "为主为师的基督屈身洗脚立下榜样；加尔文斥年复一年的形式礼仪，指主乃呼召我们一生谦卑彼此服事。",
+          "note_en": "Dismissing theatrical annual rituals, Calvin insists Christ's foot-washing shames pride into lifelong humble service."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 12,
+          "verse": 3,
+          "verseEnd": 5,
+          "role_zh": "合乎中道",
+          "role_en": "Sober Measure",
+          "note_zh": "照所分信心看得合乎中道、互作肢体；加尔文劝人远避虚浮好奇，安守上帝赐下的谦卑界限并服务整体。",
+          "note_en": "Calvin urges avoiding vain curiosity and keeping within God's sober measure of faith as mutually dependent members."
+        },
+        {
+          "bookId": "2CO",
+          "chapter": 12,
+          "verse": 7,
+          "verseEnd": 10,
+          "role_zh": "恩典够用",
+          "role_en": "Sufficient Grace",
+          "note_zh": "保罗带着肉中刺三次祈求，领受能力在软弱上全备的应许；加尔文指出保罗厌恶自夸，宁以软弱单为造就教会。",
+          "note_en": "Calvin notes Paul hated rival boasting, embracing his thorn and weakness solely for Christ's power and the Church."
+        },
+        {
+          "bookId": "PHP",
+          "chapter": 2,
+          "verse": 5,
+          "verseEnd": 8,
+          "role_zh": "基督虚己",
+          "role_en": "Christ's Kenosis",
+          "note_zh": "基督本质是上帝却取奴仆形像顺服至死；加尔文阐明主将荣耀暂隐肉身下，为教会树立击碎自负的至高典范。",
+          "note_en": "Calvin explains Christ veiled divine glory without losing His nature, setting the pattern that slays church strife."
+        }
+      ]
+    },
+    {
+      "slug": "grief-and-hope",
+      "cluster": "life",
+      "icon": "🌅",
+      "title_zh": "悲伤与盼望",
+      "title_en": "Grief & Hope",
+      "tagline_zh": "带着真实眼泪仰望复活之主，在幽暗哀哭中重燃活泼盼望",
+      "tagline_en": "Bring honest tears to the risen Lord and anchor grief in living hope",
+      "keywords": [
+        "悲伤",
+        "哀痛",
+        "盼望",
+        "复活",
+        "安慰",
+        "grief",
+        "sorrow",
+        "hope"
+      ],
+      "bible_synthesis_zh": "圣经从未要求信徒以冷漠麻木压抑悲伤，而是教导我们在眼泪中转向永恒盼望。旧约诗篇宣告哭泣虽经整夜、早晨必有欢呼，哀歌在荒凉深谷中因记念主晨晨更新的慈爱而重燃盼望；四福音记下耶稣在拉撒路墓前真实哭泣，并宣告自己就是复活和生命；使徒书信更以基督复活作稳固基石，使悲伤者不像无指望之人，反因活泼盼望忍耐等候新天新地。",
+      "bible_synthesis_en": "Scripture never demands stoic numbness: Psalms pair weeping nights with morning joy, Lamentations revives hope in daily mercy, Jesus weeps yet proclaims resurrection, and the Epistles anchor mourning in living hope.",
+      "calvin_synthesis_zh": "加尔文对悲伤的牧养充满温情与节制：他在约翰福音十一章阐明基督亲身担负人性悲泣，正是为以大能治服我们哀伤中属罪的过火；在哀歌三章指出信心在最低谷挣扎必重振，且盼望与忍耐互为根基；在罗马书八章提醒救恩今生隐藏于十架，凡只求眼见者便弃绝盼望；在帖前四章与彼前一章则以基督复活为公理，赐给与主联合者不可夺的安慰。",
+      "calvin_synthesis_en": "Calvin pastors mourners with warmth and sobriety: Christ assumed real tears to tame sinful excess in our grief, struggling faith rises from the depths in Lamentations, and union with the risen Christ secures unshakable comfort.",
+      "calvin_quote_zh": "基督亲身担负人性的情感，为要借祂的大能治服我们哀伤中一切属罪的过火。",
+      "passages": [
+        {
+          "bookId": "PSA",
+          "chapter": 30,
+          "verse": 4,
+          "verseEnd": 5,
+          "role_zh": "晨兴欢呼",
+          "role_en": "Morning Joy",
+          "note_zh": "主的怒气不过转眼、恩惠却持续一生；加尔文指出大卫历经管教后从虚幻自满中警醒，邀众圣徒共颂主恩。",
+          "note_en": "Weeping yields to morning joy; Calvin notes David moved from smug complacency through discipline into grateful praise."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 42,
+          "verse": 5,
+          "verseEnd": 6,
+          "role_zh": "沮丧仰望",
+          "role_en": "Soul's Dialogue",
+          "note_zh": "大卫流亡沮丧时屡次呼唤己心仰望上帝；加尔文感叹他最痛惜远离圣所敬拜，成为在忧闷中苦战的写照。",
+          "note_en": "Calvin marvels that exile pained David most by barring him from worship, modeling prayerful combat against despondency."
+        },
+        {
+          "bookId": "LAM",
+          "chapter": 3,
+          "verse": 21,
+          "verseEnd": 25,
+          "role_zh": "深谷生望",
+          "role_en": "Hope in Ruins",
+          "note_zh": "记念主不绝慈爱与每晨更新的怜悯，荒凉中便生盼望；加尔文阐明在试炼中奋力持守，信心必自深谷振起。",
+          "note_en": "Recalling daily mercy revives hope in ruin; Calvin teaches embattled faith rises from the depths as hope feeds patience."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 11,
+          "verse": 25,
+          "verseEnd": 26,
+          "role_zh": "复活生命",
+          "role_en": "Resurrection Life",
+          "note_zh": "耶稣宣告自己是复活与生命，信祂者必永不死；加尔文指出信心传递基督生命，且内住的主保守这生命到底。",
+          "note_en": "Calvin explains faith channels Christ's indestructible life to believers, kept eternally by the Lord within them."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 11,
+          "verse": 33,
+          "verseEnd": 36,
+          "role_zh": "救主同哭",
+          "role_en": "Jesus Wept",
+          "note_zh": "耶稣在墓前悲叹落泪显出真实同情；加尔文阐明祂既哀全人类伏于死权，更以人性真情规范我们哀伤的节度。",
+          "note_en": "Calvin notes Jesus wept over humanity's bondage to death, sanctifying real sorrow while taming sinful excess in grief."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 22,
+          "verseEnd": 25,
+          "role_zh": "叹息候赎",
+          "role_en": "Groaning in Hope",
+          "note_zh": "受造界与圣徒如临盆产痛般切候身体得赎；加尔文赞叹此叹息绝非徒劳，教导人在未见荣耀前忍耐背负十架。",
+          "note_en": "Calvin stresses creation's labor pains are not in vain, calling believers to bear the cross for unseen glory."
+        },
+        {
+          "bookId": "1TH",
+          "chapter": 4,
+          "verse": 13,
+          "verseEnd": 14,
+          "role_zh": "有望哀伤",
+          "role_en": "Hopeful Mourning",
+          "note_zh": "因信耶稣死而复活，哀悼安息信徒便不致如无望之人；加尔文称基督复活是稳固公理，确保圣徒永与主同在。",
+          "note_en": "Calvin calls Christ's resurrection the sure axiom comforting mourners united to Him with eternal fellowship ahead."
+        },
+        {
+          "bookId": "1PE",
+          "chapter": 1,
+          "verse": 3,
+          "verseEnd": 6,
+          "role_zh": "活泼盼望",
+          "role_en": "Living Hope",
+          "note_zh": "借基督复活重生得着存留天上不朽基业的活泼盼望；加尔文安慰信徒：天上基业稳固，地上亦同蒙主大能保守。",
+          "note_en": "Calvin comforts tried saints that both their heavenly inheritance and earthly journey are guarded by God's power."
+        }
+      ]
+    },
+    {
+      "slug": "marriage-and-family",
+      "cluster": "life",
+      "icon": "🏠",
+      "title_zh": "婚姻与家庭",
+      "title_en": "Marriage & Family",
+      "tagline_zh": "在创造圣约与基督舍己之爱中建造敬虔蒙福的家室",
+      "tagline_en": "Build faithful homes grounded in creation's covenant and Christ's love",
+      "keywords": [
+        "婚姻",
+        "家庭",
+        "夫妻",
+        "儿女",
+        "亲子",
+        "marriage",
+        "family",
+        "home"
+      ],
+      "bible_synthesis_zh": "婚姻与家庭并非后天社会契约，而是上帝起初亲自设立的圣洁制度。创世记记述上帝造夏娃领归亚当、二人成为一体，申命记吩咐将主话殷勤教导儿女，诗篇一二七篇宣告家室建造与儿女产业尽出耶和华赐福；福音书中耶稣重申上帝配合不可分开并亲临迦拿婚筵赐福；以弗所书更以基督爱教会舍己之爱升华夫妻与亲子伦理，使家成为见证福音的圣所。",
+      "bible_synthesis_en": "God instituted one-flesh marriage at creation, tasked families in Deuteronomy to teach His Word, and blessed homes in Psalm 127. Jesus upheld marriage and graced Cana, while Ephesians models home life on Christ and His Church.",
+      "calvin_synthesis_zh": "加尔文极力捍卫婚姻的尊贵与圣洁：他在创世记二章强调上帝亲自把夏娃领到亚当面前，轻看婚姻无异于冒犯创立者，且“二人一体”断然定罪多妻；在诗篇一二七篇提醒家业仰赖主福却绝非教人如木头怠惰；在马太十九章赞美主既固守婚约又抱婴孩祝福；在以弗所书五至六章更指出丈夫若不爱妻便违背一体常理，父母亦当温和养育免令儿女灰心。",
+      "calvin_synthesis_en": "Calvin defends marriage as God's sacred ordinance against polygamy and arbitrary divorce. He pairs trust in God's blessing with diligence, urges gentle parenting, and grounds marital love in Christ and the Church.",
+      "calvin_quote_zh": "上帝既是婚姻的亲自创立者与守护者，轻看或羞辱婚姻无异于冒犯这位主。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 2,
+          "verse": 21,
+          "verseEnd": 24,
+          "role_zh": "创世立婚",
+          "role_en": "Creation Ordinance",
+          "note_zh": "上帝取肋造女领归亚当并定二人成为一体；加尔文指出夫妻联合居人伦之首，从起初便定罪一切多妻恶俗。",
+          "note_en": "Calvin hails one-flesh union as the highest human bond, divinely instituted from the start and condemning polygamy."
+        },
+        {
+          "bookId": "DEU",
+          "chapter": 6,
+          "verse": 6,
+          "verseEnd": 9,
+          "role_zh": "家传圣言",
+          "role_en": "Household Teaching",
+          "note_zh": "无论坐卧行止皆将主诫命殷勤教导儿女；加尔文强调唯有将圣言铭刻心版并传予子孙，纯正敬拜方不致失落。",
+          "note_en": "Calvin stresses engraving God's Word on heart and household to hand pure, undivided worship down to the next generation."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 127,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "主建家室",
+          "role_en": "Lord Builds the House",
+          "note_zh": "若非耶和华建造家室、赐下儿女，人劳力皆徒然；加尔文辨明此诗击碎自恃狂妄，却呼召人勤勉尽责并求主赐福。",
+          "note_en": "Calvin notes this psalm crushes proud self-reliance without encouraging lazy passivity, calling homes to humble work."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 19,
+          "verse": 4,
+          "verseEnd": 6,
+          "role_zh": "圣洁婚约",
+          "role_en": "Sacred Bond",
+          "note_zh": "耶稣援引创世记重申上帝配合的人不可分开；加尔文指出主以此约束丈夫休妻任性，亦纠正门徒宁不娶的偏激。",
+          "note_en": "Calvin notes Christ upholds creation's sacred knot to restrain capricious divorce and correct rash disdain for marriage."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 2,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "迦拿赐福",
+          "role_en": "Cana Wedding",
+          "note_zh": "耶稣应邀赴迦拿婚筵并行首件奇事；加尔文指出缺酒乃上帝护理安排，马利亚则谦卑退居一旁，将众人单引向主。",
+          "note_en": "Calvin sees providence in Cana's shortage for Christ's first sign, praising Mary for pointing servants solely to Him."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 5,
+          "verse": 25,
+          "verseEnd": 29,
+          "role_zh": "基督之爱",
+          "role_en": "Sacrificial Love",
+          "note_zh": "丈夫当如基督为教会舍己般爱护保养妻子；加尔文直指婚姻既使二人为一体，丈夫不爱妻子实乃违背常理的怪举。",
+          "note_en": "Modeling marriage on Christ and the Church, Calvin writes that failing to love one's wife contradicts one-flesh nature."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 6,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "亲子之道",
+          "role_en": "Parent & Child",
+          "note_zh": "儿女按主旨孝敬顺从，父亲照主警戒养育不激怒；加尔文指出顺服是孝敬实证，同时劝父戒除苛严免令儿女灰心。",
+          "note_en": "Calvin notes obedience proves filial honor while warning fathers against harsh severity that crushes children's spirits."
+        }
+      ]
+    },
+    {
+      "slug": "work-and-calling",
+      "cluster": "life",
+      "icon": "⚒",
+      "title_zh": "工作与呼召",
+      "title_en": "Work & Calling",
+      "tagline_zh": "视日常职分为上帝管家托付，以忠心和喜乐凡事为主而作",
+      "tagline_en": "Embrace daily vocation as God's stewardship, working heartily for Christ",
+      "keywords": [
+        "工作",
+        "呼召",
+        "职分",
+        "管家",
+        "恩赐",
+        "work",
+        "calling",
+        "vocation"
+      ],
+      "bible_synthesis_zh": "圣经赋予人类日常劳动以崇高尊严。劳动并非堕落后的咒诅——创世记二章早在伊甸园便命亚当耕种看守，约瑟在埃及为奴仍以忠勤显出上帝同在，摩西在诗篇九十篇祈求主坚立人手所作之工；福音书中耶稣以才干比喻嘉奖良善忠心仆人；保罗书信更打破圣俗二元，教导各人安守蒙召身份、按恩赐彼此服事，无论作什么皆发自内心像是为主而作。",
+      "bible_synthesis_en": "Work predates the Fall in Eden's garden charge, shines in Joseph's faithful stewardship and Moses' prayer for established labor, earns Christ's commendation of faithful servants, and becomes heartfelt service to Christ in Paul's Epistles.",
+      "calvin_synthesis_zh": "加尔文是“天职观”的集大成者：他在创世记二章强调人受造是为喜乐勤劳而非吃喝沉睡，“看守”更教人自视为上帝管家珍惜万物；释约瑟事奉波提乏时指明得主喜悦胜过世俗致富；在罗马书十二章称谦卑为人生调节者，借互助分工维系教会；在哥林多前书七章与歌罗西书三章安慰卑微职分者，申明凡忠心尽责皆蒙上帝悦纳如事奉基督。",
+      "calvin_synthesis_en": "Calvin champions godly vocation: humanity was created for joyful stewardship rather than idleness, humility coordinates mutual gifts, and even humble stations become acceptable worship when performed faithfully as service to Christ.",
+      "calvin_quote_zh": "人受造非为吃喝沉睡，各人当以所拥有一切为上帝管家，善加保守而不糟蹋。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 2,
+          "verse": 15,
+          "verseEnd": 15,
+          "role_zh": "伊甸托付",
+          "role_en": "Edenic Stewardship",
+          "note_zh": "上帝安置亚当在伊甸耕种看守；加尔文指出堕落前劳作本满喜乐无苦，“看守”更教信徒作上帝忠信管家。",
+          "note_en": "Calvin stresses pre-Fall labor was joyful and 'keeping' teaches every believer to act as God's accountable steward."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 39,
+          "verse": 2,
+          "verseEnd": 5,
+          "role_zh": "职场见证",
+          "role_en": "Faithful Service",
+          "note_zh": "约瑟在波提乏家凡事亨通令外邦主人见主同在；加尔文指出约瑟得主喜悦本身，远比主人因他致富更为有福。",
+          "note_en": "Even pagan Potiphar saw God's grace in Joseph's work; Calvin notes God's favor mattered far more than earthly profit."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 90,
+          "verse": 16,
+          "verseEnd": 17,
+          "role_zh": "坚立手作",
+          "role_en": "Established Labor",
+          "note_zh": "摩西在人生短促叹息中祈求主坚立手作之工；加尔文指出摩西先以选民特恩抚慰百姓，凭收养之爱求主常存赐福。",
+          "note_en": "Amid mortal brevity, Moses prays God establish our hands' work; Calvin sees covenant love anchoring lasting fruit."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 25,
+          "verse": 21,
+          "verseEnd": 23,
+          "role_zh": "忠心良仆",
+          "role_en": "Faithful Steward",
+          "note_zh": "主人嘉奖在小事上忠心的仆人同享喜乐；加尔文指出才干比喻旨在激励敬虔尽责，绝不可妄解为上帝苛酷或赚取功德。",
+          "note_en": "Calvin reads the talents parable as spurring faithful diligence, rejecting harsh views of God or works-merit."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 12,
+          "verse": 6,
+          "verseEnd": 8,
+          "role_zh": "恩赐分工",
+          "role_en": "Varied Gifts",
+          "note_zh": "各按所得恩典专心服事、教导、施舍与治理；加尔文赞叹上帝使无人独全，借谦卑分工与彼此施受维系团契。",
+          "note_en": "Calvin observes God made no one self-sufficient, uniting believers through humble stewardship of complementary gifts."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 7,
+          "verse": 17,
+          "verseEnd": 20,
+          "role_zh": "安守呼召",
+          "role_en": "Abiding in Calling",
+          "note_zh": "各人照主分派与呼召安守身份遵行诫命；加尔文安慰身处卑微岗位的信徒无需因外在身份忧虑，皆可专心事主。",
+          "note_en": "Calvin consoles believers in lowly stations not to fret over outward status, since every lawful calling serves God."
+        },
+        {
+          "bookId": "COL",
+          "chapter": 3,
+          "verse": 23,
+          "verseEnd": 24,
+          "role_zh": "为主而作",
+          "role_en": "Heartily for Christ",
+          "note_zh": "凡事发自内心像是为主而作、仰望天上基业；加尔文强调圣灵更新全人，使日常家庭与主仆本分尽成事奉基督。",
+          "note_en": "Calvin stresses Spirit-led renewal transforms ordinary household and workplace duties into genuine service to Christ."
+        }
+      ]
+    },
+    {
+      "slug": "creation-and-providence",
+      "cluster": "faith",
+      "icon": "🌍",
+      "title_zh": "创造与上帝的护理",
+      "title_en": "Creation & Providence",
+      "tagline_zh": "宇宙万有皆出圣道创造，每刻受天父智慧主权精准托住",
+      "tagline_en": "All things are made through the Word and sustained by fatherly providence",
+      "keywords": [
+        "创造",
+        "护理",
+        "主权",
+        "受造界",
+        "天父看顾",
+        "creation",
+        "providence",
+        "sovereignty"
+      ],
+      "bible_synthesis_zh": "圣经开宗明义宣告太初上帝创造天地，并按己形像造人、赋予治理大地的尊贵使命；诗篇十九与一〇四篇高歌诸天述说上帝荣耀、万兽仰望主按时供养；福音书中耶稣见证圣道创造维系万有，连一只麻雀掉落亦不离天父许可；罗马书则既借受造明镜显明上帝永能使人无可推诿，更以万事互相效力坚固蒙召爱主之人的确据。",
+      "bible_synthesis_en": "Scripture opens with creation by God's Word and humanity in His image, celebrates cosmic glory and daily sustenance in Psalms, reveals the Word upholding all and numbering every hair in the Gospels, and crowns providence in Romans 8:28.",
+      "calvin_synthesis_zh": "加尔文称世界为瞻仰上帝荣耀的剧场与明镜：他在创世记一章阐明摩西迁就感官而非作天文思辨，万有全赖圣灵运行存立，造人前的“商议”更显人类尊贵；在诗篇一〇四篇警示勿妄窥上帝赤裸威严，当借创造外袍认识慈父；在约翰一章与罗马一章辨明自然启示仅使人无可推诿，救恩仍须凭信归向基督，而在罗马八章二十八节见主把十架与救恩连成必然锁链。",
+      "calvin_synthesis_en": "Calvin calls creation the mirror of God's glory clothed in fatherly care. While Moses accommodates our senses and nature leaves all inexcusable, saving faith trusts the eternal Word who links every trial to glory.",
+      "calvin_quote_zh": "妄想直窥上帝隐秘本质纯属愚妄，我们当借着祂披戴创造外袍的大工来认识祂。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 1,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "起初创造",
+          "role_en": "Creation Ex Nihilo",
+          "note_zh": "上帝借圣道创光、圣灵运行渊面并看所造为好；加尔文驳斥异端，指万物全赖圣灵维系，主看为好更为人立赞美准则。",
+          "note_en": "Calvin affirms creation by the eternal Word sustained by the Spirit, setting God's 'good' as our rule of grateful awe."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 1,
+          "verse": 26,
+          "verseEnd": 28,
+          "role_zh": "上帝形像",
+          "role_en": "Image of God",
+          "note_zh": "上帝郑重“商议”按己形像造男造女并赐福治理；加尔文指出同出一源旨在培植人类如骨肉般和睦相爱。",
+          "note_en": "Calvin notes God's solemn counsel honors human dignity, while our common origin fosters brotherly concord."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 19,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "诸天述说",
+          "role_en": "Heavens Declare",
+          "note_zh": "穹苍日夜无声传扬上帝作为遍及地极；加尔文视诸天为涵盖全受造界的明镜，引领世人仰望造物主荣耀。",
+          "note_en": "Calvin reads the heavens as synecdoche for all creation—a bright mirror displaying God's wisdom and glory."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 104,
+          "verse": 24,
+          "verseEnd": 28,
+          "role_zh": "智慧供养",
+          "role_en": "Daily Sustenance",
+          "note_zh": "万物充满大地皆仰望主按时赐粮饱足；加尔文教导莫妄窥赤裸威严，而当从受造界慈父般的供养中颂赞上帝。",
+          "note_en": "Calvin warns against prying into God's naked essence, urging us to praise His fatherly care clothed in creation."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 10,
+          "verse": 29,
+          "verseEnd": 31,
+          "role_zh": "微末看顾",
+          "role_en": "Sparrow Care",
+          "note_zh": "无天父许可麻雀不落、头发尽被数过；加尔文将此细致护理连于逼迫安慰，使门徒胜过恐惧坦然认信。",
+          "note_en": "Linking the Father's detailed care to trials, Calvin shows promised divine presence empowers fearless public confession."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 1,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "圣道维系",
+          "role_en": "Word Sustains",
+          "note_zh": "万物皆借太初之道受造、生命与光照尽在其中；加尔文指出基督不仅创世，更借有序自然护理托住万有。",
+          "note_en": "Calvin notes the eternal Word both created all things and continuously upholds life and light by ordered providence."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 1,
+          "verse": 19,
+          "verseEnd": 20,
+          "role_zh": "创造明镜",
+          "role_en": "Creation Mirror",
+          "note_zh": "受造界明明显出上帝永能本性叫人无可推诿；加尔文严格区分这种自然认知与唯借福音得着的救赎真知。",
+          "note_en": "Calling creation a mirror of eternal power, Calvin sharply separates excuse-removing awareness from saving knowledge."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 28,
+          "verseEnd": 28,
+          "role_zh": "万事效力",
+          "role_en": "All for Good",
+          "note_zh": "上帝使万事互相效力叫爱主蒙召者得益处；加尔文指出主以属天定旨把背负十架与最终救恩连成必然锁链。",
+          "note_en": "Calvin teaches God's heavenly decree chains cross-bearing to final salvation, turning every trial to believers' good."
+        }
+      ]
+    },
+    {
+      "slug": "sin-and-the-fall",
+      "cluster": "faith",
+      "icon": "⚖",
+      "title_zh": "罪与人性的败坏",
+      "title_en": "Sin & the Fall",
+      "tagline_zh": "正视始祖堕落带来的全人败坏与罪奴光景，彻底弃绝自义",
+      "tagline_en": "Face humanity's radical corruption in Adam and abandon every self-boast",
+      "keywords": [
+        "罪",
+        "堕落",
+        "原罪",
+        "败坏",
+        "罪奴",
+        "sin",
+        "fall",
+        "depravity"
+      ],
+      "bible_synthesis_zh": "圣经以毫不粉饰的诚实诊断人类悲剧的根源。创世记记述始祖离信背叛、以叶遮羞并招致全地败坏，诗篇五十一篇坦言自成胎便有罪，耶利米哀叹人心诡诈难测；约翰福音中耶稣揭破“凡犯罪的就是罪的奴仆”，唯借儿子方得真自由；保罗在罗马书与以弗所书更宣判普世无一义人，罪借亚当一人蔓延为死，世人生来死在过犯中、唯待主恩拯救。",
+      "bible_synthesis_en": "Scripture diagnoses human ruin honestly: from Eden's rebellion, Genesis 6's corrupt heart, Psalm 51's inbred sin, and Jeremiah's deceitful heart to Jesus exposing bondage to sin and Paul declaring all dead in Adam and wholly under sin.",
+      "calvin_synthesis_zh": "加尔文透彻剖析罪的本质与普世辖制：他在创世记三章指明堕落始于失落对圣言的信心，败坏随即浸透灵魂与身体，而无花果叶暴露世人惯以脆弱借口掩罪；释约翰福音八章时讽刺罪人背负罪孽越重越狂吹“自由意志”，实则甘心作罪奴；在罗马书三与五章更阐明离了认识上帝一切学问皆空，原罪遗传自亚当，使一切善行唯成重生的果子。",
+      "calvin_synthesis_en": "Calvin traces the Fall to abandoning faith in God's Word, corrupting soul and body. He exposes boasting of 'free will' amid voluntary bondage to sin, affirms inherited Adamic guilt, and strips away every excuse.",
+      "calvin_quote_zh": "对上帝圣言的信心原是心灵最佳守卫，心一离信，败坏立时浸透灵魂与身体。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 3,
+          "verse": 6,
+          "verseEnd": 8,
+          "role_zh": "始祖堕落",
+          "role_en": "Eden's Rebellion",
+          "note_zh": "夏娃动心食果后编叶遮羞、躲避主声；加尔文指明失信瞬间败坏全人，人总用脆弱托辞掩罪直待主声震撼良心。",
+          "note_en": "Calvin traces corruption to abandoning faith in God's Word; fig leaves show sinners hiding until God pierces conscience."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 6,
+          "verse": 5,
+          "verseEnd": 6,
+          "role_zh": "败坏深重",
+          "role_en": "Pervasive Evil",
+          "note_zh": "人心终日所思尽恶、耶和华见而忧伤；加尔文解拟人法显主长久忍耐，亦照出人离了圣灵后的败坏真相。",
+          "note_en": "Explaining God's 'grief' anthropopathically, Calvin notes this exposes human ruin apart from the Spirit after patience."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 51,
+          "verse": 3,
+          "verseEnd": 5,
+          "role_zh": "罪性根源",
+          "role_en": "Inbred Sin",
+          "note_zh": "大卫承认自母腹成胎便有罪、唯独得罪上帝；加尔文叹连杰出圣徒尚且昏睡逾年，足见撒但迷惑与人性软弱之深。",
+          "note_en": "David traces sin back to conception; Calvin observes even great saints fall into deep stupor until awakened by mercy."
+        },
+        {
+          "bookId": "JER",
+          "chapter": 17,
+          "verse": 9,
+          "verseEnd": 10,
+          "role_zh": "人心诡诈",
+          "role_en": "Deceitful Heart",
+          "note_zh": "人心诡诈难测唯耶和华鉴察肺腑；加尔文提醒勿断章取义，须紧扣揭露世人离弃上帝、妄恃血肉的上下文。",
+          "note_en": "Warning against isolating v.9 from context, Calvin ties the deceitful heart to exposing false confidence in human flesh."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 8,
+          "verse": 34,
+          "verseEnd": 36,
+          "role_zh": "罪的奴仆",
+          "role_en": "Slaves to Sin",
+          "note_zh": "凡犯罪者皆为罪奴，唯子释放方真自由；加尔文指出世人罪孽越重越狂吹自由意志，其奴役却是甘心自愿的。",
+          "note_en": "Calvin notes sinners boast loudest of 'free will' while willingly enslaved to sin until freed by adoption in the Son."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 3,
+          "verse": 10,
+          "verseEnd": 12,
+          "role_zh": "普世定罪",
+          "role_en": "Universal Guilt",
+          "note_zh": "无一义人、无一寻求上帝或行善者；加尔文指出缺乏认识上帝，纵博通一切学术技艺皆属虚空，并生冷酷自私。",
+          "note_en": "Calvin stresses that without knowing God, all arts and learning ring hollow and humanity unravels into selfish cruelty."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 5,
+          "verse": 12,
+          "verseEnd": 14,
+          "role_zh": "亚当原罪",
+          "role_en": "Adam & Death",
+          "note_zh": "罪与死借亚当一人蔓延至成文律法前的万民；加尔文阐明此乃遗传原罪，唯认清在亚当里所失才明基督所赐之丰。",
+          "note_en": "Calvin affirms hereditary original sin from Adam, noting we grasp Christ's riches only by seeing what we lost in Adam."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 2,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "死在过犯",
+          "role_en": "Dead in Sin",
+          "note_zh": "人生来随从肉体私欲、死在罪中本为可怒之子；加尔文以此彻底排除自夸，显明新生命全赖富于怜悯的上帝。",
+          "note_en": "Being dead in trespasses leaves zero merit; Calvin magnifies God's rich mercy making sinners alive in Christ."
+        }
+      ]
+    },
+    {
+      "slug": "justification-by-faith",
+      "cluster": "faith",
+      "icon": "📜",
+      "title_zh": "因信称义",
+      "title_en": "Justification by Faith",
+      "tagline_zh": "不靠律法行为功德，单凭信心在基督里白白得享上帝算为义",
+      "tagline_en": "Counted righteous freely in Christ through faith alone, apart from works",
+      "keywords": [
+        "因信称义",
+        "称义",
+        "信心",
+        "公义",
+        "归算",
+        "justification",
+        "faith",
+        "righteousness"
+      ],
+      "bible_synthesis_zh": "因信称义贯穿整本圣经，绝非新约突现的新说。创世记早已宣告亚伯拉罕信耶和华就被算为义，哈巴谷书更明言义人必因信得生；约翰福音宣告父因爱赐下独生子，凡信祂者当下便不被定罪；保罗在罗马书、加拉太书与腓立比书则系统确立：上帝的义在律法行为以外显明，人靠基督挽回祭宝血白白称义，丢弃一切自义如粪土，单单得着从上帝而来的基督之义。",
+      "bible_synthesis_en": "Justification by faith runs across all Scripture: Abraham's credited faith and Habakkuk's living faith find fulfillment in John's 'not condemned' and Paul's triumphant proclamation of free righteousness in Christ apart from legal works.",
+      "calvin_synthesis_zh": "加尔文视因信称义为宗教存立的枢纽，在罗马书三至四章剖析得尤为透彻：上帝怜悯是称义动力因、基督宝血是质料因，且必须在天庭审判台前衡量而非世俗法庭。他辨明保罗排斥的是一切靠行为邀功的雇工心态而非热心行善，信心之所以称义并非因信本身是功德，而是作为无功罪人的避难所，领受并披戴基督白白赐下的完全公义。",
+      "calvin_synthesis_en": "Calvin places justification at heaven's tribunal with God's mercy as efficient cause and Christ's blood as material cause. Excluding mercenary works-merit, he calls faith the works-destitute sinner's asylum receiving Christ's righteousness.",
+      "calvin_quote_zh": "因信称义乃是毫无善功之罪人的避难所，信心称义非因己功，乃因披戴基督的义。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 15,
+          "verse": 5,
+          "verseEnd": 6,
+          "role_zh": "先祖典范",
+          "role_en": "Abraham's Faith",
+          "note_zh": "亚伯拉罕仰望繁星信主便被算为义；加尔文赞保罗高举火炬照亮本节普世归算之义，戳破撒但历代扭曲。",
+          "note_en": "Calvin praises Paul for holding up a torch to illuminate universal imputed righteousness in Abraham's credited faith."
+        },
+        {
+          "bookId": "HAB",
+          "chapter": 2,
+          "verse": 4,
+          "verseEnd": 4,
+          "role_zh": "先知明训",
+          "role_en": "Prophetic Axiom",
+          "note_zh": "骄傲人心术不正、义人却必靠信心而活；加尔文指出在迷惘无路时，人唯独安息在上帝恩典里方享平静。",
+          "note_en": "Calvin notes that in bewildering turmoil, resting solely in God's grace brings peace while pride invites ruin."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 3,
+          "verse": 16,
+          "verseEnd": 18,
+          "role_zh": "信免定罪",
+          "role_en": "No Condemnation",
+          "note_zh": "天父因爱赐子叫信者不被定罪反得永生；加尔文指出反复宣告免定罪，是为叫良心摆脱战兢惊恐、安息于父爱。",
+          "note_en": "Calvin stresses Christ repeatedly declares believers uncondemned, freeing trembling consciences to rest in God's love."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 3,
+          "verse": 21,
+          "verseEnd": 25,
+          "role_zh": "称义核心",
+          "role_en": "Core Manifesto",
+          "note_zh": "上帝的义在律法外借信基督与挽回祭宝血显明；加尔文盛赞本段乃全经最透彻之文，明示怜悯为动力因、宝血为质料因。",
+          "note_en": "Calling this Scripture's clearest justification text, Calvin names God's mercy efficient and Christ's blood material."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 4,
+          "verse": 3,
+          "verseEnd": 5,
+          "role_zh": "恩典归算",
+          "role_en": "Imputed Grace",
+          "note_zh": "不靠作工单信称罪人为义的上帝即算为义；加尔文辨明保罗排斥雇工邀功心态，信心称义唯因领受基督恩宠。",
+          "note_en": "Calvin clarifies Paul excludes mercenary wage-seeking—not good deeds—since faith justifies by receiving Christ's favor."
+        },
+        {
+          "bookId": "GAL",
+          "chapter": 2,
+          "verse": 16,
+          "verseEnd": 16,
+          "role_zh": "唯独因信",
+          "role_en": "Faith Alone",
+          "note_zh": "无人能靠行律法称义，唯靠信耶稣基督；加尔文以枝条接枝树根作喻，警告切莫借律法功德废弃上帝白白的恩典。",
+          "note_en": "Calvin pictures believers grafted into Christ's death like branches drawing root life, never voiding free grace."
+        },
+        {
+          "bookId": "PHP",
+          "chapter": 3,
+          "verse": 8,
+          "verseEnd": 9,
+          "role_zh": "基督之义",
+          "role_en": "Christ's Righteousness",
+          "note_zh": "保罗看万事如粪土，单求因信从上帝而来的义；加尔文比作商贾抛弃重货保命，勉人丢弃自义亲历复活大能。",
+          "note_en": "Like a merchant jettisoning cargo to live, Calvin urges casting off self-righteousness to gain Christ's righteousness."
+        }
+      ]
+    },
+    {
+      "slug": "grace-and-election",
+      "cluster": "faith",
+      "icon": "👑",
+      "title_zh": "恩典与拣选",
+      "title_en": "Grace & Election",
+      "tagline_zh": "在创世前白白的拣选之爱里，得着永不动摇的救恩确据",
+      "tagline_en": "Find unshakable assurance in God's free, eternal choosing love in Christ",
+      "keywords": [
+        "恩典",
+        "拣选",
+        "预定",
+        "救恩确据",
+        "怜悯",
+        "grace",
+        "election",
+        "predestination"
+      ],
+      "bible_synthesis_zh": "圣经将救恩的最终源头追溯至上帝自由而白白的怜悯。申命记早已宣告耶和华拣选人数稀少的以色列绝非因他们强盛，单因祂爱他们并守约；约翰福音中耶稣明言“不是你们拣选了我”，凡父赐给祂的必来就祂、一个也不失落；罗马书与以弗所书更展现从创世前在基督里拣选、呼召、称义到得荣耀的救恩金链，显明得救全本乎恩，绝非出于人的意愿奔跑或行为夸口。",
+      "bible_synthesis_en": "Scripture traces salvation to God's free love: Deuteronomy's choosing tiny Israel, Jesus declaring 'I chose you' and keeping every sheep the Father gives, Romans' golden chain of sovereign mercy, and Ephesians' eternal adoption in Christ.",
+      "calvin_synthesis_zh": "加尔文论拣选充满牧养敬畏与基督中心：他在约翰福音六章四十节直指永恒拣选唯独在信靠基督的福音里印证，凡离基督好奇刺探预定者实乃违背主旨；在约翰十五章击碎“恩典与人意协力”之谬；在罗马书八至九章澄清“预先知道”绝非被动预见，怜悯绝不受人奔跑束缚；在以弗所书一至二章则以“上帝荣耀得称赞”为救恩终极目的，并证善行乃重生果子。",
+      "calvin_synthesis_en": "Calvin keeps election pastoral and Christ-centered: prying into predestination outside Christ defies God's will, 'foreknew' means electing love rather than passive foresight, and every good work is rebirth's fruit to God's glory.",
+      "calvin_quote_zh": "谁若不满足于基督反好奇刺探永恒预定，便是违背上帝借信基督救人的旨意。",
+      "passages": [
+        {
+          "bookId": "DEU",
+          "chapter": 7,
+          "verse": 7,
+          "verseEnd": 8,
+          "role_zh": "无故之爱",
+          "role_en": "Free Choosing Love",
+          "note_zh": "上帝拣选人数最少的以色列单因爱与誓约；加尔文指出其人口稀少正反衬上帝无条件白白的拣选之爱。",
+          "note_en": "Calvin notes Israel's smallness magnifies God's wholly unconditioned, gratuitous electing love rooted in His promise."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 6,
+          "verse": 37,
+          "verseEnd": 40,
+          "role_zh": "保守到底",
+          "role_en": "Kept Until Last Day",
+          "note_zh": "父赐给基督的必来且永不失落，信子者必得永生；加尔文强调基督保守直到末日，切莫离基督刺探永恒预定。",
+          "note_en": "Calvin stresses Christ keeps the elect to the last day and warns never to pry into predestination outside Christ."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 15,
+          "verse": 16,
+          "verseEnd": 16,
+          "role_zh": "主先拣选",
+          "role_en": "I Chose You",
+          "note_zh": "不是门徒先拣选主，乃主拣选并派他们结长存果子；加尔文指此句彻底击碎恩典与人意协力之谬，显明主先寻人。",
+          "note_en": "Calvin says this contrast shatters synergism: none seek Christ unless first sought, chosen, and armed by His grace."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 29,
+          "verseEnd": 30,
+          "role_zh": "救恩金链",
+          "role_en": "Golden Chain",
+          "note_zh": "预知、预定效法基督、呼召、称义与得荣环环相扣；加尔文澄清“预知”乃拣选恩爱而非被动预见，十架直通荣耀。",
+          "note_en": "Clarifying 'foreknew' as electing love rather than passive foresight, Calvin binds cross-bearing unbreakably to glory."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 9,
+          "verse": 14,
+          "verseEnd": 16,
+          "role_zh": "主权怜悯",
+          "role_en": "Sovereign Mercy",
+          "note_zh": "拣选不在乎人立志奔跑，单在乎施怜悯的上帝；加尔文坦言此道如理智迷宫，却见证主怜悯绝对自由不受束缚。",
+          "note_en": "Admitting predestination feels like a labyrinth to reason, Calvin affirms God's mercy owes nothing to human willing."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 1,
+          "verse": 3,
+          "verseEnd": 6,
+          "role_zh": "创世前选",
+          "role_en": "Chosen Before Time",
+          "note_zh": "创世前已在基督里蒙选得儿女名分，使主恩得颂赞；加尔文阐明保罗宣讲永恒拣选全为高举上帝荣耀与教会安慰。",
+          "note_en": "Calvin explains Paul preaches eternal adoption in Christ to exalt God's glorious grace and comfort the Church."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 2,
+          "verse": 8,
+          "verseEnd": 10,
+          "role_zh": "本乎恩典",
+          "role_en": "Saved by Grace",
+          "note_zh": "得救本乎恩也因着信，连善工亦是主在基督里造就的；加尔文以此反证一切善行本是重生果子，毫无功德可夸。",
+          "note_en": "Calvin argues from 'His workmanship' that good works are fruits of rebirth, leaving zero ground for human boasting."
+        }
+      ]
+    },
+    {
+      "slug": "christ-person-and-cross",
+      "cluster": "faith",
+      "icon": "✝",
+      "title_zh": "基督的位格与十架",
+      "title_en": "Christ's Person & Cross",
+      "tagline_zh": "永恒圣道真实道成肉身，在十架上一次献祭完满成就救恩",
+      "tagline_en": "The eternal Word took true flesh and perfected salvation once on the cross",
+      "keywords": [
+        "基督",
+        "道成肉身",
+        "十字架",
+        "挽回祭",
+        "中保",
+        "Christ",
+        "incarnation",
+        "cross"
+      ],
+      "bible_synthesis_zh": "整本圣经的中心焦点正是神人二性的独一中保耶稣基督。创世记三章十五节早已预告女人的后裔打伤蛇头，诗篇二十二篇生动预表受苦弥赛亚手脚被扎与分衣；约翰福音高唱太初之道真实成为肉身，并在十架上发出凯旋宣告“成了”；使徒书信更详述上帝设立基督作挽回祭，使无罪的替我们成为罪，让一切丰盛居住在祂里面，借真实血肉摧毁掌死权的魔鬼。",
+      "bible_synthesis_en": "All Scripture centers on the God-man Mediator: promised in Genesis 3:15 and prefigured in Psalm 22, the eternal Word became real flesh and cried 'It is finished!' on the cross—our propitiation, sin-bearer, fullness, and High Priest.",
+      "calvin_synthesis_zh": "加尔文坚持救恩的每一分皆尽在基督丰满里，绝不可向别处旁求：他在约翰一章十四节赞叹永恒之道真实披戴人性，粉碎虚幻影象之异端；在约翰十九章三十节强调“成了”宣告救恩全盘完满蕴含于基督之死与复活，绝无丝毫补足余地；在歌罗西书一章与希伯来书二章则高举基督远超天使，既显明不能见之上帝，更借真实血肉成为慈悲忠信的大祭司。",
+      "calvin_synthesis_en": "Calvin insists every part of salvation dwells in Christ's fullness alone: the eternal Word assumed real flesh, His cry 'It is finished' leaves zero room for human supplements, and sharing our blood makes Him our merciful High Priest.",
+      "calvin_quote_zh": "人类救恩的全部成全皆完满蕴含于基督之中，绝不可在祂以外另寻丝毫补足。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 3,
+          "verse": 15,
+          "verseEnd": 15,
+          "role_zh": "原始福音",
+          "role_en": "First Gospel",
+          "note_zh": "女人的后裔必伤蛇头的应许在堕落当场响起；加尔文指出践踏撒但之福归于全体教会，虽今生仅为争战开端。",
+          "note_en": "Calvin teaches the promise of crushing Satan belongs to the whole Church, crowned only after earthly conflict."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 22,
+          "verse": 14,
+          "verseEnd": 18,
+          "role_zh": "受苦预表",
+          "role_en": "Psalm of the Cross",
+          "note_zh": "大卫深渊呼号手脚被扎与拈阄分衣的景象；加尔文指出大卫先知性地预表基督必先历奇异降卑，方得天父高举。",
+          "note_en": "Calvin notes David prophetically prefigured Christ's astonishing humiliation preceding exaltation by the Father."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 1,
+          "verse": 14,
+          "verseEnd": 14,
+          "role_zh": "道成肉身",
+          "role_en": "Incarnation",
+          "note_zh": "道成为肉身住在人中间，满有恩典真理；加尔文赞叹约翰精炼宣告永恒之道真实披戴人性，驳斥幻影异端。",
+          "note_en": "Calvin admires John's crisp clarity declaring the eternal Word assumed real human flesh against docetic illusions."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 19,
+          "verse": 28,
+          "verseEnd": 30,
+          "role_zh": "十架成了",
+          "role_en": "It Is Finished",
+          "note_zh": "耶稣应验圣经后呼喊“成了”交付灵魂；加尔文强调救恩全部成全尽在基督之死与复活，绝不可另寻补足。",
+          "note_en": "Calvin stresses 'It is finished' means every part of salvation is perfected in Christ's death, forbidding supplements."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 3,
+          "verse": 24,
+          "verseEnd": 26,
+          "role_zh": "挽回宝血",
+          "role_en": "Propitiation",
+          "note_zh": "上帝凭美意预定并设立基督流血作挽回祭；加尔文指出此举既平息父怒，更将昔日影儿下的恩典公诸于世。",
+          "note_en": "Calvin praises God's initiative setting forth Christ's blood as propitiation, unveiling what OT shadows foretold."
+        },
+        {
+          "bookId": "2CO",
+          "chapter": 5,
+          "verse": 21,
+          "verseEnd": 21,
+          "role_zh": "代罪换义",
+          "role_en": "Great Exchange",
+          "note_zh": "上帝使无罪的基督担当我们的罪，使我们在祂里成为义；加尔文宣告舍此赎罪献祭，人绝无重蒙恩宠之路。",
+          "note_en": "Calvin declares Christ's sin-bearing exchange is the sole road to God's favor, melting every heart not harder than iron."
+        },
+        {
+          "bookId": "COL",
+          "chapter": 1,
+          "verse": 15,
+          "verseEnd": 19,
+          "role_zh": "至高丰盛",
+          "role_en": "Supreme Fullness",
+          "note_zh": "爱子是不能见之上帝真像，一切丰盛乐意住祂里面；加尔文强调受造天使皆退居其下，一切救恩要素尽藏基督。",
+          "note_en": "Calvin exalts Christ above every angel and creature—the sole mirror of the invisible God holding all saving fullness."
+        },
+        {
+          "bookId": "HEB",
+          "chapter": 2,
+          "verse": 14,
+          "verseEnd": 17,
+          "role_zh": "血肉中保",
+          "role_en": "Merciful Priest",
+          "note_zh": "基督同具血肉摧毁掌死权魔鬼，成为仁慈大祭司；加尔文指出祂越过天使披戴真实血肉情感，方能随时扶助软弱者。",
+          "note_en": "Passing by angels to share true flesh and feeling, Calvin notes Christ's tested humanity makes Him ever ready to aid us."
+        }
+      ]
+    },
+    {
+      "slug": "holy-spirit-and-sanctification",
+      "cluster": "faith",
+      "icon": "✨",
+      "title_zh": "圣灵与成圣",
+      "title_en": "Holy Spirit & Sanctification",
+      "tagline_zh": "借圣灵重生换去石心，结出属灵美果、一生追求圣洁更新",
+      "tagline_en": "Reborn by the Spirit with a heart of flesh to bear lasting holy fruit",
+      "keywords": [
+        "圣灵",
+        "重生",
+        "成圣",
+        "果子",
+        "圣洁",
+        "Holy Spirit",
+        "sanctification",
+        "regeneration"
+      ],
+      "bible_synthesis_zh": "救恩不仅赦免罪债，更借圣灵彻底更新堕落生命。旧约大卫祈求主造清洁的心、不收回圣灵，以西结宣告上帝除掉石心赐下肉心与新灵使人遵行律例；约翰福音中耶稣明言非从圣灵生不能进上帝之国，并应许差遣真理的护慰者永远内住；保罗与彼得更宣告基督的灵内住赐生命，领信徒钉死私欲、结出仁爱喜乐等圣灵果子，效法召我们的主活出圣洁。",
+      "bible_synthesis_en": "Salvation renews as well as pardons: Psalm 51 seeks a clean heart, Ezekiel promises a heart of flesh, John reveals Spirit-birth and the indwelling Helper, and the Epistles call Spirit-filled believers to bear holy fruit.",
+      "calvin_synthesis_zh": "加尔文素称“圣灵神学家”，把称义与成圣视作在基督里不可分割的双重恩典。他在约翰三章指明人从母腹只带肉体本性、非圣灵重生绝无进路，且水与灵不可割裂；在约翰十四章阐明离了圣灵保守人如孤儿全无行善之力；在罗马八章欢呼圣灵同属父子本质，哪怕一点星火已是胜死永生之种；在加拉太五章更强调一切美德皆属圣灵果子，自由必受爱心节制。",
+      "calvin_synthesis_en": "Calvin binds justification tightly to sanctification: flesh has zero entry to God's kingdom without Spirit-rebirth, apart from His care we are helpless orphans, and even a tiny spark of the Spirit seeds eternal life.",
+      "calvin_quote_zh": "哪怕今生仅蒙赐圣灵初熟的果子，圣灵的一点星火就已是胜过死亡的生命种子。",
+      "passages": [
+        {
+          "bookId": "PSA",
+          "chapter": 51,
+          "verse": 10,
+          "verseEnd": 12,
+          "role_zh": "求造新心",
+          "role_en": "Clean Heart",
+          "note_zh": "大卫求主造清洁心、更新正直灵并赐乐意顺服之灵；加尔文指出唯靠上帝无限慈爱与圣灵更新，方能摆脱罪污昏睡。",
+          "note_en": "Calvin notes David's plea for a clean heart proves only God's mercy and Spirit-renewal wake souls from sin's sleep."
+        },
+        {
+          "bookId": "EZK",
+          "chapter": 11,
+          "verse": 19,
+          "verseEnd": 20,
+          "role_zh": "石心换肉",
+          "role_en": "Heart of Flesh",
+          "note_zh": "主应许赐专一之心与新灵、除石心换肉心以遵典章；加尔文视此为恩约高光，彰显上帝借重生塑造顺服选民。",
+          "note_en": "Calvin treasures this covenant promise where God regenerates His elect, trading stone hearts for responsive obedience."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 3,
+          "verse": 5,
+          "verseEnd": 8,
+          "role_zh": "从灵重生",
+          "role_en": "Born of Spirit",
+          "note_zh": "肉体生的仍是肉体，须从水和圣灵生如风吹可感；加尔文指出新生命独出圣灵，动工虽奥秘莫测，大能却清晰可感。",
+          "note_en": "Calvin stresses water and Spirit cannot be split; mysterious as the wind, the Spirit's regenerating power is felt."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 14,
+          "verse": 16,
+          "verseEnd": 17,
+          "role_zh": "真理保惠",
+          "role_en": "Spirit of Truth",
+          "note_zh": "父应许赐下真理的护慰者常住门徒里面；加尔文指主既慰离愁更赐守道之力，且唯因圣灵内住人心方能认识祂。",
+          "note_en": "Calvin notes the Helper both comforts grief and empowers obedience, proving distinct personhood and inward illumination."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 9,
+          "verseEnd": 11,
+          "role_zh": "圣灵内住",
+          "role_en": "Indwelling Spirit",
+          "note_zh": "上帝的灵即基督的灵内住赐生并使必死身体复活；加尔文指此明证父子同一本质，圣灵一点星火即永生种子。",
+          "note_en": "Seeing 'Spirit of God' and 'of Christ' prove shared divinity, Calvin calls even a Spirit spark eternal life's seed."
+        },
+        {
+          "bookId": "GAL",
+          "chapter": 5,
+          "verse": 22,
+          "verseEnd": 25,
+          "role_zh": "圣灵美果",
+          "role_en": "Fruit of Spirit",
+          "note_zh": "属基督者钉死邪情私欲、顺从圣灵结出九种美果；加尔文指出一切美德尽出圣灵，且基督徒外在自由必受爱心节制。",
+          "note_en": "Calvin credits every virtue solely to the Spirit's fruit, teaching that conscience-freedom is governed by love."
+        },
+        {
+          "bookId": "1PE",
+          "chapter": 1,
+          "verse": 14,
+          "verseEnd": 16,
+          "role_zh": "圣洁呼召",
+          "role_en": "Call to Holiness",
+          "note_zh": "顺服儿女不当放纵旧欲，乃效法圣洁之主在一切事上圣洁；加尔文指出蒙宝血重赎与真道重生者必脱虚妄活出顺服。",
+          "note_en": "Ransomed by Christ's blood and reborn by the living Word, Calvin urges believers to leave old folly for holiness."
+        }
+      ]
+    },
+    {
+      "slug": "covenant-and-promise",
+      "cluster": "faith",
+      "icon": "🌈",
+      "title_zh": "圣约与应许",
+      "title_en": "Covenant & Promise",
+      "tagline_zh": "上帝信实立约并借基督宝血成全，使一切应许在恩典中坚如磐石",
+      "tagline_en": "God's faithful covenant, sealed in Christ's blood, makes every promise sure",
+      "keywords": [
+        "圣约",
+        "应许",
+        "新约",
+        "恩约",
+        "彩虹",
+        "covenant",
+        "promise",
+        "new covenant"
+      ],
+      "bible_synthesis_zh": "圣约是贯穿整本圣经救赎历史的黄金主线。创世记展现上帝以彩虹立永约保全大地、召亚伯兰应许万族蒙福，并与他及后裔立永远之约；耶利米书在旧约破裂之际预告另立新约，把律法刻在人心并彻底赦罪；路加福音记下耶稣以宝血设立新约；罗马书与希伯来书更阐明应许本乎信以归于恩，基督作更美之约的中保，使万族儿女稳稳承受永恒基业。",
+      "bible_synthesis_en": "Covenant forms Scripture's golden thread: from Noah's rainbow and Abraham's everlasting blessing for all nations to Jeremiah's promised New Covenant, sealed in Christ's blood at the Supper and secured forever by faith in Romans and Hebrews.",
+      "calvin_synthesis_zh": "加尔文深切展现上帝立约的奇妙屈尊：他在创世记九章指出彩虹等圣礼记号绝不可脱离清晰话语，全赖圣灵大能坚固软弱信心；在创世记十二与十七章赞叹主如盟友与亚伯兰共患难，立永约更领人仰望更高天家；在罗马书四章斥责经院派把信心贬为动摇揣测，申明应许根植上帝良善坚如磐石；在耶利米三十一章与希伯来八章高举新约圣灵刻律于心之奇恩。",
+      "calvin_synthesis_en": "Calvin highlights God's condescension in covenant signs joined strictly to His preached Word. He grounds promise-certainty in grace alone against scholastic doubt, and exalts the New Covenant where the Spirit writes God's law on hearts.",
+      "calvin_quote_zh": "信心唯独建立在上帝的应许之上，而唯有真信心能结出顺服的果子。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 9,
+          "verse": 12,
+          "verseEnd": 16,
+          "role_zh": "彩虹永约",
+          "role_en": "Rainbow Sign",
+          "note_zh": "上帝放彩虹云中作永不灭世的立约记号；加尔文强调记号须连于清晰宣讲的话语，每见长虹即确信主永不忘约。",
+          "note_en": "Calvin stresses visible covenant signs never stand apart from preached Word, reassuring weak faith via the rainbow."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 12,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "万族蒙福",
+          "role_en": "Abrahamic Call",
+          "note_zh": "主呼召亚伯兰离乡并应许世上万族因他蒙福；加尔文赞叹主如平等君王订盟，并以应许扶持信心结出顺服之果。",
+          "note_en": "Calvin marvels at God stooping like an equal ally, attaching promise to command so faith can bear true obedience."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 17,
+          "verse": 7,
+          "verseEnd": 8,
+          "role_zh": "世世代代",
+          "role_en": "Everlasting Covenant",
+          "note_zh": "主立永远之约作亚伯拉罕及其后裔的上帝；加尔文指出反复应许作他们的上帝，旨在领圣民超越尘土仰望天家。",
+          "note_en": "Calvin notes God's repeated pledge to be their God lifts believers beyond earthly dust toward a heavenly heritage."
+        },
+        {
+          "bookId": "JER",
+          "chapter": 31,
+          "verse": 31,
+          "verseEnd": 34,
+          "role_zh": "新约预告",
+          "role_en": "New Covenant",
+          "note_zh": "主应许另立新约、把律法刻在心上并彻底赦罪；加尔文赞叹新约远胜僵死字句，因圣灵重生更新内在官能使人甘顺。",
+          "note_en": "Calvin hails the New Covenant over dead letter as the Spirit regenerates inner faculties for willing obedience."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 22,
+          "verse": 19,
+          "verseEnd": 20,
+          "role_zh": "宝血立约",
+          "role_en": "Blood of Covenant",
+          "note_zh": "耶稣以舍己之身与所流之血设立新约；加尔文指出“为你们舍的”至关重要，因基督一次受死方使肉身成生命之粮。",
+          "note_en": "Calvin stresses 'given for you': Christ's body becomes our bread of life solely through His once-for-all sacrifice."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 4,
+          "verse": 16,
+          "verseEnd": 18,
+          "role_zh": "恩约确据",
+          "role_en": "Certain Promise",
+          "note_zh": "应许本乎信归于恩，使之稳妥归给万族信心儿女；加尔文斥经院派把信心贬为怀疑揣测，励信心展翼飞越眼见。",
+          "note_en": "Refuting scholastic doubt as unbelief, Calvin notes faith anchors God's promise in grace above visible barriers."
+        },
+        {
+          "bookId": "HEB",
+          "chapter": 8,
+          "verse": 6,
+          "verseEnd": 10,
+          "role_zh": "更美中保",
+          "role_en": "Better Covenant",
+          "note_zh": "基督作更美之约的中保，将律法写在人心；加尔文阐明圣灵既光照心智认识主旨，又屈服心志顺从，旧约遂渐废止。",
+          "note_en": "Calvin highlights the New Covenant's heart: the Spirit illuminates minds to know God's will and bends hearts to obey."
+        }
+      ]
+    },
+    {
+      "slug": "law-and-gospel",
+      "cluster": "faith",
+      "icon": "📖",
+      "title_zh": "律法与福音",
+      "title_en": "Law & Gospel",
+      "tagline_zh": "明辨律法使人知罪与成全之义，唯独在福音基督里得生命与自由",
+      "tagline_en": "Distinguish Law's holy standard from Gospel grace fulfilled in Christ",
+      "keywords": [
+        "律法",
+        "福音",
+        "十诫",
+        "恩典",
+        "知罪",
+        "law",
+        "gospel",
+        "commandments"
+      ],
+      "bible_synthesis_zh": "圣经既绝不贬损上帝律法的圣洁，也从不将律法混同为称义之途。出埃及记以救赎恩典作十诫序言，诗篇十九篇赞美律法全备甘甜；登山宝训中耶稣宣告祂来并非废除乃要成全律法，约翰福音点明律法借摩西颁布、恩典真理则借耶稣基督而来；保罗在罗马书与加拉太书更阐明律法本是圣洁良善、使人知罪的监护师傅，终将罪人引向基督，在福音里得享真义与更新顺服。",
+      "bible_synthesis_en": "Scripture honors God's holy Law without confusing it with justification: Exodus opens with grace, Psalm 19 delights in Law, Jesus fulfills it, John contrasts Moses with Christ, and Paul shows Law leads to Christ.",
+      "calvin_synthesis_zh": "加尔文精准持守律法与福音的和谐与分辨：他在出埃及记二十章指出爱心为律法总归且十诫直探内心贪欲；在约翰一章十七节警示凡叫人止步于律法而不归基督的解经尽属错谬；在罗马书三与七章驳斥将律法行为窄化为礼仪，既以律法塞住自义之口，又借三词捍卫律法圣洁良善、申明致死乃罪而非律法；在加拉太书三章更强调律法绝不废弃先前白白的恩典应许。",
+      "calvin_synthesis_en": "Calvin holds Law and Gospel in clear harmony: the Decalogue probes inward desire, stopping at Law without reaching Christ errs, Law shuts every boastful mouth while remaining holy and good, and never annuls God's prior free promise.",
+      "calvin_quote_zh": "凡使人目光止步于律法本身、拦阻人归向基督的解经，都是错谬的。",
+      "passages": [
+        {
+          "bookId": "EXO",
+          "chapter": 20,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "十诫序言",
+          "role_en": "Decalogue Preface",
+          "note_zh": "上帝先宣告领民出埃及之救赎再颁独一敬拜之诫；加尔文指出爱心为律法总归，十诫更直探内心贪欲与纯洁敬拜。",
+          "note_en": "Calvin sums up the Decalogue in love, noting God's redeeming preface and commands probing inward desire and worship."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 19,
+          "verse": 7,
+          "verseEnd": 10,
+          "role_zh": "律法全备",
+          "role_en": "Perfect Law",
+          "note_zh": "耶和华律法全备苏醒人心、比精金蜂房蜜更甘甜；加尔文对比前半诸天明镜，高举圣言赐予选民更亲切清晰的启示。",
+          "note_en": "Contrasting Scripture with the starry sky, Calvin exalts God's written Law as a closer, clearer revelation."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 5,
+          "verse": 17,
+          "verseEnd": 20,
+          "role_zh": "成全律法",
+          "role_en": "Law Fulfilled",
+          "note_zh": "基督声明非废律法乃要成全，门徒之义必胜文士；加尔文指出主反驳文士污蔑福音毁律法，直指内心顺服之真义。",
+          "note_en": "Calvin notes Jesus refutes scribes claiming the Gospel ruins the Law, restoring its deep spiritual intent."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 1,
+          "verse": 17,
+          "verseEnd": 17,
+          "role_zh": "恩典真理",
+          "role_en": "Grace & Truth",
+          "note_zh": "律法借摩西颁布，恩典真理借耶稣基督而来；加尔文警告切莫以摩西律法作救恩终点，唯基督借圣灵刻律于心。",
+          "note_en": "Calvin warns against treating Moses' Law as salvation's goal, since only Christ brings living grace by the Spirit."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 3,
+          "verse": 19,
+          "verseEnd": 21,
+          "role_zh": "知罪显义",
+          "role_en": "Knowledge of Sin",
+          "note_zh": "律法塞住众口叫人知罪，而上帝的义在律法行为外显明；加尔文指出献祭与先知本身亦指向基督里的白白救赎。",
+          "note_en": "While Law stops every mouth and exposes sin, Calvin stresses the Law's own sacrifices and prophets point to Christ."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 7,
+          "verse": 12,
+          "verseEnd": 14,
+          "role_zh": "律法圣洁",
+          "role_en": "Holy Law",
+          "note_zh": "律法圣洁公义良善，致死乃罪而非良善诫命；加尔文彻底为律法辩护，并开启重生信徒与残余肉体争战的经典释经。",
+          "note_en": "Defending the Law as wholly good, Calvin blames sin for death and reads v.14 as the regenerate believer's conflict."
+        },
+        {
+          "bookId": "GAL",
+          "chapter": 3,
+          "verse": 21,
+          "verseEnd": 25,
+          "role_zh": "引向基督",
+          "role_en": "Guardian to Christ",
+          "note_zh": "律法绝不违背应许，乃作监护师傅引人归基督称义；加尔文指出四百三十年后所颁律法绝不废弃先前白白恩约。",
+          "note_en": "Calvin stresses the Law given 430 years later never voids God's prior promise, serving as guardian leading to Christ."
+        }
+      ]
+    },
+    {
+      "slug": "faith-and-obedience",
+      "cluster": "discipleship",
+      "icon": "🧭",
+      "title_zh": "信心与顺服",
+      "title_en": "Faith & Obedience",
+      "tagline_zh": "建基于上帝应许的真信心，必借圣灵结出甘心顺服之果",
+      "tagline_en": "True faith rooted in God's promise bears willing obedience.",
+      "keywords": [
+        "信心",
+        "顺服",
+        "行为",
+        "亚伯拉罕",
+        "雅各书",
+        "称义",
+        "faith",
+        "obedience"
+      ],
+      "bible_synthesis_zh": "圣经一贯将信靠与顺服紧密相连：创世记记亚伯拉罕凭上帝话语离乡并献以撒，申命记呼召全心爱主守命，诗篇以律法为日夜默想之乐。福音书中基督宣告爱主必守主道并赐下圣灵扶持，书信则以保罗“信服真道”、雅各“信心与行为并行”及希伯来书“因信顺服”交相印证，显明真信心必化为一生顺从。",
+      "bible_synthesis_en": "Scripture unites trust and obedience from Abraham's departure and Deuteronomy's wholehearted love to Christ's Spirit-empowered commands, Paul's obedience of faith, and James's living works.",
+      "calvin_synthesis_zh": "加尔文在创世记与书信注疏中反复指出，信心唯独建基于上帝的应许，且唯有真信心能结出顺服之果。评注约翰福音十四章时，他提醒连爱主之心也须受顺服真道规范，并靠圣灵得力。针对保罗与雅各表面张力，他精辟调和：保罗论称义根由唯独凭信，雅各则论善行乃真信心的明证，果效绝不可倒置为原因。",
+      "calvin_synthesis_en": "Calvin teaches that faith rests solely on God's promise yet necessarily produces obedience by the Spirit, reconciling Paul and James by distinguishing faith as justification's root from works as its proof.",
+      "calvin_quote_zh": "信心唯独建立在上帝的应许之上，而唯有真信心能结出顺服的果子。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 12,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "应许启程",
+          "role_en": "Covenant Departure",
+          "note_zh": "加尔文指出，上帝在命令后附赐应许，因人天性怠惰，唯有建基于应许的信心才能生发真顺服。",
+          "note_en": "Calvin notes God pairs promise with command because only faith anchored in grace yields true obedience."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 22,
+          "verse": 8,
+          "verseEnd": 12,
+          "role_zh": "试炼印证",
+          "role_en": "Tested Devotion",
+          "note_zh": "加尔文赞叹父子双美：壮年以撒甘心受缚、老父举刀不颤，以超越血气的顺服印证敬畏之心。",
+          "note_en": "Calvin admires both Abraham's steady hand and grown Isaac's willing submission as transcendent obedience."
+        },
+        {
+          "bookId": "DEU",
+          "chapter": 6,
+          "verse": 4,
+          "verseEnd": 6,
+          "role_zh": "全心归主",
+          "role_en": "Wholehearted Love",
+          "note_zh": "加尔文强调唯有将心单单定睛于独一上帝并铭记圣言，顺服才不致支离破碎滑向迷信。",
+          "note_en": "Calvin stresses that fixing our hearts on the one true God and inscribing his Word anchors obedience."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 119,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "乐道笃行",
+          "role_en": "Delight in Law",
+          "note_zh": "加尔文指出本篇以字母编排律法，正是为辅助选民恒常默想真道，将敬虔顺服落到日常步履。",
+          "note_en": "Calvin notes the acrostic structure aids continual meditation so believers live out God's precepts daily."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 14,
+          "verse": 15,
+          "verseEnd": 17,
+          "role_zh": "爱主守道",
+          "role_en": "Spirit-Led Love",
+          "note_zh": "加尔文说明连对基督的爱也须以顺服真道为规范，而主代求赐下圣灵正为赐予守道之力。",
+          "note_en": "Calvin observes love for Christ is measured by obeying his Word, empowered by the promised Spirit."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 1,
+          "verse": 5,
+          "verseEnd": 5,
+          "role_zh": "信服真道",
+          "role_en": "Obedience of Faith",
+          "note_zh": "加尔文指出使徒职分全出白白恩典，旨在领万族归顺基督，让蒙天父拣选者伏在主牧养之下。",
+          "note_en": "Calvin sees apostolic grace calling all nations into Christ's flock under the obedience of faith."
+        },
+        {
+          "bookId": "JAS",
+          "chapter": 2,
+          "verse": 17,
+          "verseEnd": 20,
+          "role_zh": "行证真信",
+          "role_en": "Living Proof",
+          "note_zh": "加尔文精辟调和雅各与保罗：前者借善行揭穿如鬼魔般空洞的死信，绝非颠倒果效为称义之因。",
+          "note_en": "Calvin harmonizes James with Paul: works expose empty demonic assent as faith's proof, never its cause."
+        },
+        {
+          "bookId": "HEB",
+          "chapter": 11,
+          "verse": 8,
+          "verseEnd": 10,
+          "role_zh": "凭信忍耐",
+          "role_en": "Pilgrim Endurance",
+          "note_zh": "加尔文指出信心与忍耐一体难分，昔日圣徒凭微光尚能遵命客居，活在明光中的我们更当如此。",
+          "note_en": "Calvin links faith inseparably to patience, urging gospel believers to surpass ancient pilgrims' resolve."
+        }
+      ]
+    },
+    {
+      "slug": "true-worship-and-idolatry",
+      "cluster": "discipleship",
+      "icon": "🔥",
+      "title_zh": "真敬拜与除偶像",
+      "title_en": "True Worship & Idolatry",
+      "tagline_zh": "以圣言为准则、用心灵与真理敬拜独一上帝，弃绝人造虚礼",
+      "tagline_en": "Worshiping the living God in spirit and truth, free of idols.",
+      "keywords": [
+        "敬拜",
+        "偶像",
+        "十诫",
+        "心灵与诚实",
+        "活祭",
+        "凡火",
+        "worship",
+        "idolatry"
+      ],
+      "bible_synthesis_zh": "从西奈山颁布前二诫起，圣经便严明划分独一真敬拜与拜偶像之罪：利未记借拿答亚比户献凡火警示不可擅改礼仪，诗篇五十篇与以赛亚书痛斥空洞献祭与雕木求救的愚昧。约翰福音宣告上帝是灵、须用心灵按真理敬拜，罗马书则既剖析人类把上帝荣耀换作偶像的堕落，又呼召信徒献上理所当然的活祭。",
+      "bible_synthesis_en": "From Sinai's first two commandments, Nadab's strange fire, Psalm 50, and Isaiah's satire on idols to Jesus's call to spiritual worship and Romans's living sacrifice, Scripture guards pure worship.",
+      "calvin_synthesis_zh": "加尔文始终坚持“唯独按上帝圣言敬拜”的规范原则：世人虽无法否认造物主存在，却因败坏迅速窒息真知、沉溺肉体虚礼。他在出埃及记、利未记与约翰福音四章中指出，凡越出圣经准则的人造礼仪皆违背“上帝是灵”的本性；真敬拜的核心原属心灵之事，体现在祷告、感恩与心意更新后的全人顺服。",
+      "calvin_synthesis_en": "Calvin upholds worship governed solely by Scripture, diagnosing fallen humanity's itch for fleshly rituals and defining true spiritual worship through prayer, thanksgiving, and renewed obedience.",
+      "calvin_quote_zh": "上帝本是灵，与人的血气私意水火不容，唯此一念足可约束敬拜中的妄诞。",
+      "passages": [
+        {
+          "bookId": "EXO",
+          "chapter": 20,
+          "verse": 3,
+          "verseEnd": 5,
+          "role_zh": "十诫立本",
+          "role_en": "Sinai Foundation",
+          "note_zh": "加尔文阐明第一诫确立独一真上帝，第二诫另定合法敬拜并严禁一切偶像，直探敬拜纯洁之源。",
+          "note_en": "Calvin distinguishes the First Commandment's sole God from the Second's ban on corrupting images."
+        },
+        {
+          "bookId": "LEV",
+          "chapter": 10,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "凡火鉴戒",
+          "role_en": "Strange Fire Warning",
+          "note_zh": "加尔文指出拿答与亚比户看似轻率之失却骤遭击杀，足证上帝何等痛恨人为擅改纯正敬拜。",
+          "note_en": "Calvin treats Nadab and Abihu's swift judgment as solemn proof of how God abhors invented worship."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 50,
+          "verse": 14,
+          "verseEnd": 15,
+          "role_zh": "心灵祭礼",
+          "role_en": "Spiritual Sacrifice",
+          "note_zh": "加尔文借亚萨之诗揭穿将仪式混同宗教的伪善，指明真敬拜原属心灵，核心唯在祷告与感恩。",
+          "note_en": "Calvin shows Asaph rebuking outward ritualism, defining spiritual worship as prayer and thanksgiving."
+        },
+        {
+          "bookId": "ISA",
+          "chapter": 44,
+          "verse": 17,
+          "verseEnd": 20,
+          "role_zh": "偶像愚妄",
+          "role_en": "Folly of Idols",
+          "note_zh": "加尔文指出世人在俗务上精明周密，敬拜上却向木块叩拜，显明不信者甘心自愿地陷入盲目。",
+          "note_en": "Calvin notes people are sharp in worldly affairs yet willfully blind in carving and bowing to wood."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 4,
+          "verse": 23,
+          "verseEnd": 24,
+          "role_zh": "心灵真理",
+          "role_en": "Spirit and Truth",
+          "note_zh": "加尔文指出此处“真理”与律法影儿相对，铭记上帝是灵方能勒住属肉体之人杜撰炫目虚礼的妄念。",
+          "note_en": "Calvin reads \"truth\" against legal shadows, noting God's spiritual nature curbs fleshly ceremonies."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 1,
+          "verse": 21,
+          "verseEnd": 25,
+          "role_zh": "偶像根源",
+          "role_en": "Root of Idolatry",
+          "note_zh": "加尔文剖析世人在真知尚未成熟前便以败坏将其窒息，自以为聪明地以必朽受造物取代永恒荣耀。",
+          "note_en": "Calvin shows fallen pride stifles innate knowledge of God before it matures, breeding universal idolatry."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 12,
+          "verse": 1,
+          "verseEnd": 2,
+          "role_zh": "理当活祭",
+          "role_en": "Living Sacrifice",
+          "note_zh": "加尔文盛赞保罗称顺服圣言为“理所当然的事奉”，彻底驳斥一切越出圣经准则的自造敬拜。",
+          "note_en": "Calvin notes calling Word-governed obedience \"reasonable service\" refutes every self-made ritual."
+        }
+      ]
+    },
+    {
+      "slug": "christian-liberty-and-conscience",
+      "cluster": "discipleship",
+      "icon": "🕊️",
+      "title_zh": "基督徒自由与良心",
+      "title_en": "Christian Liberty & Conscience",
+      "tagline_zh": "良心在基督里单向上帝自由，外在运用则甘心受爱心节制",
+      "tagline_en": "Conscience freed in Christ before God, yet governed by love.",
+      "keywords": [
+        "自由",
+        "良心",
+        "软弱弟兄",
+        "爱心节制",
+        "律法咒诅",
+        "liberty",
+        "conscience"
+      ],
+      "bible_synthesis_zh": "圣经中的自由绝非放纵私欲：诗篇宣告寻求上帝法则方能行在宽阔自由中，约翰福音指明惟有上帝儿子能打破罪的奴役赐下真自由。保罗在罗马书、哥林多前书与加拉太书中展开宏大教导：基督释放我们脱离律法咒诅与人间规条，叫良心单单归主，却要求刚强信徒在饮食等中性之事上体恤软弱弟兄、以爱心彼此服事。",
+      "bible_synthesis_en": "Biblical liberty moves from walking freely in God's precepts and being freed from sin by the Son to Paul's gospel balance: standing firm against bondage while letting love guide indifferent matters.",
+      "calvin_synthesis_zh": "加尔文在加拉太书、罗马书与哥林多前书注疏中立下经典分辨：基督徒自由本身存于良心之中、单向上帝负责，脱去律法咒诅而不废道德正道；自由的运用则关乎外在事务，必受爱心与弟兄益处节制。体恤软弱者绝不减损己心自由，反而显明在基督里得释放的儿女绝不借自由放纵肉体，也绝不强逼幼嫩良心。",
+      "calvin_synthesis_en": "Calvin draws a classic distinction: Christian liberty resides in conscience before God alone (free from the law's curse), while its outward use submits to love so weak consciences are never wounded.",
+      "calvin_quote_zh": "基督徒的自由存于良心、单向上帝负责，而外在运用则须受爱心节制。",
+      "passages": [
+        {
+          "bookId": "PSA",
+          "chapter": 119,
+          "verse": 45,
+          "verseEnd": 45,
+          "role_zh": "行道得宽",
+          "role_en": "Precepts and Freedom",
+          "note_zh": "加尔文指出专心研读遵行上帝律法正是真敬拜与圣洁生活的准绳，使信徒脱离罪的狭隘捆绑。",
+          "note_en": "Calvin sees devoted study of God's Law as the rule of true piety that sets believers on a broad path."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 8,
+          "verse": 32,
+          "verseEnd": 36,
+          "role_zh": "圣子释放",
+          "role_en": "Freedom by the Son",
+          "note_zh": "加尔文揭穿罪奴吹嘘自由意志的幻觉，宣告圣子借信心接枝与收养，赐重生信徒渐进增长的真自由。",
+          "note_en": "Calvin punctures boasts of free will under sin, showing the Son imparts true freedom through adoption."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 6,
+          "verse": 14,
+          "verseEnd": 18,
+          "role_zh": "脱离咒诅",
+          "role_en": "Freed from Curse",
+          "note_zh": "加尔文辨明不在律法之下并非废除道德诫命，乃是除掉咒诅、脱离罪奴身份而归入公义国度。",
+          "note_en": "Calvin clarifies grace removes the law's curse—not its moral precepts—freeing us to serve righteousness."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 14,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "接纳软弱",
+          "role_en": "Welcoming the Weak",
+          "note_zh": "加尔文立下教会牧养要则：刚强信徒当体恤软弱良心，切莫借棘手争辩与私意论断僭越主权。",
+          "note_en": "Calvin urges stronger believers not to disturb tender consciences with harsh disputes or usurp God's seat."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 8,
+          "verse": 9,
+          "verseEnd": 13,
+          "role_zh": "爱守知识",
+          "role_en": "Love Over Knowledge",
+          "note_zh": "加尔文强调保罗丝毫不削弱基督徒自由，却以爱邻舍节制其运用，警示违背良心必败坏人生。",
+          "note_en": "Calvin notes Paul keeps liberty intact yet restrains its exercise by love, since violating conscience ruins."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 10,
+          "verse": 23,
+          "verseEnd": 26,
+          "role_zh": "造就他人",
+          "role_en": "Seeking Others' Good",
+          "note_zh": "加尔文指出体恤软弱弟兄良心而不滥用权利，己心依然自由，同时凡事体贴众人绝不越过主话。",
+          "note_en": "Calvin stresses sparing a weak brother's conscience leaves inner liberty intact within Scripture's bounds."
+        },
+        {
+          "bookId": "GAL",
+          "chapter": 5,
+          "verse": 1,
+          "verseEnd": 1,
+          "role_zh": "站稳自由",
+          "role_en": "Standing Firm",
+          "note_zh": "加尔文呼吁信徒誓死捍卫基督所赐关乎永生的良心自由，绝不再伏于人为礼仪的奴仆重轭下。",
+          "note_en": "Calvin urges believers to defend gospel freedom of conscience staunchly against returning to ritual bondage."
+        },
+        {
+          "bookId": "GAL",
+          "chapter": 5,
+          "verse": 13,
+          "verseEnd": 14,
+          "role_zh": "爱心服事",
+          "role_en": "Serving in Love",
+          "note_zh": "加尔文重申自由绝非放纵肉体的借口，而是借圣灵结出爱人如己的果子，在自由中甘心彼此服事。",
+          "note_en": "Calvin warns liberty is never license for the flesh, calling freed believers to serve one another in love."
+        }
+      ]
+    },
+    {
+      "slug": "stewardship-and-generosity",
+      "cluster": "discipleship",
+      "icon": "🌾",
+      "title_zh": "施舍与财物管家",
+      "title_en": "Stewardship & Generosity",
+      "tagline_zh": "万有皆属上帝，信徒乃忠心管家，以甘心慷慨见证主爱",
+      "tagline_en": "All belongs to God; faithful stewards share freely with joy.",
+      "keywords": [
+        "管家",
+        "施舍",
+        "慷慨",
+        "财宝",
+        "甘心乐意",
+        "穷人",
+        "stewardship",
+        "generosity"
+      ],
+      "bible_synthesis_zh": "圣经确立万物主权归于上帝：诗篇宣告大地与其中万物皆属耶和华，申命记吩咐向贫穷弟兄松手慷慨借贷，诗篇一一二篇称赞周济穷人的义人必得眷顾。福音书中基督教导积财于天、警诫贪婪并托付门徒作忠心管家，保罗则在哥林多后书与提摩太前书勉励甘心乐意施舍，使富足成为广行善事的管道。",
+      "bible_synthesis_en": "Declaring all earth the Lord's, Scripture moves from Deuteronomy's open hand and Psalm 112's generous righteous to Jesus's heavenly treasure and faithful stewardship, crowned by Paul's cheerful giving.",
+      "calvin_synthesis_zh": "加尔文论及财物总紧扣“身外托管”的管家观：上帝赐下财富并非叫人贪恋执着或博取人前虚荣，而是借世上常有的穷人恒久试验选民的仁爱。他在路加福音十六章指出不义管家绝非教人行贿积功，乃呼吁慷慨待邻；在哥林多后书八、九章更强调上帝衡量奉献不重数额而重甘心存心，使敬虔者的善行如长流清泉归荣上帝。",
+      "calvin_synthesis_en": "Calvin frames wealth strictly as an external trust: God permits need to test our charity, values cheerful willingness over sum size, and calls stewardship a steady fountain of generosity bringing him praise.",
+      "calvin_quote_zh": "上帝赐下财富并非要我们贪恋执着，而是托付我们作忠心管家慷慨待邻。",
+      "passages": [
+        {
+          "bookId": "DEU",
+          "chapter": 15,
+          "verse": 7,
+          "verseEnd": 11,
+          "role_zh": "松手周济",
+          "role_en": "Open-Handed Mercy",
+          "note_zh": "加尔文调和经文张力：律法既禁止冷漠放任弟兄乞讨，又指明世上常有穷人以恒久试验选民的仁爱。",
+          "note_en": "Calvin harmonizes the text: God forbids callous neglect while letting poverty remain to test our charity."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 24,
+          "verse": 1,
+          "verseEnd": 1,
+          "role_zh": "万有属主",
+          "role_en": "Divine Ownership",
+          "note_zh": "加尔文指出造物主统管大地与万民，奠定人类绝非财物绝对主人、一切福分皆属白白恩典的根基。",
+          "note_en": "Calvin grounds all stewardship in God's universal ownership as Creator and Governor of earth and people."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 112,
+          "verse": 5,
+          "verseEnd": 9,
+          "role_zh": "施舍蒙福",
+          "role_en": "Blessed Generosity",
+          "note_zh": "加尔文驳斥世人妄想借不义掠夺致富的迷思，确证依靠天父慈爱眷顾而慷慨施舍者必永不动摇。",
+          "note_en": "Calvin refutes worldly greed, affirming that God's fatherly care sustains the upright who give freely."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 6,
+          "verse": 19,
+          "verseEnd": 21,
+          "role_zh": "积财于天",
+          "role_en": "Heavenly Treasure",
+          "note_zh": "加尔文提醒在施舍美德中须防虚荣潜入，又辨明主并非禁绝勤劳，而是医治不信天父看顾的焦灼。",
+          "note_en": "Calvin warns against vanity in giving and notes Christ heals anxious distrust without banning honest work."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 12,
+          "verse": 15,
+          "verseEnd": 15,
+          "role_zh": "戒除贪婪",
+          "role_en": "Guard Against Greed",
+          "note_zh": "加尔文指出基督借无知财主直击贪婪的内在泉源，宣告人的真生命绝不在家道丰富，妄自托大必丧魂。",
+          "note_en": "Calvin notes Christ strikes covetousness at its root: true life never consists in hoarding abundance."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 16,
+          "verse": 9,
+          "verseEnd": 12,
+          "role_zh": "忠心管家",
+          "role_en": "Faithful Stewards",
+          "note_zh": "加尔文澄清此喻绝非教人行贿积功，乃阐明财富原属身外托管，上帝立信徒作管家以仁爱善待邻舍。",
+          "note_en": "Calvin rejects merit readings, teaching that external riches are entrusted to us for generous stewardship."
+        },
+        {
+          "bookId": "2CO",
+          "chapter": 8,
+          "verse": 7,
+          "verseEnd": 9,
+          "role_zh": "效主甘心",
+          "role_en": "Christ's Generosity",
+          "note_zh": "加尔文赞叹保罗以甘心建议取代强迫命令，并委派众教会信任同工同行，以清白声誉护卫捐项事奉。",
+          "note_en": "Calvin admires Paul urging willing grace over compulsion and appointing trusted witnesses for transparency."
+        },
+        {
+          "bookId": "2CO",
+          "chapter": 9,
+          "verse": 6,
+          "verseEnd": 8,
+          "role_zh": "清泉乐施",
+          "role_en": "Cheerful Giving",
+          "note_zh": "加尔文坚持原词“祝福”凸显慷慨，强调上帝衡量施舍唯重甘心存心，使善行如清泉流淌归荣上帝。",
+          "note_en": "Calvin stresses God weighs cheerful willingness over amount, making believers' charity a flowing spring."
+        }
+      ]
+    },
+    {
+      "slug": "church-and-unity",
+      "cluster": "discipleship",
+      "icon": "🏛️",
+      "title_zh": "教会与合一",
+      "title_en": "Church & Unity",
+      "tagline_zh": "在元首基督与圣灵里联为一体的圣洁团契，各尽恩赐彼此造就",
+      "tagline_en": "United in Christ our Head by one Spirit to build up the body.",
+      "keywords": [
+        "教会",
+        "合一",
+        "基督身体",
+        "肢体",
+        "团契",
+        "和睦",
+        "church",
+        "unity"
+      ],
+      "bible_synthesis_zh": "圣经以丰富意象描绘上帝百姓的合一：诗篇一三三篇颂赞弟兄和睦如甘露降锡安，约翰福音里好牧人呼召群羊合成一群，更在大祭司祷告中祈求历代信徒在父子里面合而为一。使徒行传展现初代教会在真道、掰饼与祷告中的甘心团契，罗马书、哥林多前书与以弗所书则以“一个身体、多位肢体”显明合一源自独一真主。",
+      "bible_synthesis_en": "Scripture celebrates unity from Psalm 133's dew on Zion and Christ's prayer for one flock to Acts's apostolic fellowship and Paul's vision of one Spirit-joined body under one Lord.",
+      "calvin_synthesis_zh": "加尔文对教会合一怀有深挚神学洞见：在约翰福音十七章他指出，人类败坏在于疏离上帝以致自身破碎分散，故复兴正在于借圣灵重归基督里的合一。评注书信时，他强调教会绝非世俗社群，而是真实接枝于元首基督的身体；各样职分恩赐如乐声交织成和声，全为维系合一、体恤软弱并使生命汁液流通全身。",
+      "calvin_synthesis_en": "Calvin sees human ruin as fragmentation from God and restoration as reunion in Christ our Head: the Church is no mere human club, but a Spirit-joined body whose diverse gifts blend into harmony.",
+      "calvin_quote_zh": "人类败坏在于疏离上帝而破碎分散，故复兴正在于重归基督里的合一。",
+      "passages": [
+        {
+          "bookId": "PSA",
+          "chapter": 133,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "化裂为合",
+          "role_en": "Healed Concord",
+          "note_zh": "加尔文指出大卫并非空泛赞美和睦，而是为上帝奇妙化解惨烈内讧、使分裂之民重归团结献上感恩。",
+          "note_en": "Calvin roots Psalm 133 in David's gratitude after God miraculously healed deadly civil strife into unity."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 10,
+          "verse": 14,
+          "verseEnd": 16,
+          "role_zh": "一牧一群",
+          "role_en": "One Shepherd",
+          "note_zh": "加尔文紧扣基督为上帝与人联合的中保纽带，指出祂因深爱认识并召聚众羊，听从主声者同归一群。",
+          "note_en": "Calvin stresses Christ as the bond of union whose loving voice gathers obedient sheep into one flock."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 17,
+          "verse": 20,
+          "verseEnd": 23,
+          "role_zh": "大祭司祷告",
+          "role_en": "High Priestly Prayer",
+          "note_zh": "加尔文赞叹主此祷文为历代信徒的安全避风港，明言惟在元首基督里合而为一，破碎人类方得复兴。",
+          "note_en": "Calvin calls Christ's prayer a safe harbor for all ages, grounding human restoration in spiritual unity."
+        },
+        {
+          "bookId": "ACT",
+          "chapter": 2,
+          "verse": 42,
+          "verseEnd": 46,
+          "role_zh": "使徒团契",
+          "role_en": "Apostolic Fellowship",
+          "note_zh": "加尔文指出门徒恒守使徒真道、掰饼与祷告，谦卑求问主言并活出纯正团契，为教会赢得敬畏。",
+          "note_en": "Calvin highlights the early church's devotion to doctrine, communion, and prayer winning genuine reverence."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 12,
+          "verse": 4,
+          "verseEnd": 5,
+          "role_zh": "互为肢体",
+          "role_en": "Mutual Members",
+          "note_zh": "加尔文指出世人无力自行联合，惟基督作纽带使众肢体休戚与共，故各人当谦卑以才干服务群体。",
+          "note_en": "Calvin notes Christ alone binds diverse members into one body so each humbly serves the common good."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 12,
+          "verse": 12,
+          "verseEnd": 14,
+          "role_zh": "同饮一灵",
+          "role_en": "One Body in Spirit",
+          "note_zh": "加尔文斥责炫耀恩赐之弊，指明教会乃接枝于基督的身体，一肢受辱全身同羞，更当体恤软弱肢体。",
+          "note_en": "Calvin rebukes boasting over gifts, teaching that true union in Christ moves us to honor weaker members."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 4,
+          "verse": 3,
+          "verseEnd": 6,
+          "role_zh": "和声合一",
+          "role_en": "Spirit's Harmony",
+          "note_zh": "加尔文以乐声和声与树根输液为喻，阐明独一天父借真道与各样职分恩赐维系圣灵中的合一。",
+          "note_en": "Calvin likens church offices to musical harmony and Christ to the root feeding unified growth."
+        }
+      ]
+    },
+    {
+      "slug": "witness-and-persecution",
+      "cluster": "discipleship",
+      "icon": "🕯️",
+      "title_zh": "苦难中的见证",
+      "title_en": "Witness & Persecution",
+      "tagline_zh": "为主名背负十架，在火炼逼迫中以忍耐喜乐显明基督得胜",
+      "tagline_en": "Bearing the cross joyfully as steadfast witnesses under trial.",
+      "keywords": [
+        "逼迫",
+        "受苦",
+        "见证",
+        "十架",
+        "得胜有余",
+        "殉道",
+        "persecution",
+        "witness"
+      ],
+      "bible_synthesis_zh": "圣经从未向信徒许诺无苦的坦途：但以理三友面对烈火窑坚守“即或不然也绝不拜偶像”，诗篇四十四篇倾诉百姓因忠守纯正敬拜终日被杀。登山宝训宣告为义受逼迫者有福，约翰福音预告仆人必如主受世界恨恶，使徒行传、罗马书与彼得前书则见证使徒因配为主名受辱而欢喜，靠主爱在刀剑中得胜有余。",
+      "bible_synthesis_en": "From Daniel's three friends and Psalm 44's suffering remnant to the Beatitudes, Christ's warning of worldly hatred, Acts's joyful apostles, Romans 8, and 1 Peter's fiery trial, witness shines through suffering.",
+      "calvin_synthesis_zh": "加尔文亲历逼迫与流亡，对此主题充满牧者柔肠与刚毅：在但以理书三章他指出深信性命在主眼中宝贵，便足以超越一切威吓；评注诗篇四十四篇与罗马书八章时，他强调死亡阴影历来伴随圣徒，绝非上帝忿怒之兆，反是守约记号。在使徒行传五章与约翰福音十五章，他说明受世恨恶反印证蒙召分别，真喜乐乃因主名胜过屈辱。",
+      "calvin_synthesis_en": "Writing for persecuted churches, Calvin insists trials are never signs of God's wrath but badges of covenant fidelity: trusting that our lives are precious to God turns worldly hatred into victorious joy.",
+      "calvin_quote_zh": "死亡阴影历来常悬于上帝仆人头顶，绝非离道借口，反是守约的蒙福记号。",
+      "passages": [
+        {
+          "bookId": "DAN",
+          "chapter": 3,
+          "verse": 16,
+          "verseEnd": 18,
+          "role_zh": "火窑忠坚",
+          "role_en": "Fiery Fidelity",
+          "note_zh": "加尔文盛赞三友“即或不然”之宣告为超越苦难的磐石，因深信性命在主眼中宝贵而坦然交托。",
+          "note_en": "Calvin hails \"even if not\" as the rock lifting believers above terror, trusting our lives are precious to God."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 44,
+          "verse": 22,
+          "verseEnd": 22,
+          "role_zh": "终日为羊",
+          "role_en": "Slaughtered Flock",
+          "note_zh": "加尔文援引罗马书八36指出本篇勾勒普世教会直到末世的常态：为纯正敬拜受苦乃圣徒常分。",
+          "note_en": "Calvin cites Romans 8:36 to show Psalm 44 portrays the Church's perennial calling to suffer for pure worship."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 5,
+          "verse": 10,
+          "verseEnd": 12,
+          "role_zh": "为义有福",
+          "role_en": "Blessed Under Trial",
+          "note_zh": "加尔文指出登山宝训彻底颠覆世俗福祸观，勉励为义受辱者仰望天上赏赐、效法天父之爱奔跑。",
+          "note_en": "Calvin notes the Beatitudes overturn worldly standards, lifting persecuted saints toward heavenly reward."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 15,
+          "verse": 18,
+          "verseEnd": 21,
+          "role_zh": "先受世恨",
+          "role_en": "Shared Rejection",
+          "note_zh": "加尔文阐明主预先警示免得门徒临阵胆怯，而受世界恨恶反成为他们蒙怜悯脱离沉沦的荣耀印证。",
+          "note_en": "Calvin shows Christ forewarns disciples lest they panic, turning worldly hatred into proof of election."
+        },
+        {
+          "bookId": "ACT",
+          "chapter": 5,
+          "verse": 40,
+          "verseEnd": 42,
+          "role_zh": "受辱欢喜",
+          "role_en": "Joyful Reproach",
+          "note_zh": "加尔文指出使徒遭鞭打仍喜乐并非麻木无感，乃是因尊主圣名为宝而胜过世间屈辱，坚持顺从上帝。",
+          "note_en": "Calvin notes the apostles felt real pain yet rejoiced because Christ's honor outweighed every earthly shame."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 35,
+          "verseEnd": 37,
+          "role_zh": "得胜有余",
+          "role_en": "More Than Conquerors",
+          "note_zh": "加尔文安慰信徒涤除将患难误作上帝忿怒的错谬，确信虽屡遭困苦仍必靠基督永固之爱挺身得胜。",
+          "note_en": "Calvin urges saints not to misread trials as divine wrath, standing victorious through Christ's unfailing love."
+        },
+        {
+          "bookId": "1PE",
+          "chapter": 4,
+          "verse": 12,
+          "verseEnd": 16,
+          "role_zh": "火炼同苦",
+          "role_en": "Fiery Trial",
+          "note_zh": "加尔文深体凌辱常比肉痛更苦，借彼得之言安慰圣徒：审判从上帝家起首全出主许，为基督名受苦有福。",
+          "note_en": "Calvin recognizes reproach hurts more than blows, assuring saints that God's refining fire marks them blessed."
+        }
+      ]
+    },
+    {
+      "slug": "wisdom-and-discernment",
+      "cluster": "discipleship",
+      "icon": "🦉",
+      "title_zh": "智慧与分辨",
+      "title_en": "Wisdom & Discernment",
+      "tagline_zh": "敬畏上帝为智慧开端，以圣言与十架为镜明辨真伪诸灵",
+      "tagline_en": "Fearing God as wisdom's start, testing all things by Scripture.",
+      "keywords": [
+        "智慧",
+        "分辨",
+        "敬畏",
+        "假先知",
+        "心意更新",
+        "试验诸灵",
+        "wisdom",
+        "discernment"
+      ],
+      "bible_synthesis_zh": "圣经将真智慧锚定于敬畏上帝而非世俗机巧：箴言与诗篇同声宣告敬畏耶和华是智慧开端，以主话为脚前明灯。福音书中基督教导凭生命果子提防披羊皮的假先知；书信则借哥林多前书高举折服世智的十字架智慧，以罗马书心意更新、雅各书凭信求智与约翰一书试验诸灵，建立整全的属灵分辨力。",
+      "bible_synthesis_en": "Scripture anchors wisdom in the fear of God and the lamp of his Word, moving through Christ's fruit test to the wisdom of the cross, a renewed mind, prayerful wisdom in trials, and testing the spirits.",
+      "calvin_synthesis_zh": "加尔文强调真分辨既非苛刻论断，也非轻信盲从：他在马太福音七章辨明主禁止偏私苛责他人，却绝不废除凭果子辨别真假教训的公义分辨。在哥林多前书一章与罗马书十二章，他指出上帝借十架剥去世人自夸，要求理性心志彻底更新；在雅各书与约翰一书更阐明，唯有深入默想真道并以道成肉身的基督为唯一试金石，方能识破半真半假的错谬。",
+      "calvin_synthesis_en": "Calvin separates harsh judging from necessary discernment: the cross strips human pride, Scripture calls for deep meditation and mental renewal, and Christ incarnate stands as the sole touchstone testing spirits.",
+      "calvin_quote_zh": "基督既是信心标的，也是辨别真假先知的唯一试金石，天上真道须深入默想。",
+      "passages": [
+        {
+          "bookId": "PRO",
+          "chapter": 1,
+          "verse": 7,
+          "verseEnd": 7,
+          "role_zh": "智慧开端",
+          "role_en": "Start of Knowledge",
+          "note_zh": "箴言开宗明义确立全圣经智慧观：一切真知识皆以敬畏独一真主为根基，轻看训诲乃愚妄之源。",
+          "note_en": "Proverbs anchors all true knowledge in reverent fear of the Lord, exposing contempt for instruction as folly."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 111,
+          "verse": 10,
+          "verseEnd": 10,
+          "role_zh": "敬畏明睿",
+          "role_en": "Reverent Insight",
+          "note_zh": "加尔文指出真敬畏必流露于诚心赞美与遵行主命，隐秘处发自内心的敬虔远胜虚伪嘴唇的夸口。",
+          "note_en": "Calvin notes genuine reverence shows in heartfelt praise and obedience rather than loud, empty lip service."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 119,
+          "verse": 105,
+          "verseEnd": 105,
+          "role_zh": "圣言明灯",
+          "role_en": "Lamp of the Word",
+          "note_zh": "加尔文阐明上帝赐下系统圣言供百姓昼夜默想，如明灯照亮每步前路，使迟钝懒散者再无无知借口。",
+          "note_en": "Calvin observes God gave his Word for steady meditation to light every step and leave sloth no excuse."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 7,
+          "verse": 15,
+          "verseEnd": 18,
+          "role_zh": "凭果辨伪",
+          "role_en": "Fruit Test",
+          "note_zh": "加尔文辨明基督禁止苛责论断并非废除公义分辨，反而呼召信徒按真实生命果子慎防假教师。",
+          "note_en": "Calvin clarifies that forbidding harsh judgment never abolishes discerning false teachers by their fruits."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 12,
+          "verse": 2,
+          "verseEnd": 2,
+          "role_zh": "心意更新",
+          "role_en": "Renewed Mind",
+          "note_zh": "加尔文界定“世界”为世俗观念风俗，强调心意更新绝不止于外貌克制，而是理性与心志的彻底转化。",
+          "note_en": "Calvin explains renewal reaches far beyond outward habits to transform reason and mind to discern God's will."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 1,
+          "verse": 21,
+          "verseEnd": 25,
+          "role_zh": "十架真智",
+          "role_en": "Wisdom of the Cross",
+          "note_zh": "加尔文指出上帝借看似愚拙的十字架剥去人的自夸，并非使人赤身，乃是以基督的荣耀智慧为我们穿上。",
+          "note_en": "Calvin notes God strips human boasting through the cross precisely to clothe believers in Christ's true wisdom."
+        },
+        {
+          "bookId": "JAS",
+          "chapter": 1,
+          "verse": 5,
+          "verseEnd": 6,
+          "role_zh": "凭信求智",
+          "role_en": "Asking in Faith",
+          "note_zh": "加尔文指出常理难在试炼中喜乐，故须凭信向上帝求处境智慧，并如照镜般深入默想真道而非匆匆一瞥。",
+          "note_en": "Calvin urges believers to ask God for wisdom amid trials and gaze deeply into the Word's mirror."
+        },
+        {
+          "bookId": "1JN",
+          "chapter": 4,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "试验诸灵",
+          "role_en": "Testing the Spirits",
+          "note_zh": "加尔文剖析假师傅常混杂半真半假之谬，故使徒以认信道成肉身的基督为唯一试金石，确保识破错谬。",
+          "note_en": "Calvin warns false teachers mix half-truths with error, making Christ incarnate the sole touchstone for spirits."
+        }
+      ]
+    },
+    {
+      "slug": "repentance-and-renewal",
+      "cluster": "discipleship",
+      "icon": "🌱",
+      "title_zh": "悔改与归正",
+      "title_en": "Repentance & Renewal",
+      "tagline_zh": "因信仰望慈爱天父而撕裂心肠，与基督同死同活日日归正",
+      "tagline_en": "Rending the heart in hope of mercy, dying and rising with Christ.",
+      "keywords": [
+        "悔改",
+        "归正",
+        "重生",
+        "新心",
+        "浪子",
+        "治死旧人",
+        "repentance",
+        "renewal"
+      ],
+      "bible_synthesis_zh": "圣经中的悔改既包含痛恨罪恶，更以回转归向慈爱上帝为生命更新的起点：诗篇五十一篇祈求造清洁之心，约珥书与以西结书呼召撕裂心肠、离恶得生。福音书借施洗约翰要求结出相称果子、借浪子比喻展现天父远迎赦免，使徒行传、罗马书六章与哥林多后书则显明真悔改带来安舒更新，与基督同死同活成为新人。",
+      "bible_synthesis_en": "Biblical repentance spans David's plea for a clean heart, Joel's rent heart, Ezekiel's call to live, John's fruit, the Father's welcome of the prodigal, and Paul's dying and rising into new life.",
+      "calvin_synthesis_zh": "加尔文始终将真悔改根植于信心与赦罪盼望之中：他在约珥书二章与使徒行传三章强调，单靠刑罚惊恐只会使人心刚硬，唯有借赦免盼望方能吸引罪人回转。评注诗篇五十一篇时他警醒大卫竟昏睡逾年，须靠主无限慈爱唤醒；而在路加福音与罗马书六章，他指出悔改须在具体职分结出果子，更借嫁接于基督不断治死旧人、活出新生命。",
+      "calvin_synthesis_en": "Calvin grounds genuine repentance in the hope of mercy—since bare terror only hardens hearts—showing that grafting into Christ mortifies the old self and produces concrete fruit in every calling.",
+      "calvin_quote_zh": "宣讲悔改必恩威并济，若不留出赦免盼望，单靠惊恐只会使人心益发刚硬。",
+      "passages": [
+        {
+          "bookId": "PSA",
+          "chapter": 51,
+          "verse": 10,
+          "verseEnd": 12,
+          "role_zh": "求造新心",
+          "role_en": "Clean Heart Prayer",
+          "note_zh": "加尔文警醒大卫竟在罪中昏睡逾年，显明唯有上帝无限慈爱与圣灵更新方能唤醒麻木良心、重建喜乐。",
+          "note_en": "Calvin notes David's year-long stupor proves only God's boundless mercy and Spirit can reawaken conscience."
+        },
+        {
+          "bookId": "JOL",
+          "chapter": 2,
+          "verse": 12,
+          "verseEnd": 13,
+          "role_zh": "撕裂心肠",
+          "role_en": "Rent Hearts",
+          "note_zh": "加尔文指出先知宣告可畏审判绝非徒增惊恐，乃是借上帝丰盛慈爱的赦罪盼望激励迟钝人心转向主。",
+          "note_en": "Calvin explains Joel proclaims terrifying judgment not to crush souls, but to draw sluggish hearts by mercy."
+        },
+        {
+          "bookId": "EZK",
+          "chapter": 18,
+          "verse": 30,
+          "verseEnd": 32,
+          "role_zh": "回转得生",
+          "role_en": "Turn and Live",
+          "note_zh": "加尔文盛赞此段如明灯照耀：上帝绝不喜悦恶人灭亡，乃殷切呼召回转和好，人沉沦唯因自己拒绝归回。",
+          "note_en": "Calvin hails this bright promise: God earnestly invites sinners to turn and live, leaving obstinacy inexcusable."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 3,
+          "verse": 8,
+          "verseEnd": 11,
+          "role_zh": "悔改之果",
+          "role_en": "Fruits of Repentance",
+          "note_zh": "加尔文强调真实悔改绝非空洞口号，而必须在各人所蒙呼召的具体职分与邻舍关系中结出相称善果。",
+          "note_en": "Calvin stresses genuine repentance is never abstract, bearing concrete fruit in each person's daily calling."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 15,
+          "verse": 17,
+          "verseEnd": 21,
+          "role_zh": "浪子归家",
+          "role_en": "Prodigal Return",
+          "note_zh": "加尔文指出真悔改必含对罪的痛悔羞愧，更当紧扣比喻主旨——天父远迎白白赦免，打破自义者的残忍狭隘。",
+          "note_en": "Calvin centers the parable on grieving contrition met by the Father's eager free pardon, rebuking pride."
+        },
+        {
+          "bookId": "ACT",
+          "chapter": 3,
+          "verse": 19,
+          "verseEnd": 20,
+          "role_zh": "罪除安舒",
+          "role_en": "Times of Refreshing",
+          "note_zh": "加尔文称许彼得讲道恩威并济：先揭罪责随即留出赦免与安舒之望，指明一切更新祝福皆从弥赛亚流出。",
+          "note_en": "Calvin praises Peter pairing conviction with promised pardon so hearers turn to Christ for refreshing grace."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 6,
+          "verse": 4,
+          "verseEnd": 6,
+          "role_zh": "同死同活",
+          "role_en": "Dying and Rising",
+          "note_zh": "加尔文阐明嫁接于基督绝非外在模仿，乃圣灵将基督之死的治死与复活的更新以牢不可破纽带灌注信徒。",
+          "note_en": "Calvin reads grafting into Christ as a living union mortifying the old self and raising us to newness."
+        },
+        {
+          "bookId": "2CO",
+          "chapter": 7,
+          "verse": 9,
+          "verseEnd": 10,
+          "role_zh": "依主忧愁",
+          "role_en": "Godly Sorrow",
+          "note_zh": "加尔文指出牧者责备从不为叫人伤痛，乃单求灵魂得益，使信徒因合乎上帝心意的忧愁归向无悔救恩。",
+          "note_en": "Calvin notes pastoral rebuke seeks the soul's profit, turning godly sorrow into lasting, regret-free salvation."
+        }
+      ]
+    },
+    {
+      "slug": "redemption-storyline",
+      "cluster": "story",
+      "icon": "🌌",
+      "title_zh": "救赎主线：创造到新天新地",
+      "title_en": "The Arc of Redemption",
+      "tagline_zh": "从太初创造、堕落立约到道成肉身与万物在基督里复兴",
+      "tagline_en": "From creation and covenant through incarnation to new creation.",
+      "keywords": [
+        "救赎主线",
+        "创造",
+        "堕落",
+        "立约",
+        "道成肉身",
+        "新天新地",
+        "redemption",
+        "storyline"
+      ],
+      "bible_synthesis_zh": "整本圣经是一部浑然一体的救赎大叙事：太初上帝借圣言与圣灵创造甚好天地，人类堕落后立即赐下女裔伤蛇头的福音初曙，并借亚伯拉罕之约与以赛亚的安慰应许推进救恩。时候满足，永恒之道成为肉身，受死复活更新受造界，直到罗马书万有切望、以弗所书万有归于基督，终在启示录新天新地中上帝永远与人同住。",
+      "bible_synthesis_en": "Scripture unfolds one unified story: good creation by Word and Spirit, the first promise after the fall, Abraham's covenant, prophetic comfort, incarnation, groaning creation, and new heaven and earth in Christ.",
+      "calvin_synthesis_zh": "加尔文将圣经全书视为以基督为中心的救赎戏剧：他在创世记开篇指出万物全赖圣灵运行存立，三章十五节即赐教会践踏撒但的应许，十二章更以单纯话语立约惠及万邦。评注约翰福音一章、罗马书八章与以弗所书一章时，他盛赞永恒之道真实披戴人性，将破碎万有重归元首基督，使受造界凭复兴之望忍耐等候荣耀自由。",
+      "calvin_synthesis_en": "Calvin reads the entire Bible as a Christ-centered drama: sustained by the Spirit from Genesis 1, promised in Genesis 3:15 and 12, embodied in the incarnate Word, and heading toward cosmic renewal under Christ.",
+      "calvin_quote_zh": "万物全靠圣灵维系更新，而教会至高尊荣在于万有终必归在元首基督里。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 1,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "太初创造",
+          "role_en": "Good Creation",
+          "note_zh": "加尔文指出摩西并非作天文思辨，乃以真实历史见证上帝借圣言与圣灵创造并恒久维系甚好世界。",
+          "note_en": "Calvin stresses Genesis is no dry astronomy, but a true witness to creation sustained daily by God's Spirit."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 3,
+          "verse": 15,
+          "verseEnd": 15,
+          "role_zh": "福音初曙",
+          "role_en": "First Gospel",
+          "note_zh": "加尔文阐明打伤蛇头的应许在堕落当下即赐予教会，虽今生仅为争战起点，却保证试炼勇士终获加冕。",
+          "note_en": "Calvin reads crushing the serpent as the Church's inaugural victory promise, crowned after earthly warfare."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 12,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "万族蒙福",
+          "role_en": "Abrahamic Covenant",
+          "note_zh": "加尔文赞叹上帝亲切与亚伯兰立约，借单纯话语扶持客旅信心，宣告托付列祖的救恩终必满溢万邦。",
+          "note_en": "Calvin marvels at God's gracious covenant word sustaining pilgrim faith so blessing overflows to all nations."
+        },
+        {
+          "bookId": "ISA",
+          "chapter": 40,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "旷野修路",
+          "role_en": "Prophetic Comfort",
+          "note_zh": "加尔文指出先知向十架下谦卑余民颁布丰盛安慰，以造物主无限威严确证救主显现与万民同见主荣。",
+          "note_en": "Calvin notes Isaiah comforts humbled exiles with the Creator's majesty, promising open display of his glory."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 1,
+          "verse": 14,
+          "verseEnd": 14,
+          "role_zh": "道成肉身",
+          "role_en": "Word Made Flesh",
+          "note_zh": "加尔文赞叹约翰以简明之笔宣告永恒之道真实披戴人性，唯有这位永恒上帝的丰满能成就人类复兴。",
+          "note_en": "Calvin marvels at John's crisp witness that the eternal Word truly assumed human flesh as our sole restorer."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 8,
+          "verse": 19,
+          "verseEnd": 23,
+          "role_zh": "受造叹息",
+          "role_en": "Groaning Creation",
+          "note_zh": "加尔文阐明无言受造界因人罪暂伏虚空，却怀复兴之望如临盆般等候与上帝众子同得不朽荣耀。",
+          "note_en": "Calvin sees blameless creation sharing our curse yet groaning in hope toward perfected cosmic restoration."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 1,
+          "verse": 9,
+          "verseEnd": 10,
+          "role_zh": "万有归一",
+          "role_en": "United in Christ",
+          "note_zh": "加尔文阐明永恒救赎奥秘以“上帝荣耀得称赞”为终极目的，将天上地上破碎万有尽皆招聚归于元首基督。",
+          "note_en": "Calvin highlights God's eternal mystery summing up all fractured creation in Christ for the praise of his glory."
+        },
+        {
+          "bookId": "REV",
+          "chapter": 21,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "新天新地",
+          "role_en": "New Creation",
+          "note_zh": "启示录为整部救赎宏图画上永恒荣美句点：上帝帐幕永在人间，擦去一切眼泪，万有尽都更新。",
+          "note_en": "Revelation completes the biblical arc as God dwells eternally with his people and makes all things new."
+        }
+      ]
+    },
+    {
+      "slug": "messianic-promise",
+      "cluster": "story",
+      "icon": "👑",
+      "title_zh": "弥赛亚应许",
+      "title_en": "Messianic Promise",
+      "tagline_zh": "从伊甸女裔、犹大权杖到先知众言，旧约众影皆指向基督",
+      "tagline_en": "From Eden's Seed and Judah's scepter, all Scripture points to Christ.",
+      "keywords": [
+        "弥赛亚",
+        "基督",
+        "预言",
+        "犹大权杖",
+        "大卫宝座",
+        "以马忤斯",
+        "messiah",
+        "prophecy"
+      ],
+      "bible_synthesis_zh": "弥赛亚应许如金线贯穿旧约：始于创世记女人的后裔与雅各临终预言犹大权杖归顺万民，继而在诗篇第二、一百一十篇勾勒锡安受膏君王与照麦基洗德等次的永恒祭司。以赛亚书宣告大卫宝座上和平之君，弥迦书指明出自伯利恒的亘古掌权者；路加福音廿四章与加拉太书则见证基督在时候满足时全然应验律法与先知。",
+      "bible_synthesis_en": "A golden messianic thread runs from Genesis 3:15 and Judah's scepter through Psalms 2 and 110, Isaiah's Prince of Peace, and Micah's Bethlehem ruler to Christ fulfilling Moses and the Prophets in the fullness of time.",
+      "calvin_synthesis_zh": "加尔文在路加福音廿四章确立整全圣经解经准则：福音中的基督正是借律法与先知的光照才清晰显明。他既坚持历史实意，又深邃发掘预表指向——在创世记四十九章与诗篇一百一十篇，他力证犹大权杖与永恒祭司君王绝不可能止步于必死的大卫后裔，唯有中保基督成全万邦归附、拆毁血气倚靠并赐下真平安。",
+      "calvin_synthesis_en": "Calvin sets Luke 24:27 as his hermeneutical anchor: Christ in the Gospel shines brightest by the light of Moses and the Prophets, fulfilling Judah's scepter and Psalm 110's eternal priest-king beyond any mortal heir.",
+      "calvin_quote_zh": "福音中的基督正是借着律法与众先知的光照，才向我们清晰显明。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 3,
+          "verse": 15,
+          "verseEnd": 15,
+          "role_zh": "女裔应许",
+          "role_en": "Promised Seed",
+          "note_zh": "加尔文阐明女裔打伤蛇头开启历代救赎盼望，保证教会在元首率领下历经试炼终必践踏撒但。",
+          "note_en": "Calvin sees the woman's Seed launching redemptive hope, ensuring the Church's triumph over Satan."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 49,
+          "verse": 10,
+          "verseEnd": 10,
+          "role_zh": "犹大权杖",
+          "role_en": "Judah's Scepter",
+          "note_zh": "加尔文力证本节清晰应许出自犹大的弥赛亚，且“万民归顺”更立下外邦蒙召同归独一元首的明证。",
+          "note_en": "Calvin affirms this unmistakably foretells Judah's Messiah and the Gentiles uniting under one Head."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 2,
+          "verse": 6,
+          "verseEnd": 8,
+          "role_zh": "锡安受膏王",
+          "role_en": "Anointed King",
+          "note_zh": "加尔文指出大卫受敌却安稳的王权正是基督普世永恒国度的预表，召唤地上列王谦卑领受基督的轭。",
+          "note_en": "Calvin reads David's divinely upheld throne typically as Christ's global kingdom summoning kings to submit."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 110,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "永恒祭司王",
+          "role_en": "Eternal Priest-King",
+          "note_zh": "加尔文指出任何必死君王皆不能身兼普世王权与超越利未的永恒祭司，本篇铁证唯独指向中保基督。",
+          "note_en": "Calvin proves no mortal king could unite universal reign with an eternal priesthood except Christ our Mediator."
+        },
+        {
+          "bookId": "ISA",
+          "chapter": 9,
+          "verse": 6,
+          "verseEnd": 7,
+          "role_zh": "和平之君",
+          "role_en": "Prince of Peace",
+          "note_zh": "加尔文对比世间君王的血腥杀伐，高举上帝独凭大能膀臂赐下永存之子，在绝望中带来非同凡响的救赎。",
+          "note_en": "Calvin contrasts bloody earthly conquests with God's singular deliverance won through the promised Son."
+        },
+        {
+          "bookId": "MIC",
+          "chapter": 5,
+          "verse": 2,
+          "verseEnd": 2,
+          "role_zh": "伯利恒之主",
+          "role_en": "Bethlehem Ruler",
+          "note_zh": "加尔文指出在基督掌权下教会不靠人手堡垒，上帝必先拆毁虚妄倚靠，方在基督里赐下安然真平安。",
+          "note_en": "Calvin notes Christ's reign strips away human fortresses so God's people rest solely in his true peace."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 24,
+          "verse": 25,
+          "verseEnd": 27,
+          "role_zh": "众经明证",
+          "role_en": "Scripture Unlocked",
+          "note_zh": "加尔文以此确立解经金律：基督亲从摩西与众先知讲明自己，显明旧约圣言正是照亮福音基督的明光。",
+          "note_en": "Calvin sees Christ teaching from Moses and the Prophets as the supreme rule linking Old and New Testaments."
+        },
+        {
+          "bookId": "GAL",
+          "chapter": 4,
+          "verse": 4,
+          "verseEnd": 5,
+          "role_zh": "时满降生",
+          "role_en": "Fullness of Time",
+          "note_zh": "加尔文指出时候一到上帝差子生在律法以下救赎选民，并借圣灵在心中印证儿女名分、呼求阿爸父。",
+          "note_en": "Calvin expounds the Son's timely redemption under the law, sealed by the Spirit crying Abba Father."
+        }
+      ]
+    },
+    {
+      "slug": "exodus-and-deliverance",
+      "cluster": "story",
+      "icon": "🌊",
+      "title_zh": "出埃及与拯救",
+      "title_en": "Exodus & Deliverance",
+      "tagline_zh": "从羔羊涂血、红海开路到逾越节真羔羊基督的永恒救赎",
+      "tagline_en": "From Passover blood and parted seas to Christ our Passover Lamb.",
+      "keywords": [
+        "出埃及",
+        "逾越节",
+        "红海",
+        "羔羊",
+        "救赎",
+        "磐石",
+        "exodus",
+        "deliverance"
+      ],
+      "bible_synthesis_zh": "出埃及是旧约救赎的核心原型：上帝垂听苦难中的呼求，以“我必与你同在”差遣摩西，借逾越节羔羊之血免去灭命灾祸，并在绝境红海开辟生路。诗篇一一四篇颂赞蒙买赎之民归主作圣所国度；新约约翰福音与哥林多前书则揭开终极实体——基督正是除去世人罪孽的上帝羔羊、我们的逾越节与随行的属灵磐石。",
+      "bible_synthesis_en": "The Exodus forms Scripture's saving paradigm—from the burning bush, Passover blood, parted Red Sea, and Psalm 114's redeemed sanctuary to Christ the Lamb of God, our Passover sacrifice, and spiritual Rock.",
+      "calvin_synthesis_zh": "加尔文在出埃及记与书信注疏中深刻诠释出埃及的护理与预表：上帝封堵选民一切人间逃路、使其片刻绝望，正为开辟奇事通道；以色列人迅速守逾越节，更彰显上帝塑造人心的奇妙大能。他指出出埃及重价买赎的百姓不再属己，而在新约中唯有直奔十字架信基督为独一赎罪羔羊、除尽旧酵，方能真实分享这永恒救赎。",
+      "calvin_synthesis_en": "Calvin notes God blocked all human escape at the Red Sea precisely to open a miraculous path, showing that Exodus redemption—fulfilled in Christ our sole atoning Lamb—claims believers wholly for holiness.",
+      "calvin_quote_zh": "上帝封住选民一切人间逃路，正为开辟大能奇事的通道、换取教会久远平安。",
+      "passages": [
+        {
+          "bookId": "EXO",
+          "chapter": 3,
+          "verse": 7,
+          "verseEnd": 10,
+          "role_zh": "垂听差遣",
+          "role_en": "Hearing the Cry",
+          "note_zh": "加尔文指出荆棘火焰必伴随圣言教导，唯有上帝“我必与你同在”的应许，足以压倒仆人一切软弱忧惧。",
+          "note_en": "Calvin notes the burning bush always came with God's Word, whose \"I will be with you\" conquers all fear."
+        },
+        {
+          "bookId": "EXO",
+          "chapter": 12,
+          "verse": 12,
+          "verseEnd": 14,
+          "role_zh": "羔羊涂血",
+          "role_en": "Passover Blood",
+          "note_zh": "加尔文阐明逾越节审判埃及众虚妄偶像、永存救恩记忆，而百姓迅速顺从更显上帝感动人心的大能。",
+          "note_en": "Calvin sees Passover judging Egypt's idols and preserving redemption's memory through God-wrought obedience."
+        },
+        {
+          "bookId": "EXO",
+          "chapter": 14,
+          "verse": 13,
+          "verseEnd": 14,
+          "role_zh": "绝境开海",
+          "role_en": "Red Sea Rescue",
+          "note_zh": "加尔文精辟指出上帝故意封堵人间退路、叫选民片刻陷入绝望，正为彰显大能奇事并换取久远平安。",
+          "note_en": "Calvin notes God shut every earthly escape at the sea to display mighty deliverance and lasting peace."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 114,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "蒙赎圣民",
+          "role_en": "Redeemed Sanctuary",
+          "note_zh": "加尔文指出出埃及重价买赎宣告选民不再属己，全体以色列同作上帝彰显圣洁威严的圣所与国度。",
+          "note_en": "Calvin explains Exodus redemption claims all Israel as God's own sanctuary and dominion, no longer their own."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 1,
+          "verse": 29,
+          "verseEnd": 29,
+          "role_zh": "上帝羔羊",
+          "role_en": "Lamb of God",
+          "note_zh": "加尔文指出“上帝的羔羊”呼召我们直奔基督十字架受死，唯独信祂为独一赎罪祭方能与上帝和好。",
+          "note_en": "Calvin stresses \"Lamb of God\" directs sinners straight to Christ's cross as the sole reconciling sacrifice."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 5,
+          "verse": 7,
+          "verseEnd": 7,
+          "role_zh": "逾越真祭",
+          "role_en": "Christ Our Passover",
+          "note_zh": "加尔文将除酵之喻推及全体信徒的日常圣洁与教会惩戒，指明既蒙逾越羔羊献祭，必当除尽罪恶旧酵。",
+          "note_en": "Calvin applies the unleavened metaphor to daily holiness and discipline since Christ our Passover was slain."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 10,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "随行磐石",
+          "role_en": "Spiritual Rock",
+          "note_zh": "加尔文借旷野红海与随行磐石警示骄傲自信者：古人既已领受指向基督的灵粮灵水，今人更须警醒防跌。",
+          "note_en": "Calvin uses Israel's Red Sea baptism and Rock—Christ—to humble overconfidence and warn against temptation."
+        }
+      ]
+    },
+    {
+      "slug": "sabbath-and-eternal-rest",
+      "cluster": "story",
+      "icon": "🌅",
+      "title_zh": "安息与永恒盼望",
+      "title_en": "Sabbath & Eternal Rest",
+      "tagline_zh": "从第七日默想创造与蒙赎，迈向在基督里止息己工的永恒安息",
+      "tagline_en": "From seventh-day worship and freedom to eternal rest in Christ.",
+      "keywords": [
+        "安息日",
+        "安息",
+        "永恒盼望",
+        "负主轭",
+        "影儿与实体",
+        "sabbath",
+        "rest"
+      ],
+      "bible_synthesis_zh": "安息主题贯穿整本圣经：创世记记上帝第七日圣化此日以默想创造，出埃及记与申命记将安息日既连于六日创造也连于出埃及蒙赎施怜；诗篇九十五篇警诫顽梗不信者不得进主安息。福音书中基督邀请劳苦重担者负祂的轭得安息，歌罗西书揭明安息日影儿的实体就是基督，希伯来书则劝勉信徒竭力进入那永存的安息。",
+      "bible_synthesis_en": "Sabbath rest unfolds from creation's sanctified seventh day, Exodus and Deuteronomy's twin anchors, and Psalm 95's warning to Christ's gentle yoke, Colossians's substance, and Hebrews's eternal rest.",
+      "calvin_synthesis_zh": "加尔文在创世记、十诫与希伯来书注疏中极具洞见地厘清安息真义：上帝其实借护理永不止息地托住万有，分别第七日乃为扶助人怠惰、专心默想创造与救赎。他指出基督赐困苦良心安息必以甘心负主轭、舍弃己工为前提；旧约仪式影儿既在基督里成全，信徒便不受繁文辖制，而是凭信与顺服盼望那属天永恒安息。",
+      "calvin_synthesis_en": "Calvin explains God never ceases upholding creation, setting aside the seventh day to aid human sluggishness in worship—fulfilled in Christ whose gentle yoke grants conscience rest and points to heaven.",
+      "calvin_quote_zh": "基督赐予困苦良心喜乐的安息，但前提是甘心负祂的轭，止息肉体私意。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 2,
+          "verse": 2,
+          "verseEnd": 3,
+          "role_zh": "创造圣日",
+          "role_en": "Sanctified Seventh Day",
+          "note_zh": "加尔文厘清上帝借护理永不停工，分别圣化第七日乃单指止息新造，为叫人专心默想称颂创造荣美。",
+          "note_en": "Calvin clarifies God still actively upholds all things, hallowing the seventh day for human contemplation."
+        },
+        {
+          "bookId": "EXO",
+          "chapter": 20,
+          "verse": 8,
+          "verseEnd": 11,
+          "role_zh": "敬拜支柱",
+          "role_en": "Pillar of Worship",
+          "note_zh": "加尔文视安息日为扶助人性怠惰的圣洁支柱，并由旷野收吗哪之例证其早于西奈颁律便已存在。",
+          "note_en": "Calvin calls the Sabbath a sacred support for human sluggishness, already observed before Sinai with manna."
+        },
+        {
+          "bookId": "DEU",
+          "chapter": 5,
+          "verse": 12,
+          "verseEnd": 15,
+          "role_zh": "救赎施怜",
+          "role_en": "Redemption and Mercy",
+          "note_zh": "加尔文指出重温西奈圣约彰显蒙赎殊恩，百姓既曾作埃及奴隶蒙主大能领出，便当守安息并惠及仆婢。",
+          "note_en": "Calvin notes Moses grounds Sabbath rest in exodus redemption, extending mercy to servants under pure Law."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 95,
+          "verse": 7,
+          "verseEnd": 11,
+          "role_zh": "今日听声",
+          "role_en": "Today Hear His Voice",
+          "note_zh": "加尔文释这首安息日公祷诗，强调真敬拜在于疾步献上感恩，并以旷野列祖顽梗失落安息作警钟。",
+          "note_en": "Calvin reads this Sabbath psalm as curing sloth in thanksgiving while warning against wilderness unbelief."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 11,
+          "verse": 28,
+          "verseEnd": 30,
+          "role_zh": "负轭得安",
+          "role_en": "Christ's Gentle Yoke",
+          "note_zh": "加尔文提醒基督虽赐困苦良心喜乐安息，却以甘心负主轭为条件，绝不容人借恩典放纵肉体。",
+          "note_en": "Calvin stresses Christ grants troubled consciences joyful rest on the condition of bearing his gentle yoke."
+        },
+        {
+          "bookId": "COL",
+          "chapter": 2,
+          "verse": 16,
+          "verseEnd": 17,
+          "role_zh": "影儿实体",
+          "role_en": "Substance in Christ",
+          "note_zh": "加尔文阐明上帝一切丰盛住在基督里，旧约安息日影儿既已钉在十架上，信徒在基督里一无所缺。",
+          "note_en": "Calvin explains that since Christ is the substance nailed to the cross, old shadow days no longer bind us."
+        },
+        {
+          "bookId": "HEB",
+          "chapter": 4,
+          "verse": 9,
+          "verseEnd": 11,
+          "role_zh": "永恒真安",
+          "role_en": "Eternal Sabbath",
+          "note_zh": "加尔文指出约书亚进迦南并非终极安息，使徒乃劝勉信徒凭舍己止息己工，仰望体恤软弱的中保进入天家。",
+          "note_en": "Calvin notes Canaan was not final rest; believers enter heaven's true Sabbath by self-denial in Christ."
+        }
+      ]
+    },
+    {
+      "slug": "sovereignty-and-responsibility",
+      "cluster": "story",
+      "icon": "⚖️",
+      "title_zh": "上帝的主权与人的责任",
+      "title_en": "Sovereignty & Responsibility",
+      "tagline_zh": "至高护理与拣选绝不免除人责，反成信徒谦卑顺服的磐石",
+      "tagline_en": "God's sovereign providence never excuses sin, yet fuels humble effort.",
+      "keywords": [
+        "主权",
+        "护理",
+        "人的责任",
+        "拣选",
+        "化恶为善",
+        "谦卑",
+        "sovereignty",
+        "responsibility"
+      ],
+      "bible_synthesis_zh": "圣经毫不回避上帝绝对主权与人类道德责任的并存：约瑟向兄长宣告“你们意图害我，上帝却有美意”，以赛亚称亚述为上帝怒杖却仍严惩其狂傲。约翰福音并行父的赐予与凡来就主者必蒙接纳，使徒行传宣告基督按上帝定旨被交却由恶人手钉死，罗马书九章与腓立比书二章更将窑匠主权与战兢做成救恩的本分统合一体。",
+      "bible_synthesis_en": "Scripture holds divine sovereignty and human accountability together: Joseph's providence, Isaiah's rod of Assyria, Christ's predestined yet wickedly executed cross, Romans 9's potter, and Philippians 2's God-empowered work.",
+      "calvin_synthesis_zh": "加尔文极深邃而敬畏地处理这一奥秘：他在创世记四十五、五十章盛赞上帝总能扭转世人恶谋归于美善，却严诫好奇者切莫借护理污损上帝公义。评注以赛亚书十章与罗马书九章时，他指明上帝主权绝非专横强力，人不敬虔地将罪推给上帝实属狂妄；在腓立比书二章则赞叹上帝在人心中运行立志行事，正是击碎一切骄傲的利剑。",
+      "calvin_synthesis_en": "Calvin treats providence with deep reverence: human malice never thwarts God's good ends nor excuses guilt, the potter's right is righteous sovereignty, and God working in us shatters pride into humble obedience.",
+      "calvin_quote_zh": "世人恶行绝不能搅乱万事正途，上帝总能以至高护理化恶为善。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 45,
+          "verse": 7,
+          "verseEnd": 8,
+          "role_zh": "护理明珠",
+          "role_en": "Providence Unveiled",
+          "note_zh": "加尔文盛赞本节为护理典范：世人败坏绝不能阻挠上帝成就美善结局，教导信徒默想护理以得安慰感恩。",
+          "note_en": "Calvin calls this a gem of providence: human wickedness never frustrates God's good ends, inspiring gratitude."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 50,
+          "verse": 20,
+          "verseEnd": 20,
+          "role_zh": "化恶为善",
+          "role_en": "Evil Turned to Good",
+          "note_zh": "加尔文指出约瑟既坦率指正兄弟恶意，又以深邃护理作仁爱律法，见证上帝借此保全了教会微小余种。",
+          "note_en": "Calvin notes Joseph names his brothers' evil honestly yet lets God's saving providence govern his mercy."
+        },
+        {
+          "bookId": "ISA",
+          "chapter": 10,
+          "verse": 5,
+          "verseEnd": 7,
+          "role_zh": "怒杖受罚",
+          "role_en": "Accountable Rod",
+          "note_zh": "加尔文阐明亚述虽是上帝管教百姓之杖，但亚述王心怀狂傲残暴便必受烈火刑罚，丝毫不能以主权卸责。",
+          "note_en": "Calvin shows Assyria served as God's disciplining rod yet faced fiery wrath for its own arrogant malice."
+        },
+        {
+          "bookId": "JHN",
+          "chapter": 6,
+          "verse": 37,
+          "verseEnd": 40,
+          "role_zh": "赐予与接纳",
+          "role_en": "Given and Welcomed",
+          "note_zh": "加尔文指出区分选民旨在保福音权威不受动摇，同时向一切归向基督者保证必蒙仁慈接纳、永不失落。",
+          "note_en": "Calvin notes Christ guards gospel authority via election while assuring every seeker of unfailing welcome."
+        },
+        {
+          "bookId": "ACT",
+          "chapter": 2,
+          "verse": 23,
+          "verseEnd": 23,
+          "role_zh": "定旨与恶手",
+          "role_en": "Plan and Guilt",
+          "note_zh": "彼得五旬节讲道直指十架既出于上帝永恒定旨与先见，钉死主者却仍负恶行之责，催人痛悔归信。",
+          "note_en": "Peter's Pentecost sermon pairs God's definite plan with human guilt at the cross to summon hearers to repent."
+        },
+        {
+          "bookId": "ACT",
+          "chapter": 4,
+          "verse": 27,
+          "verseEnd": 28,
+          "role_zh": "筹谋伏主手",
+          "role_en": "Sovereign Decree",
+          "note_zh": "加尔文指出初代教会面临逼迫时将上帝应许与大能相连，深知暴君众谋皆不出主预定之手而倍增胆气。",
+          "note_en": "Calvin notes the persecuted church gained boldness by uniting God's promises with his overruling decree."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 9,
+          "verse": 18,
+          "verseEnd": 21,
+          "role_zh": "窑匠主权",
+          "role_en": "Potter's Right",
+          "note_zh": "加尔文阐明窑匠权柄绝非专横强力而是公正主权，斥责不敬虔者不甘自责反把定罪过错推诿于上帝。",
+          "note_en": "Calvin stresses the potter's right is just sovereignty, rebuking ungodly attempts to blame God for guilt."
+        },
+        {
+          "bookId": "PHP",
+          "chapter": 2,
+          "verse": 12,
+          "verseEnd": 13,
+          "role_zh": "主工促顺服",
+          "role_en": "God Works Within",
+          "note_zh": "加尔文赞叹上帝在人心中运行立志行事乃是摧毁骄傲的利剑，激励信徒在基督虚己典范前战兢顺服。",
+          "note_en": "Calvin calls God's inward working the sword that slays pride, fueling humble, fearful obedience in Christ."
+        }
+      ]
+    },
+    {
+      "slug": "temptation-and-victory",
+      "cluster": "story",
+      "icon": "🛡️",
+      "title_zh": "试探与得胜",
+      "title_en": "Temptation & Victory",
+      "tagline_zh": "识破撒但曲解圣言之计，靠基督代求、圣言与军装站立得胜",
+      "tagline_en": "Defeating Satan's wiles through Scripture, Christ's aid, and armor.",
+      "keywords": [
+        "试探",
+        "得胜",
+        "撒但",
+        "全副军装",
+        "约瑟",
+        "大祭司",
+        "temptation",
+        "victory"
+      ],
+      "bible_synthesis_zh": "圣经直白剖析试探的轨迹与得胜之道：伊甸园中蛇借质疑上帝话语诱使人类堕落，约瑟却以敬畏上帝逃避日复一日的引诱。旷野里基督以圣经明文击退魔鬼，又为即将受筛的彼得代求；书信则劝勉信徒勿自恃站稳、穿戴全副军装，认清试探源于私欲而非上帝，并坦然奔向那曾受试探却无罪的大祭司领受随时帮助。",
+      "bible_synthesis_en": "Scripture exposes temptation from Eden's twisted Word to Joseph's flight and Christ's wilderness victory, then equips believers through Christ's intercession, God's faithful escape, spiritual armor, and our sympathetic High Priest.",
+      "calvin_synthesis_zh": "加尔文在创世记、福音书与书信注疏中精准解剖撒但攻心策略：仇敌先以温言诱发对主警告的冷淡疑窦，继而曲解圣经“化粮为毒”。面对试探，他强调约瑟得胜全赖圣灵大能与敬畏上帝；保罗与雅各一面破除盲目自信并澄清试探出于己欲，一面劝勉勿懒惰拒用上帝军装；最终唯独仰望体恤软弱的中保基督，良心方得安稳胜过仇敌。",
+      "calvin_synthesis_en": "Calvin dissects Satan's strategy of breeding doubt and twisting Scripture into poison, urging believers to rely on the Spirit's power, refuse presumptuous security, put on God's armor, and flee to our sympathetic High Priest.",
+      "calvin_quote_zh": "撒但惯于曲解圣经将生命之粮化作毒药，基督却以纯全顺服击退一切诡计。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 3,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "试探剖析",
+          "role_en": "Anatomy of Temptation",
+          "note_zh": "加尔文剖析撒但策略：先诱夏娃对死亡警告变得冷淡动摇，一旦防线松动便直扑而上诬陷上帝说谎。",
+          "note_en": "Calvin traces Satan's tactic: cooling awe of God's warning first, then boldly calling God a liar once doubt opens."
+        },
+        {
+          "bookId": "GEN",
+          "chapter": 39,
+          "verse": 7,
+          "verseEnd": 10,
+          "role_zh": "敬畏胜诱",
+          "role_en": "Steadfast Purity",
+          "note_zh": "加尔文盛赞约瑟在每日纠缠诱惑中百折不挠，证真敬畏在他心中掌权，并指出此等得胜全赖圣灵大能。",
+          "note_en": "Calvin praises Joseph's daily endurance as proof that true fear of God and the Spirit's power ruled his heart."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 4,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "圣言破敌",
+          "role_en": "Wilderness Victory",
+          "note_zh": "加尔文指出撒但惯将圣经“化粮为毒”，基督亲历旷野争战，以纯全信心与顺服为选民击退魔鬼诡计。",
+          "note_en": "Calvin notes Satan turns Scripture's bread to poison, while Christ battles in our place with pure faith and obedience."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 22,
+          "verse": 31,
+          "verseEnd": 32,
+          "role_zh": "主祷保守",
+          "role_en": "Sustaining Intercession",
+          "note_zh": "加尔文指出路加独记撒但求筛西门与主已代求，丰满显明门徒信心不至全然失落全赖中保的保守。",
+          "note_en": "Calvin notes Luke's account of Peter's sifting richly displays Christ's intercession keeping faith from failing."
+        },
+        {
+          "bookId": "1CO",
+          "chapter": 10,
+          "verse": 12,
+          "verseEnd": 13,
+          "role_zh": "开路救拔",
+          "role_en": "Way of Escape",
+          "note_zh": "加尔文借旷野史实击破哥林多人刚起跑便自以为完赛的盲目自信，劝勉谦卑倚靠信实上帝所开的出路。",
+          "note_en": "Calvin humbles overconfident believers who forget their weakness, pointing to the faithful God who limits trials."
+        },
+        {
+          "bookId": "EPH",
+          "chapter": 6,
+          "verse": 10,
+          "verseEnd": 13,
+          "role_zh": "全副军装",
+          "role_en": "Armor of God",
+          "note_zh": "加尔文反感对每件兵器穿凿附会，直指保罗意在警戒信徒切莫懒惰拒用主赐恩典，当靠主大能昂首挺立。",
+          "note_en": "Calvin avoids over-allegorizing each armor piece, warning against slothfully neglecting God's gracious weapons."
+        },
+        {
+          "bookId": "JAS",
+          "chapter": 1,
+          "verse": 12,
+          "verseEnd": 15,
+          "role_zh": "私欲生罪",
+          "role_en": "Source of Temptation",
+          "note_zh": "加尔文清晰辨析：引诱犯罪的试探唯出于人内里私欲的牵引，绝不可归咎于本性永善的上帝。",
+          "note_en": "Calvin clearly separates trials from sinful temptation, attributing the latter solely to our own inward lusts."
+        },
+        {
+          "bookId": "HEB",
+          "chapter": 4,
+          "verse": 15,
+          "verseEnd": 16,
+          "role_zh": "体恤中保",
+          "role_en": "Sympathetic Priest",
+          "note_zh": "加尔文指出若只仰望上帝之子威严罪人必生惊惧，唯因祂亲历试探却无罪而体恤软弱，我们才敢坦然求助。",
+          "note_en": "Calvin observes bare majesty terrifies sinners, but our tempted yet sinless High Priest invites bold approach."
+        }
+      ]
+    },
+    {
+      "slug": "gratitude-and-praise",
+      "cluster": "story",
+      "icon": "🎵",
+      "title_zh": "感恩与赞美",
+      "title_en": "Gratitude & Praise",
+      "tagline_zh": "治好饱足忘恩与赞美迟钝，以心灵颂赞作基督里常献之祭",
+      "tagline_en": "Curing prosperous forgetfulness through continual sacrifices of praise.",
+      "keywords": [
+        "感恩",
+        "赞美",
+        "称谢",
+        "颂赞为祭",
+        "不忘记",
+        "凡事谢恩",
+        "gratitude",
+        "praise"
+      ],
+      "bible_synthesis_zh": "感恩与赞美是圣经中敬虔生命的呼吸：申命记警戒百姓饱足后不可心骄忘恩，诗篇百篇、百零三篇与百一十六篇欢唱作主草场之羊、数算赦罪救赎之恩并举起救恩之杯。福音书借十个麻风病人中唯一折返感恩的撒玛利亚人显明感恩与救恩信心相连；书信则劝勉凡事谢恩，借基督常献颂赞为祭。",
+      "bible_synthesis_en": "Gratitude breathes through Scripture: Deuteronomy warns against forgetting God in plenty, the Psalms stir the soul to count mercies and lift salvation's cup, one leper returns in faith, and the Epistles call for continual praise.",
+      "calvin_synthesis_zh": "加尔文洞悉人性最顽固的软弱之一便是“饱足忘恩”与“赞美迟钝”：在申命记八章他叹息百人中难有一人在丰裕时不骄傲，在诗篇一〇三篇更指出连满怀热忱的大卫也须不断催逼自己理智与情感称颂主。他在路加福音十七章阐明撒玛利亚人的感恩印证超越肉身痊愈的救恩，在希伯来书十三章则指明牲祭既废，颂赞与行善正是真祭。",
+      "calvin_synthesis_en": "Calvin diagnoses prosperous pride and sluggish praise as deep human flaws: even fervent David had to urge his own soul to bless God, while true gratitude crowns saving faith as our continual spiritual sacrifice.",
+      "calvin_quote_zh": "连满腔热忱的先知尚需不断催逼己心称颂上帝，迟钝的我们岂不更当警醒？",
+      "passages": [
+        {
+          "bookId": "DEU",
+          "chapter": 8,
+          "verse": 10,
+          "verseEnd": 14,
+          "role_zh": "戒防忘恩",
+          "role_en": "Beware Forgetfulness",
+          "note_zh": "加尔文痛言百人中难有一人在饱足时不生骄傲，严戒切莫忘恩或把上帝赐福窃归于自身勤劳远见。",
+          "note_en": "Calvin warns scarcely one in a hundred stays humble in plenty, forbidding us to credit God's gifts to ourselves."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 100,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "草场之羊",
+          "role_en": "Joyful Thanksgiving",
+          "note_zh": "加尔文指出世人常借虚妄敬拜暗窃主荣，先知遂邀普世离弃狂妄、认清造物主并欢然进入祂院宇称谢。",
+          "note_en": "Calvin sees Psalm 100 summoning all earth from vain pride to joyful thanksgiving as the Lord's own sheep."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 103,
+          "verse": 1,
+          "verseEnd": 5,
+          "role_zh": "催心颂主",
+          "role_en": "Bless the Lord",
+          "note_zh": "加尔文指出连热忱的大卫都须不断催逼全人理智情感称颂主，正是圣灵借此医治我们在赞美上的迟钝怠惰。",
+          "note_en": "Calvin notes even ardent David had to stir his own mind and heart, curing our natural sluggishness in praise."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 116,
+          "verse": 12,
+          "verseEnd": 14,
+          "role_zh": "举杯还愿",
+          "role_en": "Cup of Salvation",
+          "note_zh": "加尔文阐明人心离主便终日焦虑，唯有尝过垂听甘甜而以感恩交托一生者，才不枉费对主恩的经历。",
+          "note_en": "Calvin observes restless hearts find rest only in God's mercy, repaying deliverance with lifelong thanksgiving."
+        },
+        {
+          "bookId": "LUK",
+          "chapter": 17,
+          "verse": 15,
+          "verseEnd": 19,
+          "role_zh": "一客折返",
+          "role_en": "Grateful Faith",
+          "note_zh": "加尔文指出十人同蒙肉身医治却唯撒玛利亚人回头谢恩，故“你的信救了你”乃指活泼信心所领属灵救恩。",
+          "note_en": "Calvin distinguishes the grateful Samaritan's saving faith from the nine's mere bodily cure amid ingratitude."
+        },
+        {
+          "bookId": "1TH",
+          "chapter": 5,
+          "verse": 16,
+          "verseEnd": 18,
+          "role_zh": "凡事谢恩",
+          "role_en": "Always Give Thanks",
+          "note_zh": "加尔文勉励光明之子在逆境中仍存平和喜乐之心常祷谢恩，并仰望平安之上帝亲自成圣使教导有效。",
+          "note_en": "Calvin encourages children of light to keep calm joy and gratitude even in adversity, relying on God's sanctifying work."
+        },
+        {
+          "bookId": "HEB",
+          "chapter": 13,
+          "verse": 15,
+          "verseEnd": 15,
+          "role_zh": "颂赞为祭",
+          "role_en": "Sacrifice of Praise",
+          "note_zh": "加尔文教导牲祭既已废止，借永不改变的基督献上祷告、口唇颂赞与行善施舍，便是上帝悦纳的属灵真祭。",
+          "note_en": "Calvin teaches that with animal sacrifices ended, praise, prayer, and charity through Christ are true offerings."
+        }
+      ]
+    },
+    {
+      "slug": "mission-to-the-nations",
+      "cluster": "story",
+      "icon": "🌍",
+      "title_zh": "万邦得福与宣教",
+      "title_en": "Mission to the Nations",
+      "tagline_zh": "亚伯拉罕之福借基督光照列国，圣灵差遣教会传道直至地极",
+      "tagline_en": "Abraham's blessing reaching all nations through Christ and his Spirit.",
+      "keywords": [
+        "宣教",
+        "万邦",
+        "大使命",
+        "列国之光",
+        "传福音",
+        "地极",
+        "mission",
+        "nations"
+      ],
+      "bible_synthesis_zh": "普世宣教根植于上帝永恒慈心：创世记应许万族因亚伯拉罕蒙福，诗篇六十七篇祈求上帝光照选民使列国认识救恩，以赛亚书立仆人为列国之光，约拿书更彰显主爱惜尼尼微大城。新约中复活基督颁布使万民作门徒的大使命，应许圣灵赐能作见证直到地极，罗马书颂赞传福音佳美脚踪，启示录终见各族各方同颂羔羊。",
+      "bible_synthesis_en": "God's global mission spans Abraham's promise, Psalm 67's missionary prayer, Isaiah's light to the nations, Jonah's wide mercy, the Great Commission, Acts 1:8, Romans 10's heralds, and Revelation's multinational throng.",
+      "calvin_synthesis_zh": "加尔文充满火热的宣教神学视野：他在诗篇六十七篇指出以色列作长子先蒙光照，正为叫救恩流向万邦；在约拿书四章痛斥先知冷酷，彰显上帝如父看顾全人类。评注马太福音廿八章、使徒行传一章与罗马书十章时，他强调基督仍是普世教会唯一教师，任何民族蒙恩听闻福音都是上帝特殊护理的明证，天父丰盛怜悯永不因施予减损。",
+      "calvin_synthesis_en": "Calvin holds a vibrant missionary vision: Israel received light first so salvation might stream to all peoples, Christ remains the nations' sole Teacher, and every gospel herald proves God's abundant, undiminishing mercy.",
+      "calvin_quote_zh": "任何民族蒙恩听闻福音宣讲，皆是上帝特殊护理与慷慨慈爱的明证。",
+      "passages": [
+        {
+          "bookId": "GEN",
+          "chapter": 12,
+          "verse": 1,
+          "verseEnd": 3,
+          "role_zh": "万族蒙福",
+          "role_en": "Global Blessing",
+          "note_zh": "加尔文指出托付亚伯兰的恩典应许从起初便不止于一族，乃命定要凭信满溢万邦、惠及天下。",
+          "note_en": "Calvin notes the promise to Abram was designed from the start to overflow in blessing to all families on earth."
+        },
+        {
+          "bookId": "PSA",
+          "chapter": 67,
+          "verse": 1,
+          "verseEnd": 4,
+          "role_zh": "光照列国",
+          "role_en": "Missionary Prayer",
+          "note_zh": "加尔文阐明以色列作长子先蒙容光照耀，正为预言基督国度空前扩张至地极、收纳万邦同作上帝儿女。",
+          "note_en": "Calvin reads Psalm 67 as praying for Christ's kingdom to expand from firstborn Israel until all nations rejoice."
+        },
+        {
+          "bookId": "ISA",
+          "chapter": 42,
+          "verse": 6,
+          "verseEnd": 7,
+          "role_zh": "外邦之光",
+          "role_en": "Light to Nations",
+          "note_zh": "加尔文指出先知每逢宣讲洪大救恩应许总立即指向基督，因唯有这位立约仆人能照亮黑暗、释放囚徒。",
+          "note_en": "Calvin notes Isaiah always turns directly to Christ for vast promises, since every covenant mercy stands in him."
+        },
+        {
+          "bookId": "JON",
+          "chapter": 4,
+          "verse": 10,
+          "verseEnd": 11,
+          "role_zh": "慈心临外邦",
+          "role_en": "Compassion for Nineveh",
+          "note_zh": "加尔文借枯萎蓖麻痛斥约拿的冷酷血气，彰显上帝无论对选民或尼尼微十二万民众皆怀如父看顾的慈心。",
+          "note_en": "Calvin rebukes Jonah's harsh anger, revealing God's fatherly care extending even to twelve myriad Ninevites."
+        },
+        {
+          "bookId": "MAT",
+          "chapter": 28,
+          "verse": 18,
+          "verseEnd": 20,
+          "role_zh": "普世大使命",
+          "role_en": "Great Commission",
+          "note_zh": "加尔文强调基督差遣使徒往普天下去并未卸下教师职分，乃命他们唯独忠心传讲祂所吩咐的一切真道。",
+          "note_en": "Calvin stresses Christ stays the Church's sole Teacher as he sends apostles worldwide to proclaim his commands."
+        },
+        {
+          "bookId": "ACT",
+          "chapter": 1,
+          "verse": 8,
+          "verseEnd": 8,
+          "role_zh": "圣灵证道",
+          "role_en": "Spirit-Sent Witnesses",
+          "note_zh": "加尔文指出使徒须止步于主启示界限，谦卑等候圣灵赐下天上能力，方能将福音见证传遍直到地极。",
+          "note_en": "Calvin notes the apostles must leave hidden times to God and await the Spirit's power for global witness."
+        },
+        {
+          "bookId": "ROM",
+          "chapter": 10,
+          "verse": 12,
+          "verseEnd": 15,
+          "role_zh": "佳美脚踪",
+          "role_en": "Gospel Heralds",
+          "note_zh": "加尔文赞叹天父“丰富”即慷慨施恩永不减损，任何民族得闻福音皆因上帝按常规护理亲自兴起差遣使者。",
+          "note_en": "Calvin celebrates God's undiminishing generosity, viewing every preached gospel as a token of special providence."
+        },
+        {
+          "bookId": "REV",
+          "chapter": 7,
+          "verse": 9,
+          "verseEnd": 10,
+          "role_zh": "万族同颂",
+          "role_en": "Every Nation Redeemed",
+          "note_zh": "启示录展现宣教终极凯歌：各国各族各民各方无数蒙赎之人同穿白袍立在宝座前，高声将救恩归给上帝与羔羊。",
+          "note_en": "Revelation unveils mission's climax as a countless multitude from every tribe and tongue praises God and the Lamb."
+        }
+      ]
+    }
+  ]
+}

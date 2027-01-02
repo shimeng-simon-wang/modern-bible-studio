@@ -100,6 +100,7 @@ export function buildBookSlugIndex(books) {
  */
 export function parseShareRoute(pathname, searchParams, bookSlugMap) {
   const planId = String(searchParams.get('plan') || '').trim();
+  const qTopic = String(searchParams.get('topic') || '').trim();
   const qBook = String(searchParams.get('book') || '').trim();
   const qCh = Number(searchParams.get('ch') || 0);
   const qV = Number(searchParams.get('v') || 0);
@@ -111,7 +112,7 @@ export function parseShareRoute(pathname, searchParams, bookSlugMap) {
       const chapter = Number.isFinite(qCh) && qCh >= 1 ? Math.floor(qCh) : 1;
       const verseStart = Number.isFinite(qV) && qV >= 1 ? Math.floor(qV) : null;
       const verseEnd = verseStart && Number.isFinite(qVe) && qVe >= verseStart ? Math.floor(qVe) : verseStart;
-      return { bookId: resolved, chapter, verseStart, verseEnd, planId: planId || null };
+      return { bookId: resolved, chapter, verseStart, verseEnd, planId: planId || null, topicSlug: qTopic || null };
     }
   }
 
@@ -119,6 +120,13 @@ export function parseShareRoute(pathname, searchParams, bookSlugMap) {
     .replace(/^\/+|\/+$/g, '')
     .split('/')
     .filter(Boolean);
+
+  if (segments.length === 2 && segments[0].toLowerCase() === 'topic') {
+    const slug = decodeURIComponent(segments[1]).trim().toLowerCase();
+    if (slug) {
+      return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: slug };
+    }
+  }
 
   if (segments.length >= 2) {
     const rawSlug = decodeURIComponent(segments[0]).toLowerCase();
@@ -134,15 +142,19 @@ export function parseShareRoute(pathname, searchParams, bookSlugMap) {
           verseEnd = rangeMatch[2] ? Math.max(verseStart, Number(rangeMatch[2])) : verseStart;
         }
       }
-      return { bookId: resolved, chapter: chNum, verseStart, verseEnd, planId: planId || null };
+      return { bookId: resolved, chapter: chNum, verseStart, verseEnd, planId: planId || null, topicSlug: qTopic || null };
     }
   }
 
-  if (planId && PLAN_META[planId]) {
-    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId };
+  if (qTopic) {
+    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: qTopic.toLowerCase() };
   }
 
-  return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null };
+  if (planId && PLAN_META[planId]) {
+    return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId, topicSlug: null };
+  }
+
+  return { bookId: null, chapter: null, verseStart: null, verseEnd: null, planId: null, topicSlug: null };
 }
 
 export function resolvePublicOrigin(req, env = process.env) {
@@ -158,7 +170,7 @@ export function resolvePublicOrigin(req, env = process.env) {
   return 'https://joyful-reader.cloud.run';
 }
 
-export function buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio }) {
+export function buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio, topicsStore }) {
   const origin = resolvePublicOrigin(req);
   const ogImage = `${origin}/og-card.png`;
   const urlObj = new URL(req.originalUrl || '/', origin);
@@ -174,7 +186,17 @@ export function buildPageMeta({ req, store, bookSlugMap, getChapterStudioAudio }
   let canonicalUrl = `${origin}/`;
   let ogUrl = `${origin}/`;
 
-  if (parsed.planId && PLAN_META[parsed.planId] && !parsed.bookId) {
+  const topicMeta = parsed.topicSlug && !parsed.bookId ? topicsStore?.getTopicMeta?.(parsed.topicSlug) : null;
+  if (topicMeta) {
+    title = preferEn
+      ? `${topicMeta.titleEn} · Bible & Calvin Topic Digest | Joyful Reader`
+      : `${topicMeta.titleZh} · 圣经与加尔文主题精要 | 悦读圣经`;
+    description = preferEn
+      ? `${topicMeta.taglineEn}`
+      : truncateText(`${topicMeta.taglineZh}${topicMeta.calvinQuoteZh ? ` ——「${topicMeta.calvinQuoteZh}」` : ''}`, 190);
+    canonicalUrl = `${origin}/?topic=${encodeURIComponent(topicMeta.slug)}`;
+    ogUrl = canonicalUrl;
+  } else if (parsed.planId && PLAN_META[parsed.planId] && !parsed.bookId) {
     const plan = PLAN_META[parsed.planId];
     title = preferEn
       ? `${plan.titleEn} | Joyful Reader`

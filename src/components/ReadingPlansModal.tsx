@@ -10,10 +10,13 @@ import {
 import { computeBibleProgress } from '../lib/studyStorage';
 import type { BookListItem, ZhScript } from '../lib/types';
 import { BibleProgressMap } from './BibleProgressMap';
+import { TopicsView } from './TopicsView';
 
 interface ReadingPlansModalProps {
   open: boolean;
   initialPlanId?: string | null;
+  initialTopicSlug?: string | null;
+  initialView?: 'plans' | 'topics' | 'progress' | null;
   books: BookListItem[];
   visitedChapters: Set<string>;
   zhScript: ZhScript;
@@ -22,12 +25,20 @@ interface ReadingPlansModalProps {
   uiCopy: UiCopy;
   onToggleDay: (planId: string, dayId: string) => void;
   onOpenChapter: (bookId: string, chapter: number, autoPlayStudio?: boolean) => void;
+  onOpenTopicPassage?: (
+    bookId: string,
+    chapter: number,
+    verse: number,
+    openCalvinLevel?: 'verse' | 'chapter',
+  ) => void;
   onClose: () => void;
 }
 
 export function ReadingPlansModal({
   open,
   initialPlanId,
+  initialTopicSlug,
+  initialView,
   books,
   visitedChapters,
   zhScript,
@@ -36,20 +47,27 @@ export function ReadingPlansModal({
   uiCopy,
   onToggleDay,
   onOpenChapter,
+  onOpenTopicPassage,
   onClose,
 }: ReadingPlansModalProps) {
   const titleId = useId();
-  const [view, setView] = useState<'plans' | 'progress'>('plans');
+  const [view, setView] = useState<'plans' | 'topics' | 'progress'>(() =>
+    initialTopicSlug || initialView === 'topics' ? 'topics' : initialView === 'progress' ? 'progress' : 'plans',
+  );
   const [activePlanId, setActivePlanId] = useState(READING_PLANS[0].id);
   const [inviteCopied, setInviteCopied] = useState(false);
   const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
-    if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
+    if (initialTopicSlug || initialView === 'topics') {
+      setView('topics');
+    } else if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
       setActivePlanId(initialPlanId);
       setView('plans');
+    } else if (initialView) {
+      setView(initialView);
     }
-  }, [initialPlanId]);
+  }, [initialPlanId, initialTopicSlug, initialView]);
 
   useEffect(
     () => () => {
@@ -61,9 +79,13 @@ export function ReadingPlansModal({
   const { ref: dialogRef, dialogProps } = useModalDialog(open, onClose, {
     onOpen: () => {
       setInviteCopied(false);
-      if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
+      if (initialTopicSlug || initialView === 'topics') {
+        setView('topics');
+      } else if (initialPlanId && READING_PLANS.some((p) => p.id === initialPlanId)) {
         setActivePlanId(initialPlanId);
         setView('plans');
+      } else if (initialView) {
+        setView(initialView);
       }
     },
   });
@@ -110,9 +132,9 @@ export function ReadingPlansModal({
     >
       <div className="modal-header">
         <div>
-          <h2 id={titleId}>灵修读经计划与进度 · Plans &amp; Progress</h2>
+          <h2 id={titleId}>读经计划 · 主题精要 · 进度</h2>
           <div style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginTop: '0.15rem' }}>
-            进度自动保存在本机，随时点击章节即刻阅读或聆听原声广播剧
+            圣经与加尔文主题精要、灵修读经计划与全本阅读足跡（均支持离线）
           </div>
         </div>
         <form method="dialog">
@@ -124,7 +146,7 @@ export function ReadingPlansModal({
 
       <div className="modal-body">
         <div className="plans-view-switcher">
-          <div className="segmented" role="group" aria-label="Plans or Bible Progress">
+          <div className="segmented" role="group" aria-label="Plans, Topics, or Bible Progress">
             <button
               type="button"
               aria-pressed={view === 'plans'}
@@ -132,6 +154,14 @@ export function ReadingPlansModal({
               data-testid="plans-view-plans"
             >
               {uiCopy.plansTabLabel}
+            </button>
+            <button
+              type="button"
+              aria-pressed={view === 'topics'}
+              onClick={() => setView('topics')}
+              data-testid="plans-view-topics"
+            >
+              {uiLocale === 'en' ? '🏷 Topics' : '🏷 主题精要'}
             </button>
             <button
               type="button"
@@ -144,7 +174,22 @@ export function ReadingPlansModal({
           </div>
         </div>
 
-        {view === 'progress' ? (
+        {view === 'topics' ? (
+          <TopicsView
+            initialTopicSlug={initialTopicSlug}
+            zhScript={zhScript}
+            uiLocale={uiLocale}
+            uiCopy={uiCopy}
+            onOpenPassage={(b, c, v, openCalvinLevel) => {
+              if (onOpenTopicPassage) {
+                onOpenTopicPassage(b, c, v, openCalvinLevel);
+              } else {
+                onOpenChapter(b, c, false);
+              }
+              dialogRef.current?.close();
+            }}
+          />
+        ) : view === 'progress' ? (
           <BibleProgressMap
             books={books}
             visitedChapters={visitedChapters}

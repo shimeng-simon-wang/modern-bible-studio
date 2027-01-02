@@ -278,6 +278,73 @@ export interface CalvinSearchHit {
   modern_en?: string;
 }
 
+export interface TopicCluster {
+  id: string;
+  labelZh: string;
+  labelZhHant: string;
+  labelEn: string;
+  icon: string;
+}
+
+export interface TopicSummary {
+  slug: string;
+  cluster: string;
+  icon: string;
+  title_zh: string;
+  title_en: string;
+  tagline_zh: string;
+  tagline_en: string;
+  keywords?: string[];
+  calvin_quote_zh?: string;
+  passageCount: number;
+  calvinPassageCount?: number;
+}
+
+export interface TopicsListResponse {
+  clusters: TopicCluster[];
+  topics: TopicSummary[];
+}
+
+export interface TopicPassage {
+  bookId: string;
+  bookNameZhHans: string;
+  bookNameZhHant: string;
+  bookNameEn: string;
+  chapter: number;
+  verse: number;
+  verseEnd: number;
+  role_zh: string;
+  role_en: string;
+  note_zh: string;
+  note_en: string;
+  cmncbs: string;
+  cmncbt: string;
+  bsb: string;
+  hasCalvinCommentary: boolean;
+  calvinDigestLevel: 'verse' | 'chapter' | null;
+  calvinDigest: CalvinDigest | null;
+}
+
+export interface TopicDetail {
+  slug: string;
+  cluster: string;
+  clusterLabelZh: string;
+  clusterLabelZhHant: string;
+  clusterLabelEn: string;
+  icon: string;
+  title_zh: string;
+  title_en: string;
+  tagline_zh: string;
+  tagline_en: string;
+  keywords: string[];
+  bible_synthesis_zh: string;
+  bible_synthesis_en: string;
+  calvin_synthesis_zh: string;
+  calvin_synthesis_en: string;
+  calvin_quote_zh: string;
+  passages: TopicPassage[];
+}
+
 export interface SearchResponse {
   query: string;
   mode: string;
@@ -297,6 +364,7 @@ export interface SearchResponse {
   results: SearchHit[];
   semantic: SemanticHit[];
   calvinResults?: CalvinSearchHit[];
+  topicResults?: TopicSummary[];
 }
 
 export interface InterlinearWord {

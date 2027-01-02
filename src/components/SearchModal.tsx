@@ -13,10 +13,20 @@ interface SearchModalProps {
   zhScript: ZhScript;
   uiCopy?: UiCopy;
   onJump: (bookId: string, chapter: number, verseStart?: number, opts?: SearchJumpOptions) => void;
+  onOpenTopic?: (slug?: string | null) => void;
   onClose: () => void;
 }
 
 type SearchMode = 'fts' | 'hybrid' | 'calvin';
+
+const FEATURED_TOPIC_PILLS = [
+  { slug: 'anxiety-and-peace', label: '🕊 焦虑与平安' },
+  { slug: 'justification-by-faith', label: '✝ 因信称义' },
+  { slug: 'prayer-and-seeking-god', label: '🙏 祷告与仰望' },
+  { slug: 'suffering-and-trials', label: '⛰ 苦难与试炼' },
+  { slug: 'creation-and-providence', label: '🌍 创造与护理' },
+  { slug: 'forgiveness-and-reconciliation', label: '🤝 饶恕与和好' },
+];
 
 const EXAMPLE_QUERIES: Array<{ label: string; q: string; mode: SearchMode }> = [
   { label: '和合本记忆：必不致缺乏', q: '必不致缺乏', mode: 'fts' },
@@ -27,7 +37,7 @@ const EXAMPLE_QUERIES: Array<{ label: string; q: string; mode: SearchMode }> = [
   { label: '按意思找：面对焦虑与忧虑', q: '面对焦虑与忧虑', mode: 'hybrid' },
 ];
 
-export function SearchModal({ open, zhScript, uiCopy, onJump, onClose }: SearchModalProps) {
+export function SearchModal({ open, zhScript, uiCopy, onJump, onOpenTopic, onClose }: SearchModalProps) {
   const titleId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
@@ -66,12 +76,14 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onClose }: SearchM
   };
 
   const calvinHits = data?.calvinResults || [];
+  const topicHits = data?.topicResults || [];
   const noMatches =
     Boolean(data) &&
     !data!.reference &&
     data!.results.length === 0 &&
     data!.semantic.length === 0 &&
     calvinHits.length === 0 &&
+    topicHits.length === 0 &&
     !loading;
 
   return (
@@ -81,7 +93,7 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onClose }: SearchM
       data-testid="search-dialog"
     >
       <div className="modal-header">
-        <h2 id={titleId}>搜索经文与注释</h2>
+        <h2 id={titleId}>搜索经文、主题与注释</h2>
         <form method="dialog">
           <button type="submit" className="icon-btn" aria-label="Close search">
             ✕
@@ -102,7 +114,14 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onClose }: SearchM
             type="search"
             className="search-input"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              const next = e.target.value;
+              setQuery(next);
+              if (!next.trim()) {
+                setData(null);
+                setError(null);
+              }
+            }}
             onKeyDown={(e) => {
               if (e.nativeEvent.isComposing || e.keyCode === 229) {
                 if (e.key === 'Enter') e.preventDefault();
@@ -168,21 +187,58 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onClose }: SearchM
         </div>
 
         {!data && !loading && (
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
-            {EXAMPLE_QUERIES.map((ex) => (
-              <button
-                key={`${ex.mode}-${ex.q}`}
-                type="button"
-                className="micro-btn"
-                onClick={() => {
-                  setQuery(ex.q);
-                  setMode(ex.mode);
-                  runSearch(ex.q, ex.mode);
-                }}
-              >
-                {ex.label}
-              </button>
-            ))}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
+              {EXAMPLE_QUERIES.map((ex) => (
+                <button
+                  key={`${ex.mode}-${ex.q}`}
+                  type="button"
+                  className="micro-btn"
+                  onClick={() => {
+                    setQuery(ex.q);
+                    setMode(ex.mode);
+                    runSearch(ex.q, ex.mode);
+                  }}
+                >
+                  {ex.label}
+                </button>
+              ))}
+            </div>
+
+            {onOpenTopic && (
+              <div className="search-topics-shelf" data-testid="search-topics-shelf">
+                <div className="search-topics-shelf-head">
+                  <span className="popover-label">🏷 热门圣经与加尔文主题精要</span>
+                  <button
+                    type="button"
+                    className="clarity-ref-btn"
+                    onClick={() => {
+                      dialogRef.current?.close();
+                      onOpenTopic(null);
+                    }}
+                    data-testid="search-browse-all-topics"
+                  >
+                    全部 32 个主题 →
+                  </button>
+                </div>
+                <div className="search-topics-pills">
+                  {FEATURED_TOPIC_PILLS.map((tp) => (
+                    <button
+                      key={tp.slug}
+                      type="button"
+                      className="micro-btn clarity-pill"
+                      onClick={() => {
+                        dialogRef.current?.close();
+                        onOpenTopic(tp.slug);
+                      }}
+                      data-testid={`search-topic-pill-${tp.slug}`}
+                    >
+                      {tp.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         )}
 
@@ -192,6 +248,38 @@ export function SearchModal({ open, zhScript, uiCopy, onJump, onClose }: SearchM
           </div>
         )}
         {error && <div style={{ color: '#c43e2f', fontSize: '0.88rem' }}>{error}</div>}
+
+        {topicHits.length > 0 && onOpenTopic && (
+          <div>
+            <div className="popover-label" style={{ marginBottom: '0.4rem' }}>
+              🏷 相关圣经与加尔文主题精要 ({topicHits.length})
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
+              {topicHits.map((t) => (
+                <button
+                  key={t.slug}
+                  type="button"
+                  className="search-result-card calvin-search-card"
+                  onClick={() => {
+                    dialogRef.current?.close();
+                    onOpenTopic(t.slug);
+                  }}
+                  data-testid={`search-topic-hit-${t.slug}`}
+                >
+                  <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.45rem' }}>
+                    <strong style={{ color: 'var(--accent-strong)' }}>
+                      {t.icon} {t.title_zh}
+                    </strong>
+                    <span style={{ fontSize: '0.8rem', color: 'var(--ink-muted)' }}>{t.title_en}</span>
+                    <span className="bridge-tag">{t.passageCount} 处核心经文</span>
+                  </div>
+                  <span style={{ fontSize: '0.86rem' }}>{t.tagline_zh}</span>
+                  {t.calvin_quote_zh && <span className="calvin-search-quote">“{t.calvin_quote_zh}”</span>}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
 
         {data?.reference && (
           <div>
